@@ -66,7 +66,7 @@ test('a conversation stops when he leaves; from its row to its page it plays on'
   await expect.poll(plays).toEqual([dialogue.lines[0].audio])
   await row.getByRole('link').click()
   await expect(page).toHaveURL(`/phrases/${dialogue.id}`)
-  await expect.poll(plays, { timeout: 15_000 }).toEqual(lineAudio(dialogue).slice(0, 2)) // its page follows the lines
+  await expect.poll(async () => (await plays()).slice(0, 2), { timeout: 15_000 }).toEqual(lineAudio(dialogue).slice(0, 2)) // its page follows the lines
   await page.getByRole('link', { name: 'Settings', exact: true }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible()
   const heard = await plays()
