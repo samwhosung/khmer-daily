@@ -44,6 +44,39 @@ for (const [name, engine] of ENGINES)
           await expect(hello(page)).toBeHidden()
         })
 
+    test('the name at once, the two lines only when it takes longer than a second', async () => {
+      await page.route('**/assets/*.js', () => {})
+      await page.addInitScript(() => {
+        const seen: Record<string, number> = {}
+        Object.assign(window, { seen })
+        const look = (at: number) => {
+          for (const [what, where] of Object.entries({ name: '#hello .name', words: '#what p' })) {
+            const el = document.querySelector(where)
+            if (el && getComputedStyle(el).visibility === 'visible') seen[what] ??= at
+          }
+          requestAnimationFrame(look)
+        }
+        requestAnimationFrame(look)
+      })
+      await page.goto(ORIGIN, { waitUntil: 'commit' })
+      await expect(hello(page).getByText('Free. No account needed.')).toBeVisible()
+      const seen = await page.evaluate(() => (window as unknown as { seen: { name: number; words: number } }).seen)
+      expect(seen.words - seen.name).toBeGreaterThan(900)
+      expect(seen.words - seen.name).toBeLessThan(2500)
+      // The second line of it has more than one word, also on a narrow phone.
+      const lines = await hello(page).locator('[data-hello="line"]').evaluate((p) => {
+        const text = p.firstChild!
+        const tops = [...text.textContent!.matchAll(/\S+/g)].map((word) => {
+          const range = document.createRange()
+          range.setStart(text, word.index)
+          range.setEnd(text, word.index + word[0].length)
+          return Math.round(range.getBoundingClientRect().top)
+        })
+        return tops.filter((top) => top === tops.at(-1)).length
+      })
+      expect(lines).toBeGreaterThan(1)
+    })
+
     test('the stylesheet comes late: nobody sees the app without it', async () => {
       let come = () => {}
       const late = new Promise<void>((ok) => (come = ok))

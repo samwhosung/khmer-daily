@@ -1032,9 +1032,10 @@ screens are in `components/trust/`, their texts in `lib/i18n/trust.ts`.
   otherwise remembers that it failed.
 - **The app is slow to start, or never does** (code that doesn't arrive, a browser too old): the start
   screen in `index.html` (`#hello`), beside `#root`, which stays empty until the app draws. It covers the
-  page with its own inline style and says what this is; whoever has been here (`kd-intro-seen`) sees only
-  the background. After 10 seconds an inline script, old-fashioned JavaScript on purpose, puts a plain line
-  and Try again in place of the words, for everyone. The app's stylesheet comes after all that
+  page with its own inline style: the sign and the name at once, and after a second, if the app isn't there
+  yet, two lines that say what this is. Whoever has been here (`kd-intro-seen`) sees only the background.
+  After 10 seconds an inline script, old-fashioned JavaScript on purpose, puts a plain line and Try again
+  in place of the words, for everyone. The app's stylesheet comes after all that
   (`stylesAfterHello` in vite.config.ts), and only that has the rule that takes the screen away once `#root` has
   anything in it: so nothing waits for the stylesheet, and nobody sees the app without it.
 - **No phrases after 8 seconds:** `DeckError`, on every screen that waits for the deck, says

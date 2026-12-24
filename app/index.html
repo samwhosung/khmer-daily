@@ -41,9 +41,11 @@
       [data-theme='dark'] #hello { background: #121316; color: #eeeae3; --hi: #ff8a3d }
       @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) #hello { background: #121316; color: #eeeae3; --hi: #ff8a3d } }
       #hello i { position: absolute; opacity: 0; font-size: 1px }
-      #hello p { max-width: 20rem; margin: 0.5rem 0 0 }
+      #hello p { max-width: 24rem; margin: 0.5rem 0 0; text-wrap: balance }
       #hello .name { margin-top: 1rem; font-size: 22px; font-weight: 700 }
       #hello [data-hello='free'] { font-size: 15px; font-weight: 600; color: var(--hi) }
+      #what { animation: what 0.2s 1s both }
+      @keyframes what { from { visibility: hidden; opacity: 0 } }
       #hello a { display: inline-block; margin-top: 1rem; padding: 0.6rem 1.4rem; border: 1px solid; border-radius: 99px; color: inherit; text-decoration: none; font-weight: 600 }
       [data-known] #hello > *, #hello [hidden] { display: none }
     </style>
@@ -52,6 +54,7 @@
     <div id="root"></div>
     <!-- Over the app until it draws (then #root is no longer empty): what this is, for the seconds before the app is there
          on a slow connection. Beside #root, not in it. For someone who has been here before it's only the background.
+         The two lines wait a second: on a fast connection the app comes before anyone could read them.
          After 10 seconds the two lines make room for #late: code that doesn't arrive, or a browser too old to run it.
          The dots nobody sees: Safari paints a page only from 200 characters on while a file is still on its way. -->
     <div id="hello">
