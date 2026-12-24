@@ -1,4 +1,5 @@
-# The Emergency page (Phrases → Emergency): what to say, play or show when it matters, most urgent first.
+# The phrases that matter most in an emergency, most urgent first. The app saves their sounds early, has them first in
+# the search, and asks Khmer speakers about them first. In the phrasebook they stand in their themes.
 # Only what the learner says, and only phrases for everyone (no topic, not adult): the build checks. Keep it
 # short: someone in trouble reads it once. The numbers to call are in app/src/web/lib/emergency.ts.
 - label: Get help

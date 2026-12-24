@@ -2,7 +2,7 @@
 # don't have to type. Written by AI, so none of it is better than ours until somebody who speaks Khmer has picked it.
 # One line a phrase, in study order; phrases with a question of their own have theirs in questions.yaml (`or`).
 
-# --- Khmer Daily: the Emergency page, then the first phrases ---
+# --- Khmer Daily: the emergency phrases, then the first phrases ---
 
 help: ["ជួយខ្ញុំផង!"]
 take-me-to-hospital: ["ជួយជូនខ្ញុំទៅពេទ្យផង", "ដឹកខ្ញុំទៅពេទ្យផង"]

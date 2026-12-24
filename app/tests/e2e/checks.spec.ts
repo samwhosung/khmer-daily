@@ -48,7 +48,7 @@ test('a Khmer speaker checks phrases of both apps; the maintainer sees what they
   await expect(p.getByText(`Hi ${name}!`)).toBeVisible()
   await p.getByRole('button', { name: /Check phrases/ }).click()
 
-  // The question first, then the Emergency page's phrases, then the others in order.
+  // The question first, then the emergency phrases, then the others in order.
   await expect(p.getByText('Would you say it to a stranger?')).toBeVisible()
   await expect(p.getByText('និយាយជាមួយអ្នកមិនស្គាល់បានទេ?')).toBeVisible()
   expect(await shown(p)).toBe(asked.lines?.[0].km ?? asked.km)

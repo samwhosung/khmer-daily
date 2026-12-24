@@ -1,4 +1,4 @@
-"""What stands around the phrases: topics, headings, sets, look-alikes, the emergency page."""
+"""What stands around the phrases: topics, headings, sets, look-alikes, the emergency phrases."""
 
 import re
 from collections import defaultdict
@@ -65,8 +65,8 @@ def load_packs(E, by_id, dialogue_ids, topics, path=None):
 
 
 def load_emergency(E, by_id):
-    """emergency.yaml: the Emergency page's phrases under their headings, most urgent first. Everyone sees the
-    page, so nothing on it belongs to a topic or is adult."""
+    """emergency.yaml: the emergency phrases under their headings, most urgent first. They are
+    everyone's, so none of them belongs to a topic or is adult."""
     path, out, seen = COURSE / "emergency.yaml", [], set()
     for i, s in enumerate(load_source(E, path) or []):
         where = f"emergency.yaml#{i + 1}"

@@ -11,7 +11,7 @@ import { useSaved } from '../../lib/saved'
 import { ScreenTitle } from '../AppShell'
 import { useTapGuard } from '../ui/ActionBar'
 import { IconButton } from '../ui/IconButton'
-import { EMERGENCY, EmergencyLink } from './EmergencyLink'
+import { EMERGENCY, EmergencyNumbers } from './EmergencyNumbers'
 import { byTheme, themeSections } from './groups'
 import { LearnNext } from './LearnNext'
 import { phrasebookMemory as memory } from './memory'
@@ -149,7 +149,7 @@ function NoteLists({ deck, view: { theme, group, show } }: { deck: Deck; view: V
     )
   return (
     <>
-      {theme === EMERGENCY && !show && <EmergencyLink />}
+      {theme === EMERGENCY && !show && <EmergencyNumbers deck={deck} />}
       {theme === NUMBERS && !group && !show && <NumberDrillLink deck={deck} />}
       <PhraseList notes={listed} sections={sections} jump={!!theme && !group} />
     </>

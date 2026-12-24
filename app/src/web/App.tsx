@@ -2,11 +2,13 @@ import { lazy, Suspense, use, useSyncExternalStore, type ReactNode } from 'react
 import { createBrowserRouter, Navigate, RouterProvider, type RouteObject } from 'react-router'
 import { AccountSheets } from './components/account/AccountSheets'
 import { AppShell } from './components/AppShell'
+import { EMERGENCY } from './components/phrases/EmergencyNumbers'
 import { UpdatePrompt } from './components/settings/UpdatePrompt'
 import { Boundary, NoStorage, RouteBroken } from './components/trust/Broken'
 import { Loading } from './components/trust/Loading'
 import { Notices } from './components/trust/Notices'
 import { settleAdult } from './lib/adult'
+import { APP_COURSE } from './lib/app'
 import { requestPersistence } from './lib/db'
 import { checkRoomAtStart, eventLog, loadEvents } from './lib/events'
 import { loadSession } from './lib/session'
@@ -22,7 +24,6 @@ import { watchZoom } from './lib/zoomed'
 import Today from './routes/Today'
 import Study from './routes/Study'
 import Drill from './routes/Drill'
-import Emergency from './routes/Emergency'
 import LevelCheck from './routes/LevelCheck'
 import Phrases from './routes/Phrases'
 import Phrase from './routes/Phrase'
@@ -82,7 +83,8 @@ const router = createBrowserRouter(withErrorScreen([
   { path: '/packs/:id', element: <Pack /> },
   { path: '/packs/:id/warm-up', element: <WarmUp /> },
   { path: '/level-check', element: <LevelCheck /> },
-  { path: '/emergency', element: <Emergency /> },
+  // Was a page of its own until December 2026: links to it still lead to the numbers. English Daily has no such theme.
+  { path: '/emergency', element: <Navigate to={APP_COURSE === 'km' ? `/phrases?theme=${EMERGENCY}` : '/'} replace /> },
   // Outside the shell: no tabs, intro or level picker. On English Daily it sends you home.
   { path: '/record/:token', element: later(<Record />) },
   { path: '/help', element: later(<Help />) },

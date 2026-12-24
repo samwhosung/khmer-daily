@@ -1,6 +1,6 @@
 // The sounds of the cards that come next: today's while he's on Today, a few ahead while he studies,
 // and about a day's worth once he's done, so that tomorrow's session has its voice on the bus too. With them
-// what he may need anywhere without a signal: the Emergency page and how his topics start. Saved quietly in the
+// what he may need anywhere without a signal: the emergency phrases and how his topics start. Saved quietly in the
 // same cache as the download in Settings (lib/audio.ts), and small: about 3 MB in all.
 import { useEffect, useRef } from 'react'
 import type { Settings } from '@shared/api'
@@ -90,7 +90,7 @@ export function soundsForTomorrow({ deck, log, settings }: Pick<StudyData, 'deck
 }
 
 /**
- * What he may need without a signal before he gets to it in the course, in his own voice: the Emergency page, what
+ * What he may need without a signal before he gets to it in the course, in his own voice: the emergency phrases, what
  * the course starts with for everyone (the price, the bathroom, the bill), then the first phrases of each of his
  * topics, the topics taking turns.
  */

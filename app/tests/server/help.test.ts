@@ -75,7 +75,7 @@ describe('/help: checking phrases without knowing anybody', () => {
     expect(db.prepare('SELECT name, open FROM recorders ORDER BY open').all()).toEqual([{ name: 'Srey', open: 0 }, { name: '', open: 1 }])
   })
 
-  it('everybody gets the same first texts, in another order: the Emergency page’s among them, nothing for adults', async () => {
+  it('everybody gets the same first texts, in another order: the emergency phrases among them, nothing for adults', async () => {
     const { stranger } = await start()
     const [a, b] = [await stranger(), await stranger()]
     const { items, mine } = await a.pile()

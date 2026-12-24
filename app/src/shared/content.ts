@@ -415,7 +415,7 @@ export interface Deck {
   packs?: Pack[]
   /** Sentence frames for the "Mix it up" drill. */
   patterns?: Pattern[]
-  /** What to say or show when it matters, most urgent first (the Emergency page). Missing from the English course and older decks. */
+  /** What to say or show when it matters, most urgent first (emergency.yaml). Missing from the English course and older decks. */
   emergency?: { label: string; notes: string[] }[]
 }
 

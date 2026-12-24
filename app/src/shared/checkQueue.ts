@@ -1,6 +1,6 @@
 // "Check phrases": what a Khmer speaker is asked about, in order (pure; tests/web/checkQueue.test.ts). On a
 // recorder's link the phone works it out, for /help the server does (server/routes/help.ts), which mixes in only the
-// questions with other ways to choose from, and few that weigh on people (`mixed`). First our open questions, then the Emergency page's phrases (somebody holds that page out to a nurse), then every phrase as
+// questions with other ways to choose from, and few that weigh on people (`mixed`). First our open questions, then the emergency phrases (somebody holds that page out to a nurse), then every phrase as
 // new people meet them: everyone's, then the topics', and bedroom talk and swearing last, only for a link that
 // allows them.
 import { normKey } from './api'

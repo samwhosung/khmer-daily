@@ -4,6 +4,7 @@ import about from '../../src/web/lib/i18n/about'
 import common from '../../src/web/lib/i18n/common'
 import open from '../../src/web/lib/i18n/open'
 import settings from '../../src/web/lib/i18n/settings'
+import stumbles from '../../src/web/lib/i18n/stumbles'
 import study from '../../src/web/lib/i18n/study'
 import trust from '../../src/web/lib/i18n/trust'
 import { deck, deckEn, dismissIntro, expect, gotIt, noteById, ORIGIN, seedAnswers, serverEvents, signUp, start, test } from './helpers'
@@ -69,8 +70,8 @@ test('a shared link to them opens without a first run in the way, in Khmer on En
 })
 
 test('how far to trust the phrases stands on About and under the emergency phrases; the book to print opens beside the app', async ({ page }) => {
-  await page.goto('/emergency')
-  await expect(page.getByText(open.en.aiWrote)).toBeVisible()
+  await page.goto('/phrases/call-an-ambulance')
+  await expect(page.getByText(stumbles.en.aiWrote)).toBeVisible()
   for (const [app, lang] of [[ORIGIN, 'en'], [EN, 'km']] as const) {
     await page.goto(`${app}/about`)
     await expect(page.getByText(open[lang].aiWrote)).toBeVisible()

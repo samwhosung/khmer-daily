@@ -148,7 +148,7 @@ def confirmed(answers, texts):
 # ---------------------------------------------------------------- how much
 
 def counts(decks, rows):
-    """Per app, in phrases, [checked, all]: the Emergency page, the first 300, everything. Every Khmer wording
+    """Per app, in phrases, [checked, all]: the emergency phrases, the first 300, everything. Every Khmer wording
     of a phrase has to be checked; one whose English alone differs is asked about once (buildCheckItems in app/src/shared/checkQueue.ts)."""
     out = {}
     for course, built in decks.items():

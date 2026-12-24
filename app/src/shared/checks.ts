@@ -123,7 +123,7 @@ export interface CheckInput {
   comment?: string
 }
 
-/** How many phrases Khmer speakers have confirmed, as [checked, all]: the Emergency page, the first 300, everything. */
+/** How many phrases Khmer speakers have confirmed, as [checked, all]: the emergency phrases, the first 300, everything. */
 export interface CheckCounts {
   emergency?: [number, number]
   first: [number, number]

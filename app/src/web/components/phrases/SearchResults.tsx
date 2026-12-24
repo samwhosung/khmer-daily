@@ -11,7 +11,7 @@ import type { SearchResult, Section } from '../../lib/search'
 import { useSettings } from '../../lib/settings'
 import { PlayButton } from '../ui/PlayButton'
 import { AmountCard } from './AmountCard'
-import { EmergencyLink } from './EmergencyLink'
+import { EmergencyNumbers } from './EmergencyNumbers'
 import { PhraseList } from './PhraseList'
 import { PlaceRow } from './PlaceRow'
 import { WantedPhrase } from './WantedPhrase'
@@ -136,7 +136,7 @@ export function SearchResults({ deck, query, theme, result, onWord, onList }: Pr
 
   return (
     <>
-      {wantsEmergency(query) && <EmergencyLink />}
+      {wantsEmergency(query) && <EmergencyNumbers />}
       {rows(his)}
       {amount && <AmountCard key={amount.said.display} deck={deck} said={amount.said} phrase={amount.note} />}
       {meant && (

@@ -34,7 +34,7 @@ const isTask = (r) => !r.done_at && (r.verdict === 'change' || (r.verdict === 'o
 const count = (rows, verdict) => rows.filter((r) => r.verdict === verdict).length
 const people = (rows) => new Set(rows.map((r) => r.recorder_id)).size
 
-/** Themes where a wrong word can hurt somebody, beside whatever stands on the Emergency page. */
+/** Themes where a wrong word can hurt somebody, beside whatever is in emergency.yaml. */
 const SAFETY_THEMES = new Set(['emergency', 'health', 'help'])
 
 /**

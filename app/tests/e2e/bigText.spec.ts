@@ -152,14 +152,11 @@ for (const { app, origin, deck } of APPS)
       await expect.poll(cut, `${id}, sideways`).toBeLessThanOrEqual(0)
       await page.setViewportSize({ width: 240, height: 427 })
     }
-    if (!deck.emergency) return
-    await page.goto(`${origin}/emergency`)
     const byId = new Map(deck.notes.map((n) => [n.id, n]))
-    for (const { en, km } of deck.emergency.flatMap((s) => s.notes.map((id) => byId.get(id)!))) {
-      await page.getByRole('listitem').getByRole('button', { name: en }).first().click()
+    for (const { id, en, km } of (deck.emergency ?? []).flatMap((s) => s.notes.map((id) => byId.get(id)!))) {
+      await page.goto(`${origin}/phrases/${id}?big=1`)
       await expect(text).toHaveText(km.replaceAll(' ', ''))
       await expect.poll(cut, en).toBeLessThanOrEqual(0)
-      await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
     }
   })
 

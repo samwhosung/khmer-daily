@@ -64,7 +64,7 @@ it('with minutes a day, as many sounds as with a number', () => {
   expect(files).toHaveLength(CARDS_AHEAD)
 })
 
-it('the basics: the Emergency page, how the course starts for everyone, then how each of his topics starts, in turn, in his own voice and within 2 MB', () => {
+it('the basics: the emergency phrases, how the course starts for everyone, then how each of his topics starts, in turn, in his own voice and within 2 MB', () => {
   const his = long.notes.map((n, i) => ({ ...n, sayAudio: `his${i}.mp3`, sayAudioSlow: `his-slow${i}.mp3`, ...(i === 51 && { adult: true as const }) }))
   const topic = (id: string, from: number, n: number) => ({ id, emoji: '', title: id, blurb: '', first: Array.from({ length: n }, (_, i) => `p${from + i}`) })
   const d: Deck = { ...long, notes: his, emergency: [{ label: 'Help', notes: ['p90', 'p91'] }], topics: [topic('bar', 50, 3), topic('kids', 70, 2), topic('work', 80, 5)] }

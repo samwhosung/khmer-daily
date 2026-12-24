@@ -1,7 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from 'react'
-import { Link, useLocation, useNavigationType, useSearchParams } from 'react-router'
-import { Siren } from 'lucide-react'
-import { APP_COURSE } from '../lib/app'
+import { useLocation, useNavigationType, useSearchParams } from 'react-router'
 import { stopSequence } from '../lib/audio'
 import { useDeck } from '../lib/content'
 import { prepareSearch, resultNotes, search } from '../lib/search'
@@ -33,7 +31,6 @@ export default function Phrases() {
   const [{ topics }] = useSettings()
   const c = useT('common')
   const t = useT('phrases').list
-  const emergency = useT('emergency')
   const [params] = useSearchParams()
   const view = readView(params, deck)
   const { theme } = view
@@ -115,18 +112,7 @@ export default function Phrases() {
       ) : deck && !home ? (
         <ListTitle deck={deck} view={view} />
       ) : (
-        <div className="flex flex-wrap items-start justify-between gap-x-3">
-          {/* No room for both side by side (big phone text): the button goes below. */}
-          <div className="flex-[1_1_8rem]">
-            <ScreenTitle sub={deck ? t.sub(deck.notes.length) : ' '}>{c.nav.phrases}</ScreenTitle>
-          </div>
-          {APP_COURSE === 'km' && (
-            <Link to="/emergency" className="mt-6 max-[319px]:mt-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-again-soft px-3.5 text-[14px] font-semibold text-fg">
-              <Siren size={18} className="text-again" aria-hidden />
-              {emergency.title}
-            </Link>
-          )}
-        </div>
+        <ScreenTitle sub={deck ? t.sub(deck.notes.length) : ' '}>{c.nav.phrases}</ScreenTitle>
       )}
 
       <div className="sticky top-0 z-20 -mx-4 bg-bg/95 px-4 pb-3 pt-2 backdrop-blur sm:top-14">

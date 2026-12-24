@@ -2,85 +2,53 @@ import type { Page } from '@playwright/test'
 import { noteAudio, phrasebookSide } from '../../src/shared/content'
 import { deck, expect, noteById, ORIGIN, pastTopics, seedAnswers, SHOW, test, toLevel } from './helpers'
 
-// The Emergency page: one tap from the phrasebook, numbers that call, phrases to play and to show, without signal too.
+// In an emergency: the numbers to call on top of the emergencies theme and of a search, and phrases that play without signal.
 test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })
 
 const sections = deck.emergency!
 const first = noteById(sections[0].notes[0])
-const heading = (page: Page) => page.getByRole('heading', { level: 1, name: 'Emergency' })
+const numbers = (page: Page) => page.getByRole('region', { name: 'Emergency numbers' })
+const kept = (page: Page, file: string) => page.evaluate(async (url) => !!(await (await caches.open('kd-audio')).match(url)), `/content/audio/${file}`)
 
-test('from the phrasebook to a number or a phrase, and back', async ({ page }) => {
+test('the topic with the emergency phrases has the numbers to call on top', async ({ page }) => {
   await page.goto('/phrases')
-  await page.getByRole('link', { name: 'Emergency' }).click()
-  await expect(heading(page)).toBeVisible()
+  await page.getByRole('link', { name: /Emergencies/ }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Emergencies' })).toBeVisible()
   for (const [who, number] of [['Ambulance', '119'], ['Police', '117'], ['Fire', '118']])
-    await expect(page.getByRole('link', { name: `Call ${who}: ${number}` })).toHaveAttribute('href', `tel:${number}`)
+    await expect(numbers(page).getByRole('link', { name: `Call ${who}: ${number}` })).toHaveAttribute('href', `tel:${number}`)
   await expect(page.getByRole('link', { name: 'Police hotline for foreigners: 031 201 2345' })).toHaveAttribute('href', 'tel:+855312012345')
   await expect(page.getByRole('link', { name: 'Police hotline for foreigners: 031 601 2345' })).toHaveAttribute('href', 'tel:+855316012345')
-  for (const s of sections) {
-    const list = page.getByRole('region', { name: s.label })
-    await expect(list.getByRole('listitem')).toHaveCount(s.notes.length)
-  }
-
-  // A tap shows it to whoever is there; the phone's Back closes that, not the page.
-  await page.getByRole('button', { name: first.en }).first().click()
-  const big = page.getByRole('dialog')
-  await expect(big.locator('p[lang=km]')).toHaveText(first.km.replaceAll(' ', ''))
-  await page.goBack()
-  await expect(big).toBeHidden()
-  await expect(heading(page)).toBeVisible()
-  await page.getByRole('button', { name: 'Back' }).click()
-  await expect(page.getByRole('heading', { level: 1, name: 'Phrases' })).toBeVisible()
 })
 
-test('the tile with the emergency phrases leads to the numbers too', async ({ page }) => {
-  await page.goto('/phrases?theme=emergency')
-  await page.getByRole('link', { name: 'Emergency numbers 119, 117, 118, and phrases to show someone' }).click()
-  await expect(heading(page)).toBeVisible()
+test('the page it had before leads there; in English Daily, home', async ({ page }) => {
+  await page.goto('/emergency')
+  await expect(page).toHaveURL(/\/phrases\?theme=emergency$/)
+  await expect(numbers(page)).toBeVisible()
+  await page.goto(`${ORIGIN.replace('//', '//en.')}/emergency`)
+  await expect(page).toHaveURL(/en\.localhost:\d+\/$/)
 })
 
 test('a search for the police or an ambulance has the numbers on top', async ({ page }) => {
   await page.goto('/phrases')
-  const numbers = page.getByRole('link', { name: /^Emergency numbers 119, 117, 118/ })
   for (const [typed, there] of [['ambulance', 1], ['how much', 0], ['call the police', 1]] as const) {
     await page.getByRole('searchbox').fill(typed)
     await expect(page.getByText(/^[\d,]+ match(es)?$/).or(page.getByText('Close matches')).first()).toBeVisible()
-    await expect(numbers).toHaveCount(there)
+    await expect(numbers(page)).toHaveCount(there)
   }
-  await numbers.click()
-  await expect(heading(page)).toBeVisible()
+  await expect(numbers(page).getByRole('link', { name: 'Call Police: 117' })).toBeVisible()
 })
 
-test('its sounds are on the phone once someone has opened it, so it plays without signal', async ({ page, context }) => {
-  await page.goto('/emergency')
-  const file = `/content/audio/${noteAudio(first, phrasebookSide(first)).audio}`
-  const kept = () => page.evaluate(async (url) => !!(await (await caches.open('kd-audio')).match(url)), file)
-  await expect.poll(kept).toBe(true)
+test('its sounds are on the phone once someone has opened it, so they play without signal', async ({ page }) => {
+  await page.goto('/phrases?theme=emergency')
   const last = noteById(sections.at(-1)!.notes.at(-1)!)
-  await expect.poll(() => page.evaluate(async (url) => !!(await (await caches.open('kd-audio')).match(url)), `/content/audio/${noteAudio(last, phrasebookSide(last)).audio}`)).toBe(true)
-  await context.setOffline(true)
-  await page.getByRole('button', { name: first.en }).first().click()
-  await expect(page.getByRole('dialog')).toBeVisible()
+  for (const n of [first, last]) await expect.poll(() => kept(page, noteAudio(n, phrasebookSide(n)).audio)).toBe(true)
 })
 
-test('the numbers are there even when the phrases can’t load', async ({ page }) => {
-  await page.route('**/content/deck.json', (r) => r.abort())
-  await page.goto('/emergency')
-  await expect(page.getByRole('link', { name: 'Call Ambulance: 119' })).toBeVisible()
-  // The numbers are there before the phrases have failed: only then may they load again.
-  const again = page.getByRole('button', { name: 'Try again' })
-  await expect(again).toBeVisible()
-  await page.unroute('**/content/deck.json')
-  await again.click()
-  await expect(page.getByRole('button', { name: first.en }).first()).toBeVisible()
-})
-
-test('someone who studies has the sounds without ever opening the page', async ({ page }) => {
+test('someone who studies has the sounds without ever opening the topic', async ({ page }) => {
   await page.goto('/')
   await seedAnswers(page, [`${first.id}:say`])
-  const file = `/content/audio/${noteAudio(first, phrasebookSide(first)).audio}`
   // It waits a while first: the start of the app has the connection to itself (lib/nextSounds.ts).
-  await expect.poll(() => page.evaluate(async (url) => !!(await (await caches.open('kd-audio')).match(url)), file), { timeout: 30_000 }).toBe(true)
+  await expect.poll(() => kept(page, noteAudio(first, phrasebookSide(first)).audio), { timeout: 30_000 }).toBe(true)
 })
 
 test('a new person has them once the first run is done, before a session and without starting the app again', async ({ page }) => {
@@ -102,9 +70,4 @@ test('a new person has them once the first run is done, before a session and wit
       return (await Promise.all(urls.map((u) => cache.match(u)))).filter((r) => !r).length
     }, files)
   await expect.poll(missing, { timeout: 30_000 }).toBe(0)
-})
-
-test('English Daily has no such page', async ({ page }) => {
-  await page.goto(`${ORIGIN.replace('//', '//en.')}/emergency`)
-  await expect(page).toHaveURL(/en\.localhost:\d+\/$/)
 })

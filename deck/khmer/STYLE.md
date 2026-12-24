@@ -525,7 +525,7 @@ whole set is what they need: the search shows it as a row above the phrases. Its
 is found anyway, and a word that one phrase answers doesn't belong there. `woman: {notes: […], hear: […]}` where her set
 differs. They only point at existing cards.
 
-`emergency.yaml` lists the phrases of the Emergency page under their headings, most
+`emergency.yaml` lists the phrases that matter most in an emergency under their headings, most
 urgent first: only what he says, nothing adult and nothing that belongs to a topic.
 
 ## Headings in the phrase list (groups.yaml)

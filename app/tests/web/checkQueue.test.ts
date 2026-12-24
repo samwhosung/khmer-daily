@@ -33,7 +33,7 @@ describe('what is asked, in order', () => {
     expect(ids(buildCheckItems('km', [d, deck()], [], true))).toEqual(['a', 'b', 't', 'x'])
   })
 
-  it('the Emergency page comes right after the questions, in its own order', () => {
+  it('the emergency phrases come right after the questions, in its own order', () => {
     const d = { ...deck(note('a'), note('help'), note('bleeding', { topic: 'health' }), note('b')), emergency: [{ label: '1', notes: ['bleeding', 'gone'] }, { label: '2', notes: ['help'] }] }
     expect(ids(buildCheckItems('km', [d, d], [{ id: 'b', ask: '?' }], false))).toEqual(['b', 'bleeding', 'help', 'a'])
   })
@@ -159,7 +159,7 @@ describe('what there is to tap', () => {
     const next = mixed(items, 20, (x) => [...x].reverse())
     expect(new Set(next.map((i) => i.key)).size).toBe(20)
     expect(next.map((i) => !!i.grave)).toEqual(next.map((_, i) => [3, 6, 9].includes(i % 10)))
-    expect(next.filter((i) => i.grave && !i.or).map((i) => i.noteId)).toContain('p30') // the Emergency page's still come early
+    expect(next.filter((i) => i.grave && !i.or).map((i) => i.noteId)).toContain('p30') // the emergency phrases still come early
     // When nothing else is left, they are asked all the same.
     expect(mixed(items, 99, (x) => x)).toHaveLength(items.length)
   })

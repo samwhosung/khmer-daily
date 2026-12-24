@@ -110,7 +110,7 @@ interface Entry {
   heard: boolean
   /** It says that something isn't so, or is enough: "I can't drink", "no more beer". */
   negative: boolean
-  /** On the Emergency page. */
+  /** One of the emergency phrases. */
   urgent: boolean
   /** Its English said another way ("Hi / hello" is "hi" and "hello"). */
   others: string[]
@@ -346,7 +346,7 @@ const STRONG = 40
 const MEANT = 50
 /** ...and its Khmer has it, too: for ទឹក "Water, please" comes before "Where's the restroom?" (បន្ទប់ទឹក). */
 const MEANT_TOO = 5
-/** A phrase of the Emergency page. */
+/** One of the emergency phrases. */
 const URGENT = 98.9
 /** "One coffee": what coffee there is comes right after a phrase that says just that. */
 const UNCOUNTED = 3

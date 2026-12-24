@@ -10,7 +10,7 @@ const now = new Date(2026, 0, 10, 9).getTime()
 beforeEach(() => void vi.useFakeTimers({ now, toFake: ['Date'] }))
 afterEach(() => void vi.useRealTimers())
 
-/** 300 phrases with a normal and a slow clip each. Every tenth belongs to a topic, p290 and p291 are the Emergency page. */
+/** 300 phrases with a normal and a slow clip each. Every tenth belongs to a topic, p290 and p291 are the emergency phrases. */
 const long: Deck = {
   ...deck,
   sayDelay: 1000,
@@ -33,7 +33,7 @@ const data = (events: StudyEvent[], more: Partial<typeof DEFAULT_SETTINGS>, deck
 }
 const sets = (events: StudyEvent[], more: Partial<typeof DEFAULT_SETTINGS>) => soundSets(data(events, more))
 
-it('first what he needs next: the phrases of two weeks at his pace and the Emergency page, both ways to hear them', () => {
+it('first what he needs next: the phrases of two weeks at his pace and the emergency phrases, both ways to hear them', () => {
   const { soon, all } = sets([], { minutesPerDay: 0, newPerDay: 5 })
   expect(soon).toEqual(expect.arrayContaining(['a0.mp3', 's0.mp3', 'a69.mp3', 's69.mp3', 'a290.mp3']))
   expect(soon).not.toContain('a70.mp3')

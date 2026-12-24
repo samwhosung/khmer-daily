@@ -54,7 +54,7 @@ function setNotes({ deck, log, settings }: Data, met: Met): Note[] {
 }
 
 /**
- * Those phrases, the Emergency page and what else Today offers him: the sets of the next days, the numbers to listen for,
+ * Those phrases, the emergency phrases and what else Today offers him: the sets of the next days, the numbers to listen for,
  * and what Mix it up can make of these phrases. The other games only play phrases he has met.
  */
 function soonClips(data: Data): string[] {

@@ -57,10 +57,17 @@ test('a second tap on the box, where the first row now is, keeps him typing', as
   const tap = () => page.touchscreen.tap(at.x + at.width / 2, at.y + at.height / 2)
   // The page makes both taps itself: sent from here, the second can come late on a busy computer, and be a tap of its own.
   const kept = await box(page).evaluate(async (el, [clientX, clientY]) => {
+    const tapped = performance.now()
     ;(el as HTMLElement).focus()
-    await new Promise((r) => setTimeout(r, 90))
+    // However long the screen takes to move: the second tap is one from 90 ms after the first (Phrases.tsx goes by that).
+    const moved = () => document.elementFromPoint(clientX, clientY)?.closest('li[data-note-id]')
+    for (let i = 0; i < 300 && !moved(); i++) await new Promise((r) => setTimeout(r, 10))
     const row = document.elementFromPoint(clientX, clientY)!
-    const send = (type: string) => !row.dispatchEvent(new MouseEvent(type, { bubbles: true, cancelable: true, clientX, clientY }))
+    const send = (type: string) => {
+      const e = new MouseEvent(type, { bubbles: true, cancelable: true, clientX, clientY })
+      Object.defineProperty(e, 'timeStamp', { value: tapped + 90 })
+      return !row.dispatchEvent(e)
+    }
     return { onRow: !!row.closest('li[data-note-id]'), ignored: [send('mousedown'), send('click')] }
   }, [at.x + at.width / 2, at.y + at.height / 2])
   expect(kept).toEqual({ onRow: true, ignored: [true, true] })
