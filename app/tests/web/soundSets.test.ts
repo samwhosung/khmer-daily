@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest'
+import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { DEFAULT_SETTINGS, NEW_PERSON, type StudyEvent } from '@shared/api'
 import type { Deck } from '@shared/content'
 import { computeStates } from '@web/lib/scheduler'
@@ -6,6 +6,10 @@ import { setWith, soundSets } from '@web/lib/soundSets'
 import { deck } from './fixtures/deck'
 
 const now = new Date(2026, 0, 10, 9).getTime()
+// Which sets come next depends on the day.
+beforeEach(() => void vi.useFakeTimers({ now, toFake: ['Date'] }))
+afterEach(() => void vi.useRealTimers())
+
 /** 300 phrases with a normal and a slow clip each. Every tenth belongs to a topic, p290 and p291 are the Emergency page. */
 const long: Deck = {
   ...deck,
