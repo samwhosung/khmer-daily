@@ -1,0 +1,960 @@
+# Open questions for people who speak Khmer. They come first when somebody checks phrases, on /help or on a link of
+# their own (app/ARCHITECTURE.md "Checking phrases"). The builds write them to app/content/questions.json.
+#
+#   id      the phrase it's about (an en- id for English Daily). It is shown with the question.
+#   km, en  instead of an id: a text that isn't a phrase yet. (And course: en for English Daily.)
+#   ask     the situation or the question, short, in English: for us, and small under the Khmer.
+#   ask_km  the same in everyday Khmer. This is what they read.
+#   or      one to three other ways to say it, whole sentences. Then nobody has to type: they tap the one they'd say, ours
+#           or another. Without it, "Right" must be a possible answer to the question.
+#
+# One "Right" from a helper we know is enough: then nobody is asked again, unless `ask` or the text changes. After another
+# answer a second one is asked too. A question also comes up when somebody has checked the phrase before.
+# app/deploy/checks.sh prints the answers: take those questions out here.
+
+# --- Khmer Daily: safety and everyday phrases first ---
+
+- id: call-an-ambulance
+  ask: "You see someone lying on the road, badly hurt."
+  ask_km: "អ្នកឃើញគេដេកលើថ្នល់ របួសធ្ងន់។"
+  or: ["ជួយហៅឡានសង្គ្រោះផង!"]
+- id: hes-not-breathing
+  ask: "You've just helped pull a man out of the water. He isn't moving."
+  ask_km: "អ្នកទើបជួយស្រង់ប្រុសម្នាក់ពីទឹក។ គាត់អត់កម្រើកទេ។"
+  or: ["គាត់ឈប់ដកដង្ហើមហើយ!", "គាត់អត់ដង្ហើមទេ!"]
+- id: no-need
+  ask: "Someone offers to carry your bag."
+  ask_km: "គេចង់ជួយយួរកាបូបឲ្យអ្នក។"
+  or: ["អត់បាច់ទេ", "មិនបាច់ទេ"]
+- id: my-child-is-choking
+  ask: "Your child is eating meat, suddenly goes red and can't breathe."
+  ask_km: "កូនអ្នកកំពុងញ៉ាំសាច់ ស្រាប់តែឡើងមុខក្រហម ដកដង្ហើមអត់រួច។"
+  or: ["កូនខ្ញុំស្ទះបំពង់កហើយ!", "កូនខ្ញុំស្លាក់អាហារហើយ!"]
+- id: my-child-is-having-a-seizure
+  ask: "Your child has a high fever. Suddenly his arms and legs are jerking."
+  ask_km: "កូនអ្នកក្តៅខ្លួនខ្លាំង ស្រាប់តែញ័រដៃញ័រជើង។"
+  or: ["កូនខ្ញុំកើតប្រកាច់!"]
+- id: my-child-swallowed-this
+  ask: "You show a doctor a small battery. Another one like it is missing."
+  ask_km: "អ្នកយកថ្មពិលតូចមួយឲ្យពេទ្យមើល។ មួយទៀតបាត់។"
+  or: ["កូនខ្ញុំលេបអានេះចូលហើយ!"]
+- id: my-child-got-burned
+  ask: "Hot soup went down your child's arm. You run into the clinic."
+  ask_km: "ស៊ុបក្តៅកំពប់លើដៃកូនអ្នក។ អ្នករត់ទៅពេទ្យ។"
+  or: ["កូនខ្ញុំរលាកទឹកក្តៅ!"]
+- id: nearest-hospital
+  ask: "Your friend is badly hurt, and you've just got into a tuk-tuk together."
+  ask_km: "មិត្តអ្នករបួសធ្ងន់។ អ្នកនាំគាត់ឡើងតុកតុក។"
+  or: ["ទៅពេទ្យណាជិតជាងគេ!", "ទៅពេទ្យដែលនៅជិតជាងគេ!"]
+- id: stop-here
+  ask: "You're in a tuk-tuk, in front of your house."
+  ask_km: "អ្នកជិះតុកតុក មកដល់មុខផ្ទះហើយ។"
+  or: ["ឈប់ត្រង់នេះ"]
+# The ending ហ្អេ stands in about a hundred phrases. How do people write it?
+- id: oh-really
+  ask: "A friend sends you a surprising message. What do you write back?"
+  ask_km: "មិត្តផ្ញើសារប្រាប់រឿងមួយ អ្នកភ្ញាក់ផ្អើល។ អ្នកសរសេរតបថាម៉េច?"
+  or: ["មែនហ៎?", "មែនអេ៎?"]
+- id: allergic-to-this-medicine
+  ask: "A nurse gives you some pills. Last time, they made your face swell up."
+  ask_km: "ពេទ្យឲ្យថ្នាំអ្នក។ លើកមុនលេបថ្នាំនេះ ហើមមុខ។"
+  or: ["ខ្ញុំទាស់ថ្នាំនេះ", "ខ្ញុំអាឡែស៊ីជាមួយថ្នាំនេះ"]
+- id: cant-eat-peanuts-allergic
+  ask: "A noodle seller wants to put peanuts in your bowl, but they make your face swell up."
+  ask_km: "អ្នកលក់គុយទាវចង់ដាក់សណ្តែកដី តែបើអ្នកញ៉ាំ មុខអ្នកហើម។"
+  or: ["ខ្ញុំញ៉ាំសណ្តែកដីអត់បានទេ ញ៉ាំទៅទាស់", "ខ្ញុំញ៉ាំសណ្តែកដីអត់បានទេ មានប្រតិកម្ម"]
+- id: whats-this-called
+  ask: "You point at a fruit you don't know."
+  ask_km: "អ្នកចង្អុលផ្លែឈើមួយ ដែលអ្នកមិនស្គាល់។"
+  or: ["នេះគេហៅថាម៉េច?", "នេះគេហៅថាអី?"]
+- id: theres-been-an-accident
+  ask: "People are hurt on the road. You run into a shop to get help."
+  ask_km: "មានគេរបួសលើថ្នល់។ អ្នករត់ចូលហាងមួយ រកគេជួយ។"
+  or: ["មានគេបុកគ្នា!"]
+- id: take-him-to-the-hospital
+  ask: "You see a man hurt on the road, and you stop a tuk-tuk."
+  ask_km: "អ្នកឃើញប្រុសម្នាក់របួសលើថ្នល់។ អ្នកហៅតុកតុកមួយឲ្យឈប់។"
+  or: ["ជួយដឹកគាត់ទៅពេទ្យផង!", "ជួយយកគាត់ទៅពេទ្យផង!"]
+- id: addr-ming
+  ask: "You are a man of 30 and buy something from a woman of about 50 at the market. What do you call her?"
+  ask_km: "អ្នកជាប្រុសអាយុ៣០ឆ្នាំ ទិញឥវ៉ាន់នៅផ្សារ ពីស្រីម្នាក់អាយុប្រហែល៥០ឆ្នាំ។ អ្នកហៅគាត់ថាម៉េច?"
+  or: ["បង", "អ៊ំ"]
+- id: let-go-of-me
+  ask: "Someone holds your arm and won't let go."
+  ask_km: "មានគេចាប់ដៃអ្នកជាប់ អត់ព្រមលែង។"
+  or: ["លែងដៃខ្ញុំ!"]
+- id: my-chest-hurts
+  ask: "You're climbing the stairs. Suddenly you have to sit down, with your hand over your heart."
+  ask_km: "អ្នកកំពុងឡើងជណ្តើរ ស្រាប់តែត្រូវអង្គុយចុះ យកដៃខ្ទប់បេះដូង។"
+  or: ["ខ្ញុំចុកទ្រូង", "ខ្ញុំឈឺដើមទ្រូង"]
+- id: final-price
+  ask: "You've bargained for a while, and you want the seller's lowest price."
+  ask_km: "អ្នកតថ្លៃយូរហើយ ចង់បានថ្លៃថោកជាងគេ។"
+  or: ["ដាច់ថ្លៃប៉ុន្មាន?", "តម្លៃដាច់ប៉ុន្មាន?"]
+- id: bleeding
+  ask: "Someone fell, and you see blood on his leg."
+  ask_km: "មានគេដួល។ អ្នកឃើញឈាមនៅជើងគាត់។"
+  or: ["ហូរឈាម"]
+- id: one-teaspoon-twice-a-day
+  ask: "You're a pharmacist. You give a customer a bottle of cough syrup and say how to take it."
+  ask_km: "អ្នកជាអ្នកលក់ថ្នាំ។ អ្នកឲ្យទឹកស៊ីរ៉ូក្អកមួយដបទៅភ្ញៀវ ហើយប្រាប់របៀបផឹក។"
+  or: ["ម្តងមួយស្លាបព្រាតូច មួយថ្ងៃពីរដង"]
+- id: my-dad-passed-away
+  ask: "Someone asks about your parents. Your dad is no longer alive."
+  ask_km: "គេសួរពីប៉ាម៉ាក់អ្នក តែប៉ាអ្នកអត់នៅទៀតទេ។"
+  or: ["ប៉ាខ្ញុំគាត់ខូចហើយ"]
+- id: that-person-keeps-following-me
+  ask: "At the market, a man goes wherever you go. You're scared, and you tell a guard."
+  ask_km: "នៅផ្សារ អ្នកទៅណា មានប្រុសម្នាក់ទៅហ្នឹងដែរ។ អ្នកខ្លាច ហើយប្រាប់សន្តិសុខ។"
+  or: ["ម្នាក់ហ្នឹងចេះតែតាមខ្ញុំ", "ម្នាក់ហ្នឹងតាមពីក្រោយខ្ញុំរហូត"]
+- id: already-told-you-no
+  ask: "A stranger keeps asking for your number."
+  ask_km: "មនុស្សមិនស្គាល់ម្នាក់ ចេះតែសុំលេខទូរស័ព្ទអ្នក។"
+  or: ["ខ្ញុំថាអត់គឺអត់!", "ខ្ញុំប្រាប់ហើយថាអត់ឲ្យទេ!"]
+- id: slept-well-q
+  ask: "An older woman stayed at your house last night. In the morning, you ask her."
+  ask_km: "អ៊ំស្រីម្នាក់ស្នាក់ផ្ទះអ្នកមួយយប់។ ព្រឹកឡើង អ្នកសួរគាត់។"
+  or: ["គេងលក់ស្រួលទេ?", "សម្រាន្តលក់ស្រួលទេ?"]
+- id: where-did-my-child-go-q
+  ask: "You can't see your child, and you ask the people near you."
+  ask_km: "អ្នករកកូនអត់ឃើញ ហើយសួរគេនៅជិតនោះ។"
+  or: ["កូនខ្ញុំទៅណាបាត់ហើយ?", "កូនខ្ញុំបាត់ទៅណាហើយ?"]
+- id: i-need-a-rabies-shot
+  ask: "A dog bit you, and now you're at the clinic."
+  ask_km: "ឆ្កែខាំអ្នក។ អ្នកទៅដល់មន្ទីរពេទ្យហើយ។"
+  or: ["ខ្ញុំត្រូវចាក់ថ្នាំការពារឆ្កែឆ្កួត", "ខ្ញុំត្រូវចាក់វ៉ាក់សាំងឆ្កែឆ្កួត"]
+- id: which-province-q
+  ask: "You are a man of 40 and chat with a waitress of about 20."
+  ask_km: "អ្នកជាប្រុសអាយុ៤០ឆ្នាំ និយាយលេងជាមួយអ្នករត់តុស្រី អាយុប្រហែល២០ឆ្នាំ។"
+  or: ["ប្អូនមកពីខេត្តណា?"]
+- id: call-a-fire-truck
+  ask: "You see a house on fire."
+  ask_km: "អ្នកឃើញភ្លើងកំពុងឆេះផ្ទះគេ។"
+  or: ["ជួយហៅឡានពន្លត់អគ្គិភ័យផង!"]
+- id: antibiotics
+  ask: "Your wound is infected, and you want to buy pills like amoxicillin. What do you call them?"
+  ask_km: "របួសអ្នកមានខ្ទុះ។ អ្នកចង់ទិញថ្នាំលេប ដូចជាអាម៉ុកស៊ីលីន។ អ្នកហៅថ្នាំហ្នឹងថាម៉េច?"
+  or: ["ថ្នាំអង់ទីប៊ីយ៉ូទិក"]
+- id: take-away-or-here
+  ask: "You sell food, and a customer comes to order."
+  ask_km: "អ្នកជាអ្នកលក់ម្ហូប។ មានភ្ញៀវមកកុម្ម៉ង់។"
+  or: ["យកទៅឬញ៉ាំនៅនេះ?"]
+- id: cant-get-up
+  ask: "You fell in the bathroom, and a neighbor asks through the door what happened."
+  ask_km: "អ្នកដួលក្នុងបន្ទប់ទឹក។ អ្នកជិតខាងសួរពីក្រៅទ្វារ។"
+  or: ["ខ្ញុំងើបអត់រួច", "ខ្ញុំក្រោកឈរអត់រួច"]
+- id: i-have-to-eat-something-sweet-right-now
+  ask: "You have diabetes, and your hands start shaking."
+  ask_km: "អ្នកមានជំងឺទឹកនោមផ្អែម ហើយស្រាប់តែញ័រដៃ។"
+  or: ["ខ្ញុំត្រូវញ៉ាំអីផ្អែមៗភ្លាម!", "ខ្ញុំត្រូវរកអីផ្អែមៗញ៉ាំភ្លាម!"]
+- id: addr-yeay
+  ask: "You are a man of 30 and talk to a woman of about 60 you don't know. What do you call her?"
+  ask_km: "អ្នកជាប្រុសអាយុ៣០ឆ្នាំ និយាយជាមួយស្រីម្នាក់ អាយុប្រហែល៦០ឆ្នាំ ដែលអ្នកអត់ស្គាល់។ អ្នកហៅគាត់ថាម៉េច?"
+  or: ["អ៊ំ", "មីង"]
+- id: dont-leave-yet-driver
+  ask: "It's late at night, and you want the tuk-tuk driver to wait until you're inside."
+  ask_km: "យប់ជ្រៅហើយ។ អ្នកចង់ឲ្យតុកតុកចាំ ទម្រាំអ្នកចូលផ្ទះ។"
+  or: ["កុំអាលទៅណាបង"]
+- id: cramp
+  ask: "You're swimming, and suddenly your calf is hard and hurts so much that you can't move it."
+  ask_km: "អ្នកកំពុងហែលទឹក ស្រាប់តែកំភួនជើងឡើងរឹង ឈឺ កម្រើកអត់រួច។"
+  or: ["រមួលក្រពើ!"]
+- id: pharmacy
+  ask: "You have a headache and want to buy medicine. The tuk-tuk driver asks where to."
+  ask_km: "អ្នកឈឺក្បាល ចង់ទិញថ្នាំ។ តុកតុកសួរថាទៅណា។"
+  or: ["ឱសថស្ថាន", "កន្លែងលក់ថ្នាំ"]
+- id: please-check-the-gas-isnt-leaking
+  ask: "A man has just connected your new gas tank. You want him to make sure it is safe."
+  ask_km: "គេទើបដូរធុងហ្គាសថ្មីឲ្យអ្នក។ អ្នកចង់ឲ្យគេមើលឲ្យច្បាស់។"
+  or: ["ជួយមើលផង ក្រែងលេចហ្គាស"]
+- id: please-help-me-up
+  ask: "You fell at the market, and someone is standing next to you."
+  ask_km: "អ្នកដួលនៅផ្សារ។ មានគេឈរជិតអ្នក។"
+  or: ["ជួយទាញខ្ញុំឡើងផង", "ជួយគ្រាខ្ញុំឡើងផង"]
+- id: like-to-order
+  ask: "You're in a restaurant and know what you want to eat. You call the waiter."
+  ask_km: "អ្នកនៅហាងបាយ ដឹងថាចង់ញ៉ាំអីហើយ។ អ្នកហៅអ្នករត់តុ។"
+  or: ["សុំកុម្ម៉ង់", "សុំកុម្ម៉ង់ម្ហូប"]
+- id: my-friend-is-badly-hurt
+  ask: "A car has hit your friend, and people come to help."
+  ask_km: "ឡានបុកមិត្តអ្នក។ គេនាំគ្នាមកជួយ។"
+  or: ["មិត្តខ្ញុំរបួសធ្ងន់ណាស់", "ពួកម៉ាកខ្ញុំរបួសធ្ងន់"]
+- id: dont-want-any-trouble
+  ask: "A drunk man is angry with you."
+  ask_km: "ប្រុសស្រវឹងម្នាក់ខឹងជាមួយអ្នក។"
+  or: ["ខ្ញុំអត់ចង់រករឿងទេ", "ខ្ញុំអត់ចង់ឈ្លោះជាមួយបងទេ"]
+- id: im-sick
+  ask: "Your friends are waiting for you, but today you can't come."
+  ask_km: "មិត្តៗចាំអ្នក តែថ្ងៃនេះអ្នកឈឺ ទៅអត់រួច។"
+  or: ["មិនសូវស្រួលខ្លួន", "អត់ស្រួលខ្លួនទេ"]
+- id: stop-it
+  ask: "A friend keeps tickling you."
+  ask_km: "មិត្តអ្នកចេះតែចាក់ក្រឡេកអ្នក។"
+  or: ["កុំធ្វើចឹង!", "ឈប់ធ្វើចឹងទៅ!"]
+- id: please-call-your-dog
+  ask: "A dog barks at you and comes closer. Its owner is nearby."
+  ask_km: "ឆ្កែព្រុសដាក់អ្នក ហើយដើរមកជិត។ ម្ចាស់វានៅជិតនោះ។"
+  or: ["ជួយឃាត់ឆ្កែផង!"]
+- id: i-have-high-blood-pressure
+  ask: "A new doctor asks what illnesses you have. Your blood pressure is often too high."
+  ask_km: "គ្រូពេទ្យថ្មីសួរថាអ្នកមានជំងឺអី។ ឈាមអ្នកឧស្សាហ៍ឡើងខ្ពស់។"
+  or: ["ខ្ញុំលើសឈាម", "ខ្ញុំមានលើសឈាម"]
+- id: wait-long-q
+  ask: "You drive a tuk-tuk. A passenger goes into a shop and asks you to wait."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក។ ភ្ញៀវចូលហាង ហើយសុំឲ្យអ្នកចាំ។"
+  or: ["ត្រូវចាំយូរទេ?", "យូរទេ?"]
+- id: crash-how-much-to-pay-q
+  ask: "You broke the mirror on someone's moto, and he's standing there."
+  ask_km: "អ្នកធ្វើបាក់កញ្ចក់ម៉ូតូគេ ហើយម្ចាស់ឈរនៅទីនោះ។"
+  or: ["បងចង់ឲ្យខ្ញុំចេញលុយប៉ុន្មាន?", "ខ្ញុំត្រូវសងបងប៉ុន្មាន?"]
+- id: dont-answer-its-a-scam
+  ask: "A number nobody knows is calling your friend."
+  ask_km: "មានលេខមិនស្គាល់តេមកមិត្តអ្នក។"
+  or: ["កុំលើក ប្រយ័ត្នចាញ់បោកគេ!", "កុំលើក ពួកបោកប្រាស់ហើយ!"]
+- km: "អរគុណ នេះទឹកតែឲ្យប្អូន"
+  en: "Thanks. Here's a tip for you."
+  ask: "After a massage, you give the woman a little extra money."
+  ask_km: "ម៉ាស្សារួច អ្នកឲ្យលុយបន្ថែមបន្តិចដល់អ្នកម៉ាស្សា។"
+  or: ["អរគុណ នេះលុយធីបឲ្យប្អូន", "អរគុណ នេះលុយទឹកតែឲ្យប្អូន"]
+- id: softer
+  ask: "You're getting a massage, and it hurts."
+  ask_km: "គេម៉ាស្សាអ្នក ឈឺណាស់។"
+  or: ["ថ្នមៗបន្តិច", "កុំខ្លាំងពេក"]
+- id: wifi-password-q
+  ask: "You're in a café and want to go online."
+  ask_km: "អ្នកនៅហាងកាហ្វេ ចង់លេងអ៊ីនធឺណិត។"
+  or: ["សុំលេខវ៉ាយហ្វាយបានទេ?", "លេខវ៉ាយហ្វាយប៉ុន្មាន?"]
+- id: lie-down
+  ask: "You're a nurse and want to check a patient's stomach."
+  ask_km: "អ្នកជាពេទ្យ ចង់ពិនិត្យពោះអ្នកជំងឺ។"
+  or: ["គេងចុះ", "ទម្រេតខ្លួនចុះ"]
+- id: maybe
+  ask: "A friend asks if you're going on Saturday. You aren't sure."
+  ask_km: "មិត្តសួរថា ថ្ងៃសៅរ៍ទៅទេ។ អ្នកមិនទាន់ច្បាស់។"
+  or: ["ប្រហែលជាទៅ"]
+- id: sorry-im-late
+  ask: "Your friends have been waiting for you, and now you're here."
+  ask_km: "មិត្តៗចាំអ្នកយូរហើយ ទើបអ្នកមកដល់។"
+  or: ["សុំទោសដែលមកយឺត", "សុំទោសខ្ញុំមកយឺត"]
+- id: ill-be-a-bit-late
+  ask: "Your friends are waiting. You're still at home, and you text them."
+  ask_km: "មិត្តៗកំពុងចាំ។ អ្នកនៅផ្ទះនៅឡើយ ហើយឆាតប្រាប់គេ។"
+  or: ["ខ្ញុំទៅដល់យឺតបន្តិចណា", "ខ្ញុំទៅក្រោយបន្តិចណា"]
+- id: where-staying
+  ask: "You meet a foreigner who is visiting Cambodia."
+  ask_km: "អ្នកជួបភ្ញៀវបរទេសម្នាក់ មកលេងស្រុកខ្មែរ។"
+  or: ["ស្នាក់នៅកន្លែងណា?", "ស្នាក់នៅឯណា?"]
+- id: to-the-bus-station
+  ask: "You're going to Battambang by bus. First you need a tuk-tuk."
+  ask_km: "អ្នកត្រូវជិះឡានទៅបាត់ដំបង។ តុកតុកសួរថាទៅណា។"
+  or: ["ទៅបេនឡាន", "ទៅកន្លែងឡានក្រុង"]
+- id: buy-me-some-pads
+  ask: "You are a woman and have your period. You ask your boyfriend to buy what you need."
+  ask_km: "អ្នកជាស្រី មករដូវ ហើយពឹងសង្សារទៅទិញរបស់ដែលអ្នកត្រូវការ។"
+  or: ["ទិញសំឡីអនាម័យឲ្យអូនផង"]
+- id: parents-still-around-q
+  ask: "You're getting to know someone, and you ask about the family."
+  ask_km: "អ្នកទើបស្គាល់គ្នា ហើយសួរពីគ្រួសារគេ។"
+  or: ["ប៉ាម៉ាក់នៅមានជីវិតទេ?", "ប៉ាម៉ាក់នៅរស់ទាំងពីរទេ?"]
+- km: "អត់អីទេបង ញ៉ាំទៅ!"
+  en: "It's nothing, go ahead and eat!"
+  ask: "You sell fruit. Someone asks the price of one small banana, and you give it for free."
+  ask_km: "អ្នកជាអ្នកលក់ផ្លែឈើ។ គេសួរថ្លៃចេកតូចមួយ តែអ្នកឲ្យទទេ។"
+  or: ["អត់យកលុយទេបង ញ៉ាំទៅ!", "អត់គិតលុយទេបង ញ៉ាំទៅ!"]
+- id: move-your-moto-a-little-q
+  ask: "Someone is sitting on his moto, right in front of your gate."
+  ask_km: "មានគេអង្គុយលើម៉ូតូ បាំងមុខរបងផ្ទះអ្នក។"
+  or: ["រំកិលម៉ូតូបន្តិចបានទេបង?"]
+- id: what-day-do-we-get-paid-q
+  ask: "You're new at work, and you ask a colleague."
+  ask_km: "អ្នកទើបចូលធ្វើការថ្មី ហើយសួរគេនៅកន្លែងធ្វើការ។"
+  or: ["ថ្ងៃណាបើកប្រាក់ខែ?", "ថ្ងៃណាបើកលុយ?"]
+- id: fix-how-much-q
+  ask: "Your moto is broken, and you've brought it to the mechanic."
+  ask_km: "ម៉ូតូអ្នកខូច។ អ្នកយកទៅឲ្យជាងមើល។"
+  or: ["ជួសជុលប៉ុន្មាន?", "ជួសអស់ប៉ុន្មាន?"]
+- id: can-i-see-that-one-q
+  ask: "The shirt you like hangs high up, behind the seller."
+  ask_km: "អាវដែលអ្នកចូលចិត្ត ព្យួរខ្ពស់ នៅពីក្រោយអ្នកលក់។"
+  or: ["សុំមើលមួយនោះបានទេ?", "សុំមើលអានោះបានទេ?"]
+- id: weekend-plans-q
+  ask: "It's Friday, and you're chatting with a friend."
+  ask_km: "ថ្ងៃនេះថ្ងៃសុក្រ។ អ្នកនិយាយលេងជាមួយមិត្ត។"
+  or: ["សៅរ៍អាទិត្យនេះទៅលេងណា?", "សៅរ៍អាទិត្យនេះទៅដើរលេងណា?"]
+- km: "ខ្ញុំបើកទ្វារអត់បានទេ"
+  en: "I can't open the door"
+  ask: "You push the door, but it stays shut."
+  ask_km: "អ្នករុញទ្វារ តែវានៅបិទជិត។"
+  or: ["ខ្ញុំបើកទ្វារអត់រួចទេ"]
+- id: take-leave
+  ask: "You're visiting your friend's parents, and now it's time to go home."
+  ask_km: "អ្នកមកលេងផ្ទះប៉ាម៉ាក់មិត្ត ឥឡូវត្រូវទៅវិញ។"
+  or: ["ក្មួយសុំលាសិនហើយ", "ខ្ញុំសុំលាសិនហើយ"]
+- id: sorry-who-is-this-q
+  ask: "Someone you don't know calls you."
+  ask_km: "មនុស្សមិនស្គាល់តេមកអ្នក។"
+  or: ["សុំទោស អ្នកណាដែរ?", "សុំទោស អ្នកណានិយាយហ្នឹង?"]
+- id: not-cooked-through-yet
+  ask: "You cut into your chicken, and it's still pink inside."
+  ask_km: "អ្នកកាត់សាច់មាន់ ឃើញខាងក្នុងនៅក្រហម។"
+  or: ["នៅឆៅ", "អត់ទាន់ឆ្អិនទេ"]
+- id: cant-drink
+  ask: "An older man pours you some rice wine, but you don't drink much."
+  ask_km: "អ៊ំម្នាក់ចាក់ស្រាសឲ្យអ្នក តែអ្នកមិនសូវផឹក។"
+  or: ["អត់ចេះផឹកទេ", "ផឹកអត់សូវបានទេ"]
+- id: is-this-child-mixed-q
+  ask: "You drive a tuk-tuk. A foreign mother gets in with her small child, and you ask her."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក។ ម្តាយបរទេសម្នាក់ឡើងជិះជាមួយកូនតូច ហើយអ្នកសួរគាត់។"
+  or: ["កូនកាត់មែនទេបង?"]
+- id: its-leaking-here
+  ask: "Water is coming out of a pipe. You show the plumber where."
+  ask_km: "មានទឹកចេញពីទុយោ។ អ្នកចង្អុលឲ្យជាងមើល។"
+  or: ["ធ្លាយទឹកត្រង់នេះ"]
+- id: have-a-safe-trip
+  ask: "Your friend is getting on the bus to Battambang."
+  ask_km: "មិត្តអ្នកឡើងឡានទៅបាត់ដំបង។"
+  or: ["ធ្វើដំណើរសុខសប្បាយណា", "ទៅឲ្យបានសុខសប្បាយណា"]
+- id: check-your-blood-pressure-first
+  ask: "You're a nurse. You want to know if a patient's blood pressure is high."
+  ask_km: "អ្នកជាពេទ្យ។ អ្នកចង់ដឹងថា អ្នកជំងឺលើសឈាមឬអត់។"
+  or: ["វាស់សម្ពាធឈាមសិនណា"]
+- id: i-have-a-rash
+  ask: "Your arm is full of red, itchy spots."
+  ask_km: "ដៃអ្នកមានចំណុចក្រហមៗពេញ ហើយរមាស់។"
+  or: ["ខ្ញុំឡើងកន្ទួល", "ខ្ញុំកើតកន្ទួល"]
+- id: im-out-of-data
+  ask: "You're out on the street, and Facebook won't open anymore. You have to top up your phone."
+  ask_km: "អ្នកនៅតាមផ្លូវ។ ហ្វេសប៊ុកចូលលែងបាន ត្រូវបញ្ចូលលុយទូរស័ព្ទ។"
+  or: ["អស់សេវាហើយ", "អស់ដាតាហើយ"]
+- km: "អត់អីទេ ស្អែកចាំឲ្យ! ខ្ញុំស្គាល់ផ្ទះបង!"
+  en: "That's OK, pay me tomorrow! I know where you live!"
+  ask: "You sell at the market. A customer you know doesn't have enough money, and you make a joke."
+  ask_km: "អ្នកជាអ្នកលក់នៅផ្សារ។ ភ្ញៀវដែលស្គាល់មានលុយអត់គ្រប់ ហើយអ្នកនិយាយលេងជាមួយគេ។"
+  or: ["អត់អីទេ ស្អែកសឹមឲ្យ! ខ្ញុំស្គាល់ផ្ទះបង!", "អត់អីទេ ចាំស្អែកឲ្យក៏បាន! ខ្ញុំស្គាល់ផ្ទះបង!"]
+- id: make-yourself-at-home
+  ask: "A guest comes to your house."
+  ask_km: "មានភ្ញៀវមកលេងផ្ទះអ្នក។"
+  or: ["តាមស្រួលណា", "កុំក្រែងចិត្តណា"]
+- id: not-finished-eating-yet
+  ask: "The waiter wants to take your bowl, but there's still food in it."
+  ask_km: "អ្នករត់តុមកយកចាន តែបាយអ្នកនៅសល់។"
+  or: ["អត់ទាន់ញ៉ាំរួចទេ", "ញ៉ាំអត់ទាន់អស់ទេ"]
+- id: petrol-station
+  ask: "You've stopped to fill up your moto. A friend calls and asks where you are."
+  ask_km: "ម៉ូតូអ្នកអស់សាំង ហើយអ្នកឈប់ចាក់។ មិត្តតេមកសួរថាអ្នកនៅណា។"
+  or: ["កន្លែងចាក់សាំង", "ហ្គារ៉ាស់សាំង"]
+- id: open-the-moto-seat
+  ask: "You fill up motos. On this one, the tank is under the place where you sit."
+  ask_km: "អ្នកជាអ្នកចាក់សាំង។ ធុងសាំងម៉ូតូភ្ញៀវនៅក្រោមកន្លែងអង្គុយ។"
+  or: ["បើកកៅអីបង", "បើកពូកបង"]
+- id: take-long-q
+  ask: "You want to go somewhere, but you don't know if it's far. You ask someone."
+  ask_km: "អ្នកចង់ទៅកន្លែងមួយ តែអត់ដឹងថាឆ្ងាយឬជិត។ អ្នកសួរគេ។"
+  or: ["ជិះយូរទេ?"]
+- id: is-anyone-sitting-here-q
+  ask: "You get on the bus. There's one free seat, with someone's bag on it."
+  ask_km: "អ្នកឡើងឡាន នៅសល់កៅអីតែមួយ ហើយមានកាបូបគេដាក់លើ។"
+  or: ["កន្លែងនេះមានគេអង្គុយនៅ?", "កន្លែងនេះមានគេទេ?"]
+- id: can-i-use-q
+  ask: "Your phone is almost dead, and you see a charger in the café."
+  ask_km: "ទូរស័ព្ទអ្នកជិតអស់ថ្ម។ អ្នកឃើញខ្សែសាកនៅហាងកាហ្វេ។"
+  or: ["សុំប្រើអានេះបានទេ?", "សុំប្រើបន្តិចបានទេ?"]
+- km: "បើកភ្លើងបានទេ?"
+  en: "Can I turn on the light?"
+  ask: "It's dark in your friend's room, and you want to turn on the light yourself."
+  ask_km: "បន្ទប់មិត្តអ្នកងងឹត។ អ្នកចង់បើកភ្លើងខ្លួនឯង។"
+  or: ["ខ្ញុំបើកភ្លើងបានទេ?", "សុំបើកភ្លើងបានទេ?"]
+- id: quiet-down
+  ask: "Your friends are too loud."
+  ask_km: "មិត្តៗអ្នកនិយាយខ្លាំងពេក។"
+  or: ["ស្ងាត់បន្តិចមើល!", "និយាយតិចៗមើល!"]
+- id: thats-why
+  ask: "Your friend is tired. He says he slept only three hours."
+  ask_km: "មិត្តអ្នកងងុយ។ គេថាយប់មិញដេកបានតែបីម៉ោង។"
+  or: ["ចឹងបានជា", "ចឹងហើយបានជា"]
+- id: work-thats-not-what-i-meant
+  ask: "Your words hurt someone, but you didn't want that."
+  ask_km: "គេអន់ចិត្តនឹងសម្តីអ្នក តែអ្នកអត់ចង់ឲ្យគេអន់ចិត្តទេ។"
+  or: ["ខ្ញុំអត់មានន័យចឹងទេ"]
+- km: "យាយ នៅនេះម៉ោងពីរយប់!"
+  en: "Grandma, it's two in the morning here!"
+  ask: "Your grandma calls from Cambodia. It's 2:00 at night where you are, and everyone is asleep."
+  ask_km: "យាយតេមកពីស្រុកខ្មែរ។ កន្លែងអ្នកនៅ ម៉ោង២ គេដេកអស់ហើយ។"
+  or: ["យាយ នៅនេះម៉ោងពីរភ្លឺ!"]
+- km: "ដើរលេង! បងទៅណាហ្នឹង?"
+  en: "Just wandering around! Where are you going?"
+  ask: "A neighbor asks where you're going."
+  ask_km: "អ្នកជិតខាងសួរអ្នកថា ទៅណាហ្នឹង?"
+  or: ["ដើរលេង! ចុះបង?", "ដើរលេង! បងទៅណាដែរ?"]
+- id: flight-hours-to-your-country-q
+  ask: "You drive a tuk-tuk, and your passenger is a foreigner. You want to know how far away his country is."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក ដឹកភ្ញៀវបរទេស។ អ្នកចង់ដឹងថាប្រទេសគាត់ឆ្ងាយប៉ុណ្ណា។"
+  or: ["ទៅស្រុកបងជិះកប៉ាល់ហោះប៉ុន្មានម៉ោង?"]
+- id: its-me
+  ask: "You knock at your friend's gate, and she asks who's there."
+  ask_km: "អ្នកគោះទ្វារផ្ទះមិត្ត។ គេសួរថា អ្នកណាហ្នឹង?"
+  or: ["ខ្ញុំហ្នឹង!", "ខ្ញុំតើ!"]
+- km: "យី! ខ្ញុំមកខុសផ្ទះហើយ!"
+  en: "Oh! I've come to the wrong house!"
+  ask: "You deliver packages. Someone opens the door, but the package isn't for this house."
+  ask_km: "អ្នកជាអ្នកដឹកឥវ៉ាន់។ គេបើកទ្វារ តែឥវ៉ាន់មិនមែនរបស់ផ្ទះនេះទេ។"
+  or: ["យី! ខ្ញុំច្រឡំផ្ទះហើយ!"]
+- id: just-a-friend
+  ask: "Your neighbor thinks a woman is your girlfriend, but she isn't."
+  ask_km: "អ្នកជិតខាងស្មានថាស្រីនោះជាសង្សារអ្នក តែមិនមែនទេ។"
+  or: ["មិត្តភក្តិធម្មតាទេ", "គ្រាន់តែជាមិត្តភក្តិទេ"]
+- km: "អូនពាក់រ៉ូបនេះស្អាតទេ?"
+  en: "Do I look pretty in this dress?"
+  ask: "You are a woman and show your boyfriend your new dress."
+  ask_km: "អ្នកជាស្រី ហើយបង្ហាញរ៉ូបថ្មីឲ្យសង្សារមើល។"
+  or: ["អូនស្លៀករ៉ូបនេះស្អាតទេ?"]
+- id: just-a-little
+  ask: "Friends want to give you more beer."
+  ask_km: "មិត្តៗចង់ចាក់ស្រាបៀរឲ្យអ្នកទៀត។"
+  or: ["បន្តិចបានហើយ", "ផឹកតែបន្តិចទេ"]
+- id: cant-be-bothered
+  ask: "Friends ask you to come out, but you want to stay home."
+  ask_km: "មិត្តៗបបួលអ្នកចេញក្រៅ តែអ្នកចង់នៅផ្ទះ។"
+  or: ["ខ្ជិលចេញណាស់", "អត់ទៅទេ ខ្ជិលណាស់"]
+- id: send-it-as-voice
+  ask: "You'd rather listen than read, and you text your friend."
+  ask_km: "អ្នកពិបាកអាន ចង់ស្តាប់វិញ។ អ្នកឆាតប្រាប់មិត្ត។"
+  or: ["ផ្ញើ voice មកផង", "ថតសំឡេងផ្ញើមកផង"]
+- id: cut-off-a-moment-ago
+  ask: "The call stopped in the middle, and you call your friend again."
+  ask_km: "កំពុងនិយាយទូរស័ព្ទ ស្រាប់តែអត់ឮអីសោះ។ អ្នកតេទៅមិត្តម្តងទៀត។"
+  or: ["អម្បាញ់មិញដាច់សេវា"]
+- id: not-really-little
+  ask: "Someone says your English is very good."
+  ask_km: "គេសរសើរថា អ្នកចេះអង់គ្លេសពូកែណាស់។"
+  or: ["អត់ទេ ចេះតិចតួចទេ", "អត់ទេ ចេះបន្តិចបន្តួចទេ"]
+- id: just-going-over-here
+  ask: "A neighbor asks where you're going, but you don't want to say."
+  ask_km: "អ្នកជិតខាងសួរថាទៅណា តែអ្នកអត់ចង់ប្រាប់។"
+  or: ["ទៅខាងហ្នឹងបន្តិច", "ទៅមុខនេះបន្តិច"]
+- id: doctor-told-me-no-sugar
+  ask: "Your host brings dessert, but you're not allowed to eat it."
+  ask_km: "គេយកបង្អែមមកឲ្យអ្នក តែអ្នកញ៉ាំអត់បាន។"
+  or: ["ពេទ្យឲ្យខ្ញុំតមផ្អែម", "ពេទ្យឲ្យខ្ញុំតមអីផ្អែមៗ"]
+- id: bow-three-times
+  ask: "You and a friend are on your knees in front of the Buddha."
+  ask_km: "អ្នកនិងមិត្តលុតជង្គង់ នៅមុខព្រះពុទ្ធរូប។"
+  or: ["ក្រាបបីដងណា", "ថ្វាយបង្គំបីដងណា"]
+- id: which-one-is-your-child-q
+  ask: "Many children are playing. You're talking with another parent."
+  ask_km: "ក្មេងៗលេងច្រើនណាស់។ អ្នកនិយាយជាមួយម្តាយក្មេងម្នាក់។"
+  or: ["ម្នាក់ណាកូនបង?", "កូនបងមួយណា?"]
+- id: kid-buy-me-this-one
+  ask: "You are five years old. You're in a shop with Dad and see a toy."
+  ask_km: "អ្នកជាក្មេងអាយុ៥ឆ្នាំ។ អ្នកនៅហាងជាមួយប៉ា ហើយឃើញរបស់លេង។"
+  or: ["ប៉ា ទិញអានេះឲ្យកូន!"]
+- id: class-dont-laugh-at-him
+  ask: "You're a teacher. A boy says a word wrong, and the other pupils laugh."
+  ask_km: "អ្នកជាគ្រូ។ សិស្សប្រុសម្នាក់និយាយខុស ហើយសិស្សឯទៀតសើច។"
+  or: ["កុំសើចដាក់គាត់", "កុំសើចចំអកឲ្យគាត់"]
+- id: class-get-into-pairs
+  ask: "You're a teacher. You want every pupil to talk with one other pupil."
+  ask_km: "អ្នកជាគ្រូ។ អ្នកចង់ឲ្យសិស្សហាត់និយាយ ម្នាក់ទល់នឹងម្នាក់។"
+  or: ["ចាប់ដៃគូគ្នា"]
+- km: "កុំចាំខ្ញុំ"
+  en: "Don't wait for me"
+  ask: "You'll be late, and your friends should eat first."
+  ask_km: "អ្នកទៅយឺត ចង់ឲ្យមិត្តៗញ៉ាំមុន។"
+  or: ["កុំចាំខ្ញុំអី", "អត់បាច់ចាំខ្ញុំទេ"]
+- id: nice-weather
+  ask: "You go out with a friend. It's sunny, but not too hot."
+  ask_km: "អ្នកចេញក្រៅជាមួយមិត្ត។ មានថ្ងៃ តែអត់សូវក្តៅ។"
+  or: ["ថ្ងៃនេះអាកាសធាតុល្អ", "ថ្ងៃនេះមេឃស្រឡះល្អ"]
+- id: does-that-room-come-with-breakfast-q
+  ask: "You're asking the owner of a guesthouse about a room."
+  ask_km: "អ្នកសួរម្ចាស់ផ្ទះសំណាក់ពីបន្ទប់មួយ។"
+  or: ["បន្ទប់ហ្នឹងមានអាហារពេលព្រឹកដែរទេ?", "បន្ទប់ហ្នឹងមានអាហារព្រឹកដែរទេ?"]
+- id: work-im-new-here
+  ask: "It's your first day at work, and the guard doesn't know you."
+  ask_km: "អ្នកទៅធ្វើការថ្ងៃដំបូង។ អ្នកយាមអត់ស្គាល់អ្នក។"
+  or: ["ខ្ញុំទើបចូលថ្មី", "ខ្ញុំទើបចូលធ្វើការថ្មី"]
+- id: from-an-organization-that-digs-wells
+  ask: "You've come to help villagers get water. The village chief asks which organization you're from."
+  ask_km: "អ្នកមកជួយឲ្យអ្នកភូមិមានទឹកប្រើ។ មេភូមិសួរថា មកពីអង្គការណា។"
+  or: ["ខ្ញុំមកពីអង្គការខាងជីកអណ្តូងទឹក", "ខ្ញុំមកពីអង្គការដែលជួយជីកអណ្តូង"]
+- id: work-in-the-education-department
+  ask: "Someone you've just met at work asks which department you're in."
+  ask_km: "គេទើបស្គាល់អ្នកនៅកន្លែងធ្វើការ ហើយសួរថាអ្នកនៅផ្នែកណា។"
+  or: ["ខ្ញុំនៅខាងអប់រំ", "ខ្ញុំធ្វើការផ្នែកអប់រំ"]
+- id: work-for-a-company
+  ask: "You go to work at a company every morning. A neighbor asks what your job is."
+  ask_km: "រាល់ព្រឹក អ្នកទៅក្រុមហ៊ុន។ អ្នកជិតខាងសួរថា អ្នកធ្វើការអី។"
+  or: ["ខ្ញុំធ្វើការនៅក្រុមហ៊ុនមួយ", "ខ្ញុំជាបុគ្គលិកក្រុមហ៊ុន"]
+- id: im-staying-three-weeks
+  ask: "You've just gotten off the plane. An officer asks how many days you're staying in Cambodia."
+  ask_km: "អ្នកទើបចុះពីយន្តហោះ។ មន្ត្រីសួរថា អ្នកនៅស្រុកខ្មែរប៉ុន្មានថ្ងៃ។"
+  or: ["ខ្ញុំនៅស្រុកខ្មែរបីអាទិត្យ", "ខ្ញុំស្នាក់នៅបីអាទិត្យ"]
+
+- id: i-have-gout
+  ask: "You have gout, and the doctor asks what your illness is."
+  ask_km: "មេជើងអ្នកហើមក្រហម ព្រោះអាស៊ីតអ៊ុយរិចច្រើន។ គ្រូពេទ្យសួរថា អ្នកមានជំងឺអី។"
+  or: ["ខ្ញុំកើតហ្គោត", "ខ្ញុំឈឺហ្គោត"]
+- id: work-do-we-get-a-per-diem-q
+  ask: "You're going to the provinces with your team for three days, and you ask about money for food."
+  ask_km: "អ្នកទៅធ្វើការនៅខេត្តបីថ្ងៃ។ អ្នកសួរគេអំពីលុយសម្រាប់ញ៉ាំបាយ។"
+  or: ["មានលុយហូបចុកទេ?", "មានលុយឧបត្ថម្ភទេ?", "មានលុយបេសកកម្មទេ?"]
+- id: work-the-budget-hasnt-been-approved-yet
+  ask: "The new project can't start, because the people above haven't said yes to the money."
+  ask_km: "គម្រោងថ្មីអត់ទាន់ចាប់ផ្តើមបានទេ ព្រោះថ្នាក់លើអត់ទាន់យល់ព្រមរឿងលុយ។"
+  or: ["ថវិកាអត់ទាន់អនុម័តទេ", "ថវិកាអត់ទាន់ចេញទេ"]
+- id: something-for-you-for-khmer-new-year
+  ask: "It's almost Khmer New Year. You give your cleaner an envelope with money."
+  ask_km: "ជិតចូលឆ្នាំខ្មែរហើយ។ អ្នកហុចស្រោមសំបុត្រលុយឲ្យបងដែលសម្អាតផ្ទះ។"
+  or: ["នេះខ្ញុំឲ្យបងចូលឆ្នាំ", "នេះលុយចូលឆ្នាំ ខ្ញុំឲ្យបង"]
+- id: roots-what-did-grandpa-die-of-q
+  ask: "You never met your grandfather. You ask your uncle about him, just the two of you."
+  ask_km: "អ្នកមិនដែលបានជួបតារបស់អ្នកទេ។ អ្នកសួរពូអំពីគាត់ នៅគ្នាតែពីរនាក់។"
+  or: ["តាខ្ញុំគាត់ខូចដោយសារអី?"]
+
+# --- English Daily: safety first, then the first weeks and work ---
+
+- id: en-fire-everyone-out
+  ask: "You see smoke in a full restaurant."
+  ask_km: "អ្នកឃើញផ្សែងនៅក្នុងហាងបាយ មានភ្ញៀវពេញហាង។"
+  or: ["ភ្លើងឆេះ! រត់ចេញក្រៅទាំងអស់គ្នា!", "ឆេះហើយ! ចេញទៅក្រៅឲ្យលឿន!"]
+- id: en-nanny-shes-choking
+  ask: "You look after a little girl. She's eating, and suddenly she can't breathe."
+  ask_km: "អ្នកជាអ្នកមើលក្មេង។ ក្មេងស្រីកំពុងញ៉ាំ ស្រាប់តែដកដង្ហើមអត់រួច។"
+  or: ["ក្មេងមានអីជាប់ក!", "ក្មេងឈ្លក់ហើយ!"]
+- id: en-food-allergic-peanuts
+  ask: "You get very sick from peanuts. You tell the food seller."
+  ask_km: "បើអ្នកញ៉ាំសណ្តែកដី អ្នកឈឺធ្ងន់។ អ្នកប្រាប់អ្នកលក់ម្ហូប។"
+  or: ["ខ្ញុំទាស់សណ្តែកដី", "ខ្ញុំញ៉ាំសណ្តែកដីអត់បានទេ វាទាស់"]
+- id: en-house-site-dont-touch-him
+  ask: "You see a man touching a broken wire. He can't let go, and you shout to the others."
+  ask_km: "អ្នកឃើញមនុស្សម្នាក់ត្រូវខ្សែភ្លើងឆក់ ដកដៃអត់រួច។ អ្នកស្រែកប្រាប់គេ។"
+  or: ["កុំប៉ះគាត់! បិទភ្លើងភ្លាម!", "កុំប៉ះគាត់! កាត់ភ្លើងភ្លាម!"]
+- id: en-shop-allergic-to-medicine
+  ask: "You're a pharmacist. Before you give a customer medicine, you want to be sure it won't make his face swell up."
+  ask_km: "អ្នកជាអ្នកលក់ថ្នាំ។ មុនឲ្យថ្នាំ អ្នកខ្លាចភ្ញៀវលេបទៅហើមមុខ។"
+  or: ["មានអាឡែស៊ីថ្នាំអីទេ?", "ធ្លាប់ទាស់ថ្នាំអីទេ?"]
+- id: en-please-dont-touch-me
+  ask: "Someone you don't know keeps putting a hand on your shoulder."
+  ask_km: "មានម្នាក់អ្នកអត់ស្គាល់ ចេះតែយកដៃមកដាក់លើស្មាអ្នក។"
+  or: ["កុំប៉ះខ្ញុំ", "សុំកុំប៉ះខ្ញុំអី"]
+- km: "ថ្នាំនេះ លេបទៅភ្នែកធ្ងន់ណាស់។"
+  en: "This medicine makes you very sleepy."
+  ask: "You're a pharmacist. You give a customer medicine and tell him what it does."
+  ask_km: "អ្នកជាអ្នកលក់ថ្នាំ។ អ្នកឲ្យថ្នាំភ្ញៀវ ហើយប្រាប់ថា លេបហើយទៅជាម៉េច។"
+  or: ["ថ្នាំនេះ លេបទៅងងុយដេកណាស់។", "ថ្នាំនេះ លេបហើយធ្វើឲ្យងងុយដេក។"]
+- id: en-food-no-nuts-on-this-one
+  ask: "You're a waiter, and a guest can't eat any kind of nut. You tell the cook this. Is it clear?"
+  ask_km: "អ្នកជាអ្នករត់តុ។ ភ្ញៀវញ៉ាំសណ្តែកដី ស្វាយចន្ទី ឬគ្រាប់ស្រដៀងគ្នា អត់បានទេ។ ប្រាប់ចុងភៅអញ្ចឹង គាត់យល់ច្បាស់ទេ?"
+- id: en-job-keep-my-passport
+  ask: "Your new boss wants to keep your passport. You want to keep it yourself."
+  ask_km: "ថៅកែថ្មីចង់ទុកប៉ាស្ព័រអ្នក តែអ្នកអត់ចង់ឲ្យទេ។"
+  or: ["ខ្ញុំសុំទុកលិខិតឆ្លងដែនខ្លួនឯង", "សុំឲ្យខ្ញុំទុកប៉ាស្ព័រខ្លួនឯងណា"]
+- km: "នៅភ្នំពេញ ឡានពេទ្យលេខ 119។ នៅខេត្ត តេទៅមន្ទីរពេទ្យជិតបំផុត"
+  en: "In Phnom Penh, the ambulance number is 119. In the provinces, call the nearest hospital."
+  ask: "Someone is badly hurt on the road. Is this the right advice?"
+  ask_km: "មានគេរបួសធ្ងន់នៅតាមផ្លូវ។ ប្រាប់គេឲ្យតេអញ្ចឹង ត្រូវទេ?"
+- id: en-that-man-touched-me
+  ask: "A stranger in a crowd put his hand on you. You tell a guard."
+  ask_km: "នៅកន្លែងមនុស្សច្រើន មានប្រុសម្នាក់យកដៃមកដាក់លើខ្លួនអ្នក។ អ្នកប្រាប់សន្តិសុខ។"
+  or: ["អាម្នាក់ហ្នឹងមកប៉ះខ្លួនខ្ញុំ", "ប្រុសម្នាក់ហ្នឹងមកប៉ះពាល់ខ្លួនខ្ញុំ"]
+- km: "bleach គឺទឹកថ្នាំធ្វើឲ្យខោអាវស។ បើលាយជាមួយទឹកលាងបង្គន់ វាចេញជាតិពុល"
+  en: "Bleach is the liquid that makes clothes white. Mixed with toilet cleaner, it makes poison gas."
+  ask: "You explain the English word \"bleach\" to someone who cleans houses, and warn them."
+  ask_km: "bleach ជាពាក្យអង់គ្លេស។ អ្នកពន្យល់ពាក្យនេះ ប្រាប់អ្នកសម្អាតផ្ទះ។"
+  or: ["bleach គឺទឹកសាវែល។ បើលាយជាមួយទឹកលាងបង្គន់ វាចេញជាតិពុល"]
+- id: en-i-love-you
+  ask: "You say this to your boyfriend or girlfriend."
+  ask_km: "អ្នកស្រឡាញ់សង្សារអ្នក ហើយចង់ប្រាប់គាត់។"
+  or: ["បងស្រឡាញ់អូន", "អូនស្រឡាញ់បង"]
+- id: en-nice-to-meet-you
+  ask: "You meet someone for the first time."
+  ask_km: "អ្នកជួបគេលើកដំបូង ទើបស្គាល់ឈ្មោះគ្នា។"
+  or: ["រីករាយដែលបានជួប", "សប្បាយចិត្តដែលបានស្គាល់"]
+- id: en-good-afternoon
+  ask: "It's two in the afternoon, and you greet someone."
+  ask_km: "ម៉ោងពីររសៀល អ្នកជួបគេ ហើយរាក់ទាក់គេ។"
+  or: ["សួស្តី", "ជម្រាបសួរ"]
+- id: en-where-toilet
+  ask: "You ask a stranger, because you need to go."
+  ask_km: "អ្នកឈឺនោម ហើយសួរគេដែលអត់ស្គាល់។"
+  or: ["បន្ទប់ទឹកនៅណា?", "បង្គន់នៅខាងណាដែរ?"]
+- id: en-this-week
+  ask: "You'll meet a friend on one of these seven days, not only on Sunday."
+  ask_km: "អ្នកណាត់ជួបមិត្ត ថ្ងៃណាមួយក្នុងប្រាំពីរថ្ងៃនេះ។"
+  or: ["សប្តាហ៍នេះ", "ក្នុងអាទិត្យនេះ"]
+- id: en-goodbye
+  ask: "You leave some friends and go home."
+  ask_km: "អ្នកលេងជាមួយមិត្តភក្តិរួច ហើយចង់ទៅផ្ទះវិញ។"
+  or: ["ទៅសិនហើយ", "បាយៗ"]
+- id: en-speak-slowly
+  ask: "Someone talks too fast, and you can't follow."
+  ask_km: "គេនិយាយលឿនពេក អ្នកស្តាប់អត់ទាន់។"
+  or: ["និយាយយឺតជាងនេះបន្តិចបានទេ?", "និយាយយឺតៗបន្តិចបានទេ?"]
+- id: en-so-sorry-about-that
+  ask: "You spill coffee on someone's shirt."
+  ask_km: "អ្នកធ្វើកំពប់កាហ្វេលើអាវគេ។"
+  or: ["សុំទោសណា", "ខ្ញុំសុំទោសមែនទែន"]
+- id: en-yes-please
+  ask: "Someone offers you a glass of water, and you'd like it."
+  ask_km: "គេសួរថាយកទឹកមួយកែវទេ។ អ្នកចង់ផឹក។"
+  or: ["បាទ/ចាស អរគុណ", "បាទ/ចាស សុំមួយ"]
+- id: en-of-course
+  ask: "Someone asks you for a small favor, and you're happy to do it."
+  ask_km: "គេសុំឲ្យអ្នកជួយបន្តិច ហើយអ្នកចង់ជួយ។"
+  or: ["បាន អត់អីទេ!", "បាន អត់បញ្ហាទេ!"]
+- id: en-need-help
+  ask: "You see a stranger who looks lost."
+  ask_km: "អ្នកឃើញគេម្នាក់ ដូចជាវង្វេងផ្លូវ។"
+  or: ["ឲ្យខ្ញុំជួយទេ?", "មានអីឲ្យខ្ញុំជួយទេ?"]
+- id: en-im-not-sure
+  ask: "Someone asks when a museum closes, and you don't know exactly."
+  ask_km: "គេសួរថាសារមន្ទីរបិទម៉ោងប៉ុន្មាន។ អ្នកគ្រាន់តែស្មាន។"
+  or: ["ខ្ញុំអត់ប្រាកដទេ", "ខ្ញុំអត់ដឹងច្បាស់ទេ"]
+- id: en-please-stop
+  ask: "Someone keeps making fun of you, and you've had enough."
+  ask_km: "គេចេះតែសើចចំអកអ្នក ហើយអ្នកទ្រាំលែងបាន។"
+  or: ["ឈប់លេងអញ្ចឹងទៅ", "បានហើយ ឈប់ទៅ"]
+- km: "កូដស្កេន"
+  en: "QR code"
+  ask: "You sell things. A customer pays with his phone and needs the black-and-white square. What do you call it?"
+  ask_km: "អ្នកជាអ្នកលក់។ ភ្ញៀវចង់បង់លុយតាមទូរស័ព្ទ។ គាត់សុំរូបបួនជ្រុងសខ្មៅ។ អ្នកហៅរូបហ្នឹងថាម៉េច?"
+  or: ["QR", "កូដ QR"]
+- id: en-have-a-nice-day
+  ask: "You say this to someone who is leaving."
+  ask_km: "គេលាអ្នកទៅហើយ អ្នកជូនពរគេ។"
+  or: ["ជូនពរឲ្យមានថ្ងៃល្អណា", "សុខសប្បាយណា"]
+- id: en-my-grandmother-passed-away
+  ask: "Your grandmother has died. You tell a friend."
+  ask_km: "អ្នកប្រាប់មិត្ត ថាយាយអ្នកអត់នៅទៀតទេ។"
+  or: ["យាយខ្ញុំគាត់ខូចហើយ"]
+- id: en-phone-on-my-way
+  ask: "A friend is waiting for you and calls. You're already on the road."
+  ask_km: "មិត្តកំពុងចាំអ្នក ហើយតេមក។ អ្នកនៅតាមផ្លូវហើយ។"
+  or: ["ខ្ញុំកំពុងទៅ", "ខ្ញុំចេញមកហើយ"]
+- id: en-remember-me
+  ask: "You meet an old friend after many years. Maybe he has forgotten you."
+  ask_km: "អ្នកជួបមិត្តចាស់ ខានឃើញគ្នាយូរឆ្នាំ។ ក្រែងគាត់ភ្លេចអ្នក។"
+  or: ["ចាំខ្ញុំបានទេ?", "នៅស្គាល់ខ្ញុំទេ?"]
+- id: en-food-vegetarian
+  ask: "You never eat meat. You tell the cook."
+  ask_km: "អ្នកញ៉ាំតែបន្លែរាល់ថ្ងៃ។ អ្នកប្រាប់អ្នកលក់ម្ហូប។"
+  or: ["ខ្ញុំញ៉ាំបួស", "ខ្ញុំអត់ញ៉ាំសាច់ទេ"]
+- id: en-already-have-plans
+  ask: "A friend invites you out, but you're busy that day."
+  ask_km: "មិត្តបបួលទៅលេង តែថ្ងៃហ្នឹងអ្នកមានការផ្សេងត្រូវធ្វើ។"
+  or: ["សុំទោស ខ្ញុំមានណាត់ហើយ", "សុំទោស ខ្ញុំជាប់រវល់ហើយ"]
+- id: en-havent-been-paid-yet
+  ask: "Your pay is a week late. You tell your boss."
+  ask_km: "លុយខែអ្នកយឺតមួយអាទិត្យហើយ។ អ្នកប្រាប់ថៅកែ។"
+  or: ["ខ្ញុំអត់ទាន់បានប្រាក់ខែទេ", "បង ប្រាក់ខែខ្ញុំអត់ទាន់បានទេ"]
+- id: en-ill-pay-you-tomorrow
+  ask: "You owe someone money. You don't have it today, but you will tomorrow."
+  ask_km: "អ្នកជំពាក់លុយគេ។ ថ្ងៃនេះអ្នកអត់ទាន់មានលុយទេ ស្អែកទើបមាន។"
+  or: ["ស្អែកចាំខ្ញុំសងឲ្យណា", "ស្អែកចាំខ្ញុំឲ្យលុយណា"]
+- id: en-not-what-we-agreed-on
+  ask: "You were told you'd work until five. Now your boss says eight."
+  ask_km: "ពីមុនថៅកែប្រាប់អ្នកថាធ្វើដល់ម៉ោងប្រាំ។ ឥឡូវគាត់ថាដល់ម៉ោងប្រាំបី។"
+  or: ["អត់ដូចដែលយើងនិយាយគ្នាទេ", "អត់ដូចដែលនិយាយគ្នាពីមុនទេ"]
+- km: "មាន មួយម៉ោងគិតមួយដងកន្លះ"
+  en: "Yes, time and a half"
+  ask: "You're the boss. An hour pays $2, an extra hour $3. A worker asks if extra hours are paid."
+  ask_km: "អ្នកជាថៅកែ។ មួយម៉ោងធម្មតា 2 ដុល្លារ ថែមម៉ោង 3 ដុល្លារ។ អ្នកធ្វើការសួរថា មានលុយថែមម៉ោងទេ។"
+  or: ["មាន ថែមម៉ោងបានលុយមួយដងកន្លះ", "មាន ថែមមួយម៉ោង គិតឲ្យមួយម៉ោងកន្លះ"]
+- id: en-job-full-time-or-part-time
+  ask: "You ask about a job. It could be all day, or only a few hours."
+  ask_km: "អ្នកសួរពីការងារ ថាធ្វើពីព្រឹកដល់ល្ងាច ឬតែប៉ុន្មានម៉ោង។"
+  or: ["ធ្វើពេញម៉ោង ឬមិនពេញម៉ោង?", "ធ្វើពេញថ្ងៃ ឬកន្លះថ្ងៃ?"]
+- id: en-abroad-dont-feel-safe
+  ask: "Your boss sends you up on a high roof without a rope. You don't want to go."
+  ask_km: "មេឲ្យអ្នកឡើងដំបូលខ្ពស់ អត់មានខ្សែចងខ្លួន។ អ្នកអត់ចង់ឡើងទេ។"
+  or: ["ធ្វើអញ្ចឹង ខ្ញុំអត់ហ៊ានទេ", "គ្រោះថ្នាក់ណាស់ ខ្ញុំអត់ហ៊ានធ្វើទេ"]
+- id: en-abroad-hurt-back-at-work
+  ask: "You lifted a heavy box at work, and now your back hurts. You tell the doctor."
+  ask_km: "អ្នកលើកឥវ៉ាន់ធ្ងន់ពេលធ្វើការ ឥឡូវខ្នងឈឺ។ អ្នកប្រាប់ពេទ្យ។"
+  or: ["ខ្ញុំគ្រេចខ្នងនៅកន្លែងធ្វើការ", "ខ្ញុំឈឺខ្នងដោយសារធ្វើការ"]
+- id: en-job-makes-me-uncomfortable
+  ask: "You are a woman. A man at work keeps staring at you, and you tell your boss."
+  ask_km: "អ្នកជាស្រី។ នៅកន្លែងធ្វើការ មានប្រុសម្នាក់ចេះតែសម្លឹងអ្នក។ អ្នកប្រាប់ថៅកែ។"
+  or: ["ខ្ញុំអត់ស្រួលចិត្តពេលនៅជិតគាត់ទេ"]
+- id: en-i-said-no
+  ask: "You said no twice, and he keeps asking."
+  ask_km: "អ្នកប្រកែកពីរដងហើយ តែគេនៅតែទទូច។"
+  or: ["ខ្ញុំនិយាយហើយថាអត់ទេ", "ខ្ញុំថាអត់ទេ គឺអត់ទេ"]
+- id: en-massage-stopping-now
+  ask: "You give massages. A guest keeps touching you, and you've had enough."
+  ask_km: "អ្នកជាអ្នកម៉ាស្សា។ ភ្ញៀវចេះតែប៉ះអ្នក ហើយអ្នកទ្រាំលែងបាន។"
+  or: ["ខ្ញុំអត់ម៉ាស្សាឲ្យទៀតទេ", "សុំឈប់ត្រឹមនេះ ខ្ញុំអត់ម៉ាស្សាទៀតទេ"]
+- id: en-massage-respectful
+  ask: "You're a waitress. A customer says something rude to you and laughs."
+  ask_km: "អ្នកជាអ្នករត់តុស្រី។ ភ្ញៀវនិយាយពាក្យអត់ល្អដាក់អ្នក ហើយសើច។"
+  or: ["សុំគោរពខ្ញុំផង", "សុំនិយាយឲ្យសមរម្យផង"]
+- km: "កុំចុចអី កុំតេលេខក្នុងសារ។ តេលេខក្នុងកម្មវិធីធនាគារ ឬលើកាតវិញ"
+  en: "Don't tap anything, and don't call the number in the message. Call the number in the bank's app or on the card."
+  ask: "You get a strange message about your bank account. Is there really a phone number in your bank's app and on your card?"
+  ask_km: "មានសារចម្លែកពីធនាគារ។ លេខទូរស័ព្ទធនាគារ មាននៅលើកាត និងក្នុងកម្មវិធីធនាគារមែនទេ?"
+- id: en-bank-card-is-blocked
+  ask: "You work at a bank. A customer typed the wrong PIN three times, and you tell him what happened."
+  ask_km: "អ្នកជាបុគ្គលិកធនាគារ។ ភ្ញៀវចុចលេខសម្ងាត់ខុសបីដង កាតប្រើលែងបាន។ អ្នកប្រាប់គាត់។"
+  or: ["កាតនេះជាប់សោហើយ", "កាតនេះត្រូវបានប្លុកហើយ"]
+- id: en-bar-you-need-to-leave
+  ask: "You work in a bar. A guest is making trouble, and you don't want him there anymore."
+  ask_km: "អ្នកជាអ្នកធ្វើការក្នុងបារ។ ភ្ញៀវម្នាក់រករឿងគេ អ្នកអត់ចង់ឲ្យគាត់នៅទៀតទេ។"
+  or: ["សុំបងចេញពីនេះឥឡូវហ្នឹង", "សុំអញ្ជើញបងចេញក្រៅ"]
+- km: "ថ្នាំនេះត្រូវលេបជាមួយអាហារទេ?"
+  en: "Should I take this with food?"
+  ask: "You're buying medicine and ask how to take it."
+  ask_km: "អ្នកទិញថ្នាំ ហើយសួរគេថាត្រូវលេបពេលណា។"
+  or: ["ថ្នាំនេះត្រូវលេបក្រោយញ៉ាំបាយទេ?", "ថ្នាំនេះត្រូវលេបជាមួយបាយទេ?"]
+- id: en-i-think-i-have-food-poisoning
+  ask: "You ate something bad and keep throwing up."
+  ask_km: "ញ៉ាំរួចបន្តិច អ្នកឈឺពោះ ហើយចេះតែក្អួត។"
+  or: ["ខ្ញុំដូចជាញ៉ាំអីខុសហើយ", "ខ្ញុំដូចជាពុលម្ហូបហើយ"]
+- id: en-house-hit-his-head
+  ask: "You look after a little boy. He ran into a table, and you tell his mother."
+  ask_km: "អ្នកជាអ្នកមើលក្មេង។ ក្មេងប្រុសរត់ ហើយក្បាលទៅត្រូវតុ។ អ្នកប្រាប់ម៉ាក់គាត់។"
+  or: ["កូនទង្គិចក្បាល", "កូនប៉ះទង្គិចក្បាល"]
+- id: en-be-careful
+  ask: "Your friend is about to ride up a wet mountain road."
+  ask_km: "មិត្តអ្នកហៀបនឹងជិះម៉ូតូឡើងភ្នំ ផ្លូវរអិល។"
+  or: ["ប្រយ័ត្នផង!", "ប្រយ័ត្នណា!"]
+- id: en-hold-on-tight
+  ask: "Someone sits behind you on your motorbike."
+  ask_km: "មានគេអង្គុយក្រោយម៉ូតូអ្នក ហើយអ្នកហៀបនឹងចេញ។"
+  or: ["តោងឲ្យជាប់", "កាន់ឲ្យណែន"]
+- id: en-tour-life-jacket
+  ask: "You take tourists out by boat. Before you leave, everyone must wear something that floats."
+  ask_km: "អ្នកជាអ្នកបើកទូក។ មុនចេញ ភ្ញៀវត្រូវពាក់អាវដែលអណ្តែតទឹក។"
+  or: ["សុំពាក់អាវសង្គ្រោះផង"]
+- id: en-massage-dont-crack-neck
+  ask: "You're getting a massage, and you're scared for your neck."
+  ask_km: "គេម៉ាស្សាឲ្យអ្នក។ អ្នកខ្លាចគេធ្វើឲ្យកអ្នកឮក្រឹបៗ។"
+  or: ["សុំកុំមួលកខ្ញុំឲ្យលាន់ណា", "សុំកុំកាច់កខ្ញុំណា"]
+- km: "ខ្ញុំនឹងទិញទូរស័ព្ទថ្មី"
+  en: "I'm going to buy a new phone"
+  ask: "Your phone is old. You tell a friend about your plan."
+  ask_km: "ទូរស័ព្ទអ្នកចាស់ហើយ។ អ្នកប្រាប់មិត្តថាអ្នកចង់ធ្វើម៉េច។"
+  or: ["ខ្ញុំគិតទិញទូរស័ព្ទថ្មី", "ខ្ញុំបម្រុងទិញទូរស័ព្ទថ្មី"]
+- km: "ខ្ញុំអង្គុយនៅនេះ អត់អីទេ?"
+  en: "Do you mind if I sit here?"
+  ask: "You want to sit down next to a stranger."
+  ask_km: "អ្នកចង់អង្គុយជិតគេដែលអត់ស្គាល់។"
+  or: ["ខ្ញុំអង្គុយនៅនេះបានទេ?", "សុំអង្គុយនៅនេះបានទេ?"]
+- km: "សម្រាប់ខ្ញុំ ហឹរពេក"
+  en: "It's too spicy for me"
+  ask: "You taste a dish. Others like it, but it burns your mouth."
+  ask_km: "អ្នកភ្លក់ម្ហូប។ គេញ៉ាំកើត តែអ្នកញ៉ាំអត់កើត។"
+  or: ["ហឹរពេក ខ្ញុំញ៉ាំអត់បានទេ", "ម្ហូបនេះហឹរពេកសម្រាប់ខ្ញុំ"]
+- km: "កុំទាន់ទៅណា"
+  en: "Please don't go yet"
+  ask: "Your friend wants to leave, but you want them to stay."
+  ask_km: "មិត្តអ្នកចង់ទៅផ្ទះវិញ តែអ្នកចង់ឲ្យគាត់នៅលេងទៀត។"
+  or: ["កុំអាលទៅណា", "កុំទាន់អាលទៅណា"]
+- km: "ខ្ញុំធ្វើការតាំងពីម៉ោងប្រាំមួយមក"
+  en: "I've been working since six"
+  ask: "It's noon. You started at six and are still working."
+  ask_km: "ឥឡូវថ្ងៃត្រង់ហើយ។ អ្នកចាប់ផ្តើមធ្វើការពីព្រឹក ហើយនៅតែធ្វើទៀត។"
+  or: ["ខ្ញុំធ្វើការពីម៉ោងប្រាំមួយមកដល់ឥឡូវ", "ខ្ញុំធ្វើការតាំងពីម៉ោងប្រាំមួយម្ល៉េះ"]
+- id: en-how-long-does-it-take
+  ask: "You leave your motorbike at a repair shop."
+  ask_km: "អ្នកយកម៉ូតូទៅឲ្យជាងជួសជុល ចង់ដឹងថាត្រូវចាំដល់ពេលណា។"
+  or: ["យូរប៉ុណ្ណាដែរ?", "យូរប៉ុណ្ណាបានរួច?"]
+- id: en-fast-pretty-good-you
+  ask: "A friend asks how you are."
+  ask_km: "មិត្តសួរថាអ្នកសុខសប្បាយទេ។ អ្នកឆ្លើយ ហើយសួរគាត់វិញ។"
+  or: ["ធម្មតាទេ ចុះអ្នកវិញ?", "សុខសប្បាយតើ ចុះឯងវិញ?"]
+- id: en-phone-who-is-this
+  ask: "Your phone rings. It's a number you don't know."
+  ask_km: "មានគេតេមកអ្នក តែអ្នកអត់ស្គាល់លេខហ្នឹងទេ។"
+  or: ["អ្នកណាហ្នឹង?", "អ្នកណាគេហ្នឹង?"]
+- id: en-food-spicy
+  ask: "You're a waiter. A guest orders food, and you want to know if he likes chili."
+  ask_km: "អ្នកជាអ្នករត់តុ។ ភ្ញៀវហៅម្ហូប ហើយអ្នកចង់ដឹងថាគាត់ចូលចិត្តម្ទេសឬអត់។"
+  or: ["ញ៉ាំហឹរអត់?", "យកហឹរ ឬអត់ហឹរ?"]
+- id: en-food-ready
+  ask: "You're a waiter. The guests have looked at the menu, and you come to the table."
+  ask_km: "អ្នកជាអ្នករត់តុ។ ភ្ញៀវមើលម៉ឺនុយរួចហើយ។ អ្នកដើរទៅសួរ។"
+  or: ["ហៅម្ហូបបានហើយឬនៅ?", "កុម្ម៉ង់បានហើយឬនៅ?"]
+- id: en-get-in
+  ask: "You drive a tuk-tuk. The guest agrees to the price."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក។ ភ្ញៀវព្រមតម្លៃហើយ។"
+  or: ["ឡើងមក!", "តោះ ឡើងមក!"]
+- id: en-want-a-tour
+  ask: "You drive a tuk-tuk. A tourist hasn't seen the temples yet, and you'd like to earn some money."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក។ ភ្ញៀវទេសចរម្នាក់អត់ទាន់បានមើលប្រាសាទទេ ហើយអ្នកចង់រកលុយ។"
+  or: ["ចង់ឲ្យខ្ញុំដឹកដើរលេងទេ?", "ចង់ទៅដើរលេងទេ? ខ្ញុំដឹកទៅ"]
+- id: en-hotel-passport
+  ask: "You work at a hotel, and a foreign guest checks in."
+  ask_km: "អ្នកធ្វើការនៅសណ្ឋាគារ។ ភ្ញៀវបរទេសមកដល់ អ្នកត្រូវមើលឯកសារគាត់។"
+  or: ["សុំមើលប៉ាស្ព័របន្តិច", "សុំមើលប៉ាស្ព័របងបន្តិចបានទេ?"]
+- id: en-hotel-wifi-password
+  ask: "You're in a café and want to go online with your phone."
+  ask_km: "អ្នកនៅហាងកាហ្វេ ចង់ប្រើអ៊ីនធឺណិតរបស់គេ។"
+  or: ["លេខសម្ងាត់វ៉ាយហ្វាយប៉ុន្មាន?", "សុំលេខវ៉ាយហ្វាយបន្តិច"]
+- id: en-hotel-elevator
+  ask: "Your suitcase is heavy. You want the box that goes up, not the moving stairs."
+  ask_km: "វ៉ាលីអ្នកធ្ងន់។ អ្នករកបន្ទប់តូចដែលឡើងចុះជាន់លើជាន់ក្រោម។"
+  or: ["មានជណ្តើរប្រអប់ទេ?", "មានជណ្តើរយោងទេ?"]
+- id: en-good-morning-honey
+  ask: "You wake up next to the one you love."
+  ask_km: "ព្រឹកឡើង អ្នកនិយាយទៅកាន់ប្តី ប្រពន្ធ ឬសង្សារអ្នក។"
+  or: ["អរុណសួស្តី អូនសម្លាញ់", "អរុណសួស្តី បងសម្លាញ់"]
+- id: en-sorry-to-hear-that
+  ask: "A friend tells you he lost his job."
+  ask_km: "មិត្តប្រាប់អ្នកថា គាត់អត់មានការងារធ្វើទៀតទេ។"
+  or: ["ឮអញ្ចឹង ខ្ញុំអាណិតណាស់", "ឮអញ្ចឹង ខ្ញុំស្តាយជំនួសណាស់"]
+- id: en-thats-so-exciting
+  ask: "A friend tells you she is opening her own café."
+  ask_km: "មិត្តប្រាប់អ្នកថា នាងនឹងបើកហាងកាហ្វេខ្លួនឯង។"
+  or: ["សប្បាយចិត្តជំនួសណាស់!", "ល្អណាស់ ខ្ញុំអរជំនួស!"]
+- id: en-i-really-appreciate-it
+  ask: "A friend helped you a lot."
+  ask_km: "មិត្តម្នាក់ជួយអ្នកច្រើនណាស់។"
+  or: ["អរគុណច្រើនណាស់", "អរគុណណាស់ដែលជួយខ្ញុំ"]
+- id: en-did-you-already-pay
+  ask: "A guest is walking out, and you're not sure he paid."
+  ask_km: "ភ្ញៀវដើរចេញពីហាង។ អ្នកអត់ច្បាស់ថាគាត់ឲ្យលុយហើយឬអត់។"
+  or: ["សុំទោសបង គិតលុយហើយឬនៅ?", "សុំទោសបន្តិច គិតលុយរួចហើយមែនទេ?"]
+- id: en-havent-received-it
+  ask: "A customer says he sent the money, but you don't see it."
+  ask_km: "ភ្ញៀវថាវេរលុយឲ្យហើយ តែអ្នកមើលទូរស័ព្ទ អត់ឃើញទេ។"
+  or: ["លុយអត់ទាន់ចូលទេ", "ខ្ញុំអត់ទាន់ឃើញលុយចូលទេ"]
+- id: en-smaller-bills
+  ask: "A customer pays with a big bill, and you have no change."
+  ask_km: "ភ្ញៀវឲ្យលុយមួយសន្លឹកធំ អ្នកអត់មានលុយអាប់ទេ។"
+  or: ["មានលុយតូចជាងនេះទេ?", "មានលុយតូចៗទេ?"]
+- id: en-shop-final-price
+  ask: "A customer keeps bargaining, and you can't go lower."
+  ask_km: "ភ្ញៀវចេះតែតថ្លៃ តែអ្នកលក់ថោកជាងហ្នឹងខាតហើយ។"
+  or: ["ចុះទៀតអត់បានទេ"]
+- id: en-food-split-bill
+  ask: "You ate with friends, and everyone pays a part."
+  ask_km: "អ្នកញ៉ាំជាមួយមិត្តភក្តិ ចង់ឲ្យម្នាក់ៗចេញខ្លះ។"
+  or: ["គិតលុយដាច់ពីគ្នាបានអត់?", "យើងចេញលុយរៀងខ្លួនបានអត់?"]
+- id: en-food-everything-ok
+  ask: "You're a waiter. The guests are eating, and you come by their table."
+  ask_km: "អ្នកជាអ្នករត់តុ។ ភ្ញៀវកំពុងញ៉ាំ។ អ្នកដើរទៅសួរ។"
+  or: ["ម្ហូបម៉េចដែរ?", "មានខ្វះអីទេ?"]
+- id: en-massage-only-massage
+  ask: "You give massages. A customer asks for something your shop doesn't do."
+  ask_km: "អ្នកជាអ្នកម៉ាស្សា។ ភ្ញៀវសុំអីផ្សេង ដែលហាងអ្នកអត់មានធ្វើ។"
+  or: ["សុំទោស ហាងយើងមានតែម៉ាស្សាទេ", "សុំទោសបង នៅនេះធ្វើតែម៉ាស្សាទេ"]
+- id: en-massage-lie-stomach
+  ask: "You give massages. You want to start with the guest's back."
+  ask_km: "អ្នកជាអ្នកម៉ាស្សា។ អ្នកចង់ធ្វើខ្នងភ្ញៀវមុន។"
+  or: ["អញ្ជើញគេងផ្កាប់", "សុំបងគេងផ្កាប់"]
+- id: en-massage-change-clothes
+  ask: "You give a massage guest the shop's clothes to put on."
+  ask_km: "អ្នកហុចខោអាវរបស់ហាងម៉ាស្សា ឲ្យភ្ញៀវពាក់។"
+  or: ["អញ្ជើញយកខោអាវនេះទៅប្តូរសិន", "អញ្ជើញស្លៀកពាក់ខោអាវនេះសិន"]
+- id: en-massage-keep-underwear-on
+  ask: "You give massages. A guest is about to change clothes, and you tell him what stays on."
+  ask_km: "អ្នកជាអ្នកម៉ាស្សា។ ភ្ញៀវហៀបនឹងប្តូរខោអាវ អ្នកខ្លាចគាត់ដោះអស់។"
+  or: ["សុំទុកខោក្នុងដដែលណា", "ដោះតែខោអាវក្រៅបានហើយណា"]
+- id: en-massage-turn-over
+  ask: "You give massages. The guest's back is done, and now comes the front."
+  ask_km: "អ្នកជាអ្នកម៉ាស្សា។ អ្នកធ្វើខ្នងភ្ញៀវរួចហើយ ដល់ពេលធ្វើខាងមុខ។"
+  or: ["អញ្ជើញប្រែខ្លួន", "អញ្ជើញគេងផ្ងារវិញ"]
+- id: en-massage-softer
+  ask: "You're getting a massage, and it's too strong."
+  ask_km: "គេម៉ាស្សាអ្នកខ្លាំងពេក អ្នកឈឺ។"
+  or: ["ថ្នមជាងនេះបន្តិច", "ថ្នមៗបន្តិច"]
+- id: en-massage-neck-shoulders-sore
+  ask: "You sat at a desk all day. You tell the massage therapist where it hurts."
+  ask_km: "អ្នកអង្គុយធ្វើការពេញមួយថ្ងៃ ហើយទៅម៉ាស្សា។ អ្នកប្រាប់អ្នកម៉ាស្សា។"
+  or: ["ខ្ញុំចុកក ចុកស្មា", "ខ្ញុំឈឺក ឈឺស្មា"]
+- id: en-house-she-didnt-eat
+  ask: "You look after a little girl. She took only a few bites, and in the evening you tell her mother."
+  ask_km: "អ្នកជាអ្នកមើលក្មេង។ ក្មេងស្រីញ៉ាំបានតែពីរបីម៉ាត់។ ល្ងាចឡើង អ្នកប្រាប់ម៉ាក់គាត់។"
+  or: ["ថ្ងៃនេះប្អូនអត់សូវញ៉ាំទេ", "ថ្ងៃនេះគាត់អត់សូវញ៉ាំទេ"]
+- id: en-house-diaper
+  ask: "You're a mother. Your baby is wet, and you ask the nanny for help."
+  ask_km: "អ្នកជាម្តាយ។ កូនតូចអ្នកនោមហើយ អ្នកពឹងអ្នកមើលក្មេង។"
+  or: ["ជួយដូរប៉ាំប៉ឺសឲ្យកូនផងបានទេ?"]
+- id: en-office-working-on-it
+  ask: "Your boss asks if your work is ready, and you are halfway."
+  ask_km: "ថៅកែសួរថាការងាររួចឬនៅ។ អ្នកធ្វើបានពាក់កណ្តាលហើយ។"
+  or: ["ខ្ញុំកំពុងធ្វើហ្នឹង", "ខ្ញុំកំពុងតែធ្វើ"]
+- id: en-office-fill-out-form
+  ask: "You work at a counter. A customer has to write down his name and address."
+  ask_km: "អ្នកធ្វើការនៅបញ្ជរ។ ភ្ញៀវត្រូវសរសេរឈ្មោះ និងអាសយដ្ឋានសិន។"
+  or: ["សូមបំពេញហ្វមនេះ", "សូមបំពេញក្រដាសនេះ"]
+- id: en-hotel-room-number
+  ask: "You work at a guesthouse and give a guest the key."
+  ask_km: "អ្នកធ្វើការនៅផ្ទះសំណាក់ ហើយហុចសោឲ្យភ្ញៀវ។"
+  or: ["បន្ទប់បងលេខ 12", "បងនៅបន្ទប់លេខ 12"]
+- id: en-tour-im-your-guide
+  ask: "You show tourists around, and you meet them in the morning."
+  ask_km: "អ្នកនាំភ្ញៀវទេសចរដើរមើលប្រាសាទ។ ព្រឹកនេះជួបគេដំបូង។"
+  or: ["ថ្ងៃនេះ ខ្ញុំជាមគ្គុទ្ទេសក៍ណា", "ថ្ងៃនេះ ខ្ញុំជាអ្នកនាំបងៗដើរលេងណា"]
+- id: en-job-thank-you-for-your-time
+  ask: "You asked for a job, and the talk with the boss is over."
+  ask_km: "អ្នកទៅសុំការងារធ្វើ។ និយាយជាមួយថៅកែរួច អ្នកលាគាត់។"
+  or: ["អរគុណដែលឲ្យខ្ញុំមកជួប", "អរគុណដែលបានឲ្យឱកាសខ្ញុំ"]
+- id: en-it-depends
+  ask: "A friend asks you what a trip costs. Sometimes it's cheap, sometimes it isn't."
+  ask_km: "មិត្តសួរអ្នកថា ដើរលេងម្តងអស់ប៉ុន្មាន។ ជួនកាលថោក ជួនកាលថ្លៃ។"
+  or: ["អត់ទៀងទេ", "វាអាស្រ័យលើទៅណាដែរ"]
+- id: en-how-was-weekend
+  ask: "On Monday you ask a coworker about the two days off."
+  ask_km: "ព្រឹកថ្ងៃច័ន្ទ អ្នកសួរអ្នកធ្វើការជាមួយគ្នា ពីថ្ងៃឈប់សម្រាកពីរថ្ងៃមុន។"
+  or: ["សៅរ៍អាទិត្យ សប្បាយទេ?", "ឈប់សៅរ៍អាទិត្យ ម៉េចដែរ?"]
+- id: en-the-lights-green
+  ask: "You wait at a traffic light, and now you can go."
+  ask_km: "អ្នកឈប់នៅភ្លើងស្តុប។ ឥឡូវទៅបានហើយ។"
+  or: ["ភ្លើងខៀវហើយ!", "ខៀវហើយ!"]
+- id: en-this-is-for-you
+  ask: "You give a friend a small present."
+  ask_km: "អ្នកមានកាដូតូចមួយឲ្យមិត្ត។"
+  or: ["នេះឲ្យបង", "នេះ ខ្ញុំទិញមកឲ្យ"]
+- id: en-how-spell-that
+  ask: "You write down someone's name, but you don't know the letters."
+  ask_km: "អ្នកកត់ឈ្មោះគេ តែអត់ដឹងថាប្រើអក្សរអីខ្លះ។"
+  or: ["សរសេរម៉េចដែរ?", "ឈ្មោះហ្នឹងសរសេរម៉េច?"]
+- id: en-kh-is-that-the-king
+  ask: "You see an old photo on a shop's wall: a man with a crown. You ask the owner."
+  ask_km: "អ្នកឃើញរូបថតចាស់នៅលើជញ្ជាំងហាង មានប្រុសម្នាក់ពាក់មកុដ។ អ្នកសួរម្ចាស់ហាង។"
+  or: ["នោះស្តេចមែនទេ?"]
+- id: en-partner-parents-still-around
+  ask: "You've just met someone, and you ask about their mother and father."
+  ask_km: "អ្នកទើបស្គាល់គេ ហើយសួរពីឪពុកម្តាយគេ។"
+  or: ["ប៉ាម៉ាក់នៅទាំងពីរទេ?", "ប៉ាម៉ាក់នៅសុខសប្បាយទាំងពីរទេ?"]
+- id: en-tour-family-live-through
+  ask: "You talk with a friend about 1975 to 1979, under Pol Pot. You want to know about their family."
+  ask_km: "អ្នកនិយាយជាមួយមិត្តពីឆ្នាំ៧៥ ដល់៧៩ ពេលប៉ុលពតកាន់អំណាច។ អ្នកចង់ដឹងពីគ្រួសារគាត់។"
+  or: ["គ្រួសារអ្នកធ្លាប់ឆ្លងកាត់ជំនាន់នោះទេ?", "គ្រួសារអ្នកធ្លាប់រស់នៅជំនាន់នោះទេ?"]
+- id: en-bar-happy-hour
+  ask: "Drinks are cheaper from five to seven. You tell a guest."
+  ask_km: "ពីម៉ោងប្រាំដល់ម៉ោងប្រាំពីរ ស្រាថោកជាងធម្មតា។ អ្នកប្រាប់ភ្ញៀវ។"
+  or: ["បញ្ចុះតម្លៃ ពីម៉ោងប្រាំល្ងាចដល់ម៉ោងប្រាំពីរយប់", "ស្រាចុះថ្លៃ ពីម៉ោងប្រាំល្ងាចដល់ម៉ោងប្រាំពីរយប់"]
+- id: en-hotel-what-time-check-out
+  ask: "You're a hotel guest, and you go home tomorrow."
+  ask_km: "អ្នកស្នាក់នៅសណ្ឋាគារ ស្អែកត្រូវទៅវិញ។"
+  or: ["ត្រូវឆេកអៅម៉ោងប៉ុន្មាន?", "ត្រូវប្រគល់បន្ទប់ម៉ោងប៉ុន្មាន?"]
+- id: en-bar-had-enough
+  ask: "You work in a bar. A guest is drunk and wants another beer, but you say no."
+  ask_km: "អ្នកជាអ្នកលក់ស្រាក្នុងបារ។ ភ្ញៀវស្រវឹងហើយ នៅតែចង់ផឹកទៀត តែអ្នកអត់ឲ្យទេ។"
+  or: ["សុំទោសបង យប់នេះប៉ុណ្ណឹងបានហើយ", "សុំទោសបង ខ្ញុំលក់ស្រាឲ្យទៀតអត់បានទេ"]
+- id: en-learn-please-be-patient
+  ask: "You speak English slowly, and the other person gets impatient."
+  ask_km: "អ្នកនិយាយអង់គ្លេសយឺតៗ ហើយគេចាប់ផ្តើមមួម៉ៅ។"
+  or: ["សុំអត់ធ្មត់ជាមួយខ្ញុំបន្តិចណា", "សុំទោស ចាំខ្ញុំបន្តិចណា"]
+- id: en-ride-close-rain-cover
+  ask: "It starts to rain. You close the plastic sides of your tuk-tuk for the guest."
+  ask_km: "អ្នកជាអ្នករត់តុកតុក។ មេឃភ្លៀង ហើយអ្នកអត់ចង់ឲ្យភ្ញៀវទទឹក។"
+  or: ["ចាំខ្ញុំទម្លាក់តង់បាំងភ្លៀងឲ្យ", "ចាំខ្ញុំបិទកៅស៊ូបាំងភ្លៀងឲ្យ"]
+- id: en-ride-give-me-five-stars
+  ask: "You drive for an app. The ride is over, and you'd like a good rating from the customer."
+  ask_km: "អ្នកជាអ្នកបើកឡាន ភ្ញៀវហៅតាមទូរស័ព្ទ។ ដល់ហើយ អ្នកចង់បានពិន្ទុល្អពីគាត់។"
+  or: ["ជួយដាក់ផ្កាយប្រាំឲ្យខ្ញុំផងបានទេ?", "ជួយចុចផ្កាយប្រាំឲ្យខ្ញុំផងបានទេ?"]
+- id: en-house-fix-needs-refrigerant
+  ask: "You repair air conditioners. You tell the homeowner why the air is not cold."
+  ask_km: "អ្នកជាជាងម៉ាស៊ីនត្រជាក់។ អ្នកប្រាប់ម្ចាស់ផ្ទះថា ហេតុអីម៉ាស៊ីនអត់ត្រជាក់។"
+  or: ["ហ្គាសជិតអស់ហើយ ត្រូវបញ្ចូលថែម", "ហ្គាសអត់គ្រប់ទេ ត្រូវដាក់ថែម"]
+- id: en-repair-change-the-oil
+  ask: "You take your motorbike to the mechanic, because the engine oil is old."
+  ask_km: "អ្នកយកម៉ូតូទៅឲ្យជាង ព្រោះប្រេងម៉ាស៊ីនចាស់ហើយ។"
+  or: ["ដូរប្រេងម៉ាស៊ីនឲ្យខ្ញុំផង", "ដូរប្រេងឲ្យខ្ញុំបន្តិចបានទេ?"]
+- id: en-repair-check-the-brakes
+  ask: "You take your motorbike to the mechanic, because the brakes don't grip well."
+  ask_km: "អ្នកយកម៉ូតូទៅឲ្យជាង ព្រោះហ្វ្រាំងអត់សូវស៊ី។"
+  or: ["ជួយមើលហ្វ្រាំងឲ្យបន្តិច", "ជួយឆែកហ្វ្រាំងឲ្យខ្ញុំផងបានទេ?"]

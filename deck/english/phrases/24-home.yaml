@@ -1,0 +1,832 @@
+- id: en-can-i-pet-him
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Can I pet him?
+  km: ខ្ញុំអង្អែលវាបានទេ?
+  gloss: him = វា | he's = វា | friendly = ស្លូត
+  ctx: 🐕 គេឃើញឆ្កែអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: "{pet} ត្រង់នេះគឺអង្អែលសត្វ។ បើវាកាច ប្រាប់ថា {Be careful, he bites}"
+  reply: Sure, he's friendly | បាន វាស្លូតណាស់
+  find: dog, cat, touch, animal, ឆ្កែ, ឆ្មា, ប៉ះ, ស្ទាប
+  since: 2026-12
+
+- id: en-just-got-up
+  heading: ព្រឹក និងយប់
+  en: I just got up
+  km: ខ្ញុំទើបតែក្រោកពីគេង
+  gloss: just = ទើបតែ
+  ctx: 📱 មិត្តតេមកពីព្រឹក
+  dir: LS
+  band: 3
+  art: just-got-up
+  spk: f
+  find: wake up, woke up, morning, sleepy, ភ្ញាក់, ក្រោកពីដេក, ងងុយ
+  since: 2026-12
+
+- id: en-what-did-you-do-last-night
+  heading: ព្រឹក និងយប់
+  en: What did you do last night?
+  km: យប់មិញធ្វើអីដែរ?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: I just stayed home | ខ្ញុំនៅផ្ទះ អត់បានទៅណាទេ
+  find: yesterday, evening, free time, ម្សិលមិញ, ពេលទំនេរ, ទៅណា
+  since: 2026-12
+
+- id: en-picking-up-my-kids
+  heading: កូនៗ
+  en: I have to pick up my kids
+  km: ខ្ញុំត្រូវទៅយកកូន
+  gloss: pick up = ទៅយក
+  ctx: 🕟 ជាមួយមិត្តរួមការងារ
+  dir: S
+  band: 2
+  spk: f
+  chunks: I have to | pick up my kids
+  note: កូនតែម្នាក់ ប្រើ {my son} កូនប្រុស ឬ {my daughter} កូនស្រី
+  scene: មិត្តរួមការងារបរទេសសួរថាប្រញាប់ទៅណា។ ម៉ោងបួនកន្លះ កូនៗជិតចេញពីរៀនហើយ។
+  find: school, son, daughter, get my kids, សាលា, ទទួលកូន, កូនប្រុស, កូនស្រី
+  since: 2026-12
+
+- id: en-time-for-bed
+  heading: កូនៗ
+  en: Time for bed!
+  km: ដល់ម៉ោងគេងហើយ!
+  gloss: bed = គេង
+  ctx: 🌙 ក្មេងៗនៅលេង
+  dir: LS
+  band: 2
+  spk: f
+  note: "ពេលញ៉ាំបាយក៏ដូចគ្នា៖ {Time for dinner!}"
+  scene: ម៉ោងប្រាំបួនយប់ហើយ។ កូនមិត្តបរទេសនៅតែលោតលើសាឡុងផ្ទះអ្នក។
+  find: "sleep, go to bed, kids, night, bedtime, ចូលគេង, ទៅដេក, ក្មេង"
+  since: 2026-12
+
+- id: en-need-to-do-laundry
+  heading: សម្អាត និងជួសជុល
+  en: I have to do the laundry
+  km: ខ្ញុំត្រូវបោកខោអាវ
+  ctx: 🧺 ថ្ងៃឈប់សម្រាក
+  dir: LS
+  band: 2
+  spk: f
+  chunks: I have to | do the laundry
+  find: wash clothes, washing, day off, បោកគក់, ម៉ាស៊ីនបោក, សម្លៀកបំពាក់
+  since: 2026-12
+
+- id: en-everything-so-expensive
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Everything is so expensive now
+  km: ឥឡូវអីៗថ្លៃណាស់
+  ctx: 🧺 មកពីផ្សារវិញ
+  dir: LS
+  band: 2
+  spk: f
+  find: price, cost, market, cost of living, ឡើងថ្លៃ, ទំនិញ, ផ្សារ, តម្លៃ
+  since: 2026-12
+
+- id: en-go-home-and-cook
+  heading: ម្ហូបនៅផ្ទះ
+  en: I have to go home and cook
+  km: ខ្ញុំត្រូវទៅផ្ទះដាំបាយសិនហើយ
+  gloss: and = ហើយ | cook = ដាំបាយ
+  ctx: 🕔 ចេញពីធ្វើការ
+  dir: S
+  band: 2
+  spk: f
+  chunks: I have to | go home | and cook
+  note: "{cook} សំឡេង k ខាងចុង ថាឲ្យឮបន្តិច"
+  scene: មិត្តរួមការងារបបួលទៅអង្គុយលេង។ នៅផ្ទះ គេចាំញ៉ាំបាយល្ងាចដែលអ្នកធ្វើ។
+  also: [en-have-to-go-now]
+  find: dinner, make dinner, leave work, ធ្វើម្ហូប, បាយល្ងាច, ចម្អិន
+  since: 2026-12
+
+- id: en-didnt-sleep-well
+  heading: ព្រឹក និងយប់
+  en: I didn't sleep well last night
+  km: យប់មិញខ្ញុំគេងអត់សូវលក់ទេ
+  gloss: didn't = អត់ | well = ស្រួល
+  ctx: 😴 ពេលព្រឹក
+  dir: LS
+  band: 2
+  art: didnt-sleep-well
+  spk: m
+  chunks: I didn't sleep well | last night
+  scene: មិត្តរួមការងារសួរថាម៉េចភ្នែកក្រហម។ យប់មិញ អ្នកមើលម៉ោងរហូតដល់ភ្លឺ។
+  find: tired, insomnia, bad night, ងងុយ, ហត់, គេងអត់លក់, ដេកអត់លក់
+  since: 2026-12
+
+- id: en-going-home-for-weekend
+  heading: ទៅលេងស្រុក
+  en: I'm going home for the weekend
+  km: ចុងសប្តាហ៍នេះ ខ្ញុំទៅស្រុក
+  gloss: going home = ទៅស្រុក | for = នៅ | the weekend = ចុងសប្តាហ៍នេះ
+  ctx: 🎒 ល្ងាចថ្ងៃសុក្រ
+  dir: S
+  band: 2
+  spk: m
+  note: "{home} មិនមែនតែផ្ទះទេ ស្រុកកំណើតក៏ថា {home} ដែរ"
+  scene: មិត្តរួមការងារសួរថាស្ពាយកាបូបទៅណា។ ល្ងាចសុក្រហើយ អ្នកជិះឡានទៅរកម៉ាក់ប៉ា។
+  find: hometown, province, village, parents, ខេត្ត, ស្រុកកំណើត, ថ្ងៃសៅរ៍, ឪពុកម្តាយ
+  since: 2026-12
+
+- id: en-get-up-early-tomorrow
+  heading: ព្រឹក និងយប់
+  en: I have to get up early tomorrow
+  km: ស្អែកខ្ញុំត្រូវក្រោកពីព្រលឹម
+  gloss: get up = ក្រោកពីគេង | early = ពីព្រលឹម
+  ctx: 🌙 យប់ជ្រៅហើយ
+  dir: LS
+  band: 2
+  art: get-up-early-tomorrow
+  spk: m
+  chunks: I have to | get up early | tomorrow
+  note: ប្រាប់អញ្ចឹង គេយល់ថាអ្នកត្រូវទៅវិញហើយ មិនបាច់រកលេសផ្សេងទេ
+  scene: មិត្តឃាត់ឲ្យនៅលេងបន្តិចទៀត។ ស្អែក ម៉ោងប្រាំព្រឹក អ្នកត្រូវចេញដំណើរ។
+  also: [en-have-to-go-now]
+  find: wake up, leave, party, go home, ភ្ញាក់, ព្រឹក, លាទៅផ្ទះ
+  since: 2026-12
+
+- id: en-does-he-bite
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Does he bite?
+  km: ឆ្កែនេះខាំទេ?
+  gloss: he = វា | he's = វា | friendly = ស្លូត | bite = ខាំ
+  ctx: 🐕 ជនបរទេសនៅមុខរបង
+  dir: L
+  band: 3
+  spk: f
+  note: ជនបរទេសហៅឆ្កែថា {he} ឬ {she} ដូចហៅមនុស្ស
+  reply: No, he's friendly | អត់ទេ វាស្លូត
+  find: dog, dangerous, scared, pet, សត្វចិញ្ចឹម, ឆ្កែខាំ, ខ្លាចឆ្កែ, កាច
+  since: 2026-12
+
+- id: en-watch-out-for-the-cows
+  heading: សត្វ
+  en: Watch out for the cows!
+  km: ប្រយ័ត្នគោ!
+  gloss: watch out for = ប្រយ័ត្ន
+  ctx: 🛵 ជិះម៉ូតូជាមួយគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {Watch out for the dog!}
+  scene: សត្វមានស្នែងពីរបីក្បាលដើរកាត់ផ្លូវ។ មិត្តបរទេសបើកម៉ូតូ អត់ទាន់ឃើញទេ។
+  find: careful, road, animal, buffalo, គោ, ក្របី, ប្រយ័ត្ន, សត្វកាត់ផ្លូវ
+  since: 2026-12
+
+- id: en-rat-in-the-kitchen
+  heading: សត្វ
+  en: There's a rat in the kitchen!
+  km: មានកណ្តុរក្នុងផ្ទះបាយ!
+  gloss: it's just = គ្រាន់តែ | there's = មាន | a little mouse = កណ្តុរតូចមួយ
+  ctx: 🏠 យប់នៅផ្ទះ
+  dir: LS
+  band: 3
+  art: theres-a-rat-in-the-kitchen
+  spk: f
+  note: "{rat} កណ្តុរធំ {mouse} កណ្តុរតូច។ ម៉ៅស៍កុំព្យូទ័រក៏ហៅ {mouse} ដែរ"
+  reply: It's just a little mouse | គ្រាន់តែកណ្តុរតូចមួយទេ
+  scene: សត្វកន្ទុយវែងមួយរត់កាត់ជើងអ្នក ក្បែរចង្ក្រាន។ អ្នកចូលមកយកទឹកផឹកពេលយប់ជ្រៅ។
+  find: mice, pest, animal, trap, កណ្តុរ, ផ្ទះបាយ, អន្ទាក់
+  since: 2026-12
+
+- id: en-any-animals-at-home
+  heading: សត្វ
+  en: Do you have any animals at home?
+  km: នៅផ្ទះមានចិញ្ចឹមសត្វអីទេ?
+  gloss: any = អី
+  ctx: 💬 សួរពីផ្ទះអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: បើមានឆ្កែ ឬឆ្មា ឆ្លើយថា {Yes, a dog} ឬ {Yes, two cats}
+  reply: Yes, some pigs and ducks | មាន ជ្រូកខ្លះ ទាខ្លះ
+  find: pet, dog, cat, chicken, farm, ឆ្កែ, ឆ្មា, មាន់, ទា, ជ្រូក, ចិញ្ចឹម
+  since: 2026-12
+
+- id: en-what-kind-of-bird
+  heading: សត្វ
+  en: What kind of bird is that?
+  km: សត្វស្លាបអីហ្នឹង?
+  gloss: what kind of = អី | is that = ហ្នឹង
+  ctx: 🌳 ដើរលេងជាមួយគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: អត់ដឹងឈ្មោះក៏អត់អី ប្រាប់ឈ្មោះខ្មែរក៏បាន៖ {In Khmer, we call it…}
+  reply: I don't know the English name | ខ្ញុំអត់ដឹងឈ្មោះវាជាអង់គ្លេសទេ
+  find: animal, name, tree, បក្សី, ចាប, សត្វស្លាប, ឈ្មោះ
+  since: 2026-12
+
+- id: en-dont-pull-its-tail
+  heading: សត្វ
+  en: Don't pull its tail!
+  km: កុំទាញកន្ទុយវា!
+  ctx: 🐈 ក្មេងលេងជាមួយឆ្មា
+  dir: LS
+  band: 3
+  spk: f
+  scene: កូនមិត្តលេងជាមួយឆ្មាអ្នក ហើយចាប់វាពីក្រោយ។ ឆ្មាស្រែក ហើយជិតខាំហើយ។
+  find: cat, dog, child, careful, កន្ទុយ, ឆ្មា, ឆ្កែ, ក្មេង
+  since: 2026-12
+
+- id: en-barks-doesnt-bite
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: He barks, but he doesn't bite
+  km: វាព្រុស តែអត់ខាំទេ
+  gloss: he = វា | he = វា | bite = ខាំ
+  ctx: 🐕 ប្រាប់អ្នកមកផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  after: en-does-he-bite
+  note: ឆ្កែញី ប្រើ {she}៖ {She barks, but she doesn't bite}
+  scene: ជនបរទេសឈរអត់ហ៊ានចូលផ្ទះអ្នក ព្រោះឆ្កែស្រែក។ វាអត់ដែលធ្វើអីអ្នកណាទេ។
+  find: dog, bark, scared, don't be afraid, ឆ្កែ, កុំខ្លាច, សត្វចិញ្ចឹម
+  since: 2026-12
+
+- id: en-dinner-isnt-ready
+  heading: ម្ហូបនៅផ្ទះ
+  en: Dinner isn't ready yet
+  km: បាយល្ងាចអត់ទាន់រួចទេ
+  gloss: ready = រួច | yet = ទាន់
+  ctx: 🍚 នៅផ្ទះ ពេលល្ងាច
+  dir: LS
+  band: 2
+  spk: f
+  note: អាហារពេលផ្សេងក៏ដូចគ្នា៖ {Lunch isn't ready yet}
+  find: lunch, hungry, food, cook, ម្ហូប, ឃ្លាន, អត់ទាន់ឆ្អិន
+  since: 2026-12
+
+- id: en-were-out-of-rice
+  heading: ម្ហូបនៅផ្ទះ
+  en: We're out of rice
+  km: អស់អង្ករហើយ
+  gloss: we're out of = អស់ | rice = អង្ករ | go buy = ទៅទិញ
+  ctx: 🍚 ហៀបនឹងដាំបាយ
+  dir: LS
+  band: 2
+  art: out-of-uncooked-rice
+  spk: m
+  note: "អង្ករ និងបាយ គេហៅ {rice} ដូចគ្នា"
+  reply: I'll go buy some | ចាំខ្ញុំទៅទិញ
+  scene: អ្នករៀបដាំបាយ បើកធុងឃើញតែបាត។ មិត្តរួមផ្ទះបរទេសអង្គុយចាំញ៉ាំ។
+  find: "run out, no more, finished, buy, cook, អស់បាយ, ទិញអង្ករ, ដាំបាយ"
+  since: 2026-12
+
+- id: en-doing-her-homework
+  heading: កូនៗ
+  en: She's doing her homework
+  km: កូនកំពុងធ្វើកិច្ចការផ្ទះ
+  gloss: she's = កូន (ស្រី) | her = របស់វា
+  ctx: 🎒 មានគេសួររកកូនស្រីអ្នក
+  dir: S
+  band: 2
+  spk: f
+  note: កូនប្រុស៖ {He's doing his homework}
+  scene: ក្មេងបរទេសមកហៅកូនស្រីអ្នកទៅលេង។ កូនអ្នកកំពុងសរសេរលំហាត់ ស្អែកត្រូវឲ្យគ្រូមើល។
+  find: daughter, son, study, school, កូនស្រី, មេរៀន, រៀនសូត្រ, លំហាត់
+  since: 2026-12
+
+- id: en-move-your-motorbike
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Could you move your motorbike, please?
+  km: ជួយរំកិលម៉ូតូបន្តិចបានទេ?
+  gloss: could you = ជួយ | move = រំកិល | please = ផង
+  ctx: 🛵 នៅមុខផ្ទះ
+  dir: LS
+  band: 2
+  art: move-your-moto-a-little-q
+  spk: m
+  scene: ម៉ូតូអ្នកជិតខាងបរទេសបាំងមុខរបង។ អ្នកចង់យកម៉ូតូអ្នកចេញ។
+  find: moto, motorcycle, scooter, park, parking, gate, blocking, ចតម៉ូតូ, បាំងផ្លូវ, រុញម៉ូតូ
+  since: 2026-12
+
+- id: en-usually-for-breakfast
+  heading: ម្ហូបនៅផ្ទះ
+  en: What do you usually have for breakfast?
+  km: ធម្មតាពេលព្រឹកញ៉ាំអីដែរ?
+  gloss: have = ញ៉ាំ | for = នៅពេល
+  ctx: 🍜 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {Noodle soup} គុយទាវ {Porridge} បបរ {Just coffee} តែកាហ្វេ
+  reply: Rice with pork | បាយសាច់ជ្រូក
+  find: morning, food, noodles, porridge, បាយព្រឹក, អាហារពេលព្រឹក, គុយទាវ, បបរ
+  since: 2026-12
+
+- id: en-what-time-get-up
+  heading: ព្រឹក និងយប់
+  en: What time do you usually get up?
+  km: ធម្មតាក្រោកម៉ោងប៉ុន្មាន?
+  gloss: get up = ក្រោកពីគេង | five = ម៉ោងប្រាំ
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  reply: Around five | ប្រហែលម៉ោងប្រាំ
+  find: wake up, morning, early, ភ្ញាក់, ព្រឹក, ម៉ោងក្រោក
+  since: 2026-12
+
+- id: en-long-day
+  heading: ព្រឹក និងយប់
+  en: It's been a long day
+  km: រវល់ពេញមួយថ្ងៃ ហត់ណាស់
+  gloss: it's been = គឺជា
+  ctx: 🌆 ពេលល្ងាច
+  dir: L
+  band: 3
+  art: tired-today
+  spk: m
+  note: "{a long day} មានន័យថាថ្ងៃដែលហត់នឿយ មិនមែនថ្ងៃវែងទេ"
+  find: tired, busy, exhausted, work, ហត់នឿយ, អស់កម្លាំង, ការងារច្រើន
+  since: 2026-12
+
+- id: en-going-to-bed-early
+  heading: ព្រឹក និងយប់
+  en: I'm going to bed early tonight
+  km: យប់នេះខ្ញុំចូលគេងលឿន
+  ctx: 📱 មិត្តបបួលចេញក្រៅ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: I'm going | to bed early | tonight
+  scene: មិត្តបរទេសឆាតបបួលចេញក្រៅ។ ម៉ោងប្រាំបីយប់ អ្នកងងុយបើកភ្នែកស្ទើរអត់រួច។
+  also: [en-maybe-next-time, en-id-rather-stay-home]
+  find: sleep, tired, go to sleep, ហត់, ដេក, ឆាប់គេង
+  since: 2026-12
+
+- id: en-was-already-asleep
+  heading: ព្រឹក និងយប់
+  en: I was already asleep
+  km: ពេលហ្នឹងខ្ញុំគេងលក់បាត់ហើយ
+  gloss: was = ពេលហ្នឹង | already = បាត់ហើយ
+  ctx: 📱 ឆ្លើយសារពីយប់មិញ
+  dir: LS
+  band: 3
+  art: sorry-fell-asleep-friend
+  spk: f
+  note: ចង់ឲ្យពីរោះ ថែម {Sorry} ពីមុខ៖ {Sorry, I was already asleep}
+  scene: មិត្តសួរថាម៉េចយប់មិញអត់ឆ្លើយសារ។ គេផ្ញើមកម៉ោងដប់មួយយប់ អ្នកឃើញតែពេលព្រឹក។
+  find: sleeping, message, reply, text, call, ដេកលក់, ឆ្លើយសារ, អត់បានលើកទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-what-grade
+  heading: កូនៗ
+  en: What grade is she in?
+  km: កូនរៀនថ្នាក់ទីប៉ុន្មានហើយ?
+  gloss: is = រៀន | she = កូន (ស្រី) | in = នៅ | she's = កូន (ស្រី) | in = នៅ
+  ctx: 🎒 សួរពីកូនស្រីអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: បើកូនប្រុស គេសួរថា {What grade is he in?}
+  reply: She's in sixth grade | រៀនថ្នាក់ទីប្រាំមួយ
+  find: school, class, year, daughter, son, រៀនថ្នាក់ទីប៉ុន្មាន, សាលា, កូនស្រី
+  since: 2026-12
+
+- id: en-what-time-does-school-end
+  heading: កូនៗ
+  en: What time does school end?
+  km: ចេញពីរៀនម៉ោងប៉ុន្មាន?
+  gloss: end = ចេញ | at eleven = ម៉ោងដប់មួយ
+  ctx: 🏫 ជូនកូនទៅសាលាថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: "ម៉ោងចូល ថា {What time does school start?}"
+  reply: At eleven | ម៉ោងដប់មួយ
+  scene: ថ្ងៃដំបូងនៅសាលាថ្មី។ អ្នកជូនកូនដល់ថ្នាក់ហើយ តែអត់ដឹងថាត្រូវត្រឡប់មកយកវិញពេលណា។
+  chunks: What time | does school end?
+  find: "finish, pick up, kids, get out, ចេញពីរៀន, យកកូន, ចប់រៀន, ម៉ោងសាលា"
+  since: 2026-12
+
+- id: en-kids-never-listen
+  heading: កូនៗ
+  en: My kids never listen to me!
+  km: កូនខ្ញុំអត់ដែលស្តាប់សម្តីខ្ញុំសោះ!
+  ctx: 😩 ម្តាយឪពុកនិយាយគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  chunks: My kids | never | listen to me!
+  note: កុំភ្លេច {to}៖ {listen to me}។ អក្សរ t ក្នុង {listen} អត់អានទេ
+  scene: អ្នកប្រាប់កូនឲ្យទៅងូតទឹកបីដងហើយ វានៅតែរត់លេង។ ម្តាយបរទេសជិតផ្ទះមើលមក ហើយសើច។
+  find: children, naughty, behave, obey, រពិស, រឹង, អត់ស្តាប់បង្គាប់, ក្មេង
+  since: 2026-12
+
+- id: en-made-too-much
+  heading: ម្ហូបនៅផ្ទះ
+  en: I made too much. Take some!
+  km: ខ្ញុំធ្វើម្ហូបច្រើនពេក យកទៅញ៉ាំខ្លះណា!
+  ctx: 🍲 ជាមួយអ្នកជិតខាង
+  dir: S
+  band: 2
+  spk: f
+  scene: អ្នកយកសម្លមួយចានទៅឲ្យអ្នកជិតខាងបរទេស។ នៅផ្ទះអ្នក នៅសល់កន្លះឆ្នាំង។
+  find: food, share, leftovers, neighbor, soup, ចែកម្ហូប, សម្ល, សល់ម្ហូប, អ្នកជិតខាង
+  since: 2026-12
+
+- id: en-whats-in-this
+  heading: ម្ហូបនៅផ្ទះ
+  en: What's in this?
+  km: ម្ហូបនេះដាក់អីខ្លះ?
+  gloss: what's in = ដាក់អីខ្លះ | this = ម្ហូបនេះ
+  ctx: 🍲 ញ៉ាំបាយផ្ទះមិត្ត
+  dir: LS
+  band: 2
+  art: whats-in-it
+  spk: f
+  note: "ញ៉ាំអីអត់បាន សួរឲ្យចំតែម្តង៖ {Does it have peanuts?} មានសណ្តែកដីទេ"
+  reply: Just pork and vegetables | មានតែសាច់ជ្រូក និងបន្លែ
+  scene: មិត្តបរទេសដាក់ស៊ុបមួយចាននៅមុខអ្នក ពណ៌បៃតង អ្នកអត់ដែលឃើញពីមុនមក។
+  find: "ingredients, allergy, food, soup, made of, គ្រឿងផ្សំ, អាឡែស៊ី, មានអីខ្លះ"
+  since: 2026-12
+
+- id: en-dogs-wake-you-up
+  heading: ព្រឹក និងយប់
+  en: Did the dogs wake you up too?
+  km: យប់មិញឆ្កែព្រុស ភ្ញាក់ដែរទេ?
+  gloss: wake you up = ដាស់អ្នកឲ្យភ្ញាក់ | too = ដែរ | three = ម៉ោងបី
+  ctx: 🐕 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, around three | បាទ/ចាស ប្រហែលម៉ោងបី
+  find: barking, noise, bark, woke, neighbor, ឆ្កែព្រុស, សំឡេង, ដាស់
+  since: 2026-12
+
+- id: en-internet-so-slow
+  heading: សម្អាត និងជួសជុល
+  en: The internet is so slow tonight
+  km: យប់នេះអ៊ីនធឺណិតយឺតម្ល៉េះ
+  ctx: 📱 មើលរឿងតាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  art: wifi-so-slow
+  spk: f
+  find: Wi-Fi, wifi, signal, data, connection, វ៉ាយហ្វាយ, សេវា, អ៊ីនធឺណេត, គាំង
+  since: 2026-12
+
+- id: en-how-was-trip-home
+  heading: ទៅលេងស្រុក
+  en: How was your trip home?
+  km: ទៅស្រុកសប្បាយទេ?
+  gloss: home = ទៅស្រុក
+  ctx: 👋 ជួបគ្នាថ្ងៃចន្ទ
+  dir: L
+  band: 3
+  spk: m
+  reply: It was nice, but too short | សប្បាយ តែខ្លីពេក
+  find: weekend, province, hometown, holiday, ខេត្ត, ស្រុកកំណើត, មកវិញ, ចូលឆ្នាំ
+  since: 2026-12
+
+- id: en-three-hours-by-bus
+  heading: ទៅលេងស្រុក
+  en: About three hours by bus
+  km: ជិះឡានក្រុងប្រហែលបីម៉ោង
+  gloss: by = ជិះ
+  ctx: 🚌 គេសួរពីស្រុកអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {by motorbike} ជិះម៉ូតូ, {by car} ជិះឡាន។ {hours} អក្សរ h អត់អានទេ
+  scene: ជនបរទេសសួរថាទៅស្រុកអ្នកឆ្ងាយទេ។ ឡានក្រុងចេញម៉ោងប្រាំមួយ ដល់ម៉ោងប្រាំបួន។
+  find: how far, how long, travel, province, minibus, ឆ្ងាយ, ធ្វើដំណើរ, ខេត្ត, ឡានតូច
+  since: 2026-12
+
+- id: en-can-i-come-with-you
+  heading: ទៅលេងស្រុក
+  en: Can I come with you sometime?
+  km: លើកក្រោយ ឲ្យខ្ញុំទៅជាមួយផងបានទេ?
+  gloss: come = ទៅ
+  ctx: 📷 មើលរូបស្រុកអ្នក
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure, anytime! | បាន ពេលណាក៏បាន!
+  find: hometown, visit, join, trip, province, ទៅលេង, ខេត្ត, ស្រុកកំណើត, ទៅតាម
+  since: 2026-12
+
+- id: en-from-parents-garden
+  heading: ទៅលេងស្រុក
+  en: These are from my parents' garden
+  km: នេះបេះពីសួនប៉ាម៉ាក់ខ្ញុំមក
+  gloss: from = មកពី
+  ctx: 🥭 មកពីស្រុកវិញ
+  dir: S
+  band: 3
+  spk: f
+  scene: អ្នកជិតខាងបរទេសសួរថាស្វាយនេះទិញពីណា។ អ្នកទើបមកពីស្រុកវិញ ហុចឲ្យគាត់ប្រាំផ្លែ។
+  find: fruit, mango, vegetables, gift, farm, ផ្លែឈើ, ស្វាយ, បន្លែ, ចម្ការ, ឪពុកម្តាយ
+  since: 2026-12
+
+- id: en-parents-have-a-small-farm
+  heading: ទៅលេងស្រុក
+  en: My parents have a small farm
+  km: ប៉ាម៉ាក់ខ្ញុំមានចម្ការតូចមួយ
+  ctx: 💬 និយាយពីស្រុកកំណើត
+  dir: LS
+  band: 3
+  spk: m
+  note: "{farm} គឺកន្លែងដាំដំណាំ ឬចិញ្ចឹមសត្វ"
+  scene: មិត្តបរទេសសួរពីគ្រួសារអ្នកនៅស្រុក។ ពួកគាត់ដាំបន្លែ និងចិញ្ចឹមមាន់លើដីមួយកន្លែង។
+  find: farmer, village, family, rice, vegetables, ចម្ការ, ស្រែ, ដាំ, ស្រុកកំណើត
+  since: 2026-12
+
+- id: en-teach-me-to-cook
+  heading: ម្ហូបនៅផ្ទះ
+  en: Can you teach me how to make this?
+  km: បង្រៀនខ្ញុំធ្វើម្ហូបនេះបានទេ?
+  gloss: how to = របៀប | it's = វា | I'll = ចាំខ្ញុំ
+  ctx: 🍲 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: f
+  reply: It's easy. I'll show you | ងាយទេ ចាំខ្ញុំធ្វើឲ្យមើល
+  find: recipe, learn, food, cook, រូបមន្ត, រៀនធ្វើម្ហូប, ចម្អិន
+  since: 2026-12
+
+- id: en-why-road-closed
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Why is the road closed?
+  km: ម៉េចក៏គេបិទផ្លូវ?
+  gloss: is = តើ
+  ctx: 🚧 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើជាបុណ្យសព ប្រាប់ថា {It's a funeral}
+  reply: It's my neighbor's wedding | អ្នកជិតខាងខ្ញុំរៀបការ
+  find: street, wedding, funeral, tent, ceremony, រោងការ, ស្ទះផ្លូវ, បុណ្យសព, មង្គលការ
+  since: 2026-12
+
+- id: en-music-go-on
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: How long will the music go on?
+  km: គេចាក់ភ្លេងដល់ពេលណា?
+  gloss: go on = បន្តទៅទៀត
+  ctx: 🔊 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  reply: Until tomorrow night | ដល់យប់ស្អែក
+  find: noise, loud, wedding, sleep, party, សំឡេងខ្លាំង, ឮ, រោងការ, គេងអត់លក់
+  since: 2026-12
+
+- id: en-sorry-about-noise
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Sorry about the noise last night
+  km: សុំទោសណា យប់មិញផ្ទះខ្ញុំឡូឡាបន្តិច
+  gloss: about = រឿង
+  ctx: 👋 ជួបអ្នកជិតខាង
+  dir: LS
+  band: 3
+  spk: f
+  scene: អ្នកជួបអ្នកជិតខាងបរទេសនៅព្រឹកឡើង។ យប់មិញ ផ្ទះអ្នកច្រៀងខារ៉ាអូខេដល់យប់ជ្រៅ។
+  find: loud, party, karaoke, neighbor, music, សំឡេង, ជប់លៀង, ខារ៉ាអូខេ, អ្នកជិតខាង
+  since: 2026-12
+
+- id: en-toilet-is-clogged
+  heading: សម្អាត និងជួសជុល
+  en: The toilet is clogged
+  km: បង្គន់ស្ទះហើយ
+  ctx: 🚽 ប្រាប់ម្ចាស់ផ្ទះជួល
+  dir: LS
+  band: 3
+  art: toilet-blocked
+  spk: f
+  note: "និយាយ {The toilet won't flush} ក៏ត្រូវដែរ។ កន្លែងលាងចានស្ទះ ថា {The sink is clogged}"
+  scene: អ្នកតេទៅម្ចាស់ផ្ទះបរទេស។ បង្គន់ចុចទឹកហើយ ទឹកជិតហៀរមាត់ អត់ចុះសោះ។
+  find: blocked, bathroom, sink, drain, plumber, បន្ទប់ទឹក, ឡាបូ, ជាងទឹក, ទឹកអត់ចុះ
+  since: 2026-12
+
+- id: en-roof-leaks
+  heading: សម្អាត និងជួសជុល
+  en: The roof leaks when it rains
+  km: ពេលភ្លៀងម្តងៗ ដំបូលលេចទឹក
+  gloss: when = ពេល | it rains = មេឃភ្លៀង
+  ctx: 🏠 ប្រាប់ម្ចាស់ផ្ទះជួល
+  dir: LS
+  band: 4
+  art: the-roof-is-leaking
+  spk: m
+  scene: ម្ចាស់ផ្ទះជួលសួរថាមានអីខូចទេ។ មេឃងងឹតម្តងៗ អ្នកត្រូវយកធុងត្រងទឹកកណ្តាលបន្ទប់។
+  find: leak, leaking, broken, landlord, water, ធ្លាយ, ធ្លុះដំបូល, ជួសជុល, ម្ចាស់ផ្ទះ
+  since: 2026-12
+
+- id: en-waters-coming-in
+  heading: សម្អាត និងជួសជុល
+  en: Water's coming in!
+  km: ទឹកចូលផ្ទះហើយ!
+  gloss: coming in = កំពុងចូលមក
+  ctx: 🌧️ ភ្លៀងខ្លាំង
+  dir: LS
+  band: 3
+  art: water-coming-into-the-house
+  spk: f
+  find: flood, rain, flooding, help, លិចទឹក, លិចផ្ទះ, ទឹកជំនន់, ភ្លៀង
+  since: 2026-12
+
+- id: en-know-a-good-plumber
+  heading: សម្អាត និងជួសជុល
+  en: Do you know a good plumber?
+  km: ស្គាល់ជាងទឹកពូកែទេ?
+  gloss: a = ម្នាក់ | know = ស្គាល់ | good = ពូកែ | I'll = ចាំខ្ញុំ | for = ឲ្យ
+  ctx: 💧 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: អក្សរ b ក្នុង {plumber} អត់អានទេ
+  reply: Yes, I'll call him for you | បាទ/ចាស ចាំខ្ញុំហៅឲ្យ
+  find: repairman, leak, pipe, sink, fix, ជាងជួសជុល, ទុយោ, លេចទឹក, ឡាបូ
+  since: 2026-12
+
+- id: en-put-it-against-the-wall
+  heading: សម្អាត និងជួសជុល
+  en: Put it against the wall
+  km: ដាក់ផ្អែកនឹងជញ្ជាំងទៅ
+  gloss: against = ផ្អែកនឹង
+  ctx: 🪜 គេលើករបស់ចូលផ្ទះ
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសជួយលើកជណ្តើរវែងមួយចូលផ្ទះ ហើយអត់ដឹងទុកម៉េចកុំឲ្យដួល។
+  find: lean, ladder, furniture, move, ជញ្ជាំង, ផ្អែក, ជណ្តើរ, រៀបផ្ទះ
+  since: 2026-12
+
+- id: en-dont-put-it-on-the-ground
+  heading: សម្អាត និងជួសជុល
+  en: Don't put it on the ground
+  km: កុំដាក់លើដី
+  ctx: 🧺 កាន់របស់ស្អាត
+  dir: LS
+  band: 3
+  spk: f
+  note: "{ground} គឺដីខាងក្រៅ ក្នុងផ្ទះហៅ {floor}"
+  scene: ខាងក្រៅភ្លៀងទើបរាំង ដីសើម។ មិត្តជួយយួរខោអាវបោកស្អាត ហើយរៀបនឹងដាក់ចុះ។
+  find: floor, dirty, wet, laundry, ដី, ប្រឡាក់, សើម
+  since: 2026-12
+
+- id: en-know-a-good-repairman
+  heading: សម្អាត និងជួសជុល
+  en: I know a good repairman
+  km: ខ្ញុំស្គាល់ជាងម្នាក់ ពូកែណាស់
+  gloss: know = ស្គាល់ | a = ម្នាក់ | good = ពូកែ
+  ctx: 🔧 ជាមួយអ្នកជិតខាង
+  dir: S
+  band: 4
+  spk: m
+  scene: ម៉ាស៊ីនបោកខោអាវអ្នកជិតខាងបរទេសខូច។ ខែមុន មានគេមកធ្វើឲ្យផ្ទះអ្នក លឿន ហើយថ្លៃសមរម្យ។
+  find: plumber, electrician, mechanic, fix, broken, ជួសជុល, ជាងភ្លើង, ជាងទឹក, ខូច
+  since: 2026-12
+
+- id: en-pay-for-electricity
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: How much do you pay for electricity?
+  km: មួយខែបង់ថ្លៃភ្លើងអស់ប៉ុន្មាន?
+  gloss: pay = បង់ | for = ថ្លៃ | a = ក្នុងមួយ
+  ctx: 💡 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: f
+  reply: About $30 a month | មួយខែប្រហែលសាមសិបដុល្លារ
+  find: electric bill, power bill, water bill, cost, វិក្កយបត្រ, អគ្គិសនី, ថ្លៃទឹក, បង់លុយ
+  since: 2026-12
+
+- id: en-electric-bill-is-high
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: The electric bill is high this month
+  km: ខែនេះអស់ថ្លៃភ្លើងច្រើនណាស់
+  gloss: electric bill = ថ្លៃភ្លើង | is high = ច្រើនណាស់ | this month = ខែនេះ | the AC = ម៉ាស៊ីនត្រជាក់ | less = តិចជាងមុន
+  ctx: 💡 វិក្កយបត្រទើបមកដល់
+  dir: LS
+  band: 3
+  art: why-so-expensive-this-month-q
+  spk: m
+  note: "ថ្លៃទឹកក៏ដូចគ្នា៖ {The water bill is high this month}"
+  reply: We should use the AC less | យើងគួរបើកម៉ាស៊ីនត្រជាក់តិចជាងមុន
+  scene: អ្នកបង្ហាញក្រដាសពីអគ្គិសនីឲ្យមិត្តរួមផ្ទះបរទេស។ ខែមុនសាមសិបដុល្លារ ខែនេះហុកសិប។
+  chunks: The electric bill | is high | this month
+  find: "electricity, power, expensive, water bill, cost, វិក្កយបត្រ, ភ្លើងថ្លៃ, អគ្គិសនី, ថ្លៃទឹក"
+  since: 2026-12
+
+- id: en-rent-around-here
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Is the rent expensive around here?
+  km: ផ្ទះជួលម្តុំនេះថ្លៃទេ?
+  gloss: is = តើ
+  ctx: 🏠 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  reply: Not really | អត់ថ្លៃប៉ុន្មានទេ
+  find: apartment, room, house, price, landlord, បន្ទប់ជួល, ថ្លៃឈ្នួល, ម្ចាស់ផ្ទះ
+  since: 2026-12
+
+- id: en-short-on-money
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: I'm short on money too
+  km: ឥឡូវខ្ញុំក៏ខ្វះលុយដែរ
+  gloss: short on = ខ្វះ | too = ដែរ
+  ctx: 💸 មិត្តសុំខ្ចីលុយ
+  dir: S
+  band: 3
+  spk: m
+  chunks: I'm | short on money | too
+  note: "{short} ធម្មតាគឺខ្លី ឬទាប តែ {short on money} គឺខ្វះលុយ"
+  scene: មិត្តបរទេសថាអស់លុយ សុំខ្ចីអ្នកម្ភៃដុល្លារ។ អ្នកនៅតែបីដុល្លារ ដប់ថ្ងៃទៀតទើបបើកប្រាក់ខែ។
+  also: [en-cant-lend-money]
+  find: borrow, lend, loan, broke, salary, no money, អស់លុយ, ខ្ចី, អត់លុយ, ប្រាក់ខែ
+  since: 2026-12
+
+- id: en-help-with-homework
+  heading: កូនៗ
+  en: Can you help my daughter with homework?
+  km: ជួយបង្រៀនកូនស្រីខ្ញុំធ្វើកិច្ចការផ្ទះបន្តិចបានទេ?
+  gloss: can you = សុំអ្នក | with = ធ្វើ
+  ctx: 🎒 ពឹងអ្នកជិតខាង
+  dir: S
+  band: 3
+  spk: f
+  chunks: Can you help | my daughter | with homework?
+  note: កូនប្រុស៖ {Can you help my son with homework?} ចង់ឲ្យគួរសមជាងនេះ ប្តូរ {Can} ទៅជា {Could}
+  scene: កូនស្រីអ្នកធ្វើលំហាត់អង់គ្លេសអត់ចេះ អ្នកក៏អត់យល់ដែរ។ អ្នកជិតខាងជាជនជាតិអាមេរិក។
+  find: study, teach, English, tutor, exercises, លំហាត់, បង្រៀន, មេរៀន, ពន្យល់, កូនប្រុស
+  since: 2026-12
+
+- id: en-only-one-hour-a-day
+  heading: កូនៗ
+  en: Only one hour a day
+  km: មួយថ្ងៃបានតែមួយម៉ោងទេ
+  gloss: only = តែ | a = ក្នុងមួយ
+  ctx: 📱 និយាយពីកូនលេងទូរស័ព្ទ
+  dir: S
+  band: 3
+  spk: f
+  scene: អ្នកជិតខាងបរទេសសួរថាឲ្យកូនលេងទូរស័ព្ទយូរប៉ុណ្ណា។ វាលេងម៉ោងប្រាំមួយ ម៉ោងប្រាំពីរត្រូវទុក។
+  note: ប្តូរលេខបាន៖ {Only two hours a day}។ ពីរម៉ោងឡើង ត្រូវថែម s
+  find: phone, screen, kids, games, YouTube, tablet, ទូរស័ព្ទ, ហ្គេម, ក្មេងលេងទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-watch-the-game
+  heading: ព្រឹក និងយប់
+  en: Did you watch the game last night?
+  km: យប់មិញបានមើលបាល់ទេ?
+  gloss: the game = ការប្រកួតបាល់ | only = តែ
+  ctx: ⚽ ពេលព្រឹកនៅកន្លែងធ្វើការ
+  dir: L
+  band: 3
+  spk: m
+  note: "{the game} ត្រង់នេះ គឺការប្រកួតបាល់ មិនមែនហ្គេមក្នុងទូរស័ព្ទទេ"
+  reply: Only the first half | មើលបានតែតង់ទីមួយ
+  find: football, soccer, match, sports, TV, បាល់ទាត់, ប្រកួត, ទូរទស្សន៍, កីឡា
+  since: 2026-12
+
+- id: en-take-a-nap
+  heading: ព្រឹក និងយប់
+  en: Do you take a nap every day?
+  km: គេងថ្ងៃត្រង់រាល់ថ្ងៃទេ?
+  gloss: just = តែ
+  ctx: 😴 ក្រោយបាយថ្ងៃត្រង់
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, just twenty minutes | បាទ/ចាស តែម្ភៃនាទីទេ
+  find: sleep, lunch, rest, tired, siesta, ងងុយ, សម្រាក, ដេកថ្ងៃ
+  since: 2026-12
+
+- id: en-baby-kept-me-up
+  heading: កូនៗ
+  en: The baby kept me up all night
+  km: កូនង៉ែតធ្វើឲ្យខ្ញុំគេងអត់លក់ពេញមួយយប់
+  ctx: 👶 ពេលព្រឹក
+  dir: LS
+  band: 4
+  spk: f
+  chunks: The baby | kept me up | all night
+  note: "អ្វីផ្សេងធ្វើឲ្យគេងអត់លក់ ក៏និយាយអញ្ចឹងដែរ៖ {The music kept me up all night}"
+  find: sleep, crying, cry, tired, newborn, កូនយំ, ងងុយ, គេងអត់លក់
+  since: 2026-12
+
+- id: en-keep-an-eye-on-house
+  heading: អ្នកជិតខាង និងលុយកាក់
+  en: Can you keep an eye on my house?
+  km: ជួយមើលផ្ទះខ្ញុំផងបានទេ?
+  gloss: can you = សុំអ្នក
+  ctx: 🏠 មុនចេញដំណើរ
+  dir: LS
+  band: 4
+  art: watch-my-house-for-me
+  spk: m
+  chunks: Can you | keep an eye on | my house?
+  note: "{keep an eye on} គឺជួយមើលឲ្យ កុំឲ្យមានរឿងអី។ និយាយ {Can you watch my house?} ក៏ត្រូវដែរ។ ប្តូរបាន៖ {my kids}, {my bag}"
+  scene: អ្នកទៅស្រុកពីរថ្ងៃ អត់មានអ្នកណានៅផ្ទះទេ។ អ្នកជិតខាងបរទេសនៅខាងមុខផ្ទះ។
+  find: watch, look after, trip, neighbor, away, មើលថែ, យាមផ្ទះ, អ្នកជិតខាង, ទៅឆ្ងាយ
+  since: 2026-12

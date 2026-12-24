@@ -1,0 +1,5 @@
+# The same line endings on every computer: Windows would change them, and the shell scripts and tests mind.
+* text=auto eol=lf
+*.mp3 binary
+*.png binary
+*.woff2 binary

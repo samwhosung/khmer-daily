@@ -1,0 +1,199 @@
+# Work and school: with the family of a house, at the office, looking for a job, the first day, in class.
+
+- id: en-dlg-house-cake
+  title: ដាក់នៅណា?
+  title_en: Where does this go?
+  ctx: 🧹 ថ្ងៃដំបូងធ្វើការក្នុងផ្ទះ
+  heading: ការងារក្នុងផ្ទះ
+  band: 2
+  topic: house
+  lines:
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Could you clean the kitchen first?
+      km: ជួយសម្អាតផ្ទះបាយសិនបានទេ?
+    - who: អ្នក
+      spk: m
+      en: Sure. Where should I put this?
+      km: បាន មួយនេះឲ្យខ្ញុំដាក់នៅណា?
+      gloss: should I = ឲ្យខ្ញុំ | this = មួយនេះ
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Oh, that's for you. It's cake!
+      km: អូ មួយហ្នឹងទុកឲ្យអ្នកទេ នំខេក!
+      gloss: that's = មួយហ្នឹង | for = ទុកឲ្យ | cake = នំខេក
+    - who: អ្នក
+      spk: m
+      en: For me? Thank you so much!
+      km: ឲ្យខ្ញុំមែន? អរគុណច្រើនណាស់!
+      gloss: for = ឲ្យ
+  note: ឃើញរបស់អី អត់ដឹងទុកឬចោល សួរម្ចាស់ផ្ទះសិន កុំទាយឯង
+
+- id: en-dlg-house-pick-up
+  title: ប៉ាភ្លេចអី?
+  title_en: What did Dad forget?
+  ctx: 📱 ប៉ាក្មេងតេមក
+  heading: ការងារក្នុងផ្ទះ
+  band: 2
+  topic: house
+  lines:
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Can you pick her up at three?
+      km: ម៉ោងបីជួយទៅយកកូនផងបានទេ?
+      gloss: at = ម៉ោង | pick her up = ទៅយកកូន (ស្រី)
+    - who: អ្នក
+      spk: f
+      en: At school? There's no school today.
+      km: នៅសាលាមែនទេ? ថ្ងៃនេះអត់មានរៀនទេ
+      gloss: school = សាលា | school = រៀន
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Oh no, I forgot! Where is she now?
+      km: អូយ ខ្ញុំភ្លេច! ចុះឥឡូវកូននៅណា?
+      gloss: oh no = អូយ | she = កូន (ស្រី)
+    - who: អ្នក
+      spk: f
+      en: She's sleeping.
+      km: កូនកំពុងគេង
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Lucky girl! I want to sleep too.
+      km: កូនសំណាងណាស់! ខ្ញុំក៏ចង់គេងដែរ
+      gloss: too = ដែរ
+  note: ពេលគេច្រឡំ អត់បាច់ប្រាប់ថាគេខុសទេ។ សួរថា {At school?} រួចប្រាប់ថា {There's no school today} គេនឹកឃើញឯង
+
+- id: en-dlg-office-sick
+  title: ឈឺ តែនៅមានរឿងមួយទៀត
+  title_en: Sick, and one more thing
+  ctx: 📱 ព្រឹកព្រលឹម តេទៅប្រធាន
+  heading: ការិយាល័យ
+  band: 2
+  topic: office
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hi, Sarah. I'm sick. I can't come in today.
+      km: អាឡូ សារ៉ា ខ្ញុំឈឺ ថ្ងៃនេះទៅធ្វើការអត់បានទេ
+      gloss: come in = ទៅធ្វើការ
+    - who: ប្រធាន
+      spk: f
+      en: Oh no! Feel better soon! But where's the office key?
+      km: អូយ! ឆាប់ជាណា! ចុះសោការិយាល័យនៅឯណា?
+      gloss: oh no = អូយ | feel better = ជា | soon = ឆាប់
+    - who: អ្នក
+      spk: m
+      en: I'm so sorry! It's in my bag.
+      km: សុំទោសមែនទែន! នៅក្នុងកាបូបខ្ញុំ
+      gloss: so = មែនទែន
+    - who: ប្រធាន
+      spk: f
+      en: Stay in bed. I'll come get it, and I'll bring soup!
+      km: គេងសម្រាកទៅ ចាំខ្ញុំទៅយក ហើយយកស៊ុបទៅឲ្យផង!
+      gloss: come get = ទៅយក | bring = យកទៅឲ្យ | soup = ស៊ុប | and = ហើយ
+    - who: អ្នក
+      spk: m
+      en: Thank you so much!
+      km: អរគុណច្រើនណាស់!
+  note: ឈឺ តេប្រាប់មុនម៉ោងធ្វើការ។ ប្រាប់ខ្លីៗថា {I'm sick. I can't come in today.} គ្រប់ហើយ អត់បាច់រៀបរាប់វែងទេ
+
+- id: en-dlg-job-interview
+  title: ហាត់ជាមួយអ្នកណា?
+  title_en: Who do you practice with?
+  ctx: 📄 ពេលសម្ភាសការងារ
+  heading: រកការងារ
+  band: 3
+  topic: job
+  lines:
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: How's your English?
+      km: ភាសាអង់គ្លេសអ្នកម៉េចដែរ?
+    - who: អ្នក
+      spk: f
+      en: It's OK. I practice every day.
+      km: ល្មមដែរ ខ្ញុំហាត់រាល់ថ្ងៃ
+      gloss: OK = ល្មម
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: Really? Who do you practice with?
+      km: មែនអី? ហាត់ជាមួយអ្នកណា?
+      gloss: really = មែនអី
+    - who: អ្នក
+      spk: f
+      en: With my cat. She never laughs at me!
+      km: ជាមួយឆ្មាខ្ញុំ វាអត់ដែលសើចចំអកខ្ញុំទេ!
+      gloss: she = វា
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: I like that! When can you start?
+      km: ខ្ញុំចូលចិត្តចម្លើយហ្នឹង! ចូលធ្វើការបានពីថ្ងៃណា?
+      gloss: when = ថ្ងៃណា | start = ចូលធ្វើការ
+  note: កុំឆ្លើយថា «អង់គ្លេសខ្ញុំខ្សោយ»។ ប្រាប់ថា {I practice every day} វិញ គេឃើញថាអ្នកខំ
+
+- id: en-dlg-job-first-day
+  title: សួរខុសមនុស្ស
+  title_en: The wrong person to ask
+  ctx: 👋 ថ្ងៃដំបូងនៅកន្លែងធ្វើការ
+  heading: រកការងារ
+  band: 2
+  topic: job
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: Excuse me, do you work here?
+      km: សុំទោស ធ្វើការនៅនេះមែនទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes, but it's my first day.
+      km: បាទ/ចាស តែថ្ងៃនេះទើបតែថ្ងៃដំបូងរបស់ខ្ញុំ
+      gloss: it's = ថ្ងៃនេះ
+    - who: ជនបរទេស
+      spk: f
+      en: Really? Me too! Where do we go?
+      km: មែនអី? ខ្ញុំក៏អញ្ចឹងដែរ! យើងត្រូវទៅណា?
+      gloss: really = មែនអី | where = ណា | do we = យើងត្រូវ
+    - who: អ្នក
+      spk: m
+      en: I'm not sure. Let's ask someone.
+      km: ខ្ញុំអត់ច្បាស់ទេ តោះទៅសួរគេ
+      gloss: sure = ច្បាស់ | someone = គេ
+    - who: ជនបរទេស
+      spk: f
+      en: Good idea! I'm Anna.
+      km: គំនិតល្អ! ខ្ញុំឈ្មោះអាណា
+      gloss: I'm = ខ្ញុំឈ្មោះ
+  note: ចូលធ្វើការថ្មី អត់ដឹង ក៏អត់អីដែរ។ ប្រាប់ត្រង់ៗថា {I'm not sure} រួចនាំគ្នាទៅសួរគេ ល្អជាងធ្វើជាដឹង
+
+- id: en-dlg-school-yes
+  title: យល់មែនអត់?
+  title_en: Do you really understand?
+  ctx: 🏫 ក្នុងថ្នាក់
+  heading: សាលា និងការសិក្សា
+  band: 2
+  topic: school
+  lines:
+    - who: គ្រូ
+      spk: m
+      en: Do you understand?
+      km: យល់អត់?
+    - who: អ្នក
+      spk: f
+      en: Yes, I understand!
+      km: បាទ/ចាស ខ្ញុំយល់ហើយ!
+    - who: គ្រូ
+      spk: m
+      en: Great! Come and show the class.
+      km: ល្អណាស់! មកធ្វើឲ្យគេក្នុងថ្នាក់មើល
+      gloss: show = ធ្វើឲ្យមើល | class = គេក្នុងថ្នាក់
+    - who: អ្នក
+      spk: f
+      en: Sorry! I don't understand. Can you show me again?
+      km: សុំទោស! ខ្ញុំអត់យល់ទេ ធ្វើឲ្យខ្ញុំមើលម្តងទៀតបានទេ?
+      gloss: show = ធ្វើឲ្យមើល
+    - who: គ្រូ
+      spk: m
+      en: Sure! So who really understands?
+      km: បាន! អញ្ចឹងអ្នកណាយល់មែនទែន?
+      gloss: so = អញ្ចឹង | really = មែនទែន
+  note: ពេលអ្នកថា {Yes} ជនបរទេសគិតថាអ្នកយល់មែន។ បើអត់សូវយល់ ប្រាប់ថា {Not really, sorry} គេអត់ខឹងទេ គេពន្យល់ម្តងទៀត

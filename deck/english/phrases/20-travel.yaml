@@ -1,0 +1,1916 @@
+- id: en-abroad-just-moved-here
+  heading: រស់នៅបរទេស
+  en: I just moved here
+  km: ខ្ញុំទើបរើមកនៅទីនេះ
+  ctx: 🏡 ជាមួយអ្នកជិតខាងថ្មី
+  dir: S
+  band: 2
+  spk: f
+  note: "{moved} មានសំឡេង d នៅចុង។ បន្តបានថា {I'm from Cambodia}"
+  scene: អ្នកជិតខាងបរទេសថាមិនដែលឃើញមុខអ្នកសោះ។ អ្នកកំពុងលើកប្រអប់ចូលផ្ទះ។
+  find: new, neighbor, arrive, ទើបមកដល់, ប្តូរផ្ទះ, អ្នកជិតខាង
+  since: 2026-12
+
+- id: en-abroad-purpose-of-visit
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: What's the purpose of your visit?
+  km: មកទីនេះមានការអីដែរ?
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 2
+  spk: m
+  note: ឆ្លើយតាមការពិត៖ {I'm here to study} មករៀន {I'm visiting family} មកលេងគ្រួសារ {I'm here on vacation} មកដើរលេង
+  reply: I'm here to work | ខ្ញុំមកធ្វើការ
+  find: immigration, passport control, customs, airport, អន្តោប្រវេសន៍, គោលបំណង, មកធ្វើអី
+  since: 2026-12
+  art: holiday-or-work-q
+
+- id: en-abroad-here-to-work
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: I'm here to work
+  km: ខ្ញុំមកធ្វើការ
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: S
+  band: 2
+  spk: f
+  answers: en-abroad-purpose-of-visit
+  note: និយាយបែបនេះ ត្រូវមានវីសាការងារ។ បើមកប្រជុំតែប៉ុន្មានថ្ងៃ ថា {I'm here on business}
+  scene: មន្ត្រីនៅព្រលានសួរថាមកមានការអី។ អ្នកមានកិច្ចសន្យាជាមួយរោងចក្រនៅទីនេះ។
+  find: job, business, work visa, immigration, purpose, មករកស៊ី, ការងារ, វីសាការងារ, អន្តោប្រវេសន៍
+  since: 2026-12
+
+- id: en-abroad-how-long-in-country
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: How long will you be in the country?
+  km: គិតថានៅប្រទេសនេះប៉ុន្មានថ្ងៃ?
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះសួរថា {How long are you staying?} ន័យដូចគ្នា
+  reply: Three weeks | បីអាទិត្យ
+  find: immigration, stay, days, airport, អន្តោប្រវេសន៍, ស្នាក់នៅយូរប៉ុណ្ណា
+  since: 2026-12
+  art: staying-long-q
+
+- id: en-abroad-where-will-you-stay
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Where will you be staying?
+  km: ស្នាក់នៅឯណាដែរ?
+  gloss: will you be = អ្នកនឹង | the address = អាសយដ្ឋាន
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 2
+  spk: m
+  note: សរសេរអាសយដ្ឋានលើក្រដាសទុកមុន ក្រែងទូរស័ព្ទអស់ថ្ម។ បើនៅអូតែល ឆ្លើយថា {At a hotel}
+  reply: With family. Here's the address | ជាមួយគ្រួសារ នេះអាសយដ្ឋាន
+  find: immigration, hotel, airport, អន្តោប្រវេសន៍, កន្លែងស្នាក់នៅ, អូតែល
+  since: 2026-12
+
+- id: en-abroad-return-ticket
+  heading: នៅព្រលានយន្តហោះ
+  en: Do you have a return ticket?
+  km: មានសំបុត្រត្រឡប់ទៅវិញទេ?
+  ctx: ✈️ បុគ្គលិកព្រលានយន្តហោះសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: បើទៅលេង ប្រទេសខ្លះសុំមើលសំបុត្រនេះសិន។ ថតរូបទុកក្នុងទូរស័ព្ទឲ្យហើយ
+  reply: Yes, here it is | មាន នេះ
+  find: round trip, plane, airport, check in, សំបុត្រយន្តហោះ, ទៅមក
+  since: 2026-12
+
+- id: en-abroad-where-next
+  heading: នៅព្រលានយន្តហោះ
+  en: Where do I go next?
+  km: ខ្ញុំត្រូវទៅខាងណាទៀត?
+  gloss: where = ខាងណា | next = បន្ទាប់ទៀត
+  ctx: ✈️ សួរបុគ្គលិកព្រលានយន្តហោះ
+  dir: S
+  band: 2
+  spk: m
+  note: បង្ហាញសំបុត្រឡើងយន្តហោះទៅជាមួយ។ {gate} គឺទ្វារចេញទៅឡើងយន្តហោះ
+  reply: Gate twelve, that way | ទ្វារលេខដប់ពីរ ទៅខាងនោះ
+  reply_by: them
+  scene: បុគ្គលិកព្រលានមើលសំបុត្រអ្នក ថាត្រូវប្តូរយន្តហោះ។ ព្រលានធំណាស់ អ្នកអត់ស្គាល់ផ្លូវ។
+  also: [en-think-im-lost]
+  find: transfer, connection, boarding pass, airport, ប្តូរយន្តហោះ, រកផ្លូវ
+  since: 2026-12
+
+- id: en-abroad-line-for-passport-control
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Is this the line for passport control?
+  km: ជួរឆែកលិខិតឆ្លងដែន នៅនេះមែនទេ?
+  gloss: is this = នៅនេះមែនទេ | the line = ជួរ | it's = គឺ
+  ctx: ✈️ ទើបចុះពីយន្តហោះ
+  dir: S
+  band: 3
+  spk: m
+  note: "នៅអង់គ្លេស និងអូស្ត្រាលី គេហៅជួរថា {queue}"
+  reply: No, it's over there | អត់ទេ នៅខាងនោះ
+  reply_by: them
+  scene: អ្នកទើបចុះពីយន្តហោះនៅប្រទេសគេ។ នៅមុខអ្នក មានជួរវែងៗបី ហើយអ្នកខ្លាចឈរខុស។
+  chunks: Is this the line | for passport control?
+  find: "immigration, queue, airport, arrival, border, អន្តោប្រវេសន៍, តម្រង់ជួរ, ព្រលាន, ប៉ាស្ព័រ"
+  since: 2026-12
+
+- id: en-abroad-last-name
+  heading: ពេទ្យ និងការិយាល័យ
+  en: What's your last name?
+  km: នាមត្រកូលអីដែរ?
+  gloss: A = អក្សរ A
+  ctx: 📝 ពេលបំពេញឯកសារ
+  topic: everyone
+  dir: L
+  band: 3
+  spk: f
+  note: ខ្មែរដាក់ត្រកូលខាងមុខ តែអង់គ្លេសដាក់ខាងក្រោយ។ {first name} គឺឈ្មោះខ្លួន
+  reply: Chan. C, H, A, N | ចាន់។ C, H, A, N
+  find: family name, surname, first name, form, គោត្តនាម, ឈ្មោះ
+  since: 2026-12
+
+- id: en-abroad-khmer-interpreter
+  heading: ពេទ្យ និងការិយាល័យ
+  en: I need a Khmer interpreter, please
+  km: ខ្ញុំសុំអ្នកបកប្រែភាសាខ្មែរម្នាក់
+  gloss: a = ម្នាក់ | Khmer = ភាសាខ្មែរ
+  ctx: 🏥 ជាមួយបុគ្គលិក
+  dir: S
+  band: 2
+  spk: f
+  chunks: I need | a Khmer interpreter, please
+  note: "{interpreter} សង្កត់សំឡេងលើព្យាង្គទីពីរ។ មន្ទីរពេទ្យនៅអាមេរិក និងអូស្ត្រាលី ច្រើនរកឲ្យ អត់គិតលុយទេ កុំខ្មាសសុំ"
+  scene: គ្រូពេទ្យពន្យល់រឿងសំខាន់ តែអ្នកយល់បានតែពាក់កណ្តាល។ អ្នកចង់ស្តាប់ជាភាសាខ្មែរ។
+  find: translator, translate, hospital, Cambodian, ពេទ្យ, ប៉ូលិស
+  since: 2026-12
+
+- id: en-abroad-bus-downtown
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Does this bus go downtown?
+  km: ឡាននេះទៅកណ្តាលក្រុងទេ?
+  gloss: take = ជិះ | the number = លេខ
+  ctx: 🚌 នៅចំណតឡានក្រុង
+  dir: S
+  band: 2
+  spk: f
+  note: កន្លែងផ្សេង ត្រូវថែម {to}៖ {Does this bus go to the airport?}
+  reply: No, take the number four | អត់ទេ ជិះលេខបួន
+  reply_by: them
+  scene: តៃកុងឡានក្រុងសួរថាឡើងឬអត់។ អ្នកចង់ទៅទីប្រជុំជន តែខ្លាចជិះខុសខ្សែ។
+  find: city center, bus stop, ride, ឡានក្រុង, រថយន្តក្រុង, ទីប្រជុំជន
+  since: 2026-12
+
+- id: en-abroad-two-tickets-please
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Two tickets, please
+  km: សុំទិញសំបុត្រពីរសន្លឹក
+  gloss: please = សុំ
+  ctx: 🎫 មុខបញ្ជរលក់សំបុត្រ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{tickets} មានសំឡេង s នៅចុង។ ប្រាប់កន្លែងទៅថែមក៏បាន៖ {Two tickets to Bangkok, please}"
+  reply: One way or round trip? | ទៅមួយជើង ឬទៅមក?
+  reply_by: them
+  scene: ដល់វេនអ្នកនៅបញ្ជររថភ្លើងហើយ។ អ្នកធ្វើដំណើរជាមួយប្អូនស្រី។
+  find: "train, bus, movie, buy a ticket, museum, ទិញសំបុត្រ, រថភ្លើង, ឡានក្រុង, កុន"
+  since: 2026-12
+
+- id: en-abroad-where-find-rice
+  heading: ហាង និងផ្សារទំនើប
+  en: Where can I find rice?
+  km: អង្ករដាក់នៅឯណាដែរ?
+  gloss: rice = អង្ករ
+  ctx: 🛒 នៅផ្សារទំនើប
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {fish sauce} ទឹកត្រី {eggs} ពងមាន់។ {aisle} គឺជួរធ្នើរ អានដូច {I'll}
+  reply: Aisle five | ជួរទីប្រាំ
+  reply_by: them
+  scene: បុគ្គលិកហាងសួរថាចង់ឲ្យជួយអីទេ។ អ្នកចង់ដាំបាយ តែដើរពីរជុំហើយ រកអត់ឃើញ។
+  find: supermarket, grocery, store, shopping, ផ្សារទំនើប, ទិញឥវ៉ាន់, បាយ
+  since: 2026-12
+
+- id: en-abroad-have-a-good-one
+  heading: ហាង និងផ្សារទំនើប
+  en: Have a good one!
+  km: សូមឲ្យមានថ្ងៃល្អ
+  gloss: one = ថ្ងៃ | you too = អ្នកក៏អញ្ចឹងដែរ
+  ctx: 👋 អ្នកគិតលុយនិយាយ
+  dir: L
+  band: 2
+  spk: m
+  note: "{one} គឺថ្ងៃ ឬល្ងាចនេះ ន័យដូច {Have a nice day}"
+  reply: You too! | អ្នកក៏អញ្ចឹងដែរ!
+  find: goodbye, bye, nice day, cashier, លាហើយ, អ្នកគិតលុយ
+  since: 2026-12
+
+- id: en-abroad-missed-my-flight
+  heading: នៅព្រលានយន្តហោះ
+  en: I missed my flight
+  km: ខ្ញុំមកអត់ទាន់យន្តហោះទេ
+  gloss: flight = យន្តហោះ
+  ctx: ✈️ នៅតុក្រុមហ៊ុនយន្តហោះ
+  dir: S
+  band: 3
+  spk: m
+  note: "{missed} ត្រង់នេះគឺអត់ទាន់ មិនមែននឹកទេ"
+  scene: បុគ្គលិកព្រលានសួរថាមានរឿងអី។ អ្នករត់មកដល់ តែទ្វារបិទបាត់ហើយ។
+  find: plane, late, airport, connection, ខកយន្តហោះ, យន្តហោះចេញបាត់, ព្រលាន
+  since: 2026-12
+
+- id: en-abroad-cant-find-my-bag
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: I can't find my bag
+  km: ខ្ញុំរកវ៉ាលីអត់ឃើញទេ
+  gloss: bag = វ៉ាលី
+  ctx: 🧳 កន្លែងយកឥវ៉ាន់
+  dir: S
+  band: 3
+  spk: f
+  note: នៅព្រលាន វ៉ាលីក៏ហៅថា {bag} ដែរ។ គេនឹងសួរពីពណ៌៖ {What color is it?} ថតរូបវ៉ាលីទុកមុនទៅ
+  find: luggage, suitcase, baggage, lost, បាត់វ៉ាលី, ឥវ៉ាន់, កាបូប
+  since: 2026-12
+
+- id: en-abroad-date-of-birth
+  heading: ពេទ្យ និងការិយាល័យ
+  en: What's your date of birth?
+  km: កើតថ្ងៃខែឆ្នាំណា?
+  ctx: 📝 ពេលបំពេញឯកសារ
+  topic: everyone
+  dir: L
+  band: 3
+  spk: m
+  note: ជនជាតិអាមេរិកដាក់ខែមុនថ្ងៃ៖ 5/3 គឺថ្ងៃទី 3 ខែឧសភា។ ឆ្នាំ 1995 អានជាពីរកង់៖ 19 រួច 95
+  reply: May third, nineteen ninety-five | ថ្ងៃទីបី ខែឧសភា ឆ្នាំ 1995
+  find: birthday, form, born, ថ្ងៃកំណើត, ថ្ងៃខែឆ្នាំកំណើត
+  since: 2026-12
+
+- id: en-abroad-what-brings-you-in
+  heading: ពេទ្យ និងការិយាល័យ
+  en: What brings you in today?
+  km: ថ្ងៃនេះមកពិនិត្យអីដែរ?
+  ctx: 🏥 គ្រូពេទ្យសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ដឹងថាឈឺអី មិនមែនសួរថាជិះអីមកទេ
+  reply: I have a bad cough | ខ្ញុំក្អកខ្លាំង
+  find: doctor, clinic, nurse, sick, hospital, គ្រូពេទ្យ, ឈឺអី
+  since: 2026-12
+
+- id: en-abroad-how-like-it-here
+  heading: រស់នៅបរទេស
+  en: How do you like it here?
+  km: មកនៅទីនេះ ចូលចិត្តទេ?
+  ctx: 🏡 អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: កុំឆ្លើយតែ {Yes} ព្រោះគេចង់ដឹងថាចូលចិត្តប៉ុណ្ណា
+  reply: I like it, but it's cold! | ចូលចិត្ត តែត្រជាក់ណាស់!
+  find: new country, neighbor, enjoy, ប្រទេសនេះ, អ្នកជិតខាង
+  since: 2026-12
+
+- id: en-abroad-miss-home
+  heading: រស់នៅបរទេស
+  en: Do you miss home?
+  km: នឹកស្រុកទេ?
+  gloss: home = ស្រុក | the food = ម្ហូប
+  ctx: 💬 មិត្តនៅបរទេសសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {I miss my family} ខ្ញុំនឹកគ្រួសារ
+  reply: Yes, I miss the food | នឹក ខ្ញុំនឹកម្ហូបនៅស្រុក
+  find: homesick, Cambodia, family, នឹកផ្ទះ, នឹកខ្មែរ
+  since: 2026-12
+
+- id: en-air-visiting-my-daughter
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: I'm visiting my daughter
+  km: ខ្ញុំមកលេងកូនស្រី
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: S
+  band: 2
+  spk: f
+  answers: en-abroad-purpose-of-visit
+  note: ប្តូរបាន៖ {my son} កូនប្រុស {my sister} បងប្អូនស្រី {my husband} ប្តី
+  scene: មន្ត្រីនៅព្រលានសួរថាមកធ្វើអី។ កូនស្រីអ្នករស់នៅប្រទេសនេះ។
+  find: family, son, sister, relatives, immigration, purpose, មកលេងកូន, សាច់ញាតិ, អន្តោប្រវេសន៍
+  since: 2026-12
+
+- id: en-air-here-on-vacation
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: I'm here on vacation
+  km: ខ្ញុំមកដើរលេង
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: S
+  band: 2
+  spk: m
+  gloss: on vacation = មកដើរលេង
+  answers: en-abroad-purpose-of-visit
+  note: ជនជាតិអាមេរិកថា {vacation} តែអង់គ្លេស និងអូស្ត្រាលីថា {holiday}
+  scene: មន្ត្រីនៅព្រលានសួរថាមកមានការអី។ អ្នកសុំច្បាប់មួយអាទិត្យ ចង់ឃើញប្រទេសគេម្តង។
+  find: holiday, tourist, tourism, trip, immigration, ទេសចរណ៍, វិស្សមកាល, អន្តោប្រវេសន៍
+  since: 2026-12
+
+- id: en-air-who-staying-with
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Who are you staying with?
+  km: ស្នាក់នៅជាមួយអ្នកណា?
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 3
+  art: whose-house-staying-at-q
+  spk: m
+  note: បើទៅលេងម្នាក់ឯង ឆ្លើយថា {I'm alone. I'm staying at a hotel}
+  reply: With my daughter and her husband | ជាមួយកូនស្រី និងកូនប្រសា
+  find: immigration, live, relatives, family, alone, អន្តោប្រវេសន៍, នៅផ្ទះអ្នកណា, សាច់ញាតិ
+  since: 2026-12
+
+- id: en-air-see-boarding-pass
+  heading: នៅព្រលានយន្តហោះ
+  en: Can I see your boarding pass?
+  km: សុំមើលសំបុត្រឡើងយន្តហោះបន្តិច
+  ctx: ✈️ បុគ្គលិកព្រលានសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: "{boarding pass} គឺសំបុត្រដែលគេឲ្យនៅតុឆែកអ៊ីន។ គេសុំមើលច្រើនដង កុំទុកជ្រៅក្នុងកាបូប"
+  reply: Here you go | នេះ
+  find: ticket, airport, plane, flight, gate, ព្រលាន, សំបុត្រយន្តហោះ, ប័ណ្ណឡើងយន្តហោះ
+  since: 2026-12
+
+- id: en-air-is-this-the-gate
+  heading: នៅព្រលានយន្តហោះ
+  en: Is this the gate for Singapore?
+  km: ទ្វារនេះទៅសិង្ហបុរីមែនទេ?
+  ctx: ✈️ សួរបុគ្គលិកព្រលាន
+  dir: S
+  band: 2
+  spk: f
+  gloss: for = ទៅ | board = ឡើងយន្តហោះ | at = ម៉ោង | the gate = ទ្វារឡើងយន្តហោះ
+  note: ប្តូរឈ្មោះក្រុងតាមសំបុត្រអ្នក៖ {Is this the gate for Bangkok?}
+  reply: Yes. We board at five | មែន ម៉ោងប្រាំឡើងយន្តហោះ
+  reply_by: them
+  scene: អ្នកមកដល់កន្លែងចាំយន្តហោះ តែផ្លាកមើលអត់ច្បាស់។ សំបុត្រអ្នកទៅសិង្ហបុរី។
+  find: airport, plane, flight, boarding, Bangkok, ព្រលាន, ច្រកឡើងយន្តហោះ
+  since: 2026-12
+
+- id: en-air-how-many-bags-checking
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: How many bags are you checking?
+  km: មានវ៉ាលីផ្ញើប៉ុន្មាន?
+  ctx: ✈️ នៅតុឆែកអ៊ីន
+  dir: L
+  band: 2
+  spk: f
+  gloss: bags = វ៉ាលី | checking = ផ្ញើ | just = តែ
+  note: "{checking} ត្រង់នេះគឺប្រគល់វ៉ាលីឲ្យគេដាក់ក្រោមយន្តហោះ មិនមែនឆែកមើលទេ។ កាបូបដែលយួរឡើងជាមួយ គេហៅថា {carry-on}"
+  reply: Just this one | តែមួយនេះទេ
+  find: check in, luggage, suitcase, baggage, carry-on, airport, ឥវ៉ាន់, ព្រលាន, ឆែកអ៊ីន
+  since: 2026-12
+
+- id: en-air-window-or-aisle
+  heading: នៅព្រលានយន្តហោះ
+  en: Window or aisle?
+  km: ចង់អង្គុយក្បែរបង្អួច ឬក្បែរផ្លូវដើរ?
+  ctx: ✈️ នៅតុឆែកអ៊ីន
+  dir: L
+  band: 2
+  spk: f
+  gloss: aisle = ផ្លូវដើរ
+  note: "{aisle} អានដូច {I'll} អក្សរ s អត់អានទេ។ អង្គុយក្បែរផ្លូវដើរ ស្រួលទៅបន្ទប់ទឹក"
+  reply: Aisle, please | យកក្បែរផ្លូវដើរ
+  find: seat, plane, check in, airport, កៅអី, កន្លែងអង្គុយ, មាត់បង្អួច
+  since: 2026-12
+
+- id: en-air-where-flying-today
+  heading: នៅព្រលានយន្តហោះ
+  en: Where are you flying today?
+  km: ថ្ងៃនេះហោះទៅណាដែរ?
+  ctx: ✈️ នៅតុឆែកអ៊ីន
+  dir: L
+  band: 2
+  spk: f
+  gloss: where = ទៅណា | flying = ជិះយន្តហោះ
+  note: ប្រាប់កន្លែងចុងក្រោយដែលអ្នកទៅ មិនមែនកន្លែងប្តូរយន្តហោះតាមផ្លូវទេ
+  reply: Sydney | ទៅស៊ីដនី
+  find: destination, airport, check in, flight, plane, ព្រលាន, គោលដៅ, ទៅប្រទេសណា
+  since: 2026-12
+
+- id: en-air-first-time-flying
+  heading: នៅព្រលានយន្តហោះ
+  en: This is my first time flying
+  km: នេះលើកដំបូងដែលខ្ញុំជិះយន្តហោះ
+  ctx: ✈️ ប្រាប់បុគ្គលិកព្រលាន
+  dir: S
+  band: 3
+  spk: f
+  chunks: This is | my first time flying
+  note: និយាយមួយឃ្លានេះ គេច្រើននិយាយយឺតៗ ហើយជួយប្រាប់មួយៗ
+  reply: Don't worry, I'll help you | កុំបារម្ភ ចាំខ្ញុំជួយ
+  reply_by: them
+  scene: បុគ្គលិកព្រលានសួរថាម៉េចមើលទៅភ័យម្ល៉េះ។ ពីមុន អ្នកធ្លាប់តែឃើញយន្តហោះនៅលើមេឃ។
+  find: plane, airport, never, new, nervous, ព្រលាន, មិនដែលជិះ, ភ័យ
+  since: 2026-12
+
+- id: en-air-where-get-my-bag
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Where do I get my bag?
+  km: ខ្ញុំទៅយកវ៉ាលីនៅឯណា?
+  ctx: 🧳 សួរបុគ្គលិកព្រលាន
+  dir: S
+  band: 2
+  spk: f
+  gloss: bag = វ៉ាលី | goes = ទៅ | straight through = តែម្តង
+  note: បើគេថា {straight through} គឺវ៉ាលីទៅដល់កន្លែងចុងក្រោយតែម្តង។ កន្លែងយកវ៉ាលី ហៅថា {baggage claim}
+  reply: It goes straight through to Sydney | វាទៅដល់ស៊ីដនីតែម្តង
+  reply_by: them
+  scene: នៅតុឆែកអ៊ីន គេយកឥវ៉ាន់ធំរបស់អ្នកទៅហើយ។ អ្នកអត់ដឹងថាជួបវាវិញត្រង់ណាទេ។
+  find: baggage claim, luggage, suitcase, pick up, transfer, airport, ឥវ៉ាន់, ព្រលាន, ប្តូរយន្តហោះ
+  since: 2026-12
+
+- id: en-air-empty-your-pockets
+  heading: នៅព្រលានយន្តហោះ
+  en: Take everything out of your pockets
+  km: យករបស់ក្នុងហោប៉ៅចេញឲ្យអស់
+  ctx: 🛃 កន្លែងស្កេនឥវ៉ាន់
+  dir: L
+  band: 2
+  spk: m
+  gloss: everything = របស់ទាំងអស់ | out of = ចេញពី | too = ដែរ
+  note: បើមានកុំព្យូទ័រ គេថា {Laptops out of the bag, please} គឺឲ្យយកចេញពីកាបូប ដាក់ក្នុងថាស
+  reply: My belt too? | ខ្សែក្រវាត់ដែរមែនទេ?
+  find: security, scan, belt, phone, keys, laptop, airport, ឆែកខ្លួន, សន្តិសុខ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-cant-take-water-through
+  heading: នៅព្រលានយន្តហោះ
+  en: You can't take this water through
+  km: ទឹកនេះយកចូលអត់បានទេ
+  ctx: 🛃 កន្លែងស្កេនឥវ៉ាន់
+  dir: L
+  band: 2
+  spk: m
+  gloss: through = ឆ្លងចូល | first = សិន
+  note: ទឹកត្រី ប្រហុក ឡេលាបខ្លួន ក៏អញ្ចឹងដែរ។ ដបធំៗត្រូវដាក់ក្នុងវ៉ាលីផ្ញើ
+  reply: Can I drink it first? | ខ្ញុំផឹកសិនបានទេ?
+  find: security, bottle, liquid, liquids, airport, ដបទឹក, ទឹកត្រី, សន្តិសុខ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-look-inside-your-bag
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Can I look inside your bag?
+  km: សុំមើលក្នុងកាបូបបន្តិចបានទេ?
+  ctx: 🛃 កន្លែងស្កេនឥវ៉ាន់
+  dir: L
+  band: 2
+  spk: f
+  gloss: look = មើល
+  note: គេឆែកអញ្ចឹងជាធម្មតា មិនមែនអ្នកធ្វើអីខុសទេ។ ចាំគេបើកខ្លួនឯង កុំលូកដៃចូល
+  reply: Sure, go ahead | បាន មើលចុះ
+  find: security, check, search, open, customs, airport, ឆែកកាបូប, សន្តិសុខ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-power-banks-in-bag
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Any power banks or batteries in your bag?
+  km: ក្នុងវ៉ាលីមានផាវើប៊ែង ឬថ្មអីទេ?
+  ctx: 🧳 មុនប្រគល់វ៉ាលី
+  dir: L
+  band: 3
+  spk: f
+  gloss: any = មាន | bag = វ៉ាលី | they're = វា
+  note: "{power bank} ត្រូវយួរឡើងយន្តហោះជាមួយ ដាក់ក្នុងវ៉ាលីផ្ញើអត់បានទេ"
+  reply: No, they're in my carry-on | អត់ទេ វានៅក្នុងកាបូបយួរ
+  find: charger, battery, lithium, luggage, check in, airport, ថ្មសាក, សាកថ្ម, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-air-gate-has-changed
+  heading: នៅព្រលានយន្តហោះ
+  en: Your gate has changed
+  km: គេប្តូរទ្វារឡើងយន្តហោះហើយ
+  ctx: ✈️ បុគ្គលិកព្រលានប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  gloss: gate = ទ្វារឡើងយន្តហោះ | which = ណា
+  note: លេខទ្វារលើសំបុត្រអាចប្តូរបាន។ មើលអេក្រង់ម្តងទៀត មុនដល់ម៉ោងឡើង
+  reply: Which gate is it now? | ឥឡូវទ្វារលេខប៉ុន្មាន?
+  find: airport, flight, boarding, different, screen, ព្រលាន, ប្តូរទ្វារ, ច្រក
+  since: 2026-12
+
+- id: en-air-what-did-they-say
+  heading: នៅព្រលានយន្តហោះ
+  en: What did they just say?
+  km: អម្បាញ់មិញគេថាម៉េច?
+  ctx: 📢 មានសំឡេងប្រកាស
+  dir: LS
+  band: 2
+  spk: m
+  gloss: just = អម្បាញ់មិញ | say = ថា
+  chunks: What did they | just say?
+  reply: The flight is delayed | យន្តហោះចេញយឺត
+  reply_by: them
+  scene: មេក្រូក្នុងព្រលានប្រកាស មនុស្សជុំវិញក្រោកឈរទាំងអស់។ អ្នកស្តាប់អត់ទាន់ ងាកទៅអ្នកក្បែរ។
+  find: announcement, speaker, hear, understand, airport, ប្រកាស, ស្តាប់អត់ទាន់, ស្តាប់អត់បាន
+  since: 2026-12
+
+- id: en-air-take-me-to-my-gate
+  heading: នៅព្រលានយន្តហោះ
+  en: Can you take me to my gate?
+  km: ជូនខ្ញុំទៅទ្វារឡើងយន្តហោះបន្តិចបានទេ?
+  ctx: ✈️ ជាមួយបុគ្គលិកព្រលាន
+  dir: S
+  band: 3
+  spk: f
+  gloss: gate = ទ្វារឡើងយន្តហោះ
+  chunks: Can you take me | to my gate?
+  reply: Sure, follow me | បាន មកតាមខ្ញុំ
+  reply_by: them
+  scene: យន្តហោះអ្នកជិតចេញហើយ។ បុគ្គលិកប្រាប់ផ្លូវពីរដង អ្នកនៅតែអត់យល់។
+  also: [en-can-you-help-me]
+  find: airport, lost, help, show me, plane, ព្រលាន, រកផ្លូវ, វង្វេង, ជូនទៅ
+  since: 2026-12
+
+- id: en-air-in-my-seat
+  heading: ជិះយន្តហោះ
+  en: I think you're in my seat
+  km: ដូចជាអ្នកអង្គុយកៅអីខ្ញុំហើយ
+  ctx: ✈️ លើយន្តហោះ
+  dir: LS
+  band: 2
+  spk: m
+  gloss: in = អង្គុយលើ | seat = កៅអី | move = ទៅកន្លែងផ្សេង
+  chunks: I think | you're in | my seat
+  note: និយាយ {Excuse me} មុន ហើយបង្ហាញសំបុត្រ។ {seat} អូសសំឡេងវែង បើខ្លី ឮដូច {sit}
+  reply: Oh, sorry! I'll move | អូ សុំទោស! ខ្ញុំទៅកន្លែងផ្សេង
+  scene: បុរសម្នាក់អង្គុយនៅ 14A ពាក់កាសស្តាប់ចម្រៀង។ សំបុត្រយន្តហោះអ្នកសរសេរ 14A។
+  find: plane, wrong seat, sit, ticket, bus, កន្លែងអង្គុយ, អង្គុយខុស, ច្រឡំកៅអី
+  since: 2026-12
+
+- id: en-air-can-i-get-out
+  heading: ជិះយន្តហោះ
+  en: Sorry, can I get out?
+  km: សុំទោស សុំចេញបន្តិច
+  ctx: ✈️ គេអង្គុយក្បែរបង្អួច
+  cue: ✈️ អ្នកអង្គុយក្បែរបង្អួច
+  dir: LS
+  band: 3
+  spk: f
+  gloss: can i = សុំ | get out = ចេញទៅ
+  note: ពេលដើរកាត់មុខគេ និយាយតែ {Excuse me} ក៏គ្រប់គ្រាន់
+  reply: Sure, go ahead | បាន អញ្ជើញ
+  scene: លើយន្តហោះ អ្នកត្រូវទៅបន្ទប់ទឹក ក៏ក្រោកឈរ។ មនុស្សពីរនាក់ក្បែរអ្នកកំពុងមើលកុន បាំងផ្លូវ។
+  also: [en-excuse-me]
+  find: excuse me, pass, seat, plane, bathroom, សុំផ្លូវ, កៅអី, ចេញទៅបន្ទប់ទឹក
+  since: 2026-12
+
+- id: en-air-chicken-or-fish
+  heading: ជិះយន្តហោះ
+  en: Chicken or fish?
+  km: យកសាច់មាន់ ឬត្រី?
+  ctx: ✈️ ពេលចែកបាយលើយន្តហោះ
+  dir: L
+  band: 2
+  spk: f
+  note: គេសួរលឿនណាស់។ បើស្តាប់ទាន់តែម្ខាង សួរវិញថា {Sorry, chicken or what?}
+  reply: Chicken, please | យកសាច់មាន់
+  find: plane, meal, food, beef, dinner, lunch, បាយលើយន្តហោះ, ម្ហូប, អាហារ
+  since: 2026-12
+
+- id: en-air-have-a-blanket
+  heading: ជិះយន្តហោះ
+  en: Could I have a blanket, please?
+  km: សុំភួយមួយបានទេ?
+  ctx: ✈️ ហៅបុគ្គលិកលើយន្តហោះ
+  dir: S
+  band: 3
+  spk: f
+  gloss: just a moment = ចាំបន្តិច
+  chunks: Could I have | a blanket, | please?
+  note: ប្តូរបាន៖ {some water} ទឹក {a pillow} ខ្នើយ
+  reply: Of course. Just a moment | បាន ចាំបន្តិចណា
+  reply_by: them
+  scene: អ្នករងាញ័រខ្លួនលើយន្តហោះ ពាក់តែអាវស្តើង។ បុគ្គលិកដើរកាត់មក។
+  find: cold, pillow, plane, flight attendant, រងា, ត្រជាក់, ខ្នើយ
+  since: 2026-12
+
+- id: en-air-is-this-free
+  heading: ជិះយន្តហោះ
+  en: Is this free?
+  km: មួយនេះអត់គិតលុយមែនទេ?
+  ctx: 🥤 គេរុញរទេះភេសជ្ជៈមក
+  dir: S
+  band: 3
+  spk: m
+  note: យន្តហោះសំបុត្រថោក ច្រើនលក់ទឹក និងបាយ។ {free} ក៏មានន័យថាទំនេរ៖ {Is this seat free?}
+  reply: Yes, it's free | មែន អត់គិតលុយទេ
+  reply_by: them
+  scene: លើយន្តហោះ បុគ្គលិកហុចនំមួយកញ្ចប់មក។ អ្នកចង់ញ៉ាំ តែខ្លាចគេទារប្រាក់ពេលក្រោយ។
+  also: [en-how-much]
+  find: pay, cost, snack, drink, plane, price, ឥតគិតថ្លៃ, បង់លុយ, ភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-air-how-open-this
+  heading: ជិះយន្តហោះ
+  en: How do I open this?
+  km: មួយនេះបើកម៉េច?
+  ctx: ✈️ ហៅបុគ្គលិកលើយន្តហោះ
+  dir: S
+  band: 3
+  spk: f
+  gloss: here = ត្រង់នេះ
+  note: លើទ្វារច្រើនសរសេរ {Push} គឺរុញ ឬ {Pull} គឺទាញ
+  reply: Like this. Pull here | អញ្ចេះ ទាញត្រង់នេះ
+  reply_by: them
+  scene: បុគ្គលិកលើយន្តហោះឃើញអ្នកឈរមុខបន្ទប់ទឹក។ ទ្វារអត់មានដៃកាន់ រុញក៏អត់ទៅ ទាញក៏អត់មក។
+  find: door, toilet, bathroom, push, pull, close, lid, ទ្វារ, បន្ទប់ទឹក, បើកអត់រួច
+  since: 2026-12
+
+- id: en-air-fill-out-arrival-card
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Did you fill out your arrival card?
+  km: បំពេញកាតចូលប្រទេសហើយនៅ?
+  ctx: 🛂 មុនដល់កន្លែងពិនិត្យ
+  dir: L
+  band: 2
+  spk: f
+  gloss: not yet = អត់ទាន់ទេ | do it = បំពេញវា
+  note: ថៃ និងសិង្ហបុរី ឲ្យបំពេញតាមអនឡាញមុនទៅដល់។ វេបសាយរដ្ឋាភិបាលគេ អត់យកលុយទេ
+  reply: Not yet. Can I do it here? | អត់ទាន់ទេ បំពេញនៅនេះបានទេ?
+  find: form, immigration, online, Thailand, visa, អន្តោប្រវេសន៍, ប័ណ្ណចូលប្រទេស, បែបបទ
+  since: 2026-12
+
+- id: en-air-look-at-the-camera
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Look at the camera, please
+  km: មើលមកកាមេរ៉ាបន្តិច
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 2
+  spk: m
+  gloss: look at = មើលមក
+  note: រួចគេច្រើនថា {Put your fingers here} គឺដាក់ម្រាមដៃលើកញ្ចក់។ ដោះមួក និងវ៉ែនតាសិន
+  find: photo, picture, fingerprints, fingers, immigration, passport, ថតរូប, ស្កេនមុខ, ផ្តិតម្រាមដៃ
+  since: 2026-12
+
+- id: en-air-food-in-your-bags
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Any food in your bags?
+  km: ក្នុងវ៉ាលីមានម្ហូបអាហារអីទេ?
+  ctx: 🛃 មុនចេញពីព្រលាន
+  dir: L
+  band: 2
+  spk: f
+  gloss: any = មាន | bags = វ៉ាលី
+  note: មានអី ប្រាប់ឲ្យអស់ទៅ។ នៅអូស្ត្រាលី បើលាក់ អាចត្រូវពិន័យថ្លៃណាស់
+  reply: Yes, some dried fish | មាន ត្រីងៀតបន្តិច
+  find: customs, declare, fruit, meat, fish, airport, គយ, ផ្លែឈើ, សាច់, ប្រហុក
+  since: 2026-12
+
+- id: en-air-daughter-picking-me-up
+  heading: នៅព្រលានយន្តហោះ
+  en: My daughter is picking me up
+  km: កូនស្រីខ្ញុំមកទទួល
+  ctx: ✈️ មានគេសួរនៅព្រលាន
+  dir: S
+  band: 2
+  spk: f
+  gloss: is = នឹង
+  chunks: My daughter | is picking me up
+  note: "{pick up} ត្រង់នេះគឺមកទទួល មិនមែនរើសអីពីដីទេ។ ប្តូរបាន៖ {My friend is picking me up}"
+  scene: អ្នកបើកតាក់ស៊ីនៅព្រលានសួរថាទៅណា។ កូនស្រីអ្នកទើបឆាតមកថាជិតដល់ហើយ។
+  find: pick up, airport, waiting, family, son, friend, ទទួលនៅព្រលាន, មកយក
+  since: 2026-12
+
+- id: en-abroad-where-get-a-taxi
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Where do I get a taxi?
+  km: ខ្ញុំទៅជិះតាក់ស៊ីនៅឯណា?
+  ctx: 🚕 ទើបចេញពីព្រលាន
+  dir: S
+  band: 2
+  spk: m
+  gloss: get = ជិះ
+  note: បើហៅឡានតាមទូរស័ព្ទ សួរថា {Where's the pickup point?} គឺកន្លែងដែលឡានមកទទួល
+  reply: Downstairs, door four | ជាន់ក្រោម ទ្វារលេខបួន
+  reply_by: them
+  scene: អ្នកមកដល់បាងកកយប់ជ្រៅ អត់មានអ្នកណាមកទទួលទេ។ អ្នកត្រូវទៅអូតែល តែអត់ឃើញឡានឈ្នួលសោះ។
+  find: cab, airport, pickup point, ride, car, ឡានឈ្នួល, ហៅឡាន, ព្រលាន
+  since: 2026-12
+
+- id: en-abroad-use-the-meter
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Can you use the meter, please?
+  km: គិតតាមកុងទ័របានទេ?
+  ctx: 🚕 មុនតាក់ស៊ីចេញ
+  dir: S
+  band: 3
+  spk: m
+  gloss: it's = ថ្លៃ
+  chunks: Can you use | the meter, please?
+  note: សួរមុនឡានចេញ។ បើគេអត់ព្រម ថា {No, thank you} ហើយរកឡានផ្សេង
+  reply: No. It's 400 baht | អត់ទេ 400 បាត
+  reply_by: them
+  scene: នៅបាងកក អ្នកឡើងតាក់ស៊ី។ ប្រអប់លេខខាងមុខនៅរលត់ ហើយអ្នកបើកហៅតម្លៃថ្លៃខុសគេ។
+  find: taxi, cab, price, fare, Bangkok, តាក់ស៊ី, ថ្លៃឡាន, តម្លៃ, បាងកក
+  since: 2026-12
+
+- id: en-abroad-staying-at-this-address
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: I'm staying at this address
+  km: ខ្ញុំស្នាក់នៅតាមអាសយដ្ឋាននេះ
+  ctx: 🗺️ បង្ហាញក្រដាសឲ្យគេមើល
+  dir: S
+  band: 2
+  spk: f
+  gloss: blocks = ផ្លូវខ្វែង
+  chunks: I'm staying | at this address
+  note: "{block} គឺពីផ្លូវខ្វែងមួយទៅផ្លូវខ្វែងមួយទៀត។ {address} នៅចុងមានសំឡេង s"
+  reply: That's two blocks from here | ពីនេះទៅពីរផ្លូវទៀត
+  reply_by: them
+  scene: ស្ត្រីម្នាក់សួរថាអ្នកស្នាក់នៅឯណា។ អ្នកវង្វេងផ្លូវ តែមានក្រដាសដែលកូនសរសេរឲ្យ។
+  also: [en-think-im-lost]
+  find: lost, hotel, house, where, map, វង្វេងផ្លូវ, អូតែល, រកផ្ទះ
+  since: 2026-12
+
+- id: en-abroad-do-i-order-here
+  heading: ហាង និងផ្សារទំនើប
+  en: Do I order here?
+  km: កុម្ម៉ង់នៅនេះមែនទេ?
+  ctx: 🍜 ហាងបាយនៅបរទេស
+  dir: S
+  band: 2
+  spk: m
+  gloss: order = កុម្ម៉ង់
+  note: ប្តូរបាន៖ {Do I pay here?} បង់លុយនៅនេះមែនទេ
+  reply: No, on the screen over there | អត់ទេ លើអេក្រង់ខាងនោះ
+  reply_by: them
+  scene: អ្នកដើរទៅបញ្ជរហាងបាយ អត់ច្បាស់ថាត្រូវកន្លែងឬអត់។ អង្គុយនៅតុយូរហើយ អត់មានអ្នកណាមកសួរ។
+  find: restaurant, counter, food, coffee, pay, menu, ហៅម្ហូប, ភោជនីយដ្ឋាន, បញ្ជរ
+  since: 2026-12
+
+- id: en-air-take-on-the-plane
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Can I take this on the plane?
+  km: មួយនេះយកឡើងយន្តហោះបានទេ?
+  ctx: ✈️ សួរបុគ្គលិកព្រលាន
+  dir: S
+  band: 3
+  spk: f
+  gloss: on = ឡើងលើ
+  chunks: Can I take this | on the plane?
+  reply: No, put it in your suitcase | អត់បានទេ ដាក់ក្នុងវ៉ាលីវិញ
+  reply_by: them
+  scene: អ្នកមានទឹកត្រីមួយដបក្នុងកាបូបយួរ។ អ្នកសួរបុគ្គលិកព្រលាន មុនប្រគល់វ៉ាលី។
+  find: carry-on, bring, bag, airport, allowed, liquid, យួរឡើង, ទឹកត្រី, ព្រលាន
+  since: 2026-12
+
+- id: en-air-two-kilos-over
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Your bag is two kilos over
+  km: វ៉ាលីលើសទម្ងន់ពីរគីឡូ
+  ctx: 🧳 ថ្លឹងវ៉ាលីនៅព្រលាន
+  dir: L
+  band: 3
+  spk: f
+  gloss: bag = វ៉ាលី | over = លើស | something = អីខ្លះ | out = ចេញ
+  note: "{over} ត្រង់នេះគឺលើសកំណត់។ បើចង់បង់ថែម សួរថា {How much do I have to pay?}"
+  reply: Can I take something out? | ខ្ញុំយកអីខ្លះចេញបានទេ?
+  find: overweight, heavy, weight, luggage, check in, airport, ធ្ងន់ពេក, ថ្លឹង, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-air-connecting-flight
+  heading: នៅព្រលានយន្តហោះ
+  en: Do you have a connecting flight?
+  km: មានជើងហោះហើរបន្តទៀតទេ?
+  ctx: ✈️ បុគ្គលិកព្រលានសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{connecting flight} គឺយន្តហោះទីពីរ ដែលត្រូវប្តូរជិះបន្តតាមផ្លូវ"
+  reply: Yes, to Sydney | មាន ទៅស៊ីដនី
+  find: transfer, change planes, transit, stopover, airport, ប្តូរយន្តហោះ, បន្តដំណើរ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-now-boarding-rows
+  heading: នៅព្រលានយន្តហោះ
+  en: We're now boarding rows 20 to 40
+  km: អញ្ជើញអ្នកអង្គុយជួរលេខ 20 ដល់ 40 ឡើងយន្តហោះ
+  ctx: 📢 នៅមុខទ្វារឡើងយន្តហោះ
+  dir: L
+  band: 3
+  spk: f
+  gloss: to = ដល់
+  note: "{row} គឺជួរកៅអី។ លើសំបុត្រ 32C គឺជួរ 32។ បើអត់ទាន់ដល់ជួរអ្នក អង្គុយចាំសិន"
+  find: announcement, gate, airport, plane, seat, line up, ប្រកាស, តម្រង់ជួរ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-flight-leaves-in-an-hour
+  heading: នៅព្រលានយន្តហោះ
+  en: My flight leaves in an hour
+  km: មួយម៉ោងទៀតយន្តហោះខ្ញុំចេញហើយ
+  ctx: ✈️ ជាមួយអ្នកឈរខាងមុខ
+  dir: S
+  band: 3
+  spk: m
+  chunks: My flight | leaves in an hour
+  note: បន្ថែមថា {Can I go first, please?} សុំទៅមុនបានទេ
+  reply: You can go ahead of me | អញ្ជើញទៅមុនខ្ញុំចុះ
+  reply_by: them
+  scene: អ្នកតម្រង់ជួរមុខសួរថាម៉េចប្រញាប់ម្ល៉េះ។ ឥឡូវម៉ោង 4 យន្តហោះអ្នកចេញម៉ោង 5។
+  find: late, hurry, line, queue, airport, plane, ប្រញាប់, យឺត, តម្រង់ជួរ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-flight-canceled
+  heading: នៅព្រលានយន្តហោះ
+  en: The flight's been canceled
+  km: គេលុបចោលជើងហោះហើរហើយ
+  ctx: ✈️ អាកាសធាតុអាក្រក់
+  dir: LS
+  band: 3
+  spk: f
+  gloss: one = ជើង
+  note: "{canceled} គឺលុបចោល {delayed} គ្រាន់តែចេញយឺត។ បើត្រូវចាំដល់ស្អែក សួរថា {Do we get a hotel?} ក្រុមហ៊ុនខ្លះរកកន្លែងគេងឲ្យ"
+  reply: When's the next one? | ជើងបន្ទាប់ចេញពេលណា?
+  scene: អ្នកតេប្រាប់មិត្តបរទេសដែលចាំទទួលអ្នក។ មានព្យុះធំ យន្តហោះអ្នកអត់ហោះទេ។
+  find: cancelled, cancel, delayed, plane, airport, storm, លុបយន្តហោះ, ពន្យារពេល, ព្យុះ, ព្រលាន
+  since: 2026-12
+
+- id: en-air-wrong-terminal
+  heading: នៅព្រលានយន្តហោះ
+  en: You're in the wrong terminal
+  km: មកខុសអគារហើយ
+  ctx: ✈️ បុគ្គលិកមើលសំបុត្រអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: ព្រលានធំៗមានអគារច្រើន ហៅថា {terminal}។ គេអាចប្រាប់ថា {Take the train to Terminal 3} គឺជិះរថភ្លើងក្នុងព្រលានទៅ
+  reply: How do I get to Terminal 3? | ទៅអគារលេខ 3 ទៅតាមណា?
+  find: airport, building, lost, gate, train, ព្រលាន, ច្រឡំអគារ, រកផ្លូវ
+  since: 2026-12
+
+- id: en-air-switch-seats
+  heading: ជិះយន្តហោះ
+  en: Would you mind switching seats?
+  km: ប្តូរកៅអីគ្នាបានទេ?
+  ctx: ✈️ អ្នកដំណើរម្នាក់សួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{Would you mind} សួរថា ប្រកាន់ទេ។ ដូច្នេះ {No, not at all} គឺព្រម។ កុំឆ្លើយតែ {Yes} គេច្រឡំថាអត់ព្រម"
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: change seats, swap, plane, sit together, move, ដូរកន្លែង, អង្គុយជាមួយគ្នា, កន្លែងអង្គុយ
+  since: 2026-12
+
+- id: en-air-seat-belt-sign
+  heading: ជិះយន្តហោះ
+  en: The seat belt sign is on
+  km: គេបើកភ្លើងឲ្យពាក់ខ្សែក្រវាត់កៅអីហើយ
+  ctx: ✈️ អ្នកកំពុងដើរលើយន្តហោះ
+  dir: L
+  band: 3
+  spk: f
+  gloss: sign = ភ្លើងសញ្ញា | on = បើក
+  note: គេចង់ឲ្យអ្នកអង្គុយ ហើយពាក់ខ្សែក្រវាត់។ {It's just a little turbulence} គឺយន្តហោះញ័របន្តិចបន្តួច កុំភ័យ
+  reply: OK, I'll sit down | បាទ/ចាស ខ្ញុំទៅអង្គុយ
+  find: plane, turbulence, sit down, fasten, landing, អង្គុយចុះ, យន្តហោះញ័រ
+  since: 2026-12
+
+- id: en-air-have-a-sick-bag
+  heading: ជិះយន្តហោះ
+  en: Could I have a sick bag?
+  km: សុំថង់ក្អួតមួយបានទេ?
+  ctx: ✈️ ហៅបុគ្គលិកលើយន្តហោះ
+  dir: S
+  band: 3
+  spk: f
+  chunks: Could I have | a sick bag?
+  note: បើអត់ទាន់ទេ និយាយតែ {Sick bag, please!}។ មើលក្នុងហោប៉ៅកៅអីខាងមុខ ច្រើនមានមួយ
+  reply: There's one in front of you | មានមួយនៅខាងមុខអ្នក
+  reply_by: them
+  scene: យន្តហោះញ័រខ្លាំង អ្នកចង់ក្អួត ទៅបន្ទប់ទឹកអត់ទាន់ទេ។ បុគ្គលិកសួរថាត្រូវការអី។
+  find: vomit, throw up, airsick, plane, dizzy, nausea, ពុលយន្តហោះ, ចង់ក្អួត, វិលមុខ
+  since: 2026-12
+
+- id: en-air-seat-up-for-landing
+  heading: ជិះយន្តហោះ
+  en: Seat up for landing, please
+  km: យន្តហោះជិតចុះហើយ សូមតម្រង់កៅអីវិញ
+  ctx: ✈️ បុគ្គលិកលើយន្តហោះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  gloss: seat = កៅអី | up = ត្រង់ឡើង | for = ពេល
+  note: ចុចប៊ូតុងលើដៃកៅអី ខ្នងកៅអីត្រង់មកវិញ។ គេក៏ថា {Tray table up, please} គឺឲ្យបិទតុតូច
+  find: plane, land, tray table, seat back, ចុះចត, ខ្នងកៅអី
+  since: 2026-12
+
+- id: en-air-how-much-money-with-you
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: How much money do you have with you?
+  km: មានលុយជាប់ខ្លួនប៉ុន្មាន?
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 3
+  spk: m
+  gloss: with you = ជាប់ខ្លួន
+  note: គេចង់ដឹងថាលុយគ្រប់ចាយពេលនៅទីនោះឬអត់។ ឆ្លើយតាមការពិត
+  reply: About $500 and a bank card | ប្រហែល 500 ដុល្លារ និងកាតធនាគារមួយ
+  find: cash, immigration, customs, declare, dollars, card, លុយសុទ្ធ, អន្តោប្រវេសន៍, គយ
+  since: 2026-12
+
+- id: en-air-come-with-me-questions
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Come with me, please. Just a few questions
+  km: សូមអញ្ជើញមកជាមួយខ្ញុំបន្តិច សួរតែពីរបីសំណួរទេ
+  ctx: 🛂 មន្ត្រីពិនិត្យលិខិតឆ្លងដែន
+  dir: L
+  band: 3
+  spk: m
+  gloss: come with = មកជាមួយ | just = តែ
+  note: កុំភ័យ គេច្រើនគ្រាន់តែចង់សួរឲ្យច្បាស់។ បើស្តាប់អត់យល់ ថា {I need a Khmer interpreter, please}
+  reply: OK. Is there a problem? | បាទ/ចាស មានបញ្ហាអីមែនទេ?
+  find: immigration, officer, interview, police, follow me, អន្តោប្រវេសន៍, សម្ភាស, ទៅតាម
+  since: 2026-12
+
+- id: en-air-call-my-daughter
+  heading: ឆែកលិខិតឆ្លងដែន
+  en: Can I call my daughter?
+  km: ខ្ញុំសុំតេទៅកូនស្រីបានទេ?
+  ctx: 🛂 ជាមួយមន្ត្រីនៅព្រលាន
+  dir: S
+  band: 3
+  spk: f
+  gloss: call = តេទៅ
+  note: ពេលតេចូលហើយ ហុចទូរស័ព្ទឲ្យគេ ហើយថា {Can you talk to her, please?}
+  reply: Yes, go ahead | បាន តេចុះ
+  reply_by: them
+  scene: មន្ត្រីព្រលានសួរ អ្នកឆ្លើយអត់កើតទេ។ កូនស្រីអ្នកចេះអង់គ្លេស កំពុងចាំនៅខាងក្រៅ។
+  also: [en-abroad-khmer-interpreter]
+  find: phone, ring, family, son, immigration, ទូរស័ព្ទ, ខលទៅ, កូនប្រុស, គ្រួសារ
+  since: 2026-12
+
+- id: en-air-suitcase-didnt-arrive
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: My suitcase didn't arrive
+  km: វ៉ាលីខ្ញុំអត់មកដល់ទេ
+  ctx: 🧳 តុឥវ៉ាន់បាត់
+  dir: S
+  band: 3
+  spk: m
+  gloss: didn't = អត់
+  chunks: My suitcase | didn't arrive
+  note: "{baggage tag} គឺស្លាកតូចមានលេខ ដែលគេឲ្យពេលប្រគល់វ៉ាលី។ ទុកឲ្យល្អ គេរកតាមលេខហ្នឹង"
+  reply: Do you have your baggage tag? | មានស្លាកវ៉ាលីទេ?
+  reply_by: them
+  scene: អ្នកទៅរកបុគ្គលិកព្រលាន។ ខ្សែឥវ៉ាន់ឈប់រត់ហើយ គេយកអស់រលីង តែដៃអ្នកនៅទទេ។
+  also: [en-abroad-cant-find-my-bag]
+  find: lost, luggage, baggage claim, bag, airport, missing, បាត់វ៉ាលី, ឥវ៉ាន់បាត់, ព្រលាន
+  since: 2026-12
+
+- id: en-air-suitcase-look-like
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: What does your suitcase look like?
+  km: វ៉ាលីរាងម៉េចដែរ?
+  ctx: 🧳 តុឥវ៉ាន់បាត់
+  dir: L
+  band: 3
+  spk: f
+  gloss: what = ម៉េច | look like = មើលទៅ | with = មាន
+  note: ប្តូរបាន៖ {It's black with four wheels} ពណ៌ខ្មៅ មានកង់បួន។ ចងបូមួយលើដៃកាន់ ងាយចំណាំ
+  reply: It's blue with a red ribbon | ពណ៌ខៀវ មានចងបូក្រហម
+  find: color, describe, lost, luggage, bag, black, បាត់វ៉ាលី, ពណ៌អី, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-air-thats-my-suitcase
+  heading: វ៉ាលី និងឥវ៉ាន់
+  en: Excuse me, I think that's my suitcase
+  km: សុំទោស មួយហ្នឹងដូចជាវ៉ាលីខ្ញុំ
+  ctx: 🧳 កន្លែងយកឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: so sorry = សុំទោសណាស់
+  chunks: Excuse me, | I think | that's my suitcase
+  note: "{I think} ធ្វើឲ្យស្តាប់ទៅទន់ភ្លន់ មិនមែនចោទថាគេលួចទេ"
+  reply: Oh, I'm so sorry! | អូ សុំទោសណា!
+  reply_by: them
+  scene: បុរសម្នាក់អូសវ៉ាលីពណ៌ខៀវចេញទៅ។ បូក្រហមលើដៃកាន់ហ្នឹង អ្នកចងខ្លួនឯង។
+  find: luggage, bag, mine, wrong bag, baggage claim, airport, ច្រឡំវ៉ាលី, យកខុស, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-abroad-how-many-stops
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: How many more stops?
+  km: នៅប៉ុន្មានចំណតទៀតបានដល់?
+  ctx: 🚇 លើរថភ្លើង ឬឡានក្រុង
+  dir: S
+  band: 3
+  spk: m
+  gloss: more = ទៀត | stops = ចំណត | stop = ចំណត
+  note: "{get off} គឺចុះពីឡាន ឬរថភ្លើង។ {stops} កុំឲ្យបាត់សំឡេង s នៅចុង"
+  reply: Get off at the third stop | ចុះនៅចំណតទីបី
+  reply_by: them
+  scene: អ្នកស្តាប់អត់បានថារថភ្លើងដល់ណាហើយ។ អ្នកបង្ហាញឈ្មោះស្ថានីយដែលត្រូវចុះ ឲ្យអ្នកអង្គុយក្បែរមើល។
+  find: train, bus, subway, station, far, រថភ្លើង, ឡានក្រុង, ស្ថានីយ, ចុះត្រង់ណា
+  since: 2026-12
+
+- id: en-abroad-which-exit
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Which exit should I take?
+  km: ខ្ញុំត្រូវចេញតាមច្រកណា?
+  ctx: 🚇 ស្ថានីយរថភ្លើងក្រោមដី
+  dir: S
+  band: 3
+  spk: f
+  gloss: take = ចេញតាម | exit = ច្រកចេញ
+  note: "{exit} គឺច្រកចេញ។ ស្ថានីយធំៗមានច្រកជាងដប់ ចេញខុសទៅឆ្ងាយណាស់"
+  reply: Exit nine, up the stairs | ច្រកលេខប្រាំបួន ឡើងជណ្តើរ
+  reply_by: them
+  scene: នៅស្ថានីយសេអ៊ូល បុគ្គលិកថាផ្សារនៅខាងលើហ្នឹង។ តែផ្លាកមានលេខពី 1 ដល់ 14 ព្រួញចង្អុលគ្រប់ទិស។
+  find: subway, station, train, way out, metro, Seoul, ទ្វារចេញ, ផ្លូវចេញ, រថភ្លើង
+  since: 2026-12
+
+- id: en-ask-fill-this-out-right
+  heading: ពេទ្យ និងការិយាល័យ
+  topic: everyone
+  en: Did I fill this out right?
+  km: ខ្ញុំបំពេញអញ្ចឹងត្រូវទេ?
+  ctx: 📝 បង្ហាញក្រដាសឲ្យគេមើល
+  dir: S
+  band: 3
+  spk: f
+  gloss: fill this out = បំពេញនេះ | forgot to = ភ្លេច | sign = ស៊ីញ៉េ | here = ត្រង់នេះ
+  chunks: Did I | fill this out right?
+  reply: You forgot to sign here | ភ្លេចស៊ីញ៉េត្រង់នេះ
+  reply_by: them
+  scene: អ្នកសរសេរក្រដាសអង់គ្លេសចប់ហើយ តែអត់ទុកចិត្តខ្លួនឯង។ អ្នកហុចឲ្យបុគ្គលិកមើល។
+  also: [en-study-check-this]
+  find: form, paper, correct, check, sign, បែបបទ, ឯកសារ, ពិនិត្យមើល
+  since: 2026-12
+
+- id: en-abroad-brought-from-cambodia
+  heading: រស់នៅបរទេស
+  en: I brought this from Cambodia
+  km: មួយនេះខ្ញុំយកមកពីស្រុកខ្មែរ
+  ctx: 🎁 ទៅលេងផ្ទះគេ
+  dir: S
+  band: 3
+  spk: f
+  gloss: cambodia = ស្រុកខ្មែរ
+  chunks: I brought this | from Cambodia
+  note: បន្ថែមថា {It's for you} គេដឹងភ្លាមថាជាកាដូ
+  reply: Oh, thank you! It's beautiful | អូ អរគុណ! ស្អាតណាស់
+  reply_by: them
+  scene: ម្តាយក្មេករបស់កូនអ្នកសួរថាក្រមាសូត្រស្អាតនេះបានមកពីណា។ អ្នកទិញពីតាកែវមកជូនគាត់។
+  find: gift, present, souvenir, krama, for you, កាដូ, អំណោយ, វត្ថុអនុស្សាវរីយ៍, ជូន
+  since: 2026-12
+
+- id: en-abroad-freezing-today
+  heading: រស់នៅបរទេស
+  en: It's freezing today!
+  km: ថ្ងៃនេះរងាចង់កក!
+  gloss: freezing = រងាចង់កក
+  ctx: 🚌 នៅចំណតឡានក្រុង
+  dir: LS
+  band: 2
+  spk: m
+  note: "{freezing} ខ្លាំងជាង {cold}"
+  scene: អ្នកជិតខាងចាំឡានក្រុងជាមួយអ្នក ញញឹមដាក់អ្នក។ ខែមករា ទឹកក្នុងដបក្លាយជាទឹកកក។
+  find: cold, weather, winter, chilly, snow, ត្រជាក់, រដូវរងា, អាកាសធាតុ
+  since: 2026-12
+
+- id: en-abroad-sit-next-to-you
+  heading: រៀននៅបរទេស
+  en: Can I sit next to you?
+  km: ខ្ញុំអង្គុយក្បែរអ្នកបានទេ?
+  ctx: 🏫 ថ្ងៃដំបូងក្នុងថ្នាក់
+  dir: LS
+  band: 3
+  spk: f
+  gloss: next to = ក្បែរ | sit down = អង្គុយមក
+  note: បើគេអង្គុយជុំគ្នា ថា {Can I sit with you?} ក៏បាន
+  reply: Sure, sit down! | បាន អង្គុយមក!
+  reply_by: them
+  scene: ថ្នាក់ថ្មីស្ទើរពេញហើយ។ ក្បែរមិត្តម្នាក់នៅសល់កៅអីមួយ តែមានកាបូបគេដាក់លើ។
+  find: sit with you, seat, chair, class, lunch, table, make friends, កៅអី, រកមិត្ត, ថ្នាក់រៀន
+  also: [en-bar-seat-taken]
+  since: 2026-12
+
+- id: en-abroad-between-thailand-vietnam
+  heading: រស់នៅបរទេស
+  topic: everyone
+  en: It's between Thailand and Vietnam
+  km: នៅចន្លោះថៃនិងវៀតណាម
+  ctx: 🌏 គេសួរពីស្រុកខ្មែរ
+  dir: S
+  band: 3
+  spk: f
+  gloss: it's = វានៅ
+  chunks: It's between | Thailand | and Vietnam
+  note: ពេលប្រាប់ថាមកពីស្រុកខ្មែរ គេច្រើនសួរថា {Where is that?} នៅត្រង់ណាហ្នឹង?
+  scene: អ្នកប្រាប់មិត្តថ្មីថាមកពីស្រុកខ្មែរ។ គាត់ធ្វើមុខឆ្ងល់ អត់ដឹងថានៅត្រង់ណាក្នុងផែនទី។
+  find: Cambodia, where, map, country, Asia, location, កម្ពុជា, ប្រទេស, ផែនទី, ព្រំដែន
+  since: 2026-12
+
+- id: en-abroad-room-still-available
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: Is the room still available?
+  km: បន្ទប់ហ្នឹងនៅទំនេរទេ?
+  ctx: 📱 ឆាតទៅម្ចាស់ផ្ទះ
+  dir: LS
+  band: 2
+  spk: f
+  gloss: is = តើ | still available = នៅទំនេរ | the room = បន្ទប់
+  reply: Yes, do you want to see it? | នៅទំនេរ ចង់មកមើលទេ?
+  reply_by: them
+  scene: អ្នកឆាតទៅម្ចាស់បន្ទប់ជួល។ គេប្រកាសក្នុង Facebook តាំងពីអាទិត្យមុន។
+  find: rent, apartment, landlord, free, vacant, ជួលផ្ទះ, រកបន្ទប់, ផ្ទះជួល
+  since: 2026-12
+
+- id: en-abroad-come-and-see-it
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: Can I come and see it?
+  km: ខ្ញុំទៅមើលបន្ទប់បានទេ?
+  gloss: come and see = ទៅមើល | it = បន្ទប់
+  ctx: 📱 ឆាតទៅម្ចាស់ផ្ទះ
+  dir: LS
+  band: 2
+  spk: m
+  note: "ត្រង់នេះអង់គ្លេសប្រើ {come} មិនប្រើ {go} ទេ ព្រោះអ្នកទៅរកគេ"
+  reply: Sure. When are you free? | បាន ទំនេរពេលណា?
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះជួលប្រាប់ថាបន្ទប់នៅទំនេរ។ អ្នកអត់ហ៊ានកក់លុយ បើឃើញតែក្នុងរូប។
+  chunks: Can I | come and see it?
+  find: "viewing, visit, apartment, rent, look at, មើលផ្ទះ, ជួលបន្ទប់, ណាត់មើល"
+  since: 2026-12
+
+- id: en-abroad-safety-glasses-on
+  heading: ធ្វើការនៅបរទេស
+  en: Put your safety glasses on
+  km: ពាក់វ៉ែនតាការពារផង
+  ctx: 🏭 មេក្រុមប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  gloss: put = ពាក់ | on = លើខ្លួន
+  note: របស់ផ្សេងដែលគេឲ្យពាក់៖ {gloves} ស្រោមដៃ {hard hat} មួកសុវត្ថិភាព {boots} ស្បែកជើងកវែង
+  find: goggles, wear, eyes, protection, factory, gloves, helmet, រោងចក្រ, ការពារភ្នែក, ស្រោមដៃ
+  since: 2026-12
+
+- id: en-abroad-tap-your-card
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Tap your card here
+  km: ផ្ទាប់កាតត្រង់នេះ
+  ctx: 🚌 ពេលឡើងឡានក្រុង
+  dir: L
+  band: 2
+  spk: m
+  note: "{tap} គឺដាក់កាត ឬទូរស័ព្ទឲ្យជិតម៉ាស៊ីន អត់បាច់ស៊កចូលទេ"
+  find: bus card, pay, contactless, reader, scan, train, ឡានក្រុង, បង់លុយ, ស្កេន
+  since: 2026-12
+
+- id: en-abroad-where-get-off
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Where should I get off?
+  km: ខ្ញុំត្រូវចុះនៅណា?
+  ctx: 🚌 សួរអ្នកបើកឡានក្រុង
+  dir: LS
+  band: 2
+  spk: m
+  chunks: Where should I | get off?
+  note: ឡានក្រុង និងរថភ្លើង ប្រើ {get off}។ តាក់ស៊ី ប្រើ {get out}
+  scene: អ្នកបង្ហាញអាសយដ្ឋានមិត្តទៅអ្នកបើកឡានក្រុង។ អ្នកអត់ដឹងថាចំណតណាជិតជាងគេ។
+  find: bus, stop, train, station, ride, ឡានក្រុង, ចំណត, រថភ្លើង, ចុះឡាន
+  since: 2026-12
+
+- id: en-abroad-find-everything-ok
+  heading: ហាង និងផ្សារទំនើប
+  en: Did you find everything OK?
+  km: រកឥវ៉ាន់ឃើញគ្រប់ទេ?
+  ctx: 🛒 អ្នកគិតលុយសួរ
+  dir: L
+  band: 2
+  spk: f
+  gloss: did you = តើអ្នក | everything = របស់ទាំងអស់ | OK = ស្រួល
+  note: គេសួរអញ្ចឹងគ្រប់គ្នា មិនមែនមានបញ្ហាអីទេ
+  reply: Yes, thanks | ឃើញគ្រប់ហើយ អរគុណ
+  find: cashier, supermarket, checkout, grocery, shopping, ផ្សារទំនើប, គិតលុយ, ទិញឥវ៉ាន់
+  since: 2026-12
+
+- id: en-abroad-whats-your-emergency
+  heading: ពេទ្យ និងការិយាល័យ
+  en: 911, what's your emergency?
+  km: 911 មានរឿងបន្ទាន់អីដែរ?
+  ctx: 🚑 អ្នកទទួលទូរស័ព្ទនិយាយ
+  dir: L
+  band: 3
+  spk: f
+  gloss: what's = អី
+  note: លេខសង្គ្រោះខុសគ្នាតាមប្រទេស៖ អាមេរិក 911 អង់គ្លេស 999 អូស្ត្រាលី 000 កូរ៉េ 119 (ប៉ូលិស 112)
+  reply: We need an ambulance | យើងត្រូវការឡានពេទ្យ
+  find: 999, 119, 000, ambulance, police, fire, accident, លេខសង្គ្រោះ, បន្ទាន់, គ្រោះថ្នាក់, ប៉ូលិស
+  since: 2026-12
+
+- id: en-abroad-address-of-emergency
+  heading: ពេទ្យ និងការិយាល័យ
+  en: What's the address of the emergency?
+  km: សុំអាសយដ្ឋានកន្លែងកើតហេតុ
+  ctx: 🚑 អ្នកទទួលទូរស័ព្ទសួរ
+  dir: L
+  band: 3
+  spk: f
+  gloss: what's = អី | of the emergency = កន្លែងកើតហេតុ
+  note: ប្រាប់លេខផ្ទះមុន រួចឈ្មោះផ្លូវ៖ {25 King Street}។ ហាត់និយាយអាសយដ្ឋានផ្ទះខ្លួនឯងទុកមុន
+  find: 911, ambulance, where, location, police, លេខសង្គ្រោះ, ឡានពេទ្យ, បន្ទាន់, នៅណា
+  since: 2026-12
+
+- id: en-abroad-dont-put-hand-in
+  heading: ធ្វើការនៅបរទេស
+  en: Don't put your hand in there!
+  km: កុំលូកដៃចូល!
+  ctx: 🏭 មិត្តរួមការងារស្រែក
+  dir: L
+  band: 3
+  spk: m
+  gloss: put = លូក | hand = ដៃ | in = ចូល
+  note: ឮគេស្រែក {Don't!} ឈប់ភ្លាមសិន ចាំសួរតាមក្រោយ
+  find: danger, machine, stop, careful, fingers, factory, គ្រោះថ្នាក់, ម៉ាស៊ីន, រោងចក្រ, ដៃ
+  since: 2026-12
+
+- id: en-abroad-too-heavy-one-person
+  heading: ធ្វើការនៅបរទេស
+  en: It's too heavy for one person
+  km: ធ្ងន់ពេក ម្នាក់លើកអត់រួចទេ
+  ctx: 📦 នៅកន្លែងធ្វើការ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: one person = មនុស្សម្នាក់
+  chunks: It's too heavy | for one person
+  scene: មេក្រុមចង្អុលកេសធំមួយ ឲ្យអ្នកយកទៅដាក់លើឡាន។ អ្នកសាករុញ វាអត់កម្រើកសោះ។
+  also: [en-can-you-help-me]
+  find: lift, carry, box, help, weight, លើក, ជួយលើក, ឥវ៉ាន់ធ្ងន់
+  since: 2026-12
+
+- id: en-abroad-press-red-button
+  heading: ធ្វើការនៅបរទេស
+  en: Press the red button to stop it
+  km: ចង់ឲ្យវាឈប់ ចុចប៊ូតុងក្រហម
+  ctx: 🏭 មេក្រុមបង្រៀនប្រើម៉ាស៊ីន
+  dir: L
+  band: 3
+  spk: m
+  gloss: to = ដើម្បី | stop = បញ្ឈប់
+  reply: This one? | មួយនេះមែនទេ?
+  find: machine, push, turn off, factory, emergency stop, ម៉ាស៊ីន, បិទ, រោងចក្រ
+  since: 2026-12
+
+- id: en-abroad-dont-feel-safe
+  heading: ធ្វើការនៅបរទេស
+  en: I don't feel safe doing this
+  km: ធ្វើអញ្ចឹង ខ្ញុំខ្លាចគ្រោះថ្នាក់
+  ctx: 🏭 ប្រាប់មេក្រុម
+  dir: S
+  band: 3
+  spk: m
+  gloss: doing = ធ្វើ
+  chunks: I don't feel safe | doing this
+  note: ពាក្យនេះគួរសម តែច្បាស់។ បើបន្ទាន់ និយាយខ្លីថា {It's not safe!}
+  scene: មេក្រុមឲ្យឡើងលើដំបូល តែអត់មានខ្សែការពារទេ។ អ្នកមើលចុះក្រោម ជើងញ័រ។
+  find: dangerous, danger, scared, refuse, unsafe, អត់មានសុវត្ថិភាព, អត់ហ៊ានធ្វើ, ភ័យ
+  since: 2026-12
+
+- id: en-abroad-hurt-back-at-work
+  heading: ធ្វើការនៅបរទេស
+  en: I hurt my back at work
+  km: ខ្ញុំរបួសខ្នងនៅកន្លែងធ្វើការ
+  ctx: 🏥 ប្រាប់គ្រូពេទ្យ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: hurt = របួស | at work = នៅកន្លែងធ្វើការ
+  chunks: I hurt my back | at work
+  note: ប្តូរកន្លែងរបួសបាន៖ {I hurt my hand at work} ខ្ញុំរបួសដៃនៅកន្លែងធ្វើការ
+  scene: គ្រូពេទ្យសួរថាកើតអី។ ម្សិលមិញនៅរោងចក្រ អ្នកលើកកេសធ្ងន់ ព្រឹកនេះងើបពីគ្រែស្ទើរអត់រួច។
+  find: injury, injured, accident, pain, doctor, sick note, ឈឺខ្នង, គ្រោះថ្នាក់ការងារ, ចង្កេះ
+  since: 2026-12
+
+- id: en-abroad-anyone-speak-khmer
+  heading: ពេទ្យ និងការិយាល័យ
+  en: Does anyone here speak Khmer?
+  km: នៅនេះមានអ្នកណាចេះខ្មែរទេ?
+  ctx: 🏥 សួរបុគ្គលិក
+  dir: S
+  band: 3
+  spk: f
+  chunks: Does anyone here | speak Khmer?
+  note: បើគេអត់ស្គាល់ពាក្យ {Khmer} សាកប្រើពាក្យ {Cambodian}
+  scene: គ្រូពេទ្យពន្យល់ពីរដង យឺតៗហើយ អ្នកនៅតែអត់យល់។ អ្នកសង្ឃឹមថាមានបុគ្គលិកម្នាក់ជាជាតិខ្មែរ។
+  also: [en-abroad-khmer-interpreter]
+  find: interpreter, translator, Cambodian, language, help, អ្នកបកប្រែ, ភាសាខ្មែរ, និយាយខ្មែរ
+  since: 2026-12
+
+- id: en-abroad-next-opening
+  heading: ពេទ្យ និងការិយាល័យ
+  en: The next opening is in two weeks
+  km: ពីរអាទិត្យទៀតទើបមានម៉ោងទំនេរ
+  ctx: 🏥 បុគ្គលិកពេទ្យប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  gloss: anything = ថ្ងៃណា
+  note: "{opening} ត្រង់នេះគឺម៉ោងដែលនៅទំនេរ មិនមែនបើកទ្វារទេ"
+  reply: Is there anything sooner? | មានថ្ងៃណាឆាប់ជាងនេះទេ?
+  find: appointment, clinic, doctor, dentist, wait, available, ណាត់ពេទ្យ, គ្លីនិក, រង់ចាំ
+  since: 2026-12
+
+- id: en-abroad-anything-sooner
+  heading: ពេទ្យ និងការិយាល័យ
+  en: Is there anything sooner?
+  km: មានថ្ងៃណាឆាប់ជាងនេះទេ?
+  ctx: 🏥 តេណាត់ពេទ្យ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: anything = ថ្ងៃណា
+  note: បើរង់ចាំអត់បាន ថែម {It really hurts} ឈឺខ្លាំងណាស់
+  scene: ពេទ្យធ្មេញឲ្យមកពីរអាទិត្យទៀត។ អ្នកឈឺធ្មេញ ដេកអត់លក់បីយប់ហើយ។
+  find: earlier, appointment, doctor, dentist, urgent, ណាត់ពេទ្យ, លឿនជាងនេះ, មុននេះ, បន្ទាន់
+  since: 2026-12
+
+- id: en-abroad-heat-not-working
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: The heat isn't working
+  km: ម៉ាស៊ីនកម្តៅអត់ដើរទេ
+  ctx: 🏠 តេទៅម្ចាស់ផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: the heat = ម៉ាស៊ីនកម្តៅ | working = ដើរ
+  note: "{the heat} គឺម៉ាស៊ីនកម្តៅក្នុងផ្ទះ នៅអង់គ្លេសគេថា {the heating}។ ខូចអីផ្សេងក៏និយាយបែបនេះ៖ {The shower isn't working}"
+  scene: ម្ចាស់ផ្ទះសួរថាមានរឿងអី។ ខែមករា បន្ទប់អ្នករងាដូចនៅខាងក្រៅ ចុចបើកប៉ុន្មានដងក៏អត់មានអីសោះ។
+  also: [en-its-not-working]
+  find: heater, heating, broken, cold, landlord, ខូច, រងា, ហីទ័រ
+  since: 2026-12
+
+- id: en-abroad-someone-come-fix
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: Can someone come and fix it?
+  km: រកជាងមកជួសជុលឲ្យបានទេ?
+  ctx: 🔧 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: LS
+  band: 3
+  art: call-the-repairman
+  spk: f
+  gloss: and = ហើយ
+  chunks: Can someone come | and fix it?
+  reply: Yes, I'll send someone tomorrow | បាន ស្អែកខ្ញុំឲ្យជាងទៅ
+  reply_by: them
+  scene: ទឹកស្រក់ពីពិដានពីរថ្ងៃហើយ។ ម្ចាស់ផ្ទះនៅខេត្តផ្សេង ហើយឆ្លើយសារតែថា «អូ!»។
+  find: repair, broken, leak, plumber, landlord, ជាងជួសជុល, ខូច, ទឹកស្រក់
+  since: 2026-12
+
+- id: en-abroad-turn-up-heat
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Can we turn up the heat?
+  km: បើកកម្តៅឲ្យក្តៅជាងនេះបន្តិចបានទេ?
+  ctx: 🏠 ជាមួយអ្នករួមផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: Can we turn up | the heat?
+  note: "{turn up} គឺបន្ថែម {turn down} គឺបន្ថយ"
+  scene: អ្នកពាក់អាវបីជាន់ នៅតែញ័រ។ អ្នករួមផ្ទះឈរក្បែរម៉ាស៊ីនកម្តៅ ដែលបើកត្រឹម 16។
+  find: heating, warmer, cold, heater, temperature, រងា, ម៉ាស៊ីនកម្តៅ, ត្រជាក់
+  since: 2026-12
+
+- id: en-abroad-icy-out-there
+  heading: រស់នៅបរទេស
+  en: Careful, it's icy out there
+  km: ប្រយ័ត្នរអិល ខាងក្រៅមានទឹកកក
+  ctx: 🚪 មុនចេញទៅក្រៅ
+  dir: L
+  band: 3
+  spk: m
+  note: "{icy} គឺមានទឹកកកស្តើងៗលើផ្លូវ ពេលខ្លះមើលទៅដូចទឹកធម្មតា"
+  reply: Thanks, I'll be careful | អរគុណ ខ្ញុំនឹងប្រយ័ត្ន
+  find: ice, slippery, slip, fall, winter, snow, ផ្លូវរអិល, ដួល, ព្រិល, រដូវរងា
+  since: 2026-12
+
+- id: en-abroad-never-seen-snow
+  heading: រស់នៅបរទេស
+  en: I've never seen snow before
+  km: ខ្ញុំអត់ដែលឃើញព្រិលពីមុនមកទេ
+  gloss: before = ពីមុន
+  ctx: 🏡 រដូវរងាដំបូង
+  dir: S
+  band: 3
+  spk: f
+  chunks: I've never seen | snow before
+  scene: អ្នករត់ចេញទៅថតរូប អ្នកជិតខាងសើចមើលអ្នក។ ផ្លូវ និងដំបូលផ្ទះសទាំងអស់។
+  find: first time, winter, ice, white, ព្រិលធ្លាក់, លើកដំបូង, ហិមៈ, រដូវរងា
+  since: 2026-12
+
+- id: en-abroad-your-turn-bathroom
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: It's your turn to clean the bathroom
+  km: ដល់វេនអ្នកលាងបន្ទប់ទឹកហើយ
+  ctx: 🧽 អ្នករួមផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  gloss: it's = ដល់ | your turn = វេនអ្នក | to clean = លាង
+  note: អាចឮផ្សេងទៀត៖ {It's your turn to take out the trash} ដល់វេនអ្នកយកសំរាមទៅចោល
+  reply: OK, I'll do it today | អូខេ ថ្ងៃនេះខ្ញុំធ្វើ
+  find: chores, cleaning, housemate, roommate, rules, toilet, បង្គន់, អនាម័យ, វេនជូត
+  since: 2026-12
+
+- id: en-abroad-trash-day-tuesday
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Trash day is Tuesday
+  km: គេមកយកសំរាមរាល់ថ្ងៃអង្គារ
+  ctx: 🏡 អ្នកជិតខាងប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ភាគច្រើនគេយកធុងទៅដាក់មុខផ្ទះតាំងពីល្ងាចមុន។ នៅអង់គ្លេសគេថា {bin day}
+  find: bin day, garbage, rubbish, collection, neighbor, ធុងសំរាម, ចោលសំរាម, ឡានសំរាម
+  since: 2026-12
+
+- id: en-abroad-which-bin
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Which bin does this go in?
+  km: អានេះបោះធុងណា?
+  ctx: 🍕 សួរអ្នកជិតខាង
+  dir: LS
+  band: 3
+  spk: f
+  gloss: go in = ដាក់ចូល
+  reply: The blue one | ធុងពណ៌ខៀវ
+  reply_by: them
+  scene: មុខផ្ទះមានធុងសំរាមបួនពណ៌។ អ្នកកាន់ប្រអប់ភីហ្សាប្រឡាក់ប្រេង ហើយអ្នកជិតខាងដើរមក។
+  find: trash, garbage, rubbish, recycling, recycle, សំរាម, ធុងសំរាម, ចោលសំរាម, កែច្នៃ
+  chunks: Which bin | does this go in?
+  since: 2026-12
+
+- id: en-abroad-smell-bother-you
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Does the smell bother you?
+  km: ក្លិនម្ហូបនេះរំខានទេ?
+  ctx: 🍳 នៅផ្ទះបាយរួម
+  dir: LS
+  band: 3
+  spk: f
+  gloss: smell = ក្លិន | fine = អត់អីទេ
+  chunks: Does the smell | bother you?
+  reply: No, it's fine | អត់ទេ អត់អីទេ
+  reply_by: them
+  scene: អ្នកកំពុងចៀនត្រីងៀត។ អ្នករួមផ្ទះដើរចូលមក ហិតៗ រួចស្ងៀម។
+  find: cooking, food, stink, fish, prahok, kitchen, ធុំ, ប្រហុក, ផ្ទះបាយ, ចម្អិន
+  since: 2026-12
+
+- id: en-abroad-open-window-cook
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Could you open a window when you cook?
+  km: ពេលធ្វើម្ហូប ជួយបើកបង្អួចផងបានទេ?
+  ctx: 🍳 អ្នករួមផ្ទះនិយាយ
+  dir: L
+  band: 3
+  spk: f
+  note: នៅបរទេស គេប្រាប់គ្នាត្រង់ៗអញ្ចឹង ភាគច្រើនមិនមែនខឹងទេ
+  reply: Sure, sorry about that | បាន សុំទោសណា
+  find: smell, kitchen, cooking, housemate, smoke, ក្លិនម្ហូប, ផ្ទះបាយ, ផ្សែង
+  since: 2026-12
+
+- id: en-abroad-keep-it-down
+  heading: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+  en: Could you keep it down, please?
+  km: ជួយបន្ថយសំឡេងបន្តិចបានទេ?
+  ctx: 🌙 អ្នកជិតខាងគោះទ្វារ
+  dir: L
+  band: 3
+  spk: m
+  note: "{keep it down} គឺកុំឲ្យឮខ្លាំង មិនមែនឲ្យដាក់អីចុះក្រោមទេ"
+  reply: Oh, I'm so sorry | អូ សុំទោសណា
+  find: quiet, noise, loud, noisy, neighbor, music, ឮខ្លាំង, ថ្លង់, ស្ងាត់, កុំឡូឡា
+  since: 2026-12
+
+- id: en-abroad-paid-by-the-hour
+  heading: ធ្វើការនៅបរទេស
+  en: Are we paid by the hour?
+  km: បើកលុយគិតតាមម៉ោងមែនទេ?
+  ctx: 🍓 ថ្ងៃដំបូងនៅចម្ការ
+  dir: S
+  band: 3
+  spk: f
+  gloss: paid = បើកលុយឲ្យ
+  note: គិតតាមថ្ងៃថា {by the day} គិតតាមធុងថា {by the bucket}
+  reply: No, by the bucket | អត់ទេ គិតតាមធុង
+  reply_by: them
+  scene: នៅចម្ការថ្មី អ្នកឃើញខ្លះរាប់ធុង ខ្លះកត់ម៉ោង។ ប្រធានសួរថាមានអីចង់សួរទេ មុនចាប់ផ្តើមបេះ។
+  find: salary, wage, wages, pay, farm, hourly, ប្រាក់ឈ្នួល, ប្រាក់ខែ, ចម្ការ
+  since: 2026-12
+
+- id: en-abroad-worked-more-hours
+  heading: ធ្វើការនៅបរទេស
+  en: I worked more hours than this
+  km: ខ្ញុំធ្វើច្រើនម៉ោងជាងនេះ
+  ctx: 💵 ថ្ងៃបើកប្រាក់ខែ
+  dir: S
+  band: 3
+  spk: m
+  gloss: I worked = ខ្ញុំធ្វើការ | more = ច្រើន
+  chunks: I worked more hours | than this
+  note: បើមានកត់ម៉ោងទុក បង្ហាញគេ ហើយថា {I wrote down all my hours} ខ្ញុំកត់ម៉ោងទុកទាំងអស់
+  scene: ថៅកែសួរថាប្រាក់ខែត្រូវអត់។ ក្នុងក្រដាសសរសេរ 40 តែក្នុងសៀវភៅដែលអ្នកកត់ម៉ោងរាល់ថ្ងៃ មាន 52។
+  find: pay slip, payslip, salary, unpaid, overtime, wrong, ខ្វះម៉ោង, បើកលុយខ្វះ, ថែមម៉ោង
+  since: 2026-12
+
+- id: en-abroad-give-me-a-ride
+  heading: ធ្វើការនៅបរទេស
+  en: Can you give me a ride?
+  km: ជួយដឹកខ្ញុំទៅជាមួយផងបានទេ?
+  ctx: 🚗 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: នៅអង់គ្លេសគេថា {Can you give me a lift?}
+  scene: ស្អែកអ្នកចូលធ្វើការម៉ោងប្រាំព្រឹក អត់ទាន់មានឡានក្រុង។ មិត្តរួមការងារក្បែរផ្ទះមានឡាន។
+  find: lift, car, drive, carpool, pick up, ដឹក, ជូនទៅ, ជិះជាមួយ, ដោយសារឡាន
+  also: [en-partner-pick-me-up]
+  since: 2026-12
+
+- id: en-abroad-asian-store-nearby
+  heading: ហាង និងផ្សារទំនើប
+  en: Is there an Asian store nearby?
+  km: ជិតនេះមានហាងលក់ឥវ៉ាន់អាស៊ីទេ?
+  ctx: 🍲 សួរមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  chunks: Is there | an Asian store nearby?
+  scene: អ្នកចង់ស្លម្ជូរ តែផ្សារទំនើបអត់មានស្លឹកគ្រៃទេ។ មិត្តរួមការងារថាគេស្គាល់ម្តុំនេះច្បាស់។
+  find: shop, market, grocery, fish sauce, lemongrass, food, ហាងអាស៊ី, ទឹកត្រី, គ្រឿងទេស
+  since: 2026-12
+
+- id: en-abroad-in-aisle-five
+  heading: ហាង និងផ្សារទំនើប
+  en: It's in aisle five
+  km: នៅជួរលេខប្រាំ
+  ctx: 🛒 បុគ្គលិកផ្សារទំនើបប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  gloss: it's = វានៅ
+  note: មើលលេខជួរលើផ្លាកខាងលើ។ រកនៅតែអត់ឃើញ សួរថា {Can you show me?} ជួយបង្ហាញខ្ញុំបានទេ?
+  find: supermarket, shelf, where, row, store, ធ្នើរ, ផ្សារទំនើប, នៅឯណា
+  since: 2026-12
+
+- id: en-abroad-rewards-card
+  heading: ហាង និងផ្សារទំនើប
+  en: Do you have a rewards card?
+  km: មានកាតសន្សំពិន្ទុទេ?
+  ctx: 🛒 អ្នកគិតលុយសួរ
+  dir: L
+  band: 3
+  art: member-card-q
+  spk: f
+  gloss: i don't = ខ្ញុំអត់មាន
+  note: អត់មានក៏ទិញបានដែរ។ នៅអង់គ្លេសគេហៅ {loyalty card}
+  reply: No, I don't | អត់មានទេ
+  find: loyalty card, points, member, membership, cashier, កាតសមាជិក, ពិន្ទុ, ផ្សារទំនើប
+  since: 2026-12
+
+- id: en-abroad-not-enough-on-card
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: There's not enough money on your card
+  km: លុយក្នុងកាតអត់គ្រប់ទេ
+  ctx: 🚌 អ្នកបើកឡានក្រុងប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  gloss: enough = គ្រប់ | on = ក្នុង
+  reply: Can I pay cash? | បង់លុយសុទ្ធបានទេ?
+  find: bus card, balance, low, top up, ឡានក្រុង, អស់លុយ, ខ្វះលុយ, បញ្ចូលលុយ
+  since: 2026-12
+
+- id: en-abroad-where-add-money
+  heading: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+  en: Where can I add money?
+  km: បញ្ចូលលុយនៅណា?
+  ctx: 🚌 កាន់កាតឡានក្រុង
+  dir: S
+  band: 3
+  spk: f
+  note: នៅអង់គ្លេសគេថា {Where can I top up?}
+  scene: កាតឡានក្រុងរបស់អ្នកនៅសល់មួយដុល្លារ។ អ្នកសួរបុគ្គលិកនៅស្ថានីយ។
+  find: top up, bus card, train, recharge, load, station, កាតឡានក្រុង, ដាក់លុយ, ថែមលុយ
+  since: 2026-12
+
+- id: en-abroad-mold-on-wall
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: There's mold on the wall
+  km: ជញ្ជាំងដុះផ្សិតហើយ
+  ctx: 🏠 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: f
+  chunks: There's mold | on the wall
+  note: ផ្ញើរូបទៅជាមួយផង៖ {I'll send you a photo}
+  scene: ម្ចាស់ផ្ទះសួរថាបន្ទប់មានរឿងអី។ អ្នករុញគ្រែចេញ ឃើញស្នាមខ្មៅៗពេញខាងក្រោយ ធុំក្លិនស្អុយ។
+  find: mould, damp, wet, black, landlord, ផ្សិត, សើម, ម្ចាស់ផ្ទះ, ស្អុយ
+  since: 2026-12
+
+- id: en-abroad-help-with-form
+  heading: ពេទ្យ និងការិយាល័យ
+  en: Can you help me with this form?
+  km: ជួយខ្ញុំបំពេញក្រដាសនេះបន្តិចបានទេ?
+  ctx: 📝 នៅតុបុគ្គលិក
+  dir: LS
+  band: 3
+  spk: f
+  gloss: help me with = ជួយខ្ញុំបំពេញ
+  chunks: Can you help me | with this form?
+  scene: បុគ្គលិកធនាគារសួរថាបំពេញរួចឬនៅ។ ក្រដាសបួនទំព័រ អក្សរតូចៗ អ្នកសរសេរបានតែឈ្មោះ។
+  also: [en-can-you-help-me]
+  find: fill out, fill in, paper, document, bank, បែបបទ, ឯកសារ, ធនាគារ
+  note: "ថា {Can you help me fill out this form?} ក៏ត្រូវដែរ"
+  since: 2026-12
+
+- id: en-abroad-renew-my-visa
+  heading: ពេទ្យ និងការិយាល័យ
+  en: I need to renew my visa
+  km: ខ្ញុំត្រូវបន្តវីសា
+  gloss: need to = ត្រូវ | does it = វា | expire = ផុតកំណត់
+  ctx: 🛂 នៅការិយាល័យអន្តោប្រវេសន៍
+  dir: LS
+  band: 3
+  art: extend-visa
+  spk: m
+  note: "បន្តលិខិតឆ្លងដែនក៏ដូចគ្នា៖ {I need to renew my passport}"
+  reply: When does it expire? | ផុតកំណត់ពេលណា?
+  reply_by: them
+  scene: បុគ្គលិកសួរថាមកមានការអី។ ក្នុងលិខិតឆ្លងដែន ថ្ងៃដែលគេឲ្យស្នាក់នៅ សល់តែដប់ថ្ងៃទៀត។
+  chunks: I need to | renew my visa
+  find: "extend, expire, immigration, stay longer, passport, ផុតកំណត់, អន្តោប្រវេសន៍, ស្នាក់នៅ"
+  since: 2026-12
+
+- id: en-abroad-what-letter-say
+  heading: ពេទ្យ និងការិយាល័យ
+  en: What does this letter say?
+  km: សំបុត្រនេះគេសរសេរថាម៉េច?
+  ctx: ✉️ សួរអ្នកជិតខាង
+  dir: LS
+  band: 3
+  spk: f
+  gloss: say = សរសេរថា
+  chunks: false
+  note: "កាន់សំបុត្របង្ហាញគេហើយ ថា {What does it say?} ក៏បាន។ {letter} ត្រង់នេះគឺសំបុត្រ មិនមែនតួអក្សរទេ"
+  scene: ក្នុងប្រអប់មុខផ្ទះមានស្រោមមួយពីការិយាល័យរដ្ឋ។ អ្នកអានអត់យល់ ហើយអ្នកជិតខាងឈរក្បែរនោះ។
+  find: mail, read, post, envelope, mean, អានសំបុត្រ, ប្រៃសណីយ៍, លិខិត, មានន័យថាម៉េច
+  since: 2026-12
+
+- id: en-abroad-female-doctor
+  heading: ពេទ្យ និងការិយាល័យ
+  en: Can I see a female doctor?
+  km: ខ្ញុំសុំជួបគ្រូពេទ្យស្រីបានទេ?
+  ctx: 🏥 តេណាត់ពេទ្យ
+  dir: S
+  band: 3
+  spk: f
+  gloss: can I = សុំ | see = ជួប | a = ម្នាក់
+  chunks: Can I see | a female doctor?
+  note: គេសុំអញ្ចឹងជារឿងធម្មតា អត់បាច់ប្រាប់មូលហេតុទេ។ គ្រូពេទ្យប្រុស៖ {a male doctor}
+  scene: អ្នកតេណាត់ពេទ្យអំពីរឿងមួយដែលខ្មាសគេ អត់ហ៊ាននិយាយនៅមុខមនុស្សប្រុស។
+  find: woman, lady, appointment, clinic, private, ពេទ្យស្រី, ណាត់ពេទ្យ, រោគស្ត្រី
+  since: 2026-12
+
+- id: en-abroad-cancel-anytime
+  heading: ហាង និងផ្សារទំនើប
+  en: Can I cancel anytime?
+  km: ឈប់ប្រើពេលណាក៏បានមែនទេ?
+  ctx: 📱 មុនចុះកិច្ចសន្យាទូរស័ព្ទ
+  dir: S
+  band: 3
+  spk: m
+  gloss: cancel = ឈប់ប្រើ
+  reply: No, it's a two-year contract | អត់ទេ កិច្ចសន្យាពីរឆ្នាំ
+  reply_by: them
+  scene: ហាងទូរស័ព្ទឲ្យអ្នកចុះឈ្មោះបង់លុយរាល់ខែ។ អ្នកអត់ដឹងថានឹងនៅប្រទេសនេះយូរប៉ុណ្ណាទេ។
+  find: contract, phone plan, SIM, internet, gym, stop, កិច្ចសន្យា, ស៊ីម, អ៊ីនធឺណិត, ផ្តាច់
+  since: 2026-12
+
+- id: en-abroad-not-much-english-yet
+  heading: រៀននៅបរទេស
+  en: He doesn't speak much English yet
+  km: កូនខ្ញុំអត់ទាន់ចេះអង់គ្លេសប៉ុន្មានទេ
+  ctx: 🏫 ប្រាប់គ្រូរបស់កូនប្រុស
+  dir: S
+  band: 3
+  spk: f
+  gloss: much = ប៉ុន្មាន | yet = នៅឡើយ
+  chunks: He doesn't speak | much English yet
+  note: "និយាយ {My son} ជំនួស {He} ក៏បាន។ កូនស្រី ប្រើ {She}។ ពាក្យ {yet} ប្រាប់ថា កំពុងរៀន យូរៗទៅនឹងចេះ"
+  scene: ព្រឹកដំបូងនៅមុខថ្នាក់ គ្រូសួរកូនប្រុសអ្នកវែងៗ។ កូនឱនមុខ អត់ឆ្លើយសោះ។
+  find: son, child, school, teacher, learning, daughter, កូន, សាលា, គ្រូ
+  since: 2026-12
+
+- id: en-abroad-when-does-school-start
+  heading: រៀននៅបរទេស
+  en: When does the school year start?
+  km: ឆ្នាំសិក្សាថ្មីចាប់ផ្តើមពេលណា?
+  gloss: does = តើ | school year = ឆ្នាំសិក្សា | start = ចាប់ផ្តើម | early = ដើម
+  ctx: 🏫 ចុះឈ្មោះឲ្យកូន
+  dir: LS
+  band: 3
+  spk: f
+  note: អ្នកអង់គ្លេសហៅ {fall} ថា {autumn}
+  reply: In the fall, in early September | រដូវស្លឹកឈើជ្រុះ ដើមខែកញ្ញា
+  reply_by: them
+  scene: អ្នកសួរបុគ្គលិកសាលានៅអាមេរិក។ ខែ 7 ហើយ សាលាស្ងាត់ អ្នកចង់ឲ្យកូនចូលរៀនទាន់គេ។
+  find: autumn, enroll, class, September, បើកសាលា, ចូលរៀន, កញ្ញា, បវេសនកាល
+  since: 2026-12
+
+- id: en-abroad-moms-cooking
+  heading: រស់នៅបរទេស
+  en: I miss my mom's cooking
+  km: ខ្ញុំនឹកម្ហូបម៉ាក់ធ្វើណាស់
+  ctx: 🥪 ពេលបាយថ្ងៃត្រង់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: my mom's = របស់ម៉ាក់ខ្ញុំ | cooking = ម្ហូប
+  chunks: I miss | my mom's cooking
+  note: កុំភ្លេចសំឡេង s ខាងចុង {mom's}
+  scene: មិត្តរួមការងារសួរថាម៉េចអ្នកស្ងាត់ម្ល៉េះ។ ម៉ាក់ទើបផ្ញើរូបសម្លកកូរមក អ្នកញ៉ាំតែនំប៉័ងត្រជាក់។
+  find: homesick, food, mother, home, family, នឹកផ្ទះ, នឹកស្រុក, ម្តាយ, ម្ហូបខ្មែរ
+  since: 2026-12
+
+- id: en-abroad-khmer-temple-nearby
+  heading: រស់នៅបរទេស
+  en: Is there a Khmer temple nearby?
+  km: ជិតនេះមានវត្តខ្មែរទេ?
+  ctx: 🙏 ជិតដល់ភ្ជុំបិណ្ឌ
+  dir: S
+  band: 3
+  spk: f
+  gloss: temple = វត្ត
+  chunks: Is there | a Khmer temple nearby?
+  note: "វត្ត ហៅថា {pagoda} ក៏បាន តែនៅបរទេសគេច្រើនថា {temple}។ ប្រាសាទក៏ហៅ {temple} ដែរ"
+  scene: អ្នកសួរម្ចាស់ហាងអាស៊ីនៅក្រៅប្រទេស។ ជិតដល់ភ្ជុំហើយ អ្នកចង់ធ្វើបុណ្យ។
+  find: pagoda, monk, Pchum Ben, Buddhist, ceremony, ព្រះសង្ឃ, លោកសង្ឃ, បុណ្យ, ភ្ជុំបិណ្ឌ
+  since: 2026-12
+
+- id: en-abroad-was-that-an-earthquake
+  heading: រស់នៅបរទេស
+  en: Was that an earthquake?
+  km: អម្បាញ់មិញរញ្ជួយដីមែនទេ?
+  gloss: was that = អម្បាញ់មិញ | stay away from = កុំទៅជិត
+  ctx: 🏢 អគារញ័រ
+  dir: LS
+  band: 3
+  spk: f
+  note: ពេលកំពុងរញ្ជួយ គេប្រាប់ឲ្យចូលក្រោមតុ៖ {Get under the table!}
+  reply: Yes. Stay away from the windows! | មែនហើយ កុំទៅជិតបង្អួច!
+  scene: ចង្កៀងយោល កែវលើតុរអិល មួយភ្លែតក៏ឈប់។ អ្នកមើលមុខមិត្តរួមការងារជប៉ុន។
+  find: shake, safety, Japan, emergency, រញ្ជួយដី, ញ័រ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-abroad-when-does-summer-start
+  heading: រស់នៅបរទេស
+  en: When does summer start?
+  km: រដូវក្តៅចាប់ផ្តើមពេលណា?
+  gloss: does = តើ
+  ctx: 🧥 ទើបមកដល់ប្រទេសគេ
+  dir: LS
+  band: 3
+  spk: m
+  note: នៅអាមេរិក និងអឺរ៉ុប {summer} គឺខែមិថុនា ដល់ខែសីហា
+  reply: In June | ខែមិថុនា
+  reply_by: them
+  scene: អ្នករងាញ័រ ពាក់អាវធំរាល់ថ្ងៃ។ មិត្តបរទេសថាកុំបារម្ភ រដូវក្តៅនៅទីនេះស្រួលណាស់។
+  find: season, warm, winter, weather, រដូវក្តៅ, មិថុនា, អាកាសធាតុ
+  since: 2026-12
+
+- id: en-abroad-get-in-writing
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: Can I get that in writing?
+  km: ធ្វើជាក្រដាសស្នាមឲ្យខ្ញុំបានទេ?
+  ctx: 🤝 គេសន្យាដោយមាត់
+  dir: S
+  band: 4
+  spk: f
+  chunks: Can I get that | in writing?
+  note: សួរអញ្ចឹងគួរសមហើយ។ សារក៏បាន៖ {Can you text me that?} ផ្ញើសារប្រាប់ខ្ញុំបានទេ?
+  scene: ម្ចាស់ផ្ទះសន្យាផ្ទាល់មាត់ថា ពេលរើចេញ គាត់សងលុយកក់គ្រប់។ អ្នកខ្លាចក្រោយមកគាត់ភ្លេច។
+  find: contract, promise, proof, paper, deposit, landlord, កុងត្រា, កិច្ចសន្យា, ភស្តុតាង, លុយកក់
+  also: [en-write-it-down]
+  since: 2026-12
+
+- id: en-abroad-enroll-my-son
+  heading: រៀននៅបរទេស
+  en: I'm here to enroll my son
+  km: ខ្ញុំមកចុះឈ្មោះឲ្យកូនប្រុសចូលរៀន
+  ctx: 🏫 នៅការិយាល័យសាលា
+  dir: S
+  band: 4
+  spk: f
+  chunks: I'm here | to enroll my son
+  note: កូនស្រី៖ {my daughter}
+  scene: បុគ្គលិកសាលាសួរថាមានការអី។ អ្នកកាន់ឯកសារមួយថង់ ដៃម្ខាងកាន់ដៃកូនប្រុស។
+  find: school, register, sign up, child, daughter, office, សាលា, ចុះឈ្មោះកូន, កូនស្រី
+  since: 2026-12
+
+- id: en-abroad-kids-bullying-him
+  heading: រៀននៅបរទេស
+  en: Some kids are bullying my son
+  km: មានក្មេងៗធ្វើបាបកូនប្រុសខ្ញុំ
+  ctx: 🏫 និយាយជាមួយគ្រូ
+  dir: S
+  band: 4
+  spk: f
+  gloss: kids = ក្មេងៗ | are = កំពុង
+  chunks: Some kids | are bullying my son
+  note: "{bully} រួមទាំងវាយ ជេរ សើចចំអក និងអត់ឲ្យលេងជាមួយ។ កូនស្រី៖ {my daughter}"
+  scene: អ្នកទៅជួបគ្រូ។ កូនប្រុសយំអត់ចង់ទៅសាលា ថាគេគ្រវែងកាបូបវាចោល។
+  find: bully, school, hit, tease, son, teacher, គេវាយកូន, សើចចំអក, សាលា, គ្រូ
+  since: 2026-12
+
+- id: en-abroad-snow-day
+  heading: រៀននៅបរទេស
+  en: It's a snow day. No school!
+  km: ថ្ងៃនេះធ្លាក់ព្រិលខ្លាំង សាលាឈប់!
+  ctx: 🏡 ឪពុកម្តាយសិស្សផ្សេងប្រាប់
+  dir: L
+  band: 4
+  spk: f
+  gloss: it's = ថ្ងៃនេះ | no = អត់មាន | school = រៀន
+  note: "{snow day} គឺថ្ងៃដែលសាលាបិទ ព្រោះធ្លាក់ព្រិលខ្លាំង"
+  find: closed, winter, weather, cancelled, ព្រិល, សាលាបិទ, អត់រៀន, រដូវរងា
+  since: 2026-12
+
+- id: en-abroad-only-twenty-hours
+  heading: ធ្វើការនៅបរទេស
+  en: I can only work twenty hours
+  km: ខ្ញុំធ្វើការបានតែម្ភៃម៉ោងទេ
+  ctx: 🎓 ថៅកែចង់ឲ្យធ្វើថែម
+  dir: S
+  band: 4
+  spk: f
+  chunks: I can only work | twenty hours
+  note: ចង់ប្រាប់ថាក្នុងមួយអាទិត្យ ថែម {a week} នៅខាងចុង។ ប្តូរលេខតាមវីសាអ្នក ព្រោះប្រទេសនីមួយៗកំណត់ម៉ោងខុសគ្នា
+  scene: អ្នកកាន់វីសានិស្សិត។ ថៅកែចង់ឲ្យធ្វើបីយប់ទៀតក្នុងអាទិត្យនេះ តែវីសាកំណត់ម៉ោងធ្វើការ។
+  find: student visa, part time, limit, job, 20, វីសា, និស្សិត, ក្រៅម៉ោង, សិស្ស
+  since: 2026-12
+
+- id: en-abroad-stay-out-sprayed
+  heading: ធ្វើការនៅបរទេស
+  en: Stay out of there. We just sprayed
+  km: កុំចូលក្នុងហ្នឹង ទើបតែបាញ់ថ្នាំ
+  ctx: 🌾 ថៅកែចម្ការប្រាប់
+  dir: L
+  band: 4
+  spk: m
+  gloss: there = ក្នុងហ្នឹង | just = ទើបតែ | go in = ចូល
+  note: "{spray} នៅចម្ការ គឺបាញ់ថ្នាំពុលលើដំណាំ"
+  reply: When can we go in? | ពេលណាចូលបាន?
+  find: spray, chemicals, pesticide, poison, farm, don't go in, ថ្នាំពុល, ចម្ការ, ហាមចូល, គីមី
+  since: 2026-12
+
+- id: en-abroad-moving-out
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: I'm moving out next month
+  km: ខែក្រោយខ្ញុំរើចេញហើយ
+  ctx: 🏠 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: LS
+  band: 4
+  art: moving-out-next-month
+  spk: m
+  chunks: I'm moving out | next month
+  note: ប្រាប់ថ្ងៃឲ្យច្បាស់ក៏បាន៖ {I'm moving out on the first} ថ្ងៃទីមួយខ្ញុំរើចេញ
+  scene: ម្ចាស់ផ្ទះសួរថាខែក្រោយនៅជួលទៀតទេ។ អ្នករកបានបន្ទប់ថ្មីជិតកន្លែងធ្វើការហើយ។
+  find: leave, notice, rent, apartment, landlord, move, រើផ្ទះ, ប្តូរផ្ទះ, ឈប់ជួល, ចាកចេញ
+  since: 2026-12
+
+- id: en-abroad-get-my-deposit-back
+  heading: ជួលផ្ទះ ជួលបន្ទប់
+  en: When do I get my deposit back?
+  km: ពេលណាខ្ញុំបានលុយកក់វិញ?
+  gloss: do I = ខ្ញុំ | get = បាន | back = វិញ | after = ក្រោយ | you move out = រើចេញ
+  ctx: 🔑 ឲ្យសោម្ចាស់ផ្ទះវិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: "ថតរូបបន្ទប់ទុក មុនឲ្យសោទៅគេវិញ"
+  reply: Two weeks after you move out | ពីរអាទិត្យក្រោយរើចេញ
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះជួលយកសោវិញហើយ រៀបទៅ។ គាត់អត់និយាយពីប្រាក់ដែលអ្នកបង់ពីថ្ងៃដំបូងសោះ។
+  chunks: When do I get | my deposit back?
+  find: "landlord, refund, money back, rent, return, ប្រាក់កក់, សងលុយ, ម្ចាស់ផ្ទះ, រើផ្ទះ"
+  since: 2026-12

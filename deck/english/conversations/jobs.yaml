@@ -1,0 +1,200 @@
+- id: en-dlg-job-which-job
+  title: ការងារមួយណា?
+  title_en: Which job?
+  ctx: 📱 លេខអត់ស្គាល់តេមក
+  heading: រកការងារ
+  band: 3
+  topic: job
+  lines:
+    - who: អ្នកតេមក
+      spk: m
+      en: Hi, is this Sokha? I'm calling about the job.
+      km: អាឡូ នេះសុខាមែនទេ? ខ្ញុំតេមករឿងការងារ
+      gloss: hi = អាឡូ | calling = តេមក | about = រឿង
+    - who: អ្នក
+      spk: f
+      en: Yes! Sorry, which job?
+      km: បាទ/ចាស! សុំទោស ការងារមួយណាដែរ?
+    - who: អ្នកតេមក
+      spk: m
+      en: Receptionist. How many jobs did you apply for?
+      km: អ្នកទទួលភ្ញៀវ ចុះអ្នកដាក់ពាក្យប៉ុន្មានកន្លែង?
+      gloss: jobs = កន្លែង | apply = ដាក់ពាក្យ | for = នៅ
+    - who: អ្នក
+      spk: f
+      en: Ten. But yours is my favorite!
+      km: ដប់កន្លែង តែខ្ញុំចូលចិត្តកន្លែងអ្នកជាងគេ!
+      gloss: yours = កន្លែងអ្នក
+    - who: អ្នកតេមក
+      spk: m
+      en: Good answer! Are you available for an interview on Tuesday?
+      km: ឆ្លើយបានល្អណាស់! ថ្ងៃអង្គារទំនេរមកសម្ភាសទេ?
+      gloss: for an = ដើម្បី | on = នៅ
+  note: ដាក់ពាក្យច្រើនកន្លែង ភ្លេចថាមួយណា ជារឿងធម្មតា។ សួរខ្លីៗថា {Sorry, which job?} គេប្រាប់ម្តងទៀត
+
+- id: en-dlg-job-remember-mine
+  title: ចាំឈ្មោះខ្ញុំទេ?
+  title_en: Do you remember my name?
+  ctx: 👋 ល្ងាចថ្ងៃដំបូងនៅកន្លែងធ្វើការ
+  heading: រកការងារ
+  band: 2
+  topic: job
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: How was your first day?
+      km: ថ្ងៃដំបូងម៉េចដែរ?
+    - who: អ្នក
+      spk: f
+      en: Good, but I forgot everyone's name.
+      km: ល្អដែរ តែខ្ញុំភ្លេចឈ្មោះគេអស់ហើយ
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: That's OK! Do you remember mine?
+      km: អត់អីទេ! ចុះឈ្មោះខ្ញុំ ចាំទេ?
+      gloss: that's OK = អត់អីទេ | mine = ឈ្មោះខ្ញុំ
+    - who: អ្នក
+      spk: f
+      en: Of course! You're Tom.
+      km: ចាំតើ! អ្នកឈ្មោះថម
+      gloss: of course = ចាំតើ | you're = អ្នកឈ្មោះ
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: So close! Tom is our cat. I'm Tim.
+      km: ជិតត្រូវហើយ! ថមជាឆ្មាយើងទេ ខ្ញុំឈ្មោះធីម
+      gloss: so close = ជិតត្រូវហើយ | I'm = ខ្ញុំឈ្មោះ
+  note: ថ្ងៃដំបូង ភ្លេចឈ្មោះគេ អត់អីទេ។ សួរថា {Sorry, what was your name again?} គេអត់ប្រកាន់ទេ
+
+- id: en-dlg-job-call-mom-first
+  title: សុំតេមួយសិន
+  title_en: One call first
+  ctx: 📄 សម្ភាសជិតចប់ហើយ
+  heading: រកការងារ
+  band: 2
+  topic: job
+  lines:
+    - who: អ្នកគ្រប់គ្រង
+      spk: f
+      en: You got the job! When can you start?
+      km: អ្នកបានការងារនេះហើយ! ចូលធ្វើការបានពីថ្ងៃណា?
+      gloss: when = ថ្ងៃណា | start = ចូលធ្វើការ
+    - who: អ្នក
+      spk: m
+      en: Thank you! Can I call my mom first?
+      km: អរគុណ! ខ្ញុំសុំតេទៅម៉ាក់សិនបានទេ?
+      gloss: call = តេទៅ | first = សិន
+    - who: អ្នកគ្រប់គ្រង
+      spk: f
+      en: Sure. Do you have to ask her?
+      km: បាន ត្រូវសួរគាត់មែនទេ?
+    - who: អ្នក
+      spk: m
+      en: No, but she's waiting for my call.
+      km: អត់ទេ តែគាត់កំពុងចាំខ្ញុំតេទៅ
+      gloss: call = តេទៅ
+    - who: អ្នកគ្រប់គ្រង
+      spk: f
+      en: Then call her now! Tell her I said congratulations!
+      km: អញ្ចឹងតេទៅគាត់ឥឡូវទៅ! ប្រាប់គាត់ថាខ្ញុំអបអរសាទរណា!
+      gloss: then = អញ្ចឹង | call = តេទៅ
+  note: ចង់គិតសិន ឬសួរគ្រួសារសិន ក៏បានដែរ។ ប្រាប់ថា {Can I tell you tomorrow?} អត់ត្រូវឆ្លើយភ្លាមទេ
+
+- id: en-dlg-job-whats-for-lunch
+  title: ថ្ងៃត្រង់ញ៉ាំអី?
+  title_en: What's for lunch?
+  ctx: ☕ ជាមួយម្ចាស់ហាងកាហ្វេ
+  heading: រកការងារ
+  band: 3
+  topic: job
+  lines:
+    - who: ម្ចាស់ហាង
+      spk: f
+      en: Can you come in for a trial day tomorrow?
+      km: ស្អែកមកសាកធ្វើការមួយថ្ងៃសិនបានទេ?
+      gloss: come in = មក
+    - who: អ្នក
+      spk: m
+      en: Sure. Is the trial day paid?
+      km: បាន ចុះថ្ងៃសាកធ្វើការហ្នឹង បានលុយដែរទេ?
+      gloss: paid = បានលុយ | is = តើ
+    - who: ម្ចាស់ហាង
+      spk: f
+      en: Yes, $10 for the day, and lunch is free.
+      km: បាន មួយថ្ងៃដប់ដុល្លារ ហើយបាយថ្ងៃត្រង់អត់គិតលុយទេ
+      gloss: yes = បាន | and = ហើយ
+    - who: អ្នក
+      spk: m
+      en: Great! What's for lunch?
+      km: ល្អណាស់! ថ្ងៃត្រង់ញ៉ាំអី?
+    - who: ម្ចាស់ហាង
+      spk: f
+      en: You tell me! You're the cook!
+      km: អ្នកទេដែលត្រូវប្រាប់ខ្ញុំ! អ្នកជាចុងភៅតើ!
+      gloss: cook = ចុងភៅ
+  note: សួររឿងលុយមុនសាកធ្វើការ អត់ខុសទេ។ សួរតែមួយឃ្លាខ្លី រួចរង់ចាំគេឆ្លើយ
+
+- id: en-dlg-job-a-little-nervous
+  title: ភ័យបន្តិច
+  title_en: A little nervous
+  ctx: 📄 ទើបចូលសម្ភាស
+  heading: រកការងារ
+  band: 3
+  topic: job
+  lines:
+    - who: អ្នកសម្ភាស
+      spk: f
+      en: Tell me about yourself.
+      km: និយាយពីខ្លួនឯងបន្តិចមើល
+    - who: អ្នក
+      spk: m
+      en: Sorry, I'm a little nervous.
+      km: សុំទោស ខ្ញុំភ័យបន្តិច
+    - who: អ្នកសម្ភាស
+      spk: f
+      en: That's OK. Me too! You're my first interview.
+      km: អត់អីទេ ខ្ញុំក៏ភ័យដែរ! អ្នកជាមនុស្សដំបូងដែលខ្ញុំសម្ភាស!
+      gloss: that's OK = អត់អីទេ | me too = ខ្ញុំក៏ភ័យដែរ
+    - who: អ្នក
+      spk: m
+      en: Really? You're doing great!
+      km: មែនអី? អ្នកធ្វើបានល្អណាស់ហើយ!
+      gloss: really = មែនអី | doing = ធ្វើបាន
+    - who: អ្នកសម្ភាស
+      spk: f
+      en: Thank you! I feel better now. So, tell me about yourself.
+      km: អរគុណ! ខ្ញុំធូរចិត្តហើយ អញ្ចឹងនិយាយពីខ្លួនឯងបន្តិចមើល
+      gloss: feel better = ធូរចិត្ត | so = អញ្ចឹង
+  note: ភ័យ អត់បាច់លាក់ទេ។ ប្រាប់ថា {I'm a little nervous} អ្នកសម្ភាសភាគច្រើនយល់
+
+- id: en-dlg-job-angry-customer
+  title: ភ្ញៀវខឹង
+  title_en: The angry customer
+  ctx: 📄 សម្ភាសនៅភោជនីយដ្ឋាន
+  heading: រកការងារ
+  band: 4
+  topic: job
+  lines:
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: How do you handle an angry customer?
+      km: បើភ្ញៀវខឹង អ្នកដោះស្រាយម៉េច?
+    - who: អ្នក
+      spk: f
+      en: Sorry, could you ask that another way?
+      km: សុំទោស ជួយសួរដោយប្រើពាក្យផ្សេងបានទេ?
+      gloss: another way = បែបផ្សេង
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: Sure. I'm the customer. My soup is cold, and I'm angry!
+      km: បាន ខ្ញុំធ្វើជាភ្ញៀវ ស៊ុបខ្ញុំត្រជាក់អស់ហើយ ខ្ញុំខឹងណាស់!
+      gloss: soup = ស៊ុប | and = ហើយ
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry! I'll get you a new one.
+      km: សុំទោសណាស់! ចាំខ្ញុំយកថ្មីមកឲ្យ
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: Perfect answer! And now I really want some soup.
+      km: ឆ្លើយល្អឥតខ្ចោះ! ឥឡូវខ្ញុំចង់ញ៉ាំស៊ុបមែនទែនហើយ
+      gloss: really = មែនទែន | want = ចង់ញ៉ាំ | soup = ស៊ុប | and = ហើយ
+  note: អត់យល់សំណួរ កុំទាន់គិតថាឆ្លើយអត់បាន។ សុំគេសួរបែបផ្សេង ពេលខ្លះអ្នកដឹងចម្លើយហើយ

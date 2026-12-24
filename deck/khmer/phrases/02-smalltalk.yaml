@@ -1,0 +1,3860 @@
+- id: from-where
+  km: មក ពី ប្រទេស ណា?
+  en: Where are you from?
+  ctx: 🙂 meeting someone new
+  dir: LS
+  band: 1
+  spk: f
+  reply: ខ្ញុំ មក ពី អាមេរិក | I'm from America
+  gloss: {ណា: where}
+  chunks: "មក ពី | ប្រទេស ណា?"
+  note: "Listen for {ប្រទេស} (country). {មក ពី ណា ហ្នឹង?} asks where you're coming from just now."
+  scene: The foreigner next to you at a wedding speaks Khmer with an accent you can't place.
+
+- id: how-old
+  km: អាយុ ប៉ុន្មាន ហើយ?
+  en: How old are you?
+  ctx: 🙂 anyone, very early on
+  dir: LS
+  band: 1
+  spk: f
+  note: "{អាយុ} (age) sounds a bit like 'are you'. Not rude: it decides if you're {បង} (older) or {ប្អូន} (younger)."
+  reply: ខ្ញុំ អាយុ សែសិប ឆ្នាំ | I'm forty
+  gloss: {ហើយ: already}
+  scene: You get along well with a new colleague, and you can't tell whether she's older or younger than you.
+  chunks: "អាយុ | ប៉ុន្មាន ហើយ?"
+  woman: same
+
+- id: guess
+  km: ទាយ មើល!
+  en: Guess!
+  ctx: 😏 someone, when you ask their age
+  dir: LS
+  band: 2
+  after: how-old
+  answers: how-old
+  note: "The {មើល} is 'and see': guess and see! Then act hurt at whatever number they say."
+  gloss: {ទាយ: guess, មើល: (go on)}
+  scene: A cheeky auntie at the market wants to know your age, and you'd rather make her work for it.
+  woman: same
+
+- id: married-yet
+  km: រៀបការ ហើយ នៅ?
+  en: Are you married yet?
+  ctx: 🙂 anyone, often within 2 minutes
+  dir: LS
+  band: 1
+  spk: f
+  reply: នៅ ទេ | Not yet
+  gloss: {នៅ: "or not yet?"}
+  scene: Your tuk-tuk driver is telling you all about his life, and you wonder whether he has a wife at home.
+  note: "{ហើយ នៅ?} is 'already, or not yet?', so the easy no is {នៅ ទេ} (not yet). If you are married, say {រៀបការ ហើយ}."
+  woman: same
+
+- id: have-gf
+  km: មាន សង្សារ ហើយ នៅ?
+  en: Do you have a girlfriend or boyfriend yet?
+  ctx: 🙂 anyone, soon after your name
+  dir: LS
+  band: 2
+  spk: f
+  reply: មាន ហើយ | Yes, I have one
+  gloss: {នៅ: "or not yet?"}
+  note: "{ហើយ នៅ?} and plain {នៅ?} both mean 'yet?'. Either one counts."
+  chunks: "មាន សង្សារ | ហើយ នៅ?"
+  scene: Your friend's younger brother keeps grinning at his phone, and he turns it face down when you look.
+  find: "gf, bf, partner, are you single"
+  woman: same
+
+- id: been-here-long
+  km: មក ស្រុក ខ្មែរ យូរ ហើយ នៅ?
+  en: Have you been in Cambodia long?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: យូរ ហើយ | Yes, a long time
+  gloss: {នៅ: "or not yet?"}
+  find: "how long here"
+
+- id: where-staying
+  km: ស្នាក់នៅ ណា?
+  en: Where are you staying?
+  ctx: 🙂 meeting someone new
+  dir: LS
+  band: 2
+  spk: f
+  reply: នៅ កំពត | In Kampot
+  gloss: {ណា: where}
+
+- id: live-in-kampot
+  km: ខ្ញុំ នៅ កំពត
+  en: I live in Kampot
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 2
+  after: where-live
+  gloss: {នៅ: live / am at}
+  scene: In Phnom Penh, a tuk-tuk driver asks if you're a tourist. Your home is three hours south, near the pepper farms.
+  note: Swap in your own town.
+
+- id: like-cambodia
+  km: ចូលចិត្ត ស្រុក ខ្មែរ ទេ?
+  en: Do you like Cambodia?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: ចូលចិត្ត ណាស់ | I like it a lot
+  gloss: {ទេ: "?"}
+
+- id: what-work
+  km: ធ្វើ ការ អី?
+  en: What do you do for work?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 2
+  spk: f
+  reply: ខ្ញុំ ធ្វើ ការ អនឡាញ | I work online
+  note: "{ការ} is 'work'. Leave it out and {ធ្វើ អី ហ្នឹង?} just asks what you're doing."
+  find: "job, whats your job, occupation, profession"
+
+- id: can-eat-khmer-food
+  km: ញ៉ាំ ម្ហូប ខ្មែរ បាន ទេ?
+  en: Can you eat Khmer food?
+  ctx: 🍽️ people at the table, watching you
+  dir: L
+  band: 2
+  spk: f
+  reply: បាន ឆ្ងាញ់ ណាស់ | Yes, it's delicious
+  gloss: {ទេ: "?", បាន: can}
+
+- id: can-eat-spicy
+  km: ញ៉ាំ ហឹរ បាន ទេ?
+  en: Can you eat spicy food?
+  ctx: 🍽️ people at the table, watching you
+  dir: L
+  band: 1
+  spk: f
+  reply: បាន បន្តិច | A little
+  gloss: {ទេ: "?", បាន: can}
+
+# ---- the foreigner interview (questions you always get, and ask back)
+
+- id: not-yet-toan
+  km: អត់ ទាន់ ទេ
+  en: Not yet
+  ctx: 💬 anyone, answering a question
+  dir: L
+  band: 2
+  after: eaten-yet
+  note: "Listen for {ទាន់} (yet): {អត់ ទេ} is just no, {អត់ ទាន់ ទេ} is not yet. {នៅ ទេ} is 'not yet' too."
+  gloss: {ទេ: (not)}
+
+- id: im-from-america
+  km: ខ្ញុំ មក ពី អាមេរិក
+  en: I'm from America
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 1
+  after: from-where
+  note: "Swap in yours: {អង់គ្លេស} (England), {បារាំង} (France), {អាល្លឺម៉ង់} (Germany), {អូស្ត្រាលី} (Australia), {កាណាដា} (Canada)."
+  scene: A vendor squints at you and asks which country you come from.
+  chunks: "ខ្ញុំ មក ពី | អាមេរិក"
+  find: "usa, us, american, where im from, im from france, french, im from germany, im from australia, im from england, im from canada, my country"
+  cue: 🌍 or say your own country
+
+- id: whats-your-name
+  km: ឈ្មោះ អី?
+  en: What's your name?
+  ctx: 🙂 meeting someone new
+  dir: LS
+  band: 1
+  spk: f
+  note: Often asked after your age, not before.
+  scene: The waitress who brings your coffee every day smiles at you, and you don't know what to call her.
+  reply: "ខ្ញុំ ឈ្មោះ [ចន|សារ៉ា] | My name is [John|Sarah]"
+  reply_by: you
+  woman: same
+
+- id: my-name-is
+  km: ខ្ញុំ ឈ្មោះ ចន
+  en: My name is John
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 1
+  after: whats-your-name
+  note: Swap in your own name for John and say it slowly. What they turn it into is your Khmer name now.
+  scene: The guard at the office gate asks what he should call you.
+  woman: skip
+
+- id: im-forty
+  km: ខ្ញុំ អាយុ សែសិប ឆ្នាំ
+  en: I'm forty
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 1
+  after: how-old
+  note: "Swap in yours: {ម្ភៃ} (20), {សាមសិប} (30), {ហាសិប} (50), {ហុកសិប} (60), {ចិតសិប} (70), then the small number: {ម្ភៃប្រាំ} is 25. {សែសិប} (40) sounds nothing like {បួន} (4)."
+  scene: The woman selling you mangoes asks your age, and you give her a straight answer.
+  chunks: "ខ្ញុំ អាយុ | សែសិប ឆ្នាំ"
+  find: "im 40 years old, im 25, im 29, im 30, im 35, im 45, im 50, im 55, im 60, im 63, im 65, im 70, years old, my age"
+  woman: same
+  cue: 🙂 or say your own age
+
+- id: she-is-twenty-five
+  km: អូន អាយុ ម្ភៃប្រាំ ឆ្នាំ
+  en: I'm twenty-five
+  ctx: 🙂 a younger colleague, when you ask back
+  dir: L
+  spk: f
+  band: 2
+  after: how-old
+  gloss: {អូន: I (oun)}
+  note: "Younger people often call themselves {អូន} when they talk to you."
+  woman: same
+
+- id: not-married-yet
+  km: អត់ ទាន់ រៀបការ ទេ
+  en: I'm not married yet
+  ctx: 🙂 someone you asked back
+  dir: LS
+  band: 2
+  after: married-yet
+  note: Your answer too if you're single. Expect "How come?" next.
+  gloss: {ទេ: (not)}
+  find: married, single
+
+- id: have-khmer-gf
+  km: មាន សង្សារ ខ្មែរ
+  en: I have a Khmer [girlfriend|boyfriend]
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 1
+  after: have-gf
+  note: Gets a cheer. Married? Swap in [{ប្រពន្ធ} (wife)|{ប្តី} (husband)].
+  scene: A new colleague asks if there's someone special in your life. There is, and [she|he] grew up on a rice farm in Takeo.
+  find: "gf, bf, partner"
+  topic: partner
+
+- id: two-years-now
+  km: បាន ពីរ ឆ្នាំ ហើយ
+  en: It's been two years now
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 2
+  after: been-here-long
+  answers: been-here-long
+  note: Swap the number; months are {ខែ}.
+  gloss: {បាន: (it's been), ហើយ: now}
+
+- id: where-live
+  km: នៅ ណា?
+  en: Where do you live?
+  ctx: 🙂 meeting someone new
+  dir: LS
+  band: 2
+  spk: f
+  reply: នៅ កំពត | In Kampot
+  gloss: {នៅ: live / at, ណា: where}
+  scene: Your new friend invites you over for dinner on Saturday, but you have no idea which part of town he's in.
+  note: "Word for word 'at where?'. Face to face it asks where you live; on the phone it asks where you are."
+  same: [where-staying]
+
+- id: like-it-a-lot
+  km: ចូលចិត្ត ណាស់
+  en: I like it a lot
+  ctx: 🙂 you, about food, places
+  dir: LS
+  band: 2
+  after: like-cambodia
+  scene: Your host mother asks what you think of her fish amok, and you're on your third helping.
+  also: [so-delicious]
+  find: "i love it, i love it here, i really like it"
+  woman: same
+
+- id: want-go-home
+  km: ខ្ញុំ ចង់ ទៅ ផ្ទះ
+  en: I want to go home
+  ctx: 😴 you, end of a long night
+  dir: LS
+  band: 2
+  note: "Swap the end for anything: {ចង់ ញ៉ាំ បាយ} is 'want to eat'."
+  scene: It's past midnight at a colleague's wedding, the music is still blasting, and you can barely keep your eyes open.
+  also: [so-sleepy]
+  find: "i want to leave"
+
+- id: have-kids-q
+  km: មាន កូន នៅ?
+  en: Do you have kids yet?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 2
+  spk: f
+  reply: អត់ ទាន់ មាន កូន ទេ | No kids yet
+  gloss: {នៅ: "yet?"}
+  note: "Built like {ញ៉ាំ បាយ នៅ?}, with the {នៅ?} (yet?) at the end. The easy no is {នៅ ទេ}."
+  scene: "The barber says he got married three years ago, and you ask what every auntie here would ask next."
+  also: [how-many-kids-q]
+  find: "any children, do you have children"
+
+- id: came-alone-q
+  km: មក ម្នាក់ឯង ហ្អេ?
+  en: Did you come alone?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  note: "{ម្នាក់} is one person, {ម្នាក់ឯង} is all by yourself."
+
+- id: when-go-home-q
+  km: ពេល ណា ទៅ ស្រុក វិញ?
+  en: When are you going back home? (country or province)
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 2
+  spk: f
+  reply: អត់ ទាន់ ដឹង ទេ | I don't know yet
+  gloss: {ស្រុក: home country, ណា: which}
+  note: "{ទៅ ផ្ទះ} is home to the house; {ទៅ ស្រុក} is home to where you're from."
+  chunks: "ពេល ណា | ទៅ ស្រុក វិញ?"
+  scene: The waitress at your café is from Battambang, and she tells you how much she misses her parents.
+  also: [new-year-going-home-q]
+  woman: same
+
+- id: dont-know-yet
+  km: អត់ ទាន់ ដឹង ទេ
+  en: I don't know yet
+  ctx: 🤷 you, dodging plans
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: Your roommate asks what time you'll be back tonight, and you really have no idea.
+  also: [dont-know]
+  note: "{អត់ ទាន់} is 'not yet'. Drop in any verb: {អត់ ទាន់ ដឹង}, {អត់ ទាន់ ដេក}."
+  find: "i havent decided yet"
+
+- id: holiday-or-work-q
+  km: មក លេង ឬ មក ធ្វើ ការ?
+  en: Are you here on vacation or for work?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: ខ្ញុំ នៅ កំពត | I live in Kampot
+
+- id: just-travelling
+  km: មក ដើរ លេង
+  en: I'm just here on vacation
+  ctx: 🙂 visitors, about their trip
+  dir: L
+  band: 2
+  spk: f
+  find: "tourist, holiday, traveling, visiting"
+
+- id: work-online
+  km: ខ្ញុំ ធ្វើ ការ អនឡាញ
+  en: I work online
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 2
+  after: what-work
+  note: Swap in your real job.
+  scene: A neighbor sees you on your laptop at the café every day and asks what your job is.
+  chunks: "ខ្ញុំ ធ្វើ ការ | អនឡាញ"
+  find: "remote, computer, i freelance, digital nomad, my job"
+
+- id: teach-english-q
+  km: បង្រៀន អង់គ្លេស ហ្អេ?
+  en: You teach English, right?
+  ctx: 🙂 people guessing your job
+  dir: L
+  band: 2
+  spk: f
+  find: "teacher"
+
+- id: married-already
+  km: រៀបការ ហើយ
+  en: I'm married
+  ctx: 🙂 someone you asked back
+  dir: LS
+  band: 1
+  after: married-yet
+  note: Your answer too if you're married.
+  find: married
+
+- id: gf-khmer-q
+  km: សង្សារ ខ្មែរ ហ្អេ?
+  en: Is your [girlfriend|boyfriend] Khmer?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  topic: partner
+
+- id: her-province-q
+  km: គាត់ មក ពី ខេត្ត ណា?
+  en: Which province is she from?
+  ctx: 🙂 anyone, about your new colleague
+  dir: L
+  band: 2
+  spk: f
+  gloss: {គាត់: she, ណា: which}
+  note: "{គាត់} is he or she: the Khmer doesn't say which."
+  woman: same
+
+- id: how-meet-q
+  km: ស្គាល់ គ្នា នៅ ណា?
+  en: Where did you two meet?
+  ctx: 🙂 anyone, about the two of you
+  dir: L
+  band: 2
+  spk: f
+  reply: ស្គាល់ គ្នា តាម ហ្វេសប៊ុក | We met on Facebook
+  gloss: {ស្គាល់: get to know, ណា: where, នៅ: at}
+  topic: partner
+
+- id: met-on-facebook
+  km: ស្គាល់ គ្នា តាម ហ្វេសប៊ុក
+  en: We met on Facebook
+  ctx: 🙂 a couple, telling their story
+  dir: L
+  band: 4
+  after: how-meet-q
+  gloss: {ស្គាល់: get to know, តាម: through}
+  find: tinder, dating app, online dating
+  topic: partner
+
+- id: first-time-q
+  km: មក លើក ដំបូង ហ្អេ?
+  en: Is this your first time here?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {លើក: time}
+
+- id: been-angkor-q
+  km: ធ្លាប់ ទៅ អង្គរវត្ត ទេ?
+  en: Have you been to Angkor Wat?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: ធ្លាប់ ទៅ ហើយ | I've been there
+  gloss: {ទេ: "?"}
+
+- id: been-there
+  km: ធ្លាប់ ទៅ ហើយ
+  en: I've been there
+  ctx: 🙂 you, about a place
+  dir: LS
+  band: 2
+  after: been-angkor-q
+  scene: A driver asks if you've visited Bokor Mountain, and you went up last month.
+  gloss: {ធ្លាប់: have before}
+
+- id: never-been
+  km: អត់ ដែល ទៅ ទេ
+  en: I've never been there
+  ctx: 🙂 you, about a place
+  dir: LS
+  band: 2
+  after: been-angkor-q
+  answers: been-angkor-q
+  gloss: {ទេ: (not)}
+  scene: A friend is raving about the beaches on Koh Rong, which you only know from photos.
+
+- id: staying-long-q
+  km: នៅ យូរ ទេ?
+  en: Are you staying long?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: ចង់ នៅ នេះ យូរ | I want to stay here a long time
+  gloss: {នៅ: stay, ទេ: "?"}
+
+- id: want-stay-long
+  km: ចង់ នៅ នេះ យូរ
+  en: I want to stay here a long time
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 2
+  after: staying-long-q
+  gloss: {នៅ: stay}
+  scene: Your landlady asks when you're leaving Cambodia, and you have no plans to.
+  find: "i want to live here, move here, stay forever"
+
+- id: why-like-cambodia-q
+  km: ហេតុអី ចូលចិត្ត ស្រុក ខ្មែរ?
+  en: Why do you like Cambodia?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  spk: f
+  reply: ព្រោះ មនុស្ស ខ្មែរ ចិត្ត ល្អ | Because Khmer people are kind
+
+- id: khmer-people-kind
+  km: មនុស្ស ខ្មែរ ចិត្ត ល្អ
+  en: Khmer people are kind
+  ctx: 🙂 you, about Cambodia
+  dir: LS
+  band: 2
+  after: why-like-cambodia-q
+  answers: why-like-cambodia-q
+  scene: A neighbor asks what you love most about this country, and you think of everyone who's helped you.
+  find: "so friendly, nice people"
+
+- id: drink-alcohol-q
+  km: ចេះ ផឹក ស្រា អត់?
+  en: Can you drink alcohol?
+  ctx: 👴 the uncles, sizing you up
+  dir: LS
+  band: 2
+  lv: m
+  note: A challenge, not a question. The whole table waits for your answer.
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  gloss: {ចេះ: can (handle), អត់: "or not?"}
+
+- id: good-and-cheap
+  km: ម្ហូប ឆ្ងាញ់ ហើយ ថោក
+  en: The food's tasty and cheap
+  ctx: 🙂 you, about Cambodia
+  dir: LS
+  band: 3
+  after: why-like-cambodia-q
+  answers: why-like-cambodia-q
+  gloss: {ហើយ: and}
+
+- id: smoke-q
+  km: ជក់ បារី ទេ?
+  en: Do you smoke?
+  ctx: 🙂 a man at the next table
+  dir: LS
+  band: 3
+  lv: m
+  reply: ខ្ញុំ អត់ ជក់ ទេ | I don't smoke
+  gloss: {ទេ: "?"}
+  woman: same
+
+- id: dont-smoke
+  km: ខ្ញុំ អត់ ជក់ ទេ
+  en: I don't smoke
+  ctx: 🙂 a colleague, when someone offers one
+  dir: LS
+  band: 3
+  after: smoke-q
+  gloss: {ទេ: (not)}
+  scene: Your driver stops for a break and holds out an open pack of cigarettes to you.
+
+- id: can-eat-prahok-q
+  km: ញ៉ាំ ប្រហុក បាន ទេ?
+  en: Can you eat prahok?
+  ctx: 🍽️ people testing you
+  dir: L
+  band: 3
+  spk: f
+  note: The ultimate test. Say {បាន!} and watch the whole table cheer.
+  gloss: {ទេ: "?", បាន: can}
+
+- id: how-many-siblings-q
+  km: បងប្អូន ប៉ុន្មាន នាក់?
+  en: How many brothers and sisters do you have?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 2
+  spk: f
+  reply: ខ្ញុំ មាន បង ប្រុស ម្នាក់ | I have one older brother
+  chunks: "បងប្អូន | ប៉ុន្មាន នាក់?"
+
+- id: parents-still-around-q
+  km: ប៉ា ម៉ាក់ នៅ រស់ ទេ?
+  en: Are your parents still alive?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 3
+  spk: f
+  note: Not morbid here, just caring.
+  gloss: {នៅ: still, ទេ: "?"}
+  chunks: "ប៉ា ម៉ាក់ | នៅ រស់ ទេ?"
+
+- id: cold-in-your-country-q
+  km: ស្រុក បង ត្រជាក់ ទេ?
+  en: Is it cold in your country?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 3
+  spk: f
+  reply: ត្រជាក់ ណាស់, មាន ព្រិល | Very cold, there's snow
+  gloss: {បង: your (bong), ទេ: "?"}
+
+- id: find-you-a-gf
+  km: ចង់ បាន សង្សារ ខ្មែរ អត់? រក ឲ្យ!
+  en: Do you want a Khmer [girlfriend|boyfriend]? I'll find you one!
+  ctx: 😄 anyone, joking
+  dir: L
+  band: 3
+  spk: f
+  note: Half joke, half real offer. There's usually a cousin in mind.
+  reply: មាន សង្សារ ខ្មែរ | I have a Khmer [girlfriend|boyfriend]
+  gloss: {អត់: "or not?", រក: find, ឲ្យ: for you, បាន: get}
+  topic: partner
+
+- id: where-work-q
+  km: ធ្វើ ការ នៅ ណា?
+  en: Where do you work?
+  ctx: 🙂 anyone, getting to know you
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ណា: where, នៅ: at}
+
+- id: hometown-q
+  km: ស្រុក កំណើត នៅ ណា?
+  en: Where's your hometown?
+  ctx: 🙂 you, getting to know people
+  dir: LS
+  band: 3
+  note: Khmer ask each other this constantly; most people are from a province.
+  gloss: {ស្រុក: home, នៅ: is at, ណា: where}
+  chunks: "ស្រុក កំណើត | នៅ ណា?"
+  find: "where were you born, where did you grow up"
+
+- id: salary-q
+  km: ខែ មួយ បាន ប៉ុន្មាន?
+  en: How much do you make a month?
+  ctx: 🧐 a neighbor, curious (not rude here)
+  dir: L
+  band: 2
+  spk: f
+  note: A laughing {សម្ងាត់!} (secret!) also works.
+  reply: ល្មម ចាយ | Enough to live on
+  gloss: {បាន: earn}
+  find: "salary, income, wage"
+
+- id: enough-to-live
+  km: ល្មម ចាយ
+  en: Enough to live on
+  ctx: 🙂 a friend, dodging your question
+  dir: LS
+  band: 3
+  after: salary-q
+  gloss: {ល្មម: just enough}
+  scene: A nosy neighbor asks how much money you make a month.
+
+- id: rent-q
+  km: ជួល ផ្ទះ ខែ មួយ ប៉ុន្មាន?
+  en: How much is your rent a month?
+  ctx: 🧐 a neighbor, just curious
+  dir: LS
+  band: 3
+  spk: f
+  chunks: "ជួល ផ្ទះ | ខែ មួយ | ប៉ុន្មាន?"
+  find: "apartment"
+
+- id: like-khmer-girls-q
+  km: ចូលចិត្ត ស្រី ខ្មែរ ទេ?
+  en: Do you like Khmer girls?
+  ctx: 😏 anyone, with a grin
+  dir: L
+  band: 3
+  spk: f
+  reply: មាន សង្សារ ខ្មែរ | I have a Khmer girlfriend
+  gloss: {ទេ: "?"}
+  topic: partner
+  woman: skip
+
+- id: here-or-home-better-q
+  km: នៅ នេះ ល្អ ឬ ស្រុក បង ល្អ ជាង?
+  en: Which is better, here or your country?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 3
+  spk: f
+  reply: នៅ នេះ សប្បាយ ជាង | It's more fun here
+  gloss: {បង: your (bong), នៅ: at}
+
+- id: miss-home-q
+  km: នឹក ស្រុក ទេ?
+  en: Do you miss home?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 3
+  spk: f
+  gloss: {ទេ: "?"}
+  find: "homesick"
+
+- id: zodiac-year-q
+  km: កើត ឆ្នាំ អី?
+  en: What year were you born?
+  ctx: 🙂 anyone, working out your age
+  dir: LS
+  band: 4
+  spk: f
+  note: They mean your zodiac animal, so learn yours. Everyone here knows theirs.
+  gloss: {កើត: born}
+  find: "birth year, birth date"
+
+- id: ride-moto-q
+  km: ចេះ ជិះ ម៉ូតូ ទេ?
+  en: Can you ride a moto?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 4
+  lv: m
+  gloss: {ទេ: "?"}
+  chunks: "ចេះ ជិះ | ម៉ូតូ ទេ?"
+
+- id: marry-khmer-q
+  km: ចង់ យក ប្រពន្ធ ខ្មែរ ទេ?
+  en: Do you want a Khmer wife?
+  ctx: 😏 anyone, teasing
+  dir: L
+  band: 4
+  spk: f
+  note: "Careful: {យក ប្រពន្ធ គេ} means stealing someone's wife."
+  reply: ចាំ មើល សិន | We'll see
+  gloss: {យក: take (marry), ទេ: "?"}
+  topic: partner
+  woman: skip
+
+- id: why-not-married-q
+  km: ម៉េច ក៏ អត់ ទាន់ រៀបការ?
+  en: How come you're not married yet?
+  ctx: 🙂 anyone, very curious
+  dir: LS
+  band: 3
+  spk: f
+  reply: រក អត់ ទាន់ ឃើញ | I haven't found one yet
+  gloss: {ម៉េច: how come, ក៏: (so)}
+  chunks: "ម៉េច ក៏ | អត់ ទាន់ រៀបការ?"
+
+- id: havent-found-one
+  km: រក អត់ ទាន់ ឃើញ
+  en: I haven't found one yet
+  ctx: 😄 you, dodging
+  dir: LS
+  band: 4
+  after: why-not-married-q
+  gloss: {ឃើញ: find}
+
+- id: where-go-today-q
+  km: ថ្ងៃ នេះ ទៅ ណា ខ្លះ?
+  en: Where did you go today?
+  ctx: 🙂 anyone, end of the day
+  dir: LS
+  band: 4
+  spk: f
+  gloss: {ខ្លះ: (places), ណា: where}
+  chunks: "ថ្ងៃ នេះ | ទៅ ណា ខ្លះ?"
+
+- id: what-do-every-day-q
+  km: រាល់ ថ្ងៃ ធ្វើ អី?
+  en: What do you do every day?
+  ctx: 🙂 getting to know someone
+  dir: LS
+  band: 4
+  spk: f
+  reply: ខ្ញុំ ធ្វើ ការ អនឡាញ | I work online
+
+- id: religion-q
+  km: កាន់ សាសនា អី?
+  en: What religion are you?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 5
+  spk: f
+  gloss: {កាន់: follow}
+
+- id: eat-rice-there-q
+  km: នៅ ស្រុក បង ញ៉ាំ បាយ ទេ?
+  en: Do you eat rice in your country?
+  ctx: 🍽️ anyone, a sincere question
+  dir: L
+  band: 5
+  spk: f
+  reply: ញ៉ាំ នំបុ័ង ច្រើន ជាង | We eat bread more
+  gloss: {បង: your (bong), ទេ: "?", នៅ: in}
+
+- id: no-gf-yet
+  km: អត់ ទាន់ មាន សង្សារ ទេ
+  en: "I don't have a [girlfriend|boyfriend] yet"
+  ctx: 🙂 you, to a curious neighbor
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  find: "bf, gf, girlfriend, single"
+  note: "{សង្សារ} is a boyfriend or a girlfriend, so it's your answer too if you're single."
+
+- id: im-single
+  km: ខ្ញុំ នៅ លីវ
+  en: I'm still single
+  ctx: 🙂 a colleague, asked about marriage
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {នៅ: still}
+  note: "{លីវ} is single, for women and men."
+  find: single
+
+# ---- keeping a conversation going
+
+- id: and-you-bong
+  km: ចុះ បង វិញ?
+  en: And you?
+  ctx: 💬 anyone, after answering you
+  dir: LS
+  band: 2
+  note: "They bounce every question back. Do it too, with whatever you call them: {ចុះ ប្អូន វិញ?} to someone younger."
+  gloss: {ចុះ: "and…?", បង: you (bong), វិញ: in return}
+  cue: 💬 to someone a bit older
+
+- id: me-too
+  km: ខ្ញុំ ក៏ ចឹង ដែរ
+  en: Me too
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ដែរ: too}
+  scene: Your friend groans that he's starving, and so are you.
+  note: "{ក៏} and {ដែរ} both say 'too', with {ចឹង} (like that) in the middle. 'Me neither' is {ខ្ញុំ ក៏ អត់ ដែរ}."
+  find: "same here, so do i"
+
+- id: tell-me
+  km: ប្រាប់ មក មើល
+  en: Go on, tell me
+  ctx: 💬 anyone with news
+  dir: LS
+  band: 2
+  gloss: {មក: (to me), មើល: (go on)}
+  scene: Your friend leans in, grinning, and says he has big news about your neighbor.
+
+- id: what-do-you-think
+  km: បង គិត ម៉េច?
+  en: What do you think?
+  ctx: 💬 anyone
+  cue: 💬 to an older friend
+  dir: LS
+  band: 2
+  gloss: {បង: you (bong), គិត: think}
+  find: "whats your opinion"
+
+- id: think-so-too
+  km: ខ្ញុំ គិត ចឹង ដែរ
+  en: I think so too
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  after: what-do-you-think
+  gloss: {ដែរ: too, គិត: think}
+  scene: Your friend says Kampot is the best town in the country, and you couldn't agree more.
+  find: "agree, i agree"
+
+- id: selling-well-q
+  km: លក់ ដាច់ ទេ?
+  en: Is it selling well?
+  ctx: 🛒 you, to a vendor
+  dir: LS
+  band: 3
+  note: Vendors love being asked.
+  gloss: {ដាច់: (sells) well, ទេ: "?", លក់: sell}
+
+- id: how-many-kids-q
+  km: មាន កូន ប៉ុន្មាន?
+  en: How many kids do you have?
+  ctx: 🙂 you, getting to know people
+  dir: LS
+  band: 3
+  find: "how many children"
+
+- id: boy-or-girl-q
+  km: ប្រុស ឬ ស្រី?
+  en: Boy or girl?
+  ctx: 👶 asking about a baby
+  dir: LS
+  band: 3
+  woman: same
+
+- id: like-to-do-q
+  km: ចូលចិត្ត ធ្វើ អី?
+  en: What do you like to do?
+  ctx: 🙂 getting to know people
+  dir: LS
+  band: 3
+  find: "hobby, free time, for fun, interests"
+
+- id: worked-here-long-q
+  km: ធ្វើ ការ នៅ នេះ យូរ ហើយ នៅ?
+  en: Have you worked here long?
+  ctx: 🙂 you, to staff you know
+  dir: LS
+  band: 3
+  gloss: {នៅ: [at, "yet?"]}
+  chunks: "ធ្វើ ការ នៅ នេះ | យូរ ហើយ នៅ?"
+
+- id: live-near-q
+  km: នៅ ជិត នេះ ទេ?
+  en: Do you live near here?
+  ctx: 🙂 getting to know people
+  dir: LS
+  band: 3
+  gloss: {នៅ: live, ទេ: "?"}
+
+- id: probably-not
+  km: ប្រហែល អត់ ទេ
+  en: Probably not
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+
+- id: hows-family-q
+  km: គ្រួសារ សុខសប្បាយ ទេ?
+  en: How's your family?
+  ctx: 🙂 friends, neighbors
+  dir: LS
+  band: 3
+  gloss: {ទេ: "?"}
+  chunks: "គ្រួសារ | សុខសប្បាយ ទេ?"
+
+- id: work-until-when-q
+  km: ធ្វើ ការ ដល់ ម៉ោង ប៉ុន្មាន?
+  en: What time do you finish work?
+  ctx: 🙂 you, to friends, staff
+  dir: LS
+  band: 3
+  gloss: {ដល់: until}
+  chunks: "ធ្វើ ការ | ដល់ ម៉ោង ប៉ុន្មាន?"
+  find: "when do you get off work, working hours"
+
+- id: me-neither
+  km: ខ្ញុំ ក៏ អត់ ដែរ
+  en: Me neither
+  ctx: 💬 anyone
+  dir: LS
+  band: 4
+  gloss: {ដែរ: either}
+
+- id: laughing-at-q
+  km: សើច អី ហ្នឹង?
+  en: What are you laughing at?
+  ctx: 👥 a group, looking at you
+  dir: LS
+  band: 5
+  gloss: {ហ្នឹង: right now}
+  find: "whats so funny"
+
+- id: talking-about-q
+  km: និយាយ ពី អី?
+  en: What are you talking about?
+  ctx: 👥 a friend, walking up
+  dir: LS
+  band: 5
+  gloss: {ពី: about}
+
+- id: talking-about-me-q
+  km: និយាយ ដើម ខ្ញុំ ហ្អេ?
+  en: Are you talking about me behind my back?
+  ctx: '😏 you, hearing "barang"'
+  dir: LS
+  band: 3
+  note: Grin when you say it; they'll be mortified and delighted.
+  gloss: {ដើម: behind (back)}
+  chunks: "និយាយ ដើម | ខ្ញុំ ហ្អេ?"
+
+- id: cooking-what-q
+  km: ធ្វើ ម្ហូប អី ហ្នឹង?
+  en: What are you cooking?
+  ctx: 🏠 a visitor, sniffing the air
+  dir: LS
+  band: 3
+  gloss: {ហ្នឹង: right now}
+  find: "whats for dinner, what are you making"
+
+- id: thats-why
+  km: ចឹង ហើយ
+  en: That's why
+  ctx: 💬 when it all makes sense
+  dir: LS
+  band: 3
+  gloss: {ចឹង: so, ហើយ: (that's it)}
+
+# ---- about you & your day
+  note: "One sound away from {ហ្នឹង ហើយ} (exactly!). This one means 'so that's the reason'."
+  find: "no wonder, that makes sense"
+
+- id: tired-today
+  km: ថ្ងៃ នេះ ហត់ ណាស់
+  en: I'm so tired today
+  ctx: 🙂 you, about your day
+  dir: LS
+  band: 2
+  scene: A colleague asks how you're doing at five in the afternoon. You've been on your feet since six.
+
+- id: just-got-up
+  km: ទើបតែ ក្រោក ពី ដេក
+  en: I just got up
+  ctx: 🙂 you, about your day
+  dir: LS
+  band: 2
+  chunks: "ទើបតែ | ក្រោក ពី ដេក"
+  find: "woke up, overslept"
+
+- id: working-today
+  km: ថ្ងៃ នេះ ខ្ញុំ ធ្វើ ការ
+  en: I'm working today
+  ctx: 🙂 you, about your day
+  dir: LS
+  band: 2
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ ធ្វើ ការ"
+
+- id: nothing-today
+  km: ថ្ងៃ នេះ អត់ ធ្វើ អី ទេ
+  en: I'm not doing anything today
+  ctx: 🙂 you, about your day
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: Your friend calls to ask what you're up to, and you're lying in a hammock with no plans at all.
+  chunks: "ថ្ងៃ នេះ | អត់ ធ្វើ អី ទេ"
+  find: "no plans, im free today, not busy"
+
+- id: kep-yesterday
+  km: ម្សិលមិញ ខ្ញុំ ទៅ កែប
+  en: I went to Kep yesterday
+  ctx: 🙂 you, about your day
+  dir: LS
+  band: 3
+  chunks: "ម្សិលមិញ | ខ្ញុំ ទៅ កែប"
+
+- id: out-drinking-last-night
+  km: យប់ មិញ ខ្ញុំ ទៅ ផឹក
+  en: I went out drinking last night
+  ctx: 🙂 a friend, explaining his face
+  dir: LS
+  band: 2
+  scene: Your neighbor sees your bloodshot eyes and asks why you look so rough this morning.
+  also: [didnt-sleep-well, went-to-bed-late]
+  chunks: "យប់ មិញ | ខ្ញុំ ទៅ ផឹក"
+  topic: night
+
+- id: went-to-bed-late
+  km: ខ្ញុំ ដេក យប់ ជ្រៅ
+  en: I went to bed late
+  ctx: 🙂 a friend, about his night
+  dir: LS
+  band: 3
+  gloss: {ដេក: sleep}
+
+- id: didnt-sleep-well
+  km: យប់ មិញ ដេក អត់ សូវ លក់
+  en: I didn't sleep well last night
+  ctx: 🙂 a friend, in the morning
+  dir: LS
+  band: 2
+  answers: false
+  gloss: {លក់: asleep}
+  scene: The guesthouse dog barked until three, and in the morning the owner asks how you are.
+  chunks: "យប់ មិញ | ដេក អត់ សូវ លក់"
+  find: "couldnt sleep, slept badly, insomnia"
+
+- id: pp-tomorrow
+  km: ស្អែក ខ្ញុំ ទៅ ភ្នំពេញ
+  en: I'm going to Phnom Penh tomorrow
+  ctx: 🙂 you, about your plans
+  dir: LS
+  band: 2
+  chunks: "ស្អែក | ខ្ញុំ ទៅ ភ្នំពេញ"
+
+- id: go-home-first
+  km: ទៅ ផ្ទះ សិន ចាំ មក វិញ
+  en: I'll go home first, then come back
+  ctx: 🛵 you, popping out for a bit
+  dir: LS
+  band: 3
+  gloss: {សិន: first, ចាំ: then}
+  chunks: "ទៅ ផ្ទះ សិន | ចាំ មក វិញ"
+
+- id: i-like-coffee
+  km: ខ្ញុំ ចូលចិត្ត កាហ្វេ
+  en: I like coffee
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 3
+  chunks: "ខ្ញុំ ចូលចិត្ត | កាហ្វេ"
+
+- id: dont-like-prahok
+  km: ខ្ញុំ អត់ ចូលចិត្ត ប្រហុក
+  en: I don't like prahok
+  ctx: 🙂 you, being honest
+  dir: LS
+  band: 3
+  note: Gets a laugh; most foreigners don't.
+  chunks: "ខ្ញុំ អត់ ចូលចិត្ត | ប្រហុក"
+
+- id: want-go-siem-reap
+  km: ខ្ញុំ ចង់ ទៅ សៀមរាប
+  en: I want to go to Siem Reap
+  ctx: 🙂 you, about your plans
+  dir: LS
+  band: 3
+  chunks: "ខ្ញុំ ចង់ | ទៅ សៀមរាប"
+
+- id: never-tried-it
+  km: អត់ ដែល ញ៉ាំ ទេ
+  en: I've never had it
+  ctx: 🍽️ you, offered something new
+  dir: LS
+  band: 3
+  gloss: {ទេ: (not)}
+  scene: Your friend holds out a bag of fried crickets, a snack you've only seen in videos.
+  find: "i havent tried it"
+
+- id: used-to-live-pp
+  km: ពី មុន ខ្ញុំ នៅ ភ្នំពេញ
+  en: I used to live in Phnom Penh
+  ctx: 🙂 someone telling their story
+  dir: L
+  band: 3
+  gloss: {មុន: before, នៅ: lived}
+
+- id: going-to-gym
+  km: ខ្ញុំ ទៅ ហាត់ប្រាណ
+  en: I'm going to work out
+  ctx: 🙂 a friend, about his day
+  dir: LS
+  band: 3
+  find: "gym, workout, exercise"
+
+- id: busy-this-week
+  km: អាទិត្យ នេះ រវល់ ណាស់
+  en: I'm really busy this week
+  ctx: 🙂 you, turning down plans
+  find: "not now, no time, maybe later"
+  dir: LS
+  band: 3
+  gloss: {អាទិត្យ: week}
+  chunks: "អាទិត្យ នេះ | រវល់ ណាស់"
+
+- id: have-to-work-tomorrow
+  km: ស្អែក ត្រូវ ធ្វើ ការ
+  en: I have to work tomorrow
+  ctx: 🍻 you, leaving a party early
+  find: "work early tomorrow"
+  dir: LS
+  band: 2
+  note: The excuse everyone accepts, true or not.
+  gloss: {ត្រូវ: have to}
+  scene: It's eleven at a friend's birthday party, the cake has only just come out, and you have an early start in the morning.
+  also: [want-go-home]
+
+- id: if-free-ill-go
+  km: បើ ទំនេរ ខ្ញុំ ទៅ
+  en: If I'm free, I'll come
+  ctx: 🎉 an invite to a party
+  dir: LS
+  band: 2
+  note: The polite maybe. Everybody uses it.
+  gloss: {ទំនេរ: free}
+  scene: A friend invites you to his party next Saturday, and you're not sure what you'll be doing yet.
+  also: [dont-know-yet]
+  chunks: "បើ ទំនេរ | ខ្ញុំ ទៅ"
+  find: "i might come"
+
+- id: cooked-at-home
+  km: ធ្វើ ម្ហូប ញ៉ាំ នៅ ផ្ទះ
+  en: I cooked and ate at home
+  ctx: 🙂 a friend, about his day
+  dir: LS
+  band: 3
+  gloss: {នៅ: at}
+  chunks: "ធ្វើ ម្ហូប | ញ៉ាំ នៅ ផ្ទះ"
+
+- id: happy-today
+  km: ថ្ងៃ នេះ សប្បាយ ចិត្ត ណាស់
+  en: I'm really happy today
+  ctx: 💬 a friend, about his day
+  dir: LS
+  band: 4
+  chunks: "ថ្ងៃ នេះ | សប្បាយ ចិត្ត ណាស់"
+  find: "in a good mood"
+
+- id: waiting-for-friend
+  km: ខ្ញុំ ចាំ មិត្តភក្តិ
+  en: I'm waiting for a friend
+  ctx: 🙂 you, to anyone asking
+  dir: LS
+  band: 3
+  gloss: {ចាំ: wait}
+
+- id: prefer-kampot
+  km: ខ្ញុំ ចូលចិត្ត កំពត ជាង ភ្នំពេញ
+  en: I like Kampot more than Phnom Penh
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 5
+  note: Kampot people will love you for it.
+  chunks: "ខ្ញុំ ចូលចិត្ត កំពត | ជាង ភ្នំពេញ"
+  find: "i prefer"
+
+# ---- more
+
+- id: no-religion
+  km: ខ្ញុំ អត់ កាន់ សាសនា អី ទេ
+  en: I don't follow any religion
+  ctx: 🙂 to a neighbor, at the pagoda
+  dir: S
+  band: 5
+  since: 2026-12
+  after: religion-q
+  answers: religion-q
+  note: "{កាន់} is 'hold': in Khmer you hold a religion."
+  gloss: {កាន់: follow, អី: any, ទេ: (not)}
+  scene: At the pagoda, a neighbor asks whether you're Christian or Buddhist, and the honest answer is neither.
+  chunks: "ខ្ញុំ អត់ កាន់ | សាសនា អី ទេ"
+  find: "atheist, not religious"
+
+- id: parents-both-alive
+  km: នៅ រស់ ទាំង ពីរ
+  en: They're both still alive
+  ctx: 🙂 anyone, about their parents
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: parents-still-around-q
+  answers: parents-still-around-q
+  gloss: {នៅ: still, ទាំង: all}
+
+- id: dont-really-like-it
+  km: ខ្ញុំ អត់ សូវ ចូលចិត្ត ទេ
+  en: I don't really like it
+  ctx: 🙂 you, to a friend
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សូវ: really, ទេ: (not)}
+  note: "{អត់ សូវ} is the soft no. Kinder than a flat {អត់ ចូលចិត្ត}."
+  scene: A friend is holding out a second spoonful of durian ice cream and waiting for your verdict on the first.
+  chunks: ខ្ញុំ អត់ សូវ | ចូលចិត្ត ទេ
+
+- id: not-expensive-like-phnom-penh
+  km: អត់ ថ្លៃ ដូច ភ្នំពេញ ទេ
+  en: It's not as expensive as Phnom Penh
+  ctx: 🏘️ a Kampot neighbor, talking about rent
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ថ្លៃ: expensive, ដូច: like, ទេ: (not)}
+  scene: A friend visiting from the capital asks about rents in Kampot.
+  chunks: អត់ ថ្លៃ | ដូច ភ្នំពេញ ទេ
+
+- id: place-so-beautiful
+  km: កន្លែង នេះ ស្អាត ណាស់
+  en: This place is so beautiful
+  ctx: 🙂 a friend, on a day trip
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ស្អាត: beautiful, ណាស់: so}
+  scene: Your friend takes you up to a viewpoint you've never seen. The whole river is gold below you.
+  chunks: កន្លែង នេះ | ស្អាត ណាស់
+  find: "nice view, nice place"
+
+- id: how-tall-are-you
+  km: បង កម្ពស់ ប៉ុន្មាន?
+  en: How tall are you?
+  ctx: 🙂 a vendor, standing next to you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {បង: you (bong), ប៉ុន្មាន: how much}
+
+- id: where-did-your-gf-go
+  km: សង្សារ បង ទៅ ណា ហើយ?
+  en: Where did your [girlfriend|boyfriend] go?
+  ctx: 👀 a vendor, seeing you alone
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: You'll get this every time you show up alone.
+  reply: គាត់ ទៅ ធ្វើ ការ | [She|He] went to work
+  gloss: {សង្សារ: "[girlfriend|boyfriend]", បង: your (bong), ណា: where, ហើយ: (already)}
+  topic: partner
+
+- id: she-went-to-work
+  km: គាត់ ទៅ ធ្វើ ការ
+  en: "[She|He] went to work"
+  ctx: 🙂 you, about your neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{គាត់} is the polite he or she, for anyone you talk about."
+  gloss: {គាត់: "[she|he]", ធ្វើ: do}
+  scene: A delivery driver is calling at your neighbor's gate on Monday morning. You saw [her|him] leave for the office.
+  find: "shes at work, hes at work"
+  answers: false
+
+- id: heard-you-went-to-kep
+  km: ឮ ថា បង ទៅ កែប មក មែន?
+  en: I heard you went to Kep. Is that true?
+  ctx: 👀 a neighbor, fishing for news
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ឮ ថា} = I heard that. All gossip starts here."
+  gloss: {ថា: that, បង: you (bong), មក: (and back), មែន: "true?"}
+
+- id: kampot-land-expensive
+  km: ដី នៅ កំពត ថ្លៃ ណាស់
+  en: Land in Kampot is so expensive
+  ctx: 🪑 a neighbor, on the porch
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ដី: land, នៅ: in, ថ្លៃ: expensive, ណាស់: so}
+  chunks: ដី នៅ កំពត | ថ្លៃ ណាស់
+
+- id: still-a-bachelor-q
+  km: នៅ កំលោះ ទេ?
+  en: Are you still a bachelor?
+  ctx: 😏 an auntie at the market
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Usually asked by an auntie with a niece in mind.
+  reply: មាន សង្សារ ខ្មែរ | I have a Khmer girlfriend
+  gloss: {នៅ: still, ទេ: "?"}
+  topic: partner
+  woman: skip
+
+- id: and-then-fell-asleep
+  km: ហើយ ខ្ញុំ ក៏ ដេក លក់ បាត់
+  en: And then I fell asleep
+  ctx: 🎬 a friend, about last night
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: and, ក៏: then, លក់: asleep, បាត់: gone}
+  scene: A friend asks how last night's movie ended. You made it about ten minutes.
+  chunks: ហើយ ខ្ញុំ ក៏ | ដេក លក់ បាត់
+
+- id: im-so-poor
+  km: ខ្ញុំ ក្រ ណាស់
+  en: I'm so poor
+  ctx: 😅 a friend, when the bill comes
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Only as a joke, with a big grin. Some people around you really are poor.
+  gloss: {ណាស់: so}
+  scene: Your friends want to eat at the most expensive place in town.
+  also: [no-money, out-of-money]
+
+- id: belly-due-in-two-months
+  km: ពីរ ខែ ទៀត ឆ្លង ទន្លេ ហើយ!
+  en: I'm giving birth in two months!
+  ctx: 😄 to an auntie, about your belly
+  dir: S
+  band: 4
+  since: 2026-12
+  note: Giving birth is "crossing the river" in Khmer.
+  gloss: {ទៀត: more, ហើយ: (by then)}
+  scene: At dinner, an auntie pats your belly and says it gets bigger every week.
+  chunks: ពីរ ខែ ទៀត | ឆ្លង ទន្លេ ហើយ!
+  woman: {topic: kids, ctx: "😄 to an auntie, about the baby", scene: "You're pregnant, and an auntie at the market pats your belly and asks when the big day is."}
+
+- id: kicking-the-wind
+  km: ខ្ញុំ ដើរ ទាត់ ខ្យល់
+  en: I just wander around doing nothing
+  ctx: 😎 a friend, asked about his job
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: Literally walking around kicking the wind. For friends, not for your boss.
+  scene: An old friend asks what you do all day, and you're not in the mood for a serious answer.
+  cue: 😎 asked what your job is
+  find: "unemployed, no job, retired, i dont work"
+
+- id: i-think-too-far
+  km: ខ្ញុំ ថា ឆ្ងាយ ពេក
+  en: I think it's too far
+  ctx: 🛵 a friend, hearing your plan
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ខ្ញុំ ថា} is \"I say\", and it's how people give an opinion."
+  gloss: {ថា: say / think, ពេក: too}
+  scene: Your friends want to ride to Phnom Penh and back today, on two small motos.
+
+- id: used-to-living-here-q
+  km: មក នៅ នេះ ស៊ាំ ហើយ នៅ?
+  en: Are you used to living here yet?
+  ctx: 🙂 a neighbor, curious about you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: The first {នៅ} is "live", the last one is "yet?".
+  reply: ខ្ញុំ ស៊ាំ ហើយ | I'm used to it already
+  gloss: {មក: come, នៅ: [live, "yet?"], នេះ: here, ហើយ: already}
+
+- id: im-used-to-it
+  km: ខ្ញុំ ស៊ាំ ហើយ
+  en: I'm used to it already
+  ctx: 🙂 you, asked about the heat
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: used-to-living-here-q
+  scene: Your neighbor asks if his rooster wakes you up at four every morning. These days you sleep right through it.
+
+- id: what-did-you-do-over-the-weekend-q
+  km: សៅរ៍ អាទិត្យ បាន ធ្វើ អី ខ្លះ?
+  en: What did you do over the weekend?
+  ctx: 👋 a friend, on Monday morning
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សៅរ៍: Saturday, អាទិត្យ: Sunday, បាន: did, ធ្វើ: do, អី: what, ខ្លះ: (what things)}
+  scene: It's Monday morning. Your friend walks in with a sunburned nose and sand in both shoes.
+  also: [work-go-anywhere-over-the-weekend-q]
+  chunks: "សៅរ៍ អាទិត្យ | បាន ធ្វើ អី ខ្លះ?"
+  find: "saturday, sunday, how was your weekend"
+
+- id: dont-think-so
+  km: ខ្ញុំ អត់ គិត ចឹង ទេ
+  en: I don't think so
+  ctx: 🤨 a friend, hearing your theory
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គិត: think, ចឹង: so, ទេ: (not)}
+  scene: A friend swears that Kampot will have a subway within five years.
+  also: [dont-believe]
+  chunks: ខ្ញុំ អត់ គិត | ចឹង ទេ
+  find: "disagree, i dont agree, i doubt it"
+
+- id: im-a-farmers-kid
+  km: ខ្ញុំ កូន អ្នក ស្រែ!
+  en: I'm a farmer's kid!
+  ctx: 😄 a friend, about himself
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: Fine about yourself. About someone else, it can sound like looking down on them.
+  gloss: {កូន: kid, អ្នក: person (of), ស្រែ: rice field}
+  scene: Your friends can't believe you've just led a buffalo off the road. You grew up with cows, mud and early mornings.
+
+- id: what-did-you-do-yesterday
+  km: ម្សិលមិញ ធ្វើ អី ខ្លះ?
+  en: What did you do yesterday?
+  ctx: 🙂 a friend, over coffee
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: ម្សិលមិញ ខ្ញុំ ទៅ កែប | I went to Kep yesterday
+  gloss: {ធ្វើ: do, អី: what, ខ្លះ: (things)}
+  scene: It's Wednesday, and a friend sits down next to you at the café with a freshly sunburned nose.
+  chunks: ម្សិលមិញ | ធ្វើ អី ខ្លះ?
+
+- id: tattoo-hurt-q
+  km: សាក់ ឈឺ ទេ?
+  en: Did getting the tattoo hurt?
+  ctx: 👉 a friend, looking at someone's arm
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ឈឺ: hurt, ទេ: "?"}
+
+- id: times-a-week-q
+  km: មួយ អាទិត្យ ប៉ុន្មាន ដង?
+  en: How many times a week?
+  ctx: 🙂 a friend, about your Khmer lessons
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Answer with a number and {ដង}: {ពីរ ដង} is twice."
+  gloss: {អាទិត្យ: week, ប៉ុន្មាន: how many}
+  reply: មួយ អាទិត្យ ពីរ ដង | Twice a week
+  chunks: មួយ អាទិត្យ | ប៉ុន្មាន ដង?
+  find: "how often"
+
+- id: hows-business-q
+  km: រកស៊ី ម៉េច ដែរ?
+  en: How's business?
+  ctx: ☕ you, to your coffee vendor
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: ធម្មតា | So-so
+  reply_by: them
+  gloss: {រកស៊ី: do business}
+  scene: It's a slow morning, and you sit down at your regular coffee cart to chat with the owner.
+  also: [selling-well-q]
+
+- id: talk-about-something-else
+  km: តោះ និយាយ រឿង ផ្សេង វិញ
+  en: Let's talk about something else
+  ctx: 😅 a friend, after too many questions
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: For friends. If an elder asks about money, {ល្មម ចាយ} (enough to live on) is the polite way out.
+  gloss: {និយាយ: talk about, រឿង: topic, វិញ: instead}
+  scene: Over dinner, a friend asks how much money you make, for the third time tonight.
+  also: [enough-to-live]
+  chunks: តោះ និយាយ | រឿង ផ្សេង វិញ
+  find: "change the subject"
+
+- id: sleepy-q-massage
+  km: ងងុយ ទេ បង?
+  en: Are you sleepy?
+  ctx: 🙂 a colleague, after lunch
+  dir: L
+  band: 3
+  spk: f
+  reply: ងងុយ ដេក ហើយ | I'm sleepy
+  gloss: {ទេ: "?", បង: you (bong)}
+  topic: everyone
+
+- id: whatcha-doing
+  topic: everyone
+  km: ធ្វើ អី ហ្នឹង?
+  en: What are you doing?
+  ctx: 🙂 a friend or neighbor
+  dir: LS
+  band: 2
+  note: "Add {ការ} (work) and it's about their job: {ធ្វើ ការ អី?} Without it, it's what they're doing right now, or just a greeting."
+  reply: អត់ ធ្វើ អី ទេ | I'm not doing anything
+  gloss: {អី: what, ហ្នឹង: right now}
+  scene: Your friend has been quiet on Telegram all evening, and you're bored and want to chat.
+  find: "what are you up to, wyd"
+
+- id: just-sitting-around
+  topic: everyone
+  km: អត់ ធ្វើ អី ទេ, អង្គុយ លេង
+  en: Nothing, just sitting around
+  ctx: 🪑 anyone
+  answers: whatcha-doing
+  dir: LS
+  band: 2
+  after: whatcha-doing
+  gloss: {អី: anything, លេង: idly, ទេ: (not)}
+  chunks: "អត់ ធ្វើ អី ទេ, | អង្គុយ លេង"
+  find: "chill, relaxing"
+
+- id: asleep-yet
+  topic: everyone
+  km: ដេក នៅ?
+  en: Are you in bed yet?
+  ctx: 🌙 a friend, texting late
+  dir: LS
+  band: 2
+  reply: ជិត ដេក ហើយ | Almost
+  gloss: {នៅ: "yet?"}
+  note: "{ដេក នៅ?} is the late-night text, {ក្រោក នៅ?} (awake yet?) is the morning one."
+  scene: You need to call a friend about tomorrow's trip, but it's past eleven and you don't want to wake anyone. You text first.
+  find: "are you asleep, you up"
+
+- id: up-yet
+  topic: everyone
+  km: ក្រោក នៅ?
+  en: Are you awake yet?
+  ctx: 📱 a friend, morning text
+  dir: LS
+  band: 2
+  note: The Khmer good-morning text.
+  gloss: {នៅ: "yet?"}
+  scene: It's six in the morning, and you and a friend are sharing a ride to the airport at seven. You haven't heard from him.
+  find: "are you up, did you wake up"
+
+- id: off-work-yet-q
+  topic: everyone
+  km: ចេញ ពី ធ្វើ ការ នៅ?
+  en: Have you finished work yet?
+  ctx: 🕔 a friend, texting
+  dir: LS
+  band: 2
+  gloss: {ចេញ: get out, នៅ: "yet?"}
+  chunks: "ចេញ ពី | ធ្វើ ការ នៅ?"
+  find: "off work, done with work, when do you get off"
+
+- id: work-tiring-q
+  topic: everyone
+  km: ថ្ងៃ នេះ ធ្វើ ការ ហត់ ទេ?
+  en: Was work tiring today?
+  ctx: 🌆 a friend, in the evening
+  dir: LS
+  band: 2
+  reply: ហត់ ដែរ | Quite tiring
+  gloss: {ហត់: tiring, ទេ: "?"}
+  scene: Your neighbor gets home from a ten-hour shift and drops into the hammock.
+  also: [tired-q]
+  chunks: "ថ្ងៃ នេះ | ធ្វើ ការ | ហត់ ទេ?"
+  find: "long day, hard day"
+
+- id: just-a-friend
+  km: មិត្ត ធម្មតា ទេ
+  en: Just a friend
+  ctx: 😅 to a nosy neighbor
+  answers: false
+  dir: S
+  band: 3
+  topic: everyone
+  gloss: {ធម្មតា: ordinary, ទេ: just}
+  scene: The guard sees you wave goodbye to someone at the gate, grins and raises his eyebrows.
+
+- id: good-day-q
+  km: ថ្ងៃ នេះ សប្បាយ ទេ?
+  en: Did you have a good day?
+  ctx: 🌆 a neighbor, in the evening
+  dir: LS
+  band: 4
+  topic: everyone
+  reply: ធម្មតា | So-so
+  gloss: {នេះ: this, ទេ: "?"}
+  scene: Your roommate just got home from the first shift at a new job.
+  chunks: "ថ្ងៃ នេះ | សប្បាយ ទេ?"
+  find: "how was your day, how was today"
+
+- id: well-see
+  km: ចាំ មើល សិន
+  en: We'll see
+  ctx: 😅 you, dodging a question
+  answers: false
+  dir: LS
+  band: 2
+  topic: everyone
+  gloss: {ចាំ: wait, មើល: and see}
+  scene: The neighbor asks if you'll stay in Cambodia for good, and you have no idea yet.
+  also: [maybe, not-sure, dont-know-yet]
+  find: "it depends, lets see"
+
+- id: just-friends
+  km: យើង ជា មិត្ត ធម្មតា ទេ
+  en: We're just friends
+  ctx: 😅 a colleague, correcting a vendor
+  dir: LS
+  band: 5
+  topic: everyone
+  gloss: {ជា: are, ធម្មតា: ordinary, ទេ: just}
+  scene: You and a colleague are sharing a bowl of noodles. The vendor grins and asks how long you two have been married.
+  chunks: យើង ជា | មិត្ត ធម្មតា ទេ
+  find: not a couple, not dating, not together
+
+- id: dont-want-kids-yet
+  km: អត់ ទាន់ ចង់ បាន កូន ទេ
+  en: I don't want kids yet
+  ctx: 💬 a colleague, about married life
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ទាន់: yet, បាន: have, កូន: kids, ទេ: (not)}
+  note: "{អត់ ទាន់} is \"not yet\". It's the easy answer to a question that's only small talk here."
+  scene: An auntie at a wedding table asks how old you are, whether you're married, and when the first baby is coming.
+  chunks: "អត់ ទាន់ | ចង់ បាន កូន ទេ"
+
+- id: whats-your-name-bong
+  km: បង ឈ្មោះ អី?
+  en: What's your name?
+  ctx: 🙂 a younger neighbor, curious
+  dir: L
+  band: 2
+  spk: f
+  gloss: {បង: your (bong), អី: what}
+  reply: "ខ្ញុំ ឈ្មោះ [ចន|សារ៉ា] | My name is [John|Sarah]"
+  topic: everyone
+  note: Younger people often say {បង} for 'you', whoever you are.
+
+- id: been-here-before-q
+  km: ធ្លាប់ មក នេះ ទេ?
+  en: Have you been here before?
+  ctx: 🛎️ the guesthouse owner, at check-in
+  dir: LS
+  band: 3
+  spk: f
+  reply: លើក ដំបូង | It's my first time
+  gloss: {នេះ: here, ទេ: "?"}
+  find: "come here often"
+  topic: everyone
+
+- id: here-alone-q
+  km: ម៉េច មក ម្នាក់ឯង?
+  en: How come you're here alone?
+  ctx: 🍜 a noodle seller, curious
+  dir: LS
+  band: 4
+  spk: f
+  gloss: {ម៉េច: how come}
+  find: "by yourself"
+  topic: everyone
+
+- id: the-boss
+  km: ថៅកែ
+  en: The boss (owner)
+  ctx: 🏪 staff, pointing someone out
+  dir: L
+  band: 5
+  spk: f
+  note: "Whoever owns the place: a shop, a café, a bar."
+  find: "shop owner, manager"
+  topic: everyone
+
+- id: feel-like-seen-you-before
+  km: ដូច ជា ធ្លាប់ ឃើញ បង
+  en: I feel like I've seen you before
+  ctx: 🤔 the pharmacist, looking at you closely
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: ខ្ញុំ ធ្លាប់ មក ហើយ | I've been here before
+  gloss: {ដូច: seems, ជា: (like), ធ្លាប់: have (before), ឃើញ: seen, បង: you (bong)}
+  find: "have we met, you look familiar"
+  topic: everyone
+
+- id: extend-visa
+  km: ទៅ បន្ត វីសា
+  en: I'm going to extend my visa
+  ctx: 📅 you, every few months
+  dir: LS
+  band: 3
+  note: Most people just pay an agent to do it. Get your landlord to register you first, or it can be refused.
+  chunks: "ទៅ បន្ត | វីសា"
+  find: "immigration, visa extension, extension"
+
+- id: visa-about-to-run-out
+  km: វីសា ខ្ញុំ ជិត អស់ ហើយ
+  en: My visa is about to run out
+  ctx: 📅 to an agent or a friend
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ជិត: nearly, អស់: used up}
+  scene: Your friend asks why you're frowning at the stamp in your passport. You can count the days left on one hand.
+  also: [extend-visa]
+  chunks: "វីសា ខ្ញុំ | ជិត អស់ ហើយ"
+  find: "overstay, expired, extension"
+
+- id: married-family-yet-q
+  km: មាន គ្រួសារ ហើយ នៅ?
+  en: Are you married yet? (do you have a family?)
+  ctx: 🙂 a neighbor, minutes after hello
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  after: married-yet
+  gloss: {ហើយ: already, នៅ: "or not yet?"}
+  reply: នៅ ទេ | Not yet
+  note: "{គ្រួសារ} is family, but in this question it means a husband or a wife, not your parents."
+  find: "single, spouse"
+  woman: same
+
+- id: what-brought-you-to-cambodia-q
+  km: បង មក ស្រុក ខ្មែរ ធ្វើ អី?
+  en: What did you come to Cambodia for?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: you (bong), ស្រុក: country, ខ្មែរ: Khmer, ធ្វើ: do, អី: what}
+  reply: មក ដើរ លេង | I'm just here on vacation
+  note: "Curiosity, not a complaint. If it's for work, say {មក ធ្វើ ការ}."
+  find: "why are you here, what are you doing here, reason"
+
+- id: i-just-got-here
+  km: ខ្ញុំ ទើបតែ មក ដល់
+  en: I just got here
+  ctx: 🙂 you, to a curious neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទើបតែ: just}
+  note: It works for your first week in the country and for your first minute in the room.
+  scene: A neighbor asks how long you've been in Cambodia. Your suitcase still has the airport tag on it.
+  chunks: "ខ្ញុំ ទើបតែ | មក ដល់"
+  find: "just arrived, new here, newcomer"
+
+- id: wheres-your-family-q
+  km: គ្រួសារ បង នៅ ឯណា?
+  en: Where's your family?
+  ctx: 🙂 vendor, seeing you by yourself
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {បង: your (bong), នៅ: be at}
+  reply: នៅ ស្រុក | Back home
+  note: "{គ្រួសារ} can mean the whole family, or just your husband or wife."
+  find: "relatives, parents, spouse"
+  woman: same
+
+- id: have-a-spouse-yet-q
+  km: "មាន [ប្រពន្ធ|ប្តី] ហើយ នៅ?"
+  en: "Do you have a [wife|husband] yet?"
+  ctx: 🙂 an old lady, minutes after hello
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: "or not yet?"}
+  reply: នៅ ទេ | Not yet
+  find: "married, spouse, single"
+
+- id: how-many-months-here-q
+  km: មក នៅ នេះ ប៉ុន្មាន ខែ ហើយ?
+  en: How many months have you been here?
+  ctx: 🙂 a neighbor, curious about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {មក: come, នៅ: stay, នេះ: here, ប៉ុន្មាន: how many, ហើយ: (by now)}
+  reply: បាន មួយ ខែ ហើយ | It's been one month now
+  find: "how long, since when"
+
+- id: one-month-now
+  km: បាន មួយ ខែ ហើយ
+  en: It's been one month now
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: how-many-months-here-q
+  answers: how-many-months-here-q
+  gloss: {បាន: (it's been), ហើយ: now}
+  note: "Swap the number as time goes by: {ពីរ ខែ}, {បី ខែ}."
+  scene: A tuk-tuk driver wants to know how long you've lived in Cambodia. You landed four weeks ago.
+  find: "four weeks, a month ago, how long"
+
+- id: what-nationality-q
+  km: បង ជនជាតិ អី?
+  en: What nationality are you?
+  ctx: 🛺 driver, getting to know you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: you, អី: what}
+  reply: ខ្ញុំ មក ពី អាមេរិក | I'm from America
+  note: "{មក ពី ប្រទេស ណា?} in other words. The same answer works."
+  find: "which country, citizenship, where are you from"
+
+- id: who-did-you-come-with-q
+  km: មក ជាមួយ អ្នក ណា?
+  en: Who did you come with?
+  ctx: 🎉 another guest, at a party
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: who, ណា: (which)}
+  reply: ខ្ញុំ មក ជាមួយ មិត្តភក្តិ | I came with friends
+  scene: The guest next to you at a housewarming has never met the host. Somebody must have brought them along.
+  chunks: "មក ជាមួយ | អ្នក ណា?"
+  find: "are you here alone, who are you here with"
+
+- id: and-you-auntie-q
+  km: ចុះ មីង វិញ?
+  en: And you, auntie?
+  ctx: 💬 to a woman people call auntie
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Swap the middle word for whoever you're talking to: {ចុះ បង វិញ?}, {ចុះ ពូ វិញ?}. It keeps any conversation alive."
+  gloss: {ចុះ: "and…?", មីង: you (auntie), វិញ: in return}
+  scene: The noodle seller, about your mom's age, asks if you've eaten. You say you have.
+  find: "how about you, what about you, and yourself"
+  woman: same
+
+- id: not-in-my-country
+  km: នៅ ស្រុក ខ្ញុំ អត់ មាន ទេ
+  en: We don't have this in my country
+  ctx: 🙂 to a neighbor, about something new
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ស្រុក} is your country, your province or your village. Everybody has one."
+  gloss: {នៅ: in, ស្រុក: country, ទេ: (not)}
+  scene: Your neighbor hands you a spiky fruit you've never seen before and asks if you eat it back home.
+  chunks: "នៅ ស្រុក ខ្ញុំ | អត់ មាន ទេ"
+  find: "back home, where i come from, never seen this"
+
+- id: how-come-you-came-to-live-in-cambodia-q
+  km: ម៉េច ក៏ មក នៅ ស្រុក ខ្មែរ?
+  en: How come you moved to Cambodia?
+  ctx: 🙂 a neighbor, curious
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: "ព្រោះ ខ្ញុំ ចូលចិត្ត នៅ នេះ | Because I like it here"
+  gloss: {ម៉េច: "how come", ក៏: "(then)", មក: "come", នៅ: "live", ស្រុក: "country", ខ្មែរ: "Khmer"}
+  find: "why did you come here, why live here, why cambodia"
+
+- id: because-i-like-it-here
+  km: ព្រោះ ខ្ញុំ ចូលចិត្ត នៅ នេះ
+  en: Because I like it here
+  ctx: 💛 to someone who's curious
+  dir: S
+  band: 2
+  since: 2026-12
+  after: how-come-you-came-to-live-in-cambodia-q
+  gloss: {នៅ: "being at", នេះ: "here"}
+  scene: "The tuk-tuk driver can't believe you left your own country for this little town."
+  chunks: "ព្រោះ | ខ្ញុំ ចូលចិត្ត នៅ នេះ"
+  find: "why i live here, reason"
+
+- id: different-in-my-country
+  km: នៅ ស្រុក ខ្ញុំ អត់ ចឹង ទេ
+  en: It's not like that in my country
+  ctx: 🙂 to a colleague, comparing customs
+  dir: S
+  band: 3
+  since: 2026-12
+  after: not-in-my-country
+  note: Say it with a smile. Said flatly, it can sound like you're criticizing.
+  gloss: {នៅ: in, ស្រុក: country, ចឹង: like that, ទេ: (not)}
+  scene: A colleague asks if weddings where you're from have five hundred guests too. The last one you went to had thirty.
+  chunks: "នៅ ស្រុក ខ្ញុំ | អត់ ចឹង ទេ"
+  find: "different, custom, culture, back home, where i come from"
+
+- id: lets-go-home
+  km: តោះ ទៅ ផ្ទះ
+  en: Let's go home
+  ctx: 👥 a friend you came with
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "To a child, add {កូន} at the end."
+  scene: The restaurant is stacking its chairs, and you and your friends are the last ones there.
+  also: [lets-go, want-go-home]
+  find: "lets leave, lets head back, time to go"
+
+- id: i-have-two-kids
+  km: ខ្ញុំ មាន កូន ពីរ នាក់
+  en: I have two kids
+  ctx: 🛺 you, to a driver
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Swap in your own number.
+  scene: Your taxi driver shows you a photo of his three boys, then looks at you in the mirror.
+  chunks: "ខ្ញុំ មាន កូន | ពីរ នាក់"
+  find: "two children, son, daughter"
+
+- id: what-should-i-do-q
+  km: ខ្ញុំ គួរ ធ្វើ ម៉េច ទៅ?
+  en: What should I do?
+  ctx: 😟 a friend, asking for advice
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{គួរ} is \"should\", for advice. {ត្រូវ} is stronger: \"have to\"."
+  gloss: {ធ្វើ: "do", ម៉េច: "how / what", ទៅ: "(then)"}
+  scene: Two bosses want to hire you, and both need an answer by tonight. You turn to a friend.
+  also: [if-you-were-me-what-would-you-do-q]
+  chunks: "ខ្ញុំ គួរ | ធ្វើ ម៉េច ទៅ?"
+  find: "advice, help me decide, what now"
+
+- id: this-is-my-friend
+  km: នេះ មិត្តភក្តិ ខ្ញុំ
+  en: This is my friend
+  ctx: 👥 a colleague, bringing someone over
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ខ្ញុំ: my}
+  scene: You and an old classmate run into your landlady at the market, and she looks curiously at the person next to you.
+  find: "introduce, introduction, meet my friend"
+  woman: same
+
+- id: i-have-one-older-brother
+  km: ខ្ញុំ មាន បង ប្រុស ម្នាក់
+  en: I have one older brother
+  ctx: 🙂 someone new, about their family
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: how-many-siblings-q
+  answers: how-many-siblings-q
+  gloss: {បង: older sibling, ប្រុស: male, ម្នាក់: one (person)}
+  note: "An older sister is {បង ស្រី}. A younger brother is {ប្អូន ប្រុស}."
+  chunks: "ខ្ញុំ មាន | បង ប្រុស ម្នាក់"
+  find: "siblings, sister"
+
+- id: my-first-time-here
+  km: ខ្ញុំ មក លើក ដំបូង
+  en: It's my first time here
+  ctx: 🙂 you, to a guesthouse owner
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មក: come, លើក: time}
+  scene: You're checking in at a small guesthouse, and the owner asks if you've stayed in this town before.
+  chunks: "ខ្ញុំ មក | លើក ដំបូង"
+  find: "never been here, new here"
+
+- id: best-khmer-food-q
+  km: ចូលចិត្ត ម្ហូប ខ្មែរ អី ជាង គេ?
+  en: What Khmer food do you like best?
+  ctx: 🙂 a colleague, minutes after hello
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {អី: what, ជាង: more than, គេ: (the rest)}
+  reply: ខ្ញុំ ចូលចិត្ត ទាំងអស់ | I like all of it
+  note: "Have one dish ready. {អាម៉ុក} is the safe answer, {ប្រហុក} gets the applause."
+  find: "favorite food, favourite"
+
+- id: have-this-in-your-country-q
+  km: ស្រុក បង មាន អា នេះ ទេ?
+  en: Do you have this in your country?
+  ctx: 👀 vendor, holding something up
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ស្រុក: country, បង: your (bong), អា: (thing), នេះ: this, ទេ: "?"}
+  reply: អត់ មាន ទេ | We don't have any
+
+- id: live-alone-q
+  km: នៅ ម្នាក់ឯង ហ្អេ?
+  en: Do you live alone?
+  ctx: 🙂 a neighbor, finding out about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: live, ហ្អេ: "?"}
+  reply: ខ្ញុំ នៅ ម្នាក់ឯង | I live alone
+  note: "If you'd rather not say, {នៅ ជាមួយ មិត្តភក្តិ} (with a friend) is a fine answer."
+  find: "by yourself, on your own, who do you live with"
+
+- id: i-live-alone
+  km: ខ្ញុំ នៅ ម្នាក់ឯង
+  en: I live alone
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: live-alone-q
+  gloss: {នៅ: live}
+  note: To many people here this sounds more sad than free.
+  find: "by myself, on my own"
+
+- id: im-from-england
+  km: ខ្ញុំ មក ពី អង់គ្លេស
+  en: I'm from England
+  ctx: 🙂 to someone you've just met
+  dir: S
+  band: 3
+  since: 2026-12
+  after: from-where
+  answers: from-where
+  gloss: {អង់គ្លេស: England}
+  note: "{អង់គ្លេស} is also the English language: {ចេះ អង់គ្លេស ទេ?} asks if you speak it."
+  chunks: "ខ្ញុំ មក ពី | អង់គ្លេស"
+  find: "uk, britain, british, canadian, german"
+
+- id: how-many-days-in-cambodia-q
+  km: នៅ ស្រុក ខ្មែរ ប៉ុន្មាន ថ្ងៃ?
+  en: How many days are you staying in Cambodia?
+  ctx: 🛂 an officer, looking at your passport
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: stay (in), ស្រុក: country, ប៉ុន្មាន: how many}
+  reply: ខ្ញុំ នៅ បី អាទិត្យ | I'm staying three weeks
+  note: "The length alone is enough too: {សាមសិប ថ្ងៃ} is thirty days."
+  find: "immigration, border, how long, visa"
+
+- id: im-staying-three-weeks
+  km: ខ្ញុំ នៅ បី អាទិត្យ
+  en: I'm staying three weeks
+  ctx: 🛂 you, to the officer
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: how-many-days-in-cambodia-q
+  gloss: {នៅ: stay, អាទិត្យ: weeks}
+  note: "Add {ហើយ} at the end and it means you've already been here three weeks."
+  scene: The officer with your passport asks about your plans. It's the 1st, and your flight home is on the 22nd.
+  chunks: "ខ្ញុំ នៅ | បី អាទិត្យ"
+  find: "how long, length of stay, two weeks, immigration, border"
+
+- id: were-the-same-age
+  km: អាយុ ដូច គ្នា!
+  en: We're the same age!
+  ctx: 🙂 someone you've just met
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: how-old
+  gloss: {ដូច: same}
+  note: "Good news: nobody has to be {បង} or {ប្អូន}."
+  scene: The man at the next table tells you what year he was born. It's your year too.
+  find: "as old as me, born in the same year"
+  woman: same
+
+- id: snow-in-your-country-q
+  km: ស្រុក បង មាន ធ្លាក់ ព្រិល ទេ?
+  en: Does it snow in your country?
+  ctx: 🙂 anyone curious about you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ស្រុក: country, បង: your (bong), មាន: (does it), ទេ: "?"}
+  note: Snow is something most people here have only seen on a screen, so a photo on your phone goes a long way.
+  find: "winter, weather back home"
+
+- id: i-came-with-friends
+  km: ខ្ញុំ មក ជាមួយ មិត្តភក្តិ
+  en: I came with friends
+  ctx: 🙂 you, to a stranger
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: came-alone-q
+  answers: came-alone-q
+  gloss: {មិត្តភក្តិ: friends}
+  note: Also a good answer when it isn't true.
+  scene: It's late, you're waiting outside a restaurant, and a stranger keeps asking if you're on your own.
+  also: [waiting-for-friend]
+  chunks: "ខ្ញុំ មក | ជាមួយ មិត្តភក្តិ"
+  find: "not alone, safe, safety"
+
+- id: i-dont-have-kids
+  km: ខ្ញុំ អត់ មាន កូន ទេ
+  en: I don't have kids
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: have-kids-q
+  answers: have-kids-q
+  gloss: {ទេ: (not)}
+  note: "Expect a worried look. If you're still young, {អត់ ទាន់ មាន} (not yet) goes over better."
+  chunks: "ខ្ញុំ | អត់ មាន កូន ទេ"
+  find: "no children, childless"
+
+- id: how-come-no-kids-yet-q
+  km: ម៉េច ក៏ អត់ ទាន់ មាន កូន?
+  en: How come you don't have kids yet?
+  ctx: 🙂 an auntie, minutes after meeting you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ម៉េច: how come, ក៏: (so)}
+  reply: ចាំ មើល សិន | We'll see
+  note: "The step after \"Are you married yet?\". She asks everybody."
+  find: "why no children"
+  woman: same
+
+- id: which-company-do-you-work-for-q
+  km: ធ្វើ ការ ឲ្យ ក្រុមហ៊ុន ណា?
+  en: What company do you work for?
+  ctx: 🍜 someone at the next table
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: what-work
+  reply: "ខ្ញុំ ធ្វើ ការ អនឡាញ | I work online"
+  reply_by: you
+  gloss: {ធ្វើ: "do", ឲ្យ: "for", ណា: "which"}
+  scene: "Your new neighbor leaves every morning in the same gray polo shirt with a logo on it, and you can't read the logo."
+  chunks: "ធ្វើ ការ | ឲ្យ ក្រុមហ៊ុន ណា?"
+  find: "employer, business, firm, corporation"
+
+- id: already-have-a-spouse
+  km: "ខ្ញុំ មាន [ប្រពន្ធ|ប្តី] ហើយ"
+  en: "I already have a [wife|husband]"
+  ctx: 🛺 you, to a matchmaking driver
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: married-yet
+  note: Ends the matchmaking. Nobody checks.
+  scene: The fruit vendor says her cousin is about your age, a good cook and free on Sunday.
+  find: "im married, taken, not single"
+
+- id: already-have-a-partner
+  km: ខ្ញុំ មាន សង្សារ ហើយ
+  en: "I already have a [girlfriend|boyfriend]"
+  ctx: 🙂 you, to someone who's asking you out
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: have-gf
+  gloss: {ខ្ញុំ: I, សង្សារ: "[girlfriend|boyfriend]", ហើយ: already}
+  note: "{សង្សារ} is a girlfriend or a boyfriend. The Khmer doesn't say which."
+  scene: The person who fixed your phone doesn't want any money for it, only to know if you're free on Saturday night.
+  also: [already-have-a-spouse]
+  chunks: "ខ្ញុំ មាន | សង្សារ ហើយ"
+  find: "i have a [girlfriend|boyfriend], im taken, im seeing someone, not single, not interested, [gf|bf], partner"
+
+- id: lets-be-like-brother-and-sister
+  km: រាប់អាន គ្នា ជា បងប្អូន បាន ហើយ
+  en: Let's just be friends, like brother and sister
+  ctx: 🙂 to someone who likes you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {រាប់អាន: be friends, ជា: as, បងប្អូន: brother and sister, បាន: is fine, ហើយ: "(that's enough)"}
+  note: The kind way to say you're not interested. Nobody loses face, and you can still say hello tomorrow.
+  scene: Someone from your street has brought you flowers for the second time this week. You like them, but not in that way.
+  chunks: "រាប់អាន គ្នា | ជា បងប្អូន បាន ហើយ"
+  find: "im not interested, not interested in you, just friends, turn someone down, reject, say no to a date"
+
+- id: wheres-your-spouse-q
+  km: "[ប្រពន្ធ|ប្តី] បង នៅ ឯណា?"
+  en: "Where's your [wife|husband]?"
+  ctx: 🛒 vendor, seeing you on your own
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {បង: your (bong), នៅ: is at}
+  reply: ខ្ញុំ នៅ លីវ | I'm still single
+  note: They often don't ask if you have one first.
+  find: "spouse, partner"
+
+- id: im-still-in-school
+  km: ខ្ញុំ នៅ រៀន
+  en: I'm still in school
+  ctx: 🙂 a friend's cousin, about themselves
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: what-work
+  answers: what-work
+  gloss: {នៅ: still, រៀន: study}
+  note: "Fine for university too. A university student is a {និស្សិត}."
+  find: "college, im a student, studying"
+
+- id: im-looking-for-work
+  km: ខ្ញុំ កំពុង រក ការងារ ធ្វើ
+  en: I'm looking for work
+  ctx: 🙂 someone new, about themselves
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: m
+  after: what-work
+  answers: what-work
+  gloss: {កំពុង: (right now), ធ្វើ: to do}
+  note: "Say it often: jobs here travel by word of mouth."
+  chunks: "ខ្ញុំ កំពុង រក | ការងារ ធ្វើ"
+  find: "unemployed, job hunting, find a job, between jobs"
+
+- id: ive-stopped-working
+  km: ខ្ញុំ ឈប់ ធ្វើ ការ ហើយ
+  en: I've stopped working
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: what-work
+  answers: what-work
+  gloss: {ឈប់: stopped}
+  note: "Works for retired and for quit. The proper word for retiring is {ចូល និវត្តន៍}."
+  chunks: "ខ្ញុំ ឈប់ | ធ្វើ ការ ហើយ"
+  find: "im retired, i quit my job, pension"
+
+- id: which-provinces-been-q
+  km: ធ្លាប់ ទៅ ខេត្ត ណា ខ្លះ?
+  en: Which provinces have you been to?
+  ctx: 🛺 a driver, stuck in traffic
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ធ្លាប់: have ever, ណា: which}
+  reply: កំពត, សៀមរាប | Kampot, Siem Reap
+  note: Name theirs, or say you'd love to go there.
+  scene: A colleague tells you he has worked all over Cambodia, and you want to hear about it.
+  chunks: "ធ្លាប់ ទៅ | ខេត្ត ណា ខ្លះ?"
+  find: "where have you traveled, places youve visited"
+
+- id: traveling-around-the-provinces
+  topic: travel
+  km: ខ្ញុំ ដើរ លេង តាម ខេត្ត
+  en: I'm traveling around the provinces
+  ctx: 🙂 you, to a village shopkeeper
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដើរ: go around, លេង: for fun, តាម: through, ខេត្ត: provinces}
+  scene: You've parked a dusty rented moto at a village shop, and the owner asks what brings you so far out.
+  chunks: "ខ្ញុំ ដើរ លេង | តាម ខេត្ត"
+  find: "tourist, touring, road trip, countryside"
+
+- id: i-like-all-of-it
+  km: ខ្ញុំ ចូលចិត្ត ទាំងអស់
+  en: I like all of it
+  ctx: 🍚 you, to your host
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: best-khmer-food-q
+  scene: Your host has made five dishes, and everyone wants to know which one wins.
+  chunks: "ខ្ញុំ ចូលចិត្ត | ទាំងអស់"
+  find: "i like everything, no favorite"
+
+- id: im-not-telling
+  km: អត់ ប្រាប់ ទេ!
+  en: I'm not telling!
+  ctx: 😏 a friend, grinning
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: (not)}
+  note: Said with a grin, it gets a laugh and closes the subject.
+  scene: Your colleagues are guessing how much you weigh, and they turn to you for the right number.
+  also: [guess, its-a-secret]
+  find: "none of your business, i wont say, private"
+
+- id: why-do-you-ask-q
+  km: សួរ ធ្វើ អី?
+  en: Why do you ask?
+  ctx: 🤨 a colleague, amused
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ធ្វើ: (what for), អី: what}
+  note: "Smile when you say it, and don't say it to older people: with a flat face it's \"what's it to you?\"."
+  scene: The driver has asked your age and your salary, and now he wants to know what's in your bag. You're amused.
+  also: [im-not-telling, its-a-secret]
+  find: "none of your business, nosy, too personal"
+  woman: same
+
+- id: im-from-australia
+  km: ខ្ញុំ មក ពី អូស្ត្រាលី
+  en: I'm from Australia
+  ctx: 🙂 to someone you've just met
+  dir: S
+  band: 3
+  since: 2026-12
+  after: from-where
+  answers: from-where
+  chunks: "ខ្ញុំ មក ពី | អូស្ត្រាលី"
+  find: "australian, aussie"
+
+- id: have-khmer-name-q
+  km: មាន ឈ្មោះ ខ្មែរ ទេ?
+  en: Do you have a Khmer name?
+  ctx: 😅 a neighbor, struggling with yours
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទេ: "?"}
+  note: Say no and you may well have one by the end of the meal.
+  find: "nickname"
+
+- id: flight-hours-to-your-country-q
+  km: ទៅ ស្រុក បង ជិះ យន្តហោះ ប៉ុន្មាន ម៉ោង?
+  en: How many hours is the flight to your country?
+  ctx: 🛺 a driver, making conversation
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ស្រុក: country, បង: your (bong), ជិះ: take, ប៉ុន្មាន: how many, ម៉ោង: hours}
+  reply: ប្រហែល ម្ភៃ ម៉ោង | About twenty hours
+  find: "how far is your country, how long, fly"
+
+- id: about-twenty-hours
+  km: ប្រហែល ម្ភៃ ម៉ោង
+  en: About twenty hours
+  ctx: 🛺 you, to a curious driver
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: flight-hours-to-your-country-q
+  gloss: {ប្រហែល: about, ម៉ោង: hours}
+  note: Swap in your own number.
+
+- id: i-came-with-my-family
+  km: ខ្ញុំ មក ជាមួយ គ្រួសារ
+  en: I came with my family
+  ctx: 🙂 another guest, at breakfast
+  dir: LS
+  band: 3
+  since: 2026-12
+  answers: who-did-you-come-with-q
+  scene: The guesthouse owner has laid one long table for eight, and asks who all those plates are for.
+  chunks: "ខ្ញុំ មក | ជាមួយ គ្រួសារ"
+  find: "not alone, parents, children, kids"
+
+- id: plane-ticket-how-much-q
+  km: សំបុត្រ យន្តហោះ ថ្លៃ ប៉ុន្មាន?
+  en: How much is the plane ticket?
+  ctx: 🙂 a neighbor, curious about your trip
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ថ្លៃ: price, ប៉ុន្មាន: how much}
+  note: "You can answer with a number, or just sigh {ថ្លៃ ណាស់}."
+  find: "flight cost, airfare"
+
+- id: time-in-your-country-now-q
+  km: ឥឡូវ នៅ ស្រុក បង ម៉ោង ប៉ុន្មាន ហើយ?
+  en: What time is it in your country now?
+  ctx: 🙂 a colleague, curious
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: in, ស្រុក: country, បង: your (bong), ម៉ោង: "o'clock", ប៉ុន្មាន: how many, ហើយ: (by now)}
+  reply: ស្រុក ខ្ញុំ យប់ ហើយ | It's already night in my country
+  find: "time difference, time zone"
+
+- id: already-night-in-my-country
+  km: ស្រុក ខ្ញុំ យប់ ហើយ
+  en: It's already night in my country
+  ctx: 🙂 to a colleague, in the morning
+  dir: S
+  band: 3
+  since: 2026-12
+  after: time-in-your-country-now-q
+  gloss: {ស្រុក: country, ខ្ញុំ: my}
+  scene: At ten in the morning, a colleague asks why you don't just call your family now.
+  find: "time difference, time zone, late back home"
+
+- id: my-country-everything-expensive
+  km: នៅ ស្រុក ខ្ញុំ អី ក៏ ថ្លៃ ដែរ
+  en: Everything is expensive in my country
+  ctx: 🛺 to a driver, about back home
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: in, ស្រុក: country, ខ្ញុំ: my, អី: anything, ក៏: (at all), ថ្លៃ: expensive, ដែរ: (softener)}
+  note: "{អី ក៏} is \"whatever it is, it's…\"."
+  scene: A driver hears what people earn where you're from, whistles, and decides you must be rich.
+  chunks: "នៅ ស្រុក ខ្ញុំ | អី ក៏ ថ្លៃ ដែរ"
+  find: "cost of living, im not rich"
+
+- id: single-is-more-fun
+  km: នៅ លីវ សប្បាយ ជាង!
+  en: Being single is more fun!
+  ctx: 👥 a friend, after another wedding
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: im-single
+  gloss: {នៅ: being, សប្បាយ: fun, ជាង: more}
+  scene: At a neighbor's wedding, three aunties in a row have asked when it's your turn. You're happy as you are.
+  chunks: "នៅ លីវ | សប្បាយ ជាង!"
+  find: "dont want to get married, happily single"
+
+- id: im-divorced
+  km: ខ្ញុំ លែងលះ ហើយ
+  en: I'm divorced
+  ctx: 🙂 a colleague, about their past
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {លែងលះ: divorced}
+  note: "You'll also hear {មេម៉ាយ} for a divorced or widowed woman, often in jokes, and {ពោះម៉ាយ} for a man."
+  find: "separated, ex-wife, ex-husband, split up"
+  woman: same
+
+- id: where-are-your-kids-q
+  km: កូន បង នៅ ឯណា?
+  en: Where are your kids?
+  ctx: 🛒 market lady, seeing you alone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {បង: your (bong), នៅ: are at}
+  reply: កូន ខ្ញុំ នៅ ស្រុក | My kids are back home
+  find: "children"
+  woman: same
+
+- id: my-kids-are-back-home
+  km: កូន ខ្ញុំ នៅ ស្រុក
+  en: My kids are back home
+  ctx: 🙂 a colleague, working in the city
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: where-are-your-kids-q
+  gloss: {ខ្ញុំ: my, នៅ: are in, ស្រុក: home country / hometown}
+  note: "{ស្រុក} is wherever home is: your country, or the village in Prey Veng."
+  find: "children, my son, my daughter"
+
+- id: my-kids-are-grown-up
+  km: កូន ខ្ញុំ ធំ អស់ ហើយ
+  en: My kids are all grown up
+  ctx: 🙂 an older neighbor, about the family
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ធំ: grown, អស់: all}
+  scene: Your neighbor asks what grade your son and daughter are in. They're thirty and thirty-four.
+  chunks: "កូន ខ្ញុំ | ធំ អស់ ហើយ"
+  find: "adult children, big already"
+
+- id: my-dad-passed-away
+  km: ប៉ា ខ្ញុំ គាត់ ស្លាប់ ហើយ
+  en: My dad passed away
+  ctx: 😔 a colleague, about the family
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: parents-still-around-q
+  answers: parents-still-around-q
+  gloss: {ខ្ញុំ: my, គាត់: he}
+  note: "{ស្លាប់} is the plain word. {គាត់} (the polite he) keeps it respectful."
+  chunks: "ប៉ា ខ្ញុំ | គាត់ ស្លាប់ ហើយ"
+  find: "my father died, dead"
+
+- id: how-many-grandkids-q
+  km: មាន ចៅ ប៉ុន្មាន ហើយ?
+  en: How many grandkids do you have?
+  ctx: 🙂 a neighbor, getting to know you
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: f
+  after: how-many-kids-q
+  gloss: {ប៉ុន្មាន: how many, ហើយ: (by now)}
+  reply: ខ្ញុំ មាន ចៅ ពីរ នាក់ | I have two grandkids
+  note: "Asked of anyone with a few gray hairs. To someone older than you, start with {យាយ} or {តា}."
+  scene: The old lady next door is proudly showing you one baby photo after another.
+  chunks: "មាន ចៅ | ប៉ុន្មាន ហើយ?"
+  find: "grandchildren, grandson, granddaughter"
+  woman: same
+
+- id: lonely-living-alone-q
+  km: នៅ ម្នាក់ឯង អផ្សុក ទេ?
+  en: Do you get lonely living alone?
+  ctx: 🙂 an auntie next door
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: live-alone-q
+  gloss: {នៅ: live, អផ្សុក: lonely / bored, ទេ: "?"}
+  note: "{អផ្សុក} is bored and lonely in one word."
+  find: "by yourself, on your own"
+
+- id: who-cooks-for-you-q
+  km: អ្នក ណា ធ្វើ ម្ហូប ឲ្យ បង ញ៉ាំ?
+  en: Who cooks for you?
+  ctx: 🛒 market lady, eyeing your small bag
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អ្នក: who, ណា: (which), ធ្វើ: make, ឲ្យ: for, បង: you (bong)}
+  reply: ខ្ញុំ ធ្វើ ម្ហូប ញ៉ាំ ខ្លួនឯង | I cook for myself
+  woman: same
+
+- id: what-did-you-major-in-q
+  km: រៀន ជំនាញ អី?
+  en: What did you major in?
+  ctx: 🎓 a colleague, over lunch
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ជំនាញ} is what someone is trained in: a major at university, or a skill or trade."
+  gloss: {រៀន: "study", អី: "what"}
+  scene: "The owner of your favorite café tells you he went to university for four years before he ever made a coffee."
+  find: "study, university, degree, skill, field, specialty"
+
+- id: staying-one-more-year
+  km: ខ្ញុំ នៅ មួយ ឆ្នាំ ទៀត
+  en: I'm staying one more year
+  ctx: 🙂 a colleague, sharing news
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: staying-long-q
+  answers: staying-long-q
+  gloss: {នៅ: stay, ទៀត: more}
+  note: Change the number and it fits any stay.
+  scene: Your landlady has heard you're leaving next month. But there's a new contract in your bag, for twelve months.
+  also: [want-stay-long]
+  chunks: "ខ្ញុំ នៅ | មួយ ឆ្នាំ ទៀត"
+  find: "another year, extend, how much longer"
+
+- id: i-cook-for-myself
+  km: ខ្ញុំ ធ្វើ ម្ហូប ញ៉ាំ ខ្លួនឯង
+  en: I cook for myself
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: who-cooks-for-you-q
+  gloss: {ធ្វើ: make, ខ្លួនឯង: myself}
+  scene: The market lady wonders what a foreigner wants with morning glory and half a kilo of pork.
+  chunks: "ខ្ញុំ ធ្វើ ម្ហូប | ញ៉ាំ ខ្លួនឯង"
+  find: "make my own food, cook at home"
+  woman: same
+
+- id: not-scared-coming-alone-q
+  km: មក ម្នាក់ឯង អត់ ខ្លាច ទេ ហ្អេ?
+  en: Aren't you scared, coming all alone?
+  ctx: 🛒 market lady, in a small town
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: came-alone-q
+  gloss: {ខ្លាច: scared, ទេ: (not), ហ្អេ: "?"}
+  reply: អត់ ខ្លាច ទេ | I'm not scared
+  find: "afraid, solo travel, by yourself"
+  woman: same
+
+- id: stay-in-cambodia-for-good-q
+  km: ចង់ នៅ ស្រុក ខ្មែរ រហូត ហ្អេ?
+  en: Do you want to stay in Cambodia for good?
+  ctx: 🙂 a neighbor who knows you well
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: stay, ស្រុក: country, ខ្មែរ: Khmer, រហូត: forever, ហ្អេ: "?"}
+  reply: ចង់ នៅ នេះ យូរ | I want to stay here a long time
+  find: "live here forever, permanently, settle down"
+
+- id: house-rented-or-bought-q
+  topic: renting
+  km: ផ្ទះ នេះ ជួល ឬ ទិញ?
+  en: Is this house rented, or did you buy it?
+  ctx: 🙂 a neighbor, at your gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ផ្ទះ: house, នេះ: this}
+  reply: ខ្ញុំ ជួល | I rent it
+  note: The next question is how much. A foreigner can rent a house but not own the land under it.
+  find: "own, owner, tenant"
+
+- id: what-work-before-q
+  km: ពី មុន ធ្វើ ការ អី?
+  en: What work did you do before?
+  ctx: 🙂 a neighbor, curious about you
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: m
+  after: what-work
+  gloss: {ពី: (from), មុន: before, អី: what}
+  reply: ពី មុន ខ្ញុំ ធ្វើ គ្រូ បង្រៀន | I used to be a teacher
+  note: "To someone older than you, start with {ពូ} or {អ៊ំ}."
+  scene: Your neighbor is at home all day now, and you wonder how he spent his younger years.
+  chunks: "ពី មុន | ធ្វើ ការ អី?"
+  find: "old job, last job, retired, career"
+
+- id: phnom-penh-is-so-modern-now
+  km: ឥឡូវ ភ្នំពេញ ទំនើប ណាស់!
+  en: Phnom Penh is so modern now!
+  ctx: 🚗 a friend, looking out the window
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណាស់: "so"}
+  scene: You're back in the capital after ten years. Where there was a rice field, there are glass towers and a mall.
+  also: [so-different-from-before]
+  chunks: "ឥឡូវ ភ្នំពេញ | ទំនើប ណាស់!"
+  find: "changed, developed, new buildings, city"
+
+- id: used-to-be-a-teacher
+  km: ពី មុន ខ្ញុំ ធ្វើ គ្រូ បង្រៀន
+  en: I used to be a teacher
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: what-work-before-q
+  gloss: {ពី: (from), មុន: before, ធ្វើ: work as}
+  note: "Teachers keep the title for life, so don't be surprised if you're {គ្រូ} from now on."
+  chunks: "ពី មុន | ខ្ញុំ ធ្វើ | គ្រូ បង្រៀន"
+  find: "former teacher, old job, retired"
+
+- id: how-much-do-you-weigh-q
+  km: បង ទម្ងន់ ប៉ុន្មាន គីឡូ?
+  en: How much do you weigh?
+  ctx: 🛒 vendor, out of pure curiosity
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {បង: you (bong), ប៉ុន្មាន: how many, គីឡូ: kilos}
+  reply: អត់ ប្រាប់ ទេ! | I'm not telling!
+  note: Weight is small talk here, like the weather.
+  find: "how heavy are you, your weight"
+
+- id: have-family-in-america
+  km: ខ្ញុំ មាន បងប្អូន នៅ អាមេរិក
+  en: I have family in America
+  ctx: 🙂 someone, hearing where you're from
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {បងប្អូន: relatives, នៅ: in}
+  note: "{បងប្អូន} is brothers and sisters, but cousins and the rest of the clan count too."
+  find: "usa, us, relatives abroad"
+
+- id: my-spouse-passed-away
+  km: "[ប្រពន្ធ|ប្តី] ខ្ញុំ គាត់ ស្លាប់ ហើយ"
+  en: "My [wife|husband] passed away"
+  ctx: 😔 you, to a neighbor
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, គាត់: "[she|he]"}
+  note: "{គាត់} (the polite he or she) is what makes it gentle."
+  find: "widow, widower, widowed, died"
+
+- id: i-have-two-grandkids
+  km: ខ្ញុំ មាន ចៅ ពីរ នាក់
+  en: I have two grandkids
+  ctx: 🙂 an older neighbor, very proud
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: how-many-grandkids-q
+  chunks: "ខ្ញុំ មាន ចៅ | ពីរ នាក់"
+  find: "two grandchildren, grandson, granddaughter"
+
+- id: who-takes-care-when-old-q
+  km: ចាស់ ទៅ អ្នក ណា មើល ថែ?
+  en: Who will take care of you when you're old?
+  ctx: 🙂 an auntie, worried about you
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ចាស់: old, ទៅ: (get), អ្នក: who, ណា: (which), មើល: look, ថែ: after}
+  note: Most people here count on their children when they're old, so this is real concern.
+  find: "look after you, no children, old age"
+
+- id: didnt-see-you-yesterday-q
+  km: ម្សិលមិញ ម៉េច អត់ ឃើញ មក?
+  en: How come I didn't see you yesterday?
+  ctx: 🥬 your vegetable seller, one morning
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ម៉េច: how come, ឃើញ: see}
+  note: It means you were missed.
+  reply: ម្សិលមិញ ខ្ញុំ ទៅ កែប | I went to Kep yesterday
+  find: "where were you, missed you, why didnt you come"
+
+- id: twice-a-week
+  km: មួយ អាទិត្យ ពីរ ដង
+  en: Twice a week
+  ctx: 🙂 a friend, about the gym
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: times-a-week-q
+  answers: times-a-week-q
+  gloss: {អាទិត្យ: week, ដង: times}
+  note: "The week comes first: \"one week, two times\"."
+  scene: Your Khmer lessons are on Tuesdays and Thursdays. A friend wants to know how often you go.
+  find: "two times a week, how often"
+
+- id: my-name-is-sarah
+  km: ខ្ញុំ ឈ្មោះ សារ៉ា
+  en: My name is Sarah
+  ctx: 🙂 you, about yourself
+  dir: LS
+  band: 1
+  since: 2026-12
+  only: woman
+  after: whats-your-name
+  note: Swap in your own name for Sarah and say it slowly. What they turn it into is your Khmer name now.
+  scene: The seller at your coffee cart smiles and asks what to call you.
+  find: "im called, introduce myself, introduction"
+
+- id: im-eating-right-now
+  km: ខ្ញុំ កំពុង ញ៉ាំ បាយ
+  en: I'm eating right now
+  ctx: 📞 a friend, at noon
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "If someone turns up at your door while you're eating, add {មក ញ៉ាំ បាយ}. Everyone does."
+  gloss: {កំពុង: (in the middle of), ញ៉ាំ: eat, បាយ: rice / a meal}
+  scene: Your phone rings at noon. Your mouth is full, your spoon is in the air, and your friend wants to know what you're up to.
+  chunks: "ខ្ញុំ កំពុង | ញ៉ាំ បាយ"
+  find: "having lunch, having dinner, in the middle of a meal"
+
+- id: which-province-are-you-from-q
+  km: មក ពី ខេត្ត ណា?
+  en: Which province are you from?
+  ctx: 🙂 to a new colleague
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Phnom Penh is full of people from somewhere else, and most of them like being asked about home.
+  reply: មក ពី កំពត | I'm from Kampot
+  reply_by: them
+  gloss: {ពី: from, ណា: which}
+  scene: The new woman at work says the city is still too noisy for her, and that she only goes home for the big holidays.
+  chunks: "មក ពី | ខេត្ត ណា?"
+  find: "hometown, where in cambodia, homeland"
+  woman: same
+
+- id: are-you-still-single-q
+  km: នៅ លីវ ទេ?
+  en: Are you still single?
+  ctx: 🙂 a neighbor, over the fence
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{លីវ} works for women and men. If you'd rather end the subject, say {មាន សង្សារ ហើយ}, true or not."
+  reply: ខ្ញុំ នៅ លីវ | I'm still single
+  gloss: {នៅ: still, ទេ: "?"}
+  find: "unmarried, not married, available"
+
+- id: hows-your-mom-now-q
+  km: ម៉ាក់ បង ម៉េច ហើយ?
+  en: How's your mom doing now?
+  ctx: 🙂 a colleague, after bad news
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ម៉េច ហើយ} asks how things are by now, so it fits after an illness. To someone younger, say {ម៉ាក់ ប្អូន}."
+  gloss: {បង: your (bong), ម៉េច: how, ហើយ: by now}
+  cue: 🙂 to a colleague, a bit older
+  scene: Your colleague is back at her desk. She left early last week because her mother was in the hospital.
+  chunks: "ម៉ាក់ បង | ម៉េច ហើយ?"
+  find: "how is your mother, feeling better, recovered"
+  woman: same
+
+- id: im-at-work
+  km: ខ្ញុំ នៅ កន្លែង ធ្វើ ការ
+  en: I'm at work
+  ctx: 📞 a friend, keeping their voice down
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at, កន្លែង: place, ធ្វើ: do, ការ: work}
+  scene: A friend calls to ask where you are. You keep your voice down, because your boss sits two desks away.
+  also: [working-today]
+  chunks: "ខ្ញុំ នៅ | កន្លែង ធ្វើ ការ"
+  find: "at the office, at my job, workplace"
+
+- id: just-finished-work
+  km: ខ្ញុំ ទើបតែ ចេញ ពី ធ្វើ ការ
+  en: I just finished work
+  ctx: 🛵 a friend, calling you at five
+  cue: 🕔 to a friend, texting
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: off-work-yet-q
+  answers: off-work-yet-q
+  gloss: {ចេញ: get out, ពី: from, ធ្វើ: do, ការ: work}
+  scene: It's two minutes past five and you've just walked out of the office gate. A friend messages to ask if you're off yet.
+  chunks: "ខ្ញុំ ទើបតែ | ចេញ ពី ធ្វើ ការ"
+  find: "got off work, off work, done with work, leaving the office"
+
+- id: havent-finished-work-yet
+  km: ខ្ញុំ អត់ ទាន់ ចេញ ពី ធ្វើ ការ ទេ
+  en: I haven't finished work yet
+  ctx: 📱 a colleague, answering a call
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: off-work-yet-q
+  answers: off-work-yet-q
+  gloss: {ទាន់: "yet", ចេញ: get out, ពី: from, ធ្វើ: do, ការ: work, ទេ: (not)}
+  note: "The short answer is just {អត់ ទាន់ ទេ}."
+  scene: It's seven in the evening, your friends are already at the restaurant, and you're still looking at a spreadsheet.
+  also: [im-at-work, working-overtime-today]
+  chunks: "ខ្ញុំ អត់ ទាន់ | ចេញ ពី ធ្វើ ការ ទេ"
+  find: "still at work, stuck at work, not off work, still working"
+
+- id: stuck-in-a-meeting
+  km: ខ្ញុំ ជាប់ ប្រជុំ
+  en: I'm in a meeting
+  ctx: 📞 a friend, whispering
+  cue: 📞 to a friend, whispering
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជាប់: stuck in, ប្រជុំ: meeting}
+  note: "Word for word: I'm stuck in a meeting."
+  scene: Your friend is calling for the third time, and the director is on slide forty of sixty. You pick up and whisper.
+  also: [im-at-work]
+  find: "busy, cant talk now, conference"
+
+- id: have-to-work-on-sunday
+  km: ថ្ងៃ អាទិត្យ ខ្ញុំ ត្រូវ ធ្វើ ការ
+  en: I have to work on Sunday
+  ctx: 🙁 a friend, as you make plans
+  cue: 🙁 to friends, making weekend plans
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: have-to-work-tomorrow
+  gloss: {អាទិត្យ: Sunday, ត្រូវ: have to, ធ្វើ: do, ការ: work}
+  note: For a lot of people here it's a normal workday, so nobody will be shocked.
+  scene: Your friends are all going to the beach this weekend and want you to come. Your boss has other ideas about your day off.
+  chunks: "ថ្ងៃ អាទិត្យ | ខ្ញុំ ត្រូវ ធ្វើ ការ"
+  find: "working weekend, weekend shift, cant come"
+
+- id: i-miss-home
+  km: ខ្ញុំ នឹក ស្រុក
+  en: I miss home
+  ctx: 🙂 a colleague from the provinces
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  answers: miss-home-q
+  gloss: {នឹក: miss, ស្រុក: home country / hometown}
+  note: Khmer friends in the city say it too, about their home province.
+  scene: Your neighbor asks why you look so quiet. Your family just sent a photo of everybody around the holiday table.
+  find: "homesick, miss my family, miss my country"
+
+- id: working-overtime-today
+  km: ថ្ងៃ នេះ ខ្ញុំ ធ្វើ ថែម ម៉ោង
+  en: I'm working overtime today
+  ctx: 🕕 a colleague, calling home
+  cue: 🕕 to a friend waiting for you
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: working-today
+  gloss: {ធ្វើ: do, ថែម: extra, ម៉ោង: hours}
+  scene: It's almost six, a big report is due in the morning, and your friend is asking when you'll be there for dinner.
+  also: [havent-finished-work-yet]
+  chunks: "ថ្ងៃ នេះ ខ្ញុំ | ធ្វើ ថែម ម៉ោង"
+  find: "work late, working late, stay late"
+
+- id: i-like-khmer-history
+  km: ខ្ញុំ ចូលចិត្ត ប្រវត្តិសាស្ត្រ ខ្មែរ
+  en: I like Khmer history
+  ctx: 🏛️ to a museum guard
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្មែរ: "Khmer"}
+  scene: "It's your third time at the National Museum this month, and the guard wonders why you keep coming back."
+  chunks: "ខ្ញុំ ចូលចិត្ត | ប្រវត្តិសាស្ត្រ ខ្មែរ"
+  find: "the past, museum, temples, interested in"
+
+- id: im-going-to-rest-for-a-bit
+  km: ខ្ញុំ ទៅ សម្រាក បន្តិច សិន
+  en: I'm going to rest for a bit
+  ctx: 🙂 to the people you're with
+  dir: S
+  band: 2
+  since: 2026-12
+  scene: Everyone is still chatting after the big lunch. It's 100 degrees out, and your bed is right upstairs.
+  chunks: "ខ្ញុំ ទៅ សម្រាក | បន្តិច សិន"
+  find: "take a nap, lie down, take a break"
+
+- id: im-a-teacher
+  km: ខ្ញុំ ជា គ្រូ បង្រៀន
+  en: I'm a teacher
+  ctx: 🙂 you, about your job
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: what-work
+  gloss: {ជា: am, គ្រូ: teacher, បង្រៀន: "who teaches"}
+  note: "Swap the job: {ខ្ញុំ ជា} plus what you are."
+  scene: A father at the playground asks what you do in Cambodia. You teach English at a school.
+  find: "my job, i teach, what do you do, profession"
+
+- id: slept-well-q
+  km: ដេក លក់ ស្រួល ទេ?
+  en: Did you sleep well?
+  ctx: 🌅 whoever you're staying with
+  dir: LS
+  band: 2
+  spk: f
+  reply: លក់ ស្រួល ណាស់ | I slept really well
+  gloss: {លក់: asleep, ស្រួល: well, ទេ: "?"}
+
+- id: go-to-sleep
+  km: ទៅ ដេក ទៅ
+  en: Go to sleep!
+  ctx: 🌙 your host mother, late at night
+  dir: LS
+  band: 3
+  topic: everyone
+  scene: It's two in the morning, your friend is still sending you messages, and her exam is at seven.
+  woman: same
+  gloss: {ទៅ: [go, go on]}
+
+- id: its-ok-if-you-cant
+  km: អត់ បាន ក៏ មិន អី ដែរ
+  en: It's OK if you can't
+  ctx: 🙂 a colleague, asking you a favor
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ក៏: even so, អី: anything}
+  note: People rarely say a straight no. This makes it easy for them.
+  scene: A colleague smiles, looks away and says "maybe, we'll see". You'd asked for help with your move on Sunday.
+  chunks: "អត់ បាន | ក៏ មិន អី ដែរ"
+  find: "no pressure, never mind, dont worry about it, no problem if not"
+  woman: same
+
+- id: dont-know-much-about-that
+  km: រឿង ហ្នឹង ខ្ញុំ អត់ សូវ ដឹង ទេ
+  en: I don't know much about that
+  ctx: 🙂 a friend you've asked for advice
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: dont-know
+  gloss: {រឿង: matter, ហ្នឹង: that, សូវ: (not) much, ដឹង: know, ទេ: (not)}
+  scene: The tuk-tuk driver asks which boxer will win tonight, and why. You've never followed the sport.
+  also: [dont-know]
+  chunks: "រឿង ហ្នឹង | ខ្ញុំ អត់ សូវ ដឹង ទេ"
+  find: "not an expert, no idea, not my area"
+
+- id: want-to-but-no-time
+  km: ចង់ ដែរ តែ អត់ មាន ពេល
+  en: I want to, but I don't have time
+  ctx: 🙂 a friend you've invited along
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {តែ: but, ពេល: time}
+  note: Often a polite no, whoever says it.
+  scene: Your friend wants you in her dance class. You'd love it, but every evening this month is full.
+  also: [im-busy]
+  chunks: "ចង់ ដែរ | តែ អត់ មាន ពេល"
+  find: "too busy, no time, id love to"
+  woman: same
+
+- id: everything-getting-more-expensive
+  km: ឥឡូវ អី ក៏ ឡើង ថ្លៃ ដែរ
+  en: Everything is getting more expensive now
+  ctx: 🛒 a neighbor, back from the market
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អី: anything, ក៏: (at all), ឡើង: go up, ថ្លៃ: price}
+  scene: Same market, same bag, same vegetables as last year. Your neighbor asks why you look so shocked.
+  chunks: "ឥឡូវ | អី ក៏ ឡើង ថ្លៃ ដែរ"
+  find: "prices, inflation, cost of living, prices went up"
+
+- id: depends-on-the-person
+  km: តាម មនុស្ស ទេ
+  en: It depends on the person
+  ctx: 💬 a colleague, asked about all foreigners
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {តាម: depending on, មនុស្ស: person, ទេ: (just)}
+  note: In longer, more careful sentences you may hear {អាស្រ័យ លើ} for "depends on".
+  scene: A colleague wants to know if foreigners can handle durian. You know some who love it and some who leave the room.
+  find: "it depends, not everyone, some do some dont"
+
+- id: why-do-you-think-so-q
+  km: ហេតុអី បង គិត ចឹង?
+  en: Why do you think so?
+  ctx: 🤔 a friend, surprised at you
+  cue: 🤔 to a friend, a bit older
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: think-so-too
+  gloss: {បង: you (bong), គិត: think, ចឹង: so}
+  note: "Asked with a flat face, it sounds like \"What kind of idea is that?\""
+  scene: Your colleague says the new café next door will close within a month. It looks full to you.
+  also: [why-q]
+  chunks: "ហេតុអី | បង គិត ចឹង?"
+  find: "what makes you say that, how come, reason"
+
+- id: to-be-honest
+  km: និយាយ តាម ត្រង់…
+  en: To be honest…
+  ctx: 😬 a friend, before the real opinion
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: speak, តាម: (along)}
+  note: "{ត្រង់} is also \"straight\", as in driving straight ahead."
+  find: "honestly, frankly, the truth is, actually"
+
+- id: going-to-kampot-next-week
+  km: អាទិត្យ ក្រោយ ពួក ខ្ញុំ ទៅ កំពត
+  en: We're going to Kampot next week
+  ctx: 🧳 a friend, sharing plans
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ក្រោយ: next, ពួក: (more than one), ខ្ញុំ: I / we}
+  note: "{ពួក ខ្ញុំ} is \"we\" without the person you're talking to."
+  scene: A neighbor asks about your vacation. In seven days you and a friend leave for the town with the pepper farms.
+  chunks: "អាទិត្យ ក្រោយ | ពួក ខ្ញុំ ទៅ កំពត"
+  find: "trip, travel, vacation, holiday, plans"
+
+- id: i-hope-so-too
+  km: ខ្ញុំ សង្ឃឹម ចឹង ដែរ
+  en: I hope so too
+  ctx: 🙂 a neighbor, talking about tomorrow
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: think-so-too
+  gloss: {ចឹង: so, ដែរ: too}
+  scene: Your neighbor looks up at the gray sky the day before the big garden party and says it'll surely clear up.
+  chunks: "ខ្ញុំ សង្ឃឹម | ចឹង ដែរ"
+  find: "hopefully, fingers crossed, lets hope"
+  woman: same
+
+- id: havent-decided-yet
+  km: ខ្ញុំ អត់ ទាន់ សម្រេចចិត្ត ទេ
+  en: I haven't decided yet
+  ctx: 🙂 a colleague, asked about next year
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: dont-know-yet
+  gloss: {ទាន់: yet, ទេ: (not)}
+  scene: A friend asks if you're staying in Cambodia another year. You honestly go back and forth every day.
+  also: [dont-know-yet, not-sure]
+  chunks: "ខ្ញុំ អត់ ទាន់ | សម្រេចចិត្ត ទេ"
+  find: "undecided, make up my mind, cant decide, still thinking"
+
+- id: if-you-were-me-what-would-you-do-q
+  km: បើ បង ជា ខ្ញុំ បង ធ្វើ ម៉េច?
+  en: If you were me, what would you do?
+  ctx: 🤔 a friend with a problem
+  cue: 🤔 to a friend, a bit older
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: [you (bong), you (bong)], ជា: were, ធ្វើ: do, ម៉េច: what}
+  scene: You have to choose between two apartments by tomorrow. Your friend has lived here for years and knows both streets.
+  also: [what-do-you-think]
+  chunks: "បើ បង ជា ខ្ញុំ | បង ធ្វើ ម៉េច?"
+  find: "advice, in my place, in my shoes, what should i do"
+  woman: same
+
+- id: think-it-over-carefully-first
+  km: គិត ឲ្យ ច្បាស់ សិន ទៅ
+  en: Think it over carefully first
+  ctx: 🙂 a friend, hearing your big plan
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គិត: think, ឲ្យ: so it's, ច្បាស់: clear, ទៅ: (go on)}
+  scene: Your friend wants to quit his job tonight, by text message, because of one bad afternoon.
+  chunks: "គិត ឲ្យ ច្បាស់ | សិន ទៅ"
+  find: "dont rush, sleep on it, be sure, advice"
+
+- id: my-daughter-just-finished-university
+  km: កូន ស្រី ខ្ញុំ ទើបតែ រៀន ចប់ មហាវិទ្យាល័យ
+  en: My daughter just finished college
+  ctx: 😊 a proud neighbor
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "អបអរសាទរ! | Congratulations!"
+  gloss: {កូន: "child", ស្រី: "girl", ខ្ញុំ: "my", រៀន: "study", ចប់: "finish"}
+  find: "graduate, graduated, graduation, university, degree"
+  woman: same
+
+- id: dont-like-to-talk-about-politics
+  km: ខ្ញុំ អត់ ចូលចិត្ត និយាយ រឿង នយោបាយ ទេ
+  en: I don't like to talk about politics
+  ctx: 🚕 to a taxi driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: talk, រឿង: about (matters of), ទេ: (not)}
+  note: Say it with a laugh and ask about his children. Nobody minds.
+  scene: The news is on in the taxi. The driver turns it up and asks what you think of it all.
+  also: [dont-know-much-about-that]
+  chunks: "ខ្ញុំ អត់ ចូលចិត្ត | និយាយ | រឿង នយោបាយ ទេ"
+  find: "government, election, change the subject"
+
+- id: what-do-you-miss-most-q
+  km: បង នឹក អី ជាង គេ?
+  en: What do you miss most?
+  ctx: 🙂 a neighbor, about your country
+  dir: L
+  band: 3
+  since: 2026-12
+  after: i-miss-home
+  gloss: {បង: you (bong), អី: what, ជាង: more than, គេ: all the others}
+  reply: នឹក ម្ហូប ម៉ាក់ ខ្ញុំ ធ្វើ | I miss my mom's cooking
+  find: "homesick, miss home"
+
+- id: miss-my-moms-cooking
+  km: នឹក ម្ហូប ម៉ាក់ ខ្ញុំ ធ្វើ
+  en: I miss my mom's cooking
+  ctx: 🙂 to a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  after: what-do-you-miss-most-q
+  gloss: {ម្ហូប: food, ខ្ញុំ: my, ធ្វើ: makes}
+  note: The safest answer there is. Everybody understands it.
+  chunks: "នឹក ម្ហូប | ម៉ាក់ ខ្ញុំ ធ្វើ"
+  find: "homesick, food from home, mothers food"
+
+- id: everybody-rich-in-your-country-q
+  km: នៅ ស្រុក បង សុទ្ធតែ អ្នកមាន មែន?
+  en: Everybody is rich in your country, right?
+  ctx: ☕ a stranger at the next table
+  dir: L
+  spk: m
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: in, ស្រុក: country, បង: your, មែន: "right?"}
+  reply: នៅ ស្រុក ខ្ញុំ ក៏ មាន អ្នកក្រ ដែរ | There are poor people in my country too
+  find: "money, wealthy, are foreigners rich"
+
+- id: poor-people-in-my-country-too
+  km: នៅ ស្រុក ខ្ញុំ ក៏ មាន អ្នកក្រ ដែរ
+  en: There are poor people in my country too
+  ctx: ☕ to someone at the next table
+  dir: S
+  band: 3
+  since: 2026-12
+  after: everybody-rich-in-your-country-q
+  gloss: {នៅ: in, ស្រុក: country, ខ្ញុំ: my, ក៏: also, មាន: there are, ដែរ: too}
+  chunks: "នៅ ស្រុក ខ្ញុំ | ក៏ មាន អ្នកក្រ ដែរ"
+  find: "not everyone is rich, homeless, poverty"
+
+- id: how-long-to-get-used-to-it-q
+  km: យូរ ប៉ុណ្ណា ទើប បង ស៊ាំ?
+  en: How long did it take you to get used to it?
+  ctx: 🙂 a colleague, about your first months
+  dir: L
+  spk: m
+  band: 3
+  since: 2026-12
+  after: im-used-to-it
+  gloss: {យូរ: long, ប៉ុណ្ណា: how, បង: you (bong)}
+  reply: មួយ ឆ្នាំ | One year
+  find: "adapt, settle in, adjust"
+
+- id: youll-get-used-to-it-with-time
+  km: យូរៗ ទៅ ស៊ាំ ហើយ
+  en: You'll get used to it with time
+  ctx: 😅 a neighbor, hearing you complain
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: im-used-to-it
+  gloss: {ទៅ: (going on), ស៊ាំ: used to it}
+  scene: A new volunteer hasn't slept because of the roosters and looks at you in despair. You stopped hearing them years ago.
+  chunks: "យូរៗ ទៅ | ស៊ាំ ហើយ"
+  find: "it gets easier, adapt, adjust, be patient"
+
+- id: not-used-to-this-heat-yet
+  km: ក្តៅ ចឹង ខ្ញុំ អត់ ទាន់ ស៊ាំ ទេ
+  en: I'm not used to this heat yet
+  ctx: 🙂 to a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  after: im-used-to-it
+  gloss: {ចឹង: like this, ទាន់: yet, ទេ: (not)}
+  scene: It's April. You get to the coffee stall with your shirt soaked, and a neighbor asks if you've settled in by now.
+  also: [so-hot]
+  chunks: "ក្តៅ ចឹង | ខ្ញុំ អត់ ទាន់ ស៊ាំ ទេ"
+  find: "hot weather, cant stand the heat, too hot for me"
+
+- id: at-first-scared-to-cross-the-street
+  km: ដំបូង ខ្ញុំ ខ្លាច ឆ្លង ផ្លូវ
+  en: At first I was scared to cross the street
+  ctx: 😅 to your colleagues
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ដំបូង: at first, ខ្លាច: scared, ផ្លូវ: street}
+  scene: Your colleagues ask about your early days in Phnom Penh. You used to stand at the curb for ten minutes.
+  chunks: "ដំបូង | ខ្ញុំ ខ្លាច ឆ្លង ផ្លូវ"
+  find: "traffic, crossing the road, afraid, in the beginning"
+
+- id: used-to-be-all-rice-fields
+  km: ពី មុន នៅ នេះ សុទ្ធតែ ស្រែ
+  en: This used to be all rice fields
+  ctx: 🛺 driver, at the edge of town
+  dir: L
+  spk: m
+  band: 4
+  since: 2026-12
+  gloss: {ពី: (from), មុន: before, នៅ: at, នេះ: here}
+  find: "in the past, old days, before the city"
+
+- id: so-different-from-before
+  km: ខុស ពី មុន ឆ្ងាយ ណាស់!
+  en: It's so different from before!
+  ctx: 🏘️ a neighbor, back after years away
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខុស: different, មុន: before, ឆ្ងាយ: by far}
+  note: "{ខុស} is \"wrong\" and also \"different\". {ឆ្ងាយ}, \"far\", makes the difference a big one."
+  scene: You're back in Sihanoukville after six years. You're looking for the little beach road you remember, between the towers.
+  chunks: "ខុស ពី មុន | ឆ្ងាយ ណាស់!"
+  find: "changed a lot, so much has changed, not the same anymore"
+
+- id: kids-only-play-on-their-phones
+  km: ក្មេង ឥឡូវ លេង តែ ទូរស័ព្ទ
+  en: Kids these days only play on their phones
+  ctx: 🏘️ a neighbor, shaking her head
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ក្មេង: kids, លេង: play, តែ: only}
+  note: Agree when a parent or grandparent says it. If you say it first, it can sound like you're blaming them.
+  scene: Your neighbor shakes her head at her three grandsons, silent on the mat, each looking at a little screen.
+  chunks: "ក្មេង ឥឡូវ | លេង តែ ទូរស័ព្ទ"
+  find: "children, screen time, young people today, tablet"
+  woman: same
+
+- id: theyre-building-a-house-day-and-night
+  km: គេ សង់ ផ្ទះ ទាំង យប់ ទាំង ថ្ងៃ
+  en: They're building a house, day and night
+  ctx: 😩 a neighbor, yawning
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ទាំង} … {ទាំង} …: both this and that."
+  gloss: {គេ: "they", ផ្ទះ: "a house", ទាំង: [both, and], យប់: "night", ថ្ងៃ: "day"}
+  scene: "Your colleague asks why you look so tired. Right next to your bedroom wall, the drilling hasn't stopped since Monday."
+  chunks: "គេ សង់ ផ្ទះ | ទាំង យប់ ទាំង ថ្ងៃ"
+  find: "construction, noise, noisy, drilling, both"
+
+- id: not-as-strong-as-i-used-to-be
+  km: ខ្ញុំ អត់ មាន កម្លាំង ដូច មុន ទេ
+  en: I'm not as strong as I used to be
+  ctx: 🏘️ an old neighbor, on the stairs
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ដូច: like, មុន: before, ទេ: (not)}
+  scene: You have to sit down halfway up the stairs with the big water bottle. You had dengue last month.
+  chunks: "ខ្ញុំ អត់ មាន កម្លាំង | ដូច មុន ទេ"
+  find: "weak, no energy, getting old, out of shape"
+
+- id: wake-up-many-times-at-night
+  km: យប់ៗ ខ្ញុំ ភ្ញាក់ ច្រើន ដង
+  en: I wake up many times at night
+  ctx: 👵 an older neighbor, yawning
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ច្រើន: many}
+  scene: Your neighbor asks how you slept. Lately you know what the clock looks like at one, at two and at four.
+  also: [didnt-sleep-well]
+  chunks: "យប់ៗ ខ្ញុំ | ភ្ញាក់ ច្រើន ដង"
+  find: "cant sleep, insomnia, bad sleep, trouble sleeping"
+
+- id: what-are-you-worried-about-q
+  km: បង បារម្ភ រឿង អី?
+  en: What are you worried about?
+  ctx: 🙂 a friend, seeing your face
+  cue: 🙂 to a friend, a bit older
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: im-worried-about-you
+  gloss: {បង: you (bong), រឿង: (matter), អី: what}
+  scene: Your friend hasn't touched her lunch and keeps checking her phone.
+  also: [whats-wrong-q, what-happened]
+  chunks: "បង បារម្ភ | រឿង អី?"
+  find: "whats on your mind, are you ok, whats the matter"
+  woman: same
+
+- id: a-lot-on-my-mind-these-days
+  km: ប៉ុន្មាន ថ្ងៃ នេះ ខ្ញុំ គិត ច្រើន
+  en: I've had a lot on my mind these past few days
+  ctx: 😔 a friend who's been very quiet
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: dont-overthink-it
+  gloss: {ប៉ុន្មាន: (a few), ថ្ងៃ: days, នេះ: these, គិត: think}
+  note: "{គិត ច្រើន}, \"think a lot\", nearly always means worrying."
+  scene: A friend says you've been very quiet all week. You haven't slept well because of work, money and your family.
+  chunks: "ប៉ុន្មាន ថ្ងៃ នេះ | ខ្ញុំ គិត ច្រើន"
+  find: "worried, stressed, stress, overthinking, troubles"
+
+- id: my-mom-is-in-the-hospital-back-home
+  km: ម៉ាក់ ខ្ញុំ ចូល ពេទ្យ នៅ ស្រុក
+  en: My mom is in the hospital back home
+  ctx: 😢 to your landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ចូល: went into, ពេទ្យ: hospital, នៅ: in, ស្រុក: home country}
+  scene: Your landlady sees your face and asks what happened. Your sister just called from the emergency room, an ocean away, about your mother.
+  chunks: "ម៉ាក់ ខ្ញុំ ចូល ពេទ្យ | នៅ ស្រុក"
+  find: "mother is sick, bad news, family emergency"
+  woman: same
+
+- id: gas-went-up-again
+  km: សាំង ឡើង ថ្លៃ ទៀត ហើយ
+  en: Gas went up again
+  ctx: 🛺 driver, first thing in the morning
+  dir: L
+  spk: m
+  band: 3
+  since: 2026-12
+  after: everything-getting-more-expensive
+  gloss: {ឡើង: went up, ថ្លៃ: price, ទៀត: again}
+  find: "petrol, fuel price, gas is more expensive"
+
+- id: business-is-so-slow-now
+  km: ឥឡូវ រកស៊ី ស្ងាត់ ណាស់
+  en: Business is so slow now
+  ctx: ☕ coffee seller, asked how it's going
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {រកស៊ី: business}
+  find: "no customers, quiet, bad for business"
+
+- id: do-you-like-the-job-q
+  km: បង ចូលចិត្ត ការងារ ហ្នឹង ទេ?
+  en: Do you like the job?
+  ctx: 🙂 a waiter, getting to know you
+  cue: 🙂 to someone a bit older
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: what-work
+  gloss: {បង: you (bong), ការងារ: job, ហ្នឹង: that, ទេ: "?"}
+  reply: ចូលចិត្ត ណាស់ | I like it a lot
+  scene: The receptionist has just told you what she does all day. You'd like to know how she feels about it.
+  chunks: "បង ចូលចិត្ត | ការងារ ហ្នឹង ទេ?"
+  find: "enjoy your work, happy at work, like working there"
+  woman: same
+
+- id: how-much-do-you-spend-a-month-q
+  km: ខែ មួយ ចាយ អស់ ប៉ុន្មាន?
+  en: How much do you spend a month?
+  ctx: 🧐 a neighbor, curious about your life
+  dir: L
+  spk: m
+  band: 3
+  since: 2026-12
+  after: salary-q
+  gloss: {មួយ: one, អស់: in all, ប៉ុន្មាន: how much}
+  note: A rough number is fine, and so is a smile.
+  reply: សម្ងាត់! | It's a secret!
+  find: "expenses, cost of living, budget"
+
+- id: i-sit-at-a-computer-all-day
+  topic: work
+  km: ខ្ញុំ អង្គុយ មុខ កុំព្យូទ័រ ពេញ មួយ ថ្ងៃ
+  en: I sit at a computer all day
+  ctx: 🏘️ to a neighbor, about your job
+  dir: S
+  band: 3
+  since: 2026-12
+  after: what-work
+  gloss: {មុខ: in front of, ពេញ: whole, មួយ: one, ថ្ងៃ: day}
+  scene: The woman next door knows where your office is. Now she wants to know what you do there from eight to five.
+  chunks: "ខ្ញុំ អង្គុយ | មុខ កុំព្យូទ័រ | ពេញ មួយ ថ្ងៃ"
+  find: "office job, desk job, laptop, explain my job"
+  woman: same
+
+- id: doesnt-your-family-worry-about-you-q
+  km: គ្រួសារ បង អត់ បារម្ភ ពី បង ទេ ហ្អេ?
+  en: Doesn't your family worry about you?
+  ctx: 🙂 a neighbor, getting to know you
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {គ្រួសារ: family, បង: [your, you (bong)], អត់: doesn't, ពី: about, ទេ: (not), ហ្អេ: "huh?"}
+  reply: បារម្ភ ដែរ តែ គាត់ ស៊ាំ ហើយ | They do, but they're used to it now
+  find: "parents, mom and dad, so far from home, living alone"
+
+- id: they-worry-but-theyre-used-to-it
+  km: បារម្ភ ដែរ តែ គាត់ ស៊ាំ ហើយ
+  en: They do, but they're used to it now
+  ctx: 🙂 to a neighbor, about your family
+  dir: S
+  band: 3
+  since: 2026-12
+  after: doesnt-your-family-worry-about-you-q
+  gloss: {បារម្ភ: worry, ដែរ: (they do), តែ: but, គាត់: they, ហើយ: by now}
+  chunks: "បារម្ភ ដែរ | តែ គាត់ ស៊ាំ ហើយ"
+  find: "my family worries, my parents worry, mom worries about me"
+
+- id: who-looks-after-your-mom-q
+  km: ចុះ អ្នក ណា មើល ថែ ម៉ាក់ បង?
+  en: And who looks after your mom?
+  ctx: 🙂 a neighbor, hearing about your family
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ចុះ: and, អ្នក: who, ណា: (which), មើល: look, ថែ: after, បង: your}
+  note: Children here usually look after their parents, so expect this one.
+  reply: បង ស្រី ខ្ញុំ មើល ថែ គាត់ | My older sister looks after her
+  find: "take care of your mother, elderly parents"
+  woman: same
+
+- id: my-older-sister-looks-after-her
+  km: បង ស្រី ខ្ញុំ មើល ថែ គាត់
+  en: My older sister looks after her
+  ctx: 🙂 to a neighbor, about your mother
+  dir: S
+  band: 3
+  since: 2026-12
+  after: who-looks-after-your-mom-q
+  gloss: {បង: older, ស្រី: sister, ខ្ញុំ: my, មើល: looks, ថែ: after, គាត់: her}
+  note: A brother is {បង ប្រុស}. A younger one is {ប្អូន ស្រី} or {ប្អូន ប្រុស}.
+  chunks: "បង ស្រី ខ្ញុំ | មើល ថែ គាត់"
+  find: "sibling, brother, takes care of my mother"
+  woman: same
+
+- id: raising-kids-isnt-easy
+  km: ចិញ្ចឹម កូន មិន ងាយ ទេ
+  en: Raising kids isn't easy
+  ctx: 🏘️ a neighbor, sitting down, worn out
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចិញ្ចឹម: raise, កូន: kids, ទេ: (not)}
+  scene: Your neighbor sits down next to you and sighs. One child is crying inside, and the other has climbed on the roof.
+  chunks: "ចិញ្ចឹម កូន | មិន ងាយ ទេ"
+  find: "parenting, children are hard work, being a parent"
+  woman: same
+
+- id: every-place-has-good-and-bad
+  km: កន្លែង ណា ក៏ មាន ល្អ មាន អាក្រក់ ដែរ
+  en: Every place has its good and its bad
+  ctx: 🙂 a neighbor, comparing two towns
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  gloss: {ណា: any, ក៏: (at all)}
+  scene: A neighbor wants you to say which is better, Cambodia or where you come from. You don't want to pick a winner.
+  chunks: "កន្លែង ណា ក៏ | មាន ល្អ | មាន អាក្រក់ ដែរ"
+  find: "pros and cons, both sides, on the other hand, compare countries"
+
+- id: see-it-a-little-differently
+  km: ខ្ញុំ គិត ខុស ពី បង បន្តិច
+  en: I see it a little differently than you
+  ctx: 🙂 to an older colleague
+  dir: S
+  band: 4
+  since: 2026-12
+  after: think-so-too
+  gloss: {គិត: think, ខុស: differently, បង: you (bong)}
+  note: "{បន្តិច} does the work here: you may disagree completely, but you only admit to a little."
+  scene: An older colleague explains why the plan is perfect. You don't agree, but you like him and others are listening.
+  also: [dont-think-so]
+  chunks: "ខ្ញុំ គិត ខុស | ពី បង បន្តិច"
+  find: "disagree, i dont agree, different opinion"
+
+- id: everybody-thinks-differently
+  km: មនុស្ស ម្នាក់ៗ គិត អត់ ដូច គ្នា ទេ
+  en: Everybody thinks differently
+  ctx: 🍚 a friend, ending an argument
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {មនុស្ស: person, ម្នាក់ៗ: each, គិត: think, ដូច: same, គ្នា: as each other, ទេ: (not)}
+  scene: Two friends at your table disagree about how strict parents should be. Now both turn to you and wait.
+  chunks: "មនុស្ស ម្នាក់ៗ | គិត អត់ ដូច គ្នា ទេ"
+  find: "agree to disagree, different opinions, religion, everyone has their own opinion"
+
+- id: do-good-get-good
+  km: ធ្វើ ល្អ បាន ល្អ
+  en: Do good and you'll get good back
+  ctx: 🙏 an older neighbor, hearing your story
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ធ្វើ: do, បាន: get}
+  note: "A Buddhist saying. It goes on {ធ្វើ អាក្រក់ បាន អាក្រក់}: do bad, get bad. Not for someone who's having bad luck."
+  find: "karma, proverb, what goes around comes around, buddhism"
+
+- id: tell-me-honestly-i-wont-be-mad
+  km: បង និយាយ ត្រង់ៗ មក, ខ្ញុំ អត់ ខឹង ទេ
+  en: Tell me honestly, I won't be mad
+  ctx: 🔧 to an older repairman
+  dir: S
+  band: 4
+  since: 2026-12
+  after: to-be-honest
+  gloss: {បង: you (bong), និយាយ: speak, មក: (to me), ទេ: (not)}
+  scene: The repair shop says "soon" about your laptop, like every day this week. You'd like to hear what's really going on.
+  chunks: "បង និយាយ ត្រង់ៗ មក | ខ្ញុំ អត់ ខឹង ទេ"
+  find: "tell me the truth, be honest, bad news, angry"
+
+- id: if-i-were-you-id-talk-to-him
+  km: បើ ខ្ញុំ ជា បង, ខ្ញុំ ទៅ និយាយ ជាមួយ គាត់ សិន
+  en: If I were you, I'd go talk to him first
+  ctx: 🙂 a friend, hearing about your boss
+  cue: 🙂 to a friend, a bit older
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: if-you-were-me-what-would-you-do-q
+  gloss: {ជា: were, បង: you (bong), និយាយ: talk, គាត់: him / her}
+  note: "{គាត់} is he or she, so you can say this about a man or a woman."
+  chunks: "បើ ខ្ញុំ ជា បង | ខ្ញុំ ទៅ និយាយ | ជាមួយ គាត់ សិន"
+  find: "advice, in your place, in your shoes, you should talk to her"
+  woman: same
+
+- id: was-it-harder-before-auntie-q
+  km: ពី មុន ពិបាក ជាង ឥឡូវ ហ្អេ អ៊ំ?
+  en: Was it harder before than it is now, auntie?
+  ctx: 🏘️ to someone older than your mom
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ពី: (from), មុន: before, ពិបាក: hard, ជាង: more than, អ៊ំ: "auntie (older than your parents)"}
+  note: For old people, {ពី មុន} can also mean the war years. Ask gently, and let them decide how much to tell.
+  scene: An old neighbor shows you a faded photo of your street. You'd like to hear what life was like then.
+  chunks: "ពី មុន ពិបាក | ជាង ឥឡូវ | ហ្អេ អ៊ំ?"
+  find: "the old days, in the past, difficult life, long ago"
+  woman: same
+
+- id: ten-years-ago-nothing-here
+  km: ដប់ ឆ្នាំ មុន នៅ នេះ អត់ ទាន់ មាន អី ទេ
+  en: Ten years ago there was nothing here yet
+  ctx: 🛺 driver, passing a new mall
+  dir: L
+  spk: m
+  band: 4
+  since: 2026-12
+  after: used-to-be-all-rice-fields
+  gloss: {មុន: ago, នៅ: at, នេះ: here, ទាន់: yet, អី: anything, ទេ: (not)}
+  find: "in the past, how it was before, development"
+
+- id: dont-blame-yourself
+  km: កុំ បន្ទោស ខ្លួនឯង អី
+  en: Don't blame yourself
+  ctx: 🫂 a colleague, after your mistake
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ខ្លួនឯង: yourself, អី: (at all)}
+  scene: Your colleague sent the wrong file, and now she's crying in the kitchen. Anyone could have done it.
+  also: [dont-worry, dont-overthink-it, its-ok-im-here-friend]
+  chunks: "កុំ បន្ទោស | ខ្លួនឯង អី"
+  find: "not your fault, dont feel guilty, comfort"
+  woman: same
+
+- id: make-money-typing-on-a-computer-q
+  topic: work
+  km: អង្គុយ ចុច កុំព្យូទ័រ ចឹង បាន លុយ ហ្អេ?
+  en: Do you make money just sitting there typing on a computer?
+  ctx: 🍜 noodle seller, watching you work
+  dir: L
+  band: 4
+  since: 2026-12
+  after: i-sit-at-a-computer-all-day
+  gloss: {ចឹង: like that, បាន: get, ហ្អេ: "huh?"}
+  note: A fair question. {ចុច} is "press", for buttons and keys.
+  find: "laptop, work online, remote work, how do you earn money"
+
+- id: known-each-other-since-little
+  km: ស្គាល់ គ្នា តាំងពី តូច
+  en: We've known each other since we were little
+  ctx: 😄 a friend, introducing his buddy
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  gloss: {តូច: little}
+  scene: Your neighbor asks how you and your visiting friend met. You were both five, and there was a fight about a bicycle.
+  chunks: "ស្គាល់ គ្នា | តាំងពី តូច"
+  find: "childhood friends, old friends, grew up together"
+
+- id: which-province-do-you-like-best-q
+  km: ចូលចិត្ត ខេត្ត ណា ជាង គេ?
+  en: Which province do you like best?
+  ctx: 🛺 a driver, making conversation
+  dir: LS
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ណា: which, ជាង: more than, គេ: (all) others}
+  note: The safe answer is the one you are standing in.
+  reply: កំពត | Kampot
+  scene: A driver tells you he has worked in every corner of the country. You want to know his favorite.
+  chunks: "ចូលចិត្ត | ខេត្ត ណា | ជាង គេ?"
+  find: "favorite province, favourite place"
+  woman: same
+
+- id: when-i-first-came-couldnt-say-anything
+  km: កាល មក ដំបូង, ខ្ញុំ អត់ ចេះ និយាយ អី សោះ
+  en: When I first came, I couldn't say anything
+  ctx: 😊 to a neighbor praising your Khmer
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កាល: when, មក: came, អី: anything, សោះ: (at all)}
+  scene: Your neighbor tells her sister how well you speak Khmer. You once needed ten minutes and a drawing to buy an egg.
+  woman: same
+  chunks: "កាល មក ដំបូង, | ខ្ញុំ អត់ ចេះ | និយាយ អី សោះ"
+  find: "at the beginning, when i arrived, no khmer at all, couldnt speak"
+
+- id: how-old-were-you-then-q
+  km: កាល ហ្នឹង បង អាយុ ប៉ុន្មាន?
+  en: How old were you then?
+  ctx: 📷 a friend, holding a faded photo
+  cue: 📷 to a slightly older friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: how-old
+  note: "{កាល ហ្នឹង} is back then. To an older person, say {អ៊ំ}, {តា} or {យាយ} instead of {បង}."
+  gloss: {កាល: time, ហ្នឹង: that, បង: you (bong), ប៉ុន្មាន: how much}
+  chunks: "កាល ហ្នឹង | បង អាយុ ប៉ុន្មាន?"
+  find: "what age, at that time, back in those days"
+
+- id: where-did-you-live-when-little-q
+  km: កាល នៅ តូច, បង នៅ ណា?
+  en: Where did you live when you were little?
+  ctx: 🙂 a new friend, getting curious
+  cue: 🙂 to a slightly older friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: កាល នៅ តូច, ខ្ញុំ នៅ ស្រុក ស្រែ | When I was little, I lived in the countryside
+  gloss: {កាល: when, នៅ: [(was), live], តូច: little, បង: you (bong), ណា: where}
+  scene: Your friend climbs a coconut tree in ten seconds, in office shoes. Nobody learns that in the city.
+  chunks: "កាល នៅ តូច, | បង នៅ ណា?"
+  find: "childhood, where did you grow up, as a child, hometown"
+
+- id: when-i-was-little-in-the-countryside
+  km: កាល នៅ តូច, ខ្ញុំ នៅ ស្រុក ស្រែ
+  en: When I was little, I lived in the countryside
+  ctx: ☕ a friend, after your question
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ស្រុក ស្រែ}, the countryside, is literally \"rice-field country\". Not true for you? Keep {កាល នៅ តូច} and change the rest."
+  gloss: {កាល: when, នៅ: [(was), lived in], តូច: little, ស្រុក: country, ស្រែ: rice field}
+  chunks: "កាល នៅ តូច, | ខ្ញុំ នៅ ស្រុក ស្រែ"
+  find: "childhood, grew up, as a child, when i was a kid, village"
+
+- id: i-look-khmer-but-im-not
+  km: "ខ្ញុំ មុខ ដូច ខ្មែរ, តែ អត់ មែន ខ្មែរ ទេ"
+  en: "I look Khmer, but I'm not"
+  ctx: "🙂 to a seller talking fast"
+  dir: S
+  band: 5
+  since: 2026-12
+  gloss: {មុខ: "face", ដូច: "like", តែ: "but", មែន: "really", ទេ: "(not)"}
+  note: "For anyone people take for Khmer at first sight."
+  scene: "People here always take you for a local. A seller talks to you at full speed, and then wonders why you only smile."
+  also: [cant-catch-it]
+  chunks: "ខ្ញុំ មុខ ដូច ខ្មែរ, | តែ អត់ មែន | ខ្មែរ ទេ"
+  find: "asian, not cambodian, mistaken for"
+
+- id: know-a-good-lawyer-q
+  km: បង ស្គាល់ មេធាវី ល្អៗ ទេ?
+  en: Do you know a good lawyer?
+  ctx: 💬 to a friend, a bit older
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {បង: "you (bong)", ល្អៗ: "good", ទេ: "?"}
+  scene: "You've paid for a piece of land, and now somebody else says it's theirs."
+  chunks: "បង ស្គាល់ | មេធាវី ល្អៗ ទេ?"
+  find: "attorney, legal help, contract, court, land"
+
+- id: my-dad-is-an-engineer
+  km: ប៉ា ខ្ញុំ ជា វិស្វករ
+  en: My dad is an engineer
+  ctx: ☕ a friend, about family
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: "my", ជា: "is"}
+  scene: "Your host knows what work you do. Now she asks about your father, who designs bridges."
+  chunks: "ប៉ា ខ្ញុំ | ជា វិស្វករ"
+  find: "father, job, profession"
+  woman: same
+
+- id: my-grandpa-used-to-be-a-soldier
+  km: តា ខ្ញុំ ធ្លាប់ ធ្វើ ទាហាន
+  en: My grandpa used to be a soldier
+  ctx: 🖼️ a friend, by an old photo
+  dir: L
+  band: 4
+  since: 2026-12
+  note: "For soldiers, police and teachers, people say {ធ្វើ}, \"do\", for the job."
+  gloss: {ខ្ញុំ: "my", ធ្លាប់: "used to", ធ្វើ: "be (work as)"}
+  find: "army, military, grandfather, war"
+
+- id: he-has-his-reasons
+  km: គាត់ មាន ហេតុផល របស់ គាត់
+  en: He has his reasons
+  ctx: 🤷 a friend, about someone
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {គាត់: [he, him], របស់: "of"}
+  scene: "Everyone at the table wonders why your colleague suddenly quit. You don't want to judge."
+  chunks: "គាត់ មាន ហេតុផល | របស់ គាត់"
+  find: "why, motive, dont judge"
+
+- id: earthquakes-in-your-country-q
+  km: ស្រុក បង មាន រញ្ជួយដី ទេ?
+  en: Are there earthquakes in your country?
+  ctx: 📺 a friend, watching the news
+  dir: L
+  band: 4
+  since: 2026-12
+  reply: "អត់ មាន ទេ | We don't have any"
+  gloss: {ស្រុក: "country", បង: "your", មាន: "there are", ទេ: "?"}
+  find: "natural disaster, shaking"
+
+- id: im-retired
+  heading: Work
+  km: ខ្ញុំ ចូល និវត្តន៍ ហើយ
+  en: I'm retired
+  ctx: 🙂 you, to a new neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: what-work
+  answers: what-work
+  gloss: {ចូល: go into, ហើយ: (already)}
+  note: "{ខ្ញុំ ឈប់ ធ្វើ ការ ហើយ} says you've stopped working, for whatever reason."
+  scene: A new neighbor asks what you do. You did it for forty years, and now you have a garden.
+  also: [ive-stopped-working]
+  chunks: "ខ្ញុំ | ចូល និវត្តន៍ ហើយ"
+  find: "retirement, pension, pensioner, stopped working"

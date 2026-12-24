@@ -1,0 +1,230 @@
+# For everyone: three tiny ones (two for the first weeks, band 1, words of the starter), then three longer ones (bands 2 and 3).
+
+- id: en-dlg-hello-no-thanks
+  title: ម៉េចឆ្លើយអញ្ចឹង?
+  title_en: A strange answer
+  ctx: 👋 នៅលើផ្លូវ
+  heading: ជួបជនបរទេស
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hello! How are you?
+      km: សួស្តី! សុខសប្បាយទេ?
+    - who: ជនបរទេស
+      spk: f
+      en: No, thanks! Oh, sorry! I'm fine. And you?
+      km: អត់យកទេ អរគុណ! អូ សុំទោស! ខ្ញុំសុខសប្បាយ ចុះអ្នកវិញ?
+      gloss: no = អត់
+    - who: អ្នក
+      spk: m
+      en: I'm fine, thanks.
+      km: ខ្ញុំសុខសប្បាយ អរគុណ
+  note: "តាមផ្លូវ ជនបរទេសខ្លះស្មានថាយើងហៅលក់អី ទើបឆាប់ថា {No, thanks}។ កុំអន់ចិត្តអី ញញឹមដាក់គេទៅ"
+
+- id: en-dlg-name-and-country
+  title: អ្នកនេះជាអ្នកណា?
+  title_en: Who is he?
+  ctx: ✈️ នៅព្រលានយន្តហោះ
+  heading: ជួបជនបរទេស
+  band: 1
+  lines:
+    - who: អ្នកម្ខាងទៀត
+      spk: m
+      en: Hello! What's your name?
+      km: សួស្តី! ឈ្មោះអីដែរ?
+    - who: អ្នក
+      spk: f
+      en: My name is Sokha. Where are you from?
+      km: ខ្ញុំឈ្មោះសុខា ចុះអ្នកមកពីប្រទេសណា?
+      gloss: where = ប្រទេសណា
+    - who: អ្នកម្ខាងទៀត
+      spk: m
+      en: Sokha? I'm from Cambodia, too!
+      km: សុខា? ខ្ញុំក៏មកពីស្រុកខ្មែរដែរ!
+      gloss: Cambodia = ស្រុកខ្មែរ | too = ដែរ
+  note: "{too} នៅខាងចុង គឺ «ដែរ»។ បើនៅខាងមុខ ដូចជា {too hot} គឺ «ក្តៅពេក»"
+
+- id: en-dlg-say-again-restroom
+  title: គាត់រកអី?
+  title_en: What is he looking for?
+  ctx: 💬 គេនិយាយលឿនពេក
+  heading: តាមផ្លូវ
+  band: 1
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Sorry, could you say that again?
+      km: សុំទោស និយាយម្តងទៀតបានទេ?
+    - who: ជនបរទេស
+      spk: m
+      en: The restroom, please! Where's the restroom?
+      km: បន្ទប់ទឹក! បន្ទប់ទឹកនៅណា?
+      gloss: the restroom = បន្ទប់ទឹក | the restroom = បន្ទប់ទឹក
+    - who: អ្នក
+      spk: f
+      en: Oh, the restroom! Over there.
+      km: អូ បន្ទប់ទឹក! នៅខាងនោះ
+      gloss: the restroom = បន្ទប់ទឹក
+  note: "ស្តាប់អត់ទាន់ សួរខ្លីៗថា {Sorry?} ក៏បាន លើកសំឡេងខាងចុងបន្តិច។ ជនបរទេសក៏សួរគ្នាអញ្ចឹងដែរ"
+
+- id: en-dlg-night-market
+  title: ប្រាប់ផ្លូវរួច ភ្លេចប្រាប់រឿងមួយ
+  title_en: One thing he forgot to say
+  ctx: 💬 ម៉ោងពីររសៀល នៅលើផ្លូវ
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: Excuse me, how do I get to the night market?
+      km: សុំទោស ទៅផ្សាររាត្រី ទៅផ្លូវណា?
+    - who: អ្នក
+      spk: m
+      en: Go straight, then turn left.
+      km: ទៅត្រង់ ហើយបត់ឆ្វេង
+    - who: ជនបរទេស
+      spk: f
+      en: Great, thanks!
+      km: ល្អណាស់ អរគុណ!
+    - who: អ្នក
+      spk: m
+      en: Wait! It opens at five.
+      km: ចាំសិន! ម៉ោងប្រាំបានគេបើក
+      gloss: at = ម៉ោង
+    - who: ជនបរទេស
+      spk: f
+      en: Oh! OK, where can I get a coffee?
+      km: អូ! អញ្ចឹង កន្លែងណាមានលក់កាហ្វេ?
+      gloss: where = កន្លែងណា | can I get = រកទិញបាន
+  note: "បើពិបាកប្រាប់ផ្លូវ និយាយថា {Let me show you} រួចបង្ហាញលើផែនទី ឬដើរជូនគេបន្តិចទៅ"
+
+- id: en-dlg-key-not-working
+  title: ម៉េចបើកទ្វារអត់ចេញ?
+  title_en: Why won't the door open?
+  ctx: 📱 មិត្តឲ្យសោផ្ទះទុក
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Hi, it's Sokha. The key isn't working.
+      km: អាឡូ ខ្ញុំសុខា សោនេះបើកអត់ចេញទេ
+      gloss: hi = អាឡូ | it's = នេះ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Really? Are you at my house?
+      km: មែនអី? នៅផ្ទះខ្ញុំហើយមែនទេ?
+      gloss: really = មែនអី
+    - who: អ្នក
+      spk: f
+      en: Yes, but I can hear a baby.
+      km: បាទ/ចាស តែខ្ញុំឮសំឡេងកូនង៉ែត
+    - who: មិត្តបរទេស
+      spk: m
+      en: A baby? I don't have a baby!
+      km: កូនង៉ែត? ខ្ញុំអត់មានកូនផង!
+    - who: អ្នក
+      spk: f
+      en: Oh, sorry! Wrong house!
+      km: អូ សុំទោស! ខុសផ្ទះហើយ!
+  note: "តាមទូរស័ព្ទ ប្រាប់ឈ្មោះថា {It's Sokha} ឬ {This is Sokha} រួចប្រាប់បញ្ហាភ្លាម គេងាយជួយ"
+
+- id: en-dlg-monday-weekend
+  title: ចុងសប្តាហ៍អ្នកណាសប្បាយជាង?
+  title_en: Whose weekend was better?
+  ctx: 💬 ព្រឹកថ្ងៃច័ន្ទ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: Good morning! How was your weekend?
+      km: អរុណសួស្តី! ចុងសប្តាហ៍មុន សប្បាយទេ?
+    - who: អ្នក
+      spk: m
+      en: Good, thanks. I visited my parents. How about you?
+      km: សប្បាយ អរគុណ ខ្ញុំទៅលេងឪពុកម្តាយ ចុះអ្នកវិញ?
+      gloss: good = សប្បាយ
+    - who: ជនបរទេស
+      spk: f
+      en: I just stayed home and ate instant noodles.
+      km: ខ្ញុំនៅតែផ្ទះ ញ៉ាំមីកញ្ចប់
+    - who: អ្នក
+      spk: m
+      en: My mom cooked all day. I'm still full!
+      km: ម៉ាក់ខ្ញុំធ្វើម្ហូបពេញមួយថ្ងៃ ដល់ឥឡូវខ្ញុំនៅឆ្អែតទៀត!
+      gloss: full = ឆ្អែត
+    - who: ជនបរទេស
+      spk: f
+      en: Can I come with you next time?
+      km: លើកក្រោយ ខ្ញុំសុំទៅជាមួយបានទេ?
+      gloss: come = ទៅ
+  note: "ព្រឹកថ្ងៃច័ន្ទ ជនបរទេសចូលចិត្តសួរអញ្ចឹង។ ឆ្លើយខ្លីៗ រួចសួរគេវិញថា {How about you?} គេសប្បាយចិត្ត"
+
+- id: en-dlg-six-floors-up
+  title: ម៉េចបែកញើសម្ល៉េះ?
+  title_en: Were you at the gym?
+  ctx: 🚪 ទៅលេងផ្ទះមិត្តបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: You're sweating! Were you at the gym?
+      km: បែកញើសជោកហើយ! ទើបមកពីហាត់ប្រាណមែនទេ?
+      gloss: were you = តើអ្នក
+    - who: អ្នក
+      spk: f
+      en: No. Your elevator is broken!
+      km: អត់ទេ ជណ្តើរយន្តផ្ទះអ្នកខូច!
+    - who: មិត្តបរទេស
+      spk: m
+      en: Oh no! Here, have some juice.
+      km: អូយ! ណេះ ញ៉ាំទឹកផ្លែឈើសិន
+      gloss: oh no = អូយ | here = ណេះ | have = ញ៉ាំ | some = បន្តិច
+    - who: អ្នក
+      spk: f
+      en: Thanks. I'm so thirsty!
+      km: អរគុណ ខ្ញុំស្រេកទឹកណាស់!
+      gloss: so = ណាស់
+    - who: មិត្តបរទេស
+      spk: m
+      en: It's good exercise! Oh, the pizza is here. It's downstairs.
+      km: ចាត់ទុកថាហាត់ប្រាណទៅ! អូ ភីហ្សាមកដល់ហើយ នៅខាងក្រោម
+      gloss: here = មកដល់ហើយ | downstairs = នៅខាងក្រោម
+  find: gym, stairs, elevator, drink, visit, ជណ្តើរ, ជណ្តើរយន្ត, ស្រេកទឹក, បែកញើស, ភីហ្សា
+
+- id: en-dlg-just-one-cookie
+  title: យកខូគីមួយទេ?
+  title_en: Just one cookie
+  ctx: 🍪 មិត្តបរទេសទើបដុតនំ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: Want a cookie? They just came out of the oven.
+      km: យកខូគីមួយទេ? ទើបចេញពីឡ នៅក្តៅៗ
+      gloss: want = យក | they = វា | just = ទើប | out of = ពី
+    - who: អ្នក
+      spk: m
+      en: No, thanks. I'm on a diet.
+      km: អត់ទេ អរគុណ ខ្ញុំកំពុងតមអាហារ
+    - who: មិត្តបរទេស
+      spk: f
+      en: Too bad! They have strawberries in them.
+      km: ស្តាយណាស់! មានដាក់ស្ត្របឺរីផង
+      gloss: too bad = ស្តាយណាស់ | they = វា | them = វា
+    - who: អ្នក
+      spk: m
+      en: Well, strawberries are healthy. OK, just one!
+      km: អើ ស្ត្របឺរីល្អសម្រាប់សុខភាពដែរ អូខេ តែមួយទេណា!
+      gloss: well = អើ | healthy = ល្អសម្រាប់សុខភាព | just one = តែមួយទេ
+    - who: មិត្តបរទេស
+      spk: f
+      en: That's what you said yesterday!
+      km: ម្សិលមិញក៏ថាអញ្ចឹងដែរ!
+      gloss: that's what = អញ្ចឹង
+  note: "{Want a cookie?} គឺ {Do you want a cookie?} និយាយខ្លីៗជាមួយមិត្តភក្តិ"
+  find: diet, snack, sweet, funny, baking, ខូគី, នំ, តមអាហារ, ដុតនំ, ស្ត្របឺរី

@@ -1,0 +1,793 @@
+# "Mix it up": a frame they know, in whole new sentences (STYLE.md "Sentence patterns").
+# Every sentence is written out with its Khmer; every word in it has to come from some phrase of the deck.
+- id: do-you-have
+  en: Do you have _?
+  km: មាន_ទេ?
+  like: en-have-change
+  tip: របស់មួយ ត្រូវថែម {a} នៅខាងមុខ៖ {a map}។ របស់រាប់អត់បាន ដូចជាទឹក អត់បាច់ថែមទេ៖ {hot water}
+  say:
+    - Do you have a map? | មានផែនទីទេ?
+    - Do you have a menu? | មានម៉ឺនុយទេ?
+    - Do you have a towel? | មានកន្សែងទេ?
+    - Do you have a helmet? | មានមួកសុវត្ថិភាពទេ?
+    - Do you have a bigger room? | មានបន្ទប់ធំជាងនេះទេ?
+    - Do you have hot water? | មានទឹកក្តៅទេ?
+    - Do you have Wi-Fi? | មានវ៉ាយហ្វាយទេ?
+    - Do you have noodles? | មានមីទេ?
+    - Do you have iced coffee? | មានកាហ្វេទឹកកកទេ?
+    - Do you have another room? | មានបន្ទប់ផ្សេងទេ?
+    - Do you have a charger? | មានឆ្នាំងសាកទេ?
+    - Do you have a pool? | មានអាងហែលទឹកទេ?
+    - Do you have cash? | មានលុយសុទ្ធទេ?
+    - Do you have class tomorrow? | ស្អែកមានរៀនទេ?
+- id: wheres-the
+  en: Where's the _?
+  km: _នៅណា?
+  like: en-where-restroom
+  tip: ពាក្យ {Where's} គឺ {Where is} និយាយឲ្យខ្លី។ កុំភ្លេចសំឡេង s នៅខាងចុង
+  say:
+    - Where's the market? | ផ្សារនៅណា?
+    - Where's the hotel? | អូតែលនៅណា?
+    - Where's the airport? | ព្រលានយន្តហោះនៅណា?
+    - Where's the bus station? | ចំណតឡានក្រុងនៅណា?
+    - Where's the hospital? | មន្ទីរពេទ្យនៅណា?
+    - Where's the pharmacy? | ហាងលក់ថ្នាំនៅណា?
+    - Where's the menu? | ម៉ឺនុយនៅណា?
+    - Where's the key? | សោនៅណា?
+    - Where's the bank? | ធនាគារនៅណា?
+    - Where's the ATM? | ម៉ាស៊ីនដកលុយនៅណា?
+    - Where's the front desk? | កន្លែងទទួលភ្ញៀវនៅណា?
+    - Where's the pool? | អាងហែលទឹកនៅណា?
+    - Where's the doctor? | គ្រូពេទ្យនៅណា?
+    - Where's the fitting room? | កន្លែងសាកខោអាវនៅណា?
+- id: want-to
+  en: I want to _
+  km: ខ្ញុំចង់_
+  like: en-me-improve-english
+  tip: ខ្មែរថា «ចង់គេង» តែអង់គ្លេសត្រូវមាន {to} នៅកណ្តាល៖ {I want to sleep}។ បើចង់បានរបស់ អត់ថែម {to} ទេ៖ {I want a new phone}
+  gloss: call = តេទៅ | find = រក
+  say:
+    - I want to go home | ខ្ញុំចង់ទៅផ្ទះ
+    - I want to sleep | ខ្ញុំចង់គេង
+    - I want to learn English | ខ្ញុំចង់រៀនភាសាអង់គ្លេស
+    - I want to eat noodles | ខ្ញុំចង់ញ៉ាំមី
+    - I want to call my mom | ខ្ញុំចង់តេទៅម៉ាក់
+    - I want to buy a new phone | ខ្ញុំចង់ទិញទូរស័ព្ទថ្មីមួយ
+    - I want to visit my family | ខ្ញុំចង់ទៅលេងគ្រួសារ
+    - I want to work at a hotel | ខ្ញុំចង់ធ្វើការនៅអូតែល
+    - I want to open a café | ខ្ញុំចង់បើកហាងកាហ្វេមួយ
+    - I want to find a new job | ខ្ញុំចង់រកការងារថ្មី
+    - I want to take a break | ខ្ញុំចង់សម្រាកបន្តិច
+    - I want to see the sunset | ខ្ញុំចង់មើលថ្ងៃលិច
+    - I want to exchange some money | ខ្ញុំចង់ដូរលុយបន្តិច
+    - I want to talk about my salary | ខ្ញុំចង់និយាយពីប្រាក់ខែរបស់ខ្ញុំ
+- id: need-to
+  en: I need to _
+  km: ខ្ញុំត្រូវ_
+  like: en-need-a-doctor
+  tip: ក្រោយ {to} និយាយពាក្យធម្មតា កុំថែម -ing៖ {I need to go}។ {I have to go} ក៏និយាយបាន ន័យប្រហែលគ្នា
+  gloss: call = តេទៅ | take care of = មើលថែ | leave = ចេញ | early = មុនម៉ោង | get = ចាក់ | gas = សាំង | first = សិន
+  say:
+    - I need to charge my phone | ខ្ញុំត្រូវសាកថ្មទូរស័ព្ទ
+    - I need to go to the bank | ខ្ញុំត្រូវទៅធនាគារ
+    - I need to buy some medicine | ខ្ញុំត្រូវទៅទិញថ្នាំ
+    - I need to get gas first | ខ្ញុំត្រូវទៅចាក់សាំងសិន
+    - I need to call my boss | ខ្ញុំត្រូវតេទៅថៅកែ
+    - I need to ask my manager first | ខ្ញុំត្រូវសួរអ្នកគ្រប់គ្រងសិន
+    - I need to see your passport | ខ្ញុំត្រូវមើលលិខិតឆ្លងដែនរបស់អ្នក
+    - I need to wash my hands | ខ្ញុំត្រូវលាងដៃ
+    - I need to clean this room | ខ្ញុំត្រូវសម្អាតបន្ទប់នេះ
+    - I need to do my homework | ខ្ញុំត្រូវធ្វើកិច្ចការផ្ទះ
+    - I need to make dinner | ខ្ញុំត្រូវធ្វើបាយល្ងាច
+    - I need to take care of my mom | ខ្ញុំត្រូវមើលថែម៉ាក់ខ្ញុំ
+    - I need to finish this today | ថ្ងៃនេះខ្ញុំត្រូវធ្វើអានេះឲ្យរួច
+    - I need to leave early tomorrow | ស្អែកខ្ញុំត្រូវចេញមុនម៉ោង
+- id: do-i-have-to
+  en: Do I have to _?
+  km: ខ្ញុំត្រូវ_ទេ?
+  like: en-job-do-i-have-to-pay
+  tip: កុំភ្លេច {Do} នៅខាងមុខគេ៖ {Do I have to wait?}។ បើគេឆ្លើយថា {No, you don't have to} មានន័យថាអត់បាច់ទេ
+  gloss: on = នៅ
+  say:
+    - Do I have to wait here? | ខ្ញុំត្រូវចាំនៅនេះទេ?
+    - Do I have to pay now? | ខ្ញុំត្រូវបង់លុយឥឡូវទេ?
+    - Do I have to pay a fee? | ខ្ញុំត្រូវបង់ថ្លៃសេវាទេ?
+    - Do I have to sign this today? | ខ្ញុំត្រូវស៊ីញ៉េអានេះក្នុងថ្ងៃនេះទេ?
+    - Do I have to fill out this form? | ខ្ញុំត្រូវបំពេញបែបបទនេះទេ?
+    - Do I have to take off my shoes? | ខ្ញុំត្រូវដោះស្បែកជើងទេ?
+    - Do I have to wear a helmet? | ខ្ញុំត្រូវពាក់មួកសុវត្ថិភាពទេ?
+    - Do I have to speak English? | ខ្ញុំត្រូវនិយាយអង់គ្លេសទេ?
+    - Do I have to work on Sunday? | ថ្ងៃអាទិត្យខ្ញុំត្រូវធ្វើការទេ?
+    - Do I have to stay late tonight? | យប់នេះខ្ញុំត្រូវនៅធ្វើការយូរបន្តិចទេ?
+    - Do I have to bring my passport? | ខ្ញុំត្រូវយកលិខិតឆ្លងដែនមកទេ?
+    - Do I have to come back tomorrow? | ស្អែកខ្ញុំត្រូវមកវិញទេ?
+    - Do I have to go to the hospital? | ខ្ញុំត្រូវទៅមន្ទីរពេទ្យទេ?
+- id: id-like-to
+  en: I'd like to _
+  km: ខ្ញុំចង់_
+  like: en-office-open-account
+  tip: គួរសមជាង {I want to}។ កុំឲ្យបាត់សំឡេង d៖ {I'd like to swim} គឺចង់ហែលទឹកពេលនេះ តែ {I like to swim} គឺចូលចិត្តហែលទឹក
+  gloss: this = អានេះ | on = នៅ | first = សិន
+  say:
+    - I'd like to see the room | ខ្ញុំចង់មើលបន្ទប់
+    - I'd like to see the menu | ខ្ញុំចង់មើលម៉ឺនុយ
+    - I'd like to book a table for tonight | ខ្ញុំចង់កក់តុមួយសម្រាប់យប់នេះ
+    - I'd like to buy two tickets | ខ្ញុំចង់ទិញសំបុត្រពីរ
+    - I'd like to pay by card | ខ្ញុំចង់បង់លុយតាមកាត
+    - I'd like to exchange this | ខ្ញុំចង់ដូរអានេះ
+    - I'd like to ask a question | ខ្ញុំចង់សួរសំណួរមួយ
+    - I'd like to speak to the manager | ខ្ញុំចង់និយាយជាមួយអ្នកគ្រប់គ្រង
+    - I'd like to send some money home | ខ្ញុំចង់ផ្ញើលុយទៅផ្ទះ
+    - I'd like to work here | ខ្ញុំចង់ធ្វើការនៅទីនេះ
+    - I'd like to start on Monday | ខ្ញុំចង់ចាប់ផ្តើមធ្វើការនៅថ្ងៃច័ន្ទ
+    - I'd like to read the contract first | ខ្ញុំចង់អានកិច្ចសន្យាសិន
+    - I'd like to meet your family | ខ្ញុំចង់ជួបគ្រួសារអ្នក
+- id: can-i
+  en: Can I _?
+  km: ខ្ញុំ_បានទេ?
+  like: en-basics-ask-a-question
+  tip: ក្រោយ {Can I} ដាក់ពាក្យធម្មតាភ្លាម អត់មាន {to} ទេ៖ {Can I sit here?}។ ចង់គួរសមជាងនេះ ថែម {please} នៅខាងចុង
+  gloss: call = តេទៅ
+  say:
+    - Can I sit here? | ខ្ញុំអង្គុយនៅនេះបានទេ?
+    - Can I park here? | ខ្ញុំចតនៅនេះបានទេ?
+    - Can I use your phone? | ខ្ញុំសុំប្រើទូរស័ព្ទអ្នកបន្តិចបានទេ?
+    - Can I use the restroom? | ខ្ញុំសុំចូលបន្ទប់ទឹកបានទេ?
+    - Can I take a photo? | ខ្ញុំថតរូបបានទេ?
+    - Can I take a break? | ខ្ញុំសុំសម្រាកបន្តិចបានទេ?
+    - Can I open the window? | ខ្ញុំបើកបង្អួចបានទេ?
+    - Can I turn on the fan? | ខ្ញុំបើកកង្ហារបានទេ?
+    - Can I pay tomorrow? | ស្អែកខ្ញុំបង់លុយបានទេ?
+    - Can I call you tonight? | យប់នេះខ្ញុំតេទៅអ្នកបានទេ?
+    - Can I bring my kids? | ខ្ញុំយកកូនមកជាមួយបានទេ?
+    - Can I finish this tomorrow? | អានេះ ចាំស្អែកខ្ញុំធ្វើឲ្យរួចបានទេ?
+    - Can I put your bags here? | ឥវ៉ាន់អ្នក ខ្ញុំដាក់នៅនេះបានទេ?
+- id: can-you
+  en: Can you _?
+  km: ជួយ_បានទេ?
+  like: en-can-you-help-me
+  tip: "{Can you} គឺសុំឲ្យគេធ្វើ តែ {Can I} គឺសុំធ្វើខ្លួនឯង។ អត់ថែម {to} ទេ៖ {Can you open the door?}"
+  gloss: call = តេទៅ | for = ឲ្យ
+  say:
+    - Can you open the door? | ជួយបើកទ្វារបន្តិចបានទេ?
+    - Can you close the window? | ជួយបិទបង្អួចបន្តិចបានទេ?
+    - Can you turn on the fan? | ជួយបើកកង្ហារបន្តិចបានទេ?
+    - Can you check this for me? | ជួយពិនិត្យអានេះឲ្យខ្ញុំបន្តិចបានទេ?
+    - Can you explain this word? | ជួយពន្យល់ពាក្យនេះបន្តិចបានទេ?
+    - Can you spell your name? | ជួយប្រកបឈ្មោះអ្នកឲ្យខ្ញុំបានទេ?
+    - Can you send me your location? | ជួយផ្ញើទីតាំងមកខ្ញុំបានទេ?
+    - Can you wait five minutes? | ចាំប្រាំនាទីបានទេ?
+    - Can you call my husband? | ជួយតេទៅប្តីខ្ញុំបានទេ?
+    - Can you watch my bag? | ជួយមើលកាបូបឲ្យខ្ញុំបន្តិចបានទេ?
+    - Can you fix my phone? | ជួសជុលទូរស័ព្ទខ្ញុំបានទេ?
+    - Can you take me to the hospital? | ជួយជូនខ្ញុំទៅមន្ទីរពេទ្យបានទេ?
+    - Can you park over there? | ជួយទៅចតនៅខាងនោះបានទេ?
+- id: is-there
+  en: Is there _?
+  km: មាន_ទេ?
+  like: en-pharmacy-near-here
+  tip: របស់មួយ ត្រូវមាន {a} ឬ {an} នៅខាងមុខ៖ {Is there a bank?}, {Is there an ATM?}។ របស់រាប់អត់បាន ដូចជាទឹក អត់បាច់ថែមទេ៖ {Is there hot water?}
+  say:
+    - Is there a problem? | មានបញ្ហាអីទេ?
+    - Is there a market near here? | នៅជិតនេះមានផ្សារទេ?
+    - Is there an ATM near here? | នៅជិតនេះមានម៉ាស៊ីនដកលុយទេ?
+    - Is there a doctor here? | នៅនេះមានគ្រូពេទ្យទេ?
+    - Is there a restroom upstairs? | ជាន់លើមានបន្ទប់ទឹកទេ?
+    - Is there a fan in the room? | ក្នុងបន្ទប់មានកង្ហារទេ?
+    - Is there hot water in the room? | ក្នុងបន្ទប់មានទឹកក្តៅទេ?
+    - Is there Wi-Fi on the bus? | លើឡានក្រុងមានវ៉ាយហ្វាយទេ?
+    - Is there milk in it? | ក្នុងហ្នឹងមានទឹកដោះគោទេ?
+    - Is there a discount? | មានចុះថ្លៃទេ?
+    - Is there a bus to Kampot today? | ថ្ងៃនេះមានឡានក្រុងទៅកំពតទេ?
+    - Is there a meeting tomorrow? | ស្អែកមានប្រជុំទេ?
+    - Is there a test next week? | អាទិត្យក្រោយមានប្រឡងទេ?
+- id: how-much-is
+  en: How much is _?
+  km: _ប៉ុន្មាន?
+  like: en-how-much
+  tip: របស់មួយប្រើ {is} របស់ច្រើនប្រើ {are}៖ {How much is this shirt?}, {How much are these shoes?}។ កុំភ្លេច {is}
+  say:
+    - How much is the room? | បន្ទប់ថ្លៃប៉ុន្មាន?
+    - How much is a bigger room? | បន្ទប់ធំជាងនេះប៉ុន្មាន?
+    - How much is breakfast? | បាយព្រឹកប៉ុន្មាន?
+    - How much is the iced coffee? | កាហ្វេទឹកកកប៉ុន្មាន?
+    - How much is a draft beer? | បៀរស្រស់មួយប៉ុន្មាន?
+    - How much is the beef? | សាច់គោប៉ុន្មាន?
+    - How much is this shirt? | អាវនេះប៉ុន្មាន?
+    - How much is this medicine? | ថ្នាំនេះប៉ុន្មាន?
+    - How much is a SIM card? | ស៊ីមមួយប៉ុន្មាន?
+    - How much is a new charger? | ឆ្នាំងសាកថ្មីមួយប៉ុន្មាន?
+    - How much is a foot massage? | ម៉ាស្សាជើងប៉ុន្មាន?
+    - How much is a manicure? | ធ្វើក្រចកដៃប៉ុន្មាន?
+    - How much is a ticket to Kampot? | សំបុត្រទៅកំពតប៉ុន្មាន?
+    - How much is the English class? | រៀនអង់គ្លេសថ្លៃប៉ុន្មាន?
+- id: its-too
+  en: It's too _
+  km: _ពេក
+  like: en-too-expensive
+  tip: ពាក្យ {too} គឺហួសពេក អត់ល្អទេ។ បើចង់សរសើរ ប្រើ {very} វិញ៖ {It's very good}
+  gloss: hard = ពិបាក | late = ហួសពេល
+  say:
+    - It's too far | ឆ្ងាយពេក
+    - It's too sweet | ផ្អែមពេក
+    - It's too tight | តឹងពេក
+    - It's too short | ខ្លីពេក
+    - It's too hot today | ថ្ងៃនេះក្តៅពេក
+    - It's too cold in here | ក្នុងនេះត្រជាក់ពេក
+    - It's too noisy outside | ខាងក្រៅសំឡេងខ្លាំងពេក
+    - It's too late now | ឥឡូវហួសពេលហើយ
+    - It's too big for me | ធំពេកសម្រាប់ខ្ញុំ
+    - It's too spicy for me | សម្រាប់ខ្ញុំ ហឹរពេក
+    - It's too hard for me | សម្រាប់ខ្ញុំ ពិបាកពេក
+    - It's too expensive for me | សម្រាប់ខ្ញុំ ថ្លៃពេក
+    - It's too small for four people | សម្រាប់បួននាក់ តូចពេក
+- id: let-me
+  en: Let me _
+  km: ចាំខ្ញុំ_
+  like: en-let-me-check
+  tip: ក្រោយ {Let me} កុំថែម {to}៖ {Let me help}, {Let me ask}។ ប្រើពេលចង់ជួយគេ ឬសុំឲ្យគេចាំបន្តិច
+  gloss: for = ឲ្យ | first = សិន
+  say:
+    - Let me help you with your bags | ចាំខ្ញុំជួយយួរឥវ៉ាន់ឲ្យ
+    - Let me open the door for you | ចាំខ្ញុំបើកទ្វារឲ្យ
+    - Let me show you the room | ចាំខ្ញុំនាំទៅមើលបន្ទប់
+    - Let me get you some water | ចាំខ្ញុំទៅយកទឹកឲ្យ
+    - Let me clean the table | ចាំខ្ញុំជូតតុឲ្យសិន
+    - Let me take a look at your phone | ចាំខ្ញុំមើលទូរស័ព្ទឲ្យសិន
+    - Let me take your picture | ចាំខ្ញុំថតរូបឲ្យ
+    - Let me write it down | ចាំខ្ញុំសរសេរទុកសិន
+    - Let me call the doctor | ចាំខ្ញុំហៅគ្រូពេទ្យឲ្យ
+    - Let me call you back | ចាំខ្ញុំតេទៅវិញណា
+    - Let me ask my parents first | ចាំខ្ញុំសួរប៉ាម៉ាក់សិន
+    - Let me finish my homework first | ចាំខ្ញុំធ្វើកិច្ចការផ្ទះឲ្យរួចសិន
+    - Let me try again | ចាំខ្ញុំសាកម្តងទៀត
+    - Let me pay today | ថ្ងៃនេះចាំខ្ញុំចេញលុយ
+- id: please-dont
+  en: Please don't _
+  km: សុំកុំ_ណា
+  like: en-please-dont-touch-me
+  tip: ពាក្យ «កុំ» គឺ {don't} មិនមែន {no} ទេ៖ {Please don't touch}។ មាន {Please} នៅខាងមុខ ស្តាប់ទៅអត់កាចទេ
+  gloss: on = លើ | in = ក្នុង | yet = នៅឡើយ | it's = វា
+  say:
+    - Please don't park here | សុំកុំចតនៅនេះណា
+    - Please don't sit here, it's wet | កុំអង្គុយនៅនេះណា វាសើម
+    - Please don't forget your bag | កុំភ្លេចកាបូបណា
+    - Please don't leave your phone on the table | កុំទុកទូរស័ព្ទលើតុណា
+    - Please don't open the window | សុំកុំបើកបង្អួចណា
+    - Please don't smoke near the gas | សុំកុំជក់បារីជិតហ្គាសណា
+    - Please don't drink this water | កុំផឹកទឹកនេះណា
+    - Please don't put sugar in it | សុំកុំដាក់ស្ករណា
+    - Please don't move your hand | កុំកម្រើកដៃណា
+    - Please don't take a picture of my kids | សុំកុំថតរូបកូនខ្ញុំណា
+    - Please don't call me at work | ពេលខ្ញុំធ្វើការ កុំតេមកណា
+    - Please don't eat in class | សុំកុំញ៉ាំអីក្នុងថ្នាក់ណា
+    - Please don't tell my mom | កុំប្រាប់ម៉ាក់ខ្ញុំណា
+    - Please don't go yet | កុំទាន់ទៅណា
+- id: would-you-like
+  en: Would you like _?
+  km: ចង់_ទេ?
+  like: en-massage-tea
+  tip: "{Would you like…?} ស្តាប់ទៅគួរសមជាង {Do you want…?}។ បើសួរថាចង់ធ្វើអី កុំភ្លេច {to}៖ {Would you like to sit outside?}"
+  gloss: would you like = អ្នកចង់ | to = នឹង | see = មើល | help = ជំនួយ | bag = ថង់
+  say:
+    - Would you like some water? | ញ៉ាំទឹកទេ?
+    - Would you like a bag? | យកថង់ទេ?
+    - Would you like a receipt? | យកវិក្កយបត្រទេ?
+    - Would you like another beer? | យកបៀរមួយទៀតទេ?
+    - Would you like some help? | ចង់ឲ្យខ្ញុំជួយទេ?
+    - Would you like fresh towels? | យកកន្សែងថ្មីទេ?
+    - Would you like to sit outside? | ចង់អង្គុយខាងក្រៅទេ?
+    - Would you like to see the room? | ចង់មើលបន្ទប់ទេ?
+    - Would you like to try it on? | ចង់សាកពាក់មើលទេ?
+    - Would you like to pay now? | គិតលុយឥឡូវទេ?
+    - Would you like to come with us? | ចង់ទៅជាមួយពួកយើងទេ?
+    - Would you like to take a break? | ចង់សម្រាកបន្តិចទេ?
+- id: did-you
+  en: Did you _?
+  km: _ហើយនៅ?
+  like: en-phone-get-my-message
+  tip: មាន {Did} ហើយ គេដឹងថាជារឿងហួសទៅហើយ អញ្ចឹងពាក្យក្រោយនៅដដែល៖ {Did you eat?} កុំប្តូរទៅជា {ate}
+  gloss: order = ហៅ | find = រកឃើញ | food = ម្ហូប | call = តេទៅ
+  say:
+    - Did you lock the door? | ចាក់សោទ្វារហើយនៅ?
+    - Did you wash your hands? | លាងដៃហើយនៅ?
+    - Did you send the report? | ផ្ញើរបាយការណ៍ហើយនៅ?
+    - Did you find your phone? | រកទូរស័ព្ទឃើញហើយនៅ?
+    - Did you book a room? | កក់បន្ទប់ហើយនៅ?
+    - Did you order fried rice? | ហៅបាយឆាមែនទេ?
+    - Did you buy this here? | អានេះទិញនៅនេះមែនទេ?
+    - Did you call your mom? | តេទៅម៉ាក់ហើយនៅ?
+    - Did you forget your passport? | ភ្លេចលិខិតឆ្លងដែនមែនទេ?
+    - Did you like the food? | ម្ហូបត្រូវមាត់ទេ?
+    - Did you go to school today? | ថ្ងៃនេះបានទៅសាលាទេ?
+- id: i-have
+  en: I have _
+  km: ខ្ញុំមាន_
+  like: en-have-a-headache
+  tip: មានមួយ ត្រូវថែម {a} ឬ {an}៖ {a dog}, {an interview}។ មានពីរឡើងទៅ ថែម s នៅខាងចុង៖ {two brothers}
+  gloss: on = នៅ | at = ម៉ោង | with = ជាមួយ | kids = កូន
+  say:
+    - I have three kids | ខ្ញុំមានកូនបីនាក់
+    - I have a brother | ខ្ញុំមានប្អូនប្រុសម្នាក់
+    - I have a sister | ខ្ញុំមានបងស្រីម្នាក់
+    - I have a dog | ខ្ញុំមានឆ្កែមួយ
+    - I have a small café | ខ្ញុំមានហាងកាហ្វេតូចមួយ
+    - I have a question | ខ្ញុំមានសំណួរមួយ
+    - I have a problem with my phone | ទូរស័ព្ទខ្ញុំមានបញ្ហា
+    - I have a reservation | ខ្ញុំបានកក់ទុកហើយ
+    - I have a meeting at nine | ម៉ោងប្រាំបួនខ្ញុំមានប្រជុំ
+    - I have another customer at three | ម៉ោងបីខ្ញុំមានភ្ញៀវម្នាក់ទៀត
+    - I have a test on Friday | ថ្ងៃសុក្រខ្ញុំមានប្រឡង
+- id: i-like
+  en: I like _
+  km: ខ្ញុំចូលចិត្ត_
+  like: en-really-like-it
+  tip: ចូលចិត្តធ្វើអី ថែម -ing នៅចុងពាក្យ៖ {I like cooking}។ តែពេលចង់បានអីមួយ កុំថា {I like} ត្រូវថា {I'd like}៖ {I'd like a coffee}
+  gloss: working = ធ្វើការ | learning = រៀន | staying = នៅ | one = មួយ | too = ដែរ
+  say:
+    - I like Khmer food | ខ្ញុំចូលចិត្តម្ហូបខ្មែរ
+    - I like iced coffee | ខ្ញុំចូលចិត្តកាហ្វេទឹកកក
+    - I like this song | ខ្ញុំចូលចិត្តបទនេះ
+    - I like the black one | ខ្ញុំចូលចិត្តអាពណ៌ខ្មៅ
+    - I like spicy food too | ខ្ញុំក៏ចូលចិត្តញ៉ាំហឹរដែរ
+    - I like my job | ខ្ញុំចូលចិត្តការងារខ្ញុំ
+    - I like working here | ខ្ញុំចូលចិត្តធ្វើការនៅទីនេះ
+    - I like cooking with my mom | ខ្ញុំចូលចិត្តធ្វើម្ហូបជាមួយម៉ាក់
+    - I like learning English | ខ្ញុំចូលចិត្តរៀនអង់គ្លេស
+    - I like traveling alone | ខ្ញុំចូលចិត្តធ្វើដំណើរម្នាក់ឯង
+    - I like staying home on the weekend | ចុងសប្តាហ៍ខ្ញុំចូលចិត្តនៅផ្ទះ
+- id: im-doing-now
+  en: I'm _ right now
+  km: ឥឡូវខ្ញុំកំពុង_
+  like: en-sorry-im-working
+  tip: ត្រូវមាន {I'm} នៅខាងមុខ ហើយថែម -ing នៅចុងពាក្យ៖ {I'm working}។ បើថា {I work} គេយល់ថាធ្វើការរាល់ថ្ងៃ មិនមែនឥឡូវហ្នឹងទេ
+  gloss: working = កំពុងធ្វើការ | working on = កំពុងធ្វើ | cooking = កំពុងធ្វើ | traveling = កំពុងធ្វើដំណើរ | visiting = មកលេង
+  say:
+    - I'm working right now | ឥឡូវខ្ញុំកំពុងធ្វើការ
+    - I'm waiting for a customer right now | ឥឡូវខ្ញុំកំពុងចាំភ្ញៀវ
+    - I'm waiting for the bus right now | ឥឡូវខ្ញុំកំពុងចាំឡានក្រុង
+    - I'm cooking dinner right now | ឥឡូវខ្ញុំកំពុងធ្វើបាយល្ងាច
+    - I'm looking for my key right now | ឥឡូវខ្ញុំកំពុងរកសោ
+    - I'm looking for a new job right now | ឥឡូវខ្ញុំកំពុងរកការងារថ្មី
+    - I'm learning English right now | ឥឡូវខ្ញុំកំពុងរៀនអង់គ្លេស
+    - I'm studying for a test right now | ឥឡូវខ្ញុំកំពុងរៀនត្រៀមប្រឡង
+    - I'm working on your phone right now | ឥឡូវខ្ញុំកំពុងជួសជុលទូរស័ព្ទអ្នក
+    - I'm staying with my sister right now | ឥឡូវខ្ញុំស្នាក់នៅជាមួយបងស្រីខ្ញុំ
+    - I'm traveling with my family right now | ឥឡូវខ្ញុំកំពុងធ្វើដំណើរជាមួយគ្រួសារ
+    - I'm visiting my grandmother right now | ឥឡូវខ្ញុំមកលេងផ្ទះយាយ
+- id: im-going-to
+  en: I'm going to _
+  km: ខ្ញុំនឹង_
+  like: en-going-to-the-market
+  tip: រឿងដែលគិតថានឹងធ្វើ ប្រើ {I'm going to} រួចដាក់ពាក្យធម្មតា អត់ថែម -ing ទេ៖ {I'm going to sleep}។ ជនបរទេសច្រើននិយាយលឿនៗថា {I'm gonna sleep}
+  gloss: going = នឹង | to = ទៅ | on = នៅ | from = ពី | wash = កក់ | for = ឲ្យ | stay = នៅ | to swim = ហែលទឹក | turn on = បើក | pick her up = ទៅយកកូន (ស្រី)
+  say:
+    - I'm going to sleep now | ខ្ញុំទៅគេងហើយណា
+    - I'm going to stay home tomorrow | ស្អែកខ្ញុំនឹងនៅផ្ទះ
+    - I'm going to buy a new phone | ខ្ញុំនឹងទិញទូរស័ព្ទថ្មី
+    - I'm going to learn to swim | ខ្ញុំនឹងរៀនហែលទឹក
+    - I'm going to visit my parents on Saturday | ថ្ងៃសៅរ៍ខ្ញុំនឹងទៅលេងប៉ាម៉ាក់
+    - I'm going to start a new job on Monday | ថ្ងៃច័ន្ទខ្ញុំនឹងចាប់ផ្តើមធ្វើការងារថ្មី
+    - I'm going to pick her up from school | ខ្ញុំនឹងទៅយកកូនស្រីពីសាលា
+    - I'm going to ask my manager | ខ្ញុំនឹងទៅសួរអ្នកគ្រប់គ្រង
+    - I'm going to clean the room now | ឥឡូវខ្ញុំទៅសម្អាតបន្ទប់ហើយ
+    - I'm going to wash your hair now | ឥឡូវខ្ញុំកក់សក់ឲ្យណា
+    - I'm going to turn on the AC for you | ខ្ញុំបើកម៉ាស៊ីនត្រជាក់ឲ្យណា
+    - I'm going to turn left here | ខ្ញុំបត់ឆ្វេងត្រង់នេះណា
+- id: i-think
+  en: I think _
+  km: ខ្ញុំគិតថា_
+  like: en-think-im-lost
+  tip: ក្រោយ {I think} កុំភ្លេច {it's}៖ {I think it's closed}។ កន្លែងដែលខ្មែរថា «ដូចជា…» អង់គ្លេសច្រើនថា {I think}
+  gloss: think = គិតថា | this is = នេះគឺ | know = ស្គាល់ | it's = វា | the kids = ក្មេងៗ | need = ត្រូវការ | late = យឺត | for = សម្រាប់
+  say:
+    - I think you're right | ខ្ញុំគិតថាអ្នកនិយាយត្រូវ
+    - I think it's this way | ដូចជាតាមនេះ
+    - I think it's too expensive | ខ្ញុំគិតថាថ្លៃពេក
+    - I think it's too small for you | ខ្ញុំគិតថាតូចពេកសម្រាប់អ្នក
+    - I think we need a doctor | ខ្ញុំគិតថាយើងត្រូវការគ្រូពេទ្យ
+    - I think it's closed today | ថ្ងៃនេះដូចជាបិទហើយ
+    - I think it's broken | ដូចជាខូចហើយ
+    - I think the bus is late | ឡានក្រុងដូចជាមកយឺតហើយ
+    - I think it's going to rain | ដូចជាជិតភ្លៀងហើយ
+    - I think this is your bag | នេះដូចជាកាបូបអ្នក
+    - I think the kids are sleeping | ក្មេងៗដូចជាគេងហើយ
+    - I think my boss is busy | ថៅកែខ្ញុំដូចជារវល់
+    - I think I know this place | ខ្ញុំដូចជាស្គាល់កន្លែងនេះ
+    - I think I have a fever | ខ្ញុំដូចជាក្តៅខ្លួន
+- id: could-you
+  en: Could you _?
+  km: ជួយ_បានទេ?
+  like: en-close-the-door-please
+  tip: "{Could you…?} គួរសមជាង {Can you…?}។ ក្រោយវាដាក់ពាក្យធម្មតា អត់ថែម {to} ទេ៖ {Could you wait here?}"
+  gloss: write it down = សរសេរ | for = ឲ្យ | turn = បន្ថយ | down = ឲ្យតិច | hold = បី | at = ម៉ោង
+  say:
+    - Could you write it down for me? | ជួយសរសេរឲ្យខ្ញុំបន្តិចបានទេ?
+    - Could you turn the music down a little? | ជួយបន្ថយភ្លេងបន្តិចបានទេ?
+    - Could you take a photo of us? | ជួយថតរូបឲ្យពួកខ្ញុំបន្តិចបានទេ?
+    - Could you pick me up at six? | ម៉ោងប្រាំមួយមកទទួលខ្ញុំបានទេ?
+    - Could you show me the way? | ជួយប្រាប់ផ្លូវខ្ញុំបន្តិចបានទេ?
+    - Could you make it less spicy? | ធ្វើកុំឲ្យហឹរពេកបានទេ?
+    - Could you fill out this form? | ជួយបំពេញបែបបទនេះបន្តិចបានទេ?
+    - Could you send me the photos? | ជួយផ្ញើរូបមកខ្ញុំបានទេ?
+    - Could you help me with my homework? | ជួយមើលកិច្ចការផ្ទះឲ្យខ្ញុំបន្តិចបានទេ?
+    - Could you call the police? | ជួយហៅប៉ូលិសបានទេ?
+    - Could you hold the baby, please? | ជួយបីកូនបន្តិចបានទេ?
+    - Could you work on Saturday? | ថ្ងៃសៅរ៍មកធ្វើការបានទេ?
+    - Could you turn over, please? | ជួយត្រឡប់ខ្លួនបន្តិចបានទេ?
+- id: should-i
+  en: Should I _?
+  km: ឲ្យខ្ញុំ_ទេ?
+  like: en-ask-him-for-you
+  tip: ប្រើពេលចង់ជួយគេ ឬសួរថាគួរធ្វើម៉េច។ អត់ថែម {to} ទេ៖ {Should I wait?} អ្នកខ្លះនិយាយថា {Shall I…?} ន័យដូចគ្នា
+  gloss: anything = អី | bag = ថង់ | cook = ដាំ | take = លេប
+  say:
+    - Should I wait outside? | ឲ្យខ្ញុំចាំខាងក្រៅទេ?
+    - Should I turn left here? | ត្រង់នេះបត់ឆ្វេងមែនទេ?
+    - Should I call a doctor? | ឲ្យខ្ញុំហៅគ្រូពេទ្យទេ?
+    - Should I bring the check? | ឲ្យខ្ញុំយកវិក្កយបត្រមកទេ?
+    - Should I put it in a bag? | ឲ្យខ្ញុំដាក់ថង់ឲ្យទេ?
+    - Should I send it by email? | ឲ្យខ្ញុំផ្ញើតាមអ៊ីមែលទេ?
+    - Should I pick you up at the airport? | ឲ្យខ្ញុំទៅទទួលនៅព្រលានយន្តហោះទេ?
+    - Should I bring anything? | ខ្ញុំត្រូវយកអីទៅទេ?
+    - Should I buy some milk? | ឲ្យខ្ញុំទិញទឹកដោះគោទេ?
+    - Should I tell my boss? | ខ្ញុំគួរប្រាប់ថៅកែទេ?
+    - Should I wake him up now? | ឲ្យខ្ញុំដាស់គាត់ឥឡូវទេ?
+    - Should I cook rice for four? | ឲ្យខ្ញុំដាំបាយសម្រាប់បួននាក់ទេ?
+    - Should I take this with food? | ថ្នាំនេះត្រូវលេបជាមួយអាហារទេ?
+- id: want-me-to
+  en: Do you want me to _?
+  km: ចង់ឲ្យខ្ញុំ_ទេ?
+  like: en-learn-want-me-to-correct-you
+  tip: ខ្មែរថា «ចង់ឲ្យខ្ញុំជួយ» អង់គ្លេសត្រូវថា {want me to help}។ កុំភ្លេច {me to}។ ជាមួយភ្ញៀវ {Would you like me to…?} គួរសមជាង
+  gloss: press = សង្កត់ | drive = បើក | pick up = ទៅយក | the kids = កូន | come with = ទៅជាមួយ
+  say:
+    - Do you want me to turn on the AC? | ចង់ឲ្យខ្ញុំបើកម៉ាស៊ីនត្រជាក់ទេ?
+    - Do you want me to help with your bags? | ចង់ឲ្យខ្ញុំជួយយួរឥវ៉ាន់ទេ?
+    - Do you want me to call a tuk-tuk? | ចង់ឲ្យខ្ញុំហៅតុកតុកឲ្យទេ?
+    - Do you want me to cut it shorter? | ចង់ឲ្យខ្ញុំកាត់ខ្លីជាងនេះទេ?
+    - Do you want me to press harder? | ចង់ឲ្យខ្ញុំសង្កត់ខ្លាំងជាងនេះទេ?
+    - Do you want me to drive more slowly? | ចង់ឲ្យខ្ញុំបើកយឺតជាងនេះទេ?
+    - Do you want me to show you how? | ចង់ឲ្យខ្ញុំបង្ហាញរបៀបធ្វើទេ?
+    - Do you want me to cook tonight? | យប់នេះចង់ឲ្យខ្ញុំធ្វើម្ហូបទេ?
+    - Do you want me to pick up the kids? | ចង់ឲ្យខ្ញុំទៅយកកូនទេ?
+    - Do you want me to come with you? | ចង់ឲ្យខ្ញុំទៅជាមួយទេ?
+    - Do you want me to ask the manager? | ចង់ឲ្យខ្ញុំសួរអ្នកគ្រប់គ្រងឲ្យទេ?
+    - Do you want me to translate? | ចង់ឲ្យខ្ញុំបកប្រែឲ្យទេ?
+    - Do you want me to send you the address? | ចង់ឲ្យខ្ញុំផ្ញើអាសយដ្ឋានឲ្យទេ?
+- id: how-long-to
+  en: How long does it take to _?
+  km: _ប្រើពេលប៉ុន្មាន?
+  like: en-how-long-does-it-take
+  tip: កុំភ្លេច {does it}។ ពេលឆ្លើយវិញ ថែម s៖ {It takes an hour}
+  gloss: to = ដើម្បី | get to = ទៅដល់ | cook = ដាំ | wash = បោក
+  say:
+    - How long does it take to get to the airport? | ទៅដល់ព្រលានយន្តហោះប្រើពេលប៉ុន្មាន?
+    - How long does it take to get there by bus? | ជិះឡានក្រុងទៅដល់នោះប្រើពេលប៉ុន្មាន?
+    - How long does it take to walk there? | ដើរទៅ ប្រើពេលប៉ុន្មាន?
+    - How long does it take to fix a phone? | ជួសជុលទូរស័ព្ទប្រើពេលប៉ុន្មាន?
+    - How long does it take to get a visa? | ធ្វើវីសាប្រើពេលប៉ុន្មាន?
+    - How long does it take to learn English? | រៀនអង់គ្លេស ប្រើពេលប៉ុន្មានទើបចេះ?
+    - How long does it take to learn Khmer? | រៀនខ្មែរ ប្រើពេលប៉ុន្មានទើបចេះ?
+    - How long does it take to make this? | ធ្វើអានេះប្រើពេលប៉ុន្មាន?
+    - How long does it take to cook the rice? | ដាំបាយប្រើពេលប៉ុន្មាន?
+    - How long does it take to clean a room? | សម្អាតបន្ទប់មួយប្រើពេលប៉ុន្មាន?
+    - How long does it take to open an account? | បើកគណនីប្រើពេលប៉ុន្មាន?
+    - How long does it take to send money home? | ផ្ញើលុយទៅផ្ទះប្រើពេលប៉ុន្មាន?
+    - How long does it take to wash these clothes? | បោកខោអាវទាំងនេះប្រើពេលប៉ុន្មាន?
+- id: what-kind-of
+  en: What kind of _?
+  km: _បែបណា?
+  like: en-what-kind-of-music
+  tip: កុំភ្លេច {of} នៅកណ្តាល៖ {What kind of food?} ក្រោយ {of} អត់បាច់ថែម {a} ទេ៖ {What kind of phone?}
+  gloss: work = ការងារ | want = ចង់បាន
+  say:
+    - What kind of food do you like? | ចូលចិត្តម្ហូបបែបណា?
+    - What kind of massage would you like? | ចង់ម៉ាស្សាបែបណា?
+    - What kind of room would you like? | ចង់បានបន្ទប់បែបណា?
+    - What kind of shoes do you want? | ចង់បានស្បែកជើងបែបណា?
+    - What kind of beer do you have? | មានបៀរអីខ្លះ?
+    - What kind of meat is this? | នេះសាច់អី?
+    - What kind of fruit is this? | នេះផ្លែឈើអី?
+    - What kind of phone do you have? | ប្រើទូរស័ព្ទម៉ាកអី?
+    - What kind of work do you do? | ធ្វើការខាងអី?
+    - What kind of job are you looking for? | កំពុងរកការងារបែបណា?
+    - What kind of visa do I need? | ខ្ញុំត្រូវការវីសាប្រភេទណា?
+    - What kind of books do you read? | ចូលចិត្តអានសៀវភៅបែបណា?
+    - What kind of dog is that? | ឆ្កែហ្នឹងពូជអី?
+- id: have-you-before
+  en: Have you _ before?
+  km: ធ្លាប់_ពីមុនទេ?
+  like: en-tour-done-this-before
+  tip: ពាក្យនៅកណ្តាលត្រូវប្តូររូប៖ {go} ទៅជា {been}, {eat} ទៅជា {eaten}, {see} ទៅជា {seen}។ បើធ្លាប់ ឆ្លើយថា {Yes, I have} បើអត់ដែល ឆ្លើយថា {No, never}
+  gloss: have you = អ្នកធ្លាប់ | been to = ទៅ | before = ពីមុន | had = ធ្វើ | kids = ក្មេង | met = ជួប | done = ធ្វើ
+  say:
+    - Have you been to Cambodia before? | ធ្លាប់មកស្រុកខ្មែរពីមុនទេ?
+    - Have you been to a Khmer wedding before? | ធ្លាប់ទៅការខ្មែរពីមុនទេ?
+    - Have you done this job before? | ធ្លាប់ធ្វើការងារនេះពីមុនទេ?
+    - Have you tried Khmer food before? | ធ្លាប់ញ៉ាំម្ហូបខ្មែរពីមុនទេ?
+    - Have you eaten durian before? | ធ្លាប់ញ៉ាំធុរេនពីមុនទេ?
+    - Have you had a massage before? | ធ្លាប់ម៉ាស្សាពីមុនទេ?
+    - Have you ridden a motorbike before? | ធ្លាប់ជិះម៉ូតូពីមុនទេ?
+    - Have you worked at a hotel before? | ធ្លាប់ធ្វើការនៅអូតែលពីមុនទេ?
+    - Have you taught kids before? | ធ្លាប់បង្រៀនក្មេងពីមុនទេ?
+    - Have you stayed here before? | ធ្លាប់ស្នាក់នៅទីនេះពីមុនទេ?
+    - Have you seen snow before? | ធ្លាប់ឃើញព្រិលពីមុនទេ?
+    - Have you lived abroad before? | ធ្លាប់ទៅរស់នៅក្រៅប្រទេសពីមុនទេ?
+    - Have you met my wife before? | ធ្លាប់ជួបប្រពន្ធខ្ញុំពីមុនទេ?
+- id: have-you-ever
+  en: Have you ever _?
+  km: ធ្លាប់_ទេ?
+  like: en-have-you-ever-tried-durian
+  tip: "{ever} គឺសួរថា ក្នុងជីវិតធ្លាប់ទេ ទោះតែម្តងក៏បាន។ បើធ្លាប់ ឆ្លើយថា {Yes, once} បើអត់ដែល ឆ្លើយថា {No, never}"
+  gloss: have you = តើអ្នក | ever = ធ្លាប់ | been to = ទៅ | tried = ផឹក | with = នឹង | missed = ទៅអត់ទាន់ | broken = ធ្វើបែក | stayed = ស្នាក់នៅ | had = ចិញ្ចឹម
+  say:
+    - Have you ever been to Angkor Wat? | ធ្លាប់ទៅអង្គរវត្តទេ?
+    - Have you ever been to Kampot? | ធ្លាប់ទៅកំពតទេ?
+    - Have you ever tried Khmer coffee? | ធ្លាប់ផឹកកាហ្វេខ្មែរទេ?
+    - Have you ever cooked Khmer food? | ធ្លាប់ធ្វើម្ហូបខ្មែរទេ?
+    - Have you ever eaten with your hands? | ធ្លាប់ញ៉ាំនឹងដៃទេ?
+    - Have you ever ridden in a tuk-tuk? | ធ្លាប់ជិះតុកតុកទេ?
+    - Have you ever stayed in a village? | ធ្លាប់ស្នាក់នៅតាមភូមិទេ?
+    - Have you ever worked abroad? | ធ្លាប់ធ្វើការនៅក្រៅប្រទេសទេ?
+    - Have you ever lived alone? | ធ្លាប់រស់នៅម្នាក់ឯងទេ?
+    - Have you ever had a dog? | ធ្លាប់ចិញ្ចឹមឆ្កែទេ?
+    - Have you ever lost your passport? | ធ្លាប់បាត់លិខិតឆ្លងដែនទេ?
+    - Have you ever missed a flight? | ធ្លាប់ទៅយន្តហោះអត់ទាន់ទេ?
+    - Have you ever broken your phone? | ធ្លាប់ធ្វើបែកទូរស័ព្ទទេ?
+    - Have you ever won money? | ធ្លាប់ឈ្នះលុយទេ?
+- id: do-you-mind-if-i
+  en: Do you mind if I _?
+  km: ខ្ញុំ_ អត់អីទេ?
+  like: en-mind-if-open-window
+  tip: គេសួរថាអ្នកប្រកាន់អត់ អញ្ចឹងបើអ្នកឲ្យ ត្រូវឆ្លើយថា {No, go ahead}។ បើឆ្លើយថា {Yes} គេអាចច្រឡំថាអ្នកអត់ឲ្យ
+  gloss: take = ថត | bring = នាំមក | leave = ចេញ | early = មុនម៉ោង | move = រំកិល
+  say:
+    - Do you mind if I sit here? | ខ្ញុំអង្គុយនៅនេះ អត់អីទេ?
+    - Do you mind if I turn off the AC? | ខ្ញុំបិទម៉ាស៊ីនត្រជាក់ អត់អីទេ?
+    - Do you mind if I smoke? | ខ្ញុំជក់បារីបន្តិច អត់អីទេ?
+    - Do you mind if I take a picture? | ខ្ញុំថតរូបបន្តិច អត់អីទេ?
+    - Do you mind if I bring a friend? | ខ្ញុំនាំមិត្តម្នាក់មកជាមួយ អត់អីទេ?
+    - Do you mind if I leave early today? | ថ្ងៃនេះខ្ញុំចេញមុនម៉ោងបន្តិច អត់អីទេ?
+    - Do you mind if I charge my phone here? | ខ្ញុំសាកថ្មទូរស័ព្ទនៅនេះ អត់អីទេ?
+    - Do you mind if I borrow your motorbike? | ខ្ញុំខ្ចីម៉ូតូបន្តិច អត់អីទេ?
+    - Do you mind if I ask how old you are? | ខ្ញុំសុំសួរអាយុបន្តិច អត់អីទេ?
+    - Do you mind if I pay tomorrow? | ចាំស្អែកខ្ញុំបង់លុយ អត់អីទេ?
+    - Do you mind if I practice my English with you? | ខ្ញុំសុំហាត់និយាយអង់គ្លេសជាមួយអ្នក អត់អីទេ?
+    - Do you mind if I move your bag? | ខ្ញុំរំកិលកាបូបអ្នកបន្តិច អត់អីទេ?
+    - Do you mind if I wait inside? | ខ្ញុំចូលចាំខាងក្នុង អត់អីទេ?
+- id: would-you-mind
+  en: Would you mind _?
+  km: _បានទេ?
+  like: en-mind-waiting-here
+  tip: ពាក្យខាងក្រោយត្រូវថែម -ing៖ {Would you mind waiting?} បើគេសុំអ្នក ហើយអ្នកបាន ឆ្លើយថា {Sure, no problem}
+  gloss: waiting = ចាំ | taking = ថត | in = ជា | turning off = បិទ | checking = មើល | at = ម៉ោង | holding = កាន់ | cleaning = សម្អាត | first = សិន | driving = បើក
+  say:
+    - Would you mind waiting outside? | ចាំខាងក្រៅបន្តិចបានទេ?
+    - Would you mind taking our picture? | ជួយថតរូបឲ្យពួកខ្ញុំបន្តិចបានទេ?
+    - Would you mind sitting over there? | ទៅអង្គុយខាងនោះបន្តិចបានទេ?
+    - Would you mind paying in cash? | បង់ជាលុយសុទ្ធបានទេ?
+    - Would you mind turning off the fan? | ជួយបិទកង្ហារបន្តិចបានទេ?
+    - Would you mind smoking outside? | ទៅជក់បារីខាងក្រៅបានទេ?
+    - Would you mind checking my English? | ជួយមើលអង់គ្លេសខ្ញុំបន្តិចបានទេ?
+    - Would you mind driving more slowly? | ជួយបើកយឺតៗជាងនេះបន្តិចបានទេ?
+    - Would you mind picking me up at five? | ម៉ោងប្រាំជួយមកទទួលខ្ញុំបានទេ?
+    - Would you mind coming back tomorrow? | ចាំស្អែកមកវិញបានទេ?
+    - Would you mind sending me the address? | ជួយផ្ញើអាសយដ្ឋានមកខ្ញុំបានទេ?
+    - Would you mind holding my bag? | ជួយកាន់កាបូបឲ្យខ្ញុំបន្តិចបានទេ?
+    - Would you mind cleaning the kitchen first? | ជួយសម្អាតផ្ទះបាយសិនបានទេ?
+- id: i-used-to
+  en: I used to _
+  km: ពីមុនខ្ញុំ_
+  like: en-story-used-to-work-in-korea
+  tip: រឿងពីមុនដែលឥឡូវឈប់ហើយ ប្រើ {used to} រួចដាក់ពាក្យធម្មតា៖ {I used to smoke}។ កុំថែម {I'm} នៅខាងមុខ ព្រោះ {I'm used to it} មានន័យថាស៊ាំហើយ
+  gloss: in = នៅ | drive = រត់ | shop = តូប | play = ទាត់ | soccer = បាល់ | cook = ធ្វើបាយ | for = ឲ្យ
+  say:
+    - I used to live in Kampot | ពីមុនខ្ញុំរស់នៅកំពត
+    - I used to work at a factory | ពីមុនខ្ញុំធ្វើការរោងចក្រ
+    - I used to work at night | ពីមុនខ្ញុំធ្វើការពេលយប់
+    - I used to drive a tuk-tuk | ពីមុនខ្ញុំរត់តុកតុក
+    - I used to have a shop at the market | ពីមុនខ្ញុំមានតូបនៅផ្សារ
+    - I used to teach English | ពីមុនខ្ញុំបង្រៀនអង់គ្លេស
+    - I used to speak a little Thai | ពីមុនខ្ញុំចេះនិយាយថៃបន្តិចបន្តួច
+    - I used to play soccer after school | ពីមុនចេញពីរៀន ខ្ញុំទៅទាត់បាល់
+    - I used to smoke | ពីមុនខ្ញុំជក់បារី
+    - I used to drink coffee every day | ពីមុនខ្ញុំញ៉ាំកាហ្វេរាល់ថ្ងៃ
+    - I used to have long hair | ពីមុនខ្ញុំសក់វែង
+    - I used to be shy | ពីមុនខ្ញុំជាមនុស្សអៀន
+    - I used to cook for my brothers and sisters | ពីមុនខ្ញុំធ្វើបាយឲ្យបងប្អូនញ៉ាំ
+- id: ive-been
+  en: I've been _
+  km: ខ្ញុំ_ហើយ
+  like: en-waiting-thirty-minutes
+  tip: ធ្វើតាំងពីមុនមកដល់ឥឡូវ ប្រើ {I've been} ហើយថែម -ing៖ {I've been waiting}។ អស់ប៉ុន្មាន ប្រើ {for}៖ {for two years} តែតាំងពីពេលណា ប្រើ {since}៖ {since Monday}
+  gloss: I've been = ខ្ញុំ | waiting = ចាំ | learning = រៀន | working = ធ្វើការ | for = អស់ | calling = តេទៅ | trying to = ព្យាយាម | call = តេទៅ | looking for = រក | traveling = ដើរលេង | sister = បងស្រី
+  say:
+    - I've been waiting for an hour | ខ្ញុំចាំមួយម៉ោងហើយ
+    - I've been learning English for two years | ខ្ញុំរៀនអង់គ្លេសពីរឆ្នាំហើយ
+    - I've been working here for five months | ខ្ញុំធ្វើការនៅនេះប្រាំខែហើយ
+    - I've been working since six | ខ្ញុំធ្វើការតាំងពីម៉ោងប្រាំមួយមក
+    - I've been driving for ten years | ខ្ញុំបើកឡានដប់ឆ្នាំហើយ
+    - I've been coughing for two weeks | ខ្ញុំក្អកពីរអាទិត្យហើយ
+    - I've been feeling sick since Sunday | ខ្ញុំអត់ស្រួលខ្លួនតាំងពីថ្ងៃអាទិត្យមក
+    - I've been calling you all day | ខ្ញុំតេទៅអ្នកពេញមួយថ្ងៃហើយ
+    - I've been trying to call him since yesterday | ខ្ញុំព្យាយាមតេទៅគាត់តាំងពីម្សិលមិញមក
+    - I've been looking for a job since March | ខ្ញុំរកការងារតាំងពីខែមីនាមក
+    - I've been staying with my sister for a month | ខ្ញុំស្នាក់នៅជាមួយបងស្រីមួយខែហើយ
+    - I've been traveling for two months | ខ្ញុំដើរលេងពីរខែហើយ
+    - I've been sitting all day | ខ្ញុំអង្គុយពេញមួយថ្ងៃហើយ
+- id: you-should
+  en: You should _
+  km: គួរ_
+  like: en-you-should-try-it
+  tip: ក្រោយ {should} ដាក់ពាក្យធម្មតាភ្លាម អត់មាន {to} ទេ៖ {You should rest}។ {You should} គ្រាន់តែណែនាំគេ តែ {You have to} គឺត្រូវតែធ្វើ
+  gloss: call = តេទៅ | bring = យក | put on = លាប | early = ទុកមុន | try = សាកញ៉ាំ | first = សិន | change = ដូរ
+  say:
+    - You should take a break | គួរសម្រាកបន្តិចទៅ
+    - You should wear a helmet | គួរពាក់មួកសុវត្ថិភាព
+    - You should call your mom | គួរតេទៅម៉ាក់ខ្លះទៅ
+    - You should drink more water | គួរញ៉ាំទឹកឲ្យច្រើនជាងហ្នឹង
+    - You should bring some cash | គួរយកលុយសុទ្ធទៅខ្លះ
+    - You should put on some sunscreen | គួរលាបឡេការពារកម្តៅថ្ងៃ
+    - You should book a room early | គួរកក់បន្ទប់ទុកមុន
+    - You should try the fish amok | គួរសាកញ៉ាំអាម៉ុកត្រីមើល
+    - You should see the sunset there | គួរទៅមើលថ្ងៃលិចនៅនោះ
+    - You should read the contract first | គួរអានកិច្ចសន្យាសិន
+    - You should tell your boss | គួរប្រាប់ថៅកែ
+    - You should change your password | គួរដូរលេខសម្ងាត់
+    - You should lock your motorbike | គួរចាក់សោម៉ូតូ
+    - You should practice every day | គួរហាត់រាល់ថ្ងៃ
+- id: if-you
+  en: If you _
+  km: បើ_
+  like: en-tour-lost-call-me
+  tip: ក្រោយ {If you} កុំថែម {will} ទេ ទោះនិយាយពីថ្ងៃស្អែកក៏ដោយ៖ {If you come tomorrow, call me}
+  gloss: anything = អី | don't = អត់ | free = អត់គិតលុយ | this = មុខនេះ | visit = លេង | see = ជួប | for = ឲ្យ | get better = ពូកែជាងមុន | too = ដែរ
+  say:
+    - If you need help, call me | បើត្រូវការឲ្យជួយ តេមកខ្ញុំ
+    - If you need anything, just ask | បើត្រូវការអី ប្រាប់មក
+    - If you don't understand, ask me | បើអត់យល់ សួរខ្ញុំណា
+    - If you want, I can wait here | បើចង់ ខ្ញុំចាំនៅនេះក៏បាន
+    - If you buy two, it's cheaper | បើទិញពីរ ថោកជាង
+    - If you don't like it, you can bring it back | បើអត់ចូលចិត្ត យកមកវិញក៏បាន
+    - If you stay three nights, breakfast is free | បើស្នាក់បីយប់ បាយព្រឹកអត់គិតលុយទេ
+    - If you don't eat meat, try this | បើអត់ញ៉ាំសាច់ សាកមុខនេះមើល
+    - If you feel dizzy, sit down | បើវិលមុខ អង្គុយចុះសិន
+    - If you can't come, text me | បើមកអត់បាន ផ្ញើសារប្រាប់ខ្ញុំណា
+    - If you have time, come visit us | បើទំនេរ មកលេងពួកយើងណា
+    - If you see Dara, say hi for me | បើជួបដារ៉ា ផ្តាំសួរសុខទុក្ខគាត់ផង
+    - If you practice every day, you'll get better | បើហាត់រាល់ថ្ងៃ នឹងពូកែជាងមុន
+    - If you cry, I'll cry too | បើអ្នកយំ ខ្ញុំក៏យំដែរ
+- id: im-not-sure-if
+  en: I'm not sure if _
+  km: ខ្ញុំអត់ច្បាស់ថា_ឬអត់ទេ
+  like: en-im-not-sure
+  tip: ក្រោយ {if} និយាយដូចប្រាប់គេធម្មតា៖ {I'm not sure if it's open}។ កុំដាក់ដូចពេលសួរ៖ {Is it open?}
+  gloss: sure = ច្បាស់ | if = ថា | free = ទំនេរ | parking = កន្លែងចតឡាន
+  say:
+    - I'm not sure if it's open today | ខ្ញុំអត់ច្បាស់ថាថ្ងៃនេះបើកឬអត់ទេ
+    - I'm not sure if I can come tomorrow | ខ្ញុំអត់ច្បាស់ថាស្អែកមកបានឬអត់ទេ
+    - I'm not sure if he's coming | ខ្ញុំអត់ច្បាស់ថាគាត់មកឬអត់ទេ
+    - I'm not sure if she's free on Saturday | ខ្ញុំអត់ច្បាស់ថាថ្ងៃសៅរ៍គាត់ទំនេរឬអត់ទេ
+    - I'm not sure if this is correct | ខ្ញុំអត់ច្បាស់ថាអានេះត្រូវឬអត់ទេ
+    - I'm not sure if this is the right road | ខ្ញុំអត់ច្បាស់ថាផ្លូវនេះត្រូវឬអត់ទេ
+    - I'm not sure if there's a bus tonight | ខ្ញុំអត់ច្បាស់ថាយប់នេះមានឡានក្រុងឬអត់ទេ
+    - I'm not sure if they have parking | ខ្ញុំអត់ច្បាស់ថាគេមានកន្លែងចតឡានឬអត់ទេ
+    - I'm not sure if we have your size | ខ្ញុំអត់ច្បាស់ថាមានសាយអ្នកឬអត់ទេ
+    - I'm not sure if there are peanuts in it | ខ្ញុំអត់ច្បាស់ថាក្នុងហ្នឹងមានសណ្តែកដីឬអត់ទេ
+    - I'm not sure if the payment went through | ខ្ញុំអត់ច្បាស់ថាលុយចូលហើយឬនៅ
+    - I'm not sure if I locked the door | ខ្ញុំអត់ច្បាស់ថាចាក់សោទ្វារហើយឬនៅ
+    - I'm not sure if my mom will like it | ខ្ញុំអត់ច្បាស់ថាម៉ាក់ចូលចិត្តឬអត់ទេ
+- id: it-depends-on
+  en: It depends on _
+  km: អាស្រ័យលើ_
+  like: en-it-depends
+  tip: កុំភ្លេច {on}។ ក្រោយវា និយាយដូចប្រាប់គេធម្មតា៖ {It depends on how far it is}។ កុំដាក់ដូចពេលសួរ៖ {How far is it?}
+  gloss: size = ទំហំ | traffic = ផ្លូវស្ទះ
+  say:
+    - It depends on the size | អាស្រ័យលើទំហំ
+    - It depends on the price | អាស្រ័យលើតម្លៃ
+    - It depends on the weather | អាស្រ័យលើអាកាសធាតុ
+    - It depends on the season | អាស្រ័យលើរដូវ
+    - It depends on the traffic | អាស្រ័យលើផ្លូវស្ទះឬអត់
+    - It depends on my boss | អាស្រ័យលើថៅកែខ្ញុំ
+    - It depends on your experience | អាស្រ័យលើបទពិសោធន៍របស់អ្នក
+    - It depends on how far it is | អាស្រ័យលើឆ្ងាយឬជិត
+    - It depends on how many people come | អាស្រ័យលើមានមនុស្សមកប៉ុន្មាននាក់
+    - It depends on how much time you have | អាស្រ័យលើអ្នកមានពេលប៉ុន្មាន
+    - It depends on what you want | អាស្រ័យលើអ្នកចង់បានបែបណា
+    - It depends on when you come | អាស្រ័យលើអ្នកមកពេលណា
+- id: i-forgot-to
+  en: I forgot to _
+  km: ខ្ញុំភ្លេច_
+  like: en-story-forgot-to-tell-you
+  tip: ភ្លេចធ្វើអី ត្រូវមាន {to}៖ {I forgot to call} តែភ្លេចរបស់ អត់មាន {to} ទេ៖ {I forgot my key}។ ភ្លេចរួចទៅហើយ ប្រើ {forgot} មិនមែន {forget} ទេ
+  gloss: forgot to = ភ្លេច | call = តេទៅ | take = ញ៉ាំ
+  say:
+    - I forgot to call my mom | ខ្ញុំភ្លេចតេទៅម៉ាក់
+    - I forgot to charge my phone | ខ្ញុំភ្លេចសាកថ្មទូរស័ព្ទ
+    - I forgot to bring my helmet | ខ្ញុំភ្លេចយកមួកសុវត្ថិភាពមក
+    - I forgot to lock the door | ខ្ញុំភ្លេចចាក់សោទ្វារ
+    - I forgot to turn off the lights | ខ្ញុំភ្លេចបិទភ្លើង
+    - I forgot to buy eggs | ខ្ញុំភ្លេចទិញពងមាន់
+    - I forgot to take my medicine | ខ្ញុំភ្លេចញ៉ាំថ្នាំ
+    - I forgot to do my homework | ខ្ញុំភ្លេចធ្វើកិច្ចការផ្ទះ
+    - I forgot to sign the form | ខ្ញុំភ្លេចស៊ីញ៉េលើបែបបទ
+    - I forgot to pay the electric bill | ខ្ញុំភ្លេចបង់ថ្លៃភ្លើង
+    - I forgot to ask her name | ខ្ញុំភ្លេចសួរឈ្មោះគាត់
+    - I forgot to give you your change | ខ្ញុំភ្លេចអាប់លុយឲ្យអ្នក
+    - I forgot to say thank you | ខ្ញុំភ្លេចនិយាយអរគុណ
+- id: i-cant
+  en: I can't _
+  km: ខ្ញុំ_អត់បានទេ
+  like: en-phone-cant-talk-now
+  tip: "{can} និយាយខ្លីៗ តែ {can't} និយាយវែងហើយច្បាស់ជាង៖ {I can swim}, {I can't swim}។ ក្រោយវាអត់មាន {to} ទេ"
+  gloss: any = ទៀត | longer = យូរជាងនេះ | without = អត់មាន | drive = បើក | take = ដឹក
+  say:
+    - I can't open this bottle | ដបនេះ ខ្ញុំបើកអត់បានទេ
+    - I can't come tomorrow | ស្អែកខ្ញុំមកអត់បានទេ
+    - I can't work this weekend | ចុងអាទិត្យនេះខ្ញុំធ្វើការអត់បានទេ
+    - I can't stay late tonight | យប់នេះខ្ញុំនៅយូរអត់បានទេ
+    - I can't wait any longer | ខ្ញុំចាំយូរជាងនេះអត់បានទេ
+    - I can't help you today | ថ្ងៃនេះខ្ញុំជួយអត់បានទេ
+    - I can't eat spicy food | ខ្ញុំញ៉ាំហឹរអត់បានទេ
+    - I can't walk very far | ខ្ញុំដើរឆ្ងាយអត់បានទេ
+    - I can't sleep without a fan | បើអត់មានកង្ហារ ខ្ញុំគេងអត់លក់ទេ
+    - I can't dance | ខ្ញុំអត់ចេះរាំទេ
+    - I can't drive a car | ខ្ញុំអត់ចេះបើកឡានទេ
+    - I can't take five people | ខ្ញុំដឹកប្រាំនាក់អត់បានទេ
+    - I can't give you a discount | ខ្ញុំចុះថ្លៃឲ្យអត់បានទេ
+- id: i-might
+  en: I might _
+  km: ប្រហែលខ្ញុំ_
+  like: en-phone-might-be-late
+  tip: "ប្រើ {might} ពេលអត់ទាន់ច្បាស់។ ក្រោយវាដាក់ពាក្យធម្មតាភ្លាម អត់មាន {to} ឬ {will} ទេ៖ {I might go home}"
+  gloss: early = មុនម៉ោង | come back = មកវិញ | take = ជិះ | on = នៅ
+  say:
+    - I might be wrong | ប្រហែលខ្ញុំច្រឡំ
+    - I might go home early | ប្រហែលខ្ញុំទៅផ្ទះមុនម៉ោង
+    - I might stay home tonight | យប់នេះ ប្រហែលខ្ញុំនៅផ្ទះ
+    - I might need your help | ប្រហែលខ្ញុំត្រូវការឲ្យអ្នកជួយ
+    - I might come back tomorrow | ស្អែក ប្រហែលខ្ញុំមកវិញ
+    - I might not come tomorrow | ស្អែក ប្រហែលខ្ញុំអត់មកទេ
+    - I might take the bus | ប្រហែលខ្ញុំជិះឡានក្រុង
+    - I might buy a new phone | ប្រហែលខ្ញុំទិញទូរស័ព្ទថ្មី
+    - I might have a fever | ប្រហែលខ្ញុំក្តៅខ្លួនហើយ
+    - I might have to work on Sunday | ថ្ងៃអាទិត្យ ប្រហែលខ្ញុំត្រូវធ្វើការ
+    - I might see you there | ប្រហែលយើងជួបគ្នានៅនោះ
+- id: this-one-is-than
+  en: This one is _ than that one
+  km: មួយនេះ_ជាងមួយនោះ
+  like: en-speaking-harder-than-reading
+  tip: "ពាក្យខ្លី ថែម er ខាងចុង៖ {big}, {bigger}។ ពាក្យវែង ដាក់ {more} ខាងមុខ៖ {more expensive}។ កុំថាទាំងពីរ"
+  gloss: that = នោះ | bigger = ធំជាង | smaller = តូចជាង | cheaper = ថោកជាង | more = ជាង | stronger = ខ្លាំងជាង | softer = ទន់ជាង | shorter = ខ្លីជាង | easier = ងាយជាង | than = ជាង
+  say:
+    - This one is bigger than that one | មួយនេះធំជាងមួយនោះ
+    - This one is smaller than that one | មួយនេះតូចជាងមួយនោះ
+    - This one is cheaper than that one | មួយនេះថោកជាងមួយនោះ
+    - This one is more expensive than that one | មួយនេះថ្លៃជាងមួយនោះ
+    - This one is better than that one | មួយនេះល្អជាងមួយនោះ
+    - This one is stronger than that one | មួយនេះខ្លាំងជាងមួយនោះ
+    - This one is softer than that one | មួយនេះទន់ជាងមួយនោះ
+    - This one is longer than that one | មួយនេះវែងជាងមួយនោះ
+    - This one is shorter than that one | មួយនេះខ្លីជាងមួយនោះ
+    - This one is easier than that one | មួយនេះងាយជាងមួយនោះ
+    - This one is faster than that one | មួយនេះលឿនជាងមួយនោះ
+- id: i-cant-come-because
+  en: I can't come because _
+  km: ខ្ញុំមកអត់បានទេ ព្រោះ_
+  like: en-like-it-because-quiet
+  tip: "ក្រោយ {because} ដាក់ឃ្លាពេញ៖ {because it's raining}។ បើមានតែឈ្មោះរឿង ប្រើ {because of} វិញ៖ {because of the rain}"
+  gloss: it's = វា | in = នៅ
+  say:
+    - I can't come because I'm sick | ខ្ញុំមកអត់បានទេ ព្រោះខ្ញុំឈឺ
+    - I can't come because I have to work | ខ្ញុំមកអត់បានទេ ព្រោះខ្ញុំត្រូវធ្វើការ
+    - I can't come because I have class | ខ្ញុំមកអត់បានទេ ព្រោះខ្ញុំមានរៀន
+    - I can't come because I have an exam | ខ្ញុំមកអត់បានទេ ព្រោះខ្ញុំត្រូវប្រឡង
+    - I can't come because my son is sick | ខ្ញុំមកអត់បានទេ ព្រោះកូនប្រុសខ្ញុំឈឺ
+    - I can't come because my mom is in the hospital | ខ្ញុំមកអត់បានទេ ព្រោះម៉ាក់ខ្ញុំនៅពេទ្យ
+    - I can't come because it's raining hard | ខ្ញុំមកអត់បានទេ ព្រោះភ្លៀងខ្លាំង
+    - I can't come because it's too far | ខ្ញុំមកអត់បានទេ ព្រោះឆ្ងាយពេក
+    - I can't come because my motorbike is broken | ខ្ញុំមកអត់បានទេ ព្រោះម៉ូតូខ្ញុំខូច
+    - I can't come because I'm going to a wedding | ខ្ញុំមកអត់បានទេ ព្រោះខ្ញុំត្រូវទៅស៊ីការ
+    - I can't come because we have guests tonight | ខ្ញុំមកអត់បានទេ ព្រោះយប់នេះផ្ទះខ្ញុំមានភ្ញៀវ

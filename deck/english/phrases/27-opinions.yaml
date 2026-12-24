@@ -1,0 +1,946 @@
+- id: en-dont-think-so
+  heading: និយាយពីគំនិត
+  en: I don't think so
+  km: ខ្ញុំគិតថាអត់ទេ
+  ctx: 💬 គេសួរអ្នក
+  dir: LS
+  band: 2
+  art: dont-think-so
+  spk: m
+  note: ដាក់ {don't} នៅមុខ {think} ជានិច្ច។ ស្តាប់ទៅទន់ជាង {No}
+  scene: មិត្តបរទេសសួរថាហាងជួសជុលទូរស័ព្ទនៅបើកទេ។ ម៉ោង 9 យប់ហើយ ធម្មតាគេបិទម៉ោង 7។
+  also: [en-im-not-sure]
+  find: no, doubt, disagree, not really, អត់ទេ, មិនគិតថា, ប្រហែលអត់
+  since: 2026-12
+
+- id: en-thats-true
+  heading: យល់ស្រប ឬអត់
+  en: That's true
+  km: មែនហើយ
+  ctx: 💬 គេនិយាយចំការពិត
+  dir: LS
+  band: 2
+  art: thats-true
+  spk: f
+  note: ច្រើនប្រើមុននឹងថែមយោបល់ខ្លួនឯង៖ {That's true, but it's far}
+  same: [en-thats-right]
+  find: right, correct, yes, agree, ពិត, មែន, ត្រូវ
+  since: 2026-12
+
+- id: en-thats-a-good-idea
+  heading: យល់ស្រប ឬអត់
+  en: That's a good idea
+  km: គំនិតល្អហ្នឹង
+  ctx: 💡 គេទើបណែនាំអ្នក
+  dir: LS
+  band: 2
+  art: thats-a-good-idea
+  spk: f
+  scene: មិត្តថា៖ «ម៉េចអត់សាកតេទៅម្ចាស់ផ្ទះ?» អ្នកសរសេរសារបីដងហើយ គាត់អត់តប។
+  also: [en-youre-right]
+  find: great idea, nice, suggestion, ល្អណាស់, គំនិត, យោបល់
+  since: 2026-12
+
+- id: en-like-this-one-better
+  heading: ប្រៀបធៀបគ្នា
+  en: I like this one better
+  km: ខ្ញុំចូលចិត្តមួយនេះជាង
+  gloss: like = ចូលចិត្ត | this one = មួយនេះ | better = ជាង
+  ctx: 👉 មើលរបស់ពីរ
+  dir: LS
+  band: 2
+  art: this-one-better
+  after: en-which-like-better
+  spk: f
+  answers: en-which-like-better
+  note: "{better} នៅខាងចុង ហើយអត់ត្រូវថែម {more} ទេ"
+  find: prefer, favorite, choose, រើស, ពេញចិត្ត, ចូលចិត្តជាង
+  since: 2026-12
+
+- id: en-hair-dont-really-like-it
+  heading: និយាយពីគំនិត
+  en: I don't really like it
+  km: ខ្ញុំអត់សូវចូលចិត្តទេ
+  gloss: I don't really = ខ្ញុំអត់សូវ | OK = អត់អីទេ | what = ត្រង់ណា | don't you = អត់
+  ctx: 🤔 គេសួរយោបល់
+  dir: LS
+  band: 3
+  spk: f
+  note: "ទន់ជាង {I don't like it}។ ជាងកាត់សក់ឮអញ្ចេះ ភ្ញៀវអត់ពេញចិត្តហើយ សួរគេថា {What should I change?}"
+  reply: That's OK. What don't you like? | អត់អីទេ អត់ចូលចិត្តត្រង់ណា?
+  scene: មិត្តបរទេសសួរថាមួកថ្មីគេម៉េចដែរ។ អ្នកគិតថាអត់សូវស្អាត តែអត់ចង់និយាយត្រង់ពេក។
+  also: [en-not-for-me]
+  find: not happy, unhappy, complaint, not my style, អត់ពេញចិត្ត, អត់ស្អាត, អត់ត្រូវចិត្ត
+  since: 2026-12
+
+- id: en-it-depends
+  heading: និយាយពីគំនិត
+  en: It depends
+  km: វាអាស្រ័យដែរ
+  ctx: 💬 គេសួរយោបល់អ្នក
+  dir: LS
+  band: 2
+  spk: m
+  note: ចង់ប្រាប់ថាអាស្រ័យលើអី ថែម {on}៖ {It depends on the price}
+  scene: មិត្តបរទេសសួរថាទៅសៀមរាបអស់ប៉ុន្មាន។ ឡានក្រុងថោក យន្តហោះថ្លៃ។
+  find: not always, sometimes, up to, អាស្រ័យ, តាមតែ, ស្រេចលើ
+  since: 2026-12
+
+- id: en-i-agree
+  heading: យល់ស្រប ឬអត់
+  en: I agree
+  km: ខ្ញុំយល់ស្រប
+  ctx: 💬 ស្តាប់គំនិតគេរួច
+  dir: LS
+  band: 2
+  art: think-so-too
+  spk: m
+  note: "{agree} អត់ត្រូវការ {am} នៅមុខទេ។ ប្រាប់ថាជាមួយអ្នកណា៖ {I agree with you}"
+  find: same opinion, think the same, yes, យល់ព្រម, ឯកភាព, គិតដូចគ្នា
+  since: 2026-12
+
+- id: en-because-its-too-far
+  heading: ហេតុផល និងយោបល់
+  en: Because it's too far
+  km: ព្រោះវាឆ្ងាយពេក
+  gloss: it's = វា
+  ctx: 💬 គេសួរថាហេតុអី
+  dir: S
+  band: 2
+  art: i-think-too-far
+  spk: f
+  answers: en-why
+  note: ប្តូរហេតុផលបាន៖ {Because it's too hot}, {Because I'm busy}
+  scene: មិត្តបរទេសសួរថាម៉េចអ្នកអត់ដែលទៅផ្សារធំ។ ជិះម៉ូតូទៅអស់មួយម៉ោង។
+  also: [en-its-far]
+  find: why, reason, distance, ហេតុអី, មូលហេតុ, ពីព្រោះ
+  since: 2026-12
+
+- id: en-you-should-try-it
+  heading: ហេតុផល និងយោបល់
+  en: You should try it
+  km: គួរសាកម្តងមើល
+  ctx: 🥤 គេអត់ទាន់ធ្លាប់
+  dir: LS
+  band: 2
+  art: food-try-it
+  spk: f
+  note: ប្រើបានទាំងម្ហូប ហ្គេម និងកន្លែងកម្សាន្ត។ ខោអាវវិញ ថា {You should try it on}
+  scene: មិត្តបរទេសឈរមើលទឹកអំពៅ តែអត់ហ៊ានទិញ។ អ្នកផឹករាល់ថ្ងៃ ឆ្ងាញ់ណាស់។
+  also: [en-tour-want-to-try]
+  find: taste, give it a try, recommend, ភ្លក់, សាកល្បង, ណែនាំ
+  since: 2026-12
+
+- id: en-probably
+  heading: និយាយពីគំនិត
+  en: Probably
+  km: ប្រហែលអញ្ចឹងហើយ
+  gloss: probably = ច្រើនតែអញ្ចឹង
+  ctx: ☁️ មេឃខ្មៅ គេសួរថាភ្លៀងទេ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{Maybe} គឺអត់ដឹងប្រាកដទេ។ {Probably} គឺគិតថាច្រើនតែអញ្ចឹង"
+  find: maybe, likely, perhaps, I think so, ប្រហែលជា, ទំនងជា, ច្រើនតែ
+  since: 2026-12
+
+- id: en-i-dont-mind
+  heading: សម្រេចចិត្ត
+  en: I don't mind
+  km: ខ្ញុំអត់ថាអីទេ
+  ctx: 🪑 នៅសល់តែតុខាងក្រៅ
+  dir: LS
+  band: 2
+  art: im-used-to-it
+  spk: f
+  note: កុំថា {I don't care} ព្រោះស្តាប់ទៅដូចព្រងើយ ឬខឹង
+  scene: មិត្តខ្លាចអ្នកក្តៅ ព្រោះនៅសល់តែតុខាងក្រៅ។ អ្នកស៊ាំហើយ។
+  also: [en-no-problem, en-dont-worry]
+  find: it's OK, no problem, fine, អត់អីទេ, អត់បញ្ហា, ម៉េចក៏បាន
+  since: 2026-12
+
+- id: en-you-should-ask-him
+  heading: ហេតុផល និងយោបល់
+  en: You should ask him
+  km: គួរសួរគាត់មើល
+  ctx: 💬 មិត្តមានរឿងឆ្ងល់
+  cue: 👨 មិត្តឆ្ងល់រឿងប្រធានប្រុស
+  dir: LS
+  band: 2
+  spk: m
+  note: "{You should} គឺណែនាំជាមិត្ត។ {You must} ស្តាប់ទៅដូចបញ្ជា។ មនុស្សស្រី ប្តូរ {him} ទៅជា {her}"
+  find: advice, ask her, find out, ណែនាំ, សាកសួរ, សួរគេ
+  since: 2026-12
+
+- id: en-beautiful-isnt-it
+  heading: យល់ស្រប ឬអត់
+  en: It's beautiful, isn't it?
+  km: ស្អាតណាស់ មែនទេ?
+  gloss: isn't it = មែនទេ | amazing = ស្អាតមែនទែន
+  ctx: 🌅 មើលថ្ងៃលិចជាមួយគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: គេអត់មែនឆ្ងល់ទេ គេចង់ឲ្យអ្នកយល់ស្របជាមួយ។ {right?} ក៏បាន
+  reply: Yes, it's amazing! | បាទ/ចាស ស្អាតមែនទែន!
+  scene: អ្នក និងមិត្តបរទេសឈរមើលមេឃពណ៌មាសលើភ្នំ។ អ្នកចង់ឲ្យគាត់ថាអញ្ចឹងដែរ។
+  find: pretty, view, sunset, right, ស្អាត, ទេសភាព, មែនទេ
+  since: 2026-12
+
+- id: en-late-because-of-traffic
+  heading: ហេតុផល និងយោបល់
+  en: I was late because of the traffic
+  km: ខ្ញុំមកយឺត ព្រោះស្ទះផ្លូវ
+  gloss: I was = ខ្ញុំ | because of = ព្រោះ | traffic = ស្ទះផ្លូវ
+  ctx: ⏰ និយាយពីព្រឹកមិញ
+  dir: LS
+  band: 2
+  art: because-traffic
+  spk: m
+  note: "{because of} ហើយដាក់រឿងមួយ៖ {because of the rain}។ {because} ហើយដាក់ឃ្លាពេញ៖ {because it rained}"
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉េចព្រឹកមិញប្រជុំអត់ឃើញអ្នកពីដើម។ អ្នកជាប់លើស្ពានកន្លះម៉ោង។
+  find: sorry, delay, jam, rain, មកយឺត, ស្ទះឡាន, ព្រោះ, ដោយសារ
+  since: 2026-12
+
+- id: en-like-it-because-quiet
+  heading: ហេតុផល និងយោបល់
+  en: I like it here because it's quiet
+  km: ខ្ញុំចូលចិត្តនៅនេះ ព្រោះវាស្ងាត់
+  chunks: I like it here | because it's quiet
+  gloss: it's = វា | here = នៅនេះ
+  ctx: ☕ កន្លែងដែលអ្នកទៅញឹកញាប់
+  dir: LS
+  band: 2
+  spk: f
+  scene: មិត្តសួរថាម៉េចអ្នកមកតែហាងកាហ្វេនេះ។ វាអត់មានភ្លេង អត់សូវមានមនុស្ស។
+  find: why, reason, calm, peaceful, ស្ងាត់, ហេតុផល, ព្រោះ, កន្លែងល្អ
+  since: 2026-12
+
+- id: en-give-me-some-advice
+  heading: ហេតុផល និងយោបល់
+  en: Can you give me some advice?
+  km: សុំយោបល់បន្តិចបានទេ?
+  gloss: can you give me = សុំ | what about = ពីរឿងអី
+  ctx: 💬 មានរឿងពិបាកគិត
+  dir: LS
+  band: 2
+  spk: f
+  note: "{advice} អត់ដាក់ s ខាងចុង ហើយអត់ដាក់ {an} ពីមុខទេ"
+  reply: Sure. What about? | បាន ពីរឿងអី?
+  scene: អ្នកអត់ដឹងយកការងារមួយណា ក្នុងចំណោមពីរ។ មិត្តបរទេសម្នាក់មានបទពិសោធន៍ច្រើន។
+  find: help, suggest, what should I do, ប្រឹក្សា, យោបល់, ណែនាំ
+  since: 2026-12
+
+- id: en-which-one-should-i-get
+  heading: ប្រៀបធៀបគ្នា
+  en: Which one should I get?
+  km: ខ្ញុំយកមួយណាល្អ?
+  gloss: get = ទិញ
+  ctx: 🛍️ ដើរផ្សារជាមួយគ្នា
+  dir: L
+  band: 2
+  spk: m
+  note: "{get} នៅទីនេះគឺទិញ ឬយក"
+  reply: The blue one | មួយពណ៌ខៀវ
+  find: choose, buy, pick, recommend, រើស, ទិញ, មួយណា
+  since: 2026-12
+
+- id: en-i-like-both
+  heading: ប្រៀបធៀបគ្នា
+  en: I like both
+  km: ខ្ញុំចូលចិត្តទាំងពីរ
+  ctx: 🛍️ គេឲ្យរើសមួយក្នុងចំណោមពីរ
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុង {both} ដាក់ចុងអណ្តាតចន្លោះធ្មេញ ហើយផ្លុំខ្យល់
+  scene: មិត្តបង្ហាញអាវពីរ ហើយសួរថាមួយណាស្អាត។ អ្នកមើលទៅមើលមក ស្អាតដូចគ្នា។
+  find: two, either, the two of them, ទាំងពីរ, មួយណាក៏ល្អ, រើស
+  since: 2026-12
+
+- id: en-prefer-calls-or-messages
+  heading: ប្រៀបធៀបគ្នា
+  en: Do you prefer calls or texts?
+  km: ចូលចិត្តឲ្យតេ ឬផ្ញើសារជាង?
+  gloss: prefer = ចូលចិត្តជាង | calls = តេ | texts = ផ្ញើសារ | just = បានហើយ | easier = ស្រួលជាង
+  ctx: 📱 ទើបប្តូរលេខគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  reply: Just text me. It's easier | ផ្ញើសារមកបានហើយ ស្រួលជាង
+  scene: ថៅកែថ្មីឲ្យលេខទូរស័ព្ទមកអ្នក។ អ្នកចង់ដឹងថាទាក់ទងគាត់តាមណាទើបស្រួល។
+  find: like better, contact, text, phone, ចូលចិត្តជាង, ទាក់ទង, ឆាត, តេ
+  since: 2026-12
+
+- id: en-either-is-fine
+  heading: សម្រេចចិត្ត
+  en: Either is fine with me
+  km: ខ្ញុំមួយណាក៏បាន
+  gloss: either = មួយណាក៏បាន
+  ctx: 🍚 បាយ ឬមី
+  dir: LS
+  band: 2
+  spk: m
+  note: "{either} មានរបៀបអានពីរ គេប្រើទាំងពីរ"
+  scene: មិត្តសួរថាល្ងាចនេះញ៉ាំបាយ ឬមី។ អ្នកចូលចិត្តដូចគ្នា ទុកឲ្យគេរើស។
+  also: [en-up-to-you, en-i-dont-mind]
+  find: both, any, whichever, no preference, ទាំងពីរ, មួយណាក៏ដោយ, ស្រេចតែ
+  since: 2026-12
+
+- id: en-either-monday-or-tuesday
+  heading: សម្រេចចិត្ត
+  en: Either Monday or Tuesday is fine
+  km: ថ្ងៃច័ន្ទក៏បាន ថ្ងៃអង្គារក៏បាន
+  chunks: Either Monday | or Tuesday | is fine
+  gloss: either = មួយណាក៏បាន | is fine = បាន
+  ctx: 📅 រើសថ្ងៃណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: "{either} ហើយ {or} គឺយកមួយក្នុងចំណោមពីរ"
+  scene: មិត្តសួរថាអាទិត្យក្រោយជួបគ្នាថ្ងៃណា។ អ្នកទំនេរតែពីរថ្ងៃដើមអាទិត្យ មួយណាក៏ស្រួល។
+  find: appointment, schedule, free, any day, ណាត់ជួប, ទំនេរ, ថ្ងៃណាក៏បាន
+  since: 2026-12
+
+- id: en-i-cant-decide
+  heading: សម្រេចចិត្ត
+  en: I can't decide
+  km: ខ្ញុំអត់ដឹងរើសយកមួយណាទេ
+  gloss: decide = សម្រេចចិត្ត
+  ctx: 🤔 មានច្រើនមុខពេក
+  dir: LS
+  band: 2
+  art: havent-decided-yet
+  spk: f
+  scene: មិត្តសួរថាម៉េចហើយ។ អ្នកកាន់អាវពីរអស់ដប់នាទី ដាក់ចុះ លើកឡើង។
+  find: choose, not sure, which one, សម្រេចចិត្ត, រើស, ស្ទាក់ស្ទើរ
+  since: 2026-12
+
+- id: en-good-choice
+  heading: សម្រេចចិត្ត
+  en: Good choice!
+  km: ពូកែរើសណាស់!
+  gloss: good = ពូកែ | choice = រើស
+  ctx: 👍 គេទើបរើសរួច
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តបរទេសសម្រេចហៅអាម៉ុកត្រី។ អ្នកដឹងថាហាងនេះធ្វើមុខហ្នឹងឆ្ងាញ់ជាងគេ។
+  find: choose, pick, great, រើស, ជម្រើស, ល្អ
+  since: 2026-12
+
+- id: en-why-not
+  heading: យល់ស្រប ឬអត់
+  en: Why not?
+  km: មានអីមិនបាន!
+  gloss: not = អត់បាន
+  ctx: 🍦 មិត្តបបួលអ្នក
+  dir: LS
+  band: 2
+  spk: f
+  note: ពេលគេបបួល {Why not?} គឺយល់ព្រម មិនមែនសួររកហេតុផលទេ
+  find: sure, OK, yes, sounds good, តោះ, យល់ព្រម, ទៅក៏ទៅ
+  since: 2026-12
+
+- id: en-exactly
+  heading: យល់ស្រប ឬអត់
+  en: Exactly!
+  km: ហ្នឹងហើយ!
+  gloss: exactly = ហ្នឹងហើយ
+  ctx: 💬 គេនិយាយចំចិត្តអ្នក
+  dir: LS
+  band: 2
+  art: exactly
+  spk: m
+  scene: ជនបរទេសរកផ្លូវមកផ្ទះអ្នក សួរថា «បត់ឆ្វេងនៅវត្ត រួចផ្ទះទីបី មែនទេ?» ត្រូវទាំងអស់។
+  also: [en-thats-right, en-youre-right]
+  find: that's right, correct, yes, ត្រូវហើយ, ចំហើយ, បេះបិទ
+  since: 2026-12
+
+- id: en-i-think-its-too-small
+  heading: និយាយពីគំនិត
+  en: I think it's too small
+  km: ខ្ញុំគិតថាវាតូចពេក
+  gloss: it's = វា
+  ctx: 🪧 មើលស្លាកហាងថ្មី
+  dir: S
+  band: 3
+  after: en-what-do-you-think
+  spk: f
+  answers: en-what-do-you-think
+  note: "{In my opinion} ក៏ត្រូវដែរ តែស្តាប់ទៅដូចថ្លែងសុន្ទរកថា។ រាល់ថ្ងៃគេថា {I think}។ ប្តូរខាងចុងបាន៖ {I think it's too expensive}"
+  scene: ប្រធានបរទេសសួរថាស្លាកហាងថ្មីម៉េចដែរ។ ពីម្ខាងផ្លូវ អ្នកមើលអក្សរស្ទើរអត់ឃើញ។
+  find: in my opinion, opinion, size, យោបល់, តាមគំនិតខ្ញុំ, គិតថា
+  since: 2026-12
+
+- id: en-is-it-any-good
+  heading: និយាយពីគំនិត
+  en: Is it any good?
+  km: ម៉េចដែរ ល្អទេ?
+  gloss: any good = ល្អ | it's = វា
+  ctx: 🍜 និយាយពីហាងទើបបើក
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, it's really good | បាទ/ចាស ល្អណាស់
+  find: worth it, recommend, review, how is it, ឆ្ងាញ់ទេ, យ៉ាងម៉េចដែរ
+  since: 2026-12
+
+- id: en-maybe-youre-right
+  heading: យល់ស្រប ឬអត់
+  en: Maybe you're right
+  km: ប្រហែលអ្នកនិយាយត្រូវហើយ
+  ctx: 💬 ស្តាប់ហេតុផលគេរួច
+  dir: LS
+  band: 3
+  art: thats-true-too
+  spk: f
+  find: agree, perhaps, good point, ត្រូវ, ប្រហែលជា, មានហេតុផល
+  since: 2026-12
+
+- id: en-better-than-before
+  heading: ប្រៀបធៀបគ្នា
+  en: It's better than before
+  km: ល្អជាងមុនហើយ
+  gloss: it's = វា
+  ctx: 🛣️ និយាយពីផ្លូវថ្មី
+  dir: LS
+  band: 3
+  spk: f
+  scene: មិត្តសួរថាផ្លូវមុខផ្ទះអ្នកម៉េចដែរ។ ធ្លាប់សុទ្ធតែរណ្តៅ ឥឡូវគេចាក់កៅស៊ូរួច។
+  find: improve, improved, compare, new, ប្រសើរ, ល្អឡើង, ពីមុន
+  since: 2026-12
+
+- id: en-thats-why-im-tired
+  heading: ហេតុផល និងយោបល់
+  en: That's why I'm tired
+  km: អញ្ចឹងហើយបានខ្ញុំហត់
+  ctx: 😴 និយាយពីយប់មិញរួច
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់ហេតុផលមុន ទើបថា {That's why}។ ប្តូរបាន៖ {That's why I'm late}
+  find: reason, because, sleepy, so, ហេតុផល, បានជា, អស់កម្លាំង
+  since: 2026-12
+
+- id: en-yes-but-its-expensive
+  heading: យល់ស្រប ឬអត់
+  en: Yes, but it's expensive
+  km: បាទ/ចាស តែវាថ្លៃ
+  gloss: it's = វា
+  ctx: 💬 និយាយពីគម្រោងមួយ
+  dir: S
+  band: 3
+  art: good-but-expensive
+  spk: f
+  note: "{Yes, but} ស្តាប់ទៅទន់ជាងប្រកែកភ្លាម។ ប្តូរខាងចុងបាន៖ {Yes, but it's far}"
+  scene: មិត្តបរទេសថាហាងបាយជាន់លើគេស្អាតណាស់។ អ្នកក៏ថាស្អាត តែមួយចាន 20 ដុល្លារ។
+  find: cost, price, disagree, however, ប៉ុន្តែ, តម្លៃ, លុយច្រើន
+  since: 2026-12
+
+- id: en-if-it-rains-tomorrow
+  heading: សម្រេចចិត្ត
+  en: If it rains, we'll go tomorrow
+  km: បើភ្លៀង ចាំយើងទៅស្អែក
+  gloss: it = មេឃ
+  ctx: 🏞️ គ្រោងទៅទឹកជ្រោះ
+  dir: LS
+  band: 3
+  spk: m
+  note: ក្រោយ {if} ថា {it rains} អត់ដាក់ {will} ទេ
+  find: rain, weather, plan, cancel, មេឃភ្លៀង, គម្រោង, លើកពេល
+  since: 2026-12
+
+- id: en-dont-you-think-too-loud
+  heading: និយាយពីគំនិត
+  en: Don't you think it's too loud?
+  km: ឮខ្លាំងពេកហើយ មែនទេ?
+  gloss: don't you = តើអ្នកអត់ | it's = វា | move = ប្តូរកន្លែង
+  ctx: 🎵 អង្គុយជិតធុងបាស
+  dir: L
+  band: 3
+  spk: f
+  note: បើអ្នកក៏គិតថាឮខ្លាំងដែរ ត្រូវឆ្លើយ {Yes}។ ឆ្លើយ {No} គេយល់ថាអ្នកគិតថាអត់ឮខ្លាំងទេ
+  reply: Yes, let's move | បាទ/ចាស តោះប្តូរកន្លែង
+  find: noisy, music, volume, loudspeaker, គ្រលួច, ថ្លង់, ធុងបាស, ភ្លេង
+  since: 2026-12
+
+- id: en-i-hope-not
+  heading: និយាយពីគំនិត
+  en: I hope not
+  km: សង្ឃឹមថាអត់ទេ
+  ctx: 🌧️ គេថាស្អែកប្រហែលភ្លៀង
+  dir: LS
+  band: 3
+  spk: f
+  note: បើចង់ឲ្យវាកើតឡើង ថា {I hope so}
+  scene: មិត្តមើលមេឃខ្មៅ ថាស្អែកប្រហែលភ្លៀង។ ស្អែកអ្នករៀបជប់លៀងក្រៅផ្ទះ។
+  also: [en-dont-think-so]
+  find: hopefully, wish, rain, កុំឲ្យ, សូមកុំ, បារម្ភ
+  since: 2026-12
+
+- id: en-what-would-you-do
+  heading: ហេតុផល និងយោបល់
+  en: What would you do?
+  km: បើជាអ្នក អ្នកធ្វើម៉េច?
+  gloss: what = ម៉េច
+  ctx: 🤔 អត់ដឹងធ្វើម៉េច
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំច្រឡំ៖ {What do you do?} គឺសួរថាធ្វើការអី
+  scene: អ្នកអត់ដឹងថាត្រូវយល់ព្រម ឬរើចេញ ព្រោះថ្លៃផ្ទះឡើង។ មិត្តជិតស្និទ្ធអង្គុយក្បែរ។
+  find: advice, help me decide, your opinion, សុំយោបល់, ណែនាំ, ធ្វើម៉េចទៅ
+  since: 2026-12
+
+- id: en-if-i-were-you-wait
+  heading: ហេតុផល និងយោបល់
+  en: If I were you, I'd wait
+  km: បើជាខ្ញុំ ខ្ញុំចាំសិន
+  ctx: 📱 មិត្តប្រញាប់ចង់ទិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I'd} គឺ {I would}។ ប្តូរខាងចុងបាន៖ {I'd ask first}"
+  scene: មិត្តចង់ផ្ទេរលុយភ្លាមឲ្យអ្នកលក់អនឡាញដែលអត់ស្គាល់។ អ្នកគិតថាកុំទាន់ប្រញាប់។
+  find: advice, don't rush, my advice, ណែនាំ, កុំប្រញាប់, បើខ្ញុំជាអ្នក
+  since: 2026-12
+
+- id: en-why-dont-you-call-him
+  heading: ហេតុផល និងយោបល់
+  en: Why don't you just call him?
+  km: ម៉េចអត់តេទៅគាត់ម៉ងទៅ?
+  gloss: just = ម៉ងទៅ | call = តេទៅ
+  ctx: 📱 ចាំគេតបសារយូរហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: "{Why don't you ...?} ច្រើនជាការណែនាំ មិនមែនបន្ទោសទេ"
+  reply: OK, I'll call him now | អូខេ ខ្ញុំតេទៅគាត់ឥឡូវ
+  find: advice, phone, suggestion, ទូរស័ព្ទ, ខល, ណែនាំ
+  since: 2026-12
+
+- id: en-you-shouldnt-drive-tonight
+  heading: ហេតុផល និងយោបល់
+  en: You shouldn't drive tonight
+  km: យប់នេះអត់គួរបើកឡានទេ
+  gloss: shouldn't = អត់គួរ
+  ctx: 🍺 មិត្តផឹកច្រើនហើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ម៉ូតូ ថា {You shouldn't ride tonight}
+  scene: មិត្តក្រោកឈរ ស្ទាបរកសោឡាន។ គេផឹកស្រាបួនកែវហើយ។
+  find: drunk, drinking, alcohol, taxi, ស្រវឹង, ស្រា, កុំបើក
+  since: 2026-12
+
+- id: en-sorry-i-was-wrong
+  heading: យល់ស្រប ឬអត់
+  en: Sorry, I was wrong
+  km: សុំទោស ខ្ញុំទេដែលខុស
+  gloss: I was = ខ្ញុំ
+  ctx: 📱 បើកសារមើលវិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I was wrong} គឺគិតខុស ឬចាំខុស។ បើធ្វើខុស ថា {It was my fault}"
+  scene: អ្នកប្រកែកថាណាត់ម៉ោង 3 មិត្តថាម៉ោង 2។ បើកសារមើលទៅ ឃើញសរសេរម៉ោង 2 មែន។
+  same: [en-sorry-was-wrong]
+  also: [en-youre-right, en-sorry, en-sorry-was-wrong]
+  find: apologize, mistake, my mistake, ច្រឡំ, ចាំខុស, គិតខុស
+  since: 2026-12
+
+- id: en-id-rather-stay-home
+  heading: សម្រេចចិត្ត
+  en: Actually, I'd rather stay home
+  km: តាមពិត ខ្ញុំចង់នៅផ្ទះជាង
+  ctx: 🎤 មិត្តបបួលចេញក្រៅ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Actually} ច្រើនប្រើពេលដូរគំនិត ឬប្រាប់អ្វីខុសពីគេគិត។ ខាងចុងប្តូរបាន៖ {I'd rather walk}"
+  scene: មិត្តតេមកបបួលទៅច្រៀងខារ៉ាអូខេ។ ព្រឹកមិញអ្នកថាទៅ តែឥឡូវហត់ ចង់តែដេក។
+  also: [en-maybe-next-time]
+  chunks: Actually, | I'd rather | stay home
+  find: prefer, don't want to go out, change my mind, tired, ដូរចិត្ត, អត់ទៅទេ, អត់ចង់ចេញ
+  since: 2026-12
+
+- id: en-well-see
+  heading: និយាយពីគំនិត
+  en: We'll see
+  km: ចាំមើលសិន ថាទៅជាយ៉ាងម៉េច
+  gloss: see = ចាំមើល
+  ctx: 💬 គេសួរពីគម្រោង
+  dir: LS
+  band: 3
+  art: well-see
+  spk: m
+  note: ពេលខ្លះគេនិយាយអញ្ចេះ ព្រោះអត់ចង់ថា {No} ត្រង់ៗ
+  find: maybe, later, not sure yet, decide, មើលសិន, អត់ទាន់ដឹង, ចាំមើល
+  since: 2026-12
+
+- id: en-which-is-better-bus-or-van
+  heading: ប្រៀបធៀបគ្នា
+  en: Which is better, the bus or the van?
+  km: ជិះឡានក្រុង ឬឡានវ៉ាន់ មួយណាល្អជាង?
+  gloss: it's = វា
+  ctx: 🚌 គេចង់ទៅភ្នំពេញ
+  dir: L
+  band: 3
+  spk: f
+  reply: The van. It's faster | ឡានវ៉ាន់ លឿនជាង
+  find: compare, minivan, minibus, travel, រថយន្ត, ធ្វើដំណើរ, ប្រៀបធៀប
+  since: 2026-12
+
+- id: en-faster-but-costs-more
+  heading: ប្រៀបធៀបគ្នា
+  en: It's faster, but it costs more
+  km: វាលឿនជាង តែថ្លៃជាង
+  gloss: it's = វា
+  ctx: 🚐 និយាយពីឡានវ៉ាន់
+  dir: S
+  band: 3
+  spk: m
+  note: ចុងពាក្យ {costs} ត្រូវឲ្យឮសំឡេង s
+  scene: អ្នកជិតខាងសួរពីឡានវ៉ាន់ទៅភ្នំពេញ។ វាដល់មុនឡានក្រុងមួយម៉ោង តែ 12 ដុល្លារ ឡានក្រុង 8 ដុល្លារ។
+  find: quick, expensive, compare, price, លឿន, ថ្លៃ, ប្រៀបធៀប
+  since: 2026-12
+
+- id: en-not-as-good-as-before
+  heading: ប្រៀបធៀបគ្នា
+  en: It's not as good as before
+  km: អត់ល្អដូចមុនទេ
+  gloss: it's = វា
+  ctx: 🏨 អូតែលប្តូរម្ចាស់ថ្មី
+  dir: LS
+  band: 3
+  spk: f
+  chunks: It's not | as good as before
+  find: worse, changed, compare, អន់ជាងមុន, ប្តូរ, ពីមុន
+  since: 2026-12
+
+- id: en-best-one-in-town
+  heading: ប្រៀបធៀបគ្នា
+  en: It's the best one in town
+  km: កន្លែងហ្នឹងល្អជាងគេនៅក្រុងនេះហើយ
+  gloss: it's = វា | one = កន្លែង
+  ctx: 🔧 គេសួររកកន្លែងធ្វើម៉ូតូ
+  dir: LS
+  band: 3
+  spk: m
+  chunks: It's | the best one | in town
+  find: number one, recommend, top, favorite, ល្បី, លេខមួយ, ណែនាំ
+  since: 2026-12
+
+- id: en-health-more-than-money
+  heading: ប្រៀបធៀបគ្នា
+  en: Your health is more important than money
+  km: សុខភាពសំខាន់ជាងលុយ
+  gloss: more important = សំខាន់
+  ctx: 😷 មិត្តឈឺ តែនៅតែទៅធ្វើការ
+  dir: LS
+  band: 3
+  spk: f
+  note: ពាក្យវែង ដាក់ {more} ពីមុខ៖ {more expensive}។ ពាក្យខ្លី ថែម er៖ {cheaper}
+  scene: មិត្តក្តៅខ្លួនបីថ្ងៃហើយ តែនៅតែថែមម៉ោងដល់យប់ ព្រោះចង់បានប្រាក់ខែច្រើន។
+  find: work too much, rest, sick, សុខភាព, លុយកាក់, សម្រាក, សំខាន់
+  since: 2026-12
+
+- id: en-not-as-spicy-as-it-looks
+  heading: ប្រៀបធៀបគ្នា
+  en: It's not as spicy as it looks
+  km: មើលទៅហឹរ តែអត់ហឹរប៉ុន្មានទេ
+  gloss: it looks = មើលទៅ | as = ដូច | as = ដូច
+  ctx: 🌶️ គេខ្លាចអត់ហ៊ានភ្លក់
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសអត់ហ៊ានភ្លក់សម្លរក្រហមឆ្អៅ។ ក្មេងៗនៅផ្ទះអ្នកក៏ញ៉ាំបាន។
+  find: hot, chili, food, try, ហឹរ, ម្ទេស, ភ្លក់
+  since: 2026-12
+
+- id: en-see-what-you-mean
+  heading: យល់ស្រប ឬអត់
+  en: I see what you mean
+  km: ខ្ញុំយល់ហើយ ថាអ្នកចង់និយាយអី
+  gloss: see = យល់ | what = អី | mean = ចង់និយាយ
+  ctx: 💬 គេទើបពន្យល់រួច
+  dir: LS
+  band: 3
+  spk: m
+  note: "{see} នៅទីនេះគឺយល់ មិនមែនមើលឃើញទេ។ គេនិយាយអញ្ចេះបាន ទោះអត់យល់ស្របទាំងអស់ក៏ដោយ"
+  find: understand, I get it, got it, យល់ហើយ, ចង់និយាយអី, អត្ថន័យ
+  since: 2026-12
+
+- id: en-that-makes-sense
+  heading: យល់ស្រប ឬអត់
+  en: That makes sense
+  km: ស្តាប់ទៅសមហេតុផលដែរ
+  ctx: 💡 គេទើបពន្យល់រួច
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {makes} និង {sense} ត្រូវឲ្យឮសំឡេង s
+  find: logical, understand, reasonable, reason, មានហេតុផល, ត្រឹមត្រូវ, យល់
+  since: 2026-12
+
+- id: en-its-normal-here
+  heading: និយាយពីគំនិត
+  en: It's normal here
+  km: នៅនេះធម្មតាទេ
+  gloss: it's = វា
+  ctx: 😮 ជនបរទេសភ្ញាក់ផ្អើល
+  dir: S
+  band: 3
+  spk: m
+  scene: អ្នកជិតខាងបរទេសឆ្ងល់ថាម៉េចភ្លេងការបើកឮម្ល៉េះទាំងព្រលឹម។ អ្នកឮអញ្ចឹងរាល់ខែ។
+  also: [en-dont-worry]
+  find: usual, common, custom, culture, ទម្លាប់, ប្រពៃណី, រាល់ថ្ងៃ
+  since: 2026-12
+
+- id: en-what-makes-you-say-that
+  heading: និយាយពីគំនិត
+  en: What makes you say that?
+  km: ម៉េចបាននិយាយអញ្ចឹង?
+  gloss: makes = ធ្វើឲ្យ | that = អញ្ចឹង
+  ctx: 💬 អ្នកទើបប្រាប់គំនិត
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ស្តាប់ហេតុផល មិនមែនខឹងទេ
+  find: why, reason, why do you think so, ហេតុអី, ហេតុផល, ម៉េចបាន
+  since: 2026-12
+
+- id: en-it-doesnt-matter
+  heading: សម្រេចចិត្ត
+  en: It doesn't matter
+  km: យ៉ាងម៉េចក៏បាន
+  ctx: 💬 អ្នកសួរថាយកធំ ឬតូច
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ថាអ្នករើសតាមចិត្តចុះ មិនមែនខឹងទេ
+  find: not important, whatever, either, any, មិនសំខាន់, អត់សំខាន់, មួយណាក៏បាន
+  since: 2026-12
+
+- id: en-i-guess-so
+  heading: យល់ស្រប ឬអត់
+  en: I guess so
+  km: ប្រហែលអញ្ចឹងមើលទៅ
+  gloss: so = អញ្ចឹង
+  ctx: 😐 គេឆ្លើយសំឡេងខ្សោយៗ
+  dir: L
+  band: 3
+  spk: m
+  note: ស្តាប់ទៅស្ទាក់ស្ទើរ។ បើគេឆ្លើយអញ្ចេះពេលអ្នកបបួល គេប្រហែលអត់សូវចង់ទេ
+  find: maybe, I suppose so, not sure, មិនប្រាកដ, ប្រហែលជា, ស្ទាក់ស្ទើរ
+  since: 2026-12
+
+- id: en-it-was-late-went-home
+  heading: ហេតុផល និងយោបល់
+  en: It was late, so I went home
+  km: យប់ជ្រៅពេក ខ្ញុំក៏ទៅផ្ទះវិញ
+  gloss: it was = ពេលនោះ | late = យប់ជ្រៅ | so = អញ្ចឹង | went = បានទៅ
+  ctx: 🎉 និយាយពីជប់លៀងយប់មិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: ហេតុផលនៅមុខ {so} លទ្ធផលនៅក្រោយ។ បើហេតុផលនៅក្រោយ ប្រើ {because}
+  scene: មិត្តសួរថាយប់មិញម៉េចអ្នកបាត់ពីជប់លៀង។ ម៉ោង 12 ហើយ អ្នកចេញមកអត់បានលាអ្នកណា។
+  find: leave, party, left early, go home, ត្រឡប់, លាគេ, ចេញមុន
+  since: 2026-12
+
+- id: en-wouldnt-do-that
+  heading: ហេតុផល និងយោបល់
+  en: I wouldn't do that if I were you
+  km: បើជាខ្ញុំ ខ្ញុំអត់ធ្វើអញ្ចឹងទេ
+  chunks: I wouldn't do that | if I were you
+  gloss: wouldn't = អត់ | that = អញ្ចឹង | if I were you = បើជាខ្ញុំ
+  ctx: ⚠️ គេហៀបនឹងធ្វើរឿងមួយ
+  dir: LS
+  band: 3
+  spk: m
+  scene: ជនបរទេសម្នាក់ទុកទូរស័ព្ទក្នុងកន្ត្រកម៉ូតូ ហើយបម្រុងដើរចូលផ្សារ។ អ្នកខ្លាចបាត់។
+  also: [en-be-careful]
+  find: warning, careful, don't, bad idea, ប្រយ័ត្ន, កុំធ្វើ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-if-i-had-time
+  heading: ហេតុផល និងយោបល់
+  en: If I had time, I'd go with you
+  km: បើខ្ញុំទំនេរ ខ្ញុំទៅជាមួយហើយ
+  gloss: had time = ទំនេរ
+  ctx: 💬 គេបបួលទៅលេង
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយពីឥឡូវ តែប្រើ {had} ព្រោះតាមពិតអត់ទំនេរទេ
+  scene: មិត្តបរទេសទៅមើលប្រាសាទថ្ងៃនេះ ហើយបបួលអ្នក។ អ្នកចង់ទៅដែរ តែការងារនៅពេញដៃ។
+  also: [en-sorry-cant-make-it]
+  find: busy, free, join, wish, រវល់, ទំនេរ, ស្តាយ, បបួល
+  since: 2026-12
+
+- id: en-as-far-as-i-know
+  heading: និយាយពីគំនិត
+  en: As far as I know, yes
+  km: តាមខ្ញុំដឹង អញ្ចឹងហើយ
+  gloss: yes = អញ្ចឹងហើយ
+  ctx: 💬 មានគេសួរព័ត៌មាន
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រើពេលអ្នកជឿថាត្រូវ តែអត់ហ៊ានធានា
+  scene: អ្នកជិតខាងបរទេសសួរថាថ្ងៃបុណ្យធនាគារបិទមែនទេ។ រាល់ឆ្នាំបិទ តែឆ្នាំនេះអ្នកអត់ទាន់សួរទេ។
+  also: [en-think-so, en-probably]
+  chunks: false
+  find: I think so, not 100% sure, probably, តាមដឹង, អត់ហ៊ានធានា, ប្រហែល
+  since: 2026-12
+
+- id: en-honest-opinion
+  heading: និយាយពីគំនិត
+  en: What's your honest opinion?
+  km: និយាយត្រង់ៗមក គិតម៉េចដែរ?
+  gloss: honest = ត្រង់ៗ | opinion = គំនិត
+  ctx: ☕ គេបង្ហាញម៉ឺនុយថ្មីរបស់គេ
+  dir: L
+  band: 3
+  spk: f
+  note: "{honest} អត់អានអក្សរ h ទេ។ គេចង់ឮការពិត និយាយចំណុចល្អសិន រួចទើបថា {but}"
+  reply: It's good, but the letters are too small | ល្អ តែអក្សរតូចពេក
+  find: think, truth, really, feedback, គំនិត, និយាយត្រង់, យោបល់
+  since: 2026-12
+
+- id: en-ugly-but-it-works
+  heading: និយាយពីគំនិត
+  en: It's ugly, but it works
+  km: អត់ស្អាតទេ តែនៅប្រើបាន
+  gloss: ugly = អត់ស្អាត | works = ប្រើបាន
+  ctx: 🔧 គេសើចរបស់ចាស់របស់អ្នក
+  dir: LS
+  band: 3
+  art: it-still-works
+  spk: m
+  note: "{ugly} ប្រើជាមួយរបស់បាន តែកុំថាឲ្យមនុស្ស។ កុំភ្លេចសំឡេង s នៅចុង {works}"
+  scene: កង្ហារអ្នកចាស់ របកថ្នាំ ចងដោយខ្សែ។ មិត្តសើច តែអ្នកចុចមួយ វាវិលភ្លាម។
+  find: old, broken, still works, not pretty, អាក្រក់មើល, ចាស់, ប្រើបាន
+  since: 2026-12
+
+- id: en-if-you-won-the-lottery
+  heading: និយាយពីគំនិត
+  en: What would you do if you won the lottery?
+  km: បើត្រូវឆ្នោត យកលុយធ្វើអីខ្លះ?
+  gloss: won the lottery = ត្រូវឆ្នោត
+  ctx: 🎟️ និយាយលេងជាមួយមិត្ត
+  dir: L
+  band: 3
+  spk: m
+  reply: I'd build a house for my parents | ខ្ញុំសង់ផ្ទះឲ្យប៉ាម៉ាក់
+  find: rich, money, dream, imagine, ឆ្នោត, អ្នកមាន, លុយច្រើន
+  since: 2026-12
+
+- id: en-dont-think-good-idea
+  heading: យល់ស្រប ឬអត់
+  en: I don't think that's a good idea
+  km: ខ្ញុំគិតថាធ្វើអញ្ចឹងអត់សូវល្អទេ
+  ctx: 💬 អ្នកទើបប្រាប់គម្រោង
+  dir: L
+  band: 3
+  spk: m
+  find: bad idea, disagree, don't do it, មិនល្អ, កុំធ្វើ, គំនិតអត់ល្អ
+  since: 2026-12
+
+- id: en-understand-but-dont-agree
+  heading: យល់ស្រប ឬអត់
+  en: I understand, but I don't agree
+  km: ខ្ញុំយល់ តែខ្ញុំអត់យល់ស្របទេ
+  ctx: 💬 គំនិតខុសគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយ {I understand} មុន ស្តាប់ទៅអត់សូវខ្លាំងទេ។ ចង់ឲ្យទន់ជាងនេះទៀត ថា {I see it a little differently}
+  scene: មិត្តរួមការងារបរទេសចង់បិទហាងថ្ងៃអាទិត្យ ដើម្បីសម្រាក។ អ្នកវិញគិតថាថ្ងៃហ្នឹងលក់ដាច់ជាងគេ។
+  find: disagree, different opinion, មិនយល់ស្រប, ជំទាស់, គិតខុសគ្នា
+  since: 2026-12
+
+- id: en-if-you-change-your-mind
+  heading: សម្រេចចិត្ត
+  en: Let me know if you change your mind
+  km: បើប្តូរចិត្ត ប្រាប់ខ្ញុំផងណា
+  gloss: I will = ខ្ញុំនឹងប្រាប់
+  ctx: 💬 អ្នកទើបថាអត់ទៅ
+  dir: L
+  band: 3
+  spk: m
+  note: គេទុកឱកាសឲ្យ ហើយអត់ខឹងទេ
+  reply: Thanks, I will | អរគុណ ចាំខ្ញុំប្រាប់
+  find: decide, later, invitation, offer, ដូរចិត្ត, គិតឡើងវិញ, បបួល
+  since: 2026-12
+
+- id: en-sleep-on-it
+  heading: សម្រេចចិត្ត
+  en: Sleep on it and tell me tomorrow
+  km: គិតមើលមួយយប់សិនទៅ ចាំស្អែកប្រាប់ខ្ញុំ
+  ctx: 💼 អ្នកនៅស្ទាក់ស្ទើរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{Sleep on it} មិនមែនឲ្យទៅដេកលើអីទេ គឺកុំទាន់សម្រេចថ្ងៃនេះ"
+  reply: OK, I'll tell you tomorrow | អូខេ ស្អែកខ្ញុំប្រាប់
+  find: think about it, decide, decision, take your time, គិតសិន, សម្រេចចិត្ត, កុំប្រញាប់
+  since: 2026-12
+
+- id: en-had-no-choice
+  heading: សម្រេចចិត្ត
+  en: I had no choice
+  km: ខ្ញុំអត់មានជម្រើសទេ
+  ctx: 💬 គេសួរថាម៉េចបានធ្វើអញ្ចឹង
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តសួរថាម៉េចព្រមជិះតុកតុកថ្លៃម្ល៉េះ។ យប់ជ្រៅ ភ្លៀងខ្លាំង នៅសល់តែមួយ។
+  find: have to, must, only way, ជម្រើស, បង្ខំចិត្ត, ចាំបាច់
+  since: 2026-12
+
+- id: en-let-me-finish
+  heading: យល់ស្រប ឬអត់
+  en: Let me finish, please
+  km: ឲ្យខ្ញុំនិយាយចប់សិនណា
+  gloss: let me = ឲ្យខ្ញុំ | finish = និយាយចប់
+  ctx: 💬 កំពុងពន្យល់រឿងមួយ
+  cue: ✋ គេនិយាយកាត់មាត់អ្នក
+  dir: LS
+  band: 3
+  art: not-finished-talking
+  spk: f
+  note: និយាយយឺតៗ សំឡេងធម្មតា កុំឲ្យស្តាប់ទៅដូចខឹង
+  scene: អ្នកពន្យល់បានពាក់កណ្តាល។ ម្នាក់នោះលូកមាត់ពីរដងហើយ។
+  find: interrupt, wait, I'm talking, កាត់សម្តី, ចាំសិន, ស្តាប់ខ្ញុំសិន
+  since: 2026-12
+
+- id: en-ok-to-disagree-with-me
+  heading: យល់ស្រប ឬអត់
+  en: It's OK to disagree with me
+  km: គិតខុសពីខ្ញុំក៏អត់អីដែរ
+  gloss: it's OK = អត់អីទេ | to disagree with = គិតខុសពី | early = ឆាប់
+  ctx: 💼 ថៅកែបរទេស ពេលប្រជុំ
+  dir: L
+  band: 3
+  spk: m
+  note: ថៅកែបរទេសច្រើនចង់ឮគំនិតអ្នក ទោះវាខុសពីគាត់ក៏ដោយ
+  reply: OK. I think it's too early | អូខេ ខ្ញុំគិតថាឆាប់ពេក
+  find: agree, opinion, boss, meeting, មិនយល់ស្រប, ហ៊ាននិយាយ, គំនិត
+  since: 2026-12
+
+- id: en-agree-or-just-polite
+  heading: យល់ស្រប ឬអត់
+  en: Do you agree, or are you just being polite?
+  km: យល់ស្របមែនទែន ឬគ្រាន់តែនិយាយយកចិត្តខ្ញុំ?
+  gloss: really do = ពិតជា
+  ctx: 💬 អ្នកឆ្លើយលឿនពេក
+  dir: L
+  band: 4
+  spk: f
+  note: ជនបរទេសច្រើនចង់ស្តាប់គំនិតពិត ទោះអ្នកអត់យល់ស្របក៏ដោយ
+  reply: I really do agree | ខ្ញុំយល់ស្របមែនទែន
+  find: honest, really, truth, ការគួរសម, និយាយត្រង់, ពិត
+  since: 2026-12

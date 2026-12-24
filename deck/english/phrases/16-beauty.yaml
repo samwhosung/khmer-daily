@@ -1,0 +1,1556 @@
+- id: en-hair-how-much-haircut
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: How much is a haircut?
+  km: កាត់សក់ប៉ុន្មាន?
+  ctx: 💈 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{haircut} គឺកាត់សក់ {shave} គឺកោរពុកមាត់"
+  reply: It's $5 | ប្រាំដុល្លារ
+  find: barber, price, hair cut, ជាងកាត់សក់, តម្លៃ, ថ្លៃកាត់សក់
+  since: 2026-12
+
+- id: en-hair-how-would-you-like-it
+  heading: ម៉ូតសក់
+  en: How would you like it cut?
+  km: ចង់កាត់បែបណាដែរ?
+  ctx: 💇 ភ្ញៀវអង្គុយហើយ
+  dir: S
+  band: 2
+  spk: m
+  note: និយាយខ្លីក៏បាន៖ {How would you like it?}
+  reply: Short, but not too short | ខ្លី តែកុំខ្លីពេក
+  reply_by: them
+  chunks: How would | you like it cut?
+  find: hairstyle, haircut, style, ម៉ូតសក់, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-hair-just-a-trim
+  heading: ម៉ូតសក់
+  en: Just a trim, please
+  km: កាត់តម្រឹមបន្តិចបានហើយ
+  ctx: 💇 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: "{trim} គឺកាត់តែបន្តិច ទុកម៉ូតដដែល។ {Just a haircut} គឺកាត់សក់តែម្យ៉ាង អត់កោរ អត់កក់"
+  find: a little off, ends, haircut, ចុងសក់, កាត់បន្តិច
+  since: 2026-12
+
+- id: en-hair-not-too-short
+  heading: ម៉ូតសក់
+  en: Not too short, please
+  km: កុំឲ្យខ្លីពេកណា
+  ctx: 💇 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រយ័ត្នច្រឡំ៖ {Keep it short} គឺទុកឲ្យខ្លី {Keep it long} គឺទុកឲ្យវែង
+  reply: OK, just a little | បាន កាត់តែបន្តិច
+  find: keep it long, haircut, ទុកវែង, កាត់សក់
+  since: 2026-12
+
+- id: en-hair-short-sides-long-top
+  heading: ម៉ូតសក់
+  en: Short on the sides, longer on top
+  km: សងខាងខ្លី ខាងលើទុកវែងបន្តិច
+  ctx: 💈 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{sides} គឺសងខាងត្រង់ត្រចៀក {top} គឺខាងលើក្បាល។ ឮពាក្យទាំងពីរនេះ ដឹងម៉ូតគេភ្លាម"
+  find: barber, clippers, fade, number two, ម៉ូតសក់, កាត់សក់បុរស, ម៉ាស៊ីនកាត់សក់
+  since: 2026-12
+
+- id: en-hair-like-this-photo
+  heading: ម៉ូតសក់
+  en: Can you do it like this?
+  km: ធ្វើម៉ូតនេះបានទេ?
+  ctx: 📱 ភ្ញៀវបង្ហាញរូប
+  dir: L
+  band: 2
+  spk: f
+  note: បើស្តាប់ម៉ូតអត់យល់ សួរ {Do you have a photo?} គឺ មានរូបទេ?
+  reply: Yes, I can | បាទ/ចាស បាន
+  find: picture, style, same as this, រូបភាព, តាមរូប, ម៉ូតសក់
+  since: 2026-12
+
+- id: en-hair-this-much
+  heading: ពេលកាត់សក់
+  en: This much?
+  km: យកប៉ុណ្ណឹងមែនទេ?
+  ctx: 💇 មុនកាត់
+  dir: S
+  band: 2
+  spk: m
+  note: បង្ហាញដោយម្រាមដៃមុនកាត់ កុំឲ្យច្រឡំ។ {About this much} គឺប្រហែលប៉ុណ្ណឹង
+  scene: ភ្ញៀវថាចង់កាត់ចេញបន្តិច។ អ្នកចាប់ចុងសក់គាត់ ហើយបង្ហាញប្រវែង។
+  also: [en-hair-is-the-length-ok]
+  find: how much to cut, length, about this much, ប្រវែង, កាត់ប៉ុណ្ណា
+  since: 2026-12
+
+- id: en-hair-is-the-length-ok
+  heading: ពេលកាត់សក់
+  en: Is the length OK?
+  km: ប្រវែងប៉ុណ្ណឹងបានទេ?
+  gloss: is = តើ | ok = ល្មម | the length = ប្រវែង
+  ctx: 💇 ជិតរួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: ចុង {length} គឺសំឡេង th កុំទុកចោល
+  reply: Yes, perfect | បាទ/ចាស ល្អហើយ
+  reply_by: them
+  scene: អ្នកលើកកញ្ចក់ឲ្យភ្ញៀវមើលសក់ខាងក្រោយ។ បើនៅវែងពេក អ្នកកាត់ថែមបាន។
+  find: long enough, too long, mirror, វែងពេក, ខ្លីពេក, កញ្ចក់
+  since: 2026-12
+
+- id: en-hair-a-little-shorter
+  heading: ពេលកាត់សក់
+  en: A little shorter, please
+  km: សុំខ្លីជាងនេះបន្តិច
+  ctx: 💇 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{shorter} ខ្លីជាង {longer} វែងជាង។ បើគេថា {This side is longer} គឺម្ខាងនេះវែងជាង ត្រូវកែឲ្យស្មើ"
+  find: cut more, too long, trim, កាត់ថែម, វែងពេក
+  since: 2026-12
+
+- id: en-i-love-it-thank-you
+  heading: ក្រោយកាត់រួច
+  topic: everyone
+  en: I love it, thank you!
+  km: ចូលចិត្តណាស់ អរគុណ!
+  gloss: love = ចូលចិត្តណាស់
+  ctx: 💇 រួចរាល់ហើយ
+  cue: 🪞 អ្នកមើលកញ្ចក់
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគេថាតែ {It's fine} ប្រហែលគេអត់សូវពេញចិត្តទេ
+  find: like it, beautiful, happy, ស្អាតណាស់, ពេញចិត្ត
+  since: 2026-12
+
+- id: en-nails-manicure-or-pedicure
+  heading: ធ្វើក្រចក
+  en: Manicure or pedicure?
+  km: ធ្វើក្រចកដៃ ឬក្រចកជើង?
+  ctx: 💅 ភ្ញៀវចូលហាង
+  dir: S
+  band: 2
+  spk: f
+  note: "{manicure} គឺដៃ {pedicure} គឺជើង"
+  reply: Both, please | យកទាំងពីរ
+  reply_by: them
+  find: nails, hands, feet, nail salon, ហាងធ្វើក្រចក, លាបក្រចក
+  since: 2026-12
+
+- id: en-nails-what-color
+  heading: ធ្វើក្រចក
+  en: What color would you like?
+  km: ចង់បានពណ៌អីដែរ?
+  ctx: 💅 មើលគំរូ
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរបាន៖ {What shape would you like?} គឺ ចង់បានរាងអី?
+  reply: Red, please | យកពណ៌ក្រហម
+  reply_by: them
+  find: nail polish, hair dye, colour, លាបក្រចក, លាបសក់, ពណ៌ណា
+  since: 2026-12
+
+- id: en-laundry-do-you-do
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Do you do laundry?
+  km: នៅនេះមានបោកខោអាវទេ?
+  ctx: 🧺 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{Do you do…?} គឺសួរថាហាងមានធ្វើហ្នឹងទេ៖ {Do you do nails?}"
+  reply: Yes, it's $1 a kilo | បាទ/ចាស មួយគីឡូមួយដុល្លារ
+  find: wash clothes, laundromat, បោកគក់, បោកអ៊ុត, ហាងបោកអ៊ុត
+  since: 2026-12
+
+- id: en-when-will-it-be-ready
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  topic: everyone
+  en: When will it be ready?
+  km: ពេលណាទើបរួច?
+  ctx: 🧺 ភ្ញៀវទុកឥវ៉ាន់
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរថ្ងៃបាន៖ {It'll be ready on Friday} គឺ រួចថ្ងៃសុក្រ
+  reply: It'll be ready tomorrow | ស្អែករួចហើយ
+  scene: អ្នកទុកទូរស័ព្ទឲ្យជាងជួសជុល។ អ្នកត្រូវប្រើវាធ្វើការរាល់ថ្ងៃ។
+  also: [en-how-long-does-it-take]
+  chunks: When will it | be ready?
+  cue: 🧺 អ្នកទុកឥវ៉ាន់
+  find: pick up, finished, what day, ថ្ងៃណា, មកយក, រួចរាល់
+  since: 2026-12
+  art: when-will-it-be-ready-q
+
+- id: en-laundry-not-ready-yet
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  topic: everyone
+  en: Sorry, it's not ready yet
+  km: សុំទោស អត់ទាន់រួចទេ
+  ctx: 🧺 គេមកយកឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រាប់ម៉ោងថ្មីភ្លាម៖ {Can you come back at four?}
+  scene: ភ្ញៀវមកយកខោអាវ តែខោអាវគាត់នៅសើមនៅឡើយ។
+  find: not finished, late, wait, អត់ទាន់ហើយ, យឺត, មកយក
+  gloss: it's = វា
+  since: 2026-12
+
+- id: en-tailor-pants-shorter
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Can you make these pants shorter?
+  km: កាត់ជើងខោនេះឲ្យខ្លីបន្តិចបានទេ?
+  gloss: make = ធ្វើឲ្យ
+  ctx: 🧵 ភ្ញៀវសុំ
+  dir: L
+  band: 2
+  spk: m
+  note: "{pants} មាន s ជានិច្ច ទោះខោតែមួយក៏ដោយ៖ {these pants}"
+  reply: Sure. This much? | បាន យកប៉ុណ្ណឹងមែនទេ?
+  find: trousers, hem, alter, sew, ខោវែងពេក, ជាងកាត់ដេរ, កែខោ
+  since: 2026-12
+  art: shorten-these-pants
+
+- id: en-tailor-let-me-measure
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Let me measure you
+  km: ចាំខ្ញុំវាស់ខ្លួនឲ្យណា
+  ctx: 🧵 ភ្ញៀវចង់កាត់អាវ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយមុនដាក់ម៉ែត្រលើខ្លួនភ្ញៀវ កុំឲ្យគេភ្ញាក់
+  find: size, tape, suit, dress, វាស់ទំហំ, ម៉ែត្រ, ជាងកាត់ដេរ
+  since: 2026-12
+
+- id: en-hair-hold-still
+  heading: ពេលកាត់សក់
+  en: Please hold still
+  km: សុំកុំកម្រើកណា
+  ctx: 💈 ពេលកំពុងធ្វើ
+  dir: S
+  band: 3
+  spk: m
+  note: "{hold still} គឺនៅឲ្យស្ងៀម។ ក៏អាចថា {Please don't move}"
+  scene: អ្នកកាន់កាំបិតកោរនៅក្បែរត្រចៀកភ្ញៀវ។ គាត់ចង់ងាកមើលទូរស័ព្ទ។
+  find: don't move, stay still, shave, នៅស្ងៀម, កោរពុកមាត់
+  since: 2026-12
+
+- id: en-nails-gel-or-regular
+  heading: ធ្វើក្រចក
+  en: Gel or regular polish?
+  km: លាបជែល ឬលាបធម្មតា?
+  ctx: 💅 មុនលាបក្រចក
+  dir: S
+  band: 3
+  spk: f
+  note: ចុង {polish} គឺសំឡេង sh កុំអានជា s
+  reply: Gel, please | យកជែល
+  reply_by: them
+  find: nail polish, varnish, លាបក្រចក, ថ្នាំលាបក្រចក
+  since: 2026-12
+
+- id: en-nails-still-wet
+  heading: ធ្វើក្រចក
+  en: Careful, they're still wet
+  km: ប្រយ័ត្ន អត់ទាន់ស្ងួតទេ
+  gloss: they're = វា
+  ctx: 💅 លាបរួចភ្លាម
+  dir: S
+  band: 3
+  spk: f
+  note: ក្រចកមានច្រើន ទើបថា {they're}។ បើរបស់តែមួយ ថា {it's still wet}
+  scene: អ្នកលាបក្រចករួចភ្លាម។ ភ្ញៀវលូកដៃទៅយកទូរស័ព្ទក្នុងកាបូប។
+  also: [en-be-careful]
+  find: not dry, don't touch, polish, សើម, កុំប៉ះ, ថ្នាំលាបក្រចក
+  since: 2026-12
+
+- id: en-tailor-too-tight-here
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: It's too tight here
+  km: ត្រង់នេះតឹងពេក
+  gloss: it's = វា | here = ត្រង់នេះ | fix = កែ
+  ctx: 🧵 ពេលសាកពាក់
+  dir: L
+  band: 3
+  spk: f
+  note: "{tight} គឺតឹង {loose} គឺរលុង។ សួរភ្ញៀវបាន៖ {Too tight or too loose?}"
+  reply: OK, I'll fix it | បាន ចាំខ្ញុំកែឲ្យ
+  find: small, loose, waist, រលុង, ចង្អៀត, ចង្កេះ
+  since: 2026-12
+
+- id: en-tailor-how-much-to-fix
+  heading: សួរ និងប្រាប់តម្លៃ
+  topic: everyone
+  en: How much to fix this?
+  km: ជួសជុលមួយនេះអស់ប៉ុន្មាន?
+  gloss: to = ដើម្បី | this = មួយនេះ
+  ctx: 🧵 នៅហាងជាង
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្តូរបាន៖ {this zipper} ខ្សែរ៉ូត, {this strap} ខ្សែ, {this shoe} ស្បែកជើង
+  reply: It's $2 | ពីរដុល្លារ
+  scene: ខ្សែកាបូបអ្នកដាច់។ អ្នកយកទៅបង្ហាញជាង មុននឹងសម្រេចចិត្ត។
+  also: [en-how-much]
+  find: repair, zipper, strap, broken, ជួសជុល, រូត, ដាច់, ថ្លៃជួសជុល
+  since: 2026-12
+
+- id: en-laundry-back-today
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Can I get it back today?
+  km: យកថ្ងៃហ្នឹងបានទេ?
+  ctx: 🧺 ភ្ញៀវប្រញាប់
+  dir: L
+  band: 3
+  spk: f
+  note: គេច្រើនថាបន្ត {I'm leaving tomorrow}។ បើធ្វើអត់ទាន់ កុំឆ្លើយ {yes}
+  reply: Sorry, tomorrow morning | សុំទោស ព្រឹកស្អែកទើបបាន
+  find: same day, hurry, fast, urgent, ប្រញាប់, ឆាប់, បោកអ៊ុត
+  since: 2026-12
+
+- id: en-laundry-shirt-missing
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: One shirt is missing
+  km: បាត់អាវមួយ
+  ctx: 🧺 ភ្ញៀវរាប់ខោអាវ
+  dir: L
+  band: 3
+  spk: m
+  note: សួរបាន៖ {What color is it?} គឺ ពណ៌អី?
+  reply: I'm sorry, I'll look for it | សុំទោស ចាំខ្ញុំរកឲ្យ
+  find: lost, clothes, wrong bag, បាត់ខោអាវ, រកអត់ឃើញ, ច្រឡំ
+  since: 2026-12
+
+- id: en-hair-how-short
+  heading: ម៉ូតសក់
+  en: How short do you want it?
+  km: ចង់បានខ្លីប៉ុណ្ណា?
+  gloss: how short = ខ្លីប៉ុណ្ណា | this long = ប៉ុណ្ណេះ
+  ctx: 💈 មុនចាប់ផ្តើមកាត់
+  dir: S
+  band: 2
+  spk: m
+  note: បើសួរពីពុកចង្កា ថា {How short do you want the beard?}។ កុំភ្លេចសំឡេង t នៅចុង {short}
+  reply: About this long | ប្រហែលប៉ុណ្ណេះ
+  reply_by: them
+  scene: ភ្ញៀវថាចង់កាត់សក់ឲ្យខ្លី។ អ្នកអត់ដឹងថាត្រឹមណាទេ។
+  also: [en-hair-this-much]
+  chunks: How short | do you want it?
+  find: length, haircut, how long, ប្រវែង, កាត់ខ្លី, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-hair-not-much-off-top
+  heading: ម៉ូតសក់
+  en: Don't take too much off the top
+  km: ខាងលើ កុំកាត់ចេញច្រើនពេកណា
+  gloss: take = កាត់ | off = ចេញ | the top = ខាងលើ | OK = បាន | just = តែ
+  ctx: 💈 ភ្ញៀវប្រាប់មុនកាត់
+  dir: L
+  band: 3
+  spk: m
+  note: "{take off} នៅហាងកាត់សក់ គឺកាត់ចេញ មិនមែនដោះចេញទេ"
+  reply: OK, just a little | បាន តែបន្តិចទេ
+  find: leave it long, not too short, haircut, ទុកវែង, កាត់សក់, ម៉ូតសក់
+  since: 2026-12
+
+- id: en-hair-see-the-back
+  heading: ក្រោយកាត់រួច
+  en: Can I see the back?
+  km: សុំមើលខាងក្រោយបន្តិចបានទេ?
+  gloss: the back = ខាងក្រោយ | is it = តើ | OK = បាន
+  ctx: 💈 ភ្ញៀវមើលកញ្ចក់
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ឲ្យអ្នកលើកកញ្ចក់តូច ឲ្យគេឃើញសក់ពីក្រោយ
+  reply: Sure. Is it OK? | បាន ប៉ុណ្ណឹងបានទេ?
+  find: mirror, behind, haircut, កញ្ចក់, កាត់សក់, មើលសក់
+  since: 2026-12
+
+- id: en-hair-time-for-a-haircut
+  heading: ចូលហាង និងចាំវេន
+  en: Do you have time for a haircut?
+  km: នៅមានពេលកាត់សក់ឲ្យខ្ញុំទេ?
+  gloss: time = ពេល | for = សម្រាប់
+  ctx: 🚪 ជិតបិទហាង
+  dir: L
+  band: 3
+  spk: m
+  note: គេសួរថាអ្នកទំនេរឬអត់។ បើអត់ទាន់ទេ ប្រាប់ថា {Sorry, can you come tomorrow?} គឺ ស្អែកមកបានទេ?
+  reply: Yes, have a seat | មាន អញ្ជើញអង្គុយ
+  find: are you free, open, busy, ទំនេរ, រវល់, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-hair-head-down
+  heading: ពេលកាត់សក់
+  en: Head down a little, please
+  km: ឱនក្បាលបន្តិចណា
+  ctx: 💈 កំពុងកាត់ខាងក្រោយ
+  dir: S
+  band: 2
+  spk: m
+  note: ចង់ឲ្យគេមើលត្រង់វិញ ប្រាប់ថា {Look straight ahead, please}
+  scene: អ្នកកាត់សក់ត្រង់កញ្ចឹងកភ្ញៀវអត់កើត ព្រោះគាត់ងើយមើលទូរទស្សន៍។
+  also: [en-hair-hold-still]
+  find: look down, bend, neck, haircut, ងើយ, កញ្ចឹងក, កាត់សក់
+  since: 2026-12
+
+- id: en-hair-number-two-sides
+  heading: ម៉ូតសក់
+  en: A number two on the sides, please
+  km: សងខាង យកលេខពីរ
+  gloss: a number two = លេខពីរ
+  ctx: 💈 ភ្ញៀវប្រាប់មុនកាត់
+  dir: L
+  band: 2
+  spk: m
+  note: លេខនេះគឺលេខក្បាលម៉ាស៊ីនកាត់សក់៖ លេខតូច សក់ខ្លី។ បើគេអត់ប្រាប់ សួរថា {What number on the sides?}
+  find: clippers, buzz cut, short sides, ម៉ាស៊ីនកាត់សក់, ក្បាលម៉ាស៊ីន, កាត់ខ្លី
+  since: 2026-12
+
+- id: en-hair-clippers-or-scissors
+  heading: ម៉ូតសក់
+  en: Clippers or scissors?
+  km: កាត់ម៉ាស៊ីន ឬកន្ត្រៃ?
+  ctx: 💈 ភ្ញៀវទើបអង្គុយ
+  dir: S
+  band: 2
+  spk: m
+  note: ពាក្យទាំងពីរមាន s នៅចុង។ {scissors} អត់អានសំឡេង c ទេ
+  reply: Clippers on the sides, please | សងខាង យកម៉ាស៊ីន
+  reply_by: them
+  scene: ភ្ញៀវអង្គុយលើកៅអីហើយ។ ឧបករណ៍ពីរនៅមុខអ្នក អត់ដឹងថាគាត់ចូលចិត្តមួយណា។
+  find: machine, haircut, barber, ម៉ាស៊ីនកាត់សក់, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-hair-same-as-last-time
+  heading: ម៉ូតសក់
+  en: Same cut as last time?
+  km: កាត់ដូចលើកមុនមែនទេ?
+  gloss: cut = ម៉ូតសក់ | the same = ដដែល
+  ctx: 💈 ភ្ញៀវចាស់មកម្តងទៀត
+  dir: S
+  band: 2
+  spk: m
+  reply: Yes, the same, please | បាទ/ចាស យកដដែល
+  reply_by: them
+  scene: ភ្ញៀវចាស់ម្នាក់មកអង្គុយកន្លែងដដែល។ គាត់អត់ដែលប្តូរម៉ូតសក់ទេ។
+  find: as usual, regular customer, haircut, ម៉ូតដដែល, ភ្ញៀវចាស់, ដូចធម្មតា
+  since: 2026-12
+
+- id: en-hair-one-person-ahead
+  heading: ចូលហាង និងចាំវេន
+  en: There's one person ahead of you
+  km: មានម្នាក់ទៀតមកមុនណា
+  ctx: 💈 ភ្ញៀវថ្មីចូលមក
+  dir: S
+  band: 2
+  spk: m
+  note: បើមានពីរនាក់ ថា {There are two people ahead of you}
+  scene: ភ្ញៀវថ្មីចូលមក សួរថាដល់វេនឬនៅ។ បុរសម្នាក់អង្គុយចាំមុនគាត់។
+  find: queue, line, wait, turn, ចាំវេន, តម្រង់ជួរ, រង់ចាំ
+  since: 2026-12
+
+- id: en-hair-trim-my-beard
+  heading: កោរ និងពុកមាត់
+  en: Can you trim my beard?
+  km: តម្រឹមពុកចង្កាឲ្យខ្ញុំបានទេ?
+  gloss: how short = ខ្លីប៉ុណ្ណា
+  ctx: 🧔 ភ្ញៀវសុំ
+  dir: L
+  band: 2
+  spk: m
+  note: "{trim} គឺកាត់តម្រឹមបន្តិច ទុកពុកចង្កានៅ។ {shave} គឺកោរចោលអស់"
+  reply: Sure. How short? | បាន ខ្លីប៉ុណ្ណា?
+  find: facial hair, barber, shave, ពុកមាត់, កាត់ពុកចង្កា, កោរ
+  since: 2026-12
+
+- id: en-hair-want-a-shave
+  heading: កោរ និងពុកមាត់
+  en: Do you want a shave too?
+  km: ចង់កោរពុកមាត់ដែរទេ?
+  gloss: want = ចង់ | too = ដែរ
+  ctx: 🧔 កាត់សក់រួចហើយ
+  dir: S
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេង v នៅចុង {shave}។ មានកន្សែងក្តៅ សួរថា {Do you want a hot towel?}
+  reply: Yes, please | បាទ/ចាស កោរមក
+  reply_by: them
+  scene: អ្នកកាត់សក់រួចហើយ។ ភ្ញៀវអង្អែលពុកមាត់ពុកចង្ការដែលដុះបីបួនថ្ងៃ។
+  find: beard, razor, barber, កោរពុកចង្កា, កាំបិតកោរ, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-hair-wash-first
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Would you like a wash first?
+  km: ចង់កក់សក់សិនទេ?
+  gloss: would you like = ចង់ | a wash = កក់សក់ | first = សិន | just = តែ | the haircut = កាត់សក់
+  ctx: 💇 មុនកាត់សក់
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង sh នៅចុង {wash}។ បើគិតលុយថែម ប្រាប់ភ្លាម កុំចាំដល់ពេលបង់លុយ
+  reply: No, just the haircut, thanks | អត់ទេ កាត់សក់បានហើយ អរគុណ
+  reply_by: them
+  scene: ភ្ញៀវមកកាត់សក់ តែសក់ពេញដោយធូលី។ អ្នកកាន់កន្សែង ហើយសាប៊ូនៅក្បែរ។
+  find: shampoo, hair wash, លាងសក់, សាប៊ូកក់សក់
+  since: 2026-12
+
+- id: en-hair-lean-back
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Lean back, please
+  km: ផ្អែកក្បាលទៅក្រោយបន្តិចណា
+  ctx: 🚿 នៅកន្លែងកក់សក់
+  dir: S
+  band: 2
+  spk: f
+  note: រួចហើយ ប្រាប់គេថា {You can sit up now} គឺ ងើបមកវិញបានហើយ
+  scene: អ្នកបើកទឹកកក់សក់រួចហើយ តែភ្ញៀវនៅអង្គុយត្រង់ខ្លួន ក្បាលឆ្ងាយពីទឹក។
+  find: shampoo, sink, hair wash, កក់សក់, ងើយ, លាងសក់
+  since: 2026-12
+
+- id: en-hair-blow-dry
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Would you like a blow-dry?
+  km: ចង់ផ្លុំសក់ដែរទេ?
+  gloss: would you like = ចង់
+  ctx: 💇 សក់នៅសើម
+  dir: S
+  band: 2
+  spk: f
+  note: បើគេយក សួរបន្តថា {Straight or wavy?} គឺ យកត្រង់ ឬរលកៗ?
+  reply: Yes, please | បាទ/ចាស ផ្លុំមក
+  reply_by: them
+  scene: ភ្ញៀវកាត់សក់រួច សក់នៅសើម។ គាត់ហៀបនឹងទៅញ៉ាំបាយជាមួយមិត្ត។
+  find: hair dryer, dry, wet hair, សម្ងួតសក់, ម៉ាស៊ីនផ្លុំសក់, សក់សើម
+  since: 2026-12
+
+- id: en-hair-depends-on-length
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It depends on the length
+  km: តាមសក់ខ្លីសក់វែង
+  gloss: depends on = តាម | the length = ប្រវែងសក់
+  ctx: 💵 ភ្ញៀវសួរថ្លៃលាបសក់
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយហើយ មើលសក់គេ រួចប្រាប់លេខភ្លាម៖ {For this length, it's $25}
+  scene: ភ្ញៀវឆាតសួរថាលាបសក់អស់ប៉ុន្មាន។ សក់ត្រឹមស្មា 20 ដុល្លារ សក់ដល់ចង្កេះ 40 ដុល្លារ។
+  also: [en-shop-show-me-a-picture, en-it-depends]
+  find: price, long hair, hair color, how much, តម្លៃ, ថ្លៃលាបសក់, អាស្រ័យ
+  since: 2026-12
+
+- id: en-hair-ten-dollars-extra
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: That's $10 extra. OK?
+  km: ហ្នឹងថែមដប់ដុល្លារទៀត បានទេ?
+  gloss: extra = ថែម | OK = បានទេ | OK = បាន | that's fine = អត់អីទេ
+  ctx: 💵 មុនធ្វើថែម
+  dir: S
+  band: 2
+  spk: f
+  note: ប្រាប់មុនធ្វើ។ បើអត់ប្រាប់ ភ្ញៀវអាចថា {You didn't tell me it was extra} គឺ អត់ឃើញប្រាប់ថាគិតថែម
+  reply: OK, that's fine | បាន អត់អីទេ
+  reply_by: them
+  scene: ភ្ញៀវសុំឲ្យដាក់ថ្នាំចិញ្ចឹមសក់ដែរ។ ថ្នាំហ្នឹង 10 ដុល្លារ តែគាត់គិតថាតម្លៃនៅដដែល។
+  find: more, additional, cost, price, គិតថែម, បន្ថែម, តម្លៃ
+  since: 2026-12
+
+- id: en-hair-includes-the-wash
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: That includes the wash
+  km: ហ្នឹងគិតទាំងកក់សក់ហើយ
+  gloss: includes = គិតទាំង | the wash = កក់សក់
+  ctx: 💵 ប្រាប់តម្លៃភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{includes} មានសំឡេង s នៅចុង។ ប្តូរពាក្យបាន៖ {That includes the blow-dry}"
+  scene: ភ្ញៀវថាហាងអ្នក 8 ដុល្លារ ហាងក្បែរនោះតែ 6។ ហាងនោះអត់កក់សក់ឲ្យទេ។
+  find: included, price, shampoo, តម្លៃ, គិតទាំងអស់, រួមទាំង
+  since: 2026-12
+
+- id: en-hair-clean-up-ears
+  heading: ម៉ូតសក់
+  en: Just clean it up around the ears
+  km: កាត់តម្រឹមតែជុំវិញត្រចៀកបានហើយ
+  gloss: just = តែ | clean it up = កាត់តម្រឹម | around = ជុំវិញ
+  ctx: 💈 ភ្ញៀវទើបកាត់ពីរអាទិត្យមុន
+  dir: L
+  band: 3
+  spk: m
+  note: "{clean it up} នៅទីនេះគឺកាត់តម្រឹមឲ្យស្អាត មិនមែនលាងសម្អាត ឬឆ្កៀលត្រចៀកទេ"
+  find: trim, tidy, haircut, កាត់បន្តិច, គែមសក់, ត្រចៀក
+  since: 2026-12
+
+- id: en-hair-take-an-inch-off
+  heading: ម៉ូតសក់
+  en: Take about an inch off
+  km: កាត់ចេញប្រហែលមួយអ៊ីញ
+  gloss: take = កាត់ | off = ចេញ
+  ctx: 💇 ភ្ញៀវសក់វែង
+  dir: L
+  band: 3
+  spk: f
+  note: "{an inch} គឺប្រហែល 2 សង់ទីម៉ែតកន្លះ។ បង្ហាញដោយម្រាមដៃឲ្យគេមើលសិន មុនកាត់"
+  reply: This much? | ប៉ុណ្ណឹងមែនទេ?
+  find: trim, centimeter, how much to cut, សង់ទីម៉ែត, កាត់ចុងសក់, សក់វែង
+  since: 2026-12
+
+- id: en-hair-split-ends
+  heading: ម៉ូតសក់
+  en: Just the split ends, please
+  km: កាត់តែចុងសក់ដែលបែកបានហើយ
+  gloss: just = តែ
+  ctx: 💇 ភ្ញៀវសក់វែង
+  dir: L
+  band: 3
+  spk: f
+  note: "{split ends} គឺចុងសក់ដែលបែកជាពីរ។ គេចង់ទុកសក់វែងដដែល កាត់ចេញតែបន្តិចទេ"
+  find: trim, damaged hair, long hair, ចុងសក់បែក, សក់ខូច, កាត់ចុងសក់
+  since: 2026-12
+
+- id: en-hair-keep-the-length
+  heading: ម៉ូតសក់
+  en: Do you want to keep the length?
+  km: ចង់ទុកប្រវែងដដែលទេ?
+  gloss: the length = ប្រវែងសក់
+  ctx: 💇 ភ្ញៀវសក់វែង
+  dir: S
+  band: 3
+  spk: f
+  note: "{growing it out} គឺកំពុងទុកសក់ឲ្យវែង។ ឮពាក្យនេះ កាត់តែបន្តិចបានហើយ"
+  reply: Yes, I'm growing it out | បាទ/ចាស ខ្ញុំកំពុងទុកសក់ឲ្យវែង
+  reply_by: them
+  scene: ភ្ញៀវសក់ដល់ចង្កេះ ចង់ឲ្យមើលទៅស្អាតជាងមុន។ អ្នកអត់ដឹងថាគាត់ហ៊ានកាត់ខ្លីឬអត់។
+  find: long hair, grow, trim, ទុកសក់វែង, សក់វែង, កាត់សក់
+  since: 2026-12
+
+- id: en-hair-side-longer
+  heading: ក្រោយកាត់រួច
+  en: This side's a little longer
+  km: ខាងនេះវែងជាងបន្តិច
+  ctx: 💈 មើលក្នុងកញ្ចក់
+  dir: L
+  band: 3
+  spk: m
+  note: "{even it out} គឺកាត់ឲ្យស្មើគ្នា។ ភ្ញៀវអាចសុំថា {Can you even it out?}"
+  reply: Sorry, I'll even it out | សុំទោស ចាំខ្ញុំកាត់ឲ្យស្មើ
+  find: uneven, not even, mirror, អត់ស្មើ, សងខាង, កាត់ឲ្យស្មើ
+  since: 2026-12
+
+- id: en-hair-redo-for-free
+  heading: ក្រោយកាត់រួច
+  en: I'll redo it for free
+  km: ចាំខ្ញុំធ្វើឲ្យម្តងទៀត អត់គិតលុយទេ
+  ctx: 💇 ភ្ញៀវអត់ពេញចិត្ត
+  dir: S
+  band: 3
+  spk: f
+  note: "{redo} សង្កត់សំឡេងត្រង់ចុងពាក្យ៖ {do}"
+  scene: ភ្ញៀវថាពណ៌សក់ខុសពីរូប។ ហាងអ្នកខុស អ្នកអត់ចង់ឲ្យគាត់បង់ម្តងទៀតទេ។
+  find: again, no charge, fix, mistake, កែឲ្យ, ឥតគិតថ្លៃ, ធ្វើឡើងវិញ
+  since: 2026-12
+
+- id: en-hair-fade
+  heading: ម៉ូតសក់
+  en: Can you do a fade?
+  km: កាត់ម៉ូតហ្វេដបានទេ?
+  gloss: do = កាត់
+  ctx: 💈 ភ្ញៀវក្មេងៗសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{fade} គឺសងខាងខ្លីនៅក្រោម ហើយវែងបន្តិចម្តងៗឡើងទៅលើ។ {low fade} ខ្លីតែជិតត្រចៀក ចំណែក {high fade} ខ្លីឡើងដល់ខាងលើ"
+  reply: Sure. Low or high? | បាន យកទាប ឬខ្ពស់?
+  find: skin fade, low fade, high fade, barber, ម៉ូតសក់ប្រុស, កាត់សក់បុរស
+  since: 2026-12
+
+- id: en-hair-not-exactly-like-photo
+  heading: ម៉ូតសក់
+  en: It won't look exactly like that
+  km: អត់អាចដូចបេះបិទទេណា
+  ctx: 📱 ភ្ញៀវបង្ហាញរូបតារា
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់មុនកាត់ ល្អជាងឲ្យគេខកចិត្តពេលរួច។ ថែមបាន៖ {But it'll look good} គឺ តែនឹងចេញមកស្អាត
+  scene: ភ្ញៀវសក់ស្តើង បង្ហាញរូបតារាសក់ក្រាស់។ អ្នកកាត់ម៉ូតហ្នឹងបាន តែអត់ចង់ឲ្យគាត់សង្ឃឹមពេក។
+  find: picture, different, style, រូបភាព, ម៉ូតសក់, អត់ដូច, តារា
+  since: 2026-12
+
+- id: en-hair-really-short-ok
+  heading: ម៉ូតសក់
+  en: It'll be really short. OK?
+  km: កាត់ទៅខ្លីមែនទែនណា អត់អីទេ?
+  gloss: really = មែនទែន | OK = អត់អីទេ | that's fine = អត់អីទេ | go ahead = កាត់មក
+  ctx: 💈 មុនបើកម៉ាស៊ីន
+  dir: S
+  band: 3
+  spk: m
+  reply: That's fine, go ahead | អត់អីទេ កាត់មក
+  reply_by: them
+  scene: ភ្ញៀវសក់វែងសុំឲ្យប្រើម៉ាស៊ីនលេខមួយពេញក្បាល។ អ្នកខ្លាចគាត់ភ្ញាក់ពេលឃើញកញ្ចក់។
+  find: are you sure, buzz cut, clippers, ខ្លីពេក, កាត់ខ្លី, ប្រាកដទេ
+  since: 2026-12
+
+- id: en-hair-highlights
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Do you do highlights?
+  km: មានធ្វើសក់ហាយឡាយទេ?
+  ctx: 📱 ភ្ញៀវសួរមុនមក
+  dir: L
+  band: 4
+  spk: f
+  note: "{highlights} គឺលាបតែសរសៃសក់ខ្លះៗឲ្យភ្លឺជាងមុន មិនមែនលាបពេញក្បាលទេ"
+  reply: Yes, do you have a photo? | បាទ/ចាស មានរូបគំរូទេ?
+  find: hair color, dye, blonde, streaks, លាបសក់, ពណ៌សក់, ហាយឡាយ
+  since: 2026-12
+
+- id: en-hair-colored-before
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Have you colored it before?
+  km: ធ្លាប់លាបសក់ពីមុនមកទេ?
+  gloss: have you = ធ្លាប់ | before = ពីមុន
+  ctx: 💇 មុនលាបសក់
+  dir: S
+  band: 3
+  spk: f
+  reply: Yes, two months ago | ធ្លាប់ ពីរខែមុន
+  reply_by: them
+  scene: ភ្ញៀវថ្មីចង់ប្តូរពណ៌សក់។ ចុងសក់គាត់ពណ៌ខុសពីខាងលើបន្តិច អ្នកសង្ស័យ។
+  find: hair dye, dyed, color, លាបពណ៌សក់, ប្តូរពណ៌
+  since: 2026-12
+
+- id: en-hair-allergic-to-dye
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Are you allergic to hair dye?
+  km: មានទាស់ថ្នាំលាបសក់ទេ?
+  gloss: allergic to = ទាស់ | not = អត់ទាស់ទេ
+  ctx: 💇 មុនលាបសក់
+  dir: S
+  band: 3
+  spk: f
+  note: "{dye} អានដូច {die} បេះបិទ តែគឺថ្នាំលាបពណ៌។ សួររាល់ដង ទោះភ្ញៀវចាស់ក៏ដោយ។ ធ្លាប់លាបអត់អី លើកក្រោយក៏អាចទាស់"
+  reply: No, I'm not | អត់ទេ
+  reply_by: them
+  scene: អ្នកជិតលាបថ្នាំលើក្បាលភ្ញៀវថ្មី។ សប្តាហ៍មុន មានភ្ញៀវម្នាក់ឡើងក្រហម ហើយរមាស់។
+  find: allergy, itchy, hair color, អាឡែស៊ី, រមាស់, ថ្នាំលាបសក់
+  since: 2026-12
+
+- id: en-hair-just-the-roots
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Just the roots, please
+  km: លាបតែគល់សក់បានហើយ
+  gloss: just = តែ
+  ctx: 💇 ភ្ញៀវសក់លាបពណ៌
+  dir: L
+  band: 3
+  spk: f
+  note: "{roots} គឺឫសឈើ តែនៅហាងធ្វើសក់គឺគល់សក់ ដែលដុះថ្មីអត់ទាន់មានពណ៌"
+  find: hair color, touch up, dye, លាបសក់, ឫសសក់, សក់ដុះថ្មី
+  since: 2026-12
+
+- id: en-hair-cover-the-gray
+  heading: កក់ លាប និងផ្លុំសក់
+  en: Can you cover the gray?
+  km: លាបឲ្យបាត់សក់ស្កូវបានទេ?
+  gloss: cover = លាបឲ្យបាត់ | yes = បាន
+  ctx: 💇 ភ្ញៀវចង្អុលសក់
+  dir: L
+  band: 3
+  spk: f
+  note: "{gray} គឺពណ៌ប្រផេះ។ និយាយពីសក់ គឺសក់ស្កូវ"
+  reply: Yes, what color would you like? | បាន ចង់បានពណ៌អី?
+  find: gray hair, white hair, grey, dye, សក់ស, លាបសក់ខ្មៅ, សក់ស្កូវ
+  since: 2026-12
+
+- id: en-hair-burning-scalp
+  heading: កក់ លាប និងផ្លុំសក់
+  en: It's burning my scalp
+  km: ផ្សាស្បែកក្បាលណាស់
+  gloss: it's = វា | burning = ផ្សា
+  ctx: 💇 កំពុងលាបសក់
+  dir: L
+  band: 4
+  spk: f
+  note: ឮ {burning} លាងចេញភ្លាម កុំប្រាប់ឲ្យគេទ្រាំ។ {scalp} គឺស្បែកក្បាល
+  reply: Let's wash it out now | តោះទៅលាងចេញឥឡូវ
+  find: hurts, stings, hair dye, bleach, ផ្សាក្បាល, ក្រហាយក្បាល, ក្តៅ, ថ្នាំលាបសក់
+  since: 2026-12
+
+- id: en-hair-could-damage
+  heading: កក់ លាប និងផ្លុំសក់
+  en: It could damage your hair
+  km: អាចខូចសក់ណា
+  gloss: damage = ធ្វើឲ្យខូច
+  ctx: 💇 ភ្ញៀវចង់បានសក់ទង់ដែង
+  dir: S
+  band: 4
+  spk: f
+  note: សក់ខ្មៅចង់ទៅជាពណ៌ខ្ចី ត្រូវបំបាត់ពណ៌ចាស់សិន៖ {I need to bleach it first}
+  scene: ភ្ញៀវសក់ខ្មៅចង់បានពណ៌ខ្ចីក្នុងមួយថ្ងៃ។ ថ្នាំខ្លាំងណាស់ ហើយសក់គាត់ស្ងួតស្រាប់។
+  find: bleach, blonde, dry hair, សក់ខូច, សក់ស្ងួត, ធ្វើពណ៌សក់
+  since: 2026-12
+
+- id: en-hair-cut-curly-before
+  heading: ម៉ូតសក់
+  en: Have you cut curly hair before?
+  km: ធ្លាប់កាត់សក់រួញពីមុនមកទេ?
+  gloss: have you = ធ្លាប់ | before = ពីមុន
+  ctx: 👩‍🦱 ភ្ញៀវសួរមុនអង្គុយ
+  dir: L
+  band: 4
+  spk: f
+  note: សក់រួញ ពេលស្ងួតឡើងខ្លីជាងពេលសើម៖ {It gets shorter when it dries}។ កាត់តែបន្តិចម្តងៗ
+  reply: Yes, a few times | បាទ/ចាស ធ្លាប់ពីរបីដង
+  find: wavy, afro, experience, សក់អង្កាញ់, សក់ក្រញាញ់, បទពិសោធន៍
+  since: 2026-12
+
+- id: en-hair-thin-it-out
+  heading: ម៉ូតសក់
+  en: Can you thin it out a little?
+  km: កាត់សក់ឲ្យស្តើងបន្តិចបានទេ?
+  ctx: 💇 ភ្ញៀវសក់ក្រាស់
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ឲ្យសក់ស្រាល កុំឲ្យក្តៅ។ មិនមែនចង់ឲ្យខ្លីទេ
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: thick hair, heavy, layers, សក់ក្រាស់, សក់ស្តើង, កាត់ឲ្យស្រាល
+  since: 2026-12
+
+- id: en-hair-shape-the-beard
+  heading: កោរ និងពុកមាត់
+  en: Just shape the beard, don't make it shorter
+  km: តម្រឹមពុកចង្កាឲ្យស្អាតបានហើយ កុំឲ្យខ្លីជាងនេះណា
+  gloss: just = តែ | shape = តម្រឹម | the beard = ពុកចង្កា | make = ធ្វើឲ្យ
+  ctx: 🧔 ភ្ញៀវពុកចង្កាវែង
+  dir: L
+  band: 3
+  spk: m
+  note: គេទុកពុកចង្កាយូរហើយ កាត់តែគែមឲ្យស្មើ។ {beard} គឺពុកចង្កា ចំណែក {mustache} គឺពុកមាត់ខាងលើ
+  find: trim, mustache, long beard, ពុកមាត់, កោរ, កាត់ពុកចង្កា
+  since: 2026-12
+
+- id: en-hair-new-blade
+  heading: កោរ និងពុកមាត់
+  en: Is that a new blade?
+  km: ឡាមហ្នឹងថ្មីមែនទេ?
+  gloss: is = តើ
+  ctx: 🧔 ភ្ញៀវឃើញកាំបិតកោរ
+  dir: L
+  band: 3
+  spk: m
+  note: គេខ្លាចឆ្លងរោគ។ បកឡាមថ្មីនៅមុខគេ គេទុកចិត្តភ្លាម
+  reply: Yes, I always use a new one | បាទ/ចាស ខ្ញុំដូរថ្មីរាល់ដង
+  find: razor, clean, shave, hygiene, កាំបិតកោរ, ស្អាត, កោរពុកមាត់
+  since: 2026-12
+
+- id: en-hair-no-ear-cleaning
+  heading: កោរ និងពុកមាត់
+  en: No ear cleaning, thanks
+  km: អត់បាច់ឆ្កៀលត្រចៀកទេ អរគុណ
+  gloss: no = អត់បាច់
+  ctx: 💈 កាត់សក់រួចហើយ
+  dir: L
+  band: 4
+  spk: m
+  note: នៅអាមេរិក និងអឺរ៉ុប ហាងកាត់សក់អត់ឆ្កៀលត្រចៀកទេ ភ្ញៀវខ្លះខ្លាច។ សួរគេសិន មុនយកឧបករណ៍មក
+  find: earwax, ears, barber, ឆ្កៀលត្រចៀក, អាចម៍ត្រចៀក
+  since: 2026-12
+
+- id: en-hair-small-cut
+  heading: ពេលកាត់សក់
+  en: I'm sorry, it's a small cut
+  km: សុំទោសណា មុតបន្តិចហើយ
+  gloss: it's = វា | a small cut = មុតបន្តិច
+  ctx: 💈 ភ្ញៀវស្រាប់តែកម្រើក
+  dir: S
+  band: 3
+  spk: m
+  note: "{cut} នៅទីនេះគឺមុត មិនមែនកាត់សក់ទេ។ សុំទោសមុន ហើយយកក្រដាសស្អាតមកជូត"
+  scene: ភ្ញៀវស្រាប់តែងាក ហើយកន្ត្រៃប៉ះត្រចៀកគាត់។ មានឈាមមួយតំណក់ គាត់ភ័យ។
+  also: [en-so-sorry-about-that]
+  find: blood, bleeding, hurt, accident, ចេញឈាម, របួស, មុតដៃ
+  since: 2026-12
+
+- id: en-hair-cut-kids-hair
+  heading: ចូលហាង និងចាំវេន
+  en: Do you cut kids' hair?
+  km: មានកាត់សក់ឲ្យក្មេងទេ?
+  gloss: kids = ក្មេង
+  ctx: 🚪 ឪពុកនាំកូនមក
+  dir: L
+  band: 3
+  spk: m
+  note: ស្ត្រីនៅមុខហាងកាត់សក់ប្រុស អាចសួរថា {Do you cut women's hair too?} គឺ មានកាត់ឲ្យស្រីដែរទេ?
+  reply: Yes, it's $3 | បាទ/ចាស បីដុល្លារ
+  find: children, child, son, haircut, កូនក្មេង, កាត់សក់កូន
+  since: 2026-12
+
+- id: en-hair-scared-of-clippers
+  heading: ពេលកាត់សក់
+  en: He's scared of the clippers
+  km: កូនខ្ញុំខ្លាចម៉ាស៊ីនកាត់សក់
+  gloss: he's = កូន (ប្រុស) | the clippers = ម៉ាស៊ីនកាត់សក់ | OK = បាន
+  ctx: 👦 ម្តាយនាំកូនមក
+  dir: L
+  band: 3
+  spk: f
+  note: កូនស្រី គេថា {She's scared}។ {scared of} គឺខ្លាចអីមួយ
+  reply: OK, I'll use scissors | បាន ចាំខ្ញុំប្រើកន្ត្រៃ
+  find: afraid, child, crying, noise, ភ័យ, ក្មេងយំ, កាត់សក់ក្មេង
+  since: 2026-12
+
+- id: en-hair-so-brave
+  heading: ក្រោយកាត់រួច
+  en: You were so brave!
+  km: កូនក្លាហានណាស់!
+  gloss: you were = កូន
+  ctx: 👦 កាត់សក់ក្មេងរួច
+  dir: S
+  band: 4
+  spk: f
+  note: មុនកាត់ អាចសួរម្តាយឪពុកថា {Is it his first haircut?} គឺ កាត់លើកដំបូងមែនទេ?
+  scene: ក្មេងតូចម្នាក់កាត់សក់រួច ចុះពីកៅអី។ វាខ្លាចកន្ត្រៃណាស់ តែអត់យំសោះ។
+  also: [en-class-well-done]
+  find: good job, well done, child, ក្លាហាន, សរសើរក្មេង, កាត់សក់ក្មេង
+  since: 2026-12
+
+- id: en-hair-how-often-cut
+  heading: ក្រោយកាត់រួច
+  en: How often should I get it cut?
+  km: ប៉ុន្មានអាទិត្យគួរមកកាត់ម្តង?
+  gloss: get it cut = មកកាត់ | every four weeks = បួនអាទិត្យម្តង
+  ctx: 💈 ភ្ញៀវចូលចិត្តម៉ូតនេះ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្តូរលេខបាន៖ {every three weeks} គឺបីអាទិត្យម្តង, {once a month} គឺមួយខែម្តង
+  reply: About every four weeks | ប្រហែលបួនអាទិត្យម្តង
+  find: how many weeks, again, come back, ប៉ុន្មានដង, មកម្តងទៀត, ញឹកញាប់
+  since: 2026-12
+
+- id: en-hair-feels-so-smooth
+  heading: ក្រោយកាត់រួច
+  en: My hair feels so smooth!
+  km: សក់ខ្ញុំទន់រលោងណាស់!
+  ctx: 💇‍♀️ ភ្ញៀវស្ទាបសក់
+  dir: L
+  band: 3
+  spk: f
+  gloss: feels = មានអារម្មណ៍ថា | so = ណាស់ | smooth = ទន់រលោង | great = ស្អាត
+  note: "{smooth} រលោងពេលស្ទាប។ ស្បែកមុខ ក៏ប្រើពាក្យនេះដែរ៖ {smooth skin}"
+  reply: And it looks great! | ហើយស្អាតទៀត!
+  find: soft, shiny, treatment, happy, រលោង, ទន់, អ៊ុតសក់
+  since: 2026-12
+
+- id: en-laundry-want-them-ironed
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Do you want them ironed?
+  km: ចង់ឲ្យអ៊ុតដែរទេ?
+  ctx: 🧺 ពេលទទួលខោអាវ
+  dir: S
+  band: 2
+  spk: f
+  gloss: want = ចង់ឲ្យ | them = វា | wash = បោក
+  note: ភ្ញៀវខ្លះសួរមុន៖ {Is ironing included?} គឺ គិតទាំងអ៊ុតហើយឬនៅ?
+  reply: No, just wash and fold, please | អត់ទេ បោកហើយបត់បានហើយ
+  reply_by: them
+  scene: ភ្ញៀវយកអាវសឺមីប្រាំមកបោក។ អ្នកចង់ដឹងថាគាត់ចង់បានអាវរលោង ឬគ្រាន់តែបោក។
+  find: iron, ironing, wash and fold, press, អ៊ុតខោអាវ, បោកអ៊ុត, បត់
+  since: 2026-12
+
+- id: en-laundry-let-me-weigh
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Let me weigh it first
+  km: ចាំខ្ញុំថ្លឹងសិន
+  ctx: 🧺 ភ្ញៀវសួរតម្លៃ
+  dir: S
+  band: 2
+  spk: m
+  gloss: first = សិន
+  note: "{weigh} អានដូច {way} បេះបិទ"
+  scene: ភ្ញៀវដាក់ថង់ខោអាវធំមួយ សួរថាអស់ប៉ុន្មាន។ ហាងអ្នកគិតលុយតាមគីឡូ។
+  find: scale, kilo, how much laundry, ថ្លឹងខោអាវ, ជញ្ជីង, គីឡូ
+  since: 2026-12
+
+- id: en-salon-anything-open-tomorrow
+  heading: ចូលហាង និងចាំវេន
+  en: Do you have anything open tomorrow?
+  km: ស្អែកនៅមានម៉ោងទំនេរទេ?
+  ctx: 📱 ភ្ញៀវផ្ញើសារមក
+  dir: L
+  band: 2
+  spk: f
+  gloss: anything open = ម៉ោងទំនេរ | at = នៅម៉ោង
+  note: "{open} នៅទីនេះគឺម៉ោងទំនេរ មិនមែនសួរថាហាងបើកទេ"
+  reply: Yes, at two | បាទ/ចាស ម៉ោងពីរ
+  find: free time, available, booking, slot, ទំនេរ, កក់ម៉ោង, ណាត់
+  since: 2026-12
+
+- id: en-nails-square-or-round
+  heading: ធ្វើក្រចក
+  en: Square or round?
+  km: យករាងជ្រុង ឬរាងមូល?
+  ctx: 💅 មុនធ្វើក្រចក
+  dir: S
+  band: 2
+  spk: f
+  note: រាងដែលគេសុំញឹកញាប់ដែរ៖ {oval} រាងពងក្រពើ
+  reply: Round, please | យករាងមូល
+  reply_by: them
+  scene: ភ្ញៀវរើសពណ៌រួចហើយ។ អ្នកកាន់ប្រដាប់ដុស អត់ដឹងដុសចុងក្រចកបែបណា។
+  find: shape, oval, nail shape, រាងក្រចក, ពងក្រពើ, ដុសក្រចក
+  since: 2026-12
+
+- id: en-nails-want-them-shorter
+  heading: ធ្វើក្រចក
+  en: Do you want them shorter?
+  km: ចង់ឲ្យខ្លីជាងនេះទេ?
+  ctx: 💅 មុនធ្វើក្រចក
+  dir: S
+  band: 2
+  spk: f
+  gloss: want = ចង់ឲ្យ | them = វា | file = ដុស
+  note: "{file} គឺដុសតម្រឹម មិនមែនកាត់ទេ។ ឮ {just file them} កុំកាត់ឲ្យសោះ"
+  reply: No, just file them, please | អត់ទេ ដុសតម្រឹមបានហើយ
+  reply_by: them
+  find: cut, file, long nails, nail length, កាត់ក្រចក, ដុសក្រចក, វែង
+  since: 2026-12
+
+- id: en-nails-relax-your-hand
+  heading: ធ្វើក្រចក
+  en: Relax your hand, please
+  km: សុំកុំតឹងដៃណា
+  gloss: relax = កុំតឹង
+  ctx: 💅 កំពុងលាបក្រចក
+  dir: S
+  band: 3
+  spk: f
+  note: ធ្វើក្រចកជើង ថា {Relax your foot, please}
+  scene: ម្រាមភ្ញៀវរឹងដូចឈើ ធ្វើឲ្យជក់រអិលប្រឡាក់សាច់។
+  chunks: Relax | your hand, please
+  find: stiff, loose, fingers, foot, hold still, តឹងដៃ, ម្រាមដៃ, ធូរ
+  since: 2026-12
+
+- id: en-nails-take-off-old-polish
+  heading: ធ្វើក្រចក
+  en: Can you take off my old polish?
+  km: ជូតថ្នាំក្រចកចាស់ចេញឲ្យបានទេ?
+  ctx: 💅 ភ្ញៀវទើបអង្គុយ
+  dir: L
+  band: 2
+  spk: f
+  gloss: take off = ជូតចេញ
+  reply: Sure, it's $2 | បាន ពីរដុល្លារ
+  find: remove, remover, gel removal, លាងក្រចក, ដោះជែល, ថ្នាំលាបក្រចក
+  since: 2026-12
+
+- id: en-nails-how-long-will-it-last
+  heading: ធ្វើក្រចក
+  en: How long will it last?
+  km: ជាប់បានប៉ុន្មានថ្ងៃ?
+  ctx: 💅 ភ្ញៀវសួរមុនលាបជែល
+  dir: L
+  band: 3
+  spk: f
+  gloss: last = នៅជាប់
+  note: មិនមែនសួរថាធ្វើយូរប៉ុណ្ណាទេ។ បើចង់ដឹងថាធ្វើយូរប៉ុណ្ណា គេសួរថា {How long will it take?}
+  reply: About two weeks | ប្រហែលពីរអាទិត្យ
+  find: gel, days, weeks, chip, ជាប់បានយូរ, ប៉ុន្មានអាទិត្យ, លាបជែល
+  since: 2026-12
+
+- id: en-nails-happy-with-the-color
+  heading: ធ្វើក្រចក
+  en: Are you happy with the color?
+  km: ពេញចិត្តពណ៌នេះទេ?
+  ctx: 💅 លាបបានមួយម្រាម
+  dir: S
+  band: 3
+  spk: f
+  gloss: happy with = ពេញចិត្ត | love = ចូលចិត្តណាស់
+  note: សួរតាំងពីម្រាមទីមួយ ងាយដូរជាងលាបរួចទាំងដប់។ សួរថា {Do you like the color?} ក៏បាន
+  reply: Yes, I love it | បាទ/ចាស ចូលចិត្តណាស់
+  reply_by: them
+  find: like the color, polish, colour, change color, ចូលចិត្តពណ៌, ដូរពណ៌, លាបក្រចក
+  since: 2026-12
+
+- id: en-nails-hand-under-the-light
+  heading: ធ្វើក្រចក
+  en: Put your hand under the light
+  km: ដាក់ដៃក្រោមភ្លើងណា
+  ctx: 💅 លាបជែលរួច
+  dir: S
+  band: 2
+  spk: f
+  note: បើភ្ញៀវថាក្តៅ ប្រាប់ថា {Take it out if it's hot} គឺ បើក្តៅ ដកដៃចេញ
+  scene: អ្នកទើបលាបជែលឲ្យភ្ញៀវរួច។ ម៉ាស៊ីនសម្ងួតបើករួចហើយ តែគាត់អត់ដឹងថាត្រូវធ្វើអី។
+  find: lamp, UV, gel, dryer, ម៉ាស៊ីនសម្ងួត, អំពូល, លាបជែល
+  since: 2026-12
+
+- id: en-nails-let-them-dry
+  heading: ធ្វើក្រចក
+  en: Let them dry for ten minutes
+  km: ទុកឲ្យស្ងួតដប់នាទីសិនណា
+  ctx: 💅 លាបរួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  gloss: let = ទុកឲ្យ | them = វា | for = រយៈពេល
+  note: ប្តូរលេខបាន៖ {five minutes}, {twenty minutes}។ កុំភ្លេចសំឡេង s នៅចុង {minutes}
+  find: wait, wet, nail polish, ចាំស្ងួត, សើម, លាបក្រចក
+  since: 2026-12
+
+- id: en-makeup-do-you-do-hair-and-makeup
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Do you do hair and makeup?
+  km: មានធ្វើសក់ ផាត់មុខទេ?
+  ctx: 💄 ភ្ញៀវមានកម្មវិធី
+  dir: L
+  band: 3
+  spk: f
+  gloss: makeup = ផាត់មុខ
+  reply: Yes, we do both | បាទ/ចាស មានទាំងពីរ
+  find: wedding, party, make-up, hairstyle, តុបតែងមុខ, អ៊ុតសក់, ទៅការ
+  since: 2026-12
+
+- id: en-makeup-light-or-heavy
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Light or heavy makeup?
+  km: ចង់ផាត់ស្រាលៗ ឬដិតៗ?
+  ctx: 💄 មុនចាប់ផ្តើម
+  dir: S
+  band: 3
+  spk: f
+  gloss: light = ស្រាលៗ | heavy = ដិតៗ | makeup = ផាត់មុខ
+  note: ជនបរទេសច្រើនចូលចិត្តផាត់ស្រាលៗ។ គេច្រើនថា {natural} ឬ {I don't usually wear much makeup}
+  reply: Light, please | យកស្រាលៗ
+  reply_by: them
+  scene: ភ្ញៀវអង្គុយមុខកញ្ចក់រួចហើយ។ គាត់ទៅការល្ងាចនេះ តែអ្នកអត់ទាន់ដឹងថាគាត់ចង់បានមុខបែបណា។
+  find: natural, make-up, strong, foundation, តុបតែងមុខ, ធម្មជាតិ, ទៅការ
+  since: 2026-12
+
+- id: en-laundry-pick-it-up-after-four
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: You can pick it up after four
+  km: ក្រោយម៉ោងបួនមកយកបាន
+  ctx: 🧺 ភ្ញៀវជិតទៅវិញ
+  dir: S
+  band: 2
+  spk: m
+  gloss: pick it up = មកយក | after = ក្រោយម៉ោង
+  note: "{pick it up} អានភ្ជាប់គ្នា។ ប្តូរម៉ោង ឬថ្ងៃបាន៖ {You can pick it up tomorrow}"
+  scene: ភ្ញៀវទុកខោអាវឲ្យបោក សួរថាមកវិញម៉ោងប៉ុន្មាន។ ម៉ោង 4 ទើបបត់រួច។
+  find: collect, come back, what time, ready, ម៉ោង ៤, មកយកខោអាវ, រួច
+  since: 2026-12
+
+- id: en-laundry-pay-when-ready
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: You can pay when it's ready
+  km: ចាំរួចសឹមបង់លុយក៏បាន
+  ctx: 🧺 ពេលទទួលខោអាវ
+  dir: S
+  band: 3
+  spk: f
+  gloss: when = ពេល | it's = វា
+  scene: ភ្ញៀវទើបទុកខោអាវឲ្យបោក ហើយដកលុយចេញភ្លាម។ ហាងអ្នកយកលុយតែពេលភ្ញៀវមកយកខោអាវ។
+  find: pay later, now or later, គិតលុយពេលក្រោយ, បង់ពេលមកយក
+  since: 2026-12
+
+- id: en-laundry-express
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Do you have express service?
+  km: មានបោកបន្ទាន់ទេ?
+  ctx: 🧺 ភ្ញៀវជិតចេញដំណើរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{express} គឺធ្វើឲ្យលឿនជាងធម្មតា ហើយច្រើនថ្លៃជាង។ ប្រាប់តម្លៃគេមុន"
+  reply: Yes, it's $2 a kilo | បាទ/ចាស មួយគីឡូពីរដុល្លារ
+  find: fast, urgent, same day, rush, ប្រញាប់, បោកលឿន, ឆាប់
+  since: 2026-12
+
+- id: en-laundry-get-this-stain-out
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Can you get this stain out?
+  km: ស្នាមប្រឡាក់នេះ បោកឲ្យជ្រះបានទេ?
+  ctx: 🧺 ភ្ញៀវបង្ហាញអាវ
+  dir: L
+  band: 3
+  spk: m
+  gloss: get = ធ្វើឲ្យ | out = ចេញ | may not = ប្រហែលអត់ | come out = ជ្រះ
+  note: ប្រាប់ភ្ញៀវមុនបោក កុំសន្យា។ បើដឹងច្បាស់ថាអត់ជ្រះ ប្រាប់ថា {This stain won't come out}
+  reply: I'll try, but it may not come out | ចាំខ្ញុំសាក តែប្រហែលអត់ជ្រះទេ
+  find: spot, dirty, wine, coffee, sauce, ប្រឡាក់អាវ, ស្នាម, លាងចេញ
+  since: 2026-12
+
+- id: en-laundry-whites-separately
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: Can you wash the whites separately?
+  km: ខោអាវពណ៌ស បោកផ្សេងឲ្យបានទេ?
+  ctx: 🧺 ភ្ញៀវហុចថង់ខោអាវ
+  dir: L
+  band: 3
+  spk: f
+  gloss: wash = បោក
+  note: "{whites} គឺខោអាវពណ៌ស។ ខោអាវពណ៌ គេហៅ {colors}"
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: white clothes, colors, mix, wash separately, អាវស, កុំលាយ, ឡូកគ្នា
+  since: 2026-12
+
+- id: en-laundry-only-one-sock
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: There's only one sock here
+  km: ស្រោមជើងមានតែម្ខាង
+  ctx: 🧺 ភ្ញៀវឆែកថង់
+  dir: L
+  band: 3
+  spk: m
+  gloss: only = តែ | one = ម្ខាង | the other one = ម្ខាងទៀត
+  note: "{sock} គឺម្ខាង {socks} គឺមួយគូ។ ស្តាប់សំឡេង s នៅចុង"
+  reply: I'll look for the other one | ចាំខ្ញុំរកម្ខាងទៀតឲ្យ
+  find: socks, missing, lost, pair, បាត់ស្រោមជើង, មួយគូ
+  since: 2026-12
+
+- id: en-laundry-still-damp
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: It's still damp
+  km: នៅសើមៗបន្តិច
+  ctx: 🧺 ភ្ញៀវស្ទាបខោអាវ
+  dir: L
+  band: 3
+  spk: f
+  gloss: it's = វា | dry = សម្ងួត
+  note: "{damp} គឺសើមបន្តិចៗ អត់ដល់ជោកដូច {wet} ទេ"
+  reply: Sorry, I'll dry it a little more | សុំទោស ចាំខ្ញុំសម្ងួតបន្តិចទៀតឲ្យ
+  find: wet, not dry, moist, អត់ទាន់ស្ងួត, សើម, សម្ងួត
+  since: 2026-12
+
+- id: en-laundry-wool-cold-water
+  heading: បោកអ៊ុត និងថ្ងៃយក
+  en: It's wool. Please use cold water
+  km: អានេះរោមចៀម ជួយបោកទឹកត្រជាក់ផង
+  ctx: 🧶 ភ្ញៀវផ្តាំ
+  dir: L
+  band: 3
+  spk: f
+  gloss: it's = អានេះ | use = ប្រើ | wash = បោក | by hand = នឹងដៃ
+  note: រោមចៀមបោកទឹកក្តៅ រួញតូចភ្លាម
+  reply: OK, I'll wash it by hand | អូខេ ចាំខ្ញុំបោកនឹងដៃ
+  find: sweater, shrink, delicate, wash, រោមចៀម, រួញ, ទឹកត្រជាក់, អាវរងា
+  since: 2026-12
+
+- id: en-tailor-zipper-is-broken
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: The zipper is broken
+  km: រូតខូចហើយ
+  ctx: 🧵 នៅហាងជាង
+  dir: LS
+  band: 3
+  spk: m
+  find: zip, bag, pants, stuck, រូតខោ, រូតកាបូប, គាំងរូត
+  since: 2026-12
+
+- id: en-tailor-a-button-fell-off
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: A button fell off
+  km: ឡេវជ្រុះមួយ
+  ctx: 🧵 នៅហាងជាង
+  dir: LS
+  band: 3
+  spk: f
+  gloss: button = ឡេវ | fell off = ជ្រុះ
+  note: បើអ្នកជាជាង សួរភ្ញៀវវិញថា {Do you still have it?} គឺ នៅមានឡេវហ្នឹងទេ?
+  find: buttons, shirt, sew, lost button, ដាច់ឡេវ, ដេរឡេវ, អាវ
+  since: 2026-12
+
+- id: en-tailor-tight-or-loose
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Tight or loose?
+  km: យកតឹងៗ ឬរលុងៗ?
+  ctx: 🧵 ពេលវាស់ខ្លួន
+  dir: S
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {loose} មានសំឡេងខ្យល់ s។ កុំឲ្យដូច {lose} ដែលមានន័យថា ធ្វើបាត់ ឬចាញ់
+  reply: A little loose, please | យករលុងបន្តិច
+  reply_by: them
+  find: fit, baggy, slim, size, តឹង, រលុង, វាស់ខ្លួន
+  since: 2026-12
+
+- id: en-tailor-copy-this-shirt
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Can you copy this shirt?
+  km: កាត់អាវឲ្យដូចមួយនេះបានទេ?
+  ctx: 🧵 ភ្ញៀវយកអាវមកបង្ហាញ
+  dir: L
+  band: 3
+  spk: m
+  gloss: copy = កាត់ឲ្យដូច
+  note: "{copy} នៅទីនេះគឺដេរអាវថ្មីឲ្យដូចអាវចាស់ មិនមែនថតចម្លងក្រដាសទេ"
+  reply: Sure. Can you leave it here? | បាន ទុកអាវនេះនៅទីនេះសិនបានទេ?
+  find: same as this, make another, sew, dress, ដេរអាវ, តាមគំរូ, កាត់អាវថ្មី
+  since: 2026-12
+
+- id: en-tailor-while-i-wait
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Can you do it while I wait?
+  km: ធ្វើឲ្យឥឡូវ ខ្ញុំអង្គុយចាំ បានទេ?
+  ctx: 🧵 ភ្ញៀវប្រញាប់
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, about twenty minutes | បាន ប្រហែលម្ភៃនាទី
+  find: right now, quick, hurry, ធ្វើភ្លាម, អង្គុយចាំ, ប្រញាប់
+  since: 2026-12
+
+- id: en-tailor-take-it-in-waist
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Can you take it in at the waist?
+  km: បង្រួមត្រង់ចង្កេះឲ្យបានទេ?
+  ctx: 🧵 ពេលសាកពាក់
+  dir: L
+  band: 3
+  spk: f
+  gloss: take it in = បង្រួម | at = ត្រង់
+  note: "{take it in} នៅហាងដេរ គឺបង្រួមឲ្យតូច មិនមែនយកចូលទេ។ ពង្រីកឲ្យធំ គឺ {let it out}"
+  reply: Yes, let me pin it | បាន ចាំខ្ញុំខ្ទាស់ម្ជុលសិន
+  find: smaller, too big, let it out, alter, ចង្កេះធំ, កែតូច, រលុង
+  since: 2026-12
+
+- id: en-tailor-come-back-for-a-fitting
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: Come back Thursday for a fitting
+  km: ថ្ងៃព្រហស្បតិ៍មកសាកពាក់ណា
+  ctx: 🧵 ភ្ញៀវជិតទៅវិញ
+  dir: S
+  band: 3
+  spk: f
+  gloss: for = ដើម្បី | a fitting = សាកពាក់
+  note: "{fitting} គឺមកសាកពាក់ មុនពេលដេរចប់។ ប្តូរថ្ងៃបាន៖ {Monday}, {Friday}"
+  find: try on, suit, dress, alterations, លអាវ, សាកអាវ, ថ្ងៃណា
+  since: 2026-12
+
+- id: en-tailor-how-much-suit
+  heading: កាត់ដេរ និងកែខោអាវ
+  en: How much for a suit?
+  km: កាត់អាវធំមួយឈុតប៉ុន្មាន?
+  ctx: 🤵 ភ្ញៀវចូលហាងកាត់ដេរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{suit} គឺអាវធំ និងខោក្រណាត់ដូចគ្នា។ កុំភ្លេចសំឡេង t ខាងចុង"
+  reply: It's $150, jacket and pants | 150 ដុល្លារ ទាំងអាវ ទាំងខោ
+  find: jacket, formal, wedding, custom, tailor, ឈុត, អាវធំ, ការ, កាត់ដេរ
+  since: 2026-12
+
+- id: en-nails-just-the-toes
+  heading: ធ្វើក្រចក
+  en: Just the toes, please
+  km: ធ្វើតែក្រចកជើងបានហើយ
+  ctx: 💅 ភ្ញៀវទើបអង្គុយ
+  dir: L
+  band: 3
+  spk: m
+  gloss: just = តែ | toes = ក្រចកជើង
+  note: "{toes} គឺម្រាមជើង តែនៅហាងធ្វើក្រចក គេចង់និយាយពីក្រចកជើង"
+  find: pedicure, toenails, feet, ក្រចកជើង, ម្រាមជើង
+  since: 2026-12
+
+- id: en-nails-would-you-like-nail-art
+  heading: ធ្វើក្រចក
+  en: Would you like nail art?
+  km: ចង់គូរអីលើក្រចកទេ?
+  ctx: 💅 ជ្រើសពណ៌រួចហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: "{nail art} គឺគូរផ្កា គូររូប ឬបិទគ្រាប់លើក្រចក"
+  reply: Yes, something simple, please | ចង់ យកសាមញ្ញៗបានហើយ
+  reply_by: them
+  find: design, flowers, glitter, pattern, គូរក្រចក, គូរផ្កា, បិទគ្រាប់
+  since: 2026-12
+
+- id: en-nails-broke-a-nail
+  heading: ធ្វើក្រចក
+  en: I broke a nail. Can you fix it?
+  km: ខ្ញុំបាក់ក្រចកមួយ ជួយធ្វើឲ្យវិញបានទេ?
+  ctx: 💅 ភ្ញៀវរត់ចូលមក
+  dir: L
+  band: 3
+  spk: f
+  gloss: fix = ធ្វើឲ្យវិញ
+  note: "{nail} ក្រៅពីក្រចក ក៏មានន័យថាដែកគោលដែរ"
+  reply: Yes, have a seat | បាន អង្គុយសិន
+  find: broken nail, repair, cracked, ក្រចកបាក់, ក្រចកប្រេះ, ជួសជុល
+  since: 2026-12
+
+- id: en-nails-do-you-clean-your-tools
+  heading: ធ្វើក្រចក
+  en: Do you clean your tools?
+  km: ប្រដាប់ធ្វើក្រចកហ្នឹង មានលាងទេ?
+  ctx: 💅 ភ្ញៀវមើលកន្ត្រៃ
+  dir: L
+  band: 4
+  spk: f
+  note: គេអត់បន្ទោសអ្នកទេ គេគ្រាន់តែខ្លាចឆ្លងរោគ។ បង្ហាញកន្លែងលាងឲ្យគេមើល គេនឹងទុកចិត្ត
+  reply: Yes, after every customer | បាទ/ចាស លាងរាល់ពេលរួចភ្ញៀវម្នាក់ៗ
+  find: sterilize, hygiene, infection, equipment, អនាម័យ, ឧបករណ៍, សម្លាប់មេរោគ
+  since: 2026-12
+
+- id: en-salon-do-you-take-walk-ins
+  heading: ចូលហាង និងចាំវេន
+  en: Do you take walk-ins?
+  km: ខ្ញុំអត់បានណាត់ទុកទេ ធ្វើឲ្យបានទេ?
+  ctx: 🚪 ភ្ញៀវឈរមាត់ទ្វារ
+  dir: L
+  band: 3
+  spk: m
+  gloss: take = ទទួល
+  note: "{walk-in} គឺភ្ញៀវដែលដើរចូលមកតែម្តង អត់បានណាត់មុន"
+  reply: Yes, come on in | បាន ចូលមក
+  find: without appointment, no booking, អត់ណាត់, អត់កក់, ចូលតែម្តង
+  since: 2026-12
+
+- id: en-makeup-sensitive-skin
+  heading: ផាត់មុខ និងជួលឈុត
+  en: I have sensitive skin
+  km: ស្បែកខ្ញុំងាយប្រតិកម្ម
+  ctx: 💄 ភ្ញៀវប្រាប់មុន
+  dir: L
+  band: 3
+  spk: f
+  gloss: test = សាក | first = សិន
+  note: គេខ្លាចឡើងក្រហម ឬរមាស់។ សាកបន្តិចលើដៃគេសិន មុនលាបលើមុខ
+  reply: OK, let me test a little first | បាន ចាំខ្ញុំសាកបន្តិចសិន
+  find: allergy, allergic, red, itchy, rash, អាលែកស៊ី, ចាញ់, រមាស់
+  since: 2026-12
+
+- id: en-makeup-beautiful-bride
+  heading: ផាត់មុខ និងជួលឈុត
+  en: You're a beautiful bride!
+  km: កូនក្រមុំស្អាតណាស់!
+  gloss: you did = ផាត់បាន | great job = ស្អាតណាស់
+  ctx: 👰 តុបតែងរួចហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: ចំពោះកូនកំលោះ ថា {You look very handsome!}
+  reply: Thank you! You did a great job | អរគុណ! ផាត់បានស្អាតណាស់
+  reply_by: them
+  scene: ផាត់មុខ ធ្វើសក់រួចអស់ហើយ។ នាងពាក់ឈុតការ មើលកញ្ចក់ ហើយញញឹមទាំងរំភើប។
+  chunks: You're | a beautiful bride!
+  find: wedding, dress, marry, pretty, compliment, រៀបការ, ថ្ងៃការ, សរសើរ
+  since: 2026-12
+
+- id: en-makeup-tone-it-down
+  heading: ផាត់មុខ និងជួលឈុត
+  en: It's too much. Can you tone it down?
+  km: ដិតពេក បន្ថយបន្តិចបានទេ?
+  ctx: 💄 ភ្ញៀវមើលកញ្ចក់
+  dir: L
+  band: 3
+  spk: f
+  gloss: it's = វា | too much = ដិតពេក | tone it down = បន្ថយ
+  note: "{tone it down} គឺធ្វើឲ្យស្រាលជាងមុន។ គេអត់ខឹងទេ គេគ្រាន់តែអត់ធ្លាប់ផាត់ដិត"
+  reply: Of course, no problem | បាន អត់អីទេ
+  find: lighter, natural, too heavy, too strong, ស្រាលជាងនេះ, ផាត់មុខដិត
+  since: 2026-12
+
+- id: en-makeup-too-light-for-my-skin
+  heading: ផាត់មុខ និងជួលឈុត
+  en: This is too light for my skin
+  km: ពណ៌នេះសពេក អត់ត្រូវនឹងស្បែកខ្ញុំទេ
+  ctx: 💄 ភ្ញៀវមើលកញ្ចក់
+  dir: L
+  band: 4
+  spk: f
+  gloss: light = ស | try = សាក
+  note: "{light} នៅទីនេះគឺពណ៌ស មិនមែនស្រាលទេ។ ជនបរទេសច្រើនចង់បានពណ៌ដូចស្បែកខ្លួន អត់ចង់ឲ្យសជាងទេ"
+  reply: Let me try a darker one | ចាំខ្ញុំសាកពណ៌ចាស់ជាងនេះ
+  find: foundation, darker, too white, shade, ក្រែមទ្រនាប់, សពេក, ពណ៌ស្បែក
+  since: 2026-12
+
+- id: en-lashes-keep-your-eyes-closed
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Please keep your eyes closed
+  km: សុំបិទភ្នែកទុកសិនណា
+  ctx: 👁️ កំពុងធ្វើរោមភ្នែក
+  dir: S
+  band: 3
+  art: close-your-eyes
+  spk: f
+  note: ពេលរួចហើយ ប្រាប់ថា {You can open them now}
+  scene: អ្នកកំពុងធ្វើរោមភ្នែកឲ្យភ្ញៀវ ហើយកាវអត់ទាន់ស្ងួត។ ភ្ញៀវចង់មើលទូរស័ព្ទ។
+  find: eyelashes, lash extensions, close your eyes, រោមភ្នែក, កុំបើកភ្នែក
+  since: 2026-12
+
+- id: en-lashes-dont-rub-your-eyes
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Please don't rub your eyes
+  km: កុំញីភ្នែកណា
+  ctx: 👁️ ធ្វើរោមភ្នែករួចហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង s នៅចុង {eyes}
+  find: eyelashes, lash extensions, touch, រោមភ្នែក, កុំជូតភ្នែក
+  since: 2026-12
+
+- id: en-rental-traditional-clothes
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Can we rent traditional clothes for photos?
+  km: ពួកយើងចង់ជួលឈុតខ្មែរថតរូប បានទេ?
+  ctx: 📸 ភ្ញៀវមកពីរនាក់
+  dir: L
+  band: 4
+  spk: m
+  note: ភ្ញៀវអាចសួរបន្ត {Are the shoes and jewelry included?} គឺ គិតទាំងស្បែកជើង និងគ្រឿងអលង្ការឬអត់
+  reply: Yes, it's $15 each | បាទ/ចាស មួយឈុតដប់ប្រាំដុល្លារ
+  find: costume, Khmer dress, hire, Angkor, ជួលឈុត, សំពត់, ថតរូប
+  since: 2026-12
+
+- id: en-rental-help-you-put-it-on
+  heading: ផាត់មុខ និងជួលឈុត
+  en: I'll help you put it on
+  km: ចាំខ្ញុំជួយស្លៀកពាក់ឲ្យ
+  ctx: 👗 ភ្ញៀវជួលឈុត
+  dir: S
+  band: 4
+  spk: f
+  gloss: put it on = ស្លៀកពាក់
+  note: "{put on} គឺស្លៀក ឬពាក់។ ដោះចេញវិញ គឺ {take off}"
+  scene: ភ្ញៀវបរទេសជួលសំពត់ចងក្បិន។ គាត់កាន់សំពត់បង្វិលទៅបង្វិលមក អត់ដឹងចាប់ផ្តើមពីណា។
+  chunks: I'll help you | put it on
+  find: wear, dress, get dressed, ស្លៀកសំពត់, ចងក្បិន, ពាក់អាវ
+  since: 2026-12
+
+- id: en-rental-bring-it-back-by-six
+  heading: ផាត់មុខ និងជួលឈុត
+  en: Please bring it back by six
+  km: សុំយកមកសងវិញមុនម៉ោងប្រាំមួយណា
+  ctx: 👗 ភ្ញៀវយកឈុតចេញទៅ
+  dir: S
+  band: 4
+  spk: f
+  gloss: by = យ៉ាងយូរម៉ោង
+  note: "{by six} គឺយ៉ាងយូរត្រឹមម៉ោង 6 មកមុនក៏បាន។ {at six} គឺចំម៉ោង 6"
+  scene: ភ្ញៀវជួលឈុតទៅថតរូបនៅប្រាសាទ។ ហាងអ្នកបិទម៉ោង 6 ហើយស្អែកមានគេជួលឈុតហ្នឹងទៀត។
+  find: return, before, deadline, rent, សងឈុត, ប្រគល់, ជួលឈុត
+  since: 2026-12

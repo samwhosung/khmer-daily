@@ -1,0 +1,2517 @@
+- id: rent-room-q
+  km: ចង់ ជួល បន្ទប់ ទេ?
+  en: Do you want to rent a room?
+  ctx: 🏘️ landlady, spotting a foreigner
+  dir: L
+  band: 4
+  topic: renting
+  spk: f
+  reply: ប៉ុន្មាន? | How much?
+  gloss: {ទេ: "?"}
+
+- id: aircon-broken
+  km: ម៉ាស៊ីន ត្រជាក់ ខូច
+  en: The AC is broken
+  ctx: 🏠 you, to the landlady
+  dir: LS
+  band: 3
+  gloss: {ខូច: broken}
+  find: "air conditioning, air con, aircon, air conditioner"
+  topic: renting
+
+- id: no-hot-water
+  km: អត់ មាន ទឹក ក្តៅ
+  en: There's no hot water
+  ctx: 🏠 you, to the landlady
+  dir: LS
+  band: 4
+  find: "cold shower, heater"
+  topic: renting
+
+- id: toilet-blocked
+  km: បង្គន់ ស្ទះ
+  en: The toilet is clogged
+  ctx: 🏠 you, to the landlord
+  dir: LS
+  gloss: {ស្ទះ: clogged}
+  band: 2
+  find: "blocked, broken toilet, flush"
+  topic: renting
+
+- id: rent-is-due
+  km: ដល់ ពេល បង់ ថ្លៃ ផ្ទះ ហើយ
+  en: The rent is due
+  ctx: 🏠 landlady, end of the month
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ដល់: reach, ផ្ទះ: house, ថ្លៃ: cost}
+  topic: renting
+
+- id: electricity-how-much-q
+  km: ថ្លៃ ភ្លើង ប៉ុន្មាន?
+  en: How much is the electricity?
+  ctx: 🏠 you, to the landlord
+  dir: LS
+  band: 2
+  note: You often pay per {គីឡូ}, meaning per kWh.
+  gloss: {ភ្លើង: electricity, ថ្លៃ: cost}
+  find: "power bill, utilities, electric bill"
+  topic: renting
+
+- id: landlord
+  km: ម្ចាស់ ផ្ទះ
+  en: Landlord / landlady
+  ctx: 🏠 anyone
+  dir: LS
+  band: 4
+  gloss: {ផ្ទះ: house}
+  topic: renting
+
+- id: water-jug
+  km: ទឹក ធុង
+  en: Big drinking-water jug
+  ctx: 🏠 you call, they deliver
+  dir: LS
+  band: 5
+  find: "20 liter bottle, water delivery"
+  topic: renting
+
+- id: how-much-deposit-q
+  km: ត្រូវ កក់ ប៉ុន្មាន?
+  en: How much deposit do I have to pay?
+  ctx: 🔑 to the landlord
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, កក់: put down a deposit}
+  scene: You like the house and you're ready to take it. The landlord wants something up front.
+  topic: renting
+  find: "security deposit, down payment, up front"
+
+- id: pay-when-its-done
+  km: ធ្វើ រួច ចាំ ខ្ញុំ ឲ្យ លុយ
+  en: I'll pay when it's done
+  ctx: 🔧 to the repairman
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, ចាំ: (then), ខ្ញុំ: I}
+  note: Say it with a smile. If he has to buy parts first, offer to pay for those now.
+  scene: The repairman wants all the money now, and he hasn't even opened his toolbox.
+  chunks: "ធ្វើ រួច | ចាំ ខ្ញុំ ឲ្យ លុយ"
+  find: "pay later, pay after"
+  topic: renting
+
+- id: come-take-a-look-q
+  km: មក មើល ឲ្យ ផង បាន ទេ?
+  en: Can you come and take a look?
+  ctx: 📞 to the landlord, on the phone
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), ផង: please, បាន: can, ទេ: "?"}
+  scene: Water is dripping through your ceiling, and you've got the landlord on the phone. He says "Oh", and then nothing.
+  chunks: "មក មើល ឲ្យ ផង | បាន ទេ?"
+  find: "leak, a water leak, a roof leak, plumber, electrician, handyman"
+  topic: renting
+
+- id: how-much-a-month-q
+  km: មួយ ខែ ប៉ុន្មាន?
+  en: How much is it a month?
+  ctx: 🔑 you, looking at a room
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {មួយ: a / one, ប៉ុន្មាន: how much}
+  note: It works for a room, a moto, a gym or the internet.
+  reply: ពីរ រយ ដុល្លារ | Two hundred dollars
+  reply_by: them
+  scene: The room is clean, the balcony is nice, and the landlady hasn't said a number yet.
+  find: "rent, monthly price, per month, membership"
+
+- id: how-many-people-will-live-here-q
+  km: នៅ ប៉ុន្មាន នាក់?
+  en: How many people will live here?
+  ctx: 🔑 landlady, showing you the room
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: live, ប៉ុន្មាន: how many}
+  reply: ម្នាក់ឯង | Just me
+  find: "roommates, tenants, living alone"
+
+- id: electricity-per-kilowatt-hour-q
+  km: ភ្លើង មួយ គីឡូ ប៉ុន្មាន?
+  en: How much is electricity per kilowatt-hour?
+  ctx: 🔑 to the landlord
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ភ្លើង: electricity, មួយ: per / one, គីឡូ: kilowatt-hour, ប៉ុន្មាន: how much}
+  note: "{គីឡូ} here is a kilowatt-hour, not a kilo. Landlords often charge more than the power company does."
+  reply: មួយ ពាន់ រៀល | One thousand riel
+  reply_by: them
+  scene: The landlady shows you a room with a big old AC. You want to know what running it will cost you.
+  chunks: "ភ្លើង មួយ គីឡូ | ប៉ុន្មាន?"
+  find: "kwh, power, utilities, unit price, meter"
+
+- id: does-that-include-water-q
+  km: រួម ទាំង ទឹក ទេ?
+  en: Does that include water?
+  ctx: 🔑 to the landlord, about the price
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {រួម: include, ទាំង: (as well), ទេ: "?"}
+  scene: The landlord says the room is $150 a month. You take long showers, and you don't want a second bill for them.
+  find: "utilities, water bill, included"
+
+- id: pay-one-month-up-front
+  km: ត្រូវ បង់ មុន មួយ ខែ
+  en: You have to pay one month up front
+  ctx: 🔑 landlord, explaining how it works
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ត្រូវ: have to, មុន: in advance}
+  find: "advance, first month, rent"
+  note: "{បង់} is 'pay' here. It only looks like the {បង} you call people."
+
+- id: deposit-is-one-month
+  km: កក់ មួយ ខែ
+  en: The deposit is one month's rent
+  ctx: 🔑 landlady, going over the terms
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  gloss: {កក់: put down a deposit}
+  find: "security deposit, down payment"
+
+- id: when-can-i-move-in-q
+  km: ពេល ណា ខ្ញុំ ចូល មក នៅ បាន?
+  en: When can I move in?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ពេល: time, ណា: which, ចូល: come in, មក: (here), នៅ: live, បាន: can}
+  scene: You and the landlady have agreed on the price, and your suitcases are still at the guesthouse.
+  chunks: "ពេល ណា ខ្ញុំ | ចូល មក នៅ បាន?"
+  find: "moving in, move-in date, available"
+
+- id: does-it-flood-here-q
+  km: នៅ នេះ លិច ទឹក ទេ?
+  en: Does it flood here?
+  ctx: 🔑 to the landlord, or a neighbor
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {នៅ: at, នេះ: here, លិច: flood, ទេ: "?"}
+  note: Ask a neighbor too. They have nothing to rent out.
+  scene: The ground-floor room is cheap. Then you notice a brown line on the wall, knee high.
+  chunks: "នៅ នេះ | លិច ទឹក ទេ?"
+  find: "flooding, floods, rainy season"
+
+- id: where-should-i-put-it-q
+  km: ឲ្យ ដាក់ ត្រង់ ណា?
+  en: Where should I put it?
+  ctx: 📦 delivery man, at your door
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  topic: everyone
+  lv: m
+  gloss: {ឲ្យ: (want me to), ត្រង់: at (exactly), ណា: where}
+  reply: ដាក់ ត្រង់ នេះ បាន ហើយ | Just put it here
+  scene: You're standing in your neighbor's apartment with her heavy sack of rice in your arms, looking for a good spot.
+  also: [where-do-i-put-this-q]
+  find: "where do you want it, drop it off, delivery"
+  same: [where-do-i-put-this-q]
+
+- id: just-put-it-here
+  km: ដាក់ ត្រង់ នេះ បាន ហើយ
+  en: Just put it here
+  ctx: 🏘️ neighbor, seeing your arms full
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  topic: everyone
+  after: where-should-i-put-it-q
+  gloss: {ត្រង់: at (exactly), នេះ: here, បាន: is fine, ហើយ: (already)}
+  scene: The water man is in your kitchen with a full jug on his shoulder, looking around. Any spot on the floor is fine.
+  chunks: "ដាក់ ត្រង់ នេះ | បាន ហើយ"
+  find: "leave it here, set it down, delivery"
+
+- id: bring-two-jugs-of-water
+  km: យក ទឹក ពីរ ធុង មក ផង
+  en: Please bring two jugs of water
+  ctx: 📞 to the water man
+  dir: S
+  band: 1
+  since: 2026-12
+  woman: same
+  gloss: {យក: bring, មក: (here), ផង: please}
+  scene: The big bottle in your kitchen is empty, and so is the spare next to it. You call the delivery man.
+  chunks: "យក ទឹក ពីរ ធុង | មក ផង"
+  find: "drinking water, 20 liter, water delivery, bottles"
+
+- id: have-the-empty-jugs-q
+  km: មាន សំបក ធុង ទេ?
+  en: Do you have the empty jugs?
+  ctx: 🚚 water man, at your door
+  dir: L
+  band: 1
+  since: 2026-12
+  woman: same
+  spk: m
+  gloss: {សំបក: empty, ធុង: jugs, ទេ: "?"}
+  note: "{សំបក} is a shell or a peel, and also any empty container you hand back."
+  reply: មាន, ចាំ បន្តិច | Yes, wait a moment
+  find: "empties, bottles, water delivery"
+
+- id: exchange-a-tank-of-gas
+  km: ដូរ ហ្គាស មួយ ធុង
+  en: I'd like to exchange a tank of cooking gas
+  ctx: 📞 to the gas shop
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដូរ: exchange, មួយ: a / one, ធុង: tank}
+  note: You hand over the empty tank and pay only for the gas.
+  scene: The flame under your soup has just died. You call the shop on the corner about the empty bottle.
+  also: [gas-ran-out]
+  find: "propane, gas bottle, gas cylinder, refill, stove"
+
+- id: its-leaking-here
+  km: លេច ទឹក ត្រង់ នេះ
+  en: It's leaking here
+  ctx: 🔧 plumber, pointing
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ត្រង់: at (exactly), នេះ: here}
+  note: "{លេច} (leak) and {លិច} (flood) sound almost the same, so point at the drip."
+  scene: The plumber wants to know where the problem is, and you've found the wet spot on the pipe.
+  find: "a leak, water leak, dripping, pipe, tap is leaking, faucet, leaking tap"
+
+- id: the-ac-isnt-cold
+  km: ម៉ាស៊ីន ត្រជាក់ អត់ ត្រជាក់ ទេ
+  en: The AC isn't cold
+  ctx: 😓 a visitor, fanning herself
+  dir: LS
+  band: 1
+  since: 2026-12
+  woman: same
+  gloss: {ត្រជាក់: cold, អត់: not, ទេ: (not)}
+  note: "{ម៉ាស៊ីន ត្រជាក់} is \"cold machine\", so the complaint writes itself."
+  scene: You're sweating, and the machine on your wall is set to 18 degrees. The owner asks if everything's all right.
+  also: [aircon-broken]
+  chunks: "ម៉ាស៊ីន ត្រជាក់ | អត់ ត្រជាក់ ទេ"
+  find: "air conditioning, air con, aircon, air conditioner, not cooling"
+
+- id: the-water-is-so-weak
+  km: ទឹក ខ្សោយ ណាស់
+  en: The water pressure is so weak
+  ctx: 🚿 to the landlord
+  dir: S
+  band: 3
+  since: 2026-12
+  scene: The landlord asks how you like the bathroom. You've just rinsed your hair under a trickle.
+  find: "water pressure, low pressure, shower, faucet"
+
+- id: the-sink-is-clogged
+  km: ឡាបូ ស្ទះ ហើយ
+  en: The sink is clogged
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ស្ទះ: clogged, ហើយ: (now)}
+  scene: The dirty dishwater has been sitting there for ten minutes. Your landlord asks what's wrong.
+  find: "blocked, drain, plumber, wont drain"
+
+- id: the-roof-is-leaking
+  km: ដំបូល លេច ទឹក
+  en: The roof is leaking
+  ctx: 😩 a visitor, looking up
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: It's pouring outside, and there's a bucket in the middle of your bedroom.
+  also: [its-leaking-here]
+  find: "a leak, dripping, ceiling, rain coming in"
+
+- id: call-the-repairman
+  km: ជួយ ហៅ ជាង មក ផង
+  en: Please call the repairman
+  ctx: 😩 your neighbor, giving up
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ជួយ: help / please, ហៅ: call, ជាង: repairman, មក: (to come), ផង: please}
+  note: "{ជាង} is anyone with a skilled trade: plumber, electrician, mechanic, even a tailor."
+  scene: Water is spraying from the pipe under the sink, and neither you nor the landlady can stop it.
+  chunks: "ជួយ ហៅ ជាង | មក ផង"
+  find: "plumber, electrician, handyman, fix it"
+
+- id: can-you-come-today-q
+  km: ថ្ងៃ នេះ មក បាន ទេ?
+  en: Can you come today?
+  ctx: 📞 the landlady, to a plumber
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {បាន: can, ទេ: "?"}
+  reply: បាន, ល្ងាច នេះ | Yes, this evening
+  reply_by: them
+  scene: You're on the phone with the plumber. Guests arrive tonight, and your toilet won't flush.
+  chunks: "ថ្ងៃ នេះ | មក បាន ទេ?"
+  find: "are you free today, appointment"
+
+- id: when-can-you-come-q
+  km: ពេល ណា មក បាន?
+  en: When can you come?
+  ctx: 📞 a friend, making plans
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {ពេល: time, ណា: which, បាន: can}
+  reply: ស្អែក | Tomorrow
+  scene: The repairman is booked solid today. You still need him.
+  find: "what day, what time, appointment, schedule"
+
+- id: how-much-to-clean-the-ac-q
+  km: លាង ម៉ាស៊ីន ត្រជាក់ ប៉ុន្មាន?
+  en: How much is it to clean the AC?
+  ctx: 🔧 to the AC man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {លាង: clean, ត្រជាក់: cold, ប៉ុន្មាន: how much}
+  reply: ដប់ ដុល្លារ | Ten dollars
+  reply_by: them
+  scene: The machine on your wall smells like a wet dog. The man who services them is here, and you're on a budget.
+  chunks: "លាង | ម៉ាស៊ីន ត្រជាក់ | ប៉ុន្មាន?"
+  find: "air conditioning, air con, aircon, air conditioner, cleaning, service"
+
+- id: have-to-go-buy-a-part-first
+  km: ត្រូវ ទៅ ទិញ គ្រឿង សិន
+  en: I have to go buy a part first
+  ctx: 🔧 repairman, putting on his helmet
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ត្រូវ: have to, គ្រឿង: parts}
+  note: He may ask you for the money for it before he goes.
+  find: "spare part, replacement"
+
+- id: try-turning-it-on
+  km: សាក បើក មើល
+  en: Try turning it on
+  ctx: 🔧 repairman, wiping his hands
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {សាក: try, បើក: turn on, មើល: (and see)}
+  note: "{សាក} … {មើល} around a word: try it and see."
+  reply: ដើរ វិញ ហើយ | It's working again
+  find: "test it, switch it on"
+
+- id: its-working-again
+  km: ដើរ វិញ ហើយ
+  en: It's working again
+  ctx: 🔧 repairman, packing up
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: try-turning-it-on
+  gloss: {ដើរ: work (go), វិញ: again, ហើយ: (now)}
+  note: "{ដើរ} is \"walk\". Machines and wifi walk too, when they feel like it."
+  scene: The landlady calls to ask about the broken fan. The repairman has been, and you're sitting in a nice breeze.
+  find: "fixed, its fixed, repaired, it works now"
+
+- id: heres-this-months-rent
+  km: នេះ លុយ ថ្លៃ ផ្ទះ ខែ នេះ
+  en: Here's this month's rent
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {នេះ: [here is, this], ថ្លៃ: cost, ផ្ទះ: house}
+  note: Hand it over with both hands.
+  scene: The landlady is at your door on the first, and you have an envelope ready for her.
+  chunks: "នេះ លុយ ថ្លៃ ផ្ទះ | ខែ នេះ"
+  find: "pay the rent, paying rent"
+
+- id: can-i-see-the-bill-q
+  km: សុំ មើល វិក្កយបត្រ បាន ទេ?
+  en: Can I see the bill?
+  ctx: 🔑 to the landlady, about electricity
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: may I, មើល: see, បាន: can, ទេ: "?"}
+  scene: The landlady tells you what you owe for electricity. You'd like to check the numbers yourself.
+  chunks: "សុំ មើល | វិក្កយបត្រ | បាន ទេ?"
+  find: "invoice, receipt, statement, power bill, water bill"
+
+- id: why-so-expensive-this-month-q
+  km: ម៉េច ក៏ ខែ នេះ ថ្លៃ ម្ល៉េះ?
+  en: Why is it so expensive this month?
+  ctx: 😮 a neighbor, opening an envelope
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ម៉េច: how come, ក៏: (so), ថ្លៃ: expensive, ម្ល៉េះ: so (much)}
+  note: Said flatly, it sounds like an accusation. Smile, and ask it as a real question.
+  scene: The electric bill is double the last one, and you were away for a week.
+  chunks: "ម៉េច ក៏ | ខែ នេះ | ថ្លៃ ម្ល៉េះ?"
+  find: "high bill, too much, power bill, water bill"
+
+- id: the-trash-truck-is-here
+  km: ឡាន សំរាម មក ហើយ
+  en: The trash truck is here
+  ctx: 🏘️ neighbor, calling up the stairs
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឡាន: truck, ហើយ: (now)}
+  scene: A big engine comes crawling down your street, stopping at every gate. Your roommate is still tying up the bags.
+  chunks: "ឡាន សំរាម | មក ហើយ"
+  find: "garbage, garbage truck, rubbish, collection"
+
+- id: rent-is-going-up
+  km: ខែ ក្រោយ ឡើង ថ្លៃ ផ្ទះ
+  en: The rent is going up next month
+  ctx: 🔑 landlord, a little embarrassed
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ក្រោយ: next, ឡើង: go up, ថ្លៃ: cost, ផ្ទះ: house}
+  reply: ឡើង ប៉ុន្មាន? | How much is it going up?
+  find: "rent increase, raise the rent"
+
+- id: moving-out-next-month
+  km: ខែ ក្រោយ ខ្ញុំ រើ ចេញ
+  en: I'm moving out next month
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ក្រោយ: next, រើ: move, ចេញ: out}
+  note: Say it a month ahead and check when your contract ends, or you may be saying goodbye to the deposit too.
+  scene: You've found a bigger place across town, and it's only fair to tell the landlady early.
+  chunks: "ខែ ក្រោយ | ខ្ញុំ រើ ចេញ"
+  find: "leaving, giving notice, end the lease"
+
+- id: moving-here-are-the-keys-back
+  km: នេះ សោ, ខ្ញុំ ឲ្យ បង វិញ
+  en: Here are your keys back
+  ctx: 🏠 to your landlady, last day
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: here (are), សោ: keys, ឲ្យ: give, បង: you (bong), វិញ: back}
+  scene: The rooms are empty and the truck has left. Only one small thing in your pocket still belongs to your landlady.
+  chunks: "នេះ សោ, | ខ្ញុំ ឲ្យ បង វិញ"
+  find: "return the keys, give back, moving out, hand over, leaving"
+  woman: same
+
+- id: can-i-have-my-deposit-back-q
+  km: សុំ លុយ កក់ វិញ បាន ទេ?
+  en: Can I have my deposit back?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 4
+  since: 2026-12
+  after: moving-out-next-month
+  gloss: {សុំ: ask for, កក់: deposit, បាន: can, ទេ: "?"}
+  note: Unpaid power and water bills may come out of it first.
+  scene: Your bags are packed, the room is spotless, and the keys are on the table. The landlady is still holding $200 of yours.
+  chunks: "សុំ លុយ កក់ វិញ | បាន ទេ?"
+  find: "refund, get my money back, security deposit"
+
+- id: whats-your-house-number-q
+  km: ផ្ទះ លេខ ប៉ុន្មាន បង?
+  en: What's your house number?
+  ctx: 📞 delivery rider, somewhere on your street
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ផ្ទះ: house, ប៉ុន្មាន: what (number), បង: you (bong)}
+  note: House numbers don't always go in order, so send your location too.
+  find: "address"
+  reply: ចាំ ផ្ញើ ទីតាំង ទៅ | I'll send you my location
+
+- id: what-floor-are-you-on-q
+  km: បង នៅ ជាន់ ទី ប៉ុន្មាន?
+  en: What floor are you on?
+  ctx: 📞 delivery rider, down in the lobby
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {បង: you (bong), នៅ: be at, ទី: (number), ប៉ុន្មាន: what (number)}
+  reply: ជាន់ ទី បី | The third floor
+  note: The ground floor often isn't counted, so the first floor can already mean stairs.
+  find: "apartment, level, story"
+
+- id: come-once-a-week-q
+  move: home
+  topic: renting
+  km: មក មួយ អាទិត្យ ម្តង បាន ទេ?
+  en: Can you come once a week?
+  ctx: 🧹 to a cleaner, first meeting
+  dir: S
+  band: 1
+  since: 2026-12
+  woman: same
+  gloss: {អាទិត្យ: week, ម្តង: once, បាន: can, ទេ: "?"}
+  note: "Add {បង} at the end, or {មីង} for a woman about your mother's age."
+  scene: A cleaner has just made your apartment shine, and you'd like it to stay that way. Every day would be too much.
+  chunks: "មក | មួយ អាទិត្យ ម្តង | បាន ទេ?"
+  find: "weekly, cleaning, housekeeper, maid"
+
+- id: open-the-gate-please
+  km: បើក របង ឲ្យ ផង
+  en: Please open the gate
+  ctx: 🛵 to the guard, coming home
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {របង: gate, ឲ្យ: for (me), ផង: please}
+  note: "{របង} is really the fence, but people say it for the gate too."
+  scene: You're back on your moto with shopping bags on both arms, and the guard is sitting inside.
+  find: "let me in, security"
+
+- id: bring-it-upstairs-please
+  km: យក ឡើង មក លើ ឲ្យ ផង
+  en: Please bring it upstairs
+  ctx: 📞 to the delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: bring, ឡើង: up, មក: (to me), លើ: upstairs, ឲ្យ: for (me), ផង: please}
+  scene: The rider with your dinner is in the lobby. You're four floors above him with a bad knee.
+  chunks: "យក ឡើង មក លើ | ឲ្យ ផង"
+  find: "delivery, apartment, bring it up"
+
+- id: rider-just-leave-it-with-the-guard
+  km: ទុក នៅ ជាមួយ អ្នក យាម បាន ហើយ
+  en: Just leave it with the guard
+  ctx: 📞 to the delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: leave, នៅ: "(at)", អ្នក: (person), យាម: on guard, បាន: OK, ហើយ: (that's all)}
+  scene: The rider calls from your building with a small box. You're at work, but there's always a man in uniform at the entrance.
+  also: [leave-it-in-front-of-house]
+  chunks: "ទុក នៅ | ជាមួយ អ្នក យាម | បាន ហើយ"
+  find: "security, package, parcel, drop it off, not at home"
+  woman: same
+
+- id: rider-just-leave-it-with-someone-at-home
+  heading: Deliveries
+  km: ទុក ឲ្យ អ្នក នៅ ផ្ទះ បាន ហើយ
+  en: Just leave it with someone at home
+  ctx: 📞 to the delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: leave, ឲ្យ: for, អ្នក: (person), នៅ: at, ផ្ទះ: home, បាន: OK, ហើយ: (that's all)}
+  scene: The rider calls from your gate with a small box. You're at work, but your roommates are in.
+  also: [leave-it-in-front-of-house]
+  chunks: "ទុក ឲ្យ | អ្នក នៅ ផ្ទះ | បាន ហើយ"
+  find: "package, parcel, drop it off, not at home, give it to my family, give it to the nanny"
+
+- id: register-me-with-immigration
+  km: ជួយ ចុះ ឈ្មោះ ឲ្យ ខ្ញុំ ផង
+  en: Please register me
+  ctx: 🔑 to your landlord, just moved in
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចុះ: put down, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  note: Landlords register foreign tenants in an immigration app. Without that you may not be able to extend your visa.
+  scene: You've just moved in, and the authorities have to know you live here. The owner of the house is at the door.
+  chunks: "ជួយ ចុះ ឈ្មោះ | ឲ្យ ខ្ញុំ ផង"
+  find: "immigration, police, fpcs, visa, sign up"
+
+- id: money-for-the-market
+  move: home
+  topic: renting
+  km: នេះ លុយ ទៅ ផ្សារ
+  en: Here's the money for the market
+  ctx: 🧺 to the cook, in the morning
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: here, ទៅ: go to}
+  scene: Your cook is leaving with an empty basket to buy today's vegetables and fish.
+  find: "groceries, shopping, cash"
+
+- id: mop-the-floor-please
+  move: home
+  topic: renting
+  km: ជូត ផ្ទះ ឲ្យ ផង
+  en: Please mop the floor
+  ctx: 🧹 to the cleaner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជូត: mop, ផ្ទះ: house, ឲ្យ: for (me), ផង: please}
+  note: "{បោស ផ្ទះ} is sweeping, {ជូត ផ្ទះ} is the wet part."
+  scene: The cleaner has finished sweeping, but there are still sticky coffee spots on the tiles.
+  find: "clean, wash the floor"
+
+- id: dont-throw-this-away
+  move: home
+  topic: renting
+  km: អា នេះ កុំ បោះ ចោល ណា
+  en: Don't throw this away, OK?
+  ctx: 🧹 to the cleaner, pointing
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អា: (thing), ចោល: away, ណា: "OK?"}
+  scene: The cleaner is filling a trash bag, and next to it stands the old cardboard box you want for moving.
+  chunks: "អា នេះ | កុំ បោះ ចោល ណា"
+  find: "keep it, garbage, rubbish"
+
+- id: change-the-sheets-please
+  move: home
+  topic: renting
+  km: ដូរ កម្រាលពូក ឲ្យ ផង
+  en: Please change the sheets
+  ctx: 🧹 to the cleaner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដូរ: change, ឲ្យ: for (me), ផង: please}
+  scene: The cleaner is about to start on your bedroom, after two hot weeks in that bed.
+  chunks: "ដូរ កម្រាលពូក | ឲ្យ ផង"
+  find: "bedding, linen, bedsheets"
+
+- id: renting-house-still-available-q
+  km: ផ្ទះ ជួល នៅ ទំនេរ ទេ?
+  en: Is the house for rent still available?
+  ctx: 📞 to the landlady, on the phone
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ផ្ទះ: house, ជួល: for rent, នៅ: still, ទំនេរ: available, ទេ: "?"}
+  scene: There's a sign with a phone number on a gate you like. You call, and a woman picks up.
+  chunks: "ផ្ទះ ជួល | នៅ ទំនេរ ទេ?"
+  find: "free, vacant, apartment, call about a sign"
+
+- id: renting-looking-for-a-house
+  km: ខ្ញុំ កំពុង រក ផ្ទះ ជួល
+  en: I'm looking for a house to rent
+  ctx: ☕ to the coffee seller
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កំពុង: (right now), ផ្ទះ: house, ជួល: for rent}
+  note: Tell the coffee seller. By lunch the whole street is on it.
+  scene: The coffee seller seems to know everybody on this street, and you're tired of living in a guesthouse.
+  chunks: "ខ្ញុំ កំពុង រក | ផ្ទះ ជួល"
+  find: "apartment, place to live, house hunting"
+
+- id: renting-when-do-you-want-to-see-it-q
+  km: ចង់ មក មើល ពេល ណា?
+  en: When do you want to come see it?
+  ctx: 📞 landlady, on the phone
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {មើល: see, ពេល: time, ណា: which}
+  reply: ឥឡូវ បាន ទេ? | Is now OK?
+  find: "viewing, visit, appointment"
+
+- id: renting-someone-already-rented-it
+  km: មាន គេ ជួល ហើយ
+  en: Someone has already rented it
+  ctx: 🏘️ landlord, at the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {មាន: there is, គេ: someone}
+  note: The sign often hangs there for months after that.
+  find: "taken, gone, not available"
+
+- id: renting-how-many-bedrooms-q
+  km: ចង់ បាន បន្ទប់ គេង ប៉ុន្មាន?
+  en: How many bedrooms do you want?
+  ctx: 📞 landlady, getting started
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {បាន: (to have), គេង: sleep, ប៉ុន្មាន: how many}
+  reply: មួយ បាន ហើយ | One is enough
+
+- id: renting-what-price-are-you-looking-for-q
+  km: ចង់ បាន តម្លៃ ប្រហែល ប៉ុន្មាន?
+  en: About what price are you looking for?
+  ctx: 📱 broker, scrolling through pictures
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បាន: (to have), ប្រហែល: about, ប៉ុន្មាន: how much}
+  reply: កុំ ឲ្យ លើស បី រយ | No more than three hundred
+  find: "budget, rent, how much can you pay"
+
+- id: renting-no-more-than-three-hundred
+  km: កុំ ឲ្យ លើស បី រយ
+  en: No more than three hundred
+  ctx: 📱 to the broker, about the rent
+  dir: S
+  band: 3
+  since: 2026-12
+  after: renting-what-price-are-you-looking-for-q
+  gloss: {ឲ្យ: let (it), លើស: go over}
+  note: With rent, everybody knows you mean dollars.
+  chunks: "កុំ ឲ្យ លើស | បី រយ"
+  find: "budget, maximum, at most, 300, limit"
+
+- id: renting-which-area-q
+  km: ចង់ នៅ ម្តុំ ណា?
+  en: Which area do you want to live in?
+  ctx: 🛵 broker, handing you a helmet
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: live, ម្តុំ: area, ណា: which}
+  reply: ជិត ផ្សារ | Near the market
+  find: "neighborhood, part of town, location"
+
+- id: renting-look-at-other-places-first
+  km: ខ្ញុំ ទៅ មើល កន្លែង ផ្សេង សិន
+  en: I'm going to look at other places first
+  ctx: 🔑 to the landlady, leaving
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មើល: look at}
+  note: "The final {សិន} keeps the door open: maybe you come back."
+  scene: The landlady is waiting for a yes. You aren't sure about the room, and you want to leave politely.
+  chunks: "ខ្ញុំ ទៅ មើល | កន្លែង ផ្សេង សិន"
+  find: "think about it, not sure yet, compare"
+
+- id: renting-not-like-the-photo
+  km: អត់ ដូច ក្នុង រូប ទេ
+  en: It's not like the photo
+  ctx: 📱 to the broker
+  dir: S
+  band: 4
+  since: 2026-12
+  after: renting-look-at-other-places-first
+  gloss: {ក្នុង: in, រូប: photo, ទេ: (not)}
+  note: Fine to a broker. To the owner it's a hard thing to hear, so {ខ្ញុំ ទៅ មើល កន្លែង ផ្សេង សិន} is kinder.
+  scene: You're standing in front of a parking lot and a wall full of mold. Online, the house had a garden.
+  chunks: "អត់ ដូច | ក្នុង រូប ទេ"
+  find: "picture, ad, looks different, online"
+
+- id: renting-come-with-a-bed-q
+  km: មាន គ្រែ ឲ្យ ទេ?
+  en: Does it come with a bed?
+  ctx: 🔑 to the landlord
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: provided, ទេ: "?"}
+  note: "Swap in anything you want them to provide: {មាន ទូទឹកកក ឲ្យ ទេ?} is the fridge."
+  scene: The room he's showing you is completely empty. You own two suitcases, and you don't want to sleep on the tiles.
+  find: "furnished, furniture, included, fridge"
+
+- id: renting-noisy-around-here-at-night-q
+  km: យប់ៗ ម្តុំ នេះ ឡូឡា ទេ?
+  en: Is it noisy around here at night?
+  ctx: 🔑 to the landlady, or a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម្តុំ: around, នេះ: here, ទេ: "?"}
+  note: Drop by once in the evening before you say yes.
+  reply: អត់ ទេ, ស្ងាត់ ណាស់ | No, it's very quiet
+  reply_by: them
+  scene: You like the room. Then you notice the karaoke place across the street, still closed at noon.
+  chunks: "យប់ៗ ម្តុំ នេះ | ឡូឡា ទេ?"
+  find: "loud, noise, quiet, karaoke"
+
+- id: renting-keep-a-cat-here-q
+  km: នៅ នេះ ចិញ្ចឹម ឆ្មា បាន ទេ?
+  en: Can I keep a cat here?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: at, នេះ: here, ចិញ្ចឹម: keep (a pet), បាន: can, ទេ: "?"}
+  reply: ឆ្មា បាន, ឆ្កែ អត់ បាន ទេ | A cat is OK, a dog is not
+  reply_by: them
+  scene: You're about to say yes to the room. Somebody small and furry is waiting for you at the guesthouse.
+  chunks: "នៅ នេះ | ចិញ្ចឹម ឆ្មា | បាន ទេ?"
+  find: "pets allowed, animals, dog"
+
+- id: renting-nice-but-a-bit-small
+  km: ស្អាត ដែរ, តែ តូច បន្តិច
+  en: It's nice, but it's a bit small
+  ctx: 🔑 to the landlady, who's asking
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ស្អាត: nice, តែ: but}
+  scene: The room is clean and bright, but your suitcase already fills half of it. The landlady asks what you think.
+  also: [renting-look-at-other-places-first]
+  chunks: "ស្អាត ដែរ, | តែ តូច បន្តិច"
+  find: "tiny, too little space, pretty"
+
+- id: renting-afternoon-sun-in-this-room-q
+  km: ពេល រសៀល បន្ទប់ នេះ ត្រូវ ថ្ងៃ ទេ?
+  en: Does this room get the sun in the afternoon?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ពេល: in the, នេះ: this, ត្រូវ: get, ថ្ងៃ: sun, ទេ: "?"}
+  note: If the answer is yes, you'll be sleeping in an oven.
+  scene: It's ten in the morning and still nice and cool in here. But the big window faces west.
+  chunks: "ពេល រសៀល | បន្ទប់ នេះ | ត្រូវ ថ្ងៃ ទេ?"
+  find: "hot room, west, sunny, heat"
+
+- id: renting-city-water-or-well-q
+  km: ទឹក រដ្ឋ ឬ ទឹក អណ្តូង?
+  en: Is it city water or well water?
+  ctx: 🔑 to the landlord, small town
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {រដ្ឋ: state (city), អណ្តូង: well}
+  note: "{ទឹក រដ្ឋ} is \"state water\", the kind that comes through the town's pipes."
+  chunks: "ទឹក រដ្ឋ | ឬ ទឹក អណ្តូង?"
+  find: "tap water, piped water, pump, water supply"
+
+- id: renting-for-how-many-months-q
+  km: ចង់ ជួល ប៉ុន្មាន ខែ?
+  en: How many months do you want to rent for?
+  ctx: 🔑 landlady, getting down to business
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ប៉ុន្មាន: how many}
+  reply: មួយ ឆ្នាំ | One year
+  find: "how long, lease, contract"
+
+- id: renting-at-least-six-months
+  km: យ៉ាងតិច ប្រាំមួយ ខែ
+  en: At least six months
+  ctx: 🔑 landlord, shaking his head
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  find: "minimum, lease, contract, how long"
+
+- id: renting-lower-the-price-for-a-year-q
+  km: បើ ជួល មួយ ឆ្នាំ, ចុះ ថ្លៃ បាន ទេ?
+  en: If I rent for a year, can you lower the price?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចុះ: lower, ថ្លៃ: price, បាន: can, ទេ: "?"}
+  scene: You love the place and plan to stay a long time. It's just thirty dollars more than you wanted to spend.
+  also: [bit-cheaper]
+  chunks: "បើ ជួល មួយ ឆ្នាំ, | ចុះ ថ្លៃ បាន ទេ?"
+  find: "discount, cheaper, bargain, negotiate, lease"
+
+- id: renting-pay-month-by-month-q
+  km: បង់ មួយ ខែ ម្តង បាន ទេ?
+  en: Can I pay month by month?
+  ctx: 🔑 to the landlord
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម្តង: at a time, បាន: can, ទេ: "?"}
+  scene: The landlord would like the money for half a year right now. You don't have that much.
+  chunks: "បង់ មួយ ខែ ម្តង | បាន ទេ?"
+  find: "monthly, installments, every month"
+
+- id: renting-what-day-do-i-pay-q
+  km: បង់ ថ្លៃ ផ្ទះ ថ្ងៃ ទី ប៉ុន្មាន?
+  en: What day of the month do I pay the rent?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្លៃ: cost, ផ្ទះ: house, ទី: number, ប៉ុន្មាន: what}
+  chunks: "បង់ ថ្លៃ ផ្ទះ | ថ្ងៃ ទី ប៉ុន្មាន?"
+  find: "due date, when is rent due, deadline"
+
+- id: renting-leave-early-lose-deposit
+  km: បើ ចេញ មុន, អត់ បាន លុយ កក់ វិញ ទេ
+  en: If you move out early, you don't get the deposit back
+  ctx: 📄 landlord, going over the contract
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ចេញ: move out, មុន: early, បាន: get, កក់: deposit, ទេ: (not)}
+  find: "break the lease, lose my deposit, leave early"
+
+- id: renting-leave-fifty-ill-hold-it
+  km: កក់ ហាសិប ដុល្លារ សិន, ចាំ ខ្ញុំ ទុក ឲ្យ
+  en: Leave a fifty-dollar deposit first, and I'll hold it for you
+  ctx: 🔑 landlady, seeing you hesitate
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {កក់: put down a deposit, ចាំ: (then), ខ្ញុំ: I, ទុក: hold, ឲ្យ: for you}
+  note: Before you count out the bills, ask for a {បង្កាន់ដៃ}, a receipt.
+  find: "reserve, booking, holding deposit, 50"
+
+- id: renting-but-i-already-paid-a-deposit
+  km: ខ្ញុំ កក់ លុយ ហើយ តើ!
+  en: But I already paid a deposit!
+  ctx: 😟 to the landlady, bags in hand
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {កក់: put down a deposit}
+  scene: "You arrive with all your bags. The landlady is very sorry: her cousin took the room this morning."
+  chunks: "ខ្ញុំ កក់ លុយ | ហើយ តើ!"
+  find: "reserved, gave my room away"
+
+- id: moving-how-much-for-one-trip-q
+  km: ដឹក មួយ ជើង ប៉ុន្មាន?
+  en: How much is it for one trip?
+  ctx: 🚚 to a man with a truck
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ដឹក: haul, ជើង: trip, ប៉ុន្មាន: how much}
+  note: "{ជើង} is a leg, and also one trip with a load."
+  scene: Your bed and your fridge have to get across town. A man is sitting next to his small truck.
+  chunks: "ដឹក មួយ ជើង | ប៉ុន្មាន?"
+  find: "movers, moving house, truck, load, transport"
+
+- id: moving-a-lot-of-things-q
+  km: ឥវ៉ាន់ ច្រើន ទេ?
+  en: Do you have a lot of things?
+  ctx: 📞 truck driver, working out a price
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឥវ៉ាន់: things, ទេ: "?"}
+  reply: អត់ ច្រើន ទេ | Not a lot
+  find: "stuff, luggage, movers, belongings"
+
+- id: moving-careful-this-one-breaks
+  km: ប្រយ័ត្ន! អា នេះ ឆាប់ បែក
+  en: Careful! This one breaks easily
+  ctx: 📦 mover, to his helper
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {អា: (thing), នេះ: this, ឆាប់: easily, បែក: break}
+  scene: The mover swings a box up onto his shoulder. It's the one with all your plates.
+  also: [careful-shout]
+  chunks: "ប្រយ័ត្ន! | អា នេះ ឆាប់ បែក"
+  find: "fragile, glass, breakable"
+
+- id: moving-wont-go-in-door-too-small
+  km: ចូល អត់ រួច ទេ, ទ្វារ តូច ពេក
+  en: It won't go in, the door is too small
+  ctx: 📦 mover, holding one end
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  gloss: {ចូល: go in, រួច: (able), ទេ: (not)}
+  scene: Four people are holding your new wardrobe. Three times they have tried to get it into the bedroom.
+  chunks: "ចូល អត់ រួច ទេ, | ទ្វារ តូច ពេក"
+  find: "doesn't fit, stuck, furniture, narrow"
+
+- id: moving-gate-key-and-door-key
+  km: នេះ សោ របង, នេះ សោ ទ្វារ
+  en: This is the gate key, and this is the door key
+  ctx: 🏠 landlady, on your first day
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, សោ: key, របង: gate}
+  find: "keys, handing over"
+
+- id: renting-this-key-wont-open-it
+  km: សោ នេះ បើក អត់ បាន ទេ
+  en: This key won't open it
+  ctx: 🛠️ to the man who made it
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {សោ: key, នេះ: this, បាន: can, ទេ: (not)}
+  scene: You're back at the stand of the man who made you a copy. At home you turned it left, right and upside down.
+  chunks: "សោ នេះ | បើក អត់ បាន ទេ"
+  find: "key doesn't work, wrong key, locksmith, copy"
+
+- id: renting-call-before-you-come
+  km: មុន មក, តេ ប្រាប់ ខ្ញុំ សិន ណា
+  en: Call me before you come, OK?
+  ctx: 🏠 to the landlord, in your kitchen
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មុន: before, តេ: call, ខ្ញុំ: me, ណា: "OK?"}
+  note: To an older landlord, start with {ពូ}. To an older landlady, start with {មីង}.
+  scene: You come home from work, and the landlord is in your kitchen, looking at the sink. He means well.
+  chunks: "មុន មក, | តេ ប្រាប់ ខ្ញុំ សិន ណា"
+  find: "privacy, let me know first, drop in, unannounced"
+
+- id: place-that-sells-mattresses-q
+  km: ម្តុំ នេះ មាន កន្លែង លក់ ពូក ទេ?
+  en: Is there a place that sells mattresses around here?
+  ctx: 🏘️ to a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម្តុំ: around, នេះ: here, មាន: is there, លក់: sell, ទេ: "?"}
+  scene: You've just moved in, and your new bed is only a wooden frame. The woman next door is out sweeping.
+  chunks: "ម្តុំ នេះ | មាន កន្លែង | លក់ ពូក ទេ?"
+  find: "where can i buy, furniture store, shop, bedding"
+
+- id: softer-than-this-q
+  km: មាន អា ទន់ ជាង នេះ ទេ?
+  en: Do you have one that's softer than this?
+  ctx: 🛒 to the seller, lying down
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: one, ជាង: more than, នេះ: this, ទេ: "?"}
+  scene: You're lying on a mattress in the shop, and it's like sleeping on a table. There's a whole stack behind the seller.
+  also: [mattress-too-hard]
+  chunks: "មាន អា ទន់ | ជាង នេះ ទេ?"
+  find: "mattress, too hard, pillow"
+
+- id: plug-it-in-and-try-q
+  km: ដោត សាក មើល បាន ទេ?
+  en: Can I plug it in and try it?
+  ctx: 🛒 to the seller, before you pay
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {សាក: try, មើល: (and see), បាន: can, ទេ: "?"}
+  note: Sellers expect it. Many shops have an outlet just for this.
+  scene: The fan looks fine in its box. But once you've paid, it's yours, working or not.
+  chunks: "ដោត សាក មើល | បាន ទេ?"
+  find: "test it, fan, charger, appliance, electronics, does it work"
+
+- id: new-or-used-q
+  km: ថ្មី ឬ មួយទឹក?
+  en: Is it new or used?
+  ctx: 🛒 to a fridge seller
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{មួយទឹក}, \"one water,\" is anything second-hand: fridges, motos, cars. Never say it about a person."
+  scene: A row of fridges stands on the sidewalk, all wiped clean. One of them is surprisingly cheap.
+  find: "second hand, secondhand, second-hand"
+
+- id: uses-a-lot-of-electricity-q
+  km: ស៊ី ភ្លើង ច្រើន ទេ?
+  en: Does it use a lot of electricity?
+  ctx: 🛒 to the seller, about a fridge
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ស៊ី: eat (use), ភ្លើង: electricity, ទេ: "?"}
+  note: "In Khmer an old fridge eats electricity: {ស៊ី ភ្លើង}."
+  scene: The old fridge is cheap and huge, and it hums like a truck. You're thinking about the end of the month.
+  chunks: "ស៊ី ភ្លើង | ច្រើន ទេ?"
+  find: "power, electric bill, energy, ac"
+
+- id: when-will-you-put-in-my-wifi-q
+  km: ថ្ងៃ ណា មក ដាក់ វ៉ាយហ្វាយ ឲ្យ ខ្ញុំ?
+  en: What day are you coming to put in my wifi?
+  ctx: 📞 to the internet company
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ណា: which, ដាក់: put in, ឲ្យ: for, ខ្ញុំ: me}
+  scene: The internet company picks up. You paid a week ago, and you're still living off your phone's data.
+  chunks: "ថ្ងៃ ណា | មក ដាក់ វ៉ាយហ្វាយ | ឲ្យ ខ្ញុំ?"
+  find: "internet, install, installation, router, technician"
+
+- id: said-that-yesterday-too
+  km: ម្សិលមិញ ក៏ ថា ចឹង ដែរ!
+  en: You said that yesterday too!
+  ctx: 📞 to the internet man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ក៏: also, ថា: say, ចឹង: that, ដែរ: (too)}
+  note: Say it with a laugh. If you sound angry, you may wait even longer.
+  scene: "\"Tomorrow, for sure,\" the internet man tells you on the phone. You have heard this before."
+  chunks: "ម្សិលមិញ | ក៏ ថា ចឹង ដែរ!"
+  find: "excuses, late again, still waiting"
+
+- id: can-you-measure-the-window-q
+  km: មក វាស់ បង្អួច ឲ្យ បាន ទេ?
+  en: Can you come measure the window for me?
+  ctx: 🛒 to the curtain seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), បាន: can, ទេ: "?"}
+  scene: You're buying curtains. The seller asks how wide and how high, and you hold out your arms and guess.
+  chunks: "មក វាស់ បង្អួច | ឲ្យ បាន ទេ?"
+  find: "curtains, blinds, size, measurements"
+
+- id: did-you-just-move-in-q
+  km: ទើបតែ រើ មក នៅ ហ្អេ?
+  en: Did you just move in?
+  ctx: 🙂 neighbor, seeing you out front
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ទើបតែ: just, នៅ: live, ហ្អេ: "?"}
+  reply: បាទ, ទើបតែ រើ មក | Yes, I just moved in
+  find: "new here, new neighbor"
+
+- id: neighbor-why-didnt-you-ask-me
+  km: ម៉េច អត់ សួរ ខ្ញុំ សិន?
+  en: Why didn't you ask me first?
+  ctx: 😲 neighbor, hearing what you pay
+  dir: L
+  band: 3
+  since: 2026-12
+  woman: same
+  spk: f
+  gloss: {ម៉េច: why, ខ្ញុំ: me}
+  note: Whatever you paid, she could have gotten it cheaper. She may even be right.
+
+- id: if-its-too-noisy-tell-me
+  km: បើ ឡូឡា ពេក, ប្រាប់ ខ្ញុំ ណា
+  en: If it's too noisy, tell me, OK?
+  ctx: 🏘️ to a neighbor, first chat
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: me, ណា: "OK?"}
+  note: She probably won't tell you, but she'll like that you asked.
+  scene: You play the guitar, and the wall between you and the new neighbor is thin. You're meeting her for the first time.
+  chunks: "បើ ឡូឡា ពេក, | ប្រាប់ ខ្ញុំ ណា"
+  find: "loud, music, noise, party"
+
+- id: incense-for-the-land-spirits-q
+  km: អុជ ធូប សុំ ម្ចាស់ទឹកម្ចាស់ដី ហើយ នៅ?
+  en: Have you lit incense for the spirits of the land yet?
+  ctx: 📦 landlady, after the last box
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {អុជ: light, សុំ: ask permission from, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  note: The owners of the water and the land were here before you. Many people ask them politely before the first night.
+  find: "ghosts, blessing, offering, new house"
+
+- id: what-days-does-the-trash-truck-come-q
+  km: ឡាន សំរាម មក ថ្ងៃ ណា ខ្លះ?
+  en: What days does the trash truck come?
+  ctx: 🏘️ to a neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឡាន: truck, ណា: which, ខ្លះ: (all)}
+  scene: You run out with your bag too late again, and the big engine is already gone. Your neighbor never misses it.
+  chunks: "ឡាន សំរាម | មក ថ្ងៃ ណា ខ្លះ?"
+  find: "garbage, rubbish, pickup, collection"
+
+- id: i-rent-a-house-here
+  km: ខ្ញុំ ជួល ផ្ទះ នៅ នេះ
+  en: I rent a house here
+  ctx: 🚧 to the new guard
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ផ្ទះ: house, នៅ: at, នេះ: here}
+  scene: The gate is already open, but the new guard steps in front of you and looks you up and down. He doesn't know your face.
+  chunks: "ខ្ញុំ ជួល ផ្ទះ | នៅ នេះ"
+  find: "tenant, i live here, security"
+
+- id: hang-the-bag-up-dogs
+  km: ព្យួរ ថង់ ឡើង, កុំ ឲ្យ ឆ្កែ កកាយ
+  en: Hang the bag up so the dogs don't dig through it
+  ctx: 🏘️ neighbor, pointing at your trash
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឡើង: up, ឲ្យ: let, កកាយ: dig through}
+  find: "garbage, rubbish, trash"
+
+- id: coming-home-late-call-me
+  km: បើ មក យប់, តេ ប្រាប់ ខ្ញុំ ណា
+  en: If you're coming home late, call and tell me, OK?
+  ctx: 🔒 guard, unlocking for you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {មក: come (home), យប់: late, តេ: call, ខ្ញុំ: me, ណា: "OK?"}
+  find: "gate closes, curfew, locked gate"
+
+- id: rider-can-you-see-me-waving-q
+  km: ឃើញ ខ្ញុំ ទេ? ខ្ញុំ កំពុង បក់ ដៃ ហ្នឹង!
+  en: Can you see me? I'm waving!
+  ctx: 📞 to a delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: [me, I], ទេ: "?", កំពុង: (doing it now), ហ្នឹង: right now}
+  scene: You're out in the road with your phone at your ear and one arm in the air. The rider is looking the other way.
+  chunks: "ឃើញ ខ្ញុំ ទេ? | ខ្ញុំ កំពុង | បក់ ដៃ ហ្នឹង!"
+  find: "over here, lost driver, package"
+
+- id: go-into-the-small-street-next-to-the-pagoda
+  km: ចូល ផ្លូវ តូច ក្បែរ វត្ត
+  en: Go into the small street next to the pagoda
+  ctx: 📞 to a delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចូល: go into, ផ្លូវ: street}
+  scene: The rider on the phone is lost again. Your lane starts right beside the big temple, and it isn't on his map.
+  chunks: "ចូល ផ្លូវ តូច | ក្បែរ វត្ត"
+  find: "directions, alley, temple, wat, turn, lost driver"
+
+- id: how-many-jugs-today-q
+  km: ថ្ងៃ នេះ យក ប៉ុន្មាន ធុង?
+  en: How many jugs do you want today?
+  ctx: 🚚 water man, at your gate
+  dir: L
+  band: 2
+  since: 2026-12
+  woman: same
+  spk: m
+  gloss: {នេះ: this, យក: take, ប៉ុន្មាន: how many, ធុង: jugs}
+  reply: ពីរ ធុង | Two jugs
+  find: "drinking water, water delivery, bottles, 20 liter"
+
+- id: cleaner-what-first-today-q
+  move: home
+  topic: renting
+  km: ថ្ងៃ នេះ ធ្វើ អី មុន?
+  en: What should I do first today?
+  ctx: 🏠 the cleaner, just in
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, ធ្វើ: do, អី: what, មុន: first}
+  reply: ថ្ងៃ នេះ សម្អាត តែ ផ្ទះបាយ បាន ហើយ | Just clean the kitchen today
+  find: "maid, housekeeper, chores"
+
+- id: just-clean-the-kitchen-today
+  move: home
+  topic: renting
+  km: ថ្ងៃ នេះ សម្អាត តែ ផ្ទះបាយ បាន ហើយ
+  en: Just clean the kitchen today
+  ctx: 🏠 to the cleaner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: cleaner-what-first-today-q
+  gloss: {នេះ: this, តែ: only, បាន: is enough, ហើយ: (already)}
+  scene: The cleaner has arrived. You have calls all day in the living room, but last night's cooking is still on the stove.
+  chunks: "ថ្ងៃ នេះ | សម្អាត តែ ផ្ទះបាយ | បាន ហើយ"
+  find: "maid, housekeeper, only the kitchen"
+
+- id: the-house-is-so-clean-thank-you
+  move: home
+  topic: renting
+  km: ផ្ទះ ស្អាត ណាស់! អរគុណ ណា!
+  en: The house is so clean! Thank you!
+  ctx: 🏠 to the cleaner
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ផ្ទះ: house, ស្អាត: clean, ណាស់: so, ណា: (warmly)}
+  note: "{ស្អាត} is both clean and beautiful, so the compliment counts twice."
+  scene: You can see your face in the floor as you come home. The cleaner is just putting on her helmet.
+  chunks: "ផ្ទះ ស្អាត ណាស់! | អរគុណ ណា!"
+  find: "maid, housekeeper, compliment, great job"
+
+- id: wash-the-white-ones-separately
+  move: home
+  topic: renting
+  km: អា ពណ៌ ស បោក ផ្សេង ណា
+  en: Wash the white ones separately, OK?
+  ctx: 🧺 to the cleaner or the laundry
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: the ones, បោក: wash, ផ្សេង: separately, ណា: "OK?"}
+  note: Forget this one and you'll own a lot of pink.
+  scene: You're handing over your laundry. It's all dark jeans and new red towels, except for two good shirts the color of milk.
+  chunks: "អា ពណ៌ ស | បោក ផ្សេង ណា"
+  find: "whites, colors, clothes, washing"
+
+- id: how-many-people-eating-tonight-q
+  move: home
+  topic: renting
+  km: ល្ងាច នេះ ញ៉ាំ បាយ ប៉ុន្មាន នាក់?
+  en: How many people are eating tonight?
+  ctx: 🧺 the cook, before the market
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, បាយ: meal, ប៉ុន្មាន: how many, នាក់: (people)}
+  reply: ពីរ នាក់ | Two of us
+  find: "dinner, guests"
+
+- id: were-out-of-dish-soap
+  move: home
+  topic: renting
+  km: អស់ សាប៊ូ លាង ចាន ហើយ
+  en: We're out of dish soap
+  ctx: 🏠 the cleaner, from the kitchen
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: used up, ចាន: dishes, ហើយ: (now)}
+  scene: You squeeze the bottle over a pile of plates, and only air comes out. Your roommate is just leaving for the shop.
+  chunks: "អស់ សាប៊ូ | លាង ចាន ហើយ"
+  find: "dishwashing liquid, washing up, detergent, ran out"
+
+- id: did-anyone-come-looking-for-me-q
+  km: មាន អ្នក ណា មក រក ខ្ញុំ ទេ?
+  en: Did anyone come looking for me?
+  ctx: 🏠 to the guard
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, អ្នក: anyone, ណា: (at all), ខ្ញុំ: me, ទេ: "?"}
+  scene: The guard has been sitting at the gate since noon. You're just getting back, and a friend had said he might stop by.
+  chunks: "មាន អ្នក ណា | មក រក ខ្ញុំ ទេ?"
+  find: "visitor, visitors, security guard"
+
+- id: guard-someone-left-this-for-you
+  km: មាន គេ ផ្ញើ អា នេះ ឲ្យ បង
+  en: Someone left this for you
+  ctx: 🏠 the guard, holding a bag
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {មាន: there is, គេ: someone, ផ្ញើ: leave, អា: (thing), នេះ: this, ឲ្យ: for, បង: you (bong)}
+  reply: អរគុណ | Thank you
+  find: "package, parcel, delivery, security guard"
+
+- id: if-my-friend-comes-let-them-in
+  km: "បើ មិត្តភក្តិ ខ្ញុំ មក, ឲ្យ គាត់ ចូល ផង"
+  en: If my friend comes, please let them in
+  ctx: 🏠 to the guard
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ឲ្យ: let, គាត់: them, ចូល: come in, ផង: please}
+  scene: Somebody is visiting you tonight. The new guard stops everyone he doesn't know, and you're about to take a shower.
+  chunks: "បើ មិត្តភក្តិ ខ្ញុំ មក, | ឲ្យ គាត់ ចូល ផង"
+  find: "visitor, guest, security guard, gate"
+
+- id: guard-no-need-to-wait-i-have-a-key
+  km: "អត់ បាច់ ចាំ ខ្ញុំ ទេ, ខ្ញុំ មាន សោ"
+  en: You don't need to wait for me, I have a key
+  ctx: 🏠 to the guard, going out
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait for, ខ្ញុំ: [me, I], ទេ: (not), សោ: key}
+  note: Put {ពូ} or {បង} in front, whichever fits his age.
+  scene: You're going out until midnight, and the guard says he'll stay up to open the gate for you.
+  chunks: "អត់ បាច់ | ចាំ ខ្ញុំ ទេ, | ខ្ញុំ មាន សោ"
+  find: "dont wait up, home late, security guard"
+
+- id: dont-park-under-the-coconut-tree
+  km: កុំ ចត ក្រោម ដើម ដូង!
+  en: Don't park under the coconut tree!
+  ctx: 🏠 the guard, waving you off
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ក្រោម: under, ដើម: tree}
+  note: There's a reason that spot was free. Coconuts don't call first.
+  find: "parking, moto, shade, danger"
+
+- id: please-check-the-gas-isnt-leaking
+  km: "ជួយ មើល ផង, ក្រែង ធ្លាយ ហ្គាស"
+  en: Please check that the gas isn't leaking
+  ctx: 🔧 to the gas man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  after: exchange-a-tank-of-gas
+  gloss: {ជួយ: (help), មើល: check, ផង: please, ក្រែង: in case, ធ្លាយ: leak}
+  note: "{ក្រែង} is for a worry: have a look, just in case."
+  scene: The man is already walking to the door. It took him ten seconds to connect the new tank to your stove.
+  chunks: "ជួយ មើល ផង, | ក្រែង ធ្លាយ ហ្គាស"
+  find: "gas leak, smell gas, propane, stove, safety"
+
+- id: still-owe-anything-from-last-time-q
+  km: លើក មុន ខ្ញុំ នៅ ជំពាក់ អី ទេ?
+  en: Do I still owe you anything from last time?
+  ctx: 🚚 to the water man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {លើក: time, មុន: last, ខ្ញុំ: I, នៅ: still, អី: anything, ទេ: "?"}
+  scene: The water man is back. On Monday he had no change for your twenty and waved it away.
+  chunks: "លើក មុន | ខ្ញុំ នៅ ជំពាក់ | អី ទេ?"
+  find: "debt, pay back, unpaid, change"
+
+- id: water-back-this-evening
+  km: ល្ងាច នេះ ទឹក មក វិញ
+  en: The water will be back this evening
+  ctx: 🏘️ neighbor, seeing your empty bucket
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នេះ: this, មក: come}
+  find: "no water, water cut, outage"
+
+- id: store-water-off-tomorrow
+  km: "ត្រង ទឹក ទុក ទៅ, ស្អែក ដាច់ ទឹក"
+  en: Store some water, it'll be off tomorrow
+  ctx: 🔑 landlady, with news from next door
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទុក: keep, ទៅ: (go ahead), ដាច់: cut off}
+  note: Fill every bucket you own. "Tomorrow" sometimes starts tonight.
+  find: "water cut, outage, save water, fill the buckets"
+
+- id: wheres-the-breaker-q
+  km: ឌីសុងទ័រ នៅ ណា?
+  en: Where's the breaker?
+  ctx: 🔧 electrician, at your door
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: at, ណា: where}
+  note: Straight from the French "disjoncteur", like many things with wires.
+  scene: Your whole house goes dark. The landlady is on the phone, and you're shining a flashlight along the walls.
+  chunks: "ឌីសុងទ័រ | នៅ ណា?"
+  find: "circuit breaker, fuse box, fuse, electrical panel"
+
+- id: the-breaker-tripped-again
+  km: ឌីសុងទ័រ លោត ទៀត ហើយ
+  en: The breaker tripped again
+  ctx: 📞 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  after: wheres-the-breaker-q
+  gloss: {លោត: trip, ទៀត: again, ហើយ: (now)}
+  note: "{លោត} is to jump, which is what the little switch does."
+  scene: Everything goes dark the moment you turn on the kettle, for the third time today. You call the landlady.
+  also: [power-cut]
+  chunks: "ឌីសុងទ័រ | លោត ទៀត ហើយ"
+  find: "circuit breaker, fuse, power went out, electrician"
+
+- id: where-do-you-turn-off-the-water-q
+  km: បិទ ទឹក ត្រង់ ណា?
+  en: Where do you turn off the water?
+  ctx: 🔧 plumber, before he starts
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  lv: m
+  gloss: {បិទ: turn off, ត្រង់: at (exactly), ណា: where}
+  scene: The kitchen is filling up from a broken pipe. The landlady is on the phone, and you can't find the valve.
+  chunks: "បិទ ទឹក | ត្រង់ ណា?"
+  find: "main valve, shut off, burst pipe, plumbing"
+
+- id: water-is-dripping-from-the-ac
+  km: ម៉ាស៊ីន ត្រជាក់ ស្រក់ ទឹក
+  en: Water is dripping from the AC
+  ctx: 📞 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រជាក់: cold}
+  note: "Add an eye, {ស្រក់ ទឹក ភ្នែក}, and it's you who is dripping: shedding tears."
+  scene: There's a puddle on the bedroom floor again this morning, right below the air conditioner. You call the landlady.
+  also: [its-leaking-here, aircon-broken]
+  chunks: "ម៉ាស៊ីន ត្រជាក់ | ស្រក់ ទឹក"
+  find: "air conditioning, air con, aircon, air conditioner, leaking"
+
+- id: ac-gas-ran-out-refill-it
+  km: "អស់ ហ្គាស ហើយ, ត្រូវ បញ្ចូល ហ្គាស ថ្មី"
+  en: The gas has run out, I have to refill it
+  ctx: 🔧 AC man, up on the ladder
+  dir: L
+  band: 3
+  since: 2026-12
+  woman: same
+  spk: m
+  gloss: {អស់: used up, ហើយ: (already), ត្រូវ: have to, បញ្ចូល: put in}
+  note: "He means the gas in the AC. Ask how much first, and ask him to look for the leak: an AC doesn't use up its gas."
+  reply: ប៉ុន្មាន? | How much?
+  find: "refrigerant, freon, air conditioning, aircon, air conditioner"
+
+- id: who-pays-for-the-repair-q
+  km: ថ្លៃ ជួសជុល អ្នក ណា ចេញ?
+  en: Who pays for the repair?
+  ctx: 📞 to the landlord
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្លៃ: cost, អ្នក: who, ណា: (which), ចេញ: pay}
+  note: "{ចេញ} is to go out. Here it's the money that goes out, and the question is from whose pocket."
+  scene: You call the landlord before anybody starts. The repairman has looked at the water pump and named his price.
+  also: [whos-paying-q]
+  chunks: "ថ្លៃ ជួសជុល | អ្នក ណា ចេញ?"
+  find: "repair cost, fix, maintenance"
+
+- id: waiting-since-this-morning
+  km: ខ្ញុំ ចាំ តាំងពី ព្រឹក
+  en: I've been waiting since this morning
+  ctx: 📞 to a repairman
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ចាំ: wait}
+  scene: The plumber finally picks up his phone at three in the afternoon. He said nine, and you haven't left the house.
+  chunks: "ខ្ញុំ ចាំ | តាំងពី ព្រឹក"
+  find: "late, no show, all day"
+
+- id: repairman-clean-up-when-done
+  km: "ធ្វើ រួច, ជួយ សម្អាត ឲ្យ ផង"
+  en: Please clean up when you're done
+  ctx: 🔧 to a repairman
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, ជួយ: (help), ឲ្យ: for (me), ផង: please}
+  scene: The plumber is about to break open the bathroom wall. You don't want to sweep up dust for two days again.
+  chunks: "ធ្វើ រួច, | ជួយ សម្អាត | ឲ្យ ផង"
+  find: "mess, dust, tidy up, finished"
+
+- id: only-leaks-when-it-rains-hard
+  km: ទាល់តែ ភ្លៀង ខ្លាំង បាន លេច
+  en: It only leaks when it rains hard
+  ctx: 🔧 to the roof man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  after: the-roof-is-leaking
+  gloss: {ទាល់តែ: not until, ខ្លាំង: hard, បាន: (only then)}
+  note: "{ទាល់តែ} … {បាន}: not until it rains hard does it leak."
+  scene: The sun is shining. The man on your roof shrugs, because everything up there looks dry to him.
+  chunks: "ទាល់តែ ភ្លៀង ខ្លាំង | បាន លេច"
+  find: "roof leak, heavy rain, ceiling, dripping"
+
+- id: can-i-pay-the-rent-tomorrow-q
+  km: ស្អែក បង់ ថ្លៃ ផ្ទះ បាន ទេ?
+  en: Can I pay the rent tomorrow?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  after: rent-is-due
+  gloss: {ថ្លៃ: cost, ផ្ទះ: house, បាន: can, ទេ: "?"}
+  reply: បាន អត់ អី ទេ | Sure, no problem
+  reply_by: them
+  scene: The landlady is at your door on the first of the month, and your bank app has been down since this morning.
+  chunks: "ស្អែក | បង់ ថ្លៃ ផ្ទះ | បាន ទេ?"
+  find: "late rent, pay later"
+
+- id: here-to-read-the-electricity-meter
+  km: ខ្ញុំ មក កត់ លេខ កុងទ័រ ភ្លើង
+  en: I'm here to read the electricity meter
+  ctx: 🏠 a man with a notebook, at your gate
+  dir: L
+  band: 3
+  since: 2026-12
+  woman: same
+  spk: m
+  gloss: {ខ្ញុំ: I, ភ្លើង: electricity}
+  note: "{កត់} is to write down: he copies the numbers, and you get the bill."
+  find: "power company, electric company, meter reader, utilities"
+
+- id: didnt-use-that-much-electricity
+  km: ខ្ញុំ អត់ បាន ប្រើ ភ្លើង ច្រើន ចឹង ទេ
+  en: I didn't use that much electricity
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  after: why-so-expensive-this-month-q
+  gloss: {ខ្ញុំ: I, អត់: not, បាន: (did), ភ្លើង: electricity, ចឹង: like that, ទេ: (not)}
+  note: Calm works best. Offer to go and look at the meter together.
+  scene: The landlady points at the number at the bottom of the bill. You own one fan and one lamp.
+  also: [why-so-expensive-this-month-q, can-i-see-the-bill-q]
+  chunks: "ខ្ញុំ អត់ បាន | ប្រើ ភ្លើង | ច្រើន ចឹង ទេ"
+  find: "power bill, electric bill, too high, wrong bill"
+
+- id: theyll-cut-off-the-power
+  km: "បើ ស្អែក អត់ បង់ ទេ, គេ កាត់ ភ្លើង ហើយ"
+  en: If you don't pay tomorrow, they'll cut off the power
+  ctx: 🔑 landlady, holding an old bill
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {អត់: not, ទេ: (not), គេ: they, កាត់: cut off, ភ្លើង: power, ហើយ: (then)}
+  find: "electricity, disconnect, unpaid, power bill, late"
+
+- id: you-pay-first-take-it-off-the-rent
+  km: "បង ចេញ លុយ មុន ទៅ, ចាំ កាត់ ពី ថ្លៃ ផ្ទះ"
+  en: You pay for it first, then take it off the rent
+  ctx: 📞 landlord, about a broken pump
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  after: who-pays-for-the-repair-q
+  gloss: {បង: you (bong), ចេញ: pay out, មុន: first, ទៅ: (go ahead), ចាំ: then, កាត់: deduct, ថ្លៃ: cost, ផ្ទះ: house}
+  note: Keep the receipt, and send him a photo of it today.
+  find: "deduct, repair cost, reimburse"
+
+- id: keep-it-at-the-old-price-q
+  km: យក តម្លៃ ចាស់ បាន ទេ?
+  en: Can you keep it at the old price?
+  ctx: 🔑 to the landlord
+  dir: S
+  band: 4
+  since: 2026-12
+  after: rent-is-going-up
+  gloss: {យក: take, បាន: can, ទេ: "?"}
+  scene: The landlord wants more rent from next month. You've lived there for two years and never paid late.
+  chunks: "យក តម្លៃ ចាស់ | បាន ទេ?"
+  find: "rent increase, same rent, negotiate, raise the rent"
+
+- id: how-many-months-notice-q
+  km: រើ ចេញ ត្រូវ ប្រាប់ មុន ប៉ុន្មាន ខែ?
+  en: If I move out, how many months ahead do I have to tell you?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {រើ: move, ចេញ: out, ត្រូវ: have to, មុន: ahead, ប៉ុន្មាន: how many}
+  reply: មួយ ខែ | One month
+  reply_by: them
+  scene: You may be leaving at the end of the year. The landlady wants to hear it early enough, but how early?
+  chunks: "រើ ចេញ | ត្រូវ ប្រាប់ មុន | ប៉ុន្មាន ខែ?"
+  find: "giving notice, notice period, end the lease, contract"
+
+- id: its-been-like-that-from-the-start
+  km: វា ចឹង តាំងពី ដើម
+  en: It's been like that from the start
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ចឹង: like that, ដើម: the start}
+  note: "{តាំងពី ដើម} is from the very beginning. {តាំងពី ព្រឹក} is since this morning."
+  scene: You're moving out today. The landlady runs her finger along a crack in the sink and looks at you.
+  chunks: "វា ចឹង | តាំងពី ដើម"
+  find: "deposit, damage, already broken, not my fault, since i moved in"
+
+- id: friends-coming-to-my-house-tonight
+  km: យប់ នេះ មិត្តភក្តិ មក លេង ផ្ទះ ខ្ញុំ
+  en: Some friends are coming to my house tonight
+  ctx: 🏘️ to the neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {នេះ: this, មិត្តភក្តិ: friends, លេង: (to visit), ផ្ទះ: house, ខ្ញុំ: my}
+  scene: You meet the lady from next door a few hours before your birthday party. It's better she hears it from you.
+  chunks: "យប់ នេះ | មិត្តភក្តិ មក លេង | ផ្ទះ ខ្ញុំ"
+  find: "party, guests, having people over, noise"
+
+- id: too-noisy-at-my-house-last-night-sorry
+  km: "យប់ មិញ ផ្ទះ ខ្ញុំ ឡូឡា ពេក, សុំ ទោស ណា"
+  en: It was too noisy at my house last night, sorry
+  ctx: 🏘️ to the neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  after: friends-coming-to-my-house-tonight
+  gloss: {មិញ: last, ផ្ទះ: house, ខ្ញុំ: my, ពេក: too, ណា: "OK?"}
+  scene: The neighbor is sweeping by her gate and looks tired. Your party went on until two.
+  chunks: "យប់ មិញ | ផ្ទះ ខ្ញុំ | ឡូឡា ពេក, | សុំ ទោស ណា"
+  find: "apologize, loud, party, noise"
+
+- id: tie-up-your-dog-at-night
+  km: ពេល យប់ ជួយ ចង ឆ្កែ ផង ណា
+  en: Please tie up your dog at night, OK?
+  ctx: 🏘️ to the neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពេល: at (the time of), ជួយ: (help), ផង: please, ណា: "OK?"}
+  note: Many people let the dog loose at night on purpose, as the alarm. So ask nicely.
+  scene: Your neighbor is petting his dog at the gate. By day it's a sweetheart, but it flies at you when you come home late.
+  chunks: "ពេល យប់ | ជួយ ចង ឆ្កែ | ផង ណា"
+  find: "dogs, leash, chain, barking, bite"
+
+- id: car-blocking-the-front-of-my-house
+  km: មាន ឡាន ចត បិទ មុខ ផ្ទះ ខ្ញុំ
+  en: There's a car blocking the front of my house
+  ctx: 🏘️ to the guard or a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ចត: parked, បិទ: block, មុខ: front of, ផ្ទះ: house, ខ្ញុំ: my}
+  scene: A big black Lexus is standing right across your gate, with nobody inside, and you're late for work.
+  chunks: "មាន ឡាន | ចត បិទ | មុខ ផ្ទះ ខ្ញុំ"
+  find: "parked, parking, blocked, gate, in the way"
+
+- id: my-friend-is-staying-a-few-days
+  km: មិត្តភក្តិ មក នៅ ជាមួយ ខ្ញុំ ពីរ បី ថ្ងៃ
+  en: My friend is staying with me for a few days
+  ctx: 🔑 to the landlady or guard
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: me, នៅ: stay}
+  note: "If your friend is a foreigner too, the landlady may ask for a passport: owners have to register foreign guests with immigration."
+  scene: The landlady has just met someone she doesn't know on the stairs, with a toothbrush. She looks at you.
+  chunks: "មិត្តភក្តិ | មក នៅ ជាមួយ ខ្ញុំ | ពីរ បី ថ្ងៃ"
+  find: "visitor, guest, overnight, sleep over"
+
+- id: build-is-it-straight-yet-q
+  km: ត្រង់ ហើយ នៅ?
+  en: Is it straight yet?
+  ctx: 🏗️ builder, holding a window frame
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ហើយ: already, នៅ: "or not yet?"}
+  reply: វៀច បន្តិច | It's a bit crooked
+  find: "level, even, lined up, aligned"
+
+- id: build-a-bit-crooked
+  km: វៀច បន្តិច
+  en: It's a bit crooked
+  ctx: 🏗️ a builder, stepping back to look
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: build-is-it-straight-yet-q
+  scene: The window frame is in. You take ten steps back, close one eye and tilt your head.
+  find: "bent, not straight, not level, tilted, warped"
+
+- id: build-too-high
+  km: ខ្ពស់ ពេក
+  en: That's too high
+  ctx: 🖼️ a neighbor, watching you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ពស់: high}
+  note: Too low is {ទាប ពេក}.
+  scene: The mirror is up. All you can see in it is the ceiling.
+  find: "too low, lower, low, tall"
+
+- id: build-beautiful-job
+  km: ធ្វើ បាន ស្អាត ណាស់
+  en: You did such a beautiful job
+  ctx: 🏗️ to the carpenter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, បាន: (managed to), ស្អាត: beautifully, ណាស់: so}
+  note: Praise for the work of their hands, so it fits a house, a haircut or a cake.
+  scene: The carpenter has finished the stairs and is sweeping up. You run your hand along the wood.
+  also: [work-great-job]
+  chunks: "ធ្វើ បាន | ស្អាត ណាស់"
+  find: "great work, nice work, well done, well made, looks great"
+
+- id: build-how-high-do-you-want-it-q
+  km: ចង់ បាន ខ្ពស់ ប៉ុណ្ណា?
+  en: How high do you want it?
+  ctx: 🏗️ builder, holding a shelf
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {បាន: (to get), ខ្ពស់: high, ប៉ុណ្ណា: how much}
+  reply: ខ្ពស់ ប៉ុណ្ណឹង បាន ហើយ | This high is fine
+  find: "height, how tall"
+
+- id: build-this-high-is-fine
+  km: ខ្ពស់ ប៉ុណ្ណឹង បាន ហើយ
+  en: This high is fine
+  ctx: 🏗️ to the builder, showing him
+  dir: S
+  band: 3
+  since: 2026-12
+  after: build-how-high-do-you-want-it-q
+  gloss: {ខ្ពស់: high, ប៉ុណ្ណឹង: this much, បាន: is fine, ហើយ: (already)}
+  note: Say it with your hand held out flat. The hand does most of the work.
+  scene: The builder holds the new shelf against the wall and looks at you over his shoulder. You can reach it without stretching.
+  chunks: "ខ្ពស់ ប៉ុណ្ណឹង | បាន ហើយ"
+  find: "height, that height is good, here is good"
+
+- id: build-move-it-left-a-little
+  km: ខិត ទៅ ឆ្វេង បន្តិច
+  en: Move it a little to the left
+  ctx: 🏗️ builder, to a helper
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: turn-left
+  gloss: {ទៅ: to}
+  note: To the right is {ខិត ទៅ ស្តាំ បន្តិច}.
+  scene: Two workers hold the window frame and look back at you. It's touching on the right, with a gap on the other side.
+  chunks: "ខិត ទៅ ឆ្វេង | បន្តិច"
+  find: "to the right, over a bit, shift it, hang a picture"
+
+- id: build-measure-first-then-cut
+  km: វាស់ សិន ចាំ កាត់
+  en: Measure first, then cut
+  ctx: 🪚 builder, to a young helper
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ចាំ: then}
+  note: Fine to a young helper. To the head builder it can sound like you're teaching him his job.
+  scene: The young helper picks up the saw and a third board. Two have already come out the wrong length.
+  find: "saw, wood, board, size, length"
+
+- id: build-cut-a-little-more
+  km: កាត់ បន្តិច ទៀត
+  en: Cut a little more
+  ctx: 🪚 carpenter, trying the board
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  cue: 🪚 about a board
+  scene: The carpenter tries the board in the gap. It nearly slides in, but it's still a finger too long.
+  find: "shorter, trim it, saw, wood, still too long"
+
+- id: build-ten-centimeters-short
+  km: ខ្វះ ដប់ សង់ទី
+  en: It's ten centimeters short
+  ctx: 🏗️ builder, holding up a beam
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ខ្វះ: short by}
+  find: "too short, not long enough, missing, cm, centimetre"
+
+- id: build-where-did-the-tape-measure-go-q
+  km: ម៉ែត្រ បាត់ ទៅ ណា ហើយ?
+  en: Where did the tape measure go?
+  ctx: 🏗️ a worker, searching everywhere
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ម៉ែត្រ: tape measure, បាត់: disappear, ណា: where}
+  note: "{ម៉ែត្រ} is a meter, and also the thing you measure it with."
+  scene: You want to check how wide the door is. The little yellow thing with a hook at the end isn't on the windowsill.
+  chunks: "ម៉ែត្រ | បាត់ ទៅ ណា ហើយ?"
+  find: "ruler, meter, lost, cant find, measuring tape"
+
+- id: build-can-you-redo-this-part-q
+  km: កន្លែង នេះ ធ្វើ ឡើងវិញ បាន ទេ?
+  en: Can you redo this part?
+  ctx: 🏗️ to the builder, quietly
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កន្លែង: place, នេះ: this, ធ្វើ: do, បាន: can, ទេ: "?"}
+  note: Say it to the builder quietly, not in front of his crew, and nobody loses face.
+  scene: One step of the new stairs came out higher than the others. You point at it and smile at the builder.
+  chunks: "កន្លែង នេះ | ធ្វើ ឡើងវិញ | បាន ទេ?"
+  find: "do it again, do it over, fix this, its wrong, not right"
+
+- id: build-bring-the-tools-inside
+  km: យក ឧបករណ៍ ចូល ក្នុង ផង ណា
+  en: Please bring the tools inside, OK?
+  ctx: 🏗️ to the workers, going home
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យក: bring, ចូល: in, ក្នុង: inside, ផង: please, ណា: "OK?"}
+  scene: The crew is getting on their motos. The drill and two saws are still lying in the grass, and the sky is black.
+  chunks: "យក ឧបករណ៍ | ចូល ក្នុង | ផង ណា"
+  find: "drill, hammer, saw, equipment, put away, rain"
+
+- id: build-when-will-the-house-be-finished-q
+  km: ផ្ទះ ពេល ណា បាន រួច?
+  en: When will the house be finished?
+  ctx: ☕ to the builder
+  dir: S
+  band: 3
+  since: 2026-12
+  after: when-will-it-be-ready-q
+  gloss: {ផ្ទះ: house, ពេល: time, ណា: which, បាន: get to, រួច: finished}
+  note: Rain, weddings and the rice harvest can all move the date.
+  reply: ប្រហែល ពីរ អាទិត្យ ទៀត | In about two weeks
+  reply_by: them
+  scene: You're having coffee with the builder under a new roof, but there are no doors. You're still renting next door.
+  also: [when-will-it-be-ready-q]
+  chunks: "ផ្ទះ | ពេល ណា បាន រួច?"
+  find: "done, ready, how much longer, construction"
+
+- id: build-what-day-is-the-electricity-coming-q
+  km: ថ្ងៃ ណា គេ មក ត ភ្លើង ឲ្យ?
+  en: What day are they coming to connect the electricity?
+  ctx: 🏗️ to the builder
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, ណា: which, គេ: they, ភ្លើង: electricity, ឲ្យ: (for us)}
+  scene: There's still no wire from the pole on the road to your new house. The builder says he has called the company.
+  chunks: "ថ្ងៃ ណា | គេ មក | ត ភ្លើង ឲ្យ?"
+  find: "power, hook up, meter, wire, electrician"
+
+- id: build-are-you-building-a-house-q
+  km: សង់ ផ្ទះ ហ្អេ?
+  en: Are you building a house?
+  ctx: 🏘️ neighbor, stopping at your gate
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ផ្ទះ: house, ហ្អេ: "?"}
+  find: "construction, new house"
+
+- id: build-how-much-is-this-house-costing-q
+  km: សង់ ផ្ទះ នេះ អស់ ប៉ុន្មាន?
+  en: How much is this house costing you?
+  ctx: 🏘️ neighbor, on the bench outside
+  dir: L
+  band: 3
+  since: 2026-12
+  after: build-are-you-building-a-house-q
+  gloss: {ផ្ទះ: house, នេះ: this, អស់: cost (use up), ប៉ុន្មាន: how much}
+  note: Not a rude question here. {អត់ ទាន់ ដឹង ទេ} is polite, and usually true.
+  reply: អត់ ទាន់ ដឹង ទេ | I don't know yet
+  find: "price of the house, how much did you pay, spend"
+
+- id: build-how-many-coming-tomorrow-q
+  km: ស្អែក មក ប៉ុន្មាន នាក់?
+  en: How many people are coming tomorrow?
+  ctx: 🏗️ to the builder, going home
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: បួន នាក់ | Four people
+  reply_by: them
+  scene: The builder is starting his moto to go home. You cook lunch for the crew, and today there was one plate too few.
+  chunks: "ស្អែក មក | ប៉ុន្មាន នាក់?"
+  find: "workers, how many workers, crew"
+
+- id: build-break-for-lunch
+  km: សម្រាក ញ៉ាំ បាយ សិន
+  en: Let's break for lunch
+  ctx: 🏗️ builder, at eleven o'clock
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {បាយ: meal, សិន: (for now)}
+  note: On a building site this comes at about eleven, and the hammocks stay full until one.
+  scene: It's eleven o'clock, the rice is ready, and the crew is still up on the roof in the heat.
+  chunks: "សម្រាក | ញ៉ាំ បាយ សិន"
+  find: "stop and eat, lunch break, time to eat, rest"
+
+- id: build-cold-water-help-yourselves
+  km: មាន ទឹក ត្រជាក់, យក ផឹក ទៅ
+  en: There's cold water, help yourselves
+  ctx: 🏗️ to the workers
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {មាន: there is, ទៅ: (go ahead)}
+  note: Add {បង} or {ពូ} at the end for a man older than you, and it's warm and polite.
+  scene: It's two in the afternoon and the crew on the roof is dripping. You put a cooler full of bottles down in the shade.
+  chunks: "មាន ទឹក ត្រជាក់, | យក ផឹក ទៅ"
+  find: "drinks, thirsty, have some water, ice"
+
+- id: build-raining-cant-work-today
+  km: ថ្ងៃ នេះ ភ្លៀង, ធ្វើ អត់ បាន ទេ
+  en: It's raining today, we can't work
+  ctx: 📞 builder, at six in the morning
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, នេះ: this, ភ្លៀង: it rains, ធ្វើ: do (the work), បាន: can, ទេ: (not)}
+  find: "no work today, rain, not coming"
+
+- id: build-how-much-per-person-per-day-q
+  km: ម្នាក់ មួយ ថ្ងៃ ប៉ុន្មាន?
+  en: How much is it per person per day?
+  ctx: 💵 to the builder, about the crew
+  dir: S
+  band: 3
+  since: 2026-12
+  after: how-much-per-person
+  gloss: {ម្នាក់: each person, ប៉ុន្មាន: how much}
+  note: A carpenter costs more than a helper, so you may hear two prices.
+  reply: ដប់ ប្រាំ ដុល្លារ | Fifteen dollars
+  reply_by: them
+  scene: The builder says he'll bring three workers next Monday. Before you say yes, you want to know what that costs you.
+  chunks: "ម្នាក់ មួយ ថ្ងៃ | ប៉ុន្មាន?"
+  find: "daily pay, wage, wages, day rate, salary, labor"
+
+- id: build-can-you-start-at-seven-q
+  km: ស្អែក ចាប់ផ្តើម ម៉ោង ប្រាំពីរ បាន ទេ?
+  en: Can you start at seven tomorrow?
+  ctx: 🌙 to the builder, in the evening
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម៉ោង: o'clock, បាន: can, ទេ: "?"}
+  note: Seven is a normal time to start. Some crews begin at first light, before the heat.
+  scene: The builder is packing up. His saw woke you in the dark today, and you'd like to sleep until half past six.
+  chunks: "ស្អែក ចាប់ផ្តើម | ម៉ោង ប្រាំពីរ | បាន ទេ?"
+  find: "too early, start later, start early, seven oclock, what time"
+
+- id: build-how-many-days-did-you-work-q
+  km: អាទិត្យ នេះ ធ្វើ បាន ប៉ុន្មាន ថ្ងៃ?
+  en: How many days did you work this week?
+  ctx: 💵 to a worker, on payday
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, នេះ: this, ធ្វើ: work, បាន: (got to), ប៉ុន្មាន: how many, ថ្ងៃ: days}
+  reply: ប្រាំ ថ្ងៃ កន្លះ | Five and a half days
+  reply_by: them
+  scene: It's Saturday at five. You have a notebook and an envelope of cash, and the first of the crew sits down across from you.
+  chunks: "អាទិត្យ នេះ | ធ្វើ បាន | ប៉ុន្មាន ថ្ងៃ?"
+  find: "pay, wages, payday, paying the workers"
+
+- id: build-money-to-buy-wood-q
+  km: សុំ លុយ ទៅ ទិញ ឈើ បាន ទេ?
+  en: Can I have some money to buy wood?
+  ctx: 🏗️ builder, early in the morning
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {សុំ: ask for, បាន: can, ទេ: "?"}
+  note: Many builders buy the materials with your money as they go along. It's fine to ask for the receipt.
+  reply: ត្រូវការ ប៉ុន្មាន? | How much do you need?
+  find: "materials, timber, lumber, advance, cash"
+
+- id: build-how-come-nobody-came-today-q
+  km: ម៉េច ក៏ ថ្ងៃ នេះ អត់ មាន អ្នក ណា មក?
+  en: How come nobody came today?
+  ctx: 📞 to the builder
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម៉េច: how come, ក៏: (so), ថ្ងៃ: day, នេះ: this, អត់: not, មាន: there is, អ្នក: person, ណា: any}
+  note: Say it lightly, or it sounds like blame. In harvest or wedding season, guess the answer before you call.
+  reply: គេ ទៅ ច្រូត ស្រូវ អស់ ហើយ | They all went to harvest rice
+  reply_by: them
+  scene: It's eight o'clock on a Tuesday. The site is silent, and there isn't a single moto at your gate.
+  chunks: "ម៉េច ក៏ | ថ្ងៃ នេះ | អត់ មាន អ្នក ណា មក?"
+  find: "workers, no one, not here, didnt show up, where is everybody"
+
+- id: build-half-now-half-when-done
+  km: ឲ្យ ពាក់កណ្តាល សិន, ធ្វើ រួច ចាំ ឲ្យ ពាក់កណ្តាល ទៀត
+  en: Half now, and the other half when it's done
+  ctx: 💵 to the carpenter
+  dir: S
+  band: 4
+  since: 2026-12
+  after: pay-when-its-done
+  gloss: {សិន: for now, ធ្វើ: do, រួច: finished, ចាំ: then, ទៀត: other}
+  note: "Paying a part up front is normal: he buys the wood with it."
+  scene: You and the carpenter have agreed on $200 for the kitchen. He asks for the money today, and the wood isn't even cut yet.
+  also: [pay-when-its-done]
+  chunks: "ឲ្យ ពាក់កណ្តាល សិន, | ធ្វើ រួច | ចាំ ឲ្យ ពាក់កណ្តាល ទៀត"
+  find: "deposit, advance, up front, pay later, fifty percent"
+
+- id: build-dont-step-on-a-nail
+  km: ប្រយ័ត្ន ជាន់ ដែកគោល!
+  en: Careful, don't step on a nail!
+  ctx: 🏗️ a worker, seeing your flip-flops
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជាន់: step on}
+  scene: Your friend is crossing the building site in flip-flops, straight toward a board with something rusty sticking out of it.
+  chunks: "ប្រយ័ត្ន | ជាន់ ដែកគោល!"
+  find: "nails, watch out, watch your step, rusty, shoes"
+
+- id: build-hold-the-ladder
+  km: ជួយ កាន់ ជណ្តើរ ផង
+  en: Please hold the ladder
+  ctx: 🏗️ a worker, on the third step
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ជួយ: help, ជណ្តើរ: ladder, ផង: please}
+  note: "{ជណ្តើរ} is also the stairs in a house."
+  scene: You're three steps up with a lamp in one hand, and the thing under your feet has started to wobble.
+  chunks: "ជួយ កាន់ | ជណ្តើរ ផង"
+  find: "steps, stairs, climb, wobbly"
+
+- id: build-cut-the-power-first
+  km: ផ្តាច់ ភ្លើង សិន!
+  en: Cut the power first!
+  ctx: 🏗️ a worker, grabbing your arm
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ភ្លើង: electricity}
+  note: "{បិទ ភ្លើង} is mostly for turning off a light. This one means the electricity itself."
+  scene: The new outlet is hanging out of the wall, and your helper is reaching for the bare wires with a screwdriver.
+  also: [careful-electric-shock]
+  find: "turn off the electricity, breaker, fuse, shock, wires"
+
+- id: build-rain-cover-the-cement
+  km: ភ្លៀង មក ហើយ, គ្រប ស៊ីម៉ងត៍ លឿន ឡើង!
+  en: The rain's coming, cover the cement, hurry!
+  ctx: 🏗️ builder, shouting to everyone
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {លឿន: fast, ឡើង: (more)}
+  note: A bag that gets wet is a rock by morning.
+  find: "tarp, plastic, storm, its going to rain"
+
+- id: build-dont-step-there-wet-cement
+  km: កុំ ជាន់! ស៊ីម៉ងត៍ អត់ ទាន់ ស្ងួត ទេ
+  en: Don't step there! The cement isn't dry yet
+  ctx: 🏗️ a worker, waving both arms
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ជាន់: step on, ទាន់: yet, ទេ: (not)}
+  note: With {ថ្នាំ} in place of the cement, it's wet paint. Paint and medicine are the same word.
+  find: "wet cement, wet paint, wet floor, concrete, painting"
+
+- id: build-how-much-is-a-bag-of-cement-q
+  km: ស៊ីម៉ងត៍ មួយ បាវ ប៉ុន្មាន?
+  en: How much is a bag of cement?
+  ctx: 🧱 at the building material shop
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាវ: bag, ប៉ុន្មាន: how much}
+  note: Cement comes by the bag, bricks by the piece, sand by the truckload.
+  scene: You're in the building material shop, in front of a wall of heavy gray sacks. The floor gets poured on Monday.
+  also: [how-much-this]
+  chunks: "ស៊ីម៉ងត៍ | មួយ បាវ ប៉ុន្មាន?"
+  find: "concrete, sack, price, bricks, hardware store"
+
+- id: build-how-many-bags-do-we-need-q
+  km: ត្រូវការ ប៉ុន្មាន បាវ?
+  en: How many bags do we need?
+  ctx: 📞 to the builder, from the shop
+  dir: S
+  band: 3
+  since: 2026-12
+  after: build-how-much-is-a-bag-of-cement-q
+  woman: same
+  gloss: {ប៉ុន្មាន: how many, បាវ: bags}
+  reply: ដប់ បាវ | Ten bags
+  reply_by: them
+  scene: You're at the counter of the material shop, and the saleswoman is waiting with her pen. You call the builder.
+  chunks: "ត្រូវការ | ប៉ុន្មាន បាវ?"
+  find: "sacks, cement, how much cement"
+
+- id: build-longer-one-q
+  km: មាន វែង ជាង នេះ ទេ?
+  en: Do you have a longer one?
+  ctx: 🔩 at the hardware shop
+  dir: S
+  band: 3
+  since: 2026-12
+  after: bigger-one
+  gloss: {មាន: have, ជាង: than, នេះ: this, ទេ: "?"}
+  scene: You put your old screw next to the ones in the shopkeeper's box. Those would never reach through the board.
+  chunks: "មាន វែង | ជាង នេះ ទេ?"
+  find: "too short, screw, screws, nails, rope, hose, cable"
+
+- id: build-thick-or-thin-roof-tin-q
+  km: ស័ង្កសី យក ក្រាស់ ឬ ស្តើង?
+  en: Do you want the thick tin or the thin tin?
+  ctx: 🧱 shop owner, showing you two kinds
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {យក: take (want)}
+  note: The thin kind is cheaper, until the first storm.
+  find: "roof, roofing, metal sheet, sheet metal, zinc"
+
+- id: build-tiles-or-plain-cement-q
+  km: យក ការ៉ូ ឬ ស៊ីម៉ងត៍ ធម្មតា?
+  en: Do you want tiles or plain cement?
+  ctx: 🏗️ builder, about the bathroom floor
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {យក: take (want), ការ៉ូ: tiles, ធម្មតា: plain}
+  find: "floor, tiling, concrete, bathroom"
+
+- id: build-truck-cant-get-in
+  km: ឡាន ចូល អត់ រួច ទេ
+  en: The truck can't get in
+  ctx: 🚚 driver, stopped at your lane
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ឡាន: truck, ចូល: get in, រួច: manage to, ទេ: (not)}
+  note: "{ឡាន} is anything with four wheels or more, from a taxi to a cement truck."
+  find: "too narrow, lane, road, wont fit, delivery"
+
+- id: build-where-should-i-dump-the-sand-q
+  km: ឲ្យ ចាក់ ខ្សាច់ ត្រង់ ណា?
+  en: Where should I dump the sand?
+  ctx: 🚚 driver, leaning out the window
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: where-should-i-put-it-q
+  gloss: {ឲ្យ: (want me to), ចាក់: pour / dump, ត្រង់: at, ណា: where}
+  reply: ចាក់ ក្បែរ របង | Dump it by the fence
+  find: "truckload, gravel, unload, bricks"
+
+- id: build-dump-it-by-the-fence
+  km: ចាក់ ក្បែរ របង
+  en: Dump it by the fence
+  ctx: 🚚 to the truck driver
+  dir: S
+  band: 3
+  since: 2026-12
+  after: build-where-should-i-dump-the-sand-q
+  gloss: {ចាក់: pour / dump, ក្បែរ: next to, របង: fence}
+  scene: The sand truck is backing toward your flower bed, and the driver leans out. The only free spot is at the edge of the yard.
+  find: "sand, gravel, unload, truck, over there"
+
+- id: garden-watered-the-trees-yet-q
+  km: ស្រោច ទឹក ដើមឈើ ហើយ នៅ?
+  en: Have you watered the trees yet?
+  ctx: 🏡 your helper, late in the afternoon
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ស្រោច: pour, ហើយ: already, នៅ: "or not yet?"}
+  scene: The ground is dust, and the young limes and mangoes look sad. Your helper is walking past with the hose.
+  chunks: "ស្រោច ទឹក ដើមឈើ | ហើយ នៅ?"
+  find: "watering, plants, garden, hose, gardener"
+
+- id: garden-what-tree-is-this-q
+  km: នេះ ដើម អី?
+  en: What tree is this?
+  ctx: 🏡 to a neighbor, in the garden
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ដើម: tree, អី: what}
+  note: "{ដើម} plus the name of a fruit is the tree it grows on."
+  reply: ដើម ខ្នុរ | It's a jackfruit tree
+  reply_by: them
+  scene: Something big is growing behind your new house, with fruit you've never seen. The neighbor is leaning on the fence.
+  find: "plant, what kind of tree, fruit tree, name of this"
+
+- id: garden-dig-a-hole-here
+  km: ជីក រណ្តៅ ត្រង់ នេះ ផង
+  en: Please dig a hole here
+  ctx: 🏡 to your helper, in the garden
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, ផង: please}
+  note: "If the roots don't fit: {ជ្រៅ បន្តិច ទៀត}, a little deeper."
+  scene: You've bought a little lime tree. You show your helper the spot where it should go and hand over the shovel.
+  chunks: "ជីក រណ្តៅ | ត្រង់ នេះ ផង"
+  find: "digging, plant a tree, planting, shovel, deeper"
+
+- id: garden-cows-ate-all-my-plants
+  km: គោ ស៊ី ដំណាំ ខ្ញុំ អស់ ហើយ!
+  en: The cows ate all my plants!
+  ctx: 🏡 neighbor, shouting across the lane
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គោ: cow, ស៊ី: eat (animals), ដំណាំ: plants, ខ្ញុំ: my, អស់: all gone}
+  note: "{ដំណាំ} is whatever you planted on purpose. The cows think you planted it for them."
+  scene: It's six in the morning. You look out the window, and where your beans were there are three broad brown backs.
+  chunks: "គោ ស៊ី | ដំណាំ ខ្ញុំ | អស់ ហើយ!"
+  find: "vegetables, crops, cattle, garden, buffalo"
+
+- id: garden-how-much-to-cut-all-this-grass-q
+  km: កាត់ ស្មៅ ទាំងអស់ នេះ ប៉ុន្មាន?
+  en: How much is it to cut all this grass?
+  ctx: 🏡 to a worker, at your gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ប៉ុន្មាន: how much}
+  scene: The yard is up to your knees. Someone with a machine on one shoulder stops at your gate and raises both eyebrows.
+  chunks: "កាត់ ស្មៅ | ទាំងអស់ នេះ | ប៉ុន្មាន?"
+  find: "mow, mowing, lawn, weeds, yard, grass cutter"
+
+- id: build-take-it-dont-need-it-anymore
+  km: យក ទៅ ចុះ, ខ្ញុំ លែង ត្រូវការ ហើយ
+  en: Go ahead and take it, I don't need it anymore
+  ctx: 🏡 to your neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  after: dont-need-it
+  gloss: {ទៅ: go, ចុះ: (go ahead), លែង: no longer, ហើយ: (already)}
+  scene: Your neighbor asks politely what you plan to do with the pile of short boards behind your new house.
+  chunks: "យក ទៅ ចុះ, | ខ្ញុំ លែង ត្រូវការ ហើយ"
+  find: "you can have it, leftover, leftovers, give away, wood, scraps, keep it"
+
+- id: garden-how-far-does-this-land-go-q
+  km: ដី នេះ ដល់ ត្រឹម ណា?
+  en: How far does this land go?
+  ctx: 🏡 to the old neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ដី: land, នេះ: this, ដល់: reach, ត្រឹម: up to, ណា: where}
+  note: Before a fence goes up, walk along the edge together with the owner and the neighbors.
+  reply: ត្រឹម ដើម ត្នោត ណុះ | Up to that palm tree over there
+  reply_by: them
+  scene: You want to put up a fence, but all you see is grass. The old neighbor has farmed next door for thirty years.
+  chunks: "ដី នេះ | ដល់ ត្រឹម ណា?"
+  find: "border, boundary, property line, plot, edge"
+
+- id: have-you-registered-me-yet-q
+  km: ចុះ ឈ្មោះ ឲ្យ ខ្ញុំ ហើយ នៅ?
+  en: Have you registered me yet?
+  ctx: 🔑 to your landlord
+  dir: S
+  band: 4
+  since: 2026-12
+  after: register-me-with-immigration
+  gloss: {ចុះ: put down, ឲ្យ: for, ខ្ញុំ: me, ហើយ: already, នៅ: "or not yet?"}
+  note: He may still need a photo of your passport and visa for it.
+  scene: You catch the landlord at the gate. The visa agent wants to see your name in the app, and it was going to be there two weeks ago.
+  also: [register-me-with-immigration]
+  chunks: "ចុះ ឈ្មោះ | ឲ្យ ខ្ញុំ | ហើយ នៅ?"
+  find: "fpcs, immigration, police, address, visa extension"
+
+- id: something-to-hold-on-to-here
+  heading: Repairs, water, power
+  km: ខ្ញុំ ត្រូវការ កន្លែង តោង ត្រង់ នេះ
+  en: I need something to hold on to here
+  ctx: 🚿 to the landlord, in the bathroom
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {កន្លែង: place, តោង: hold on to, ត្រង់: at (exactly), នេះ: here}
+  scene: The landlord asks what's missing in the bathroom. The floor is slippery, and the wall next to the toilet is bare.
+  chunks: "ខ្ញុំ ត្រូវការ | កន្លែង តោង | ត្រង់ នេះ"
+  find: "handrail, grab bar, rail, bathroom, slip, stairs, balance"
+
+- id: clean-the-windows-please
+  move: home
+  topic: renting
+  heading: Cleaner and cook
+  km: ជូត បង្អួច ផង
+  en: Please clean the windows
+  ctx: 🏠 to the cleaner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ផង: please}
+  scene: The cleaner asks if there's anything else, and you can hardly see the street through the dust on the glass.
+  find: "wash the windows, wipe, maid, housekeeper, window"
+
+- id: can-you-iron-these-shirts-q
+  move: home
+  topic: renting
+  heading: Cleaner and cook
+  km: អ៊ុត អាវ នេះ ឲ្យ ផង បាន ទេ?
+  en: Can you iron these shirts?
+  ctx: 🏠 to the cleaner, holding them up
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អាវ: shirts, នេះ: these, ឲ្យ: for me, ផង: please, បាន: can, ទេ: "?"}
+  scene: You have meetings all week, and everything you'd wear has come off the line full of creases.
+  chunks: "អ៊ុត អាវ នេះ | ឲ្យ ផង បាន ទេ?"
+  find: "ironing, pressed, laundry, maid, housekeeper"
+
+- id: something-for-you-for-khmer-new-year
+  heading: Cleaner and cook
+  km: នេះ ខ្ញុំ ជូន បង សម្រាប់ ចូល ឆ្នាំ
+  en: Here's something for you for Khmer New Year
+  ctx: 🏠 to your cleaner, holding an envelope
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ជូន: give (politely), បង: you, ចូល: enter, ឆ្នាំ: the year}
+  note: "Many people give their cleaner, nanny or guard some extra money before the holiday. To someone younger, say {ឲ្យ ប្អូន} instead of {ជូន បង}."
+  scene: It's the second week of April. Your cleaner is about to leave for her hometown, and you've put some money in an envelope.
+  chunks: "នេះ ខ្ញុំ ជូន បង | សម្រាប់ ចូល ឆ្នាំ"
+  find: "bonus, yearly bonus, extra pay, gift, thirteenth month, nanny, guard, housekeeper"
+  woman: same

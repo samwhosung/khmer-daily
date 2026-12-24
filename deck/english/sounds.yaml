@@ -1,0 +1,279 @@
+# Sounds: the hard sounds of English, explained in Khmer (STYLE.md "Sounds").
+# {braces} are English and play. Pair ids are permanent (en-snd-<guide id>-<n>): never renumber, only add.
+- id: final-s
+  title: សំឡេង s នៅចុងពាក្យ
+  short: ខ្មែរយើងច្រើនលេបវាចោល តែអង់គ្លេសត្រូវឲ្យឮ
+  hard: >-
+    ពាក្យ «ប្រុស» សរសេរមាន «ស» នៅខាងចុង តែពេលអាន អត់ឮសំឡេង s ទេ។ អញ្ចឹង s អង់គ្លេសនៅខាងចុង
+    យើងក៏ច្រើនលេបចោលដែរ។ តែបើបាត់ s គេយល់ច្រឡំ៖
+    {ice} (ទឹកកក) ក្លាយជា {eye} (ភ្នែក)។
+  steps:
+    - និយាយខាងដើមពាក្យសិន៖ {eye}។ កុំទាន់បិទមាត់។
+    - ដាក់ចុងអណ្តាតជិតធ្មេញខាងលើ ហើយផ្លុំខ្យល់ចេញឲ្យវែង ដូចសំឡេងពស់។
+    - ឈប់ត្រឹមហ្នឹង កុំថែមសំឡេង «សឺ» នៅខាងក្រោយ៖ {ice}។
+  trick: គិតថា s ជាបំណែកតូចមួយនៅខាងចុង ដែលត្រូវនិយាយឲ្យចប់៖ {rice}, {nice}, {yes}។
+  check: ដាក់ដៃនៅមុខមាត់ ហើយនិយាយ {nice}។ នៅខាងចុង ត្រូវមានខ្យល់មកប៉ះដៃបន្តិច។
+  examples: [ice, rice, nice, "yes", this]
+  words: [price, prices, glass, bus, peanuts, dollars, minutes, clothes, glasses, police, practice, six, hours, months, weeks, shoes,
+    address, class, twice, miss, pass, place, face, less, once, service, sentence, notice, parents, tickets, receipts,
+    lights, drinks, nuts]
+  pairs:
+    - {id: en-snd-final-s-1, a: ice, b: eye, gb: ភ្នែក}
+    - {id: en-snd-final-s-2, a: place, b: play}
+    - {id: en-snd-final-s-3, a: house, b: how, ga: ផ្ទះ}
+    - {id: en-snd-final-s-4, a: beers, b: beer, ga: បៀរ (ច្រើនជាងមួយ), gb: បៀរ (មួយ)}
+    - {id: en-snd-final-s-5, a: six, b: sick}
+- id: teen-or-ty
+  title: fifteen ឬ fifty
+  short: លេខ 13 ដល់ 19 និង 30 ដល់ 90 ស្តាប់ទៅស្រដៀងគ្នា
+  hard: >-
+    {fifteen} (15) និង {fifty} (50) ស្រដៀងគ្នាណាស់។ ខុសគ្នាត្រង់កន្លែងដែលគេនិយាយខ្លាំង និងវែង។
+    ច្រឡំម្តង អាចខាតលុយច្រើន។
+  steps:
+    - "លេខ 13 ដល់ 19៖ និយាយខាងចុងឲ្យខ្លាំង និងវែង ហើយឲ្យឮ n៖ {fifteen}។"
+    - "លេខ 30 ដល់ 90៖ និយាយខាងដើមឲ្យខ្លាំង ខាងចុងខ្លី៖ {fifty}។"
+    - "បើនៅតែអត់ច្បាស់ សួរគេវិញ៖ {One five, or five zero?}"
+  trick: ស្តាប់ខាងចុង៖ ឮ n គឺ 13 ដល់ 19។ អត់ឮ n គឺ 30 ដល់ 90។
+  check: និយាយ {fifteen} រួច {fifty} ហើយទះដៃត្រង់កន្លែងខ្លាំង។ លើកទីមួយទះនៅខាងចុង លើកទីពីរទះនៅខាងដើម។
+  examples: [fifteen, fifty, thirty, twenty]
+  pairs:
+    - {id: en-snd-teen-or-ty-1, a: thirteen, b: thirty, ga: ដប់បី (13)}
+    - {id: en-snd-teen-or-ty-2, a: fourteen, b: forty, ga: ដប់បួន (14), gb: សែសិប (40)}
+    - {id: en-snd-teen-or-ty-3, a: fifteen, b: fifty}
+    - {id: en-snd-teen-or-ty-4, a: sixteen, b: sixty, ga: ដប់ប្រាំមួយ (16), gb: ហុកសិប (60)}
+    - {id: en-snd-teen-or-ty-5, a: seventeen, b: seventy, ga: ដប់ប្រាំពីរ (17), gb: ចិតសិប (70)}
+    - {id: en-snd-teen-or-ty-6, a: eighteen, b: eighty, ga: ដប់ប្រាំបី (18), gb: ប៉ែតសិប (80)}
+    - {id: en-snd-teen-or-ty-7, a: nineteen, b: ninety, ga: ដប់ប្រាំបួន (19)}
+- id: two-at-end
+  title: ពីរសំឡេងជាប់គ្នានៅចុងពាក្យ
+  short: ដូច st, ld, nt៖ ត្រូវឲ្យឮទាំងពីរ កុំលេបមួយចោល
+  hard: >-
+    ពាក្យ «ចន្ទ» សរសេរអក្សរពីរនៅខាងចុង តែយើងអានឮតែមួយ។ អង់គ្លេសត្រូវឲ្យឮទាំងពីរ។
+    បើបាត់មួយ ក្លាយជាពាក្យផ្សេង៖ {guest} (ភ្ញៀវ) ទៅជា {guess} (ទាយ)។
+  steps:
+    - និយាយពាក្យខ្លីសិន៖ {guess}។ រួចថែម t តូចមួយភ្លាម៖ {guest}។
+    - កុំដាក់ «អឺ» នៅចន្លោះ ឬនៅខាងក្រោយ។ t នៅខាងចុងគ្រាន់តែជាខ្យល់តិចៗ៖ {want}។
+    - និយាយឲ្យជាប់ទៅពាក្យក្រោយ ងាយជាង៖ {find it}, {next hour}។
+    - ពេលគេនិយាយលឿន ពេលខ្លះស្ទើរតែអត់ឮ t ទេ៖ {next week}។ អញ្ចឹងស្តាប់ពាក្យក្រោយផង។
+  trick: គិតថាពាក្យមានកន្ទុយតូចមួយ៖ {ten} (ដប់) ថែមកន្ទុយ t ទៅជា {tent} (តង់)។
+  check: ដាក់ដៃនៅមុខមាត់ ហើយនិយាយ {ten} រួច {tent}។ នៅចុង {tent} ត្រូវមានខ្យល់មកប៉ះដៃបន្តិច។
+  examples: [next, want, help, find, friend, first]
+  words: [last, just, test, card, start, left, cold, hand, send, mind, kind, short, shirt, part, drink, bank, ask, milk,
+    lunch, weekend, breakfast, airport, passport, apartment, appointment, discount, payment, almost,
+    think, rent, hold, old, hard, end, most, rest, park, work, link, account, second, accident, student, patient,
+    different, front, print, guest]
+  pairs:
+    - {id: en-snd-two-at-end-1, a: guest, b: guess, ga: ភ្ញៀវ, gb: ទាយ}
+    - {id: en-snd-two-at-end-2, a: card, b: car, gb: ឡាន}
+    - {id: en-snd-two-at-end-3, a: next, b: neck}
+    - {id: en-snd-two-at-end-4, a: tent, b: ten, ga: តង់}
+    - {id: en-snd-two-at-end-5, a: build, b: bill, ga: សង់ (ផ្ទះ)}
+    - {id: en-snd-two-at-end-6, a: find, b: fine}
+    - {id: en-snd-two-at-end-7, a: start, b: star, gb: ផ្កាយ}
+- id: air-at-end
+  title: f, v, ch និង sh នៅចុងពាក្យ
+  short: កុំបិទមាត់ជិតនៅខាងចុង ត្រូវឲ្យខ្យល់ចេញ
+  hard: >-
+    ចុងពាក្យខ្មែរ យើងច្រើនបិទមាត់ ឬទប់ខ្យល់ ដូច «ចាប់» ឬ «កាត់»។ តែ f, v, ch, sh
+    ត្រូវឲ្យខ្យល់ចេញ។ បើបិទមាត់ {wife} (ប្រពន្ធ) ស្តាប់ទៅជា {wipe} (ជូត)។
+  steps:
+    - "f៖ យកធ្មេញខាងលើប៉ះបបូរមាត់ក្រោមថ្នមៗ ហើយផ្លុំខ្យល់ចេញ៖ {wife}។"
+    - "v៖ ដាក់មាត់ដូច f តែបញ្ចេញសំឡេងផង ឲ្យបបូរមាត់ញ័រតិចៗ៖ {five}។"
+    - "sh៖ ផ្លុំខ្យល់ដូចពេលប្រាប់ក្មេងឲ្យស្ងាត់៖ {fish}។"
+    - "ch៖ ដូច «ឆ» ហើយឲ្យខ្យល់ចេញ៖ {each}។ កុំទប់ខ្យល់ដូចចុងពាក្យ «តូច»។"
+  trick: ចប់ពាក្យហើយ ខ្យល់នៅតែចេញបន្តិច៖ {safe}, {love}, {cash}, {watch}។
+  check: និយាយខាងចុងឲ្យយូរ៖ {wife}, {five}, {fish}។ បើអូសសំឡេងបាន ត្រូវហើយ។ បើដាច់ភ្លាម មានន័យថាអ្នកបិទមាត់។
+  examples: [wife, five, fish, each, love, cash]
+  words: [leave, have, give, live, move, drive, arrive, expensive, twelve, safe, "off", if, beef, wash, finish, fresh, English,
+    trash, watch, much, which, touch, lunch, teach, switch,
+    life, half, knife, roof, dish, brush, push, flush, believe]
+  pairs:
+    - {id: en-snd-air-at-end-1, a: wife, b: wipe, gb: ជូត}
+    - {id: en-snd-air-at-end-2, a: knife, b: night, ga: កាំបិត}
+    - {id: en-snd-air-at-end-3, a: cash, b: cat, gb: ឆ្មា}
+    - {id: en-snd-air-at-end-4, a: each, b: eat}
+    - {id: en-snd-air-at-end-5, a: fish, b: fit, gb: ពាក់ល្មម}
+    - {id: en-snd-air-at-end-6, a: have, b: hat, gb: មួក}
+- id: short-or-long-i
+  title: it ឬ eat
+  short: i ខ្លី និង i វែង ជាពាក្យផ្សេងគ្នា កុំនិយាយដូចគ្នា
+  hard: >-
+    យើងច្រើននិយាយពីរនេះដូចគ្នា តែវាជាពាក្យផ្សេងគ្នា៖ {sit} (អង្គុយ) និង {seat} (កន្លែងអង្គុយ)។
+    មួយខ្លី មួយវែង ហើយរាងមាត់ក៏ខុសគ្នាដែរ។
+  steps:
+    - "វែង៖ ញញឹម ហើយអូសសំឡេងដូច «អ៊ី»៖ {eat}, {need}, {sleep}។"
+    - "ខ្លី៖ កុំញញឹម ទុកមាត់ធូរៗ បន្ទាបអណ្តាតបន្តិច ហើយនិយាយខ្លីៗ នៅចន្លោះ «អ៊ី» និង «អេ»៖ {it}, {big}, {sick}។"
+    - "សរសេរ ee ឬ ea ច្រើនតែវែង៖ {week}, {clean}។ ពាក្យខ្លីៗដែលមាន i តែមួយ ច្រើនតែខ្លី៖ {fish}, {this}។"
+  trick: និយាយ {eat} ដូចកំពុងញញឹមឲ្យគេថតរូប។ និយាយ {it} ដូចពេលហត់ មាត់ធូរៗ ខ្ជិលកម្រើក។
+  check: មើលកញ្ចក់ ហើយនិយាយ {seat} រួច {sit}។ {seat} មាត់ញញឹម ហើយវែង។ {sit} មាត់ធូរ ហើយខ្លី។
+  examples: [eat, it, seat, sit, sleep, big]
+  words: [need, week, meet, meeting, keep, clean, feel, free, street, speak, please, these, tea, meat, sweet, deep, heat, feet,
+    teeth, screen, this, with, fish, sick, drink, bill, kids, pick, fix, finish, still, milk, trip, dinner, kitchen, sister,
+    skin, spicy, thing, bin]
+  pairs:
+    - {id: en-snd-short-or-long-i-1, a: eat, b: it}
+    - {id: en-snd-short-or-long-i-2, a: seat, b: sit}
+    - {id: en-snd-short-or-long-i-3, a: feel, b: fill, gb: ចាក់ឲ្យពេញ}
+    - {id: en-snd-short-or-long-i-4, a: sleep, b: slip, gb: រអិល}
+    - {id: en-snd-short-or-long-i-5, a: cheap, b: chip, ga: ថោក, gb: ដំឡូងបំពង (មួយបន្ទះ)}
+    - {id: en-snd-short-or-long-i-6, a: sheep, b: ship, ga: ចៀម, gb: កប៉ាល់}
+- id: soft-end
+  title: ride ឬ right
+  short: ចុង d, g, z និយាយវែងបន្តិច។ ចុង t, k, s និយាយខ្លី
+  hard: >-
+    ចុងពាក្យខ្មែរអត់មានសំឡេង d, g, z ទេ អញ្ចឹងយើងច្រើននិយាយទៅជា t, k, s៖
+    {ride} (ជិះ) ក្លាយជា {right} (ត្រូវ) ហើយ {eyes} (ភ្នែក) ក្លាយជា {ice} (ទឹកកក)។
+  steps:
+    - "ចុង d, g, z៖ អូសសំឡេងនៅមុខវាឲ្យវែងបន្តិច រួចបញ្ចប់ថ្នមៗ៖ {ride}, {bag}, {eyes}។"
+    - "ចុង t, k, s៖ និយាយសំឡេងនៅមុខវាឲ្យខ្លី៖ {right}, {back}, {ice}។"
+    - "z៖ ដាក់មាត់ដូច s តែបញ្ចេញសំឡេងផង ដូចសំឡេងឃ្មុំហើរ៖ {eyes}, {noise}។"
+    - "ពាក្យច្រើនណាស់ សរសេរ s តែអានដូច z៖ {is}, {was}, {please}, {shoes}, {days}។"
+  trick: កុំចាំស្តាប់តែខាងចុង។ ស្តាប់ថាវែងឬខ្លី៖ វែង គឺ {road} (ផ្លូវ)។ ខ្លី គឺ {wrote} (បានសរសេរ)។
+  check: ដាក់ម្រាមដៃលើបំពង់ក ហើយនិយាយ {eyes} រួច {ice}។ ចុង {eyes} បំពង់កនៅញ័រ។ ចុង {ice} ឈប់ញ័រ។
+  examples: [ride, bag, eyes, road, need, please]
+  words: [bad, bed, big, dog, egg, food, good, bread, red, head, said, paid, made, inside, outside, code, guide, hug, job, grab,
+    is, was, his, has, these, those, always, days, noise, size, lose, shoes, beers, bags, kids, because, dad, mad]
+  pairs:
+    - {id: en-snd-soft-end-1, a: ride, b: right}
+    - {id: en-snd-soft-end-2, a: eyes, b: ice}
+    - {id: en-snd-soft-end-3, a: road, b: wrote}
+    - {id: en-snd-soft-end-4, a: feed, b: feet}
+    - {id: en-snd-soft-end-5, a: need, b: neat, gb: មានរបៀប ស្អាត}
+    - {id: en-snd-soft-end-6, a: knees, b: niece}
+    - {id: en-snd-soft-end-7, a: log, b: lock, ga: កំណាត់ឈើ}
+- id: f-or-p
+  title: f ឬ p
+  short: f យកធ្មេញប៉ះបបូរមាត់ ហើយផ្លុំខ្យល់ កុំបិទមាត់ជិត
+  hard: >-
+    យើងច្រើននិយាយ f ទៅជា «ភ» ឬ «ព» អញ្ចឹង {fork} (សម) ស្តាប់ទៅជា {pork} (សាច់ជ្រូក)។
+    គេសុំសមមួយ អាចបានសាច់ជ្រូកមួយចាន!
+  steps:
+    - "f៖ យកធ្មេញខាងលើប៉ះបបូរមាត់ក្រោមថ្នមៗ ហើយផ្លុំខ្យល់ចេញ៖ {food}, {five}។ បបូរមាត់ទាំងពីរមិនប៉ះគ្នាទេ។"
+    - "p៖ បិទបបូរមាត់ទាំងពីរឲ្យជិតសិន រួចបើកឲ្យខ្យល់ចេញភ្លាម ដូច «ភ»៖ {pay}, {pork}។"
+    - "ប្រយ័ត្ន៖ ph ក្នុងពាក្យអង់គ្លេស អានដូច f៖ {phone}, {photo}, {pharmacy}។ មិនដូច ph ក្នុងពាក្យ Phnom Penh ទេ។"
+  trick: ដាក់មាត់ដូចពេលនិយាយ «កាហ្វេ» ឬ «ហ្វេសប៊ុក» ឲ្យច្បាស់៖ {coffee}, {Facebook}។
+  check: និយាយខាងដើម {food} ឲ្យយូរ។ បើអូសខ្យល់បានយូរ ត្រូវហើយ។ បើខ្យល់ផ្ទុះចេញម្តង ហើយដាច់ មានន័យថាអ្នកនិយាយ p។
+  examples: [food, five, coffee, phone, full, family]
+  words: [four, fifty, first, friday, find, fine, finish, fish, far, free, fresh, fruit, friend, front, from, floor, flight, fan,
+    fork, fast, fun, funny, feel, forget, forgot, photo, photos, pharmacy, before, after, afternoon, breakfast, different, traffic]
+  pairs:
+    - {id: en-snd-f-or-p-1, a: fork, b: pork}
+    - {id: en-snd-f-or-p-2, a: coffee, b: copy}
+    - {id: en-snd-f-or-p-3, a: full, b: pull}
+    - {id: en-snd-f-or-p-4, a: fan, b: pan}
+    - {id: en-snd-f-or-p-5, a: fast, b: past}
+    - {id: en-snd-f-or-p-6, a: fill, b: pill, ga: ចាក់ឲ្យពេញ, gb: ថ្នាំគ្រាប់}
+- id: s-or-sh
+  title: s ឬ sh
+  short: sh មាត់មូលបន្តិច ហើយអណ្តាតថយក្រោយ
+  hard: >-
+    ខ្មែរយើងមាន «ស» តែអត់មាន sh ទេ អញ្ចឹងយើងច្រើននិយាយ sh ទៅជា «ស» ឬ «ឆ»។
+    តែវាជាពាក្យផ្សេងគ្នា៖ {she} (គាត់ ស្រី) និង {see} (ឃើញ)។
+  steps:
+    - "s៖ ដូច «ស»។ ចុងអណ្តាតនៅជិតធ្មេញ មាត់ញញឹមបន្តិច៖ {see}។"
+    - "sh៖ ដកអណ្តាតថយក្រោយបន្តិច ធ្វើមាត់មូលបន្តិច ហើយផ្លុំខ្យល់៖ {she}។"
+    - "ផ្លុំ sh ឲ្យវែងបន្តិច កុំឲ្យដាច់ភ្លាមដូច «ឆ»៖ {shop}។"
+    - "ប្រយ័ត្ន៖ {sugar} និង {sure} សរសេរ s តែអានដូច sh។"
+  trick: ដាក់ម្រាមដៃលើមាត់ ដូចពេលប្រាប់ក្មេងឲ្យស្ងាត់។ សំឡេងដែលចេញមក គឺ sh៖ {show}, {shoes}។
+  check: មើលកញ្ចក់ ហើយនិយាយ {see} រួច {she}។ ពេលចាប់ផ្តើម {she} មាត់ត្រូវមូលជាង {see}។
+  examples: [she, shop, show, shoes, sugar, sure]
+  words: [short, shirt, shrimp, shy, sheets, shoulders, should, shift, shade, "she's", delicious, machine, pressure,
+    reservation, location,
+    share, shower, shampoo, wash, trash, push, vacation, information, translation, prescription]
+  pairs:
+    - {id: en-snd-s-or-sh-1, a: see, b: she, ga: ឃើញ}
+    - {id: en-snd-s-or-sh-2, a: so, b: show}
+    - {id: en-snd-s-or-sh-3, a: seat, b: sheet, gb: កម្រាលពូក}
+    - {id: en-snd-s-or-sh-4, a: save, b: shave, ga: សន្សំ (លុយ), gb: កោរ (ពុកមាត់)}
+    - {id: en-snd-s-or-sh-5, a: sip, b: ship, ga: ក្រេប, gb: កប៉ាល់}
+    - {id: en-snd-s-or-sh-6, a: sock, b: shock, ga: ស្រោមជើង, gb: ឆក់ (ខ្សែភ្លើង)}
+- id: th
+  title: th ដូចក្នុងពាក្យ three និង this
+  short: ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ សំឡេងនេះខ្មែរយើងអត់មានទេ
+  hard: >-
+    យើងច្រើននិយាយ th ទៅជា «ថ», «ត» ឬ «ស» អញ្ចឹង {three} (បី) ស្តាប់ទៅជា {tree} (ដើមឈើ)។
+    th អង់គ្លេសមិនដូច th ក្នុងឈ្មោះខ្មែរទេ ដូចឈ្មោះ Thida (ធីតា)។
+  steps:
+    - ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញលើ និងធ្មេញក្រោម ឲ្យចេញមកក្រៅបន្តិច។ កុំខាំខ្លាំង។
+    - "ផ្លុំខ្យល់ចេញថ្នមៗ នៅចន្លោះអណ្តាត និងធ្មេញលើ៖ {think}, {three}, {thank you}។"
+    - "ពាក្យដូច {this}, {that}, {they}៖ ដាក់អណ្តាតដដែល តែបញ្ចេញសំឡេងផង ឲ្យអណ្តាតញ័រតិចៗ។"
+    - "នៅចុងពាក្យក៏ធ្វើដូចគ្នា៖ {month}, {mouth}, {bath}។ កុំប្តូរទៅជា s ឬ t។"
+  trick: មុននឹងនិយាយ ឲ្យគេឃើញចុងអណ្តាតបន្តិចសិន៖ {thirty}, {Thursday}, {there}។
+  check: មើលកញ្ចក់ ហើយនិយាយ {tree} រួច {three}។ ពេលចាប់ផ្តើម {three} ត្រូវឃើញចុងអណ្តាត។ {tree} មិនឃើញទេ។
+  examples: [three, think, thank, this, there, month]
+  words: [thanks, thing, things, third, thirty, thirteen, thousand, thursday, through, throw, the, that, they, them, then, these,
+    those, than, bath, bathroom, mouth, both, birthday, with, without, nothing, something, anything, everything, together,
+    another, other, brother, weather, either]
+  pairs:
+    - {id: en-snd-th-1, a: three, b: tree}
+    - {id: en-snd-th-2, a: think, b: sink}
+    - {id: en-snd-th-3, a: thank, b: tank, gb: ធុងទឹកធំ}
+    - {id: en-snd-th-4, a: thick, b: sick, ga: ក្រាស់}
+    - {id: en-snd-th-5, a: mouth, b: mouse, gb: កណ្តុរ}
+    - {id: en-snd-th-6, a: path, b: pass}
+    - {id: en-snd-th-7, a: there, b: dare, gb: ហ៊ាន}
+- id: past-ed
+  title: ed នៅចុងពាក្យ ដូច worked
+  short: ed ប្រាប់ថារឿងហ្នឹងកើតឡើងរួចហើយ ត្រូវនិយាយឲ្យគេឮ
+  hard: >-
+    ខ្មែរយើងថែម «បាន», «ហើយ» ឬ «ធ្លាប់» តែពាក្យនៅដដែល។ អង់គ្លេសប្តូរចុងពាក្យ៖
+    {I work here} (ខ្ញុំធ្វើការនៅទីនេះ) តែ {I worked here} (ខ្ញុំធ្លាប់ធ្វើការនៅទីនេះ)។
+  steps:
+    - "ច្រើនតែអត់ថែមព្យាង្គទេ ថែមតែសំឡេងតូចមួយនៅខាងចុង៖ {worked} ដូចមាន t, {called} ដូចមាន d។"
+    - "ក្រោយ k, p, s, sh, ch អានដូច t៖ {booked}, {stopped}, {finished}។ ក្រៅពីនេះ ច្រើនតែដូច d៖ {cleaned}, {moved}។"
+    - "បើពាក្យចប់ដោយ t ឬ d ស្រាប់ ត្រូវថែមមួយព្យាង្គទៀត៖ {wait} ទៅជា {waited}, {need} ទៅជា {needed}។"
+    - "និយាយឲ្យជាប់ទៅពាក្យក្រោយ ងាយជាង៖ {I cleaned it}, {I worked in a hotel}។"
+  trick: មិនបាច់គិតយូរថា t ឬ d ទេ។ និយាយពាក្យដើមឲ្យចប់ ហើយយកចុងអណ្តាតទៅប៉ះក្រោយធ្មេញលើភ្លាម៖ {called}, {missed}។
+  check: និយាយហើយគោះតុតាម។ {worked} និង {called} គោះម្តង។ {waited} និង {needed} គោះពីរដង។
+  examples: [worked, called, booked, finished, moved, started]
+  words: [closed, married, happened, included, missed, asked, tired, scared, lived, ordered, tried, canceled, locked, passed,
+    fixed, worried, interested, stopped, arrived, helped, cooked, excited, bored, delivered, washed, cleaned, visited, stayed]
+  pairs:
+    - {id: en-snd-past-ed-1, a: work, b: worked, gb: ធ្លាប់ធ្វើការ}
+    - {id: en-snd-past-ed-2, a: call, b: called, ga: តេ, gb: បានតេ}
+    - {id: en-snd-past-ed-3, a: wait, b: waited, gb: បានចាំ}
+    - {id: en-snd-past-ed-4, a: need, b: needed, gb: ត្រូវការ (កាលពីមុន)}
+    - {id: en-snd-past-ed-5, a: book, b: booked, gb: បានកក់}
+    - {id: en-snd-past-ed-6, a: clean, b: cleaned, gb: បានសម្អាតហើយ}
+    - {id: en-snd-past-ed-7, a: finish, b: finished}
+- id: v-or-w
+  title: v ឬ w
+  short: w ធ្វើមាត់មូល តែ v យកធ្មេញប៉ះបបូរមាត់
+  hard: >-
+    ខ្មែរយើងមាន «វ» តែមួយ អញ្ចឹងយើងយកវាទៅនិយាយទាំង v ទាំង w។
+    តែអង់គ្លេសវាជាពាក្យផ្សេងគ្នា៖ {vet} (ពេទ្យសត្វ) និង {wet} (សើម)។
+  steps:
+    - "w៖ ធ្វើមាត់មូលតូច ដូចពេលផ្លុំទៀន រួចបើកមាត់ភ្លាម៖ {water}, {we}។ កុំឲ្យធ្មេញប៉ះបបូរមាត់។"
+    - "v៖ យកធ្មេញខាងលើប៉ះបបូរមាត់ក្រោម ហើយបញ្ចេញសំឡេង ឲ្យបបូរមាត់ញ័រតិចៗ៖ {very}, {visa}។"
+    - "ប្រយ័ត្ន៖ {one} អត់មានអក្សរ w តែអានដូចមាន។ {who} និង {write} មាន w តែអត់អានវាទេ។"
+  trick: v គឺ f ដែលថែមសំឡេង។ និយាយខាងដើម {fan} ឲ្យយូរ រួចបញ្ចេញសំឡេងផង វាក្លាយជា {van}។
+  check: មើលកញ្ចក់។ ពេលចាប់ផ្តើម {west} មាត់មូល អត់ឃើញធ្មេញ។ ពេលចាប់ផ្តើម {vest} ឃើញធ្មេញលើប៉ះបបូរមាត់ក្រោម។
+  examples: [very, visa, village, water, wait, window]
+  words: [visit, video, van, vet, vegetables, vegetarian, vacation, seven, eleven, never, every, over, driver, service, available,
+    interview, reservation, we, wet, want, walk, work, working, week, weekend, weather, welcome, well, warm, watch, wash, way,
+    when, where, what, why, which, will, with, one, wallet, towel, twenty, twelve]
+  pairs:
+    - {id: en-snd-v-or-w-1, a: vet, b: wet}
+    - {id: en-snd-v-or-w-2, a: vest, b: west, ga: អាវកាក់, gb: ខាងលិច}
+    - {id: en-snd-v-or-w-3, a: vine, b: wine, ga: វល្លិ, gb: ស្រាទំពាំងបាយជូរ}
+    - {id: en-snd-v-or-w-4, a: V, b: we, ga: អក្សរ V}
+    - {id: en-snd-v-or-w-5, a: vent, b: went, ga: រន្ធខ្យល់}
+- id: strong-part
+  title: កន្លែងខ្លាំងក្នុងពាក្យវែង
+  short: និយាយខ្លាំងខុសកន្លែង គេពិបាកស្តាប់យល់
+  hard: >-
+    ខ្មែរយើងនិយាយខ្លាំងនៅខាងចុងពាក្យ ដូច «កាហ្វេ»។ អង់គ្លេសវិញ ពាក្យនីមួយៗមានកន្លែងខ្លាំង
+    របស់វា៖ {coffee} ខ្លាំងនៅខាងដើម។
+  steps:
+    - "ពាក្យច្រើន ខ្លាំងនៅខាងដើម៖ {passport} (ខ្លាំងត្រង់ pass), {breakfast} (ខ្លាំងត្រង់ break)។"
+    - "ពាក្យខ្លះ ខ្លាំងនៅខាងចុង៖ {hotel} (ខ្លាំងត្រង់ tel), {police}, {today}។"
+    - "ពាក្យខ្លះទៀត ខ្លាំងនៅកណ្តាល៖ {tomorrow}, {apartment}។"
+    - ត្រង់កន្លែងខ្លាំង និយាយឲ្យឮ និងវែងបន្តិច។ កន្លែងផ្សេង និយាយខ្លីៗ ស្រាលៗ។
+  trick: រៀនពាក្យថ្មី ស្តាប់ហើយគោះតុតាម៖ {tomorrow} គោះបីដង តែលើកទីពីរគោះខ្លាំងជាងគេ។
+  check: ថតសំឡេងខ្លួនឯងនិយាយ {breakfast} ហើយស្តាប់វិញ។ break ត្រូវឮខ្លាំងជាង fast។
+  examples: [coffee, passport, breakfast, hotel, tomorrow, police]
+  words: [today, tonight, receipt, apartment, appointment, delicious, vegetables, airport, doctor, water, money, minutes, ticket,
+    customer, manager, holiday, hospital, kitchen, toilet, medicine, window, pharmacy, number, sorry, interview, photos,
+    password, emergency, available, expensive, reservation, vegetarian, elevator, document, uniform, electricity,
+    schedule, understand, mistake]
+  pairs: []

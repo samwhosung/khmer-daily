@@ -1,0 +1,1308 @@
+- id: lost-my-phone
+  km: ខ្ញុំ បាត់ ទូរស័ព្ទ
+  en: I lost my phone
+  ctx: 😩 you, asking for help
+  dir: LS
+  band: 2
+  chunks: "ខ្ញុំ បាត់ | ទូរស័ព្ទ"
+  find: "stolen phone, missing phone, find phone"
+
+- id: left-bag-in-tuk-tuk
+  km: ខ្ញុំ ភ្លេច កាបូប នៅ ក្នុង រ៉ឺម៉ក
+  en: I left my bag in the tuk-tuk
+  ctx: 😱 you, calling a friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ភ្លេច: forgot, កាបូប: bag, នៅ: at}
+  scene: You're at your gate with empty hands, and your ride is disappearing around the corner with your passport and laptop.
+  chunks: "ខ្ញុំ ភ្លេច កាបូប | នៅ ក្នុង រ៉ឺម៉ក"
+
+- id: crash-not-my-fault
+  km: ខ្ញុំ អត់ ខុស ទេ
+  en: It's not my fault
+  ctx: 🛵 you, on the roadside
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខុស: wrong / at fault, ទេ: (not)}
+  note: Say it calmly. A crowd gathers fast, and shouting turns it against you.
+  scene: A driver is telling the whole street that you hit him. He backed into your parked moto.
+
+- id: crash-how-much-to-pay-q
+  km: បង ចង់ ឲ្យ ខ្ញុំ សង ប៉ុន្មាន?
+  en: How much do you want me to pay?
+  ctx: 🛵 to the other moto's owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ឲ្យ: (to have), ខ្ញុំ: me, សង: pay back, ប៉ុន្មាន: how much}
+  note: "{សង} is to pay back, whether it's a loan or somebody's broken mirror. Small crashes usually get settled right there on the roadside."
+  scene: The owner looks at the mirror you've just snapped off his moto, then at you, and waits.
+  chunks: "បង ចង់ ឲ្យ ខ្ញុំ | សង ប៉ុន្មាន?"
+  find: "pay for the damage, compensation"
+
+- id: its-really-urgent
+  km: បន្ទាន់ ណាស់!
+  en: It's really urgent!
+  ctx: 🏥 a visitor, to the nurse
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណាស់: really}
+  scene: The clinic tells you to come back after lunch. Next to you, your friend is getting paler and can hardly stand.
+  find: "emergency, hurry, right now, serious"
+
+- id: a-car-hit-me
+  km: ឡាន បុក ខ្ញុំ
+  en: A car hit me
+  ctx: 🩹 you, to the police
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បុក: hit, ខ្ញុំ: me}
+  scene: You're sitting on the curb beside your bent moto. The other driver is gone, and a policeman asks what happened.
+  find: "accident, crash"
+
+- id: crash-anyone-hurt-q
+  km: មាន អ្នក ណា របួស ទេ?
+  en: Is anyone hurt?
+  ctx: 🛵 a passerby, stopping to help
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, អ្នក: person, ណា: any, ទេ: "?"}
+  scene: Two motos are lying in the middle of the junction, and you're the first to reach them.
+  chunks: "មាន អ្នក ណា | របួស ទេ?"
+  find: "accident, is everyone ok"
+
+- id: help
+  km: ជួយ ផង!
+  en: Help!
+  ctx: 😱 someone, in trouble
+  dir: LS
+  band: 2
+  gloss: {ផង: please}
+  find: "emergency, danger"
+
+- id: come-quickly
+  km: មក លឿនៗ!
+  en: Come quickly!
+  ctx: 📱 a neighbor, calling you
+  dir: LS
+  band: 2
+  since: 2026-12
+  scene: "There's a snake in your kitchen, and your neighbor, who's good with snakes, is on the phone."
+  also: [help, come-right-now]
+  find: "urgent, come fast"
+
+- id: snatch-thieves
+  km: ប្រយ័ត្ន ចោរ ឆក់!
+  en: Watch out for bag snatchers!
+  ctx: 📱 anyone, seeing your phone out
+  dir: L
+  band: 3
+  note: They grab from passing motos. Keep your phone on the inside.
+  find: "pickpocket, robbery, steal, stolen, thief"
+
+- id: wallet-got-stolen
+  km: គេ លួច កាបូប ខ្ញុំ បាត់ ហើយ
+  en: Someone stole my wallet
+  ctx: 😱 a friend, at the night market
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {គេ: someone, លួច: steal, កាបូប: wallet, ខ្ញុំ: my, បាត់: gone}
+  scene: 'You can''t pay your driver: your bag is slit open after the packed night market.'
+  chunks: គេ លួច | កាបូប ខ្ញុំ | បាត់ ហើយ
+  find: "stolen, robbed, pickpocket, mugged, theft"
+
+- id: my-moto-is-gone
+  km: បាត់ ម៉ូតូ ហើយ!
+  en: My moto is gone!
+  ctx: 😱 a friend, outside the gym
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បាត់: gone}
+  scene: You walk out of the gym, and there's just an empty space where you parked.
+  find: "stolen motorbike, stolen scooter, stole my bike"
+
+- id: where-did-you-lose-it-q
+  km: បាត់ នៅ ណា?
+  en: Where did you lose it?
+  ctx: 👮 police officer, taking notes
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បាត់: lose, នៅ: at, ណា: where}
+  note: "Listen for {នៅ}. Said to a person, {បាត់ ទៅ ណា} is \"Where did you disappear to?\"."
+  reply: អត់ ដឹង ទេ | I don't know
+  scene: Your friend is patting his pockets and says his phone is gone.
+
+- id: i-need-a-rabies-shot
+  km: ខ្ញុំ ត្រូវ ចាក់ ថ្នាំ ឆ្កែ ឆ្កួត
+  en: I need a rabies shot
+  ctx: 🏥 to the clinic staff
+  dir: S
+  band: 3
+  since: 2026-12
+  after: dog-bit-me
+  gloss: {ត្រូវ: have to, ចាក់: inject, ថ្នាំ: medicine, ឆ្កួត: mad}
+  scene: You're at the front desk of a clinic with tooth marks in your ankle, from a dog you don't know.
+  also: [dog-bit-me]
+  chunks: "ខ្ញុំ ត្រូវ ចាក់ ថ្នាំ | ឆ្កែ ឆ្កួត"
+  find: "vaccine, vaccination, injection, bite, jab"
+
+- id: lost-my-passport
+  km: ខ្ញុំ បាត់ ប៉ាស្ព័រ
+  en: I lost my passport
+  ctx: 👮 to a police officer
+  dir: S
+  band: 2
+  since: 2026-12
+  after: lost-my-phone
+  gloss: {បាត់: lose}
+  scene: You're at the police station with your whole backpack emptied out on the table, and your ID isn't there.
+  find: "embassy, consulate"
+
+- id: call-the-police
+  km: ជួយ ហៅ ប៉ូលីស ផង!
+  en: Call the police, please!
+  ctx: 🚨 a woman on the street
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហៅ: call, ផង: please}
+  scene: Someone on a passing moto has just torn the bag off your shoulder, and people are staring.
+  also: [help, thief-shout]
+  chunks: ជួយ ហៅ | ប៉ូលីស | ផង!
+  find: "cops, emergency, report a crime"
+
+- id: thumbprint-here
+  km: ផ្តិត មេដៃ ត្រង់ នេះ
+  en: Put your thumbprint here
+  ctx: 👮 officer, sliding over a form
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ត្រង់: at (exactly), នេះ: here}
+  note: A thumbprint in red ink counts as your signature, so find out what the paper says first.
+  find: "fingerprint, sign this, paperwork"
+
+- id: snake-in-the-house
+  km: មាន ពស់ ក្នុង ផ្ទះ!
+  en: There's a snake in the house!
+  ctx: 😱 anyone, running outside
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: "there's", ផ្ទះ: house}
+  scene: Something long and scaly just slid under your couch, and you run next door for help.
+  also: [snake]
+
+- id: fire-shout
+  km: ភ្លើង ឆេះ!
+  en: Fire!
+  ctx: 🚨 anyone, shouting in the street
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ភ្លើង: fire, ឆេះ: burn}
+  scene: Thick smoke is pouring out of the house next door, and the people in it are asleep.
+  also: [its-burning, help]
+
+- id: are-you-ok-fall
+  km: បង អត់ អី ទេ?
+  en: Are you OK?
+  ctx: 🤕 anyone, after you fall
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {បង: you (bong), អី: anything (wrong), ទេ: "?"}
+  find: "are you alright, are you hurt"
+
+- id: fell-off-moto
+  km: ខ្ញុំ ដួល ម៉ូតូ
+  en: I fell off my moto
+  ctx: 🤕 you, scraped up
+  dir: LS
+  band: 2
+  scene: Your knees are scraped raw, and the nurse asks what happened.
+  find: "accident, crash, crashed my motorbike"
+
+- id: bleeding
+  km: ចេញ ឈាម
+  en: It's bleeding
+  ctx: 😬 anyone, after a fall
+  dir: LS
+  band: 2
+  gloss: {ចេញ: come out}
+  find: "wound, a nosebleed, won't stop bleeding, bleeding a lot, blood"
+
+- id: dog-bit-me
+  km: ឆ្កែ ខាំ ខ្ញុំ
+  en: A dog bit me
+  ctx: 🏥 you, at the clinic
+  dir: LS
+  band: 2
+  note: Rabies is a real risk here. Wash the bite with soap for 15 minutes, then get the shots the same day.
+  find: "bitten, dog bite"
+
+- id: call-a-doctor
+  km: ជួយ ហៅ ពេទ្យ ផង!
+  en: Call a doctor, please!
+  ctx: 🚨 anyone, emergency
+  dir: LS
+  band: 2
+  gloss: {ផង: please}
+  scene: Someone collapses in the street right in front of you.
+  find: "ambulance, emergency, having a heart attack, cant breathe, chest pain"
+
+- id: take-me-to-hospital
+  km: ជូន ខ្ញុំ ទៅ ពេទ្យ ផង
+  en: Please take me to the hospital
+  ctx: 🚨 a neighbor, at your door
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ជូន: take, ខ្ញុំ: me, ទៅ: go (to), ពេទ្យ: hospital, ផង: please}
+  scene: Your leg is bleeding badly after a crash, and a neighbor pulls up on his moto.
+  also: [want-to-see-doctor]
+  chunks: ជូន ខ្ញុំ | ទៅ ពេទ្យ | ផង
+  find: "emergency"
+
+- id: bone-broken-q
+  km: បាក់ ឆ្អឹង ទេ?
+  en: Is the bone broken?
+  ctx: 🩹 a friend, visiting after your crash
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បាក់: broken, ទេ: "?"}
+  note: "{បាក់} is for bones and branches. A moto that won't start is {ខូច}."
+  scene: The doctor holds your X-ray up to the light and says nothing.
+  find: "fracture, i think i broke my arm, a broken leg"
+
+- id: she-fainted
+  km: គាត់ សន្លប់ ហើយ!
+  en: She fainted!
+  ctx: 🚨 someone in a market crowd
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: she}
+  scene: A woman in the market line goes white and drops to the floor, and people run over.
+  also: [call-a-doctor, help]
+  find: "she passed out, unconscious, collapsed"
+  woman: same
+
+- id: cut-my-hand
+  km: មុត ដៃ ហើយ
+  en: I cut my hand
+  ctx: 🍳 a friend, in the kitchen
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មុត: cut}
+  note: "{មុត} is for anything sharp: a knife, glass, a tin roof."
+  scene: You're chopping vegetables with your host mother when the knife slips.
+  also: [bleeding]
+  find: "cut myself, stitches"
+
+- id: its-swollen
+  km: ហើម ហើយ
+  en: It's swollen
+  ctx: 🩹 a friend, looking at your ankle
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ហើយ: now}
+  scene: The morning after you twisted your ankle, your shoe won't go on.
+  find: "swelling, sprained ankle, twisted my ankle"
+
+- id: is-he-bleeding-q
+  km: គាត់ ចេញ ឈាម ទេ?
+  en: Is he bleeding?
+  ctx: 📞 a nurse, about someone who fell
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: bleeding
+  gloss: {គាត់: he, ចេញ: come out, ឈាម: blood, ទេ: "?"}
+  scene: 'Your neighbor calls: a friend of yours has fallen off a ladder. You can''t see how bad it is from where you are.'
+  find: "blood, wound, is she bleeding, cut"
+
+- id: rabies-shot-yet-q
+  km: ចាក់ ថ្នាំ ឆ្កែ ឆ្កួត នៅ?
+  en: Have you had the rabies shot yet?
+  ctx: 😟 a neighbor, seeing your bandaged leg
+  dir: L
+  band: 3
+  since: 2026-12
+  after: dog-bit-me
+  gloss: {ចាក់: inject, ថ្នាំ: medicine, ឆ្កួត: mad, នៅ: "yet?"}
+  note: "Literally \"the mad dog shot\". A scratch counts, too."
+  reply: នៅ ទេ | Not yet
+  find: "vaccine, vaccination, vaccinated, jab"
+
+- id: call-an-ambulance
+  km: ជួយ ហៅ ឡាន ពេទ្យ ផង!
+  en: Call an ambulance, please!
+  ctx: 🚨 a stranger in a gathering crowd
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហៅ: call, ពេទ្យ: hospital, ផង: please}
+  note: The number is 119, but outside Phnom Penh, call the nearest hospital directly. {ឡាន ពេទ្យ} is the hospital's car; without {ឡាន} you're asking for a doctor.
+  scene: A moto driver is lying in the road and not getting up. The vendor next to you already has his phone in his hand.
+  also: [call-a-doctor, help]
+  chunks: "ជួយ ហៅ | ឡាន ពេទ្យ ផង!"
+  find: "119, emergency, paramedics, accident, seizure, having a fit, stroke, overdose, emergency number"
+
+- id: cant-breathe
+  km: ខ្ញុំ ដក ដង្ហើម អត់ រួច!
+  en: I can't breathe!
+  ctx: 😰 the person next to you, panicking
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដក: take, ដង្ហើម: a breath, រួច: can}
+  note: "Something + {អត់ រួច}: you try, but you can't manage it."
+  scene: Your throat is getting tight and your lips are swelling. Your friend asks what's wrong.
+  also: [take-me-to-hospital, call-an-ambulance, help]
+  chunks: "ខ្ញុំ ដក ដង្ហើម | អត់ រួច!"
+  find: "asthma, choking, suffocating, air, allergic reaction"
+
+- id: my-chest-hurts
+  km: ខ្ញុំ ឈឺ ទ្រូង
+  en: My chest hurts
+  ctx: 😣 an older neighbor, sitting down suddenly
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឈឺ: hurt}
+  scene: Halfway up the stairs you have to sit down, with a hand over your heart. Your neighbor asks what's wrong.
+  also: [hurts-here, cant-breathe]
+  find: "heart attack, heart, pain, tight"
+
+- id: cant-get-up
+  km: ខ្ញុំ ក្រោក អត់ រួច
+  en: I can't get up
+  ctx: 🚪 a neighbor, through the bathroom door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រួច: can}
+  scene: You're flat on your back on the bathroom floor. Your neighbor calls through the door to ask what that noise was.
+  also: [help, please-help-me-up]
+  find: "fallen, fell, stuck, stand up, back"
+
+- id: please-call-this-number
+  km: ជួយ តេ ទៅ លេខ នេះ ផង
+  en: Please call this number
+  ctx: 📇 a neighbor, holding out a card
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៅ: to, នេះ: this, ផង: please}
+  scene: Both your hands are in bandages. You nod at your roommate's card on the table, and the nurse picks up a phone.
+  chunks: "ជួយ តេ | ទៅ លេខ នេះ ផង"
+  find: "phone, dial, contact, family"
+
+- id: snake-bit-me
+  km: ពស់ ចឹក ខ្ញុំ!
+  en: A snake bit me!
+  ctx: 😱 a neighbor, limping out of the grass
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចឹក: bite, ខ្ញុំ: me}
+  note: Keep the leg still and get to a big hospital fast. Don't cut it or tie it off.
+  scene: You feel two sharp jabs in your ankle, and something long slides away under the leaves. Your friend turns around.
+  also: [take-me-to-hospital, call-an-ambulance, help]
+  find: "snakebite, venom, poisonous, cobra"
+
+- id: please-help-me-up
+  km: ជួយ លើក ខ្ញុំ ឡើង ផង
+  en: Please help me up
+  ctx: 🤕 a neighbor, sitting on the ground
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {លើក: lift, ខ្ញុំ: me, ឡើង: up, ផង: please}
+  scene: You're sitting on the wet market floor next to your spilled shopping, and a vendor is standing over you.
+  also: [cant-get-up, can-you-help-me]
+  chunks: "ជួយ លើក ខ្ញុំ | ឡើង ផង"
+  find: "lift, fallen, fell, stand up"
+
+- id: cant-walk
+  km: ខ្ញុំ ដើរ អត់ រួច
+  en: I can't walk
+  ctx: 🤕 a friend, sitting on the curb
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រួច: can}
+  scene: You're standing on one leg on the temple steps, your ankle twisted. Your friends ask if you can make it to the van.
+  find: "ankle, leg, sprain, injured"
+
+- id: wheres-the-emergency-room-q
+  km: បន្ទប់ សង្គ្រោះ បន្ទាន់ នៅ ណា?
+  en: Where's the emergency room?
+  ctx: 🏥 a visitor, out of breath
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: at, ណា: where}
+  scene: You're at a hospital with six buildings, holding up a badly hurt friend. There's one guard at the gate.
+  chunks: "បន្ទប់ | សង្គ្រោះ បន្ទាន់ | នៅ ណា?"
+  find: "er, urgent care, casualty"
+
+- id: come-with-me-q
+  km: ទៅ ជាមួយ ខ្ញុំ បាន ទេ?
+  en: Can you come with me?
+  ctx: 👥 a friend, nervous about an appointment
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  note: "Order matters: {ខ្ញុំ ទៅ ជាមួយ បាន ទេ?} is \"Can I come with you?\""
+  scene: You have to report a theft, and nobody at the police station speaks English. Your neighbor is home.
+  also: [can-you-help-me]
+  chunks: "ទៅ ជាមួយ ខ្ញុំ | បាន ទេ?"
+  find: "accompany, go with me, go together"
+
+- id: dont-run-from-the-dog
+  km: កុំ រត់!
+  en: Don't run!
+  ctx: 🏘️ neighbor, shouting from the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: What people shout when a dog comes at you, because it chases what runs. Easy for them to say.
+  find: "stand still, stay calm"
+
+- id: dog-is-chasing-me
+  km: ឆ្កែ ដេញ ខ្ញុំ!
+  en: A dog is chasing me!
+  ctx: 😱 a neighbor, racing past on a bike
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: me}
+  scene: You're pedaling hard with something barking right behind your heels, and a neighbor looks up from his hammock.
+  also: [help]
+  find: "chase, running after me, stray"
+
+- id: i-smell-gas
+  km: ធុំ ក្លិន ហ្គាស
+  en: I smell gas
+  ctx: 🏠 a neighbor, stopping at the door
+  cue: 🍳 at the kitchen door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ក្លិន: the smell of}
+  note: "{ហ្គាស} is cooking gas. What goes in a moto is {សាំង}."
+  scene: You open the kitchen door, stop right there, and wave your neighbor over. The stove is off, but something isn't right.
+  find: "leak, leaking, odor, propane"
+
+- id: turn-off-the-gas
+  km: បិទ ហ្គាស!
+  en: Turn off the gas!
+  ctx: 🍳 a friend, yelling across the kitchen
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បិទ: turn off}
+  scene: The pan is on fire, and your roommate is standing right next to the tank, staring at the flames.
+  also: [fire-shout]
+  find: "shut off, stove, leak"
+
+- id: someone-snatched-my-bag
+  km: គេ ឆក់ កាបូប ខ្ញុំ!
+  en: Someone snatched my bag!
+  ctx: 😱 a stranger, pointing down the road
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គេ: someone, កាបូប: bag, ខ្ញុំ: my}
+  note: "{ឆក់} is a grab and run. The same word is an electric shock, which is about how it feels."
+  scene: A passing moto has just torn something off your shoulder. A shopkeeper runs out and asks what happened.
+  also: [call-the-police]
+  find: "stolen, robbed, purse, thief, theft, my bag is gone, my bag got stolen"
+
+- id: that-person-keeps-following-me
+  km: ម្នាក់ ហ្នឹង តាម ខ្ញុំ រហូត
+  en: That person keeps following me
+  ctx: 😟 a friend, walking faster and faster
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ម្នាក់: person, ហ្នឹង: that, ខ្ញុំ: me, រហូត: the whole time}
+  note: "{ម្នាក់ ហ្នឹង} is \"that one\": right for a stranger who bothers you, rude for anyone you respect. The polite word is {គាត់}."
+  scene: You slip into a shop and look back. The same stranger has been behind you for five streets.
+  also: [can-you-help-me]
+  chunks: "ម្នាក់ ហ្នឹង | តាម ខ្ញុំ រហូត"
+  find: "stalker, stalking, harassing, he keeps following me"
+
+- id: i-dont-know-him
+  km: ខ្ញុំ អត់ ស្គាល់ គាត់ ទេ
+  en: I don't know him
+  ctx: 🛎️ a guest, talking to the guard
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: him, ទេ: (not)}
+  scene: A stranger at the front desk says he's your friend and wants your room number. The receptionist looks at you.
+  chunks: "ខ្ញុំ អត់ ស្គាល់ | គាត់ ទេ"
+  find: "stranger, not my friend, not with me"
+
+- id: dont-go-by-yourself-dangerous
+  km: កុំ ទៅ ម្នាក់ឯង, គ្រោះថ្នាក់!
+  en: Don't go by yourself, it's dangerous!
+  ctx: 🌙 neighbor, seeing you head out late
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {គ្រោះថ្នាក់: dangerous}
+  find: "alone, unsafe, risky, at night"
+
+- id: is-he-still-breathing-q
+  km: គាត់ នៅ ដក ដង្ហើម ទេ?
+  en: Is he still breathing?
+  ctx: 😨 a bystander, pushing through the crowd
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: he, នៅ: still, ដក: take, ដង្ហើម: a breath, ទេ: "?"}
+  reply: នៅ ដក ដង្ហើម | He's still breathing
+  reply_by: them
+  scene: A nurse is kneeling at the bus stop next to someone who has collapsed, with an ear close to his mouth.
+  chunks: "គាត់ នៅ | ដក ដង្ហើម ទេ?"
+  find: "alive, unconscious, breath, dead"
+
+- id: dont-lift-him
+  km: កុំ លើក គាត់!
+  en: Don't lift him!
+  ctx: 🚨 a bystander, after a crash
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {លើក: lift, គាត់: him}
+  note: After a crash, kind people often scoop the person straight onto a moto.
+  scene: A cyclist is lying on the road holding his neck, and three helpful strangers already have him by the arms and legs.
+  find: "move, pick up, neck, spine, injured"
+
+- id: just-a-little-scrape
+  km: រលាត់ តែ បន្តិច ទេ
+  en: It's just a little scrape
+  ctx: 🚲 a friend, getting back up
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {តែ: only, ទេ: (just)}
+  scene: Half the street comes running when you tip over on your bicycle. Your knee is a bit red.
+  also: [no-worries]
+  chunks: "រលាត់ | តែ បន្តិច ទេ"
+  find: "scratch, graze, minor, skinned knee"
+
+- id: bee-stung-me
+  km: ឃ្មុំ ទិច ខ្ញុំ!
+  en: A bee stung me!
+  ctx: 😖 a friend, dropping their drink
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: me}
+  scene: Your lip is on fire, and your friend asks why you screamed. Something with wings was sitting on your straw.
+  find: "sting, wasp, insect, bug"
+
+- id: has-this-dog-had-its-shots-q
+  km: ឆ្កែ នេះ ចាក់ ថ្នាំ ហើយ នៅ?
+  en: Has this dog had its shots?
+  ctx: 🏡 a visitor, stopping at the gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ចាក់: inject, ថ្នាំ: medicine, នៅ: "yet?"}
+  note: Many dogs here have never had any. If one bites you, get your own shots the same day, whatever the owner says.
+  reply: ចាក់ ហើយ | Yes, it has
+  reply_by: them
+  scene: Your neighbor's dog has just nipped your calf. He says sorry and that it never does that.
+  chunks: "ឆ្កែ នេះ | ចាក់ ថ្នាំ | ហើយ នៅ?"
+  find: "rabies, vaccinated, vaccine, vaccination"
+
+- id: how-deep-is-the-water-q
+  km: ទឹក ជ្រៅ ប៉ុណ្ណា?
+  en: How deep is the water?
+  ctx: 🌧️ another driver, stopping beside you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ុណ្ណា: how}
+  note: The answer is usually a body part. If the water is fast, even knee-deep is too deep.
+  reply: ត្រឹម ជង្គង់ | Up to the knee
+  reply_by: them
+  scene: You're rolling up your pants at the edge of a muddy stream. A farmer has just waded across.
+  find: "flood, flooded road, depth"
+
+- id: water-coming-into-the-house
+  km: ទឹក ចូល ផ្ទះ ហើយ!
+  en: The water is coming into the house!
+  ctx: 🌧️ a neighbor, banging on your door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: come in, ផ្ទះ: house, ហើយ: now}
+  scene: Your flip-flops are floating in the hallway, and the street is a river. You call the landlord.
+  find: "flood, flooding, flooded"
+
+- id: someone-fell-in-the-water
+  km: មាន មនុស្ស ធ្លាក់ ទឹក!
+  en: Someone fell in the water!
+  ctx: ⛴️ another passenger, shouting to the crew
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, មនុស្ស: person, ធ្លាក់: fall}
+  scene: There's a splash behind you on the ferry, and one of the passengers isn't on the deck anymore.
+  also: [help]
+  chunks: "មាន មនុស្ស | ធ្លាក់ ទឹក!"
+  find: "drowning, overboard, river, boat"
+
+- id: dont-be-angry-lets-talk-first
+  km: បង កុំ ខឹង, និយាយ គ្នា សិន
+  en: Don't be angry, let's talk first
+  ctx: 🏘️ a neighbor, stepping in
+  cue: 😠 to a stranger shouting at you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), និយាយ: talk}
+  scene: Someone is shouting at you about a scratched mirror in the parking lot, and a crowd is forming.
+  also: [calm-down-first]
+  chunks: "បង កុំ ខឹង, | និយាយ គ្នា សិន"
+  find: "calm down, argument, fight, mad"
+
+- id: borrow-your-phone-q
+  km: សុំ ខ្ចី ទូរស័ព្ទ បាន ទេ?
+  en: Can I borrow your phone?
+  ctx: 🙏 a stranger, at the bus stop
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {សុំ: may I, ខ្ចី: borrow, បាន: can, ទេ: "?"}
+  scene: Your battery is dead, your friend is waiting somewhere across town, and the lady in the corner shop is texting.
+  also: [phone-died, can-i-charge-q]
+  chunks: "សុំ ខ្ចី ទូរស័ព្ទ | បាន ទេ?"
+  find: "use your phone, make a call, lend"
+  woman: same
+
+- id: nearest-hospital
+  km: ទៅ ពេទ្យ ជិត ជាង គេ!
+  en: To the nearest hospital!
+  ctx: 🛺 to a tuk-tuk driver
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ពេទ្យ: hospital, ជាង: more than, គេ: all the others}
+  scene: You've helped your bleeding roommate into a tuk-tuk, and the driver turns around to ask where.
+  also: [take-me-to-hospital]
+  chunks: "ទៅ ពេទ្យ | ជិត ជាង គេ!"
+  find: "closest, clinic, emergency room"
+
+- id: can-you-get-up-q
+  km: ក្រោក រួច ទេ?
+  en: Can you get up?
+  ctx: 🛵 a passerby, after you fall
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {រួច: able to, ទេ: "?"}
+  note: "{រួច} after a verb asks if it can be managed, not if it's allowed."
+  scene: A kid on a bicycle has tipped over right in front of you and is still sitting in the road.
+  also: [where-hurts-q]
+  find: "stand up, able to stand"
+
+- id: thief-shout
+  km: ចោរ! ចោរ!
+  en: Thief! Thief!
+  ctx: 🚨 someone shouting in the street
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Only if you're sure: people come running, and a crowd can hurt a thief badly."
+  scene: A stranger is rolling your neighbor's moto out of the yard, and it's not his.
+  find: "robber, robbery, stop him, stealing"
+
+- id: careful-with-your-bag
+  km: ប្រយ័ត្ន កាបូប ណា
+  en: Careful with your bag, OK?
+  ctx: 🛺 driver, setting off
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {កាបូប: bag, ណា: "OK?"}
+  reply: អរគុណ | Thank you
+  find: "watch your bag, purse, snatching, pickpocket"
+
+- id: dont-touch-me
+  km: កុំ ប៉ះ ខ្ញុំ!
+  en: Don't touch me!
+  ctx: ✋ to a stranger, too close
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: me}
+  scene: A stranger in the crowd puts his hand on your back, and it isn't an accident.
+  also: [stop-it, dont-touch]
+  find: "hands off, groping, harassment"
+
+- id: let-go-of-me
+  km: លែង ខ្ញុំ!
+  en: Let go of me!
+  ctx: ✋ to someone gripping your arm
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {លែង: let go of, ខ្ញុំ: me}
+  note: Loud is good. People turn around.
+  scene: A drunk stranger has you by the wrist and is pulling you toward his table.
+  also: [dont-touch-me, stop-it]
+  find: "release me, grabbed, hands off"
+
+- id: here-with-my-spouse
+  km: "ខ្ញុំ មក ជាមួយ [ប្រពន្ធ|ប្តី]"
+  en: "I'm here with my [wife|husband]"
+  ctx: 🪑 to a stranger who won't leave
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, មក: come}
+  note: "Works even if you made the [wife|husband] up."
+  scene: Someone you don't know has sat down at your table and keeps moving the chair closer.
+  also: [waiting-for-friend, already-have-a-spouse]
+  chunks: "ខ្ញុំ មក | ជាមួយ [ប្រពន្ធ|ប្តី]"
+  find: "married, not alone, not interested"
+
+- id: dont-give-anyone-my-number
+  km: ខ្ញុំ អត់ ឲ្យ លេខ អ្នក ណា ទេ
+  en: I don't give anyone my number
+  ctx: 📱 to a stranger who keeps asking
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ណា: any, ទេ: (not)}
+  note: "Smile and say it. {អ្នក ណា} makes it everybody, not just one person."
+  scene: Someone you've just met holds out a phone for you to type your digits in, and won't take no for an answer.
+  chunks: "ខ្ញុំ អត់ ឲ្យ លេខ | អ្នក ណា ទេ"
+  find: "phone number, refuse, telegram, contact"
+  also: [already-told-you-no]
+
+- id: take-the-main-road
+  km: ទៅ ផ្លូវ ធំ វិញ ណា បង
+  en: Take the main road instead, OK?
+  ctx: 🛺 to the driver, late at night
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធំ: big, វិញ: instead, ណា: "OK?", បង: you (the driver)}
+  note: "{ផ្លូវ ធំ} is literally the big road."
+  scene: It's eleven at night, and your driver is turning into a narrow lane with no lights.
+  also: [wrong-way-tuk-tuk]
+  chunks: "ទៅ ផ្លូវ ធំ | វិញ ណា បង"
+  find: "big road, shortcut, dark street, alley"
+
+- id: dont-leave-yet-driver
+  km: កុំ ទាន់ ទៅ ណា បង
+  en: Don't leave yet, OK?
+  ctx: 🛺 to the driver, at your gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: yet, ទៅ: leave, ណា: "OK?", បង: you (the driver)}
+  note: Wave once you're inside, so the driver knows.
+  scene: The driver is starting the engine at midnight, your street is dark, and you're still digging for your key.
+  also: [driver-wait-here, wait-a-sec]
+  chunks: "កុំ ទាន់ ទៅ | ណា បង"
+  find: "dont go yet, stay until im inside"
+
+- id: wait-here-for-a-bit-q
+  km: សុំ ចាំ នៅ នេះ បន្តិច
+  en: Can I wait here for a bit?
+  ctx: 🌧️ a stranger, at your gate
+  cue: 🏪 to a shopkeeper
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: may I, ចាំ: wait, នៅ: at, នេះ: here}
+  scene: Your ride is ten minutes away, and you don't like the look of the street. A pharmacy is still open.
+  chunks: "សុំ ចាំ | នៅ នេះ បន្តិច"
+  find: "stay here, shelter, safe place"
+
+- id: dont-use-your-phone-driver
+  km: កុំ ចុច ទូរស័ព្ទ ណា បង
+  en: Don't use your phone, OK?
+  ctx: 🛺 to the driver, in traffic
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចុច: tap on, ណា: "OK?", បង: you (the driver)}
+  scene: Your driver is steering through heavy traffic with one hand and typing a message with the other.
+  chunks: "កុំ ចុច ទូរស័ព្ទ | ណា បង"
+  find: "texting, driving, put the phone away, watch the road"
+
+- id: tell-me-when-youre-home
+  km: ដល់ ផ្ទះ ប្រាប់ ខ្ញុំ ផង ណា
+  en: Tell me when you get home, OK?
+  ctx: 🌙 a friend, as you leave
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: me, ផង: please, ណា: "OK?"}
+  scene: It's late, and your friend is starting her moto for the long ride back across the river.
+  also: [ride-carefully]
+  chunks: "ដល់ ផ្ទះ | ប្រាប់ ខ្ញុំ ផង ណា"
+  find: "text me, let me know, message me, arrive, home safe"
+  woman: same
+
+- id: is-it-dangerous-q
+  km: គ្រោះថ្នាក់ ទេ?
+  en: Is it dangerous?
+  ctx: 🌊 a friend, looking at the river
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គ្រោះថ្នាក់: dangerous, ទេ: "?"}
+  scene: The path to the waterfall goes over a very old wooden bridge. A local man is just coming back across.
+  find: "safe, is it safe, risky, danger"
+  woman: same
+
+- id: put-your-bag-in-front
+  km: ដាក់ កាបូប មក ខាង មុខ
+  en: Put your bag in front of you
+  ctx: 🎒 a friend, in a crowd
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កាបូប: bag, មុខ: front}
+  scene: You're squeezing through a packed night market. Your friend's backpack is behind her, where she can't see it.
+  chunks: "ដាក់ កាបូប | មក ខាង មុខ"
+  find: "backpack, purse, pickpocket"
+  woman: same
+
+- id: thief-got-into-my-house
+  km: មាន ចោរ ចូល ផ្ទះ ខ្ញុំ!
+  en: A thief got into my house!
+  ctx: 😱 a neighbor, running over
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ចូល: go in, ផ្ទះ: house, ខ្ញុំ: my}
+  scene: You come home to a broken lock and all your drawers on the floor. Your neighbor asks why you're so pale.
+  chunks: "មាន ចោរ | ចូល ផ្ទះ ខ្ញុំ!"
+  find: "burglar, burglary, break-in, broke in, robbed"
+
+- id: did-anyone-find-my-phone-q
+  km: មាន អ្នក ណា រើស បាន ទូរស័ព្ទ ខ្ញុំ ទេ?
+  en: Did anyone find my phone?
+  ctx: ☕ a customer, rushing back in
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ណា: any, រើស: pick up, បាន: got, ខ្ញុំ: my, ទេ: "?"}
+  note: "{រើស} is picking something up, so nobody hears that you suspect them."
+  scene: You run back into the café where you had lunch. Your pocket is empty, and so is the table.
+  also: [lost-my-phone, seen-my-phone-q]
+  chunks: "មាន អ្នក ណា | រើស បាន | ទូរស័ព្ទ ខ្ញុំ ទេ?"
+  find: "lost phone, left my phone, lost and found"
+
+- id: whats-missing-q
+  km: បាត់ អី ខ្លះ?
+  en: What's missing?
+  ctx: 👮 officer, looking around your room
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បាត់: missing, អី: what}
+  reply: ខ្ញុំ បាត់ ទូរស័ព្ទ | I lost my phone
+  note: "{ខ្លះ} asks for the whole list."
+  find: "what did they take, what was stolen, what did you lose"
+
+- id: police-station-where-q
+  km: ប៉ុស្តិ៍ ប៉ូលីស នៅ ណា?
+  en: Where's the police station?
+  ctx: 😟 a stranger, stopping you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: at, ណា: where}
+  scene: Your bag is gone, and you want to report it. You ask the woman at the corner stall for directions.
+  chunks: "ប៉ុស្តិ៍ ប៉ូលីស | នៅ ណា?"
+  find: "cops, report a crime, report a theft"
+
+- id: where-is-the-american-embassy-q
+  heading: Thieves and lost things
+  km: ស្ថានទូត អាមេរិក នៅ ណា?
+  en: Where's the American embassy?
+  ctx: 🛺 to a driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អាមេរិក: America, នៅ: at, ណា: where}
+  note: Say your own country instead of America.
+  scene: Your passport is gone. The police have written their report, and now you need a new passport.
+  chunks: "ស្ថានទូត អាមេរិក | នៅ ណា?"
+  find: "consulate, british embassy, australian embassy, french embassy, german embassy, lost passport"
+
+- id: call-a-fire-truck
+  km: ជួយ ហៅ ឡាន ពន្លត់ ភ្លើង ផង!
+  en: Call a fire truck, please!
+  ctx: 🚨 a neighbor, running outside
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហៅ: call, ឡាន: truck, ភ្លើង: fire, ផង: please}
+  note: The number is 118, and police is 117. An ambulance is 119, but outside Phnom Penh, call the nearest hospital directly.
+  scene: Black smoke is pouring out of the shop next door, and the neighbors are standing in the street.
+  also: [fire-shout]
+  chunks: "ជួយ ហៅ | ឡាន ពន្លត់ ភ្លើង ផង!"
+  find: "fire department, firefighters, fire engine, fire brigade, 118"
+
+- id: cant-wake-him-up
+  km: ដាស់ គាត់ អត់ ភ្ញាក់ សោះ!
+  en: I can't wake him up at all!
+  ctx: 😰 a neighbor, at your door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: him}
+  scene: You're shaking your roommate's shoulder and shouting his name, and nothing happens. A neighbor runs in.
+  also: [call-a-doctor, call-an-ambulance]
+  chunks: "ដាស់ គាត់ | អត់ ភ្ញាក់ សោះ!"
+  find: "unconscious, not responding, passed out, unresponsive, won't wake up, doesn't wake up, not waking up, he won't wake up"
+  woman: same
+
+- id: burned-my-leg
+  km: ខ្ញុំ រលាក ជើង
+  en: I burned my leg
+  ctx: 🩹 you, to the pharmacist
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ជើង: leg}
+  note: Usually the moto's exhaust pipe. Get off on the left side.
+  scene: You got off the moto on the wrong side, and your calf touched the exhaust pipe. The pharmacist asks what happened.
+  find: "burn, exhaust burn, muffler"
+
+- id: calling-the-police-now
+  km: ខ្ញុំ ហៅ ប៉ូលីស ឥឡូវ ហ្នឹង!
+  en: I'm calling the police right now!
+  ctx: 🚪 to a stranger who won't go
+  dir: S
+  band: 3
+  since: 2026-12
+  after: call-the-police
+  gloss: {ខ្ញុំ: I, ហៅ: call, ហ្នឹង: right}
+  scene: The man is still banging on your door, and you've told him three times to leave. You hold up your phone.
+  chunks: "ខ្ញុំ ហៅ ប៉ូលីស | ឥឡូវ ហ្នឹង!"
+  find: "cops, last warning, threat"
+  woman: same
+
+- id: dont-call-me-again
+  km: កុំ តេ មក ខ្ញុំ ទៀត!
+  en: Don't call me again!
+  ctx: 📱 to someone who won't give up
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មក: to, ខ្ញុំ: me, ទៀត: again}
+  scene: Your phone lights up with the same name for the tenth time this week. You've been polite nine times.
+  also: [dont-bother-me]
+  chunks: "កុំ តេ | មក ខ្ញុំ ទៀត!"
+  find: "stop calling, harassment, block"
+
+- id: no-moto-at-night
+  km: កុំ ជិះ ម៉ូតូ ពេល យប់, គ្រោះថ្នាក់
+  en: Don't ride a moto at night, it's dangerous
+  ctx: 🏡 your host, at sunset
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: is-it-dangerous-q
+  gloss: {ពេល: at (the time of), គ្រោះថ្នាក់: dangerous}
+  note: Trucks without lights, cows without lights, and drunk people.
+  scene: Your friend wants to set off for Kampot on two wheels, and the sun has just gone down.
+  chunks: "កុំ ជិះ ម៉ូតូ | ពេល យប់ | គ្រោះថ្នាក់"
+  find: "motorbike, after dark, night driving"
+
+- id: youre-drunk-not-riding
+  km: បង ស្រវឹង ហើយ, ខ្ញុំ អត់ ជិះ ជាមួយ ទេ
+  en: You're drunk, I'm not riding with you
+  ctx: 🛵 to a friend, a bit older
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: you, ខ្ញុំ: I, ទេ: (not)}
+  note: Say it quietly if others are listening, but say it.
+  scene: Your friend has had nine beers. He's on his moto, patting the seat behind him.
+  also: [drunk-dont-ride]
+  chunks: "បង ស្រវឹង ហើយ | ខ្ញុំ អត់ ជិះ | ជាមួយ ទេ"
+  find: "drunk driving, drunk driver, get in, ride home"
+
+- id: storm-is-coming
+  km: ខ្យល់ ព្យុះ មក ហើយ!
+  en: A storm is coming!
+  ctx: 🏘️ a neighbor, looking up
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: The sky over the river has turned black, the trees are bending, and your neighbor hasn't noticed a thing.
+  also: [going-to-rain, so-windy]
+  find: "bad weather, thunderstorm, typhoon"
+
+- id: dont-go-out-so-windy
+  km: កុំ ទាន់ ចេញ ណា, ខ្យល់ ខ្លាំង ណាស់
+  en: Don't go out yet, OK? It's so windy
+  ctx: ☂️ your host, at the door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: yet, ចេញ: go out, ណា: "OK?", ខ្លាំង: strong, ណាស់: so}
+  scene: Your colleague is putting on her helmet. Outside, a plastic chair flies past the window.
+  chunks: "កុំ ទាន់ ចេញ ណា | ខ្យល់ ខ្លាំង ណាស់"
+  find: "storm, stay inside, strong wind"
+  woman: same
+
+- id: can-i-get-through-q
+  km: ផ្លូវ ខាង មុខ ទៅ រួច ទេ?
+  en: Can I get through up ahead?
+  ctx: 🛵 a rider, stopping next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មុខ: ahead, ទៅ: get through, រួច: able to, ទេ: "?"}
+  scene: You stop your moto before the bend. They say a tree is down behind it, and a man is just coming from there.
+  also: [is-it-dangerous-q, can-a-moto-get-through-q, how-deep-is-the-water-q]
+  chunks: "ផ្លូវ ខាង មុខ | ទៅ រួច ទេ?"
+  find: "flooded road, is the road open, passable, road blocked"
+  woman: same
+
+- id: dont-hit-him
+  km: កុំ វាយ គាត់!
+  en: Don't hit him!
+  ctx: 😱 someone in the crowd
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {គាត់: him}
+  note: Shout it from a few steps away. Don't step in between.
+  scene: Two men are arguing over a parking spot, and one of them has just raised his fist.
+  also: [stop-it]
+  find: "fight, fighting, beat, punch"
+  woman: same
+
+- id: looking-down-on-me-q
+  km: មើលងាយ ខ្ញុំ មែន?
+  en: Are you looking down on me?
+  ctx: 🍻 a drunk at the next table
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ខ្ញុំ: me}
+  reply: អត់ ទេ | No
+  note: "Drunk or not, it's serious: someone feels they've lost face. Don't laugh."
+  find: "disrespect, insulted, offended"
+
+- id: off-the-path-landmines
+  km: កុំ ដើរ ក្រៅ ផ្លូវ, មាន មីន!
+  en: Don't walk off the path, there are landmines!
+  ctx: 🌾 a villager, stopping you
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ក្រៅ: "off", ផ្លូវ: the path, មាន: there are}
+  note: Mostly in the countryside in the northwest and along the Thai border. A red sign with a skull says the same, but not every minefield has one.
+  find: "mines, mine field, unexploded, bomb"
+
+- id: what-happened-to-your-leg-q
+  km: ជើង បង កើត អី ហ្នឹង?
+  en: What happened to your leg?
+  ctx: 🩹 anyone, seeing your bandage
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ជើង: leg, បង: your (bong), កើត: happen, អី: what, ហ្នឹង: (there)}
+  reply: ខ្ញុំ ដួល ម៉ូតូ | I fell off my moto
+  find: "foot, burn, scrape, injury, wound"
+
+- id: are-you-ok-anyone-q
+  km: អត់ អី ទេ ហ្អេ?
+  en: Are you OK?
+  ctx: 🤕 to someone who just fell
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អី: anything (wrong), ទេ: (not), ហ្អេ: "?"}
+  note: "With no word for \"you\", it works for any age. The answer is the same words without the {ហ្អេ}."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  reply_by: them
+  scene: A stranger slips on the wet floor of the market and lands hard. You're the closest one.
+  find: "are you alright, are you hurt"
+
+- id: please-call-your-dog
+  km: ជួយ ហៅ ឆ្កែ ទៅ វិញ ផង!
+  en: Please call your dog back!
+  ctx: 😬 to the owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជួយ: (help), ហៅ: call, ទៅ: (away), វិញ: back, ផង: please}
+  note: If nobody comes, bend down as if to pick up a stone. Most dogs here know what that means.
+  scene: Something with a lot of teeth is growling at you in the middle of the lane. Its owner is sweeping the yard next door.
+  also: [dog-bite-q]
+  find: "barking, aggressive, call off, hold your dog"
+
+- id: he-was-in-a-traffic-accident
+  km: គាត់ ជួប គ្រោះថ្នាក់ ចរាចរណ៍
+  en: He was in a traffic accident
+  ctx: 📞 a friend, about your neighbor
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {គាត់: he, ជួប: meet with, គ្រោះថ្នាក់: accident}
+  reply: គាត់ អត់ អី ទេ? | Is he OK?
+  find: "crash, moto accident, car accident, she had an accident"
+
+- id: theres-been-an-accident
+  km: មាន គ្រោះថ្នាក់ ចរាចរណ៍!
+  en: There's been an accident!
+  ctx: 🚨 a moto driver, running into a shop
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាន: there is, គ្រោះថ្នាក់: accident, ចរាចរណ៍: traffic}
+  scene: Two motos lie on the road in front of you. You run into the nearest shop.
+  chunks: "មាន គ្រោះថ្នាក់ | ចរាចរណ៍!"
+  find: "crash, traffic accident, moto accident, collision"
+  cue: 🚨 to everyone nearby
+  lv: m
+  also: [call-an-ambulance, help]
+
+- id: my-friend-is-badly-hurt
+  km: មិត្តភក្តិ ខ្ញុំ របួស ធ្ងន់
+  en: My friend is badly hurt
+  ctx: 🚨 to whoever comes to help
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មិត្តភក្តិ: friend, ខ្ញុំ: my, របួស: injured, ធ្ងន់: badly}
+  scene: People are gathering around the moto. Someone asks how bad it is, and you point at the man you came with.
+  chunks: "មិត្តភក្តិ ខ្ញុំ | របួស ធ្ងន់"
+  find: "injured, seriously hurt, bleeding, wounded"
+  woman: same
+
+- id: take-him-to-the-hospital
+  km: ជួយ ជូន គាត់ ទៅ ពេទ្យ ផង!
+  en: Please take him to the hospital!
+  ctx: 🛺 to a driver, after a crash
+  dir: S
+  band: 3
+  since: 2026-12
+  after: take-me-to-hospital
+  gloss: {ជួយ: help, ជូន: take, គាត់: him / her, ទៅ: to, ពេទ្យ: hospital, ផង: please}
+  scene: A tuk-tuk has stopped beside the crash. The man's arm won't stop bleeding.
+  chunks: "ជួយ ជូន គាត់ | ទៅ ពេទ្យ ផង!"
+  find: "her, bring, drive, injured, emergency"
+  woman: same
+
+- id: already-told-you-no
+  km: ខ្ញុំ ប្រាប់ ហើយ ថា អត់ ទេ!
+  en: I already told you no!
+  ctx: 😠 to a stranger who keeps asking
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ប្រាប់: told, ហើយ: already, ថា: "(that)", អត់: "no", ទេ: ""}
+  scene: A stranger asks you the same question for the third time. You were polite twice.
+  chunks: "ខ្ញុំ ប្រាប់ ហើយ | ថា អត់ ទេ!"
+  find: "stop asking, said no, harassment"
+  woman: same
+  also: [dont-give-anyone-my-number]
+
+- id: hes-not-breathing
+  km: គាត់ អត់ ដក ដង្ហើម ទេ!
+  en: He's not breathing!
+  ctx: 🚨 a woman kneeling on the sand
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: he / she, អត់: not, ដក: take, ដង្ហើម: a breath, ទេ: (not)}
+  scene: You've pulled the swimmer onto the sand. You put your ear to his mouth and hear nothing.
+  chunks: "គាត់ | អត់ ដក ដង្ហើម ទេ!"
+  find: "no breath, she's not breathing, drowned, cpr, he can't breathe, stopped breathing, my child can't breathe, my baby is not breathing"
+  woman: same
+  cue: 🚨 to everyone around you
+  also: [help, call-an-ambulance]
+
+- id: i-have-to-eat-something-sweet-right-now
+  km: ខ្ញុំ ត្រូវ ញ៉ាំ អី ផ្អែមៗ ឥឡូវ ហ្នឹង!
+  en: I have to eat something sweet right now!
+  ctx: 😰 to whoever is near
+  dir: S
+  band: 4
+  since: 2026-12
+  after: i-have-diabetes
+  gloss: {ខ្ញុំ: I, ត្រូវ: have to, អី: something, ផ្អែមៗ: sweet, ហ្នឹង: (right)}
+  note: "To explain why: {ខ្ញុំ កើត ទឹក នោម ផ្អែម}, I have diabetes."
+  scene: You have diabetes. In the middle of a shop your hands start shaking and you're sweating.
+  also: [i-have-diabetes]
+  chunks: "ខ្ញុំ ត្រូវ ញ៉ាំ | អី ផ្អែមៗ | ឥឡូវ ហ្នឹង!"
+  find: "low blood sugar, hypo, diabetic, sugar"
+
+- id: my-medicine-is-in-my-bag
+  km: ថ្នាំ ខ្ញុំ នៅ ក្នុង កាបូប
+  en: My medicine is in my bag
+  ctx: 😰 to the person next to you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, ខ្ញុំ: my, នៅ: (is), កាបូប: bag}
+  scene: Your heart is racing, and the person next to you asks what to do. The pills that help are in your backpack.
+  chunks: "ថ្នាំ ខ្ញុំ | នៅ ក្នុង កាបូប"
+  find: "epipen, insulin, inhaler, pills, allergic reaction"
+
+- id: please-go-home-now
+  heading: Leave me alone, fights
+  km: សូម ទៅ ផ្ទះ វិញ ទៅ
+  en: Please go home now
+  ctx: 🚪 to a visitor who won't leave
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: [go, (now)], វិញ: back}
+  note: "Firm, but still polite. {សូម} keeps it from sounding rude."
+  scene: The man from down the street is still on your couch. It's past eleven, and you've yawned six times.
+  find: "leave my house, get out, ask someone to leave, time to go, guest, please leave"
+  woman: same

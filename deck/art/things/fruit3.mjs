@@ -1,0 +1,34 @@
+// Fruit, part 3, and what else grows, crawls or hatches. Each in a 60 x 60 box centred on 0,0. Rules: KIT.md section 6.
+const RAD = Math.PI / 180
+const n = (v) => String(Math.round(v * 2) / 2)
+const dots = (r, list, c = 'var(--ink)') => `<g fill="${c}" stroke="none">${list.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>`
+// k round bumps from angle a, going b degrees round an ellipse
+const bumps = (cx, cy, rx, ry, k, a = 0, b = 360) => Array.from({ length: k + 1 }, (_, i) => { const t = (a + (b * i) / k) * RAD; return [cx + rx * Math.cos(t), cy + ry * Math.sin(t)] })
+  .map(([x, y], i, p) => { if (!i) return `M${n(x)} ${n(y)}`; const q = n(Math.hypot(x - p[i - 1][0], y - p[i - 1][1]) * .56); return `A${q} ${q} 0 0 1 ${n(x)} ${n(y)}` }).join('')
+const through = (p) => p.map(([x, y], i) => { if (!i) return `M${x} ${y}`; const q = n(Math.hypot(x - p[i - 1][0], y - p[i - 1][1]) * .56); return `A${q} ${q} 0 0 1 ${x} ${y}` }).join('')
+// writes a point of a shape that is moved to (x, y) and turned by a degrees
+const turn = (x, y, a) => (u, v) => `${n(x + u * Math.cos(a * RAD) - v * Math.sin(a * RAD))} ${n(y + u * Math.sin(a * RAD) + v * Math.cos(a * RAD))}`
+// one banana of the hand, 0 (right, at the back) .. 4 (left, in front); they all curve the same way, like a comb
+const at = (i) => turn(19 - i * 2.5, -20 + i * .5, i * 17 - 7)
+const finger = (i) => { const p = at(i); return `M${p(5, 0)}C${p(13, 13)} ${p(10, 32)} ${p(-6, 43)}L${p(-10, 37)}C${p(0, 29)} ${p(2, 15)} ${p(-5, 0)}Z` }
+const nib = (i) => { const p = at(i); return `M${p(-2, 40)}L${p(-6, 43)} ${p(-10, 37)} ${p(-6, 34)}Z` }
+// a heart-shaped pepper leaf, tip down
+const leaf = (x, y, a) => { const p = turn(x, y, a); return `M${p(0, -8)}C${p(5, -14)} ${p(13, -9)} ${p(12, -1)}Q${p(9, 8)} ${p(0, 16)}Q${p(-9, 8)} ${p(-12, -1)}C${p(-13, -9)} ${p(-5, -14)} ${p(0, -8)}Z` }
+// a ribbed shell, hinge down
+const shell = (x, y, a) => { const p = turn(x, y, a), l = [[-4, 11], [-14, 0], [-10, -8], [-3.5, -12], [3.5, -12], [10, -8], [14, 0], [4, 11]]
+  return `<path fill="FILL" d="M${p(...l[0])}L${p(...l[1])}${l.slice(2, 7).map((c) => `A6 6 0 0 1 ${p(...c)}`).join('')}L${p(...l[7])}Z"/><path stroke="CONTRAST" sw="3.5" d="M${p(-1.5, 6)}L${p(-3.5, -9)}M${p(1.5, 6)}L${p(3.5, -9)}M${p(-4, 5)}L${p(-9, -5)}M${p(4, 5)}L${p(9, -5)}"/>` }
+// a pointed grain growing from (x, y) in direction a
+const grain = (x, y, a) => { const p = turn(x, y, a); return `M${p(0, 0)}C${p(-6, -4)} ${p(-6, -11)} ${p(0, -16)}C${p(6, -11)} ${p(6, -4)} ${p(0, 0)}Z` }
+export default {
+  lychee: '<path d="M-12-10Q-8-20 2-27M14-4Q12-16 0-24"/><path fill="var(--paper)" d="M3-22C8-31 19-32 28-26C23-16 12-14 3-22Z"/>' + `<path fill="FILL" d="${bumps(-13, 6, 14, 15.5, 12)}Z"/>` + '<path stroke="CONTRAST" sw="4.5" d="M-20-1L-17 2L-14-1M-13 7L-10 10L-7 7M-22 11L-19 14L-16 11"/><circle fill="var(--paper)" cx="13" cy="11" r="15.5"/><path sw="4.5" d="M14 2Q19 3 21 8"/>' + `<path fill="FILL" d="${bumps(13, 11, 16, 17, 8, 10, 205)}Q3 0 5 9Q9 7 12 16Q17 12 20 20Q25 14 29 14Z"/>`,
+  sapodilla: '<path d="M-10-22V-29"/><path fill="FILL" d="M-10-23C2-23 11-12 11 0C11 13 2 22-10 22S-30 13-30 0C-30-12-22-23-10-23Z"/><path sw="4.5" d="M-18-20Q-10-13-2-20"/><path stroke="CONTRAST" sw="4.5" d="M-20-7V-6.900M-22 5V5.100M-15 13V13.100"/><ellipse fill="var(--paper)" cx="11" cy="8" rx="18.5" ry="21"/><ellipse fill="FILL" stroke="none" cx="11" cy="8" rx="14" ry="16.5"/><path stroke="CONTRAST" sw="3.5" d="M11 1V15"/><path fill="var(--ink)" stroke="none" d="M5-3C9 3 8 13 5 18C0 13 0 2 5-3ZM17-3C13 3 14 13 17 18C22 13 22 2 17-3Z"/>',
+  custardapple: `<path d="M0-14V-26"/><path fill="var(--paper)" d="M1-19C6-30 17-31 26-25C21-15 10-12 1-19Z"/><path fill="FILL" d="${through([[0, -13], [13, -16], [25, -9], [27, 4], [20, 16], [9, 25], [-9, 25], [-20, 16], [-27, 4], [-25, -9], [-13, -16], [0, -13]])}Z"/>` + '<path stroke="CONTRAST" sw="4.5" d="M-21-8Q-20 1-14 1Q-7 1-7-8Q-7 1 0 1Q7 1 7-8Q7 1 14 1Q20 1 21-8M-14 1Q-14 11-7 11Q0 11 0 1Q0 11 7 11Q14 11 14 1M-7 11Q-6 20 0 20Q6 20 7 11M-14 1Q-15 9-20 10M14 1Q15 9 20 10"/>',
+  pomelo: '<path d="M-6-23V-29"/><path fill="var(--paper)" d="M-5-23C0-32 12-33 21-27C16-18 5-15-5-23Z"/><path fill="FILL" d="M-6-24C0-24 2-20 6-15C15-9 20-3 20 7C20 21 9 28-5 28S-30 21-30 7C-30-3-26-9-18-15C-13-20-12-24-6-24Z"/>' + dots(2.3, [[-19, 1], [-8, -9], [-20, 13]], 'CONTRAST') + '<circle fill="var(--paper)" cx="11" cy="11" r="18"/><circle fill="FILL" stroke="none" cx="11" cy="11" r="10"/><path stroke="CONTRAST" sw="4" d="M11 0V22M1.500 5.500L20.500 16.500M20.500 5.500L1.500 16.500"/>',
+  mangocheek: '<path stroke="none" fill="var(--paper)" d="M7-23C21-26 31-12 29 3C27 18 13 25-3 25C-14 25-22 23-27 18C-31 15-30 9-25 7C-14 2-16-19 7-23Z"/><path fill="FILL" stroke="none" d="M8-17C19-19 25-8 23 2C21 14 10 19-3 19C-10 19-17 18-21 15C-23 13-22 12-20 11C-7 4-9-14 8-17Z"/><path stroke="CONTRAST" sw="4" d="M-9-11L24-1M-13 3L20 13M2-17L-8 18M16-17L5 20"/><path d="M7-23C21-26 31-12 29 3C27 18 13 25-3 25C-14 25-22 23-27 18C-31 15-30 9-25 7C-14 2-16-19 7-23Z"/>',
+  bananahand: `<g fill="FILL">${[0, 1, 2, 3, 4].map((i) => `<path d="${finger(i)}"/>`).join('')}</g><path fill="var(--ink)" d="${[0, 1, 2, 3, 4].map(nib).join('')}"/>` + '<path fill="var(--ink)" d="M8-29H20L22-18L3-15Z"/>',
+  clams: '<path fill="var(--paper)" d="M-29 18H29C26 26 18 28 0 28S-26 26-29 18Z"/>' + shell(0, -14, 0) + shell(-14.5, 7, -8) + shell(14.5, 7, 8),
+  cricket: '<path d="M-19-6C-22-20-10-27 4-27M-22-6C-29-14-29-22-24-28M-14 11L-19 24M-5 13L-7 25"/><path fill="FILL" d="M-10-9H12C22-8 28-2 30 5C22 11 10 14-8 13Z"/><circle fill="FILL" cx="-17" cy="2" r="11"/><path fill="FILL" d="M4 10L18-20L23-17L14 12Z"/><path d="M21-18L28 25"/><circle fill="CONTRAST" stroke="none" cx="-20" cy="1" r="3"/>',
+  hatchingegg: '<path fill="var(--paper)" d="M-19 8C-20-16-10-20 0-20S20-16 19 8Z"/><path fill="FILL" d="M-24 4L-16-1L-8 6L0 0L8 6L16-1L24 4C25 20 14 29 0 29S-25 20-24 4Z"/><path fill="FILL" transform="rotate(10)" d="M-19-13C-15-24-8-30 0-30S13-25 17-15L10-18L4-11L-4-17L-11-11Z"/><path fill="var(--ink)" sw="2" d="M-4-5H4L0 0Z"/>' + dots(2.8, [[-10, -6], [10, -5]]),
+  riceear: '<path d="M-20 29C-20 0-14-25 4-25C16-25 22-14 22 8"/><path fill="var(--paper)" d="M-20 20C-30 12-31-2-28-12C-20-4-17 6-20 20Z"/>' + `<path fill="FILL" d="${[[-3, -23, 155], [7, -24, 65], [6, -20, 170], [16, -17, 105], [14, -11, 190], [22, -4, 140], [20, 1, 205], [22, 11, 178]].map((g) => grain(...g)).join('')}"/>`,
+  peppervine: '<path fill="var(--paper)" d="M-4.500-28H4.500V29H-4.500Z"/><path sw="4.5" d="M-4 24Q4 21 4 14M-4 5Q4 2 4-5M-4-10Q4-13 4-20M4-20Q15-24 17-15M-4 5Q-16 1-17 10"/>' + `<path fill="FILL" d="${leaf(-17, -15, 28)}${leaf(17, 14, -28)}"/>` + dots(4.6, [[12, -14], [21, -13], [17, -5], [-21, 11], [-12, 12], [-22, 20], [-14, 21], [-18, 28]].map(([x, y]) => [x, y - 1])),
+}

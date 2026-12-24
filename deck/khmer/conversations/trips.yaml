@@ -1,0 +1,395 @@
+- id: dlg-trip-van-waiting
+  title: The nine o'clock van
+  ctx: 🚐 a half-empty van, nine sharp
+  band: 2
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ឡាន ចេញ ម៉ោង ប៉ុន្មាន?
+      en: What time does the van leave?
+      gloss: {ឡាន: van, ចេញ: leave, ម៉ោង: hour, ប៉ុន្មាន: "(what) number"}
+      cue: You're in your seat, and nobody is starting the engine. Ask about the departure.
+    - who: driver
+      spk: m
+      km: ចាំ ភ្ញៀវ ពីរ បី នាក់ ទៀត
+      en: We're waiting for two or three more passengers.
+      gloss: {ចាំ: wait for, ភ្ញៀវ: passengers, ទៀត: more}
+    - who: you
+      spk: m
+      km: ចាំ យូរ ទេ?
+      en: Will I have to wait long?
+      gloss: {ចាំ: wait, ទេ: "?"}
+      cue: Two or three people could take five minutes or two hours. Ask.
+    - who: driver
+      spk: m
+      km: អត់ យូរ ទេ, ជិត ចេញ ហើយ
+      en: Not long, we're about to leave.
+      gloss: {ទេ: "(not)", ជិត: almost, ចេញ: leaving, ហើយ: "(now)"}
+    - who: woman in the back
+      spk: f
+      km: ម៉ោង ប្រាំពីរ គាត់ ក៏ ថា ចឹង ដែរ!
+      en: He said that at seven o'clock, too!
+      gloss: {ម៉ោង: o'clock, គាត់: he, ក៏: also, ថា: said, ចឹង: that, ដែរ: too}
+  note: Some shared vans wait until they're full, others leave right on time. Be there at the time on your ticket, and bring a snack.
+  find: "minibus, minivan, shared taxi, departure"
+
+- id: dlg-trip-waterfall
+  title: How close is close?
+  ctx: 🗺️ a muddy road in the hills
+  band: 3
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ផ្លូវ នេះ ទៅ ទឹកជ្រោះ មែន ទេ?
+      en: This road goes to the waterfall, right?
+      gloss: {មែន: right, ទេ: "?"}
+      cue: Make sure you're on the way to the waterfall.
+    - who: villager
+      spk: f
+      km: មែន ហើយ, តែ ម៉ូតូ ទៅ អត់ រួច ទេ
+      en: That's right, but a moto can't get through.
+      gloss: {មែន: right, ហើយ: "(yes)", តែ: but, រួច: able to, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ដើរ ទៅ បាន ទេ?
+      en: Can I walk there?
+      gloss: {ទៅ: there, បាន: can, ទេ: "?"}
+      cue: So the moto stays behind. Ask about going on foot.
+    - who: villager
+      spk: f
+      km: បាន, នៅ ជិត, តែ បី គីឡូ ទេ
+      en: Yes, it's close, only three kilometers.
+      gloss: {បាន: "(you) can", នៅ: "(it's) at", តែ: only, គីឡូ: kilometers, ទេ: "(no more)"}
+    - who: you
+      spk: m
+      km: ចត ម៉ូតូ នៅ នេះ បាន ទេ?
+      en: Can I park my moto here?
+      gloss: {នៅ: at, នេះ: here, បាន: can, ទេ: "?"}
+      cue: All right, three kilometers it is. Ask about a spot for your bike.
+  note: "{នៅ ជិត} is measured by people who walk it every day."
+  find: "hike, trail, directions"
+
+- id: dlg-trip-upstairs
+  title: Someone upstairs
+  ctx: 🏨 a small guesthouse, almost midnight
+  band: 3
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: មាន គេ នៅ ខាង លើ ទេ?
+      en: Is there someone upstairs?
+      gloss: {មាន: is there, គេ: someone, នៅ: at, ខាង: "(side)", លើ: above, ទេ: "?"}
+      cue: Something is moving above your ceiling. Ask if there's a person up there.
+    - who: owner
+      spk: m
+      km: អត់ ទេ, បន្ទប់ ហ្នឹង ទំនេរ
+      en: No, that room is empty.
+      gloss: {អត់: "no", ទេ: "(not)", ហ្នឹង: that, ទំនេរ: empty}
+    - who: you
+      spk: m
+      km: ចុះ សំឡេង អី ហ្នឹង? ខ្មោច ហ្អេ?
+      en: Then what's that noise? Is it a ghost?
+      gloss: {ចុះ: and so, សំឡេង: noise, អី: what, ហ្នឹង: that, ហ្អេ: "huh?"}
+    - who: owner
+      spk: m
+      km: តុកកែ ទេ! ស្នាក់នៅ រាល់ យប់, អត់ ដែល បង់ លុយ ទេ
+      en: It's just a tokay gecko! It stays every night and never pays.
+      gloss: {ទេ: [just, "(not)"], ស្នាក់នៅ: stays, អត់: not, ដែល: ever, បង់: pay, លុយ: money}
+  note: "The big gecko calls its own name in the dark: {តុកកែ}! It eats the bugs, so nobody throws it out."
+  find: "hotel, lizard, haunted, scary noise"
+
+- id: dlg-trip-no-boat
+  title: The morning boat
+  ctx: 🏝️ an island pier, bag packed
+  band: 3
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: កាណូត ចេញ ម៉ោង ប៉ុន្មាន?
+      en: What time does the boat leave?
+      gloss: {កាណូត: boat, ចេញ: leave, ម៉ោង: hour, ប៉ុន្មាន: "(what) number"}
+      cue: You want to get back to the mainland. Ask when you can go.
+    - who: pier staff
+      spk: f
+      km: ថ្ងៃ នេះ កាណូត អត់ ចេញ ទេ, រលក ធំ
+      en: The boat isn't going out today, the waves are big.
+      gloss: {ថ្ងៃ: day, នេះ: this, កាណូត: boat, ចេញ: go out, ទេ: "(not)", រលក: waves}
+    - who: you
+      spk: m
+      km: ចុះ ស្អែក?
+      en: What about tomorrow?
+      gloss: {ចុះ: what about}
+    - who: pier staff
+      spk: f
+      km: អត់ ដឹង ទេ, សួរ រលក ទៅ បង!
+      en: I don't know, ask the waves!
+      gloss: {ទេ: "(not)", រលក: waves, ទៅ: go on, បង: you}
+    - who: you
+      spk: m
+      km: ខ្ញុំ នៅ មួយ យប់ ទៀត
+      en: I'll stay one more night.
+      gloss: {ខ្ញុំ: I, នៅ: stay, ទៀត: more}
+      cue: There are worse places to be stuck. Say how much longer you'll be here.
+  note: In the rainy season the sea can close for a day or two. Don't plan the island for the night before your flight.
+  find: "ferry, speedboat, island, rough sea, koh rong"
+
+- id: dlg-trip-roadside
+  title: One more coconut?
+  ctx: 🥥 a stop with hammocks, halfway there
+  band: 3
+  lines:
+    - who: vendor
+      spk: f
+      km: យក ដូង មួយ ទៀត ទេ បង?
+      en: Do you want another coconut?
+      gloss: {យក: take, ទៀត: more, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: អត់ ទេ, ឡាន ជិត ចេញ ហើយ!
+      en: No, the bus is about to leave!
+      gloss: {អត់: "no", ទេ: "(not)", ឡាន: bus, ជិត: almost, ចេញ: leaving, ហើយ: "(now)"}
+      cue: Say no and why. You think you're leaving any minute.
+    - who: vendor
+      spk: f
+      km: អត់ ទាន់ ទេ, អ្នក បើក ឡាន ដេក លក់ ហើយ!
+      en: Not yet, the driver is asleep!
+      gloss: {ទាន់: yet, ទេ: "(not)", អ្នក: person (who), បើក: drives, ឡាន: the bus, ដេក: lie down, លក់: asleep, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ចឹង យក មួយ ទៀត
+      en: Then I'll have one more.
+      gloss: {ចឹង: then, យក: take, ទៀត: more}
+  note: "{អ្នក បើក ឡាន} is the driver, the person who drives. Better asleep in a hammock than at the wheel."
+  find: "bus stop, break, rest stop"
+
+- id: dlg-trip-one-more-in-the-van
+  title: Room for one more
+  ctx: 🚐 front row of a packed van
+  band: 2
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ជិត ចេញ នៅ?
+      en: Are we leaving soon?
+      gloss: {ជិត: almost, ចេញ: leaving, នៅ: "yet?"}
+      cue: Every seat is taken, and you still haven't moved. Ask if it'll be much longer.
+    - who: driver's helper
+      spk: f|m
+      km: ចេញ ឥឡូវ ហើយ! ខិត បន្តិច បង, មាន ម្នាក់ ទៀត
+      en: We're leaving now! Move over a bit, there's one more person.
+      gloss: {ចេញ: leaving, ហើយ: "(already)", បង: "(to you)", មាន: there is, ទៀត: more}
+    - who: you
+      spk: m
+      km: អស់ កន្លែង ហើយ!
+      en: There's no more room!
+      gloss: {អស់: used up, កន្លែង: place, ហើយ: already}
+    - who: driver's helper
+      spk: f|m
+      km: តែ គាត់ ជា អ្នក បើក ឡាន!
+      en: But he's the driver!
+      gloss: {តែ: but, គាត់: he, ជា: is, អ្នក: person (who), បើក: drives, ឡាន: the van}
+  note: "Need more space? Many people simply pay for two seats."
+  find: "minibus, minivan, shared taxi, squeeze in, full"
+
+- id: dlg-trip-same-guard-twice
+  title: Straight, then left
+  ctx: 🛕 deep inside an old temple
+  band: 2
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: ចេញ តាម ណា បង?
+      en: Which way is out?
+      gloss: {ចេញ: go out, តាម: by, ណា: which way, បង: "(to the guard)"}
+      cue: You've seen enough old stones for one day. Ask the guard how to leave.
+    - who: guard
+      spk: f|m
+      km: ទៅ ត្រង់, ហើយ បត់ ឆ្វេង
+      en: Go straight, then turn left.
+      gloss: {ហើយ: and then}
+    - who: you
+      spk: m
+      km: សុំ ទោស បង, ចេញ តាម ណា?
+      en: Excuse me, which way is out?
+      gloss: {បង: "(to the guard)", ចេញ: go out, តាម: by, ណា: which way}
+      cue: Ten minutes and many dark hallways later, there's a guard. Ask politely.
+    - who: guard
+      spk: f|m
+      km: បង ទៀត ហើយ! មក, ខ្ញុំ នាំ បង ទៅ!
+      en: You again! Come on, I'll take you there!
+      gloss: {បង: you, ទៀត: again, មក: come, នាំ: take, ទៅ: there}
+  find: "exit, lost, angkor, ruins"
+
+- id: dlg-trip-last-boat-back
+  title: Four o'clock sharp
+  ctx: 🏝️ a drink stand on an island beach
+  band: 3
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: កាណូត ចុងក្រោយ ចេញ ម៉ោង ប៉ុន្មាន?
+      en: What time does the last boat leave?
+      gloss: {កាណូត: boat, ចេញ: leave, ម៉ោង: hour, ប៉ុន្មាន: "(what) number"}
+      cue: You're only here for the day. Ask about the last boat back.
+    - who: drink seller
+      spk: f|m
+      km: ម៉ោង បួន! កុំ ភ្លេច មើល ម៉ោង ណា!
+      en: Four o'clock! Don't forget to check the time, OK?
+      gloss: {ម៉ោង: ["o'clock", time], ភ្លេច: forget, មើល: (to) look at, ណា: "OK?"}
+    - who: you
+      spk: m
+      km: ចុះ បើ ទៅ អត់ ទាន់?
+      en: What if I don't make it in time?
+      gloss: {ចុះ: and, ទៅ: get there, ទាន់: in time}
+      cue: It's so nice here, you might get to the pier at five past four. Ask what happens then.
+    - who: drink seller
+      spk: f|m
+      km: ខ្ញុំ ទៅ អត់ ទាន់ ដែរ, នៅ នេះ ដប់ ឆ្នាំ ហើយ!
+      en: I didn't make it either, and I've been here for ten years now!
+      gloss: {ខ្ញុំ: I, ទៅ: got there, ទាន់: in time, ដែរ: either, នៅ: "(live) at", នេះ: here, ហើយ: "(now)"}
+  note: Ask about the last boat as soon as you arrive. The time can change with the weather.
+  find: "ferry, day trip, koh rong, miss the boat, too late"
+
+- id: dlg-trip-one-room-left
+  title: Who gets the bed?
+  ctx: 🏨 a small guesthouse, late, an old woman beside you
+  band: 4
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: មាន បន្ទប់ ទំនេរ ទេ?
+      en: Do you have a free room?
+      gloss: {មាន: do you have, ទំនេរ: free, ទេ: "?"}
+    - who: owner
+      spk: f|m
+      km: សល់ តែ មួយ ទេ, យាយ នេះ ក៏ រក បន្ទប់ ដែរ
+      en: There's only one left, and this grandma is looking for a room too.
+      gloss: {សល់: left, តែ: only, ទេ: "(only that)", នេះ: this, ក៏: also, រក: looking for, ដែរ: too}
+    - who: you
+      spk: m
+      km: ឲ្យ យាយ យក ទៅ, ខ្ញុំ ដេក អង្រឹង
+      en: Let Grandma have it, I'll sleep in the hammock.
+      gloss: {ឲ្យ: let, យក: take (it), ទៅ: "(go ahead)", ដេក: sleep (in)}
+      cue: She needs the bed more than you do, and something is hanging between two posts outside. Offer.
+    - who: owner
+      spk: f|m
+      km: បង ដេក បន្ទប់ កូន ខ្ញុំ ទៅ, វា ចូលចិត្ត ដេក អង្រឹង!
+      en: You sleep in my kid's room, he likes sleeping in the hammock!
+      gloss: {បង: you, ដេក: [sleep (in), sleeping (in)], កូន: child, ខ្ញុំ: my, ទៅ: "(go ahead)", វា: he, ចូលចិត្ត: likes}
+  note: "{វា} is it, but parents also say it for their own kids."
+  find: "hotel, fully booked, last room"
+
+- id: dlg-trip-road-in-the-phone
+  title: Your phone says so
+  ctx: 🌾 where the road stops, a farmer looks up
+  band: 3
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ទូរស័ព្ទ ខ្ញុំ ថា មាន ផ្លូវ នៅ នេះ
+      en: My phone says there's a road here.
+      gloss: {ខ្ញុំ: my, ថា: says, មាន: there's, ផ្លូវ: road, នៅ: at, នេះ: here}
+      cue: You're holding up the map on your screen. Tell the farmer what it shows, right where you're standing.
+    - who: farmer
+      spk: f|m
+      km: ពី មុន មាន, ឥឡូវ ជា ស្រែ ខ្ញុំ ហើយ!
+      en: There used to be one, now it's my rice field!
+      gloss: {ពី: from, មុន: before, មាន: there was, ជា: it's, ខ្ញុំ: my, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: មាន ផ្លូវ ផ្សេង ទេ?
+      en: Is there another road?
+      gloss: {មាន: is there, ផ្លូវ: road, ទេ: "?"}
+    - who: farmer
+      spk: f|m
+      km: មាន បង, ដល់ វត្ត បត់ ឆ្វេង, កុំ សួរ ទូរស័ព្ទ ទៀត!
+      en: Yes, turn left when you get to the pagoda. Don't ask your phone anymore!
+      gloss: {មាន: there is, បង: "(to you)", ដល់: when you get to, ទៀត: anymore}
+  note: In the countryside, ask again at every corner. People know which roads are still there.
+  find: "map, google maps, gps, directions, lost"
+
+- id: dlg-trip-flat-tire-lunch
+  title: What do I owe you?
+  ctx: 🛵 pushing your moto past a village house, noon
+  band: 3
+  topic: travel
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: បែក កង់ ហើយ
+      en: I've got a flat tire.
+      gloss: {បែក: burst, កង់: tire, ហើយ: "(already)"}
+      cue: "[A woman|A man] in the yard is looking at your moto. Say what's wrong with it."
+    - who: "[mother|father]"
+      spk: f|m
+      km: មក អង្គុយ សិន, កូន ខ្ញុំ ចេះ ប៉ះ! ញ៉ាំ បាយ នៅ?
+      en: Come have a seat, my kid knows how to patch it! Have you eaten yet?
+      gloss: {សិន: "(first)", កូន: child, ខ្ញុំ: my, ប៉ះ: patch, នៅ: "yet?"}
+    - who: boy
+      spk: m
+      km: ប៉ះ រួច ហើយ បង!
+      en: It's patched!
+      gloss: {ប៉ះ: patch, រួច: finished, ហើយ: already, បង: "(to you)"}
+    - who: you
+      spk: m
+      km: អស់ ប៉ុន្មាន?
+      en: How much is it?
+      gloss: {អស់: comes to, ប៉ុន្មាន: how much}
+      cue: The tire is round again. Time to reach for your wallet and ask.
+    - who: "[mother|father]"
+      spk: f|m
+      km: អត់ យក លុយ ទេ! ញ៉ាំ បាយ មួយ ចាន ទៀត ទៅ!
+      en: We won't take any money! Have another plate of rice!
+      gloss: {យក: take, ទេ: "(not)", ញ៉ាំ: eat, ទៀត: more, ទៅ: "(go ahead)"}
+  note: If they won't take money, bring some fruit or a box of cookies next time you pass.
+  find: "puncture, breakdown, repair, kindness, tyre"
+
+- id: dlg-trip-night-bus-nap
+  title: Good night, Siem Reap
+  ctx: 🌙 the night bus, everybody's shoes are off
+  band: 3
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: ដល់ ហើយ ដាស់ ខ្ញុំ ផង បង
+      en: Please wake me up when we get there.
+      gloss: {ដល់: get there, ហើយ: "(once)", ខ្ញុំ: me, ផង: please, បង: "(to the passenger)"}
+    - who: passenger
+      spk: f|m
+      km: បង ទៅ ណា?
+      en: Where are you going?
+      gloss: {បង: you, ទៅ: going, ណា: where}
+    - who: you
+      spk: m
+      km: ទៅ សៀមរាប
+      en: To Siem Reap.
+      gloss: {ទៅ: to}
+      cue: Angkor is waiting for you in the morning. Name the town.
+    - who: passenger
+      spk: f|m
+      km: យី! ឡាន នេះ ទៅ បាត់ដំបង!
+      en: Oh! This bus is going to Battambang!
+      gloss: {ឡាន: bus, ទៅ: goes to}
+    - who: ticket seller outside
+      spk: m|f
+      km: សៀមរាប! សៀមរាប! ខ្វះ មនុស្ស ម្នាក់ ទៀត!
+      en: Siem Reap! Siem Reap! We're one person short!
+      gloss: {ខ្វះ: missing, មនុស្ស: person, ទៀត: more}
+  note: Buses to different towns often stand side by side. Say the name of your town at the door before you take your shoes off.
+  find: "sleeper bus, overnight bus, wrong bus, hotel bus"

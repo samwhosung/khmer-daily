@@ -1,0 +1,4384 @@
+# Ordered by band. Inside each band, fights, money, flirting and home life
+# are interleaved on purpose so no stretch of the deck is all one mood.
+
+# ---- band 1: first two weeks
+
+- id: miss-you
+  km: បង នឹក អូន
+  en: I miss you
+  ctx: ❤️ to her
+  dir: S
+  band: 1
+  gloss: {បង: I (bong), អូន: you (oun)}
+  scene: It's late, your partner calls, and you're alone in Phnom Penh for another week.
+  also: [miss-so-much, cant-sleep-miss-you]
+  find: "missing you"
+  woman:
+    flip: true
+    ctx: ❤️ him, on the phone
+    reply: នឹក ដែរ | I miss you too
+  note: "In a couple, he's {បង} and she's {អូន}, whoever is older."
+
+- id: she-misses-you
+  km: អូន នឹក បង
+  en: I miss you
+  ctx: ❤️ her, on the phone
+  dir: L
+  band: 1
+  spk: f
+  note: Same words, flipped. She's {អូន}, you're {បង}.
+  gloss: {អូន: I (oun), បង: you (bong)}
+  reply: នឹក ដែរ | I miss you too
+  woman:
+    flip: true
+    note: "Same words, flipped. You're {អូន}, he's {បង}."
+    scene: It's late, and you're looking at your partner's photo on your phone. He's been working in Siem Reap for two weeks.
+    also: [miss-so-much]
+
+- id: love-you
+  km: បង ស្រលាញ់ អូន
+  en: I love you
+  ctx: ❤️ to her
+  answers: false
+  dir: S
+  band: 1
+  gloss: {បង: I (bong), អូន: you (oun)}
+  scene: It's your first anniversary, and your partner is curled up against you on the couch, looking into your eyes.
+  also: [love-you-so-much]
+  find: "ily, i luv you"
+  woman:
+    flip: true
+    ctx: ❤️ him, face to face
+    reply: ស្រលាញ់ ដែរ | I love you too
+
+- id: liar
+  km: បង កុហក!
+  en: You liar!
+  ctx: 😏 her, teasing
+  dir: L
+  band: 1
+  spk: f
+  note: Usually said laughing, right after you compliment her.
+  gloss: {បង: you (bong)}
+  reply: បង អត់ កុហក ទេ | I'm not lying
+  woman:
+    flip: true
+    note: Usually said laughing, right after he compliments you.
+    scene: Your partner swears that nobody at the wedding looked half as good as you did. You can't help laughing.
+
+- id: so-beautiful
+  km: អូន ស្អាត ណាស់
+  en: You're so beautiful
+  ctx: ❤️ to her
+  answers: false
+  dir: S
+  band: 1
+  gloss: {អូន: you (oun), ស្អាត: beautiful}
+  scene: Your partner comes out dressed up for her cousin's wedding, and you can't stop staring.
+  also: [how-come-so-pretty, prettier-than-star]
+  find: "gorgeous, stunning, you look amazing"
+  woman: flip
+
+- id: where-are-you
+  km: បង នៅ ណា?
+  en: Where are you?
+  ctx: ❤️ her, calling you
+  dir: L
+  band: 1
+  spk: f
+  gloss: {បង: you (bong), នៅ: at, ណា: where}
+  reply: បង នៅ ផ្ទះ | I'm at home
+  woman:
+    flip: true
+    ctx: ❤️ to him, calling
+    scene: You're alone outside the movie theater, and your partner is half an hour late. You call him.
+
+- id: babe-eaten-yet
+  km: អូន ញ៉ាំ បាយ នៅ?
+  en: Have you eaten yet, babe?
+  ctx: ❤️ to her, texting
+  dir: S
+  band: 1
+  note: The number one "I care about you" text. Send it often.
+  gloss: {អូន: you (oun), នៅ: "yet?"}
+  scene: It's one in the afternoon, and you call your partner at work. You check in the way everyone here does.
+  also: [whatcha-doing]
+  find: "did you eat, had lunch, had dinner"
+  woman:
+    flip: true
+    note: The number one "I care about you" text. Expect it often.
+    reply: ញ៉ាំ ហើយ, ចុះ បង វិញ? | I've already eaten. And you?
+
+- id: she-loves-you
+  km: អូន ស្រលាញ់ បង
+  en: I love you
+  ctx: ❤️ her, hugging you
+  dir: L
+  band: 1
+  spk: f
+  reply: ស្រលាញ់ ដែរ | I love you too
+  gloss: {អូន: I (oun), បង: you (bong)}
+  woman:
+    flip: true
+    ctx: ❤️ to him, hugging him
+    scene: It's your first anniversary. You're both out on the balcony after dinner, and you want him to know how you feel.
+
+- id: love-you-too
+  km: ស្រលាញ់ ដែរ
+  en: I love you too
+  ctx: ❤️ either of you
+  dir: LS
+  band: 1
+  after: she-loves-you
+  gloss: {ដែរ: too}
+  woman:
+    after: love-you
+
+- id: handsome
+  km: បង សង្ហា ណាស់
+  en: You're so handsome
+  ctx: 😏 a woman, flirting
+  dir: L
+  band: 1
+  spk: f
+  gloss: {បង: you (bong)}
+  woman:
+    flip: true
+    ctx: 😏 to him
+    scene: Your partner comes out in a suit for his cousin's wedding, and you can't stop staring.
+
+- id: do-you-miss-me
+  km: នឹក អូន ទេ?
+  en: Do you miss me?
+  ctx: ❤️ her, texting
+  dir: L
+  band: 2
+  spk: f
+  reply: នឹក ណាស់ | I miss you so much
+  gloss: {អូន: me (oun), ទេ: "?"}
+  woman:
+    flip: true
+    scene: Your boyfriend's texts are getting shorter, on his third day at his parents' house. You tease him a little.
+
+- id: miss-so-much
+  km: នឹក ណាស់
+  en: I miss you so much
+  ctx: ❤️ [her|him], on the phone
+  dir: LS
+  band: 2
+
+- id: sweet-mouth
+  km: មាត់ ផ្អែម
+  en: Smooth talker
+  ctx: 😏 her, when you're being charming
+  dir: L
+  band: 2
+  spk: f
+  note: Literally "sweet mouth". Half compliment, half accusation.
+  reply: បង អត់ កុហក ទេ | I'm not lying
+  woman:
+    flip: true
+    ctx: 😏 to him, being charming
+    scene: Your boyfriend tells you the moon looks plain next to you. You raise an eyebrow.
+
+- id: dont-be-mad
+  km: កុំ ខឹង បង ណា
+  en: Don't be mad at me, OK?
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  note: "{ខឹង} (mad) ends like 'sing'; {ឃើញ} (see) ends in the 'ny' of 'canyon'. {ខឹង} has a cheeky meaning too, so friends may giggle."
+  gloss: {បង: me (bong), ណា: "ok?"}
+  scene: Your girlfriend's face drops when you say you're going out with the guys again.
+  also: [lets-not-fight]
+  cue: ❤️ to her
+  woman:
+    flip: true
+    reply: លែង ខឹង ហើយ | I'm not mad anymore
+
+- id: she-asks-eaten
+  km: បង ញ៉ាំ បាយ នៅ?
+  en: Have you eaten yet?
+  ctx: ❤️ her, texting
+  dir: L
+  band: 2
+  spk: f
+  reply: ញ៉ាំ ហើយ, ចុះ អូន វិញ? | I've already eaten. And you?
+  gloss: {បង: you (bong), នៅ: "yet?"}
+  woman:
+    flip: true
+    scene: It's one in the afternoon and you haven't heard from your boyfriend since breakfast. You check in the way everyone here does.
+
+- id: and-you-babe
+  km: ចុះ អូន វិញ?
+  en: What about you, babe?
+  ctx: ❤️ to her, bouncing it back
+  dir: S
+  band: 2
+  note: "{ចុះ} and {វិញ?} go around the person you're asking. She'd say {ចុះ បង វិញ?}"
+  gloss: {ចុះ: and, អូន: you (oun), វិញ: (in return)}
+  scene: Your girlfriend asks if you've eaten. You say you have, and you turn the question back on her.
+  woman:
+    flip: true
+    note: "{ចុះ} and {វិញ?} go around the person you're asking. You'd say {ចុះ បង វិញ?}"
+
+- id: miss-you-too
+  km: នឹក ដែរ
+  en: I miss you too
+  ctx: ❤️ either of you
+  dir: LS
+  band: 2
+  after: she-misses-you
+  gloss: {ដែរ: too}
+  woman:
+    after: miss-you
+
+- id: where-are-you-oun
+  km: អូន នៅ ណា?
+  en: Where are you?
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {អូន: you (oun), នៅ: at, ណា: where}
+  scene: You're at the cafe where you agreed to meet, and your girlfriend is twenty minutes late. You call her.
+  note: "{អូន} is her. When she's the one looking for you, she asks {បង នៅ ណា?}"
+  woman:
+    flip: true
+    ctx: ❤️ him, calling you
+    note: "{អូន} is you. When you're the one looking for him, you ask {បង នៅ ណា?}"
+    reply: អូន នៅ ផ្ទះ | I'm at home
+
+- id: jealous
+  km: ប្រច័ណ្ឌ ហើយ!
+  en: You're jealous!
+  ctx: 😏 teasing each other
+  dir: LS
+  band: 2
+  note: "For love only. Wanting your friend's new phone is {ច្រណែន}."
+  scene: Your [girlfriend|boyfriend] suddenly wants to know exactly who put a heart on your photo. You can't help grinning.
+  also: [dont-be-jealous, just-a-friend, only-you]
+
+- id: im-at-home
+  km: បង នៅ ផ្ទះ
+  en: I'm at home
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), នៅ: at}
+  woman:
+    flip: true
+    ctx: ❤️ him, on the phone
+
+- id: she-is-home
+  km: អូន នៅ ផ្ទះ
+  en: I'm at home
+  ctx: ❤️ her, on the phone
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), នៅ: at}
+  woman: flip
+
+- id: she-mad-at-you
+  km: អូន ខឹង បង ហើយ
+  en: I'm mad at you
+  ctx: 😤 her, gone cold
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), បង: you (bong), ហើយ: now}
+  reply: បង ធ្វើ អី ខុស? | What did I do wrong?
+  woman:
+    flip: true
+    scene: In the tuk-tuk, your boyfriend asks why you've gone so quiet. He's just told the whole table your secret.
+
+- id: so-cute
+  km: អូន គួរឲ្យ ស្រលាញ់ ណាស់
+  en: You're so cute
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  note: "Literally 'worth loving': {ស្រលាញ់} (love) is right inside it. Also for babies and puppies."
+  gloss: {អូន: you (oun), ស្រលាញ់: loving}
+  scene: Your girlfriend tries on your big motorbike helmet, and it wobbles around on her head.
+  also: [so-cute-baby]
+  chunks: "អូន | គួរឲ្យ ស្រលាញ់ ណាស់"
+  find: "adorable"
+  woman: flip
+
+- id: so-naughty
+  km: បង ខូច ណាស់!
+  en: You're so naughty!
+  ctx: 😏 her, slapping your arm
+  dir: L
+  band: 2
+  spk: f
+  note: Literally "so broken". You said something cheeky.
+  gloss: {បង: you (bong)}
+  woman:
+    flip: true
+    ctx: 😏 to him, slapping his arm
+    note: Literally "so broken". He said something cheeky.
+    scene: Your boyfriend whispers something in your ear that makes you blush in front of everyone.
+
+- id: not-asleep-yet-q
+  km: ម៉េច អត់ ទាន់ ដេក?
+  en: How come you're not asleep yet?
+  ctx: ❤️ [her|him], midnight texting
+  dir: LS
+  band: 2
+  gloss: {ម៉េច: how come, ទាន់: yet}
+  reply: ដេក អត់ លក់, នឹក [អូន|បង] | I can't sleep, I miss you
+  reply_by: you
+  note: "Literally 'how not yet sleep?': you're surprised [she's|he's] up. {ដេក នៅ?} just asks if [she's|he's] in bed."
+  scene: It's two in the morning, and your [girlfriend|boyfriend] has just sent you six videos of dancing cats.
+  also: [go-to-sleep]
+  find: "why are you still up, still awake"
+
+- id: she-sulking
+  km: អូន ងរ ហើយ!
+  en: I'm sulking!
+  ctx: 😤 her, half-joking
+  dir: L
+  band: 2
+  spk: f
+  note: She wants to be coaxed out of it. Sweet talk, not logic.
+  gloss: {អូន: I (oun), ហើយ: now}
+  reply: កុំ ងរ ណា | Don't sulk, OK?
+  woman:
+    flip: true
+    note: Now he has to coax you out of it. Sweet talk, not logic.
+    scene: Your boyfriend walks in without the bubble tea he promised you. You turn your back on him and try not to smile.
+
+- id: coming-right-now
+  km: បង ទៅ ឥឡូវ ហ្នឹង
+  en: I'm coming right now
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  note: Heading to her is {ទៅ} (go), even where English says "coming".
+  gloss: {បង: I (bong), ទៅ: go (to you), ហ្នឹង: right (this)}
+  chunks: "បង ទៅ | ឥឡូវ ហ្នឹង"
+  answers: where-are-you
+  find: "omw, be there soon, ill be right there"
+  woman:
+    flip: true
+    note: He's on his way to you, so he says {ទៅ} (go), even where English says "coming".
+
+- id: darling
+  km: សម្លាញ់
+  en: Darling / sweetheart
+  ctx: ❤️ either of you
+  dir: LS
+  band: 2
+  note: In texts it's {អូន សម្លាញ់} or {បង សម្លាញ់}. Between guys it means best buddy.
+  find: "honey, sweetie, dear, my love"
+  woman: same
+
+- id: whats-your-name-oun
+  km: អូន ឈ្មោះ អី?
+  en: What's your name, sweetie?
+  ctx: 😏 you, to a woman you like
+  cue: 😏 to a woman you like
+  dir: S
+  band: 2
+  note: To a woman around your age, {អូន} is already a little flirty.
+  gloss: {អូន: you (oun), អី: what}
+  woman:
+    flip: true
+    ctx: 😏 a guy, flirting
+    note: "{អូន} from a vendor or an older neighbor is only friendly. From a guy at a party, it's flirting."
+
+- id: she-asks-love
+  km: ស្រលាញ់ អូន ទេ?
+  en: Do you love me?
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 2
+  spk: f
+  reply: ស្រលាញ់ ណាស់ | Very much
+  gloss: {អូន: me (oun), ទេ: "?"}
+  woman:
+    flip: true
+    scene: Your boyfriend has been staring at his phone all evening. You take it out of his hands and look him in the eye.
+
+- id: dont-sulk
+  km: កុំ ងរ ណា
+  en: Don't sulk, OK?
+  ctx: 😤 to her
+  dir: S
+  band: 2
+  after: she-sulking
+  gloss: {ណា: "ok?"}
+  scene: Your girlfriend has her arms crossed and her lip pushed out, and she won't look at you.
+  also: [dont-be-mad]
+  woman: flip
+
+- id: love-you-so-much
+  km: បង ស្រលាញ់ អូន ខ្លាំង ណាស់
+  en: I love you so much
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), អូន: you (oun), ខ្លាំង: strongly}
+  cue: ❤️ to her
+  chunks: "បង ស្រលាញ់ អូន | ខ្លាំង ណាស់"
+  woman:
+    flip: true
+    reply: ស្រលាញ់ ដែរ | I love you too
+
+- id: dont-drink-too-much
+  km: កុំ ផឹក ច្រើន ពេក ណា
+  en: Don't drink too much, OK?
+  ctx: ❤️ her, as you head out
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ណា: "ok?"}
+  woman:
+    flip: true
+    ctx: ❤️ to him, as he heads out
+    scene: Your boyfriend is off to a wedding with his old classmates, and he has to work at seven tomorrow.
+    chunks: "កុំ ផឹក | ច្រើន ពេក ណា"
+
+- id: come-home-early
+  km: មក ផ្ទះ ឆាប់ៗ ណា
+  en: Come home soon, OK?
+  ctx: ❤️ her, at the door
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ឆាប់ៗ: soon, ណា: "ok?"}
+  woman:
+    flip: true
+    scene: Your boyfriend is putting on his shoes to go watch soccer, and you're making his favorite soup tonight.
+    chunks: "មក ផ្ទះ | ឆាប់ៗ ណា"
+
+- id: im-sorry-babe
+  km: បង សុំ ទោស
+  en: I'm sorry
+  ctx: 😤 to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong)}
+  scene: You show up an hour late for dinner with your girlfriend, and it's completely your fault.
+  also: [i-was-wrong, forgive-me]
+  cue: ❤️ to her
+  find: "apologize"
+  woman:
+    flip: true
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: this-is-my-gf
+  km: នេះ សង្សារ ខ្ញុំ
+  en: This is my [girlfriend|boyfriend]
+  ctx: 🙂 a friend, at a party
+  dir: LS
+  band: 2
+  note: To most people you're {ខ្ញុំ}, to [her|his] parents {ក្មួយ}. Only with [her|him] are you [{បង}|{អូន}].
+  gloss: {នេះ: this (is)}
+  lv: "[m|f]"
+  scene: Your landlord smiles at the [woman|man] holding your arm and waits for you to say who [she|he] is.
+  find: "[gf|bf], introduce"
+
+- id: mad-at-me-q
+  km: ខឹង បង មែន?
+  en: You're mad at me, aren't you?
+  ctx: 😤 to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), មែន: "right?", ខឹង: angry (at)}
+  scene: Your girlfriend has answered every text today with a single word.
+  also: [mad-about-what]
+  woman:
+    flip: true
+    reply: អូន ខឹង បង ហើយ | I'm mad at you
+
+- id: just-off-work
+  km: អូន ទើបតែ ចេញ ពី ធ្វើ ការ
+  en: I just finished work
+  ctx: ❤️ her, texting
+  dir: L
+  band: 2
+  spk: f
+  after: off-work-yet-q
+  gloss: {អូន: I (oun), ចេញ: got out}
+  woman:
+    flip: true
+    scene: Your boyfriend texts to ask where you are. You're walking out of the office with your bag over your shoulder.
+    chunks: "អូន ទើបតែ | ចេញ ពី ធ្វើ ការ"
+
+- id: wait-for-me
+  km: ចាំ បង ណា
+  en: Wait for me, OK?
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), ណា: "ok?", ចាំ: wait}
+  scene: Your girlfriend is already walking out of the night market, and you're still paying for the noodles.
+  woman: flip
+
+- id: she-wait-for-me
+  km: ចាំ អូន ណា៎
+  en: Wait for me, OK?
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 2
+  spk: f
+  note: A long, sing-song "naa" at the end makes it sweet.
+  gloss: {អូន: me (oun), ចាំ: wait}
+  woman:
+    flip: true
+    scene: Your boyfriend is already walking to the moto, and you're still looking for your other shoe.
+
+- id: miss-me-q
+  km: នឹក បង អត់?
+  en: Do you miss me?
+  ctx: ❤️ to her, texting
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), អត់: "or not?"}
+  woman:
+    flip: true
+    reply: នឹក ណាស់ | I miss you so much
+
+- id: mad-about-what
+  km: ខឹង រឿង អី?
+  en: What are you mad about?
+  ctx: 😤 either of you
+  dir: LS
+  band: 2
+  note: From [her|him], "nothing" is never nothing.
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {រឿង: about, អី: what}
+  scene: Your [girlfriend|boyfriend] slams the door, throws [her|his] bag on the bed, and won't say why.
+  also: [mad-at-me-q, what-did-i-do-wrong, what-happened]
+  find: "why are you angry"
+
+- id: coffee-with-me-q
+  km: ទៅ ញ៉ាំ កាហ្វេ ជាមួយ បង ទេ?
+  en: Do you want to get coffee with me?
+  ctx: 😏 you, asking her out
+  cue: 😏 to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), ទេ: "?", ញ៉ាំ: drink}
+  scene: The woman at the phone shop smiles at you again. You've chatted all week, and today you finally ask her out.
+  chunks: "ទៅ ញ៉ាំ កាហ្វេ | ជាមួយ បង ទេ?"
+  find: "date, first date, ask her out, grab a coffee"
+  woman:
+    flip: true
+    ctx: 😏 a guy, asking you out
+
+- id: text-when-there
+  km: ដល់ ហើយ ប្រាប់ បង ផង
+  en: Please tell me when you get there
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {ហើយ: (once), បង: me (bong), ផង: please}
+  scene: Your girlfriend is getting on the night bus to Phnom Penh, and you won't relax until she's safe.
+  chunks: "ដល់ ហើយ | ប្រាប់ បង ផង"
+  find: "text me when you get home, get home safe"
+  woman:
+    flip: true
+    ctx: ❤️ him, as you head off
+    note: He means it. Forget once and you'll hear about it.
+    reply: ដល់ ហើយ | I've arrived
+
+- id: she-text-when-there
+  km: ដល់ ហើយ ប្រាប់ អូន ផង
+  en: Please tell me when you get there
+  ctx: ❤️ her, as you head off
+  dir: L
+  band: 2
+  spk: f
+  note: She means it. Forget once and you'll hear about it.
+  reply: ដល់ ហើយ | I've arrived
+  gloss: {ហើយ: (once), អូន: me (oun), ផង: please}
+  woman:
+    flip: true
+    ctx: ❤️ to him, as he heads off
+    note: null
+    scene: Your boyfriend is starting the long ride home to his province in the rain.
+    chunks: "ដល់ ហើយ | ប្រាប់ អូន ផង"
+    find: "text me when you get home, get home safe"
+
+- id: video-call-me
+  km: វីដេអូ ខល មក
+  en: Video call me
+  ctx: ❤️ either of you
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {មក: to me}
+  scene: You haven't seen your [girlfriend|boyfriend]'s face in a week, and typed messages aren't enough.
+  chunks: "វីដេអូ | ខល មក"
+  find: "facetime"
+
+- id: dont-be-jealous
+  km: កុំ ប្រច័ណ្ឌ ណា
+  en: Don't be jealous, OK?
+  ctx: 😤 either of you
+  dir: LS
+  band: 2
+  gloss: {ណា: "ok?"}
+  scene: Your [girlfriend|boyfriend] goes quiet every time the [waitress|waiter] smiles at you.
+
+- id: sorry-was-busy
+  km: សុំ ទោស, បង រវល់
+  en: Sorry, I was busy
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong)}
+  cue: ❤️ to her
+  chunks: "សុំ ទោស, | បង រវល់"
+  find: "sorry for the late reply, just saw your message"
+  woman:
+    flip: true
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: how-come-so-pretty
+  km: ម៉េច ក៏ ស្អាត ម្ល៉េះ?
+  en: How come you're so pretty?
+  ctx: 😏 you, the classic line
+  dir: S
+  band: 2
+  note: Expect {បង កុហក!} and a laugh.
+  gloss: {ម៉េច: how come, ក៏: (so), ស្អាត: pretty}
+  find: "cheesy pickup line, chat up line"
+  woman:
+    flip: true
+    ctx: 😏 a guy, the classic line
+    note: null
+    reply: បង កុហក! | You liar!
+
+- id: want-to-see-you
+  km: បង ចង់ ជួប អូន
+  en: I want to see you
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), ជួប: see / meet, អូន: you (oun)}
+  find: "cant wait to see you"
+  woman:
+    flip: true
+    reply: ជួប គ្នា ពេល ណា? | When shall we meet?
+
+- id: want-to-see-your-face
+  km: ចង់ ឃើញ មុខ បង
+  en: I want to see your face
+  ctx: ❤️ her, missing you
+  dir: L
+  band: 2
+  spk: f
+  note: "In other words, video call me right now. {ឃើញ} = see, ending like 'canyon'; {ខឹង}, ending in ng, is 'mad'."
+  gloss: {មុខ: face, បង: your (bong)}
+  woman:
+    flip: true
+    ctx: ❤️ to him, missing him
+    scene: It's been five days of nothing but typed messages with your boyfriend, and his old photos don't help anymore.
+    also: [video-call-me]
+
+- id: what-did-i-do-wrong
+  km: បង ធ្វើ អី ខុស?
+  en: What did I do wrong?
+  ctx: 😤 to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), អី: what}
+  woman: flip
+
+- id: smile-is-beautiful
+  km: ញញឹម ស្អាត ណាស់
+  en: Your smile is so beautiful
+  ctx: 😏 to her
+  dir: S
+  band: 2
+  gloss: {ស្អាត: beautiful}
+  scene: Your girlfriend laughs at your bad Khmer, and her whole face lights up.
+  also: [cute-laugh]
+  woman:
+    flip: true
+    reply: មាត់ ផ្អែម | Smooth talker
+
+- id: come-get-me
+  km: មក យក អូន ផង
+  en: Please come pick me up
+  ctx: ❤️ her, on the phone
+  dir: L
+  band: 2
+  spk: f
+  note: Often right after {អូន ធុញ ណាស់} (I'm so bored).
+  reply: ចាំ បង ទៅ យក | Wait, I'll come get you
+  gloss: {យក: get, អូន: me (oun), ផង: please}
+  woman:
+    flip: true
+    scene: Your shift is over, it's pouring, and your boyfriend has the moto.
+    find: "give me a ride, give me a lift"
+
+- id: ill-pick-you-up
+  km: បង ទៅ យក អូន ណា
+  en: I'll come pick you up, OK?
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), ទៅ: go (to you), យក: get, អូន: you (oun), ណា: "ok?"}
+  scene: Your girlfriend's shift ends at nine, and she has no moto tonight.
+  find: "give you a ride, give you a lift, ill drive you"
+  woman: flip
+
+- id: i-was-wrong
+  km: បង ខុស ហើយ
+  en: I was wrong
+  ctx: 😤 to her
+  dir: S
+  band: 2
+  note: The fastest way out of most fights.
+  gloss: {បង: I (bong)}
+  scene: You're both soaked and lost. Your girlfriend said the shortcut was a bad idea.
+  also: [im-sorry-babe]
+  find: "my fault, my mistake, i messed up, you were right"
+  woman: flip
+
+- id: i-like-you
+  km: បង ចូលចិត្ត អូន
+  en: I like you
+  ctx: 😏 to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), អូន: you (oun)}
+  scene: The woman from the phone shop smiles at you over your second coffee together, and your heart is pounding.
+  also: [want-to-know-you]
+  cue: ❤️ to her
+  find: "crush on you, into you"
+  woman: flip
+
+- id: she-hug-me
+  km: ឱប អូន មក
+  en: Hug me
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: me (oun), មក: come on}
+  woman:
+    flip: true
+    answers: false
+    scene: Your boyfriend finds you on the couch after an awful day at work. You hold out your arms.
+
+- id: coax-me
+  km: លួង អូន មក!
+  en: Come and make me feel better!
+  ctx: 😤 her, sulking
+  dir: L
+  band: 2
+  spk: f
+  note: That's your job now. Gifts and snacks also count.
+  gloss: {អូន: me (oun), មក: come on}
+  woman:
+    flip: true
+    note: That's his job now. Gifts and snacks also count.
+    scene: You've been pouting for ten minutes, and your boyfriend is still playing a game on his phone.
+
+- id: kiss-please
+  km: សុំ ថើប មួយ
+  en: Can I have a kiss?
+  ctx: ❤️ either of you
+  dir: LS
+  band: 2
+  gloss: {សុំ: may I have, មួយ: one}
+  note: "{សុំ} makes it asking nicely; [{ថើប បង មួយ} just tells her to|{ថើប អូន មួយ} just tells him to]. Both work."
+  cue: ❤️ to [her|him], asking sweetly
+
+- id: this-is-for-you
+  km: នេះ សម្រាប់ អូន
+  en: This is for you
+  ctx: ❤️ to her, a little gift
+  dir: S
+  band: 2
+  gloss: {នេះ: this (is), អូន: you (oun)}
+  scene: You hand your girlfriend a little bag with a bracelet inside.
+  also: [got-a-present]
+  woman:
+    flip: true
+    reply: អរគុណ | Thank you
+
+- id: only-love-you
+  km: បង ស្រលាញ់ អូន តែ ម្នាក់
+  en: You're the only one I love
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), អូន: you (oun), តែ: only}
+  cue: ❤️ to her
+  chunks: "បង ស្រលាញ់ អូន | តែ ម្នាក់"
+  woman: flip
+
+- id: she-likes-you-too
+  km: អូន ចូលចិត្ត បង
+  en: I like you
+  ctx: 😏 she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), បង: you (bong)}
+  woman:
+    flip: true
+    scene: The guy from the phone shop smiles at you over your second coffee together, and you want him to know you're interested.
+    find: "crush on you, into you"
+
+- id: not-lying
+  km: បង អត់ កុហក ទេ
+  en: I'm not lying
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  after: liar
+  gloss: {បង: I (bong), ទេ: (not)}
+  find: "im telling the truth, honest"
+  woman:
+    flip: true
+    reply: អត់ ជឿ ទេ | I don't believe you / it
+
+- id: drinking-again
+  km: ផឹក ស្រា ទៀត ហើយ!
+  en: Drinking again!
+  ctx: 😤 she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ទៀត: again}
+  woman:
+    flip: true
+    scene: Your boyfriend comes home at midnight with a red face, for the third time this week.
+
+- id: believe-me
+  km: ជឿ បង ទៅ
+  en: Believe me
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), ទៅ: (go on)}
+  cue: ❤️ to her
+  woman: flip
+
+- id: am-i-pretty
+  km: អូន ស្អាត ទេ?
+  en: Am I pretty?
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 2
+  spk: f
+  reply: ស្អាត ណាស់ | You're so pretty
+  gloss: {អូន: I (oun), ទេ: "?", ស្អាត: pretty}
+  woman:
+    flip: true
+    scene: You've spent an hour on your hair for the wedding, and you turn around once in front of your boyfriend.
+
+- id: am-i-fat
+  km: អូន ធាត់ ទេ?
+  en: Am I fat?
+  ctx: ❤️ her, at the mirror
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ ទេ, ល្មម ល្អ | No! You're just right
+  gloss: {អូន: I (oun), ទេ: "?"}
+  woman:
+    flip: true
+    note: If he has to think about it, the answer was yes.
+
+- id: just-right-babe
+  km: អត់ ទេ, ល្មម ល្អ
+  en: No! You're just right
+  ctx: ❤️ to her, quickly
+  dir: S
+  band: 2
+  after: am-i-fat
+  gloss: {ល្អ: nice, ទេ: (not)}
+  find: "youre perfect, not fat"
+  woman:
+    flip: true
+    reply: បង កុហក! | You liar!
+
+- id: she-likes-you
+  km: វា ចូលចិត្ត បង ហ្នឹង!
+  en: She likes you!
+  ctx: 😏 her friends, giggling
+  dir: L
+  band: 2
+  spk: f
+  note: Close friends say {វា} about each other, and it isn't rude. From you it could be.
+  gloss: {វា: she, បង: you (bong), ហ្នឹង: (for real)}
+  woman:
+    en: He likes you!
+    ctx: 😏 his friends, teasing
+    spk: m
+    gloss: {វា: he, បង: you (bong), ហ្នឹង: (for real)}
+
+- id: why-so-slow-reply
+  km: ម៉េច ឆ្លើយ យឺត ម្ល៉េះ?
+  en: Why are you so slow to reply?
+  ctx: 😤 her, texting
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ម៉េច: why, យឺត: slow}
+  reply: សុំ ទោស, បង រវល់ | Sorry, I was busy
+  woman:
+    flip: true
+    scene: It's dark out, and all your boyfriend has sent back is a thumbs-up. You asked him something simple this morning.
+
+- id: waiting-to-eat
+  km: អូន ចាំ បង ញ៉ាំ បាយ
+  en: I'm waiting to eat with you
+  ctx: ❤️ her, dinner's ready
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), បង: you (bong), ចាំ: wait}
+  reply: បើ ឃ្លាន ញ៉ាំ សិន ទៅ | If you're hungry, eat first
+  woman:
+    flip: true
+    scene: The soup is on the table, and your boyfriend calls to say he's stuck in traffic.
+    chunks: "អូន ចាំ បង | ញ៉ាំ បាយ"
+
+- id: good-morning-darling
+  km: អរុណសួស្តី សម្លាញ់
+  en: Good morning, darling
+  ctx: ❤️ either of you, texting
+  dir: LS
+  band: 2
+  chunks: "អរុណសួស្តី | សម្លាញ់"
+
+- id: makeup-first
+  km: ចាំ អូន ផាត់មុខ សិន
+  en: Wait, let me do my makeup first
+  ctx: 🛵 her, you're already on the moto
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ចាំ: wait for, អូន: me (oun)}
+  woman:
+    flip: true
+    ctx: 🛵 to him, already on the moto
+    note: He knows this means twenty minutes.
+    scene: Your boyfriend has the moto running outside, and you've only done one eye.
+    chunks: "ចាំ អូន | ផាត់មុខ សិន"
+
+# ---- band 3: richer talk
+
+- id: love-me-q
+  km: ស្រលាញ់ បង អត់?
+  en: Do you love me?
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  gloss: {បង: me (bong), អត់: "or not?"}
+  woman:
+    flip: true
+    reply: ស្រលាញ់ ណាស់ | Very much
+
+- id: sulky-ke
+  km: គេ ខឹង ហើយ!
+  en: Hmph, I'm mad now!
+  ctx: 😤 her, sulking cutely
+  dir: L
+  band: 3
+  spk: f
+  note: She means herself. When she sulks, "I" changes from {អូន} to {គេ}.
+  gloss: {គេ: I (sulky), ហើយ: now}
+  reply: កុំ ខឹង បង ណា | Don't be mad at me, OK?
+  woman:
+    flip: true
+    note: You mean yourself. When you sulk, "I" changes from {អូន} to {គេ}.
+
+- id: hate-you-playful
+  km: ស្អប់ បង!
+  en: I hate you!
+  ctx: 😏 her, laughing, after you tease
+  dir: L
+  band: 3
+  spk: f
+  note: With a smile and a slap on the arm, it means the opposite.
+  gloss: {បង: you (bong)}
+  reply: បង ស្រលាញ់ អូន | I love you
+  woman:
+    flip: true
+    ctx: 😏 to him, after he teases you
+    scene: Your boyfriend does his impression of you bargaining at the market, and you laugh until you cry.
+
+- id: dream-of-me
+  km: យល់សប្តិ ឃើញ បង ណា
+  en: Dream of me, OK?
+  ctx: ❤️ to her, goodnight
+  dir: S
+  band: 3
+  gloss: {បង: me (bong), ណា: "ok?"}
+  woman:
+    flip: true
+    reply: យល់សប្តិ ល្អ ណា | Sweet dreams
+
+- id: send-me-money
+  km: ផ្ញើ លុយ មក អូន ផង
+  en: Please send me some money
+  ctx: 📱 her, after booking the hotel
+  dir: L
+  band: 3
+  spk: f
+  note: Means a bank-app transfer, usually ABA.
+  reply: ផ្ញើ ហើយ | I've sent it
+  gloss: {មក: to, អូន: me (oun), ផង: please}
+  woman:
+    flip: true
+    scene: Your boyfriend asks how he can pay you back his half of the hotel bill. You covered the whole weekend.
+
+- id: she-dream-of-me
+  km: យល់សប្តិ ឃើញ អូន ណា៎
+  en: Dream of me, OK?
+  ctx: ❤️ her, goodnight
+  dir: L
+  band: 3
+  spk: f
+  gloss: {អូន: me (oun)}
+  reply: យល់សប្តិ ល្អ ណា | Sweet dreams
+  woman: flip
+
+- id: listen-first
+  km: ស្តាប់ បង និយាយ សិន
+  en: Listen to me first
+  ctx: 😤 to her, mid-fight
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {បង: me (bong), សិន: first}
+  chunks: "ស្តាប់ បង | និយាយ សិន"
+  find: "let me explain, hear me out"
+
+- id: still-at-work
+  km: អូន នៅ ធ្វើ ការ ទៀត
+  en: I'm still at work
+  ctx: ❤️ her, texting late
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "It's eight at night, your boyfriend has dinner ready, and your report isn't done.", chunks: "អូន នៅ | ធ្វើ ការ ទៀត"}
+  spk: f
+  gloss: {អូន: I (oun), នៅ: still, ទៀត: (still)}
+  find: "stuck at work, at the office"
+
+- id: not-talking-to-you
+  km: អត់ និយាយ ជាមួយ បង ទេ
+  en: I'm not talking to you
+  ctx: 😤 her, sulking
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "អត់ និយាយ | ជាមួយ បង ទេ"}
+  spk: f
+  note: "[Said out loud, to you. Keep talking.|Saying it out loud is half the point.]"
+  gloss: {បង: you (bong), ទេ: (not)}
+  reply: ស្តាប់ បង និយាយ សិន | Listen to me first
+
+- id: when-are-we-marrying
+  km: ពេល ណា យើង រៀបការ?
+  en: When are we getting married?
+  ctx: ❤️ either of you, serious
+  dir: LS
+  band: 3
+  spk: f
+  gloss: {ពេល: time, ណា: which}
+  chunks: "ពេល ណា | យើង រៀបការ?"
+
+- id: prettier-than-star
+  km: អូន ស្អាត ជាង តារា
+  en: You're prettier than a movie star
+  ctx: 😏 to her, laying it on
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {អូន: you (oun), ជាង: than, តារា: movie star, ស្អាត: pretty}
+  chunks: "អូន ស្អាត | ជាង តារា"
+
+- id: watching-k-drama
+  km: អូន មើល រឿង កូរ៉េ
+  en: I'm watching a Korean drama
+  ctx: 🛋️ her, curled up
+  dir: L
+  band: 3
+  woman: {flip: true, ctx: "🛋️ to him, from the couch"}
+  spk: f
+  after: what-watching-q
+  note: "[Every night. Keep|Keep] tissues nearby."
+  gloss: {អូន: I (oun), រឿង: drama, មើល: watch}
+
+- id: who-is-that-girl
+  km: ស្រី ណា ហ្នឹង?
+  en: Who's that girl?
+  ctx: 😤 her, looking at [your|his] phone
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "The same name keeps lighting up your boyfriend's phone, and the profile photo is a selfie in a red dress."}
+  spk: f
+  reply: មិត្ត ធម្មតា ទេ | Just a friend
+  gloss: {ណា: which, ហ្នឹង: that}
+  find: "who is she"
+
+- id: shh-im-watching
+  km: ស្ងៀម សិន, អូន កំពុង មើល!
+  en: Be quiet for a second, I'm watching!
+  ctx: 🛋️ her, at the good part
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "The killer is about to be revealed, and your boyfriend starts telling you about his day.", chunks: "ស្ងៀម សិន, | អូន កំពុង មើល!"}
+  spk: f
+  gloss: {សិន: (a sec), អូន: I (oun), កំពុង: (right now), មើល: watch}
+
+- id: how-much-love-me
+  km: ស្រលាញ់ អូន ប៉ុណ្ណា?
+  en: How much do you love me?
+  ctx: ❤️ her, curled up beside you
+  dir: L
+  band: 3
+  woman: {flip: true, ctx: "❤️ to him, curled up beside him"}
+  spk: f
+  reply: ស្រលាញ់ ជាង ជីវិត | I love you more than life
+  gloss: {អូន: me (oun)}
+
+- id: more-than-anything
+  km: ស្រលាញ់ ជាង ជីវិត
+  en: I love you more than life
+  ctx: ❤️ to [her|him]
+  dir: S
+  band: 3
+  after: how-much-love-me
+  note: The classic cheesy line. [She'll|He'll] roll [her|his] eyes and love it.
+  gloss: {ជាង: more than}
+  chunks: "ស្រលាញ់ | ជាង ជីវិត"
+
+- id: buy-me-one-too
+  km: ទិញ ឲ្យ អូន មួយ ផង
+  en: Please buy me one too
+  ctx: ❤️ her, at the shop
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "Your boyfriend is at the stall, paying for an iced coffee for himself.", chunks: "ទិញ ឲ្យ អូន | មួយ ផង"}
+  spk: f
+  gloss: {ឲ្យ: for, អូន: me (oun), ផង: too}
+
+- id: friends-say-handsome
+  km: មិត្តភក្តិ អូន ថា បង សង្ហា
+  en: My friends say you're handsome
+  ctx: 😏 her, showing off
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "មិត្តភក្តិ អូន | ថា បង សង្ហា"}
+  spk: f
+  gloss: {អូន: my (oun), ថា: say, បង: you (bong), មិត្តភក្តិ: friends}
+
+- id: she-cooks
+  km: អូន ធ្វើ ម្ហូប ឲ្យ បង ញ៉ាំ
+  en: I'll cook for you
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "Your boyfriend comes in worn out from a long shift, and there's fish and rice in the kitchen.", chunks: "អូន ធ្វើ ម្ហូប | ឲ្យ បង ញ៉ាំ"}
+  spk: f
+  gloss: {អូន: I (oun), ឲ្យ: for, បង: you (bong)}
+
+- id: when-wedding-q
+  km: ពេល ណា ការ?
+  en: So when's the wedding?
+  ctx: 👀 [her|his] family, friends, everyone
+  dir: L
+  band: 3
+  spk: f
+  note: Everyone asks. {ចាំ មើល សិន} (we'll see) buys you time.
+  gloss: {ពេល: time, ណា: which, ការ: marry}
+  reply: ចាំ មើល សិន | We'll see
+
+- id: he-cooks
+  km: បង ធ្វើ ម្ហូប ឲ្យ អូន ញ៉ាំ
+  en: I'll cook for you
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: {flip: true, note: null}
+  note: Expect laughter, then supervision.
+  gloss: {បង: I (bong), ឲ្យ: for, អូន: you (oun)}
+  chunks: "បង ធ្វើ ម្ហូប | ឲ្យ អូន ញ៉ាំ"
+  find: "make dinner"
+
+- id: whatever-you-want
+  km: តាម ចិត្ត បង ទៅ
+  en: Whatever you want
+  ctx: 😤 her, gone cold
+  dir: L
+  band: 3
+  woman: {flip: true, note: null}
+  spk: f
+  note: Said like this, she's hurt. Ask again.
+  gloss: {តាម: follow, បង: your (bong), ទៅ: go on}
+
+- id: want-to-know-you
+  km: បង ចង់ ស្គាល់ អូន
+  en: I want to get to know you
+  ctx: 😏 to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {បង: I (bong), អូន: you (oun)}
+  find: "tell me about yourself"
+
+- id: save-some-for-me
+  km: ទុក ឲ្យ បង ខ្លះ ផង
+  en: Please save some for me!
+  ctx: ❤️ to her, as [she eats|you eat]
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {ទុក: save, ឲ្យ: for, បង: me (bong), ខ្លះ: some, ផង: please}
+  scene: Your girlfriend is eating the last of the mango sticky rice, fast.
+  chunks: "ទុក ឲ្យ បង | ខ្លះ ផង"
+
+- id: you-dont-love-me
+  km: បង លែង ស្រលាញ់ អូន ហើយ
+  en: You don't love me anymore
+  ctx: 😤 she says it to you
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "បង លែង | ស្រលាញ់ អូន ហើយ"}
+  spk: f
+  gloss: {បង: you (bong), អូន: me (oun)}
+  reply: បង ស្រលាញ់ អូន ខ្លាំង ណាស់ | I love you so much
+
+- id: smile-for-me
+  km: ញញឹម បន្តិច មក
+  en: Give me a little smile
+  ctx: ❤️ to [her|him], cheering [her|him] up
+  dir: S
+  band: 3
+  gloss: {មក: for me}
+  chunks: "ញញឹម | បន្តិច មក"
+  find: "cheer up"
+
+- id: happy-with-you
+  km: នៅ ជាមួយ អូន, បង សប្បាយ ចិត្ត
+  en: I'm happy when I'm with you
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {នៅ: being, អូន: you (oun), បង: I (bong)}
+  chunks: "នៅ ជាមួយ អូន, | បង សប្បាយ ចិត្ត"
+
+- id: want-to-marry-you
+  km: បង ចង់ រៀបការ ជាមួយ អូន
+  en: I want to marry you
+  ctx: 💍 to her
+  dir: S
+  band: 3
+  woman: {flip: true, ctx: "❤️ him, serious"}
+  gloss: {បង: I (bong), អូន: you (oun)}
+  chunks: "បង ចង់ រៀបការ | ជាមួយ អូន"
+  find: "propose, proposal, marriage"
+
+- id: happy-with-me-q
+  km: នៅ ជាមួយ អូន សប្បាយ ចិត្ត ទេ?
+  en: Are you happy with me?
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "នៅ ជាមួយ អូន | សប្បាយ ចិត្ត ទេ?"}
+  spk: f
+  reply: សប្បាយ ចិត្ត ណាស់ | Really happy
+  gloss: {នៅ: being, អូន: me (oun), ទេ: "?"}
+
+- id: see-you-again-q
+  km: ជួប គ្នា ទៀត បាន ទេ?
+  en: Can I see you again?
+  ctx: 😏 end of a date
+  dir: LS
+  band: 3
+  gloss: {ជួប: see, ទៀត: again, ទេ: "?", បាន: can}
+  chunks: "ជួប គ្នា ទៀត | បាន ទេ?"
+  find: "a second date, go on another date, when can we meet again"
+
+- id: because-love-you
+  km: ព្រោះ បង ស្រលាញ់ អូន
+  en: Because I love you
+  ctx: ❤️ to her, when [she asks|you ask] why
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {បង: I (bong), អូន: you (oun)}
+  chunks: "ព្រោះ | បង ស្រលាញ់ អូន"
+
+- id: why-home-so-late
+  km: ម៉េច មក ផ្ទះ យប់ ម្ល៉េះ?
+  en: Why are you home so late?
+  ctx: 😤 her, waiting up
+  dir: L
+  band: 3
+  woman: flip
+  spk: f
+  gloss: {ម៉េច: why, យប់: late}
+  reply: បង សុំ ទោស | I'm sorry
+
+- id: so-good-to-me
+  km: បង ល្អ ណាស់
+  en: You're so good to me
+  ctx: ❤️ her, hugging [you|him]
+  dir: L
+  band: 3
+  woman: flip
+  spk: f
+  gloss: {បង: you (bong), ល្អ: good (to me)}
+  reply: ព្រោះ បង ស្រលាញ់ អូន | Because I love you
+
+- id: dont-leave-me
+  km: កុំ ចោល អូន ណា
+  en: Don't leave me, OK?
+  ctx: ❤️ her, hugging you
+  dir: L
+  band: 3
+  woman: {flip: true, ctx: "❤️ to him, hugging him"}
+  spk: f
+  reply: បង អត់ ចោល អូន ទេ | I won't leave you
+  gloss: {អូន: me (oun), ណា: "ok?"}
+
+- id: wont-leave-you
+  km: បង អត់ ចោល អូន ទេ
+  en: I won't leave you
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: flip
+  after: dont-leave-me
+  gloss: {បង: I (bong), អូន: you (oun), ទេ: (not)}
+
+- id: smell-of-booze
+  km: ធុំ ក្លិន ស្រា ណាស់
+  en: You really smell of alcohol
+  ctx: 😤 her, as [you walk|he walks] in
+  dir: L
+  band: 3
+  woman: flip
+  spk: f
+  note: Better {ស្រា} (alcohol) than {ស្រី} (girls). Only the vowel tells them apart.
+  gloss: {ក្លិន: the smell of}
+
+- id: so-kind
+  km: អូន ចិត្ត ល្អ ណាស់
+  en: You're so kind
+  ctx: 😏 to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {អូន: you (oun), ចិត្ត: heart}
+  find: "youre so sweet, youre so nice, how thoughtful"
+
+- id: i-promise
+  km: បង សន្យា
+  en: I promise
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: flip
+  after: promise-q
+  gloss: {បង: I (bong)}
+  find: "i swear"
+
+- id: want-kids-q
+  km: ចង់ បាន កូន ទេ?
+  en: Do you want kids?
+  ctx: 💍 either of you
+  dir: LS
+  band: 3
+  spk: f
+  reply: ចង់ បាន កូន ពីរ | I want two kids
+  gloss: {បាន: have, ទេ: "?"}
+  find: "want children, lets start a family, have a baby"
+
+- id: baby
+  km: ប៊េប៊ី
+  en: Babe / baby (pet name)
+  ctx: ❤️ either of you
+  dir: LS
+  band: 3
+  woman: same
+  note: The English word, used constantly. In texts it's just "bb".
+
+- id: didnt-do-anything
+  km: បង អត់ បាន ធ្វើ អី ទេ!
+  en: I didn't do anything!
+  ctx: 😅 to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {បង: I (bong), បាន: did, អី: anything, ទេ: (not)}
+  cue: ❤️ to her
+  chunks: "បង អត់ បាន | ធ្វើ អី ទេ!"
+  find: "nothing happened, it wasnt me, innocent"
+
+- id: call-before-sleep
+  km: មុន ដេក ខល មក បង ផង
+  en: Please call me before you sleep
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {មុន: before, មក: to, បង: me (bong), ផង: please}
+  chunks: "មុន ដេក | ខល មក បង ផង"
+
+- id: thinking-only-of-you
+  km: គិត តែ ពី អូន
+  en: All I think about is you
+  ctx: 😏 to her
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {គិត: think, តែ: only, ពី: about, អូន: you (oun)}
+  find: "thinking about you, thinking of you, on my mind"
+
+- id: let-me-care-for-you
+  km: ឲ្យ បង មើល ថែ អូន
+  en: Let me look after you
+  ctx: ❤️ to her, [she's|you're] sick
+  dir: S
+  band: 3
+  woman: flip
+  gloss: {ឲ្យ: let, បង: me (bong), អូន: you (oun)}
+  scene: Your girlfriend has a fever but is still trying to do the laundry.
+  chunks: "ឲ្យ បង | មើល ថែ អូន"
+
+- id: she-hurt
+  km: អូន អន់ចិត្ត ហើយ
+  en: I'm hurt
+  ctx: 😤 she says it to you
+  dir: L
+  band: 3
+  woman: {flip: true, scene: "Your boyfriend asks why you're so quiet. He forgot the dinner you two had planned."}
+  spk: f
+  note: "Softer than angry, and more common; [she wants you|you want him] to notice."
+  gloss: {អូន: I (oun), ហើយ: now}
+  find: "hurt my feelings"
+
+- id: thanks-for-caring
+  km: អរគុណ ដែល មើល ថែ អូន
+  en: Thanks for looking after me
+  ctx: ❤️ her, feeling better
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "អរគុណ ដែល | មើល ថែ អូន"}
+  spk: f
+  after: let-me-care-for-you
+  gloss: {ដែល: for, អូន: me (oun)}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: how-is-your-mom
+  km: ម៉ាក់ អូន សុខសប្បាយ ទេ?
+  en: How's your mom doing?
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  woman: flip
+  note: "[Asking after her family scores big points, and it gets back to them.|He's scoring points with your family, and it will get back to them.]"
+  gloss: {អូន: your (oun), ទេ: "?"}
+  scene: Your girlfriend sits down across from you, a bit pale. Her mom was in the hospital last week.
+  cue: ❤️ to her
+  chunks: "ម៉ាក់ អូន | សុខសប្បាយ ទេ?"
+  find: "how is your mother"
+
+- id: want-two-kids
+  km: ចង់ បាន កូន ពីរ
+  en: I want two kids
+  ctx: 💍 her, dreaming out loud
+  dir: L
+  band: 3
+  woman: flip
+  spk: f
+  after: want-kids-q
+  gloss: {បាន: have}
+
+- id: flirting-with-me-q
+  km: បង ចែចង់ អូន មែន ទេ?
+  en: Are you flirting with me?
+  ctx: 😏 her, smiling
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "បង ចែចង់ អូន | មែន ទេ?"}
+  spk: f
+  gloss: {បង: you (bong), អូន: me (oun), មែន: really, ទេ: "?"}
+  reply: បង ចូលចិត្ត អូន | I like you
+
+- id: sent-the-money
+  km: បង ផ្ញើ លុយ ទៅ ហើយ
+  en: I've sent you the money
+  ctx: 💸 to her, texting
+  answers: send-me-money
+  dir: S
+  band: 3
+  woman: {flip: true, ctx: "📱 him, texting"}
+  after: send-me-money
+  gloss: {បង: I (bong), ទៅ: (over to you)}
+  chunks: "បង ផ្ញើ លុយ | ទៅ ហើយ"
+  find: "by bank transfer, transferred"
+
+- id: overtime-today
+  km: ថ្ងៃ នេះ អូន ធ្វើ ថែម ម៉ោង
+  en: I'm working overtime today
+  ctx: 📱 her, texting at six
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "ថ្ងៃ នេះ | អូន ធ្វើ ថែម ម៉ោង"}
+  spk: f
+  gloss: {អូន: I (oun), ថែម: extra, ម៉ោង: hours}
+  find: "have to work late"
+
+- id: work-on-sunday
+  km: ថ្ងៃ អាទិត្យ អូន ត្រូវ ធ្វើ ការ
+  en: I have to work on Sunday
+  ctx: 🙁 her, as you make plans
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "ថ្ងៃ អាទិត្យ | អូន ត្រូវ ធ្វើ ការ"}
+  spk: f
+  gloss: {អាទិត្យ: Sunday, អូន: I (oun), ត្រូវ: have to}
+
+- id: ever-had-khmer-gf-q
+  km: បង ធ្លាប់ មាន សង្សារ ខ្មែរ ទេ?
+  en: Have you ever had a Khmer [girlfriend|boyfriend]?
+  ctx: ❤️ her, fishing about your past
+  dir: L
+  band: 3
+  woman: {ctx: "👀 a younger friend, curious", reply: "អត់ ដែល ទេ | Never (not once)"}
+  spk: f
+  reply: អត់ ទេ, តែ អូន ម្នាក់ | No, only you
+  gloss: {បង: you (bong), ទេ: "?"}
+
+- id: drinking-every-night
+  km: បង ទៅ ផឹក រាល់ យប់!
+  en: You go drinking every night!
+  ctx: 😤 her, as [you leave|he leaves]
+  dir: L
+  band: 3
+  woman: {flip: true, chunks: "បង ទៅ ផឹក | រាល់ យប់!"}
+  spk: f
+  gloss: {បង: you (bong)}
+
+- id: got-a-present
+  km: បង មាន កាដូ ឲ្យ អូន
+  en: I have a present for you
+  ctx: 🎁 to her, hands behind [your|his] back
+  dir: S
+  band: 3
+  woman: {flip: true, ctx: "❤️ him, hands behind his back"}
+  note: From the French "cadeau".
+  gloss: {បង: I (bong), ឲ្យ: for, អូន: you (oun)}
+  chunks: "បង មាន កាដូ | ឲ្យ អូន"
+  find: gift, i got you something, surprise
+
+# ---- band 4: wider
+
+- id: never-forget-you
+  km: បង អត់ ភ្លេច អូន ទេ
+  en: I haven't forgotten you
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  after: forgot-me
+  gloss: {បង: I (bong), អូន: you (oun), ទេ: (not)}
+
+- id: forgot-me
+  km: បង ភ្លេច អូន ហើយ
+  en: You've forgotten me
+  ctx: 😤 her, when [you don't|he doesn't] text
+  dir: L
+  band: 4
+  woman: flip
+  spk: f
+  reply: បង អត់ ភ្លេច អូន ទេ | I haven't forgotten you
+  gloss: {បង: you (bong), អូន: me (oun)}
+
+- id: lets-save-money
+  km: តោះ សន្សំ លុយ
+  en: Let's save money
+  ctx: ❤️ either of you
+  dir: LS
+  band: 4
+
+- id: my-soul
+  km: ព្រលឹង បង
+  en: My darling (lit. "my soul")
+  ctx: ❤️ to her, texting
+  dir: S
+  band: 4
+  woman: flip
+  note: Cheesy on purpose. [She calls you|Call him] {ព្រលឹង អូន}.
+  gloss: {បង: "my (bong's)"}
+
+- id: say-that-to-every-girl
+  km: បង និយាយ ចឹង ជាមួយ ស្រី គ្រប់គ្នា
+  en: You say that to every girl
+  ctx: 😏 her, not buying it
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "បង និយាយ ចឹង | ជាមួយ ស្រី គ្រប់គ្នា"}
+  spk: f
+  reply: អត់ ទេ, តែ អូន ម្នាក់ | No, only you
+  gloss: {បង: you (bong), ចឹង: that}
+
+- id: massage-me-tired
+  km: ច្របាច់ ឲ្យ ផង, ហត់ ណាស់
+  en: Please give me a massage, I'm so tired
+  ctx: 🥱 her, just home from work
+  dir: LS
+  band: 4
+  woman: {flip: true, ctx: "🥱 him, just home from work", reply_by: them}
+  spk: f
+  gloss: {ឲ្យ: for (me), ផង: please}
+  reply: មក, បង ច្របាច់ ឲ្យ | Come here, I'll give you a massage
+  reply_by: you
+  scene: Your [girlfriend|boyfriend] is on the couch, and your shoulders are killing you after six hours on the moto.
+  chunks: "ច្របាច់ ឲ្យ ផង, | ហត់ ណាស់"
+  find: "back rub"
+
+- id: dont-look-other-girls
+  km: កុំ មើល ស្រី ផ្សេង!
+  en: Don't look at other girls!
+  ctx: 😤 her, out together
+  dir: L
+  band: 4
+  woman: {flip: true, scene: "You're out for dinner together, and your boyfriend's eyes keep drifting to the next table."}
+  spk: f
+  reply: បង មើល តែ អូន ម្នាក់ | I only look at you
+
+- id: let-me-massage
+  km: មក, បង ច្របាច់ ឲ្យ
+  en: Come here, I'll give you a massage
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {មក: come, បង: I (bong), ឲ្យ: for (you)}
+  scene: Your girlfriend comes home from the shop rubbing her neck.
+  chunks: "មក, | បង ច្របាច់ ឲ្យ"
+  find: "back rub"
+
+- id: bride-price
+  km: ជំនូន
+  en: Bride price
+  ctx: 💍 marriage talk
+  dir: L
+  band: 4
+  note: Money and gifts from the groom's family to the bride's. Expect a negotiation.
+  find: "dowry"
+
+- id: only-look-at-you
+  km: បង មើល តែ អូន ម្នាក់
+  en: I only look at you
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  after: dont-look-other-girls
+  gloss: {បង: I (bong), តែ: only, អូន: you (oun)}
+  chunks: "បង មើល | តែ អូន ម្នាក់"
+  find: "only have eyes for you, faithful, loyal, no other women"
+
+- id: go-find-another-girl
+  km: ទៅ រក ស្រី ផ្សេង ទៅ
+  en: Go find another girl, then
+  ctx: 😤 her, jealous
+  dir: L
+  band: 4
+  woman: flip
+  spk: f
+  reply: បង ស្រលាញ់ អូន តែ ម្នាក់ | You're the only one I love
+  gloss: {ទៅ: [go, go on]}
+
+- id: mom-asked-about-you
+  km: ម៉ាក់ អូន សួរ រក បង
+  en: My mom was asking about you
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "ម៉ាក់ អូន | សួរ រក បង"}
+  spk: f
+  gloss: {អូន: my (oun), រក: after, បង: you (bong)}
+  reply: ម៉ាក់ អូន សុខសប្បាយ ទេ? | How's your mom doing?
+
+- id: only-you
+  km: អត់ ទេ, តែ អូន ម្នាក់
+  en: No, only you
+  ctx: 😏 to her
+  dir: S
+  band: 4
+  woman: flip
+  after: say-that-to-every-girl
+  gloss: {តែ: only, អូន: you (oun), ទេ: (not)}
+  chunks: "អត់ ទេ, | តែ អូន ម្នាក់"
+
+- id: you-lied-to-me
+  km: បង កុហក អូន
+  en: You lied to me
+  ctx: 😤 she says it to you
+  dir: L
+  band: 4
+  woman: flip
+  spk: f
+  gloss: {បង: you (bong), អូន: me (oun)}
+  reply: ជឿ បង មក | Believe me
+
+- id: build-house-parents
+  km: សង់ ផ្ទះ ឲ្យ ប៉ា ម៉ាក់ អូន
+  en: Build a house for my parents
+  ctx: 💍 her, dreaming out loud
+  dir: L
+  band: 4
+  woman: skip
+  spk: f
+  gloss: {ឲ្យ: for, អូន: my (oun)}
+  reply: ចាំ មើល សិន | We'll see
+  note: Giving your parents a good house is a dream many grown children have here.
+
+- id: youre-the-best
+  km: អូន ល្អ ជាង គេ
+  en: You're the best
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {អូន: you (oun), គេ: everyone}
+  find: "youre amazing, youre awesome"
+
+- id: hungry-ill-buy
+  km: ឃ្លាន ទេ? បង ទិញ ឲ្យ
+  en: Are you hungry? I'll buy you something
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {ទេ: "?", បង: I (bong), ឲ្យ: for (you)}
+  scene: Your girlfriend's stomach growls as you walk past the noodle stalls.
+  chunks: "ឃ្លាន ទេ? | បង ទិញ ឲ្យ"
+
+- id: take-me-to-your-country
+  km: នាំ អូន ទៅ ស្រុក បង ទេ?
+  en: Will you take me to your country?
+  ctx: 💍 she says it to you
+  dir: L
+  band: 4
+  woman: {flip: true, en: "Will you take me to your hometown?", ctx: "❤️ to him, before New Year", gloss: {ស្រុក: hometown, អូន: me (oun), បង: your (bong), ទេ: "?"}, scene: "The holiday is coming, and your boyfriend is packing to go see his family in the provinces.", chunks: "នាំ អូន ទៅ | ស្រុក បង ទេ?"}
+  spk: f
+  gloss: {អូន: me (oun), បង: your (bong), ទេ: "?"}
+
+- id: ask-my-parents
+  km: សួរ ប៉ា ម៉ាក់ អូន សិន
+  en: Ask my parents first
+  ctx: 😏 her, half joking
+  dir: L
+  band: 4
+  woman: flip
+  spk: f
+  note: Parents really do get a say here.
+  gloss: {អូន: my (oun)}
+
+- id: post-our-photo
+  km: ដាក់ រូប យើង លើ ហ្វេសប៊ុក ផង
+  en: Please put our photo on Facebook
+  ctx: ❤️ she says it to you
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "ដាក់ រូប យើង | លើ ហ្វេសប៊ុក ផង"}
+  spk: f
+  note: "Being on [your|his] Facebook makes it official.[ She will check.|]"
+  gloss: {ដាក់: put, យើង: our, ផង: please}
+
+- id: went-to-bar-q
+  km: បង ទៅ បារ មក មែន ទេ?
+  en: You've been to a bar, haven't you?
+  ctx: 😤 her, as [you come|he comes] home
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "បង ទៅ បារ មក | មែន ទេ?"}
+  spk: f
+  gloss: {បង: you (bong), មែន: right, ទេ: "?", មក: (and back)}
+  reply: បង អត់ បាន ធ្វើ អី ទេ! | I didn't do anything!
+
+- id: lucky-to-have-you
+  km: បង សំណាង ណាស់ ដែល មាន អូន
+  en: I'm so lucky to have you
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {បង: I (bong), ដែល: to, អូន: you (oun)}
+  chunks: "បង សំណាង ណាស់ | ដែល មាន អូន"
+  find: "glad i met you"
+
+- id: hold-my-hand
+  km: កាន់ ដៃ អូន ផង
+  en: Please hold my hand
+  ctx: ❤️ her, out walking
+  dir: L
+  band: 4
+  woman: {flip: true, scene: "The motos aren't slowing down, there's no crosswalk, and your boyfriend is already stepping into the road."}
+  spk: f
+  note: Fine on a date. Not in front of [her|his] parents.
+  gloss: {អូន: my (oun), ផង: please}
+  find: "hold hands"
+
+- id: family-like-me-q
+  km: គ្រួសារ បង ចូលចិត្ត អូន ទេ?
+  en: Does your family like me?
+  ctx: 💍 she says it to you
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "គ្រួសារ បង | ចូលចិត្ត អូន ទេ?"}
+  spk: f
+  gloss: {បង: your (bong), អូន: me (oun), ទេ: "?"}
+  reply: ច្បាស់ ហើយ! | Of course!
+
+- id: fb-like
+  km: ស្រី ណា ឡាយ រូប បង?
+  en: Which girl liked your photo?
+  ctx: 😤 her, scrolling Facebook
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "ស្រី ណា | ឡាយ រូប បង?"}
+  spk: f
+  gloss: {ណា: which, រូប: photo, បង: your (bong)}
+  reply: មិត្ត ធម្មតា ទេ | Just a friend
+
+- id: eyes-beautiful
+  km: ភ្នែក អូន ស្អាត ណាស់
+  en: Your eyes are so beautiful
+  ctx: 😏 to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {អូន: your (oun), ស្អាត: beautiful}
+
+- id: lets-break-up
+  km: បែក គ្នា ទៅ
+  en: Let's break up
+  ctx: 😤 her, at [her|your] angriest
+  dir: L
+  band: 4
+  woman: {flip: true, note: null}
+  spk: f
+  note: Sometimes it's the anger talking, sometimes it's meant. Ask again when you're both calm.
+  gloss: {ទៅ: then}
+  reply: បង អត់ ចង់ បែក ទេ | I don't want to break up
+  find: "breakup, its over"
+
+- id: forgive-me
+  km: អត់ ទោស ឲ្យ បង ផង
+  en: Please forgive me
+  ctx: ❤️ to her, making up
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {អត់: let go, ទោស: fault, ឲ្យ: for, បង: me (bong), ផង: please}
+  chunks: "អត់ ទោស | ឲ្យ បង ផង"
+  find: "a second chance, give me another chance"
+
+- id: parents-want-meet-you
+  km: ប៉ា ម៉ាក់ បង ចង់ ជួប អូន
+  en: My parents want to meet you
+  ctx: 💍 to her
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {បង: my (bong), អូន: you (oun)}
+  chunks: "ប៉ា ម៉ាក់ បង | ចង់ ជួប អូន"
+
+- id: wont-do-it-again
+  km: បង លែង ធ្វើ ទៀត ហើយ
+  en: I won't do it again
+  ctx: ❤️ to her, making up
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {បង: I (bong)}
+  cue: ❤️ to her
+  chunks: "បង លែង ធ្វើ | ទៀត ហើយ"
+  find: "ill never do it again"
+
+- id: youve-changed
+  km: បង ប្រែប្រួល ហើយ
+  en: You've changed
+  ctx: 😤 her, in a fight
+  dir: L
+  band: 4
+  woman: flip
+  spk: f
+  gloss: {បង: you (bong), ប្រែប្រួល: changed}
+  reply: ចិត្ត បង នៅ ដដែល | My heart hasn't changed
+
+- id: lets-not-fight
+  km: កុំ ឈ្លោះ គ្នា ណា
+  en: Let's not fight, OK?
+  ctx: ❤️ either of you
+  dir: LS
+  band: 4
+  gloss: {ណា: "ok?"}
+  scene: You and your [girlfriend|boyfriend] have been arguing for an hour, and you're both worn out.
+  also: [calm-down-first]
+  find: "argue, argument, stop fighting"
+
+- id: cant-sleep-miss-you
+  km: ដេក អត់ លក់, នឹក អូន
+  en: I can't sleep, I miss you
+  ctx: 😏 to her, late-night text
+  dir: S
+  band: 4
+  woman: flip
+  gloss: {អូន: you (oun), លក់: asleep}
+  chunks: "ដេក អត់ លក់, | នឹក អូន"
+
+- id: dont-want-break-up
+  km: បង អត់ ចង់ បែក ទេ
+  en: I don't want to break up
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  after: lets-break-up
+  gloss: {បង: I (bong), ទេ: (not)}
+  find: "dont want to lose you, lets stay together"
+
+- id: buy-gold-necklace
+  km: ទិញ ខ្សែក មាស ឲ្យ អូន ផង
+  en: Buy me a gold necklace, please
+  ctx: 😏 her, at the gold shop
+  dir: L
+  band: 4
+  woman: {flip: true, chunks: "ទិញ ខ្សែក មាស | ឲ្យ អូន ផង"}
+  spk: f
+  note: Gold is the family savings account here, not just jewelry.
+  gloss: {ឲ្យ: for, អូន: me (oun), ផង: please}
+  reply: តោះ សន្សំ លុយ | Let's save money
+  find: "jewellery"
+
+- id: heart-still-same
+  km: ចិត្ត បង នៅ ដដែល
+  en: My heart hasn't changed
+  ctx: ❤️ to her
+  dir: S
+  band: 4
+  woman: flip
+  after: youve-changed
+  gloss: {បង: my (bong), នៅ: still}
+  chunks: "ចិត្ត បង | នៅ ដដែល"
+  find: "i still love you"
+
+- id: cant-sleep-without-you
+  km: អត់ មាន បង, អូន ដេក អត់ លក់
+  en: I can't sleep without you
+  ctx: ❤️ her, when [you're|he's] away
+  dir: L
+  band: 4
+  woman: {flip: true, scene: "It's one in the morning, your boyfriend is away for work, and the bed feels too big.", chunks: "អត់ មាន បង, | អូន ដេក អត់ លក់"}
+  spk: f
+  gloss: {បង: you (bong), អូន: I (oun), លក់: asleep}
+
+# ---- band 5: nice-to-have
+
+- id: together-forever
+  km: បង ចង់ នៅ ជាមួយ អូន រហូត
+  en: I want to be with you forever
+  ctx: ❤️ to her
+  dir: S
+  band: 5
+  woman: flip
+  gloss: {បង: I (bong), នៅ: be, អូន: you (oun), រហូត: forever}
+  chunks: "បង ចង់ | នៅ ជាមួយ អូន | រហូត"
+  find: "grow old together, rest of my life"
+
+- id: be-my-girlfriend-q
+  km: ធ្វើ សង្សារ បង បាន ទេ?
+  en: Will you be my girlfriend?
+  ctx: 😏 to her, the big ask
+  dir: S
+  band: 5
+  gloss: {ធ្វើ: be, បង: my (bong), ទេ: "?", បាន: can}
+  chunks: "ធ្វើ សង្សារ បង | បាន ទេ?"
+  find: "date, go out with me, relationship, gf"
+  woman:
+    flip: true
+    reply: ឲ្យ អូន គិត សិន | Let me think about it
+
+- id: our-future
+  km: គិត ពី អនាគត យើង ផង
+  en: Think about our future, please
+  ctx: 💍 her, a serious talk
+  dir: L
+  band: 5
+  spk: f
+  gloss: {ពី: about, យើង: our, ផង: please, គិត: think}
+  woman:
+    flip: true
+    scene: He's just spent two months' pay on speakers for his moto, and you've been together for three years.
+    chunks: គិត ពី | អនាគត យើង ផង
+
+- id: love-me-when-old
+  km: បើ អូន ចាស់, បង នៅ ស្រលាញ់ អូន ទេ?
+  en: When I'm old, will you still love me?
+  ctx: ❤️ her, at the mirror
+  dir: L
+  band: 5
+  spk: f
+  reply: ចាស់ ក៏ ស្រលាញ់ ដែរ | I'll love you even when you're old
+  gloss: {អូន: I / me (oun), បង: you (bong), នៅ: still, ទេ: "?"}
+  woman:
+    flip: true
+    scene: You've just found your first gray hair. He says it looks nice.
+    chunks: បើ អូន ចាស់ | បង នៅ ស្រលាញ់ អូន ទេ
+
+- id: even-when-old
+  km: ចាស់ ក៏ ស្រលាញ់ ដែរ
+  en: I'll love you even when you're old
+  ctx: ❤️ to her
+  dir: S
+  band: 5
+  after: love-me-when-old
+  gloss: {ក៏: even then, ដែរ: still}
+  chunks: "ចាស់ | ក៏ ស្រលាញ់ ដែរ"
+  woman: flip
+
+- id: let-me-think
+  km: ឲ្យ អូន គិត សិន
+  en: Let me think about it
+  ctx: 😏 she says it to you
+  dir: L
+  band: 5
+  spk: f
+  gloss: {ឲ្យ: let, អូន: me (oun), គិត: think}
+  woman:
+    flip: true
+    scene: He's asked you to be his girlfriend. You like him, but you only met two weeks ago.
+
+- id: lets-live-together
+  km: តោះ នៅ ជាមួយ គ្នា
+  en: Let's live together
+  ctx: 💍 either of you
+  dir: LS
+  band: 5
+  gloss: {នៅ: live}
+  chunks: "តោះ នៅ | ជាមួយ គ្នា"
+  find: "want to move in"
+
+- id: pov
+  km: ពៅ
+  en: Baby / little one (pet name)
+  ctx: ❤️ a guy to his girlfriend
+  dir: LS
+  band: 5
+  note: Really "youngest child", so it's for her, never for you. Families call their youngest this too.
+  lv: m
+  woman:
+    dir: L
+    spk: m
+    ctx: ❤️ him, sweet-talking
+    note: Really "youngest child". Families call their youngest this too.
+
+- id: open-a-shop
+  km: តោះ បើក ហាង តូច មួយ
+  en: Let's open a little shop
+  ctx: 💍 either of you, dreaming
+  dir: LS
+  band: 5
+  spk: f
+  chunks: "តោះ បើក | ហាង តូច មួយ"
+  find: "lets start a business"
+
+- id: hair-smells-nice
+  km: សក់ អូន ក្រអូប ណាស់
+  en: Your hair smells so nice
+  ctx: ❤️ to her
+  dir: S
+  band: 5
+  gloss: {អូន: your (oun)}
+  chunks: "សក់ អូន | ក្រអូប ណាស់"
+  woman: flip
+
+- id: anniversary
+  km: ខួប ស្គាល់ គ្នា
+  en: Our anniversary
+  ctx: ❤️ either of you
+  dir: LS
+  band: 5
+  gloss: {ខួប: anniversary, ស្គាល់: knowing, គ្នា: each other}
+
+- id: hold-hand-q
+  km: កាន់ ដៃ បាន ទេ?
+  en: Can I hold your hand?
+  ctx: 😏 to her
+  dir: S
+  band: 5
+  gloss: {ទេ: "?", បាន: can}
+  find: "hold hands"
+  woman:
+    dir: LS
+    ctx: 😏 him, a little shy
+    scene: You're walking along the river with him at sunset. Your fingers have bumped into his twice already.
+
+- id: first-time-we-met
+  km: ចាំ ពេល ជួប គ្នា ដំបូង ទេ?
+  en: Do you remember when we first met?
+  ctx: ❤️ [her|him], goodnight
+  dir: L
+  band: 5
+  spk: f|m
+  gloss: {ចាំ: remember, ពេល: when, ទេ: "?"}
+  reply: ស្រលាញ់ តាំងពី ឃើញ លើក ដំបូង | I loved you from the first time I saw you
+
+- id: parents-want-grandkids
+  km: ប៉ា ម៉ាក់ អូន ចង់ បាន ចៅ
+  en: My parents want grandkids
+  ctx: 💍 she says it to you
+  dir: L
+  band: 5
+  spk: f
+  gloss: {អូន: my (oun), បាន: have}
+  find: "grandchildren"
+  woman:
+    flip: true
+    scene: He asks why your mother ends every video call by sending you pictures of babies.
+    chunks: ប៉ា ម៉ាក់ អូន | ចង់ បាន ចៅ
+
+- id: love-at-first-sight
+  km: ស្រលាញ់ តាំងពី ឃើញ លើក ដំបូង
+  en: I loved you from the first time I saw you
+  ctx: ❤️ either of you
+  dir: LS
+  band: 5
+  gloss: {ឃើញ: saw (you), លើក: time, ដំបូង: first}
+  chunks: "ស្រលាញ់ | តាំងពី ឃើញ | លើក ដំបូង"
+
+- id: going-to-moms
+  km: អូន ទៅ ផ្ទះ ម៉ាក់ វិញ ហើយ
+  en: I'm going back to my mom's
+  ctx: 😤 her, packing a bag
+  dir: L
+  band: 5
+  spk: f
+  gloss: {អូន: I (oun)}
+  woman: skip
+
+- id: cute-laugh
+  km: អូន សើច គួរឲ្យ ស្រលាញ់ ណាស់
+  en: Your laugh is so cute
+  ctx: 😏 to her
+  dir: S
+  band: 5
+  gloss: {អូន: you (oun), ស្រលាញ់: loving}
+  chunks: "អូន សើច | គួរឲ្យ ស្រលាញ់ ណាស់"
+  woman: flip
+
+- id: forgive-this-once
+  km: អត់ ទោស ឲ្យ ម្តង នេះ
+  en: I'll forgive you this once
+  ctx: ❤️ her, making up
+  dir: L
+  band: 5
+  spk: f
+  after: forgive-me
+  gloss: {អត់: let go, ទោស: fault, ឲ្យ: for (you)}
+  reply: បង លែង ធ្វើ ទៀត ហើយ | I won't do it again
+  woman:
+    flip: true
+    scene: He's at your door with flowers and a very long face. He forgot your dinner plans.
+    chunks: អត់ ទោស ឲ្យ | ម្តង នេះ
+
+- id: girl-crazy-q
+  km: បង ឆ្កួត ស្រី មែន ទេ?
+  en: You're girl-crazy, aren't you?
+  ctx: 😏 her, teasing
+  dir: L
+  band: 5
+  spk: f
+  gloss: {បង: you (bong), ឆ្កួត: crazy for, ស្រី: girls, មែន: right, ទេ: "?"}
+  reply: អត់ ទេ, តែ អូន ម្នាក់ | No, only you
+  find: "playboy, such a womanizer, player"
+  woman:
+    flip: true
+    scene: You're at a café, and his eyes have followed every single waitress across the room.
+    chunks: បង ឆ្កួត ស្រី | មែន ទេ
+
+- id: whisper-it-to-me
+  km: ខ្សឹប ប្រាប់ បង មក
+  en: Whisper it to me
+  ctx: 😏 to her, she has a secret
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: me (bong), មក: come on}
+  scene: She giggles that she has a secret, but her friends are sitting right there.
+  woman:
+    flip: true
+    ctx: 😏 him, you have a secret
+
+- id: heart-beating-fast
+  km: បេះដូង បង លោត ញាប់ ណាស់!
+  en: My heart is beating so fast!
+  ctx: ❤️ to her, face to face
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: my (bong), លោត: beat, ណាស់: so}
+  scene: She leans in close for the first time and asks why you've gone so quiet.
+  chunks: បេះដូង បង | លោត ញាប់ ណាស់!
+  woman: flip
+
+- id: i-got-the-job
+  km: អូន បាន ការងារ ធ្វើ ហើយ!
+  en: I got the job!
+  ctx: 🎉 her, right after the interview
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), បាន: got, ការងារ: job, ធ្វើ: (to do), ហើយ: "(now)"}
+  reply: អបអរសាទរ! | Congratulations!
+  find: "hired, new job, interview, good news"
+  woman:
+    flip: true
+    scene: You're dialing your boyfriend with shaking hands. The company has just called about Monday's interview.
+
+- id: getting-prettier-every-day
+  km: អូន កាន់តែ ស្អាត ហើយ!
+  en: You're getting prettier and prettier!
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: you (oun), ស្អាត: beautiful, ហើយ: now}
+  note: "{កាន់តែ} goes in front of anything that's growing: prettier, hotter, more expensive."
+  scene: She steps out of the bedroom in a new dress and does a little spin. You've known her for a year.
+  also: [so-beautiful, how-come-so-pretty]
+  chunks: "អូន | កាន់តែ ស្អាត ហើយ"
+  woman: flip
+
+- id: dont-cheat-on-me
+  km: កុំ ក្បត់ អូន ណា
+  en: Don't cheat on me, OK?
+  ctx: ❤️ her, before you travel
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ក្បត់: cheat on, អូន: me (oun), ណា: "ok?"}
+  reply: បង មើល តែ អូន ម្នាក់ | I only look at you
+  woman:
+    flip: true
+    ctx: ❤️ to him, before he travels
+    scene: He's leaving for three months of work in Siem Reap, with a lot of good-looking colleagues.
+
+- id: dont-yell-at-me
+  km: កុំ ស្រែក ដាក់ អូន!
+  en: Don't yell at me!
+  ctx: 😤 her, in a fight
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ស្រែក: yell, ដាក់: at, អូន: me (oun)}
+  note: Raise your voice here and you lose the argument, even when you were right.
+  reply: បង ខុស ហើយ | I was wrong
+  find: "dont shout"
+  woman:
+    flip: true
+    scene: His voice is getting louder and louder, and the neighbors have come out to look. You scratched his moto this morning.
+    chunks: កុំ ស្រែក | ដាក់ អូន
+
+- id: even-forgot-my-birthday
+  km: សូម្បីតែ ថ្ងៃ កំណើត អូន ក៏ បង ភ្លេច ដែរ!
+  en: You even forgot my birthday!
+  ctx: 😤 her, arms crossed
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {អូន: my (oun), ក៏: (even), បង: you (bong), ដែរ: too}
+  reply: បង ខុស ហើយ | I was wrong
+  woman:
+    flip: true
+    ctx: 😤 to him, arms crossed
+    scene: He's been home for an hour and still hasn't said a thing. Your mother called from overseas this morning to sing to you.
+    chunks: សូម្បីតែ ថ្ងៃ កំណើត អូន | ក៏ បង ភ្លេច ដែរ
+
+- id: what-want-for-birthday-q
+  km: ថ្ងៃ កំណើត អូន, ចង់ បាន អី?
+  en: What do you want for your birthday?
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: your (oun), បាន: get, អី: what}
+  reply: អី ក៏ បាន | Anything is fine
+  reply_by: them
+  scene: She turns 28 next week. You're standing in a shop full of gifts with no idea, so you call her.
+  chunks: "ថ្ងៃ កំណើត អូន | ចង់ បាន អី"
+  woman:
+    flip: true
+    note: "{អី ក៏ បាន} is \"anything is fine\". Careful, he may believe you."
+
+- id: in-a-meeting-now
+  km: បង កំពុង ប្រជុំ
+  en: I'm in a meeting
+  ctx: 📞 to her, whispering
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: I (bong)}
+  scene: You're on a video call with your boss when your girlfriend rings. You pick up and whisper.
+  chunks: "បង កំពុង | ប្រជុំ"
+  woman: flip
+
+- id: my-boss-said-yes
+  km: ថៅកែ ព្រម ហើយ!
+  en: My boss said yes!
+  ctx: 🎉 her, texting from work
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ថៅកែ: boss, ព្រម: agree, ហើយ: "(now)"}
+  note: She asked for Friday off. Now there's a trip to plan.
+  reply: ល្អ ណាស់ | Great!
+  find: "agreed, allowed, day off, permission"
+  woman:
+    flip: true
+    note: "{ព្រម} is to agree to something. It works for a boss, a mother and a stubborn child."
+    scene: You come out of the office, and he's waiting for the news. You'd asked for Friday off, so you two can go to the beach.
+
+- id: yes-flirting-with-you
+  km: បាទ, កំពុង ញ៉ែ អូន ហ្នឹង
+  en: Yes, I'm hitting on you
+  ctx: 😏 to her
+  dir: S
+  band: 3
+  since: 2026-12
+  after: flirting-with-me-q
+  answers: flirting-with-me-q
+  gloss: {ញ៉ែ: hit on, អូន: you (oun), ហ្នឹង: right now}
+  note: "{ញ៉ែ} is everyday slang, cheekier than the word she used. Save this for a woman who's already laughing with you."
+  scene: She narrows her eyes and asks what exactly you're up to with all those compliments.
+  chunks: "បាទ | កំពុង ញ៉ែ អូន ហ្នឹង"
+  woman:
+    flip: true
+    note: "{ញ៉ែ} is everyday slang, cheekier than the word in your question."
+
+- id: trying-to-lose-weight
+  km: អូន កំពុង សម្រក គីឡូ
+  en: I'm trying to lose weight
+  ctx: 🍚 her, pushing the rice away
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), សម្រក: bring down, គីឡូ: kilos}
+  note: Literally "bringing down the kilos". It lasts until someone brings dessert.
+  reply: អូន ស្អាត ណាស់ | You're so beautiful
+  find: "on a diet"
+  woman:
+    flip: true
+    scene: He's putting a third spoon of rice on your plate. You've been running every morning and skipping dessert.
+    chunks: អូន កំពុង | សម្រក គីឡូ
+
+- id: pretty-without-makeup
+  km: អត់ ផាត់មុខ ក៏ ស្អាត ដែរ
+  en: You're pretty even without makeup
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  after: makeup-first
+  answers: makeup-first
+  gloss: {ក៏: even then, ស្អាត: pretty, ដែរ: still}
+  scene: She's still at the mirror with a brush in her hand, saying she can't go out looking like this.
+  chunks: "អត់ ផាត់មុខ | ក៏ ស្អាត ដែរ"
+  woman: flip
+
+- id: didnt-you-say-you-loved-me
+  km: ក្រែង បង ថា ស្រលាញ់ អូន?
+  en: Didn't you say you loved me?
+  ctx: 😏 her, when you won't help
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ក្រែង: "didn't … ?", បង: you (bong), ថា: say, អូន: me (oun)}
+  note: "{ក្រែង} throws your own words back at you."
+  reply: បង ស្រលាញ់ អូន | I love you
+  woman:
+    flip: true
+    ctx: 😏 to him, when he won't help
+    scene: There's a huge spider in the shower. He says it looks harmless and goes back to his game.
+    chunks: ក្រែង បង ថា | ស្រលាញ់ អូន
+
+- id: something-so-funny-at-work-today
+  km: ថ្ងៃ នេះ នៅ កន្លែង ធ្វើ ការ មាន រឿង អស់ សំណើច ណាស់!
+  en: Something so funny happened at work today!
+  ctx: 😂 her, already laughing
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, នៅ: at, កន្លែង: place, មាន: there was, រឿង: story, អស់: (out of), សំណើច: funny (laughter), ណាស់: so}
+  reply: ប្រាប់ មក មើល | Go on, tell me
+  find: "funny story, laugh, guess what"
+  woman:
+    flip: true
+    scene: He comes in, and you've been holding it in since ten. Your manager sang on a video call with his microphone on.
+    chunks: "ថ្ងៃ នេះ | នៅ កន្លែង ធ្វើ ការ | មាន រឿង អស់ សំណើច ណាស់!"
+
+- id: drunk-go-sleep-outside
+  km: ស្រវឹង ហើយ! ទៅ ដេក ខាង ក្រៅ ទៅ!
+  en: You're drunk! Go sleep outside!
+  ctx: 😤 her, at the door
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ទៅ: [go, go on], ខាង: (side)}
+  woman:
+    flip: true
+    scene: It's three in the morning. He's singing on the stairs, smells like a beer crate, and wants a hug.
+    chunks: ស្រវឹង ហើយ | ទៅ ដេក | ខាង ក្រៅ ទៅ
+
+- id: bubble-tea-peace-deal
+  km: បើ ទិញ តែគុជ ឲ្យ អូន, អូន លែង ខឹង
+  en: If you buy me a bubble tea, I won't be mad anymore
+  ctx: 😏 her, half smiling after a fight
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ឲ្យ: for, អូន: [me (oun), I (oun)], លែង: no longer, ខឹង: mad}
+  note: A dollar fifty for peace is a good deal.
+  woman:
+    flip: true
+    ctx: 😏 to him, after a fight
+    scene: There's a stand with your favorite drink across the street. He's still saying sorry, and you're nearly ready to let it go.
+    chunks: បើ ទិញ តែគុជ ឲ្យ អូន | អូន លែង ខឹង
+
+- id: what-can-i-do-so-not-mad
+  km: ធ្វើ ម៉េច ឲ្យ អូន លែង ខឹង?
+  en: What can I do so you won't be mad anymore?
+  ctx: 🥺 to her, while she sulks
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, ម៉េច: what, ឲ្យ: (so that), អូន: you (oun), លែង: no longer, ខឹង: mad}
+  reply: ទិញ តែគុជ ឲ្យ អូន | Buy me a bubble tea
+  reply_by: them
+  scene: She's still facing the wall with her arms crossed after your third apology, and you're out of ideas.
+  also: [what-did-i-do-wrong, forgive-me]
+  chunks: "ធ្វើ ម៉េច | ឲ្យ អូន លែង ខឹង"
+  find: "make it up to you"
+  woman:
+    flip: true
+    ctx: 🥺 him, while you sulk
+
+- id: thought-you-were-mad
+  km: បង ស្មាន ថា អូន ខឹង
+  en: I thought you were mad
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: I (bong), ស្មាន: thought (wrongly), ថា: that, អូន: you (oun), ខឹង: mad}
+  note: "{ស្មាន ថា} is for something you believed and got wrong."
+  reply: អត់ ទេ, អូន ឃ្លាន | No, I'm hungry
+  reply_by: them
+  scene: She tells you she only needed noodles. You'd been apologizing for the whole silent ride home.
+  chunks: "បង ស្មាន ថា | អូន ខឹង"
+  woman: flip
+
+- id: you-did-nothing-wrong
+  km: អូន អត់ ខុស អី ទេ
+  en: You didn't do anything wrong
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: you (oun), អី: anything, ទេ: (not)}
+  scene: She sits next to you, close to tears. A customer screamed at her over someone else's mistake.
+  chunks: "អូន | អត់ ខុស អី ទេ"
+  find: "not your fault, dont blame yourself"
+  woman: flip
+
+- id: only-naughty-with-you
+  km: បង ខូច តែ ជាមួយ អូន ទេ
+  en: I'm only naughty with you
+  ctx: 😏 to her
+  dir: S
+  band: 3
+  since: 2026-12
+  after: so-naughty
+  answers: so-naughty
+  gloss: {បង: I (bong), ខូច: naughty, តែ: only, អូន: you (oun), ទេ: just}
+  note: For her ears only. Said to anyone else, {ខូច} just makes you a bad guy.
+  scene: You whisper something cheeky in her ear. She slaps your arm and says you're terrible.
+  chunks: "បង ខូច | តែ ជាមួយ អូន ទេ"
+  woman:
+    flip: true
+    note: Between the two of you {ខូច} is sweet. About anyone else it just means a bad guy.
+
+- id: test-tomorrow-have-to-study-tonight
+  km: ស្អែក អូន មាន ប្រឡង, យប់ នេះ ត្រូវ មើល មេរៀន
+  en: I have a test tomorrow, I have to study tonight
+  ctx: 📚 her, saying no to a movie
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), មាន: have, ប្រឡង: test, នេះ: this, ត្រូវ: have to, មើល: look at, មេរៀន: (my) lessons}
+  reply: ខំ រៀន ណា! | Study hard, OK?
+  find: "exam, college, class, night school, can't go out"
+  woman:
+    flip: true
+    ctx: 📚 to him, about the movie
+    scene: He wants to take you to a movie. At eight in the morning, your teacher wants to see what you've learned.
+    chunks: "ស្អែក អូន មាន ប្រឡង, | យប់ នេះ | ត្រូវ មើល មេរៀន"
+
+- id: not-much-money-this-month
+  km: ខែ នេះ បង អត់ សូវ មាន លុយ ទេ
+  en: I don't have much money this month
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, បង: I (bong), សូវ: (not) much, ទេ: (not)}
+  note: "{អត់ សូវ} is \"not very much\", a softer no than {អត់ មាន លុយ ទេ}."
+  scene: She's showing you a new phone she'd love. You've just paid the rent and a big moto repair.
+  chunks: "ខែ នេះ | បង អត់ សូវ មាន លុយ ទេ"
+  find: "cant afford it, short on cash, money is tight"
+  woman:
+    flip: true
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: scratch-my-back
+  km: អេះ ខ្នង ឲ្យ ផង
+  en: Please scratch my back
+  ctx: ❤️ either of you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), ផង: please}
+  scene: A mosquito got you between the shoulder blades, and your arms don't bend that way. [She's|He's] sitting right behind you.
+  find: "itchy back"
+
+- id: scared-of-my-dad-q
+  km: ខ្លាច ប៉ា អូន ទេ?
+  en: Are you scared of my dad?
+  ctx: 😏 her, on the back seat
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ខ្លាច: scared of, អូន: my (oun), ទេ: "?"}
+  reply: បាទ ខ្លាច ណាស់! | Yes, very scared!
+  woman:
+    flip: true
+    ctx: 😏 to him, teasing
+    scene: Your father lands in Phnom Penh tonight, all six foot four of him. Your boyfriend has changed his shirt three times.
+
+- id: shouldnt-have-said-that
+  km: បង មិន គួរ និយាយ ចឹង ទេ
+  en: I shouldn't have said that
+  ctx: 😔 to her, after a fight
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: I (bong), និយាយ: say, ចឹង: like that, ទេ: (not)}
+  scene: It's very quiet in the kitchen. An hour ago you called her cooking "interesting" in front of her friends.
+  also: [i-was-wrong, im-sorry-babe]
+  chunks: "បង មិន គួរ | និយាយ ចឹង ទេ"
+  find: "take it back, regret"
+  woman: flip
+
+- id: people-say-i-love-your-money
+  km: គេ ថា អូន ស្រលាញ់ តែ លុយ បង
+  en: People say I only love your money
+  ctx: 😔 her, hurt by gossip
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {គេ: people, ថា: say, អូន: I (oun), តែ: only, បង: your (bong)}
+  note: Women dating foreigners hear this a lot. She's telling you it hurts.
+  find: "gold digger"
+  woman: skip
+
+- id: your-cooking-is-the-best
+  km: អូន ធ្វើ ម្ហូប ឆ្ងាញ់ ជាង គេ
+  en: You cook the tastiest food
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អូន: you (oun), ធ្វើ: make, ម្ហូប: food, គេ: others}
+  note: Literally "you cook more deliciously than anyone". Don't say it in front of her mom.
+  scene: She made dinner tonight and is watching your face while you take the first bite.
+  chunks: "អូន ធ្វើ ម្ហូប | ឆ្ងាញ់ ជាង គេ"
+  find: "great cook, love your cooking"
+  woman:
+    flip: true
+    note: Literally "you cook more deliciously than anyone".
+    reply: អរគុណ | Thank you
+
+- id: lets-make-up
+  km: យើង ត្រូវ គ្នា វិញ ណា
+  en: Let's make up, OK?
+  ctx: ❤️ either of you, the day after
+  cue: ❤️ after a fight
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {យើង: we, ត្រូវ: get along, វិញ: again, ណា: "ok?"}
+  note: "{ត្រូវ គ្នា} is getting along, and {វិញ} is \"again\"."
+  scene: You two haven't spoken since last night. You sit down next to [her|him] and hold out your little finger.
+  also: [dont-be-mad, forgive-me]
+  chunks: "យើង | ត្រូវ គ្នា វិញ ណា"
+  find: "make peace, lets start over, truce"
+
+- id: i-fixed-it-myself
+  km: អូន ជួសជុល ខ្លួនឯង រួច ហើយ!
+  en: I already fixed it myself!
+  ctx: 🔧 her, screwdriver in hand
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), ជួសជុល: fix, ខ្លួនឯង: myself, រួច: finished, ហើយ: already}
+  reply: ពូកែ ម្ល៉េះ! | Wow, you're good!
+  find: "repair, repaired, did it myself, handy"
+  woman:
+    flip: true
+    scene: Your boyfriend comes over with his toolbox to look at the fan. It's running again, and the screwdriver is in your hand.
+    chunks: "អូន ជួសជុល | ខ្លួនឯង រួច ហើយ!"
+
+- id: dream-about-a-snake-q
+  km: យល់សប្តិ ឃើញ ពស់ ហ្អេ?
+  en: Did you dream about a snake?
+  ctx: 😏 aunties and friends, teasing
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ហ្អេ: "huh?"}
+  note: People here say that dreaming of a snake means love is on its way.
+
+- id: is-that-your-ex-q
+  km: សង្សារ ចាស់ មែន ទេ?
+  en: Is that your ex?
+  ctx: 😒 [her|him], scrolling through your photos
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មែន: really, ទេ: "?"}
+  note: An ex is an "old sweetheart", whatever their age.
+  scene: You're scrolling through a friend's old photos. He has his arm around a woman you've never seen, and he scrolls on fast.
+  chunks: "សង្សារ ចាស់ | មែន ទេ"
+
+- id: kiss-me-first-then-ill-tell
+  km: ថើប មួយ សិន ចាំ ប្រាប់
+  en: Kiss me first, then I'll tell you
+  ctx: 😏 either of you, with a secret
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មួយ: one, សិន: first, ចាំ: then}
+  scene: "[She's|He's] begging to know what's in the wrapped box behind your back. You tap your cheek."
+  chunks: "ថើប មួយ សិន | ចាំ ប្រាប់"
+
+- id: trust-me-on-this
+  km: ទុកចិត្ត បង ចុះ
+  en: Trust me
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: me (bong), ចុះ: go on}
+  note: "{ទុកចិត្ត} is \"keep\" plus \"heart\": you leave your heart with someone."
+  scene: You turn the moto onto a bumpy dirt shortcut, and she taps your shoulder and asks if you're sure this is the way.
+  also: [believe-me]
+  woman: flip
+
+- id: do-you-trust-me-q
+  km: ទុកចិត្ត អូន អត់?
+  en: Do you trust me?
+  ctx: 😏 her, serious or teasing
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: me (oun), អត់: "or not?"}
+  reply: បង ទុកចិត្ត អូន | I trust you
+  woman:
+    flip: true
+    scene: You're tying a scarf over his eyes. There's a surprise in the next room, and he's laughing nervously.
+
+- id: i-dont-sing-well-but-i-like-singing
+  km: អូន ច្រៀង អត់ ពីរោះ ទេ, តែ ចូលចិត្ត ច្រៀង!
+  en: I'm not a good singer, but I like singing!
+  ctx: 🎤 her, reaching for the microphone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), ច្រៀង: sing, ពីរោះ: (sound) lovely, ទេ: (not), តែ: but}
+  reply: ច្រៀង ពីរោះ ណាស់! | You sing so beautifully!
+  find: "i dont sing well, karaoke, bad singer, can't sing"
+  woman:
+    flip: true
+    scene: At karaoke he asks if you want the microphone. Your friends are already covering their ears and laughing.
+    chunks: "អូន ច្រៀង អត់ ពីរោះ ទេ, | តែ ចូលចិត្ត ច្រៀង!"
+
+- id: what-kind-of-girls-q
+  km: ចូលចិត្ត ស្រី បែប ណា?
+  en: What kind of girls do you like?
+  ctx: 😏 a woman flirting with you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ស្រី: girls, បែប: kind, ណា: which}
+  reply: ដូច អូន ហ្នឹង | Someone like you
+  find: "whats your type"
+  woman:
+    flip: true
+    ctx: 😏 to him, flirting
+    scene: You like him, and his friends say he's single. Time to find out if you have a chance, as casually as you can.
+    chunks: ចូលចិត្ត | ស្រី បែប ណា
+
+- id: do-your-parents-like-me-q
+  km: ប៉ា ម៉ាក់ អូន ចូលចិត្ត បង អត់?
+  en: Do your parents like me?
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: your (oun), បង: me (bong), អត់: "or not?"}
+  note: Listen for who she leaves out of the answer.
+  reply: ម៉ាក់ អូន ចូលចិត្ត បង | My mom likes you
+  reply_by: them
+  scene: You're riding home after your first dinner at her family's house. Her dad said four words all evening.
+  chunks: "ប៉ា ម៉ាក់ អូន | ចូលចិត្ត បង អត់"
+  woman:
+    flip: true
+    ctx: ❤️ him, after meeting them
+    note: If you leave someone out of your answer, he'll notice.
+
+- id: block-that-girl
+  km: ប្លុក វា ចោល ទៅ!
+  en: Block her!
+  ctx: 😤 her, going through your phone
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {វា: her (rude), ចោល: (away), ទៅ: go on}
+  note: "{វា} for a person is rude. Here, that's the point."
+  reply: បាទ, ប្លុក ហើយ | Yes, I've blocked her
+  woman:
+    flip: true
+    ctx: 😤 to him, reading his messages
+    scene: A woman he met once has sent him nineteen hearts since breakfast.
+
+- id: youre-my-wife-now
+  km: អូន ជា ប្រពន្ធ បង ហើយ!
+  en: You're my wife now!
+  ctx: 😏 to her, joking
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Couples do call each other husband and wife before any wedding. But keep this for her alone: in front of her parents it's a serious claim, not a joke."
+  gloss: {អូន: you (oun), ជា: are, បង: my (bong), ហើយ: now}
+  scene: The waiter asks what you want, and your girlfriend orders for you, exactly right, down to no ice in the beer.
+  chunks: "អូន ជា | ប្រពន្ធ បង ហើយ"
+  woman:
+    flip: true
+    note: Couples do call each other husband and wife before any wedding. Between the two of you it's a joke; in front of parents it's a serious claim.
+
+- id: can-i-go-drinking-with-buddies
+  km: បង ទៅ ផឹក ជាមួយ ពួក ម៉ាក បាន ទេ?
+  en: Can I go drinking with my buddies?
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: I (bong), បាន: can, ទេ: "?"}
+  reply: ទៅ បាន, តែ មក វិញ មុន ម៉ោង ដប់ | You can go, but be back before ten
+  reply_by: them
+  scene: "The guys just texted: they're already on the second case of beer. She's next to you on the couch."
+  chunks: "បង ទៅ ផឹក | ជាមួយ ពួក ម៉ាក | បាន ទេ?"
+  find: "a guys night, a boys night out, can i go out"
+  woman: {flip: true, ctx: "📱 him, texting"}
+
+- id: go-but-back-before-ten
+  km: ទៅ បាន, តែ មក វិញ មុន ម៉ោង ដប់
+  en: You can go, but be back before ten
+  ctx: ❤️ her, about your night out
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: can-i-go-drinking-with-buddies
+  reply: បង សន្យា | I promise
+  gloss: {បាន: can, តែ: but, មុន: before, ម៉ោង: "o'clock"}
+  woman:
+    flip: true
+    ctx: ❤️ to him, about his night out
+    chunks: ទៅ បាន | តែ មក វិញ | មុន ម៉ោង ដប់
+
+- id: im-saving-up-to-open-a-shop
+  km: អូន កំពុង សន្សំ លុយ បើក ហាង
+  en: I'm saving up to open a shop
+  ctx: ❤️ her, about her plans
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), កំពុង: (right now), លុយ: money, បើក: open, ហាង: shop}
+  find: "savings, business, dream, own store, my plan"
+  woman:
+    flip: true
+    ctx: ❤️ to him, about your plans
+    scene: He asks why you never buy yourself anything these days. You have a plan, and you've already picked the street.
+    chunks: "អូន កំពុង | សន្សំ លុយ | បើក ហាង"
+
+- id: its-ok-im-here
+  km: អត់ អី ទេ, មាន បង នៅ នេះ
+  en: It's OK, I'm here
+  ctx: ❤️ to her, comforting
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Word for word 'you have me here'."
+  gloss: {អត់: "not", អី: anything, ទេ: (not), មាន: (you) have, បង: me (bong), នៅ: at, នេះ: here}
+  scene: A dog chased her moto and she's still shaking when she reaches you.
+  chunks: "អត់ អី ទេ | មាន បង | នៅ នេះ"
+  find: "everything will be ok, comfort"
+  woman: flip
+
+- id: girl-sitting-with-you-q
+  km: មាន ស្រី អង្គុយ ជាមួយ ទេ?
+  en: Is there a girl sitting with you?
+  ctx: 📞 your girlfriend, hearing the bar
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: អត់ ទេ, មាន តែ ប្រុសៗ ទេ | No, only guys
+  gloss: {មាន: is there, ស្រី: girl, ជាមួយ: with (you), ទេ: "?"}
+  woman:
+    flip: true
+    ctx: 📞 to him, hearing the bar
+    scene: He's out with the guys from work. You call, and somebody close to his phone is giggling.
+    chunks: មាន ស្រី | អង្គុយ ជាមួយ ទេ
+
+- id: no-only-guys
+  km: អត់ ទេ, មាន តែ ប្រុសៗ ទេ
+  en: No, only guys
+  ctx: 📞 to her, from the bar
+  dir: S
+  band: 3
+  since: 2026-12
+  after: girl-sitting-with-you-q
+  gloss: {អត់: "no", មាន: there are, តែ: only, ប្រុសៗ: guys, ទេ: [(not), just]}
+  scene: She calls, hears the bar behind you, and wants to know if there are any women at your table.
+  chunks: "អត់ ទេ | មាន តែ | ប្រុសៗ ទេ"
+  find: "no girls, no women"
+  woman: flip
+
+- id: going-out-with-my-friends
+  km: អូន ទៅ ដើរ លេង ជាមួយ មិត្តភក្តិ
+  en: I'm going out with my friends
+  ctx: ❤️ her, putting on lipstick
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: លេង ឲ្យ សប្បាយ ណា | Have fun, OK?
+  gloss: {អូន: I (oun), លេង: for fun, មិត្តភក្តិ: friends}
+  woman:
+    flip: true
+    scene: You've got your lipstick on and your bag in your hand. He looks up from the couch and asks what's happening.
+    chunks: អូន ទៅ ដើរ លេង | ជាមួយ មិត្តភក្តិ
+
+- id: ill-take-you-to-doctor
+  km: បង ជូន អូន ទៅ ពេទ្យ
+  en: I'll take you to the doctor
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ពេទ្យ} is the doctor, the clinic and the hospital."
+  gloss: {បង: I (bong), ជូន: take, អូន: you (oun), ទៅ: to}
+  scene: She's had a fever for two days and can barely stand. Your moto is outside.
+  chunks: "បង ជូន អូន | ទៅ ពេទ្យ"
+  woman: flip
+
+- id: i-want-to-learn-to-drive
+  km: អូន ចង់ រៀន បើក ឡាន
+  en: I want to learn to drive
+  ctx: 🚗 her, in the passenger seat
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), រៀន: learn, បើក: drive, ឡាន: car}
+  reply: គំនិត ល្អ! | That's a good idea!
+  find: "driving lessons, car, driving school, license"
+  woman:
+    flip: true
+    scene: Every weekend he sits at the wheel and you hold the snacks. Today you look at the steering wheel, and then at him.
+    chunks: "អូន ចង់ | រៀន បើក ឡាន"
+
+- id: she-was-hitting-on-you
+  km: វា ញ៉ែ បង មែន ទេ?
+  en: She was hitting on you, wasn't she?
+  ctx: 😤 her, after the friendly waitress
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{វា} is fine for things, kids and close friends. For a woman she's jealous of it's rude on purpose, so don't copy it."
+  reply: បង មើល តែ អូន ម្នាក់ | I only look at you
+  gloss: {វា: she (rude), ញ៉ែ: hit on, បង: you (bong), មែន: right, ទេ: "?"}
+  woman:
+    flip: true
+    ctx: 😤 to him, after the friendly waitress
+    scene: The waitress gave him a free dessert, a wink and her number. He says that was just good service.
+    chunks: វា ញ៉ែ បង | មែន ទេ
+    note: "{វា} is fine for things, kids and close friends. For a person you're jealous of it's rude on purpose, so keep it between the two of you."
+
+- id: wake-me-up-at-six
+  km: ដាស់ បង ម៉ោង ប្រាំមួយ ផង
+  en: Please wake me up at six
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដាស់: wake up, បង: me (bong), ម៉ោង: "o'clock", ផង: please}
+  scene: Lights out. Your bus is at seven, you sleep through every alarm, and she's always out of bed first.
+  chunks: "ដាស់ បង | ម៉ោង ប្រាំមួយ ផង"
+  find: "alarm"
+  woman:
+    flip: true
+    reply: បាន | OK, sure
+
+- id: mom-doesnt-know-about-us
+  km: ម៉ាក់ អូន អត់ ទាន់ ដឹង រឿង យើង ទេ
+  en: My mom doesn't know about us yet
+  ctx: 🤫 her, when you offer to visit
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Until she does, no holding hands near the house.
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {អូន: my (oun), ទាន់: yet, ដឹង: know, រឿង: story, យើង: our, ទេ: (not)}
+  woman:
+    flip: true
+    ctx: 🤫 to him, on a video call
+    note: null
+    scene: He wants to wave hello while you're on a video call with your family back home. You haven't told them about him.
+    chunks: ម៉ាក់ អូន | អត់ ទាន់ ដឹង | រឿង យើង ទេ
+
+- id: sorry-i-fell-asleep
+  km: សុំ ទោស, បង ដេក លក់ បាត់
+  en: Sorry, I fell asleep
+  ctx: ❤️ to her, texting back
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បង: I (bong), ដេក: sleep, លក់: asleep, បាត់: gone}
+  scene: It's morning, and there are three unread messages from her, the last one at midnight.
+  also: [sorry-was-busy]
+  chunks: "សុំ ទោស | បង ដេក លក់ បាត់"
+  woman:
+    flip: true
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: you-never-listen-to-me
+  km: បង អត់ ដែល ស្តាប់ អូន ទេ!
+  en: You never listen to me!
+  ctx: 😤 her, telling you something twice
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: បង សុំ ទោស | I'm sorry
+  gloss: {បង: you (bong), អូន: me (oun), ទេ: (not)}
+  woman:
+    flip: true
+    ctx: 😤 to him, telling him something twice
+    scene: He walks in with a balloon and no rice. You reminded him twice, and you texted him too.
+    chunks: បង អត់ ដែល | ស្តាប់ អូន ទេ
+
+- id: what-do-you-love-about-me
+  km: ស្រលាញ់ អូន ត្រង់ ណា?
+  en: What do you love about me?
+  ctx: ❤️ her, curled up beside you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Literally \"where do you love me?\" Have an answer ready; thinking about it counts as a wrong one."
+  reply: អូន ចិត្ត ល្អ ណាស់ | You're so kind
+  gloss: {អូន: me (oun), ត្រង់: at, ណា: which (spot)}
+  woman:
+    flip: true
+    ctx: ❤️ to him, curled up beside him
+    note: Literally "where do you love me?"
+    scene: You're in the hammock together, and he's just said those three big words again.
+
+- id: i-think-this-place-is-better
+  km: អូន ថា កន្លែង នេះ ល្អ ជាង
+  en: I think this place is better
+  ctx: 🏠 her, at a second apartment
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អូន: I (oun), ថា: think (say), នេះ: this, ជាង: more}
+  reply: បង គិត ចឹង ដែរ | I think so too
+  find: "opinion, prefer, i like this one more, apartment"
+  woman:
+    flip: true
+    scene: You're looking for an apartment together. He liked the first one, but the second has big windows and a quiet street.
+    chunks: "អូន ថា | កន្លែង នេះ | ល្អ ជាង"
+
+- id: you-snored-so-loudly
+  km: យប់ មិញ បង ស្រមុក ខ្លាំង ណាស់
+  en: You snored so loudly last night
+  ctx: 🥱 her, over breakfast
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: កុំ កុហក | Don't lie!
+  gloss: {មិញ: last, បង: you (bong), ខ្លាំង: loudly, ណាស់: so}
+  find: "snoring"
+  woman:
+    flip: true
+    scene: He bounces into the kitchen and asks why you look so tired. You've had two hours of sleep, right next to him.
+    chunks: យប់ មិញ | បង ស្រមុក ខ្លាំង ណាស់
+
+- id: so-pretty-in-this-dress
+  km: អូន ពាក់ រ៉ូប នេះ ស្អាត ណាស់
+  en: You look so pretty in this dress
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: you (oun), នេះ: this, ស្អាត: pretty, ណាស់: so}
+  scene: She steps out of the fitting room, turns around once, and waits.
+  also: [so-beautiful, how-come-so-pretty]
+  chunks: "អូន ពាក់ រ៉ូប នេះ | ស្អាត ណាស់"
+  find: "nice dress, suits you, nice outfit"
+  woman:
+    flip: true
+    reply: អរគុណ | Thank you
+
+- id: was-about-to-call-you
+  km: បង រៀប នឹង តេ ទៅ អូន
+  en: I was just about to call you
+  ctx: 📞 to her, picking up
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Sometimes even true.
+  gloss: {បង: I (bong), រៀប: about to, នឹង: (going to), តេ: call, ទៅ: to, អូន: you (oun)}
+  scene: It's late, you promised her a goodnight chat, and her name lights up your phone first.
+  chunks: "បង រៀប នឹង | តេ ទៅ អូន"
+  woman: flip
+
+- id: have-to-send-mom-money
+  km: អូន ត្រូវ ផ្ញើ លុយ ឲ្យ ម៉ាក់
+  en: I have to send my mom some money
+  ctx: ❤️ her, on payday
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Many grown children help support their parents here, often every payday.
+  gloss: {អូន: I (oun), ត្រូវ: have to, ឲ្យ: to}
+  woman: skip
+
+- id: i-dont-think-so-listen-to-me-first
+  km: អូន អត់ គិត ចឹង ទេ, ស្តាប់ អូន សិន ណា
+  en: I don't think so. Listen to me first, OK?
+  ctx: 💬 her, calm, putting down her cup
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: dont-think-so
+  gloss: {អូន: [I (oun), me (oun)], គិត: think, ចឹង: like that, ទេ: (not), ណា: "OK?"}
+  note: Not a fight. She sees it another way and wants to tell you why.
+  reply: ប្រាប់ មក មើល | Go on, tell me
+  find: "disagree, i don't agree, different opinion, hear me out"
+  woman:
+    flip: true
+    ctx: 💬 to him, over coffee
+    note: Said calmly, it starts a talk and not a fight.
+    scene: He's sure you should both move to the city. You see it differently, and you have two good reasons.
+    chunks: "អូន អត់ គិត ចឹង ទេ, | ស្តាប់ អូន សិន ណា"
+
+- id: take-a-picture-of-me
+  km: ថត រូប ឲ្យ អូន ផង
+  en: Please take a picture of me
+  ctx: ❤️ her, handing you her phone
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: One is never enough. Take twenty.
+  reply: បាន | OK, sure
+  gloss: {ឲ្យ: for, អូន: me (oun), ផង: please}
+  woman:
+    flip: true
+    ctx: ❤️ to him, handing him your phone
+    note: One is never enough. Ask for twenty.
+    scene: The sun is going down behind the temple, and your hair is behaving for once. You hold out your phone to him.
+    chunks: ថត រូប | ឲ្យ អូន ផង
+
+- id: my-boss-scolded-me
+  km: ថៅកែ ស្តី ឲ្យ អូន
+  en: My boss scolded me
+  ctx: 😢 her, just home
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: អត់ អី ទេ, មាន បង នៅ នេះ | It's OK, I'm here
+  gloss: {ថៅកែ: boss, ឲ្យ: (at), អូន: me (oun)}
+  find: "got told off"
+  woman:
+    flip: true
+    scene: He asks how work was. The big order went out late, it was your fault, and the whole office heard about it.
+    chunks: ថៅកែ | ស្តី ឲ្យ អូន
+
+- id: leave-it-ill-do-it
+  km: ទុក ឲ្យ បង ធ្វើ
+  en: Leave it, I'll do it
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: leave (it), ឲ្យ: for, បង: me (bong), ធ្វើ: to do}
+  scene: She's just home from a ten-hour shift and heading for the pile of dishes.
+  find: "let me do it"
+  woman: flip
+
+- id: youre-tired-of-me
+  km: បង ធុញ អូន ហើយ មែន ទេ?
+  en: You're tired of me, aren't you?
+  ctx: 🥺 her, after a quiet week
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ធុញ} is \"bored\". Aimed at a person, it's \"tired of\"."
+  reply: ចិត្ត បង នៅ ដដែល | My heart hasn't changed
+  gloss: {បង: you (bong), ធុញ: tired of, អូន: me (oun), ហើយ: now, មែន: right, ទេ: "?"}
+  woman:
+    flip: true
+    scene: He yawns through dinner and answers with one word at a time. He used to text you all day long.
+    chunks: បង ធុញ អូន ហើយ | មែន ទេ
+
+- id: you-forgot-didnt-you
+  km: បង ភ្លេច ហើយ មែន ទេ?
+  en: You forgot, didn't you?
+  ctx: 😤 her, seeing your empty hands
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: បង សុំ ទោស | I'm sorry
+  gloss: {បង: you (bong), មែន: right, ទេ: "?"}
+  woman:
+    flip: true
+    ctx: 😤 to him, seeing his empty hands
+    scene: He comes home with nothing and asks why you're so dressed up. It's your anniversary.
+    chunks: បង ភ្លេច ហើយ | មែន ទេ
+
+- id: hiding-something-from-me
+  km: បង មាន រឿង អី លាក់ អូន មែន ទេ?
+  en: You're hiding something from me, aren't you?
+  ctx: 🤨 her, eyeing your phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: បង អត់ បាន ធ្វើ អី ទេ! | I didn't do anything!
+  gloss: {បង: you (bong), រឿង: matter, អី: some, លាក់: hide (from), អូន: me (oun), មែន: right, ទេ: "?"}
+  woman:
+    flip: true
+    ctx: 🤨 to him, eyeing his phone
+    scene: Whenever his phone buzzes, he turns it face down, and now he's blushing too.
+    chunks: បង មាន រឿង អី | លាក់ អូន | មែន ទេ
+
+- id: dont-understand-how-i-feel
+  km: បង អត់ យល់ចិត្ត អូន ទេ
+  en: You don't understand how I feel
+  ctx: 😢 her, in an argument
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{យល់} is understanding words, {យល់ចិត្ត} is understanding feelings. She doesn't mean your Khmer."
+  reply: បង ខុស ហើយ | I was wrong
+  gloss: {បង: you (bong), អូន: me (oun), ទេ: (not)}
+  woman:
+    flip: true
+    note: "{យល់} is understanding words, {យល់ចិត្ត} is understanding feelings."
+    scene: You're telling him how lonely it gets, so far from home. He says you need a better phone plan.
+    chunks: បង អត់ | យល់ចិត្ត អូន ទេ
+
+- id: mom-wont-let-me-go
+  km: ម៉ាក់ អូន អត់ ឲ្យ ទៅ ទេ
+  en: My mom won't let me go
+  ctx: ❤️ her, about your weekend plan
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: In many families an unmarried daughter doesn't go on overnight trips with a boyfriend, even at thirty. Don't push.
+  reply: លើក ក្រោយ ណា | Next time, OK?
+  gloss: {អូន: my (oun), ឲ្យ: let, ទេ: (not)}
+  woman: skip
+
+- id: im-in-a-bad-mood
+  km: អូន អារម្មណ៍ អត់ ល្អ ទេ
+  en: I'm in a bad mood
+  ctx: 📱 her, after one-word texts
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: កុំ ពិបាក ចិត្ត ណា | Don't be upset, OK?
+  gloss: {អូន: I (oun), អារម្មណ៍: mood, ទេ: (not)}
+  find: "grumpy, cranky"
+  woman:
+    flip: true
+    scene: He asks why you've been answering everything with one word since lunch. It isn't about him.
+    chunks: អូន អារម្មណ៍ | អត់ ល្អ ទេ
+
+- id: how-many-girlfriends-had-q
+  km: បង ធ្លាប់ មាន សង្សារ ប៉ុន្មាន នាក់ ហើយ?
+  en: How many girlfriends have you had?
+  ctx: ❤️ her, lying next to you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: ភ្លេច ហើយ | I forgot
+  gloss: {បង: you (bong), សង្សារ: girlfriend, ប៉ុន្មាន: how many, ហើយ: so far}
+  woman:
+    flip: true
+    ctx: 🤨 to him, just wondering
+    scene: You've been together for a month. At dinner his friends keep laughing about "the old days".
+    chunks: បង ធ្លាប់ មាន សង្សារ | ប៉ុន្មាន នាក់ ហើយ
+
+- id: bought-you-flowers
+  km: បង ទិញ ផ្កា ឲ្យ អូន
+  en: I bought you flowers
+  ctx: ❤️ to her
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: I (bong), ឲ្យ: for, អូន: you (oun)}
+  scene: It's Women's Day and you've been holding a bouquet behind your back.
+  also: [this-is-for-you, got-a-present]
+  chunks: "បង ទិញ ផ្កា | ឲ្យ អូន"
+  find: "roses, bouquet, valentines day"
+  woman:
+    flip: true
+    reply: អរគុណ ច្រើន | Thank you very much
+
+- id: want-to-be-alone-for-now
+  km: អូន ចង់ នៅ ម្នាក់ឯង សិន
+  en: I want to be alone for now
+  ctx: 😔 her, when you keep asking
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{សិន} is the good news: for now, not for good."
+  gloss: {អូន: I (oun), នៅ: be, សិន: for now}
+  find: "need space"
+  woman:
+    flip: true
+    ctx: 😔 to him, when he keeps asking
+    scene: He means well, but he asks what's wrong every two minutes. You've had a terrible day.
+    chunks: អូន ចង់ នៅ | ម្នាក់ឯង សិន
+
+- id: worried-about-you
+  km: បង បារម្ភ ពី អូន
+  en: I'm worried about you
+  ctx: ❤️ to her
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បង: I (bong), ពី: about, អូន: you (oun)}
+  scene: It's midnight, it's pouring, and she says she'll just ride home by herself.
+  also: [ride-carefully]
+  chunks: "បង បារម្ភ | ពី អូន"
+  find: "care about you"
+  woman:
+    flip: true
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: what-time-picking-me-up
+  km: បង មក យក អូន ម៉ោង ប៉ុន្មាន?
+  en: What time are you picking me up?
+  ctx: ❤️ her, planning tonight
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: ម៉ោង ប្រាំពីរ | Seven o'clock
+  gloss: {បង: you (bong), យក: get, អូន: me (oun), ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  woman:
+    flip: true
+    scene: He's taking you to dinner tonight on his moto, and you still have to shower.
+    also: [what-time-coming]
+    chunks: បង មក យក អូន | ម៉ោង ប៉ុន្មាន
+
+- id: feed-me-a-bite
+  km: បញ្ចុក អូន ផង!
+  en: Feed me!
+  ctx: ❤️ her, mouth wide open
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Food straight into someone's mouth: for babies and sweethearts. It's the {បញ្ចុក} in {នំបញ្ចុក} too."
+  gloss: {អូន: me (oun), ផង: please}
+  woman:
+    flip: true
+    ctx: ❤️ to him, mouth wide open
+    scene: He's holding the last spoonful of coconut ice cream, and you're leaning in.
+
+- id: someone-like-you
+  km: ដូច អូន ហ្នឹង
+  en: Someone like you
+  ctx: 😏 to her, asked your type
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដូច: like, អូន: you (oun), ហ្នឹង: right (here)}
+  scene: She asks what kind of girls you go for, pretending she doesn't care.
+  after: what-kind-of-girls-q
+  find: "my type"
+  woman:
+    flip: true
+    ctx: 😏 him, when you ask his type
+
+- id: order-for-me
+  km: អូន ហៅ ម្ហូប ឲ្យ បង ផង
+  en: Please order for me, babe
+  ctx: ❤️ to her, menu all in Khmer
+  dir: S
+  band: 2
+  note: The most-used sentence of every foreign boyfriend.
+  gloss: {អូន: you (babe), ហៅ: order, ឲ្យ: for, បង: me, ផង: please}
+  scene: You and your girlfriend sit down, and the menu is entirely in Khmer script.
+  chunks: "អូន ហៅ ម្ហូប | ឲ្យ បង ផង"
+  topic: partner
+  woman: {flip: true, ctx: "❤️ him, off to wash his hands", note: "To ask him, swap {អូន} and {បង}."}
+
+- id: buying-for-gf-q
+  km: ទិញ ឲ្យ សង្សារ ហ្អេ?
+  en: Are you buying it for your [girlfriend|boyfriend]?
+  ctx: 👗 vendor, at the [dress|shirt] rack
+  dir: L
+  band: 3
+  topic: partner
+  spk: f
+  note: Say yes and the vendor will know exactly which color your [girlfriend|boyfriend] likes.
+  gloss: {ឲ្យ: for}
+
+- id: dont-talk-let-me-bargain
+  km: បង កុំ និយាយ, ចាំ អូន តថ្លៃ
+  en: Don't talk, let me bargain
+  ctx: 🤫 her, walking up to a stall
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: partner
+  woman: {flip: true, ctx: "🤫 to him, near the stall", scene: "You're walking up to a stall, and your boyfriend is already smiling at the vendor. He always pays the first number he hears.", note: null, chunks: "បង កុំ និយាយ, | ចាំ អូន តថ្លៃ"}
+  spk: f
+  gloss: {បង: you (bong), និយាយ: talk, ចាំ: leave it to, អូន: me (oun)}
+  note: The price may go up when the seller sees you. Go and admire some fruit.
+
+- id: gf-jealous-q
+  km: សង្សារ បង ប្រច័ណ្ឌ ទេ?
+  en: Is your [girlfriend|boyfriend] jealous?
+  ctx: 😏 a friend, teasing
+  dir: L
+  band: 3
+  spk: f
+  gloss: {បង: your (bong), ទេ: "?"}
+  topic: partner
+
+- id: gf-wont-let-you-q
+  km: សង្សារ អត់ ឲ្យ មក ហ្អេ?
+  en: Your [girlfriend|boyfriend] won't let you come, right?
+  ctx: 🍻 friends, when you say no
+  dir: L
+  band: 3
+  topic: partner
+  spk: m
+  gloss: {ឲ្យ: let (you)}
+
+- id: gf-calling
+  km: សង្សារ តេ មក ហើយ!
+  en: Your [girlfriend|boyfriend]'s calling!
+  ctx: 🍻 friends, as your phone buzzes
+  dir: L
+  band: 3
+  topic: partner
+  spk: m
+  note: Answer anyway. They'd all do the same.
+  gloss: {សង្សារ: "(your) [girlfriend|boyfriend]"}
+
+- id: uncle-no-gf-q
+  km: ម៉េច អត់ នាំ សង្សារ មក?
+  en: How come you didn't bring your [girlfriend|boyfriend]?
+  ctx: 🍻 an uncle, at a party
+  dir: L
+  band: 3
+  topic: partner
+  spk: m
+  gloss: {នាំ: bring, ម៉េច: how come}
+
+- id: your-gf-so-fierce
+  km: សង្សារ បង កាច ណាស់!
+  en: Your girlfriend is so fierce!
+  ctx: 🍻 friends, after her call
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: partner
+  woman: skip
+  spk: m
+  note: Just teasing, among friends. A strict teacher is {កាច} too.
+  reply: បាទ ខ្លាច ណាស់! | Yes, very scared!
+  gloss: {សង្សារ: girlfriend, បង: your (bong), ណាស់: so}
+  find: "strict"
+
+- id: gf-said-dont-drink-a-lot
+  km: សង្សារ ខ្ញុំ ថា កុំ ផឹក ច្រើន
+  en: My [girlfriend|boyfriend] said not to drink a lot
+  ctx: 🍻 to friends
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: partner
+  woman: {note: null}
+  note: Friends may call you {ខ្លាច ប្រពន្ធ}, scared of your wife, married or not.
+  gloss: {សង្សារ: "[girlfriend|boyfriend]", ខ្ញុំ: my, ថា: said}
+  scene: Your friends push another can across the table. [She|He] gave you clear instructions before you left the house.
+  also: [just-a-little, cant-drink]
+  chunks: សង្សារ ខ្ញុំ ថា | កុំ ផឹក ច្រើន
+
+- id: find-me-one-too
+  km: រក សង្សារ បារាំង ឲ្យ ខ្ញុំ ម្នាក់ ផង!
+  en: Please find me a foreign [boyfriend|girlfriend] too!
+  ctx: 😄 [her|his] friend, teasing you both
+  dir: L
+  band: 3
+  spk: f|m
+  gloss: {សង្សារ: "[boyfriend|girlfriend]", បារាំង: foreign, ឲ្យ: for, ខ្ញុំ: me, ម្នាក់: one, ផង: too}
+  topic: partner
+  find: "barang"
+
+- id: girl-checking-you-out
+  km: ស្រី ហ្នឹង លួច មើល បង
+  en: That girl is secretly looking at you
+  ctx: 😏 a friend, nudging you
+  dir: L
+  band: 3
+  spk: m
+  reply: អត់ ជឿ ទេ | I don't believe you / it
+  gloss: {ហ្នឹង: that, លួច: sneakily, បង: you (bong)}
+  topic: partner
+  woman: skip
+
+- id: dont-flirt-shes-taken
+  km: កុំ ញ៉ែ គេ, គេ មាន សង្សារ ហើយ!
+  en: Don't flirt with [her|him], [she|he] already has a [boyfriend|girlfriend]!
+  ctx: 👥 a friend, holding your arm
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  after: are-you-flirting-with-her
+  gloss: {គេ: ["[her|him]", "[she|he]"], មាន: has, សង្សារ: "[boyfriend|girlfriend]"}
+  scene: Your [buddy is walking over to a girl with two beers, and you know the big guy next to her|friend is walking over to a guy with two iced coffees, and you know the woman next to him].
+  chunks: កុំ ញ៉ែ គេ, | គេ មាន សង្សារ ហើយ!
+  topic: partner
+
+- id: go-ask-for-her-number
+  km: ទៅ សុំ លេខ គេ ទៅ!
+  en: Go on, go ask for [her|his] number!
+  ctx: 👥 friends, elbowing you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  reply: អត់ ហ៊ាន ទេ | I don't dare
+  gloss: {ទៅ: [go, go on], សុំ: ask for, គេ: "[her|his]"}
+  scene: Your shy friend and a [girl|guy] at the next table have been smiling at each other for an hour, and [he's still in his|she's still in her] chair.
+  chunks: ទៅ សុំ | លេខ គេ ទៅ!
+  topic: partner
+
+- id: are-you-flirting-with-her
+  km: បង ញ៉ែ គេ ហ្អេ?
+  en: Are you flirting with [her|him]?
+  ctx: 😏 friends, elbowing you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ញ៉ែ} is slang for friends. Don't use it in front of anyone's parents."
+  reply: មិន មែន ទេ! | No, that's not it!
+  gloss: {បង: you (bong), គេ: "[her|him]", ហ្អេ: "huh?"}
+  find: "[hitting on her, chatting her up|hitting on him, chatting him up]"
+  topic: partner
+
+- id: by-the-way-wheres-your-gf
+  km: និយាយ ចឹង, សង្សារ បង នៅ ណា?
+  en: By the way, where's your [girlfriend|boyfriend]?
+  ctx: 👥 a friend, mid-chat
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{និយាយ ចឹង} at the start means a new topic is coming."
+  reply: សង្សារ ចាំ នៅ ផ្ទះ | My [girlfriend's|boyfriend's] waiting at home
+  gloss: {និយាយ: speaking, ចឹង: (of that), សង្សារ: "[girlfriend|boyfriend]", បង: your (bong), នៅ: at, ណា: where}
+  topic: partner
+
+- id: youre-so-heavy
+  km: ធ្ងន់ ណាស់ បង!
+  en: You're so heavy!
+  ctx: 😂 her, as you sit on her lap
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  adult: false
+  gloss: {ធ្ងន់: heavy, ណាស់: so, បង: you (bong)}
+  woman:
+    flip: true
+    ctx: 😂 to him, sitting on your lap
+    scene: He thinks it's funny to plop down on your lap, and your legs are going numb.
+
+- id: someone-has-crush
+  km: មាន គេ លួច ស្រលាញ់ បង!
+  en: Someone has a secret crush on you!
+  ctx: 😏 friends, teasing
+  dir: L
+  band: 4
+  spk: f
+  gloss: {គេ: someone, លួច: secretly, បង: you (bong), មាន: there's}
+  topic: partner
+
+- id: parents-eaten-q
+  km: ប៉ា ម៉ាក់ ពិសា បាយ នៅ?
+  en: Have your mom and dad eaten yet?
+  ctx: 📱 to [her|him], on the phone
+  dir: S
+  band: 2
+  note: Asking after them is half of winning them over.
+  gloss: {នៅ: "yet?"}
+  chunks: "ប៉ា ម៉ាក់ | ពិសា បាយ នៅ?"
+
+- id: love-my-daughter-q
+  km: ក្មួយ ស្រលាញ់ កូន មីង មែន ទេ?
+  en: Do you really love my [daughter|son]?
+  ctx: 👩 [her|his] mom, point blank
+  dir: L
+  band: 3
+  spk: f
+  reply: បាទ មីង, ស្រលាញ់ ណាស់ | Yes, auntie, very much
+  gloss: {ក្មួយ: "you ([nephew|niece])", កូន: "[daughter|son]", មីង: my (auntie's), ទេ: "?"}
+
+- id: take-care-of-her
+  km: មើល ថែ កូន មីង ឲ្យ ល្អ ណា
+  en: Take good care of my [daughter|son], OK?
+  ctx: 👩 [her|his] mom
+  dir: L
+  band: 3
+  spk: f
+  reply: បាទ មីង, ក្មួយ សន្យា | Yes, auntie, I promise
+  gloss: {ថែ: after, កូន: "[daughter|son]", មីង: my (auntie's), ឲ្យ: so it's, ណា: "ok?"}
+
+- id: nephew-promise
+  km: ក្មួយ សន្យា មើល ថែ កូន មីង
+  en: I promise to look after your [daughter|son]
+  ctx: 🙏 to [her|his] mom
+  answers: take-care-of-her
+  dir: S
+  band: 3
+  after: take-care-of-her
+  gloss: {ក្មួយ: "I ([nephew|niece])", ថែ: after, កូន: "[daughter|son]", មីង: your (auntie's)}
+  scene: "[Her|His] mom takes your hand and asks you to treat [her girl|her boy] well."
+  chunks: "ក្មួយ សន្យា | មើល ថែ កូន មីង"
+  find: "ill take care of [her|him]"
+
+- id: fruit-for-her-mom
+  km: តោះ ទិញ ផ្លែឈើ ជូន ម៉ាក់ អូន
+  en: Let's get some fruit for your mom
+  ctx: 🎁 to her, before a visit
+  dir: S
+  band: 3
+  gloss: {ជូន: give (to elders), អូន: your (oun)}
+  scene: You and your girlfriend are riding past the mango stalls on the way to her parents' house, empty-handed.
+  chunks: "តោះ ទិញ ផ្លែឈើ | ជូន ម៉ាក់ អូន"
+  find: "a gift for her mom, a present for her mom, a gift for her parents"
+  woman: skip
+
+- id: when-baby-q
+  km: ពេល ណា មាន កូន?
+  en: So when are you having a baby?
+  ctx: 👵 [her|his] mom, aunties
+  dir: L
+  band: 3
+  spk: f
+  reply: ចាំ មើល សិន | We'll see
+  gloss: {ណា: which}
+
+- id: boyfriend-mom-intro
+  km: ម៉ាក់, នេះ សង្សារ កូន
+  en: Mom, this is my [boyfriend|girlfriend]
+  ctx: 👪 [her|him], at [her|his] parents' house
+  dir: L
+  band: 3
+  spk: f|m
+  note: With [her|his] parents [she's|he's] {កូន}. After the wedding, you will be too.
+  reply: ជម្រាបសួរ | Hello (respectful)
+  gloss: {នេះ: this (is), កូន: me (child)}
+
+- id: family-coming-tomorrow
+  km: ស្អែក គ្រួសារ អូន មក លេង
+  en: My family's coming over tomorrow
+  ctx: ❤️ her, the night before
+  dir: L
+  band: 3
+  spk: f
+  note: "Translation: tidy up and find a shirt with a collar."
+  gloss: {អូន: my (oun), លេង: (visit)}
+  woman:
+    flip: true
+    ctx: ❤️ to him, the night before
+    note: null
+    scene: Your boyfriend is on the couch in an old T-shirt. Your parents land tonight, and in the morning they want to see where you live.
+
+- id: mom-likes-you
+  km: ម៉ាក់ អូន ចូលចិត្ត បង
+  en: My mom likes you
+  ctx: ❤️ her, after the family visit
+  dir: L
+  band: 4
+  spk: f
+  gloss: {អូន: my (oun), បង: you (bong)}
+  woman:
+    flip: true
+    ctx: ❤️ to him, after a video call
+    scene: Your boyfriend is sure the video call with your mother went badly. She has already asked when he's coming to visit.
+
+- id: call-me-mom
+  km: ហៅ ម៉ាក់ ទៅ, កុំ ហៅ មីង
+  en: Call me Mom, not auntie
+  ctx: 👩 [her|his] mom, a few visits in
+  dir: L
+  band: 2
+  spk: f
+  note: That's the moment. You're in.
+  gloss: {ទៅ: go on, ហៅ: call}
+
+- id: dont-make-her-cry
+  km: កុំ ធ្វើ ឲ្យ កូន មីង យំ ណា
+  en: Don't make my daughter cry, OK?
+  ctx: 👩 her mom, half joking
+  dir: L
+  band: 4
+  spk: f
+  reply: ក្មួយ សន្យា មើល ថែ កូន មីង | I promise to look after your daughter
+  gloss: {ឲ្យ: (so that), មីង: my (auntie's), ណា: "ok?", កូន: daughter}
+  woman: skip
+
+- id: dont-hold-my-hand-mom
+  km: កុំ កាន់ ដៃ អូន, ម៉ាក់ ឃើញ
+  en: Don't hold my hand, Mom will see
+  ctx: 🤫 your girlfriend, whispering on the porch
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Holding hands in front of her parents is a bigger deal than it is back home. It's the porch, not you.
+  gloss: {អូន: my (oun)}
+  woman:
+    flip: true
+    ctx: 🤫 to your boyfriend, on the porch
+    note: Even a small touch in front of his parents is a bigger deal than it is back home.
+    scene: You're sitting on the porch at his parents' house, and he reaches for your fingers. The kitchen window is wide open.
+
+- id: bring-my-daughter-home
+  km: ជូន កូន មីង មក ផ្ទះ វិញ ឆាប់ៗ ណា
+  en: Bring my daughter back home soon, OK?
+  ctx: 👩 her mom, as you two leave
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "'Soon' means early tonight. She'll be awake."
+  reply: បាទ មីង | Yes, auntie
+  gloss: {ជូន: take, កូន: daughter, មីង: my (auntie's), វិញ: back, ឆាប់ៗ: soon, ណា: "ok?"}
+  woman: skip
+
+- id: mixed-kids-beautiful
+  km: កូនកាត់ ស្អាត ណាស់!
+  en: Mixed kids are so beautiful!
+  ctx: 👵 [her|his] aunts, eyeing you both
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{កូនកាត់} is a child with one foreign parent, and it isn't rude. It's a compliment and a hint."
+  gloss: {ស្អាត: beautiful, ណាស់: so}
+  find: "half khmer"
+
+- id: how-is-he-related-q
+  km: គាត់ ត្រូវ ជា អី នឹង អូន?
+  en: How is he related to you?
+  ctx: 🤫 to her, at a family lunch
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: គាត់ ជា បងប្អូន ជីដូនមួយ អូន | He's my cousin
+  reply_by: them
+  gloss: {គាត់: he, ត្រូវ: is related, ជា: as, អី: what, នឹង: to, អូន: you (oun)}
+  scene: There are twenty people at her family lunch, and you've lost track of who the man pouring the drinks is.
+  chunks: "គាត់ ត្រូវ ជា អី | នឹង អូន?"
+  find: "who is he"
+  woman:
+    flip: true
+    ctx: ❤️ him, looking at your family photos
+
+- id: hes-my-cousin
+  km: គាត់ ជា បងប្អូន ជីដូនមួយ អូន
+  en: He's my cousin
+  ctx: 👪 her, about a man at lunch
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: how-is-he-related-q
+  note: "{ជីដូនមួយ} is 'one grandmother': siblings who share a grandma."
+  gloss: {គាត់: he, ជា: is, អូន: my (oun)}
+  woman:
+    flip: true
+    ctx: 👪 to him, about an old photo
+    scene: Your boyfriend is looking through your family photos and points at the boy next to you. That's your uncle's son.
+
+- id: you-two-look-good-together
+  km: សម គ្នា ណាស់
+  en: You two look so good together
+  ctx: 👵 aunties, as you both walk in
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{សម} is 'suits, matches', the same word you hear when a shirt looks good on you."
+  reply: អរគុណ | Thank you
+  gloss: {សម: suit, ណាស់: so}
+  find: "couple"
+
+- id: tell-your-mom-thanks
+  km: ប្រាប់ ម៉ាក់ ផង ថា បង អរគុណ
+  en: Please tell your mom I said thank you
+  ctx: ❤️ to [her|him]
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម៉ាក់: (your) mom, ផង: please, ថា: that, បង: I}
+  scene: Your girlfriend arrives with a big pot of soup. She didn't make it, and the person who did is back in the village.
+  chunks: ប្រាប់ ម៉ាក់ ផង | ថា បង អរគុណ
+  woman:
+    flip: true
+    ctx: ❤️ him, opening a parcel from abroad
+
+- id: brother-in-law-buy-beer
+  km: បង ថ្លៃ, ប៉ាវ ស្រាបៀរ ផង!
+  en: "[Brother|Sister]-in-law, buy us a beer!"
+  ctx: 😏 the guys in [her|his] family
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  note: No wedding required to earn this title. {ថ្លៃ} is in-law here, and also expensive. Both fit.
+  reply: ថ្ងៃ នេះ ខ្ញុំ ប៉ាវ | I'm paying today
+  gloss: {បង: "older [brother|sister]", ថ្លៃ: in-law, ផង: please}
+
+- id: gf-waiting-home
+  km: សង្សារ ចាំ នៅ ផ្ទះ
+  en: My [girlfriend's|boyfriend's] waiting at home
+  ctx: 🙂 to your friends, leaving early
+  answers: by-the-way-wheres-your-gf
+  dir: S
+  band: 2
+  note: Your way out of any party, and it works on the drinking uncles too.
+  gloss: {សង្សារ: "[girlfriend|boyfriend]", ចាំ: is waiting, នៅ: at}
+  scene: The whole table is shouting at you to stay for one more round. It's nearly midnight, and you don't live alone.
+  chunks: "សង្សារ | ចាំ នៅ ផ្ទះ"
+  topic: partner
+  also: [have-to-go, im-off]
+
+- id: khmer-gf-right
+  km: មាន សង្សារ ខ្មែរ មែន ទេ?
+  en: You have a Khmer [girlfriend|boyfriend], right?
+  ctx: 😄 a vendor, surprised by you
+  dir: L
+  band: 3
+  spk: f
+  note: Speak some Khmer and plenty of people will guess this.
+  gloss: {មែន: right, ទេ: "?"}
+  reply: មាន សង្សារ ខ្មែរ | I have a Khmer [girlfriend|boyfriend]
+  topic: partner
+
+- id: gf-will-be-mad
+  km: សង្សារ បង ដឹង, ខឹង ហើយ!
+  en: If your [girlfriend|boyfriend] finds out, [she'll|he'll] be mad!
+  ctx: 😏 a friend, teasing
+  dir: L
+  band: 4
+  spk: f
+  gloss: {បង: your (bong), ហើយ: for sure}
+  reply: កុំ ប្រាប់ គេ ណា | Don't tell anyone, OK?
+  topic: partner
+
+- id: already-taken-have-owner
+  km: មាន ម្ចាស់ ហើយ!
+  en: I'm already taken!
+  ctx: 😏 to a matchmaking auntie
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Literally "I have an owner already". It says no and gets a laugh.
+  scene: A matchmaking auntie has someone she'd like you to meet. Your [girlfriend|boyfriend] is at home.
+  gloss: {មាន: have}
+  also: [have-khmer-gf, gf-waiting-home]
+  find: "not single, in a relationship, not available"
+  topic: partner
+
+- id: gf-finds-out-im-dead
+  km: សង្សារ ខ្ញុំ ដឹង, ស្លាប់ ហើយ!
+  en: If my [girlfriend|boyfriend] finds out, I'm dead!
+  ctx: 😂 to your friends
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សង្សារ: "[girlfriend|boyfriend]", ខ្ញុំ: my, ដឹង: finds out, ស្លាប់: dead, ហើយ: for sure}
+  scene: It's one in the morning, you said you'd be home by ten, and your friends are filming you dancing on a chair.
+  chunks: សង្សារ ខ្ញុំ ដឹង, | ស្លាប់ ហើយ!
+  find: "[she|he] will kill me"
+  topic: partner
+
+- id: period-cramps
+  km: អូន ឈឺ ពោះ មក រដូវ
+  en: I have period cramps
+  ctx: 👩 her, curled up in bed
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {អូន: I (oun), ឈឺ: hurt, រដូវ: period}
+  reply: បង ទៅ ទិញ ថ្នាំ ឲ្យ | I'll go buy you some medicine
+  topic: partner
+  woman: {flip: true, ctx: "❤️ to him, from under the blanket", scene: "He wants to go out for noodles. You're curled up in bed with a pillow pressed to your belly, like every month.", chunks: អូន ឈឺ ពោះ | មក រដូវ}
+
+- id: introduce-my-spouse
+  km: "នេះ [ប្រពន្ធ|ប្តី] ខ្ញុំ"
+  en: "This is my [wife|husband]"
+  ctx: 🙂 to a coworker you run into
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {នេះ: this is, ខ្ញុំ: my}
+  scene: A coworker who missed your wedding runs into the two of you and looks at the person beside you.
+  find: "introduce, spouse, partner"
+
+- id: my-spouse-is-khmer
+  km: "[ប្រពន្ធ|ប្តី] ខ្ញុំ ជា ខ្មែរ"
+  en: "My [wife|husband] is Khmer"
+  ctx: 🛺 to a curious driver
+  dir: S
+  band: 1
+  since: 2026-12
+  after: introduce-my-spouse
+  gloss: {ខ្ញុំ: my, ជា: is, ខ្មែរ: Khmer}
+  scene: A driver wants to know why a foreigner speaks the language and lives down this little lane.
+  chunks: "[ប្រពន្ធ|ប្តី] ខ្ញុំ | ជា ខ្មែរ"
+  find: "cambodian, spouse, partner"
+
+- id: my-spouse-is-at-home
+  km: "[ប្រពន្ធ|ប្តី] ខ្ញុំ នៅ ផ្ទះ"
+  en: "My [wife|husband] is at home"
+  ctx: 🥬 to the vegetable seller
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "If someone asks where [she|he] is, {នៅ ផ្ទះ} is enough."
+  gloss: {ខ្ញុំ: my, នៅ: is at}
+  scene: The vegetable lady always sees the two of you together. Today she looks behind you, and nobody is there.
+  chunks: "[ប្រពន្ធ|ប្តី] ខ្ញុំ | នៅ ផ្ទះ"
+  find: "spouse, partner"
+
+- id: going-to-work-now-ok
+  km: ទៅ ធ្វើ ការ ហើយ ណា
+  en: I'm going to work now, OK?
+  ctx: ❤️ your partner, at the door
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ធ្វើ: do, ហើយ: now, ណា: "OK?"}
+  scene: It's seven-thirty. Your partner is still at breakfast, and you're at the door with your helmet and laptop.
+  chunks: "ទៅ ធ្វើ ការ | ហើយ ណា"
+  find: "leaving for work, off to work, heading to the office"
+
+- id: how-was-work-today-q
+  km: ថ្ងៃ នេះ ធ្វើ ការ ម៉េច ដែរ?
+  en: How was work today?
+  ctx: 🏠 your partner, as you come in
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ម៉េច: how, ដែរ: (so)}
+  reply: ថ្ងៃ នេះ ហត់ ណាស់ | I'm so tired today
+  scene: Your partner comes in, drops the bag by the door and falls onto the couch next to you.
+  also: [work-tiring-q, how-was-it]
+  chunks: "ថ្ងៃ នេះ | ធ្វើ ការ ម៉េច ដែរ?"
+  find: "how was your day, good day, job"
+
+- id: lets-eat-out-tonight
+  km: តោះ, យប់ នេះ ទៅ ញ៉ាំ បាយ ក្រៅ
+  en: Let's eat out tonight
+  ctx: 🏠 your partner, looking into the fridge
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {តោះ: let's, នេះ: this, ទៅ: go, បាយ: (a meal), ក្រៅ: out}
+  reply: តោះ ទៅ | Let's go!
+  scene: You're both home late, there's one egg in the fridge, and nobody wants to cook.
+  chunks: "តោះ, យប់ នេះ | ទៅ ញ៉ាំ បាយ ក្រៅ"
+  find: "restaurant, dinner, go out to eat, date night"
+
+- id: greet-grandma-first
+  km: ទៅ ជម្រាបសួរ យាយ សិន ទៅ
+  en: Go say hello to Grandma first
+  ctx: 🏡 your partner, at the family gate
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f|m
+  note: Palms together, oldest person first. The cousins can wait.
+  gloss: {ទៅ: [go, go on], ជម្រាបសួរ: say hello to, សិន: first}
+  find: "greet, greeting, grandmother"
+
+- id: how-many-years-married-q
+  km: រៀបការ បាន ប៉ុន្មាន ឆ្នាំ ហើយ?
+  en: How many years have you been married?
+  ctx: 💬 another couple, over dinner
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: married-yet
+  reply: បាន ពីរ ឆ្នាំ ហើយ | It's been two years now
+  reply_by: you
+  gloss: {បាន: (for), ប៉ុន្មាន: how many, ឆ្នាំ: years, ហើយ: now}
+  scene: The couple at your table still hold hands, and their eldest daughter looks about thirty.
+  chunks: "រៀបការ បាន | ប៉ុន្មាន ឆ្នាំ ហើយ?"
+  find: "how long, wedding, anniversary"
+
+- id: has-a-foreign-spouse
+  km: "គាត់ មាន [ប្តី|ប្រពន្ធ] បារាំង"
+  en: "[She|He] has a foreign [husband|wife]"
+  ctx: 🛒 a vendor, as you two pass
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: The whole market's summary of the two of you, in one line.
+  gloss: {គាត់: "[she|he]", មាន: has, បារាំង: foreign}
+  find: "foreigner, barang, married a foreigner"
+
+- id: spouse-does-what-work-q
+  km: "[ប្រពន្ធ|ប្តី] បង ធ្វើ ការ អី?"
+  en: "What does your [wife|husband] do for work?"
+  ctx: 🏘️ a neighbor, making small talk
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: your (bong), ធ្វើ: do, អី: what}
+  find: "job, spouse, partner"
+
+- id: were-a-couple
+  km: យើង ជា សង្សារ គ្នា
+  en: We're a couple (not married)
+  ctx: 🏨 to a receptionist
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{សង្សារ} is boyfriend or girlfriend, so it also says you're not married. If you are, say {ប្តី ប្រពន្ធ}: husband and wife."
+  gloss: {យើង: we, ជា: are, គ្នា: (each other's)}
+  scene: The receptionist hands the two of you keys to two separate rooms. You've been together for a year.
+  chunks: "យើង ជា | សង្សារ គ្នា"
+  find: "dating, going out, boyfriend and girlfriend, together"
+  woman: same
+
+- id: off-out-buy-you-anything-q
+  km: ផ្ញើ ទិញ អី ទេ?
+  en: Do you want me to buy you anything?
+  ctx: 🛵 your partner, keys in hand
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ផ្ញើ} is \"send\", but also \"leave with someone\": here the one staying home leaves the errand with the one going out, often with the money."
+  gloss: {ផ្ញើ: leave with me, អី: anything, ទេ: "?"}
+  scene: You're off to the market with the moto keys in your hand, and your partner is still busy in the kitchen.
+  find: "get you something, need anything from the shop, pick something up"
+
+- id: mom-just-called
+  km: ម៉ាក់ ទើបតែ តេ មក
+  en: Mom just called
+  ctx: 📱 your partner, holding the phone
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Couples call both mothers {ម៉ាក់}. The look on the face tells you whose.
+  gloss: {ទើបតែ: just now, តេ: call, មក: (to us)}
+  scene: Your partner comes out of the shower. Your mother-in-law's name was on the phone a minute ago.
+  chunks: "ម៉ាក់ | ទើបតែ តេ មក"
+  find: "phoned, rang, missed call"
+
+- id: home-late-tonight-probably
+  km: យប់ នេះ ប្រហែល មក ផ្ទះ យឺត
+  en: I'll probably be home late tonight
+  ctx: 📱 your partner, from the office
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ប្រហែល: probably, យឺត: late}
+  scene: It's five o'clock, your boss has just called a meeting, and your partner is about to start on dinner.
+  chunks: "យប់ នេះ | ប្រហែល មក ផ្ទះ យឺត"
+  find: "working late, running late, dont wait up"
+
+- id: what-time-will-you-be-home-q
+  km: មក ផ្ទះ វិញ ម៉ោង ប៉ុន្មាន?
+  en: What time will you be home?
+  ctx: 📱 your partner, in the afternoon
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មក: come, វិញ: back, ម៉ោង: o'clock, ប៉ុន្មាន: how many}
+  reply: យប់ នេះ ប្រហែល មក ផ្ទះ យឺត | I'll probably be home late tonight
+  scene: You're about to start the rice, and your partner's still at work. You want to serve it hot.
+  chunks: "មក ផ្ទះ វិញ | ម៉ោង ប៉ុន្មាន?"
+  find: "when are you coming home, back from work, dinner time"
+
+- id: late-dont-go-out-alone
+  km: យប់ ហើយ, កុំ ទៅ ណា ម្នាក់ឯង
+  en: It's late, don't go out alone
+  ctx: 🔑 your father-in-law, seeing your keys
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: Said to grown adults too. Someone will probably be sent along with you.
+  gloss: {ហើយ: already, ណា: anywhere}
+  find: "by yourself, at night, after dark"
+
+- id: what-does-your-mom-like-q
+  km: "ម៉ាក់ [អូន|បង] ចូលចិត្ត អី?"
+  en: What does your mom like?
+  ctx: "🎁 to [her|him], before a visit"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {"[អូន|បង]": "your ([oun|bong])", អី: what}
+  scene: You want a present for your partner's mother, and you're both staring at a wall of cookie tins.
+  chunks: "ម៉ាក់ [អូន|បង] | ចូលចិត្ត អី?"
+  find: "present, gift for your mother"
+
+- id: lets-visit-mom-and-dad
+  km: តោះ ទៅ លេង ផ្ទះ ប៉ា ម៉ាក់
+  en: Let's go to Mom and Dad's
+  ctx: ❤️ your partner, on a free day
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "The fastest way to be a good son- or daughter-in-law: suggest it before you're asked."
+  gloss: {លេង: for a visit, ផ្ទះ: house}
+  scene: It's a long weekend with no plans, and your partner hasn't seen the family for a month.
+  chunks: "តោះ ទៅ លេង | ផ្ទះ ប៉ា ម៉ាក់"
+  find: "visit your parents, see the family, in-laws"
+
+- id: ask-my-spouse-first
+  km: "ចាំ ខ្ញុំ សួរ [ប្រពន្ធ|ប្តី] សិន"
+  en: "Let me ask my [wife|husband] first"
+  ctx: 🏞️ to a cousin selling land
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Ends most sales pitches, and nobody loses face. By law, foreigners can't own land here.
+  gloss: {ចាំ: let (wait), សិន: first}
+  scene: A cousin has a wonderful piece of land to sell you, and he'd like an answer today.
+  chunks: "ចាំ ខ្ញុំ សួរ | [ប្រពន្ធ|ប្តី] សិន"
+  find: "check with, talk to my spouse"
+
+- id: what-language-together-q
+  km: និយាយ ភាសា អី ជាមួយ គ្នា?
+  en: What language do you speak to each other?
+  ctx: 💬 a wedding guest, curious
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: ខ្មែរ ខ្លះ អង់គ្លេស ខ្លះ | Some Khmer, some English
+  gloss: {និយាយ: speak, អី: what}
+  find: "talk to each other, at home"
+
+- id: are-you-two-friends-q
+  km: បង ពីរ នាក់ មិត្តភក្តិ គ្នា ហ្អេ?
+  en: Are you two friends?
+  ctx: 🏨 a receptionist, looking at you both
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: យើង ជា សង្សារ គ្នា | We're a couple (not married)
+  note: "If you'd rather keep it private, {មិត្ត ធម្មតា ទេ} is \"just a friend\"."
+  gloss: {បង: you (bong), មិត្តភក្តិ: friends, គ្នា: (each other's)}
+
+- id: visiting-mom-this-weekend
+  km: សៅរ៍ អាទិត្យ នេះ ពួក ខ្ញុំ ទៅ លេង ម៉ាក់
+  en: We're coming to visit you this weekend
+  ctx: 📞 to your mother-in-law
+  dir: S
+  band: 3
+  since: 2026-12
+  after: weekend
+  note: "In English you \"come\" to them. In Khmer you {ទៅ}: go. And {ម៉ាក់} is the \"you\"."
+  gloss: {សៅរ៍: Saturday, អាទិត្យ: Sunday, នេះ: this, ពួក: (group), ខ្ញុំ: we, លេង: for a visit, ម៉ាក់: you (mom)}
+  scene: Your mother-in-law is on the phone, asking when she'll see the two of you again. You're both free on Saturday.
+  chunks: "សៅរ៍ អាទិត្យ នេះ | ពួក ខ្ញុំ | ទៅ លេង ម៉ាក់"
+  find: "see you saturday, in-laws, parents"
+  woman: same
+
+- id: bring-me-anything-back-q
+  km: មាន អី មក ផ្ញើ ខ្ញុំ ទេ?
+  en: Did you bring me anything?
+  ctx: 🎒 your brother-in-law, eyeing your bag
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ផ្ញើ} is \"send\", and also what you bring people from a trip. Half a joke: a bag of cakes from the road settles it."
+  gloss: {អី: anything, មក: (back), ផ្ញើ: as a gift for, ខ្ញុំ: me, ទេ: "?"}
+  find: "souvenir, gift from a trip, present"
+
+- id: ill-stay-watch-the-house
+  km: ទៅ ចុះ, ខ្ញុំ នៅ ចាំ ផ្ទះ
+  en: You go, I'll stay and watch the house
+  ctx: 🏠 your brother-in-law, waving everyone off
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "The politest way to skip something: it sounds like a favor."
+  gloss: {ចុះ: (go ahead), នៅ: stay, ចាំ: watch, ផ្ទះ: house}
+  scene: Everyone is piling into the van for yet another ceremony. You're worn out, and somebody has to be there for the dog.
+  chunks: "ទៅ ចុះ, | ខ្ញុំ នៅ ចាំ ផ្ទះ"
+  find: "go without me, not coming, look after the house"
+
+- id: sleeping-at-guesthouse-tonight
+  km: យប់ នេះ ពួក ខ្ញុំ ដេក នៅ ផ្ទះសំណាក់ ណា
+  en: We're sleeping at a guesthouse tonight, OK?
+  ctx: 🏠 to your mother-in-law
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "It goes down easier with {ម៉ាក់} at the end. Not before the wedding: the parents don't want to hear you share a room."
+  gloss: {នេះ: this, ពួក: (group), ខ្ញុំ: we, ដេក: sleep, ណា: "OK?"}
+  scene: Eleven relatives share two rooms, and your mother-in-law is laying out one more mat. You've booked something in town.
+  chunks: "យប់ នេះ ពួក ខ្ញុំ | ដេក នៅ ផ្ទះសំណាក់ ណា"
+  find: "hotel, not staying the night"
+
+- id: buy-me-some-pads
+  km: ទិញ សំឡី ឲ្យ អូន ផង
+  en: Please buy me some pads
+  ctx: ❤️ her, as you head out
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{សំឡី} is really cotton. In a store, {សំឡី អនាម័យ} makes sure it isn't cotton balls."
+  gloss: {សំឡី: pads (cotton), ឲ្យ: for, អូន: me (oun), ផង: please}
+  find: "sanitary napkins, period"
+  woman:
+    flip: true
+    ctx: ❤️ to him, as he heads out
+    scene: Your period has just started, and your boyfriend is on his way to the corner store.
+    chunks: "ទិញ សំឡី | ឲ្យ អូន ផង"
+
+- id: talk-when-we-get-home
+  km: ទៅ ផ្ទះ វិញ ចាំ និយាយ គ្នា
+  en: Let's talk when we get home
+  ctx: 🤫 your partner, voice down
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Raised voices in public cost both of you face. This saves it, for about twenty minutes.
+  gloss: {ចាំ: then, និយាយ: talk, គ្នា: together}
+  scene: You two are about to have an argument, and the whole noodle shop has stopped eating to watch.
+  chunks: "ទៅ ផ្ទះ វិញ | ចាំ និយាយ គ្នា"
+  find: "not here, discuss it later, not in public"
+
+- id: somethings-the-matter-tell-me
+  km: មាន រឿង អី និយាយ មក
+  en: If something's the matter, tell me
+  ctx: ❤️ your partner, watching you sulk
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: have, រឿង: (a) matter, អី: any, និយាយ: say, មក: (to me)}
+  scene: It's been two hours. Your partner is staring at the wall, and every question gets a shrug.
+  chunks: "មាន រឿង អី | និយាយ មក"
+  find: "whats wrong, talk to me, is something wrong"
+
+- id: whats-the-money-for-q
+  km: យក លុយ ទៅ ធ្វើ អី?
+  en: What's the money for?
+  ctx: ❤️ your partner, calmly
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Say it softly, or it turns into an accusation. Don't say it to an older relative.
+  gloss: {ទៅ: (and go), ធ្វើ: do, អី: what}
+  scene: Your partner sits down beside you, looking worried, and asks if you have two hundred dollars by tomorrow.
+  chunks: "យក លុយ | ទៅ ធ្វើ អី?"
+  find: "why do you need money, what do you need it for"
+
+- id: little-brother-borrow-money
+  km: "ប្អូន ប្រុស [អូន|បង] ចង់ ខ្ចី លុយ"
+  en: My little brother wants to borrow money
+  ctx: ❤️ your partner, after a phone call
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f|m
+  note: "{ខ្ចី} is borrow. In a family it can also mean \"give\", so decide which one it is before you answer."
+  gloss: {ប្អូន: younger sibling, ប្រុស: male, "[អូន|បង]": "my ([oun|bong])", ខ្ចី: borrow}
+  find: "younger brother, loan, lend"
+
+- id: we-cant-give-that-much
+  km: យើង ឲ្យ ច្រើន ចឹង អត់ បាន ទេ
+  en: We can't give that much
+  ctx: "❤️ to [her|him], just you two"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យើង: we, ចឹង: like that, បាន: can, ទេ: (not)}
+  scene: The family is fixing the roof, and the amount they're hoping for is more than the two of you earn in three months.
+  chunks: "យើង ឲ្យ ច្រើន ចឹង | អត់ បាន ទេ"
+  find: "too much money, cant afford it"
+
+- id: pay-the-bank-tomorrow
+  km: ស្អែក ត្រូវ បង់ លុយ ធនាគារ
+  en: We have to pay the bank tomorrow
+  ctx: 📅 your partner, counting bills
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f|m
+  note: Many families have a loan on the land or the moto, and everyone in the house knows the date.
+  gloss: {ត្រូវ: have to}
+  find: "loan, debt, repayment, installment"
+
+- id: mom-wants-to-stay-with-us
+  km: ម៉ាក់ ចង់ មក នៅ ជាមួយ យើង
+  en: Mom wants to come stay with us
+  ctx: 🌆 your partner, in the evening
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f|m
+  note: Parents often live with a grown child here. Ask for how long before you picture a weekend.
+  gloss: {នៅ: stay, យើង: us}
+  find: "move in, live with us, mother-in-law"
+
+- id: parents-know-about-us-q
+  km: "ប៉ា ម៉ាក់ [អូន|បង] ដឹង រឿង យើង ហើយ នៅ?"
+  en: Do your parents know about us yet?
+  ctx: "❤️ to [her|him]"
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: នៅ ទេ | Not yet
+  reply_by: them
+  gloss: {"[អូន|បង]": "your ([oun|bong])", ដឹង: know, រឿង: story, យើង: our, នៅ: "or not yet?"}
+  scene: Six months together, and in every photo your partner posts, you've been cut off at the elbow.
+  chunks: "ប៉ា ម៉ាក់ [អូន|បង] | ដឹង រឿង យើង ហើយ នៅ?"
+  find: "secret, told your family, told your mom"
+
+- id: dont-tell-mom-ok
+  km: កុំ ប្រាប់ ម៉ាក់ ណា
+  en: Don't tell Mom, OK?
+  ctx: 🤫 your partner, voice down
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: Your partner is cleaning the scrape on your knee. One word of this, and the whole family will be here by dinner.
+  find: "keep it secret, between us"
+
+- id: tell-mom-were-friends
+  km: ប្រាប់ ម៉ាក់ ថា យើង ជា មិត្តភក្តិ គ្នា ណា
+  en: Tell Mom we're friends, OK?
+  ctx: 🏡 your partner, near the family house
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f|m
+  note: "Bringing someone home as a {សង្សារ} is a serious step, so the first visit is often made as a \"friend\". Mom is not fooled."
+  gloss: {ថា: that, យើង: we, ជា: are, មិត្តភក្តិ: friends, គ្នា: (each other's), ណា: "OK?"}
+
+- id: im-gay
+  km: ខ្ញុំ ស្រលាញ់ ភេទ ដូច គ្នា
+  en: I'm gay
+  ctx: 🙂 to a friend you trust
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "Word for word \"I love the same sex\": plain and respectful, for women and men."
+  gloss: {ភេទ: sex, ដូច: same, គ្នា: (as each other)}
+  scene: "A good friend keeps offering to find you a match, always a very nice [girl|man]. It's time to say why that won't work."
+  chunks: "ខ្ញុំ ស្រលាញ់ | ភេទ ដូច គ្នា"
+  find: "lesbian, homosexual, queer, lgbt, coming out"
+
+# ---- for everyone

@@ -1,0 +1,100 @@
+- id: dlg-bar-secret
+  title: It's a secret
+  ctx: 🍸 a slow night at the bar
+  band: 3
+  topic: night
+  lines:
+    - who: "[waitress|bartender]"
+      spk: f|m
+      km: ចេះ និយាយ ខ្មែរ ទេ បង?
+      en: Can you speak Khmer?
+      gloss: {និយាយ: speak, ខ្មែរ: Khmer, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: ចេះ បន្តិចបន្តួច
+      en: Just a tiny bit.
+    - who: "[waitress|bartender]"
+      spk: f|m
+      km: មាន សង្សារ ខ្មែរ មែន ទេ?
+      en: You have a Khmer [girlfriend|boyfriend], right?
+      gloss: {សង្សារ: "[girlfriend|boyfriend]", ខ្មែរ: Khmer, មែន: right, ទេ: "?"}
+    - who: you
+      spk: m
+      km: សម្ងាត់!
+      en: It's a secret!
+    - who: "[waitress|bartender]"
+      spk: f|m
+      km: បង ចិត្ត ពីរ ហើយ!
+      en: You two-timer!
+      gloss: {បង: you, ចិត្ត: heart, ហើយ: "(now)"}
+  note: "{ចិត្ត ពីរ} (two hearts) = a two-timer."
+  find: "bar, at the bar"
+
+- id: dlg-bar-dice
+  title: Loser drinks
+  ctx: 🍸 your beer's half empty
+  band: 3
+  topic: night
+  adult: true
+  woman: skip
+  lines:
+    - who: waitress
+      spk: f
+      km: ឲ្យ អូន ផឹក មួយ បាន អត់ បង?
+      en: Can you buy me a drink?
+      gloss: {ឲ្យ: let, អូន: me, បាន: can, អត់: "?", បង: you}
+    - who: you
+      spk: m
+      km: បាន, ហៅ មួយ ទៅ
+      en: Sure, order one.
+      gloss: {បាន: OK, ហៅ: order, ទៅ: go ahead}
+    - who: waitress
+      spk: f
+      km: អរគុណ បង! លេង ឡុកឡាក់ ទេ?
+      en: Thanks! Do you want to play dice?
+      gloss: {បង: you, លេង: play, ឡុកឡាក់: dice game, ទេ: "?"}
+    - who: you
+      spk: m
+      km: លេង! អ្នក ណា ចាញ់ ផឹក
+      en: Sure! Loser drinks.
+      gloss: {លេង: play, ណា: which}
+    - who: waitress
+      spk: f
+      km: បង ចាញ់ ហើយ, ផឹក!
+      en: You lose! Drink!
+      gloss: {បង: you}
+  find: "bar, at the bar, a drinking game"
+
+- id: dlg-bar-leaving
+  title: Prettier than me?
+  ctx: 🍸 you stand up to pay
+  band: 3
+  topic: night
+  woman: skip
+  lines:
+    - who: waitress
+      spk: f
+      km: ម៉េច ទៅ ឆាប់ ម្ល៉េះ?
+      en: Why are you leaving so early?
+      gloss: {ម៉េច: why, ឆាប់: early}
+    - who: you
+      spk: m
+      km: សង្សារ ចាំ នៅ ផ្ទះ
+      en: My girlfriend's waiting at home.
+      gloss: {សង្សារ: girlfriend, ចាំ: is waiting, នៅ: at}
+    - who: waitress
+      spk: f
+      km: សង្សារ ស្អាត ជាង អូន ទេ?
+      en: Is she prettier than me?
+      gloss: {សង្សារ: girlfriend, ស្អាត: pretty, អូន: me, ទេ: "?"}
+    - who: you
+      spk: m
+      km: ស្អាត ដូច គ្នា
+      en: You're equally pretty.
+      gloss: {ស្អាត: pretty, ដូច: same as}
+    - who: waitress
+      spk: f
+      km: មាត់ ផ្អែម! ស្អែក មក ទៀត ណា
+      en: Smooth talker! Come back tomorrow, OK?
+      gloss: {ទៀត: again, ណា: "OK?"}
+  find: "bar, at the bar"

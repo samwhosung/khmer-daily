@@ -1,0 +1,22 @@
+import * as K from '../kit.mjs'
+const { bean, SIZE, I, Y, P, S } = K, o = {}
+for (const w of Object.keys(K.HAIR)) o['who ' + w] = () => bean(w, 60, 110, { ...SIZE.L, h: 84 }) 
+for (const w of ['you', 'her', 'mom', 'gran', 'gramps', 'dad', 'girl', 'host', 'vendor', 'monk']) o['XS ' + w] = () => bean(w, 34, 90, SIZE.XS) + bean(w, 84, 100, SIZE.S)
+for (const e of ['dot', 'wide', 'happy', 'shut', 'squeeze', 'odd', 'wink', 'hearts', 'away']) o['eyes ' + e] = () => bean('any', 32, 110, { ...SIZE.M, eyes: e }) + bean('you', 88, 110, { ...SIZE.M, eyes: e, dir: -1 })
+for (const m of ['smile', 'grin', 'open', 'yell', 'flat', 'small', 'sad', 'wave', 'smirk', 'tongue', 'kiss']) o['mouth ' + m] = () => bean('any', 32, 110, { ...SIZE.M, mouth: m }) + bean('you', 88, 110, { ...SIZE.M, mouth: m, dir: -1 })
+o['brow mad'] = () => bean('any', 32, 110, { ...SIZE.M, brow: 'mad', ey: .62 }) + bean('you', 88, 110, { ...SIZE.M, brow: 'mad', ey: .62, dir: -1 })
+o['brow sorry'] = () => bean('any', 32, 110, { ...SIZE.M, brow: 'sorry', ey: .62 }) + bean('you', 88, 110, { ...SIZE.M, brow: 'sorry', ey: .62, dir: -1 })
+o['blush, tear'] = () => bean('any', 32, 110, { ...SIZE.M, blush: true }) + bean('you', 88, 110, { ...SIZE.M, tear: true, mouth: 'sad', dir: -1 })
+o.sompeah = () => bean('any', 32, 110, SIZE.M) + K.sompeah(40, 90) + bean('you', 88, 110, { ...SIZE.M, dir: -1 }) + K.sompeah(80, 90)
+o['stop, thumb'] = () => K.stopHand(30, 60, 1.6) + K.thumb(90, 40, 1.4, true) + K.thumb(90, 90, 1.4, false, true)
+o['bolt swirl zzz'] = () => K.bolt(24, 40, 1.5) + K.swirl(60, 40, 1.4) + K.zzz(86, 50) + K.music(30, 90, 1.3) + K.steam(64, 100) + K.snow(98, 90)
+o['burst cross tick'] = () => K.burst(26, 40, 1.3) + K.cross(66, 36) + K.tick(98, 36) + K.tickDashed(40, 90) + K.spark(96, 88, 14)
+o['ask bang heart'] = () => K.ask(26, 50) + K.bang(60, 50) + K.heart(94, 36, 16) + K.heart(30, 90, 14, S) + K.heart(64, 90, 14, I) + K.drop(96, 90)
+for (const k of ['yes', 'no', 'clock', '?', '!', '+', '-', 'more']) o['badge ' + k] = () => K.badge(k, 60, 60, 46) + K.badge(k, 100, 100, 15)
+o.arrows = () => K.arrow(14, 90, 100, 90, 24) + K.arrow(100, 30, 20, 30, 0, I) + K.speed(40, 60)
+o['clock 3:00'] = () => K.clock(3); o['clock 7:30'] = () => K.clock(7, 30, 60, 60, 50, Y); o['clock small'] = () => K.clock(9, 0, 40, 40, 24) + K.clock(9, 0, 90, 90, 18, Y)
+o['cal +1'] = () => K.cal('+1'); o['cal small'] = () => K.cal('−1', 34, 40, .5) + K.cal('7', 88, 86, .5)
+o.bubble = () => K.bubble(8, 7, 104, 44, 40, 40, 60) + bean('any', 40, 113, SIZE.Q) + K.cloud(60, 90, .1)
+o.cloud = () => K.cloud(62, 44, 1.5, true) + K.dot(30, 80, 6, Y) + bean('you', 28, 116, SIZE.XS)
+o.thing = () => K.thing('heart', 60, 60, 1.7, 0, Y); o['thing small'] = () => K.thing('heart', 30, 40, .6) + K.thing('heart', 90, 80, .9, 15)
+export default o

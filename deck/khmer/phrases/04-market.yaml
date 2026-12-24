@@ -1,0 +1,1426 @@
+- id: what-buying
+  km: ទិញ អី បង?
+  en: What do you want to buy?
+  ctx: 🛒 market vendor
+  dir: L
+  band: 2
+  spk: f
+  gloss: {បង: you (bong)}
+  reply: មើល សិន | Just looking
+  note: "Literally 'buy what?'. Vendors say it to everyone who slows down, so {មើល សិន} (just looking) is a fine answer."
+
+- id: how-much
+  km: ប៉ុន្មាន?
+  en: How much?
+  ctx: 🛒 you, at the market
+  dir: LS
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  band: 1
+  note: "Often clipped to just \"maan?\". Can't follow the number yet? Hold out your phone and let them type it."
+  scene: You pick up a bunch of rambutans at the stall. There's no sign anywhere.
+  also: [how-much-this, how-selling]
+  find: "price, cost, how much does it cost, whats the price"
+
+- id: how-much-this
+  km: នេះ ថ្លៃ ប៉ុន្មាន?
+  en: How much is this?
+  ctx: 🛒 you, at the market
+  dir: LS
+  band: 2
+  gloss: {ថ្លៃ: price}
+  find: "price, cost, how much does this cost"
+
+- id: too-expensive
+  km: ថ្លៃ ពេក!
+  en: Too expensive!
+  ctx: 🛒 you, bargaining
+  dir: LS
+  band: 1
+  note: Say it with a smile. Bargaining is a game.
+  gloss: {ថ្លៃ: expensive}
+  scene: The vendor wants ten dollars for a T-shirt that's worth three.
+  also: [that-expensive]
+  find: "overpriced, pricey, costs too much, thats too much"
+
+- id: bit-cheaper
+  km: ចុះ ថ្លៃ បន្តិច មក
+  en: Lower the price a bit
+  ctx: 🛒 you, bargaining
+  dir: LS
+  band: 2
+  note: "{ចុះ ថ្លៃ} is 'bring the price down'. The {មក} at the end makes it friendly, like \"come on\"."
+  gloss: {ចុះ: lower, មក: (to me), ថ្លៃ: price}
+  scene: The number the vendor named isn't bad, but you know there's a little room to haggle.
+  also: [final-price]
+  chunks: "ចុះ ថ្លៃ | បន្តិច មក"
+  find: "discount, cheaper, bargain, haggle, better price, reduce"
+
+- id: take-one
+  km: យក មួយ
+  en: I'll take one
+  ctx: 🛒 you, buying
+  answers: false
+  dir: LS
+  band: 1
+  note: "{យក} works for anything you're buying: a snack, a shirt, a coffee."
+  scene: The grilled-banana vendor holds open a bag and looks at you. You're only a little hungry.
+  also: [take-that-one]
+  find: "ill buy it, i want one"
+
+- id: just-looking
+  km: មើល សិន
+  en: Just looking
+  ctx: 🛒 you, browsing
+  dir: LS
+  band: 2
+  scene: You're browsing the T-shirts, and the vendor jumps up to ask what you're after.
+  note: "Literally 'look first', as if the buying comes later."
+  find: "browsing"
+
+- id: sold-out
+  km: អស់ ហើយ
+  en: Sold out / all gone
+  ctx: 🛒 vendor
+  dir: L
+  band: 2
+  spk: f
+  note: "{អស់} = all used up. {អត់} = not."
+  find: "finished, none left, no more, out of stock"
+
+- id: take-that-one
+  km: យក មួយ ហ្នឹង
+  en: I'll take that one
+  ctx: 🛒 you, pointing
+  dir: LS
+  band: 2
+  gloss: {ហ្នឹង: that}
+  scene: The vendor holds up a red shirt, but you want the blue one hanging behind it.
+  find: "i want this one, the other one"
+
+- id: which-cheaper-q
+  km: មួយ ណា ថោក ជាង?
+  en: Which one's cheaper?
+  ctx: 🛒 you, comparing two
+  dir: LS
+  band: 2
+  gloss: {ជាង: "-er (than)", ណា: which}
+  scene: Two rice cookers look almost the same, and you're on a budget.
+  find: "cheapest"
+
+- id: this-one-better
+  km: មួយ នេះ ល្អ ជាង
+  en: This one's better
+  ctx: 🛒 a friend, comparing two
+  dir: LS
+  band: 2
+  gloss: {ជាង: "-er (than)"}
+  scene: Your friend holds up two dresses for a wedding and asks your opinion. You tap the green one.
+  find: "i like this one"
+
+- id: this-or-that-q
+  km: មួយ នេះ ឬ មួយ ហ្នឹង?
+  en: This one or that one?
+  ctx: 🛒 shopping together
+  dir: LS
+  band: 2
+  note: A friend who asks you this has usually decided already.
+  gloss: {ហ្នឹង: that}
+  reply: មួយ នេះ ល្អ ជាង | This one's better
+  scene: You can't decide between two shirts, so you hold them both up for your roommate.
+  chunks: "មួយ នេះ | ឬ មួយ ហ្នឹង?"
+
+- id: shop-dont-want-it
+  km: អត់ យក ទេ
+  en: No, I won't take it
+  ctx: 🛒 you, walking away
+  dir: LS
+  band: 2
+  gloss: {យក: take, ទេ: (not)}
+  scene: The vendor is already reaching for a bag, but the sandals pinch.
+  find: "i dont want it"
+
+- id: dont-need-it
+  km: អត់ ត្រូវការ ទេ
+  en: I don't need it
+  ctx: 🙅 you, waving off a seller
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  find: "already have one"
+
+- id: dont-need-it-yet-thank-you
+  km: អត់ ទាន់ ត្រូវការ ទេ, អរគុណ
+  en: I don't need it right now, thank you
+  ctx: 🙂 to someone selling insurance
+  dir: S
+  band: 2
+  since: 2026-12
+  after: dont-need-it
+  gloss: {អត់: not, ទាន់: yet, ទេ: (not)}
+  note: "Word for word it's \"not yet\": {អត់ ទាន់} turns a hard no into a soft one."
+  scene: A friendly young man in a tie sits down with you at the café and opens a folder about life insurance.
+  also: [no-thanks, dont-need-it]
+  chunks: "អត់ ទាន់ ត្រូវការ ទេ, | អរគុណ"
+  find: "i dont need it yet, im not interested, not interested, polite no, salesman, sales call"
+  woman: same
+
+- id: that-expensive
+  km: ថ្លៃ ម្ល៉េះ!
+  en: It's that expensive?!
+  ctx: 🛒 you, mock outrage
+  dir: LS
+  band: 2
+  note: Playful indignation. Works better than a flat "too expensive".
+  gloss: {ថ្លៃ: expensive}
+  find: "rip off, ripoff"
+
+- id: how-selling
+  km: លក់ ម៉េច?
+  en: How much are you selling it for?
+  ctx: 🛒 you, at the market
+  dir: LS
+  band: 2
+  note: Gets you the price and the unit (each, bunch, kilo) in one go.
+  gloss: {លក់: sell}
+  scene: There's a heap of dragon fruit with no sign, and you don't know if it goes by the kilo or by the piece.
+  also: [how-much]
+
+- id: cheap-cheap
+  km: ថោកៗ!
+  en: Cheap, cheap!
+  ctx: 🛒 vendor patter
+  dir: L
+  band: 4
+  spk: f
+  note: Everything's cheap until you ask the price.
+  reply: ប៉ុន្មាន? | How much?
+
+- id: how-many-want
+  km: យក ប៉ុន្មាន?
+  en: How much do you want?
+  ctx: 🛒 vendor
+  dir: L
+  band: 2
+  spk: f
+  reply: កន្លះ គីឡូ | Half a kilo
+  gloss: {យក: take}
+
+- id: a-kilo-mangoes
+  km: ស្វាយ មួយ គីឡូ
+  en: A kilo of mangoes
+  ctx: 🛒 you, buying fruit
+  dir: LS
+  band: 2
+  find: "1 kg, 1kg"
+
+- id: half-a-kilo-of-tomatoes
+  km: ប៉េងប៉ោះ កន្លះ គីឡូ
+  en: Half a kilo of tomatoes
+  ctx: 🛒 you, buying
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គីឡូ: a kilo}
+  scene: You're making pasta sauce tonight. The vegetable seller holds open a bag and waits.
+  chunks: "ប៉េងប៉ោះ | កន្លះ គីឡូ"
+  find: "tomato, vegetables"
+
+- id: cost-price
+  km: ថ្លៃ ដើម ហើយ
+  en: That's what I paid for it!
+  ctx: 🛒 vendor, bargaining
+  dir: L
+  band: 2
+  spk: f
+  note: The standard vendor line. Not always true.
+  gloss: {ថ្លៃ: price, ដើម: cost}
+  reply: ចុះ ថ្លៃ បន្តិច មក | Lower the price a bit
+
+- id: ok-take-it
+  km: បានៗ យក ទៅ
+  en: OK, OK, take it
+  ctx: 🛒 vendor, after a long haggle
+  dir: L
+  band: 2
+  spk: f
+  after: counter-offer
+  gloss: {យក: take, ទៅ: go on}
+
+- id: help-me-carry
+  km: ជួយ យួរ នេះ ផង
+  en: Please help me carry this
+  ctx: 🛍️ anyone, after the market
+  dir: LS
+  band: 3
+  gloss: {ផង: please}
+  scene: You're coming back from the market with two heavy bags, and your roommate comes to the door with empty hands.
+  find: "hold this, give me a hand"
+
+- id: counter-offer
+  km: ពីរ ម៉ឺន បាន អត់?
+  en: 20,000, OK?
+  ctx: 🛒 you, bargaining
+  dir: LS
+  band: 2
+  note: Any price + {បាន អត់?} makes an offer.
+  gloss: {អត់: "or not?", បាន: OK}
+  scene: The vendor says 30,000 riel for the shirt. You think it's worth about two-thirds of that.
+  find: "negotiate"
+
+- id: final-price
+  km: ដាច់ ប៉ុន្មាន?
+  en: What's your final price?
+  ctx: 🛒 you, bargaining
+  dir: LS
+  band: 2
+  gloss: {ដាច់: settle}
+  scene: You've gone back and forth with the vendor three times, and you want the real bottom line.
+  find: "best price, lowest price, last price, bargain"
+
+- id: take-two-how-much
+  km: យក ពីរ ប៉ុន្មាន?
+  en: If I take two, how much?
+  ctx: 🛒 you, bargaining
+  dir: LS
+  band: 2
+  scene: The mangoes are a dollar each, and you'd buy a pair if there's a deal in it.
+  find: "buy two"
+
+- id: take-two-discount
+  km: យក ពីរ ចុះ ឲ្យ បន្តិច
+  en: Take two and I'll lower the price a bit
+  ctx: 🛒 fruit vendor, mid-haggle
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ចុះ: lower, ឲ្យ: for you}
+  reply: យក ពីរ ប៉ុន្មាន? | If I take two, how much?
+
+- id: got-the-money-q
+  km: បាន លុយ នៅ?
+  en: Did you get the money yet?
+  ctx: 📱 anyone, on the phone
+  dir: LS
+  band: 2
+  note: Asked after every bank-app transfer, usually ABA.
+  reply: បាន ហើយ | Yes, I got it
+  gloss: {បាន: got, នៅ: "yet?"}
+  scene: Your friend hasn't said anything about the transfer you sent an hour ago on your banking app.
+  find: "has the money arrived, did it go through, did you receive it"
+
+- id: handsome-discount
+  km: បង សង្ហា ចុះ ឲ្យ បន្តិច
+  en: You're handsome, so I'll lower the price a bit
+  ctx: 😄 market vendor, grinning
+  dir: L
+  band: 3
+  woman: skip
+  spk: f
+  note: Flattery is part of the price. The vendor still wins.
+  gloss: {បង: you (bong), ចុះ: lower, ឲ្យ: for you}
+
+- id: anything-cheaper
+  km: ថោក ជាង នេះ មាន អត់?
+  en: Do you have anything cheaper?
+  ctx: 🛒 you, browsing
+  dir: LS
+  band: 3
+  gloss: {ជាង: than, អត់: "or not?"}
+  chunks: "ថោក ជាង នេះ | មាន អត់?"
+  find: "less expensive"
+
+- id: how-much-will-you-pay
+  km: បង ឲ្យ ប៉ុន្មាន?
+  en: How much will you pay?
+  ctx: 🛒 vendor, arms folded
+  dir: L
+  band: 3
+  spk: f
+  gloss: {បង: you (bong)}
+  reply: ពីរ ម៉ឺន បាន អត់? | 20,000, OK?
+
+- id: lose-money
+  km: ខាត ដើម
+  en: I'd be losing money
+  ctx: 🛒 vendor, bargaining
+  dir: L
+  band: 3
+  spk: f
+  note: Sometimes it's theater, sometimes it's true. Smile, try once more, then buy it or let it go.
+  gloss: {ដើម: capital}
+
+- id: throw-one-in
+  km: ថែម មួយ មក
+  en: Add one more for free
+  ctx: 🛒 you, buying lots
+  dir: LS
+  band: 3
+  gloss: {ថែម: extra, មក: (to me)}
+
+- id: is-it-fresh
+  km: ស្រស់ ទេ?
+  en: Is it fresh?
+  ctx: 🛒 you, fish and veg
+  dir: LS
+  band: 3
+  reply: ស្រស់ៗ | Very fresh
+  reply_by: them
+  gloss: {ទេ: "?"}
+  find: "is this fresh today, is the fish fresh"
+
+- id: is-this-fish-fresh-q
+  km: ត្រី នេះ ស្រស់ ទេ?
+  en: Is this fish fresh?
+  ctx: 🛒 a shopper beside you, bending over the ice
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  reply: ស្រស់ៗ | Very fresh
+  reply_by: them
+  scene: It's nearly noon at the market. You'd like the big one on the left, but its eyes look a little cloudy.
+  also: [is-it-fresh]
+  find: "is the fish fresh, is this fresh today, seafood"
+
+- id: just-came-in-this-morning
+  km: ទើបតែ មក ដល់ ព្រឹក មិញ
+  en: It just came in this morning
+  ctx: 🐟 fish seller, about what's on the ice
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: is-this-fish-fresh-q
+  gloss: {ទើបតែ: just, ដល់: "(arrive)", ព្រឹក: morning, មិញ: "(just past)"}
+  note: "{ព្រឹក មិញ} is this morning once it's over. While it's still morning, it's {ព្រឹក នេះ}."
+  find: "fresh today, caught today, new delivery"
+
+- id: taste-q
+  km: សុំ ភ្លក់ បន្តិច បាន ទេ?
+  en: Can I taste a bit?
+  ctx: 🥘 you, at a food stall
+  dir: LS
+  band: 3
+  gloss: {សុំ: may I, ទេ: "?", បាន: can}
+  chunks: "សុំ ភ្លក់ បន្តិច | បាន ទេ?"
+  find: "try some, can i try it, free sample"
+
+- id: what-for-q
+  km: សម្រាប់ ធ្វើ អី?
+  en: What's it for?
+  ctx: 🛒 you, holding something strange
+  dir: LS
+  band: 3
+  find: "what does this do"
+
+- id: other-colours
+  km: មាន ពណ៌ ផ្សេង ទេ?
+  en: Do you have other colors?
+  ctx: 🛒 you, clothes and stuff
+  dir: LS
+  band: 3
+  gloss: {ទេ: "?"}
+  find: "colours, another color"
+
+- id: shop-come-back-later
+  km: ចាំ មក វិញ ណា
+  en: I'll come back later
+  ctx: 🛒 you, leaving a stall
+  dir: LS
+  band: 3
+  note: Everyone knows what it means. Nobody minds.
+  gloss: {ចាំ: later, វិញ: back, ណា: "OK?"}
+  scene: You like the bag, but you want to check the other stalls first, and the vendor is watching you go.
+
+- id: want-a-bag
+  km: យក ថង់ ទេ?
+  en: Do you want a bag?
+  ctx: 🛒 vendor
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ យក ថង់ ទេ | No bag
+  gloss: {ទេ: "?"}
+
+- id: no-bag
+  km: អត់ យក ថង់ ទេ
+  en: No bag
+  ctx: 🛒 you, paying
+  dir: LS
+  band: 2
+  after: want-a-bag
+  gloss: {ទេ: (not)}
+  scene: The vendor is reaching for a plastic sack for your two bananas. You've got a backpack.
+  find: "plastic bag, without a bag"
+
+- id: owe-you-for-now-q
+  km: ជំពាក់ សិន បាន ទេ?
+  en: Can I owe you for now?
+  ctx: 🛒 your usual shop, wallet at home
+  dir: LS
+  band: 3
+  note: Only where they know your face.
+  gloss: {ជំពាក់: owe, សិន: for now, ទេ: "?", បាន: can}
+  chunks: "ជំពាក់ សិន | បាន ទេ?"
+  find: "pay later, on my tab"
+
+- id: colour-red
+  km: ក្រហម
+  en: Red
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+
+- id: ripe-q
+  km: ទុំ ទេ?
+  en: Is it ripe?
+  ctx: 🥭 you, buying fruit
+  dir: LS
+  band: 4
+  reply: ទុំ ហើយ | It's ripe
+  reply_by: them
+  gloss: {ទេ: "?"}
+
+- id: colour-blue
+  km: ខៀវ
+  en: Blue
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+
+- id: colour-black
+  km: ខ្មៅ
+  en: Black
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+
+- id: colour-white
+  km: ពណ៌ ស
+  en: White
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+  gloss: {ពណ៌: color}
+
+- id: ill-take-the-brown-one
+  km: យក អា ពណ៌ ត្នោត
+  en: I'll take the brown one
+  ctx: 🛒 to the seller, pointing
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: the one, ត្នោត: brown}
+  note: "{ត្នោត} is also the sugar palm."
+  scene: The bag seller is holding up two that are just alike, one like coffee and one like the night. Coffee it is.
+  find: "colour, bag, shoes"
+
+- id: only-have-it-in-pink
+  km: អត់ មាន ពណ៌ ខៀវ ទេ, មាន តែ ពណ៌ ផ្កាឈូក
+  en: We don't have it in blue, only in pink
+  ctx: 🛒 seller, digging through the pile
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទេ: "(not)", តែ: only}
+  note: "{ផ្កាឈូក} is the lotus flower."
+  find: "colour, not in blue"
+
+- id: dark-blue-or-light-blue-q
+  km: ខៀវ ចាស់ ឬ ខៀវ ខ្ចី?
+  en: Dark blue or light blue?
+  ctx: 🛒 seller, one in each hand
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ចាស់: dark, ខ្ចី: light}
+  reply: ខៀវ ចាស់ | Dark blue
+  note: With a color, {ចាស់} (old) is dark and {ខ្ចី} (unripe) is light. It works with green and brown too.
+  find: "navy, colour, shade, lighter, darker"
+
+- id: weigh-it
+  km: ថ្លឹង មើល
+  en: Weigh it for me
+  ctx: 🛒 you, at the scales
+  dir: LS
+  band: 4
+  gloss: {មើល: and see}
+
+- id: colour-green
+  km: បៃតង
+  en: Green
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+
+- id: colour-yellow
+  km: លឿង
+  en: Yellow
+  ctx: 🎨 colors
+  dir: LS
+  band: 3
+
+- id: soap
+  km: សាប៊ូ
+  en: Soap
+  ctx: 🏪 shop
+  dir: LS
+  band: 3
+  find: "detergent"
+
+- id: shampoo
+  km: សាប៊ូ កក់ សក់
+  en: Shampoo
+  ctx: 🏪 shop
+  dir: LS
+  band: 3
+
+- id: cigarettes
+  km: បារី
+  en: Cigarettes
+  ctx: 🏪 shop
+  dir: LS
+  band: 3
+  find: "cigs, ciggies"
+
+- id: lighter
+  km: ដែកកេះ
+  en: Lighter (for cigarettes)
+  ctx: 🏪 shop
+  dir: LS
+  band: 4
+
+- id: mosquito-spray
+  km: ថ្នាំ បាញ់ មូស
+  en: Bug spray (kills mosquitoes)
+  ctx: 🏪 shop
+  dir: LS
+  band: 4
+  note: For your skin, ask for {ឡេ ការពារ មូស}.
+  gloss: {ថ្នាំ: medicine (chemical)}
+  find: "insect repellent, repellent, deet"
+
+- id: sunscreen
+  km: ឡេ ការពារ កម្តៅ ថ្ងៃ
+  en: Sunscreen
+  ctx: 🏪 shop
+  dir: LS
+  band: 4
+  gloss: {ថ្ងៃ: sun}
+  chunks: "ឡេ ការពារ | កម្តៅ ថ្ងៃ"
+  find: "sunblock, sun cream, sunburn"
+
+- id: hand-of-bananas
+  km: ចេក មួយ ស្និត
+  en: A hand of bananas
+  ctx: 🛒 you, buying fruit
+  dir: LS
+  band: 4
+  find: "bunch"
+
+- id: help-me-buy
+  km: ជួយ ទិញ ផង
+  en: Please buy something from me!
+  ctx: 🛒 vendor, slow afternoon
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ផង: please}
+
+- id: red-pepper-kilo-q
+  km: ម្រេច ក្រហម មួយ គីឡូ ប៉ុន្មាន?
+  en: How much is a kilo of red pepper?
+  ctx: 🌿 you, at a farm in Kampot
+  dir: LS
+  band: 4
+  topic: travel
+  note: Red is Kampot's prized pepper, so it costs more than black.
+  chunks: "ម្រេច ក្រហម | មួយ គីឡូ | ប៉ុន្មាន?"
+
+- id: real-thing-q
+  km: របស់ សុទ្ធ អត់?
+  en: Is it the real thing (not fake)?
+  ctx: 🛒 you, suspicious
+  dir: LS
+  band: 5
+  gloss: {អត់: "or not?", សុទ្ធ: genuine}
+  find: "original, authentic"
+
+- id: wrap-it
+  km: ខ្ចប់ ឲ្យ ផង
+  en: Can you wrap it up for me?
+  ctx: 🛒 you, buying a gift
+  dir: LS
+  band: 3
+  gloss: {ឲ្យ: for me, ផង: please}
+  note: For a present, and for the food you couldn't finish.
+  scene: There's half a grilled fish left on your plate, and it's too good to leave behind. The waitress is clearing the table.
+  find: "takeaway, pack, bag it, leftovers"
+
+- id: please-wrap-it-in-newspaper
+  km: យក កាសែត រុំ ឲ្យ ផង
+  en: Please wrap it in newspaper
+  ctx: 🏺 to the seller, about a bowl
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {យក: take, ឲ្យ: "(for me)", ផង: please}
+  scene: You've bought a clay bowl and you're taking it home on the back of a moto, over a very bumpy road.
+  chunks: "យក កាសែត | រុំ ឲ្យ ផង"
+  find: "breakable, fragile, glass, pack"
+
+- id: first-sale
+  km: ជួយ បើក ឆ្នុក ផង
+  en: Be my first sale of the day!
+  ctx: 🛒 vendor, early morning
+  dir: L
+  band: 3
+  spk: f
+  note: The first sale sets the day's luck. Don't haggle hard and walk off.
+  gloss: {ជួយ: help, បើក: open, ផង: please, ឆ្នុក: first sale}
+
+- id: charging-cable
+  km: ខ្សែ សាក
+  en: Charging cable
+  ctx: 🏪 shop
+  dir: LS
+  band: 5
+  gloss: {សាក: charge}
+  find: "charger, usb, phone charger"
+
+- id: khmer-price
+  km: ថ្លៃ ខ្មែរ បាន ទេ?
+  en: Khmer price, OK?
+  ctx: 😄 you, bargaining with a grin
+  dir: LS
+  band: 2
+  note: Gets a laugh, and sometimes a discount.
+  gloss: {ថ្លៃ: price, ទេ: "?", បាន: OK}
+  scene: The vendor quotes you double what the customer before you paid, and you answer with a grin.
+  find: local price, foreigner price, not a tourist
+
+- id: no-thanks
+  km: អត់ ទេ អរគុណ
+  en: No, thanks
+  ctx: 🙅 you, to touts and drivers
+  dir: LS
+  band: 2
+  note: Works on every "tuk-tuk?" you'll hear. Smile and keep walking.
+  gloss: {ទេ: (not)}
+  scene: A tuk-tuk driver calls out to you for the third time as you walk along the river.
+  find: "no thank you, not interested"
+
+- id: scan-here
+  km: ស្កេន ត្រង់ នេះ
+  en: Scan here
+  ctx: 📱 vendor, as you pay
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ត្រង់: right at}
+  find: "qr, qr code, aba"
+
+- id: money-in
+  km: ចូល ហើយ
+  en: It's arrived
+  ctx: 📱 vendor, checking the phone
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ចូល: come in}
+  note: "{ចូល} = gone in. {ដល់ ហើយ} is a person arriving."
+  find: "payment went through"
+
+- id: no-scan
+  km: អត់ មាន ស្កេន ទេ
+  en: We don't take QR payments
+  ctx: 🛒 small stall, as you pay
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ទេ: (not)}
+  find: "qr code, cash only"
+
+- id: money-not-in
+  km: លុយ អត់ ទាន់ ចូល ទេ
+  en: The money hasn't arrived yet
+  ctx: 📱 vendor, staring at the phone
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ចូល: come in, ទេ: (not)}
+  find: "payment failed, payment didnt go through"
+
+- id: pomelo-sweet-q
+  km: ក្រូចថ្លុង ផ្អែម ទេ?
+  en: Is the pomelo sweet?
+  ctx: 🛒 you, at the fruit stall
+  dir: LS
+  band: 3
+  note: You want to hear {ផ្អែម ណាស់}, "really sweet".
+  gloss: {ទេ: "?"}
+  find: "grapefruit"
+
+- id: custard-apple-ripe
+  km: ទៀប នេះ ទុំ ទេ?
+  en: Is this custard apple ripe?
+  ctx: 🛒 you, giving one a squeeze
+  dir: LS
+  band: 4
+  note: You want to hear {ទុំ ហើយ}, "it's ripe".
+  gloss: {ទេ: "?"}
+
+# ---- more
+
+- id: dont-charge-too-much
+  km: កុំ យក ថ្លៃ ពេក ណា
+  en: Don't charge me too much, OK?
+  ctx: 🔧 to the mechanic, smiling
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យក: charge, ថ្លៃ: expensive, ណា: "OK?"}
+  scene: The mechanic is already taking the wheel off your moto, and nobody has said a number yet.
+  also: [fix-how-much-q]
+  chunks: កុំ យក | ថ្លៃ ពេក ណា
+  find: "good price, fair price"
+
+- id: not-enough-money-on-me
+  km: លុយ អត់ គ្រប់ ទេ
+  en: I don't have enough money
+  ctx: 🛒 you, at the counter
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គ្រប់: enough, ទេ: (not)}
+  note: From a seller counting your money, the same words mean you're short.
+  scene: You're at the counter with your snacks, counting your bills a second time. You're two thousand riel short.
+  find: "cant afford it"
+
+- id: peel-fruit-for-me
+  km: ចិត ឲ្យ ផង
+  en: Please peel it for me
+  ctx: 🍍 to the fruit vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: for me, ផង: please}
+  scene: You want to eat the pineapple right now, and you don't have a knife. The vendor does.
+  also: [knife-q]
+  find: "cut it up, slice"
+
+- id: cant-go-any-lower
+  km: ចុះ អត់ បាន ទៀត ទេ
+  en: I can't lower the price any more
+  ctx: 🛒 vendor, smiling but firm
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  after: bit-cheaper
+  gloss: {ចុះ: lower, បាន: can, ទៀត: any more, ទេ: (not)}
+  find: "fixed price"
+
+- id: was-cheaper-last-time
+  km: លើក មុន ថោក ជាង នេះ
+  en: It was cheaper last time
+  ctx: 🥭 to the mango vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {លើក: time, មុន: last, ថោក: cheap, ជាង: more than, នេះ: this}
+  note: Shows you've been here before, which is half the discount.
+  scene: Same stall, same mangoes, but today's number is bigger than the one you remember.
+  also: [bit-cheaper, too-expensive]
+  chunks: លើក មុន | ថោក ជាង នេះ
+
+- id: have-one-like-this-q
+  km: មាន ដូច នេះ ទេ?
+  en: Do you have one like this?
+  ctx: 💡 to the hardware store clerk
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដូច: like, នេះ: this, ទេ: "?"}
+  note: Take the broken part, or a photo of it, and you don't need to know its name.
+  scene: You hold out a dead light bulb across the counter of the hardware store.
+  find: "same one, replacement, light bulb, spare part, screwdriver, tool"
+
+- id: looking-for-a-light-bulb
+  km: ខ្ញុំ រក ទិញ អំពូល
+  en: I'm looking for a light bulb
+  ctx: 💡 to the clerk, between the shelves
+  dir: S
+  band: 3
+  since: 2026-12
+  answers: what-are-you-looking-for-q
+  gloss: {រក: look for, ទិញ: "(to buy)"}
+  note: "{ខ្ញុំ រក ទិញ} plus anything you need works in any store."
+  scene: The lamp in your kitchen has died. You're in a hardware store with a thousand little drawers, and the clerk comes over.
+  also: [have-one-like-this-q]
+  find: "bulb, lightbulb, lamp, do you have light bulbs"
+
+- id: do-you-sell-hammers-q
+  km: មាន លក់ ញញួរ ទេ?
+  en: Do you sell hammers?
+  ctx: 🔨 to the hardware store clerk
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {លក់: sell, ទេ: "?"}
+  scene: You have a picture to hang and a box of nails, but nothing to hit them with. You step into a hardware store.
+  find: "hammer, tools, nails, tool shop, hardware store"
+
+- id: exchange-this-item-q
+  km: ដូរ បាន ទេ?
+  en: Can I exchange it?
+  ctx: 🩴 to the shop, item in hand
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដូរ: exchange, បាន: can, ទេ: "?"}
+  scene: You're back at the shop with yesterday's sandals. One of them is clearly a size smaller than the other.
+  find: "return it, swap, wrong size"
+
+- id: so-heavy-to-carry
+  km: ធ្ងន់ ណាស់!
+  en: It's so heavy!
+  ctx: 🎒 a friend, with your backpack
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: You pick up the neighbor's market bag to help out. It turns out to be mostly rice and watermelon.
+
+- id: price-went-up
+  km: ឡើង ថ្លៃ ហើយ
+  en: The price went up
+  ctx: ☕ your usual coffee seller, shrugging
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឡើង: go up, ថ្លៃ: price}
+  find: "more expensive"
+
+- id: ill-take-both
+  km: យក ទាំង ពីរ
+  en: I'll take both
+  ctx: 👕 you, to the vendor
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: The vendor is holding up two shirts, a blue one and a black one, and waiting for you to choose. You like them equally.
+
+- id: call-into-empty-shop
+  km: ទិញ ឥវ៉ាន់!
+  en: I'd like to buy something!
+  ctx: 🏪 to an empty shop, calling out
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឥវ៉ាន់: things}
+  note: Literally "buying stuff!", shouted into a shop with nobody in it. Perfectly normal here.
+  scene: The little shop is open and the fan is on, but there's nobody behind the counter. You can hear a TV in the back.
+  find: "anyone here"
+
+- id: not-that-one-this-one
+  km: អត់ មែន មួយ ហ្នឹង ទេ, មួយ នេះ
+  en: Not that one, this one
+  ctx: 🛒 you, to the vendor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មែន: is, ហ្នឹង: that, នេះ: this, ទេ: (not)}
+  scene: The vendor is bagging the small green mango. You pointed at the big ripe one next to it.
+  chunks: អត់ មែន | មួយ ហ្នឹង ទេ, | មួយ នេះ
+  find: "wrong one, the other one"
+
+- id: how-much-do-they-usually-sell-it-for-q
+  km: ធម្មតា គេ លក់ ប៉ុន្មាន?
+  en: How much do they usually sell it for?
+  ctx: 🤫 to a friend, before you bargain
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធម្មតា: usually, គេ: they, លក់: sell, ប៉ុន្មាន: how much}
+  scene: You want that hammock, but you have no idea what's fair. Your Khmer friend is standing next to you.
+  chunks: "ធម្មតា | គេ លក់ ប៉ុន្មាន?"
+  find: "normal price, fair price, real price, going rate, how much is it usually, how much should it cost"
+
+- id: how-many-are-left-q
+  km: នៅ សល់ ប៉ុន្មាន?
+  en: How many are left?
+  ctx: 🧊 a friend, by the cooler
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: still, ប៉ុន្មាន: how many}
+  scene: It's a hot day at the picnic, and your friend is feeling around in the ice for another soda.
+  find: "any more"
+
+- id: this-is-real-silk-right-q
+  km: អា នេះ សូត្រ សុទ្ធ មែន ទេ?
+  en: This is real silk, right?
+  ctx: 🧣 to a seller at the market
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: "(thing)", នេះ: this, សូត្រ: silk, សុទ្ធ: real, មែន: "right", ទេ: "?"}
+  scene: The scarf is soft, shiny and three times the price of the others. You rub it between two fingers.
+  chunks: "អា នេះ | សូត្រ សុទ្ធ | មែន ទេ?"
+  find: "genuine, krama, scarf, cloth, fabric"
+
+- id: can-i-have-a-receipt
+  km: សុំ បង្កាន់ដៃ ផង
+  en: Can I have a receipt, please?
+  ctx: 🏥 to the clinic cashier
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, ផង: please}
+  note: Clinics, hotels and bigger shops will have one. A small market stall usually won't.
+  scene: The clinic takes your cash and the cashier turns to the next person. Your insurance will want some kind of paper.
+  chunks: សុំ | បង្កាន់ដៃ ផង
+  find: "invoice, insurance"
+
+- id: i-dont-want-the-whitening-kind
+  km: អត់ យក អា ធ្វើ ឲ្យ ស្បែក ស ទេ
+  en: I don't want the whitening kind
+  ctx: 🧴 to a shop clerk
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {យក: take (want), អា: the one, ធ្វើ: make, ឲ្យ: (makes), ទេ: (not)}
+  note: "Whitening sells, even in deodorant. The words to listen for are {ស្បែក ស}, white skin."
+  scene: You asked for body lotion, and the clerk proudly brings out one that promises pale skin in seven days.
+  chunks: "អត់ យក | អា ធ្វើ ឲ្យ | ស្បែក ស ទេ"
+  find: "skin whitener, bleaching, lightening, deodorant, soap"
+
+- id: take-5000-riels-worth
+  km: យក ប្រាំ ពាន់
+  en: I'll take 5,000 riel's worth
+  ctx: 🌿 to the herb seller
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Herbs, ice and snacks go by money, not weight. Say an amount, and that is how much you get.
+
+- id: pick-good-ones-for-me
+  km: រើស ល្អៗ ឲ្យ ផង
+  en: Please pick good ones for me
+  ctx: 🥭 to the fruit vendor
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: for me, ផង: please}
+  scene: The mangoes all look identical to you. The vendor knows which of them you'd regret.
+  chunks: រើស ល្អៗ | ឲ្យ ផង
+
+- id: ten-eggs-please
+  km: យក ពងមាន់ ដប់ គ្រាប់
+  en: Ten eggs, please
+  ctx: 🛒 to a vendor at the market
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: "I'll take", គ្រាប់: (for counting eggs)}
+  note: "Eggs are counted in {គ្រាប់}, like pills."
+  scene: Five people are coming to your place for omelets tomorrow, two each. The vendor opens a bag and looks at you.
+  chunks: "យក ពងមាន់ | ដប់ គ្រាប់"
+  find: "a dozen, buy eggs, chicken eggs"
+
+- id: how-much-each-fast
+  km: មួយ ម៉ាន?
+  en: How much each?
+  ctx: 🛒 the customer ahead of you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  after: how-much-each
+  gloss: {មួយ: each}
+  note: "{ម៉ាន} is {ប៉ុន្មាន} said fast. Out in the market, this is the version you'll hear."
+
+- id: cash-or-scan-q
+  km: លុយ សុទ្ធ ឬ ស្កេន?
+  en: Cash or scan?
+  ctx: 🛒 cashier, looking up at you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "{លុយ សុទ្ធ} is cash: literally \"pure money\"."
+  reply: ស្កេន | Scan
+
+- id: refund-my-money-q
+  km: សុំ លុយ វិញ បាន ទេ?
+  en: Can I have my money back?
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, បាន: can, ទេ: "?"}
+  scene: The bus never came, and the ticket seller is offering you a seat on tomorrow's.
+  chunks: សុំ លុយ វិញ | បាន ទេ?
+  find: "refund"
+
+- id: has-warranty-q
+  km: មាន ធានា ទេ?
+  en: Does it have a warranty?
+  ctx: 🛒 to the seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធានា: warranty, ទេ: "?"}
+  scene: The seller hands you a new fan. The last one you bought died within a week.
+  find: "guarantee"
+
+- id: which-one-like-better-q
+  km: ចូលចិត្ត មួយ ណា ជាង?
+  en: Which one do you like better?
+  ctx: 🛍️ a friend, holding up two shirts
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ណា: which, ជាង: more}
+  note: Pointing at one is fine. Saying they're the same is no help.
+  reply: មួយ នេះ ល្អ ជាង | This one's better
+  scene: Your friend needs a new bag, and has been holding up a red one and a black one for ten minutes.
+  also: [this-or-that-q]
+  chunks: "ចូលចិត្ត | មួយ ណា ជាង"
+  find: "prefer, favorite"
+
+- id: is-the-owner-here-q
+  km: ថៅកែ នៅ ទេ?
+  en: Is the owner here?
+  ctx: 🏪 you, to the shop staff
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ថៅកែ: owner, នៅ: be here, ទេ: "?"}
+  reply: ថៅកែ អត់ នៅ ទេ | The owner isn't here
+  reply_by: them
+  scene: The kid minding the phone shop can't fix your problem and just keeps shrugging.
+  find: "manager, whos in charge"
+
+- id: come-in-and-look
+  km: ចូល មើល សិន បង!
+  en: Come in and have a look!
+  ctx: 🛍️ vendor, as you walk past
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ចូល: come in, បង: (to you)}
+  reply: អត់ ទេ អរគុណ | No, thanks
+  note: "The {សិន} (first) means looking is free. Buying comes up later."
+  find: "browse, shop, take a look"
+
+- id: already-have-one-of-those
+  topic: everyone
+  km: ខ្ញុំ មាន ហើយ
+  en: I already have one
+  ctx: 🧣 to a seller
+  dir: S
+  band: 2
+  since: 2026-12
+  scene: A seller at the temple gate holds out a scarf. There's one just like it around your neck.
+  also: [no-thanks]
+  find: "no thank you, not interested, got one"
+
+- id: vendor-is-that-all-q
+  km: ប៉ុណ្ណឹង ទេ បង?
+  en: Is that all?
+  ctx: 🛒 cashier, ringing up your things
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ប៉ុណ្ណឹង: this much, ទេ: "?", បង: (to you)}
+  reply: ប៉ុណ្ណឹង បាន ហើយ | That's all
+  find: "anything else, is that everything"
+
+- id: show-me-your-phone-vendor
+  km: សុំ មើល ទូរស័ព្ទ បង បន្តិច
+  en: Can I see your phone for a moment?
+  ctx: 🛒 vendor, after you scan
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {សុំ: can I, មើល: see, បង: your (bong), បន្តិច: a moment}
+  note: The payment hasn't shown up on the vendor's side yet. Hold the screen where they can see it; you don't have to hand your phone over.
+  find: "check the payment, qr, show the screen, aba"
+
+- id: do-you-want-it-q
+  km: យក ទេ បង?
+  en: Do you want it?
+  ctx: 🛒 vendor, watching you decide
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {យក: take, ទេ: "?", បង: you}
+  reply: អត់ យក ទេ | No, I won't take it
+  find: "will you take it, are you buying"
+
+- id: thank-you-come-again
+  km: អរគុណ បង! មក ទៀត ណា
+  en: Thank you! Come again, OK?
+  ctx: ☕ café owner, as you leave
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បង: you, ទៀត: again, ណា: "OK?"}
+  find: "see you next time, thanks for coming"
+
+- id: what-are-you-looking-for-q
+  km: រក អី បង?
+  en: What are you looking for?
+  ctx: 🛒 shopkeeper, between the shelves
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អី: what, បង: you}
+  reply: មើល សិន | Just looking
+  find: "can i help you, what do you need"
+
+- id: its-so-sweet-fruit
+  km: ផ្អែម ណាស់ បង!
+  en: It's so sweet!
+  ctx: 🛒 fruit seller, as you look
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ណាស់: so, បង: (to you)}
+  reply: សុំ ភ្លក់ បន្តិច បាន ទេ? | Can I taste a bit?
+  find: "ripe, mango"
+
+- id: member-card-q
+  km: មាន កាត សមាជិក ទេ បង?
+  en: Do you have a member card?
+  ctx: 🏪 supermarket cashier, before you pay
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ទេ: "?", បង: you}
+  find: "loyalty card, membership, points, supermarket"
+
+- id: ive-transferred-the-money
+  km: វេរ លុយ ហើយ
+  en: I've transferred the money
+  ctx: 📱 a friend, after splitting dinner
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: For money sent by phone. Many people show the screen as they say it.
+  scene: You've just paid for an online order with your banking app, and the seller hasn't noticed yet.
+  also: [paid-already]
+  find: "sent the money, bank transfer, aba, paid"
+
+- id: let-me-bargain-for-you
+  km: កុំ និយាយ អី, ចាំ ខ្ញុំ តថ្លៃ ឲ្យ
+  en: Don't say anything, let me bargain for you
+  ctx: 🤫 a friend, near a stall
+  dir: L
+  spk: m
+  band: 3
+  since: 2026-12
+  note: The price can go up when the seller sees a foreigner. Go and admire some fruit.
+  reply: បាន | OK, sure
+  gloss: {និយាយ: say, អី: anything, ចាំ: let (wait), ឲ្យ: for (you)}
+  find: "haggle, negotiate, keep quiet"
+
+- id: are-you-eating-it-today-or-tomorrow-q
+  km: ញ៉ាំ ថ្ងៃ នេះ ឬ ស្អែក?
+  en: Are you eating it today or tomorrow?
+  ctx: 🛒 a fruit seller, choosing for you
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {នេះ: this}
+  note: It decides how ripe a mango you get.
+  reply: ថ្ងៃ នេះ | Today
+  find: "ripe, mango, when will you eat it"
+
+- id: pretty-discount
+  km: បង ស្អាត, ចុះ ឲ្យ បន្តិច
+  en: You're pretty, so I'll lower the price a bit
+  ctx: 😄 market vendor, grinning
+  dir: L
+  spk: f
+  band: 3
+  since: 2026-12
+  only: woman
+  note: Flattery is part of the price. The vendor still wins.
+  reply: អរគុណ | Thank you
+  gloss: {បង: you (bong), ស្អាត: pretty, ចុះ: lower, ឲ្យ: for you}
+  find: "discount, beautiful, cheaper"
+
+- id: what-name-comes-up-q
+  km: ចេញ ឈ្មោះ អី?
+  en: What name comes up?
+  ctx: 🏦 someone you're paying by phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The app shows whose account it is before the money goes.
+  gloss: {ចេញ: come out, អី: what}
+  cue: 🏦 to someone paying you by phone
+  scene: A friend is paying you back for lunch. She's typed in your account number and is looking at her screen.
+  find: "account name, aba, bank transfer, check the name, khqr"
+  woman: same
+
+- id: vendor-says-that-to-everyone
+  km: ភ្ញៀវ ណា ក៏ បង និយាយ ចឹង ដែរ!
+  en: You say that to every customer!
+  ctx: 🛒 to a flattering market vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Say it with a big smile. It works on prices too: \"this is my very best price\"."
+  gloss: {ភ្ញៀវ: customer, ណា: any, ក៏: (also), បង: you (bong), និយាយ: say, ចឹង: like that, ដែរ: too}
+  scene: The hat seller swears nobody has ever looked this good in that hat. A minute ago she told someone else the same thing.
+  also: [dont-lie]
+  chunks: "ភ្ញៀវ ណា ក៏ | បង និយាយ | ចឹង ដែរ!"
+  find: "flattery, you tell everyone that"
+  woman: same
+
+- id: wait-ill-get-the-money
+  km: ចាំ តិច, ខ្ញុំ ទៅ យក លុយ
+  en: Wait, I'll go get the money
+  ctx: 🛵 to the water delivery guy
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait, តិច: a little, ទៅ: go, យក: get}
+  scene: Two full jugs stand at the gate, and your wallet is upstairs.
+  chunks: "ចាំ តិច, | ខ្ញុំ ទៅ | យក លុយ"
+  find: "one second, my wallet is inside, pay you in a moment, cash"
+  woman: same
+
+- id: didnt-we-talk-about-this-q
+  km: ក្រែង និយាយ គ្នា ហើយ?
+  en: Didn't we already talk about this?
+  ctx: 😕 a driver, at the end
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ក្រែង: didn't we, និយាយ: talk}
+  note: Say it when the price you agreed on has suddenly grown.
+  scene: You and the carpenter settled on a price before he started. Now the shelf is finished, and he wants twice as much.
+  chunks: "ក្រែង | និយាយ គ្នា ហើយ?"
+  find: "we agreed, agreed price, deal, overcharged, scam, rip off"
+
+- id: can-i-see-that-one-q
+  km: សុំ មើល មួយ ហ្នឹង បាន ទេ?
+  en: Can I see that one?
+  ctx: 👕 to a vendor, pointing up
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: may I, មើល: look at, មួយ: one, ហ្នឹង: that, បាន: can, ទេ: "?"}
+  reply_by: them
+  reply: បាន! មក មើល | Sure! Come look
+  scene: The shirt you like hangs at the very top, behind the vendor.
+  chunks: "សុំ មើល | មួយ ហ្នឹង | បាន ទេ?"
+  find: "show me, take it down, have a look"
+
+- id: is-this-the-right-name-q
+  km: ឈ្មោះ នេះ ត្រូវ ទេ?
+  en: Is this the right name?
+  ctx: 📱 you, showing the seller your phone
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ត្រូវ: right, ទេ: "?"}
+  note: The account is often a husband's or a sister's, so everybody checks.
+  reply: ត្រូវ ហើយ | That's right
+  reply_by: them
+  scene: You turn your phone to the noodle seller before you press send. You've just scanned the code at the stall.
+  find: "check the name, aba, qr, account name, khqr"
+
+- id: it-wont-scan
+  km: ស្កេន អត់ បាន ទេ
+  en: It won't scan
+  ctx: 📱 you, phone over the QR code
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ទេ: (not)}
+  scene: You hold your phone over the faded QR code at the fruit stall. Nothing happens. You try again.
+  also: [it-doesnt-work]
+  find: "qr code, not working, cant pay, aba, khqr"
+
+- id: bought-yesterday-doesnt-work
+  km: ទិញ ពី ម្សិលមិញ, វា អត់ ដើរ ទេ
+  en: I bought it yesterday, but it doesn't work
+  ctx: 🛒 to the seller, box in hand
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពី: (back on), ដើរ: work (walk), ទេ: (not)}
+  note: "{ដើរ} is \"walk\": a fan, a phone or the wifi that works is walking."
+  scene: You're back at the shop with a new fan under your arm.
+  also: [it-doesnt-work, exchange-this-item-q, refund-my-money-q]
+  chunks: "ទិញ ពី ម្សិលមិញ, | វា អត់ ដើរ ទេ"
+  find: "return, broken, faulty, refund, exchange, not working"
+
+- id: only-two-dollars-before
+  km: ពី មុន តែ ពីរ ដុល្លារ ទេ
+  en: It was only two dollars before
+  ctx: 🍜 to a vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពី: from, មុន: before, តែ: only, ទេ: (just)}
+  scene: You buy the same lunch at the same stall every week. Today someone new is serving, and wants four.
+  chunks: "ពី មុន | តែ ពីរ ដុល្លារ ទេ"
+  find: "overcharged, price went up, too expensive, used to cost"
+
+- id: is-this-made-in-cambodia-q
+  km: អា នេះ ធ្វើ នៅ ស្រុក ខ្មែរ មែន ទេ?
+  en: This is made in Cambodia, right?
+  ctx: 🧣 to a seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {អា: (this) thing, ធ្វើ: made, នៅ: in, ស្រុក: (country), មែន: right, ទេ: "?"}
+  scene: You like a scarf for your mom, but the very same one hangs in every shop on the street. You start to wonder.
+  chunks: "អា នេះ | ធ្វើ នៅ ស្រុក ខ្មែរ | មែន ទេ?"
+  find: "handmade, local, souvenir, present, gift, imported"
+  woman: same
+
+- id: is-this-ring-real-silver-q
+  km: ចិញ្ចៀន នេះ ប្រាក់ សុទ្ធ ទេ?
+  en: Is this ring real silver?
+  ctx: 💍 to a market seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុទ្ធ: real, ទេ: "?"}
+  scene: One of the bands on the tray fits your finger perfectly. It's very shiny, and suspiciously cheap.
+  chunks: "ចិញ្ចៀន នេះ | ប្រាក់ សុទ្ធ ទេ?"
+  find: "jewelry, jewellery, genuine, fake"
+
+- id: durian-isnt-in-season-yet
+  km: ធូរេន អត់ ទាន់ ដល់ រដូវ ទេ
+  en: Durian isn't in season yet
+  ctx: 🛒 a fruit seller, shaking her head
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  woman: same
+  gloss: {ទាន់: yet, ដល់: reached, រដូវ: season, ទេ: (not)}
+  note: "If someone does have one, it's {ខុស រដូវ}, out of season, and priced like it."
+  find: "fruit season, not yet, too early"

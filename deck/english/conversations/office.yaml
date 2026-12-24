@@ -1,0 +1,249 @@
+- id: en-dlg-office-empty-room
+  title: គេទៅណាអស់?
+  title_en: Where did they all go?
+  ctx: 🏦 បន្ទប់ប្រជុំ នៅធនាគារ
+  heading: ការិយាល័យ
+  band: 2
+  art: where-did-everyone-go-q
+  topic: office
+  lines:
+    - who: ប្រធាន
+      spk: m
+      en: It's nine fifteen. Where is everyone?
+      km: ម៉ោងប្រាំបួនដប់ប្រាំហើយ គេទៅណាអស់?
+      gloss: it's = ម៉ោង | everyone = គេទាំងអស់
+    - who: អ្នក
+      spk: f
+      en: Let me check. Oh! The meeting is tomorrow!
+      km: ចាំខ្ញុំមើលសិន អូ! ប្រជុំថ្ងៃស្អែកទេតើ!
+      gloss: check = មើលសិន
+    - who: ប្រធាន
+      spk: m
+      en: Tomorrow? So they're not late. We're early!
+      km: ស្អែក? អញ្ចឹងគេអត់យឺតទេ យើងទេដែលមកមុន!
+      gloss: so = អញ្ចឹង | early = មកមុន
+    - who: អ្នក
+      spk: f
+      en: Do you want some coffee?
+      km: យកកាហ្វេទេ?
+    - who: ប្រធាន
+      spk: m
+      en: Yes, please. We have lots of time!
+      km: យក អរគុណ! យើងមានពេលច្រើនណាស់!
+      gloss: yes = យក
+
+- id: en-dlg-office-wrong-email
+  title: អ៊ីមែលទៅណាបាត់?
+  title_en: Where did the email go?
+  ctx: 💼 ប្រធានដើរមកតុអ្នក
+  heading: ការិយាល័យ
+  band: 2
+  topic: office
+  lines:
+    - who: ប្រធាន
+      spk: m
+      en: Did you read my email?
+      km: បានអានអ៊ីមែលខ្ញុំទេ?
+    - who: អ្នក
+      spk: f
+      en: No, sorry. I didn't get it.
+      km: អត់ទេ សុំទោស ខ្ញុំអត់បានទទួលទេ
+      gloss: get = ទទួល
+    - who: ប្រធាន
+      spk: m
+      en: Really? Oh no! I sent it to my wife!
+      km: មែនអី? ស្លាប់ហើយ! ខ្ញុំផ្ញើទៅឲ្យប្រពន្ធខ្ញុំទៅវិញ!
+      gloss: really = មែនអី | to = ទៅឲ្យ
+    - who: អ្នក
+      spk: f
+      en: What did she say?
+      km: គាត់ថាម៉េច?
+      gloss: what = ម៉េច | say = ថា
+    - who: ប្រធាន
+      spk: m
+      en: She said, "Yes, boss! Don't forget the milk!"
+      km: គាត់ថា «ចាស លោកប្រធាន! កុំភ្លេចទិញទឹកដោះគោណា!»
+      gloss: yes = ចាស | boss = លោកប្រធាន
+  note: អ៊ីមែលអត់មកដល់ ប្រាប់គេត្រង់ៗថា {I didn't get it} គេនឹងផ្ញើម្តងទៀត
+
+- id: en-dlg-office-only-tuesday
+  title: រឿងពិបាកប្រាប់
+  title_en: Something hard to say
+  ctx: 💼 អ្នកទៅតុប្រធាន
+  heading: ការិយាល័យ
+  band: 3
+  topic: office
+  lines:
+    - who: អ្នក
+      spk: m
+      en: I'm a little behind on this.
+      km: ការងារនេះ ខ្ញុំយឺតជាងគម្រោងបន្តិច
+    - who: ប្រធាន
+      spk: f
+      en: It's for Friday, right? Dara can help you tomorrow.
+      km: អានេះសម្រាប់ថ្ងៃសុក្រមែនទេ? ស្អែកដារ៉ាជួយបាន
+      gloss: right = មែនទេ
+    - who: អ្នក
+      spk: m
+      en: Thank you! So you're not angry?
+      km: អរគុណ! អញ្ចឹងអត់ខឹងទេ មែនទេ?
+      gloss: so = អញ្ចឹង
+    - who: ប្រធាន
+      spk: f
+      en: It's only Tuesday! Ask me again on Friday!
+      km: ថ្ងៃនេះទើបតែថ្ងៃអង្គារទេ! ចាំថ្ងៃសុក្រ សួរខ្ញុំម្តងទៀតមើល!
+      gloss: it's = ថ្ងៃនេះ | only = ទើបតែ
+  note: ធ្វើការអត់ទាន់ ប្រាប់គេឲ្យឆាប់។ ប្រធានបរទេសច្រើនតែអត់ខឹងទេ បើដឹងមុន
+
+- id: en-dlg-office-hand-goodbye
+  title: លាហើយ តែទៅអត់ទាន់បាន
+  title_en: A goodbye that takes a while
+  ctx: 🏡 លាលោកយាយនៅភូមិ
+  heading: ការិយាល័យ
+  band: 3
+  topic: office
+  lines:
+    - who: ភ្ញៀវបរទេស
+      spk: m
+      en: Why is she holding my hand?
+      km: ម៉េចបានគាត់កាន់ដៃខ្ញុំ?
+      gloss: why = ម៉េចបាន
+    - who: អ្នក
+      spk: f
+      en: She's asking when you'll be back.
+      km: គាត់សួរថា ពេលណាអ្នកមកលេងម្តងទៀត
+      gloss: be back = មកម្តងទៀត
+    - who: ភ្ញៀវបរទេស
+      spk: m
+      en: Next year, I hope!
+      km: សង្ឃឹមថាឆ្នាំក្រោយ!
+    - who: អ្នក
+      spk: f
+      en: She says that's too long!
+      km: គាត់ថាយូរពេក!
+      gloss: long = យូរ
+    - who: ភ្ញៀវបរទេស
+      spk: m
+      en: So that's why she won't let go!
+      km: អញ្ចឹងបានជាគាត់អត់ព្រមលែងដៃខ្ញុំ!
+      gloss: so = អញ្ចឹង | that's why = បានជា | won't = អត់ព្រម | let go = លែងដៃ
+
+- id: en-dlg-office-loud-wedding
+  title: យប់មិញគេងលក់ទេ?
+  title_en: Did you sleep last night?
+  ctx: ☕ ពេលព្រឹក ក្បែរម៉ាស៊ីនកាហ្វេ
+  heading: ការិយាល័យ
+  band: 3
+  topic: office
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: You look tired. Are you OK?
+      km: មើលទៅដូចហត់ អត់អីទេ?
+      gloss: look = មើលទៅដូច | OK = អត់អី
+    - who: អ្នក
+      spk: m
+      en: My neighbor had a wedding. So loud!
+      km: អ្នកជិតខាងខ្ញុំរៀបការ ឮខ្លាំងណាស់!
+      gloss: had = រៀប | wedding = ការ | so = ណាស់
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: Oh no. Did you ask them to turn down the music?
+      km: អូយ! បានសុំគេឲ្យបន្ថយសំឡេងភ្លេងទេ?
+      gloss: oh no = អូយ | ask = សុំ | to = ឲ្យ | turn down = បន្ថយ
+    - who: អ្នក
+      spk: m
+      en: No, I danced until midnight!
+      km: អត់ទេ ខ្ញុំរាំដល់ម៉ោងដប់ពីរយប់!
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: Next time, call me!
+      km: លើកក្រោយ តេមកខ្ញុំផង!
+      gloss: call = តេមក
+
+- id: en-dlg-office-expensive-lunch
+  title: ញ៉ាំអីគេ?
+  title_en: What did you eat?
+  ctx: 💼 ប្រធានអានរបាយការណ៍អ្នក
+  heading: ការិយាល័យ
+  band: 3
+  topic: office
+  lines:
+    - who: ប្រធាន
+      spk: f
+      en: Your report says lunch was $2,500. What did you eat?
+      km: របាយការណ៍អ្នកថា បាយថ្ងៃត្រង់អស់ពីរពាន់ប្រាំរយដុល្លារ។ ញ៉ាំអីគេ?
+      gloss: says = ថា | was = អស់
+    - who: អ្នក
+      spk: m
+      en: Sorry, it was $25! I'll fix it now.
+      km: សុំទោស ម្ភៃប្រាំដុល្លារទេ! ចាំខ្ញុំកែឥឡូវ
+      gloss: fix = កែ | I'll = ចាំខ្ញុំ
+    - who: ប្រធាន
+      spk: f
+      en: Good! I thought you ate the whole budget!
+      km: ល្អហើយ! ខ្ញុំស្មានតែញ៉ាំអស់ថវិកាទាំងមូលហើយ!
+  note: ធ្វើខុស សុំទោសម្តងបានហើយ រួចប្រាប់ភ្លាមថា {I'll fix it now}
+
+- id: en-dlg-office-late-truck
+  title: ឡានមកថ្ងៃណា?
+  title_en: When is the truck coming?
+  ctx: 🏭 នៅរោងចក្រ មេការដើរមក
+  heading: ការិយាល័យ
+  band: 2
+  topic: office
+  lines:
+    - who: មេការ
+      spk: m
+      en: The truck isn't coming today. It's coming tomorrow.
+      km: ថ្ងៃនេះឡានដឹកទំនិញអត់មកទេ ស្អែកបានមក
+      gloss: coming = មក | it's = វា | coming = មក
+    - who: អ្នក
+      spk: f
+      en: Tomorrow? But we're done!
+      km: ស្អែក? តែយើងធ្វើរួចហើយ!
+      gloss: done = ធ្វើរួចហើយ
+    - who: មេការ
+      spk: m
+      en: Already? Good job! Everyone can go home early.
+      km: រួចហើយមែន? ធ្វើបានល្អណាស់! ទាំងអស់គ្នាទៅផ្ទះមុនម៉ោងបាន
+      gloss: already = រួចហើយ | early = មុនម៉ោង
+    - who: អ្នក
+      spk: f
+      en: Can the truck be late every day?
+      km: ឲ្យឡានមកយឺតរាល់ថ្ងៃបានទេ?
+      gloss: can = បានទេ
+
+- id: en-dlg-office-laptop-crashed
+  title: កុំព្យូទ័រគាំង
+  title_en: The laptop crashed
+  ctx: 💻 មិត្តរួមការងាររត់មករក
+  heading: ការិយាល័យ
+  band: 3
+  topic: office
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: My laptop crashed! I couldn't save my report!
+      km: កុំព្យូទ័រខ្ញុំគាំងបាត់! របាយការណ៍អត់ទាន់បានសេវផង!
+      gloss: save = សេវ
+    - who: អ្នក
+      spk: m
+      en: What were you doing when it crashed?
+      km: ពេលវាគាំងហ្នឹង កំពុងធ្វើអី?
+      gloss: when = ពេល
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: I was downloading a free program.
+      km: ខ្ញុំកំពុងដោនឡូតកម្មវិធីអត់គិតលុយមួយ
+    - who: អ្នក
+      spk: m
+      en: Don't download anything unless you know the website.
+      km: បើអត់ស្គាល់វេបសាយហ្នឹងទេ កុំដោនឡូតអីឲ្យសោះណា
+      gloss: anything = អី | know = ស្គាល់
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: But it was supposed to make my laptop faster!
+      km: តែគេថាវាធ្វើឲ្យកុំព្យូទ័រលឿនជាងមុនតើ!
+      gloss: was supposed to = គេថា | make = ធ្វើឲ្យ
+  note: "{crash} មានន័យពីរ៖ ឡានបុកខ្លាំង និងកុំព្យូទ័រគាំងភ្លាមៗ"

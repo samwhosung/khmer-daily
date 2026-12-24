@@ -1,0 +1,2264 @@
+# ---- body, health, hangovers & pharmacy
+
+- id: im-sick
+  km: អត់ សូវ ស្រួល ខ្លួន
+  en: I'm not feeling well
+  ctx: 📱 you, canceling plans
+  dir: LS
+  band: 2
+  gloss: {ស្រួល: well, ខ្លួន: (in) body}
+  scene: A friend calls to ask why you aren't at the party. You're shivering under a blanket.
+  note: "Literally 'not so comfortable in the body'. {ឈឺ} is the stronger word: sick, or in pain."
+  also: [cant-make-it, fever]
+  find: "ill, unwell, sick, dont feel good"
+
+- id: sick-with-what-q
+  km: ឈឺ អី?
+  en: What are you sick with?
+  ctx: 🤒 anyone, hearing you're unwell
+  cue: 🤒 to a friend who's sick
+  dir: LS
+  band: 2
+  reply: ឈឺ ក្បាល | Headache
+
+- id: headache
+  km: ឈឺ ក្បាល
+  en: Headache
+  ctx: 😣 you
+  dir: LS
+  band: 2
+  after: sick-with-what-q
+  note: Also how people say "hangover".
+  scene: Your roommate asks why you're lying in the dark with a cold cloth on your forehead.
+  find: "migraine"
+
+- id: stomachache
+  km: ឈឺ ពោះ
+  en: Stomachache
+  ctx: 😣 you
+  dir: LS
+  band: 2
+  scene: You're doubled over after the street-stall seafood, clutching your belly.
+  find: "tummy, belly hurts, stomach cramps"
+
+- id: hurts-here
+  km: ឈឺ ត្រង់ នេះ
+  en: It hurts here
+  ctx: 🩺 you, pointing
+  dir: LS
+  band: 2
+  gloss: {ត្រង់: at (exactly)}
+  scene: The doctor asks where the pain is, and you put your hand on your side.
+  find: "pain, ouch"
+
+- id: diarrhoea
+  km: ចុះ រាគ
+  en: Diarrhea
+  ctx: 😰 you, pale
+  dir: LS
+  band: 2
+  gloss: {ចុះ: go down}
+  scene: At the pharmacy, you need to explain why you've run to the toilet six times since breakfast.
+  find: "diarrhoea, the runs, upset stomach, loose stomach"
+
+- id: fever
+  km: ក្តៅ ខ្លួន
+  en: Fever
+  ctx: 🩺 anyone
+  dir: LS
+  band: 2
+  gloss: {ខ្លួន: body}
+  find: "temperature, hot body"
+
+- id: cough
+  km: ក្អក
+  en: Cough
+  ctx: 🩺 anyone
+  dir: LS
+  band: 2
+
+- id: a-cold
+  km: ផ្តាសាយ
+  en: A cold
+  ctx: 🩺 anyone
+  dir: LS
+  band: 2
+  find: "i have a bad cold, flu, runny nose, stuffy nose, sneezing"
+
+- id: dizzy
+  km: វិល មុខ
+  en: Dizzy
+  ctx: 😓 you, in the heat
+  dir: LS
+  band: 2
+  gloss: {មុខ: face}
+  scene: You stand up too fast in the midday heat, and the room spins.
+  find: "im lightheaded, my head is spinning, a heatstroke, a heat stroke"
+
+- id: feel-like-vomiting
+  km: ចង់ ក្អួត
+  en: I feel like throwing up
+  ctx: 😓 you, on a winding road
+  dir: LS
+  band: 2
+  scene: The bus is winding up the mountain road to Bokor, and your stomach is turning.
+  find: "nausea, nauseous, puke, sick, vomit"
+
+- id: take-medicine
+  km: លេប ថ្នាំ ទៅ
+  en: Take some medicine
+  ctx: 🤒 anyone, fussing over you
+  dir: LS
+  band: 2
+  gloss: {ថ្នាំ: medicine, ទៅ: go on}
+  scene: Your friend has a fever and won't touch the pills on the table.
+  find: "meds, medication, take a pill"
+
+- id: eat-then-medicine
+  km: ញ៉ាំ បាយ សិន ចាំ លេប ថ្នាំ
+  en: Eat first, then take the medicine
+  ctx: 🤒 anyone, nursing someone sick
+  dir: LS
+  band: 3
+  gloss: {សិន: first, ចាំ: then, ថ្នាំ: medicine}
+  chunks: "ញ៉ាំ បាយ សិន | ចាំ លេប ថ្នាំ"
+
+- id: help-buy-medicine
+  km: ជួយ ទិញ ថ្នាំ ឲ្យ ផង
+  en: Can you get me some medicine?
+  ctx: 🤒 you, stuck in bed
+  dir: LS
+  band: 3
+  gloss: {ឲ្យ: for (me), ផង: please, ថ្នាំ: medicine}
+  chunks: "ជួយ ទិញ ថ្នាំ | ឲ្យ ផង"
+
+- id: get-some-rest
+  km: សម្រាក ច្រើនៗ ណា
+  en: Get plenty of rest, OK?
+  ctx: 🤒 anyone, to someone sick
+  dir: LS
+  band: 3
+  answers: false
+  gloss: {ណា: "ok?"}
+  chunks: "សម្រាក | ច្រើនៗ ណា"
+
+- id: get-well-soon
+  km: ឆាប់ ជា ណា
+  en: Get well soon
+  ctx: 🤒 anyone, to someone sick
+  dir: LS
+  band: 3
+  answers: false
+  gloss: {ជា: get better, ណា: "ok?"}
+  find: "hope you feel better"
+
+- id: drink-lots-of-water
+  km: ផឹក ទឹក ច្រើនៗ
+  en: Drink lots of water
+  ctx: 🤒 anyone, to someone sick
+  dir: LS
+  band: 3
+
+- id: headache-medicine-q
+  km: មាន ថ្នាំ ឈឺ ក្បាល ទេ?
+  en: Do you have headache medicine?
+  ctx: 🏪 you, at the pharmacy
+  dir: LS
+  band: 2
+  gloss: {ថ្នាំ: medicine, ទេ: "?"}
+  scene: You're at the pharmacy counter, and your head has been pounding since you got up.
+  chunks: "មាន ថ្នាំ | ឈឺ ក្បាល ទេ?"
+  find: "painkiller, pain relief, paracetamol or panadol, tylenol or advil, ibuprofen, aspirin, pharmacy, pharmacist"
+
+- id: one-pill-three-times
+  km: មួយ ថ្ងៃ បី ដង
+  en: Three times a day
+  ctx: 💊 pharmacist
+  dir: L
+  band: 2
+  spk: f
+  gloss: {មួយ: a (one)}
+  find: "dose, how many tablets, how often do i take it, pharmacy, pharmacist"
+
+- id: after-meals
+  km: លេប ក្រោយ ញ៉ាំ បាយ
+  en: Take it after meals
+  ctx: 💊 pharmacist
+  dir: L
+  band: 2
+  spk: f
+  find: "take with food, after eating, pharmacy, pharmacist"
+
+- id: want-to-see-doctor
+  km: ខ្ញុំ ចង់ ទៅ ពេទ្យ
+  en: I want to see a doctor
+  ctx: 🤒 you
+  dir: LS
+  band: 2
+  scene: You feel worse every day, and the pills from the pharmacy aren't helping. Your neighbor asks what you need.
+  find: "clinic"
+
+- id: if-not-better-doctor
+  km: បើ អត់ ធូរ, ទៅ ពេទ្យ ណា
+  en: If it doesn't get better, see a doctor, OK?
+  ctx: 🤒 a neighbor, bringing you soup
+  dir: LS
+  band: 3
+  gloss: {ធូរ: get better, ទៅ: go (to), ណា: "ok?"}
+  chunks: "បើ អត់ ធូរ, | ទៅ ពេទ្យ ណា"
+
+- id: dengue
+  km: គ្រុន ឈាម
+  en: Dengue fever
+  ctx: 🏥 rainy season
+  dir: LS
+  band: 3
+  note: "High fever and aching bones: go to a clinic, and take no aspirin or ibuprofen."
+
+- id: food-poisoning
+  km: ពុល អាហារ
+  en: Food poisoning
+  ctx: 😰 anyone
+  dir: LS
+  band: 3
+  find: "bad food, sick from food"
+
+- id: no-ice-when-sick
+  km: ឈឺ កុំ ផឹក ទឹកកក
+  en: Don't have iced drinks when you're sick
+  ctx: 👵 the landlady, neighbors, everyone
+  dir: L
+  band: 3
+  spk: f
+  note: Many people here say cold drinks make it worse. They're looking after you.
+
+- id: should-see-doctor
+  km: គួរតែ ទៅ ពេទ្យ មើល
+  en: You should see a doctor
+  ctx: 🤒 anyone, to someone sick
+  dir: LS
+  band: 3
+  gloss: {មើល: (get checked)}
+  chunks: "គួរតែ | ទៅ ពេទ្យ មើល"
+
+- id: no-shower-with-fever
+  km: ក្តៅ ខ្លួន កុំ ងូតទឹក
+  en: Don't shower when you have a fever
+  ctx: 👩 your host mother, very firmly
+  dir: L
+  band: 4
+  spk: f
+  note: Many people here firmly believe this. It's a way of looking after you.
+  gloss: {ខ្លួន: body}
+
+- id: itchy
+  km: រមាស់
+  en: Itchy
+  ctx: 😖 you, after a night outside
+  dir: LS
+  band: 3
+  find: "itching, rash"
+
+- id: mosquito-bites
+  km: មូស ខាំ
+  en: Mosquito bites
+  ctx: 😖 you, scratching your ankles
+  dir: LS
+  band: 3
+  find: "bug bite, bitten, stung"
+
+- id: toothache
+  km: ឈឺ ធ្មេញ
+  en: Toothache
+  ctx: 😣 you
+  dir: LS
+  band: 3
+  find: "dentist, cavity"
+
+- id: sore-throat
+  km: ឈឺ បំពង់ ក
+  en: Sore throat
+  ctx: 😣 you
+  dir: LS
+  band: 3
+  gloss: {បំពង់: tube}
+  find: "i lost my voice"
+
+- id: sore-eyes
+  km: ឈឺ ភ្នែក
+  en: My eyes hurt
+  ctx: 😣 you, after a dusty ride
+  dir: LS
+  band: 4
+  find: "theres something in my eye, infected eye"
+
+- id: earache
+  km: ឈឺ ត្រចៀក
+  en: Earache
+  ctx: 😣 you
+  dir: LS
+  band: 4
+
+- id: antibiotics
+  km: ថ្នាំ ផ្សះ
+  en: Antibiotics
+  ctx: 🏪 pharmacy
+  dir: LS
+  band: 5
+  note: Many pharmacies sell them without a prescription. See a doctor first anyway.
+  gloss: {ថ្នាំ: medicine}
+  find: "infected, amoxicillin"
+
+- id: bandage
+  km: បង់រុំ
+  en: Bandage
+  ctx: 🏪 pharmacy
+  dir: LS
+  band: 5
+  find: "band aid, bandaid, plaster"
+
+- id: iv-drip
+  km: ត្រូវ ចាក់ សេរ៉ូម
+  en: You need an IV drip
+  ctx: 🏥 clinic doctor
+  dir: L
+  band: 5
+  note: Many clinics give a drip even for a hangover. It's fine to ask what yours is for.
+  gloss: {ត្រូវ: need to, ចាក់: inject}
+  find: "iv"
+
+- id: blood-test
+  km: ពិនិត្យ ឈាម
+  en: Blood test
+  ctx: 🏥 clinic
+  dir: L
+  band: 5
+
+- id: scared-of-needles
+  km: ប្រុស អី ខ្លាច ម្ជុល?
+  en: What kind of man is scared of needles?
+  ctx: 🏥 nurse, laughing at you
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ប្រុស: man, អី: what kind of}
+  reply: បាទ ខ្លាច ណាស់! | Yes, very scared!
+  woman: skip
+
+- id: so-pale
+  km: មុខ ស្លេក ម្ល៉េះ!
+  en: You look so pale!
+  ctx: 🤒 anyone, worried
+  dir: LS
+  band: 5
+  gloss: {មុខ: face}
+  reply: អត់ សូវ ស្រួល ខ្លួន | I'm not feeling well
+
+- id: hurts-a-little
+  km: ឈឺ បន្តិច
+  en: It hurts a little
+  ctx: 🩺 anyone, wincing
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ឈឺ: hurt}
+  scene: The doctor bends your ankle and watches your face. You wince, but it's bearable.
+
+- id: doesnt-hurt-anymore
+  km: បាត់ ឈឺ ហើយ!
+  en: It doesn't hurt anymore!
+  ctx: 😌 anyone
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Also what you announce to a crying child after blowing on the knee, true or not.
+  gloss: {បាត់: gone, ឈឺ: pain, ហើយ: now}
+  scene: A colleague asks how your back is. You bend down and touch your toes, just like that.
+  also: [im-fine-now]
+
+- id: head-about-to-burst
+  km: ឈឺ ក្បាល ចង់ បែក!
+  en: My head hurts so much it's about to burst!
+  ctx: 😖 a friend, hands on both temples
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  after: headache
+  gloss: {ឈឺ: hurt, ចង់: about to, បែក: burst}
+  note: "{ចង់ បែក} is \"about to burst\". It's the same {បែក} as a flat tire."
+  scene: A friend asks why you're squeezing your forehead. The wedding speakers next door have been going since five.
+  also: [headache]
+  find: "im hungover"
+
+- id: need-to-pee
+  km: ឈឺ នោម ហើយ
+  en: I need to pee
+  ctx: 🛵 a friend, on a long ride
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ឈឺ: hurt, ហើយ: now}
+  note: "Literally \"the pee hurts\". Fine with friends; with anyone else, say {សុំ ចូល បន្ទប់ ទឹក បន្តិច} instead."
+  scene: Your friend is driving, you've finished two big iced coffees, and the next town is still an hour away.
+  find: "need a wee, piss"
+
+- id: pharmacy-near-here-q
+  km: ជិត នេះ មាន ហាង លក់ ថ្នាំ ទេ?
+  en: Is there a pharmacy near here?
+  ctx: 🤧 to a vendor on the street
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជិត: near, នេះ: here, មាន: there is, លក់: that sells, ថ្នាំ: medicine, ទេ: "?"}
+  scene: Your head is pounding, and you don't know this part of town. A woman is selling fruit on the corner.
+  woman: same
+  chunks: "ជិត នេះ | មាន ហាង លក់ ថ្នាំ ទេ?"
+  find: "drugstore, chemist, medicine shop, pharmacist"
+
+- id: need-to-poop
+  km: ឈឺ អាចម៍ ហើយ!
+  en: I need to poop!
+  ctx: 🛵 a friend, on the way home
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: need-to-pee
+  gloss: {ឈឺ: hurt, ហើយ: now}
+  note: Only for people who already love you.
+  scene: You're riding home on the back of a friend's moto when the street-stall lunch starts to fight back.
+  also: [stomachache]
+
+- id: rub-medicated-oil-on-me
+  km: លាប ប្រេង ខ្យល់ ឲ្យ ផង
+  en: Please rub some medicated oil on me
+  ctx: 🤒 a friend, dizzy and achy
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), ផង: please}
+  scene: You feel dizzy and achy on a long bus ride, and your friend has taken the little green bottle out of the bag.
+  chunks: លាប | ប្រេង ខ្យល់ | ឲ្យ ផង
+  find: "tiger balm"
+
+- id: whole-body-hurts
+  km: ឈឺ ពេញ ខ្លួន
+  en: My whole body hurts
+  ctx: 🤒 a friend with the flu
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ឈឺ: hurt, ពេញ: whole, ខ្លួន: body}
+  scene: The doctor asks what's wrong. You've had a high fever since last night, and there's no spot that feels good.
+  also: [fever, im-sick]
+  find: "body aches, sore all over, sore muscles, hurts everywhere"
+
+- id: hes-in-the-hospital
+  km: គាត់ ដេក ពេទ្យ
+  en: He's in the hospital
+  ctx: 😟 a colleague, about an uncle
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: he, ដេក: sleep, ពេទ្យ: hospital}
+  note: Literally "he sleeps hospital".
+
+- id: my-butt-hurts
+  km: ឈឺ គូទ
+  en: My butt hurts
+  ctx: 🛵 a friend, getting off your moto
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ឈឺ: hurt}
+  note: A blunt word. Fine with friends, not at work or with older people.
+  scene: You climb off the moto after three hours of potholes and can't face sitting down.
+  find: "bum, my bum is sore, ass hurts"
+
+- id: my-knees-hurt
+  km: ឈឺ ជង្គង់
+  en: My knees hurt
+  ctx: 👵 an older neighbor, standing up
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឈឺ: hurt}
+  scene: You're at the top of a hilltop pagoda, and there are 300 steps back down. Your friend looks worried.
+  also: [leg-gone-numb]
+  find: arthritis, joint pain, knee pain
+
+- id: my-joints-hurt
+  km: ខ្ញុំ ឈឺ សន្លាក់
+  en: My joints hurt
+  ctx: 👵 an older neighbor, rubbing her hands
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ឈឺ: hurt}
+  note: "Arthritis is {រលាក សន្លាក់}."
+  scene: It's a cool, wet morning, and your fingers won't close around the coffee cup. The doctor asks what's bothering you.
+  find: "arthritis, joint pain, rheumatism, stiff fingers, stiff hands"
+  woman: same
+
+- id: face-masks-q
+  km: មាន ម៉ាស់ ទេ?
+  en: Do you have face masks?
+  ctx: 🏪 to a pharmacist or minimart clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: The air over the city is brown with smoke today, and you've been coughing since you left home. You step into a pharmacy.
+  find: "dust, smoke, pollution, cough, surgical mask, pharmacy, pharmacist"
+
+- id: numb-it-first
+  km: ចាក់ ថ្នាំ ស្ពឹក សិន ណា
+  en: Numb it with a shot first, OK?
+  ctx: 🦷 to the dentist
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ចាក់: inject, ថ្នាំ: medicine, ណា: "ok?"}
+  scene: The dentist picks up the drill and leans in.
+  chunks: ចាក់ ថ្នាំ ស្ពឹក | សិន ណា
+  find: "dentist, anesthetic, injection"
+
+- id: hurt-when-i-press-q
+  km: ចុច ត្រង់ នេះ ឈឺ ទេ?
+  en: Does it hurt when I press here?
+  ctx: 🩺 doctor, examining your belly
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ត្រង់: at (exactly), នេះ: here, ឈឺ: hurt, ទេ: "?"}
+  reply: ឈឺ បន្តិច | It hurts a little
+
+- id: better-after-some-sleep
+  km: អត់ អី ទេ, ដេក បន្តិច ជា ហើយ
+  en: It's nothing, I'll be better after a little sleep
+  ctx: 🤒 a friend, refusing the doctor
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: get-well-soon
+  gloss: {អី: anything (wrong), ទេ: (not), ដេក: sleep, ជា: get better, ហើយ: (that's it)}
+  note: "{ជា} here means \"get better\", as in {ឆាប់ ជា ណា}."
+  scene: A colleague is looking for the moto keys to drive you to a clinic. You only have a mild fever.
+  also: [no-worries]
+  chunks: អត់ អី ទេ | ដេក បន្តិច | ជា ហើយ
+  find: "sleep it off, take a nap"
+
+- id: how-many-days-sick-q
+  km: ឈឺ ប៉ុន្មាន ថ្ងៃ ហើយ?
+  en: How many days have you been sick?
+  ctx: 💊 pharmacist
+  note: "Khmer leaves out who. About your child it's the same question."
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឈឺ: sick, ប៉ុន្មាន: how many, ហើយ: so far}
+  reply: ពីរ ថ្ងៃ ហើយ | Two days
+  chunks: ឈឺ | ប៉ុន្មាន ថ្ងៃ | ហើយ?
+
+- id: since-yesterday
+  km: តាំងពី ម្សិលមិញ
+  en: Since yesterday
+  ctx: 🤒 a friend, lying in bed
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  scene: The pharmacist asks how long your stomach has been bad. It began the day before.
+
+- id: im-fine-now
+  km: លែង អី ហើយ
+  en: I'm fine now
+  ctx: 🏢 a colleague, back after two days
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {អី: anything (wrong), ហើយ: now}
+  scene: The neighbor asks how you are. You spent yesterday in bed with a stomach bug, and this morning it's gone.
+  find: "im better now, im ok now"
+
+- id: seriously-ill-q
+  km: ឈឺ ធ្ងន់ ទេ?
+  en: Is she seriously ill?
+  ctx: 😟 a friend, hearing about your grandma
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ឈឺ: sick, ធ្ងន់: heavy (serious), ទេ: "?"}
+  note: "{ធ្ងន់} is \"heavy\", for bags as well as bad news."
+  scene: A colleague hangs up the phone and says her grandma has been taken to the hospital.
+  woman: same
+
+- id: does-it-hurt
+  km: ឈឺ ទេ?
+  en: Does it hurt?
+  ctx: 🩺 nurse, looking at your ankle
+  dir: L
+  band: 2
+  spk: f
+  reply: ឈឺ បន្តិច | It hurts a little
+  gloss: {ទេ: "?"}
+  topic: everyone
+
+# ---- massage shop
+
+- id: really-hurts
+  km: ឈឺ ណាស់!
+  en: That really hurts!
+  ctx: 🩹 you, at the clinic
+  dir: LS
+  band: 2
+  scene: The nurse presses right on the bruise from your moto crash.
+  find: "painful"
+  topic: everyone
+
+- id: where-hurts-q
+  km: ឈឺ ត្រង់ ណា?
+  en: Where does it hurt?
+  ctx: 🩺 nurse, or anyone
+  dir: LS
+  band: 2
+  reply: ឈឺ ខ្នង | My back hurts
+  gloss: {ត្រង់: at (exactly), ណា: where}
+  topic: everyone
+
+- id: back-hurts
+  km: ឈឺ ខ្នង
+  en: My back hurts
+  ctx: 😣 you
+  dir: LS
+  band: 2
+  after: where-hurts-q
+  scene: You slept on a rock-hard guesthouse bed, and now you can barely bend over. The pharmacist asks where the trouble is.
+  find: "back pain, sore back, a bad back, backache"
+  topic: everyone
+
+- id: neck-shoulders-hurt
+  km: ឈឺ ក ឈឺ ស្មា
+  en: My neck and shoulders hurt
+  ctx: 😣 you
+  dir: LS
+  band: 2
+  scene: You can hardly turn your head after a week hunched over your laptop. A colleague asks what's wrong.
+  find: "stiff neck, pain"
+  topic: everyone
+
+- id: body-neck
+  km: ក
+  en: Neck
+  ctx: 🩺 body part
+  dir: LS
+  band: 2
+  topic: everyone
+
+- id: body-shoulder
+  km: ស្មា
+  en: Shoulder
+  ctx: 🩺 body part
+  dir: LS
+  band: 2
+  topic: everyone
+
+- id: body-back
+  km: ខ្នង
+  en: Back (of the body)
+  ctx: 🩺 nurse, pointing
+  dir: LS
+  band: 2
+  topic: everyone
+
+- id: body-leg-foot
+  km: ជើង
+  en: Leg / foot
+  ctx: 🩺 body part
+  dir: LS
+  band: 2
+  find: "legs, feet, toes"
+  topic: everyone
+
+- id: body-lower-back
+  km: ចង្កេះ
+  en: Lower back
+  ctx: 🩺 body part
+  dir: LS
+  band: 3
+  find: "waist"
+  topic: everyone
+
+- id: body-arm-hand
+  km: ដៃ
+  en: Arm / hand
+  ctx: 🩺 body part
+  dir: LS
+  band: 3
+  find: "arms, hands, fingers"
+  topic: everyone
+
+- id: body-head
+  km: ក្បាល
+  en: Head
+  ctx: 🩺 body part
+  dir: LS
+  band: 3
+  topic: everyone
+
+- id: body-belly
+  km: ពោះ
+  en: Belly
+  ctx: 🩺 body part
+  dir: L
+  band: 3
+  topic: everyone
+
+- id: cramp
+  km: ក្តាម កាច់!
+  en: Cramp!
+  ctx: 🏊 you, yelping
+  dir: LS
+  band: 3
+  note: Literally "the crab's pinching". Expect giggles.
+  gloss: {ក្តាម: crab}
+  scene: Halfway across the pool, your calf suddenly seizes up into a hard knot.
+  find: "cramps, charley horse, pulled a muscle"
+  topic: everyone
+
+- id: body-face
+  km: មុខ
+  en: Face
+  ctx: 🩺 body part
+  dir: L
+  band: 3
+  note: Also means "front", as in {នៅ មុខ ផ្សារ}.
+  gloss: {មុខ: face}
+  topic: everyone
+
+- id: pay-at-front
+  km: គិត លុយ ខាង មុខ
+  en: Pay at the front
+  ctx: 🩺 nurse, after your checkup
+  dir: L
+  band: 4
+  spk: f
+  gloss: {គិត: settle}
+  find: "cashier, counter, where do i pay"
+  topic: everyone
+
+- id: green-oil
+  km: ប្រេង ខ្យល់
+  en: Green medicated oil
+  ctx: 🌿 grandmas, colleagues, everyone
+  dir: LS
+  band: 4
+  note: Literally "wind oil". The little green bottle, rubbed on for headaches, bites and everything else.
+  find: "tiger balm"
+  topic: everyone
+
+- id: leg-gone-numb
+  km: ជើង ស្ពឹក ហើយ
+  en: My leg is numb
+  ctx: 🛕 you, after floor-sitting
+  dir: LS
+  band: 4
+  find: "pins and needles, my foot fell asleep, tingling"
+  topic: everyone
+
+- id: coining
+  km: កោស ខ្យល់
+  en: Coining (coin scraping)
+  ctx: 🤒 home remedy for feeling ill
+  dir: LS
+  band: 5
+  note: Red stripes on someone's back usually come from this, not from a fight.
+  find: "gua sha, cupping"
+  topic: everyone
+
+- id: caught-a-wind
+  km: ត្រូវ ខ្យល់ ហើយ
+  en: You've caught a chill
+  ctx: 🤒 your landlady, when you feel off
+  dir: L
+  band: 5
+  spk: f
+  note: Literally "hit by wind", said for almost any way of feeling off. The usual home remedy is {កោស ខ្យល់}.
+  gloss: {ត្រូវ: hit by}
+  topic: everyone
+
+- id: throwing-up
+  km: វា ក្អួត ហើយ
+  en: He's throwing up
+  ctx: 👥 a friend, calling you over
+  dir: LS
+  band: 5
+  topic: everyone
+  note: "{វា} is for a close friend, a small child or an animal. About anyone else, say {គាត់}."
+  gloss: {វា: he (casual)}
+  find: "he threw up, puke"
+
+- id: lie-down
+  km: ដេក ចុះ
+  en: Lie down
+  ctx: 🩺 a nurse, checking your stomach
+  dir: LS
+  band: 3
+  gloss: {ចុះ: go on}
+  scene: Your roommate has a fever, and she's swaying on her feet next to your couch.
+  also: [get-some-rest]
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: took-pill-q
+  km: លេប ថ្នាំ នៅ?
+  en: Have you taken your medicine yet?
+  ctx: 🤒 a colleague, hearing you cough
+  dir: LS
+  band: 4
+  gloss: {លេប: take (swallow), ថ្នាំ: medicine, នៅ: "yet?"}
+  find: "have you taken your pill yet, the pill, birth control, contraception"
+  scene: Your roommate still has a fever, and the packet from the pharmacy is lying unopened on the table.
+  also: [take-medicine]
+  adult: false
+  topic: everyone
+
+- id: have-to-pay-first
+  km: ត្រូវ បង់ លុយ សិន បង
+  en: You have to pay first
+  ctx: 🏥 cashier, before anything happens
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ត្រូវ: have to, បង: you (bong)}
+  note: Many hospitals want cash or a deposit before they start.
+  find: "deposit, up front, cash, bill, payment"
+
+- id: how-many-pills-each-time-q
+  km: ម្តង ប៉ុន្មាន គ្រាប់?
+  en: How many pills each time?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ម្តង: each time, ប៉ុន្មាន: how many, គ្រាប់: pill}
+  reply: ម្តង មួយ គ្រាប់ | One pill each time
+  reply_by: them
+  scene: The pharmacist hands you a strip of tablets and says morning and night. You don't know if that's one or two.
+  chunks: "ម្តង | ប៉ុន្មាន គ្រាប់?"
+  find: "dose, dosage, tablets, how much medicine, pharmacy, pharmacist"
+
+- id: i-have-insurance
+  km: ខ្ញុំ មាន ធានារ៉ាប់រង
+  en: I have insurance
+  ctx: 🏥 to the clerk at the desk
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Many places still want you to pay first and get it back from the insurer yourself.
+  scene: The clerk at the clinic turns the calculator around, and the number is alarming. You have a card for exactly this.
+  chunks: "ខ្ញុំ មាន | ធានារ៉ាប់រង"
+  find: "insured, health insurance, coverage, policy"
+
+- id: hurts-more-than-before
+  km: ឈឺ ជាង មុន
+  en: It hurts more than before
+  ctx: 🩺 a patient, back at the clinic
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឈឺ: hurt, មុន: before}
+  scene: The doctor asks how your ear is now. The pills are finished, and tonight you can't even lie on that side.
+  find: "worse, getting worse, pain"
+
+- id: throw-up-everything-i-eat
+  km: ញ៉ាំ អី ក៏ ក្អួត ដែរ
+  en: I throw up everything I eat
+  ctx: 🩺 a friend, telling the doctor
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {អី: whatever, ក៏: also, ដែរ: too}
+  scene: It's day two of a bad stomach. You tried rice soup, then a banana, and neither stayed down. The doctor is listening.
+  chunks: "ញ៉ាំ អី | ក៏ ក្អួត ដែរ"
+  find: "vomit, vomiting, cant keep food down, puke"
+
+- id: hold-still-ok
+  km: នៅ ឲ្យ ស្ងៀម ណា
+  en: Hold still, OK?
+  ctx: 💉 nurse, picking up the needle
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: stay, ឲ្យ: (make it), ស្ងៀម: still, ណា: "OK?"}
+  find: "dont move, stay still, keep still"
+
+- id: dont-get-it-wet
+  km: កុំ ឲ្យ ត្រូវ ទឹក ណា
+  en: Don't get it wet, OK?
+  ctx: 🩹 nurse, about your new bandage
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឲ្យ: let, ត្រូវ: touch, ណា: "OK?"}
+  find: "keep it dry, shower, stitches, wound"
+
+- id: dont-want-a-shot
+  km: ខ្ញុំ អត់ ចង់ ចាក់ ថ្នាំ ទេ
+  en: I don't want a shot
+  ctx: 🩺 you, to the nurse
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ចាក់: inject, ថ្នាំ: medicine, ទេ: (not)}
+  note: "Shots and drips are popular here, even for a cold. For pills, say {សុំ ថ្នាំ លេប}."
+  scene: The nurse is already filling the syringe. You came about a cough.
+  chunks: "ខ្ញុំ អត់ ចង់ | ចាក់ ថ្នាំ ទេ"
+  find: "injection, needle, jab"
+
+- id: do-you-have-sanitary-pads-q
+  km: មាន សំឡី អនាម័យ ទេ?
+  en: Do you have sanitary pads?
+  ctx: 🏪 to a shopkeeper or pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  only: woman
+  gloss: {សំឡី: pad (cotton), អនាម័យ: sanitary, ទេ: "?"}
+  note: "Say both words: {សំឡី} alone can get you cotton balls. Tampons are hard to find outside the big cities."
+  scene: Your period is early. The little shop has shampoo, noodles and batteries on display, but not what you need.
+  chunks: "មាន សំឡី | អនាម័យ ទេ?"
+  find: "tampons, menstrual products, period products, sanitary napkins"
+
+- id: do-you-have-this-medicine-q
+  km: មាន ថ្នាំ នេះ ទេ?
+  en: Do you have this medicine?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, នេះ: this, ទេ: "?"}
+  scene: You're at the pharmacy counter, holding out the empty box from the pills you brought from home.
+  find: "prescription, refill, same pills, tablets, pharmacy, pharmacist"
+
+- id: do-you-have-stomach-medicine-q
+  km: មាន ថ្នាំ ក្រពះ ទេ?
+  en: Do you have stomach medicine?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, ទេ: "?"}
+  note: "It gets you something for acid: {ឈឺ ក្រពះ} is what people here say for heartburn and gastritis. For diarrhea, say {ចុះ រាគ}."
+  scene: You're at the pharmacy counter with a sour, burning feeling under your ribs.
+  find: "antacid, stomach acid, heartburn, acid reflux, indigestion, gastritis, ulcer, pharmacy, pharmacist"
+
+- id: i-need-blood-pressure-medicine
+  km: ខ្ញុំ ចង់ ទិញ ថ្នាំ លើស ឈាម
+  en: I want to buy blood pressure medicine
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, លើស: over, ឈាម: blood}
+  note: Bring the old box. The name and the number on it tell the pharmacist which one.
+  scene: The pharmacist looks up. You're out of the tablets that keep your numbers down when someone puts the cuff on your arm.
+  also: [do-you-have-this-medicine-q]
+  chunks: "ខ្ញុំ ចង់ ទិញ | ថ្នាំ លើស ឈាម"
+  find: "i need blood pressure medicine, i need my blood pressure pills, bp pills, bp tablets, hypertension, refill, pharmacy, pharmacist"
+
+- id: my-medicine-ran-out
+  km: ថ្នាំ ខ្ញុំ អស់ ហើយ
+  en: My medicine ran out
+  ctx: 😟 you, to a friend
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, ខ្ញុំ: my}
+  note: "{ខ្ញុំ អស់ ថ្នាំ ហើយ} is just as good, like {អស់ លុយ ហើយ}, I'm out of money."
+  scene: You shake your pill box, and nothing falls out. A friend asks why you look worried.
+  find: "out of pills, no more pills, finished, refill, pharmacy, pharmacist"
+
+- id: how-do-i-take-this-medicine-q
+  km: ថ្នាំ នេះ លេប ម៉េច ដែរ?
+  en: How do I take this medicine?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, នេះ: this, លេប: take (swallow)}
+  reply: លេប ក្រោយ ញ៉ាំ បាយ | Take it after meals
+  reply_by: them
+  scene: The pharmacist drops three kinds of pills into a little plastic bag and hands it over without a word.
+  chunks: "ថ្នាំ នេះ | លេប ម៉េច ដែរ?"
+  find: "dosage, dose, how many pills, instructions, pharmacy, pharmacist"
+
+- id: one-morning-one-evening
+  km: ព្រឹក មួយ ល្ងាច មួយ
+  en: One in the morning, one in the evening
+  ctx: 💊 pharmacist, handing you the pills
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  find: "dosage, dose, twice a day, two a day, pharmacy, pharmacist"
+
+- id: how-many-days-of-pills-q
+  km: យក ប៉ុន្មាន ថ្ងៃ?
+  en: How many days' worth do you want?
+  ctx: 💊 pharmacist, holding scissors
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {យក: take (want), ប៉ុន្មាន: how many, ថ្ងៃ: days}
+  note: Many pharmacies sell pills by the day and cut the strip to size.
+  reply: បី ថ្ងៃ | Three days
+  find: "pills, dose, supply, pharmacy, pharmacist"
+
+- id: mosquito-repellent-lotion-q
+  km: មាន ឡេ ការពារ មូស ទេ?
+  en: Do you have mosquito repellent lotion?
+  ctx: 🏪 to a pharmacist or shop clerk
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ការពារ: protect (from), ទេ: "?"}
+  scene: Your ankles are covered in bites, and you're spending the evening in a garden. You stop at a pharmacy on the way.
+  chunks: "មាន ឡេ | ការពារ មូស ទេ?"
+  find: "bug spray, insect repellent, deet, bug cream, pharmacy, pharmacist"
+
+- id: does-it-hurt-a-lot-q
+  km: ឈឺ ខ្លាំង ទេ?
+  en: Does it hurt a lot?
+  ctx: 🩺 doctor, or anyone seeing you wince
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ឈឺ: hurt, ខ្លាំង: a lot (strong), ទេ: "?"}
+  note: "About pain. {ឈឺ ធ្ងន់ ទេ?} asks if someone is seriously ill."
+  reply: ឈឺ បន្តិច | It hurts a little
+  scene: A friend tripped on the curb and is holding her ankle with her teeth clenched.
+  also: [bone-broken-q]
+  find: "pain, painful, how bad is it"
+
+- id: allergic-to-this-medicine
+  km: ខ្ញុំ មាន ប្រតិកម្ម ជាមួយ ថ្នាំ នេះ
+  en: I'm allergic to this medicine
+  ctx: 🏥 to a nurse or pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ជាមួយ: with (to), ថ្នាំ: medicine, នេះ: this}
+  note: "If they look unsure, say what it does to you: {ពេល លេប ថ្នាំ នេះ, ខ្ញុំ ហើម មុខ}, my face swells up when I take it."
+  scene: The nurse is about to give you some pills. You recognize the name, and last time your whole face swelled up.
+  chunks: "ខ្ញុំ មាន ប្រតិកម្ម | ជាមួយ ថ្នាំ នេះ"
+  find: "allergy, allergies, allergic reaction, penicillin"
+
+- id: what-did-the-doctor-say-q
+  km: ពេទ្យ ថា ម៉េច?
+  en: What did the doctor say?
+  ctx: 🏘️ a neighbor, as you get home
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ពេទ្យ: doctor, ថា: say, ម៉េច: what (how)}
+  reply: អត់ មាន អី ធ្ងន់ធ្ងរ ទេ | It's nothing serious
+  scene: Your friend walks out of the examination room, folding a piece of paper into her pocket.
+  find: "results, diagnosis, how did it go"
+
+- id: i-have-my-period
+  km: ខ្ញុំ មក រដូវ
+  en: I have my period
+  ctx: 🤫 you, to a woman friend
+  dir: LS
+  band: 2
+  since: 2026-12
+  only: woman
+  gloss: {ខ្ញុំ: I, រដូវ: period}
+  note: "Fine between women, not for a mixed group. {រដូវ} on its own is a season."
+  scene: Your women friends are already in the river, waving at you to jump in. Not today.
+  find: "menstruation, time of the month, menstruating"
+
+- id: is-there-a-woman-doctor-q
+  km: មាន ពេទ្យ ស្រី ទេ?
+  en: Is there a woman doctor?
+  ctx: 🏥 to the front desk
+  dir: S
+  band: 3
+  since: 2026-12
+  only: woman
+  gloss: {មាន: there is, ពេទ្យ: doctor, ស្រី: woman, ទេ: "?"}
+  scene: An older gentleman in a white coat is waving you in. For this, you'd be more comfortable with someone else.
+  find: "female doctor, gynecologist, lady doctor, obgyn"
+
+- id: is-the-doctor-in-q
+  km: គ្រូពេទ្យ នៅ ទេ?
+  en: Is the doctor in?
+  ctx: 🏥 to the front desk
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {នៅ: here (in), ទេ: "?"}
+  note: "{ពេទ្យ} can be the doctor or the hospital; {គ្រូពេទ្យ} is only the doctor. Many doctors also work at a public hospital, so they're often out by day."
+  scene: The little clinic is open, but the waiting room is empty and there's only a young man at the desk.
+  find: "is the doctor here, available, clinic hours"
+
+- id: how-much-is-the-examination-q
+  km: ថ្លៃ ពិនិត្យ ប៉ុន្មាន?
+  en: How much is the examination?
+  ctx: 🏥 to the front desk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្លៃ: price, ពិនិត្យ: examine, ប៉ុន្មាន: how much}
+  scene: The clinic's front desk wants your name and age. Before you go in, you think of your wallet.
+  chunks: "ថ្លៃ ពិនិត្យ | ប៉ុន្មាន?"
+  find: "checkup, consultation, doctors fee, clinic price"
+
+- id: check-your-blood-pressure-first
+  km: វាស់ ឈាម សិន ណា
+  en: Let me check your blood pressure first, OK?
+  ctx: 🏥 nurse, before you see the doctor
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ណា: "ok?"}
+  note: Literally "measure the blood". No needle in this one.
+  find: "bp, arm cuff, take your blood pressure"
+
+- id: i-have-high-blood-pressure
+  km: ខ្ញុំ មាន ជំងឺ លើស ឈាម
+  en: I have high blood pressure
+  ctx: 🩺 you, to a new doctor
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: I, លើស: over}
+  note: "Literally \"over-blood illness\". The question is {មាន ជំងឺ លើស ឈាម ទេ?}"
+  scene: A new doctor asks if there's anything she should know. You think of the cuff at home and its numbers.
+  chunks: "ខ្ញុំ មាន | ជំងឺ លើស ឈាម"
+  find: "hypertension, bp"
+
+- id: i-have-diabetes
+  km: ខ្ញុំ កើត ទឹក នោម ផ្អែម
+  en: I have diabetes
+  ctx: 🏠 you, to your host
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: I, កើត: have (an illness)}
+  note: The Khmer name is "sweet pee". It's the normal word, fine even at the table.
+  scene: Your host has made a very sweet dessert just for you, and she doesn't know why you can't touch it.
+  also: [doctor-told-me-no-sugar]
+  chunks: "ខ្ញុំ កើត | ទឹក នោម ផ្អែម"
+  find: "diabetic, blood sugar, insulin, no sugar"
+
+- id: i-have-high-cholesterol
+  km: ខ្ញុំ មាន ខ្លាញ់ ក្នុង ឈាម
+  en: I have high cholesterol
+  ctx: 🩺 you, to a new doctor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្លាញ់: fat, ក្នុង: in}
+  note: Literally "I have fat in the blood". That's how people here say it.
+  scene: A new doctor asks what the third box of pills is for. It came with the advice about butter and eggs.
+  chunks: "ខ្ញុំ មាន | ខ្លាញ់ ក្នុង ឈាម"
+  find: "cholesterol, statins, blood fat, lipids"
+
+- id: i-get-heartburn-after-i-eat
+  km: ពេល ញ៉ាំ ហើយ ក្រហាយ ទ្រូង
+  en: I get heartburn after I eat
+  ctx: 🩺 you, to the doctor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ពេល: when, ហើយ: "(done)", ទ្រូង: chest}
+  note: "Literally \"when I've eaten, the chest burns\"."
+  scene: The doctor asks what brings you in. It starts right behind your breastbone every evening, once the plates are cleared.
+  chunks: "ពេល ញ៉ាំ ហើយ | ក្រហាយ ទ្រូង"
+  find: "stomach acid, acid reflux, burning chest, indigestion, acidity"
+
+- id: you-should-get-some-rest
+  km: បង គួរ សម្រាក ខ្លះ ទៅ
+  en: You should get some rest
+  ctx: 💛 a colleague, looking at you
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "អត់ អី ទេ, ដេក បន្តិច ជា ហើយ | It's nothing, I'll be better after a little sleep"
+  gloss: {បង: "you (bong)", សម្រាក: "rest", ខ្លះ: "some", ទៅ: "(go on)"}
+  find: "tired, take a break, advice, exhausted"
+
+- id: i-get-up-to-pee-many-times-at-night
+  km: យប់ៗ ខ្ញុំ ក្រោក នោម ច្រើន ដង
+  en: I get up to pee a lot at night
+  ctx: 🩺 to the doctor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ច្រើន: many, ដង: times}
+  scene: The doctor asks why you're so tired. You know the way to the bathroom in the dark by heart.
+  chunks: "យប់ៗ ខ្ញុំ | ក្រោក នោម ច្រើន ដង"
+  find: "many times a night, prostate, bladder, bathroom at night, urinate, urine"
+
+- id: i-have-a-prostate-problem
+  km: ខ្ញុំ មាន ជំងឺ ក្រពេញ ប្រូស្តាត
+  en: I have prostate problems
+  ctx: 🩺 to the doctor
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "{ក្រពេញ} is a gland. The second part is the French word, and doctors here know it."
+  scene: A new doctor asks about your health. You get up to pee five times a night, and you already know why.
+  chunks: "ខ្ញុំ មាន | ជំងឺ ក្រពេញ ប្រូស្តាត"
+  find: "prostate problem, enlarged prostate, urologist, mens health"
+  woman: skip
+
+- id: can-i-take-this-medicine-q
+  km: ថ្នាំ នេះ ខ្ញុំ លេប បាន ទេ?
+  en: Can I take this medicine?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, នេះ: this, ខ្ញុំ: I, លេប: take (swallow), បាន: can, ទេ: "?"}
+  note: "Then say why: {ខ្ញុំ មាន ជំងឺ លើស ឈាម}, I have high blood pressure."
+  scene: You're already on pills for something else, and the pharmacist is holding out a new box. You want to be sure first.
+  chunks: "ថ្នាំ នេះ | ខ្ញុំ លេប បាន ទេ?"
+  find: "is it safe, pregnant, breastfeeding, side effects, interactions, pharmacy, pharmacist"
+
+- id: take-it-before-meals
+  km: លេប មុន ញ៉ាំ បាយ
+  en: Take it before meals
+  ctx: 💊 pharmacist, handing you the pills
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: after-meals
+  gloss: {លេប: take (swallow), មុន: before, បាយ: meal}
+  note: "{មុន} is before, {ក្រោយ} is after. Your stomach would like you to know which."
+  find: "empty stomach, before eating, before food, pharmacy, pharmacist"
+
+- id: it-hurts-when-i-walk
+  km: ពេល ដើរ វា ឈឺ
+  en: It hurts when I walk
+  ctx: 🩺 you, to the doctor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ពេល: when, ឈឺ: hurt}
+  note: "Swap the middle word: {ពេល លេប វា ឈឺ}, it hurts when I swallow."
+  scene: The doctor is looking puzzled. Your foot feels fine while you're sitting here, but you came in with a limp.
+  find: "pain walking, foot pain, leg pain, limping, hurts to swallow"
+
+- id: it-hurts-when-i-pee
+  km: ពេល នោម វា ឈឺ
+  en: It hurts when I pee
+  ctx: 🩺 to the doctor
+  dir: S
+  band: 4
+  since: 2026-12
+  after: it-hurts-when-i-walk
+  gloss: {ពេល: when, ឈឺ: hurt}
+  note: "Mind the order: {ឈឺ នោម} only means you need to pee."
+  scene: Every trip to the bathroom burns. You've finally gone to the clinic, and the doctor asks what's wrong.
+  find: "uti, bladder infection, urinate, burning, urine"
+
+- id: take-a-deep-breath
+  km: ដក ដង្ហើម វែងៗ
+  en: Take a deep breath
+  ctx: 🩺 doctor, standing behind you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ដក: draw (a breath)}
+  note: Literally "breathe long". Friends say it when you panic, too.
+  find: "breathe in, inhale, calm down, lungs"
+
+- id: its-nothing-serious
+  km: អត់ មាន អី ធ្ងន់ធ្ងរ ទេ
+  en: It's nothing serious
+  ctx: 🩺 doctor, taking off his gloves
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  lv: m
+  after: what-did-the-doctor-say-q
+  gloss: {អី: anything, ទេ: (not)}
+  scene: You come home from the clinic with a bandage and a bag of pills, and the whole street is looking at you in alarm.
+  also: [no-worries]
+  chunks: "អត់ មាន អី | ធ្ងន់ធ្ងរ ទេ"
+  find: "not serious, dont worry, minor, im ok"
+
+- id: come-back-in-three-days
+  km: បី ថ្ងៃ ទៀត មក វិញ ណា
+  en: Come back in three days, OK?
+  ctx: 🏥 nurse, as you leave
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ថ្ងៃ: days, ទៀត: from now, ណា: "ok?"}
+  note: You may hear it from the tailor and the repair shop as well.
+  find: "follow up, next appointment, return visit"
+
+- id: id-like-my-teeth-cleaned
+  km: ខ្ញុំ ចង់ សម្អាត ធ្មេញ
+  en: I'd like to have my teeth cleaned
+  ctx: 🦷 to the dentist's receptionist
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: I, ធ្មេញ: teeth}
+  scene: The woman at the dentist's front desk asks what you've come for. Nothing hurts, but it's been a year of iced coffee.
+  chunks: "ខ្ញុំ ចង់ | សម្អាត ធ្មេញ"
+  find: "dental cleaning, scaling, tartar, plaque, hygienist"
+
+- id: i-forgot-my-glasses
+  km: ខ្ញុំ ភ្លេច វ៉ែនតា
+  en: I forgot my glasses
+  ctx: 🍽️ an older friend, handed a menu
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ខ្ញុំ: I}
+  note: Also a dignified way out when the menu is all in Khmer.
+  scene: The waiter hands you a menu in tiny print. You dig through your bag, and what you need isn't in it.
+  also: [i-cant-see-clearly]
+  find: "reading glasses, eyeglasses, spectacles"
+
+- id: i-cant-see-clearly
+  km: មើល អត់ ច្បាស់ ទេ
+  en: I can't see clearly
+  ctx: 📄 a colleague, handed a form
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មើល: see, ច្បាស់: clearly, ទេ: (not)}
+  note: "Keep the {មើល}: {អត់ ច្បាស់ ទេ} on its own means \"I'm not sure\"."
+  scene: The optician points at the bottom row of the chart. To you it's a line of ants.
+  find: "blurry, eyesight, eye test, optician, bad eyes"
+
+- id: you-have-to-stay-in-the-hospital
+  km: ត្រូវ ដេក ពេទ្យ
+  en: You have to stay in the hospital
+  ctx: 🩺 doctor, reading your results
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ត្រូវ: have to, ដេក: stay (sleep), ពេទ្យ: hospital}
+  note: "More politely, a doctor may say {សម្រាក ពេទ្យ}."
+  find: "admitted, overnight, hospitalized, ward"
+
+- id: when-can-i-go-home-q
+  km: ពេល ណា ខ្ញុំ ទៅ ផ្ទះ បាន?
+  en: When can I go home?
+  ctx: 🏥 to the doctor, on the ward
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ពេល: time, ណា: which, ខ្ញុំ: I, បាន: can}
+  note: "{ទៅ ផ្ទះ បាន នៅ?} asks if you can go home yet."
+  scene: It's your third morning in a hospital bed. You feel fine, you're bored, and the doctor has just come around.
+  chunks: "ពេល ណា | ខ្ញុំ ទៅ ផ្ទះ បាន?"
+  find: "discharged, discharge, leave the hospital, can i leave"
+
+- id: came-to-see-how-hes-doing
+  km: ខ្ញុំ មក សួរ សុខទុក្ខ គាត់
+  en: I came to see how he's doing
+  ctx: 💐 a visitor, to the family
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: I, សួរ: ask about, គាត់: he}
+  note: Bring fruit. People close to the family often give a little money for the hospital bill, too.
+  scene: Your neighbor is in the hospital. You're at the door of his room with a bag of oranges, and his sister looks up.
+  chunks: "ខ្ញុំ មក | សួរ សុខទុក្ខ គាត់"
+  find: "visit someone sick, hospital visit, visiting a patient"
+
+- id: im-the-patients-spouse
+  km: ខ្ញុំ ជា [ប្តី|ប្រពន្ធ] គាត់
+  en: "I'm [her husband|his wife]"
+  ctx: 🏥 to a nurse
+  dir: S
+  band: 4
+  since: 2026-12
+  topic: partner
+  gloss: {ខ្ញុំ: I, ជា: am, គាត់: "[her|his]"}
+  scene: The nurse stops you at the door of the ward and asks how you're related to the woman in bed four. You wear the same ring.
+  find: "spouse, relative, next of kin"
+
+- id: i-have-period-cramps-any-medicine-q
+  km: ខ្ញុំ ឈឺ ពោះ មក រដូវ, មាន ថ្នាំ ទេ?
+  en: I have period cramps. Do you have any medicine?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 4
+  since: 2026-12
+  only: woman
+  after: have-period-cramps
+  gloss: {ខ្ញុំ: I, ឈឺ: hurt, រដូវ: period, ថ្នាំ: medicine, ទេ: "?"}
+  scene: It's the first day, your belly is in knots, and the pharmacist asks what you're looking for.
+  chunks: "ខ្ញុំ ឈឺ ពោះ | មក រដូវ, | មាន ថ្នាំ ទេ?"
+  find: "menstrual pain, painkiller, ibuprofen, pms"
+
+- id: do-you-have-birth-control-pills-q
+  km: មាន ថ្នាំ ពន្យារ កំណើត ទេ?
+  en: Do you have birth control pills?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  only: woman
+  gloss: {ថ្នាំ: pills, ទេ: "?"}
+  scene: You take one every day at the same time, and the last pack from home is finished. You go into a pharmacy.
+  chunks: "មាន ថ្នាំ | ពន្យារ កំណើត ទេ?"
+  find: "contraception, contraceptive, the pill"
+
+- id: its-getting-more-and-more-swollen
+  km: វា ហើម កាន់តែ ធំ ហើយ
+  en: The swelling is getting bigger and bigger
+  ctx: 🩹 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហើម: "swell", ធំ: "big", ហើយ: "now"}
+  scene: "Your sandal fit this morning, and now it doesn't. Something bit your foot yesterday."
+  chunks: "វា ហើម | កាន់តែ ធំ ហើយ"
+  find: "swollen, bite, sting, infection, worse"
+
+- id: are-you-pregnant-q
+  km: មាន ផ្ទៃពោះ ទេ?
+  en: Are you pregnant?
+  ctx: 🩺 doctor, before writing a prescription
+  dir: L
+  band: 3
+  since: 2026-12
+  only: woman
+  spk: m
+  gloss: {ទេ: "?"}
+  note: "The polite word, and the one you hear at a clinic. Aunties looking at your belly are more likely to say {ពពោះ}."
+  reply: អត់ ទេ | No
+  find: "pregnancy, expecting"
+
+- id: when-was-your-last-period-q
+  km: មក រដូវ លើក ចុងក្រោយ ថ្ងៃ ណា?
+  en: When was your last period?
+  ctx: 🩺 nurse, filling in your form
+  dir: L
+  band: 4
+  since: 2026-12
+  only: woman
+  spk: f
+  after: i-have-my-period
+  gloss: {រដូវ: period, លើក: time, ណា: which}
+  note: They want the day it started.
+  find: "menstruation, first day, late"
+
+- id: do-you-have-pregnancy-tests-q
+  km: មាន តេស្ត ផ្ទៃពោះ ទេ?
+  en: Do you have pregnancy tests?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 4
+  since: 2026-12
+  only: woman
+  gloss: {ទេ: "?"}
+  scene: You're two weeks late, and you'd like to know for sure. You walk into a pharmacy.
+  chunks: "មាន តេស្ត | ផ្ទៃពោះ ទេ?"
+  find: "test kit, missed period, am i pregnant"
+
+- id: do-you-have-the-morning-after-pill-q
+  km: មាន ថ្នាំ ពន្យារ កំណើត បន្ទាន់ ទេ?
+  en: Do you have the morning-after pill?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 4
+  since: 2026-12
+  only: woman
+  after: do-you-have-birth-control-pills-q
+  gloss: {ថ្នាំ: pill, ទេ: "?"}
+  note: "{បន្ទាន់} is urgent, and it is: the sooner you take it, the better it works."
+  scene: You're the first customer at the pharmacy. The condom broke last night.
+  chunks: "មាន ថ្នាំ | ពន្យារ កំណើត | បន្ទាន់ ទេ?"
+  find: "emergency contraception, plan b, emergency pill"
+
+- id: which-tooth-hurts-q
+  km: ឈឺ ធ្មេញ មួយ ណា?
+  en: Which tooth hurts?
+  ctx: 🪑 dentist, as you lie back
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ឈឺ: hurt, ណា: which}
+  reply: ឈឺ ត្រង់ នេះ | It hurts here
+  find: "toothache, cavity, dental"
+
+- id: is-anyone-staying-with-you-q
+  km: មាន អ្នក កំដរ ទេ?
+  en: Is anyone staying with you?
+  ctx: 🏥 nurse, showing you your bed
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {មាន: there is, អ្នក: person, ទេ: "?"}
+  note: In many hospitals your own people bring the food, help you wash and sleep beside the bed. The nurse is asking who yours is.
+  find: "caregiver, companion, family at the hospital, ward"
+
+- id: the-drip-is-empty
+  km: អស់ សេរ៉ូម ហើយ
+  en: The IV drip is empty
+  ctx: 🏥 a visitor at the next bed
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  scene: You're visiting a friend on the ward. The bag hanging over the bed has gone flat, and a nurse is walking past.
+  find: "iv, iv bag, infusion, saline"
+
+- id: if-it-hurts-tell-me-clinic
+  km: បើ ឈឺ, ប្រាប់ ខ្ញុំ ណា
+  en: If it hurts, tell me, OK?
+  ctx: 🩺 dentist, picking up a tool
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បើ: if, ខ្ញុំ: me, ណា: "OK?"}
+  note: "Worth taking at their word. {ឈឺ} is all you need to say."
+  reply: បាទ | Yes
+  find: "pain, painful, nurse, let me know"
+
+- id: let-me-take-you-to-the-doctor
+  km: ចាំ ខ្ញុំ ជូន ទៅ ពេទ្យ
+  en: Let me take you to the doctor
+  ctx: 🔑 a neighbor, reaching for the keys
+  cue: 🤒 to a sick colleague
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: let (me), ខ្ញុំ: me, ជូន: take (someone), ពេទ្យ: doctor}
+  reply: អរគុណ ច្រើន | Thank you very much
+  scene: A colleague is throwing up and can hardly sit up. Your keys are in your pocket.
+  also: [should-see-doctor]
+  chunks: "ចាំ ខ្ញុំ ជូន | ទៅ ពេទ្យ"
+  find: "take you to the hospital, clinic, drive you"
+
+- id: forgot-to-take-my-medicine
+  km: ខ្ញុំ ភ្លេច លេប ថ្នាំ
+  en: I forgot to take my medicine
+  ctx: 🤦 your roommate, already in bed
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {លេប: take (swallow), ថ្នាំ: medicine}
+  scene: The doctor asks about your pills. Yesterday's are all still in their little bags.
+  find: "pills, tablets, missed a dose, meds"
+
+- id: have-period-cramps
+  km: ខ្ញុំ ឈឺ ពោះ មក រដូវ
+  en: I have period cramps
+  ctx: 👩 a friend, bent over a chair
+  cue: 👩 to a woman you work with
+  dir: LS
+  band: 3
+  since: 2026-12
+  only: woman
+  gloss: {ឈឺ: hurt, មក: come, រដូវ: period}
+  note: "{ឈឺ ពោះ} is any stomachache, and around men that's usually all you say. The last two words make it clear."
+  scene: A woman you work with finds you folded over your desk, pale, with both hands on your belly. It's that week of the month.
+  also: [stomachache]
+  chunks: "ខ្ញុំ ឈឺ ពោះ | មក រដូវ"
+  find: "menstrual pain, menstruation, pms, time of the month"
+
+- id: do-you-have-condoms-q
+  km: មាន ស្រោមអនាម័យ ទេ?
+  en: Do you have condoms?
+  ctx: 🏪 to a pharmacist or minimart clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  note: "Say the whole word at a counter: {ស្រោម} alone is any kind of cover."
+  scene: You have a date tonight and want to be safe. You can't see the box you need on the pharmacy shelves.
+  chunks: "មាន | ស្រោមអនាម័យ ទេ?"
+  find: "protection, contraception, contraceptive, safe sex, pharmacy, pharmacist"
+
+- id: eat-porridge-get-better-soon
+  km: ញ៉ាំ បបរ ទៅ, ឆាប់ ជា
+  en: Eat some rice porridge, you'll get better soon
+  ctx: 🤒 a neighbor, at your bedside
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ទៅ: go on, ឆាប់: soon, ជា: get better}
+
+- id: do-you-want-coining-q
+  km: កោស ខ្យល់ ទេ? ខ្ញុំ កោស ឲ្យ
+  en: Do you want coining? I'll do it for you
+  ctx: 🤒 a colleague, when you feel ill
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: A coin, some oil, your shirt up, and red stripes on your back for a few days. It's fine to say no.
+  reply: អត់ ទេ អរគុណ | No, thanks
+  gloss: {ទេ: "?", ឲ្យ: for (you)}
+  find: "gua sha, cupping, coin rubbing"
+
+- id: does-it-still-hurt-q
+  km: នៅ ឈឺ ទេ?
+  en: Does it still hurt?
+  ctx: 🩹 a neighbor, the day after
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: does-it-hurt
+  woman: same
+  gloss: {នៅ: still, ឈឺ: hurt, ទេ: "?"}
+  reply: ធូរ ជាង ម្សិលមិញ បន្តិច | A bit better than yesterday
+  scene: Your colleague is back at his desk, holding his cheek. He had a tooth pulled yesterday.
+  also: [does-it-hurt-a-lot-q, better-yet-q]
+  find: "still in pain, still sore"
+
+- id: bit-better-than-yesterday
+  km: ធូរ ជាង ម្សិលមិញ បន្តិច
+  en: A bit better than yesterday
+  ctx: 🤒 a friend, on day two
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ធូរ: better (eased)}
+  scene: The landlady is at the door with soup and wants news. You're sitting up again, still shaky.
+  chunks: "ធូរ ជាង | ម្សិលមិញ បន្តិច"
+  find: "feeling better, improving, recovering"
+
+- id: what-is-this-medicine-for-q
+  km: ថ្នាំ នេះ សម្រាប់ អី?
+  en: What is this medicine for?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, នេះ: this, អី: what}
+  reply: សម្រាប់ ឈឺ ក្បាល | For headaches
+  reply_by: them
+  scene: You're at the pharmacy with five kinds of pills for one cough, and you're holding up the pink one.
+  chunks: "ថ្នាំ នេះ | សម្រាប់ អី?"
+  find: "pills, tablets, what does it do, pharmacy, pharmacist"
+
+- id: how-many-times-a-day-put-on-q
+  km: មួយ ថ្ងៃ លាប ប៉ុន្មាន ដង?
+  en: How many times a day do I put it on?
+  ctx: 🧴 to the pharmacist
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មួយ: a (one), លាប: put on (rub), ប៉ុន្មាន: how many}
+  note: Creams you {លាប}, pills you {លេប}. Best not to mix those up.
+  reply: មួយ ថ្ងៃ បី ដង | Three times a day
+  reply_by: them
+  scene: The pharmacist hands you a small tube of cream for the red patch on your elbow. All you're told is "every day".
+  chunks: "មួយ ថ្ងៃ លាប | ប៉ុន្មាន ដង?"
+  find: "cream, ointment, lotion, how often, apply, pharmacy, pharmacist"
+
+- id: will-this-medicine-make-me-sleepy-q
+  km: ថ្នាំ នេះ លេប ទៅ ងងុយ ដេក ទេ?
+  en: Will this medicine make me sleepy?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, នេះ: this, លេប: take (swallow), ទៅ: (and then), ដេក: sleep, ទេ: "?"}
+  reply: ងងុយ បន្តិច | A little sleepy
+  reply_by: them
+  scene: The pharmacist is counting out your pills. You still have an hour on the moto ahead of you.
+  chunks: "ថ្នាំ នេះ លេប ទៅ | ងងុយ ដេក ទេ?"
+  find: "drowsy, drowsiness, side effects, pharmacy, pharmacist"
+
+- id: its-negative-dont-worry
+  km: អវិជ្ជមាន ទេ, កុំ បារម្ភ
+  en: It's negative, don't worry
+  ctx: 🧪 nurse, holding your test
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "The other answer is {វិជ្ជមាន}, positive. Listen for the little \"a\" in front."
+  gloss: {ទេ: "(just)"}
+  find: "positive, test result, covid, dengue"
+
+- id: write-down-medicine-name
+  km: ជួយ សរសេរ ឈ្មោះ ថ្នាំ ឲ្យ ផង
+  en: Please write down the name of the medicine for me
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជួយ: help / please, ឈ្មោះ: name, ថ្នាំ: medicine, ឲ្យ: for (me), ផង: please}
+  scene: The pharmacist gives you pills in a plain plastic bag. You'd like to be able to ask for them again.
+  also: [write-it-for-me]
+  chunks: "ជួយ សរសេរ | ឈ្មោះ ថ្នាំ | ឲ្យ ផង"
+  find: "prescription, what is it called, same pills, pharmacy, pharmacist"
+
+- id: sit-and-wait-ill-call-your-name
+  km: អង្គុយ ចាំ សិន ណា, ចាំ ខ្ញុំ ហៅ ឈ្មោះ
+  en: Sit and wait, OK? I'll call your name
+  ctx: 🏥 front desk, as you arrive
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ចាំ: [wait, (let)], សិន: (for now), ណា: "OK?", ខ្ញុំ: me, ហៅ: call, ឈ្មោះ: (your) name}
+  find: "waiting room, reception, take a seat"
+
+- id: is-it-my-turn-yet-q
+  km: ដល់ វេន ខ្ញុំ ហើយ នៅ?
+  en: Is it my turn yet?
+  ctx: 🏥 to the front desk
+  dir: S
+  band: 3
+  since: 2026-12
+  after: its-my-turn-now
+  gloss: {ដល់: "(it's) reached", ខ្ញុំ: my, ហើយ: already, នៅ: "or not yet?"}
+  reply: អត់ ទាន់ ទេ | Not yet
+  reply_by: them
+  scene: The patient who came in right before you walks out with a bag of pills. You go up to the clinic's front desk.
+  chunks: "ដល់ វេន ខ្ញុំ | ហើយ នៅ?"
+  find: "waiting room, am i next, queue, line"
+
+- id: clinic-appointment-for-tomorrow-q
+  km: ណាត់ ថ្ងៃ ស្អែក បាន ទេ?
+  en: Can I make an appointment for tomorrow?
+  ctx: 🦷 to the dentist's receptionist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ណាត់: make an appointment, ថ្ងៃ: day, បាន: can, ទេ: "?"}
+  scene: The dentist's waiting room is packed, and the receptionist says today is hopeless. Your tooth can wait one more night.
+  chunks: "ណាត់ ថ្ងៃ ស្អែក | បាន ទេ?"
+  find: "book, booking, schedule, dentist"
+
+- id: what-medicines-these-days-q
+  km: សព្វថ្ងៃ លេប ថ្នាំ អី ខ្លះ?
+  en: What medicines are you taking these days?
+  ctx: 🩺 doctor, before writing the prescription
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {លេប: take (swallow), ថ្នាំ: medicine, អី: what, ខ្លះ: (some)}
+  reply: ថ្នាំ លើស ឈាម | Blood pressure medicine
+  find: "medication, current medication, pills, prescriptions"
+
+- id: allergic-to-any-medicine-q
+  km: មាន ប្រតិកម្ម ជាមួយ ថ្នាំ អី ទេ?
+  en: Are you allergic to any medicine?
+  ctx: 🩺 nurse, filling in your form
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: allergic-to-this-medicine
+  gloss: {ជាមួយ: with (to), ថ្នាំ: medicine, អី: any, ទេ: "?"}
+  note: "Penicillin keeps its name: {ប៉េនីស៊ីលីន}. {អាឡែស៊ី}, which some people use for food, is the newer word."
+  reply: អត់ ទេ | No
+  find: "allergy, allergies, penicillin, reaction"
+
+- id: which-side-hurts-q
+  km: ឈឺ ខាង ណា?
+  en: Which side hurts?
+  ctx: 🩺 physiotherapist, as you lie down
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឈឺ: hurt, ណា: which}
+  reply: ខាង ស្តាំ | The right side
+  find: "left or right, physio, back pain"
+
+- id: when-did-it-start-hurting-q
+  km: ឈឺ តាំងពី ពេល ណា?
+  en: When did it start hurting?
+  ctx: 🩺 doctor, looking at your knee
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  woman: same
+  gloss: {ឈឺ: hurt, ពេល: time, ណា: which}
+  reply: តាំងពី ម្សិលមិញ | Since yesterday
+  scene: You've asked a colleague where the pain is, and he points at his ankle. Last week he was running up the stairs.
+  chunks: "ឈឺ | តាំងពី ពេល ណា?"
+  find: "how long, since when, pain"
+
+- id: when-does-it-hurt-the-most-q
+  km: ពេល ណា ឈឺ ខ្លាំង ជាង គេ?
+  en: When does it hurt the most?
+  ctx: 🩺 doctor, pen in hand
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ពេល: time, ណា: which, ឈឺ: hurt, ខ្លាំង: badly, ជាង: more than, គេ: (the rest)}
+  reply: ពេល យប់ | At night
+  find: "worst, worse, pain"
+
+- id: sometimes-it-hurts-sometimes-not
+  km: ពេល ខ្លះ ឈឺ, ពេល ខ្លះ អត់
+  en: Sometimes it hurts, sometimes it doesn't
+  ctx: 😣 a colleague, rubbing one shoulder
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ឈឺ: hurt, អត់: not}
+  scene: Of course your back feels perfect today, now that you're finally sitting in front of the doctor.
+  chunks: "ពេល ខ្លះ ឈឺ, | ពេល ខ្លះ អត់"
+  find: "comes and goes, on and off, now and then, pain"
+
+- id: knees-hurt-going-up-stairs
+  km: ឡើង ជណ្តើរ ឈឺ ជង្គង់
+  en: My knees hurt when I go up the stairs
+  ctx: 👵 an older neighbor, stopping halfway
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: my-knees-hurt
+  gloss: {ឡើង: go up, ឈឺ: hurt}
+  scene: The physiotherapist asks what sets off the pain in your legs. You live on the fourth floor, with no elevator.
+  chunks: "ឡើង ជណ្តើរ | ឈឺ ជង្គង់"
+  find: "staircase, steps, climbing, knee pain, physio"
+
+- id: i-have-a-rash
+  km: ខ្ញុំ ចេញ កន្ទួល
+  en: I have a rash
+  ctx: 😖 a friend, showing you an arm
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ចេញ: come out in}
+  note: "In Khmer you \"come out\" in a rash: {ចេញ}, the same word as for test results coming out."
+  scene: "You pull up your sleeve at the pharmacy: red bumps from the wrist to the elbow."
+  also: [itchy]
+  find: "red spots, bumps, hives, skin, allergy"
+
+- id: small-lump-here
+  km: មាន ដុំ តូច មួយ នៅ ត្រង់ នេះ
+  en: There's a small lump here
+  ctx: 🩺 to the doctor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មាន: there is, ដុំ: lump, មួយ: a (one), នៅ: at, ត្រង់: (exactly), នេះ: here}
+  scene: The doctor asks if you have any other worries. You do, ever since your shower a week ago, and you point to the spot.
+  chunks: "មាន ដុំ តូច មួយ | នៅ ត្រង់ នេះ"
+  find: "bump, swelling, growth, breast"
+
+- id: is-it-contagious-q
+  km: វា ឆ្លង ទេ?
+  en: Is it contagious?
+  ctx: 😟 a parent, at the doctor's
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ឆ្លង: spread (cross), ទេ: "?"}
+  note: "{ឆ្លង} is also what you do to a street. This time it's the germs crossing."
+  scene: Your roommate has a red, sticky eye, and the two of you share a bathroom. The doctor has just had a look at it.
+  find: "catching, infectious, can i catch it, spread"
+
+- id: can-i-go-in-with-him-q
+  km: ខ្ញុំ ចូល ជាមួយ គាត់ បាន ទេ?
+  en: Can I go in with him?
+  ctx: 🏥 to the nurse, at the door
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ចូល: go in, គាត់: him, បាន: can, ទេ: "?"}
+  scene: You've brought an old neighbor to the clinic. The nurse calls his name, and he looks back at you from the door.
+  chunks: "ខ្ញុំ ចូល ជាមួយ គាត់ | បាន ទេ?"
+  find: "accompany, come along, stay with the patient"
+
+- id: do-i-have-to-come-back-again-q
+  km: ត្រូវ មក ម្តង ទៀត ទេ?
+  en: Do I have to come back again?
+  ctx: 🩺 to the doctor, as you leave
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ម្តង: once, ទៀត: more, ទេ: "?"}
+  scene: The doctor has changed your bandage and is already washing his hands. Nobody has said anything about next week.
+  chunks: "ត្រូវ មក | ម្តង ទៀត ទេ?"
+  find: "follow up, next appointment, return visit"
+  reply: បី ថ្ងៃ ទៀត មក វិញ ណា | Come back in three days, OK?
+  reply_by: them
+
+- id: your-blood-pressure-is-a-bit-high
+  km: ថ្ងៃ នេះ លើស ឈាម បន្តិច
+  en: Your blood pressure is a bit high today
+  ctx: 🩺 nurse, taking off the cuff
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នេះ: this, លើស: over}
+  note: "{លើស ឈាម} is literally \"too much blood\". It's the pressure they mean."
+  find: "hypertension, bp"
+
+- id: eaten-anything-this-morning-q
+  km: ព្រឹក នេះ ញ៉ាំ អី ហើយ នៅ?
+  en: Have you eaten anything yet this morning?
+  ctx: 💉 nurse, before the test
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, អី: anything, ហើយ: (already), នៅ: "or not yet?"}
+  note: "For once this isn't small talk, and \"not yet\" is often the answer they're hoping for."
+  reply: អត់ ទាន់ ទេ | Not yet
+  find: "fasting, empty stomach, breakfast, blood test"
+
+- id: going-to-draw-a-little-blood
+  km: ខ្ញុំ បូម ឈាម បន្តិច ណា
+  en: I'm going to draw a little blood, OK?
+  ctx: 💉 nurse, reaching for your arm
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {បូម: draw, ណា: "OK?"}
+  find: "blood test, blood sample, needle"
+
+- id: are-the-results-out-yet-q
+  km: លទ្ធផល ចេញ ហើយ នៅ?
+  en: Are the results out yet?
+  ctx: 🏥 a friend, on the phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {លទ្ធផល: results, ចេញ: come out, ហើយ: already, នៅ: "or not yet?"}
+  scene: They took your blood this morning and told you to come back at three. It's five past three.
+  chunks: "លទ្ធផល ចេញ | ហើយ នៅ?"
+  find: "test results, blood test, lab, exam results"
+
+- id: everythings-normal-nothing-wrong
+  km: ធម្មតា ទាំងអស់, អត់ អី ទេ
+  en: Everything's normal, there's nothing wrong
+  ctx: 🩺 doctor, reading your file
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ធម្មតា: normal, ទាំងអស់: all of it, អត់: not, អី: anything (wrong), ទេ: (not)}
+  note: About a meal, {ធម្មតា} is faint praise. From a doctor it's the best word there is.
+  find: "test results, all clear, healthy, fine"
+
+- id: go-get-an-x-ray-first
+  km: ទៅ ថត កាំរស្មី សិន
+  en: Go and get an X-ray first
+  ctx: 🩺 doctor, pointing down the hall
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ថត: take (photo), កាំរស្មី: X-ray}
+  note: "You \"take\" an X-ray with the word for taking photos, {ថត}. Smiling is optional."
+  find: "xray, scan, radiology, broken bone"
+
+- id: what-is-this-charge-for-q
+  km: នេះ ថ្លៃ អី ដែរ?
+  en: What is this charge for?
+  ctx: 🧾 to the cashier, pointing
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ថ្លៃ: cost, អី: what}
+  note: "{ថ្លៃ} is \"expensive\", but also \"the price of\". On a hospital bill it's often both."
+  reply: ថ្លៃ ថ្នាំ | For the medicine
+  reply_by: them
+  scene: There are six lines on the clinic's bill. You understand five of them, and the sixth says forty dollars.
+  find: "bill, invoice, receipt, fee, hospital bill"
+
+- id: open-your-mouth-wide
+  km: ហា មាត់ ធំៗ
+  en: Open your mouth wide
+  ctx: 🦷 dentist, leaning over you
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ធំៗ: wide}
+  find: "say ah, dental"
+
+- id: filled-or-pulled-out-q
+  km: ចង់ ប៉ះ ឬ ដក ចោល?
+  en: Do you want it filled or pulled out?
+  ctx: 🦷 dentist, putting down the mirror
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ប៉ះ: fill (patch), ដក: pull out, ចោល: (away)}
+  note: "{ប៉ះ} is also what they do to a flat tire: patch it."
+  reply: កុំ ដក អី | Don't pull it out
+  find: "filling, extraction, cavity, tooth, dental"
+
+- id: teeth-sensitive-to-cold
+  km: ញ៉ាំ អី ត្រជាក់ ស្រៀវ ធ្មេញ
+  en: My teeth are sensitive when I have something cold
+  ctx: 😖 a friend, hand on one cheek
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ញ៉ាំ: eat, អី: something}
+  note: "{ស្រៀវ} is that sharp zing in a tooth. A steady ache is {ឈឺ}."
+  scene: The dentist asks what the problem is, and you think of last night's ice cream.
+  also: [toothache]
+  chunks: "ញ៉ាំ អី ត្រជាក់ | ស្រៀវ ធ្មេញ"
+  find: "sensitive tooth, dentist, ice, dental"
+
+- id: cant-see-small-letters
+  km: អក្សរ តូចៗ ខ្ញុំ មើល អត់ ឃើញ ទេ
+  en: I can't see small letters
+  ctx: 📱 an older neighbor, phone in hand
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  gloss: {អក្សរ: letters, ខ្ញុំ: I, មើល: look, ឃើញ: see, ទេ: (not)}
+  scene: You're holding the label on the medicine box as far away as your arm can reach, and it doesn't help.
+  also: [i-cant-see-clearly, i-forgot-my-glasses]
+  chunks: "អក្សរ តូចៗ | ខ្ញុំ មើល អត់ ឃើញ ទេ"
+  find: "reading glasses, small print, tiny text, eyesight, optician"
+
+- id: dont-scratch
+  km: កុំ អេះ!
+  en: Don't scratch!
+  ctx: 🩹 nurse, looking at your leg
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  scene: Your friend's leg is covered in mosquito bites, and her fingernails are on their way down.
+  also: [dont]
+  find: "itching, itch, mosquito bites, rash"
+
+- id: cant-sit-with-legs-folded-for-long
+  km: ខ្ញុំ អង្គុយ បត់ ជើង យូរ អត់ បាន ទេ
+  en: I can't sit with my legs folded for long
+  ctx: 🍚 to your hosts
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បត់: fold, ជើង: legs, អត់: not, បាន: can, ទេ: (not)}
+  note: Nobody minds if you shift around. Just don't point your feet at anyone, or at the food.
+  scene: Dinner is on a mat on the floor. Everyone else looks comfortable, but your knee is already complaining.
+  also: [my-knees-hurt]
+  chunks: "ខ្ញុំ អង្គុយ បត់ ជើង | យូរ អត់ បាន ទេ"
+  find: "sit on the floor, cross legged, bad knee, stiff"
+
+- id: cant-get-any-food-down
+  km: ខ្ញុំ ញ៉ាំ អត់ ចូល ទេ
+  en: I can't get any food down
+  ctx: 🤒 a friend, under a blanket
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ញ៉ាំ: eat, ចូល: go in, ទេ: (not)}
+  note: "Literally the food \"doesn't go in\". The cook won't take it personally."
+  scene: Here comes the third bowl of porridge today. You've been in bed with a fever since Monday, and your stomach won't have it.
+  chunks: "ខ្ញុំ ញ៉ាំ | អត់ ចូល ទេ"
+  find: "no appetite, cant eat, not hungry"
+
+- id: still-not-better-at-all
+  km: នៅ តែ អត់ ធូរ សោះ
+  en: It still hasn't gotten better at all
+  ctx: 🤒 a friend, after days of pills
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: still, តែ: (just), ធូរ: get better}
+  scene: Three days of pills, and you're back at the pharmacy feeling exactly the same.
+  chunks: "នៅ តែ | អត់ ធូរ សោះ"
+  find: "not improving, no improvement, still sick"
+
+- id: tried-khmer-medicine-yet-q
+  km: សាក ថ្នាំ ខ្មែរ ហើយ នៅ?
+  en: Have you tried Khmer medicine yet?
+  ctx: 👵 a neighbor, seeing you limp
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {សាក: try, ថ្នាំ: medicine, ខ្មែរ: Khmer, ហើយ: already, នៅ: "or not yet?"}
+  note: "{ថ្នាំ ខ្មែរ} is the traditional kind: roots, bark and leaves, often boiled into something very brown."
+  reply: អត់ ទាន់ ទេ | Not yet
+  find: "traditional medicine, herbal, herbs, natural remedy"
+
+- id: hope-your-mom-gets-better-soon
+  km: សូម ឲ្យ ម៉ាក់ បង ឆាប់ ជា ណា
+  en: I hope your mom gets better soon
+  ctx: 😟 to a slightly older colleague
+  dir: S
+  band: 3
+  since: 2026-12
+  after: get-well-soon
+  woman: same
+  gloss: {សូម: may, ឲ្យ: (it be that), ម៉ាក់: mom, បង: your (bong), ឆាប់: soon, ជា: get better, ណា: "(OK?)"}
+  note: "{សូម ឲ្យ} plus something good is a wish, as in New Year blessings. To someone younger, say {ម៉ាក់ ប្អូន}."
+  scene: "A colleague a little older than you is packing up at noon to take the bus home: her mother is in the hospital."
+  also: [get-well-soon]
+  chunks: "សូម ឲ្យ ម៉ាក់ បង | ឆាប់ ជា ណា"
+  find: "get well, best wishes, mother is ill, sick mother"
+
+- id: dont-get-up-just-rest
+  km: កុំ ក្រោក អី, សម្រាក ទៅ
+  en: Don't get up, just rest
+  ctx: 💐 a visitor, at your bedside
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  woman: same
+  gloss: {អី: (at all), ទៅ: go on}
+  scene: You visit a sick neighbor. As soon as she sees you, she reaches for the edge of the bed to go and find you a chair.
+  also: [get-some-rest, dont-go-to-any-trouble]
+  chunks: "កុំ ក្រោក អី, | សម្រាក ទៅ"
+  find: "stay in bed, lie down, visit someone sick"
+
+- id: try-to-eat-a-little-for-strength
+  km: ខំ ញ៉ាំ បន្តិច ទៅ, ឲ្យ មាន កម្លាំង
+  en: Try to eat a little, so you have some strength
+  ctx: 👵 a neighbor, holding a spoon
+  dir: LS
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ទៅ: go on, ឲ្យ: so that, មាន: (you) have}
+  note: To someone old, use the polite {ពិសា} instead of {ញ៉ាំ}.
+  scene: Your roommate is just home from the hospital and has pushed the porridge away again.
+  chunks: "ខំ ញ៉ាំ បន្តិច ទៅ, | ឲ្យ មាន កម្លាំង"
+  find: "energy, appetite, eat something"
+
+- id: was-she-able-to-eat-today-q
+  km: ថ្ងៃ នេះ គាត់ ញ៉ាំ អី បាន ខ្លះ ទេ?
+  en: Was she able to eat anything today?
+  ctx: 🏠 a daughter, home from work
+  dir: LS
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {នេះ: this, គាត់: she, អី: anything, បាន: was able, ខ្លះ: (some), ទេ: "?"}
+  reply: បាន បន្តិច | Yes, a little
+  note: "Families say {ញ៉ាំ} about their own grandma too. {ពិសា} is the more polite word for someone old."
+  scene: Your friend is leaving, and you're taking over at his sick grandmother's bed. There's a covered bowl next to it.
+  chunks: "ថ្ងៃ នេះ គាត់ ញ៉ាំ អី | បាន ខ្លះ ទេ?"
+  find: "did she eat, appetite, patient, grandma"
+
+- id: speak-loudly-she-doesnt-hear-well
+  km: និយាយ ខ្លាំងៗ ណា, គាត់ ស្តាប់ អត់ សូវ ឮ ទេ
+  en: Speak loudly, OK? She doesn't hear very well
+  ctx: 🏠 a friend, at the family home
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {ខ្លាំងៗ: loudly, ណា: "OK?", គាត់: she, ស្តាប់: listen, អត់: not, សូវ: really, ទេ: (not)}
+  find: "speak up, deaf, hard of hearing, louder, hearing aid"
+
+- id: she-forgets-a-lot-now
+  km: ឥឡូវ គាត់ ភ្លេច ច្រើន ណាស់
+  en: She forgets so much now
+  ctx: 👵 a friend, about Grandma
+  dir: LS
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {គាត់: she}
+  scene: A friend asks how your grandmother is doing. On the phone this morning, she told you the same story three times.
+  chunks: "ឥឡូវ គាត់ | ភ្លេច ច្រើន ណាស់"
+  find: "memory, dementia, forgetful, alzheimers"
+
+- id: he-had-a-stroke
+  km: គាត់ ដាច់ សរសៃ ឈាម ខួរក្បាល
+  en: He had a stroke
+  ctx: 😟 a neighbor, about an old uncle
+  dir: L
+  band: 4
+  since: 2026-12
+  note: "Word for word: a blood vessel in the brain broke. In Khmer the word \"brain\" is usually in it."
+  gloss: {គាត់: "he", ដាច់: "burst", សរសៃ: "vessel"}
+  find: "brain, paralyzed, blood vessel, aneurysm"
+
+- id: do-you-have-eye-drops-q
+  heading: At the pharmacy
+  km: មាន ថ្នាំ បន្តក់ ភ្នែក ទេ?
+  en: Do you have eye drops?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, ទេ: "?"}
+  scene: You can't stop blinking after a day on dusty roads, and there's a pharmacy right in front of you.
+  chunks: "មាន ថ្នាំ | បន្តក់ ភ្នែក ទេ?"
+  find: "dry eyes, itchy eyes, red eyes, dust, pharmacy"
+
+- id: im-constipated
+  heading: Feeling sick, stomach trouble
+  km: ខ្ញុំ ទល់ លាមក
+  en: I'm constipated
+  ctx: 💊 to the pharmacist, quietly
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទល់: blocked}
+  note: The plain, polite word. Pharmacists hear it every day.
+  scene: The pharmacist asks what you need. You haven't been able to go for four days.
+  find: "constipation, cant poop, cant go, laxative, hard stool, pharmacy"
+
+- id: i-have-gout
+  heading: Telling the doctor
+  km: ខ្ញុំ មាន ជំងឺ ហ្គោត
+  en: I have gout
+  ctx: 🩺 to the doctor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជំងឺ: illness}
+  note: "{ហ្គោត} is the English word, said the Khmer way."
+  scene: Your big toe is red, and even the bedsheet hurts it. You know what it is, because it happens every year.
+  chunks: "ខ្ញុំ មាន | ជំងឺ ហ្គោត"
+  find: "uric acid, big toe, swollen toe, swollen foot, joint pain, arthritis"

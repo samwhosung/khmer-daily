@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf8f3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Khmer Daily" />
+    <link rel="icon" href="/pwa-192.png" type="image/png" sizes="192x192" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>Khmer Daily: everyday spoken Khmer, a few minutes a day</title>
+    <!-- What a link to the app shows on Facebook and in chats. server/static.ts puts in English Daily's texts and the full address
+         of the picture (deck/art/og.mjs draws it). No og:url on purpose: Facebook would take it for the real address of every page. -->
+    <meta name="description" content="Phrases for the market, the neighbors, work and friends. Hear them, say them, see each one in a small drawing. Free, no account." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Khmer Daily" />
+    <meta property="og:title" content="Khmer Daily: everyday spoken Khmer, a few minutes a day" />
+    <meta property="og:description" content="Phrases for the market, the neighbors, work and friends. Hear them, say them, see each one in a small drawing. Free, no account." />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Apply the saved theme before first paint (settings.ts keeps this in sync).
+      try {
+        var t = localStorage.getItem('kd-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+        // Someone who has been here before doesn't need the words below (lib/intro.ts writes this).
+        if (localStorage.getItem('kd-intro-seen') === '1') document.documentElement.dataset.known = ''
+      } catch (e) {}
+    </script>
+    <!-- The start screen's own style: the app's stylesheet comes after it (vite.config.ts), and may take long or never
+         come. The colors are app.css's --kd-bg, -fg and -accent. The rule that takes the screen away is in app.css
+         on purpose: then nobody sees the app without its styles. -->
+    <style>
+      #hello { position: fixed; inset: 0; z-index: 99; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 2rem; font: 17px/1.5 system-ui, sans-serif; text-align: center; background: #fbf8f3; color: #1c1a17; --hi: #c2410c }
+      [data-theme='dark'] #hello { background: #121316; color: #eeeae3; --hi: #ff8a3d }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) #hello { background: #121316; color: #eeeae3; --hi: #ff8a3d } }
+      #hello i { position: absolute; opacity: 0; font-size: 1px }
+      #hello p { max-width: 20rem; margin: 0.5rem 0 0 }
+      #hello .name { margin-top: 1rem; font-size: 22px; font-weight: 700 }
+      #hello [data-hello='free'] { font-size: 15px; font-weight: 600; color: var(--hi) }
+      #hello a { display: inline-block; margin-top: 1rem; padding: 0.6rem 1.4rem; border: 1px solid; border-radius: 99px; color: inherit; text-decoration: none; font-weight: 600 }
+      [data-known] #hello > *, #hello [hidden] { display: none }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Over the app until it draws (then #root is no longer empty): what this is, for the seconds before the app is there
+         on a slow connection. Beside #root, not in it. For someone who has been here before it's only the background.
+         After 10 seconds the two lines make room for #late: code that doesn't arrive, or a browser too old to run it.
+         The dots nobody sees: Safari paints a page only from 200 characters on while a file is still on its way. -->
+    <div id="hello">
+      <i aria-hidden="true">..................................................................................................................................................................................................................</i>
+      <img src="/favicon.svg" alt="" width="64" height="64" />
+      <p class="name" lang="en">Khmer Daily</p>
+      <div id="what">
+        <p data-hello="line">Everyday spoken Khmer, a few minutes a day.</p>
+        <p data-hello="free">Free. No account needed.</p>
+      </div>
+      <div id="late" role="alert" hidden></div>
+    </div>
+    <script>
+      // Old browsers read this too: no modern syntax. English Daily's page has lang="km" (server/static.ts).
+      setTimeout(function () {
+        var late = document.getElementById('late')
+        if (!late) return // the app has drawn (main.tsx takes #hello away)
+        var km = document.documentElement.lang === 'km'
+        var text = document.createElement('p')
+        text.textContent = km
+          ? 'កម្មវិធីនេះនៅមិនទាន់បើក។ ប្រហែលជាអ៊ីនធឺណិតយឺត ឬកម្មវិធីរុករកនេះចាស់ពេក។ សូមសាកម្តងទៀត ឬបើកទំព័រនេះក្នុង Chrome ឬ Safari។'
+          : 'The app hasn’t started yet. Your connection may be slow, or this browser too old. Try again, or open this page in Chrome or Safari.'
+        var again = document.createElement('a')
+        again.href = location.href.split('#')[0]
+        again.textContent = km ? 'សាកម្តងទៀត' : 'Try again'
+        late.appendChild(text)
+        late.appendChild(again)
+        document.getElementById('what').hidden = true
+        document.documentElement.removeAttribute('data-known')
+        late.hidden = false
+      }, 10000)
+    </script>
+    <!-- styles -->
+    <script type="module" src="/src/web/main.tsx"></script>
+  </body>
+</html>

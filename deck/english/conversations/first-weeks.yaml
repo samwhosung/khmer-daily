@@ -1,0 +1,444 @@
+# Small stories for everyone's first two months, made of the words of starter.txt and the band 2 phrases after it,
+# easiest first. The app brings each one once most of its words are taught: keep the words when you change a line.
+
+- id: en-dlg-fw-goodbye-hello
+  title: ច្រឡំពាក្យមួយ
+  title_en: The wrong word
+  ctx: 👋 ជនបរទេសដើរមករក
+  heading: ជួបជនបរទេស
+  band: 3
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: Goodbye! How are you?
+      km: លាហើយ! សុខសប្បាយទេ?
+    - who: អ្នក
+      spk: f
+      en: I'm fine, thanks. Goodbye?
+      km: សុខសប្បាយ អរគុណ។ «លាហើយ»?
+    - who: ជនបរទេស
+      spk: m
+      en: Oh, sorry! Hello! I speak a little English.
+      km: អូ សុំទោស! សួស្តី! ខ្ញុំចេះអង់គ្លេសតែបន្តិចបន្តួចទេ
+    - who: អ្នក
+      spk: f
+      en: It's OK! Me too!
+      km: អត់អីទេ! ខ្ញុំក៏អញ្ចឹងដែរ!
+      gloss: it's OK = អត់អីទេ
+  note: ជនបរទេសមិនមែនសុទ្ធតែពូកែអង់គ្លេសទេ។ គេក៏និយាយច្រឡំដូចយើងដែរ កុំអៀន
+  find: hello, goodbye, mistake, សួស្តី, លាហើយ, និយាយខុស
+
+- id: en-dlg-fw-not-here
+  title: លេងបិទពួន
+  title_en: Hide-and-seek
+  ctx: 🧒 ជាមួយកូនមិត្តបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Eight, nine, ten! Where are you?
+      km: ប្រាំបី ប្រាំបួន ដប់! នៅឯណាហ្នឹង?
+    - who: ក្មេង
+      spk: f
+      en: I'm not here!
+      km: ខ្ញុំអត់នៅទីនេះទេ!
+    - who: អ្នក
+      spk: m
+      en: OK. Goodbye!
+      km: អញ្ចឹង លាហើយណា!
+      gloss: OK = អញ្ចឹង
+    - who: ក្មេង
+      spk: f
+      en: No! Wait! I'm here!
+      km: អត់ទេ! ចាំសិន! ខ្ញុំនៅទីនេះ!
+  note: ពេលលេងបិទពួន ក្មេងបរទេសរាប់ចប់ ស្រែកថា {Ready or not, here I come!} មុនចេញរក
+  find: child, kids, play, game, hide and seek, ក្មេង, លេង, ពួន
+
+- id: en-dlg-fw-umbrella
+  title: នេះហៅថាអី?
+  title_en: What's this called?
+  ctx: 💬 នៅលើផ្លូវ ជាមួយជនបរទេស
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: It's raining!
+      km: ភ្លៀងហើយ!
+    - who: អ្នក
+      spk: f
+      en: Here, take this! What's this in English?
+      km: នេះ យកទៅ! អានេះ ភាសាអង់គ្លេសហៅថាម៉េច?
+      gloss: here = នេះ | what's = អីគេ | in = ជា
+    - who: ជនបរទេស
+      spk: m
+      en: It's an umbrella. Thank you! How about you?
+      km: ឆ័ត្រ។ អរគុណ! ចុះអ្នកវិញ?
+    - who: អ្នក
+      spk: f
+      en: I'm OK. I live here!
+      km: ខ្ញុំអត់អីទេ ផ្ទះខ្ញុំនៅហ្នឹងឯង!
+      gloss: OK = អត់អីទេ
+  find: rain, umbrella, help, ភ្លៀង, ឆ័ត្រ, ឲ្យខ្ចី
+
+- id: en-dlg-fw-lost-phone
+  title: ទូរស័ព្ទនៅឯណា?
+  title_en: Where's my phone?
+  ctx: 📱 មិត្តបរទេសរករបស់អត់ឃើញ
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: Can you call my phone, please?
+      km: ជួយតេចូលទូរស័ព្ទខ្ញុំបន្តិចបានទេ?
+      gloss: call = តេ | please = សូម
+    - who: អ្នក
+      spk: m
+      en: Sure! Zero one two…
+      km: បាន! សូន្យ មួយ ពីរ…
+    - who: មិត្តបរទេស
+      spk: f
+      en: Oh, wait! Hello?
+      km: អូ ចាំសិន! អាឡូ?
+      gloss: hello = អាឡូ
+    - who: អ្នក
+      spk: m
+      en: Hello! It's me!
+      km: អាឡូ! ខ្ញុំហ្នឹងណា!
+      gloss: hello = អាឡូ | it's = គឺ
+  note: "{It's me} ប្រើជាមួយអ្នកស្គាល់សំឡេងយើង។ ជាមួយអ្នកផ្សេង ប្រាប់ឈ្មោះថា {This is Sokha}"
+  find: lost phone, call, number, រកទូរស័ព្ទ, បាត់ទូរស័ព្ទ, តេ
+
+- id: en-dlg-fw-thirty-children
+  title: សំណួរពីគ្រួសារ
+  title_en: A very big family
+  ctx: 💬 ជនបរទេសសួរពីគ្រួសារ
+  heading: ជួបជនបរទេស
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: Do you have children?
+      km: មានកូនទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes, thirty.
+      km: បាទ/ចាស សាមសិបនាក់
+    - who: ជនបរទេស
+      spk: m
+      en: Thirty children?
+      km: កូនសាមសិបនាក់?
+    - who: អ្នក
+      spk: f
+      en: I'm a teacher!
+      km: ខ្ញុំជាគ្រូបង្រៀន!
+      gloss: I'm = ខ្ញុំជា
+  find: children, kids, teacher, family, កូន, គ្រូ, សិស្ស
+
+- id: en-dlg-fw-where-going
+  title: សំណួរធម្មតាមួយ
+  title_en: A friendly question
+  ctx: 👋 ជួបអ្នកជិតខាងបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  art: where-going
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hi! Where are you going?
+      km: សួស្តី! ទៅណាហ្នឹង?
+      gloss: where = ណា
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Why? Do you need help?
+      km: ម៉េចហ្នឹង? ត្រូវការឲ្យខ្ញុំជួយទេ?
+    - who: អ្នក
+      spk: m
+      en: No! In Cambodia, that's "hello"!
+      km: អត់ទេ! នៅស្រុកខ្មែរ សួរអញ្ចឹង ដូចនិយាយ «សួស្តី» ហ្នឹងឯង!
+      gloss: in = នៅ | Cambodia = ស្រុកខ្មែរ
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Oh, OK! Hello, Sokha! Where are you going?
+      km: អូ អញ្ចឹងផង! សួស្តីសុខា! ទៅណាហ្នឹង?
+      gloss: OK = អញ្ចឹង | where = ណា
+  note: ជនបរទេសខ្លះឮហើយ ស្មានថាយើងចង់ដឹងរឿងគេ។ ចង់រាក់ទាក់ សួរថា {How's it going?} វិញ
+  find: neighbor, greeting, hello, អ្នកជិតខាង, ទៅណា, រាក់ទាក់
+
+- id: en-dlg-fw-wrong-number
+  title: តេម្តងហើយ ម្តងទៀត
+  title_en: Is this Dara?
+  ctx: 📱 លេខអត់ស្គាល់តេមក
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: អ្នកតេមក
+      spk: f
+      en: Hi, is this Dara?
+      km: អាឡូ ដារ៉ាមែនទេ?
+      gloss: hi = អាឡូ
+    - who: អ្នក
+      spk: m
+      en: No, this is Sokha. Sorry, wrong number!
+      km: អត់ទេ នេះសុខា។ សុំទោស ខុសលេខហើយ!
+    - who: អ្នកតេមក
+      spk: f
+      en: Oh, sorry! … Hello? Is this Dara?
+      km: អូ សុំទោស! … អាឡូ? ដារ៉ាមែនទេ?
+      gloss: hello = អាឡូ
+    - who: អ្នក
+      spk: m
+      en: No, it's Sokha again!
+      km: អត់ទេ សុខាទៀតហើយ!
+      gloss: it's = គឺ | again = ទៀតហើយ
+  find: phone call, wrong number, ខុសលេខ, ច្រឡំលេខ, តេ
+
+- id: en-dlg-fw-bong
+  title: «បង» មួយណា?
+  title_en: Brother or husband?
+  ctx: 💬 ជនបរទេសរៀនពាក្យខ្មែរ
+  heading: ជួបជនបរទេស
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: What does "bong" mean?
+      km: «បង» មានន័យថាម៉េច?
+      gloss: what = ថាម៉េច
+    - who: អ្នក
+      spk: f
+      en: Brother. I call my husband "bong," too.
+      km: បងប្រុស។ ខ្ញុំហៅប្តីខ្ញុំថា «បង» ដែរ
+      gloss: brother = បងប្រុស | too = ដែរ
+    - who: ជនបរទេស
+      spk: m
+      en: What? He's your brother?
+      km: ម៉េច? គាត់ជាបងប្រុសអ្នកមែនទេ?
+      gloss: what = ម៉េច | brother = បងប្រុស
+    - who: អ្នក
+      spk: f
+      en: No! He's my husband!
+      km: អត់ទេ! គាត់ជាប្តីខ្ញុំ!
+  note: អង់គ្លេសអត់មានពាក្យដូច «បង» ទេ។ ប្តីប្រពន្ធគេហៅគ្នាថា {honey} ឬហៅឈ្មោះតែម្តង
+  find: bong, brother, husband, បង, ប្តី, ហៅគ្នា
+
+- id: en-dlg-fw-two-thousand
+  title: ថ្លៃ ឬថោក?
+  title_en: Two thousand what?
+  ctx: 🛍️ នៅផ្សារ ជាមួយមិត្តបរទេស
+  heading: លក់ដូរ
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: How much is this?
+      km: មួយនេះប៉ុន្មាន?
+    - who: អ្នក
+      spk: m
+      en: It's 2,000.
+      km: ពីរពាន់
+      gloss: 2,000 = ពីរពាន់
+    - who: មិត្តបរទេស
+      spk: f
+      en: $2,000? That's too expensive!
+      km: ពីរពាន់ដុល្លារ? ថ្លៃពេកហើយ!
+      gloss: $2,000 = ពីរពាន់ដុល្លារ
+    - who: អ្នក
+      spk: m
+      en: No, no! It's 2,000 riel!
+      km: អត់ទេ អត់ទេ! ពីរពាន់រៀលទេតើ!
+      gloss: 2,000 = ពីរពាន់
+  note: ជនបរទេសទើបមកដល់ គិតតែជាលុយដុល្លារ។ ប្រាប់តម្លៃ កុំភ្លេចថែមពាក្យ {riel} ឬ {dollars}
+  find: price, market, riel, dollar, តម្លៃ, ផ្សារ, រៀល, ដុល្លារ
+
+- id: en-dlg-fw-follow-me
+  title: តាមគ្នាទៅ
+  title_en: Two people, no map
+  ctx: 💬 ជនបរទេសវង្វេងផ្លូវ
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: Excuse me, I can't find the market.
+      km: សុំទោស ខ្ញុំរកផ្សារអត់ឃើញ
+    - who: អ្នក
+      spk: f
+      en: Sorry, I'm new here.
+      km: សុំទោស ខ្ញុំទើបមកនៅថ្មីទេ
+    - who: ជនបរទេស
+      spk: m
+      en: Me too! OK, follow me!
+      km: ខ្ញុំក៏អញ្ចឹងដែរ! អូខេ មកតាមខ្ញុំ!
+    - who: អ្នក
+      spk: f
+      en: OK, but where are we going?
+      km: អូខេ តែយើងទៅណាហ្នឹង?
+      gloss: where = ណា
+  find: lost, directions, market, វង្វេង, សួរផ្លូវ, ផ្សារ
+
+- id: en-dlg-fw-forgot-bag
+  title: គេរត់តាម
+  title_en: Someone is running after me
+  ctx: 🏃 ជនបរទេសរត់មករក
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: Excuse me! Wait!
+      km: សុំទោស! ចាំសិន!
+    - who: អ្នក
+      spk: m
+      en: No, thanks! I don't need anything!
+      km: អត់យកទេ អរគុណ! អត់ត្រូវការអីទេ!
+      gloss: anything = អី
+    - who: ជនបរទេស
+      spk: f
+      en: No! You forgot your bag!
+      km: មិនមែនទេ! ភ្លេចកាបូបហើយ!
+      gloss: no = មិនមែនទេ
+    - who: អ្នក
+      spk: m
+      en: Oh! I'm so sorry! Thank you!
+      km: អូ! សុំទោសណា! អរគុណច្រើន!
+  find: forgot, bag, kind, honest, ភ្លេចកាបូប, ភ្លេចឥវ៉ាន់, ចិត្តល្អ
+
+- id: en-dlg-fw-birthday-early
+  title: មកលឿនពេក
+  title_en: Too early
+  ctx: 🎂 នៅមុខផ្ទះមិត្តបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Happy birthday!
+      km: រីករាយថ្ងៃកំណើត!
+    - who: មិត្តបរទេស
+      spk: m
+      en: Thank you! But it's tomorrow.
+      km: អរគុណ! តែថ្ងៃស្អែកទេតើ!
+    - who: អ្នក
+      spk: f
+      en: Oh, sorry! See you tomorrow!
+      km: អូ សុំទោស! អញ្ចឹង ស្អែកជួបគ្នា!
+    - who: មិត្តបរទេស
+      spk: m
+      en: Wait! We can have the cake today!
+      km: ចាំសិន! នំខេកហ្នឹង ញ៉ាំថ្ងៃនេះក៏បានដែរ!
+      gloss: have = ញ៉ាំ
+  find: birthday, cake, tomorrow, ខួបកំណើត, នំខេក, ច្រឡំថ្ងៃ
+
+- id: en-dlg-fw-on-my-way
+  title: មកដល់ណាហើយ?
+  title_en: Almost there?
+  ctx: 📱 ណាត់គ្នា មិត្តនៅមិនទាន់មក
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Hi! Where are you?
+      km: អាឡូ! នៅឯណាហ្នឹង?
+      gloss: hi = អាឡូ
+    - who: មិត្តបរទេស
+      spk: m
+      en: I'm on my way!
+      km: កំពុងតែទៅហើយ!
+      gloss: on my way = កំពុងទៅ
+    - who: អ្នក
+      spk: f
+      en: Really? I'm outside your house.
+      km: មែនអី? ខ្ញុំនៅមុខផ្ទះអ្នកហ្នឹង
+      gloss: really = មែនអី | outside = នៅខាងក្រៅ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Do you want some coffee?
+      km: ញ៉ាំកាហ្វេទេ?
+      gloss: want = ចង់ញ៉ាំ | some = ខ្លះ
+  find: late, waiting, friend, យឺត, ណាត់, ចាំយូរ
+
+- id: en-dlg-fw-hot-soup
+  title: ចាំដប់នាទីសិន
+  title_en: Hot in two ways
+  ctx: 🍜 ញ៉ាំបាយជាមួយមិត្តបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Careful, it's hot!
+      km: ប្រយ័ត្ន ហឹរណា!
+      gloss: hot = ហឹរ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Thanks! I can wait ten minutes.
+      km: អរគុណ! ខ្ញុំចាំដប់នាទីក៏បាន
+    - who: អ្នក
+      spk: f
+      en: OK, ten minutes! Let's eat!
+      km: អូខេ ដប់នាទីហើយ! តោះ ញ៉ាំ!
+    - who: មិត្តបរទេស
+      spk: m
+      en: Oh! It's still hot! Water, please!
+      km: អូយ! នៅក្តៅដដែល! សុំទឹក!
+      gloss: oh = អូយ | hot = ក្តៅ | please = សុំ
+  note: "{hot} មានន័យពីរ គឺក្តៅ និងហឹរ។ ចង់និយាយពីម្ទេស ថា {spicy} ច្បាស់ជាង"
+  find: spicy, hot, chili, food, ហឹរ, ក្តៅ, ម្ទេស
+
+- id: en-dlg-fw-karaoke
+  title: យប់មិញអត់បានគេង
+  title_en: A long night
+  ctx: 💬 អ្នកជិតខាងបរទេសសួរ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: អ្នកជិតខាង
+      spk: m
+      en: You look tired.
+      km: មើលទៅដូចហត់ៗ
+    - who: អ្នក
+      spk: f
+      en: My husband didn't sleep last night.
+      km: យប់មិញ ប្តីខ្ញុំអត់បានគេងទេ
+    - who: អ្នកជិតខាង
+      spk: m
+      en: Is he OK?
+      km: គាត់អត់អីទេអី?
+      gloss: OK = អត់អីទេ
+    - who: អ្នក
+      spk: f
+      en: Yes! We love karaoke!
+      km: អត់អីទេ! យើងចូលចិត្តច្រៀងខារ៉ាអូខេណាស់!
+      gloss: yes = អត់អីទេ | love = ចូលចិត្តណាស់
+  note: គេសួរថា {Is he OK?} បើអត់មានបញ្ហា ឆ្លើយ {Yes} មិនមែន {No} ទេ
+  find: tired, sleep, husband, noise, ហត់, គេងអត់លក់, ខារ៉ាអូខេ
+
+- id: en-dlg-fw-your-boss
+  title: សំឡេងក្នុងទូរស័ព្ទ
+  title_en: Who's calling?
+  ctx: 📱 លេខអត់ស្គាល់តេមកពេលព្រឹក
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: អ្នកតេមក
+      spk: f
+      en: Good morning!
+      km: អរុណសួស្តី!
+    - who: អ្នក
+      spk: m
+      en: Good morning! Who is this?
+      km: អរុណសួស្តី! អ្នកណាហ្នឹង?
+    - who: អ្នកតេមក
+      spk: f
+      en: Your boss. It's ten o'clock!
+      km: ថៅកែហ្នឹងណា! ម៉ោងដប់ហើយ!
+    - who: អ្នក
+      spk: m
+      en: Oh no! I'll be there in five minutes!
+      km: ស្លាប់ហើយ! ប្រាំនាទីទៀត ខ្ញុំទៅដល់!
+      gloss: in = ទៀត
+  find: boss, late for work, overslept, ថៅកែ, ក្រោកយឺត, ទៅធ្វើការយឺត

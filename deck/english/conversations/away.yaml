@@ -1,0 +1,331 @@
+# The partner's family, making up, and life abroad (10-partner, 20-travel).
+
+- id: en-dlg-parents-video-call
+  title: ភ្លេងអីហ្នឹង?
+  title_en: Meeting your partner's mom on a video call
+  ctx: 📱 តេវីដេអូជាមួយម្តាយសង្សារ
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: ម្តាយសង្សារ
+      spk: f
+      en: We've heard so much about you! What's that music?
+      km: ឮកូននិយាយពីក្មួយច្រើនណាស់! ចុះភ្លេងអីហ្នឹង?
+      gloss: about you = ពីក្មួយ
+    - who: អ្នក
+      spk: m
+      en: Nice to meet you! It's a wedding next door.
+      km: រីករាយដែលបានស្គាល់! ផ្ទះជិតខាងគេការ
+      gloss: next door = ផ្ទះជិតខាង
+    - who: ម្តាយសង្សារ
+      spk: f
+      en: How fun! And when's yours?
+      km: សប្បាយម្ល៉េះ! ចុះក្មួយវិញ ការពេលណា?
+      gloss: and = ចុះ | yours = របស់ក្មួយ
+    - who: អ្នក
+      spk: m
+      en: I don't know. Ask your daughter!
+      km: ខ្ញុំអត់ដឹងទេ សួរកូនស្រីអ៊ំទៅ!
+      gloss: your = របស់អ៊ំ
+    - who: ម្តាយសង្សារ
+      spk: f
+      en: I like you already!
+      km: ទើបស្គាល់គ្នាសោះ អ៊ំចូលចិត្តក្មួយហើយ!
+      gloss: I = អ៊ំ | you = ក្មួយ | already = ហើយ
+  note: "គាត់សួរលេងទេ កុំខ្មាសអី ឆ្លើយលេងវិញបាន។ អត់ដឹងហៅគាត់ថាម៉េច សួរថា {What should I call you?}"
+  find: parents, mother-in-law, video call, wedding, ម្តាយក្មេក, វីដេអូខល, ជួបគ្រួសារ
+
+- id: en-dlg-salty-soup
+  title: រឿងសម្លមួយឆ្នាំង
+  title_en: A small argument about soup
+  ctx: ❤️ ក្រោយញ៉ាំបាយល្ងាច
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: សង្សារ
+      spk: m
+      en: You're so quiet. Are you upset?
+      km: ម៉េចស្ងៀមម្ល៉េះ? អន់ចិត្តមែនទេ?
+      gloss: quiet = ស្ងៀម
+    - who: អ្នក
+      spk: f
+      en: Yes. You said my soup was too salty.
+      km: មែនហើយ អ្នកថាសម្លខ្ញុំប្រៃពេក
+      gloss: yes = មែនហើយ | said = ថា
+    - who: សង្សារ
+      spk: m
+      en: I'm sorry! That's not what I meant.
+      km: សុំទោស! ខ្ញុំមិនមែនចង់និយាយអញ្ចឹងទេ
+    - who: អ្នក
+      spk: f
+      en: But you drank so much water!
+      km: តែឃើញអ្នកផឹកទឹកច្រើនណាស់!
+    - who: សង្សារ
+      spk: m
+      en: OK, it was a little salty. But I ate it all!
+      km: អូខេ ប្រៃបន្តិចមែន តែខ្ញុំញ៉ាំអស់រលីង!
+  note: យើងស្ងៀម គេអត់ដឹងថាយើងអន់ចិត្តរឿងអីទេ។ ប្រាប់ត្រង់ៗតែស្រាលៗ ដូចជា {That hurt my feelings} គេយល់ភ្លាម
+  find: argument, fight, angry, sorry, cooking, ឈ្លោះគ្នា, ខឹង, ងរ, ត្រូវគ្នាវិញ
+
+- id: en-dlg-passport-control
+  title: មន្ត្រីមុខមាំ
+  title_en: At passport control
+  ctx: 🛂 កន្លែងពិនិត្យលិខិតឆ្លងដែន
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 2
+  topic: travel
+  lines:
+    - who: មន្ត្រី
+      spk: m
+      en: What's the purpose of your visit?
+      km: មកទីនេះមានការអីដែរ?
+    - who: អ្នក
+      spk: f
+      en: Sorry, could you say that again?
+      km: សុំទោស និយាយម្តងទៀតបានទេ?
+    - who: មន្ត្រី
+      spk: m
+      en: Why are you here? Work? Vacation?
+      km: មកធ្វើអីនៅនេះ? មកធ្វើការ? មកដើរលេង?
+    - who: អ្នក
+      spk: f
+      en: I'm visiting my husband's family for three weeks.
+      km: ខ្ញុំមកលេងគ្រួសារប្តី បីអាទិត្យ
+      gloss: for = រយៈពេល
+    - who: មន្ត្រី
+      spk: m
+      en: Three weeks with the in-laws? Good luck!
+      km: នៅជាមួយឪពុកម្តាយក្មេកបីអាទិត្យ? អញ្ចឹងសំណាងល្អណា!
+  note: "ស្តាប់អត់ទាន់ សុំឲ្យគេនិយាយម្តងទៀត អត់អីទេ តែកុំឆ្លើយ {Yes} ទាំងអត់យល់។ {Good luck!} នៅទីនេះ គាត់និយាយលេងទេ ញញឹមថា {Thank you} បានហើយ"
+  find: immigration, airport, officer, visa, in-laws, អន្តោប្រវេសន៍, ព្រលានយន្តហោះ, ប៉ាស្ព័រ
+
+- id: en-dlg-neighbor-smell
+  title: មានគេមកគោះទ្វារ
+  title_en: The neighbor knocks
+  ctx: 🏡 ផ្ទះជួលនៅបរទេស
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 3
+  topic: travel
+  lines:
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Hi, I live next door. What's that smell?
+      km: សួស្តី ខ្ញុំនៅផ្ទះជាប់គ្នា ក្លិនអីហ្នឹង?
+      gloss: smell = ក្លិន
+    - who: អ្នក
+      spk: m
+      en: I'm so sorry! I'll open the window.
+      km: ខ្ញុំសុំទោសមែនទែន! ចាំខ្ញុំបើកបង្អួច
+    - who: អ្នកជិតខាង
+      spk: f
+      en: No, no! It smells amazing. What is it?
+      km: អត់អីទេ! ឈ្ងុយណាស់ ម្ហូបអីហ្នឹង?
+      gloss: amazing = ឈ្ងុយណាស់ | what is it = អីគេហ្នឹង
+    - who: អ្នក
+      spk: m
+      en: It's fried fish. Do you want to try some?
+      km: ត្រីចៀន ចង់ភ្លក់បន្តិចទេ?
+      gloss: try = ភ្លក់ | some = បន្តិច
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Yes, please! I brought my own plate!
+      km: ចង់! ចានក៏ខ្ញុំយកមកហើយដែរ!
+      gloss: yes = ចង់ | please = សុំ
+  note: "{It smells amazing} គឺឈ្ងុយណាស់ តែ {It smells} តែឯង គឺស្អុយ។ ចង់សរសើរម្ហូប កុំភ្លេចថែម {good} ឬ {amazing}"
+  find: apartment, neighbor, cooking, smell, food, អ្នកជិតខាង, ធ្វើម្ហូប, ក្លិន, បន្ទប់ជួល
+
+- id: en-dlg-travel-keep-the-fish
+  title: មានអីក្នុងវ៉ាលី?
+  title_en: What's in the suitcase?
+  ctx: ✈️ នៅតុឆែកអ៊ីន
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 3
+  topic: travel
+  lines:
+    - who: បុគ្គលិក
+      spk: m
+      en: Your bag is two kilos over.
+      km: វ៉ាលីលើសទម្ងន់ពីរគីឡូ
+    - who: អ្នក
+      spk: f
+      en: Can I take something out?
+      km: ខ្ញុំយកអីខ្លះចេញបានទេ?
+    - who: បុគ្គលិក
+      spk: m
+      en: Sure. Wow! Is this all dried fish?
+      km: បាន! អូហូ! អានេះត្រីងៀតទាំងអស់មែនទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes, it's for my son.
+      km: បាទ/ចាស យកទៅឲ្យកូនប្រុស
+      gloss: for = ឲ្យ
+    - who: បុគ្គលិក
+      spk: m
+      en: Then keep the fish! Take out these shoes. Lucky guy!
+      km: អញ្ចឹងទុកត្រីចុះ! យកស្បែកជើងនេះចេញវិញ កូនសំណាងណាស់!
+      gloss: then = អញ្ចឹង | take out = យកចេញ | these = នេះ | guy = កូនប្រុស
+  note: ពេលទៅដល់ប្រទេសគេ បើមន្ត្រី ឬក្រដាសគយសួរថា {Any food in your bags?} ត្រូវប្រាប់ថាមានត្រីងៀត កុំលាក់ ក្រែងត្រូវពិន័យ
+  find: airport, check-in, suitcase, overweight, luggage, ព្រលាន, វ៉ាលី, លើសទម្ងន់
+
+- id: en-dlg-travel-dont-smile
+  title: រូបថតនៅព្រលានយន្តហោះ
+  title_en: The airport photo
+  ctx: 🛂 កន្លែងពិនិត្យលិខិតឆ្លងដែន
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 2
+  topic: travel
+  lines:
+    - who: មន្ត្រី
+      spk: f
+      en: Look at the camera, please. Don't smile.
+      km: មើលមកកាមេរ៉ាបន្តិច កុំញញឹម
+      gloss: look = មើល | at = មក | please = បន្តិច
+    - who: អ្នក
+      spk: m
+      en: Sorry! My daughter is picking me up.
+      km: សុំទោស! កូនស្រីខ្ញុំមកទទួល
+    - who: មន្ត្រី
+      spk: f
+      en: When did you last see her?
+      km: ជួបកូនលើកចុងក្រោយពេលណា?
+      gloss: last = លើកចុងក្រោយ | see = ជួប | her = កូន (ស្រី)
+    - who: អ្នក
+      spk: m
+      en: Three years ago.
+      km: បីឆ្នាំមុន
+    - who: មន្ត្រី
+      spk: f
+      en: Three years? OK, now you can smile! Welcome!
+      km: បីឆ្នាំហើយ? អូខេ ឥឡូវញញឹមបានហើយ! សូមស្វាគមន៍!
+  find: immigration, passport, officer, daughter, family, អន្តោប្រវេសន៍, ថតរូប, កូនស្រី, ជួបជុំ
+
+- id: en-dlg-travel-three-hours-early
+  title: ទ្វារនេះមែនទេ?
+  title_en: Is this the right gate?
+  ctx: ✈️ ជាមួយអ្នកដំណើរម្នាក់
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 2
+  topic: travel
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Is this the gate for Singapore?
+      km: ទ្វារនេះទៅសិង្ហបុរីមែនទេ?
+    - who: អ្នកដំណើរ
+      spk: m
+      en: Yes. We're three hours early!
+      km: មែនហើយ យើងមកមុនបីម៉ោងឯណោះ!
+      gloss: yes = មែនហើយ | early = មុនម៉ោង
+    - who: អ្នក
+      spk: f
+      en: But the sign says Seoul.
+      km: តែផ្លាកនោះដាក់ថាទៅសេអ៊ូល
+      gloss: the = នោះ | sign = ផ្លាក | says = ដាក់ថា
+    - who: អ្នកដំណើរ
+      spk: m
+      en: What? Oh no! We're at the wrong gate!
+      km: ម៉េច? ស្លាប់ហើយ! យើងមកខុសទ្វារហើយ!
+      gloss: what = ម៉េច | gate = ទ្វារឡើងយន្តហោះ
+    - who: អ្នក
+      spk: f
+      en: Don't worry. We have three hours!
+      km: កុំបារម្ភអី យើងមានពេលបីម៉ោងឯណោះ!
+  note: "ទ្វារឡើងយន្តហោះអាចប្តូរពេលណាក៏បាន។ អង្គុយចាំយូរ កុំភ្លេចមើលលើអេក្រង់ម្តងទៀត"
+  find: airport, gate, flight, lost, wrong, ព្រលាន, ទ្វារឡើងយន្តហោះ, ខុសទ្វារ
+
+- id: en-dlg-travel-landlord-coat
+  title: ក្នុងបន្ទប់នេះរងាទេ?
+  title_en: Is it cold in here?
+  ctx: 🏠 ម្ចាស់ផ្ទះមកមើលបន្ទប់
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 3
+  topic: travel
+  lines:
+    - who: អ្នក
+      spk: f
+      en: The heat isn't working.
+      km: ម៉ាស៊ីនកម្តៅអត់ដើរទេ
+    - who: ម្ចាស់ផ្ទះ
+      spk: m
+      en: Really? It's not that cold in here.
+      km: មែនអី? ក្នុងនេះអត់រងាប៉ុន្មានផង
+      gloss: really = មែនអី | that = ប៉ុន្មាន | cold = រងា
+    - who: អ្នក
+      spk: f
+      en: But you're still wearing your coat!
+      km: តែអ្នកនៅពាក់អាវរងាដដែល!
+    - who: ម្ចាស់ផ្ទះ
+      spk: m
+      en: Good point. I'll send someone today.
+      km: អឺ ត្រូវហើយ ថ្ងៃនេះខ្ញុំឲ្យជាងមក
+      gloss: send someone = ឲ្យជាងមក
+  note: "ចង់ឲ្យគេរកជាងមក សួរថា {Can someone come and fix it?}"
+  find: heating, heater, apartment, landlord, repair, ម៉ាស៊ីនកម្តៅ, ជួលបន្ទប់, ជួសជុល, រងា
+
+- id: en-dlg-travel-only-october
+  title: រដូវរងាដំបូង
+  title_en: The first winter
+  ctx: 🧣 ជាមួយមិត្តរួមការងារ
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 3
+  topic: travel
+  lines:
+    - who: អ្នក
+      spk: m
+      en: It's freezing today! When does winter end?
+      km: ថ្ងៃនេះរងាចង់កក! រដូវរងាចប់ពេលណា?
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: It's only October. Winter hasn't started yet!
+      km: ទើបតែខែតុលាទេ រដូវរងាអត់ទាន់ចាប់ផ្តើមផង!
+      gloss: only = ទើបតែ | yet = នៅឡើយ
+    - who: អ្នក
+      spk: m
+      en: Oh no! This is my only coat!
+      km: ស្លាប់ហើយ! ខ្ញុំមានអាវរងាតែមួយនេះទេ!
+      gloss: only = តែមួយ
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: I have an extra one. I'll bring it tomorrow.
+      km: ខ្ញុំមានសល់មួយ ស្អែកចាំខ្ញុំយកមកឲ្យ
+      gloss: extra = សល់
+    - who: អ្នក
+      spk: m
+      en: Can you bring two?
+      km: យកមកពីរបានទេ?
+  find: cold, weather, snow, jacket, coworker, ត្រជាក់, អាកាសធាតុ, អាវរងា, រងា
+
+- id: en-dlg-travel-no-youre-not
+  title: ថ្ងៃពិសេស នៅឆ្ងាយពីស្រុក
+  title_en: A special day, far from home
+  ctx: 🏡 ជាមួយអ្នកជិតខាង នៅបរទេស
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 2
+  topic: travel
+  lines:
+    - who: អ្នកជិតខាង
+      spk: f
+      en: You're so quiet today. Do you miss home?
+      km: ថ្ងៃនេះម៉េចស្ងៀមម្ល៉េះ? នឹកស្រុកមែនទេ?
+      gloss: quiet = ស្ងៀម | home = ស្រុក
+    - who: អ្នក
+      spk: m
+      en: Yes. It's Khmer New Year today.
+      km: បាទ/ចាស ថ្ងៃនេះចូលឆ្នាំខ្មែរ
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Oh! What are you doing tonight?
+      km: អូ! ចុះយប់នេះធ្វើអី?
+    - who: អ្នក
+      spk: m
+      en: Nothing. I'm alone here.
+      km: អត់ធ្វើអីទេ នៅនេះខ្ញុំនៅម្នាក់ឯង
+      gloss: nothing = អត់ធ្វើអីទេ | here = នៅនេះ
+    - who: អ្នកជិតខាង
+      spk: f
+      en: No, you're not! Come eat with us! Happy Khmer New Year!
+      km: ម្នាក់ឯងឯណា! មកញ៉ាំបាយជាមួយពួកខ្ញុំ! រីករាយបុណ្យចូលឆ្នាំខ្មែរ!
+      gloss: no = អត់ទេ | us = ពួកខ្ញុំ | happy = រីករាយ
+  find: homesick, lonely, neighbor, holiday, invite, នឹកផ្ទះ, អផ្សុក, ចូលឆ្នាំ, អ្នកជិតខាង

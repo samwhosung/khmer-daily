@@ -1,0 +1,178 @@
+- id: dlg-khmer-teacher
+  title: Your Khmer is good!
+  ctx: ☕ a guy at the coffee stall
+  band: 3
+  topic: partner
+  lines:
+    - who: local guy
+      spk: m
+      km: ចេះ និយាយ ខ្មែរ ដែរ!
+      en: Oh, you speak Khmer!
+      gloss: {និយាយ: speak, ខ្មែរ: Khmer, ដែរ: "too!"}
+    - who: you
+      spk: m
+      km: ចេះ បន្តិចបន្តួច
+      en: Just a tiny bit.
+    - who: local guy
+      spk: m
+      km: ពូកែ ណាស់! អ្នក ណា បង្រៀន?
+      en: You're so good! Who taught you?
+      gloss: {ពូកែ: good at it, ណាស់: so, ណា: which}
+    - who: you
+      spk: m
+      km: សង្សារ បង្រៀន
+      en: My [girlfriend|boyfriend] taught me.
+      gloss: {សង្សារ: "[girlfriend|boyfriend]"}
+    - who: local guy
+      spk: m
+      km: ចឹង ចេះ តែ ពាក្យ ផ្អែម ហ្អេ?
+      en: So you only know the sweet talk, right?
+      gloss: {ចឹង: so, ចេះ: know, តែ: only, ពាក្យ: words, ហ្អេ: "right?"}
+
+- id: dlg-strong-scared
+  title: Strong, not scared
+  ctx: 💆 just starting the massage
+  band: 3
+  topic: massage
+  woman: same
+  turn: false
+  lines:
+    - who: masseuse
+      spk: f
+      km: ខ្លាំង ឬ ស្រាល បង?
+      en: Strong or soft?
+      gloss: {ខ្លាំង: strong, ស្រាល: soft, បង: you}
+    - who: you
+      spk: m
+      km: ខ្លាច!
+      en: Scared!
+    - who: masseuse
+      spk: f
+      km: ខ្លាច អី? អូន អត់ ខាំ ទេ!
+      en: Scared of what? I don't bite!
+      gloss: {អី: what, អូន: I, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: អត់ ទេ, ខ្លាំង! ខ្លាំង!
+      en: No, strong! Strong!
+      gloss: {អត់: "no", ទេ: "(not)", ខ្លាំង: strong}
+  note: "{ខ្លាំង} (strong) and {ខ្លាច} (scared) sound almost the same."
+
+- id: dlg-guess-my-age
+  title: Guess how old
+  ctx: 🙂 meeting a friend of a friend
+  band: 2
+  woman: same
+  lines:
+    - who: new guy
+      spk: m
+      km: បង អាយុ ប៉ុន្មាន ហើយ?
+      en: How old are you?
+      gloss: {បង: you, ប៉ុន្មាន: how many, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ទាយ មើល!
+      en: Guess!
+      gloss: {ទាយ: guess, មើល: and see}
+    - who: new guy
+      spk: m
+      km: ហាសិប?
+      en: Fifty?
+    - who: you
+      spk: m
+      km: អូយ! ខ្ញុំ អាយុ សែសិប!
+      en: Ouch! I'm forty!
+      gloss: {អូយ: ouch, ខ្ញុំ: I}
+    - who: new guy
+      spk: m
+      km: សុំ ទោស! ចឹង ខ្ញុំ ជា បង!
+      en: Sorry! Then I'm the big brother!
+      gloss: {សុំ: ask for, ចឹង: then, ខ្ញុំ: I, ជា: am, បង: big brother}
+  note: "People ask your age early so they know what to call you: {បង} is for whoever is older."
+
+- id: dlg-am-i-fat
+  title: The trap question
+  ctx: 💃 [she twirls|you twirl] in front of [you|him]
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|you]"
+      spk: f
+      km: អូន ពាក់ រ៉ូប នេះ ស្អាត ទេ?
+      en: Do I look pretty in this dress?
+      gloss: {អូន: I, នេះ: this, ស្អាត: pretty, ទេ: "?"}
+    - who: "[you|him]"
+      spk: m
+      km: ស្អាត ណាស់!
+      en: So pretty!
+      gloss: {ស្អាត: pretty, ណាស់: so}
+    - who: "[her|you]"
+      spk: f
+      km: ម៉េច ឆ្លើយ យឺត ម្ល៉េះ?
+      en: Why are you so slow to reply?
+      gloss: {ម៉េច: why, យឺត: slow}
+    - who: "[you|him]"
+      spk: m
+      km: រវល់ តែ មើល អូន!
+      en: I was too busy looking at you!
+      gloss: {តែ: "(just)", មើល: look at, អូន: you}
+  note: The right answer only counts if it's instant.
+
+- id: dlg-not-uncle
+  title: Call me bong
+  ctx: 😏 your friend's little cousin says hi
+  band: 3
+  lines:
+    - who: little cousin
+      spk: f
+      km: "[ពូ|មីង], ញ៉ាំ បាយ នៅ?"
+      en: Have you eaten yet, [uncle|auntie]?
+      gloss: {បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: ហៅ បង ទៅ, កុំ ហៅ [ពូ|មីង]!
+      en: Call me bong, not [uncle|auntie]!
+      gloss: {ហៅ: call, បង: "[big brother|big sister]", ទៅ: go on}
+    - who: friend
+      spk: f
+      km: គាត់ ខ្លាច ចាស់!
+      en: "[He's|She's] scared of getting old!"
+      gloss: {គាត់: "[he|she]", ចាស់: getting old}
+    - who: little cousin
+      spk: f
+      km: ចាស បង!
+      en: OK, bong!
+      gloss: {បង: "[big brother|big sister]"}
+  note: "Young people call older [men {ពូ} (uncle)|women {មីង} (auntie)]; {បង} is younger and friendlier."
+
+- id: dlg-bread-lady
+  title: You've gotten fat!
+  ctx: 🥖 your bread lady, after a trip
+  band: 3
+  woman: same
+  lines:
+    - who: bread lady
+      spk: f
+      km: បាត់ ទៅ ណា យូរ ម្ល៉េះ?
+      en: Where have you been all this time?
+      gloss: {បាត់: vanish, ណា: where}
+    - who: you
+      spk: m
+      km: ទៅ ស្រុក មួយ ខែ
+      en: I went back home for a month.
+      gloss: {ស្រុក: home country}
+    - who: bread lady
+      spk: f
+      km: ធាត់ ហើយ!
+      en: You've gotten fat!
+      gloss: {ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ញ៉ាំ ច្រើន ពេក
+      en: I eat too much.
+    - who: bread lady
+      spk: f
+      km: យក ពីរ ដដែល ហ្អេ?
+      en: Two, same as always?
+      gloss: {ដដែល: same as always, ហ្អេ: "right?"}
+  note: "{ធាត់ ហើយ} is small talk here, not an insult. Still, it's safer to hear than to say."

@@ -1,0 +1,99 @@
+- id: dlg-gh-room
+  title: Do you have a room?
+  ctx: 🏨 a guesthouse in town
+  band: 3
+  topic: travel
+  lines:
+    - who: you
+      spk: m
+      km: មាន បន្ទប់ ទំនេរ ទេ?
+      en: Do you have a free room?
+      gloss: {ទំនេរ: free (empty), ទេ: "?"}
+      cue: Ask about somewhere to stay.
+    - who: owner
+      spk: m
+      km: មាន, ស្នាក់នៅ ប៉ុន្មាន យប់?
+      en: Yes. How many nights are you staying?
+      gloss: {មាន: "(we) have", ប៉ុន្មាន: how many}
+    - who: you
+      spk: m
+      km: បី យប់, មួយ យប់ ប៉ុន្មាន?
+      en: Three. How much is it per night?
+      gloss: {ប៉ុន្មាន: how much}
+    - who: owner
+      spk: m
+      km: ដប់ ដុល្លារ, មាន ម៉ាស៊ីន ត្រជាក់
+      en: Ten dollars, with AC.
+    - who: you
+      spk: m
+      km: អូខេ, យក
+      en: OK, I'll take it.
+  find: "hotel check in"
+
+- id: dlg-gh-aircon
+  title: The AC is broken
+  ctx: 🔧 calling the landlord over
+  band: 3
+  topic: renting
+  lines:
+    - who: you
+      spk: m
+      km: ពូ, ម៉ាស៊ីន ត្រជាក់ ខូច ហើយ
+      en: Uncle, the AC is broken.
+      gloss: {ខូច: broken, ហើយ: "(now)"}
+      cue: Tell him the AC stopped working.
+    - who: landlord
+      spk: m
+      km: ខូច ម៉េច?
+      en: What's wrong with it?
+      gloss: {ខូច: broken}
+    - who: you
+      spk: m
+      km: បើក ហើយ, អត់ ត្រជាក់ ទេ
+      en: It's on, but it's not cold.
+      gloss: {បើក: turned on, ទេ: "(not)"}
+    - who: landlord
+      spk: m
+      km: ស្អែក ពូ ហៅ គេ មក ជួស
+      en: I'll get someone to fix it tomorrow.
+      gloss: {ពូ: I (uncle), ហៅ: call, គេ: someone, ជួស: fix}
+    - who: you
+      spk: m
+      km: ចុះ យប់ នេះ? ក្តៅ ណាស់!
+      en: And tonight? It's so hot!
+      gloss: {ចុះ: what about, នេះ: this, ណាស់: so}
+  find: "my landlord"
+
+- id: dlg-gh-rent
+  title: The electricity bill
+  ctx: 🏠 the landlady at your door
+  band: 4
+  topic: renting
+  lines:
+    - who: landlady
+      spk: f
+      km: ដល់ ពេល បង់ ថ្លៃ ផ្ទះ ហើយ
+      en: The rent is due.
+      gloss: {ដល់: reached, ពេល: time (to), ថ្លៃ: cost, ផ្ទះ: house}
+    - who: you
+      spk: m
+      km: បាទ, ថ្លៃ ភ្លើង ប៉ុន្មាន?
+      en: OK. How much is the electricity?
+      gloss: {ថ្លៃ: cost, ភ្លើង: electricity, ប៉ុន្មាន: how much}
+      cue: Agree, and ask about the power bill.
+    - who: landlady
+      spk: f
+      km: ខែ នេះ ហាសិប ដុល្លារ
+      en: Fifty dollars this month.
+      gloss: {នេះ: this}
+    - who: you
+      spk: m
+      km: ថ្លៃ ម្ល៉េះ!
+      en: It's that expensive?!
+      gloss: {ថ្លៃ: expensive}
+    - who: landlady
+      spk: f
+      km: បង បើក ម៉ាស៊ីន ត្រជាក់ ពេញ មួយ យប់!
+      en: You run the AC all night!
+      gloss: {បង: you, បើក: turn on, ពេញ: whole}
+  find: "my landlord"

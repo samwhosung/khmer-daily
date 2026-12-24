@@ -1,0 +1,187 @@
+- id: en-dlg-shrimp-and-chili
+  title: អ្នកណាញ៉ាំអីអត់បាន?
+  title_en: Who can't eat what?
+  ctx: 🍜 មុនភ្ញៀវហៅម្ហូប
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 2
+  topic: food
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Do you have any allergies?
+      km: អាឡែស៊ីម្ហូបអីទេ?
+      gloss: any = អី
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes, I can't eat shrimp. And my husband can't eat chili.
+      km: ចាស ខ្ញុំញ៉ាំបង្គាអត់បានទេ ហើយប្តីខ្ញុំញ៉ាំម្ទេសអត់បានទេ
+    - who: អ្នក
+      spk: m
+      en: Is he allergic, too?
+      km: គាត់ក៏អាឡែស៊ីដែរ មែនទេ?
+      gloss: too = ដែរ
+    - who: ភ្ញៀវ
+      spk: f
+      en: No, he just cries every time!
+      km: អត់ទេ គ្រាន់តែញ៉ាំម្តង គាត់យំម្តង!
+    - who: អ្នក
+      spk: m
+      en: OK. No shrimp and no chili!
+      km: អូខេ អត់ដាក់បង្គា អត់ដាក់ម្ទេស!
+      gloss: no = អត់ដាក់ | no = អត់ដាក់
+
+- id: en-dlg-son-ate-the-amok
+  title: ចានទទេ
+  title_en: The empty plate
+  ctx: 🍜 ភ្ញៀវញ៉ាំរួច
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 2
+  topic: food
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Can I take your plate?
+      km: ខ្ញុំសុំយកចានចេញបានអត់?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes, please. And one more amok!
+      km: បាន ហើយសុំអាម៉ុកមួយទៀត!
+    - who: អ្នក
+      spk: m
+      en: Sure. Was it good?
+      km: បាទ/ចាស ឆ្ងាញ់ទេ?
+      gloss: good = ឆ្ងាញ់
+    - who: ភ្ញៀវ
+      spk: f
+      en: I don't know. My son ate it all!
+      km: អត់ដឹងទេ កូនប្រុសខ្ញុំញ៉ាំអស់ហើយ!
+      gloss: it all = អស់
+    - who: អ្នក
+      spk: m
+      en: So, two more?
+      km: អញ្ចឹង យកពីរទៀតទេ?
+      gloss: so = អញ្ចឹង | more = ទៀត
+
+- id: en-dlg-cake-not-ordered
+  title: នំខេកដែលអត់មានអ្នកហៅ
+  title_en: The cake nobody ordered
+  ctx: 🍜 ភ្ញៀវលើកដៃហៅ
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 3
+  topic: food
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Excuse me, I didn't order this cake.
+      km: សុំទោស ខ្ញុំអត់បានហៅនំខេកនេះទេ
+      gloss: order = ហៅ
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry. I'll take it back.
+      km: សុំទោសណាស់ ចាំខ្ញុំយកទៅវិញ
+      gloss: back = វិញ
+    - who: ភ្ញៀវ
+      spk: m
+      en: You can't. I already ate it!
+      km: យកទៅវិញអត់បានទេ ខ្ញុំញ៉ាំអស់ហើយ!
+    - who: អ្នក
+      spk: f
+      en: It's on the house.
+      km: មួយនេះហាងជូន អត់គិតលុយទេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Thank you! Can you make the same mistake tomorrow?
+      km: អរគុណ! ស្អែកច្រឡំអញ្ចឹងម្តងទៀតបានទេ?
+      gloss: the same = ដដែល
+
+- id: en-dlg-friend-already-paid
+  title: អ្នកណាចេញលុយ?
+  title_en: Who's paying?
+  ctx: 🍜 ភ្ញៀវពីរនាក់ញ៉ាំរួច
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 3
+  topic: food
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Together or separate?
+      km: គិតរួមគ្នា ឬគិតរៀងខ្លួន?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Together, please. It's my turn to pay!
+      km: គិតរួមគ្នាទៅ ដល់វេនខ្ញុំចេញលុយហើយ!
+      gloss: together = រួមគ្នា | it's = ដល់ | to pay = ចេញលុយ
+    - who: អ្នក
+      spk: f
+      en: Sorry, your friend already paid.
+      km: សុំទោស មិត្តភក្តិអ្នកបង់លុយរួចហើយ
+      gloss: friend = មិត្តភក្តិ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Again? When?
+      km: ទៀតហើយ? ពីអង្កាល់?
+      gloss: again = ទៀតហើយ | when = ពីអង្កាល់
+    - who: អ្នក
+      spk: f
+      en: When you were in the restroom!
+      km: ពេលអ្នកទៅបន្ទប់ទឹក!
+      gloss: were = នៅ
+
+- id: en-dlg-grandmothers-sauce
+  title: រសជាតិម៉េចដែរ?
+  title_en: How does it taste?
+  ctx: 🍳 ក្នុងផ្ទះបាយ មេចុងភៅភ្លក់
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 3
+  topic: food
+  lines:
+    - who: មេចុងភៅ
+      spk: f
+      en: Who made this sauce?
+      km: អ្នកណាធ្វើទឹកជ្រលក់នេះ?
+    - who: អ្នក
+      spk: m
+      en: I did, Chef. Is it too salty?
+      km: ខ្ញុំធ្វើ មេចុងភៅ ប្រៃពេកមែនទេ?
+      gloss: did = ធ្វើ
+    - who: មេចុងភៅ
+      spk: f
+      en: No, it's amazing! Where did you learn to make it?
+      km: អត់ទេ ឆ្ងាញ់មែនទែន! រៀនធ្វើពីណាមក?
+      gloss: amazing = ឆ្ងាញ់មែនទែន
+    - who: អ្នក
+      spk: m
+      en: From my grandmother.
+      km: រៀនពីយាយខ្ញុំ
+    - who: មេចុងភៅ
+      spk: f
+      en: Let's put it on the menu, with her name on it!
+      km: តោះ យើងដាក់ក្នុងម៉ឺនុយ ដាក់ឈ្មោះគាត់ផង!
+      gloss: put it = ដាក់វា | on = ក្នុង | on it = ពីលើ
+
+- id: en-dlg-loud-call
+  title: តេឮៗក្នុងហាងកាហ្វេ
+  title_en: The loud phone call
+  ctx: ☕ ភ្ញៀវកំពុងតេវីដេអូ
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 3
+  topic: food
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Could you use headphones, please?
+      km: ជួយពាក់កាសបន្តិចបានទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, sorry! Did everyone hear that?
+      km: អូ សុំទោស! អម្បាញ់មិញគេឮទាំងអស់គ្នាមែនទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes. Congratulations on your new job!
+      km: បាទ/ចាស អបអរសាទរដែលបានការងារថ្មី!
+    - who: ភ្ញៀវ
+      spk: m
+      en: Thank you! Coffee for everyone! It's on me!
+      km: អរគុណ! កាហ្វេម្នាក់មួយ ខ្ញុំប៉ាវ!
+      gloss: it's on me = ខ្ញុំប៉ាវ
+  note: "{It's on me} គឺខ្ញុំប៉ាវ។ ពេលហាងជូនអត់គិតលុយ គេថា {It's on the house}"

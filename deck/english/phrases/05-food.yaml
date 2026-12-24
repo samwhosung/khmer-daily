@@ -1,0 +1,2854 @@
+# Restaurant and café staff. Thanks/sorry live in 01-basics; prices, how much
+# and paying in 02-numbers; the restroom and where things are in 12-time-places.
+
+- id: en-food-how-many
+  heading: ភ្ញៀវចូលមក
+  en: How many people?
+  km: ប៉ុន្មាននាក់?
+  ctx: 🍜 ភ្ញៀវទើបចូលមក
+  dir: S
+  band: 1
+  spk: f
+  note: ភ្ញៀវច្រើនឆ្លើយខ្លីៗ ដូចជា {Just two}
+  scene: ភ្ញៀវមួយក្រុមទើបចូលហាង។ អ្នកត្រូវរកតុឲ្យល្មមគ្នា។
+  also: [en-hotel-people]
+  find: party, group, table, guests, ចំនួនភ្ញៀវ, មកប៉ុន្មាននាក់, រកតុ
+
+- id: en-food-table-for-two
+  heading: ភ្ញៀវចូលមក
+  en: A table for two, please
+  km: សុំតុសម្រាប់ពីរនាក់
+  ctx: 🍜 ភ្ញៀវទើបចូលមក
+  dir: L
+  band: 1
+  spk: m
+  note: ភ្ញៀវខ្លះសួរខ្លីៗថា {Table for two?}។ បើមកបួននាក់ គឺ {a table for four}
+  reply: Yes, this way, please | បាទ/ចាស អញ្ជើញតាមនេះ
+  find: two people, seat, free table, តុទំនេរ, មកពីរនាក់, អង្គុយ
+
+- id: en-food-menu
+  heading: ភ្ញៀវចូលមក
+  en: Here's the menu
+  km: នេះម៉ឺនុយ
+  gloss: the menu = ម៉ឺនុយ
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: ភ្ញៀវអាចសួរ {Can I see the menu?}
+  scene: ភ្ញៀវអង្គុយស្រួលបួលហើយ តែអត់ទាន់ដឹងថាហាងអ្នកលក់អីខ្លះ។ អ្នកយកបញ្ជីម្ហូបមកហុចឲ្យគាត់។
+  also: [en-food-here-you-are]
+  find: food list, what do you have, បញ្ជីម្ហូប, បញ្ជីមុខម្ហូប
+
+- id: en-food-scan-for-menu
+  heading: ភ្ញៀវចូលមក
+  en: Scan this for the menu
+  km: ស្កេនអានេះ មើលម៉ឺនុយណា
+  gloss: for = ដើម្បីមើល
+  ctx: 🍜 ភ្ញៀវអង្គុយរួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: ចង់ឲ្យពិរោះជាងនេះ ថា {You can scan this for the menu}
+  scene: ភ្ញៀវរកមើលសៀវភៅម្ហូប។ ហាងអ្នកលែងប្រើសៀវភៅហើយ មានតែ QR បិទនៅលើតុ។
+  chunks: Scan this | for the menu
+  find: QR code, phone, order, food list, ម៉ឺនុយ, ស្កេន QR, បញ្ជីម្ហូប
+  since: 2026-12
+
+- id: en-food-what-like
+  heading: ហៅម្ហូប
+  en: What would you like?
+  km: ចង់ញ៉ាំអីដែរ?
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  same: [en-what-want-eat]
+  spk: m
+  note: "{would like} ស្តាប់ទៅគួរសមជាង {want}។ ចង់ដឹងថាភ្ញៀវផឹកអី ក៏សួរអញ្ចឹងបាន"
+  scene: ភ្ញៀវបិទម៉ឺនុយដាក់លើតុ ហើយងាកមករកអ្នក។ អ្នកកាន់ប៊ិច និងក្រដាស ចាំកត់។
+  also: [en-food-ready, en-bar-what-get]
+  find: take an order, want, eat, កុម្ម៉ង់, ហៅម្ហូប, ញ៉ាំអី
+
+- id: en-food-ill-have
+  heading: ហៅម្ហូប
+  en: I'll have the fried rice
+  km: ខ្ញុំយកបាយឆា
+  gloss: the fried rice = បាយឆា
+  ctx: 🍜 ភ្ញៀវហៅម្ហូប
+  dir: L
+  band: 1
+  spk: m
+  note: ក៏អាចឮ {I'd like the fried rice} មានន័យដូចគ្នា
+  find: I'd like, order, I want, កុម្ម៉ង់, ហៅម្ហូប, សុំបាយឆា
+
+- id: en-food-get-coffee
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Can I get a coffee?
+  km: សុំកាហ្វេមួយ
+  gloss: iced = ដាក់ទឹកកក
+  ctx: ☕ ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: f
+  note: "{Can I get…?} គឺភ្ញៀវកំពុងហៅ មិនមែនសួរថាបានអត់ទេ"
+  reply: Hot or iced? | ក្តៅ ឬទឹកកក?
+  find: order, I'd like, café, ហៅកាហ្វេ, កុម្ម៉ង់, ទិញកាហ្វេ
+
+- id: en-food-drink
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Anything to drink?
+  km: ផឹកអីអត់?
+  gloss: anything = អី | to drink = ផឹក
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: ភ្ញៀវអាចឆ្លើយ {Just water, please} គឺយកតែទឹកសុទ្ធ
+  scene: ភ្ញៀវហៅបាយឆាពីរចាន តែអត់និយាយអីពីទឹក ឬកាហ្វេសោះ។
+  also: [en-food-anything-else]
+  find: drinks, water, juice, beverage, ភេសជ្ជៈ, ទឹក, ហៅទឹក
+
+- id: en-food-spicy
+  heading: ក្នុងម្ហូបមានអី
+  en: Do you want it spicy?
+  km: យកហឹរអត់?
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  chunks: Do you want it | spicy?
+  spk: m
+  note: ភ្ញៀវអាចឆ្លើយ {Not too spicy} គឺកុំឲ្យហឹរពេក
+  scene: ភ្ញៀវហៅឆាក្តៅសាច់មាន់។ អ្នកអត់ដឹងថាគាត់ញ៉ាំម្ទេសបានឬអត់។
+  find: hot, chili, mild, ម្ទេស, ដាក់ម្ទេស
+
+- id: en-food-little-spicy
+  heading: ក្នុងម្ហូបមានអី
+  en: A little spicy
+  km: ហឹរតិចៗ
+  ctx: 🍜 ភ្ញៀវឆ្លើយ
+  dir: L
+  band: 1
+  spk: f
+  note: បើភ្ញៀវថា {mild} ក៏មានន័យថាហឹរតិចៗដែរ
+  find: mild, not too hot, chili, ម្ទេសតិច, ហឹរបន្តិច
+
+- id: en-food-iced-coffee
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Iced coffee with milk
+  km: កាហ្វេទឹកដោះគោទឹកកក
+  gloss: with = ដាក់
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: m
+  note: កុំភ្លេចសំឡេងចុង {iced} និង {milk}។ កាហ្វេទឹកកកអត់ទឹកដោះគោ គឺ {iced black coffee}
+  find: cold coffee, latte, black coffee, កាហ្វេទឹកកក, កាហ្វេខ្មៅ
+  art: iced-coffee-milk
+
+- id: en-food-here-or-to-go
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: For here or to go?
+  km: ញ៉ាំនៅនេះ ឬខ្ចប់?
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: ភ្ញៀវអង់គ្លេស និងអូស្ត្រាលី ច្រើនថា {takeaway} ជំនួស {to go}
+  scene: ភ្ញៀវហៅបឺហ្គឺមួយនៅមុខបញ្ជរ។ អ្នកអត់ដឹងថាត្រូវដាក់ចាន ឬដាក់ប្រអប់។
+  find: take away, takeout, eat in, ខ្ចប់, យកទៅផ្ទះ
+
+- id: en-food-check
+  heading: គិតលុយ និងលាគ្នា
+  en: Can I get the check?
+  km: សុំគិតលុយ
+  ctx: 🍜 ភ្ញៀវញ៉ាំរួច
+  dir: L
+  band: 1
+  find: bill, pay, receipt, វិក្កយបត្រ, សុំវិក្កយបត្រ, បង់លុយ
+  spk: m
+  note: ភ្ញៀវខ្លះថា {the bill} មានន័យដូចគ្នា
+  reply: Sure, one moment | បាទ/ចាស ចាំបន្តិច
+
+- id: en-food-ready
+  heading: ហៅម្ហូប
+  en: Are you ready to order?
+  km: ចង់ហៅម្ហូបហើយឬនៅ?
+  gloss: ready = រួចហើយ
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើភ្ញៀវថា {Not yet} គឺគាត់ចង់មើលម៉ឺនុយបន្តិចទៀត
+  scene: ភ្ញៀវអង្គុយមើលម៉ឺនុយប្រាំនាទីហើយ។ អ្នកអត់ច្បាស់ថាគាត់រើសរួចឬអត់។
+  also: [en-food-what-like]
+  find: take an order, choose, decide, កុម្ម៉ង់, រើសម្ហូប, រើសរួច
+
+- id: en-food-with-ice
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: With ice?
+  km: ដាក់ទឹកកកអត់?
+  gloss: with = ដាក់
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចឆ្លើយ {No ice, please} គឺកុំដាក់
+  scene: ភ្ញៀវហៅទឹកក្រូចមួយ។ អ្នកអត់ដឹងថាគាត់ចូលចិត្តត្រជាក់ៗឬអត់។
+  also: [en-bar-glass-ice]
+  find: cold, no ice, ice cubes, ត្រជាក់, អត់ទឹកកក
+
+- id: en-food-no-sugar
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: No sugar, please
+  km: សុំកុំដាក់ស្ករ
+  gloss: no = កុំដាក់
+  ctx: ☕ ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: "{Less sugar} គឺដាក់ស្ករតិច មិនមែនអត់ទាំងអស់ទេ"
+  find: sugar free, less sugar, not sweet, sweet, អត់ផ្អែម, ផ្អែម, ស្ករតិច
+  art: no-sugar
+
+- id: en-food-dont-have
+  heading: ហៅម្ហូប
+  en: Sorry, we don't have that
+  km: សុំទោស អត់មានមុខហ្នឹងទេ
+  ctx: 🍜 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: រួចណែនាំមុខផ្សេងបន្ត ដូចជា {How about noodles?}
+  scene: ភ្ញៀវចង់ញ៉ាំភីហ្សា តែហាងអ្នកលក់តែម្ហូបខ្មែរ។
+  find: not available, no, គ្មាន, អត់លក់, អត់មានលក់
+
+- id: en-food-ten-minutes
+  heading: បម្រើតុ
+  en: It takes about ten minutes
+  km: ត្រូវចាំប្រហែលដប់នាទី
+  ctx: 🍜 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ដូរលេខបាន ដូចជា {about twenty minutes}
+  scene: ភ្ញៀវសួរថាម្ហូបយូរអត់។ ចុងភៅថា 10 នាទីទៀតទើបរួច។
+  find: how long, wait, 10 minutes, ready, យូរអត់, ចាំយូរ, 10 នាទី
+  art: ten-minutes
+
+- id: en-food-here-you-are
+  heading: បម្រើតុ
+  en: Here you go
+  km: នេះ អញ្ជើញ
+  ctx: 🤝 ពេលហុចអីឲ្យគេ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: និយាយ {Here you are} ក៏បាន មានន័យដូចគ្នា
+  scene: មិត្តបរទេសសុំខ្ចីប៊ិច។ អ្នកយកពីកាបូបមកហុចឲ្យគាត់។
+  find: here you go, give, hand over, serve, ឲ្យ, ហុចឲ្យ, យកទៅ
+  art: here-take-it
+
+- id: en-food-anything-else
+  heading: ហៅម្ហូប
+  en: Anything else?
+  km: យកអីទៀតអត់?
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: បើភ្ញៀវថា {That's all} គឺគ្រប់ហើយ
+  scene: ភ្ញៀវហៅកាហ្វេមួយ នំមួយ រួចឈប់និយាយ។
+  find: something else, more, is that all, ថែមអី, គ្រប់ហើយ
+
+- id: en-food-delicious
+  heading: គិតលុយ និងលាគ្នា
+  en: It's delicious!
+  km: ឆ្ងាញ់ណាស់!
+  ctx: 🍜 ជនបរទេសកំពុងញ៉ាំ
+  cue: 🍜 គេធ្វើម្ហូបឲ្យអ្នកញ៉ាំ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  scene: អ្នកញ៉ាំម្ហូបដែលមិត្តបរទេសធ្វើមួយម៉ាត់ រួចលូកដៃដួសថែមភ្លាម។
+  note: ក៏អាចឮ {This is so good!} ដែរ
+  find: yummy, tasty, so good, great food, ពិសា, រសជាតិ
+
+- id: en-food-chicken
+  heading: ក្នុងម្ហូបមានអី
+  en: chicken
+  km: សាច់មាន់
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: សាច់មាន់ក៏ {chicken} មាន់រស់ក៏ {chicken}
+  find: hen, meat, មាន់, ម្ហូប
+  art: chicken
+
+- id: en-food-pork
+  heading: ក្នុងម្ហូបមានអី
+  en: pork
+  km: សាច់ជ្រូក
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: ភ្ញៀវខ្លះអត់ញ៉ាំសាច់ជ្រូក ព្រោះសាសនា
+  find: pig, meat, ជ្រូក, ម្ហូប
+  art: pork
+
+- id: en-food-beef
+  heading: ក្នុងម្ហូបមានអី
+  en: beef
+  km: សាច់គោ
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: គោរស់ថា {cow} តែសាច់គោថា {beef}
+  find: cow, meat, steak, គោ, ម្ហូប
+  art: beef
+
+- id: en-food-fish
+  heading: ក្នុងម្ហូបមានអី
+  en: fish
+  km: ត្រី
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: សំឡេងចុង {fish} ដូចពេលប្រាប់គេឲ្យស្ងាត់
+  find: seafood, សាច់ត្រី, ម្ហូប
+  art: fish
+
+- id: en-food-rice
+  heading: ក្នុងម្ហូបមានអី
+  en: rice
+  km: បាយ
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: កុំភ្លេចសំឡេង s ចុង {rice}
+  find: steamed rice, food, បាយស, អង្ករ
+  art: rice-meal
+
+- id: en-food-peanuts
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Does this have peanuts?
+  km: មួយនេះមានសណ្តែកដីអត់?
+  ctx: 🍜 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: កុំទាយ សួរផ្ទះបាយសិន។ ភ្ញៀវអាឡែស៊ី ញ៉ាំតែបន្តិចក៏គ្រោះថ្នាក់ដែរ។ សួរហើយ បើអត់មានមែន ទើបថា {No, it doesn't}
+  reply: Let me ask the kitchen | ចាំខ្ញុំសួរខាងផ្ទះបាយសិន
+  find: nuts, allergy, allergic, អាឡែស៊ី, ទាស់ម្ហូប
+
+- id: en-food-enjoy
+  heading: បម្រើតុ
+  en: Enjoy your meal
+  km: ញ៉ាំឲ្យឆ្ងាញ់ណា
+  gloss: enjoy = ញ៉ាំឲ្យឆ្ងាញ់ | meal = ម្ហូប
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយខ្លីៗថា {Enjoy!} ក៏បាន
+  scene: អ្នកដាក់ម្ហូបគ្រប់មុខលើតុរួចហើយ។ មុនដើរចេញ អ្នកជូនពរភ្ញៀវមួយម៉ាត់។
+  find: bon appetit, eat well, ពិសាឲ្យបានច្រើន, អញ្ជើញពិសា
+  art: please-eat-elders
+
+- id: en-food-everything-ok
+  heading: បម្រើតុ
+  en: Is everything OK?
+  km: អីៗស្រួលទេ?
+  gloss: is = តើ | everything = អីៗទាំងអស់ | OK = ស្រួល
+  ctx: 🍜 ភ្ញៀវកំពុងញ៉ាំ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើភ្ញៀវថា {It's great, thanks} គឺគាត់ពេញចិត្តហើយ
+  scene: ភ្ញៀវញ៉ាំបានពាក់កណ្តាលហើយ។ អ្នកដើរមកក្បែរតុ ចង់ដឹងថាគាត់ពេញចិត្តឬអត់។
+  find: all right, good, problem, ពេញចិត្ត, មានបញ្ហាអត់, ឆ្ងាញ់អត់
+  art: food-is-it-good
+
+- id: en-food-vegetarian
+  heading: អាឡែស៊ី និងតមសាច់
+  en: I'm vegetarian
+  km: ខ្ញុំតមសាច់
+  ctx: 🍜 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវតមសាច់ភាគច្រើន ក៏អត់ញ៉ាំទឹកត្រី ឬប្រហុកដែរ
+  find: vegan, no meat, don't eat meat, អត់ញ៉ាំសាច់, ញ៉ាំបួស, ម្ហូបបួស
+
+- id: en-food-no-meat
+  heading: អាឡែស៊ី និងតមសាច់
+  en: No meat, please
+  km: សុំកុំដាក់សាច់
+  gloss: no = អត់ដាក់
+  ctx: 🍜 ភ្ញៀវហៅម្ហូប
+  dir: L
+  band: 3
+  spk: m
+  note: "{vegan} គឺអត់សាច់ អត់ត្រី អត់ពង អត់ទឹកដោះគោ"
+  find: vegetarian, vegan, without meat, អត់សាច់, តមសាច់, ញ៉ាំបួស
+
+- id: en-food-shrimp
+  heading: ក្នុងម្ហូបមានអី
+  en: shrimp
+  km: បង្គា
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: សំឡេង sh ក្នុង {shrimp} ដូចពេលប្រាប់គេឲ្យស្ងាត់
+  find: prawn, seafood, កំពឹស, គ្រឿងសមុទ្រ
+  art: shrimp
+
+- id: en-food-noodles
+  heading: ក្នុងម្ហូបមានអី
+  en: noodles
+  km: មី
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: "{noodle soup} ដូចជាគុយទាវ"
+  find: noodle soup, fried noodles, pasta, គុយទាវ, មីឆា
+  art: fried-noodles
+
+- id: en-food-vegetables
+  heading: ក្នុងម្ហូបមានអី
+  en: vegetables
+  km: បន្លែ
+  ctx: 🍜 ពាក្យក្នុងម៉ឺនុយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: អក្សរ e ទីពីរក្នុង {vegetables} គេអត់អានទេ ស្តាប់សំឡេងឲ្យច្បាស់
+  find: veggies, greens, salad, ត្រកួន, ស្ពៃ, ម្ហូបបន្លែ
+  art: vegetables
+
+- id: en-food-more-rice
+  heading: បម្រើតុ
+  en: More rice?
+  km: ថែមបាយទៀតអត់?
+  ctx: 🍜 ភ្ញៀវកំពុងញ៉ាំ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើភ្ញៀវថា {I'm full} គឺគាត់ឆ្អែតហើយ
+  scene: ភ្ញៀវនៅសល់សម្ល និងសាច់ច្រើន តែបាយក្នុងចានអស់រលីងហើយ។
+  find: extra rice, another plate, add, បាយមួយចានទៀត, ដាក់បាយថែម
+  art: more-rice
+
+- id: en-food-straw
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Do you want a straw?
+  km: យកទុយោអត់?
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: ភ្ញៀវខ្លះថា {No straw, please} ព្រោះចង់កាត់បន្ថយប្លាស្ទិក
+  find: drinking straw, plastic, បំពង់បឺត, ប្លាស្ទិក
+
+- id: en-food-is-it-spicy
+  heading: ក្នុងម្ហូបមានអី
+  en: Is it spicy?
+  km: ហឹរអត់?
+  ctx: 🍜 ភ្ញៀវចង្អុលម្ហូប
+  dir: L
+  band: 2
+  spk: m
+  note: បើហឹរបន្តិច ឆ្លើយថា {Yes, a little}។ ភ្ញៀវអត់ចូលចិត្តហឹរ ច្រើនថា {Not spicy, please}
+  reply: No, it's not spicy | អត់ហឹរទេ
+  find: hot, chili, not spicy, ម្ទេស, ហឹរខ្លាំង
+  since: 2026-12
+
+- id: en-food-bill
+  heading: គិតលុយ និងលាគ្នា
+  en: Can we have the bill, please?
+  km: ជួយគិតលុយផង
+  ctx: 🍜 ភ្ញៀវលើកដៃហៅ
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវមកពីអឺរ៉ុប និងអូស្ត្រាលី ច្រើនថា {the bill} ជាង {the check}។ ពេលយកមកដល់តុ ថា {Here's your bill}
+  reply: Sure, I'll bring it right away | បាទ/ចាស ចាំខ្ញុំយកមកឲ្យឥឡូវហ្នឹង
+  find: check, pay, receipt, វិក្កយបត្រ, សុំគិតលុយ, បង់លុយ
+  since: 2026-12
+
+- id: en-food-how-many-portions
+  heading: ហៅម្ហូប
+  en: How many?
+  km: យកប៉ុន្មាន?
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  same: [en-shop-how-many]
+  band: 2
+  spk: m
+  note: "{How many?} សួរចំនួន {How much?} សួរតម្លៃ។ ចង់គួរសមជាង ថា {How many would you like?}"
+  scene: ភ្ញៀវចង្អុលម្ហូបមួយមុខក្នុងម៉ឺនុយ តែអត់បានប្រាប់ថាយកមួយចាន ឬច្រើន។
+  also: [en-shop-how-many]
+  find: quantity, how much, ចំនួន, ប៉ុន្មានចាន
+  since: 2026-12
+
+- id: en-food-show-on-menu
+  heading: ហៅម្ហូប
+  en: Please show me on the menu
+  km: ជួយចង្អុលក្នុងម៉ឺនុយឲ្យខ្ញុំមើលបន្តិច
+  gloss: on = ក្នុង
+  ctx: 🍜 ភ្ញៀវកំពុងហៅម្ហូប
+  dir: S
+  band: 2
+  chunks: Please show me | on the menu
+  spk: f
+  scene: ភ្ញៀវនិយាយឈ្មោះម្ហូបពីរដងហើយ អ្នកនៅតែស្តាប់អត់ទាន់។ ម៉ឺនុយនៅលើតុ។
+  find: point, which one, dish, ម្ហូបណា, ចង្អុលបង្ហាញ
+  since: 2026-12
+
+- id: en-food-order-right
+  heading: ហៅម្ហូប
+  en: One amok and two beers, right?
+  km: អាម៉ុកមួយ បៀរពីរ មែនទេ?
+  gloss: right = មែនទេ
+  ctx: 🍜 មុនប្រាប់ផ្ទះបាយ
+  dir: LS
+  band: 2
+  spk: m
+  note: និយាយម្តងទៀតឲ្យភ្ញៀវស្តាប់ កុំឲ្យច្រឡំ។ កុំភ្លេចសំឡេង s ចុង {beers}
+  find: repeat, confirm, correct, បញ្ជាក់, កុម្ម៉ង់
+  since: 2026-12
+
+- id: en-food-recommend
+  heading: ហៅម្ហូប
+  en: What do you recommend?
+  km: មានអីឆ្ងាញ់? ណែនាំខ្ញុំផង
+  gloss: good = ឆ្ងាញ់
+  ctx: 🍜 ភ្ញៀវកំពុងមើលម៉ឺនុយ
+  dir: L
+  band: 2
+  spk: f
+  note: ក៏អាចឮ {What's good here?}។ ពេលឆ្លើយ ដូរដាក់ឈ្មោះម្ហូបហាងអ្នក
+  reply: The fish amok is very good | អាម៉ុកត្រីឆ្ងាញ់ណាស់
+  find: what's good, best dish, popular, suggest, ពិសេស, ម្ហូបល្បី
+  since: 2026-12
+
+- id: en-food-out-of-fish
+  heading: ហៅម្ហូប
+  en: Sorry, we're out of fish
+  km: សុំទោស អស់ត្រីហើយ
+  ctx: 🍜 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ដូរពាក្យចុងបាន ដូចជា {We're out of rice}។ រួចសួរបន្តថា {How about chicken?}
+  scene: ភ្ញៀវហៅត្រីចៀន តែក្នុងទូទឹកកកលែងមានហើយ។
+  also: [en-food-dont-have]
+  find: sold out, finished, none left, អស់ពីហាង, លែងមាន
+  since: 2026-12
+
+- id: en-food-allergic-peanuts
+  heading: អាឡែស៊ី និងតមសាច់
+  en: I'm allergic to peanuts
+  km: ខ្ញុំអាឡែស៊ីសណ្តែកដី
+  ctx: 🍜 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ស្តាប់ឲ្យច្បាស់៖ {allergic} គឺទាស់ ញ៉ាំតែបន្តិចក៏អាចឈឺធ្ងន់ដែរ។ ក៏អាចឮ {shrimp}, {eggs} ឬ {milk}
+  reply: OK, I'll tell the kitchen | បាន ចាំខ្ញុំប្រាប់ខាងផ្ទះបាយ
+  find: allergy, shrimp, seafood, ទាស់ម្ហូប, ប្រតិកម្ម
+  since: 2026-12
+
+- id: en-food-ask-kitchen
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Let me ask the kitchen
+  km: ចាំខ្ញុំសួរខាងផ្ទះបាយសិន
+  gloss: the kitchen = ផ្ទះបាយ
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: បើមិនច្បាស់ថាក្នុងម្ហូបមានអី កុំទាយ ប្រើឃ្លានេះ
+  scene: ភ្ញៀវអាឡែស៊ីបង្គា សួរថាក្នុងស៊ុបមានអត់។ អ្នកមិនច្បាស់ទេ។
+  also: [en-let-me-check]
+  find: check, cook, chef, not sure, ចុងភៅ, អត់ច្បាស់
+  since: 2026-12
+
+- id: en-im-so-thirsty
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  topic: everyone
+  en: I'm so thirsty
+  km: ខ្ញុំស្រេកទឹកណាស់
+  ctx: 🥵 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  art: thirsty
+  spk: f
+  gloss: so = ណាស់ | here = ណេះ | have = ញ៉ាំ | some = បន្តិច
+  note: "{thirsty} ស្រេកទឹក {hungry} ឃ្លានបាយ"
+  reply: Here, have some water | ណេះ ញ៉ាំទឹកសិន
+  scene: អ្នកដើរផ្សារជាមួយមិត្តបរទេស ថ្ងៃក្តៅណាស់។ បំពង់កស្ងួត ភ្លេចយកដបមក។
+  find: drink, water, dry, hot, ស្រេក, ចង់ញ៉ាំទឹក, ក្តៅ
+  since: 2026-12
+
+- id: en-food-four-fifty
+  heading: គិតលុយ និងលាគ្នា
+  en: That's $4.50
+  km: ទាំងអស់បួនដុល្លារកន្លះ
+  gloss: that's = ទាំងអស់
+  ctx: 🍜 ពេលគិតលុយ
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយខ្លីៗថា {four fifty} ក៏បាន
+  scene: ភ្ញៀវសួរថាអស់ប៉ុន្មាន។ អ្នកបូកលេខហើយ បាន 4.50 ដុល្លារ។
+  find: four fifty, 4.50, total, price, cents, តម្លៃ, សរុប
+  since: 2026-12
+
+- id: en-food-inside-outside
+  heading: ភ្ញៀវចូលមក
+  en: Inside or outside?
+  km: អង្គុយខាងក្នុង ឬខាងក្រៅ?
+  ctx: 🍜 ភ្ញៀវទើបចូលមក
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវខ្លះសួរមុនថា {Can we sit outside?} គឺចង់អង្គុយខាងក្រៅ
+  scene: ភ្ញៀវពីរនាក់ទើបមកដល់។ ហាងអ្នកមានតុក្នុងម៉ាស៊ីនត្រជាក់ និងតុក្រោមដើមឈើ។
+  find: indoors, outdoors, seat, sit, កន្លែងអង្គុយ, ម៉ាស៊ីនត្រជាក់
+  since: 2026-12
+
+- id: en-food-sit-anywhere
+  heading: ភ្ញៀវចូលមក
+  en: Sit anywhere you like
+  km: អង្គុយកន្លែងណាក៏បាន
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  scene: ភ្ញៀវឈរមើលឆ្វេងមើលស្តាំ អត់ដឹងទៅតុណា។ ហាងនៅទំនេរតុច្រើន។
+  find: seat, table, any table, free, តុទំនេរ, រើសតុ
+  since: 2026-12
+
+- id: en-food-right-with-you
+  heading: ភ្ញៀវចូលមក
+  en: I'll be right with you
+  km: ចាំបន្តិចណា ខ្ញុំមកឥឡូវហ្នឹង
+  ctx: 🍜 ពេលកំពុងរវល់
+  dir: LS
+  band: 2
+  chunks: I'll be | right with you
+  spk: f
+  note: "{right} នៅទីនេះមានន័យថាភ្លាមៗ មិនមែនខាងស្តាំទេ"
+  scene: ភ្ញៀវតុផ្សេងលើកដៃហៅ។ អ្នកកំពុងលើកម្ហូបឲ្យតុមួយ។
+  also: [en-wait-a-moment]
+  find: one moment, wait, busy, រវល់, បន្តិចទៀត
+  since: 2026-12
+
+- id: en-food-few-more-minutes
+  heading: ហៅម្ហូប
+  en: We need a few more minutes
+  km: សុំមើលបន្តិចទៀតសិន
+  ctx: 🍜 ភ្ញៀវកាន់ម៉ឺនុយ
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវមិនទាន់រើសរួចទេ។ កុំឈរចាំក្បែរតុ ចាំបន្តិចសឹមមកវិញ
+  reply: Sure, take your time | បាន អត់បាច់ប្រញាប់ទេ
+  find: not ready, not yet, wait, menu, មិនទាន់រើស, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-food-chicken-beef-pork
+  heading: ហៅម្ហូប
+  en: Chicken, beef, or pork?
+  km: យកសាច់មាន់ សាច់គោ ឬសាច់ជ្រូក?
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង f ចុង {beef} និង k ចុង {pork}
+  scene: ភ្ញៀវហៅមីឆាមួយ តែអត់បានប្រាប់ថាដាក់អី។
+  find: meat, which meat, choice, ម្ហូបសាច់, រើសសាច់
+  since: 2026-12
+
+- id: en-food-no-ice
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: No ice, please
+  km: សុំកុំដាក់ទឹកកក
+  gloss: no = កុំដាក់
+  ctx: ☕ ពេលហៅភេសជ្ជៈ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: កុំភ្លេចសំឡេង s ចុង {ice}
+  scene: អ្នកហៅទឹកក្រូចមួយកែវ។ អ្នកលក់រៀបដួសទឹកកក តែអ្នកឈឺបំពង់ក។
+  find: without ice, cold, warm, អត់យកទឹកកក, ត្រជាក់
+  since: 2026-12
+  art: no-ice
+
+- id: en-food-how-much-sugar
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: How much sugar?
+  km: យកស្ករប៉ុន្មាន?
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចឆ្លើយ {half} គឺពាក់កណ្តាល ឬ {none} គឺអត់ដាក់សោះ
+  reply: Just a little, please | បន្តិចបានហើយ
+  reply_by: them
+  scene: ភ្ញៀវហៅទឹកក្រឡុកមួយ។ អ្នកអត់ដឹងថាគាត់ចូលចិត្តផ្អែមប៉ុណ្ណា។
+  find: sweet, less sugar, half, ផ្អែម, ស្ករតិច
+  since: 2026-12
+
+- id: en-food-not-too-sweet
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Not too sweet, please
+  km: កុំឲ្យផ្អែមពេកណា
+  gloss: not = កុំឲ្យ
+  ctx: ☕ ពេលហៅភេសជ្ជៈ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: គឺដាក់ស្ករតិច មិនមែនអត់ដាក់សោះទេ
+  scene: អ្នកហៅតែទឹកដោះគោមួយ។ លើកមុនគេដាក់ស្ករច្រើន អ្នកផឹកអត់អស់។
+  find: less sugar, little sugar, ស្ករតិច, ផ្អែមតិច
+  since: 2026-12
+  art: not-too-sweet
+
+- id: en-food-careful-hot
+  heading: បម្រើតុ
+  en: Careful, it's hot
+  km: ប្រយ័ត្ន ក្តៅណា
+  ctx: 🍜 ពេលញ៉ាំបាយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: "{hot} អាចជាក្តៅ ឬហឹរ។ បើចង់ថាហឹរ ប្រើ {spicy} ច្បាស់ជាង"
+  scene: មិត្តបរទេសលូកដៃមកកាន់ចានស៊ុប ដែលអ្នកទើបដួសពីឆ្នាំង។
+  also: [en-be-careful]
+  find: watch out, burn, soup, រលាក, ស៊ុបក្តៅ
+  since: 2026-12
+  art: careful-its-hot
+
+- id: en-food-take-your-plate
+  heading: បម្រើតុ
+  en: Can I take your plate?
+  km: ខ្ញុំសុំយកចានចេញបានអត់?
+  gloss: take = យកចេញ
+  ctx: 🍜 ភ្ញៀវញ៉ាំរួច
+  dir: S
+  band: 2
+  spk: f
+  note: បើភ្ញៀវថា {I'm still working on it} ឬ {I'm not finished yet} គឺគាត់នៅញ៉ាំ កុំទាន់យក
+  scene: ភ្ញៀវញ៉ាំអស់ហើយ អង្គុយនិយាយគ្នាលេង។ នៅលើតុមានតែចានទទេ។
+  find: finished, clear, dishes, done, រើចាន, ញ៉ាំអស់
+  since: 2026-12
+
+- id: en-food-get-a-fork
+  heading: បម្រើតុ
+  en: Can I get a fork, please?
+  km: សុំសមមួយ
+  ctx: 🍜 ភ្ញៀវសុំ
+  dir: L
+  band: 2
+  spk: m
+  note: ក៏អាចឮ {a spoon} ស្លាបព្រា {chopsticks} ចង្កឹះ ឬ {some napkins} ក្រដាសជូតមាត់
+  find: spoon, chopsticks, napkin, tissue, knife, ស្លាបព្រា, ចង្កឹះ, កាំបិត
+  since: 2026-12
+
+- id: en-food-together-separate
+  heading: គិតលុយ និងលាគ្នា
+  en: Together or separate?
+  km: គិតរួមគ្នា ឬគិតរៀងខ្លួន?
+  gloss: together = រួមគ្នា
+  ctx: 🍜 ពេលគិតលុយ
+  dir: S
+  band: 2
+  spk: f
+  scene: មិត្តភក្តិបួននាក់ញ៉ាំរួច សុំគិតលុយ។ អ្នកអត់ដឹងថាចេញវិក្កយបត្រមួយ ឬបួន។
+  find: split, one bill, pay separately, ចែកវិក្កយបត្រ, បង់រួម
+  since: 2026-12
+
+- id: en-food-split-bill
+  heading: គិតលុយ និងលាគ្នា
+  en: Can we split the bill?
+  km: យើងចែកគ្នាចេញលុយបានអត់?
+  ctx: 🍜 ភ្ញៀវមកជាមួយគ្នា
+  dir: L
+  band: 2
+  spk: m
+  note: ក៏អាចឮ {Can we pay separately?} គឺម្នាក់ៗចេញថ្លៃរបស់ខ្លួន
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: share, pay separately, separate checks, គិតរៀងខ្លួន, ចេញម្នាក់ៗ
+  since: 2026-12
+
+- id: en-food-where-pay
+  heading: គិតលុយ និងលាគ្នា
+  en: Where do I pay?
+  km: បង់លុយនៅណា?
+  ctx: ☕ ភ្ញៀវជិតចេញទៅ
+  dir: L
+  band: 2
+  spk: f
+  reply: At the counter, please | នៅកន្លែងគិតលុយនោះ
+  find: cashier, counter, បេឡា, គិតលុយ
+  since: 2026-12
+
+- id: en-food-havent-paid-yet
+  heading: គិតលុយ និងលាគ្នា
+  en: Excuse me, you haven't paid yet
+  km: សុំទោស អត់ទាន់បង់លុយទេណា
+  gloss: haven't = អត់ទាន់ | paid = បង់លុយ | yet = នៅឡើយ
+  ctx: 🍜 ភ្ញៀវដើរទៅរកទ្វារ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយស្រាលៗ ញញឹមផង ព្រោះភ្ញៀវភាគច្រើនគ្រាន់តែភ្លេច
+  reply: Oh, I'm so sorry! | អូ សុំទោសណាស់!
+  reply_by: them
+  scene: ភ្ញៀវញ៉ាំរួច ដើរចេញទៅ។ វិក្កយបត្រនៅលើតុ អត់មានលុយទេ។
+  chunks: Excuse me, | you haven't paid yet
+  find: bill, leaving, forgot, money, unpaid, ភ្លេចបង់, អត់ទាន់គិតលុយ, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-food-didnt-order
+  heading: ពេលមានបញ្ហា
+  en: I didn't order this
+  km: ខ្ញុំអត់បានហៅម្ហូបនេះទេ
+  ctx: 🍜 ម្ហូបទើបមកដល់
+  dir: L
+  band: 2
+  spk: m
+  note: ក៏អាចឮ {This isn't what I ordered} មានន័យដូចគ្នា
+  reply: I'm so sorry. Let me check | សុំទោសណា ចាំខ្ញុំមើលសិន
+  find: wrong order, wrong dish, mistake, ច្រឡំ, ខុសម្ហូប, កុម្ម៉ង់
+  since: 2026-12
+
+- id: en-food-new-one
+  heading: ពេលមានបញ្ហា
+  en: I'll get you a new one
+  km: ចាំខ្ញុំយកថ្មីមកឲ្យ
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {I'm so sorry} មុនសិន ស្តាប់ទៅគួរសមជាង
+  scene: ភ្ញៀវបង្ហាញកែវដែលមានស្នាមប្រឡាក់។ អ្នកសុំទោសគាត់ហើយ។
+  find: replace, change, another, dirty, ប្តូរ, ប្រឡាក់
+  since: 2026-12
+
+- id: en-food-what-juice
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: What kind of juice do you have?
+  km: មានទឹកផ្លែឈើអីខ្លះ?
+  ctx: 🍹 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  gloss: what kind of = អីខ្លះ | orange = ក្រូច
+  note: ដូរឈ្មោះផ្លែឈើតាមអ្វីដែលហាងអ្នកមាន
+  reply: Orange, pineapple, and apple | មានក្រូច ម្នាស់ និងប៉ោម
+  find: fruit juice, orange, fresh, drink, ទឹកក្រូច, ផ្លែឈើ, ភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-food-still-waiting
+  heading: ពេលមានបញ្ហា
+  en: We're still waiting for our food
+  km: ម្ហូបយើងនៅតែអត់ទាន់មកដល់
+  ctx: 🍜 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: បើសួរផ្ទះបាយហើយ ដឹងថាជិតរួច ប្រាប់ភ្ញៀវថា {It's almost ready}
+  reply: Sorry, let me ask the kitchen | សុំទោស ចាំខ្ញុំសួរខាងផ្ទះបាយសិន
+  find: late, slow, how long, យូរ, ចាំម្ហូប, យឺត
+  since: 2026-12
+
+- id: en-food-fish-curry
+  heading: ក្នុងម្ហូបមានអី
+  en: It's fish curry with coconut milk
+  km: ការីត្រីដាក់ខ្ទិះដូង
+  gloss: with = ដាក់
+  ctx: 🍜 ប្រាប់ពីម្ហូប
+  dir: LS
+  band: 3
+  spk: m
+  note: ភ្ញៀវច្រើនសួរ {What's this?} ឬ {What's in it?}។ គុយទាវជ្រូក អាចថា {It's noodle soup with pork}
+  find: amok, what's this, what's in it, coconut milk, អាម៉ុក, សម្ល
+  since: 2026-12
+
+- id: en-food-without-onions
+  heading: ក្នុងម្ហូបមានអី
+  en: Can I get it without onions?
+  km: កុំដាក់ខ្ទឹមបារាំងបានអត់?
+  ctx: 🍜 ភ្ញៀវហៅម្ហូប
+  dir: L
+  band: 2
+  spk: f
+  note: "{without} គឺកុំដាក់។ ក៏អាចឮ {without egg} ឬ {without chili}"
+  reply: Sure, no onions | បាន អត់ដាក់ខ្ទឹមបារាំងទេ
+  find: no onions, take out, garlic, egg, ខ្ទឹមស, ពងមាន់
+  since: 2026-12
+
+- id: en-food-is-vegetarian
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Is this vegetarian?
+  km: ម្ហូបនេះអត់ដាក់សាច់ មែនទេ?
+  gloss: vegetarian = អត់មានសាច់
+  ctx: 🍜 ភ្ញៀវចង្អុលម្ហូប
+  dir: L
+  band: 2
+  spk: m
+  note: "{vegetarian} គឺម្ហូបអត់មានសាច់។ បើមានទឹកត្រី ឬប្រេងខ្យង ត្រូវប្រាប់ភ្ញៀវដែរ៖ {It has fish sauce in it}"
+  find: vegan, no meat, fish sauce, អាហារបួស, ញ៉ាំបួស, តមសាច់
+  since: 2026-12
+
+- id: en-food-no-meat-in-it
+  heading: អាឡែស៊ី និងតមសាច់
+  en: There's no meat in it
+  km: ក្នុងហ្នឹងអត់មានសាច់ទេ
+  ctx: 🍜 ប្រាប់ពីម្ហូប
+  dir: LS
+  band: 3
+  chunks: There's no meat | in it
+  spk: f
+  note: ភ្ញៀវអត់ញ៉ាំជ្រូកសួរ {Is there pork in this?}។ បើអត់មាន ឆ្លើយ {There's no pork in it}
+  scene: ភ្ញៀវអត់ញ៉ាំសាច់ ចង្អុលស៊ុបមួយមុខក្នុងម៉ឺនុយ។ ស៊ុបហ្នឹងមានតែបន្លែ។
+  find: vegetarian, pork, halal, បួស, សាច់ជ្រូក, ហាឡាល់
+  since: 2026-12
+
+- id: en-food-thats-all
+  heading: ហៅម្ហូប
+  en: That's all, thanks
+  km: ប៉ុណ្ណឹងហើយ អរគុណ
+  ctx: 🍜 ពេលហៅម្ហូប
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  scene: អ្នករត់តុសួរថាយកអីទៀតអត់។ អ្នកហៅម្ហូបពីរមុខ គ្រប់ហើយ។
+  find: nothing else, that's it, finished, គ្រប់ហើយ, អស់ហើយ
+  since: 2026-12
+  art: thats-all
+
+- id: en-food-has-peanuts
+  heading: អាឡែស៊ី និងតមសាច់
+  en: It has peanuts in it
+  km: ក្នុងហ្នឹងមានសណ្តែកដី
+  ctx: 🍜 ប្រាប់ពីម្ហូប
+  dir: LS
+  band: 3
+  chunks: It has peanuts | in it
+  spk: f
+  note: ដូរពាក្យកណ្តាលបាន ដូចជា {It has egg in it} ឬ {It has pork in it}
+  scene: ភ្ញៀវប្រាប់ហើយថាអាឡែស៊ីសណ្តែកដី តែចង្អុលចំម្ហូបដែលគាត់ញ៉ាំអត់បាន។
+  find: allergy, allergic, contain, ingredients, អាឡែស៊ី, ទាស់
+  since: 2026-12
+
+- id: en-food-make-without-meat
+  heading: អាឡែស៊ី និងតមសាច់
+  en: We can make it without meat
+  km: យើងធ្វើអត់ដាក់សាច់ក៏បាន
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  scene: ភ្ញៀវតមសាច់ចង់ញ៉ាំមីឆា តែក្នុងម៉ឺនុយមានតែមីឆាសាច់គោ។
+  find: vegetarian, no meat, vegan, បួស, តមសាច់
+  since: 2026-12
+
+- id: en-food-condensed-or-fresh
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Condensed milk or fresh milk?
+  km: យកទឹកដោះគោខាប់ ឬទឹកដោះគោស្រស់?
+  ctx: ☕ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្ញៀវថា {with milk} ច្រើនចង់បានទឹកដោះគោស្រស់ សួរសិនទើបល្អ
+  scene: ភ្ញៀវហៅកាហ្វេទឹកដោះគោមួយ។ ហាងអ្នកមានទឹកដោះគោពីរមុខ។
+  find: coffee, creamer, កាហ្វេទឹកដោះគោ
+  since: 2026-12
+
+- id: en-food-oat-milk
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Do you have oat milk?
+  km: មានទឹកដោះគោអូតទេ?
+  ctx: ☕ ភ្ញៀវហៅឡាតេ
+  dir: L
+  band: 3
+  spk: f
+  note: "{oat milk} ធ្វើពីគ្រាប់អូត សម្រាប់អ្នកអត់ផឹកទឹកដោះគោ។ ក៏អាចឮ {soy milk} ទឹកសណ្តែក"
+  reply: Sorry, only regular milk | សុំទោស មានតែទឹកដោះគោធម្មតា
+  find: soy, almond, dairy free, vegan, latte, ទឹកសណ្តែក, អត់ផឹកទឹកដោះគោ, ឡាតេ
+  since: 2026-12
+
+- id: en-food-cents-extra
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: It's fifty cents extra
+  km: ថែមហាសិបសេនទៀតណា
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  scene: ភ្ញៀវទិញតែគុជ ហើយសុំថែមគុជទៀត។ ថែមគុជម្តង ហាសិបសេន។
+  find: 50 cents, more, add, topping, extra charge, បន្ថែម, គុជ
+  since: 2026-12
+
+- id: en-food-who-ordered
+  heading: បម្រើតុ
+  en: Who ordered the noodles?
+  km: អ្នកណាហៅមី?
+  gloss: ordered = ហៅ
+  ctx: 🍜 ពេលលើកម្ហូបមក
+  dir: LS
+  band: 3
+  spk: f
+  scene: អ្នកលើកមីមួយចានមកតុដែលមានគ្នាប្រាំនាក់ អត់ដឹងដាក់មុខអ្នកណា។
+  find: whose, dish, serve, របស់អ្នកណា, ម្ហូបអ្នកណា
+  since: 2026-12
+
+- id: en-food-get-this-to-go
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: Can I get this to go?
+  km: ខ្ចប់មួយនេះឲ្យផងបានអត់?
+  ctx: 🍜 ភ្ញៀវញ៉ាំអត់អស់
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវចង់យកម្ហូបដែលនៅសល់ទៅផ្ទះ។ កុំយកចានទៅចាក់ចោល
+  reply: Sure, I'll get you a box | បាន ចាំខ្ញុំយកប្រអប់ឲ្យ
+  find: take away, takeout, box, leftovers, doggy bag, យកទៅផ្ទះ, នៅសល់
+  since: 2026-12
+
+- id: en-food-clear-table
+  heading: បម្រើតុ
+  en: Can you clear table six?
+  km: ជួយរើចានពីតុលេខប្រាំមួយផង
+  gloss: clear = រើចាន | table = តុលេខ
+  ctx: 🍜 ថៅកែប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{clear} គឺយកចានចេញ ហើយជូតតុ"
+  reply: Sure, right away | បាទ/ចាស ឥឡូវហ្នឹង
+  find: clean, wipe, dishes, ជូតតុ, លើកចាន, សម្អាត
+  since: 2026-12
+
+- id: en-food-bill-wrong
+  heading: ពេលមានបញ្ហា
+  en: I think the bill is wrong
+  km: ដូចជាគិតលុយខុសហើយ
+  ctx: 🍜 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: បើគិតខុសមែន ថា {Sorry, my mistake} ហើយកែវិក្កយបត្រឲ្យភ្លាម
+  reply: Let me check it again | ចាំខ្ញុំមើលម្តងទៀត
+  find: mistake, check, too much, wrong total, វិក្កយបត្រខុស, លើសលុយ
+  since: 2026-12
+
+- id: en-food-book-table
+  heading: ភ្ញៀវចូលមក
+  en: Can I book a table for tonight?
+  km: យប់នេះ សុំកក់តុមួយបានអត់?
+  ctx: 📱 ភ្ញៀវតេមកហាង
+  dir: L
+  band: 3
+  spk: f
+  note: ក៏អាចឮ {I'd like to make a reservation} គឺចង់កក់តុដូចគ្នា
+  reply: Sure. For how many people? | បាន ប៉ុន្មាននាក់ដែរ?
+  find: reservation, reserve, booking, កក់ទុក, កក់កន្លែង
+  since: 2026-12
+
+- id: en-food-have-the-same
+  heading: ហៅម្ហូប
+  en: I'll have the same
+  km: ខ្ញុំយកដូចគ្នា
+  gloss: the same = ដូចគ្នា
+  ctx: 🍜 ពេលហៅម្ហូប
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: m
+  note: គឺយកដូចអ្នកដែលទើបហៅមុន។ {Same thing again} វិញ គឺយកមួយទៀតដូចមុន
+  scene: មិត្តអ្នកហៅបាយឆា ស្តាប់ទៅឆ្ងាញ់ដែរ។ ដល់វេនអ្នកហៅ។
+  find: same thing, me too, order, ដូចមិត្ត, ដូចគាត់
+  since: 2026-12
+  art: same-for-me
+
+- id: en-food-hair-in-food
+  heading: ពេលមានបញ្ហា
+  en: There's a hair in my food
+  km: ក្នុងម្ហូបខ្ញុំមានសក់
+  ctx: 🍜 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  reply: I'm so sorry. I'll get you a new one | សុំទោសណាស់ ចាំខ្ញុំយកថ្មីមកឲ្យ
+  find: dirty, complain, disgusting, សរសៃសក់, កខ្វក់
+  since: 2026-12
+
+- id: en-food-four-of-us
+  heading: ភ្ញៀវចូលមក
+  en: There are four of us
+  km: ពួកយើងបួននាក់
+  ctx: 🍜 ទើបចូលដល់ហាង
+  dir: LS
+  band: 2
+  spk: m
+  note: ឆ្លើយខ្លីៗថា {Four, please} ក៏បាន។ ភ្ញៀវមកគ្នាច្រើន អាចថា {We're a group of fifteen} គឺក្រុមដប់ប្រាំនាក់
+  find: how many people, group, party, table for four, មកបួននាក់, ប៉ុន្មាននាក់, តុសម្រាប់បួននាក់
+  since: 2026-12
+
+- id: en-food-sit-outside
+  heading: ភ្ញៀវចូលមក
+  en: Can we sit outside?
+  km: អង្គុយខាងក្រៅបានអត់?
+  ctx: 🍜 រកកន្លែងអង្គុយ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Of course. Sit anywhere you like | បាន អង្គុយកន្លែងណាក៏បាន
+  scene: ក្នុងហាងបាយក្តៅ ហើយថ្លង់ណាស់។ សួនមុខហាងមានខ្យល់ល្អ អ្នកសួរអ្នករត់តុ។
+  find: outdoor, garden, terrace, inside, table, សួន, រានហាល, តុខាងក្រៅ, ក្រៅហាង
+  since: 2026-12
+
+- id: en-food-have-reservation
+  heading: ភ្ញៀវចូលមក
+  en: We have a reservation for seven o'clock
+  km: យើងកក់តុហើយ ម៉ោងប្រាំពីរ
+  gloss: for = នៅ
+  ctx: 🍜 ភ្ញៀវមកដល់ពេលយប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{reservation} គឺការកក់ទុកមុន។ ភ្ញៀវខ្លះថា {We booked a table}"
+  reply: What's the name, please? | កក់ឈ្មោះអីដែរ?
+  find: booking, booked a table, reserve, កក់ទុក, បានកក់, ភ្ញៀវកក់តុ
+  since: 2026-12
+
+- id: en-food-table-reserved
+  heading: ភ្ញៀវចូលមក
+  en: Sorry, this table is reserved
+  km: សុំទោស តុនេះគេកក់ហើយ
+  ctx: 🍜 ភ្ញៀវទើបអង្គុយចុះ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់រួច ចង្អុលតុផ្សេងឲ្យភ្លាម៖ {You can sit here}
+  scene: ភ្ញៀវពីរនាក់អង្គុយចុះភ្លាម។ លើតុហ្នឹងមានដាក់ឈ្មោះភ្ញៀវផ្សេង។
+  find: booked, taken, sit somewhere else, តុកក់, មានគេកក់, អង្គុយអត់បាន
+  since: 2026-12
+
+- id: en-food-all-tables-taken
+  heading: ភ្ញៀវចូលមក
+  en: Sorry, all the tables are taken
+  km: សុំទោស តុពេញអស់ហើយ
+  ctx: 🍜 យប់ថ្ងៃសៅរ៍
+  dir: S
+  band: 2
+  spk: f
+  note: "{taken} នៅទីនេះ គឺមានគេអង្គុយហើយ។ បើគាត់អាចចាំបាន ប្រាប់ថា {The wait is about twenty minutes}"
+  scene: ភ្ញៀវបួននាក់ទើបមកដល់មុខហាង។ អ្នកមើលជុំវិញ គ្រប់កន្លែងមានគេកំពុងញ៉ាំ។
+  also: [en-food-like-to-wait]
+  find: full, no table, fully booked, busy, អត់មានតុ, ពេញហាង, អស់តុ
+  since: 2026-12
+
+- id: en-food-can-we-order
+  heading: ហៅម្ហូប
+  en: Can we order, please?
+  km: សុំហៅម្ហូបបន្តិច
+  ctx: 🍜 លើកដៃហៅ
+  dir: LS
+  band: 3
+  art: like-to-order
+  spk: m
+  note: "{order} គឺហៅម្ហូប។ រើសរួចហើយ ក៏អាចថា {We're ready to order}"
+  reply: Sure, what would you like? | បាន យកអីដែរ?
+  find: ready to order, waiter, take our order, កុម្ម៉ង់, ហៅអ្នករត់តុ, ចង់ហៅម្ហូប
+  since: 2026-12
+
+- id: en-food-just-drinks
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: We're just having drinks
+  km: យើងយកតែភេសជ្ជៈទេ
+  gloss: having = យក
+  ctx: 🍜 អ្នកយកម៉ឺនុយទៅឲ្យ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវអត់ហៅម្ហូបទេ។ យកម៉ឺនុយភេសជ្ជៈទៅឲ្យ ហើយថា {Here's the drink menu}
+  reply: No problem. What would you like? | អត់អីទេ យកអីដែរ?
+  find: only drinks, not eating, beer, coffee, អត់ញ៉ាំបាយ, ផឹកតែទឹក, អត់ហៅម្ហូប
+  since: 2026-12
+
+- id: en-food-drinks-first
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: I'll bring your drinks first
+  km: ចាំខ្ញុំយកភេសជ្ជៈមកឲ្យមុន
+  gloss: first = មុន
+  ctx: 🍜 ពេលផ្ទះបាយរវល់
+  dir: S
+  band: 3
+  spk: f
+  note: ពាក្យ {drinks} កុំភ្លេចសំឡេងចុងទាំងពីរ គឺ k និង s
+  scene: ភ្ញៀវស្រេកទឹក តែម្ហូបនៅយូរទៀត។ បៀរ និងទឹកក្រូចមានស្រាប់។
+  also: [en-food-drink]
+  find: drink, bring, water, beer, ទឹក, បៀរ, យកទឹកមកមុន
+  since: 2026-12
+
+- id: en-food-most-popular-dish
+  heading: ហៅម្ហូប
+  en: What's the most popular dish?
+  km: ម្ហូបណាគេហៅច្រើនជាងគេ?
+  ctx: 🍜 មើលម៉ឺនុយវែង
+  dir: LS
+  band: 3
+  spk: f
+  note: បើភ្ញៀវសួរ {What's your favorite?} គឺចង់ដឹងថាអ្នកឯងចូលចិត្តមួយណា
+  reply: Most people get the amok | គេច្រើនហៅអាម៉ុក
+  find: best, famous, favorite, recommend, ល្បី, លក់ដាច់, ណែនាំ, ពេញនិយម
+  since: 2026-12
+
+- id: en-food-whats-in-amok
+  heading: ក្នុងម្ហូបមានអី
+  en: What's in the amok?
+  km: ក្នុងអាម៉ុកមានអីខ្លះ?
+  gloss: what's = មានអី
+  ctx: 🍜 ភ្ញៀវចង្អុលម៉ឺនុយ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាប់ថែមបានថា {It's steamed in a banana leaf} គឺចំហុយក្នុងស្លឹកចេក
+  reply: Fish, coconut milk, and curry paste | ត្រី ខ្ទិះដូង និងគ្រឿង
+  find: ingredients, fish amok, coconut, គ្រឿងផ្សំ, អាម៉ុកត្រី, ធ្វើពីអី
+  since: 2026-12
+
+- id: en-food-comes-with-rice
+  heading: ហៅម្ហូប
+  en: It comes with rice
+  km: មានបាយមកជាមួយស្រាប់
+  ctx: 🍜 ប្រាប់ពីម្ហូប
+  dir: S
+  band: 3
+  spk: m
+  note: "{comes with} គឺមានឲ្យស្រាប់ មិនបាច់ហៅថែម។ បើឲ្យភ្ញៀវរើស សួរថា {Rice or fries?}"
+  scene: ភ្ញៀវហៅឡុកឡាក់ រួចចង់ហៅបាយសមួយចានទៀត។ ចុងភៅដាក់បាយឲ្យស្រាប់ហើយ។
+  find: included, side, extra rice, បាយស, ឲ្យបាយស្រាប់, ហៅបាយថែម
+  since: 2026-12
+
+- id: en-food-less-spicy
+  heading: ក្នុងម្ហូបមានអី
+  en: Can you make it less spicy?
+  km: កុំឲ្យហឹរពេកបានអត់?
+  ctx: 🍜 ពេលហៅម្ហូប
+  dir: LS
+  band: 3
+  spk: f
+  note: "{on the side} គឺដាក់ក្នុងចានតូចដោយឡែក អត់លាយក្នុងម្ហូបទេ"
+  reply: Sure, I'll put the chili on the side | បាន ចាំខ្ញុំដាក់ម្ទេសដោយឡែកឲ្យ
+  find: not spicy, mild, hot, chili, ម្ទេស, ហឹរតិចៗ, អត់ហឹរ
+  since: 2026-12
+
+- id: en-food-any-allergies
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Do you have any allergies?
+  km: អាឡែស៊ីម្ហូបអីទេ?
+  gloss: any = អី
+  ctx: 🍜 មុនប្រាប់ផ្ទះបាយ
+  dir: S
+  band: 2
+  spk: f
+  note: បើភ្ញៀវឆ្លើយតែ {Yes} សួរបន្តថា {What can't you eat?}
+  reply: Yes, I can't eat shrimp | បាទ/ចាស ខ្ញុំញ៉ាំបង្គាអត់បានទេ
+  reply_by: them
+  scene: ភ្ញៀវទើបហៅម្ហូបរួច។ អ្នកខ្លាចគាត់ញ៉ាំអីមួយហើយហើមមាត់ ដូចភ្ញៀវខែមុន។
+  also: [en-hotel-dont-eat]
+  find: allergic, food allergy, peanuts, seafood, តមម្ហូប, ទាស់ម្ហូប, រមាស់
+  since: 2026-12
+
+- id: en-food-fish-sauce-in-this
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Is there fish sauce in this?
+  km: ក្នុងហ្នឹងមានទឹកត្រីអត់?
+  ctx: 🍜 ភ្ញៀវតមសាច់សួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ម្ហូបខ្លះមានកាពិដែរ។ ប្រាប់ភ្ញៀវមុនថា {It has shrimp paste}
+  reply: Yes, but we can leave it out | មាន តែយើងអត់ដាក់ក៏បាន
+  find: vegetarian, shrimp paste, ingredients, កាពិ, ប្រហុក, តមសាច់, ដាក់ទឹកត្រី
+  since: 2026-12
+
+- id: en-food-some-napkins
+  heading: បម្រើតុ
+  en: Can we get some napkins?
+  km: សុំក្រដាសជូតមាត់បន្តិចបានអត់?
+  ctx: 🍜 កំពុងញ៉ាំក្តាម
+  dir: LS
+  band: 3
+  art: tissues
+  spk: m
+  note: កុំភ្លេចសំឡេង s ចុង {napkins}។ បើសុំតែមួយ គឺ {a napkin}
+  reply: Sure, here you go | បាន នេះ អញ្ជើញ
+  scene: អ្នកនិងមិត្តបរទេសញ៉ាំក្តាម ប្រឡាក់ទាំងដៃទាំងមាត់។ លើតុអត់មានអីជូតសោះ។
+  find: tissue, paper, wipe, clean, ក្រដាសអនាម័យ, ជូតដៃ, ជូតមាត់
+  since: 2026-12
+
+- id: en-food-food-out-soon
+  heading: បម្រើតុ
+  en: Your food will be out soon
+  km: ម្ហូបជិតបានហើយ
+  gloss: will be out = នឹងចេញមក
+  ctx: 🍜 ភ្ញៀវកំពុងចាំ
+  dir: S
+  band: 2
+  spk: f
+  note: "{out} នៅទីនេះ គឺចេញពីផ្ទះបាយ។ ក៏អាចថា {It's almost ready}"
+  scene: ភ្ញៀវងាកមើលទៅផ្ទះបាយពីរបីដងហើយ។ ចុងភៅថានៅតែបីនាទីទៀតទេ។
+  find: almost ready, wait, coming, how long, ចាំបន្តិចទៀត, យូរអត់, ជិតរួច
+  since: 2026-12
+
+- id: en-food-still-working-on-it
+  heading: បម្រើតុ
+  en: I'm still working on it
+  km: ខ្ញុំញ៉ាំអត់ទាន់រួចទេ
+  gloss: working on it = កំពុងញ៉ាំ
+  ctx: 🍜 អ្នកចង់រើចាន
+  dir: L
+  band: 2
+  spk: m
+  note: "{working on it} នៅទីនេះ គឺនៅកំពុងញ៉ាំ មិនមែនធ្វើការទេ។ កុំទាន់យកចានចេញ"
+  reply: Sorry! Take your time | សុំទោស! ញ៉ាំតាមសម្រួលណា
+  find: not finished, still eating, plate, កុំទាន់រើចាន, នៅញ៉ាំ, មិនទាន់ហើយ
+  since: 2026-12
+
+- id: en-food-menu-again
+  heading: ហៅម្ហូប
+  en: Can we see the menu again?
+  km: សុំមើលម៉ឺនុយម្តងទៀត
+  ctx: 🍜 ភ្ញៀវញ៉ាំជិតរួច
+  dir: L
+  band: 3
+  spk: f
+  note: ភាគច្រើនគាត់ចង់ហៅថែម ឬចង់ញ៉ាំបង្អែម កុំទាន់គិតលុយ
+  reply: Of course, here you go | បាន នេះ អញ្ជើញ
+  find: order more, dessert, food list, ហៅថែម, បញ្ជីម្ហូប
+  since: 2026-12
+
+- id: en-food-some-dessert
+  heading: បម្រើតុ
+  en: Would you like some dessert?
+  km: យកបង្អែមអីទេ?
+  ctx: 🍜 ភ្ញៀវញ៉ាំបាយរួច
+  dir: S
+  band: 3
+  spk: f
+  note: "{dessert} សង្កត់សំឡេងខាងចុង។ បើសង្កត់ខាងដើម ក្លាយជា {desert} គឺវាលខ្សាច់"
+  reply: What do you have? | មានអីខ្លះ?
+  reply_by: them
+  scene: អ្នករើចានបាយចេញអស់ហើយ តែភ្ញៀវនៅអង្គុយជជែកគ្នា។ ហាងអ្នកមានការ៉េម និងចេកចៀន។
+  also: [en-food-anything-else]
+  find: sweet, ice cream, cake, fruit, ការ៉េម, បង្អែមក្រោយបាយ, ផ្លែឈើ
+  since: 2026-12
+
+- id: en-food-kitchen-still-open
+  heading: ភ្ញៀវចូលមក
+  en: Is the kitchen still open?
+  km: ផ្ទះបាយនៅធ្វើម្ហូបទៀតអត់?
+  gloss: is = តើ
+  ctx: 🍜 ម៉ោងប្រាំបួនយប់
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវចង់ដឹងថានៅហៅម្ហូបបានទៀតអត់។ បើអស់ម៉ោងហើយ ថា {Sorry, the kitchen is closed}
+  reply: Yes, until nine thirty | នៅធ្វើដល់ម៉ោងប្រាំបួនកន្លះ
+  find: close, last order, too late, still serving, បិទ, ហៅម្ហូបទាន់អត់, អស់ម៉ោង
+  since: 2026-12
+
+- id: en-food-kitchen-closed
+  heading: ភ្ញៀវចូលមក
+  en: Sorry, the kitchen is closed
+  km: សុំទោស ផ្ទះបាយឈប់ធ្វើម្ហូបហើយ
+  gloss: is closed = ឈប់ធ្វើម្ហូបហើយ
+  ctx: 🌙 ភ្ញៀវចូលមកយប់ជ្រៅ
+  dir: S
+  band: 2
+  spk: m
+  note: បើនៅលក់ភេសជ្ជៈ ប្រាប់ថែមថា {We still have drinks}
+  scene: ភ្ញៀវពីរនាក់ចូលមក សុំមើលម៉ឺនុយ។ ចុងភៅលាងខ្ទះទៅផ្ទះអស់ហើយ។
+  chunks: Sorry, | the kitchen is closed
+  find: too late, last order, no food, finished, អស់ម៉ោង, ផ្ទះបាយបិទ, យប់ហើយ
+  since: 2026-12
+
+- id: en-food-table-four-bill
+  heading: គិតលុយ និងលាគ្នា
+  en: Table four wants the bill
+  km: តុលេខបួនសុំគិតលុយ
+  ctx: 🍜 ប្រាប់គ្នាក្នុងហាង
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវតុលេខបួនលើកដៃធ្វើដូចសរសេរ។ អ្នកកាន់ចានពេញដៃ អ្នកគ្រប់គ្រងបរទេសឈរក្បែរថតលុយ។
+  find: check, pay, coworker, បង់លុយ, វិក្កយបត្រ, តុលេខ 4
+  since: 2026-12
+
+- id: en-food-hope-to-see-you-again
+  heading: គិតលុយ និងលាគ្នា
+  en: Hope to see you again!
+  km: សង្ឃឹមថាបានជួបគ្នាទៀតណា!
+  ctx: 🍜 ភ្ញៀវដើរចេញ
+  dir: S
+  band: 2
+  spk: f
+  note: បើចង់អញ្ជើញគាត់មកម្តងទៀត ថា {Come back soon!}
+  chunks: Hope to | see you again!
+  find: goodbye, come back, see you, លាភ្ញៀវ, ជូនដំណើរភ្ញៀវ, ជួបគ្នាទៀត
+  since: 2026-12
+
+- id: en-food-like-to-wait
+  heading: ភ្ញៀវចូលមក
+  en: Would you like to wait?
+  km: ចាំបន្តិចទេ?
+  gloss: would you like to = អ្នកចង់
+  ctx: 🍜 ហាងពេញ
+  dir: S
+  band: 3
+  spk: f
+  note: សួរថា {Would you like to wait?} គឺឲ្យភ្ញៀវរើសខ្លួនឯង គួរសមជាង {Can you wait?}។ បើជិតមានកន្លែងហើយ ប្រាប់ថា {A table will be ready soon}
+  reply: How long is the wait? | ត្រូវចាំយូរប៉ុណ្ណា?
+  reply_by: them
+  scene: ភ្ញៀវនៅឈរមុខទ្វារ ទោះអ្នកប្រាប់ថាអស់តុ។ អ្នកអត់ដឹងថាគាត់នៅ ឬទៅហាងផ្សេង។
+  find: full, busy, how long, ហាងពេញ, រង់ចាំ, ចាំតុ
+  since: 2026-12
+
+- id: en-food-move-to-that-table
+  heading: ភ្ញៀវចូលមក
+  en: Can we move to that table?
+  km: យើងប្តូរទៅតុនោះបានអត់?
+  gloss: move = ប្តូរ | that = នោះ | bring = យក | over = ទៅទីនោះ
+  ctx: 🍜 អង្គុយហើយ អត់ស្រួល
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sure, I'll bring your drinks over | បាន ចាំខ្ញុំយកភេសជ្ជៈទៅឲ្យ
+  find: change table, switch seats, another table, ប្តូរតុ, ប្តូរកន្លែង, តុផ្សេង
+  since: 2026-12
+
+- id: en-food-high-chair
+  heading: ភ្ញៀវចូលមក
+  en: Do you have a high chair?
+  km: មានកៅអីសម្រាប់ក្មេងអត់?
+  ctx: 🍜 គ្រួសារមកជាមួយកូនតូច
+  dir: L
+  band: 3
+  spk: f
+  note: គឺកៅអីខ្ពស់ឲ្យកូនតូចអង្គុយញ៉ាំ មិនមែនកៅអីធម្មតាទេ។ បើអត់មាន ថា {Sorry, we don't have one}
+  reply: Yes, I'll get one for you | មាន ចាំខ្ញុំយកមកឲ្យ
+  find: baby, child, kid, toddler, seat, កៅអីកូនង៉ែត, កូនតូច, ទារក
+  since: 2026-12
+
+- id: en-food-kids-food-first
+  heading: ហៅម្ហូប
+  en: Can you bring the kids' food first?
+  km: ជួយយកម្ហូបក្មេងៗមកមុនបានអត់?
+  gloss: first = មុន
+  ctx: 🍜 ក្មេងៗឃ្លានហើយ
+  dir: L
+  band: 4
+  spk: f
+  reply: Sure, I'll tell the kitchen | បាន ចាំខ្ញុំប្រាប់ខាងផ្ទះបាយ
+  find: children, hungry, bring first, កូន, ម្ហូបកូន, ឃ្លាន
+  since: 2026-12
+
+- id: en-food-taste-like
+  heading: ក្នុងម្ហូបមានអី
+  en: What does it taste like?
+  km: រសជាតិម៉េចដែរ?
+  ctx: 🍜 ម្ហូបអត់ដែលញ៉ាំ
+  dir: LS
+  band: 3
+  spk: m
+  note: ពាក្យសម្រាប់ប្រាប់រសជាតិ៖ {sweet} ផ្អែម {sour} ជូរ {salty} ប្រៃ {bitter} ល្វីង
+  reply: A little sweet and sour | ផ្អែមជូរបន្តិច
+  find: flavor, sweet, sour, salty, bitter, ផ្អែម, ជូរ, ប្រៃ, ល្វីង
+  since: 2026-12
+
+- id: en-food-how-steak
+  heading: ហៅម្ហូប
+  en: How would you like your steak?
+  km: ស្តេកយកឆ្អិនប៉ុណ្ណា?
+  ctx: 🍜 ភ្ញៀវហៅសាច់គោ
+  dir: S
+  band: 3
+  spk: m
+  note: "{rare} ខាងក្នុងនៅក្រហមច្រើន {medium} ឆ្អិនល្មម {well done} ឆ្អិនល្អទាំងក្នុងទាំងក្រៅ"
+  reply: Medium rare, please | កុំឲ្យឆ្អិនពេក ឲ្យខាងក្នុងនៅក្រហម
+  reply_by: them
+  scene: ភ្ញៀវហៅសាច់គោអាំងមួយដុំធំ។ ចុងភៅចង់ដឹងថាឲ្យនៅមានឈាម ឬស្ងួត។
+  find: rare, medium, well done, beef, grilled, សាច់គោអាំង, ឆៅ, ឆ្អិនល្អ
+  since: 2026-12
+
+- id: en-food-lot-of-food-for-two
+  heading: ហៅម្ហូប
+  en: That's a lot of food for two
+  km: ញ៉ាំតែពីរនាក់ ប៉ុណ្ណឹងច្រើនហើយ
+  gloss: a lot of = ច្រើន | two = ពីរនាក់
+  ctx: 🍜 ភ្ញៀវហៅច្រើនមុខ
+  dir: S
+  band: 4
+  spk: f
+  note: រួចប្រាប់បន្តថា {You can order more later} គឺចាំហៅថែមក្រោយក៏បាន។ ភ្ញៀវនឹងទុកចិត្តហាងអ្នក
+  scene: ប្តីប្រពន្ធមួយគូហៅម្តងប្រាំមុខ។ គាត់អត់ដឹងថា ហាងអ្នកដាក់មួយចានៗធំប៉ុណ្ណាទេ។
+  find: too much, portion, enough, order less, ច្រើនពេក, ញ៉ាំអត់អស់, គ្រប់ហើយ
+  since: 2026-12
+
+- id: en-food-im-vegan
+  heading: អាឡែស៊ី និងតមសាច់
+  en: I'm vegan, so no eggs or milk
+  km: ខ្ញុំតមសាច់ ពងមាន់ ទឹកដោះគោក៏អត់ញ៉ាំដែរ
+  gloss: so = ដូច្នេះ | no = អត់ | either = ដែរ | right = មែនទេ
+  ctx: 🍜 ភ្ញៀវប្រាប់មុនហៅម្ហូប
+  dir: L
+  band: 3
+  spk: f
+  note: "{vegan} តឹងជាង {vegetarian}។ ប៊ឺ ឈីស និងទឹកឃ្មុំ គាត់ក៏អត់ញ៉ាំដែរ"
+  reply: OK. No fish sauce either, right? | អូខេ ទឹកត្រីក៏អត់យកដែរ មែនទេ?
+  find: vegetarian, plant-based, no meat, dairy, អ្នកតម, តមម្ហូប, បួស
+  since: 2026-12
+
+- id: en-food-do-you-eat-eggs
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Do you eat eggs?
+  km: ញ៉ាំពងមាន់អត់?
+  gloss: are fine = អត់អីទេ
+  ctx: 🍜 សួរភ្ញៀវតមសាច់
+  dir: S
+  band: 3
+  spk: f
+  note: អ្នកតមសាច់ខ្លះញ៉ាំ ខ្លះអត់ កុំទាយ។ ដូរពាក្យចុងបាន ដូចជា {Do you eat fish?}
+  reply: Yes, eggs are fine | ញ៉ាំ ពងមាន់អត់អីទេ
+  reply_by: them
+  scene: ភ្ញៀវតមសាច់ហៅបាយឆាបន្លែ។ ចុងភៅតែងវាយពងមួយគ្រាប់ចូល ហើយអ្នកអត់ច្បាស់ថាគាត់តមដែរឬអត់។
+  find: vegetarian, egg, ពង, ពងទា, តមសាច់, តមពង
+  since: 2026-12
+
+- id: en-food-soy-sauce-instead
+  heading: អាឡែស៊ី និងតមសាច់
+  en: We can use soy sauce instead
+  km: យើងដាក់ទឹកស៊ីអ៊ីវជំនួសក៏បាន
+  ctx: 🍜 ជួយភ្ញៀវតមសាច់
+  dir: S
+  band: 4
+  spk: m
+  note: "{instead} ដាក់នៅចុងឃ្លា គឺជំនួស។ ដូរពាក្យបាន ដូចជា {We can use tofu instead}"
+  scene: ភ្ញៀវតមសាច់ចង់ញ៉ាំឆាបន្លែ តែអត់យកទឹកត្រី។ ក្នុងផ្ទះបាយមានទឹកស៊ីអ៊ីវមួយដប។
+  find: fish sauce, vegetarian, replace, tofu, ទឹកត្រី, ប្តូរ, តមសាច់
+  since: 2026-12
+
+- id: en-food-tofu-instead-of-chicken
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Can I get tofu instead of chicken?
+  km: ដាក់តៅហ៊ូជំនួសសាច់មាន់បានអត់?
+  ctx: 🍜 ភ្ញៀវហៅម្ហូប
+  dir: L
+  band: 3
+  spk: m
+  note: ស្តាប់លំដាប់ឲ្យច្បាស់៖ អីនៅមុខ {instead of} គឺគាត់យក អីនៅក្រោយ គឺគាត់អត់យក
+  reply: Sure, no problem | បាន អត់បញ្ហាទេ
+  find: change, swap, replace, vegetarian, ប្តូរ, តមសាច់, អត់យកសាច់
+  since: 2026-12
+
+- id: en-food-no-msg
+  heading: អាឡែស៊ី និងតមសាច់
+  en: No MSG, please
+  km: សុំកុំដាក់ប៊ីចេង
+  gloss: no = កុំដាក់
+  ctx: 🍜 ពេលហៅម្ហូប
+  dir: LS
+  band: 4
+  art: no-msg
+  spk: f
+  note: "{MSG} គេអានម្តងមួយអក្សរ។ ភ្ញៀវខ្លះថា ញ៉ាំប៊ីចេងហើយឈឺក្បាល"
+  find: seasoning, msg, headache, ម្សៅស៊ុប, អត់ដាក់ប៊ីចេង
+  since: 2026-12
+
+- id: en-food-is-meat-halal
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Is the meat halal?
+  km: សាច់ហ្នឹងហាឡាល់ទេ?
+  gloss: is = តើ
+  ctx: 🍜 គ្រួសារមួយឈរមើលម៉ឺនុយ
+  dir: L
+  band: 3
+  spk: m
+  note: "{halal} គឺម្ហូបដែលអ្នកកាន់សាសនាឥស្លាមញ៉ាំបាន។ កុំទាយ។ ក៏អាចឮ {We don't eat pork}"
+  reply: Let me ask the kitchen | ចាំខ្ញុំសួរខាងផ្ទះបាយសិន
+  find: muslim, Islam, pork, អ៊ីស្លាម, សាច់ជ្រូក, សាសនា
+  since: 2026-12
+
+- id: en-food-dont-eat-that-peanuts
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Don't eat that! It has peanuts.
+  km: កុំញ៉ាំ! ក្នុងហ្នឹងមានសណ្តែកដី
+  ctx: 🚑 ត្រូវប្រាប់ភ្លាមៗ
+  dir: S
+  band: 3
+  spk: f
+  note: ពេលនេះអត់បាច់គួរសមទេ និយាយឲ្យឮ។ ដូរពាក្យចុងបាន ដូចជា {It has shrimp}
+  scene: ក្មេងដែលអាឡែស៊ីសណ្តែក កំពុងលើកស្លាបព្រាដាក់មាត់។ អ្នកដាក់ចានច្រឡំតុ។
+  also: [en-food-has-peanuts]
+  chunks: Don't eat that! | It has peanuts.
+  find: stop, allergy, allergic, danger, emergency, អាឡែស៊ី, ប្រយ័ត្ន, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-food-allergic-reaction
+  heading: អាឡែស៊ី និងតមសាច់
+  en: I think I'm having an allergic reaction
+  km: ខ្ញុំដូចជាអាឡែស៊ីហើយ
+  gloss: having = កំពុងមាន
+  ctx: 🚑 ភ្ញៀវឡើងក្រហមមុខ
+  dir: L
+  band: 3
+  spk: m
+  note: គាត់កំពុងត្រូវការជំនួយបន្ទាន់ មិនមែនគ្រាន់តែប្រាប់ថាអត់ញ៉ាំអីទេ។ ហៅឡានពេទ្យ 119 ភ្លាម។ នៅខេត្ត តេទៅមន្ទីរពេទ្យជិតនោះ។ កុំទុកគាត់ឲ្យនៅម្នាក់ឯង
+  reply: I'll call an ambulance | ចាំខ្ញុំហៅឡានពេទ្យ
+  find: allergy, emergency, can't breathe, swelling, ambulance, ហើម, រមាស់, ពិបាកដកដង្ហើម, បន្ទាន់
+  since: 2026-12
+
+- id: en-food-flour-in-this
+  heading: អាឡែស៊ី និងតមសាច់
+  en: Is there flour in this?
+  km: ក្នុងហ្នឹងមានម្សៅអត់?
+  ctx: 🍜 ភ្ញៀវញ៉ាំម្សៅខ្លះអត់បាន
+  dir: L
+  band: 3
+  spk: f
+  gloss: this = ហ្នឹង | rice = អង្ករ
+  note: ភ្ញៀវខ្លះញ៉ាំម្សៅស្រូវសាលីអត់បានទេ ប្រាប់គាត់ឲ្យច្បាស់ថាម្សៅអី
+  reply: Yes, but it's rice flour | មាន តែម្សៅអង្ករទេ
+  find: wheat, bread, noodles, allergy, gluten, ម្សៅមី, ម្សៅអង្ករ, ស្រូវសាលី, ទាស់
+  since: 2026-12
+
+- id: en-food-fish-has-bones
+  heading: បម្រើតុ
+  en: Careful, the fish has bones
+  km: ប្រយ័ត្នណា ត្រីមានឆ្អឹង
+  ctx: 🍜 ពេលដាក់ម្ហូបលើតុ
+  dir: S
+  band: 4
+  art: watch-out-fish-bones
+  spk: m
+  note: ត្រីចិតយកតែសាច់ ភ្ញៀវហៅថា {fillet}។ គាត់អាចសួរមុនថា {Does it have bones?}
+  scene: អ្នកលើកត្រីអាំងទាំងមូលឲ្យគ្រួសារបរទេស។ កូនគាត់នៅតូច។
+  find: bone, choke, fillet, whole fish, ស្លាក់ឆ្អឹង, ត្រីអាំង, ជាប់ក
+  since: 2026-12
+
+- id: en-food-box-for-that
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: Do you want a box for that?
+  km: យកប្រអប់ខ្ចប់ទៅវិញទេ?
+  ctx: 🍜 ម្ហូបនៅសល់
+  dir: S
+  band: 3
+  spk: m
+  note: "{box} គឺប្រអប់ដាក់ម្ហូបនៅសល់។ ភ្ញៀវខ្លះអៀន អត់ហ៊ានសុំ បើអ្នកសួរមុន គាត់អរណាស់"
+  reply: Yes, please | បាទ/ចាស អរគុណ
+  reply_by: them
+  scene: ភ្ញៀវឆ្អែតហើយ តែភីហ្សានៅសល់កន្លះចាន។ គាត់មើលទៅស្តាយ។
+  find: leftovers, take home, to go, takeaway, ម្ហូបសល់, ដាក់ប្រអប់, ញ៉ាំអត់អស់
+  since: 2026-12
+
+- id: en-food-forgot-my-drink
+  heading: ពេលមានបញ្ហា
+  en: I think you forgot my drink
+  km: ដូចជាភ្លេចភេសជ្ជៈខ្ញុំហើយ
+  gloss: drink = ភេសជ្ជៈ
+  ctx: 🍜 ម្ហូបមកអស់ហើយ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវថា {I think} ដើម្បីនិយាយឲ្យទន់ភ្លន់។ គាត់ដឹងច្បាស់ហើយថាអត់ទាន់មាន
+  reply: Sorry! I'll bring it right now | សុំទោស! ចាំខ្ញុំយកមកឲ្យឥឡូវហ្នឹង
+  find: missing, still waiting, my beer, អត់ទាន់បាន, ទឹកអត់ទាន់មក, រង់ចាំ
+  since: 2026-12
+
+- id: en-food-soup-is-cold
+  heading: ពេលមានបញ្ហា
+  en: My soup is cold
+  km: ស៊ុបខ្ញុំត្រជាក់អស់ហើយ
+  gloss: soup = ស៊ុប
+  ctx: 🍜 ម្ហូបទើបមកដល់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{heat it up} ឬ {warm it up} គឺកម្តៅឡើងវិញ។ បើម្ហូបផ្សេង ថា {My food is cold}"
+  reply: Sorry, I'll heat it up for you | សុំទោស ចាំខ្ញុំកម្តៅឲ្យ
+  find: warm up, heat, not hot, សម្ល, អត់ក្តៅ, កម្តៅ
+  since: 2026-12
+
+- id: en-food-spilled-my-drink
+  heading: ពេលមានបញ្ហា
+  en: I spilled my drink
+  km: ខ្ញុំធ្វើកំពប់ទឹកហើយ
+  gloss: drink = ទឹក | clean it up = ជូតវា
+  ctx: 🍜 ទឹកហូរពេញតុ
+  dir: L
+  band: 3
+  spk: f
+  note: "{spill} គឺធ្វើឲ្យកំពប់។ គាត់អាចសុំ {some napkins} ក្រដាសជូតមាត់"
+  reply: No problem, I'll clean it up | អត់អីទេ ចាំខ្ញុំជូត
+  find: accident, wet table, glass, wipe, កំពប់, ជូតតុ, កែវដួល
+  since: 2026-12
+
+- id: en-food-tell-the-kitchen
+  heading: ពេលមានបញ្ហា
+  en: I'll tell the kitchen
+  km: ចាំខ្ញុំប្រាប់ខាងផ្ទះបាយ
+  gloss: I'll = ចាំខ្ញុំ | the kitchen = ខាងផ្ទះបាយ
+  ctx: 🍜 ភ្ញៀវសុំអីមួយ
+  dir: S
+  band: 2
+  spk: f
+  note: "{the kitchen} នៅទីនេះ គឺអ្នកធ្វើម្ហូប មិនមែនបន្ទប់ទេ"
+  scene: ភ្ញៀវសុំកុំឲ្យដាក់ខ្ទឹមសក្នុងបាយឆា។ ចុងភៅអត់ទាន់ដឹងទេ។
+  find: chef, cook, order, special request, ចុងភៅ, ប្រាប់ចុងភៅ, កុំដាក់
+  since: 2026-12
+
+- id: en-food-asked-for-no-chili
+  heading: ពេលមានបញ្ហា
+  en: I asked for no chili
+  km: ខ្ញុំប្រាប់ហើយថា កុំឲ្យដាក់ម្ទេស
+  gloss: asked for = បានប្រាប់ថា | no = កុំដាក់
+  ctx: 🍜 ញ៉ាំបានមួយម៉ាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{asked for} គឺបានសុំ ឬបានហៅ។ ភ្ញៀវថាអញ្ចឹង ព្រោះម្ហូបមកខុសពីអីដែលគាត់ប្រាប់។ ដូរពាក្យចុងបាន ដូចជា {no onions}"
+  reply: I'm so sorry. I'll get you a new one | សុំទោសណាស់ ចាំខ្ញុំយកថ្មីមកឲ្យ
+  chunks: I asked for | no chili
+  find: spicy, wrong order, mistake, ហឹរ, ធ្វើខុស, ខុសម្ហូប
+  since: 2026-12
+
+- id: en-food-chicken-raw-inside
+  heading: ពេលមានបញ្ហា
+  en: This chicken is still raw inside
+  km: សាច់មាន់នេះខាងក្នុងនៅឆៅ
+  gloss: take it back = យកទៅវិញ
+  ctx: 🍜 ភ្ញៀវបង្ហាញចាន
+  dir: L
+  band: 3
+  spk: f
+  note: "{raw} គឺឆៅ។ ក៏អាចឮ {It's still pink} ឬ {It's not cooked}។ ប្រាប់ផ្ទះបាយភ្លាម"
+  reply: I'm so sorry. I'll take it back | សុំទោសណាស់ ចាំខ្ញុំយកទៅវិញ
+  find: not cooked, undercooked, pink, អត់ឆ្អិន, មិនទាន់ឆ្អិន, មានឈាម
+  since: 2026-12
+
+- id: en-food-something-else-instead
+  heading: ពេលមានបញ្ហា
+  en: Would you like something else instead?
+  km: ចង់ប្តូរយកមុខផ្សេងវិញទេ?
+  gloss: something else = មុខផ្សេង
+  ctx: 🍜 ភ្ញៀវញ៉ាំអត់កើត
+  dir: S
+  band: 3
+  spk: f
+  scene: ភ្ញៀវរុញចានចេញ ព្រោះហឹរពេក។ ម្ហូបហ្នឹងធ្វើអត់ហឹរអត់បាន តែក្នុងម៉ឺនុយនៅមានច្រើនទៀត។
+  find: change, another dish, don't like, ដូរម្ហូប, ម្ហូបផ្សេង, ញ៉ាំអត់ត្រូវមាត់
+  since: 2026-12
+
+- id: en-food-on-the-house
+  heading: ពេលមានបញ្ហា
+  en: It's on the house
+  km: មួយនេះហាងជូន អត់គិតលុយទេ
+  ctx: 🍜 យកម្ហូបទៅសុំទោសភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{on the house} មិនមែននៅលើផ្ទះទេ គឺហាងជូន។ នៅបារ ឬអូតែលក៏គេថាអញ្ចឹងដែរ។ ភ្ញៀវអត់ពូកែអង់គ្លេស ប្រាប់ថា {It's free} ងាយយល់ជាង"
+  scene: អ្នកយកណែមមួយចានដាក់លើតុភ្ញៀវ គាត់ថាអត់បានហៅទេ។ គាត់ចាំយូរ ថៅកែឲ្យគាត់។
+  also: [en-its-free]
+  find: free, no charge, gift, សុំទោសភ្ញៀវ, ឥតគិតថ្លៃ, ជូនភ្ញៀវ, ថែមឲ្យ
+  since: 2026-12
+
+- id: en-food-leave-in-twenty-minutes
+  heading: ពេលមានបញ្ហា
+  en: We have to leave in twenty minutes
+  km: ម្ភៃនាទីទៀត យើងត្រូវទៅហើយ
+  gloss: leave = ចេញទៅ | in twenty minutes = ម្ភៃនាទីទៀត
+  ctx: 🍜 ភ្ញៀវមើលនាឡិកា
+  dir: L
+  band: 3
+  spk: m
+  note: "{in twenty minutes} គឺម្ភៃនាទីទៀត មិនមែនក្នុងរយៈពេលម្ភៃនាទីទេ។ គាត់ចង់ឲ្យម្ហូបមកលឿន"
+  reply: OK, I'll tell the kitchen | បាន ចាំខ្ញុំប្រាប់ខាងផ្ទះបាយ
+  find: hurry, bus, late, quick, ប្រញាប់, ឡានក្រុង, 20 នាទី, លឿនៗ
+  since: 2026-12
+
+- id: en-food-two-tables-together
+  heading: ភ្ញៀវចូលមក
+  en: Can we put two tables together?
+  km: យកតុពីរមកដាក់ជាប់គ្នាបានអត់?
+  gloss: together = ជាប់គ្នា
+  ctx: 🍜 មកគ្នាច្រើន
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sure, let me help you | បាន ចាំខ្ញុំជួយ
+  scene: អ្នកមកគ្នាប្រាំបីនាក់។ អ្នករត់តុនាំទៅតុសម្រាប់បួននាក់ តែក្បែរនោះមានតុទំនេរមួយទៀត។
+  find: big group, join tables, move, ផ្គុំតុ, តភ្ជាប់តុ, មនុស្សច្រើន
+  since: 2026-12
+
+- id: en-food-some-extra-plates
+  heading: បម្រើតុ
+  en: Can we get some extra plates?
+  km: សុំចានថែមបានអត់?
+  ctx: 🍜 ញ៉ាំជុំគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្ញៀវចង់ចែកម្ហូបគ្នាញ៉ាំ។ គាត់អាចប្រាប់មុនថា {We'd like to share}
+  reply: Sure, how many? | បាន យកប៉ុន្មាន?
+  scene: មិត្តភក្តិប្រាំមួយនាក់ហៅម្ហូបដាក់កណ្តាលតុ ញ៉ាំជុំគ្នា។ តែបុគ្គលិកយកចានតូចមកឲ្យតែបី។
+  find: share, small plate, dish, ចានតូច, ចែកគ្នាញ៉ាំ, ចានទទេ
+  since: 2026-12
+
+- id: en-food-wifes-birthday
+  heading: នំ និងខួបកំណើត
+  en: It's my wife's birthday today
+  km: ថ្ងៃនេះខួបកំណើតប្រពន្ធខ្ញុំ
+  gloss: my wife's = របស់ប្រពន្ធខ្ញុំ
+  ctx: 🎂 ភ្ញៀវខ្សឹបប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ភាគច្រើនគាត់ចង់ធ្វើឲ្យប្រពន្ធភ្ញាក់ផ្អើល។ បើគាត់ថា {It's a surprise} កុំឲ្យប្រពន្ធគាត់ដឹងមុន
+  reply: That's great! Do you need candles? | ល្អណាស់! ត្រូវការទៀនទេ?
+  find: party, cake, surprise, candles, នំខួប, ថ្ងៃកំណើត, ភ្ញាក់ផ្អើល
+  since: 2026-12
+
+- id: en-food-bring-the-cake-out
+  heading: នំ និងខួបកំណើត
+  en: Can you bring the cake out now?
+  km: ជួយយកនំចេញមកឥឡូវបានអត់?
+  gloss: out = ចេញមក | light = អុជ
+  ctx: 🎂 ភ្ញៀវធ្វើភ្នែកប្រាប់
+  dir: L
+  band: 4
+  spk: f
+  note: ពេលមកដល់ គាត់អាចសុំផ្ញើនំមុន៖ {Can you keep this cake in the fridge?} គឺដាក់ក្នុងទូទឹកកក
+  reply: Sure, I'll light the candles | បាន ចាំខ្ញុំអុជទៀន
+  find: birthday, candles, fridge, surprise, នំខេក, ខួបកំណើត, ទៀន
+  since: 2026-12
+
+- id: en-food-what-did-you-have
+  heading: គិតលុយ និងលាគ្នា
+  en: What did you have?
+  km: អម្បាញ់មិញញ៉ាំអីខ្លះ?
+  gloss: have = ញ៉ាំ
+  ctx: 🍜 ភ្ញៀវបង់រៀងខ្លួន
+  dir: S
+  band: 3
+  spk: f
+  note: "{have} នៅទីនេះ គឺញ៉ាំ ឬផឹក មិនមែនមានទេ"
+  reply: The curry and a beer | ការី និងបៀរមួយ
+  reply_by: them
+  scene: មិត្តភក្តិបួននាក់បង់លុយរៀងខ្លួន។ ម្នាក់ហុចលុយមកមុន តែអ្នកចាំអត់បានថាអីខ្លះជារបស់គាត់។
+  find: separate bills, pay, order, ចេញលុយរៀងខ្លួន, គិតលុយ, ហៅអីខ្លះ
+  since: 2026-12
+
+- id: en-food-eight-dollars-each
+  heading: គិតលុយ និងលាគ្នា
+  en: It's $8 each
+  km: ម្នាក់ប្រាំបីដុល្លារ
+  gloss: each = ម្នាក់
+  ctx: 🍜 ភ្ញៀវចែកគ្នាចេញលុយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{each} ដាក់ក្រោយតម្លៃ។ បើនិយាយពីរបស់ គឺមួយប្រាំបីដុល្លារ"
+  find: split the bill, per person, share, ចែកគ្នា, ម្នាក់ប៉ុន្មាន, $8, 8 ដុល្លារ
+  since: 2026-12
+
+- id: en-food-all-on-one-bill
+  heading: គិតលុយ និងលាគ្នា
+  en: Put it all on one bill, please
+  km: សុំគិតលុយរួមគ្នាទាំងអស់
+  gloss: bill = វិក្កយបត្រ
+  ctx: 🍜 ភ្ញៀវពីរតុស្គាល់គ្នា
+  dir: L
+  band: 4
+  spk: m
+  note: ភាគច្រើនមានម្នាក់ចង់ចេញឲ្យទាំងអស់គ្នា។ សួរឲ្យច្បាស់មុនគិត
+  reply: Sure. Both tables? | បាន ទាំងពីរតុមែនទេ?
+  find: together, check, one person pays, វិក្កយបត្រតែមួយ, ចេញឲ្យទាំងអស់, គិតរួម
+  since: 2026-12
+
+- id: en-food-service-included
+  heading: គិតលុយ និងលាគ្នា
+  en: Is service included?
+  km: ក្នុងហ្នឹងគិតថ្លៃសេវាចូលហើយឬនៅ?
+  gloss: is = តើ
+  ctx: 🍜 ភ្ញៀវមើលវិក្កយបត្រ
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវចង់ដឹងថាគួរឲ្យធីបទៀតអត់។ ក៏អាចឮ {Is tax included?}។ {tax} គឺពន្ធ
+  reply: No, it's not included | អត់ទាន់គិតចូលទេ
+  find: tip, tax, service charge, ធីប, ពន្ធ, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-food-tell-the-chef
+  heading: គិតលុយ និងលាគ្នា
+  en: Please tell the chef it was amazing
+  km: ជួយប្រាប់ចុងភៅផងថា ឆ្ងាញ់មែនទែន
+  gloss: amazing = ឆ្ងាញ់មែនទែន
+  ctx: 🍜 ភ្ញៀវញ៉ាំអស់ពីចាន
+  dir: L
+  band: 3
+  spk: f
+  note: "{chef} ចាប់ផ្តើមដោយសំឡេងដូច {shop} មិនដូច {chair} ទេ"
+  reply: Thank you! I'll tell the chef | អរគុណ! ចាំខ្ញុំប្រាប់ចុងភៅ
+  find: delicious, cook, compliment, good food, សរសើរ, មេចុងភៅ, ពិសា
+  since: 2026-12
+
+- id: en-food-such-good-care-of-us
+  heading: គិតលុយ និងលាគ្នា
+  en: Thanks for taking such good care of us
+  km: អរគុណច្រើនណា បម្រើល្អណាស់
+  gloss: thanks for = អរគុណដែល | taking such good care of = បម្រើយ៉ាងល្អ | have a good night = រាត្រីសួស្តី
+  ctx: 🍜 ភ្ញៀវជិតចេញទៅ
+  dir: L
+  band: 4
+  spk: m
+  note: "{take care of} នៅទីនេះ គឺយកចិត្តទុកដាក់បម្រើ មិនមែនមើលអ្នកជំងឺទេ"
+  reply: My pleasure. Have a good night! | អត់អីទេ រាត្រីសួស្តីណា!
+  find: great service, thank you, waiter, សេវាល្អ, សរសើរ, យកចិត្តទុកដាក់
+  since: 2026-12
+
+- id: en-food-best-meal-of-our-trip
+  heading: គិតលុយ និងលាគ្នា
+  en: This was the best meal of our trip
+  km: មកលេងលើកនេះ ញ៉ាំនៅហ្នឹងឆ្ងាញ់ជាងគេ
+  gloss: best = ឆ្ងាញ់ជាងគេ
+  ctx: 🍜 យប់ចុងក្រោយនៅស្រុកខ្មែរ
+  dir: L
+  band: 4
+  spk: f
+  note: "{meal} គឺបាយមួយពេល មិនមែនម្ហូបមួយមុខទេ"
+  reply: Thank you! That makes me happy | អរគុណ! ឮអញ្ចឹង ខ្ញុំសប្បាយចិត្តណាស់
+  find: delicious, compliment, holiday, vacation, food, សរសើរ, ដើរលេង, ដំណើរកម្សាន្ត
+  since: 2026-12
+
+- id: en-food-whos-next
+  heading: ហៅម្ហូប
+  topic: everyone
+  en: Who's next?
+  km: ដល់វេនអ្នកណាហើយ?
+  ctx: ☕ មានមនុស្សឈរតម្រង់ជួរ
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេងចុង {next}៖ មាន k, s និង t
+  scene: ភ្ញៀវម្នាក់ទទួលកាហ្វេរួចហើយ។ មានបួនប្រាំនាក់ទៀតមុខបញ្ជរ អត់ដឹងអ្នកណាមកមុន។
+  also: [en-bank-next-please]
+  find: next customer, line, queue, turn, តម្រង់ជួរ, វេន, អ្នកក្រោយ
+  since: 2026-12
+
+- id: en-food-have-you-ordered
+  heading: ហៅម្ហូប
+  en: Have you ordered yet?
+  km: កុម្ម៉ង់ហើយឬនៅ?
+  ctx: ☕ ភ្ញៀវឈរក្បែរបញ្ជរ
+  dir: LS
+  band: 2
+  spk: f
+  note: ភ្ញៀវអាចឆ្លើយ {Yes, I'm just waiting} គឺកុម្ម៉ង់រួចហើយ កំពុងចាំ
+  scene: ភ្ញៀវម្នាក់ឈរក្បែរបញ្ជរយូរហើយ មើលទូរស័ព្ទ។ អ្នកអត់ដឹងថាគាត់ចាំយកទឹក ឬចាំហៅ។
+  chunks: false
+  find: order already, waiting, កុម្ម៉ង់រួច, ហៅម្ហូប, ចាំភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-food-cheese-sandwich
+  heading: ហៅម្ហូប
+  en: Can I get a cheese sandwich?
+  km: សុំសាំងវិចឈីសមួយបានទេ?
+  ctx: 🥪 ភ្ញៀវហៅម្ហូប
+  dir: L
+  band: 2
+  spk: f
+  gloss: with = ដាក់
+  reply: Sure. With tomato and onion? | បាន ដាក់ប៉េងប៉ោះ ខ្ទឹមបារាំងដែរទេ?
+  find: bread, order, breakfast, lunch, នំប៉័ង, ឈីស, ប៉េងប៉ោះ
+  since: 2026-12
+
+- id: en-food-rice-or-potatoes
+  heading: ហៅម្ហូប
+  en: Rice or potatoes?
+  km: យកបាយ ឬដំឡូងបារាំង?
+  ctx: 🍽️ ភ្ញៀវហៅសាច់អាំង
+  dir: S
+  band: 2
+  spk: f
+  note: "{fries} គឺដំឡូងបារាំងចៀន {mashed potatoes} គឺដំឡូងបារាំងកិន"
+  reply: Potatoes, please | យកដំឡូងបារាំង
+  reply_by: them
+  scene: ភ្ញៀវហៅសាច់គោអាំង។ សាច់មកជាមួយអាហារមួយមុខទៀត គាត់រើសបានមួយ។
+  find: side dish, fries, steak, choose, ដំឡូង, បាយ, ចៀន
+  since: 2026-12
+
+- id: en-food-small-or-large
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Small or large?
+  km: យកកែវតូច ឬកែវធំ?
+  ctx: ☕ ភ្ញៀវហៅភេសជ្ជៈ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើមានកែវល្មមដែរ សួរថា {Small, medium, or large?}
+  scene: ភ្ញៀវហៅឡាតេមួយ។ ហាងអ្នកមានកែវពីរទំហំ តម្លៃខុសគ្នា។
+  find: size, medium, big, cup, ទំហំ, សាយ, កែវល្មម
+  since: 2026-12
+
+- id: en-food-what-name-put
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: What name should I put?
+  km: ឲ្យខ្ញុំដាក់ឈ្មោះអី?
+  gloss: what name = ឈ្មោះអី | should I = ខ្ញុំគួរ
+  ctx: ☕ កាន់ប៊ិច និងកែវ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើអត់ដឹងសរសេរឈ្មោះគេម៉េច សួរថា {How do you spell it?}
+  chunks: false
+  find: name on the cup, spell, សរសេរឈ្មោះ, ឈ្មោះលើកែវ
+  since: 2026-12
+
+- id: en-food-iced-latte-for-sarah
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Iced latte for Sarah!
+  km: ឡាតេទឹកកក បងសារ៉ា!
+  ctx: ☕ ភេសជ្ជៈរួចហើយ
+  dir: S
+  band: 3
+  spk: m
+  note: ដូរឈ្មោះភេសជ្ជៈ និងឈ្មោះភ្ញៀវបាន ដូចជា {Hot tea for Tom!}
+  find: drink is ready, call the name, coffee ready, ហៅឈ្មោះភ្ញៀវ, រួចហើយ, មកយកកាហ្វេ
+  since: 2026-12
+
+- id: en-food-what-cakes-today
+  heading: នំ និងខួបកំណើត
+  en: What cakes do you have today?
+  km: ថ្ងៃនេះមាននំខេកអីខ្លះ?
+  gloss: what = អី | do you have = អ្នកមាន
+  ctx: 🍰 ភ្ញៀវឈរមុខទូនំ
+  dir: L
+  band: 3
+  spk: f
+  note: ដូរឈ្មោះនំតាមអ្វីដែលហាងអ្នកមាន ដូចជា {chocolate cake} ឬ {carrot cake}
+  reply: Banana cake and cheesecake | នំខេកចេក និងឈីសខេក
+  find: dessert, pastry, sweets, chocolate cake, នំ, បង្អែម
+  since: 2026-12
+
+- id: en-food-warm-it-up
+  heading: នំ និងខួបកំណើត
+  en: Should I warm it up?
+  km: ឲ្យខ្ញុំកម្តៅឲ្យទេ?
+  ctx: 🥐 ភ្ញៀវទិញនំ
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចឆ្លើយ {Yes, please} ឬ {No, it's fine} គឺអត់បាច់ទេ
+  scene: ភ្ញៀវទិញក្រូសង់មួយ។ នំនៅក្នុងទូត្រជាក់ពីព្រឹក ហើយក្បែរអ្នកមានឡ។
+  find: heat it, oven, microwave, hot, pastry, croissant, ឡ, ដុតនំ, ក្តៅ
+  since: 2026-12
+
+- id: en-food-here-to-pick-up-order
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: I'm here to pick up an order
+  km: ខ្ញុំមកយកម្ហូបដែលកុម្ម៉ង់ទុក
+  gloss: I'm here = ខ្ញុំមក | to pick up = យក | order = ម្ហូបកុម្ម៉ង់ | what name = ឈ្មោះអី | is it = វា | under = ដាក់ក្នុង
+  ctx: 🛍️ ភ្ញៀវចូលមកដល់បញ្ជរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{pick up} នៅទីនេះគឺមកយក។ ភ្ញៀវកុម្ម៉ង់តាមទូរស័ព្ទរួចហើយ"
+  reply: OK. What name is it under? | បាទ/ចាស ដាក់ឈ្មោះអ្នកណា?
+  find: pickup, takeaway, collect, to go, ខ្ចប់, មកយកឥវ៉ាន់
+  since: 2026-12
+
+- id: en-food-order-number
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: What's your order number?
+  km: កុម្ម៉ង់លេខប៉ុន្មាន?
+  gloss: what's = អី
+  ctx: 🛍️ គេមកយកម្ហូប
+  dir: S
+  band: 3
+  spk: f
+  find: receipt, ticket, pickup, driver, delivery, លេខវិក្កយបត្រ, អ្នកដឹក
+  since: 2026-12
+
+- id: en-food-not-open-yet
+  heading: ភ្ញៀវចូលមក
+  en: Sorry, we're not open yet
+  km: សុំទោស ហាងអត់ទាន់បើកទេ
+  gloss: not = អត់ទាន់ | yet = នៅឡើយ
+  ctx: 🌅 ភ្ញៀវរុញទ្វារចូល
+  dir: S
+  band: 2
+  art: not-open-yet-shop
+  spk: m
+  note: ប្រាប់ម៉ោងផង ដូចជា {We open at seven}
+  scene: ភ្ញៀវម្នាក់ដើរចូលហាងម៉ោងប្រាំមួយកន្លះព្រឹក។ អ្នកលក់ពីម៉ោងប្រាំពីរ។
+  also: [en-sorry-were-closed]
+  find: closed, opening time, too early, ម៉ោងបើក, បិទ, មកព្រឹកពេក
+  since: 2026-12
+
+- id: en-food-outlet-i-can-use
+  heading: បម្រើតុ
+  en: Is there an outlet I can use?
+  km: មានកន្លែងដោតសាកថ្មទេ?
+  gloss: by = នៅជិត
+  ctx: 💻 ភ្ញៀវកាន់កុំព្យូទ័រ
+  dir: L
+  band: 2
+  spk: f
+  note: "{outlet} គឺព្រីភ្លើងនៅជញ្ជាំង។ ជនជាតិអង់គ្លេសថា {socket}"
+  reply: Yes, by the window | មាន នៅជិតបង្អួច
+  find: plug, socket, charge, charger, laptop, power, ព្រីភ្លើង, ឆ្នាំងសាក
+  since: 2026-12
+
+- id: en-food-grilled-pork-rice
+  heading: ម្ហូបតាមផ្លូវ
+  en: Grilled pork with rice
+  km: បាយសាច់ជ្រូកអាំង
+  ctx: 🍚 ពន្យល់ទេសចរពីម្ហូប
+  dir: LS
+  band: 3
+  art: pork-and-rice
+  spk: f
+  note: ទេសចរអត់ស្គាល់ឈ្មោះបាយសាច់ជ្រូកទេ ប្រាប់អញ្ចេះ គេយល់ភ្លាម។ ដូរសាច់បាន ដូចជា {grilled chicken with rice}
+  find: bai sach chrouk, pork and rice, breakfast, BBQ, សាច់ជ្រូកអាំង, អាហារពេលព្រឹក
+  since: 2026-12
+
+- id: en-food-with-fried-egg
+  heading: ម្ហូបតាមផ្លូវ
+  en: With a fried egg?
+  km: យកពងចៀនដែរទេ?
+  ctx: 🍚 ដួសបាយដាក់ចាន
+  dir: S
+  band: 3
+  spk: f
+  scene: ភ្ញៀវហៅបាយសាច់ជ្រូកមួយចាន។ លើខ្ទះនៅមានពងទើបចៀនរួច អ្នកអត់ដឹងថាគាត់ចង់បានឬអត់។
+  also: [en-food-anything-else]
+  find: eggs, sunny side up, omelet, ពងមាន់, ពងទា, ថែមពង
+  since: 2026-12
+
+- id: en-food-just-made-it
+  heading: ម្ហូបតាមផ្លូវ
+  en: I just made it
+  km: ខ្ញុំទើបធ្វើរួច
+  gloss: just = ទើបតែ | made = ធ្វើ
+  ctx: 🍢 ភ្ញៀវមើលម្ហូបលើតុ
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្ញៀវបារម្ភថាម្ហូបទុកយូរ អាចសួរ {How long has this been sitting out?}
+  scene: ភ្ញៀវខ្លាចនំបញ្ចុកទុកតាំងពីម្សិលមិញ។ អ្នកចម្អិនហើយមិនទាន់បានដប់នាទីផង។
+  find: fresh, new, still hot, ថ្មីៗ, ស្រស់, ទើបចម្អិន
+  since: 2026-12
+
+- id: en-food-how-do-you-eat-this
+  heading: ម្ហូបតាមផ្លូវ
+  en: How do you eat this?
+  km: មួយនេះញ៉ាំម៉េច?
+  gloss: how = ម៉េច
+  ctx: 🍢 ទេសចរកាន់ម្ហូបក្នុងដៃ
+  dir: L
+  band: 2
+  spk: m
+  note: ឆ្លើយខ្លីៗតាមម្ហូប ដូចជា {With your hands} គឺញ៉ាំនឹងដៃ ឬ {Squeeze some lime on it} គឺច្របាច់ក្រូចឆ្មាដាក់
+  reply: Dip it in the sauce | ជ្រលក់ទឹកជ្រលក់
+  find: street food, dip, sauce, with your hands, របៀបញ៉ាំ, ទឹកជ្រលក់
+  since: 2026-12
+
+- id: en-food-cut-this-smaller
+  heading: ក្នុងផ្ទះបាយ
+  en: Can you cut this smaller?
+  km: ហាន់ឲ្យតូចជាងនេះបានទេ?
+  gloss: cut = ហាន់
+  ctx: 🔪 មេចុងភៅមើលបន្លែ
+  dir: L
+  band: 2
+  spk: m
+  note: ក៏អាចឮ {Slice it thin} គឺហាន់ឲ្យស្តើង ឬ {Chop it} គឺចិញ្ច្រាំ
+  reply: Like this? | ប៉ុណ្ណឹងបានទេ?
+  find: slice, chop, thin, pieces, chef, ហាន់, ចិញ្ច្រាំ, ស្តើង
+  since: 2026-12
+
+- id: en-food-behind-you
+  heading: ក្នុងផ្ទះបាយ
+  en: Behind you!
+  km: ពីក្រោយណា!
+  ctx: 🍳 ផ្ទះបាយចង្អៀត មនុស្សច្រើន
+  dir: LS
+  band: 2
+  spk: f
+  note: ក្នុងផ្ទះបាយគេស្រែកខ្លីៗថា {Behind!}។ បើកាន់របស់ក្តៅ ស្រែកថា {Hot!}
+  scene: អ្នកលើកឆ្នាំងស៊ុបក្តៅដើរកាត់។ មិត្តរួមការងារឈរបែរខ្នង អត់ឃើញអ្នកទេ។
+  also: [en-food-careful-hot]
+  find: watch out, coming through, hot, careful, ប្រយ័ត្ន, សុំផ្លូវ
+  since: 2026-12
+
+- id: en-food-how-long-table-six
+  heading: ក្នុងផ្ទះបាយ
+  en: How long for table six?
+  km: តុលេខប្រាំមួយយូរប៉ុណ្ណាទៀត?
+  gloss: more = ទៀត
+  ctx: 🍳 ពេលភ្ញៀវពេញហាង
+  dir: L
+  band: 3
+  spk: m
+  note: ក្នុងផ្ទះបាយបរទេស គេហៅមេចុងភៅថា {Chef}។ ពេលយល់បញ្ជា ឆ្លើយថា {Yes, Chef}
+  reply: Two more minutes, Chef | ពីរនាទីទៀត មេចុងភៅ
+  find: ready yet, order, kitchen, chef, ជិតរួចឬនៅ, មេចុងភៅ
+  since: 2026-12
+
+- id: en-food-no-nuts-on-this-one
+  heading: ក្នុងផ្ទះបាយ
+  en: No nuts on this one!
+  km: ចាននេះ កុំដាក់សណ្តែកដី ស្វាយចន្ទី ឬគ្រាប់អីទាំងអស់ណា!
+  gloss: no = កុំដាក់
+  ctx: 🍳 ភ្ញៀវម្នាក់អាឡែស៊ី
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រើខ្ទះ ចាន និងស្លាបព្រាលាងស្អាត ព្រោះបន្តិចក៏គ្រោះថ្នាក់។ បើដាក់ច្រឡំហើយ កុំរើសចេញ ត្រូវធ្វើថ្មី
+  scene: អ្នករត់តុប្រាប់ថា ភ្ញៀវម្នាក់មានអាឡែស៊ី។ មិត្តរួមការងារបម្រុងរោយស្វាយចន្ទីពីលើចានគាត់។
+  find: allergy, allergic, peanuts, cashews, អាឡែស៊ី, គ្រាប់ធញ្ញជាតិ
+  since: 2026-12
+
+- id: en-food-needs-more-salt
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: It needs more salt
+  km: នៅខ្វះអំបិលបន្តិច
+  ctx: 🥄 ភ្លក់ស៊ុបក្នុងឆ្នាំង
+  dir: LS
+  band: 3
+  spk: m
+  note: ដូរពាក្យចុងបាន ដូចជា {more sugar} ឬ {more lime}។ កុំភ្លេចសំឡេង s ចុង {needs}
+  find: taste, not salty enough, bland, season, សាប, ប្រៃ, រសជាតិ
+  since: 2026-12
+
+- id: en-food-already-sugar-in-it
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Does it already have sugar in it?
+  km: ក្នុងហ្នឹងដាក់ស្ករហើយឬនៅ?
+  ctx: ☕ ភ្ញៀវទើបទទួលកាហ្វេ
+  dir: L
+  band: 3
+  spk: f
+  note: ទឹកដោះគោខាប់ក៏ផ្អែមដែរ ប្រាប់ភ្ញៀវថា {The milk is sweet}
+  reply: Yes, a little | បាទ/ចាស ដាក់បន្តិចហើយ
+  find: sweet, sweetened, syrup, ផ្អែម, ដាក់ស្ករ, ទឹកដោះគោខាប់
+  since: 2026-12
+
+- id: en-food-real-fruit-or-syrup
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Is this real fruit or syrup?
+  km: មួយនេះដាក់ផ្លែឈើមែនទែន ឬទឹកស៊ីរ៉ូ?
+  gloss: is this = នេះជា
+  ctx: 🥤 ភ្ញៀវចង្អុលរូបទឹកក្រឡុក
+  dir: L
+  band: 3
+  spk: m
+  reply: We use fresh fruit | យើងប្រើផ្លែឈើស្រស់
+  find: smoothie, shake, juice, ទឹកក្រឡុក, ទឹកផ្លែឈើ
+  since: 2026-12
+
+- id: en-food-extra-shot
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: An extra shot, please
+  km: សុំថែមកាហ្វេមួយស៊តទៀត
+  gloss: extra = ថែម | shot = ស៊តកាហ្វេ
+  ctx: ☕ ភ្ញៀវហៅឡាតេ
+  dir: L
+  band: 3
+  spk: m
+  note: "{shot} នៅហាងកាហ្វេ គឺកាហ្វេខាប់មួយកែវតូច។ ភ្ញៀវចង់បានកាហ្វេខ្លាំងជាងធម្មតា"
+  find: strong coffee, double shot, espresso, កាហ្វេខ្លាំង, អេស្ប្រេសសូ
+  since: 2026-12
+
+- id: en-food-have-decaf
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Do you have decaf?
+  km: មានកាហ្វេអត់ជាតិកាហ្វេអ៊ីនទេ?
+  gloss: don't = អត់មាន
+  ctx: ☕ ភ្ញៀវមកពេលល្ងាច
+  dir: L
+  band: 4
+  spk: f
+  note: ភ្ញៀវខ្លះផឹកកាហ្វេធម្មតាហើយ គេងអត់លក់។ ក៏អាចឮ {Is there caffeine in this?} គឺសួរថាមានជាតិកាហ្វេអ៊ីនអត់
+  reply: Sorry, we don't | សុំទោស អត់មានទេ
+  find: caffeine, without caffeine, coffee at night, គេងអត់លក់, កាហ្វេអ៊ីន
+  since: 2026-12
+
+- id: en-food-stir-it-first
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Stir it first
+  km: កូរសិនណា
+  gloss: first = សិន
+  ctx: ☕ ហុចកែវឲ្យភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  scene: ភ្ញៀវទើបទទួលកាហ្វេទឹកដោះគោទឹកកក។ ទឹកដោះគោខាប់នៅបាតកែវទាំងអស់ តែគាត់បម្រុងបឺតហើយ។
+  find: mix, spoon, straw, condensed milk, កូរឲ្យសព្វ, លាយ
+  since: 2026-12
+
+- id: en-food-in-my-cup
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Can you put it in my cup?
+  km: ដាក់ក្នុងកែវខ្ញុំបានទេ?
+  ctx: ☕ ភ្ញៀវហៅកាហ្វេខ្ចប់
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: bottle, tumbler, own cup, no plastic, កែវផ្ទាល់ខ្លួន, អត់យកប្លាស្ទិក
+  since: 2026-12
+
+- id: en-food-asked-for-hot
+  heading: ពេលមានបញ្ហា
+  en: I asked for hot, not iced
+  km: ខ្ញុំហៅក្តៅ អត់មែនទឹកកកទេ
+  gloss: not = អត់មែន | I'll = ចាំខ្ញុំ
+  ctx: ☕ ភ្ញៀវត្រឡប់មកបញ្ជរ
+  dir: L
+  band: 3
+  spk: m
+  reply: I'm so sorry. I'll make a new one | សុំទោសមែនទែន ចាំខ្ញុំធ្វើថ្មីឲ្យ
+  find: wrong drink, wrong order, mistake, ខុស, ធ្វើខុស, ដូរកែវថ្មី
+  since: 2026-12
+
+- id: en-food-pack-separately
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: Should I pack them separately?
+  km: ឲ្យខ្ញុំខ្ចប់ដាច់ពីគ្នាទេ?
+  gloss: pack = ខ្ចប់ | them = វា | separately = ដាច់ពីគ្នា
+  ctx: 🥡 ភ្ញៀវទិញខ្ចប់
+  dir: LS
+  band: 3
+  art: wrap-separately
+  spk: f
+  scene: ភ្ញៀវទិញស៊ុប និងបាយ យកទៅញ៉ាំនៅផ្ទះ។ អ្នកអត់ដឹងថាគាត់ចង់ឲ្យចាក់ស៊ុបលើបាយឬអត់។
+  chunks: Should I | pack them separately?
+  find: takeaway, to go, bag, box, soup, ខ្ចប់ដោយឡែក, ថង់
+  since: 2026-12
+
+- id: en-food-how-soon-ready
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: How soon can you have it ready?
+  km: យ៉ាងលឿន ប៉ុន្មាននាទីបាន?
+  gloss: can you = អ្នកអាច
+  ctx: 🥡 ភ្ញៀវកំពុងប្រញាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាប់ម៉ោងពិត កុំថាមួយភ្លែតបើត្រូវចាំយូរ ព្រោះភ្ញៀវរៀបម៉ោងតាមអ្វីដែលអ្នកប្រាប់
+  reply: In about ten minutes | ប្រហែលដប់នាទី
+  find: how long, fast, hurry, wait, ប្រញាប់, ចាំយូរ
+  since: 2026-12
+
+- id: en-food-driver-just-left
+  heading: ខ្ចប់ និងដឹកទៅឲ្យ
+  en: The driver just left
+  km: អ្នកដឹកទើបចេញទៅ
+  gloss: driver = អ្នកដឹក
+  ctx: 📱 ភ្ញៀវឆាតមកហាង
+  dir: LS
+  band: 4
+  spk: f
+  note: កុំភ្លេចសំឡេងចុង {just} និង {left}។ បើជិតដល់ហើយ ថា {He's almost there}
+  scene: ភ្ញៀវឆាតសួរថាកាហ្វេគាត់ដល់ណាហើយ។ មួយនាទីមុន គេយកចេញពីហាងតាមម៉ូតូហើយ។
+  also: [en-online-on-the-way]
+  find: delivery, on the way, order, coming, ដឹកទៅឲ្យ, កំពុងទៅ, តាមផ្លូវ
+  since: 2026-12
+
+- id: en-food-work-here-a-while
+  heading: បម្រើតុ
+  en: Is it OK if I work here for a while?
+  km: ខ្ញុំសុំអង្គុយធ្វើការនៅនេះបន្តិចបានទេ?
+  gloss: stay = អង្គុយ
+  ctx: 💻 ភ្ញៀវបើកកុំព្យូទ័រ
+  dir: L
+  band: 3
+  spk: m
+  note: "{for a while} អាចយូរច្រើនម៉ោង"
+  reply: Sure, stay as long as you like | បាន អង្គុយយូរប៉ុណ្ណាក៏បាន
+  find: laptop, computer, study, stay, Wi-Fi, កុំព្យូទ័រ, អង្គុយយូរ
+  since: 2026-12
+
+- id: en-food-use-headphones
+  heading: បម្រើតុ
+  en: Could you use headphones, please?
+  km: ជួយពាក់កាសបន្តិចបានទេ?
+  ctx: 💻 និយាយតិចៗជាមួយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយ {Sorry} មុនសិន ហើយញញឹម ស្តាប់ទៅទន់ភ្លន់ជាង
+  scene: ភ្ញៀវម្នាក់ប្រជុំតាមកុំព្យូទ័រ ឮដល់តុក្បែរៗ។ កាសរបស់គាត់ដាក់ចោលនៅលើតុ។
+  find: noise, loud, quiet, video call, earphones, ឮខ្លាំង, រំខាន, កាសស្តាប់
+  since: 2026-12
+
+- id: en-food-restart-wifi
+  heading: បម្រើតុ
+  en: Let me restart the Wi-Fi
+  km: ចាំខ្ញុំបិទវ៉ាយហ្វាយ រួចបើកវិញ
+  ctx: 📶 ភ្ញៀវលើកដៃហៅ
+  dir: LS
+  band: 3
+  spk: m
+  find: internet, not working, slow, router, អ៊ីនធឺណិត, អត់ដើរ, សេវា
+  since: 2026-12
+
+- id: en-food-free-coffee-today
+  heading: គិតលុយ និងលាគ្នា
+  en: You get a free coffee today!
+  km: ថ្ងៃនេះហាងជូនកាហ្វេមួយកែវ អត់គិតលុយទេ!
+  gloss: get = បាន
+  ctx: 🎁 កាតសន្សំភ្ញៀវពេញហើយ
+  dir: S
+  band: 4
+  spk: m
+  note: ភ្ញៀវអាចសួរ {Do I get a stamp for this?} គឺចង់ឲ្យបោះត្រាលើកាតសន្សំ
+  scene: ភ្ញៀវប្រចាំហុចកាតសន្សំមក។ ត្រាគ្រប់ដប់ហើយ។
+  also: [en-its-free, en-food-on-the-house]
+  find: loyalty card, stamp, reward, discount, កាតសន្សំ, បោះត្រា, ឥតគិតថ្លៃ
+  since: 2026-12
+
+- id: en-food-still-get-coffee
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Can I still get a coffee?
+  km: នៅហៅកាហ្វេបានទៀតទេ?
+  gloss: can I = ខ្ញុំអាច | get = ហៅ
+  ctx: 🌙 ហាងជិតបិទ
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវខ្លះសួរថា {Is it too late for a coffee?}។ បើនៅលក់ ឆ្លើយថា {No, not at all}
+  reply: Sorry, I already cleaned the machine | សុំទោស ខ្ញុំលាងម៉ាស៊ីនហើយ
+  find: closing, too late, last order, ជិតបិទ, ម៉ាស៊ីនកាហ្វេ
+  since: 2026-12
+
+- id: en-food-red-or-white-wine
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Red or white wine?
+  km: យកស្រាទំពាំងបាយជូរក្រហម ឬស?
+  ctx: 🍷 ភ្ញៀវចង់ផឹកជាមួយអាហារ
+  dir: S
+  band: 3
+  spk: f
+  gloss: red = ក្រហម | white = ស | glass of = កែវ
+  note: "{wine} ចាប់ផ្តើមដោយសំឡេង w ធ្វើបបូរមាត់មូល កុំអានជាសំឡេង v"
+  reply: A glass of red, please | យកក្រហមមួយកែវ
+  reply_by: them
+  scene: ភ្ញៀវសុំស្រាទំពាំងបាយជូរ តែអត់ប្រាប់ថាយកមួយណា។ ហាងអ្នកមានពីរមុខ។
+  find: glass of wine, alcohol, drink, bottle, ស្រាក្រហម, ស្រាស, ទំពាំងបាយជូរ
+  since: 2026-12
+
+- id: en-food-hot-water-lemon
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Hot water with lemon, please
+  km: សុំទឹកក្តៅដាក់ក្រូចឆ្មា
+  ctx: 🍋 ភ្ញៀវហៅភេសជ្ជៈ
+  dir: L
+  band: 3
+  spk: f
+  gloss: with = ដាក់ | lime = ក្រូចឆ្មាខ្មែរ
+  note: "{lemon} គឺក្រូចឆ្មាលឿងពីបរទេស។ ក្រូចឆ្មាខ្មែរ ពណ៌បៃតង ហៅថា {lime}"
+  reply: Sure. Is lime OK? | បាន ក្រូចឆ្មាខ្មែរបានទេ?
+  find: tea, lime, sore throat, warm, ក្រូចឆ្មា, ទឹកក្តៅ
+  since: 2026-12
+
+- id: en-food-mango-or-strawberry
+  heading: កាហ្វេ និងភេសជ្ជៈ
+  en: Mango or strawberry?
+  km: យកស្វាយ ឬស្ត្របឺរី?
+  ctx: 🥤 ភ្ញៀវហៅទឹកក្រឡុក
+  dir: S
+  band: 3
+  spk: m
+  note: ការ៉េម ឬទឹកក្រឡុក ក៏សួរបែបនេះដែរ
+  reply: Strawberry, please | យកស្ត្របឺរី
+  reply_by: them
+  scene: ភ្ញៀវហៅទឹកក្រឡុកមួយ តែអត់ប្រាប់ថាយករសជាតិអី។ ថ្ងៃនេះហាងអ្នកនៅសល់តែពីរមុខ។
+  find: smoothie, shake, ice cream, flavor, fruit, រសជាតិ, ការ៉េម, ក្រឡុក
+  since: 2026-12
+
+- id: en-food-order-cake-saturday
+  heading: នំ និងខួបកំណើត
+  en: Can I order a cake for Saturday?
+  km: ខ្ញុំកុម្ម៉ង់នំខេកសម្រាប់ថ្ងៃសៅរ៍បានទេ?
+  gloss: order = កុម្ម៉ង់
+  ctx: 🎂 ភ្ញៀវសួរនៅបញ្ជរ
+  dir: L
+  band: 3
+  spk: f
+  note: រួចសួរបន្តថា {When will you pick it up?} គឺសួរថាមកយកពេលណា
+  reply: Sure. For how many people? | បាន សម្រាប់ប៉ុន្មាននាក់?
+  find: birthday cake, book, custom cake, នំខួបកំណើត, កក់នំ
+  since: 2026-12
+
+- id: en-food-write-on-the-cake
+  heading: នំ និងខួបកំណើត
+  en: What should I write on the cake?
+  km: លើនំឲ្យខ្ញុំសរសេរថាម៉េច?
+  gloss: what = អី | should I = ខ្ញុំគួរ
+  ctx: 🎂 ភ្ញៀវកុម្ម៉ង់នំ
+  dir: S
+  band: 4
+  spk: f
+  note: កុំទាយអក្សរ។ សុំភ្ញៀវថា {Can you write it down, please?}
+  scene: ភ្ញៀវកុម្ម៉ង់នំខួបកំណើតឲ្យកូន។ អ្នកដឹងទំហំ និងពណ៌ហើយ នៅខ្វះតែពាក្យដាក់ពីលើ។
+  find: birthday, message, happy birthday, words, នំខួបកំណើត, អក្សរលើនំ, ជូនពរ
+  since: 2026-12
+
+- id: en-i-brought-some-snacks
+  heading: នំ និងខួបកំណើត
+  topic: everyone
+  en: I brought some snacks
+  km: ខ្ញុំយកនំចំណីមកខ្លះ
+  ctx: 🍪 ជួបជុំមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: "{snacks} គឺអីៗញ៉ាំលេង៖ នំ ផ្លែឈើ ដំឡូងបារាំងចៀន"
+  scene: មិត្តបរទេសបើកទ្វារទទួលអ្នកមកមើលបាល់ទាត់។ អ្នកហុចនំពីរបីកញ្ចប់ឲ្យគាត់។
+  find: food, share, chips, party, នំ, ចំណី, ញ៉ាំលេង, ចែកគ្នា
+  since: 2026-12
+
+- id: en-just-a-small-slice
+  heading: នំ និងខួបកំណើត
+  topic: everyone
+  en: Just a small slice, please
+  km: យកតែមួយចំណិតតូចបានហើយ
+  ctx: 🎂 គេកំពុងកាត់នំ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: a = មួយ
+  note: នំខេក ភីហ្សា និងនំប៉័ង កាត់ជាចំណិត ហៅថា {slice} ទាំងអស់
+  scene: មិត្តរួមការងារបរទេសបម្រុងឲ្យនំខួបកំណើតអ្នកមួយដុំធំ។ អ្នកទើបញ៉ាំបាយរួច។
+  find: piece, cake, pizza, a little, full, ចំណិត, ដុំ, បន្តិច, ឆ្អែត
+  since: 2026-12
+
+- id: en-food-eat-this-for-breakfast
+  heading: ម្ហូបតាមផ្លូវ
+  en: We eat this for breakfast
+  km: មួយនេះយើងញ៉ាំជាអាហារពេលព្រឹក
+  ctx: 🍜 ពន្យល់ទេសចរពីម្ហូប
+  dir: LS
+  band: 3
+  spk: f
+  note: ដូរចុងឃ្លាបាន ដូចជា {for lunch} ឬ {at weddings}
+  chunks: We eat this | for breakfast
+  find: morning, lunch, Khmer food, អាហារពេលព្រឹក, ម្ហូបខ្មែរ
+  since: 2026-12
+
+- id: en-food-sticky-rice-banana
+  heading: ម្ហូបតាមផ្លូវ
+  en: It's sticky rice with banana
+  km: បាយដំណើបមានចេកខាងក្នុង
+  ctx: 🍌 ទេសចរចង្អុលនំលើចង្ក្រាន
+  dir: LS
+  band: 3
+  spk: f
+  note: ឃ្លានេះប្រើពន្យល់ពីអន្សមចេក។ បើអន្សមជ្រូក ថា {sticky rice with pork}
+  find: num ansom, rice cake, dessert, អន្សមចេក, នំអន្សម
+  since: 2026-12
+
+- id: en-food-dont-eat-the-leaf
+  heading: ម្ហូបតាមផ្លូវ
+  en: You don't eat the leaf
+  km: ស្លឹកហ្នឹងគេអត់ញ៉ាំទេ
+  gloss: you = គេ | don't = អត់
+  ctx: 🍌 ទេសចរកំពុងញ៉ាំ
+  dir: S
+  band: 3
+  spk: f
+  scene: ទេសចរទិញអន្សមចេកមួយ អត់បកសោះ ហាមាត់ខាំតែម្តង។
+  find: banana leaf, wrapper, peel, unwrap, បកសំបក, ស្លឹកចេក, អន្សម
+  since: 2026-12
+
+- id: en-food-rice-noodles-fish-herbs
+  heading: ម្ហូបតាមផ្លូវ
+  en: Rice noodles with fish and herbs
+  km: នំបញ្ចុក មានត្រី មានជី
+  gloss: rice noodles = នំបញ្ចុក
+  ctx: 🍜 ពន្យល់ទេសចរពីម្ហូប
+  dir: LS
+  band: 4
+  spk: f
+  note: ទេសចរអត់ស្គាល់ពាក្យនំបញ្ចុកទេ ប្រាប់ថាមានអីខ្លះ ស្រួលយល់ជាង។ អក្សរ h ក្នុង {herbs} ជនជាតិអាមេរិកអត់អានទេ
+  chunks: Rice noodles | with fish | and herbs
+  find: num banh chok, Khmer noodles, curry, សម្លខ្មែរ, បន្លែ
+  since: 2026-12
+
+- id: en-food-ice-from-factory
+  heading: ម្ហូបតាមផ្លូវ
+  en: The ice comes from a factory
+  km: ទឹកកកនេះមកពីរោងចក្រ
+  ctx: 🧊 ទេសចរមើលកែវទឹក
+  dir: S
+  band: 3
+  spk: m
+  note: ទេសចរខ្លាចឈឺពោះ ច្រើនសួរ {Is the ice safe?}។ អ្នកខ្លះអត់ដឹងថាទឹកកករោងចក្រស្អាតទេ ថែមថា {It's clean}។ ឆ្លើយអញ្ចឹងតែបើទឹកកកមកពីរោងចក្រមែន
+  chunks: The ice comes | from a factory
+  find: clean ice, safe, tube ice, stomach, អនាម័យ, ស្អាត, ឈឺពោះ
+  since: 2026-12
+
+- id: en-food-baby-duck-inside
+  heading: ម្ហូបតាមផ្លូវ
+  en: There's a baby duck inside
+  km: ខាងក្នុងមានកូនទា
+  ctx: 🥚 ទេសចរកាន់ពងមួយ
+  dir: S
+  band: 4
+  art: balut
+  spk: f
+  note: ប្រាប់មុនគាត់បំបែក ព្រោះជនបរទេសច្រើនអត់ធ្លាប់ញ៉ាំ ហើយអាចភ្ញាក់
+  scene: ទេសចរយកពងទាកូនមួយ គិតថាជាពងស្ងោរធម្មតា។ អ្នកចង់ឲ្យគាត់ដឹងមុនបំបែក។
+  find: balut, duck egg, fertilized egg, ពងទាកូន
+  since: 2026-12
+
+- id: en-food-beans-and-pork-inside
+  heading: ម្ហូបតាមផ្លូវ
+  topic: everyone
+  en: It has beans and pork inside
+  km: ខាងក្នុងមានសណ្តែក និងសាច់ជ្រូក
+  ctx: 🍙 គេសួរពីនំខ្មែរ
+  dir: LS
+  band: 3
+  spk: f
+  note: សណ្តែកបាយ សណ្តែកខៀវ សុទ្ធតែ {beans} តែសណ្តែកដី គេហៅ {peanuts}
+  chunks: It has | beans and pork | inside
+  scene: អ្នកឲ្យនំអន្សមមួយដើមទៅអ្នកជិតខាងបរទេស។ គាត់បកស្លឹកចេញ មើលនំយូរ ហើយសួរថាធ្វើពីអីខ្លះ។
+  find: filling, what's in it, rice cake, អន្សម, សណ្តែក, ស្នូល, នំខ្មែរ
+  since: 2026-12
+
+- id: en-food-two-fried-rice-one-no-egg
+  heading: ក្នុងផ្ទះបាយ
+  en: Two fried rice, one without egg
+  km: បាយឆាពីរ មួយអត់ដាក់ពង
+  ctx: 🍳 គេស្រែកប្រាប់ផ្ទះបាយ
+  dir: L
+  band: 3
+  spk: m
+  note: ក៏អាចឮ {no egg} ជំនួស {without egg}។ និយាយតាមម្តងទៀត កុំឲ្យច្រឡំ
+  find: order, kitchen, no egg, កុម្ម៉ង់, ពងមាន់, ផ្ទះបាយ
+  since: 2026-12
+
+- id: en-food-appetizers-first
+  heading: ក្នុងផ្ទះបាយ
+  en: The appetizers go out first
+  km: យកអាហារសម្រន់ចេញមុនណា
+  gloss: first = មុនគេ
+  ctx: 🍳 មេចុងភៅប្រាប់លំដាប់
+  dir: L
+  band: 4
+  spk: m
+  note: "{appetizers} គឺម្ហូបតិចៗញ៉ាំមុនគេ មេចុងភៅខ្លះហៅថា {starters}។ រួចទើបដល់ {the main dishes} និង {dessert}"
+  find: starters, main dish, dessert, course, order of dishes, អាហារមុន, បង្អែម
+  since: 2026-12
+
+- id: en-food-turn-heat-down
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: Turn the heat down
+  km: បន្ថយភ្លើងបន្តិច
+  gloss: turn = បន្ថយ | heat = ភ្លើង | down = ចុះ
+  ctx: 🍳 ឆ្នាំងនៅលើចង្ក្រាន
+  dir: LS
+  band: 3
+  spk: f
+  note: "{heat} នៅទីនេះគឺភ្លើងចង្ក្រាន។ ផ្ទុយមកវិញ {Turn the heat up}"
+  find: fire, stove, low heat, boil, too hot, ចង្ក្រាន, រំងាស់, ភ្លើងខ្សោយ
+  since: 2026-12
+
+- id: en-food-burned-my-hand
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: I burned my hand
+  km: ខ្ញុំរលាកដៃ
+  ctx: 🍳 កំពុងចម្អិនម្ហូប
+  dir: LS
+  band: 3
+  spk: f
+  note: ដូរពាក្យចុងបាន ដូចជា {my finger} ម្រាមដៃ ឬ {my foot} ជើង
+  find: burn, hurt, accident, hot oil, finger, រលាកភ្លើង, របួស, ប្រេងក្តៅ
+  since: 2026-12
+
+- id: en-food-run-under-cold-water
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: Run it under cold water
+  km: បើកទឹកត្រជាក់ឲ្យហូរលើដៃទៅ
+  gloss: run = បើកទឹកឲ្យហូរលើ | it = វា
+  ctx: 🚰 គេទើបរលាកដៃ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{run} នៅទីនេះមិនមែនរត់ទេ។ ក៏អាចថា {Put it under cold water}"
+  scene: កូនមិត្តបរទេសប៉ះឆ្នាំងក្តៅ ដៃឡើងក្រហម។ ក្បែរហ្នឹងមានក្បាលរ៉ូប៊ីណេ។
+  chunks: Run it | under cold water
+  find: burn, first aid, tap, hand, រលាក, ក្បាលរ៉ូប៊ីណេ, សង្គ្រោះបឋម
+  since: 2026-12
+
+- id: en-food-different-knife-chicken
+  heading: ក្នុងផ្ទះបាយ
+  en: Use a different knife for the chicken
+  km: យកកាំបិតផ្សេងហាន់សាច់មាន់ណា
+  ctx: 🔪 អ្នកទើបហាន់បន្លែរួច
+  dir: L
+  band: 3
+  spk: m
+  note: សាច់ឆៅមានមេរោគ ហេតុនេះផ្ទះបាយបរទេសប្រើកាំបិត និងជ្រញ់ផ្សេងពីបន្លែ។ ជ្រញ់គឺ {cutting board}
+  find: cutting board, raw meat, clean, hygiene, អនាម័យ, ជ្រញ់, សាច់ឆៅ
+  since: 2026-12
+
+- id: en-food-change-your-gloves
+  heading: ក្នុងផ្ទះបាយ
+  en: Change your gloves, please
+  km: ដូរស្រោមដៃសិនណា
+  gloss: change = ដូរ
+  ctx: 🧤 អ្នកទើបកាន់សាច់ឆៅ
+  dir: L
+  band: 3
+  spk: m
+  reply: OK, right away | បាទ/ចាស ឥឡូវហ្នឹង
+  find: clean hands, hygiene, wash, អនាម័យ, លាងដៃ
+  since: 2026-12
+
+- id: en-food-raw-meat-bottom-shelf
+  heading: ក្នុងផ្ទះបាយ
+  en: Raw meat goes on the bottom shelf
+  km: សាច់ឆៅដាក់ជាន់ក្រោមគេ
+  gloss: goes on = ត្រូវដាក់លើ
+  ctx: 🧊 រៀបចំទូទឹកកក
+  dir: L
+  band: 4
+  spk: m
+  note: គេធ្វើអញ្ចឹង កុំឲ្យទឹកសាច់ស្រក់លើម្ហូបផ្សេង។ {goes} នៅទីនេះគឺកន្លែងត្រូវដាក់ មិនមែនទៅទេ
+  find: fridge, refrigerator, store, hygiene, អនាម័យ, ទូទឹកកក, ធ្នើ
+  since: 2026-12
+
+- id: en-food-write-the-date
+  heading: ក្នុងផ្ទះបាយ
+  en: Write the date on it
+  km: សរសេរថ្ងៃខែដាក់ពីលើផង
+  ctx: 🧊 ដាក់ប្រអប់ចូលទូទឹកកក
+  dir: LS
+  band: 3
+  spk: m
+  reply: Today's date? | ថ្ងៃខែថ្ងៃនេះមែនទេ?
+  find: label, sticker, fridge, box, expiry, ស្លាក, កាលបរិច្ឆេទ
+  since: 2026-12
+
+- id: en-food-running-low-milk
+  heading: ក្នុងផ្ទះបាយ
+  en: We're running low on milk
+  km: ទឹកដោះគោជិតអស់ហើយ
+  ctx: 🧊 បើកទូទឹកកកមើល
+  dir: LS
+  band: 3
+  spk: m
+  note: "{running low} គឺនៅសល់បន្តិច។ ថា {We're almost out of milk} ក៏បានដែរ។ បើអស់រលីង ថា {We're out of milk}"
+  scene: អ្នកបើកទូទឹកកក ឃើញទឹកដោះគោសល់តែមួយប្រអប់។ ថៅកែបម្រុងទៅផ្សារ។
+  find: almost out, need to buy, stock, shopping, ខ្វះ, ត្រូវទិញ, សល់តិច
+  since: 2026-12
+
+- id: en-food-fish-hasnt-come
+  heading: ក្នុងផ្ទះបាយ
+  en: The fish hasn't come yet
+  km: ត្រីអត់ទាន់មកដល់ទេ
+  gloss: yet = នៅឡើយ
+  ctx: 🍳 ព្រឹកព្រលឹមក្នុងផ្ទះបាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយពីឥវ៉ាន់ដែលគេដឹកមក។ ដូរពាក្យបាន ដូចជា {The bread hasn't come yet}
+  find: delivery, late, supplier, not here yet, អ្នកដឹក, យឺត, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-food-turn-off-gas
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: Did you turn off the gas?
+  km: បិទហ្គាសហើយឬនៅ?
+  gloss: I did = ខ្ញុំបិទហើយ
+  ctx: 🚪 មុនចេញទៅផ្ទះ
+  dir: LS
+  band: 3
+  art: gas-turned-off-yet-q
+  spk: f
+  reply: Yes, I did | បាទ/ចាស បិទហើយ
+  scene: អ្នក និងមិត្តរួមការងារចាក់សោទ្វារផ្ទះបាយហើយ។ អ្នកនឹកឃើញធុងហ្គាស ហើយបារម្ភ។
+  find: stove, safety, close up, fire, ចង្ក្រាន, ភ្លើងឆេះ, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-food-boil-five-minutes
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: Boil the noodles for five minutes
+  km: ស្ងោរមីប្រាំនាទី
+  ctx: 🍳 ប្រាប់គេពីរបៀបធ្វើ
+  dir: LS
+  band: 3
+  spk: m
+  note: ដាំទឹកឲ្យពុះសិន ថា {Boil the water first}
+  gloss: for = រយៈពេល
+  scene: អ្នកឲ្យមីមួយកញ្ចប់ទៅមិត្តបរទេស។ គាត់អានអក្សរលើកញ្ចប់អត់ដាច់ ហើយសួរថាធ្វើម៉េច។
+  find: cook, noodles, egg, hot water, ស្ងោរ, ដាំទឹក, ពុះ, ចម្អិន
+  since: 2026-12
+
+- id: en-food-give-me-the-recipe
+  heading: ក្នុងផ្ទះបាយ
+  topic: everyone
+  en: Can you give me the recipe?
+  km: ប្រាប់ខ្ញុំរបៀបធ្វើផងបានទេ?
+  ctx: 😋 ញ៉ាំម្ហូបឆ្ងាញ់មួយ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: give = ប្រាប់
+  note: "{recipe} មានបីព្យាង្គ ចុងពាក្យឮដូច {pea}"
+  reply: Sure, I'll write it down for you | បាន ចាំខ្ញុំសរសេរឲ្យ
+  scene: អ្នកញ៉ាំនំនៅផ្ទះមិត្តបរទេស ឆ្ងាញ់ខ្លាំងណាស់។ អ្នកចង់សាកធ្វើនៅផ្ទះឲ្យកូនញ៉ាំ។
+  find: how to make, cook, ingredients, រូបមន្ត, វិធីធ្វើ, ធ្វើម្ហូប
+  since: 2026-12

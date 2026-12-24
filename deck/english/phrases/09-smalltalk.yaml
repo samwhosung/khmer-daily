@@ -1,0 +1,2113 @@
+# Small talk with tourists, expats and customers.
+# Greetings, thanks and sorry live in 01-basics; numbers in 02-numbers;
+# time and places in 12-time-places; "Where are you?" in the phone file.
+
+# --- band 1 -----------------------------------------------------------------
+
+- id: en-where-from
+  heading: មកពីណា នៅណា
+  en: Where are you from?
+  km: មកពីប្រទេសណា?
+  gloss: where = ប្រទេសណា
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: បើអ្នកនៅស្រុកខ្មែរ គេអាចចង់ដឹងពីខេត្តអ្នក ឆ្លើយថា {I'm from Takeo} ក៏បាន
+  scene: ជនបរទេសពីរនាក់និយាយគ្នាជាភាសាដែលអ្នកអត់ដែលឮសោះ។ អ្នកចង់ស្គាល់ស្រុកគេ។
+  find: country, nationality, where do you come from, ប្រទេស, សញ្ជាតិ, ស្រុក
+  art: from-where
+
+- id: en-where-staying
+  heading: សួរភ្ញៀវទេសចរ
+  en: Where are you staying?
+  km: ស្នាក់នៅណា?
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: m
+  note: កុំសួរមនុស្សស្រីដែលមកម្នាក់ឯង គេអាចខ្លាច។ បើគេឆ្លើយអត់ច្បាស់ ក៏កុំសួរបន្ត
+  reply: At a hotel near the market | នៅអូតែលជិតផ្សារ
+  reply_by: them
+  find: hotel, guesthouse, which hotel, សណ្ឋាគារ, ផ្ទះសំណាក់, សម្រាកនៅណា
+  art: where-staying
+
+- id: en-first-time-here
+  heading: សួរភ្ញៀវទេសចរ
+  en: Is this your first time here?
+  km: មកទីនេះលើកដំបូងមែនទេ?
+  chunks: Is this | your first time here?
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: f
+  note: ក៏អាចនិយាយ {Is this your first time in Cambodia?}
+  reply: Yes, it's my first time | បាទ/ចាស លើកដំបូង
+  reply_by: them
+  find: been here before, visit, first visit, ដំបូង, ធ្លាប់មក, មកលេង
+
+- id: en-from-cambodia
+  heading: មកពីណា នៅណា
+  en: I'm from Cambodia
+  km: ខ្ញុំមកពីស្រុកខ្មែរ
+  gloss: Cambodia = ស្រុកខ្មែរ
+  ctx: 💬 ជនបរទេសសួរ
+  dir: S
+  band: 1
+  spk: m
+  answers: en-where-from
+  note: ក៏អាចនិយាយ {I'm Cambodian}
+  scene: នៅព្រលានក្រៅប្រទេស ជនបរទេសម្នាក់សួរថាអ្នកមកពីប្រទេសណា។
+  find: I'm Khmer, Cambodian, nationality, ខ្មែរ, កម្ពុជា, សញ្ជាតិ
+
+- id: en-from-kampot
+  heading: មកពីណា នៅណា
+  en: I'm from Kampot
+  km: ខ្ញុំមកពីកំពត
+  ctx: 💬 ជនបរទេសសួរ
+  dir: S
+  band: 2
+  after: en-smalltalk-hometown
+  spk: f
+  note: ប្តូរជាឈ្មោះស្រុកកំណើតរបស់អ្នក ដូចជា {I'm from Siem Reap}
+  scene: មិត្តបរទេសសួរថាអ្នកមកពីខេត្តណា។ ខេត្តអ្នកនៅជិតសមុទ្រ ល្បីខាងម្រេច។
+  find: hometown, province, village, ខេត្ត, ស្រុកកំណើត, ភូមិ
+  answers: en-smalltalk-hometown
+
+- id: en-from-here
+  heading: មកពីណា នៅណា
+  en: Are you from here?
+  km: ជាអ្នកស្រុកនេះមែនទេ?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: m
+  reply: No, I'm from Battambang | អត់ទេ ខ្ញុំមកពីបាត់ដំបង
+  note: បើអ្នកជាអ្នកស្រុកនេះមែន ឆ្លើយថា {Yes, I am}
+  find: local, born here, hometown, អ្នកស្រុក, កើតនៅនេះ, ស្រុកកំណើត
+
+- id: en-what-do-you-do
+  heading: ការងារ
+  en: What do you do?
+  km: ធ្វើការអីដែរ?
+  gloss: do you = តើអ្នក | do = ធ្វើការ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: គេសួរពីការងារ មិនមែនសួរថាឥឡូវកំពុងធ្វើអីទេ
+  scene: អ្នកទើបស្គាល់ជនបរទេសម្នាក់។ អ្នកចង់ដឹងថាគេរកស៊ីអីនៅស្រុកគេ។
+  find: job, work, occupation, for a living, ការងារ, មុខរបរ, រកស៊ី
+  art: what-work
+
+- id: en-tuk-tuk-driver
+  heading: ការងារ
+  en: I'm a tuk-tuk driver
+  km: ខ្ញុំបើកតុកតុក
+  gloss: I'm = ខ្ញុំជា
+  ctx: 💬 ជនបរទេសសួរ
+  dir: S
+  band: 2
+  topic: drive
+  spk: m
+  answers: en-what-do-you-do
+  note: កុំភ្លេច a មុនឈ្មោះការងារ ដូចជា {I'm a driver}
+  scene: គេសួរថាអ្នករកស៊ីអី។ រាល់ថ្ងៃ អ្នកដឹកភ្ញៀវពីព្រលឹមដល់ល្ងាច។
+  find: job, taxi, rickshaw, remorque, រ៉ឺម៉ក, អ្នករត់តុកតុក, ការងារ
+
+- id: en-work-hotel
+  heading: ការងារ
+  en: I work at a hotel
+  km: ខ្ញុំធ្វើការនៅអូតែល
+  ctx: 💬 ជនបរទេសសួរ
+  dir: S
+  band: 2
+  after: en-what-do-you-do
+  topic: hotel
+  spk: f
+  answers: en-what-do-you-do
+  note: ប្តូរកន្លែងបាន ដូចជា {I work at a restaurant}
+  scene: មិត្តបរទេសសួរពីការងារអ្នក។ រាល់ថ្ងៃ អ្នកទទួលភ្ញៀវ ហើយឲ្យសោបន្ទប់គេ។
+  find: job, guesthouse, restaurant, receptionist, សណ្ឋាគារ, ផ្ទះសំណាក់, ការងារ
+
+- id: en-im-student
+  heading: ការងារ
+  en: I'm a student
+  km: ខ្ញុំជាសិស្ស (ឬនិស្សិត)
+  gloss: I'm = ខ្ញុំជា
+  ctx: 💬 ជនបរទេសសួរ
+  dir: S
+  band: 2
+  after: en-what-do-you-do
+  spk: m
+  answers: en-what-do-you-do
+  note: សិស្សសាលា ឬនិស្សិតសាកលវិទ្យាល័យ ក៏ហៅ {student} ដូចគ្នា
+  scene: ជនបរទេសសួរថាអ្នកធ្វើការអី។ អ្នកអត់ទាន់មានការងារទេ រាល់ថ្ងៃនៅទៅសាលា។
+  find: study, school, university, college, សិស្ស, សាលា, រៀន, សាកលវិទ្យាល័យ
+
+- id: en-like-cambodia
+  heading: សួរភ្ញៀវទេសចរ
+  en: Do you like Cambodia?
+  km: ចូលចិត្តស្រុកខ្មែរទេ?
+  gloss: Cambodia = ស្រុកខ្មែរ | love = ចូលចិត្តខ្លាំង
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: f
+  reply: Yes, I love it! | បាទ/ចាស ចូលចិត្តណាស់!
+  reply_by: them
+  find: enjoy, country, how do you like it, កម្ពុជា, ចូលចិត្តនៅនេះ
+
+- id: en-love-it-here
+  heading: សួរភ្ញៀវទេសចរ
+  en: I love it here
+  km: ខ្ញុំចូលចិត្តនៅទីនេះណាស់
+  gloss: love = ចូលចិត្តខ្លាំង
+  ctx: 💬 ជាមួយភ្ញៀវទេសចរ
+  dir: L
+  band: 2
+  spk: m
+  note: ពាក្យ {love} នៅទីនេះមានន័យថាចូលចិត្តខ្លាំង មិនមែនស្នេហាទេ
+  find: like, great, beautiful, happy here, ស្រឡាញ់, ពេញចិត្ត
+
+- id: en-how-long-staying
+  heading: សួរភ្ញៀវទេសចរ
+  en: How long are you staying?
+  km: ស្នាក់នៅប៉ុន្មានថ្ងៃ?
+  gloss: more = ទៀត
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: m
+  reply: Three more days | បីថ្ងៃទៀត
+  reply_by: them
+  note: បើគេឆ្លើយថា {Just tonight} គឺគេនៅតែយប់នេះទេ
+  find: how many days, how many nights, leave, ប៉ុន្មានយប់, នៅយូរទេ, ចេញថ្ងៃណា
+
+- id: en-live-here
+  heading: មកពីណា នៅណា
+  en: Do you live here?
+  km: រស់នៅទីនេះមែនទេ?
+  gloss: for = បាន
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: Yes, for two years | បាទ/ចាស ពីរឆ្នាំហើយ
+  note: ជនបរទេសខ្លះរស់នៅទីនេះយូរហើយ។ សួរបែបនេះ ល្អជាងគិតភ្លាមថាគេជាភ្ញៀវទេសចរ
+  scene: ជនបរទេសម្នាក់តថ្លៃនៅផ្សារជាភាសាខ្មែរ។ មើលទៅអត់ដូចភ្ញៀវទេសចរទេ។
+  also: [en-how-long-lived-here, en-speak-khmer]
+  find: expat, resident, move here, ស្នាក់នៅ, អ្នកស្រុក, ភ្ញៀវទេសចរ
+
+- id: en-how-old
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: How old are you?
+  km: អាយុប៉ុន្មានហើយ?
+  ctx: 💬 ជាមួយជនបរទេស
+  reply: I'm twenty-five | ខ្ញុំអាយុម្ភៃប្រាំ
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនបរទេសខ្លះអត់សូវចូលចិត្តឲ្យគេសួរអាយុទេ
+  find: age, years old, birthday, អាយុ, ឆ្នាំ, កើតឆ្នាំណា
+  art: how-old
+
+- id: en-are-you-married
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: Are you married?
+  km: រៀបការហើយនៅ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: m
+  reply: Not yet | នៅទេ
+  note: ជនបរទេសច្រើនគិតថាជារឿងផ្ទាល់ខ្លួន កុំសួរគេមុន។ បើអ្នកអត់ចង់ឆ្លើយ ញញឹម ហើយសួររឿងផ្សេងទៅ
+  find: single, husband, wife, relationship, មានប្តី, មានប្រពន្ធ, នៅលីវ, គ្រួសារ
+
+- id: en-hot-today
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's really hot today
+  km: ថ្ងៃនេះក្តៅខ្លាំងណាស់
+  gloss: really = ខ្លាំងណាស់
+  ctx: ☀️ ចាប់ផ្តើមជជែកលេង
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនបរទេសចូលចិត្តនិយាយពីអាកាសធាតុ ពេលចាប់ផ្តើមនិយាយលេង
+  scene: ជនបរទេសម្នាក់ឈរក្បែរអ្នក បែកញើសជោក បក់ដៃដាក់មុខ។ អ្នកចង់ជជែកលេងជាមួយគេ។
+  also: [en-drink-some-water]
+  find: weather, warm, sun, sweating, អាកាសធាតុ, ក្តៅហែង, ហប់, ញើស
+  art: so-hot
+
+- id: en-eaten-yet
+  heading: ម្ហូប
+  en: Have you eaten yet?
+  km: ញ៉ាំបាយហើយនៅ?
+  gloss: no = នៅទេ
+  ctx: 💬 ជួបមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: គេគិតថាអ្នកចង់បបួលគេញ៉ាំ។ បើគ្រាន់តែចង់សួរសុខទុក្ខ សួរ {How are you?}
+  reply: No, I'm hungry! | នៅទេ ឃ្លានណាស់!
+  reply_by: them
+  scene: មិត្តបរទេសមកដល់ផ្ទះអ្នកថ្ងៃត្រង់។ នៅលើតុមានម្ហូបក្តៅៗ។
+  find: lunch, dinner, hungry, did you eat, ញ៉ាំបាយ, ស៊ីបាយ, ឃ្លាន
+  art: eaten-yet
+
+- id: en-like-khmer-food
+  heading: ម្ហូប
+  en: Do you like Khmer food?
+  km: ចូលចិត្តម្ហូបខ្មែរទេ?
+  gloss: love = ចូលចិត្តខ្លាំង
+  ctx: 💬 សួរមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនបរទេសខ្លះហៅថា {Cambodian food}
+  reply: Yes, I love amok! | បាទ/ចាស ខ្ញុំចូលចិត្តអាម៉ុកណាស់!
+  reply_by: them
+  find: Cambodian food, dish, eat, cooking, អាហារ, ម្ហូប, ឆ្ងាញ់
+
+- id: en-whats-your-favorite-food
+  heading: ម្ហូប
+  en: What's your favorite food?
+  km: ចូលចិត្តម្ហូបអីជាងគេ?
+  gloss: what's = អី | favorite = ចូលចិត្តជាងគេ | it's = វា
+  ctx: 💬 ជជែកពីម្ហូប
+  dir: LS
+  band: 2
+  spk: f
+  note: "ប្តូរបាន៖ {What's your favorite color?} ពណ៌, {What's your favorite song?} ចម្រៀង"
+  reply: Fish amok. It's delicious! | អាម៉ុកត្រី ឆ្ងាញ់ណាស់!
+  scene: មិត្តបរទេសនឹងមកញ៉ាំបាយផ្ទះអ្នក។ អ្នកចង់ធ្វើអីដែលត្រូវមាត់គេបំផុត។
+  chunks: What's | your favorite food?
+  find: "like best, eat, dish, cook, love, ម្ហូបដែលចូលចិត្ត, ញ៉ាំអី, ឆ្ងាញ់"
+  since: 2026-12
+
+- id: en-been-angkor
+  heading: សួរភ្ញៀវទេសចរ
+  en: Have you been to Angkor Wat?
+  km: ធ្លាប់ទៅអង្គរវត្តហើយនៅ?
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: m
+  note: បើធ្លាប់ទៅ គេឆ្លើយថា {Yes, I have}
+  reply: Not yet, I'm going tomorrow | នៅទេ ស្អែកចាំទៅ
+  reply_by: them
+  scene: ភ្ញៀវមកដល់សៀមរាបបីថ្ងៃហើយ។ អ្នកចង់ដឹងថាគេឃើញប្រាសាទធំជាងគេហើយឬនៅ។
+  find: temple, Siem Reap, visit, ប្រាសាទ, សៀមរាប, អង្គរ, ទៅលេង
+
+- id: en-where-next
+  heading: សួរភ្ញៀវទេសចរ
+  en: Where are you going next?
+  km: បន្ទាប់ពីនេះទៅណាទៀត?
+  gloss: where = ណា | by = ជិះ
+  ctx: 💬 ជាមួយភ្ញៀវទេសចរ
+  dir: LS
+  band: 2
+  spk: f
+  reply: To Kampot, by bus | ទៅកំពត ជិះឡានក្រុង
+  reply_by: them
+  find: next stop, travel plan, after this, ទៅណាបន្ត, ធ្វើដំណើរ, គម្រោង
+
+- id: en-enjoy-trip
+  heading: សួរភ្ញៀវទេសចរ
+  en: Enjoy your trip!
+  km: ដើរលេងឲ្យសប្បាយណា!
+  gloss: enjoy = ឲ្យសប្បាយ
+  ctx: 👋 លាភ្ញៀវទេសចរ
+  dir: S
+  band: 2
+  spk: m
+  note: ក៏អាចនិយាយ {Have a nice trip!}
+  scene: ភ្ញៀវស្ពាយកាបូបឡើងឡានក្រុង ទៅលេងកោះមួយអាទិត្យ។
+  also: [en-goodbye, en-take-care, en-have-a-nice-day]
+  find: have fun, safe travels, holiday, vacation, ជូនពរ, ធ្វើដំណើរ, ដំណើរល្អ
+
+- id: en-nice-see-again
+  heading: ជួបគ្នា
+  en: Nice to see you again
+  km: រីករាយដែលបានជួបគ្នាម្តងទៀត
+  ctx: 💬 ខានជួបគ្នាយូរហើយ
+  dir: LS
+  band: 2
+  chunks: Nice to | see you again
+  spk: f
+  note: ជួបលើកដំបូងនិយាយ {Nice to meet you} ជួបម្តងទៀតនិយាយ {Nice to see you}
+  find: welcome back, meet again, long time no see, ជួបម្តងទៀត, ភ្ញៀវចាស់, ត្រេកអរ
+
+- id: en-long-time-no-see
+  heading: ជួបគ្នា
+  en: Long time no see!
+  km: ខានជួបគ្នាយូរហើយ!
+  gloss: no see = អត់ឃើញគ្នា
+  ctx: 👋 ប្រទះមិត្តបរទេស
+  dir: LS
+  band: 2
+  art: long-time-no-see
+  spk: m
+  scene: នៅផ្សារ អ្នកប្រទះឃើញមិត្តបរទេសម្នាក់។ លើកចុងក្រោយដែលឃើញគាត់ គឺបុណ្យចូលឆ្នាំ។
+  also: [en-nice-see-again, en-how-have-you-been]
+  find: meet again, haven't seen you, old friend, បាត់មុខ, អត់ជួប, យូរ, ខាន
+  since: 2026-12
+
+- id: en-how-have-you-been
+  heading: ជួបគ្នា
+  en: How have you been?
+  km: មួយរយៈនេះ សុខសប្បាយទេ?
+  gloss: good = សុខសប្បាយ | have you been = មួយរយៈនេះអ្នក | I've been = មួយរយៈនេះខ្ញុំ
+  ctx: 👋 មិត្តបាត់មុខយូរ
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្រើពេលខានជួបគ្នាយូរ។ បើជួបរាល់ថ្ងៃ សួរថា {How are you?}
+  reply: Good! I've been really busy | សុខសប្បាយ! តែមួយរយៈនេះខ្ញុំរវល់ណាស់
+  find: how are you, long time, doing, សុខទុក្ខ, សួរសុខទុក្ខ, សុខសប្បាយ, យូរ
+  since: 2026-12
+
+- id: en-remember-you
+  heading: ជួបគ្នា
+  en: I remember you!
+  km: ខ្ញុំចាំអ្នកបាន!
+  gloss: remember = ចាំបាន
+  ctx: 💬 ខានជួបគ្នាយូរហើយ
+  dir: LS
+  band: 2
+  spk: m
+  note: ចាំមុខ តែភ្លេចឈ្មោះ និយាយបន្តថា {Sorry, what's your name again?}
+  scene: អ្នកស្គាល់មុខជនបរទេសម្នាក់នៅផ្សារភ្លាម។ ឆ្នាំមុន គេធ្វើការជាមួយអ្នក។
+  also: [en-nice-see-again]
+  find: recognize, face, forget, ស្គាល់មុខ, ធ្លាប់ជួប, ភ្លេច
+
+- id: en-take-photo
+  heading: បបួល និងជួយគ្នា
+  en: Let's take a photo!
+  km: តោះថតរូបជាមួយគ្នា!
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: បើថតខ្លួនឯង និយាយថា {Let's take a selfie!}
+  scene: អ្នក និងមិត្តបរទេសឡើងដល់កំពូលភ្នំ។ មេឃស្អាតណាស់ អ្នកចង់ទុកជាអនុស្សាវរីយ៍។
+  find: picture, selfie, camera, រូបភាព, ថតសែលហ្វី, កាមេរ៉ា
+  art: photo-together
+
+# --- band 3 -----------------------------------------------------------------
+
+- id: en-have-children
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: Do you have children?
+  km: មានកូនហើយនៅ?
+  gloss: a = ម្នាក់
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ជនបរទេសច្រើននិយាយ {kids} ជំនួស {children}
+  reply: Yes, a son | មាន កូនប្រុសម្នាក់
+  find: kids, baby, son, daughter, family, កូនប្រុស, កូនស្រី, គ្រួសារ
+  art: have-kids-q
+
+- id: en-remember-me
+  heading: ជួបគ្នា
+  en: Do you remember me?
+  km: នៅចាំខ្ញុំទេ?
+  gloss: do you = តើអ្នក | do = ចាំបាន
+  ctx: 💬 ខានជួបគ្នាយូរហើយ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Of course I do! | ចាំបានច្បាស់!
+  scene: គ្រូអង់គ្លេសចាស់ញញឹមដាក់អ្នកនៅផ្សារ តែដូចឆ្ងល់ថាអ្នកជាអ្នកណា។
+  find: forget, recognize, we met before, ភ្លេច, ស្គាល់ខ្ញុំ, ធ្លាប់ជួប
+  art: remember-me-q
+
+- id: en-always-hot
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Is it always this hot?
+  km: ក្តៅបែបនេះរហូតមែនទេ?
+  gloss: always = រហូត | this = បែបនេះ
+  ctx: 💬 ជាមួយភ្ញៀវទេសចរ
+  dir: L
+  band: 3
+  spk: m
+  reply: It's hotter in April | ខែមេសាក្តៅជាងនេះទៀត
+  find: weather, season, all year, អាកាសធាតុ, រដូវក្តៅ, រាល់ថ្ងៃ
+
+- id: en-visit-kampot
+  heading: សួរភ្ញៀវទេសចរ
+  en: You should visit Kampot
+  km: គួរទៅលេងកំពតម្តង
+  ctx: 💬 ប្រាប់ភ្ញៀវទេសចរ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្តូរកន្លែងបាន ដូចជា {You should visit Koh Rong}
+  scene: ភ្ញៀវសួរអ្នកថាគួរទៅខេត្តណា។ គេចូលចិត្តទន្លេ ភ្នំ ហើយចង់ឃើញចម្ការម្រេច។
+  find: recommend, suggest, go to, trip, ណែនាំ, ទៅលេង, ខេត្ត, ម្រេច
+
+- id: en-tried-amok
+  heading: ម្ហូប
+  en: Have you tried amok?
+  km: ធ្លាប់ញ៉ាំអាម៉ុកហើយនៅ?
+  ctx: 💬 សួរមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរម្ហូបបាន ដូចជា {Have you tried durian?} ធុរេន
+  reply: Yes, it's delicious! | ញ៉ាំហើយ ឆ្ងាញ់ណាស់!
+  reply_by: them
+  scene: មិត្តបរទេសចង់ស្គាល់ម្ហូបខ្មែរ។ អ្នកនឹកឃើញម្ហូបត្រីចំហុយជាមួយខ្ទិះ ក្នុងកន្ទោងស្លឹកចេក។
+  find: taste, eat, Khmer food, curry, ភ្លក់, សាកញ៉ាំ, ម្ហូបខ្មែរ
+
+- id: en-have-you-ever-tried-durian
+  heading: ម្ហូប
+  en: Have you ever tried durian?
+  km: ធ្លាប់ញ៉ាំធុរេនទេ?
+  gloss: have you = តើអ្នក | tried = ញ៉ាំ | never again = លែងហ៊ានទៀតហើយ
+  ctx: 😄 សួរមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: "{ever} សួរថាធ្លាប់ទេ ទោះតែម្តងក្នុងជីវិតក៏បាន"
+  reply: Once. Never again! | ម្តង លែងហ៊ានទៀតហើយ!
+  reply_by: them
+  scene: អ្នកពុះផ្លែឈើបន្លាមួយ ក្លិនពេញផ្ទះ។ មិត្តបរទេសខិតចេញបន្តិចៗ ធ្វើមុខប្លែក។
+  chunks: Have you ever | tried durian?
+  find: "fruit, smell, taste, eat, before, ធូរេន, ទុរេន, ផ្លែឈើ, ភ្លក់"
+  since: 2026-12
+
+- id: en-traveling-alone
+  heading: សួរភ្ញៀវទេសចរ
+  en: Are you traveling alone?
+  km: មកលេងម្នាក់ឯងមែនទេ?
+  ctx: 💬 សួរភ្ញៀវទេសចរ
+  dir: S
+  band: 3
+  spk: f
+  note: កុំសួរមនុស្សស្រីដែលមកម្នាក់ឯង គេអាចខ្លាច។ សួរតែពេលស្គាល់គ្នាបន្តិចហើយ
+  reply: No, with my family | អត់ទេ មកជាមួយគ្រួសារ
+  reply_by: them
+  find: solo, by yourself, with friends, ម្នាក់ឯង, មកជាមួយអ្នកណា, ធ្វើដំណើរ
+
+- id: en-beach-or-mountains
+  heading: សួរភ្ញៀវទេសចរ
+  en: Do you like the beach or the mountains better?
+  km: ចូលចិត្តសមុទ្រ ឬភ្នំជាង?
+  gloss: beach = សមុទ្រ | or = ឬ | better = ជាង | cooler = ត្រជាក់ជាង
+  ctx: 🏖️ និយាយពីដើរលេង
+  dir: LS
+  band: 3
+  spk: f
+  reply: The mountains. It's cooler there | ភ្នំ នៅនោះត្រជាក់ជាង
+  scene: អ្នករៀបដំណើរកម្សាន្តឲ្យមិត្តបរទេស។ អ្នកគិតពីកែប និងមណ្ឌលគិរី អត់ដឹងគេចូលចិត្តបែបណា។
+  find: trip, weekend, sea, mountain, hill, សមុទ្រ, ភ្នំ, ដើរលេង
+  chunks: Do you like | the beach or the mountains | better?
+  since: 2026-12
+
+- id: en-want-to-see-more-nature
+  heading: សួរភ្ញៀវទេសចរ
+  en: I want to see more nature
+  km: ខ្ញុំចង់ទៅលេងកន្លែងធម្មជាតិថែមទៀត
+  gloss: see = ទៅលេង | more = ថែមទៀត
+  ctx: 🗺️ គេរៀបដំណើរបន្ត
+  dir: L
+  band: 3
+  spk: f
+  reply: You should go to Mondulkiri | គួរទៅមណ្ឌលគិរី
+  find: forest, waterfall, mountain, travel, ធម្មជាតិ, ព្រៃ, ទឹកធ្លាក់, ភ្នំ
+  since: 2026-12
+
+- id: en-have-facebook
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: Do you have Facebook?
+  km: មានហ្វេសប៊ុកទេ?
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: ជនបរទេសខ្លះប្រើ {WhatsApp} ច្រើនជាង
+  scene: មិត្តបរទេសជិតទៅស្រុកគេវិញហើយ។ អ្នកចង់ឆាតគ្នាលេងតាមអនឡាញ។
+  also: [en-phone-number]
+  find: add me, contact, friend request, WhatsApp, Instagram, ទាក់ទង, ឆាត, អ៊ីនធឺណិត
+
+- id: en-how-long-worked-here
+  heading: ការងារ
+  en: How long have you worked here?
+  km: ធ្វើការនៅនេះយូរប៉ុណ្ណាហើយ?
+  ctx: 💬 ជជែកគ្នាលេង
+  dir: LS
+  band: 3
+  spk: m
+  note: ឆ្លើយខ្លីៗក៏បាន៖ {Six months} ប្រាំមួយខែ។ បើទើបចូល និយាយថា {I'm new here}
+  reply: Two years | ពីរឆ្នាំហើយ
+  scene: បុគ្គលិកអូតែលម្នាក់ស្គាល់គ្រប់កន្លែង។ អ្នកឆ្ងល់ថាគាត់ចូលធ្វើតាំងពីពេលណា។
+  find: job, years, since when, ប៉ុន្មានឆ្នាំ, ធ្វើការយូរ
+  since: 2026-12
+  art: worked-here-long-q
+
+- id: en-where-you-going
+  heading: ជួបគ្នា
+  en: Where are you going?
+  km: ទៅណាហ្នឹង?
+  gloss: where = ណា
+  ctx: 👋 ជួបអ្នកស្គាល់គ្នា
+  dir: L
+  band: 2
+  spk: m
+  note: ខ្មែរសួរជាការរាក់ទាក់ តែជនបរទេសសួរព្រោះចង់ដឹងមែន។ បើអ្នកចង់រាក់ទាក់អ្នកអត់ស្គាល់ និយាយ {Hi!} បានហើយ
+  reply: I'm going home | ខ្ញុំទៅផ្ទះ
+  find: "going home, where to, off to, ទៅផ្ទះ, ដើរទៅណា"
+  since: 2026-12
+
+- id: en-what-are-you-doing
+  heading: ជួបគ្នា
+  en: What are you doing?
+  km: កំពុងធ្វើអី?
+  ctx: 📱 មិត្តឆាតមក
+  dir: L
+  band: 2
+  spk: f
+  note: គេសួរពីឥឡូវនេះ មិនមែនសួរពីការងារដូច {What do you do?} ទេ
+  reply: I'm eating | ខ្ញុំកំពុងញ៉ាំបាយ
+  find: "eating, busy, right now, chat, ធ្វើអ្វី, ឆាត"
+  since: 2026-12
+
+- id: en-how-was-weekend
+  heading: ជួបគ្នា
+  en: How was your weekend?
+  km: ចុងសប្តាហ៍មុន សប្បាយទេ?
+  gloss: good = សប្បាយ
+  ctx: ☕ ព្រឹកថ្ងៃច័ន្ទ
+  dir: L
+  band: 2
+  spk: m
+  reply: Good, thanks. How was yours? | សប្បាយ អរគុណ ចុះអ្នកវិញ?
+  find: "Monday, Saturday, Sunday, last week, ថ្ងៃសៅរ៍, ថ្ងៃអាទិត្យ, វិស្សមកាល"
+  note: គេសួរលេងៗជារឿយៗនៅថ្ងៃច័ន្ទ ឆ្លើយខ្លីៗ រួចសួរគេវិញ
+  since: 2026-12
+
+- id: en-which-like-better
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: Which one do you like better?
+  km: ចូលចិត្តមួយណាជាង?
+  ctx: 👕 គេកាន់អាវពីរ
+  dir: L
+  band: 2
+  spk: m
+  reply: This one | មួយនេះ
+  find: "prefer, choose, favorite, this one, ជ្រើសរើស, រើស, មួយណា"
+  since: 2026-12
+
+- id: en-going-to-rain
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's going to rain
+  km: ជិតភ្លៀងហើយ
+  ctx: ☁️ មើលមេឃ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើភ្លៀងធ្លាក់ហើយ និយាយថា {It's raining}
+  scene: មេឃងងឹត ខ្យល់ខ្លាំង ហើយមិត្តបរទេសរៀបនឹងដើរចេញក្រៅ។
+  find: "raining, weather, storm, umbrella, មេឃភ្លៀង, អាកាសធាតុ, ឆ័ត្រ"
+  since: 2026-12
+  art: going-to-rain
+
+- id: en-power-is-out
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: The power is out
+  km: ដាច់ភ្លើងហើយ
+  gloss: out = ដាច់
+  ctx: 🔌 នៅផ្ទះ ឬកន្លែងធ្វើការ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{power} នៅទីនេះគឺភ្លើងអគ្គិសនី។ ពេលភ្លើងមកវិញ និយាយថា {The power is back}"
+  scene: មិត្តបរទេសសួរថា ហេតុអីកង្ហារឈប់ ហើយវ៉ាយហ្វាយដាច់។
+  find: "electricity, blackout, power cut, no light, អគ្គិសនី, អត់ភ្លើង, ភ្លើងដាច់"
+  since: 2026-12
+  art: power-cut
+
+- id: en-happy-birthday
+  heading: ជូនពរ និងលាគ្នា
+  en: Happy birthday!
+  km: រីករាយថ្ងៃកំណើត!
+  ctx: 🎂 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: សំឡេង th ក្នុង {birthday}៖ ដាក់ចុងអណ្តាតចន្លោះធ្មេញ ហើយផ្លុំខ្យល់តិចៗ
+  reply: Thank you so much! | អរគុណច្រើន!
+  find: "party, cake, wish, ខួបកំណើត, បុណ្យកំណើត, ជូនពរ"
+  since: 2026-12
+  art: happy-birthday
+
+- id: en-good-luck
+  heading: ជូនពរ និងលាគ្នា
+  en: Good luck!
+  km: សំណាងល្អណា!
+  ctx: 🍀 មុនថ្ងៃសំខាន់
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {luck} ត្រូវឮសំឡេង k
+  reply: Thanks! | អរគុណ!
+  scene: មិត្តបរទេសថាគេភ័យណាស់។ ស្អែកគេទៅសម្ភាសការងារ។
+  find: "exam, interview, wish, best of luck, ជូនពរ, ប្រឡង, សម្ភាសការងារ"
+  since: 2026-12
+  art: good-luck
+
+- id: en-whats-up
+  heading: ជួបគ្នា
+  en: What's up?
+  km: ម៉េចហើយ?
+  gloss: you = ចុះអ្នក
+  ctx: 👋 ជាមួយមិត្តបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: ពេលជួបគ្នា គេគ្រាន់តែរាក់ទាក់ មិនមែនសួរថាមានរឿងអីទេ
+  reply: Not much. You? | ធម្មតាទេ ចុះអ្នកវិញ?
+  find: how are you, how's it going, សុខសប្បាយ
+  since: 2026-12
+
+- id: en-be-right-back
+  heading: ចាំបន្តិច
+  en: I'll be right back
+  km: ខ្ញុំមកវិញឥឡូវហើយ
+  ctx: 💬 មុនដើរចេញ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{right back} មានន័យថា តែមួយភ្លែត មិនមែនខាងស្តាំទេ"
+  scene: អ្នកកំពុងនិយាយជាមួយគេ ហើយត្រូវទៅយករបស់មួយភ្លែត។
+  also: [en-wait-a-moment]
+  find: one minute, wait, brb, មួយភ្លែត, ចាំបន្តិច
+  since: 2026-12
+  art: back-in-a-little-while
+
+- id: en-have-to-go-now
+  heading: ជូនពរ និងលាគ្នា
+  en: I have to go now
+  km: ខ្ញុំត្រូវទៅហើយ
+  ctx: 👋 កំពុងជជែកគ្នា
+  chunks: I have to | go now
+  dir: LS
+  band: 2
+  spk: f
+  scene: អ្នកកំពុងជជែកជាមួយមិត្តបរទេស តែជិតដល់ម៉ោងធ្វើការហើយ។
+  also: [en-goodbye, en-see-you-later]
+  find: leave, gotta go, bye, លាហើយ
+  since: 2026-12
+  art: have-to-go
+
+- id: en-how-long-lived-here
+  heading: មកពីណា នៅណា
+  en: How long have you lived here?
+  km: មកនៅនេះយូរប៉ុណ្ណាហើយ?
+  gloss: for = បាន
+  ctx: 💬 ជាមួយអ្នកជិតខាងបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: ជនបរទេសដែលរស់នៅទីនេះ ច្រើនចូលចិត្តឲ្យគេសួរបែបនេះ។ និយាយ {How long have you been here?} ក៏បាន
+  reply: For three years | បីឆ្នាំហើយ
+  reply_by: them
+  find: how many years, since when, ប៉ុន្មានឆ្នាំ, រស់នៅ
+  since: 2026-12
+
+- id: en-like-spicy-food
+  heading: ម្ហូប
+  en: Do you like spicy food?
+  km: ចូលចិត្តញ៉ាំហឹរទេ?
+  ctx: 🌶️ និយាយពីម្ហូប
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រយ័ត្ន {hot} មានន័យពីរ៖ ក្តៅ ឬហឹរ
+  reply: Yes, but not too spicy | ចូលចិត្ត តែកុំឲ្យហឹរពេក
+  gloss: not = កុំឲ្យ
+  find: hot, chili, pepper, ម្ទេស, ហិរ
+  since: 2026-12
+
+- id: en-do-for-fun
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: What do you do for fun?
+  km: ពេលទំនេរចូលចិត្តធ្វើអីដែរ?
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: L
+  band: 3
+  spk: f
+  reply: I play volleyball | ខ្ញុំលេងបាល់ទះ
+  find: hobby, hobbies, free time, sports, កីឡា, ចំណូលចិត្ត
+  since: 2026-12
+
+- id: en-smalltalk-hometown
+  heading: មកពីណា នៅណា
+  en: Where's your hometown?
+  km: ស្រុកកំណើតនៅណា?
+  gloss: in = នៅ
+  ctx: 💬 ទើបស្គាល់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ខ្លះសួរថា {Where in Cambodia are you from?}។ ពេលឆ្លើយ ប្តូរ {Takeo} ជាខេត្តរបស់អ្នក
+  reply: It's in Takeo | នៅតាកែវ
+  find: home town, village, province, ខេត្ត, ភូមិ
+  since: 2026-12
+  art: hometown-q
+
+- id: en-what-do-you-think
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: What do you think?
+  km: គិតថាម៉េចដែរ?
+  gloss: what = ម៉េច | think = គិត | think = គិតថា
+  ctx: 💬 គេប្រាប់គម្រោងមួយ
+  dir: L
+  band: 2
+  spk: f
+  note: គេចង់ឮយោបល់អ្នកមែនទែន។ ឆ្លើយតែ {Yes} អត់គ្រាន់ទេ
+  reply: I think it's a good idea | ខ្ញុំគិតថាជាគំនិតល្អ
+  find: opinion, idea, feedback, យល់ម៉េច, យោបល់, គំនិត
+  since: 2026-12
+
+- id: en-congratulations
+  heading: ជូនពរ និងលាគ្នា
+  en: Congratulations!
+  km: អបអរសាទរ!
+  ctx: 🎉 មិត្តមានដំណឹងល្អ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង
+  scene: មិត្តរួមការងារបរទេសប្រាប់ថា គាត់ទើបបានកូនស្រីមួយ។
+  find: congrats, wedding, baby, new job, ជូនពរ, មានកូន, រៀបការ
+  since: 2026-12
+  art: congratulations
+
+- id: en-hair-where-learn-to-cut
+  heading: ការងារ
+  topic: beauty
+  en: Where did you learn to cut hair?
+  km: រៀនកាត់សក់ពីណាមក?
+  ctx: 💈 កំពុងកាត់សក់
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវចូលចិត្តជជែកលេង។ គេអាចសួរទៀត៖ {How long have you been cutting hair?} គឺ កាត់សក់យូរប៉ុណ្ណាហើយ?
+  reply: From my uncle | រៀនពីពូខ្ញុំ
+  find: barber school, training, job, វគ្គបណ្តុះបណ្តាល, សាលាកាត់សក់, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-kh-eat-with-chopsticks
+  heading: ម្ហូប
+  en: Do you eat with chopsticks?
+  km: ប្រើចង្កឹះញ៉ាំបាយមែនទេ?
+  gloss: with = ប្រើ
+  ctx: 🍚 ញ៉ាំបាយជាមួយគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: "{fork} និយាយឲ្យឮសំឡេង k ខាងចុង។ ញ៉ាំគុយទាវ ឆ្លើយ {Only for noodles}"
+  reply: No, we use a spoon and fork | អត់ទេ យើងប្រើស្លាបព្រានិងសម
+  find: spoon, fork, noodles, ស្លាបព្រា, សម, ញ៉ាំគុយទាវ
+  since: 2026-12
+
+- id: en-kh-what-food-try-first
+  heading: ម្ហូប
+  en: What Khmer food should I try first?
+  km: ម្ហូបខ្មែរ គួរសាកអីមុនគេ?
+  gloss: first = មុនគេ
+  ctx: 🍲 គេទើបមកដល់
+  dir: L
+  band: 2
+  art: best-khmer-food-q
+  spk: m
+  note: ដាក់ម្ហូបដែលអ្នកចូលចិត្តជំនួស {fish amok} ក៏បាន
+  reply: Try the fish amok | សាកអាម៉ុកត្រីមើល
+  find: recommend, dish, amok, eat, ណែនាំ, ឆ្ងាញ់, អាម៉ុក
+  since: 2026-12
+
+- id: en-kh-khmer-food-like-thai
+  heading: ម្ហូប
+  en: Is Khmer food like Thai food?
+  km: ម្ហូបខ្មែរដូចម្ហូបថៃទេ?
+  gloss: Is = តើ | like = ដូច | not as = អត់សូវ
+  ctx: 🍲 ជជែកពីម្ហូប
+  dir: L
+  band: 3
+  spk: m
+  reply: A little, but it's not as spicy | ដូចបន្តិច តែអត់ហឹរដូចម្ហូបថៃទេ
+  find: Thailand, same, different, spicy, ខុសគ្នា, ហឹរ, រសជាតិ
+  since: 2026-12
+
+- id: en-kh-mom-makes-it-better
+  heading: ម្ហូប
+  en: My mom makes it better
+  km: ម៉ាក់ខ្ញុំធ្វើឆ្ងាញ់ជាង
+  gloss: better = ឆ្ងាញ់ជាង
+  ctx: 🍲 ញ៉ាំនៅហាង
+  dir: S
+  band: 3
+  spk: f
+  note: "{makes} កុំឲ្យបាត់សំឡេង s ខាងចុង។ ដូរបាន៖ {My grandma}, {My wife}"
+  scene: អ្នក និងមិត្តបរទេសញ៉ាំសម្លកកូរនៅហាង។ ឆ្ងាញ់ដែរ តែអត់ដូចនៅផ្ទះអ្នកទេ។
+  find: homemade, cook, delicious, ម្ដាយ, ម្ហូបផ្ទះ, ពូកែធ្វើម្ហូប
+  since: 2026-12
+
+- id: en-kh-stops-after-an-hour
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It usually stops after an hour
+  km: ធម្មតា មួយម៉ោងក៏រាំងហើយ
+  gloss: It = ភ្លៀង | stops = រាំង
+  ctx: 🌧️ ជ្រកភ្លៀងជាមួយគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{hour} អត់អានសំឡេង h ខាងមុខទេ"
+  scene: ភ្លៀងធ្លាក់ខ្លាំង មិត្តបរទេសឈរក្រោមដំបូលជាមួយអ្នក។ គេបារម្ភថាត្រូវឈរដល់យប់។
+  also: [en-dont-worry]
+  chunks: It usually stops | after an hour
+  find: rain, rainy season, how long, ភ្លៀង, រដូវភ្លៀង, រាំង
+  since: 2026-12
+
+- id: en-kh-without-rice-hungry
+  heading: ម្ហូប
+  en: Without rice, I'm still hungry
+  km: បើអត់មានបាយ ញ៉ាំអីក៏នៅតែឃ្លាន
+  gloss: Without = អត់មាន
+  ctx: 🍚 ក្រោយញ៉ាំថ្ងៃត្រង់
+  dir: S
+  band: 3
+  spk: m
+  note: "{rice} កុំឲ្យបាត់សំឡេង s ខាងចុង។ គេច្រើនសួរអ្នក៖ {Do you eat rice with every meal?}"
+  scene: អ្នកញ៉ាំសាឡាត់អស់មួយចានធំ តែពោះនៅតែកូរគ្រូកៗ។ មិត្តបរទេសសើច។
+  chunks: Without rice, | I'm still hungry
+  find: eat, full, meal, អត់ឆ្អែត, បាយ, ឃ្លានបាយ
+  since: 2026-12
+
+- id: en-kh-made-from-fish
+  heading: ម្ហូប
+  en: It's prahok. It's made from fish
+  km: នេះប្រហុក គេធ្វើពីត្រី
+  ctx: 🏺 គេចង្អុលពាងមួយ
+  dir: S
+  band: 3
+  art: prahok
+  spk: f
+  note: ដូរបាន៖ {It's made from rice}, {It's made from coconut}
+  scene: នៅផ្ទះបាយ មិត្តបរទេសបើកពាងមួយ ហើយខ្ទប់ច្រមុះភ្លាម។ គេសួរថាអីគេហ្នឹង។
+  chunks: It's prahok. | It's made | from fish
+  find: fish paste, fermented, smell, ប្រហុកចៀន, ផ្អក, ធ្វើពីអី
+  since: 2026-12
+
+- id: en-kh-keeps-the-sun-off
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It keeps the sun off
+  km: អាវនេះបាំងកុំឲ្យត្រូវថ្ងៃ
+  gloss: It = អាវនេះ | keeps = បាំង | off = កុំឲ្យត្រូវ
+  ctx: 🧥 មុនជិះម៉ូតូ
+  dir: S
+  band: 3
+  spk: f
+  note: គេច្រើនសួរអ្នក៖ {Why are you wearing a jacket?}
+  scene: មិត្តបរទេសឆ្ងល់ថាម៉េចអ្នកពាក់អាវដៃវែងក្រាស់ជិះម៉ូតូ។ ថ្ងៃក្តៅចង់ឆេះ។
+  chunks: It | keeps the sun off
+  find: jacket, long sleeves, gloves, hot, អាវរងា, ស្រោមដៃ, កម្តៅថ្ងៃ, ខ្មៅ
+  since: 2026-12
+
+- id: en-kh-mango-season
+  heading: ម្ហូប
+  en: It's mango season
+  km: ឥឡូវរដូវស្វាយ
+  ctx: 🌳 ខែមេសា
+  dir: LS
+  band: 3
+  spk: m
+  note: ដូរបាន៖ {It's durian season}។ គេអាចសួរអ្នក៖ {What fruit is in season now?}
+  scene: មិត្តបរទេសឆ្ងល់ថាម៉េចដើមមុខផ្ទះអ្នកផ្លែទុំពេញមែក។ ខែនេះ គេញ៉ាំវាជាមួយបាយដំណើបគ្រប់ផ្ទះ។
+  find: fruit, durian, ripe, ផ្លែឈើ, ធុរេន, ទុំ, ស្វាយទុំ
+  since: 2026-12
+
+- id: en-kh-try-one-crunchy
+  heading: ម្ហូប
+  en: Try one. It's crunchy!
+  km: សាកមួយមើល ស្រួយណាស់!
+  ctx: 🦗 អ្នកកាន់ចំណីមួយថង់
+  dir: S
+  band: 3
+  spk: f
+  note: គេអត់ចង់ ប្រាប់ថា {You don't have to} គឺអត់បង្ខំទេ
+  scene: អ្នកទិញចង្រិតបំពងមួយថង់។ មិត្តបរទេសមើលហើយមើលទៀត ចង់ដឹងរសជាតិ តែអត់ទាន់ហ៊ាន។
+  find: insects, crickets, bugs, snack, ចង្រិត, សត្វល្អិត, ភ្លក់
+  since: 2026-12
+
+- id: en-kh-really-eat-spiders
+  heading: ម្ហូប
+  en: Do people really eat spiders?
+  km: គេញ៉ាំពីងពាងមែនអី?
+  gloss: Do = តើ | do = ញ៉ាំ | people = គេ | people = អ្នក | really = មែនទែន
+  ctx: 👀 នៅមុខរទេះចំណី
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកញ៉ាំដែរ ឆ្លើយ {Yes, they're really good!}
+  reply: Some people do. I don't | អ្នកខ្លះញ៉ាំ តែខ្ញុំអត់ទេ
+  find: insects, Skun, fried, ពីងពាងបំពង, ស្គន់, សត្វល្អិត
+  since: 2026-12
+
+- id: en-kh-smells-bad-tastes-good
+  heading: ម្ហូប
+  en: It smells bad but tastes good
+  km: ក្លិនស្អុយ តែញ៉ាំទៅឆ្ងាញ់
+  gloss: bad = ស្អុយ | good = ឆ្ងាញ់
+  ctx: 👃 គេខ្ទប់ច្រមុះ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{smells} និង {tastes} មានសំឡេង s ខាងចុងទាំងពីរ"
+  scene: អ្នកពុះធុរេនមួយ មិត្តបរទេសថយក្រោយបីជំហាន។ អ្នកចូលចិត្តណាស់ ហើយចង់ឲ្យគេសាក។
+  chunks: It smells bad | but tastes good
+  find: durian, prahok, stink, delicious, ធុរេន, ប្រហុក, ធុំក្លិន
+  since: 2026-12
+
+- id: en-kh-rainy-season-end
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: When does the rainy season end?
+  km: រដូវភ្លៀងចប់ពេលណា?
+  gloss: rainy season = រដូវភ្លៀង
+  ctx: 🌧️ គេទទឹកជោក
+  dir: L
+  band: 3
+  spk: m
+  reply: Around the end of October | ប្រហែលចុងខែតុលា
+  find: rain, October, weather, finish, រដូវវស្សា, អស់ភ្លៀង, ខែតុលា
+  since: 2026-12
+
+- id: en-kh-cold-for-us
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: This is cold for us!
+  km: ប៉ុណ្ណឹង ខ្មែរយើងរងាហើយ!
+  gloss: cold = រងា | for us = សម្រាប់យើង
+  ctx: 🧣 ព្រឹកខែមករា
+  dir: S
+  band: 3
+  art: cold-today
+  spk: f
+  note: កុំច្រឡំជាមួយ {I have a cold} គឺផ្តាសាយ
+  scene: មិត្តបរទេសសើចអ្នក ថាអាកាសធាតុស្រួលណាស់។ អ្នកពាក់អាវរងាក្រាស់។
+  chunks: This is | cold for us!
+  find: weather, January, sweater, ត្រជាក់, រដូវរងា, អាវរងា
+  since: 2026-12
+
+- id: en-kh-shouldnt-have-asked
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: I'm sorry, I shouldn't have asked
+  km: សុំទោស ខ្ញុំអត់គួរសួរសោះ
+  gloss: It's OK = អត់អីទេ
+  ctx: 😔 ម្នាក់ទៀតស្ងាត់មាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{shouldn't have asked} គឺសួររួចហើយ ទើបស្តាយក្រោយ"
+  reply: It's OK | អត់អីទេ
+  scene: មិត្តបរទេសឱនមុខ ទឹកភ្នែករលីងរលោង។ អ្នកទើបនិយាយពីឪពុកគេ។
+  also: [en-sorry]
+  chunks: I'm sorry, | I shouldn't have asked
+  find: apologize, private question, regret, សួរច្រឡំ, ស្តាយក្រោយ, អភ័យទោស
+  since: 2026-12
+
+- id: en-fast-how-are-you-doing
+  heading: ជួបគ្នា
+  en: How are you doing?
+  km: ម៉េចដែរ សុខសប្បាយទេ?
+  gloss: How are you doing = សុខសប្បាយទេ | Good = សុខសប្បាយ | you = ចុះអ្នកវិញ
+  ctx: 👋 ជួបគ្នាតាមផ្លូវ
+  dir: L
+  band: 2
+  spk: m
+  note: និយាយលឿន ឮដូច «ហាវយ៉ាឌូអ៊ីន»។ គេមិនមែនសួរថាកំពុងធ្វើអីទេ
+  reply: Good, you? | សុខសប្បាយ ចុះអ្នកវិញ?
+  find: how's it going, how are you, greeting, សួរសុខទុក្ខ, សួស្តី, ហាវយ៉ាឌូអ៊ីន
+  since: 2026-12
+
+- id: en-fast-pretty-good-you
+  heading: ជួបគ្នា
+  en: Pretty good, you?
+  km: សុខសប្បាយធម្មតាទេ ចុះអ្នកវិញ?
+  gloss: you = ចុះអ្នកវិញ
+  ctx: 👋 គេសួរសុខទុក្ខ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{pretty} នៅទីនេះមានន័យថា គួរសម មិនមែនស្អាតទេ។ ឆ្លើយ {Not bad, you?} ក៏បាន"
+  answers: en-fast-how-are-you-doing
+  same: [en-im-fine]
+  find: not bad, I'm fine, I'm good, how about you, ធម្មតា, សុខសប្បាយ
+  since: 2026-12
+
+- id: en-fast-want-some
+  heading: បបួល និងជួយគ្នា
+  en: Want some?
+  km: ញ៉ាំខ្លះទេ?
+  gloss: Want = ចង់ញ៉ាំ
+  ctx: 🥭 ផ្លែឈើមួយថង់
+  dir: LS
+  band: 2
+  art: want-some-q
+  spk: f
+  note: មកពី {Do you want some?}។ បើគេឆ្លើយ {I'm good} គឺគេអត់យកទេ
+  reply: Sure, thanks! | ញ៉ាំ អរគុណ!
+  scene: មិត្តរួមការងារបរទេសមើលមកថង់មៀនរបស់អ្នក។ អ្នកទិញមកមួយគីឡូ។
+  find: try, taste, share, would you like some, ចង់បាន, សាក, ភ្លក់, ចែកគ្នាញ៉ាំ
+  since: 2026-12
+
+- id: en-fast-did-you-eat-yet
+  heading: ម្ហូប
+  en: Did you eat yet?
+  km: ញ៉ាំបាយហើយនៅ?
+  ctx: 🕛 មិត្តរួមការងារសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: និយាយលឿន ឮដូចពាក្យតែមួយ «ជីតយេត»។ ច្រើនតែគេចង់បបួលអ្នកទៅញ៉ាំជាមួយ
+  reply: No, not yet | អត់ទាន់ទេ
+  find: have you eaten, lunch, hungry, djeet, ឃ្លាន, ញ៉ាំអីហើយនៅ, បាយថ្ងៃត្រង់
+  since: 2026-12
+
+- id: en-fast-got-it
+  heading: ឆ្លើយខ្លីៗ
+  en: Got it
+  km: អូខេ យល់ហើយ
+  gloss: Got it = យល់ហើយ
+  ctx: 📝 គេប្រាប់ការងារអ្នក
+  dir: LS
+  band: 2
+  art: got-it
+  spk: m
+  note: គេនឹងគិតថាអ្នកយល់ច្បាស់ហើយ។ បើនៅឆ្ងល់ កុំអាលឆ្លើយពាក្យនេះ
+  scene: ថៅកែបរទេសប្រាប់ឲ្យបិទភ្លើង និងចាក់សោទ្វារ។ អ្នកដឹងច្បាស់ហើយថាត្រូវធ្វើម៉េច។
+  also: [en-i-understand, en-ok]
+  same: [en-i-understand]
+  find: I understand, understood, I see, okay, យល់, ចាំបាន, ដឹងហើយ
+  since: 2026-12
+
+- id: en-fast-sounds-good
+  heading: ឆ្លើយខ្លីៗ
+  en: Sounds good
+  km: ល្អហើយ អញ្ចឹងចុះ
+  ctx: 📅 គេណាត់ជាមួយអ្នក
+  dir: LS
+  band: 2
+  spk: f
+  note: មានន័យថាយល់ព្រម អត់ទាក់ទងនឹងសំឡេងទេ។ កុំភ្លេចសំឡេង s ចុងពាក្យ {Sounds}
+  scene: មិត្តបរទេសបបួលទៅញ៉ាំគុយទាវព្រឹកស្អែក។ អ្នកទំនេរ ហើយចូលចិត្តហាងនោះដែរ។
+  also: [en-ok, en-of-course, en-fast-that-works-for-me]
+  find: good idea, OK, agree, deal, យល់ព្រម, អូខេ, គំនិតល្អ
+  since: 2026-12
+
+- id: en-fast-hang-on-a-sec
+  heading: ចាំបន្តិច
+  en: Hang on a sec
+  km: ចាំមួយភ្លែតណា
+  ctx: 🔍 គេកំពុងរករបស់
+  dir: L
+  band: 2
+  art: wait-a-sec
+  spk: m
+  note: "{sec} មកពី {second}។ ជាមួយភ្ញៀវ ឬថៅកែ ថា {Just a moment, please} គួរសមជាង"
+  find: wait, one moment, just a second, hold on, second, រង់ចាំ, មួយនាទី, ចាំសិន
+  since: 2026-12
+
+- id: en-fast-all-set
+  heading: ឆ្លើយខ្លីៗ
+  en: You're all set
+  km: រួចរាល់អស់ហើយ អត់បាច់ធ្វើអីទៀតទេ
+  ctx: 📋 ចុះឈ្មោះស៊ីមកាត
+  dir: LS
+  band: 2
+  spk: f
+  note: បុគ្គលិកច្រើននិយាយពេលធ្វើឲ្យអ្នកចប់។ អ្នកទៅបានហើយ
+  scene: អ្នកដាក់អ៊ីនធឺណិតក្នុងទូរស័ព្ទឲ្យមិត្តបរទេសរួចហើយ។ គេនៅតែឈរចាំ។
+  also: [en-office-its-done]
+  find: ready, done, finished, that is all, រួច, ចប់, ស្រេច, បានហើយ
+  since: 2026-12
+
+- id: en-fast-ready-to-go
+  heading: បបួល និងជួយគ្នា
+  en: You ready to go?
+  km: ទៅបានហើយនៅ?
+  gloss: You = អ្នក
+  ctx: 🍽️ ញ៉ាំបាយជាមួយមិត្ត
+  dir: L
+  band: 2
+  spk: m
+  note: មកពី {Are you ready to go?}។ បើអត់ទាន់រួច ថា {One minute, please}
+  reply: Yes, let's go! | បាទ/ចាស តោះ!
+  find: leave, shall we go, are you ready, ចេញដំណើរ, រួចរាល់, តោះ
+  since: 2026-12
+
+- id: en-fast-nope
+  heading: ឆ្លើយខ្លីៗ
+  en: Nope
+  km: អត់ទេ
+  ctx: 💬 អ្នកសួរមិត្តរួមការងារ
+  dir: L
+  band: 2
+  spk: f
+  note: គឺ {No} បែបស្និទ្ធស្នាល គេអត់ខឹងទេ។ ឯ {Yep} គឺបាទ/ចាស។ ជាមួយភ្ញៀវ ថា {No, sorry} វិញ
+  find: no, yep, yeah, yup, ទេ, មិនមែន, បាទ/ចាស
+  since: 2026-12
+
+- id: en-fast-uh-huh
+  heading: ឆ្លើយខ្លីៗ
+  en: Uh-huh
+  km: ហ្នឹងហើយ
+  ctx: 💬 អ្នកកំពុងនិយាយ
+  dir: L
+  band: 2
+  art: yes-female
+  spk: m
+  note: សំឡេងឡើងខាងចុង គឺបាទ/ចាស ឬគេកំពុងស្តាប់។ បើ {Uh-uh} សំឡេងចុះ គឺអត់ទេ
+  find: yes, yeah, mm-hmm, uh-uh, បាទ, ចាស, អឺ
+  since: 2026-12
+
+- id: en-fast-gotcha
+  heading: ឆ្លើយខ្លីៗ
+  en: Gotcha
+  km: អូ យល់ហើយ
+  ctx: 💬 អ្នកកំពុងពន្យល់គេ
+  dir: L
+  band: 2
+  spk: m
+  note: មកពី {got you} និយាយលឿន។ មិនមែនថាគេចាប់អ្នកបានទេ
+  find: got you, got it, I understand, I see, យល់, ដឹងហើយ
+  since: 2026-12
+
+- id: en-fast-let-me-see
+  heading: ចាំបន្តិច
+  en: Let me see
+  km: ចាំខ្ញុំមើលសិន
+  gloss: Let me see = ចាំខ្ញុំមើលសិន
+  ctx: 🤔 អ្នកសួរគេរឿងមួយ
+  dir: L
+  band: 2
+  spk: f
+  note: និយាយលឿន ឮដូច «ឡេមមីស៊ី»។ ច្រើនតែគេកំពុងគិត មិនមែនសុំមើលអីពីអ្នកទេ
+  find: lemme, let me think, let me check, គិតសិន, រកមើល, ឡេមមីស៊ី
+  since: 2026-12
+
+- id: en-fast-wanna-come
+  heading: បបួល និងជួយគ្នា
+  en: Wanna come?
+  km: ចង់ទៅជាមួយទេ?
+  gloss: come = ទៅជាមួយ
+  ctx: 🚶 គេរៀបចេញទៅក្រៅ
+  dir: L
+  band: 2
+  spk: f
+  note: "{Wanna} គឺ {want to} និយាយលឿន ហើយគេលុប {Do you} ចោល"
+  reply: Sure, let's go! | បាន តោះ!
+  find: want to, join us, come with us, going to, បបួល, ទៅជាមួយគ្នា, ចង់ទៅ
+  since: 2026-12
+
+- id: en-fast-gonna-get-coffee
+  heading: បបួល និងជួយគ្នា
+  en: I'm gonna get coffee. Want anything?
+  km: ខ្ញុំទៅទិញកាហ្វេ យកអីទេ?
+  gloss: get = ទិញ | Want = ចង់បាន | anything = អី
+  ctx: 🏢 មិត្តរួមការងារក្រោកឈរ
+  dir: L
+  band: 2
+  art: ordering-coffee-want-one-too-q
+  spk: f
+  note: "{gonna} គឺ {going to} និយាយលឿន។ បើអត់យក ឆ្លើយ {I'm good, thanks}"
+  reply: An iced latte, please | យកឡាតេទឹកកកមួយ
+  find: going to, do you want anything, buy, drink, ផ្ញើទិញ, ភេសជ្ជៈ, ទិញឲ្យ
+  since: 2026-12
+
+- id: en-fast-need-a-hand
+  heading: បបួល និងជួយគ្នា
+  en: Need a hand?
+  km: ឲ្យខ្ញុំជួយទេ?
+  gloss: a hand = ជំនួយ
+  ctx: 📦 ឥវ៉ាន់ច្រើនពេក
+  dir: LS
+  band: 2
+  art: want-me-to-help-q
+  spk: m
+  note: "{a hand} នៅទីនេះគឺជំនួយ មិនមែនដៃទេ"
+  reply: Yes, please. Thanks! | បាទ/ចាស អរគុណ!
+  scene: អ្នកជិតខាងបរទេសលើកទឹកបីយួរឡើងជណ្តើរ ឈប់ដកដង្ហើមពាក់កណ្តាល។
+  also: [en-need-help, en-i-can-help]
+  same: [en-need-help]
+  find: help, can I help you, do you need help, carry, ជំនួយ, ជួយលើក, ជួយកាន់
+  since: 2026-12
+
+- id: en-fast-sorry-what-was-that
+  heading: ស្តាប់ឲ្យទាន់
+  en: Sorry, what was that?
+  km: សុំទោស អម្បាញ់មិញថាម៉េច?
+  gloss: what = ម៉េច | was that = អម្បាញ់មិញថា
+  ctx: 🔊 នៅកន្លែងឮខ្លាំង
+  dir: LS
+  band: 2
+  spk: f
+  note: គ្រាន់តែថា {Sorry?} ហើយលើកសំឡេងខាងចុង ក៏បាន។ សួរ {What?} ម៉ាត់មួយ ស្តាប់ទៅដូចខឹង
+  scene: មិត្តបរទេសប្រាប់អីមួយ ត្រូវសំឡេងម៉ាស៊ីនកិនកាហ្វេបាំង។
+  also: [en-say-again]
+  find: pardon, say again, repeat, I did not hear, ស្តាប់អត់ឮ, និយាយម្តងទៀត, ឮអត់ច្បាស់
+  since: 2026-12
+
+- id: en-fast-you-too
+  heading: ជូនពរ និងលាគ្នា
+  en: You too!
+  km: អ្នកក៏ដូចគ្នាដែរណា!
+  ctx: 👋 គេជូនពរអ្នក
+  dir: LS
+  band: 2
+  after: en-have-a-nice-day
+  spk: m
+  note: ឆ្លើយពេលគេថា {Have a nice day}។ កុំច្រឡំនឹង {Me too} ដែលមានន័យថា ខ្ញុំក៏អញ្ចឹងដែរ
+  scene: ល្ងាចថ្ងៃសុក្រ មិត្តរួមការងារបរទេសជូនពរឲ្យអ្នកសប្បាយចុងសប្តាហ៍។
+  also: [en-have-a-nice-day]
+  find: same to you, me too, have a nice day, happy new year, ជូនពរ, ដូចគ្នា
+  since: 2026-12
+
+- id: en-fast-you-all-right
+  heading: ជួបគ្នា
+  en: You all right?
+  km: សុខសប្បាយទេ?
+  gloss: You = អ្នក | all right = សុខសប្បាយទេ | you = ចុះអ្នកវិញ
+  ctx: 👋 អ្នកជិតខាងដើរកាត់
+  dir: L
+  band: 3
+  spk: m
+  note: ជនជាតិអង់គ្លេសច្រើននិយាយអញ្ចឹងជំនួស {Hello}។ គេមិនមែនគិតថាអ្នកឈឺទេ
+  reply: Yeah, you? | សុខសប្បាយ ចុះអ្នកវិញ?
+  find: are you all right, are you OK, hello, how are you, British, សួស្តី, អង់គ្លេស, ស្រួលខ្លួន
+  since: 2026-12
+
+- id: en-fast-hows-your-day-going
+  heading: ជួបគ្នា
+  en: How's your day going?
+  km: ថ្ងៃនេះម៉េចដែរ?
+  gloss: day = ថ្ងៃនេះ | going = កន្លងទៅ
+  ctx: 👋 ជួបមិត្តរួមការងារបរទេស
+  dir: L
+  band: 2
+  spk: f
+  note: គេសួរពេលថ្ងៃអត់ទាន់ចប់។ ដល់ល្ងាច គេសួរ {How was your day?} វិញ
+  reply: Good, but busy! | ល្អដែរ តែរវល់!
+  find: how are you, how was your day, today, busy, សួរសុខទុក្ខ, ថ្ងៃនេះ, រវល់
+  since: 2026-12
+
+- id: en-fast-hot-today-huh
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Hot today, huh?
+  km: ថ្ងៃនេះក្តៅហ្ន៎?
+  gloss: huh = ហ្ន៎ | Yeah = មែនហើយ
+  ctx: 👋 ជួបអ្នកជិតខាងបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: "{huh?} នៅខាងចុង ដូច «ហ្ន៎» របស់ខ្មែរ។ គេគ្រាន់តែរករឿងនិយាយលេង"
+  reply: Yeah, so hot! | មែនហើយ ក្តៅណាស់!
+  find: weather, so hot, sunny, អាកាសធាតុ, ក្តៅណាស់, មេឃ
+  since: 2026-12
+
+- id: en-fast-no-idea
+  heading: ឆ្លើយខ្លីៗ
+  en: I have no idea
+  km: ខ្ញុំអត់ដឹងសោះ
+  ctx: 🤷 ពេលគេសួរ
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្លាំងជាង {I don't know}។ ជាមួយភ្ញៀវ ថា {I'm not sure. Let me check.} ល្អជាង
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉េចផ្លូវមុខការិយាល័យបិទ។ អ្នកអត់បានឮដំណឹងអីសោះ។
+  also: [en-dont-know, en-im-not-sure]
+  find: I do not know, not sure, no clue, អត់ដឹងទេ, មិនដឹង, អត់ច្បាស់
+  since: 2026-12
+
+- id: en-fast-what-time-get-off-work
+  heading: ការងារ
+  en: What time do you get off work?
+  km: ចេញពីធ្វើការម៉ោងប៉ុន្មាន?
+  gloss: at = ម៉ោង
+  ctx: 🕔 ជនបរទេសសួរអ្នក
+  dir: L
+  band: 2
+  spk: m
+  note: "{get off work} គឺចេញពីធ្វើការ។ បើអត់ចង់ប្រាប់មនុស្សអត់ស្គាល់ ឆ្លើយ {It depends} បានហើយ"
+  reply: At five | ម៉ោងប្រាំ
+  find: finish work, leave work, end, shift, ឈប់ធ្វើការ, ចប់ការងារ, ទៅផ្ទះម៉ោងប៉ុន្មាន
+  since: 2026-12
+
+- id: en-im-in-college
+  heading: ការងារ
+  en: I'm in college
+  km: ខ្ញុំរៀននៅសាកលវិទ្យាល័យ
+  gloss: in = រៀននៅ
+  ctx: 💬 គេសួរពីអ្នក
+  dir: LS
+  band: 2
+  spk: f
+  note: អ្នកអាមេរិកហៅសាកលវិទ្យាល័យថា {college} ធម្មតា ទោះឈ្មោះសាលាជា {university} ក៏ដោយ
+  scene: ជនបរទេសសួរថាអ្នកធ្វើការអី។ អ្នកទើបជាប់បាក់ឌុប ឥឡូវរៀនឆ្នាំទីមួយ។
+  also: [en-im-student]
+  find: university, student, study, degree, និស្សិត, មហាវិទ្យាល័យ, សាលា, រៀន
+  since: 2026-12
+
+- id: en-fast-that-works-for-me
+  heading: ឆ្លើយខ្លីៗ
+  en: That works for me
+  km: អូខេ ម៉ោងហ្នឹងខ្ញុំបាន
+  gloss: works = ត្រូវពេល | for me = ខ្ញុំ
+  ctx: 📅 កំពុងណាត់ម៉ោងគ្នា
+  dir: LS
+  band: 3
+  art: thats-fine-too
+  spk: m
+  note: "{works} នៅទីនេះគឺ ត្រូវពេលខ្ញុំ មិនមែនធ្វើការទេ។ កុំភ្លេចសំឡេង s ខាងចុង"
+  answers: en-how-about-five-oclock
+  scene: មិត្តបរទេសចង់ជួបអ្នកថ្ងៃសៅរ៍ម៉ោងដប់ព្រឹក។ អ្នកបើកមើលប្រតិទិន ឃើញថាទំនេរ។
+  also: [en-ok, en-fast-sounds-good, en-yes]
+  find: that time is fine, I am free, OK, suits me, ទំនេរ, ត្រូវម៉ោង, អត់ទើស
+  since: 2026-12
+
+- id: en-fast-be-right-there
+  heading: ចាំបន្តិច
+  en: Be right there!
+  km: មកហើយៗ!
+  ctx: 🚪 គេហៅពីបន្ទប់ក្បែរ
+  dir: LS
+  band: 3
+  spk: f
+  note: មកពី {I'll be right there}។ កុំច្រឡំនឹង {I'll be right back} ដែលប្រើពេលចេញទៅមួយភ្លែត
+  scene: ថៅកែបរទេសហៅអ្នកពីបន្ទប់ក្បែរ។ អ្នកកំពុងលាងដៃ បន្តិចទៀតរួចហើយ។
+  also: [en-wait-a-moment]
+  find: coming, on my way, I will be right there, one second, កំពុងទៅ, មកភ្លាម, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-fast-my-bad
+  heading: ឆ្លើយខ្លីៗ
+  en: My bad
+  km: អូ សុំទោស ខ្ញុំច្រឡំ
+  ctx: ☕ គេផឹកកាហ្វេរបស់អ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: ដូច {Sorry, my mistake} តែស្និទ្ធស្នាលជាង។ ប្រើតែរឿងតូចតាច។ បើរឿងធំ ត្រូវថា {I'm so sorry}
+  reply: No worries | អត់អីទេ
+  find: sorry, my mistake, my fault, wrong, សុំទោស, ខុស, ច្រឡំ
+  since: 2026-12
+
+- id: en-fast-youre-good
+  heading: ឆ្លើយខ្លីៗ
+  en: You're good
+  km: អត់អីទេ
+  gloss: good = អត់អីទេ
+  ctx: 🛒 អ្នកឈរបាំងផ្លូវគេ
+  dir: L
+  band: 3
+  art: no-worries-min
+  spk: f
+  note: ពេលឆ្លើយនឹង {Sorry} គេមិនមែនសរសើរថាអ្នកល្អទេ។ អ្នកអត់បាច់សុំទោសទៀតទេ
+  find: no problem, don't worry, it's OK, no need to say sorry, អត់បញ្ហា, កុំបារម្ភ
+  since: 2026-12
+
+- id: en-fast-see-you-around
+  heading: ជូនពរ និងលាគ្នា
+  en: See you around
+  km: ថ្ងៃក្រោយជួបគ្នាទៀតណា
+  gloss: around = ថ្ងៃក្រោយៗ
+  ctx: 👋 ជាមួយអ្នកជិតខាងបរទេស
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់បានណាត់ថ្ងៃទេ គ្រាន់តែគិតថាមុខជាជួបគ្នាទៀត
+  reply: See you! | ជួបគ្នា!
+  find: goodbye, bye, see you later, see you again, លាហើយ, ជួបគ្នាពេលក្រោយ
+  since: 2026-12
+
+- id: en-fast-im-off
+  heading: ជូនពរ និងលាគ្នា
+  en: I'm off!
+  km: ខ្ញុំទៅហើយណា!
+  gloss: off = ទៅហើយ
+  ctx: 🏢 ល្ងាចនៅកន្លែងធ្វើការ
+  dir: L
+  band: 3
+  spk: f
+  note: កុំច្រឡំនឹង {I'm off today} ដែលមានន័យថា ថ្ងៃនេះខ្ញុំឈប់សម្រាក
+  reply: Bye! See you tomorrow! | លាហើយ ជួបគ្នាស្អែក!
+  find: leaving, going home, goodbye, I am going now, ទៅផ្ទះ, លាហើយ, ចេញទៅ
+  since: 2026-12
+
+- id: en-fast-gotta-run
+  heading: ជូនពរ និងលាគ្នា
+  en: Sorry, I gotta run
+  km: សុំទោសណា ខ្ញុំប្រញាប់ ត្រូវទៅហើយ
+  gloss: run = ប្រញាប់ទៅ
+  ctx: 📱 កំពុងជជែកគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: "{gotta} មកពី {got to} មានន័យថា ត្រូវតែ។ គេមិនមែនទៅហាត់រត់ទេ"
+  reply: OK, see you later! | អូខេ ជួបគ្នាពេលក្រោយ!
+  find: I have to go, got to, hurry, in a rush, leave, រត់, ប្រញាប់, លាហើយ
+  since: 2026-12
+
+- id: en-fast-can-or-cant
+  heading: ស្តាប់ឲ្យទាន់
+  en: Did you say can or can't?
+  km: អម្បាញ់មិញថាបាន ឬអត់បាន?
+  gloss: Did you say = អម្បាញ់មិញថា | can = បាន
+  chunks: Did you say | can | or can't?
+  ctx: 📅 ណាត់គ្នាជាមួយមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: "{can't} ឮច្បាស់ និងវែងជាង {can}។ សំឡេង t ខាងចុង ពេលខ្លះស្ទើរតែអត់ឮ"
+  reply: Can't. Sorry! | អត់បានទេ សុំទោស!
+  reply_by: them
+  scene: អ្នកឮមិត្តបរទេសថាមកបាន តែមុខគេដូចសោកស្តាយ។ អ្នកខ្លាចស្តាប់ច្រឡំមួយពាក្យហ្នឹង។
+  also: [en-fast-sorry-what-was-that, en-say-again]
+  find: cannot, repeat, pronunciation, yes or no, អាច, មិនបាន, ស្តាប់អត់ច្បាស់
+  since: 2026-12
+
+- id: en-fast-how-come
+  heading: ស្តាប់ឲ្យទាន់
+  en: How come?
+  km: ម៉េចអញ្ចឹង?
+  ctx: 💬 អ្នកប្រាប់ថាអត់ទៅ
+  dir: L
+  band: 3
+  spk: m
+  note: គឺសួរថា {Why?} តែទន់ជាង។ គេមិនមែនសួរថាអ្នកមកតាមអីទេ
+  reply: I have to work | ខ្ញុំត្រូវធ្វើការ
+  find: why, reason, what for, ហេតុអី, មូលហេតុ, ម៉េចបានជា
+  since: 2026-12
+
+- id: en-fast-kinda-busy
+  heading: ចាំបន្តិច
+  en: I'm kinda busy right now
+  km: ឥឡូវខ្ញុំរវល់បន្តិច
+  ctx: 💻 អ្នកទៅរកមិត្តរួមការងារ
+  dir: L
+  band: 3
+  spk: f
+  note: "{kinda} គឺ {kind of} និយាយលឿន។ គេប្រាប់ទន់ៗថា ឥឡូវអត់ទាន់បានទេ"
+  reply: OK, I'll come back later | អូខេ ចាំខ្ញុំមកម្តងទៀត
+  find: kind of, a little busy, not now, later, ជាប់រវល់, អត់ទំនេរ
+  since: 2026-12
+
+- id: en-fast-grab-that-for-me
+  heading: បបួល និងជួយគ្នា
+  en: Can you grab that for me?
+  km: ជួយយកអានោះឲ្យខ្ញុំបន្តិចបានទេ?
+  gloss: grab = យក | that = អានោះ | for = ឲ្យ
+  ctx: 👉 គេចង្អុលទៅធ្នើ
+  dir: L
+  band: 3
+  spk: m
+  note: "{grab} នៅទីនេះគឺយកឲ្យ មិនមែនហៅ Grab ទេ"
+  reply: Sure. This one? | បាន មួយនេះមែនទេ?
+  find: get, bring, pass me, hand me, take, ហុច, យកមក, ជួយយក
+  since: 2026-12
+
+- id: en-fast-thanks-anyway
+  heading: ឆ្លើយខ្លីៗ
+  en: Thanks anyway
+  km: យ៉ាងណាក៏អរគុណដែរណា
+  ctx: 🗺️ សួរផ្លូវ គេអត់ស្គាល់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{anyway} ប្រាប់ថា គេជួយអត់បានក៏ដោយ អ្នកនៅតែអរគុណ"
+  scene: អ្នកសួរខ្ចីខ្សែសាកពីមិត្តរួមការងារបរទេស។ គេខំរកក្នុងកាបូបឲ្យ តែរកអត់ឃើញ។
+  also: [en-thank-you]
+  find: thank you, never mind, thanks for trying, អរគុណ, អត់ជាអីទេ
+  since: 2026-12
+
+- id: en-fast-dropped-something
+  heading: បបួល និងជួយគ្នា
+  en: You dropped something
+  km: ជ្រុះរបស់ហើយ!
+  ctx: 🚶 មនុស្សដើរខាងមុខ
+  dir: LS
+  band: 3
+  art: you-dropped-your-money
+  spk: m
+  note: ហៅ {Excuse me!} សិន គេទើបងាកមក
+  scene: នៅផ្សារទំនើប កាតមួយធ្លាក់ពីហោប៉ៅបុរសម្នាក់។ គេអត់ឃើញទេ ហើយដើរទៅមុខទៀត។
+  also: [en-excuse-me, en-is-this-yours]
+  find: fell, lost, wallet, card, ធ្លាក់, ធ្វើជ្រុះ, កាបូបលុយ
+  since: 2026-12
+
+- id: en-fast-come-on
+  heading: បបួល និងជួយគ្នា
+  en: Come on!
+  km: តោះ លឿនឡើង!
+  gloss: Come on = លឿនឡើង
+  ctx: 🚌 ឡានក្រុងជិតចេញហើយ
+  dir: L
+  band: 3
+  art: hurry-the-bus-is-leaving
+  spk: f
+  note: ពេលខ្លះគឺលើកទឹកចិត្ត «ស៊ូៗ!» ឬគេអត់ជឿ «និយាយលេងមែន?»។ ត្រូវស្តាប់សំឡេង និងមើលមុខគេ
+  find: hurry up, let us go, quick, you can do it, no way, លឿនៗ, ឆាប់ឡើង, ស៊ូៗ
+  since: 2026-12
+
+- id: en-fast-watch-my-stuff
+  heading: បបួល និងជួយគ្នា
+  en: Can you watch my stuff for a sec?
+  km: ជួយមើលឥវ៉ាន់ឲ្យខ្ញុំមួយភ្លែតបានទេ?
+  gloss: watch = មើលឲ្យ
+  ctx: ☕ អ្នកអង្គុយតុក្បែរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{watch} នៅទីនេះគឺមើលកុំឲ្យបាត់ ហើយ {stuff} គឺឥវ៉ាន់របស់គេទាំងអស់"
+  reply: Sure, no problem | បាន អត់បញ្ហាទេ
+  find: keep an eye on, look after, bag, laptop, មើលកាបូប, យាមឥវ៉ាន់, ផ្ញើឥវ៉ាន់
+  since: 2026-12
+
+- id: en-fast-couple-of-days
+  heading: ជូនពរ និងលាគ្នា
+  en: I'll be back in a couple of days
+  km: ពីរបីថ្ងៃទៀតខ្ញុំមកវិញ
+  gloss: in = ទៀត | have = សូមឲ្យមាន
+  ctx: 🧳 អ្នកជិតខាងអូសវ៉ាលី
+  dir: L
+  band: 3
+  spk: m
+  note: "{a couple of} គឺពីរ ឬពីរបី មិនមែនប្តីប្រពន្ធទេ"
+  reply: OK, have a good trip! | អូខេ ធ្វើដំណើរឲ្យសប្បាយណា!
+  find: two days, a few days, come back, trip, return, ត្រឡប់មកវិញ, ប៉ុន្មានថ្ងៃ
+  since: 2026-12
+
+- id: en-fast-nice-meeting-you
+  heading: ជូនពរ និងលាគ្នា
+  en: It was nice meeting you
+  km: ថ្ងៃនេះ សប្បាយចិត្តណាស់ដែលបានស្គាល់
+  gloss: It was nice = សប្បាយចិត្តណាស់ | meeting you = ដែលបានស្គាល់
+  chunks: It was nice | meeting you
+  ctx: 👋 លាមនុស្សទើបស្គាល់
+  dir: LS
+  band: 3
+  spk: f
+  note: ពាក្យនេះសម្រាប់ពេលលាគ្នា។ ពេលទើបជួប គេថា {Nice to meet you}
+  scene: ជនបរទេសម្នាក់ក្រោកចេញទៅហើយ។ អ្នកទើបស្គាល់គាត់ ជជែកគ្នាកន្លះម៉ោង។
+  also: [en-goodbye, en-see-you-later, en-have-a-nice-day]
+  find: nice to meet you, goodbye, first time, រីករាយ, លាគ្នា, ជួបគ្នាលើកដំបូង
+  since: 2026-12
+
+- id: en-fast-there-you-go
+  heading: ឆ្លើយខ្លីៗ
+  en: There you go!
+  km: ហ្នឹងហើយ ត្រូវហើយ!
+  gloss: There you go = ត្រូវហើយ
+  ctx: 🖨️ អ្នកកំពុងសាកធ្វើ
+  dir: L
+  band: 3
+  spk: m
+  note: គេសរសើរ មិនមែនប្រាប់ឲ្យទៅណាទេ។ ពេលហុចរបស់ឲ្យ គេក៏ថាអញ្ចឹងដែរ
+  find: well done, correct, here you go, you did it, ពូកែ, ត្រឹមត្រូវ, នេះ
+  since: 2026-12
+
+- id: en-fast-kind-of
+  heading: ឆ្លើយខ្លីៗ
+  en: Kind of
+  km: បន្តិចបន្តួចដែរ
+  gloss: Kind of = បន្តិចបន្តួច
+  ctx: 💬 អ្នកសួរថាហត់ទេ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្រើពេលចម្លើយនៅពាក់កណ្តាល មិនមែនបាទ/ចាសពេញៗ។ និយាយលឿន ឮ {Kinda}
+  find: kinda, a little, sort of, so-so, បន្តិច, មធ្យម, ដែរៗ
+  since: 2026-12
+
+- id: en-fast-like-what
+  heading: ស្តាប់ឲ្យទាន់
+  en: Like what?
+  km: ដូចជាអី?
+  gloss: Like = ដូចជា
+  ctx: 💬 អ្នកថាមានបញ្ហា
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ឮឧទាហរណ៍មួយ មិនមែនសួរថាអ្នកចូលចិត្តអីទេ
+  find: for example, such as, what kind, ឧទាហរណ៍, អីខ្លះ, ដូចអី
+  since: 2026-12
+
+- id: en-fast-howd-it-go
+  heading: ជួបគ្នា
+  en: How'd it go?
+  km: ម៉េចដែរ ធ្វើបានទេ?
+  gloss: it go = ធ្វើបាន
+  ctx: 📝 អ្នកទើបប្រឡងរួច
+  dir: L
+  band: 3
+  spk: m
+  note: "{How'd} គឺ {How did} និយាយលឿន។ គេសួរក្រោយប្រឡង សម្ភាស ឬប្រជុំ"
+  reply: Pretty good, thanks! | ធ្វើបានគួរសម អរគុណ!
+  find: how did it go, exam, test, interview, meeting, ប្រឡង, សម្ភាស, សម្ភាសន៍, លទ្ធផល
+  since: 2026-12
+
+- id: en-what-have-you-been-up-to
+  heading: ជួបគ្នា
+  en: What have you been up to?
+  km: ប៉ុន្មានថ្ងៃនេះធ្វើអីខ្លះ?
+  gloss: what = អី | have you been up to = ធ្វើខ្លះ | not much = ធម្មតាទេ | just = តែ
+  ctx: 👋 ខានជួបមិត្តពីរបីអាទិត្យ
+  dir: L
+  band: 3
+  spk: m
+  note: "គេសួរលេងៗ។ ប្រាប់រឿងមួយពីរបានហើយ មិនបាច់រៀបរាប់ទាំងអស់ទេ"
+  reply: Not much, just working | ធម្មតាទេ ធ្វើតែការហ្នឹង
+  find: "how are you, what's new, long time, doing, ធ្វើអីដែរ, សុខទុក្ខ, ខានជួប"
+  since: 2026-12
+
+- id: en-fast-know-what-i-mean
+  heading: ស្តាប់ឲ្យទាន់
+  en: You know what I mean?
+  km: យល់អត់ ខ្ញុំចង់ថាម៉េច?
+  gloss: what = អ្វីដែល | mean = ចង់ថា
+  ctx: 💬 មិត្តកំពុងរៀបរាប់
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់យល់ កុំងក់ក្បាល។ ថា {Sorry, not really} គេនឹងពន្យល់ម្តងទៀត
+  reply: Yeah, I understand | បាទ/ចាស ខ្ញុំយល់
+  find: do you understand, you know, does that make sense, យល់ទេ, ដឹងទេ, ន័យ
+  since: 2026-12
+
+- id: en-fast-you-lost-me
+  heading: ស្តាប់ឲ្យទាន់
+  en: Sorry, you lost me
+  km: សុំទោស ខ្ញុំស្តាប់លែងយល់ហើយ
+  gloss: you lost me = ខ្ញុំលែងយល់
+  ctx: 💬 កំពុងពន្យល់រឿងវែង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{lost} នៅទីនេះមិនមែនវង្វេងផ្លូវទេ។ បើគេថាអញ្ចឹងទៅអ្នក ពន្យល់ម្តងទៀតយឺតៗ"
+  scene: មិត្តរួមការងារបរទេសពន្យល់រឿងពន្ធ។ ដំបូងអ្នកយល់ តែឥឡូវអត់ដឹងគេនិយាយពីអីទេ។
+  also: [en-dont-understand, en-say-again, en-speak-slowly]
+  same: [en-dont-understand]
+  find: I do not understand, confused, explain again, ច្រឡំ, វង្វេង, អត់យល់
+  since: 2026-12
+
+- id: en-fast-want-me-to-come
+  heading: បបួល និងជួយគ្នា
+  en: Want me to come with you?
+  km: ឲ្យខ្ញុំទៅជាមួយទេ?
+  gloss: come = ទៅ
+  ctx: 🚓 អ្នកត្រូវទៅប៉ុស្តិ៍ប៉ូលិស
+  dir: L
+  band: 3
+  spk: f
+  note: មកពី {Do you want me to come with you?}។ គេចង់ជួយមែន បើត្រូវការ កុំក្រែងចិត្ត
+  reply: Yes, please. Thank you! | បាទ/ចាស អរគុណច្រើន!
+  find: go together, go with you, help, company, កំដរ, ជូនទៅ, ទៅជាមួយ
+  since: 2026-12
+
+- id: en-free-concert-tonight
+  heading: បបួល និងជួយគ្នា
+  en: There's a free concert tonight
+  km: យប់នេះមានការប្រគុំតន្ត្រី មើលអត់អស់លុយទេ
+  gloss: really = មែនអី | there's = មាន | free = អត់អស់លុយ
+  ctx: 🎤 បបួលមិត្តដើរលេង
+  dir: LS
+  band: 3
+  spk: m
+  reply: Really? Where is it? | មែនអី? នៅឯណា?
+  scene: មិត្តបរទេសសួរថាយប់នេះមានអីលេង។ នៅមាត់ទន្លេមានតារាមកច្រៀង អត់បាច់ទិញសំបុត្រ។
+  find: music, show, singer, stage, តន្ត្រី, ច្រៀង, ឆាក, តារា
+  chunks: There's | a free concert | tonight
+  since: 2026-12
+
+- id: en-fast-heads-up-late
+  heading: ការងារ
+  en: Just a heads-up, I'll be late
+  km: ប្រាប់ឲ្យដឹងមុនណា ខ្ញុំទៅយឺត
+  gloss: be late = ទៅយឺត
+  ctx: 📱 មិត្តរួមការងារផ្ញើសារ
+  dir: L
+  band: 3
+  spk: m
+  note: "{a heads-up} គឺប្រាប់ឲ្យដឹងមុន អត់ទាក់ទងនឹងក្បាលទេ"
+  reply: OK, thanks for telling me | អូខេ អរគុណដែលប្រាប់
+  find: tell in advance, FYI, let you know, message, មកយឺត, ប្រាប់មុន, យឺតម៉ោង
+  since: 2026-12
+
+- id: en-fast-supposed-to-rain
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's supposed to rain later
+  km: គេថាបន្តិចទៀតមានភ្លៀង
+  gloss: It's supposed to = គេថា | later = បន្តិចទៀត
+  ctx: 🛵 អ្នករៀបចេញពីផ្ទះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{supposed to} ពេលនិយាយពីអាកាសធាតុ គឺ «គេថា»។ និយាយលឿន ឮដូច «ស្ប៉ូស្តា»"
+  reply: OK, I'll take my raincoat | អូខេ ខ្ញុំយកអាវភ្លៀងទៅ
+  find: weather, forecast, umbrella, rainy, អាកាសធាតុ, មេឃ, ឆ័ត្រ, ភ្លៀងធ្លាក់
+  since: 2026-12
+
+- id: en-fast-cheers-mate
+  heading: ឆ្លើយខ្លីៗ
+  en: Cheers, mate
+  km: អរគុណណា!
+  gloss: Cheers = អរគុណ
+  ctx: 🚪 អ្នកទប់ទ្វារឲ្យគេ
+  dir: L
+  band: 3
+  spk: m
+  note: ជនជាតិអង់គ្លេស និងអូស្ត្រាលី ប្រើ {Cheers} ជំនួស {Thanks}។ {mate} គឺមិត្ត ច្រើនហៅតែមនុស្សប្រុស
+  reply: No worries | អត់អីទេ
+  find: thank you, thanks, British, Australian, friend, អង់គ្លេស, អូស្ត្រាលី, មិត្ត
+  since: 2026-12
+
+- id: en-fast-call-it-a-day
+  heading: ការងារ
+  en: Let's call it a day
+  km: ថ្ងៃនេះប៉ុណ្ណឹងចុះ
+  ctx: 🏢 ធ្វើការជាមួយគ្នាដល់ល្ងាច
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ឈប់ធ្វើការ ហើយទៅផ្ទះ។ មិនមែនឲ្យតេទៅអ្នកណាទេ
+  reply: OK, see you tomorrow! | អូខេ ជួបគ្នាស្អែក!
+  find: stop working, finish, go home, that is enough, ឈប់ធ្វើការ, ទៅផ្ទះ, សម្រាក
+  since: 2026-12
+
+- id: en-fast-tell-me-about-it
+  heading: ឆ្លើយខ្លីៗ
+  en: Tell me about it
+  km: ហ្នឹងហើយ ខ្ញុំក៏ធុញដែរ!
+  gloss: Tell me about it = ខ្ញុំក៏អញ្ចឹងដែរ
+  ctx: 🚦 អ្នករអ៊ូរឿងស្ទះផ្លូវ
+  dir: L
+  band: 4
+  spk: f
+  note: គេធុញដូចអ្នកដែរ មិនមែនសុំឲ្យរៀបរាប់ទៀតទេ។ បើចង់ឲ្យរៀបរាប់មែន គេសួរ {What happened?}
+  find: I know, same here, me too, complain, traffic, ដូចគ្នា, អផ្សុក, រអ៊ូ
+  since: 2026-12
+
+- id: en-hows-your-mom-doing
+  heading: ជួបគ្នា
+  en: How's your mom doing?
+  km: ម៉ាក់អ្នកសុខសប្បាយទេ?
+  gloss: doing = សុខទុក្ខ | doing well = សុខសប្បាយ
+  ctx: 👋 ជួបមិត្តម្តងទៀត
+  dir: LS
+  band: 3
+  art: how-is-your-mom
+  spk: m
+  note: ដូរបាន៖ {How's your baby doing?} {How's your dad doing?}
+  reply: She's doing well, thanks | គាត់សុខសប្បាយ អរគុណ
+  scene: អ្នកជួបមិត្តបរទេសម្តងទៀត។ ខែមុន គេប្រាប់ថាម៉ាក់គេចូលពេទ្យ។
+  find: mother, family, parents, dad, baby, សុខទុក្ខ, ឪពុកម្តាយ, សួរសុខទុក្ខ
+  since: 2026-12
+
+- id: en-i-hope-it-goes-well
+  heading: ជូនពរ និងលាគ្នា
+  en: I hope it goes well
+  km: សូមឲ្យអីៗរលូនណា
+  gloss: it = អីៗ
+  ctx: 🏥 មុនទៅវះកាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: រឿងវះកាត់ ឬជំងឺ ឃ្លានេះសមជាង {Good luck!}
+  chunks: I hope | it goes well
+  find: good luck, surgery, exam, interview, wish, សំណាងល្អ, ជូនពរ, វះកាត់
+  since: 2026-12
+
+- id: en-back-in-the-spring
+  heading: ជូនពរ និងលាគ្នា
+  en: I'll be back in the spring
+  km: ចាំរដូវផ្ការីក ខ្ញុំមកវិញ
+  gloss: I'll be back = ខ្ញុំមកវិញ | when's that = ពេលណាហ្នឹង
+  ctx: 👋 មុនគេទៅស្រុកវិញ
+  dir: L
+  band: 3
+  spk: m
+  note: នៅអាមេរិក និងអឺរ៉ុប {spring} គឺខែមីនា ដល់ខែឧសភា
+  reply: When's that? In March? | ពេលណាហ្នឹង? ខែមីនាមែនទេ?
+  find: return, season, goodbye, March, ត្រឡប់មកវិញ, រដូវ, លាគ្នា
+  since: 2026-12
+
+- id: en-are-you-the-owner
+  heading: ការងារ
+  en: Are you the owner?
+  km: ជាម្ចាស់កន្លែងនេះមែនទេ?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  art: are-you-the-shop-owner-q
+  spk: m
+  note: បើជាហាងខ្លួនឯង ឆ្លើយថា {Yes, it's my place}
+  reply: No, I just work here | អត់ទេ ខ្ញុំគ្រាន់តែធ្វើការនៅនេះ
+  find: boss, manager, shop, ថៅកែ, ម្ចាស់ហាង
+  since: 2026-12
+
+- id: en-you-work-so-hard
+  heading: ការងារ
+  en: You work so hard!
+  km: ខំធ្វើការណាស់ហ្ន៎!
+  gloss: hard = ខំ
+  ctx: 💬 គេឃើញអ្នកធ្វើការ
+  dir: L
+  band: 3
+  spk: f
+  note: នេះជាពាក្យសរសើរ។ កុំច្រឡំជាមួយ {hardly} ដែលមានន័យថា ស្ទើរតែអត់
+  reply: Thanks, that's nice of you | អរគុណ ចិត្តល្អណាស់
+  find: compliment, busy, tired, ពូកែ, ឧស្សាហ៍, ហត់
+  since: 2026-12
+
+- id: en-do-in-the-future
+  heading: ការងារ
+  en: What do you want to do in the future?
+  km: ថ្ងៃក្រោយចង់ធ្វើអី?
+  gloss: do you = អ្នក | in the future = ថ្ងៃក្រោយ
+  ctx: 💬 និយាយពីជីវិត
+  dir: L
+  band: 3
+  spk: m
+  note: ប្តូរតាមចិត្តអ្នក៖ {I want to be a teacher}, {I want to open a shop}
+  reply: I want to work abroad | ខ្ញុំចង់ទៅធ្វើការនៅក្រៅប្រទេស
+  find: plan, dream, job, someday, អនាគត, បំណង, គម្រោង, ការងារ
+  since: 2026-12
+
+- id: en-tell-me-about-your-hometown
+  heading: មកពីណា នៅណា
+  en: Tell me about your hometown
+  km: និយាយពីស្រុកកំណើតឲ្យខ្ញុំស្តាប់បន្តិចមើល
+  gloss: Tell me about = ប្រាប់ខ្ញុំពី | by = នៅក្បែរ
+  ctx: 💬 ជជែកគ្នាលេង
+  dir: L
+  band: 3
+  spk: m
+  note: ពេលប្រឡងនិយាយ ក៏គេច្រើនសួរអញ្ចឹងដែរ។ ឆ្លើយពីរបីឃ្លា ថានៅណា ហើយមានអីល្អ
+  reply: It's a small town by the river | ជាក្រុងតូចមួយនៅមាត់ទន្លេ
+  find: where are you from, village, province, IELTS, speaking test, ភូមិ, ខេត្ត, ប្រឡងនិយាយ
+  since: 2026-12
+
+- id: en-i-hope-so
+  heading: ឆ្លើយខ្លីៗ
+  en: I hope so
+  km: សង្ឃឹមថាអញ្ចឹងចុះ
+  ctx: 💬 និយាយពីថ្ងៃខាងមុខ
+  dir: LS
+  band: 2
+  spk: f
+  note: ផ្ទុយមកវិញគេថា {I hope not}៖ សង្ឃឹមថាអត់ទេ
+  scene: គេសួរថាបងស្រីអ្នកមកលេងឆ្នាំនេះទេ។ អត់ទាន់ច្បាស់ តែអ្នកចង់ឲ្យគាត់មកណាស់។
+  gloss: so = អញ្ចឹង
+  find: hopefully, I hope not, maybe, ប្រហែល, រំពឹង, សូមឲ្យបាន
+  since: 2026-12
+
+- id: en-power-out-too
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Is your power out too?
+  km: ផ្ទះខាងហ្នឹងដាច់ភ្លើងដែរទេ?
+  gloss: is = តើ | your = ផ្ទះអ្នក | out = ដាច់ | too = ដែរ
+  ctx: 🕯️ អ្នកជិតខាងសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ដាច់ទឹក គេសួរថា {Is your water off too?}
+  reply: Yes, the whole street | បាទ/ចាស ដាច់ទាំងផ្លូវ
+  find: electricity, blackout, power cut, no power, ដាច់ចរន្ត, អត់មានភ្លើង, អគ្គិសនី
+  since: 2026-12
+
+- id: en-its-pouring
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's pouring!
+  km: ភ្លៀងខ្លាំងម្ល៉េះ!
+  ctx: 🌧️ មើលទៅក្រៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{pour} គឺចាក់ទឹក ដូចគេចាក់ពីលើមេឃ។ និយាយ {It's raining so hard!} ក៏ត្រូវដែរ"
+  find: rain, heavy rain, raining hard, storm, មេឃភ្លៀង, ភ្លៀងធំ, ព្យុះ
+  since: 2026-12
+
+- id: en-too-sunny-here
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's too sunny here
+  km: ត្រង់នេះថ្ងៃចាំងពេក
+  gloss: move = ប្តូរកន្លែង | sunny = ថ្ងៃចាំង | too = ពេក | the shade = ម្លប់
+  ctx: ☕ អង្គុយខាងក្រៅហាង
+  dir: LS
+  band: 2
+  spk: f
+  reply: Let's move into the shade | តោះប្តូរទៅអង្គុយក្នុងម្លប់
+  scene: អ្នក និងមិត្តបរទេសផឹកកាហ្វេខាងក្រៅហាង។ ម្លប់អស់ហើយ អ្នកបើកភ្នែកស្ទើរអត់រួច។
+  also: [en-tour-stand-in-shade]
+  find: sun, hot, shade, hat, ថ្ងៃ, ម្លប់, ក្តៅ, មួក
+  since: 2026-12
+
+- id: en-look-at-the-sky
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Look at the sky!
+  km: មើលមេឃនុះ!
+  gloss: look at = មើល | it's all = ទាំងអស់
+  ctx: 🌅 ល្ងាចនៅមាត់ទន្លេ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Wow, it's all pink! | អូហូ ពណ៌ផ្កាឈូកទាំងអស់!
+  scene: ថ្ងៃជិតលិច ខាងលើពណ៌ស្អាតណាស់ តែមិត្តបរទេសឱនមើលតែទូរស័ព្ទ។
+  find: sunset, beautiful, cloud, star, មេឃ, ថ្ងៃលិច, ស្អាត
+  since: 2026-12
+
+- id: en-powers-back
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: The power's back!
+  km: មានភ្លើងវិញហើយ!
+  gloss: back = មកវិញ
+  ctx: 💡 នៅផ្ទះ
+  dir: LS
+  band: 3
+  art: power-back
+  spk: f
+  scene: ងងឹតអស់មួយម៉ោង។ រំពេចនោះ កង្ហារចាប់ផ្តើមវិល ក្មេងៗស្រែកសប្បាយ។
+  find: electricity, light, power, blackout, មកវិញហើយ, ភ្លើងមក, អគ្គិសនី
+  since: 2026-12
+
+- id: en-sleep-without-ac
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: How do you sleep without AC?
+  km: អត់មានម៉ាស៊ីនត្រជាក់ ម៉េចគេងលក់?
+  gloss: without = អត់មាន | we = ពួកខ្ញុំ | just = តែ
+  ctx: 🥵 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  reply: We just use a fan | ពួកខ្ញុំប្រើតែកង្ហារ
+  find: hot, fan, air conditioner, air con, ក្តៅ, រដូវក្តៅ, កង្ហារ, អ៊ែរ
+  since: 2026-12
+
+- id: en-happen-a-lot
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Does this happen a lot?
+  km: នៅនេះដាច់ភ្លើងញឹកញាប់ទេ?
+  gloss: this = រឿងនេះ | a lot = ញឹកញាប់ | in = នៅ
+  ctx: 🕯️ កំពុងដាច់ភ្លើង
+  dir: L
+  band: 3
+  spk: f
+  after: en-power-out-too
+  note: "{this} គឺរឿងដែលកំពុងកើត។ ត្រង់នេះ គឺដាច់ភ្លើង"
+  reply: In the hot season, yes | រដូវក្តៅ ញឹកញាប់
+  find: often, power cut, blackout, electricity, រាល់ថ្ងៃ, ដាច់ចរន្ត, ជាញឹកញាប់
+  since: 2026-12
+
+- id: en-youre-soaked
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: You're soaked!
+  km: ទទឹកជោកអស់ហើយ!
+  ctx: 🚪 គេទើបមកដល់
+  dir: LS
+  band: 3
+  art: soaked
+  spk: f
+  note: "{soaked} ខ្លាំងជាង {wet}៖ ទទឹកពីក្បាលដល់ជើង"
+  reply: I got caught in the rain | ខ្ញុំត្រូវភ្លៀងតាមផ្លូវ
+  find: wet, rain, raincoat, umbrella, សើម, ភ្លៀង, អាវភ្លៀង, ឆ័ត្រ
+  since: 2026-12
+
+- id: en-look-at-those-dark-clouds
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: Look at those dark clouds!
+  km: មើលពពកខ្មៅៗនោះ!
+  gloss: look at = មើល | dark = ខ្មៅៗ
+  ctx: 🌳 ដើរលេងខាងក្រៅ
+  dir: LS
+  band: 3
+  spk: m
+  reply: Let's go before it rains | តោះទៅ មុនមេឃភ្លៀង
+  scene: អ្នក និងមិត្តដើរលេងក្នុងសួន អត់មានឆ័ត្រទេ។ ពីខាងកើត មេឃងងឹតមកហើយ។
+  also: [en-going-to-rain]
+  find: rain, storm, sky, umbrella, ពពក, ភ្លៀង, ខ្យល់ព្យុះ, មេឃងងឹត
+  chunks: Look at | those dark clouds!
+  since: 2026-12
+
+- id: en-cloudy-and-no-wind
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: It's cloudy, and there's no wind
+  km: មេឃស្រទុំ ហើយអត់មានខ្យល់សោះ
+  gloss: and = ហើយ | no = អត់
+  ctx: 🥵 ស្អុះខ្លាំង
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {It's windy} មានខ្យល់ {It's sunny} មានថ្ងៃ
+  scene: មិត្តនៅក្រៅប្រទេសតេមកសួរពីអាកាសធាតុ។ ព្រឹកនេះអត់ឃើញថ្ងៃ ស្លឹកឈើក៏អត់កម្រើក។
+  find: weather, sky, hot, cloud, ស្អុះ, ពពក, ខ្យល់, អាកាសធាតុ
+  since: 2026-12
+
+- id: en-pollution-is-bad-today
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: The pollution is bad today
+  km: ថ្ងៃនេះខ្យល់កខ្វក់ណាស់
+  gloss: pollution = ខ្យល់កខ្វក់ | bad = ខ្លាំង
+  ctx: 🏙️ ព្រឹកនៅតាមផ្លូវ
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយ {The air is bad today} ក៏បាន
+  reply: Yes, that's why I'm wearing a mask | មែនហើយ អញ្ចឹងហើយបានខ្ញុំពាក់ម៉ាស់
+  scene: ព្រឹកនេះមេឃស្រអាប់ មានក្លិនផ្សែង ហើយគ្រប់គ្នាក្អក។ មិត្តបរទេសចង់ទៅរត់ខាងក្រៅ។
+  find: air, smoke, dust, mask, cough, ខ្យល់, ផ្សែង, ធូលី, ម៉ាស់
+  since: 2026-12
+
+- id: en-what-seasons-here
+  heading: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+  en: What seasons do you have here?
+  km: នៅនេះមានរដូវអីខ្លះ?
+  gloss: dry = រដូវប្រាំង | what = អីខ្លះ | do you have = មាន | just = មានតែ
+  ctx: 💬 និយាយពីអាកាសធាតុ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្រទេសគេខ្លះមានបួន៖ {spring}, {summer}, {fall}, {winter}
+  reply: "Just two: rainy and dry | មានតែពីរទេ រដូវវស្សា និងរដូវប្រាំង"
+  find: weather, winter, summer, rainy season, រដូវ, វស្សា, ប្រាំង, រងា
+  since: 2026-12
+
+- id: en-have-a-good-weekend
+  heading: ជូនពរ និងលាគ្នា
+  en: Have a good weekend!
+  km: ចុងសប្តាហ៍សប្បាយៗណា!
+  gloss: have = សូមឲ្យមាន
+  ctx: 👋 ល្ងាចថ្ងៃសុក្រ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Thanks, you too! | អរគុណ ដូចគ្នាណា!
+  scene: ម៉ោងប្រាំហើយ អ្នកយួរកាបូបចេញទៅផ្ទះ។ ស្អែក និងខានស្អែកអត់មានអ្នកណាធ្វើការទេ។
+  also: [en-goodbye, en-see-you-later]
+  find: Saturday, Sunday, Friday, goodbye, enjoy, ថ្ងៃសៅរ៍, ថ្ងៃអាទិត្យ, លាហើយ
+  since: 2026-12
+
+- id: en-doing-for-khmer-new-year
+  heading: ស្គាល់គ្នាបន្ថែម
+  en: What are you doing for Khmer New Year?
+  km: ចូលឆ្នាំខ្មែរ មានគម្រោងអីដែរ?
+  gloss: doing = ធ្វើ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 3
+  spk: m
+  reply: I'm going to my hometown | ខ្ញុំទៅស្រុកកំណើត
+  find: holiday, plans, April, travel, vacation, ខែមេសា, ឈប់សម្រាក, ដើរលេង
+  since: 2026-12

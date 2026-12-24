@@ -1,0 +1,437 @@
+- id: dlg-school-somebody-knows
+  title: Somebody knows!
+  ctx: 🏫 in class, after a hard question
+  band: 2
+  topic: school
+  lines:
+    - who: you
+      spk: m
+      km: អ្នក ណា ដឹង?
+      en: Who knows?
+      gloss: {អ្នក: person, ណា: which}
+      cue: Nobody says a word. See if anyone has the answer.
+    - who: student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ]! [លោកគ្រូ|អ្នកគ្រូ]!"
+      en: Teacher! Teacher!
+    - who: you
+      spk: m
+      km: លើក ដៃ សិន
+      en: Raise your hand first.
+      gloss: {លើក: raise}
+      cue: One kid is shouting. In your class there's a rule for that.
+    - who: student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ សុំ ទៅ បន្ទប់ ទឹក"
+      en: Teacher, can I go to the bathroom?
+      gloss: {សុំ: ask to}
+    - who: you
+      spk: m
+      km: ទៅ ទៅ, ឆាប់ មក វិញ ណា
+      en: Go ahead. Come back quickly, OK?
+      gloss: {ទៅ: [go, go on], ឆាប់: quickly, ណា: "OK?"}
+  note: "In {ទៅ ទៅ} the first one is \"go\", the second \"go on\"."
+
+- id: dlg-school-homework
+  title: Where's your homework?
+  ctx: 🎒 at the start of class
+  band: 2
+  topic: school
+  lines:
+    - who: you
+      spk: m
+      km: ធ្វើ កិច្ចការ ផ្ទះ ហើយ នៅ?
+      en: Have you done your homework yet?
+      gloss: {ធ្វើ: do, ផ្ទះ: home, ហើយ: already, នៅ: "or not yet?"}
+      cue: Ask about last night's exercises.
+    - who: student
+      spk: f|m
+      km: "ធ្វើ ហើយ [លោកគ្រូ|អ្នកគ្រូ], តែ ភ្លេច នៅ ផ្ទះ"
+      en: Yes, teacher, but I left it at home.
+      gloss: {ធ្វើ: did, តែ: but, ភ្លេច: forgot, នៅ: at, ផ្ទះ: home}
+    - who: you
+      spk: m
+      km: ផ្ទះ នៅ មុខ សាលា! ទៅ យក មក!
+      en: You live right in front of the school! Go get it!
+      gloss: {ផ្ទះ: "(your) house", នៅ: is, មុខ: in front of, យក: get, មក: "(bring here)"}
+      cue: You know where the kid lives, just across from the gate. Say so, and send the kid to fetch it.
+    - who: student
+      spk: f|m
+      km: សុំ ទោស… ខ្ញុំ អត់ ទាន់ ធ្វើ ទេ
+      en: Sorry... I haven't done it yet.
+      gloss: {សុំ: ask for, ទាន់: yet, ធ្វើ: do, ទេ: "(not)"}
+  note: "{ធ្វើ ហើយ} is \"already done\", {អត់ ទាន់ ធ្វើ ទេ} is \"not done yet\"."
+
+- id: dlg-school-pen
+  title: Whose pen is it?
+  ctx: 🏫 two kids run up, both upset
+  band: 2
+  topic: school
+  lines:
+    - who: "[boy|girl]"
+      spk: m|f
+      km: "[លោកគ្រូ|អ្នកគ្រូ]! វា វាយ ខ្ញុំ!"
+      en: Teacher, [she|he] hit me!
+      gloss: {វា: "[she|he]", ខ្ញុំ: me}
+    - who: "[girl|boy]"
+      spk: f|m
+      km: វា យក ប៊ិច ខ្ញុំ!
+      en: "[He|She] took my pen!"
+      gloss: {វា: "[he|she]", យក: took, ខ្ញុំ: my}
+    - who: you
+      spk: m
+      km: ឲ្យ មើល ផង… នេះ ប៊ិច គ្រូ!
+      en: Let me see... This is my pen!
+      gloss: {ឲ្យ: let, មើល: see, នេះ: this, គ្រូ: "my (teacher's)"}
+      cue: Have a look at it. Surprise, it's yours.
+    - who: "[girl|boy]"
+      spk: f|m
+      km: សុំ ទោស [លោកគ្រូ|អ្នកគ្រូ]
+      en: Sorry, teacher.
+      gloss: {សុំ: ask for}
+    - who: you
+      spk: m
+      km: សុំ ទោស គេ ទៅ
+      en: Say sorry to [him|her].
+      gloss: {សុំ: ask for, ទោស: pardon, គេ: "[him|her]", ទៅ: "(go on)"}
+      cue: Somebody else got hit. That's where the apology belongs.
+  note: "In class you're {គ្រូ}, so {ប៊ិច គ្រូ} is \"my pen\" when you say it."
+
+- id: dlg-school-parent
+  title: How's my child doing?
+  ctx: 👋 a parent stops you after school
+  band: 2
+  topic: school
+  lines:
+    - who: "[mom|dad]"
+      spk: f|m
+      km: "កូន ខ្ញុំ រៀន ម៉េច ដែរ [លោកគ្រូ|អ្នកគ្រូ]?"
+      en: How is my child doing in school, teacher?
+      gloss: {កូន: child, ខ្ញុំ: my, រៀន: study, ដែរ: "(soft)"}
+    - who: you
+      spk: m
+      km: គាត់ រៀន ពូកែ ណាស់
+      en: He's doing very well in school.
+      gloss: {គាត់: he, រៀន: study, ពូកែ: well, ណាស់: very}
+      cue: He's one of your best. Tell the proud parent.
+    - who: "[mom|dad]"
+      spk: f|m
+      km: វា រពឹស ទេ?
+      en: Is he naughty?
+      gloss: {វា: he, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ ទេ, តែ និយាយ ច្រើន ណាស់!
+      en: No, but he talks so much!
+      gloss: {អត់: "no", ទេ: "(not)", តែ: but, និយាយ: talk, ច្រើន: a lot, ណាស់: so}
+      cue: He's a good kid. He just never stops chatting.
+    - who: "[mom|dad]"
+      spk: f|m
+      km: ដូច ខ្ញុំ តែម្តង!
+      en: He's just like me!
+      gloss: {ដូច: like, ខ្ញុំ: me, តែម្តង: exactly}
+  note: "Parents can call their own child {វា}. From a teacher, {គាត់} is kinder."
+
+- id: dlg-school-day-off
+  title: Where is everybody?
+  ctx: 🏫 morning, a very quiet school gate
+  band: 2
+  topic: school
+  lines:
+    - who: "[snack lady|guard]"
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ]! ថ្ងៃ នេះ អត់ មាន រៀន ទេ"
+      en: Teacher! There's no class today.
+      gloss: {នេះ: this, មាន: there is, រៀន: class (study), ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ម៉េច ចឹង?
+      en: How come?
+      gloss: {ម៉េច: how, ចឹង: so}
+    - who: "[snack lady|guard]"
+      spk: f|m
+      km: ថ្ងៃ បុណ្យ! អត់ មាន គេ ប្រាប់ ទេ ហ្អេ?
+      en: It's a holiday! Didn't anybody tell you?
+      gloss: {មាន: there is, គេ: anybody, ប្រាប់: tell, ទេ: "(not)", ហ្អេ: "huh?"}
+    - who: you
+      spk: m
+      km: អត់ ទេ! ស្អែក មាន រៀន ទេ?
+      en: No! Is there school tomorrow?
+      gloss: {អត់: "no", មាន: there is, រៀន: class (study), ទេ: ["(not)", "?"]}
+      cue: Nobody did. Better ask about the next day too.
+    - who: "[snack lady|guard]"
+      spk: f|m
+      km: ស្អែក ក៏ ឈប់ ដែរ! ទៅ គេង វិញ ទៅ!
+      en: Tomorrow's off too! Go back to bed!
+      gloss: {ក៏: also, ឈប់: "off (stop)", ដែរ: too, ទៅ: [go, go on], គេង: sleep, វិញ: back}
+  note: Everybody thinks somebody else told the foreigner. Before a holiday, ask.
+  find: "no school, public holiday"
+
+- id: dlg-school-same-chair
+  title: Everybody wants that chair
+  ctx: 🧒 kindergarten, two kids, lots of empty chairs
+  band: 2
+  topic: school
+  lines:
+    - who: "[girl|boy]"
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], វា អង្គុយ កន្លែង ខ្ញុំ!"
+      en: Teacher, [he|she]'s sitting in my spot!
+      gloss: {វា: "[he|she]", កន្លែង: spot, ខ្ញុំ: my}
+    - who: "[boy|girl]"
+      spk: m|f
+      km: ខ្ញុំ មក មុន!
+      en: I was here first!
+      gloss: {មក: came, មុន: first}
+    - who: you
+      spk: m
+      km: អ្នក ណា ចង់ ជួយ គ្រូ?
+      en: Who wants to help me?
+      gloss: {អ្នក: person, ណា: which, គ្រូ: me (the teacher)}
+      cue: They could argue all morning. Forget the chair and ask the class for a helper.
+    - who: both kids
+      spk: f|m
+      km: "ខ្ញុំ! ខ្ញុំ [លោកគ្រូ|អ្នកគ្រូ]!"
+      en: Me! Me, teacher!
+      gloss: {ខ្ញុំ: me}
+    - who: your assistant
+      spk: f|m
+      km: ចឹង កៅអី នេះ ខ្ញុំ យក ហើយ!
+      en: Then I'm taking this chair!
+      gloss: {ចឹង: then, យក: take, ហើយ: (now)}
+  note: "A child who wants to be picked calls {ខ្ញុំ! ខ្ញុំ!}: \"me! me!\""
+
+- id: dlg-school-finished-already
+  title: The first one to finish
+  ctx: ✏️ exam day, a very quiet room
+  band: 2
+  topic: school
+  lines:
+    - who: student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ធ្វើ រួច ហើយ!"
+      en: Teacher, I'm finished!
+      gloss: {ធ្វើ: do, រួច: finished, ហើយ: already}
+    - who: you
+      spk: m
+      km: មើល ម្តង ទៀត សិន
+      en: Look it over again first.
+      gloss: {មើល: look, ម្តង: once, ទៀត: more, សិន: first}
+      cue: That was fast. Before you take the paper, suggest another look.
+    - who: student
+      spk: f|m
+      km: មើល ហើយ! ស្រួល ណាស់!
+      en: I already did! It was so easy!
+      gloss: {មើល: looked, ហើយ: already, ស្រួល: easy, ណាស់: so}
+    - who: you
+      spk: m
+      km: ចុះ ខាង ក្រោយ វិញ?
+      en: What about the back?
+      gloss: {ចុះ: what about, ខាង: side, ក្រោយ: back, វិញ: "(instead)"}
+      cue: You turn the paper over. Nothing there but questions. Ask about that side.
+    - who: student
+      spk: f|m
+      km: អូយ! នៅ ប៉ុន្មាន នាទី ទៀត?
+      en: Oh no! How many minutes are left?
+      gloss: {អូយ: oh no, នៅ: left, ទៀត: more}
+
+- id: dlg-school-who-is-at-the-gate
+  title: Somebody at the gate
+  ctx: 🏫 after school, the guard comes looking for you
+  band: 3
+  topic: school
+  lines:
+    - who: guard
+      spk: m
+      km: "មាន គេ មក យក ក្មេង, ស្គាល់ គាត់ ទេ [លោកគ្រូ|អ្នកគ្រូ]?"
+      en: Someone's here to pick up a child. Do you know them, teacher?
+      gloss: {មាន: there is, គេ: someone, គាត់: them, ក្មេង: child, យក: pick up, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ ស្គាល់ ទេ
+      en: No, I don't.
+      gloss: {អត់: not, ស្គាល់: know, ទេ: (not)}
+      cue: You look over at the gate. From here, that could be anybody.
+    - who: guard
+      spk: m
+      km: គាត់ ថា ជា ម៉ាក់ ដារ៉ា, តែ គាត់ ពាក់ ម៉ាស់
+      en: She says she's Dara's mom, but she's wearing a mask.
+      gloss: {គាត់: she, ថា: says, ជា: is, តែ: but}
+    - who: you
+      spk: m
+      km: ដារ៉ា, កូន ស្គាល់ គាត់ ទេ?
+      en: Dara, do you know her?
+      gloss: {កូន: you (child), គាត់: her, ទេ: "?"}
+      cue: Dara is right here beside you. Better to ask than to guess.
+    - who: Dara, your student
+      spk: f|m
+      km: ខ្ញុំ ស្គាល់ ស្បែកជើង គាត់! ម៉ាក់ ខ្ញុំ ហ្នឹង ហើយ!
+      en: I know her shoes! That's my mom!
+      gloss: {ខ្ញុំ: [I, my], គាត់: her, ហ្នឹង: that, ហើយ: (it is)}
+  note: Many people ride with a mask, a hat and long sleeves against the sun and dust, so asking the child is a good start. If you're still not sure, call the parents before the child leaves.
+
+- id: dlg-school-scared-of-mistakes
+  title: Something wrong every day
+  ctx: 🌙 evening class, one student hasn't said a word
+  band: 2
+  topic: school
+  lines:
+    - who: quiet student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ខ្លាច និយាយ ខុស"
+      en: Teacher, I'm scared of saying it wrong.
+      gloss: {ខ្លាច: scared, និយាយ: speak}
+    - who: you
+      spk: m
+      km: គ្រូ និយាយ ខ្មែរ ក៏ ខុស ដែរ
+      en: I get things wrong in Khmer too.
+      gloss: {គ្រូ: I (the teacher), និយាយ: speak, ក៏: also, ដែរ: too}
+      cue: You know the feeling. Tell [her|him] how it goes when you speak Khmer.
+    - who: classmate
+      spk: m|f
+      km: "[បាទ|ចាស], ខុស រាល់ ថ្ងៃ!"
+      en: Yes, wrong every day!
+      gloss: {ថ្ងៃ: day}
+    - who: quiet student
+      spk: f|m
+      km: "តែ [លោកគ្រូ|អ្នកគ្រូ] អត់ ខ្លាច ទេ! ចឹង ខ្ញុំ សាក មើល!"
+      en: But you're not scared! Then I'll give it a try!
+      gloss: {តែ: but, អត់: not, ខ្លាច: scared, ទេ: (not), ចឹង: then, សាក: try, មើល: (and see)}
+    - who: you
+      spk: m
+      km: ទះ ដៃ ឲ្យ គាត់!
+      en: Clap for [her|him]!
+      gloss: {ទះ: clap, ឲ្យ: for, គាត់: "[her|him]"}
+      cue: "[She|He] stands up in front of everybody. That alone deserves some noise from the class."
+
+- id: dlg-school-quiet-first
+  title: How to get a quiet class
+  ctx: 🏫 primary school, just before recess, total noise
+  band: 3
+  topic: school
+  lines:
+    - who: you
+      spk: m
+      km: ស្តាប់ ទាំងអស់ គ្នា!
+      en: Everyone, listen!
+      gloss: {ស្តាប់: listen, ទាំងអស់: all, គ្នា: together}
+      cue: Thirty kids are talking, and none of them to you. Get their attention.
+    - who: your assistant
+      spk: f|m
+      km: អ្នក ណា នៅ ស្ងៀម មុន, បាន ចេញ លេង មុន!
+      en: Whoever is quiet first gets to go out and play first!
+      gloss: {អ្នក: person, ណា: which, នៅ: stay, ស្ងៀម: quiet, មុន: first, បាន: get to, ចេញ: go out, លេង: play}
+    - who: you
+      spk: m
+      km: ខ្ញុំ នៅ ស្ងៀម ហើយ! ចេញ លេង បាន ទេ?
+      en: I'm being quiet! Can I go out and play?
+      gloss: {នៅ: stay, ស្ងៀម: quiet, ហើយ: (now), ចេញ: go out, លេង: play, បាន: can, ទេ: "?"}
+      cue: It works like magic. Point out how good you're being yourself, and ask for the same reward as the kids.
+    - who: your assistant
+      spk: f|m
+      km: "បាន! [លោកគ្រូ|អ្នកគ្រូ] អង្គុយ ឱប ដៃ សិន!"
+      en: Sure! Sit with your arms folded first, teacher!
+      gloss: {បាន: sure, ឱប: fold, ដៃ: arms, សិន: first}
+  note: "Schoolchildren here know {អង្គុយ ឱប ដៃ} well: it's how a class sits when it's time to be quiet."
+
+- id: dlg-school-staff-mangoes
+  title: Where are these mangoes from?
+  ctx: 🏫 the teachers' room, recess, a big plate
+  band: 3
+  topic: school
+  lines:
+    - who: colleague
+      spk: f
+      km: "[លោកគ្រូ|អ្នកគ្រូ], មក ញ៉ាំ ស្វាយ ជាមួយ គ្នា!"
+      en: Teacher, come eat mangoes with us!
+      gloss: {គ្នា: us}
+    - who: you
+      spk: m
+      km: ឆ្ងាញ់ ណាស់! ទិញ នៅ ណា?
+      en: They're delicious! Where did you buy them?
+      gloss: {ណាស់: so, ទិញ: buy, នៅ: at, ណា: where}
+      cue: You take a bite. Wow. You want to get some too, so ask where.
+    - who: colleague
+      spk: f
+      km: អត់ ទិញ ទេ! បេះ ពី ដើម ស្វាយ លោក នាយក!
+      en: We didn't buy them! We picked them from the principal's mango tree!
+      gloss: {អត់: not, ទេ: (not), បេះ: pick, ពី: from, ដើម: tree, លោក: (Mr.)}
+    - who: you
+      spk: m
+      km: គាត់ ដឹង ទេ?
+      en: Does he know?
+      gloss: {គាត់: he, ទេ: "?"}
+      cue: You stop chewing. One question about the principal.
+    - who: principal, at the door
+      spk: m
+      km: ឥឡូវ ដឹង ហើយ! អំបិល ម្ទេស នៅ ណា?
+      en: Now I do! Where's the chili salt?
+      gloss: {ដឹង: know, ហើយ: already, នៅ: at, ណា: where}
+  note: Mango is eaten with {អំបិល ម្ទេស}, salt pounded with chili, above all when it's still green and sour.
+
+- id: dlg-school-last-day
+  title: The last day of school
+  ctx: 🎒 a student stops at the classroom door
+  band: 3
+  topic: school
+  lines:
+    - who: student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], ឆ្នាំ ក្រោយ បង្រៀន ខ្ញុំ ទៀត ទេ?"
+      en: Teacher, are you going to teach me again next year?
+      gloss: {ក្រោយ: next, ខ្ញុំ: me, ទៀត: again, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ ទេ! កូន ឡើង ថ្នាក់ ហើយ!
+      en: No! You're moving up a grade!
+      gloss: {អត់: "no", ទេ: "(not)", កូន: you (child), ឡើង: move up, ថ្នាក់: grade, ហើយ: (now)}
+      cue: "[She|He] passed everything, so next year it's the grade above and a new teacher. Break the good news."
+    - who: student
+      spk: f|m
+      km: ចឹង ខ្ញុំ អត់ ឡើង ថ្នាក់ ទេ!
+      en: Then I'm not moving up!
+      gloss: {ចឹង: then, អត់: not, ឡើង: move up, ថ្នាក់: grade, ទេ: (not)}
+    - who: you
+      spk: m
+      km: មក លេង គ្រូ ណា!
+      en: Come visit me, OK?
+      gloss: {មក: come, លេង: visit, គ្រូ: me (the teacher), ណា: "OK?"}
+      cue: You're touched. You'll still be at this school, and your door is open. Invite [her|him].
+    - who: student
+      spk: f|m
+      km: ស្អែក មក បាន ទេ?
+      en: Can I come tomorrow?
+      gloss: {បាន: can, ទេ: "?"}
+
+- id: dlg-school-latecomer-sings
+  title: The rule for latecomers
+  ctx: 🚪 high school, ten minutes into the lesson
+  band: 4
+  topic: school
+  lines:
+    - who: student
+      spk: f|m
+      km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ សុំ ចូល"
+      en: Teacher, can I come in?
+      gloss: {សុំ: ask to, ចូល: come in}
+    - who: you
+      spk: m
+      km: មក យឺត, ត្រូវ ច្រៀង មួយ បទ!
+      en: If you're late, you have to sing a song!
+      gloss: {យឺត: late, ត្រូវ: have to, មួយ: one}
+      cue: Your class has a rule for this, and it's musical. Remind [her|him].
+    - who: student
+      spk: f|m
+      km: "ម្សិលមិញ [លោកគ្រូ|អ្នកគ្រូ] ក៏ មក យឺត ដែរ!"
+      en: You came late yesterday too, teacher!
+      gloss: {ក៏: also, យឺត: late, ដែរ: too}
+    - who: the whole class
+      spk: m|f
+      km: "[លោកគ្រូ|អ្នកគ្រូ] ច្រៀង! ច្រៀង!"
+      en: Sing, teacher! Sing!
+    - who: you
+      spk: m
+      km: អង្គុយ ទៅ! បើក សៀវភៅ!
+      en: Sit down! Open your books!
+      gloss: {ទៅ: (go on)}
+      cue: Now they all want to hear you. Quick, get back to the lesson. Chairs, books.

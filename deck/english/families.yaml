@@ -1,0 +1,855 @@
+# Phrases people mix up. The build keeps them apart in the study order, like deck/khmer/families.yaml.
+# why: what gets mixed up, for whoever edits these cards.
+- ids: [en-fifteen, en-fifty, en-fifteen-or-fifty]
+  why: "Only the stress and the final n tell them apart."
+- ids: [en-be-careful, en-watch-out, en-watch-your-bag, en-careful-road, en-food-careful-hot, en-careful-its-fragile,
+        en-watch-out-for-the-cows]
+  why: "All four are ប្រយ័ត្ន in Khmer."
+- ids: [en-no-worries, en-youre-welcome, en-no-problem, en-dont-worry]
+  why: "អត់អីទេ and អត់បញ្ហាទេ: each could answer a thank-you."
+- ids: [en-thirteen, en-thirty]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-fourteen, en-forty]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-sixteen, en-sixty]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-seventeen, en-seventy]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-eighteen, en-eighty]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-nineteen, en-ninety]
+  why: "The strong part and the last n tell them apart."
+- ids: [en-twelve, en-twenty]
+  why: "They begin with the same sound."
+- ids: [en-a-hundred, en-a-thousand]
+  why: "Two big round numbers, learned as a pair and then swapped."
+- ids: [en-its-5-dollars, en-its-10-dollars, en-its-1-50, en-ride-three-dollars, en-food-four-fifty]
+  why: '"It''s" and a price: only the number tells them apart.'
+- ids: [en-how-much, en-how-much-are-these, en-shop-how-much-apples]
+  why: '"is it" for one thing, "are these" for several.'
+- ids: [en-too-expensive, en-make-it-cheaper, en-shop-anything-cheaper]
+  why: "All three are about ថ្លៃ and ថោក, asked by the customer."
+- ids: [en-best-price, en-whats-your-best-price, en-shop-final-price]
+  why: "The last price: the seller says two of them, the customer asks one."
+- ids: [en-have-change, en-smaller-bills, en-ride-only-have-twenty, en-minimart-break-a-fifty, en-ill-go-get-change]
+  why: "លុយអាប់ and លុយរាយ: who needs small money from whom."
+- ids: [en-no-change, en-your-change, en-keep-the-change, en-wrong-change]
+  why: '"change" in four sentences that mean very different things.'
+- ids: [en-pay-by-card, en-pay-by-qr, en-pay-with-aba]
+  why: "Three ways to pay in nearly the same words."
+- ids: [en-can-i-get-a-refund, en-want-my-money-back, en-shop-exchange, en-like-to-return-this,
+        en-online-refund-you-today]
+  why: "លុយវិញ, or another one instead."
+- ids: [en-hows-it-going, en-whats-up, en-how-are-you-feeling, en-how-are-you, en-fast-how-are-you-doing,
+        en-fast-you-all-right, en-how-have-you-been, en-fast-hows-your-day-going, en-how-are-you-holding-up,
+        en-what-have-you-been-up-to]
+  why: "The ways to ask how someone is."
+- ids: [en-good-afternoon, en-good-evening, en-good-night]
+  why: 'One word apart, and "good night" is only for leaving.'
+- ids: [en-see-you-later, en-see-you-tomorrow, en-see-you-there, en-fast-see-you-around, en-phone-talk-later-bye]
+  why: "All are ជួបគ្នា or និយាយគ្នា later on; one word tells them apart."
+- ids: [en-nice-to-meet-you, en-nice-see-again, en-fast-nice-meeting-you, en-partner-finally-meet-you,
+        en-nice-talking-to-you, en-food-hope-to-see-you-again]
+  why: '"to meet" when it starts, "meeting" when it ends, "see again" after that.'
+- ids: [en-youre-welcome, en-hotel-welcome, en-welcome-to-cambodia]
+  why: '"welcome" answers a thank-you and greets a guest.'
+- ids: [en-no-thanks, en-im-good-no-thanks, en-not-for-me, en-phone-not-interested, en-id-rather-not]
+  why: 'All turn something down, and "I''m good" sounds like a yes.'
+- ids: [en-never-mind, en-no-worries, en-thats-ok, en-fast-youre-good, en-my-pleasure]
+  why: "All can be អត់អីទេ."
+- ids: [en-sorry, en-excuse-me]
+  why: "Both are សុំទោស."
+- ids: [en-so-sorry-about-that, en-sorry-my-mistake, en-it-was-an-accident, en-sorry-was-wrong, en-fast-my-bad,
+        en-sorry-i-was-wrong]
+  why: "Six apologies; most say ច្រឡំ or ខុស."
+- ids: [en-really, en-are-you-sure, en-not-really]
+  why: 'មែនអី? and ប្រាកដទេ?, and "really" twice.'
+- ids: [en-thats-right, en-youre-right, en-turn-right, en-right-here, en-massage-right-there]
+  why: '"right" is ត្រូវ and ស្តាំ, and "right here" is neither.'
+- ids: [en-dont-understand, en-didnt-catch-that, en-phone-cant-hear, en-dont-know-the-word,
+        en-fast-sorry-what-was-that, en-class-dont-get-it, en-fast-you-lost-me, en-dont-get-the-joke]
+  why: "Eight ways to say that something didn't get through."
+- ids: [en-dont-know, en-im-not-sure, en-fast-no-idea, en-didnt-realize]
+  why: "អត់ដឹង and អត់ច្បាស់."
+- ids: [en-basics-do-you-understand, en-does-that-make-sense]
+  why: "Both are យល់ទេ?"
+- ids: [en-say-again, en-office-explain-again]
+  why: "Both ask for it ម្តងទៀត."
+- ids: [en-speak-slowly, en-drive-slower, en-ride-slow-down]
+  why: '"slowly", "slower", "slow down": all យឺតៗ.'
+- ids: [en-write-it-down, en-type-it-here]
+  why: "Both ask to see it in letters."
+- ids: [en-what-does-that-mean, en-what-do-you-mean, en-partner-not-what-i-meant, en-learn-do-you-mean-tomorrow,
+        en-i-mean-she-not-he, en-fast-know-what-i-mean, en-see-what-you-mean, en-what-does-your-name-mean]
+  why: '"mean" about a word and about a person.'
+- ids: [en-whats-this-in-english, en-how-say-in-khmer, en-study-how-do-you-say-this-word, en-how-say-your-name]
+  why: "How something is called, or how it's said aloud."
+- ids: [en-how-spell-that, en-how-say-your-name, en-phone-spell-your-name]
+  why: '"spell" and "say" a name.'
+- ids: [en-what-did-she-say, en-office-what-did-he-say, en-air-what-did-they-say, en-what-did-the-doctor-say]
+  why: 'One word tells them apart, and "she" and "he" are both គាត់.'
+- ids: [en-wait-a-moment, en-just-a-second, en-food-right-with-you, en-be-right-back, en-fast-hang-on-a-sec,
+        en-give-me-a-minute, en-call-can-you-hold, en-mind-waiting-here]
+  why: "All ask someone to wait."
+- ids: [en-hotel-come-back-later, en-shop-come-back-later, en-shop-come-back-at-five]
+  why: '"come back": who comes back, and when.'
+- ids: [en-can-you-show-me, en-show-me-how, en-show-on-map]
+  why: '"show me" what, how and where.'
+- ids: [en-can-you-help-me, en-need-help, en-i-can-help, en-shop-help, en-fast-need-a-hand, en-job-give-me-a-hand,
+        en-is-there-anything-i-can-do, en-help-you-find-something, en-would-you-like-me-to-help,
+        en-study-help-with-this-one]
+  why: "Who helps whom."
+- ids: [en-are-you-ok, en-feel-sick, en-whats-wrong, en-what-happened, en-fast-you-all-right, en-car-everyone-ok]
+  why: "Questions when something looks wrong."
+- ids: [en-massage-does-it-hurt, en-massage-any-pain, en-massage-that-hurts, en-where-does-it-hurt, en-are-you-hurt,
+        en-massage-any-injuries, en-it-doesnt-hurt-anymore]
+  why: '"hurt", "pain" and "injury": all are ឈឺ or របួស.'
+- ids: [en-massage-harder, en-massage-softer, en-massage-stronger-softer, en-massage-not-too-hard,
+        en-massage-go-deeper, en-massage-asked-for-strong]
+  why: "Opposites that are easily swapped."
+- ids: [en-massage-lie-stomach, en-massage-lie-on-your-back, en-massage-lie-on-your-side]
+  why: "One word apart, and it matters."
+- ids: [en-have-a-cold, en-are-you-cold, en-food-soup-is-cold, en-bar-get-you-a-cold-one]
+  why: '"cold": the illness, the feeling, the soup, the beer.'
+- ids: [en-im-full, en-hotel-full, en-rental-bring-it-back-full, en-massage-full-until-five]
+  why: '"full" of food, of guests, of gas.'
+- ids: [en-food-chicken, en-house-kitchen-first]
+  why: '"chicken" and "kitchen" have the same sounds in another order.'
+- ids: [en-where-from, en-from-here, en-smalltalk-hometown]
+  why: "Three questions about where someone comes from."
+- ids: [en-where-do-you-live, en-live-here, en-where-staying, en-abroad-where-will-you-stay, en-hotel-staying-here]
+  why: "រស់នៅ and ស្នាក់នៅ."
+- ids: [en-ride-where-to, en-phone-where-are-you, en-where-you-going, en-where-next, en-ride-where-will-you-be,
+        en-ride-what-near]
+  why: '"Where are you" and one more word.'
+- ids: [en-what-do-you-do, en-what-are-you-doing, en-do-for-fun, en-what-up-to-tonight, en-what-would-you-do,
+        en-what-have-you-been-up-to]
+  why: "The work, this moment, the free time, tonight, or in someone's place."
+- ids: [en-how-old, en-partner-how-old-is-she, en-how-old-are-your-kids, en-story-how-old-were-you]
+  why: "One word apart."
+- ids: [en-how-long-staying, en-how-long-lived-here, en-how-long-worked-here, en-abroad-how-long-in-country]
+  why: '"How long": days to come or years gone by.'
+- ids: [en-how-long-does-it-take, en-how-long-is-the-wait, en-how-long-will-you-be, en-ride-how-much-longer,
+        en-online-how-long-delivery-take, en-trip-how-long-small-tour]
+  why: '"How long" in minutes.'
+- ids: [en-partner-how-was-your-day, en-partner-how-was-school, en-how-was-weekend, en-house-how-was-he,
+        en-hotel-how-was-your-stay, en-hotel-how-was-flight, en-story-how-was-the-wedding, en-how-was-trip-home,
+        en-fast-hows-your-day-going, en-how-was-it]
+  why: '"How was" and one more word.'
+- ids: [en-how-about-you, en-how-about-five-oclock, en-shop-how-about, en-how-about-some-water, en-shop-how-about-12]
+  why: '"How about": ចុះ...វិញ, or an offer.'
+- ids: [en-where-restroom, en-where-toilet, en-study-go-to-the-restroom, en-may-i-use-your-restroom]
+  why: 'Where it is, or may I: "restroom" and "toilet".'
+- ids: [en-over-there, en-right-here]
+  why: "Two places to point at."
+- ids: [en-near-here, en-is-it-far, en-its-far, en-how-far-is-it, en-too-far-to-walk, en-you-went-too-far]
+  why: "ជិត, ឆ្ងាយ and ឆ្ងាយពេក: they swap in the head."
+- ids: [en-upstairs, en-downstairs]
+  why: "Opposites, one word part apart."
+- ids: [en-turn-left-here, en-turn-right, en-ride-right-at-light, en-take-the-second-right, en-straight-then-left]
+  why: "Left and right."
+- ids: [en-stop-here, en-here-is-fine, en-ride-drop-me-off, en-ride-can-i-drop-you-off-here, en-ride-let-me-out-here,
+        en-ride-cant-stop-here]
+  why: "Letting someone out: who asks, and whether it works here."
+- ids: [en-later, en-soon]
+  why: "ពេលក្រោយ and បន្តិចទៀត."
+- ids: [en-this-morning, en-this-afternoon, en-tonight]
+  why: '"this" with two of them, and never "this night".'
+- ids: [en-this-week, en-next-week]
+  why: "One word apart."
+- ids: [en-tuesday, en-thursday, en-tuesday-or-thursday]
+  why: "Two days that sound nearly the same."
+- ids: [en-what-time-is-it, en-what-time-close, en-what-time-meet, en-tour-what-time-leave, en-what-time-does-it-open,
+        en-what-time-does-it-start, en-partner-what-time-there, en-what-time-does-school-end,
+        en-study-what-time-class-start]
+  why: '"What time" and one more part.'
+- ids: [en-are-you-open, en-sorry-were-closed, en-shop-closed-today, en-food-not-open-yet, en-closed-for-lunch,
+        en-food-kitchen-closed]
+  why: "បើក and បិទ."
+- ids: [en-are-you-busy, en-office-have-a-minute, en-free-on-saturday, en-ride-free-tomorrow, en-ride-free-right-now,
+        en-phone-can-you-talk]
+  why: "រវល់ទេ? and ទំនេរទេ? ask the same thing from two sides."
+- ids: [en-its-free, en-free-on-saturday, en-ride-free-tomorrow, en-air-is-this-free, en-is-parking-free,
+        en-trip-first-hour-free, en-ride-free-right-now]
+  why: '"free" costs nothing, or has time.'
+- ids: [en-shop-too-big, en-shop-too-small]
+  why: "Opposites, one word apart."
+- ids: [en-phone-call-back, en-phone-busy, en-phone-call-me, en-missed-your-call, en-phone-did-you-call-me,
+        en-call-me-tonight, en-phone-hang-up]
+  why: "Who calls whom."
+- ids: [en-phone-hear-me, en-phone-cant-hear, en-phone-breaking-up, en-phone-still-there]
+  why: "Four sentences for a bad line; the first two use the same words."
+- ids: [en-phone-on-my-way, en-phone-five-minutes, en-running-late, en-ride-almost-there, en-online-on-the-way,
+        en-theyre-on-their-way]
+  why: "On the way: who, and how close."
+- ids: [en-call-ambulance, en-call-an-ambulance]
+  why: '"I will call" or "call!": who picks up the phone.'
+- ids: [en-call-the-police, en-im-calling-the-police]
+  why: '"Call!" or "I am calling": who picks up the phone.'
+- ids: [en-please-dont-touch-me, en-tour-dont-touch, en-partner-dont-touch]
+  why: '"Don''t touch": a person or a thing.'
+- ids: [en-lost-my-phone, en-found-your-phone, en-i-lost-my-passport, en-my-wallet-is-gone, en-i-lost-my-job,
+        en-did-anyone-find-a-wallet, en-looking-for-my-phone]
+  why: '"lost", "found", "gone" and still looking.'
+- ids: [en-take-photo, en-take-picture-of-us, en-take-your-picture, en-tour-ok-take-photos, en-tour-take-your-picture]
+  why: "Who is in the picture."
+- ids: [en-food-how-many, en-hotel-people, en-shop-how-many, en-food-how-many-portions, en-how-many-pills,
+        en-factory-how-many-workers]
+  why: '"How many": people or things.'
+- ids: [en-food-check, en-food-bill]
+  why: "The same request with another word."
+- ids: [en-food-no-ice, en-food-with-ice, en-bar-glass-ice]
+  why: "With or without ice."
+- ids: [en-food-no-sugar, en-food-not-too-sweet, en-food-how-much-sugar]
+  why: "All about ស្ករ and ផ្អែម."
+- ids: [en-food-spicy, en-food-is-it-spicy, en-food-little-spicy, en-like-spicy-food, en-food-less-spicy,
+        en-food-asked-for-no-chili]
+  why: "Six sentences about ហឹរ."
+- ids: [en-food-peanuts, en-food-allergic-peanuts, en-food-has-peanuts, en-food-dont-eat-that-peanuts]
+  why: "A question, warnings and an answer about peanuts."
+- ids: [en-food-vegetarian, en-food-is-vegetarian, en-food-no-meat, en-food-no-meat-in-it, en-food-make-without-meat,
+        en-food-im-vegan]
+  why: '"no meat", "vegetarian" and "vegan", about a person or a dish.'
+- ids: [en-food-didnt-order, en-food-asked-for-hot, en-food-forgot-my-drink]
+  why: "All say the order is wrong."
+- ids: [en-my-older-sister, en-my-younger-brother]
+  why: "Older or younger, brother or sister."
+- ids: [en-look-beautiful, en-look-handsome, en-shop-looks-good, en-look-great-in-this-one, en-you-look-tired,
+        en-you-look-worried, en-pink-looks-good-on-you]
+  why: '"You look" and one more word: praise or worry.'
+- ids: [en-i-miss-you, en-ill-miss-you, en-abroad-miss-home, en-i-miss-my-family]
+  why: 'Now or later: only "I''ll" tells the first two apart.'
+- ids: [en-i-love-you, en-i-love-you-too]
+  why: "One word more in the answer."
+- ids: [en-sorry-to-bother-you, en-sorry-to-interrupt, en-sorry-for-the-wait]
+  why: 'Three small apologies with "Sorry to" or "Sorry for".'
+- ids: [en-yes, en-fast-uh-huh, en-exactly, en-of-course]
+  why: "Four ways to say yes."
+- ids: [en-no, en-fast-nope, en-no-not-at-all]
+  why: "Three ways to say no."
+- ids: [en-fast-got-it, en-fast-gotcha, en-i-got-it-ball, en-fast-all-set]
+  why: '"Got it" is understood, or the ball is mine.'
+- ids: [en-fast-sounds-good, en-fast-that-works-for-me, en-thats-a-good-idea, en-fair-enough]
+  why: "Four ways to go along with something."
+- ids: [en-think-so, en-dont-think-so, en-i-hope-so, en-i-hope-not, en-i-guess-so]
+  why: "One word turns them around: អញ្ចឹង or អត់."
+- ids: [en-me-too, en-me-neither, en-same-here, en-fast-you-too, en-story-same-thing-happened-to-me]
+  why: '"too" after a yes, "neither" after a no, "you too" gives a wish back.'
+- ids: [en-let-me-check, en-fast-let-me-see, en-basics-let-me-think]
+  why: "All three are ចាំខ្ញុំ...សិន."
+- ids: [en-let-me-know, en-ill-let-you-know, en-partner-ill-let-you-go, en-office-get-back-to-you]
+  why: 'Who tells whom; "let you go" ends a call.'
+- ids: [en-never-mind, en-i-dont-mind, en-mind-if-open-window, en-if-you-change-your-mind, en-whats-on-your-mind]
+  why: '"mind" five times, a different thing each time.'
+- ids: [en-i-dont-mind, en-it-doesnt-matter, en-either-is-fine, en-fine-with-anything, en-up-to-you]
+  why: "All leave the choice to the other person."
+- ids: [en-i-dont-mind, en-i-dont-want-to]
+  why: "Both start with ខ្ញុំអត់, and the meanings are opposite."
+- ids: [en-fast-kind-of, en-learn-a-kind-of-fruit, en-massage-what-kind, en-family-so-kind]
+  why: '"kind": a little, a type, or ចិត្តល្អ.'
+- ids: [en-fast-be-right-there, en-ride-be-right-down, en-be-right-back, en-food-right-with-you]
+  why: '"be right" and one more word: come, come down, come back.'
+- ids: [en-after-you, en-study-you-go-first, en-sorry-go-ahead, en-house-fix-go-ahead, en-class-who-goes-first]
+  why: "All let the other person go on or go first."
+- ids: [en-food-whos-next, en-bar-your-turn, en-study-whose-turn, en-excuse-me-i-was-next]
+  why: '"turn" and "next" are both វេន.'
+- ids: [en-hold-on-tight, en-fast-hang-on-a-sec, en-call-can-you-hold, en-hair-hold-still, en-shop-hold-it-for-me,
+        en-tour-sit-down-hold-on]
+  why: '"hold" and "hang on": grip, wait, don''t move, keep.'
+- ids: [en-job-give-me-a-hand, en-tour-give-hand, en-study-hand-in-homework, en-class-hand-these-out,
+        en-house-hold-my-hand]
+  why: '"hand": help, the hand itself, or give out.'
+- ids: [en-tour-watch-step, en-tour-watch-your-head, en-watch-your-bag, en-fast-watch-my-stuff,
+        en-partner-watch-the-kids, en-watch-my-laptop]
+  why: '"watch": be careful of it, or look after it.'
+- ids: [en-bar-cover-the-bar, en-class-cover-my-class, en-class-watch-my-class, en-hair-cover-the-gray,
+        en-will-my-insurance-cover-this]
+  why: '"cover": take someone''s place, hide, or pay.'
+- ids: [en-wait-for-me, en-remember-me, en-remember-you]
+  why: '"wait" and "remember" are both ចាំ.'
+- ids: [en-phone-cant-hear, en-phone-cant-listen-now, en-partner-not-listening-to-me, en-story-go-on-im-listening]
+  why: '"hear" and "listen" are both ស្តាប់.'
+- ids: [en-speak-english, en-speak-khmer, en-anyone-speak-english, en-abroad-anyone-speak-khmer]
+  why: 'Only the language, or "anyone", tells them apart.'
+- ids: [en-have-a-nice-day, en-abroad-have-a-good-one, en-have-a-good-weekend]
+  why: "Three wishes for the way out; the first two mean the same."
+- ids: [en-enjoy-trip, en-food-enjoy, en-hotel-enjoy-your-stay]
+  why: '"Enjoy your" and one more word.'
+- ids: [en-thank-you-for-coming, en-tour-thanks-for-coming, en-ride-thanks-for-waiting, en-thanks-for-your-help,
+        en-thank-you-for-everything]
+  why: '"Thank you for" and one more word.'
+- ids: [en-thanks-for-asking, en-partner-thanks-for-cooking, en-thanks-for-inviting-me, en-thanks-for-letting-me-know]
+  why: '"Thanks for" and one more word.'
+- ids: [en-office-no-rush, en-phone-no-rush, en-take-your-time, en-take-as-much-time-as-you-need]
+  why: "All tell someone there is no hurry."
+- ids: [en-eaten-yet, en-fast-did-you-eat-yet, en-already-ate, en-have-you-eaten-anything-today,
+        en-food-have-you-ordered]
+  why: "The same question in two ways, and its near neighbors."
+- ids: [en-partner-are-you-ready, en-food-ready, en-fast-ready-to-go, en-im-ready]
+  why: '"Ready?", "ready to order?", "ready to go?", and the answer.'
+- ids: [en-when-will-it-be-ready, en-food-how-soon-ready, en-repair-ready-in-an-hour, en-laundry-not-ready-yet]
+  why: '"ready": when, how soon, not yet.'
+- ids: [en-hotel-room-not-ready, en-delivery-food-not-ready, en-dinner-isnt-ready, en-laundry-not-ready-yet]
+  why: '"isn''t ready yet" about four things.'
+- ids: [en-fast-what-time-get-off-work, en-bar-what-time-do-you-finish, en-usually-finish-at-five]
+  why: '"get off work" and "finish" are both ចេញពីធ្វើការ.'
+- ids: [en-fast-im-off, en-off-on-wednesday, en-ride-where-getting-off]
+  why: '"off": leaving, free from work, or out of the bus.'
+- ids: [en-fast-im-off, en-fast-gotta-run, en-have-to-go-now, en-i-should-get-going]
+  why: "Four ways to say: I'm leaving."
+- ids: [en-fast-gotta-run, en-running-late, en-online-run-small, en-i-ran-out-of-my-medicine,
+        en-food-running-low-milk]
+  why: '"run" five times, and nobody runs.'
+- ids: [en-used-to-play-a-lot, en-used-to-be-a-monk, en-tour-used-to-be-school, en-job-get-used-to-it,
+        en-used-to-be-a-lake, en-not-used-to-the-heat]
+  why: '"used to" is before; "get used to" is ស៊ាំ.'
+- ids: [en-story-did-you-have-fun, en-that-was-so-much-fun, en-story-something-funny-at-work, en-partner-wasnt-funny,
+        en-stop-making-fun-of-me]
+  why: '"fun" is សប្បាយ, "funny" is អស់សំណើច, "make fun of" is ចំអក.'
+- ids: [en-massage-harder, en-that-must-be-hard, en-dont-be-so-hard-on-yourself, en-you-work-so-hard,
+        en-house-site-hard-hat]
+  why: '"hard": strong, difficult, strict, a lot, or not soft.'
+- ids: [en-makeup-light-or-heavy, en-turn-on-the-light, en-ride-right-at-light, en-makeup-too-light-for-my-skin]
+  why: '"light": not heavy, a lamp, a traffic light, a pale color.'
+- ids: [en-turn-it-up, en-bar-music-down, en-abroad-turn-up-heat, en-food-turn-heat-down]
+  why: '"turn up" and "turn down": opposites, one small word apart.'
+- ids: [en-turn-on-the-light, en-nanny-turn-it-off, en-hotel-turn-off-ac, en-hotel-turn-on-hot-water,
+        en-hotel-turn-on-ac, en-repair-dont-turn-it-on]
+  why: '"turn on" and "turn off": opposites, one small word apart.'
+- ids: [en-massage-turn-over, en-ride-turn-around, en-bar-your-turn, en-turn-right]
+  why: '"turn": over, around, right, or ដល់វេន.'
+- ids: [en-hotel-check-in-please, en-hotel-check-out, en-food-check, en-study-check-this, en-let-me-check]
+  why: '"check": the hotel desk, the bill, or have a look.'
+- ids: [en-have-change, en-massage-change-clothes, en-hotel-change-rooms, en-tour-change-buses,
+        en-exchange-some-money]
+  why: '"change": small money, or something different.'
+- ids: [en-phone-charge, en-repair-phone-wont-charge, en-hotel-whats-this-charge, en-ride-charge-for-waiting,
+        en-job-how-much-charge]
+  why: '"charge": the battery, or money.'
+- ids: [en-i-need-a-break, en-job-take-my-break, en-tour-take-a-break, en-minimart-break-a-fifty,
+        en-nails-broke-a-nail]
+  why: '"break": a rest, small bills, or បាក់.'
+- ids: [en-i-need-a-break, en-i-need-a-minute, en-partner-need-time-alone]
+  why: "Three ways to say: let me be for a while."
+- ids: [en-ride-room-for-bags, en-hotel-room-tonight, en-shop-no-room-in-suitcase]
+  why: '"room" to sleep in, or space.'
+- ids: [en-study-open-your-books, en-study-forgot-my-book, en-food-book-table, en-ride-book-you-directly,
+        en-massage-book-for-four]
+  why: '"book" to read, or to reserve.'
+- ids: [en-close-the-door-please, en-ride-dont-cancel, en-partner-close-to-your-family, en-dont-get-too-close-im-sick,
+        en-what-time-close]
+  why: '"close": បិទ or ជិត, and the s sounds different.'
+- ids: [en-office-sign-this, en-bank-sign-here, en-where-do-i-sign, en-airport-holding-sign, en-house-sign-in-here]
+  why: '"sign" your name, or a sign to hold.'
+- ids: [en-abroad-missed-my-flight, en-missed-your-call, en-missed-you-last-night, en-study-what-did-i-miss,
+        en-job-missed-a-spot, en-ill-miss-you]
+  why: '"miss": too late, not there, overlooked, or នឹក.'
+- ids: [en-laundry-shirt-missing, en-office-receipt-missing, en-hotel-something-missing, en-class-missing-one,
+        en-missing-one-document]
+  why: '"missing": one thing or one child isn''t there.'
+- ids: [en-think-im-lost, en-are-you-lost, en-fast-you-lost-me, en-lost-the-receipt, en-story-got-lost-on-the-way]
+  why: '"lost": the way, a thing, or the thread.'
+- ids: [en-you-forgot-your-bag, en-you-forgot-your-change, en-sorry-i-forgot, en-ride-dont-forget-phone,
+        en-office-forgot-attachment]
+  why: 'Who forgot what; "you forgot" and "don''t forget".'
+- ids: [en-phone-left-at-home, en-study-left-homework-at-home, en-ride-left-my-phone, en-hotel-left-something,
+        en-bar-left-my-card]
+  why: '"I left", when Khmer says ភ្លេច.'
+- ids: [en-it-forgot-password, en-study-forgot-my-book, en-learn-forgot-the-word, en-hotel-forgot-my-toothbrush]
+  why: '"I forgot my" and one more word.'
+- ids: [en-partner-pick-me-up, en-online-pick-it-up, en-house-pick-her-up, en-house-grab-eggs,
+        en-laundry-pick-it-up-after-four]
+  why: '"pick up" a person or a thing.'
+- ids: [en-hotel-wake-us-up, en-partner-did-i-wake-you, en-massage-sorry-to-wake-you, en-wake-up-were-here,
+        en-he-wont-wake-up]
+  why: '"wake up": who wakes whom.'
+- ids: [en-sleep-well, en-didnt-sleep-well, en-sweet-dreams]
+  why: "Before the night or after it."
+- ids: [en-massage-did-i-fall-asleep, en-tour-what-if-fall-in, en-story-almost-fell-off-motorbike,
+        en-tailor-a-button-fell-off, en-repair-fell-in-water]
+  why: '"fall" asleep, in, or off; "fell" when it happened.'
+- ids: [en-phone-my-phone-died, en-phone-about-to-die, en-my-back-is-killing-me, en-tour-how-many-died,
+        en-my-grandmother-passed-away]
+  why: '"die" about a phone, "killing me" about a back, "passed away" about a person.'
+- ids: [en-pass-it, en-tour-pass-me-your-bag, en-study-i-passed, en-my-grandmother-passed-away]
+  why: '"pass": hand over, succeed, or die.'
+- ids: [en-my-treat, en-bar-rounds-on-me, en-food-on-the-house, en-ill-pay-next-time, en-i-insist]
+  why: 'Who pays: "on me", "on the house".'
+- ids: [en-its-not-working, en-not-working-right-now, en-not-working-today, en-hotel-ac-broken,
+        en-bank-card-not-working, en-its-broken]
+  why: '"not working" and "broken": a thing, or a person without work.'
+- ids: [en-office-working-on-it, en-food-still-working-on-it]
+  why: '"working on it" is at a desk, or still eating.'
+- ids: [en-hotel-ac-broken, en-hotel-wifi-not-working, en-abroad-heat-not-working, en-office-link-isnt-working,
+        en-hotel-key-card-not-working, en-brain-isnt-working]
+  why: '"isn''t working" about six things.'
+- ids: [en-ride-cant-find-you, en-phone-cant-find-you, en-phone-cant-hear]
+  why: '"I can''t find you", "I can''t hear you".'
+- ids: [en-i-cant-breathe, en-not-breathing, en-is-he-breathing]
+  why: "Breathing: me, him, or a question."
+- ids: [en-cant-swim, en-tour-ok-if-cant-swim, en-tour-can-you-swim]
+  why: "Swimming: a question, an answer, and is it OK."
+- ids: [en-i-cant-find-my-son, en-nanny-cant-find-him, en-abroad-cant-find-my-bag, en-we-found-him]
+  why: '"I can''t find" a child or a bag, and "we found him".'
+- ids: [en-please-stop, en-could-you-stop-that, en-stop-following-me, en-class-stop-it-both, en-stop-here]
+  why: "Four ways to say stop, from calm to loud, and stopping the tuk-tuk."
+- ids: [en-leave-me-alone, en-get-away-from-me, en-partner-need-time-alone, en-stay-back]
+  why: '"Leave me alone" is to a stranger, "time alone" is to someone close.'
+- ids: [en-dont-call-me-that, en-massage-dont-ask-me-that, en-dont-talk-to-me-like-that, en-dont-call-me-sir]
+  why: '"Please don''t" and "me": call, ask, talk.'
+- ids: [en-house-smell-gas, en-i-smell-smoke, en-hotel-smells-like-smoke, en-house-fix-something-burning]
+  why: '"smell": what the nose finds.'
+- ids: [en-have-a-fever, en-have-a-cold, en-have-a-headache, en-i-have-a-toothache, en-health-runny-nose,
+        en-i-have-a-sore-throat]
+  why: '"I have a" and one more word: which illness.'
+- ids: [en-dont-feel-well, en-health-feel-dizzy, en-tour-feel-seasick, en-going-to-throw-up, en-im-feeling-sad-today,
+        en-i-still-feel-weak]
+  why: '"I feel" and what''s wrong.'
+- ids: [en-feel-better-soon, en-feel-much-better, en-im-all-better-now, en-its-getting-worse]
+  why: '"better": a wish, now, or the opposite.'
+- ids: [en-do-you-need-a-doctor, en-need-a-doctor, en-you-should-see-a-doctor, en-do-you-know-a-good-doctor,
+        en-need-to-see-a-dentist]
+  why: '"doctor": who needs one.'
+- ids: [en-take-you-to-hospital, en-ride-take-me-to-hospital, en-nanny-which-hospital]
+  why: "Who takes whom to the hospital."
+- ids: [en-pharmacy-near-here, en-pharmacy-nearby, en-nearest-hospital]
+  why: '"Is there" and "there''s": a question and its answer.'
+- ids: [en-pharmacy-have-a-prescription, en-pharmacy-need-a-prescription]
+  why: '"have" one or "need" one.'
+- ids: [en-shop-one-twice-a-day, en-medicine-twice-a-day, en-once-or-twice-a-week, en-house-twice-a-week,
+        en-pharmacy-how-often]
+  why: '"twice" a day or a week.'
+- ids: [en-house-how-use, en-medicine-how-do-i-take-this, en-air-how-open-this, en-food-how-do-you-eat-this]
+  why: '"How do I" and "this": one word apart.'
+- ids: [en-do-you-need-a-doctor, en-shop-bag, en-do-you-need-a-ride, en-hotel-need-anything,
+        en-ride-need-a-ride-tomorrow]
+  why: '"Do you need" and one more word.'
+- ids: [en-shop-bag, en-shop-no-bag, en-ride-room-for-bags, en-hotel-help-with-bags]
+  why: '"bag" to carry shopping, or luggage.'
+- ids: [en-get-a-receipt, en-want-your-receipt, en-minimart-have-the-receipt, en-office-keep-the-receipts,
+        en-lost-the-receipt]
+  why: "Who has, wants or lost the receipt."
+- ids: [en-hotel-leave-bag, en-hotel-leave-bags-here, en-hotel-leave-key-with-you]
+  why: '"Can I leave" and "you can leave".'
+- ids: [en-hotel-leave-bags-here, en-kh-leave-shoes-here, en-delivery-leave-with-guard, en-ride-leave-at-door]
+  why: '"leave" it here.'
+- ids: [en-car-how-many-bags, en-air-how-many-bags-checking]
+  why: "One word more, and it's about the plane."
+- ids: [en-hotel-reservation, en-food-have-reservation, en-hotel-booking-under, en-hotel-booking-confirmed,
+        en-hotel-calling-about-booking]
+  why: 'Who has a "reservation" or a "booking": both are កក់.'
+- ids: [en-hotel-deposit-20, en-hotel-deposit-back, en-hotel-deposit-for-what, en-how-much-is-the-deposit,
+        en-abroad-get-my-deposit-back]
+  why: "The deposit: pay it, ask about it, get it back."
+- ids: [en-hotel-clean-room, en-hotel-clean-room-now, en-hotel-going-out-clean-now, en-house-kitchen-first]
+  why: "Who may clean the room now."
+- ids: [en-hotel-towel, en-hotel-fresh-towels, en-hotel-need-more-towels, en-hotel-another-pillow]
+  why: "The guest asks for towels, or you offer them."
+- ids: [en-hotel-breakfast, en-hotel-what-time-breakfast, en-hotel-when-want-breakfast, en-hotel-breakfast-included]
+  why: "Four sentences about breakfast; two are the same question from two sides."
+- ids: [en-hotel-breakfast-included, en-food-service-included, en-trip-gas-included, en-tour-ticket-included,
+        en-whats-included-in-the-price]
+  why: '"included" and one more word: most are គិតទាំង.'
+- ids: [en-hotel-how-much-night, en-rental-how-much-per-day, en-how-much-per-kilo]
+  why: "A price for one night, one day, one kilo."
+- ids: [en-how-much-for-two, en-shop-how-much-for-everything, en-how-much-for-both-of-us, en-food-how-many-portions]
+  why: '"How much for": things or people.'
+- ids: [en-how-much-is-the-fee, en-how-much-is-the-deposit, en-bar-how-much-is-a-game, en-hair-how-much-haircut,
+        en-online-how-much-is-delivery, en-trip-how-much-small-tour]
+  why: '"How much is" and one more word.'
+- ids: [en-how-much-should-i-tip, en-repair-how-much-add, en-nanny-how-much-medicine, en-kh-how-much-give-wedding]
+  why: '"How much should I" and one more word.'
+- ids: [en-its-2000-riel, en-its-40000-riel, en-hundred-thousand-riel, en-kh-four-thousand-riel]
+  why: 'Big riel numbers: ពាន់ and ម៉ឺន, but "forty thousand" and "a hundred thousand".'
+- ids: [en-can-you-do-8, en-ride-can-you-do-four, en-shop-how-about-12, en-ok-3-dollars]
+  why: "An offer: only the number changes."
+- ids: [en-does-that-cost-extra, en-trip-no-extra-charge, en-food-cents-extra, en-hair-ten-dollars-extra,
+        en-any-extra-fees]
+  why: '"extra": more to pay, or not.'
+- ids: [en-i-already-paid, en-did-you-already-pay, en-ride-already-paid-in-app, en-hotel-already-paid-online,
+        en-not-paid-for-yet, en-food-havent-paid-yet]
+  why: "Who paid already, and who hasn't."
+- ids: [en-it-went-through, en-payment-didnt-go-through, en-ride-did-it-go-through, en-havent-received-it,
+        en-online-money-not-in-yet]
+  why: "The payment: it worked, or it didn't."
+- ids: [en-shop-bigger, en-shop-smaller, en-shop-one-size-up, en-have-this-in-medium, en-shop-this-dress-in-a-small]
+  why: '"bigger" and "smaller": easily swapped.'
+- ids: [en-it-doesnt-fit, en-car-wont-fit, en-shop-one-size-fits-all, en-ride-fit-five-of-us,
+        en-shop-if-it-doesnt-fit]
+  why: '"fit" clothes, or go into the car.'
+- ids: [en-tailor-tight-or-loose, en-tailor-too-tight-here, en-rental-helmet-too-loose, en-massage-shoulders]
+  why: '"tight" and "loose": opposites.'
+- ids: [en-hair-not-too-short, en-hair-a-little-shorter, en-tailor-pants-shorter, en-short-on-money, en-job-pay-short]
+  why: '"short": the hair, the pants, or the money.'
+- ids: [en-hair-not-too-short, en-food-not-too-sweet, en-massage-not-too-hard]
+  why: '"Not too" and one more word: កុំ...ពេក.'
+- ids: [en-hair-a-little-shorter, en-massage-little-lower, en-house-fix-a-little-higher, en-class-a-little-louder,
+        en-food-little-spicy]
+  why: '"A little" and one more word.'
+- ids: [en-shop-sold-out, en-food-out-of-fish, en-power-is-out, en-house-out-of-dish-soap, en-were-out-of-rice]
+  why: '"out": no more of it.'
+- ids: [en-power-is-out, en-power-out-too, en-powers-back, en-house-power-out-tomorrow]
+  why: "The power is out, back, or out tomorrow."
+- ids: [en-it-internet-down, en-hotel-wifi-not-working, en-internet-so-slow, en-phone-not-loading]
+  why: "The internet: down, broken, or slow."
+- ids: [en-shop-can-you-fix-it, en-hotel-fix-it, en-repair-cant-fix-it, en-house-its-fixed, en-shop-prices-are-fixed]
+  why: '"fix": repair it, or a price that doesn''t move.'
+- ids: [en-job-still-open, en-food-kitchen-still-open, en-shop-still-available, en-abroad-room-still-available,
+        en-ride-night-market-still-open]
+  why: '"still open" and "still available": both are នៅ.'
+- ids: [en-job-are-you-hiring, en-job-not-hiring-now, en-job-why-should-we-hire-you]
+  why: '"hire": who takes whom to work.'
+- ids: [en-job-any-experience, en-job-not-much-experience, en-job-worked-at-a-cafe]
+  why: "The question about experience and two answers."
+- ids: [en-job-good-at, en-job-good-with-people, en-good-at-fixing-things, en-not-very-good-at-it]
+  why: '"good at" a thing, "good with" people.'
+- ids: [en-job-in-five-years, en-partner-us-in-five-years]
+  why: '"yourself" or "us": the boss asks, or the partner.'
+- ids: [en-job-you-got-the-job, en-job-didnt-get-it, en-job-offer-you-the-job, en-job-took-another-job]
+  why: "Got the job, or not."
+- ids: [en-job-how-did-interview-go, en-how-did-the-game-go, en-fast-howd-it-go]
+  why: '"How did it go?" with and without the thing.'
+- ids: [en-job-made-a-mistake, en-sorry-my-mistake, en-think-theres-a-mistake, en-job-mistake-you-made]
+  why: "Whose mistake it is."
+- ids: [en-office-good-job, en-job-doing-great, en-class-well-done, en-class-youll-do-great, en-good-game]
+  why: "Praise: now, before, or after a game."
+- ids: [en-is-this-a-bad-time, en-job-good-time-to-talk, en-phone-can-you-talk]
+  why: '"bad time" and "good time" ask the same thing.'
+- ids: [en-office-on-mute, en-office-was-on-mute, en-phone-was-on-silent]
+  why: '"You''re" or "I was"; "mute" in a meeting, "silent" on a phone.'
+- ids: [en-office-just-sent-it, en-phone-send-it-again, en-office-send-file, en-phone-forward-it,
+        en-office-attached-the-file]
+  why: "Who sends it: sent already, or please send."
+- ids: [en-phone-send-location, en-online-send-your-address, en-phone-telegram, en-phone-send-me-a-photo]
+  why: '"Please send me" and one more word.'
+- ids: [en-phone-send-photos, en-online-send-qr, en-phone-voice-message, en-phone-ill-text-you]
+  why: '"I''ll send you" and one more word: all are ចាំខ្ញុំផ្ញើ.'
+- ids: [en-phone-number, en-hotel-what-room-number, en-food-order-number, en-last-four-digits]
+  why: '"number": of the phone, the room, the order.'
+- ids: [en-whats-your-name, en-abroad-last-name, en-what-was-your-name-again, en-how-say-your-name,
+        en-what-does-your-name-mean]
+  why: "Five questions about a name."
+- ids: [en-whats-your-address, en-office-email-address, en-have-address]
+  why: "The address of a house, or of an email."
+- ids: [en-is-this-yours, en-this-isnt-mine, en-hotel-not-my-shirt, en-ride-not-my-hotel, en-is-this-for-me,
+        en-this-is-for-you]
+  why: '"yours" and "mine", and "for me".'
+- ids: [en-office-is-this-right, en-ride-right-place, en-is-this-the-right-way, en-massage-right-spot,
+        en-is-this-the-right-amount]
+  why: '"right": the way, the place, the spot.'
+- ids: [en-learn-did-i-say-that-right, en-story-did-i-get-that-right, en-study-is-this-sentence-correct]
+  why: "One word apart: said it right, or understood it right."
+- ids: [en-ride-good-place-to-eat, en-hotel-good-place-to-eat, en-ride-where-do-locals-eat]
+  why: "The same question in other words."
+- ids: [en-abroad-asian-store-nearby, en-abroad-khmer-temple-nearby, en-pharmacy-near-here]
+  why: '"Is there" and "nearby".'
+- ids: [en-how-long-sick, en-partner-how-long-together, en-how-long-been-married,
+        en-smalltalk-how-long-learning-english]
+  why: '"How long have you been" and one more word.'
+- ids: [en-hotel-how-eggs, en-food-how-steak, en-hair-how-would-you-like-it, en-how-like-to-pay]
+  why: '"How would you like" and one more word.'
+- ids: [en-food-what-like, en-nails-what-color, en-massage-what-time-would-you-like, en-what-want-eat]
+  why: '"What would you like" and "what do you want".'
+- ids: [en-food-get-coffee, en-food-still-get-coffee, en-fast-gonna-get-coffee, en-get-coffee-sometime]
+  why: "Coffee: order it, fetch it, or meet for it."
+- ids: [en-food-anything-else, en-call-anything-else-help, en-food-something-else-instead]
+  why: '"Anything else?" is more, "something else" is instead.'
+- ids: [en-food-here-you-are, en-fast-there-you-go]
+  why: '"Here you go" gives something, "there you go" says it worked.'
+- ids: [en-food-here-or-to-go, en-food-get-this-to-go, en-hotel-pack-breakfast, en-food-box-for-that]
+  why: '"to go": ខ្ចប់.'
+- ids: [en-what-does-it-look-like, en-what-does-he-look-like, en-food-taste-like, en-study-whats-school-like,
+        en-like-cambodia]
+  why: '"like" is ដូច and ចូលចិត្ត.'
+- ids: [en-really-like-it, en-hair-dont-really-like-it, en-not-really-my-thing, en-not-really]
+  why: '"really" and "not really" turn it around.'
+- ids: [en-love-it-here, en-love-this-song, en-i-love-it-thank-you]
+  why: '"I love": the place, the song, the haircut.'
+- ids: [en-like-khmer-food, en-like-spicy-food, en-like-football, en-like-cambodia, en-whats-your-favorite-food]
+  why: '"Do you like" and one more word, and what they like most.'
+- ids: [en-come-with-us, en-can-i-come-with-you, en-fast-want-me-to-come, en-fast-wanna-come]
+  why: "Who goes with whom."
+- ids: [en-like-to-join-us, en-can-i-join-you, en-office-join-us-for-lunch, en-office-join-online]
+  why: '"join": who joins whom.'
+- ids: [en-sorry-cant-make-it, en-cant-tonight, en-id-love-to-but-i-cant, en-already-have-plans]
+  why: "Four ways to turn down an invitation."
+- ids: [en-want-to-hang-out, en-what-up-to-tonight, en-plans-for-weekend, en-are-you-busy]
+  why: "An invitation usually starts like this."
+- ids: [en-maybe, en-probably, en-maybe-next-time, en-maybe-youre-right, en-not-now-maybe-later]
+  why: '"maybe" and "probably": both are ប្រហែល.'
+- ids: [en-sorry-to-hear-that, en-sorry-for-your-loss, en-thats-too-bad, en-story-poor-thing]
+  why: 'Bad news from someone else: "sorry" here is no apology.'
+- ids: [en-too-expensive, en-thats-too-bad]
+  why: '"too bad" isn''t about a price.'
+- ids: [en-itll-be-ok, en-ill-be-ok, en-thats-ok, en-partner-is-that-ok]
+  why: '"OK": it, I, or a question.'
+- ids: [en-im-so-excited, en-im-so-scared, en-im-so-embarrassed, en-im-so-jealous, en-im-so-stressed-out,
+        en-im-so-tired, en-im-so-happy, en-im-so-thirsty]
+  why: '"I''m so" and one more word: which feeling.'
+- ids: [en-im-so-happy-for-you, en-happy-with-you, en-im-proud-of-you, en-im-so-happy]
+  why: '"happy for you" is about their good news.'
+- ids: [en-are-you-angry, en-partner-not-mad-just-tired, en-still-mad-at-me, en-dont-be-angry,
+        en-partner-still-a-little-upset]
+  why: '"angry", "mad" and "upset": all are ខឹង or អន់ចិត្ត.'
+- ids: [en-are-you-bored, en-are-you-tired, en-are-you-lost, en-are-you-hurt, en-are-you-angry]
+  why: '"Are you" and one more word.'
+- ids: [en-this-is-my-mother, en-this-is-my-father, en-this-is-my-wife, en-partner-my-girlfriend,
+        en-partner-this-is-from-my-mom, en-this-is-my-granddaughter]
+  why: '"This is my" and one more word.'
+- ids: [en-im-home, en-phone-im-here, en-partner-almost-home, en-delivery-not-home]
+  why: '"I''m home", "I''m here", "I''m almost home".'
+- ids: [en-partner-dont-have-to-do-that, en-partner-dont-have-to-finish, en-tour-dont-have-to-buy,
+        en-ride-dont-have-to-wait]
+  why: '"You don''t have to" isn''t "don''t".'
+- ids: [en-partner-shouldnt-have-said-that, en-partner-you-shouldnt-have, en-kh-shouldnt-have-asked,
+        en-story-you-should-have-come, en-class-should-have-called-you]
+  why: '"should have": too late now, and "you shouldn''t have!" is a thank-you.'
+- ids: [en-borrow-your-charger, en-tour-borrow-this-scarf, en-cant-lend-money, en-study-borrow-a-pen]
+  why: '"borrow" and "lend" are both ខ្ចី.'
+- ids: [en-you-still-owe-me-20, en-i-owe-you-one, en-bar-owe, en-i-owe-you-an-apology]
+  why: '"owe": money, a favor, or a sorry.'
+- ids: [en-do-i-need-an-appointment, en-do-you-have-an-appointment, en-can-i-make-an-appointment,
+        en-massage-move-appointment]
+  why: '"need", "have", "make", "move" an appointment.'
+- ids: [en-half-past-two, en-lets-say-half-past-six, en-quarter-to-five]
+  why: '"past" and "to" count in opposite directions.'
+- ids: [en-tomorrow, en-yesterday, en-day-after-tomorrow, en-two-days-ago]
+  why: "Forward or back, one day or two."
+- ids: [en-every-day, en-every-other-day]
+  why: "One word more, and it's half as often."
+- ids: [en-study-when-is-the-test, en-study-whens-the-deadline, en-study-due-on-friday, en-kh-when-is-new-year,
+        en-whens-your-birthday]
+  why: '"When''s" and one more word.'
+- ids: [en-study-lets-get-started, en-nanny-get-dressed]
+  why: '"Let''s get" and one more word.'
+- ids: [en-wear-helmet, en-house-site-hard-hat, en-tour-life-jacket, en-car-seat-belt, en-nanny-shoes-on,
+        en-tour-put-on-sunscreen]
+  why: '"put on" and "wear": all are ពាក់ or លាប.'
+- ids: [en-abroad-press-red-button, en-press-this-button]
+  why: '"Press" the button: the one to stop it, or this one.'
+- ids: [en-story-was-on-my-way-home, en-phone-on-my-way]
+  why: '"on my way" now, or in a story.'
+- ids: [en-nanny-write-a-reference, en-study-write-me-a-recommendation, en-job-reference]
+  why: '"reference" for a job, "recommendation" for a school.'
+- ids: [en-where-you-going, en-where-next, en-where-from, en-story-where-did-you-grow-up]
+  why: '"Where" and one more part.'
+- ids: [en-office-im-new-here, en-phone-im-here]
+  why: "\"I'm here\" and \"I'm new here\": arrived, or just started."
+- ids: [en-where-staying, en-phone-where-are-you, en-where-from]
+  why: '"Where are you" by itself, with "staying", and with "from".'
+- ids: [en-story-what-did-you-do-yesterday, en-what-did-you-do-last-night, en-what-do-you-do]
+  why: '"do" and "did", yesterday and last night.'
+- ids: [en-sorry-cant-make-it, en-sorry-cant-do-that]
+  why: "\"Sorry, I can't\": come, or do it."
+- ids: [en-what-should-i-bring, en-what-should-i-wear]
+  why: '"What should I" and one more word, both before a party.'
+- ids: [en-food-thats-all, en-thats-enough-thanks, en-thats-perfect-thanks]
+  why: '"That is all", "enough" or "perfect", and thanks: all three are ...ហើយ អរគុណ.'
+- ids: [en-how-are-you, en-bless-you]
+  why: 'Both are សុខសប្បាយ in Khmer.'
+- ids: [en-where-last-see-it, en-where-last-see-him]
+  why: '"it" or "him": one word apart.'
+- ids: [en-my-back-hurts, en-my-stomach-hurts, en-class-her-stomach-hurts, en-my-back-is-killing-me, en-abroad-hurt-back-at-work]
+  why: 'Which part hurts, and whose.'
+- ids: [en-tried-amok, en-have-you-ever-tried-durian]
+  why: 'The same question about two foods, with and without "ever".'
+- ids: [en-nanny-nap-time, en-time-for-bed, en-house-time-for-bath, en-tour-time-to-go]
+  why: '"Time" and one more word.'
+- ids: [en-whats-in-this, en-food-whats-in-amok, en-bar-whats-in-this-one, en-whats-in-the-box, en-massage-whats-in-the-oil]
+  why: '"What is in" a dish, a drink or a box.'
+- ids: [en-plans-for-weekend, en-partner-do-this-weekend, en-how-was-weekend, en-have-a-good-weekend]
+  why: 'The weekend: before it, after it, or a wish.'
+- ids: [en-are-you-married, en-im-married, en-how-long-been-married, en-partner-asking-if-were-married]
+  why: '"married": asked, answered, and for how long.'
+- ids: [en-have-children, en-i-have-two-kids, en-dont-have-kids-yet, en-how-old-are-your-kids]
+  why: 'Kids: a question and two opposite answers.'
+- ids: [en-air-is-this-the-gate, en-abroad-line-for-passport-control, en-is-this-the-right-way]
+  why: '"Is this the" and one more part.'
+- ids: [en-hotel-see-room, en-abroad-come-and-see-it]
+  why: 'Both ask to look at a room.'
+- ids: [en-how-much-to-send-this, en-bank-send-money-abroad, en-partner-send-money-home, en-shop-ship-to-germany]
+  why: '"send": a parcel or money.'
+- ids: [en-office-any-questions, en-tour-anyone-have-a-question, en-basics-ask-a-question, en-job-any-questions-for-me]
+  why: 'Who asks whom for a question.'
+- ids: [en-bar-pay-now-later, en-hotel-pay-at-check-out, en-shop-pay-when-it-arrives, en-laundry-pay-when-ready]
+  why: '"pay" now, at the end, or when it comes.'
+- ids: [en-massage-never-had-before, en-massage-your-first-massage]
+  why: 'The guest says it, or you ask.'
+- ids: [en-scan-here, en-food-scan-for-menu]
+  why: '"Scan": to pay, or for the menu.'
+- ids: [en-delivery-soup-spilled, en-food-spilled-my-drink]
+  why: '"spilled": the soup or a drink.'
+- ids: [en-food-ask-kitchen, en-food-tell-the-kitchen]
+  why: '"ask" or "tell" the kitchen.'
+- ids: [en-can-i-get-your-number, en-shop-name-and-number]
+  why: 'The same words from a stranger, or from a shop.'
+- ids: [en-shop-can-i-try-this-on, en-shop-try-on, en-shop-try-some]
+  why: '"try on" clothes, "try some" food.'
+- ids: [en-sorry-im-working, en-office-shes-in-a-meeting, en-office-another-meeting-then, en-shop-with-a-customer]
+  why: 'All say: not now, busy.'
+- ids: [en-house-what-cook-tonight, en-house-what-time-dinner, en-house-how-many-for-dinner]
+  why: 'Dinner: what, when, for how many.'
+- ids: [en-office-tomorrow-off, en-off-on-wednesday, en-office-on-leave-next-week]
+  why: '"off" and "on leave": all are ឈប់សម្រាក.'
+- ids: [en-job-where-is-the-interview, en-job-here-for-interview, en-job-interview-tomorrow, en-job-how-did-interview-go]
+  why: '"interview" and one more part.'
+- ids: [en-massage-ten-minutes-left, en-class-five-minutes-left, en-class-times-up-pencils-down]
+  why: 'Minutes left, or none.'
+- ids: [en-bank-card-not-working, en-bank-card-is-blocked, en-bank-atm-ate-my-card]
+  why: 'What went wrong with the card.'
+- ids: [en-kh-give-food-to-monks, en-kh-food-for-the-spirits]
+  why: 'Food for the monks, or for the spirits.'
+- ids: [en-house-dont-let-dog-out, en-house-walk-the-dog]
+  why: 'The dog goes out, or stays in.'
+- ids: [en-color-in-green, en-shop-in-black, en-pink-looks-good-on-you, en-wearing-a-yellow-shirt, en-the-lights-green,
+        en-dark-blue-or-black, en-the-gold-one-or-the-silver-one, en-food-red-or-white-wine]
+  why: 'Color words: learned together, they swap.'
+- ids: [en-whats-your-favorite-color, en-whats-your-favorite-food, en-study-favorite-subject, en-favorite-singer,
+        en-favorite-team, en-tour-favorite-temple, en-tour-what-like-most]
+  why: '"favorite" and one more word.'
+- ids: [en-watch-out-for-the-cows, en-rat-in-the-kitchen, en-any-animals-at-home, en-what-kind-of-bird]
+  why: 'Animals: cow, rat and mouse, pig and duck, bird.'
+- ids: [en-born-in-july, en-rains-a-lot-in-august, en-going-home-in-december, en-shes-due-in-march, en-on-may-third]
+  why: 'Months: only the name tells them apart.'
+- ids: [en-back-in-the-spring, en-what-seasons-here, en-abroad-when-does-summer-start, en-kh-rainy-season-end]
+  why: 'Seasons: spring and summer, rainy and dry.'
+- ids: [en-abroad-when-does-school-start, en-abroad-when-does-summer-start, en-study-next-course-start]
+  why: '"When does" and "start": school, summer, a course.'
+- ids: [en-north-or-south, en-tour-does-it-face-east]
+  why: 'North and south, east and west.'
+- ids: [en-like-it-because-quiet, en-because-its-too-far, en-late-because-of-traffic, en-it-was-late-went-home,
+        en-shop-cotton-nice-and-cool]
+  why: '"because" before the reason, "because of" before a thing, "so" before what follows.'
+- ids: [en-phone-might-be-late, en-office-might-work-saturday, en-might-need-your-passport, en-that-must-be-hard]
+  why: '"might" is ប្រហែល, "must be" is nearly sure.'
+- ids: [en-office-couldnt-finish-yesterday, en-phone-couldnt-hear-phone, en-delivery-couldnt-find-house,
+        en-phone-cant-hear]
+  why: '"couldn''t" is over, "can''t" is now: Khmer says អត់ for both.'
+- ids: [en-trip-leave-unless-it-rains, en-job-dont-sign-unless, en-no-refunds-unless-receipt]
+  why: '"unless" is បើអត់: easily heard as "if".'
+- ids: [en-job-came-in-even-though-sick, en-it-still-slow-even-though, en-charged-me-even-though]
+  why: '"even though" and one more part.'
+- ids: [en-if-i-were-you-wait, en-wouldnt-do-that, en-if-i-had-time, en-if-you-won-the-lottery]
+  why: '"if I were", "if I had", "if you won": none of it is so.'
+- ids: [en-as-tall-as-his-dad, en-not-as-spicy-as-it-looks, en-come-as-soon-as-i-can]
+  why: '"as … as": the same, not the same, or soon.'
+- ids: [en-health-more-than-money, en-speaking-harder-than-reading, en-two-years-older, en-better-than-before,
+        en-learn-speaks-better-than-me]
+  why: '"than": which one is more.'
+- ids: [en-ride-too-hot-to-walk, en-too-far-to-walk, en-too-lazy-to-cook, en-job-too-shy-to-ask,
+        en-phone-too-late-to-call]
+  why: '"too … to": so much that it doesn''t work.'
+- ids: [en-is-20-dollars-enough, en-not-enough-money-with-me, en-ride-enough-gas, en-wide-enough-for-a-car,
+        en-thats-enough-thanks]
+  why: '"enough": money, gas, space, or no more, please.'
+- ids: [en-phone-calling-since-morning, en-job-here-since-seven, en-broken-since-monday, en-lived-here-since]
+  why: '"since" and when it began.'
+- ids: [en-was-turning-when-he-hit-me, en-it-saving-when-power-went-out, en-story-sleeping-when-you-called]
+  why: '"I was …ing when": two things at once.'
+- ids: [en-job-boss-wants-me-sunday, en-career-parents-want-teacher, en-office-want-me-to-call,
+        en-office-call-them-for-me]
+  why: '"want me to": who wants it, and who does it.'
+- ids: [en-beautiful-isnt-it, en-daras-cousin-arent-you, en-you-didnt-forget-did-you]
+  why: 'The little question at the end turns with the verb.'
+- ids: [en-live-by-myself, en-learned-it-by-myself, en-partner-cant-do-everything, en-did-you-come-by-yourself,
+        en-traveling-alone]
+  why: '"by myself": alone, or without help.'
+- ids: [en-either-monday-or-tuesday, en-either-is-fine, en-i-like-both, en-neither-of-us-can-cook]
+  why: '"either", "both" and "neither": one, two or none.'
+- ids: [en-thats-so-exciting, en-im-so-excited]
+  why: '"exciting" is the news, "excited" is the person.'
+- ids: [en-movie-kind-of-boring, en-are-you-bored]
+  why: '"boring" is the movie, "bored" is the person.'
+- ids: [en-thats-interesting, en-phone-not-interested]
+  why: '"interesting" is the thing, "interested" is the person.'
+- ids: [en-is-it-true, en-thats-true, en-tell-me-the-truth]
+  why: '"true" and "the truth".'
+- ids: [en-i-cant-decide, en-good-choice, en-had-no-choice]
+  why: '"decide" and "choice": both are about រើស.'
+- ids: [en-dont-be-silly, en-that-was-stupid-of-me]
+  why: '"silly" is friendly, "stupid" isn''t.'
+- ids: [en-trip-how-much-small-tour, en-trip-how-long-small-tour]
+  why: '"How much" or "how long", and the same small tour.'
+- ids: [en-trip-want-to-see-sunrise, en-tour-see-the-sunrise, en-trip-for-sunrise-four-thirty, en-tour-sunset-time]
+  why: '"sunrise" and "sunset": one word part apart.'
+- ids: [en-trip-what-time-pick-you-up, en-trip-where-pick-you-up, en-trip-pick-you-up-at-five, en-nanny-when-pick-up,
+        en-ride-pick-us-up-at-eight, en-hotel-pick-us-up-airport]
+  why: '"pick up" a person: who fetches whom, when and where.'
+- ids: [en-ill-wait-here, en-ride-ill-wait-outside, en-phone-outside, en-delivery-downstairs]
+  why: '"I''ll wait" or "I''m": here, outside, downstairs.'
+- ids: [en-whats-wrong, en-whats-wrong-with-it, en-car-whats-wrong-motorcycle]
+  why: '"What''s wrong?" about a person or a thing.'
+- ids: [en-ride-crash-on-the-bridge, en-theres-been-an-accident]
+  why: '"crash" and "accident": both are បុកគ្នា.'
+- ids: [en-motorcycle-was-stolen, en-stole-my-bag]
+  why: '"was stolen" and "someone stole".'
+- ids: [en-hotel-this-month-or-next, en-this-friday-or-next-friday]
+  why: '"this … or next …": month and Friday.'
+- ids: [en-hotel-calling-about-booking, en-job-calling-about-application]
+  why: '"I''m calling about" a room or a job.'
+- ids: [en-phone-message-me-facebook, en-shop-message-me-telegram]
+  why: '"message me on" one app or the other.'
+- ids: [en-phone-what-name-search, en-food-what-name-put]
+  why: '"What name should I": look for it, or write it down.'
+- ids: [en-call-speak-to-general-manager, en-speak-to-the-manager, en-phone-speak-to-sokha]
+  why: '"speak to": on the phone, or an unhappy guest.'
+- ids: [en-good-restaurant-near-here, en-pharmacy-near-here, en-church-near-here, en-gym-near-here]
+  why: '"Is there … near here?": only the place changes.'
+- ids: [en-across-the-bridge, en-across-the-street, en-across-from-the-school]
+  why: '"across" is the other side, "across from" is face to face.'
+- ids: [en-in-the-city-center, en-abroad-bus-downtown]
+  why: '"city center" and "downtown" are both កណ្តាលក្រុង.'
+- ids: [en-food-what-juice, en-what-kind-of-music, en-massage-what-kind, en-what-kind-of-bird]
+  why: '"What kind of" and one more word.'
+- ids: [en-food-flour-in-this, en-food-fish-sauce-in-this]
+  why: '"Is there … in this?": one word apart.'
+- ids: [en-i-brought-some-snacks, en-i-brought-you-some-fruit]
+  why: '"I brought" for everyone, or for you.'
+- ids: [en-does-that-include-tax, en-online-include-delivery, en-house-fix-include-parts]
+  why: '"Does that include" and one more word.'
+- ids: [en-online-free-delivery-buy-two, en-minimart-buy-two-get-one]
+  why: 'Buy two: free delivery, or one more.'
+- ids: [en-smoking-bad-for-health, en-i-quit-smoking]
+  why: '"quit smoking": you should, or I did.'
+- ids: [en-study-failed-the-test, en-study-i-passed]
+  why: '"failed" and "passed": opposites.'
+- ids: [en-study-exam-tomorrow, en-job-interview-tomorrow]
+  why: '"exam" and "interview", both tomorrow.'
+- ids: [en-what-are-your-hobbies, en-do-for-fun]
+  why: 'The same question in two ways.'
+- ids: [en-do-in-the-future, en-career-when-you-grow-up, en-partner-do-this-weekend]
+  why: '"What do you want to": this weekend, one day, or as a grown-up.'
+- ids: [en-dont-put-it-on-the-ground, en-put-it-against-the-wall, en-put-it-on-the-table]
+  why: '"put it": on the ground, against the wall, on the table.'
+- ids: [en-might-need-your-passport, en-tour-need-passports]
+  why: '"You might need" it, or "do we need" it.'
+- ids: [en-that-was-really-helpful, en-youve-helped-me-a-lot]
+  why: 'Two ways to thank someone for help.'
+- ids: [en-give-me-some-advice, en-office-give-you-feedback]
+  why: '"advice" you ask for, "feedback" you give: both are យោបល់.'
+- ids: [en-kh-which-island, en-nanny-which-hospital]
+  why: '"Which … should we go to?": one word apart.'
+- ids: [en-open-during-new-year, en-kh-when-is-new-year, en-doing-for-khmer-new-year]
+  why: 'Three questions about Khmer New Year.'
+- ids: [en-going-home-in-december, en-going-home-for-weekend]
+  why: '"I''m going home" for a weekend or in December.'
+- ids: [en-pollution-is-bad-today, en-traffic-bad]
+  why: '"is bad today": the air or the road.'
+- ids: [en-how-we-show-respect, en-how-we-say-hello]
+  why: '"It''s how we" and one more part.'
+- ids: [en-nanny-pajamas-on, en-nanny-shoes-on, en-nanny-get-dressed]
+  why: '"put your … on" and "get dressed".'
+- ids: [en-come-as-soon-as-i-can, en-come-if-i-can]
+  why: '"as soon as I can" is a promise, "if I can" isn''t.'
+- ids: [en-little-english, en-dont-speak-english, en-they-dont-speak-english, en-english-not-good]
+  why: '"I speak a little", "I don''t speak" and "they don''t speak": each about how much English somebody knows.'
+- ids: [en-abroad-here-to-work, en-air-here-on-vacation, en-moved-here-for-work, en-house-here-to-fix-ac]
+  why: '"I''m here" and what for.'
+- ids: [en-repair-motorbike-wont-start, en-house-washing-machine-wont-start, en-repair-phone-wont-charge]
+  why: '"won''t start" and "won''t charge": only the thing tells them apart.'
+- ids: [en-rental-flat-tire, en-repair-check-the-brakes, en-repair-change-the-oil]
+  why: '"Can you" and one thing on the motorbike.'
+- ids: [en-house-fix-just-needs-cleaning, en-house-fix-needs-refrigerant]
+  why: '"It needs": the two usual answers about an AC that isn''t cold.'
+- ids: [en-study-what-year-are-you-in, en-study-in-eleventh-grade, en-what-grade]
+  why: 'A grade at school or a year at university, asked and answered.'

@@ -1,0 +1,162 @@
+- id: dlg-drink-fifty
+  title: Fifty percent?
+  ctx: 🍻 a friend's table, Friday night
+  band: 3
+  topic: night
+  woman: skip
+  lines:
+    - who: friend
+      spk: m
+      km: មក! អង្គុយ នេះ ម៉ាក
+      en: Come on! Sit here, bro.
+      gloss: {នេះ: here, ម៉ាក: bro}
+    - who: uncle
+      spk: m
+      km: ចាក់ ឲ្យ គាត់ មួយ
+      en: Pour him one.
+      gloss: {ចាក់: pour, ឲ្យ: for, គាត់: him}
+    - who: friend
+      spk: m
+      km: ជល់ មួយ! មួយ រយ ភាគរយ!
+      en: Cheers! A hundred percent!
+    - who: you
+      spk: m
+      km: ហាសិប ភាគរយ បាន ទេ?
+      en: Fifty percent, OK?
+      gloss: {បាន: OK, ទេ: "?"}
+    - who: friend
+      spk: m
+      km: អត់ បាន! ប្រុស អី ផឹក តែ ហាសិប?
+      en: No way! What kind of man only drinks fifty?
+      gloss: {បាន: OK, ប្រុស: man, អី: what kind, តែ: only}
+  note: "{មួយ រយ ភាគរយ} means empty the glass; {ហាសិប} is half."
+
+- id: dlg-drink-one-more
+  title: One more, then home
+  ctx: 🍻 four cans in
+  band: 3
+  topic: night
+  lines:
+    - who: friend
+      spk: m
+      km: ផឹក ទៀត ទៅ!
+      en: Come on, drink more!
+      gloss: {ទៀត: more, ទៅ: go on}
+    - who: you
+      spk: m
+      km: ស្រវឹង ហើយ, ស្អែក ធ្វើ ការ
+      en: I'm drunk. I have work tomorrow.
+      gloss: {ធ្វើ: do}
+    - who: friend
+      spk: m
+      km: ស្រវឹង អី? មុខ អត់ ទាន់ ក្រហម ផង
+      en: You're drunk? Your face isn't even red yet.
+      gloss: {អី: what, មុខ: face, ទាន់: yet, ផង: even}
+    - who: you
+      spk: m
+      km: មួយ ទៀត ហើយ ទៅ ផ្ទះ
+      en: One more, then I'm going home.
+      gloss: {ទៀត: more, ហើយ: then}
+      cue: Give in, but set a limit.
+    - who: friend
+      spk: m
+      km: និយាយ ចឹង រាល់ ដង!
+      en: You say that every time!
+      gloss: {និយាយ: say, ចឹង: that, ដង: time}
+
+- id: dlg-drink-scared-gf
+  title: Scared of the girlfriend
+  ctx: 📱 your phone buzzes at the table
+  band: 3
+  topic: partner
+  woman: skip
+  lines:
+    - who: friend
+      spk: m
+      km: អ្នក ណា ខល? សង្សារ ហ្អេ?
+      en: Who's calling? Your girlfriend?
+      gloss: {ណា: which, សង្សារ: girlfriend, ហ្អេ: "huh?"}
+    - who: you
+      spk: m
+      km: បាទ, គាត់ ហៅ ឲ្យ ទៅ ផ្ទះ
+      en: Yes, she's telling me to come home.
+      gloss: {គាត់: she, ហៅ: call (me), ឲ្យ: to}
+    - who: friend
+      spk: m
+      km: ខ្លាច សង្សារ មែន?
+      en: You're scared of her, aren't you?
+      gloss: {សង្សារ: girlfriend, មែន: "right?"}
+    - who: you
+      spk: m
+      km: បាទ ខ្លាច ណាស់!
+      en: Yes, very scared!
+      gloss: {ណាស់: very}
+    - who: friend
+      spk: m
+      km: ទៅ ចុះ, ស្អែក មក ទៀត ណា
+      en: Go on, then. Come back tomorrow, OK?
+      gloss: {ចុះ: "(go ahead)", ទៀត: again, ណា: "OK?"}
+
+- id: dlg-drink-karaoke
+  title: Your turn to sing
+  ctx: 🎤 karaoke, the mic comes around
+  band: 3
+  lines:
+    - who: friend
+      spk: m
+      km: ដល់ វេន បង ហើយ!
+      en: Your turn!
+      gloss: {ដល់: "(it's) reached", បង: your, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ ចេះ ច្រៀង ទេ
+      en: I can't sing.
+      gloss: {ខ្ញុំ: I, ទេ: "(not)"}
+    - who: friend
+      spk: m
+      km: ច្រៀង បទ ខ្មែរ មួយ!
+      en: Sing a Khmer song!
+      gloss: {ខ្មែរ: Khmer}
+    - who: uncle
+      spk: m
+      km: ពីរោះ ណាស់! មួយ បទ ទៀត!
+      en: So beautiful! Another one!
+      gloss: {ណាស់: so, ទៀត: more}
+    - who: you
+      spk: m
+      km: អត់ ទេ! តោះ ញ៉ាំ វិញ!
+      en: No! Let's eat instead!
+      gloss: {អត់: "no", ទេ: "(not)", វិញ: instead}
+
+- id: dlg-drink-morning-after
+  title: The morning after
+  ctx: ☕ next morning, at the coffee stall
+  band: 4
+  topic: night
+  lines:
+    - who: friend
+      spk: m
+      km: ស្វាង នៅ?
+      en: Are you sober yet?
+      gloss: {នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: នៅ ទេ, ឈឺ ក្បាល ណាស់
+      en: Not yet. My head really hurts.
+      gloss: {នៅ: still, ទេ: not, ឈឺ: hurt, ណាស់: so much}
+    - who: friend
+      spk: m
+      km: យប់ មិញ បង ច្រៀង បី ម៉ោង!
+      en: Last night you sang for three hours!
+      gloss: {មិញ: last, បង: you, ម៉ោង: hours}
+    - who: you
+      spk: m
+      km: ចាំ អត់ បាន ទេ
+      en: I can't remember.
+      gloss: {ចាំ: remember, បាន: can, ទេ: "(not)"}
+    - who: friend
+      spk: m
+      km: យប់ នេះ ផឹក ទៀត អត់?
+      en: Do you want to drink again tonight?
+      gloss: {នេះ: this, ទៀត: again, អត់: "?"}
+  find: "im hungover, hangover"

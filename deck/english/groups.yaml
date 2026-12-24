@@ -1,0 +1,673 @@
+# Headings inside a theme, in the order the phrasebook shows them: what people look for first on top (STYLE.md "Headings").
+# Each phrase says its own: heading: <label>, spelled as here. notes: stays empty; this file is only the labels and their order.
+transport:
+  - label: អញ្ជើញភ្ញៀវជិះ
+    notes:
+  - label: ភ្ញៀវចង់ទៅណា
+    notes:
+  - label: តម្លៃ និងលុយ
+    notes:
+  - label: រកភ្ញៀវឲ្យឃើញ
+    notes:
+  - label: នៅតាមផ្លូវ
+    notes:
+  - label: ប្រាប់ផ្លូវ និងឈប់
+    notes:
+  - label: ពេលភ្ញៀវចុះ
+    notes:
+  - label: កក់ទុក និងនាំដើរលេង
+    notes:
+  - label: ទទួលនៅព្រលាន និងចំណត
+    notes:
+  - label: ដឹកម្ហូប និងឥវ៉ាន់
+    notes:
+  - label: ពេលយប់ និងសុវត្ថិភាព
+    notes:
+  - label: ឡានខូច និងបុកគ្នា
+    notes:
+
+tours:
+  - label: គម្រោង និងតម្លៃ
+    notes:
+  - label: នាំភ្ញៀវដើរ
+    notes:
+  - label: សំណួរនៅប្រាសាទ
+    notes:
+  - label: ធ្វើបាន ឬអត់
+    notes:
+  - label: រូបថត
+    notes:
+  - label: សម័យប៉ុលពត
+    notes:
+  - label: សុវត្ថិភាព
+    notes:
+  - label: ទូក និងឡានក្រុង
+    notes:
+  - label: ចុះលេងទឹក
+    notes:
+  - label: ធ្វើម្ហូប និងភ្លក់
+    notes:
+  - label: ភ្ញៀវស្នាក់នៅផ្ទះ
+    notes:
+  - label: លាភ្ញៀវ
+    notes:
+
+hotel:
+  - label: កក់បន្ទប់ និងតម្លៃ
+    notes:
+  - label: ភ្ញៀវមកដល់
+    notes:
+  - label: នាំទៅបន្ទប់
+    notes:
+  - label: បាយព្រឹក
+    notes:
+  - label: ភ្ញៀវចេញដើរលេង
+    notes:
+  - label: សម្អាតបន្ទប់
+    notes:
+  - label: បោកខោអាវ
+    notes:
+  - label: ភ្ញៀវត្រូវការអី
+    notes:
+  - label: បន្ទប់មានបញ្ហា
+    notes:
+  - label: ច្បាប់ និងពេលយប់
+    notes:
+  - label: ចេញពីបន្ទប់
+    notes:
+
+massage:
+  - label: កក់ម៉ោង
+    notes:
+  - label: សេវា និងតម្លៃ
+    notes:
+  - label: សុខភាពភ្ញៀវ
+    notes:
+  - label: មុនចាប់ផ្តើម
+    notes:
+  - label: ខ្លាំង ឬស្រាល
+    notes:
+  - label: ពេលកំពុងម៉ាស្សា
+    notes:
+  - label: ពេលរួចហើយ
+    notes:
+  - label: បដិសេធឲ្យច្បាស់
+    notes:
+
+food:
+  - label: ភ្ញៀវចូលមក
+    notes:
+  - label: ហៅម្ហូប
+    notes:
+  - label: ក្នុងម្ហូបមានអី
+    notes:
+  - label: អាឡែស៊ី និងតមសាច់
+    notes:
+  - label: កាហ្វេ និងភេសជ្ជៈ
+    notes:
+  - label: នំ និងខួបកំណើត
+    notes:
+  - label: ខ្ចប់ និងដឹកទៅឲ្យ
+    notes:
+  - label: បម្រើតុ
+    notes:
+  - label: ពេលមានបញ្ហា
+    notes:
+  - label: គិតលុយ និងលាគ្នា
+    notes:
+  - label: ម្ហូបតាមផ្លូវ
+    notes:
+  - label: ក្នុងផ្ទះបាយ
+    notes:
+
+bar:
+  - label: ហៅភេសជ្ជៈ
+    notes:
+  - label: អង្គុយផឹកលេង
+    notes:
+  - label: ភ្លេង និងប៊ីយ៉ា
+    notes:
+  - label: គិតលុយ
+    notes:
+  - label: ភ្ញៀវស្រវឹង
+    notes:
+  - label: បដិសេធឲ្យច្បាស់
+    notes:
+  - label: ពេលបិទ និងការងារ
+    notes:
+
+shop:
+  - label: ទទួលភ្ញៀវ
+    notes:
+  - label: រើសឥវ៉ាន់
+    notes:
+  - label: សាយ និងពណ៌
+    notes:
+  - label: ខោអាវ និងស្បែកជើង
+    notes:
+  - label: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+    notes:
+  - label: តថ្លៃ
+    notes:
+  - label: ថ្លឹង ខ្ចប់ និងដូរ
+    notes:
+  - label: លក់តាមអនឡាញ
+    notes:
+  - label: ដឹកឥវ៉ាន់
+    notes:
+  - label: ប្រយ័ត្នគេបោក
+    notes:
+  - label: ទូរស័ព្ទ និងជួសជុល
+    notes:
+  - label: នៅហាងលក់ថ្នាំ
+    notes:
+  - label: ជួល និងជួសជុលម៉ូតូ
+    notes:
+
+beauty:
+  - label: ចូលហាង និងចាំវេន
+    notes:
+  - label: សួរ និងប្រាប់តម្លៃ
+    notes:
+  - label: ម៉ូតសក់
+    notes:
+  - label: ពេលកាត់សក់
+    notes:
+  - label: កោរ និងពុកមាត់
+    notes:
+  - label: កក់ លាប និងផ្លុំសក់
+    notes:
+  - label: ក្រោយកាត់រួច
+    notes:
+  - label: ធ្វើក្រចក
+    notes:
+  - label: ផាត់មុខ និងជួលឈុត
+    notes:
+  - label: កាត់ដេរ និងកែខោអាវ
+    notes:
+  - label: បោកអ៊ុត និងថ្ងៃយក
+    notes:
+
+house:
+  - label: ម៉ោង និងប្រាក់ខែ
+    notes:
+  - label: បោសសម្អាត និងបោកគក់
+    notes:
+  - label: ផ្ទះបាយ និងទិញឥវ៉ាន់
+    notes:
+  - label: ក្នុងផ្ទះ និងសួន
+    notes:
+  - label: មើលក្មេង
+    notes:
+  - label: និយាយជាមួយក្មេង
+    notes:
+  - label: ឈឺ ឬមានរឿង
+    notes:
+  - label: យាមមាត់ទ្វារ
+    notes:
+  - label: ហៅជាង និងតម្លៃ
+    notes:
+  - label: ជួសជុល
+    notes:
+  - label: ភ្លើង និងទឹក
+    notes:
+  - label: នៅការដ្ឋាន
+    notes:
+
+health:
+  - label: ប្រាប់ថាឈឺម៉េច
+    notes:
+  - label: សួរអ្នកឈឺ
+    notes:
+  - label: របួស និងរោយខ្លួន
+    notes:
+  - label: ទៅពេទ្យ
+    notes:
+  - label: ពិនិត្យ និងលទ្ធផល
+    notes:
+  - label: លេបថ្នាំ
+    notes:
+  - label: ហត់ និងស្ត្រេស
+    notes:
+  - label: ថែរក្សាសុខភាព
+    notes:
+  - label: សួរសុខទុក្ខ និងជាវិញ
+    notes:
+
+office:
+  - label: ជាមួយមិត្តរួមការងារ
+    notes:
+  - label: ការងារ និងថ្ងៃកំណត់
+    notes:
+  - label: ឯកសារ និងអ៊ីមែល
+    notes:
+  - label: ប្រជុំ
+    notes:
+  - label: ទូរស័ព្ទ និងភ្ញៀវ
+    notes:
+  - label: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+    notes:
+  - label: សុំច្បាប់ និងថ្ងៃឈប់
+    notes:
+  - label: ធនាគារ និងបែបបទ
+    notes:
+  - label: រោងចក្រ
+    notes:
+  - label: ជួយបកប្រែ
+    notes:
+  - label: ចុះភូមិ
+    notes:
+  - label: លុយ និងវិក្កយបត្រ
+    notes:
+
+jobs:
+  - label: រកការងារ
+    notes:
+  - label: ប្រយ័ត្នគេបោក
+    notes:
+  - label: ពេលសម្ភាស
+    notes:
+  - label: បទពិសោធន៍ និងជំនាញ
+    notes:
+  - label: ម៉ោង និងប្រាក់ខែ
+    notes:
+  - label: ចប់សម្ភាស
+    notes:
+  - label: មុនចូលធ្វើការ
+    notes:
+  - label: ថ្ងៃដំបូងៗ
+    notes:
+  - label: វេន និងថ្ងៃឈប់
+    notes:
+  - label: ពេលមានរឿង
+    notes:
+  - label: សាកល្បង និងលាឈប់
+    notes:
+  - label: ទទួលការងារក្រៅ
+    notes:
+  - label: មុខរបរ
+    notes:
+
+school:
+  - label: ចូលរៀន និងរៀនអនឡាញ
+    notes:
+  - label: គ្រូប្រាប់សិស្ស
+    notes:
+  - label: សួរ និងប្រាប់គ្រូ
+    notes:
+  - label: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+    notes:
+  - label: កិច្ចការផ្ទះ
+    notes:
+  - label: ប្រឡង និងពិន្ទុ
+    notes:
+  - label: និយាយពីការរៀន
+    notes:
+  - label: អាហារូបករណ៍
+    notes:
+  - label: ជាមួយក្មេងតូច
+    notes:
+  - label: ក្មេងឈឺ ឬត្រូវរបួស
+    notes:
+  - label: ជាមួយគ្រូបរទេស
+    notes:
+  - label: ជាមួយឪពុកម្តាយសិស្ស
+    notes:
+
+learning:
+  - label: រៀនភាសា
+    notes:
+  - label: ចេះប៉ុណ្ណាហើយ?
+    notes:
+  - label: ពេលរកពាក្យ
+    notes:
+  - label: និយាយឲ្យត្រូវ
+    notes:
+  - label: ហាត់និយាយជាមួយគ្នា
+    notes:
+  - label: ជនបរទេសរៀនខ្មែរ
+    notes:
+  - label: ថ្នាក់ ប្រឡង និងកូន
+    notes:
+
+cambodia:
+  - label: បុណ្យទាន និងការ
+    notes:
+  - label: ទំនៀមទម្លាប់
+    notes:
+  - label: ជំនឿ និងសំណាង
+    notes:
+  - label: ជីវិតនៅទីនេះ
+    notes:
+  - label: ប្រទេសយើង
+    notes:
+
+partner:
+  - label: ពាក្យផ្អែម
+    notes:
+  - label: រាល់ថ្ងៃនៅផ្ទះ
+    notes:
+  - label: ចេញទៅ និងមកវិញ
+    notes:
+  - label: លុយកាក់ និងការងារផ្ទះ
+    notes:
+  - label: ជាមួយកូន
+    notes:
+  - label: និយាយគ្នាឲ្យយល់
+    notes:
+  - label: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+    notes:
+  - label: ពេលនៅឆ្ងាយគ្នា
+    notes:
+  - label: នាំសង្សារមកផ្ទះ
+    notes:
+  - label: ជួបគ្រួសារសង្សារ
+    notes:
+  - label: រៀបការ
+    notes:
+  - label: សម្ភាសវីសា
+    notes:
+
+home:
+  - label: ព្រឹក និងយប់
+    notes:
+  - label: ម្ហូបនៅផ្ទះ
+    notes:
+  - label: កូនៗ
+    notes:
+  - label: សត្វ
+    notes:
+  - label: សម្អាត និងជួសជុល
+    notes:
+  - label: អ្នកជិតខាង និងលុយកាក់
+    notes:
+  - label: ទៅលេងស្រុក
+    notes:
+
+travel:
+  - label: វ៉ាលី និងឥវ៉ាន់
+    notes:
+  - label: នៅព្រលានយន្តហោះ
+    notes:
+  - label: ជិះយន្តហោះ
+    notes:
+  - label: ឆែកលិខិតឆ្លងដែន
+    notes:
+  - label: ឡានក្រុង រថភ្លើង តាក់ស៊ី
+    notes:
+  - label: ហាង និងផ្សារទំនើប
+    notes:
+  - label: រស់នៅបរទេស
+    notes:
+  - label: ជួលផ្ទះ ជួលបន្ទប់
+    notes:
+  - label: អ្នករួមផ្ទះ និងអ្នកជិតខាង
+    notes:
+  - label: ពេទ្យ និងការិយាល័យ
+    notes:
+  - label: ធ្វើការនៅបរទេស
+    notes:
+  - label: រៀននៅបរទេស
+    notes:
+
+time-places:
+  - label: ម៉ោងប៉ុន្មាន
+    notes:
+  - label: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+    notes:
+  - label: ថ្ងៃក្នុងសប្តាហ៍
+    notes:
+  - label: ថ្ងៃខែឆ្នាំ
+    notes:
+  - label: ណាត់ជួប
+    notes:
+  - label: រង់ចាំ និងមកយឺត
+    notes:
+  - label: បើក ឬបិទ
+    notes:
+  - label: នៅកន្លែងណា
+    notes:
+  - label: ក្នុងក្រុង
+    notes:
+  - label: សួរផ្លូវ
+    notes:
+
+errands:
+  - label: ទិញឥវ៉ាន់
+    notes:
+  - label: សងឥវ៉ាន់ និងត្អូញត្អែរ
+    notes:
+  - label: ញ៉ាំក្រៅ និងដើរលេង
+    notes:
+  - label: លុយ និងថ្លៃសេវា
+    notes:
+  - label: ផ្ញើឥវ៉ាន់ និងឯកសារ
+    notes:
+  - label: ជួលបន្ទប់ និងកិច្ចសន្យា
+    notes:
+
+smalltalk:
+  - label: ជួបគ្នា
+    notes:
+  - label: មកពីណា នៅណា
+    notes:
+  - label: ស្គាល់គ្នាបន្ថែម
+    notes:
+  - label: ការងារ
+    notes:
+  - label: សួរភ្ញៀវទេសចរ
+    notes:
+  - label: ម្ហូប
+    notes:
+  - label: ក្តៅ ភ្លៀង ដាច់ភ្លើង
+    notes:
+  - label: បបួល និងជួយគ្នា
+    notes:
+  - label: ឆ្លើយខ្លីៗ
+    notes:
+  - label: ចាំបន្តិច
+    notes:
+  - label: ស្តាប់ឲ្យទាន់
+    notes:
+  - label: ជូនពរ និងលាគ្នា
+    notes:
+
+friends:
+  - label: បបួលគ្នាដើរលេង
+    notes:
+  - label: ណាត់ជួបគ្នា
+    notes:
+  - label: រើសកន្លែង និងចេញលុយ
+    notes:
+  - label: ឆ្លើយតបខ្លីៗ
+    notes:
+  - label: សរសើរ និងនិយាយលេង
+    notes:
+  - label: និយាយត្រង់ៗ
+    notes:
+  - label: ជប់លៀង និងខារ៉ាអូខេ
+    notes:
+  - label: ចូលចិត្តលេងអី?
+    notes:
+  - label: ពេលកំពុងលេង
+    notes:
+  - label: កុន សៀវភៅ និងរូបថត
+    notes:
+  - label: ពេលលាគ្នាទៅផ្ទះ
+    notes:
+
+me:
+  - label: ឈ្មោះ និងអាយុ
+    notes:
+  - label: អំពីខ្ញុំ
+    notes:
+  - label: គ្រួសារ មិត្តភក្តិ
+    notes:
+  - label: រៀបការ និងកូន
+    notes:
+  - label: ការងាររបស់ខ្ញុំ
+    notes:
+  - label: មួយថ្ងៃៗ
+    notes:
+  - label: ពេលមិនចង់ឆ្លើយ
+    notes:
+
+feelings:
+  - label: ដំណឹងល្អ
+    notes:
+  - label: អារម្មណ៍
+    notes:
+  - label: លើកទឹកចិត្ត
+    notes:
+  - label: អរគុណពីចិត្ត
+    notes:
+  - label: សុំទោស និងផ្សះផ្សា
+    notes:
+  - label: បុណ្យសព និងការបាត់បង់
+    notes:
+
+opinions:
+  - label: និយាយពីគំនិត
+    notes:
+  - label: យល់ស្រប ឬអត់
+    notes:
+  - label: ប្រៀបធៀបគ្នា
+    notes:
+  - label: ហេតុផល និងយោបល់
+    notes:
+  - label: សម្រេចចិត្ត
+    notes:
+
+stories:
+  - label: ទៅណា ធ្វើអីមក
+    notes:
+  - label: ដំណឹង និងរឿងគេ
+    notes:
+  - label: ស្តាប់គេនិទាន
+    notes:
+  - label: និទានឲ្យគេស្តាប់
+    notes:
+  - label: គ្រោះថ្នាក់តាមផ្លូវ
+    notes:
+  - label: កាលពីមុន
+    notes:
+
+phone:
+  - label: ពេលទូរស័ព្ទរោទ៍
+    notes:
+  - label: ដល់ណាហើយ?
+    notes:
+  - label: សេវាខ្សោយ អស់ថ្ម
+    notes:
+  - label: តេទៅវិញ និងតេវីដេអូ
+    notes:
+  - label: លេខទូរស័ព្ទ និងសារ
+    notes:
+  - label: ឆាតជាអង់គ្លេស
+    notes:
+  - label: ហ្វេសប៊ុក និងគ្រុបឆាត
+    notes:
+  - label: វ៉ាយហ្វាយ និងកម្មវិធី
+    notes:
+  - label: មនុស្សចម្លែក និងគេបោក
+    notes:
+
+basics:
+  - label: ជួបគ្នា និងលាគ្នា
+    notes:
+  - label: អរគុណ និងសុំទោស
+    notes:
+  - label: យល់ព្រម ឬអត់
+    notes:
+  - label: ឆ្លើយខ្លីៗ
+    notes:
+  - label: សួរខ្លីៗ
+    notes:
+  - label: ពេលស្តាប់អត់យល់
+    notes:
+  - label: អញ្ជើញ និងឲ្យចាំ
+    notes:
+  - label: សុំ និងពឹងគេ
+    notes:
+  - label: ជួយគ្នា
+    notes:
+  - label: ទម្លាប់គួរសម
+    notes:
+
+numbers:
+  - label: លេខ 0 ដល់ 19
+    notes:
+  - label: លេខធំ និងចំនួន
+    notes:
+  - label: ពណ៌
+    notes:
+  - label: សួរ និងប្រាប់តម្លៃ
+    notes:
+  - label: តថ្លៃ
+    notes:
+  - label: បង់លុយ និងអាប់លុយ
+    notes:
+  - label: បញ្ហាបង់លុយ
+    notes:
+
+help:
+  - label: មានអាសន្ន
+    notes:
+  - label: ឈឺ ឬត្រូវរបួស
+    notes:
+  - label: ពេលបុកគ្នា
+    notes:
+  - label: ជួយគេ
+    notes:
+  - label: ប្រយ័ត្ន
+    notes:
+  - label: ពេលមានគេរំខាន
+    notes:
+  - label: បាត់ ឬភ្លេចឥវ៉ាន់
+    notes:
+  - label: គេបោក ឬអត់សងលុយ
+    notes:
+  - label: ភ្ញៀវអត់ពេញចិត្ត
+    notes:
+  - label: និយាយជាមួយថៅកែ
+    notes:
+
+talk:
+  - label: ជួបជនបរទេស
+    notes:
+  - label: មិត្តភក្តិ និងអ្នកជិតខាង
+    notes:
+  - label: តាមផ្លូវ
+    notes:
+  - label: តាមទូរស័ព្ទ
+    notes:
+  - label: ដឹកភ្ញៀវ
+    notes:
+  - label: ផ្ទះសំណាក់
+    notes:
+  - label: នាំភ្ញៀវដើរលេង
+    notes:
+  - label: ហាងបាយ និងកាហ្វេ
+    notes:
+  - label: លក់ដូរ
+    notes:
+  - label: ជាងជួសជុល
+    notes:
+  - label: ម៉ាស្សា
+    notes:
+  - label: សក់ ក្រចក និងកាត់ដេរ
+    notes:
+  - label: បារ
+    notes:
+  - label: ការងារក្នុងផ្ទះ
+    notes:
+  - label: ការិយាល័យ
+    notes:
+  - label: រកការងារ
+    notes:
+  - label: សាលា និងការសិក្សា
+    notes:
+  - label: សង្សារ និងគ្រួសារ
+    notes:
+  - label: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+    notes:

@@ -1,0 +1,177 @@
+# A normal bar with music and pool: a tab in the noise, a last night, a polite no, one beer too many on the bill, quiz night.
+
+- id: en-dlg-bar-three-emmas
+  title: គិតលើអ្នកណា?
+  title_en: Whose tab is it?
+  ctx: 🎸 ក្រុមភ្លេងកំពុងលេង
+  heading: បារ
+  band: 2
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Can I get a gin and tonic? Put it on my tab.
+      km: សុំជីនតូនិកមួយ កត់ទុកសិន ចាំគិតលុយម្តងពេលចេញ
+      gloss: put = កត់ | on = ក្នុង
+    - who: អ្នក
+      spk: m
+      en: What's the name on the tab?
+      km: កត់ទុកឈ្មោះអីដែរ?
+      gloss: what's = អី | on = ក្នុង
+    - who: ភ្ញៀវ
+      spk: f
+      en: Sorry, it's loud in here. The name? Emma!
+      km: សុំទោស នៅនេះឮខ្លាំងណាស់ សួរឈ្មោះមែនទេ? អេម៉ា!
+    - who: អ្នក
+      spk: m
+      en: We have three Emmas tonight.
+      km: យប់នេះមានអ្នកឈ្មោះអេម៉ាបីនាក់
+      gloss: Emmas = អ្នកឈ្មោះអេម៉ា
+    - who: ភ្ញៀវ
+      spk: f
+      en: Great! Put it on another Emma's tab!
+      km: ល្អណាស់! អញ្ចឹងកត់លើអេម៉ាម្នាក់ទៀតទៅ!
+      gloss: put = កត់ | on = លើ | another = ម្នាក់ទៀត
+  note: "{tab} គឺបញ្ជីកត់លុយ ភ្ញៀវបង់ម្តងពេលចេញ។ ឈ្មោះដូចគ្នា សួរថែម៖ {What's your last name?}"
+  find: tab, name, noise, loud, gin, pay later, កត់ទុក, ឈ្មោះដូចគ្នា, ឮខ្លាំង
+
+- id: en-dlg-bar-save-my-seat
+  title: កន្លែងអង្គុយនៅបារ
+  title_en: A seat at the bar
+  ctx: 🍺 យប់ជ្រៅ ជិតបិទ
+  heading: បារ
+  band: 2
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Can I close my tab? It's my last night here.
+      km: សុំគិតលុយទាំងអស់ម្តង យប់នេះយប់ចុងក្រោយរបស់ខ្ញុំនៅនេះហើយ
+      gloss: last night = យប់ចុងក្រោយ | close = គិតលុយបិទ
+    - who: អ្នក
+      spk: f
+      en: Oh no! We'll miss you!
+      km: អូ ស្តាយណាស់! ពួកយើងនឹងនឹកអ្នក!
+      gloss: oh no = ស្តាយណាស់ | miss = នឹក
+    - who: ភ្ញៀវ
+      spk: m
+      en: I'll miss you guys, too. Can you save my seat?
+      km: ខ្ញុំក៏នឹកអ្នកទាំងអស់គ្នាដែរ ទុកកន្លែងអង្គុយឲ្យខ្ញុំបានទេ?
+      gloss: miss = នឹក | too = ដែរ | save = ទុកឲ្យ
+    - who: អ្នក
+      spk: f
+      en: Sure. For how long?
+      km: បាន ទុកយូរប៉ុណ្ណា?
+      gloss: for how long = យូរប៉ុណ្ណា
+    - who: ភ្ញៀវ
+      spk: m
+      en: One year. I'll be back!
+      km: មួយឆ្នាំ ខ្ញុំនឹងមកវិញ!
+      gloss: be back = មកវិញ
+  note: "{Can you save my seat?} ធម្មតាគេនិយាយពេលទៅបន្ទប់ទឹកមួយភ្លែត ឲ្យអ្នកមើលកន្លែងឲ្យ។ នៅទីនេះ គាត់គ្រាន់តែនិយាយលេង"
+  find: goodbye, leaving, regular, closing, លាគ្នា, ភ្ញៀវចាស់, ទុកកន្លែង
+
+- id: en-dlg-bar-can-i-get
+  title: គាត់ចង់សុំអី?
+  title_en: What does he want?
+  ctx: 🍺 ភ្ញៀវអង្គុយមុខបារ
+  heading: បារ
+  band: 3
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: What time do you finish?
+      km: ចេញពីធ្វើការម៉ោងប៉ុន្មាន?
+      gloss: finish = ចេញពីធ្វើការ
+    - who: អ្នក
+      spk: f
+      en: Late. Then I go straight home.
+      km: យប់ជ្រៅ ហើយខ្ញុំទៅផ្ទះភ្លាម
+      gloss: late = យប់ជ្រៅ | then = រួច | straight = ភ្លាម
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK. Can I get your number?
+      km: អូខេ ចុះសុំលេខទូរស័ព្ទបានទេ?
+    - who: អ្នក
+      spk: f
+      en: Sorry, I don't give out my number.
+      km: សុំទោស ខ្ញុំអត់ឲ្យលេខទៅអ្នកណាទេ
+      gloss: give out = ឲ្យទៅគេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Fair enough. Can I get a beer, then?
+      km: អូខេ យល់ហើយ អញ្ចឹងសុំបៀរមួយបានទេ?
+      gloss: fair enough = យល់ហើយ | then = អញ្ចឹង
+  note: អត់ចង់ឲ្យ កុំថា {maybe later} គេនឹងសួរទៀត។ និយាយខ្លីហើយច្បាស់ គឺគួរសមគ្រប់គ្រាន់ហើយ អត់បាច់ពន្យល់ទេ
+  find: no, refuse, phone number, flirting, បដិសេធ, សុំលេខ, ញ៉ែ
+
+- id: en-dlg-bar-four-or-five
+  title: បៀរប៉ុន្មានដប?
+  title_en: How many beers?
+  ctx: 🧾 ភ្ញៀវមើលវិក្កយបត្រ
+  heading: បារ
+  band: 3
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Five? We only had four beers.
+      km: ប្រាំ? ពួកខ្ញុំផឹកបៀរតែបួនទេ
+      gloss: only = តែ | had = ផឹក
+    - who: អ្នក
+      spk: f
+      en: Let's count them together.
+      km: តោះ រាប់មើលជាមួយគ្នា
+    - who: ភ្ញៀវ
+      spk: m
+      en: One, two, three, four. See? Four!
+      km: មួយ ពីរ បី បួន ឃើញទេ? បួន!
+      gloss: see = ឃើញទេ
+    - who: អ្នក
+      spk: f
+      en: And the one under the table?
+      km: ចុះមួយនៅក្រោមតុហ្នឹង?
+      gloss: and = ចុះ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, sorry! Five. That one was hiding!
+      km: អូ សុំទោស! ប្រាំ មួយហ្នឹងវាពួន!
+  note: "បើអ្នកជាអ្នករាប់ខុស និយាយថា {Sorry, my mistake} ហើយកែវិក្កយបត្រឲ្យគេភ្លាម"
+  find: bill, count, wrong bill, five beers, bottles, វិក្កយបត្រ, គិតលុយខុស, រាប់ដប
+
+- id: en-dlg-bar-quiz-team
+  title: ក្រុមហ្នឹងពូកែអត់?
+  title_en: Is it a good team?
+  ctx: 🍻 យប់លេងឆ្លើយសំណួរ
+  heading: បារ
+  band: 3
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Can I join the quiz? I'm by myself.
+      km: ខ្ញុំចូលលេងឆ្លើយសំណួរដែរបានទេ? ខ្ញុំមកម្នាក់ឯង
+      gloss: join = ចូលលេង | by myself = ម្នាក់ឯង
+    - who: អ្នក
+      spk: m
+      en: Sure! That team needs one more.
+      km: បាន! ក្រុមនោះខ្វះម្នាក់ទៀត
+      gloss: that = នោះ | needs = ខ្វះ | one more = ម្នាក់ទៀត
+    - who: ភ្ញៀវ
+      spk: f
+      en: Great! Are they good?
+      km: ល្អណាស់! ពួកគេពូកែអត់?
+      gloss: good = ពូកែ
+    - who: អ្នក
+      spk: m
+      en: No, they always lose. But they're fun!
+      km: អត់ទេ ចាញ់រហូត តែនៅជាមួយពួកគេសប្បាយណាស់!
+      gloss: always = រហូត | lose = ចាញ់
+    - who: ភ្ញៀវ
+      spk: f
+      en: Perfect. That's my team!
+      km: ត្រូវចិត្តហើយ ហ្នឹងហើយក្រុមខ្ញុំ!
+      gloss: perfect = ត្រូវចិត្ត
+  note: "{quiz night} គឺយប់ដែលភ្ញៀវចែកជាក្រុម ប្រកួតគ្នាឆ្លើយសំណួរ។ ភ្ញៀវមកម្នាក់ឯង អ្នកជួយរកក្រុមឲ្យ គាត់សប្បាយចិត្តណាស់"
+  find: quiz night, team, alone, new friends, ក្រុម, ម្នាក់ឯង, រកមិត្ត

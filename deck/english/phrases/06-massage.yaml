@@ -1,0 +1,1464 @@
+# Massage shop staff. Strictly professional (STYLE "Boundaries"). Prices beyond
+# the shop's own list live in 02-numbers; thanks and greetings in 01-basics.
+
+- id: en-massage-what-kind
+  heading: សេវា និងតម្លៃ
+  en: What kind of massage?
+  km: ចង់ម៉ាស្សាបែបណាដែរ?
+  ctx: 💆 ភ្ញៀវចូលហាង
+  dir: S
+  band: 1
+  spk: f
+  note: ក៏អាចសួរ {Body or foot massage?}
+  scene: ភ្ញៀវចូលមកថាចង់ម៉ាស្សា។ ហាងអ្នកមានច្រើនយ៉ាង ហើយតម្លៃអត់ដូចគ្នាទេ។
+  find: type, which massage, menu, ម៉ាស្សាអី, មុខម៉ាស្សា, សេវា
+
+- id: en-massage-foot
+  heading: សេវា និងតម្លៃ
+  en: foot massage
+  km: ម៉ាស្សាជើង
+  ctx: 💆 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: m
+  note: ពាក្យ {massage} អានកន្លែងក្រោយឲ្យខ្លាំងជាងកន្លែងមុន
+  scene: ភ្ញៀវសួរថាគួរធ្វើម៉ាស្សាអី។ គាត់ដើរលេងពេញមួយថ្ងៃ រោយបាតជើងណាស់។
+  find: feet, reflexology, tired legs, រោយជើង, បាតជើង
+  art: foot-massage
+
+- id: en-massage-oil
+  heading: សេវា និងតម្លៃ
+  en: oil massage
+  km: ម៉ាស្សាប្រេង
+  ctx: 💆 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: អ្នកខ្លះចាញ់ប្រេង។ សួរបាន៖ {Do you have any allergies?}
+  find: aromatherapy, relaxing massage, coconut oil, លាបប្រេង, ប្រេងដូង
+
+- id: en-massage-khmer
+  heading: សេវា និងតម្លៃ
+  en: Khmer massage
+  km: ម៉ាស្សាខ្មែរ
+  ctx: 💆 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: m
+  note: ភ្ញៀវខ្លះហៅថា {traditional massage}។ បើគេសួរថាប្រើប្រេងទេ ឆ្លើយ {No oil}
+  find: traditional, dry massage, no oil, ម៉ាស្សាបុរាណ, អត់ប្រេង
+
+- id: en-massage-how-long
+  heading: សេវា និងតម្លៃ
+  en: One hour or ninety minutes?
+  km: មួយម៉ោង ឬមួយម៉ោងកន្លះ?
+  ctx: 💆 ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: "{an hour and a half} ដូចគ្នានឹង {ninety minutes}"
+  scene: ភ្ញៀវរើសម៉ាស្សាជើងហើយ។ ហាងអ្នកមានតែ 60 នាទី និង 90 នាទី។
+  find: how long, 60 minutes, 90 minutes, hour and a half, ប៉ុន្មានម៉ោង, យូរប៉ុណ្ណា
+
+- id: en-massage-price
+  heading: សេវា និងតម្លៃ
+  en: It's $8 for one hour
+  km: មួយម៉ោងប្រាំបីដុល្លារ
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 1
+  spk: m
+  note: សួរថាថ្លៃប៉ុន្មាន គឺ {How much is it?}។ ពេលឆ្លើយ កុំភ្លេចសំឡេង t ចុង {eight}
+  find: how much, cost, 8 dollars, ថ្លៃប៉ុន្មាន, តម្លៃ
+
+- id: en-massage-lie-stomach
+  heading: មុនចាប់ផ្តើម
+  en: Please lie on your stomach
+  km: អញ្ជើញដេកផ្កាប់
+  gloss: please = អញ្ជើញ
+  chunks: Please | lie on | your stomach
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: ch ក្នុង {stomach} អានដូច k
+  scene: ភ្ញៀវប្តូរខោអាវរួចហើយ ឈរក្បែរគ្រែ។ អ្នកចង់ចាប់ផ្តើមពីខ្នងមុន។
+  find: face down, lie down, on your front, ដេកចុះ, ផ្កាប់មុខ
+
+- id: en-massage-pressure
+  heading: ខ្លាំង ឬស្រាល
+  en: Is the pressure OK?
+  km: ខ្លាំងប៉ុណ្ណឹងបានអត់?
+  gloss: is = តើ | ok = ល្មម | the pressure = កម្លាំងដៃ
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 1
+  spk: m
+  note: ss ក្នុង {pressure} អានដូច sh
+  scene: អ្នកទើបចាប់ផ្តើមសង្កត់ខ្នងភ្ញៀវ។ គាត់នៅស្ងៀម អ្នកអត់ដឹងថាគាត់ស្រួលឬអត់។
+  also: [en-massage-stronger-softer, en-massage-does-it-hurt]
+  find: too hard, too soft, strong enough, កម្លាំងដៃ, ខ្លាំងពេក, ល្មមទេ
+
+- id: en-massage-harder
+  heading: ខ្លាំង ឬស្រាល
+  en: Harder, please
+  km: ខ្លាំងជាងនេះបន្តិច
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: m
+  note: "{Stronger} ឬ {More pressure} ក៏មានន័យដូចគ្នា"
+  find: stronger, more pressure, press harder, ខ្លាំងៗ, សង្កត់ខ្លាំង, ថែមកម្លាំង
+
+- id: en-massage-softer
+  heading: ខ្លាំង ឬស្រាល
+  en: Softer, please
+  km: ស្រាលជាងនេះបន្តិច
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: f
+  note: "{Gentler} ឬ {Lighter} ក៏មានន័យដូចគ្នា"
+  find: gentler, lighter, less pressure, ថ្នមៗ, ស្រាលៗ, បន្ថយកម្លាំង
+
+- id: en-massage-shoes
+  heading: មុនចាប់ផ្តើម
+  en: Please take off your shoes
+  km: អញ្ជើញដោះស្បែកជើងសិន
+  gloss: please = អញ្ជើញ
+  ctx: 💆 ភ្ញៀវចូលហាង
+  dir: LS
+  band: 2
+  spk: m
+  note: "{take off} គឺដោះ {put on} គឺពាក់"
+  scene: ភ្ញៀវពាក់ស្បែកជើងប្រឡាក់ រៀបចូលបន្ទប់ដែលក្រាលកន្ទេលស្អាត។
+  chunks: Please | take off | your shoes
+  find: remove shoes, sandals, barefoot, ស្បែកជើង, ដោះនៅខាងក្រៅ
+  art: shoes-off
+
+- id: en-massage-change-clothes
+  heading: មុនចាប់ផ្តើម
+  en: Please change into these clothes
+  km: អញ្ជើញប្តូរខោអាវនេះសិន
+  gloss: please = អញ្ជើញ
+  ctx: 💆 ភ្ញៀវចូលបន្ទប់
+  dir: S
+  band: 2
+  spk: f
+  note: ហុចខោអាវហើយ ចេញទៅក្រៅសិន៖ {I'll wait outside} គឺ ខ្ញុំចាំនៅក្រៅ
+  scene: ភ្ញៀវពាក់ខោខូវប៊យតឹងមកធ្វើម៉ាស្សាខ្មែរ។ អ្នកហុចឈុតរបស់ហាងឲ្យគាត់។
+  chunks: Please | change into | these clothes
+  find: get changed, put these on, pajamas, ប្តូរឈុត, ខោអាវម៉ាស្សា, ស្លៀកពាក់
+
+- id: en-massage-turn-over
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Please turn over
+  km: អញ្ជើញត្រឡប់ខ្លួន
+  gloss: please = អញ្ជើញ
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 2
+  spk: m
+  note: បើភ្ញៀវអត់យល់ ប្រាប់ថែម៖ {on your back} ដេកផ្ងារ {on your stomach} ដេកផ្កាប់
+  scene: ភ្ញៀវដេកផ្កាប់។ អ្នកធ្វើខ្នងរួចហើយ ឥឡូវត្រូវធ្វើដៃ និងក្បាលម្តង។
+  also: [en-massage-lie-on-your-back]
+  find: flip over, roll over, face up, face down, ប្រែខ្លួន, ដេកផ្ងារ
+
+- id: en-massage-stronger-softer
+  heading: ខ្លាំង ឬស្រាល
+  en: Stronger or softer?
+  km: ខ្លាំងជាងនេះ ឬស្រាលជាងនេះ?
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 2
+  spk: f
+  note: "{Harder or softer?} ក៏ដូចគ្នា។ ពេលប្តូរកន្លែង សួរម្តងទៀត ព្រោះខ្នងចង់ខ្លាំង តែជើងប្រហែលចង់ស្រាល"
+  find: harder, gentler, pressure, ថែមកម្លាំង, ថ្នមៗ, ប៉ុណ្ណា
+
+- id: en-massage-that-hurts
+  heading: ខ្លាំង ឬស្រាល
+  en: That hurts!
+  km: ឈឺណាស់!
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: "{Ouch!} ក៏មានន័យថាឈឺដែរ។ ឮហើយ ឈប់ភ្លាម រួចធ្វើស្រាលៗវិញ"
+  reply: I'm sorry. Softer? | សុំទោស យកស្រាលជាងនេះទេ?
+  find: ouch, painful, pain, អូយ, ឈឺ, ខ្លាំងពេក
+
+- id: en-massage-does-it-hurt
+  heading: ខ្លាំង ឬស្រាល
+  topic: everyone
+  en: Does it hurt?
+  km: ឈឺអត់?
+  ctx: 🩹 ពេលជួយគេ
+  dir: S
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេង t ចុង {hurt}។ ពេលម៉ាស្សា ក៏សួរភ្ញៀវអញ្ចឹងដែរ
+  scene: មិត្តអ្នកដួល ដៃហើមបន្តិច។ អ្នកចាប់ដៃគាត់មើលថ្នមៗ។
+  also: [en-are-you-ok, en-are-you-hurt, en-where-does-it-hurt]
+  find: pain, painful, ouch, ឈឺទេ, ឈឺចាប់
+  art: does-it-hurt-a-lot-q
+
+- id: en-massage-tell-me
+  heading: ខ្លាំង ឬស្រាល
+  en: Tell me if it hurts
+  km: បើឈឺ ប្រាប់ខ្ញុំណា
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: ភ្ញៀវខ្លះទ្រាំឈឺ អត់ហ៊ានប្រាប់ទេ។ និយាយឃ្លានេះមុនចាប់ផ្តើម
+  find: let me know, too hard, pain, ប្រាប់ផង, ឈឺចាប់, កុំទ្រាំ
+
+- id: en-massage-finished
+  heading: ពេលរួចហើយ
+  en: All done. How do you feel?
+  km: រួចហើយ ស្រួលខ្លួនទេ?
+  gloss: how = យ៉ាងម៉េច
+  ctx: 💆 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ភ្ញៀវច្រើនឆ្លើយ {Much better} ឬ {Great}
+  scene: អ្នកជូតប្រេងចេញអស់ហើយ។ ភ្ញៀវងើបមកអង្គុយ មុខងងុយនៅឡើយ។
+  find: finished, feel better, ចប់ហើយ, ធូរទេ, អស់ម៉ោង
+
+- id: en-massage-respectful
+  heading: បដិសេធឲ្យច្បាស់
+  topic: everyone
+  en: Please be respectful
+  km: សុំគោរពគ្នាផង
+  ctx: ✋ គេនិយាយអត់សម
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយឲ្យស្ងប់ តែច្បាស់ ហើយមើលមុខគេ
+  scene: ជនបរទេសម្នាក់និយាយពាក្យអត់សមដាក់អ្នក ហើយសើច។ អ្នកចង់ប្រាប់គាត់ស្រួលៗ អត់ស្រែក។
+  also: [en-please-stop, en-massage-not-allowed]
+  find: respect, rude, behave, polite, ឲ្យសមរម្យ, ឈ្លើយ, គួរសម
+
+- id: en-massage-not-allowed
+  heading: បដិសេធឲ្យច្បាស់
+  en: That's not allowed here
+  km: ហាងយើងអត់អនុញ្ញាតទេ
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: បើភ្ញៀវនៅតែធ្វើ ថា {Please stop} ហើយទៅប្រាប់ម្ចាស់ហាង
+  scene: ភ្ញៀវដេកក្នុងបន្ទប់ម៉ាស្សា ហើយដុតបារី។
+  also: [en-hotel-no-smoking, en-bar-no-smoking]
+  find: can't do that, rules, forbidden, no, ហាម, អត់បានទេ, ច្បាប់ហាង, sex, sexy, no sex, happy ending, boom boom, special massage, extra service
+
+- id: en-massage-no-kissing
+  heading: បដិសេធឲ្យច្បាស់
+  en: No kissing, please
+  km: សុំកុំថើប
+  gloss: no = កុំ | kissing = ថើប
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយធម្មតា កុំញញឹម។ បើគេនៅតែធ្វើ ថា {Please stop} ហើយដើរចេញទៅហៅថៅកែ
+  scene: ភ្ញៀវចង់លាអ្នក ហើយឱនមុខមកជិតថ្ពាល់អ្នក។ អ្នកអត់ចង់ទេ។
+  also: [en-please-stop, en-please-dont-touch-me, en-massage-respectful]
+  find: kiss, refuse, boundary, stop, ថើប, បដិសេធ, កុំធ្វើអញ្ចឹង
+  since: 2026-12
+
+- id: en-massage-shoulders
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Your shoulders are really tight
+  km: ស្មាតឹងណាស់
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 3
+  spk: f
+  note: ត្រង់ណាឡើងដុំ គេហៅថា {a knot}
+  find: stiff, tense, knot, រឹងស្មា, តឹងក, សាច់ដុំ
+  gloss: really = ណាស់
+
+- id: en-massage-relax
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Just relax
+  km: បន្ធូរអារម្មណ៍ទៅ
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 3
+  spk: m
+  note: ចុង {relax} មានសំឡេង ks។ បើភ្ញៀវធ្វើដៃរឹង ថា {Relax your arm}
+  find: loosen up, calm, rest, បន្ធូរខ្លួន, កុំតឹងខ្លួន, ធ្វើខ្លួនស្រាល
+  gloss: just = គ្រាន់តែ | relax = បន្ធូរអារម្មណ៍
+
+- id: en-massage-tea
+  heading: ពេលរួចហើយ
+  topic: everyone
+  en: Would you like some tea?
+  km: ញ៉ាំទឹកតែបន្តិចអត់?
+  gloss: would you like = ចង់ញ៉ាំ | some = បន្តិច
+  ctx: ☕ មានគេមកលេងផ្ទះ
+  dir: S
+  band: 3
+  spk: f
+  note: "{Would you like…?} គួរសមជាង {Do you want…?}"
+  scene: ភ្ញៀវមកលេងផ្ទះអ្នក អង្គុយចុះហើយ។ អ្នកទើបឆុងបានក្តៅៗមួយប៉ាន់។
+  chunks: Would you like | some tea?
+  find: drink, offer tea, ginger tea, ទឹកតែ, ផឹកតែ, តែខ្ញី
+
+- id: en-massage-great
+  heading: ពេលរួចហើយ
+  en: That was great, thank you
+  km: ស្រួលណាស់ អរគុណ
+  ctx: 💆 ភ្ញៀវជិតចេញទៅ
+  dir: L
+  band: 3
+  spk: m
+  note: ឆ្លើយបាន៖ {Thank you. See you next time!}
+  find: wonderful, amazing, felt good, perfect, ពេញចិត្ត, ស្រួលខ្លួន
+
+- id: en-massage-tip
+  heading: ពេលរួចហើយ
+  topic: everyone
+  en: Thank you for the tip
+  km: អរគុណសម្រាប់ធីប
+  ctx: 💬 ភ្ញៀវជិតចេញទៅ
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេឲ្យច្រើន ថា {Thank you so much!} ក៏បាន
+  scene: គិតលុយរួចហើយ ភ្ញៀវហុចឲ្យអ្នកពីរដុល្លារទៀត ហើយញញឹម។
+  also: [en-thank-you]
+  find: extra money, gratuity, លុយថែម, លុយទឹកតែ
+
+- id: en-massage-come-again
+  heading: ពេលរួចហើយ
+  topic: everyone
+  en: See you next time!
+  km: លើកក្រោយជួបគ្នាទៀតណា!
+  ctx: 👋 ភ្ញៀវជិតចេញទៅ
+  dir: S
+  band: 3
+  spk: m
+  note: ខ្លីជាងនេះ {See you!}។ នៅហាង ក៏អាចថា {Please come again}
+  find: come back, visit again, see you again, goodbye, មកទៀត, លាភ្ញៀវ, លើកក្រោយ
+  same: [en-see-you-later]
+  art: please-come-again-customers
+
+- id: en-massage-would-you-like
+  heading: សេវា និងតម្លៃ
+  en: Would you like a massage?
+  km: ចង់ម៉ាស្សាទេ?
+  ctx: 💆 នៅមុខហាង
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរបាន៖ {Would you like a hair wash?} គឺ ចង់កក់សក់ទេ?
+  reply: Maybe later, thanks | ប្រហែលពេលក្រោយ អរគុណ
+  reply_by: them
+  scene: ភ្ញៀវពីរនាក់ឈប់មើលតារាងតម្លៃនៅមុខហាង។ អ្នកញញឹម ហើយហៅគេដោយគួរសម។
+  also: [en-come-in, en-shop-help]
+  chunks: Would you like | a massage?
+  find: spa, want a massage, hello, ហៅភ្ញៀវ, ស្ប៉ា, ម៉ាស្សាទេ
+  since: 2026-12
+
+- id: en-massage-any-pain
+  heading: សុខភាពភ្ញៀវ
+  en: Do you have any pain?
+  km: មានឈឺកន្លែងណាទេ?
+  ctx: 💆 មុនម៉ាស្សា
+  dir: S
+  band: 2
+  spk: f
+  note: គេច្រើនឆ្លើយឈ្មោះកន្លែង៖ {my neck} ក, {my back} ខ្នង, {my knee} ជង្គង់
+  reply: Yes, my back | មាន ឈឺខ្នង
+  reply_by: them
+  find: hurt, ache, sore, where, ឈឺខ្នង, ឈឺចាប់, រោយ
+  since: 2026-12
+
+- id: en-massage-neck-shoulders-sore
+  heading: សុខភាពភ្ញៀវ
+  en: My neck and shoulders are sore
+  km: ខ្ញុំរោយក រោយស្មា
+  gloss: there = ត្រង់ហ្នឹង
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{sore} គឺរោយ ឬឈឺតិចៗ។ ក្នុងតារាងតម្លៃ {neck and shoulders} គឺម៉ាស្សាតែក និងស្មា"
+  reply: OK, I'll start there | បាន ចាំខ្ញុំធ្វើត្រង់ហ្នឹងមុន
+  find: pain, ache, stiff, ឈឺក, ឈឺស្មា, តឹងក
+  since: 2026-12
+
+- id: en-massage-wash-your-feet
+  heading: មុនចាប់ផ្តើម
+  en: I'll wash your feet first
+  km: ខ្ញុំលាងជើងឲ្យសិនណា
+  gloss: first = សិន
+  ctx: 💆 ភ្ញៀវអង្គុយហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: "{feet} គឺជើងទាំងពីរ {foot} គឺជើងម្ខាង"
+  find: foot, clean, water, លាងសម្អាត, ប្រអប់ជើង
+  since: 2026-12
+
+- id: en-massage-lie-on-your-back
+  heading: មុនចាប់ផ្តើម
+  en: Please lie on your back
+  km: អញ្ជើញដេកផ្ងារ
+  gloss: please = អញ្ជើញ
+  ctx: 💆 មុនចាប់ផ្តើម
+  dir: S
+  band: 2
+  spk: f
+  note: "{on your back} គឺដេកផ្ងារ {on your stomach} គឺដេកផ្កាប់"
+  chunks: Please | lie on | your back
+  find: face up, lie down, ដេកចុះ, គេង
+  since: 2026-12
+
+- id: en-massage-keep-underwear-on
+  heading: មុនចាប់ផ្តើម
+  en: Please keep your underwear on
+  km: សុំកុំដោះខោក្នុងណា
+  ctx: 💆 មុនភ្ញៀវប្តូរខោអាវ
+  dir: S
+  band: 2
+  spk: f
+  note: "{Keep it on} គឺកុំដោះ។ បើអាវ ថា {You can keep your shirt on}"
+  scene: មុនម៉ាស្សាប្រេង ភ្ញៀវថ្មីសួរថាត្រូវដោះខោអាវអស់ឬអត់។
+  chunks: Please keep | your underwear on
+  find: undress, clothes, take off, boxers, ដោះខោអាវ, ដោះអាវ, ខោទ្រនាប់
+  since: 2026-12
+
+- id: en-massage-not-too-hard
+  heading: ខ្លាំង ឬស្រាល
+  en: Not too hard, please
+  km: កុំខ្លាំងពេកណា
+  gloss: not = កុំ
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: "{hard} នៅទីនេះគឺខ្លាំងដៃ មិនមែនពិបាកទេ"
+  reply: OK, no problem | បាន អត់បញ្ហាទេ
+  find: softer, gentle, too strong, ស្រាលៗ, ថ្នមៗ, ឈឺ
+  since: 2026-12
+
+- id: en-massage-right-there
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Right there
+  km: ត្រង់ហ្នឹងហើយ
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: L
+  band: 2
+  spk: m
+  note: គេចង់ឲ្យសង្កត់ត្រង់ហ្នឹងបន្ត មិនមែនឲ្យឈប់ទេ។ {A little lower} គឺចុះក្រោមបន្តិច {A little higher} គឺឡើងលើបន្តិច
+  find: that spot, here, lower, higher, កន្លែងហ្នឹង, សង្កត់
+  since: 2026-12
+
+- id: en-massage-only-massage
+  heading: បដិសេធឲ្យច្បាស់
+  en: Sorry, we only do massage
+  km: សុំទោស យើងធ្វើតែម៉ាស្សាទេ
+  ctx: 💆 ភ្ញៀវសុំសេវាផ្សេង
+  dir: S
+  band: 2
+  spk: f
+  note: "ភ្ញៀវដែលថា {happy ending}, {special} ឬ {extra service} គឺចង់បានសេវាផ្លូវភេទ។ កុំឆ្លើយ {yes} និយាយឃ្លានេះវិញ ឲ្យច្បាស់"
+  scene: ភ្ញៀវសុំអីម្យ៉ាងដែលហាងអត់ធ្វើ។ អ្នកចង់ឲ្យគាត់យល់ច្បាស់ តែនៅតែគួរសម។
+  also: [en-massage-not-allowed]
+  chunks: Sorry, | we only do | massage
+  find: no extra, special service, refuse, បដិសេធ, អត់មានសេវាផ្សេង, sex, sexy, no sex, happy ending, boom boom, special massage, extra service
+  since: 2026-12
+
+- id: en-massage-careful-my-knee
+  heading: សុខភាពភ្ញៀវ
+  en: Please be careful with my knee
+  km: ប្រយ័ត្នជង្គង់ខ្ញុំផងណា
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: អក្សរ k ក្នុង {knee} អត់អានទេ។ គេក៏អាចប្រាប់ថា {I have a sunburn} គឺរលាកស្បែកដោយសារកម្តៅថ្ងៃ
+  reply: OK, I'll be careful | បាទ/ចាស ខ្ញុំនឹងប្រយ័ត្ន
+  find: leg, injury, sunburn, hurt, ឈឺជង្គង់, របួស, រលាកស្បែក
+  since: 2026-12
+
+- id: en-massage-pregnant
+  heading: សុខភាពភ្ញៀវ
+  en: I'm three months pregnant
+  km: ខ្ញុំមានផ្ទៃពោះបីខែហើយ
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: ឮពាក្យ {pregnant} កុំទាន់ចាប់ផ្តើម ទៅប្រាប់ម្ចាស់ហាងសិន
+  reply: Thank you for telling me | អរគុណដែលបានប្រាប់ខ្ញុំ
+  find: baby, belly, having a baby, កូនក្នុងពោះ, មានកូន, ពពោះ
+  since: 2026-12
+
+- id: en-massage-water-too-hot
+  heading: មុនចាប់ផ្តើម
+  en: Is the water too hot?
+  km: ទឹកក្តៅពេកទេ?
+  gloss: is = តើ | perfect = ល្មមហើយ
+  ctx: 💧 ពេលលាងឲ្យគេ
+  topic: everyone
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង t ចុង {hot}
+  reply: No, it's perfect | អត់ទេ ល្មមហើយ
+  reply_by: them
+  find: warm, cold, temperature, foot bath, ក្តៅល្មម, ទឹកត្រជាក់, លាងជើង
+  since: 2026-12
+
+- id: en-massage-other-side
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Now the other side, please
+  km: ឥឡូវសុំម្ខាងទៀត
+  ctx: 💆 រួចម្ខាងហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: បើដៃ ថា {Other hand, please}។ បើជើង ថា {Other foot, please}
+  chunks: Now | the other side, please
+  find: turn, other hand, other foot, left, right, ខាងឆ្វេង, ខាងស្តាំ, ដៃម្ខាងទៀត
+  since: 2026-12
+
+- id: en-massage-focus-lower-back
+  heading: មុនចាប់ផ្តើម
+  en: Can you focus on my lower back?
+  km: ម៉ាស្សាចង្កេះឲ្យយូរបន្តិចបានទេ?
+  gloss: focus on = ធ្វើឲ្យយូរត្រង់
+  ctx: 💆 ភ្ញៀវសុំ
+  dir: L
+  band: 3
+  spk: m
+  note: "{focus on} គឺធ្វើត្រង់ហ្នឹងឲ្យច្រើន។ {skip} គឺកុំធ្វើ៖ {Please skip my feet} គឺកុំម៉ាស្សាជើង"
+  reply: Sure, no problem | បាន អត់បញ្ហាទេ
+  find: back pain, waist, more time, ឈឺចង្កេះ, ឈឺខ្នង, សង្កត់
+  since: 2026-12
+
+- id: en-massage-deep-breath
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Take a deep breath
+  km: ដកដង្ហើមវែងៗ
+  gloss: take = ដក
+  ctx: 💆 មុនសង្កត់ខ្នង
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុង {breath} គឺសំឡេង th ដាក់ចុងអណ្តាតត្រង់ធ្មេញ កុំអានជា s
+  find: breathe in, breathe out, inhale, ដកដង្ហើមចូល, ដកដង្ហើមចេញ
+  since: 2026-12
+
+- id: en-are-you-cold
+  heading: ពេលកំពុងម៉ាស្សា
+  topic: everyone
+  en: Are you cold?
+  km: រងាទេ?
+  gloss: cold = រងា
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគេថា {It's cold in here} គេច្រើនចង់ឲ្យបន្ថយម៉ាស៊ីនត្រជាក់
+  reply: Yes, a little | បាទ/ចាស រងាបន្តិច
+  reply_by: them
+  find: AC, air con, blanket, freezing, ត្រជាក់, ម៉ាស៊ីនត្រជាក់, ភួយ
+  since: 2026-12
+
+- id: en-massage-dont-crack-neck
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Please don't crack my neck
+  km: សុំកុំកាច់កខ្ញុំឲ្យលាន់ណា
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ឮ {don't} ជាមួយ {neck} ត្រូវឈប់ភ្លាម ហើយសួរគាត់សិន
+  reply: OK, I won't | បាទ/ចាស ខ្ញុំអត់កាច់ទេ
+  find: bones, twist, snap, គ្រឹបៗ, មួលក, ឆ្អឹងក
+  since: 2026-12
+
+- id: en-massage-come-to-my-house
+  heading: បដិសេធឲ្យច្បាស់
+  en: Can you come to my house?
+  km: មកធ្វើនៅផ្ទះខ្ញុំបានទេ?
+  ctx: 📱 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកមានសិទ្ធិប្រាប់ថាអត់ទេ។ គេក៏អាចសួរថា {Can you come to my hotel?}
+  reply: Sorry, we don't do home visits | សុំទោស យើងអត់ទៅធ្វើដល់ផ្ទះទេ
+  find: home service, hotel, outside, ដល់ផ្ទះ, ក្រៅហាង, សណ្ឋាគារ
+  since: 2026-12
+
+- id: en-massage-what-time-would-you-like
+  heading: កក់ម៉ោង
+  en: What time would you like?
+  km: ចង់បានម៉ោងប៉ុន្មាន?
+  ctx: 📱 ភ្ញៀវតេមកកក់
+  dir: S
+  band: 2
+  art: what-time-coming
+  spk: f
+  note: "{What time do you want?} ស្តាប់ទៅរឹងបន្តិច។ ប្រើ {would you like} គួរសមជាង"
+  reply: Around six, please | ប្រហែលម៉ោងប្រាំមួយ
+  reply_by: them
+  find: book, booking, appointment, schedule, កក់ម៉ោង, ម៉ោងណា, ណាត់
+  since: 2026-12
+
+- id: en-massage-book-for-four
+  heading: កក់ម៉ោង
+  en: Can I book a massage for four o'clock?
+  km: សុំកក់ម៉ាស្សាម៉ោងបួនបានទេ?
+  gloss: can I = សុំ | for = នៅ
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: L
+  band: 2
+  spk: m
+  note: "{book} ត្រង់នេះមានន័យថាកក់ មិនមែនសៀវភៅទេ"
+  reply: Sure. What's your name? | បាន ឈ្មោះអីដែរ?
+  find: booking, reserve, appointment, 4 pm, កក់ម៉ោង, ណាត់ម៉ោង
+  since: 2026-12
+
+- id: en-massage-available-now
+  heading: កក់ម៉ោង
+  en: Do you have anything available right now?
+  km: ឥឡូវហ្នឹង មានកន្លែងទំនេរទេ?
+  gloss: do you = តើ | anything = កន្លែងណា | please = អញ្ជើញ
+  ctx: 💆 ភ្ញៀវចូលហាង
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវខ្លះសួរខ្លីជាងនេះថា {Are you free now?}
+  reply: Yes, please come in | មាន អញ្ជើញចូលមក
+  find: free, walk in, open, now, ម៉ោងទំនេរ, អត់បានកក់, ចូលភ្លាម
+  since: 2026-12
+
+- id: en-massage-full-until-five
+  heading: កក់ម៉ោង
+  en: We're full until five
+  km: ភ្ញៀវពេញហើយ ម៉ោងប្រាំទើបទំនេរ
+  gloss: book = កក់ | for = ម៉ោង
+  ctx: 💆 ភ្ញៀវថ្មីចូលមក
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់ឲ្យពិរោះជាងនេះ ថែម {Sorry} ពីមុខ
+  reply: OK, can I book for five? | អូខេ សុំកក់ម៉ោងប្រាំបានទេ?
+  reply_by: them
+  scene: ភ្ញៀវម្នាក់ដើរចូលមកម៉ោងបី។ គ្រែទាំងអស់មានគេកក់រហូតដល់ម៉ោងប្រាំ។
+  chunks: We're full | until five
+  find: busy, wait, booked, later, រវល់, ពេញម៉ោង, អត់ទំនេរ, ចាំ
+  since: 2026-12
+
+- id: en-massage-areas-to-avoid
+  heading: សុខភាពភ្ញៀវ
+  en: Any areas to avoid?
+  km: មានកន្លែងណាមិនចង់ឲ្យប៉ះទេ?
+  gloss: any = មាន | to avoid = កុំឲ្យប៉ះ
+  ctx: 💆 មុនចាប់ផ្តើម
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវអាចប្រាប់កន្លែងឈឺ កន្លែងរលាកស្បែក ឬកន្លែងទើបវះកាត់
+  reply: My feet. I'm ticklish | បាតជើង ខ្ញុំរសើប
+  reply_by: them
+  find: don't touch, skip, sensitive, ticklish, កុំប៉ះ, កុំធ្វើ, រសើប
+  since: 2026-12
+
+- id: en-massage-any-injuries
+  heading: សុខភាពភ្ញៀវ
+  en: Do you have any injuries?
+  km: មានរបួស ឬធ្លាប់របួសត្រង់ណាទេ?
+  gloss: yes = មាន | left = ខាងឆ្វេង
+  ctx: 💆 មុនចាប់ផ្តើម
+  dir: S
+  band: 3
+  spk: m
+  note: "{injuries} រាប់ទាំងរបួសចាស់ ដូចជាធ្លាប់បាក់ដៃ ឬគ្រេចជើង"
+  reply: Yes, my left knee | មាន ជង្គង់ខាងឆ្វេង
+  reply_by: them
+  scene: ភ្ញៀវសុំម៉ាស្សាខ្មែរ ដែលត្រូវទាញដៃទាញជើង។ អ្នកឃើញគាត់ដើរខ្ចើចបន្តិច។
+  also: [en-massage-any-pain, en-massage-areas-to-avoid]
+  chunks: Do you have | any injuries?
+  find: injury, hurt, accident, broken, sprain, របួសចាស់, បាក់ដៃ, គ្រេចជើង
+  since: 2026-12
+
+- id: en-massage-where-focus
+  heading: មុនចាប់ផ្តើម
+  en: Where should I focus?
+  km: ចង់ឲ្យធ្វើត្រង់ណាច្រើនជាងគេ?
+  gloss: where = ត្រង់ណា | should I = ខ្ញុំគួរ | focus = ធ្វើឲ្យច្រើន
+  ctx: 💆 មុនចាប់ផ្តើម
+  dir: S
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {focus} មានសំឡេង s កុំឲ្យបាត់
+  reply: My shoulders, please | សុំធ្វើត្រង់ស្មា
+  reply_by: them
+  scene: ភ្ញៀវថារោយពេញខ្លួន តែកក់តែមួយម៉ោង។ អ្នកធ្វើគ្រប់កន្លែងអត់ទាន់ទេ។
+  find: which part, area, spot, more time, ត្រង់ណា, កន្លែងណា, ធ្វើឲ្យយូរ
+  since: 2026-12
+
+- id: en-massage-which-oil
+  heading: មុនចាប់ផ្តើម
+  en: Which oil would you like?
+  km: ចង់យកប្រេងមួយណា?
+  ctx: 💆 មានបីដប
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេថា {no scent} គឺគេចង់បានប្រេងអត់ក្លិន
+  reply: The coconut one, please | យកប្រេងដូង
+  reply_by: them
+  find: scent, smell, coconut, lavender, lemongrass, ក្លិន, ប្រេងដូង, រើសប្រេង
+  since: 2026-12
+
+- id: en-massage-step-out-change
+  heading: មុនចាប់ផ្តើម
+  en: I'll step out while you change
+  km: ខ្ញុំចេញទៅក្រៅសិន អញ្ជើញប្តូរខោអាវចុះ
+  gloss: change = ប្តូរខោអាវ
+  ctx: 💆 ក្នុងបន្ទប់ម៉ាស្សា
+  dir: S
+  band: 2
+  spk: f
+  note: "{step out} គឺចេញទៅក្រៅមួយភ្លែត ហើយចូលមកវិញ"
+  scene: ភ្ញៀវម៉ាស្សាកាន់កន្សែង មើលមុខអ្នក អត់ហ៊ានដោះអាវ។ អ្នកនៅក្នុងបន្ទប់ជាមួយគាត់។
+  also: [en-massage-covered-whole-time]
+  chunks: I'll step out | while you change
+  find: wait outside, leave, undress, clothes, ចាំនៅក្រៅ, ដោះខោអាវ
+  since: 2026-12
+
+- id: en-massage-towel-cover
+  heading: មុនចាប់ផ្តើម
+  en: Here's a towel to cover up
+  km: នេះកន្សែង សម្រាប់រុំខ្លួន
+  gloss: to = សម្រាប់ | cover up = រុំខ្លួន
+  ctx: 💆 ហុចឲ្យភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  chunks: Here's a towel | to cover up
+  find: cover, wrap, sheet, body, គ្របខ្លួន, បិទបាំង, កន្សែងពោះគោ
+  since: 2026-12
+
+- id: en-massage-take-everything-off
+  heading: មុនចាប់ផ្តើម
+  en: Do I take everything off?
+  km: ត្រូវដោះខោអាវអស់ទេ?
+  gloss: do I = ខ្ញុំត្រូវ | take = ដោះ | everything = ទាំងអស់ | off = ចេញ
+  ctx: 💆 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: អ្នកមកលើកដំបូងច្រើនសួរអញ្ចឹង ព្រោះអត់ដឹងមែន។ ឆ្លើយធម្មតាទៅ
+  reply: Please keep your underwear on | សុំកុំដោះខោក្នុងណា
+  find: undress, clothes, underwear, naked, ដោះអាវ, ដោះអស់, ស្រាត
+  since: 2026-12
+
+- id: en-massage-take-off-jewelry
+  heading: មុនចាប់ផ្តើម
+  en: Please take off your jewelry
+  km: អញ្ជើញដោះគ្រឿងអលង្ការសិនណា
+  gloss: please = អញ្ជើញ
+  ctx: 💆 មុនចាប់ផ្តើម
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់មួយៗក៏បាន៖ {Please take off your watch}, {Please take off your necklace}
+  scene: ភ្ញៀវពាក់ខ្សែក និងខ្សែដៃមាស។ អ្នករៀបនឹងលាបប្រេងឲ្យគាត់ត្រង់ស្មា ក និងដៃ។
+  chunks: Please | take off | your jewelry
+  find: watch, ring, necklace, bracelet, earrings, នាឡិកា, ចិញ្ចៀន, ខ្សែក, ខ្សែដៃ
+  since: 2026-12
+
+- id: en-massage-roll-up-pants
+  heading: មុនចាប់ផ្តើម
+  en: Roll up your pants, please
+  km: សុំមូរជើងខោឡើងបន្តិច
+  ctx: 💆 មុនម៉ាស្សាជើង
+  dir: S
+  band: 2
+  spk: m
+  note: ចុងពាក្យ {pants} មានសំឡេង s កុំឲ្យបាត់
+  scene: ភ្ញៀវអង្គុយចាំម៉ាស្សាជើង តែខោវែងដល់កជើង។ អ្នកខ្លាចប្រឡាក់ប្រេង។
+  chunks: Roll up | your pants, please
+  find: trousers, jeans, legs, knees, ខោវែង, មូរខោ, លើកជើងខោ
+  since: 2026-12
+
+- id: en-massage-face-goes-here
+  heading: មុនចាប់ផ្តើម
+  en: Your face goes here
+  km: ដាក់មុខត្រង់នេះណា
+  gloss: goes = ដាក់ | here = ត្រង់នេះ
+  ctx: 💆 ភ្ញៀវឡើងលើគ្រែ
+  dir: S
+  band: 2
+  spk: f
+  note: "{Put your face here, please} ក៏ត្រូវដែរ។ ចំពោះជើង ប្រើ {Your feet go here}"
+  scene: ភ្ញៀវថ្មីដេកផ្កាប់ ងាកកទៅម្ខាង។ គ្រែម៉ាស្សាមានប្រហោងមួយខាងក្បាល។
+  find: hole, bed, head, face down, ប្រហោង, គ្រែម៉ាស្សា, ដាក់ក្បាល
+  since: 2026-12
+
+- id: en-massage-go-deeper
+  heading: ខ្លាំង ឬស្រាល
+  en: You can go deeper
+  km: ធ្វើខ្លាំងជាងនេះក៏បាន
+  gloss: go = ធ្វើ | deeper = ខ្លាំងជាងនេះ
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{deeper} គឺឲ្យសង្កត់ខ្លាំងចូលដល់សាច់ដុំ ដូច {harder} ដែរ"
+  reply: OK. Like this? | អូខេ បែបនេះបានអត់?
+  find: harder, stronger, more pressure, deep tissue, ខ្លាំងៗ, សង្កត់ខ្លាំង
+  since: 2026-12
+
+- id: en-massage-pressure-perfect
+  heading: ខ្លាំង ឬស្រាល
+  en: The pressure is perfect
+  km: ខ្លាំងប៉ុណ្ណឹងល្មមហើយ
+  gloss: pressure = កម្លាំងដៃ | perfect = ល្មមល្អ
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{pressure} ត្រង់នេះគឺកម្លាំងដៃ។ តែ {blood pressure} គឺសម្ពាធឈាម"
+  find: just right, good, strong enough, ល្មម, ប៉ុណ្ណឹងហើយ, កម្លាំងដៃ
+  since: 2026-12
+
+- id: en-massage-little-lower
+  heading: ពេលកំពុងម៉ាស្សា
+  en: A little lower, please
+  km: ចុះក្រោមបន្តិច
+  gloss: lower = ចុះក្រោម | here = ត្រង់នេះ
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ឡើងលើវិញ គេថា {A little higher} ឬ {Up a bit}
+  reply: Here? | ត្រង់នេះមែន?
+  find: down, higher, up, left, right, ឡើងលើ, ខាងក្រោម, រំកិល
+  since: 2026-12
+
+- id: en-massage-right-spot
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Is this the right spot?
+  km: ត្រូវកន្លែងហើយនៅ?
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 3
+  spk: m
+  reply: Yes, right there | ហ្នឹងហើយ ត្រង់ហ្នឹង
+  reply_by: them
+  scene: ភ្ញៀវថាឈឺក្បែរឆ្អឹងស្មា។ អ្នកសង្កត់មួយកន្លែង តែអត់ច្បាស់ថាកន្លែងគាត់ឈឺមែនអត់។
+  also: [en-massage-does-it-hurt]
+  chunks: Is this | the right spot?
+  find: here, place, where, pain, ត្រង់នេះ, កន្លែងឈឺ, ត្រូវអត់
+  since: 2026-12
+
+- id: en-massage-blanket
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Would you like a blanket?
+  km: យកភួយដណ្តប់ទេ?
+  ctx: 💆 ក្នុងបន្ទប់ម៉ាស្សា
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរបាន៖ {Would you like a pillow?}
+  reply: Yes, please. I'm freezing! | យក អរគុណ រងាណាស់!
+  reply_by: them
+  scene: ម៉ាស៊ីនត្រជាក់បើកខ្លាំង។ ភ្ញៀវដេកលើគ្រែ ព្រឺរោមពេញដៃ។
+  also: [en-are-you-cold]
+  chunks: Would you like | a blanket?
+  find: cold, AC, freezing, pillow, រងា, ដណ្តប់, ខ្នើយ, ត្រជាក់
+  since: 2026-12
+
+- id: en-massage-sit-up
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Please sit up
+  km: អញ្ជើញក្រោកអង្គុយ
+  gloss: please = អញ្ជើញ
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: កំពុងដេក ប្រើ {sit up}។ កំពុងឈរ ប្រើ {sit down}
+  scene: ភ្ញៀវនៅដេកលើកន្ទេល។ អ្នកត្រូវធ្វើស្មា និងកពីក្រោយខ្នងគាត់។
+  find: get up, sit, shoulders, neck, អង្គុយឡើង, ក្រោក, ងើប
+  since: 2026-12
+
+- id: en-massage-your-head
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Can I massage your head?
+  km: ខ្ញុំម៉ាស្សាក្បាលឲ្យដែរ បានទេ?
+  gloss: can I = ខ្ញុំអាច | go ahead = ធ្វើទៅ
+  ctx: 💆 ធ្វើស្មារួចហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរ {head} ជា {face} ឬ {stomach} ក៏បាន
+  reply: Sure, go ahead | បាន ធ្វើទៅ
+  reply_by: them
+  chunks: Can I massage | your head?
+  find: head massage, face, touch, hair, ប៉ះក្បាល, ចាប់ក្បាល, ម៉ាស្សាមុខ
+  since: 2026-12
+
+- id: en-massage-ten-minutes-left
+  heading: ពេលកំពុងម៉ាស្សា
+  en: We have ten minutes left
+  km: នៅសល់ដប់នាទីទៀត
+  gloss: left = នៅសល់
+  ctx: 💆 ពេលម៉ាស្សា
+  dir: S
+  band: 3
+  spk: f
+  note: "{left} ត្រង់នេះគឺនៅសល់ មិនមែនខាងឆ្វេងទេ"
+  scene: ភ្ញៀវសួរថាជិតអស់ម៉ោងឬនៅ។ គាត់កក់មួយម៉ោង អ្នកធ្វើបាន 50 នាទីហើយ។
+  chunks: We have | ten minutes left
+  find: time, almost done, remaining, 10 minutes, ជិតអស់ម៉ោង, ប៉ុន្មាននាទីទៀត
+  since: 2026-12
+
+- id: en-massage-your-hour-is-up
+  heading: ពេលរួចហើយ
+  en: Your hour is up
+  km: អស់ម៉ោងហើយ
+  gloss: your = របស់អ្នក | is up = អស់ហើយ
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: "{up} ត្រង់នេះគឺអស់ហើយ មិនមែនខាងលើទេ។ និយាយថ្នមៗ ហើយញញឹម"
+  scene: ភ្ញៀវកក់មួយម៉ោង ចាប់ពីម៉ោងបី។ ឥឡូវម៉ោងបួនហើយ គាត់នៅដេកស្ងៀម។
+  also: [en-massage-finished]
+  find: finished, time is up, over, done, hour is finished, ចប់ហើយ, គ្រប់ម៉ោង, time finished, your time is finished, ម៉ោងចប់
+  since: 2026-12
+
+- id: en-massage-thirty-more-minutes
+  heading: សេវា និងតម្លៃ
+  en: Thirty more minutes is $5
+  km: ថែមកន្លះម៉ោងទៀត ប្រាំដុល្លារ
+  gloss: more = ទៀត
+  ctx: 💆 ភ្ញៀវចង់ធ្វើបន្តទៀត
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរលេខតាមតម្លៃហាងអ្នក។ ប្រាប់មុនធ្វើបន្ត កុំឲ្យភ្ញៀវភ្ញាក់ផ្អើលពេលគិតលុយ
+  scene: គ្រប់មួយម៉ោងហើយ តែភ្ញៀវថានៅរោយខ្នង ចង់ឲ្យអ្នកធ្វើបន្ត។ គាត់អត់ដឹងថាត្រូវថែមលុយទេ។
+  chunks: Thirty more minutes | is $5
+  find: extra time, more time, longer, extend, half an hour, ថែមម៉ោង, ថែមលុយ, បន្ត
+  since: 2026-12
+
+- id: en-massage-hands-are-tired
+  heading: ពេលកំពុងម៉ាស្សា
+  en: My hands are tired today
+  km: ថ្ងៃនេះខ្ញុំរោយដៃ
+  gloss: my = របស់ខ្ញុំ | tired = រោយ
+  ctx: 💆 និយាយជាមួយមិត្តរួមការងារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ភ្ញៀវក៏បាន បើគេចង់បានខ្លាំងជាងនេះ តែអ្នកធ្វើអត់កើត
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉េចអង្គុយច្របាច់ម្រាមខ្លួនឯង។ អ្នកធ្វើម៉ាស្សាប្រាំមួយនាក់ហើយ។
+  find: sore, hurt, long day, រោយដៃ, ហត់, អស់កម្លាំង, hands hurt, sore hands, ឈឺដៃ
+  since: 2026-12
+
+- id: en-massage-next-guest-here
+  heading: កក់ម៉ោង
+  en: Your next guest is here
+  km: ភ្ញៀវបន្ទាប់មកដល់ហើយ
+  gloss: coming = កំពុងទៅ
+  ctx: 💆 ម្ចាស់ហាងហៅ
+  dir: L
+  band: 3
+  spk: m
+  note: ពេលគេហៅ ភាសាអង់គ្លេសឆ្លើយ {I'm coming} មិនមែន {I'm going} ទេ
+  reply: OK, I'm coming | អូខេ ខ្ញុំទៅឥឡូវហ្នឹង
+  find: customer, client, arrived, waiting, ភ្ញៀវថ្មី, ភ្ញៀវចាំ, មកដល់
+  since: 2026-12
+
+- id: en-massage-sorry-to-wake-you
+  heading: ពេលរួចហើយ
+  en: Sorry to wake you
+  km: សុំទោសណា ខ្ញុំដាស់បន្តិច
+  gloss: to = ដែល
+  ctx: 💆 អស់ម៉ោងហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: បន្ទាប់មក ប្រាប់ថា {We're all done}
+  find: wake up, asleep, sleeping, finished, ដាស់ភ្ញៀវ, ដេកលក់, ភ្ញាក់
+  since: 2026-12
+
+- id: en-massage-did-i-fall-asleep
+  heading: ពេលរួចហើយ
+  en: Did I fall asleep?
+  km: មិញខ្ញុំដេកលក់មែន?
+  gloss: did = មិញ
+  ctx: 💆 ភ្ញៀវបើកភ្នែក
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកខ្លះអៀន សួរថា {Was I snoring?} គឺសួរថាគាត់ស្រមុកអត់
+  reply: Yes, just a little | បាទ/ចាស លក់បន្តិច
+  find: sleep, snore, snoring, ងងុយ, គេងលក់, ស្រមុក
+  since: 2026-12
+
+- id: en-massage-get-up-slowly
+  heading: ពេលរួចហើយ
+  en: Please get up slowly
+  km: ក្រោកឡើងយឺតៗណា
+  ctx: 💆 ម៉ាស្សារួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  scene: ភ្ញៀវដេកមួយម៉ោងកន្លះ ហើយរៀបនឹងស្ទុះចុះពីគ្រែ។ អ្នកខ្លាចគាត់វិលមុខ។
+  also: [en-take-your-time]
+  find: dizzy, stand up, careful, វិលមុខ, ក្រោកថ្នមៗ, ងើប
+  since: 2026-12
+
+- id: en-massage-get-dressed
+  heading: ពេលរួចហើយ
+  en: You can get dressed now
+  km: ស្លៀកពាក់វិញបានហើយ
+  gloss: get dressed = ស្លៀកពាក់
+  ctx: 💆 ម៉ាស្សារួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: បន្ថែម {Take your time} កុំឲ្យគេគិតថាអ្នកប្រញាប់
+  scene: ម៉ាស្សាប្រេងចប់ហើយ។ ភ្ញៀវអង្គុយរុំកន្សែង មើលមុខអ្នក អត់ដឹងថាត្រូវធ្វើអីទៀត។
+  chunks: You can | get dressed now
+  find: clothes, put on, finished, change, ពាក់អាវ, ប្តូរខោអាវ, រួចហើយ
+  since: 2026-12
+
+- id: en-massage-ask-for-me
+  heading: ពេលរួចហើយ
+  en: Ask for me next time
+  km: លើកក្រោយ សួររកខ្ញុំណា
+  ctx: 👋 ភ្ញៀវជិតចេញទៅ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ឈ្មោះមុនសិន៖ {I'm Sophea}។ ដាក់ឈ្មោះអ្នកជំនួស
+  scene: ភ្ញៀវពេញចិត្តណាស់ ថាអាទិត្យក្រោយមកទៀត។ ហាងអ្នកមានអ្នកម៉ាស្សាប្រាំបួននាក់។
+  also: [en-massage-come-again]
+  chunks: Ask for me | next time
+  find: come back, my name, request, regular, មករកខ្ញុំ, ភ្ញៀវប្រចាំ, មកម្តងទៀត
+  since: 2026-12
+
+- id: en-massage-male-or-female
+  heading: កក់ម៉ោង
+  en: Male or female therapist?
+  km: ចង់ឲ្យអ្នកម៉ាស្សាប្រុស ឬស្រីធ្វើឲ្យ?
+  gloss: therapist = អ្នកម៉ាស្សា
+  ctx: 💆 ពេលភ្ញៀវកក់
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវអាចសុំមុនថា {Could I have a female therapist, please?}
+  reply: Female, please | សុំអ្នកម៉ាស្សាស្រី
+  reply_by: them
+  find: man, woman, masseuse, who, បុរស, នារី, រើសអ្នកម៉ាស្សា
+  since: 2026-12
+
+- id: en-massage-same-person
+  heading: កក់ម៉ោង
+  en: Can I have the same person as last time?
+  km: សុំអ្នកម៉ាស្សាដដែលដូចលើកមុនបានទេ?
+  gloss: the same = ដដែល | person = អ្នកម៉ាស្សា
+  ctx: 💆 ភ្ញៀវចាស់មកវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: "{off today} គឺថ្ងៃនេះឈប់សម្រាក។ បើអ្នកម៉ាស្សាជាប្រុស ប្រើ {he's off today}"
+  reply: Sorry, she's off today | សុំទោស ថ្ងៃនេះគាត់ឈប់សម្រាក
+  find: again, therapist, regular, request, អ្នកចាស់, ម្នាក់ហ្នឹង, លើកមុន
+  since: 2026-12
+
+- id: en-massage-move-appointment
+  heading: កក់ម៉ោង
+  en: Can I move my appointment to tomorrow?
+  km: សុំប្តូរម៉ោងដែលកក់ ទៅស្អែកវិញបានទេ?
+  gloss: can I = សុំ | move = ប្តូរ | appointment = ម៉ោងកក់
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: L
+  band: 4
+  spk: m
+  note: បើគេថា {I need to cancel} វិញ គឺគេអត់មកទេ
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មានដែរ?
+  find: change, reschedule, cancel, another day, ប្តូរថ្ងៃ, លើកម៉ោង, លុបម៉ោង
+  since: 2026-12
+
+- id: en-massage-together
+  heading: កក់ម៉ោង
+  en: Can we have a massage together?
+  km: ពួកយើងពីរនាក់ ម៉ាស្សាព្រមគ្នាបានទេ?
+  gloss: together = ព្រមគ្នា | in = នៅ | the same = តែមួយ
+  ctx: 💆 ភ្ញៀវមកពីរនាក់
+  dir: L
+  band: 4
+  spk: f
+  note: ក្នុងតារាងតម្លៃ គេច្រើនសរសេរថា {couples massage}។ មិត្តភក្តិពីរនាក់ក៏ធ្វើបានដែរ
+  reply: Sure. In the same room? | បាន យកបន្ទប់តែមួយមែន?
+  find: couple, couples massage, two people, same room, មួយគូ, គូស្នេហ៍, ពីរនាក់
+  since: 2026-12
+
+- id: en-massage-best-for-back-pain
+  heading: សេវា និងតម្លៃ
+  en: Which one is best for back pain?
+  km: បើឈឺខ្នង ធ្វើមួយណាល្អជាងគេ?
+  gloss: it's = វា | gentler = ស្រាលជាង
+  ctx: 💆 ភ្ញៀវមើលតារាងតម្លៃ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវអាចប្តូរជា {neck pain} ឬ {tired legs}
+  reply: Oil massage. It's gentler | ម៉ាស្សាប្រេង វាស្រាលជាង
+  find: recommend, backache, neck pain, tired legs, ឈឺចង្កេះ, ណែនាំ, មួយណាល្អ
+  since: 2026-12
+
+- id: en-massage-body-scrub
+  heading: សេវា និងតម្លៃ
+  en: body scrub
+  km: ខាត់ស្បែកខ្លួន
+  ctx: 💆 ក្នុងតារាងតម្លៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {scrub} បិទបបូរមាត់ កុំឲ្យបាត់សំឡេងចុង
+  scene: ភ្ញៀវថាស្បែកខ្លួនស្ងួត ហើយគ្រើម សួរថាយកសេវាណាល្អ។ ក្នុងតារាងមានមួយប្រើអំបិល ឬកាហ្វេ។
+  find: exfoliate, skin, spa, salt, coffee, ស្ក្រាប់, ខាត់ខ្លួន, ធ្វើស្ប៉ា
+  since: 2026-12
+
+- id: en-massage-facial
+  heading: សេវា និងតម្លៃ
+  en: facial
+  km: ធ្វើស្បែកមុខ
+  ctx: 💆 ក្នុងតារាងតម្លៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: ពាក្យនេះមកពី {face}។ គេលាងមុខ ខាត់ ហើយបិទម៉ាស់ឲ្យ មិនមែនម៉ាស្សាមុខតែម្យ៉ាងទេ
+  find: face, mask, skin, spa, cleansing, លាងមុខ, ម៉ាស់មុខ, ម៉ាស្សាមុខ
+  since: 2026-12
+
+- id: en-massage-never-had-before
+  heading: មុនចាប់ផ្តើម
+  en: I've never had a massage before
+  km: ពីមុនមក ខ្ញុំអត់ដែលម៉ាស្សាទេ
+  gloss: had = ធ្វើ | before = ពីមុនមក
+  ctx: 💆 ភ្ញៀវអៀនបន្តិច
+  dir: L
+  band: 3
+  spk: m
+  reply: Don't worry, just relax | កុំបារម្ភអី បន្ធូរអារម្មណ៍ទៅ
+  find: first time, new, nervous, shy, លើកដំបូង, អត់ធ្លាប់, អៀន
+  since: 2026-12
+
+- id: en-massage-your-first-massage
+  heading: មុនចាប់ផ្តើម
+  en: Is this your first massage?
+  km: ម៉ាស្សាលើកទីមួយមែនទេ?
+  gloss: first = លើកទីមួយ | had = ធ្លាប់ធ្វើ
+  ctx: 💆 ភ្ញៀវទើបចូលបន្ទប់
+  dir: S
+  band: 3
+  spk: f
+  note: សួរបែបនេះ ដើម្បីពន្យល់គាត់យឺតៗ។ អត់បាច់ឆ្ងល់ បើគាត់អៀន
+  reply: No, I've had a few | អត់ទេ ធ្លាប់ពីរបីដងហើយ
+  reply_by: them
+  scene: ភ្ញៀវមើលជុំវិញបន្ទប់ អត់ដឹងត្រូវអង្គុយ ឬដេកត្រង់ណា។
+  also: [en-tour-done-this-before]
+  find: new, before, never, nervous, first time, លើកដំបូង, ធ្លាប់, អៀន
+  since: 2026-12
+
+- id: en-massage-covered-whole-time
+  heading: មុនចាប់ផ្តើម
+  en: You'll be covered the whole time
+  km: មានកន្សែងគ្របឲ្យរហូតណា
+  gloss: be covered = មានកន្សែងគ្រប
+  ctx: 💆 ភ្ញៀវអៀន
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់បន្ថែមបាន៖ {Nobody will come in} គឺអត់មានអ្នកណាចូលមកទេ
+  scene: ភ្ញៀវមកម៉ាស្សាប្រេងលើកដំបូង។ គាត់ឈរឱបដៃ ហើយសួរខ្សឹបៗថា គេឃើញខ្លួនគាត់អស់មែនអត់។
+  also: [en-massage-towel-cover]
+  chunks: You'll be covered | the whole time
+  find: towel, sheet, private, shy, nobody sees, គ្របខ្លួន, អៀន, បិទបាំង
+  since: 2026-12
+
+- id: en-massage-computer-all-day
+  heading: សុខភាពភ្ញៀវ
+  en: I sit at a computer all day
+  km: ខ្ញុំអង្គុយមុខកុំព្យូទ័រពេញមួយថ្ងៃ
+  gloss: at = មុខ | really = ណាស់
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 4
+  spk: m
+  note: គេចង់ប្រាប់ថា គេរោយស្មា រោយក និងឈឺខ្នង
+  reply: Your shoulders are really tight | ស្មាតឹងណាស់
+  find: desk, office, work, neck, shoulders, ការិយាល័យ, រោយស្មា, រោយក
+  since: 2026-12
+
+- id: en-massage-whats-in-the-oil
+  heading: មុនចាប់ផ្តើម
+  en: What's in the oil?
+  km: ប្រេងហ្នឹងមានអីខ្លះ?
+  gloss: what's = មានអី
+  ctx: 💆 ភ្ញៀវសួរ
+  dir: L
+  band: 4
+  spk: f
+  note: គេច្រើនសួរព្រោះខ្លាចអាឡែស៊ី។ បើអត់ច្បាស់ ឆ្លើយ {Let me check the bottle}
+  reply: It's coconut oil | ប្រេងដូង
+  find: ingredients, allergy, nuts, coconut, អាឡែស៊ី, ចាញ់ប្រេង, គ្រឿងផ្សំ
+  since: 2026-12
+
+- id: en-massage-no-oil-in-hair
+  heading: មុនចាប់ផ្តើម
+  en: Please don't get oil in my hair
+  km: សុំកុំឲ្យប្រេងប្រឡាក់សក់ខ្ញុំណា
+  gloss: get = ឲ្យប្រឡាក់ | in = លើ | tie = ចង
+  ctx: 💆 ភ្ញៀវសុំ
+  dir: L
+  band: 4
+  spk: f
+  reply: OK, I'll tie it up | អូខេ ខ្ញុំចងសក់ឲ្យ
+  find: hair tie, greasy, wash, bun, ចងសក់, ប្រឡាក់ប្រេង, កក់សក់
+  since: 2026-12
+
+- id: en-massage-lie-on-your-side
+  heading: មុនចាប់ផ្តើម
+  en: Please lie on your side
+  km: អញ្ជើញដេកចំហៀង
+  gloss: please = អញ្ជើញ
+  ctx: 💆 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់ប្រាប់ថាម្ខាងណា៖ {Please lie on your left side}
+  scene: ភ្ញៀវមានផ្ទៃពោះឈរក្បែរគ្រែ ចាំអ្នកប្រាប់។ គាត់ដេកផ្កាប់អត់បាន ដេកផ្ងារអត់ស្រួល។
+  chunks: Please | lie on | your side
+  find: left side, right side, pregnant, turn, ផ្អៀង, ដេកផ្អៀង, គេងចំហៀង
+  since: 2026-12
+
+- id: en-massage-that-tickles
+  heading: ពេលកំពុងម៉ាស្សា
+  en: That tickles!
+  km: រសើបណាស់!
+  gloss: press = សង្កត់
+  ctx: 💆 ពេលម៉ាស្សាជើង
+  dir: L
+  band: 4
+  spk: f
+  reply: Sorry! I'll press harder | សុំទោស! ខ្ញុំសង្កត់ឲ្យខ្លាំងជាងនេះ
+  find: ticklish, tickle, laugh, feet, ចាក់ក្រឡេក, បាតជើង, សើច
+  since: 2026-12
+
+- id: en-massage-add-thirty-minutes
+  heading: ពេលកំពុងម៉ាស្សា
+  en: Can I add another thirty minutes?
+  km: សុំថែមកន្លះម៉ោងទៀតបានទេ?
+  gloss: can I = សុំ | another = ទៀត
+  ctx: 💆 ជិតអស់ម៉ោងហើយ
+  dir: L
+  band: 3
+  spk: m
+  note: បើថែមបាន ឆ្លើយ {Sure, no problem}
+  reply: Sorry, I have another guest | សុំទោស ខ្ញុំមានភ្ញៀវម្នាក់ទៀត
+  find: longer, extend, extra time, half an hour, 30 minutes, ថែមម៉ោង, បន្ថែម, បន្តទៀត
+  since: 2026-12
+
+- id: en-massage-magic-hands
+  heading: ពេលរួចហើយ
+  en: You have magic hands!
+  km: ម៉ាស្សាពូកែមែនទែន!
+  ctx: 💆 ភ្ញៀវជិតចេញទៅ
+  dir: L
+  band: 3
+  spk: m
+  note: "{magic} គឺដូចមានមន្តអាគម។ ជាពាក្យសរសើរថាអ្នកម៉ាស្សាពូកែ"
+  reply: Thank you! You're very kind | អរគុណ! ចិត្តល្អណាស់
+  find: compliment, great, talented, skilled, សរសើរ, ដៃពូកែ, ពូកែម៉ាស្សា
+  since: 2026-12
+
+- id: en-massage-tip-on-card
+  heading: ពេលរួចហើយ
+  en: Can I put the tip on my card?
+  km: លុយធីប បង់តាមកាតបានទេ?
+  gloss: on = តាម
+  ctx: 💳 ភ្ញៀវបង់លុយ
+  dir: L
+  band: 4
+  spk: m
+  note: បើបាន ឆ្លើយ {Sure. How much?}
+  reply: Sorry, tips are cash only | សុំទោស ធីបយកតែលុយសុទ្ធ
+  find: credit card, pay, gratuity, cash, បង់លុយ, លុយទឹកតែ, អេប៊ីអេ
+  since: 2026-12
+
+- id: en-massage-keep-towel-on
+  heading: បដិសេធឲ្យច្បាស់
+  en: Please keep the towel on
+  km: សុំកុំដោះកន្សែងចេញ
+  gloss: please = សុំ | keep = ទុក | on = លើខ្លួន
+  ctx: ✋ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយសំឡេងធម្មតា ច្បាស់ៗ។ អត់បាច់ញញឹម អត់បាច់សុំទោសទេ
+  scene: កំពុងម៉ាស្សា ភ្ញៀវរុញរបស់ដែលគ្របខ្លួនគាត់ទៅម្ខាង។ ច្បាប់ហាងគឺត្រូវគ្របរហូត។
+  also: [en-please-stop, en-massage-not-allowed]
+  chunks: Please | keep the towel on
+  find: cover, sheet, naked, rules, គ្របខ្លួន, ទុកកន្សែង, ច្បាប់ហាង
+  since: 2026-12
+
+- id: en-massage-dont-ask-me-that
+  heading: បដិសេធឲ្យច្បាស់
+  en: Please don't ask me that
+  km: សុំកុំសួរខ្ញុំអញ្ចឹង
+  gloss: please = សុំ | that = អញ្ចឹង
+  ctx: ✋ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {ask} មានសំឡេង s ហើយ k អានឲ្យឮទាំងពីរ
+  chunks: Please don't | ask me that
+  find: rude, stop, question, uncomfortable, សំណួរ, ឈប់សួរ, អត់សម, sex, sexy, no sex, happy ending, boom boom, special massage, extra service
+  since: 2026-12
+
+- id: en-massage-no-home-visits
+  heading: បដិសេធឲ្យច្បាស់
+  en: We don't do home visits
+  km: យើងអត់ទៅធ្វើដល់ផ្ទះទេ
+  gloss: home visits = ដល់ផ្ទះ
+  ctx: 📱 ឆ្លើយសារភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: បន្ថែមបាន៖ {But you can book here}
+  scene: ភ្ញៀវផ្ញើសារមក សុំឲ្យអ្នកទៅម៉ាស្សាឲ្យនៅខុនដូគាត់។ ហាងអ្នកទទួលតែភ្ញៀវដែលមកហាង។
+  chunks: We don't do | home visits
+  find: hotel, house, condo, come to me, outside, ដល់ផ្ទះ, សណ្ឋាគារ, ក្រៅហាង
+  since: 2026-12
+
+- id: en-massage-drink-after-work
+  heading: បដិសេធឲ្យច្បាស់
+  en: Do you want to get a drink after work?
+  km: ចេញពីធ្វើការ ទៅផឹកអីជាមួយគ្នាទេ?
+  gloss: after = ក្រោយពេល
+  ctx: 💆 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{get a drink} ច្រើនតែគឺទៅផឹកស្រាបៀរ ហើយគេប្រហែលចង់ស្គាល់អ្នកលើសពីការងារ"
+  reply: Thank you, but no | អរគុណ តែអត់ទេ
+  find: date, invite, bar, beer, ask out, បបួល, ផឹកស្រា, ណាត់ជួប
+  since: 2026-12
+
+- id: en-massage-dont-meet-outside-work
+  heading: បដិសេធឲ្យច្បាស់
+  en: I don't meet guests outside of work
+  km: ខ្ញុំអត់ជួបភ្ញៀវក្រៅម៉ោងធ្វើការទេ
+  gloss: outside of = ក្រៅ | work = ម៉ោងធ្វើការ
+  ctx: ✋ ឆ្លើយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "ប្រើបានទាំងពេលគេបបួលញ៉ាំបាយ ផឹកកាហ្វេ ឬដើរលេង។ {outside of work} គឺក្រៅពីការងារ មិនមែនក្រៅហាងទេ"
+  scene: ភ្ញៀវម៉ាស្សាម្នាក់បបួលអ្នកទៅផឹកកាហ្វេថ្ងៃឈប់សម្រាក។ អ្នកជួបភ្ញៀវតែនៅហាងទេ។
+  chunks: I don't meet guests | outside of work
+  find: date, dinner, coffee, go out, customers, refuse, ណាត់ជួប, បដិសេធ, បបួល
+  since: 2026-12
+
+- id: en-massage-stopping-now
+  heading: បដិសេធឲ្យច្បាស់
+  en: I'm stopping the massage now
+  km: ខ្ញុំឈប់ម៉ាស្សាត្រឹមនេះហើយ
+  ctx: ✋ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: រួចចេញពីបន្ទប់ ហើយប្រាប់ថា {I'll get my manager}
+  scene: ភ្ញៀវនៅតែអត់ស្តាប់ អ្នកដកដៃចេញ។ អ្នកប្រាប់គាត់ពីរដងហើយថាអត់បាន។
+  chunks: I'm | stopping the massage | now
+  find: stop, enough, leave, manager, ឈប់ធ្វើ, ចេញពីបន្ទប់, ម្ចាស់ហាង
+  since: 2026-12
+
+- id: en-massage-back-surgery
+  heading: សុខភាពភ្ញៀវ
+  en: I had back surgery last year
+  km: ឆ្នាំមុន ខ្ញុំវះកាត់ខ្នង
+  gloss: had = បាន | I won't = ខ្ញុំអត់ | press = សង្កត់ | there = ត្រង់ហ្នឹង
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 4
+  spk: m
+  note: ចង់ដឹងកន្លែងឲ្យច្បាស់ សួរថា {Where exactly?}
+  reply: OK, I won't press there | អូខេ ខ្ញុំអត់សង្កត់ត្រង់ហ្នឹងទេ
+  find: operation, injury, scar, hospital, ពេទ្យ, ស្នាមវះ, ឈឺខ្នង
+  since: 2026-12
+
+- id: en-massage-if-pregnant
+  heading: សុខភាពភ្ញៀវ
+  en: Can I get a massage if I'm pregnant?
+  km: មានផ្ទៃពោះ ម៉ាស្សាបានទេ?
+  gloss: can I = ខ្ញុំអាច | get = ធ្វើ | months along = ខែហើយ | are you = អ្នក
+  ctx: 📱 ភ្ញៀវសួរ
+  dir: L
+  band: 4
+  spk: f
+  note: សួរបន្ថែមបាន៖ {Is your doctor OK with it?}
+  reply: How many months along are you? | មានប៉ុន្មានខែហើយ?
+  find: baby, prenatal, belly, safe, មានកូន, ពពោះ, ស្ត្រីមានផ្ទៃពោះ
+  since: 2026-12
+
+- id: en-massage-rather-not-talk
+  heading: ពេលកំពុងម៉ាស្សា
+  en: I'd rather not talk, if that's OK
+  km: ខ្ញុំអត់សូវចង់និយាយទេ សុំសម្រាកស្ងាត់ៗណា
+  gloss: I'd rather not = ខ្ញុំអត់សូវចង់ | OK = បាន | of course = បាន
+  ctx: 💆 ភ្ញៀវប្រាប់
+  dir: L
+  band: 4
+  spk: f
+  note: គេអត់ខឹងទេ គ្រាន់តែចង់សម្រាក
+  reply: Of course. Just relax | បាន សម្រាកឲ្យស្រួលទៅ
+  find: quiet, silent, no talking, chat, ស្ងាត់, កុំនិយាយ, ចង់ស្ងាត់
+  since: 2026-12
+
+- id: en-massage-its-burning
+  heading: ពេលកំពុងម៉ាស្សា
+  en: It's burning! Take it off!
+  km: ផ្សាណាស់! យកចេញភ្លាម!
+  gloss: it's = វា | burning = ផ្សា | take = យក | it = វា | off = ចេញ
+  ctx: 💆 ពេលបិទម៉ាស់មុខ
+  dir: L
+  band: 4
+  spk: f
+  note: ត្រូវយកចេញភ្លាម ចាំសួរក្រោយ។ ថ្មក្តៅពេក គេក៏ស្រែកអញ្ចឹងដែរ
+  reply: Sorry! Right away! | សុំទោស! យកចេញឥឡូវហ្នឹង!
+  find: hot, hurts, face mask, hot stone, remove, ក្តៅ, រលាក, ម៉ាស់មុខ
+  since: 2026-12
+
+- id: en-massage-asked-for-strong
+  heading: ខ្លាំង ឬស្រាល
+  en: I asked for a strong massage
+  km: មិញខ្ញុំសុំម៉ាស្សាខ្លាំងៗតើ
+  gloss: asked for = បានសុំ | better = ស្រួលជាង
+  ctx: 💆 ភ្ញៀវអត់ពេញចិត្ត
+  dir: L
+  band: 4
+  spk: m
+  note: ឮ {I asked for} គឺគេចង់ប្រាប់ថា អីដែលគេបាន អត់ដូចអីដែលគេសុំទេ
+  reply: I'm sorry. Is this better? | សុំទោស ឥឡូវស្រួលជាងមុនទេ?
+  find: complaint, harder, too soft, not happy, រអ៊ូ, ស្រាលពេក, អត់ពេញចិត្ត
+  since: 2026-12

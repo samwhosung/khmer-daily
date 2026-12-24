@@ -1,0 +1,2709 @@
+- id: whose-kid-q
+  km: កូន អ្នក ណា ហ្នឹង?
+  en: Whose kid is this?
+  ctx: 🧒 a toddler wanders over
+  dir: LS
+  band: 2
+  gloss: {អ្នក: who, ណា: (which), ហ្នឹង: this}
+  scene: "You're at a friend's barbecue when a toddler you've never seen wanders over and helps himself to your noodles."
+  note: "Thing first, then who: {កូន អ្នក ណា}, 'kid who?'"
+  after: who-q
+
+# ---- kids
+- id: kid-dont-cry
+  km: កុំ យំ ណា
+  en: Don't cry, OK?
+  ctx: 🧒 you, to a kid
+  dir: LS
+  band: 2
+  answers: false
+  gloss: {ណា: "ok?"}
+  scene: A toddler trips on a step and starts wailing.
+  find: "stop crying"
+
+- id: what-grade-q
+  km: រៀន ថ្នាក់ ទី ប៉ុន្មាន?
+  en: What grade are you in?
+  ctx: 🧒 you, to a kid
+  dir: LS
+  band: 3
+  note: Kids answer like {ថ្នាក់ ទី បី}, "third grade".
+  gloss: {ទី: (-th)}
+  chunks: "រៀន | ថ្នាក់ ទី ប៉ុន្មាន?"
+
+- id: go-to-school-q
+  km: ទៅ រៀន ទេ?
+  en: Do you go to school?
+  ctx: 🧒 you, to a kid
+  dir: LS
+  band: 3
+  gloss: {ទេ: "?"}
+  find: "student"
+
+- id: study-hard
+  km: ខំ រៀន ណា!
+  en: Study hard, OK?
+  ctx: 🧒 you, to a kid
+  dir: LS
+  band: 3
+  gloss: {ណា: "ok?"}
+  find: "homework"
+
+- id: stop-being-naughty
+  km: កុំ រពឹស
+  en: Stop being naughty!
+  ctx: 🧒 adults, to fidgety kids
+  dir: LS
+  band: 2
+  find: "behave, be good"
+
+- id: so-big-now
+  km: ធំ ហើយ!
+  en: You've gotten big! (grown)
+  ctx: 🧒 you, seeing a kid again
+  dir: LS
+  band: 2
+
+- id: give-me-candy
+  km: "[ពូ|មីង], សុំ ស្ករគ្រាប់!"
+  en: "[Uncle|Auntie], can I have some candy?"
+  ctx: 🧒 the kid next door, looking hopeful
+  dir: L
+  band: 3
+  spk: f
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)"}
+  note: "Older than their parents? Then you're {អ៊ំ}. With gray hair, {[តា|យាយ]}."
+
+- id: sampeah-uncle
+  km: សំពះ [ពូ|មីង] ទៅ!
+  en: Go on, greet [uncle|auntie]! (palms together)
+  ctx: 👩 parent to kid, about you
+  dir: L
+  band: 2
+  spk: f
+  note: You don't have to sampeah kids back. A smile and a nod will do.
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", ទៅ: go on}
+
+- id: say-thanks-uncle
+  km: អរគុណ [ពូ|មីង] ទៅ
+  en: Say thank you to [uncle|auntie]!
+  ctx: 👩 parent, kid clutching your candy
+  dir: L
+  band: 2
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", ទៅ: go on}
+
+- id: play-with-me
+  km: "[ពូ|មីង], លេង ជាមួយ ខ្ញុំ!"
+  en: "[Uncle|Auntie], play with me!"
+  ctx: 🧒 a kid, tugging your arm
+  dir: L
+  band: 3
+  spk: f
+  reply: តោះ លេង | Let's play
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", លេង: play}
+
+- id: kid-english-q
+  km: "[ពូ|មីង], នេះ អង់គ្លេស ថា ម៉េច?"
+  en: "[Uncle|Auntie], what's this in English?"
+  ctx: 🧒 a kid, holding up a toy
+  dir: L
+  band: 2
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", ថា: say}
+
+- id: lets-play
+  km: តោះ លេង
+  en: Let's play
+  ctx: 🧒 you and the kids
+  dir: LS
+  band: 2
+  scene: The kids roll a ball to your feet and stand there waiting.
+  also: [catch]
+  gloss: {លេង: play}
+  find: "want to play, play a game"
+
+- id: catch
+  km: ចាប់!
+  en: Catch!
+  ctx: 🧒 a kid, in the yard
+  dir: LS
+  band: 4
+  find: "ball, throw it"
+
+- id: hide-and-seek
+  km: តោះ លេង បិទ ពួន!
+  en: Let's play hide-and-seek!
+  ctx: 🧒 kids
+  dir: LS
+  band: 4
+  gloss: {បិទ: close (eyes), លេង: play}
+
+- id: nose-so-big
+  km: ម៉េច ច្រមុះ ធំ ម្ល៉េះ?
+  en: Why is your nose so big?
+  ctx: 🧒 a kid, staring
+  dir: L
+  band: 4
+  spk: f
+  note: Kids say big. Adults say {ច្រមុះ ស្រួច} (pointed), and that's the compliment.
+  gloss: {ម៉េច: how come}
+
+- id: where-is-your-mom
+  km: ម៉ាក់ អូន នៅ ណា?
+  en: Where's your mom?
+  ctx: 🧒 you, to a lost-looking kid
+  cue: 🧒 to a lost little kid
+  dir: LS
+  band: 2
+  gloss: {អូន: your (kid), ណា: where, នៅ: at}
+  scene: A small boy is standing alone in the market, looking around and sniffling.
+  also: [kid-dont-cry]
+  find: "lost child, where are your parents"
+
+- id: go-home-its-late
+  km: ទៅ ផ្ទះ ទៅ, យប់ ហើយ
+  en: Go home, it's late
+  ctx: 🧒 you, to kids
+  dir: LS
+  band: 4
+  gloss: {ទៅ: [go, go on]}
+  chunks: "ទៅ ផ្ទះ ទៅ, | យប់ ហើយ"
+
+- id: dont-be-scared
+  km: កុំ ខ្លាច ណា
+  en: Don't be scared, OK?
+  ctx: 🧒 you, to a shy kid
+  dir: LS
+  band: 4
+  gloss: {ណា: "ok?"}
+  scene: A little girl hides behind her mom's legs and peeks out at you.
+  also: [dont-be-shy]
+  find: "dont be afraid, i dont bite, wont hurt you"
+  woman: same
+
+- id: grow-up-q
+  km: ធំ ឡើង ចង់ ធ្វើ អី?
+  en: What do you want to be when you grow up?
+  ctx: 🧒 you, to a kid
+  dir: LS
+  band: 4
+  note: A typical answer is {ចង់ ធ្វើ ពេទ្យ}, "a doctor".
+  gloss: {ឡើង: up, ធ្វើ: be}
+  chunks: "ធំ ឡើង | ចង់ ធ្វើ អី?"
+  find: "dream job, career"
+
+- id: baby-how-many-months-q
+  km: អាយុ ប៉ុន្មាន ខែ?
+  en: How many months old is the baby?
+  ctx: 👶 you, to a parent
+  dir: LS
+  band: 2
+  chunks: "អាយុ | ប៉ុន្មាន ខែ?"
+
+- id: want-to-hold-q
+  km: ចង់ បី ទេ?
+  en: Do you want to hold the baby?
+  ctx: 👩 a young mom, beside you
+  dir: L
+  band: 5
+  spk: f
+  note: Here {បី} means "carry a baby", not "three".
+  gloss: {បី: hold (a baby), ទេ: "?"}
+
+- id: pregnant
+  km: គាត់ ពពោះ ហើយ
+  en: She's pregnant
+  ctx: 🗣️ a colleague, sharing some news
+  dir: L
+  band: 5
+  spk: f
+  gloss: {គាត់: she}
+  find: "pregnancy"
+  woman: same
+  topic: everyone
+
+# ---- more
+
+- id: scared-of-foreigner
+  km: វា ខ្លាច បារាំង
+  en: He's scared of the foreigner!
+  ctx: 👩 parent, toddler hiding from you
+  dir: L
+  band: 5
+  spk: f
+  reply: កុំ ខ្លាច ណា | Don't be scared, OK?
+  gloss: {វា: he (the kid)}
+  find: "barang"
+
+- id: not-in-your-mouth
+  km: កុំ ដាក់ ក្នុង មាត់, កខ្វក់!
+  en: Don't put it in your mouth, it's dirty!
+  ctx: 👶 a parent, to a toddler
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ក្នុង: in}
+  scene: The baby has picked something up off the market floor and is about to taste it.
+  chunks: កុំ ដាក់ | ក្នុង មាត់, | កខ្វក់!
+  find: "dont eat that, spit it out"
+
+- id: want-ice-cream-q
+  km: ញ៉ាំ ការ៉េម ទេ?
+  en: Do you want some ice cream?
+  ctx: 🧒 you, to the kids
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Ask a parent first. Then you're the most popular grown-up on the street.
+  gloss: {ទេ: "?"}
+  scene: A cart with a jingle stops outside in the afternoon heat. The neighbor's little boy looks at it, then at you.
+
+- id: dont-run-into-road
+  km: កុំ រត់ ទៅ លើ ផ្លូវ!
+  en: Don't run into the road!
+  ctx: 😱 a parent, to the kids
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៅ: (to), លើ: onto, ផ្លូវ: road}
+  scene: The ball rolls out of the schoolyard toward the motos, and one of the kids goes after it without looking.
+  chunks: កុំ រត់ | ទៅ លើ ផ្លូវ!
+
+- id: uncle-pick-me-up
+  km: "[ពូ|មីង], បី ផង!"
+  en: "[Uncle|Auntie], pick me up!"
+  ctx: 🧒 a small kid, at your feet
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "{បី} is also three, which is how many more kids are now in line."
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", បី: carry, ផង: please}
+
+- id: looks-just-like-dad
+  km: មុខ ដូច ប៉ា ណាស់
+  en: He looks just like his dad
+  ctx: 👶 an auntie, leaning over a baby
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Swap in {ម៉ាក់} if it's the mother who's holding him and waiting.
+  gloss: {មុខ: face, ដូច: like, ប៉ា: (his) dad, ណាស់: very}
+  scene: "A neighbor shows you his new baby son: same nose, same ears, same frown."
+  find: "takes after you"
+
+- id: not-at-school-q
+  km: ម៉េច អត់ ទៅ រៀន?
+  en: How come you didn't go to school?
+  ctx: 🧒 to the neighbors' son
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Say it with a smile, or it sounds like a scolding. Many kids only go for half the day, so there's usually a good answer.
+  gloss: {ម៉េច: how come, រៀន: (to) school}
+  scene: It's ten on a Tuesday morning, and the neighbors' son is on the floor watching cartoons.
+  find: "skipping class"
+
+- id: uncle-blow-on-it
+  km: "[ពូ|មីង] ផ្លុំ ឲ្យ"
+  en: Let me blow on it for you
+  ctx: 🧒 to a crying kid
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "To kids you call yourself {[ពូ|មីង]}, to your own {[ប៉ា|ម៉ាក់]}. Medically useless, works every time."
+  gloss: {"[ពូ|មីង]": "I ([uncle|auntie])", ឲ្យ: for (you)}
+  scene: A little girl holds her scraped knee up to you, with big tears in her eyes.
+  also: [kid-dont-cry]
+  find: "boo boo, owie, kiss it better"
+
+- id: go-ask-your-mom
+  km: ទៅ សួរ ម៉ាក់ សិន
+  en: Go ask your mom first
+  ctx: 🧒 to a kid next door
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Lets you say no without being the one who said no.
+  gloss: {ម៉ាក់: (your) mom, សិន: first}
+  scene: The boy next door wants a third candy from you, and you'd rather not be the one who decides.
+
+- id: what-playing-q
+  km: លេង អី ហ្នឹង?
+  en: What are you playing?
+  ctx: 🧒 a kid, looking over your shoulder
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លេង: play, អី: what, ហ្នឹង: that}
+  scene: Three kids are squatting around something in the dirt, giggling, and you walk over.
+
+- id: brushed-teeth-yet-q
+  km: ដុស ធ្មេញ នៅ?
+  en: Have you brushed your teeth yet?
+  ctx: 🌙 a kid at bedtime, being cheeky
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: kids
+  gloss: {ដុស: brush, ធ្មេញ: teeth, នៅ: "yet?"}
+  reply: ដុស ហើយ | I've already brushed them
+  scene: The little one is already under the covers with a picture book, and there's chocolate all over that smile.
+
+- id: how-old-is-your-child-q
+  km: កូន អាយុ ប៉ុន្មាន ហើយ?
+  en: How old is your child?
+  ctx: 👶 a stranger at the market
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "Everybody calls any child {កូន}, so this can also be a question straight to the kid: \"How old are you?\" If you look like the grandparent, you'll hear {ចៅ} (grandchild) instead."
+  gloss: {កូន: (your) child}
+  reply: អាយុ ពីរ ឆ្នាំ ហើយ | He's two years old
+  scene: At the playground, a mother sits down next to you. Her little boy and yours are exactly the same height.
+  woman: same
+  chunks: "កូន អាយុ | ប៉ុន្មាន ហើយ?"
+  find: "age, son, daughter, toddler"
+
+- id: child-two-years-old
+  km: អាយុ ពីរ ឆ្នាំ ហើយ
+  en: He's two years old
+  ctx: 👶 to someone curious about your child
+  dir: S
+  band: 1
+  since: 2026-12
+  after: how-old-is-your-child-q
+  note: "You can leave out {អាយុ}. For a baby, count in {ខែ} (months): {ប្រាំបី ខែ ហើយ} is eight months."
+  gloss: {អាយុ: aged, ឆ្នាំ: years}
+  scene: The noodle lady points at your toddler with her ladle and asks his age. His last cake had two candles.
+  woman: same
+  find: "age, months old, toddler"
+
+- id: can-i-hold-the-baby-q
+  km: សុំ បី បន្តិច បាន ទេ?
+  en: Can I hold the baby for a moment?
+  ctx: 🍜 waitress, coming up to your table
+  dir: L
+  band: 1
+  since: 2026-12
+  note: "Same sound as \"three\" ({បី}), but here it means holding a child in your arms."
+  gloss: {សុំ: may I, បី: hold (a baby), បន្តិច: a moment, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  find: "carry, pick up"
+
+- id: come-let-auntie-hold-you
+  km: មក ឲ្យ មីង បី!
+  en: Come, let auntie hold you!
+  ctx: 🥭 vendor, to your little one
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  after: can-i-hold-the-baby-q
+  note: "It's said to the child, but you decide. {ខ្មាស គេ} (\"he's shy\") is a kind way to say no."
+  gloss: {មក: come, ឲ្យ: let, មីង: auntie (me), បី: hold (a baby)}
+  find: "carry, pick up, arms out"
+
+- id: can-kids-eat-this-q
+  km: ក្មេង ញ៉ាំ បាន ទេ?
+  en: Can kids eat this?
+  ctx: 🍡 another parent, pointing at your snack
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ក្មេង: child, បាន: can, ទេ: "?"}
+  scene: A vendor is holding out a green jelly you've never seen before, and your toddler already has a hand out.
+  find: "safe for children, ok for kids"
+
+- id: no-chili-its-for-a-child
+  km: កុំ ដាក់ ម្ទេស ណា, ក្មេង ញ៉ាំ
+  en: No chili, please, it's for a child
+  ctx: 🍜 to the cook at a stall
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ណា: "OK?", ក្មេង: child}
+  scene: You're ordering fried noodles for your three-year-old, and the cook is reaching for the red jar.
+  also: [no-chili, not-spicy]
+  chunks: "កុំ ដាក់ ម្ទេស ណា, | ក្មេង ញ៉ាំ"
+  find: "not spicy, mild, kids meal"
+
+- id: hold-my-hand-tight
+  km: កាន់ ដៃ ឲ្យ ជាប់ ណា
+  en: Hold my hand tight, OK?
+  ctx: 🧒 the nanny, to your child
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ដៃ: (my) hand, ឲ្យ: (so it's), ជាប់: tight, ណា: "OK?"}
+  scene: You and your five-year-old are about to cross a big street in Phnom Penh, and nobody is slowing down.
+  chunks: "កាន់ ដៃ | ឲ្យ ជាប់ ណា"
+  find: "dont let go, crossing the street"
+
+- id: do-you-need-to-pee-q
+  km: ឈឺ នោម ទេ កូន?
+  en: Do you need to pee?
+  ctx: 🧒 a teacher, to a fidgety child
+  cue: 🧒 to your child
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ឈឺ: need to, ទេ: "?", កូន: (child)}
+  scene: Your son is hopping from one leg to the other and insists that nothing is wrong.
+  find: "bathroom, toilet, potty"
+
+- id: one-more-bite
+  km: មួយ ម៉ាត់ ទៀត!
+  en: One more bite!
+  ctx: 👵 grandma, to your child
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: Usually said about five times in a row.
+  gloss: {ម៉ាត់: bite, ទៀត: more}
+  scene: There's a little rice left in the bowl, and your daughter is already sliding off her chair.
+  woman: same
+  find: "mouthful, spoonful, eat up, finish your food"
+
+- id: open-your-mouth
+  km: ហា មាត់!
+  en: Open your mouth!
+  ctx: 👩 the nanny, to your little one
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: The dentist says it to you too.
+  scene: You're holding a spoonful of porridge in front of your baby, whose lips are shut tight.
+  find: "say ah, open wide, dentist"
+
+- id: mommy-will-be-back-soon
+  km: ម៉ាក់ ជិត មក វិញ ហើយ
+  en: Mommy will be back soon
+  ctx: 😢 the nanny, to your little one
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "For Daddy, start with {ប៉ា}. In the country, many children say {ម៉ែ} for Mommy."
+  gloss: {ជិត: almost, មក: come}
+  scene: The little girl you're babysitting starts to cry. Her mother has only gone out for bread.
+  also: [kid-dont-cry]
+  woman: same
+  chunks: "ម៉ាក់ | ជិត មក វិញ ហើយ"
+  find: "mom is coming, daddy, babysitting"
+
+- id: watch-my-child-for-me
+  km: ជួយ មើល កូន ឲ្យ ផង
+  en: Please watch my child for me
+  ctx: 🏠 to a neighbor
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ជួយ: help, មើល: look after, កូន: (my) child, ឲ្យ: for (me), ផង: please}
+  scene: Your delivery is waiting down at the gate, and your toddler is happily playing at the neighbor's feet.
+  chunks: "ជួយ មើល កូន | ឲ្យ ផង"
+  find: "babysit, look after, keep an eye on"
+
+- id: ill-be-back-at-six
+  km: ម៉ោង ប្រាំមួយ ខ្ញុំ មក វិញ
+  en: I'll be back at six
+  ctx: 👋 to the nanny, at the door
+  dir: S
+  band: 1
+  since: 2026-12
+  note: The time goes first. Change the number and it works every day.
+  gloss: {ម៉ោង: o'clock, មក: come}
+  scene: You're leaving for work, and the nanny asks when you'll be home. You point at the six on the clock.
+  woman: same
+  chunks: "ម៉ោង ប្រាំមួយ | ខ្ញុំ មក វិញ"
+  find: "what time, coming home, return"
+
+- id: if-anything-happens-call-me
+  km: មាន អី, តេ មក ខ្ញុំ ណា
+  en: If anything happens, call me, OK?
+  ctx: 📱 to the nanny, as you leave
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {មាន: (if) there's, អី: anything, មក: (to), ខ្ញុំ: me, ណា: "OK?"}
+  scene: You're at the door, about to leave the new nanny alone with your child for the first time.
+  chunks: "មាន អី, | តេ មក ខ្ញុំ ណា"
+  find: "phone me, emergency, problem"
+  note: "{តេ} is 'to phone' here, not the {ទេ} that ends a question."
+
+- id: what-did-my-child-eat-q
+  km: ថ្ងៃ នេះ កូន ញ៉ាំ អី ខ្លះ?
+  en: What did my child eat today?
+  ctx: 🏠 to the nanny, coming home
+  dir: S
+  band: 1
+  since: 2026-12
+  note: "{ខ្លះ} after a question word asks for the whole list."
+  gloss: {កូន: (my) child, អី: what, ខ្លះ: (all)}
+  scene: You're home from work. There's rice on the floor and something orange on your son's shirt.
+  chunks: "ថ្ងៃ នេះ | កូន ញ៉ាំ អី ខ្លះ?"
+  find: "lunch, food, meals"
+
+- id: how-many-hours-did-he-sleep-q
+  km: ដេក បាន ប៉ុន្មាន ម៉ោង?
+  en: How many hours did he sleep?
+  ctx: 🏠 to the nanny, coming home
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បាន: (managed), ម៉ោង: hours}
+  reply: ពីរ ម៉ោង | Two hours
+  reply_by: them
+  scene: You come home at five, and your toddler is running in circles. The nanny knows how long his nap was.
+  chunks: "ដេក បាន | ប៉ុន្មាន ម៉ោង?"
+  find: "nap, how long"
+
+- id: make-formula-for-my-child
+  km: ឆុង ទឹកដោះគោ ឲ្យ កូន ផង
+  en: Please make some formula for my child
+  ctx: 🍼 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ឆុង} is mixing with hot water: tea, coffee, instant noodles and formula."
+  gloss: {ឆុង: make, ទឹកដោះគោ: formula, ឲ្យ: for, កូន: (my) child, ផង: please}
+  scene: Your baby is fussing and sucking on his fist. The nanny is standing right next to the kettle and the can of powder.
+  chunks: "ឆុង ទឹកដោះគោ | ឲ្យ កូន ផង"
+  find: "bottle, milk powder, baby milk"
+
+- id: change-the-babys-diaper
+  km: ដូរ ខោទឹកនោម ឲ្យ កូន ផង
+  en: Please change the baby's diaper
+  ctx: 👶 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ខោទឹកនោម} is, word for word, \"pee pants\". Many people just say \"Pampers\"."
+  gloss: {ដូរ: change, ឲ្យ: for, កូន: (my) baby, ផង: please}
+  scene: You're on a work call, the nanny has your little one on her arm, and something is starting to smell.
+  woman: same
+  chunks: "ដូរ ខោទឹកនោម | ឲ្យ កូន ផង"
+  find: "nappy, pampers, wet, dirty"
+
+- id: give-my-child-a-bath
+  km: ងូតទឹក ឲ្យ កូន ផង
+  en: Please give my child a bath
+  ctx: 🏠 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ងូតទឹក: bathe, ឲ្យ: for, កូន: (my) child, ផង: please}
+  scene: Your toddler comes in from the yard, brown from head to toe. You're busy cooking, and the nanny has her hands free.
+  woman: same
+  chunks: "ងូតទឹក | ឲ្យ កូន ផង"
+  find: "wash, shower, bathe"
+
+- id: dont-leave-my-child-alone
+  km: កុំ ឲ្យ កូន នៅ ម្នាក់ឯង ណា
+  en: Don't leave my child alone, OK?
+  ctx: 💦 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: let, កូន: (my) child, នៅ: be, ណា: "OK?"}
+  scene: The kiddie pool is full, your toddler is in it, and the nanny's phone is ringing inside the house.
+  chunks: "កុំ ឲ្យ កូន | នៅ ម្នាក់ឯង ណា"
+  find: "stay with him, supervise, unattended"
+
+- id: my-child-cant-eat-peanuts
+  km: កូន ខ្ញុំ ញ៉ាំ សណ្តែកដី អត់ បាន ទេ, អាឡែស៊ី
+  en: My child can't eat peanuts, he's allergic
+  ctx: 🎂 to the host of a party
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Not everybody knows the word {អាឡែស៊ី}, so the first half matters most. Ask about sauces and salads too: they often have crushed peanuts. Swap in {ពងមាន់} (egg) or {បង្គា} (shrimp)."
+  gloss: {ខ្ញុំ: my, បាន: can, ទេ: (not)}
+  scene: Someone hands your son a rice cake with something crunchy on top. Last time, his face swelled up.
+  chunks: "កូន ខ្ញុំ | ញ៉ាំ សណ្តែកដី | អត់ បាន ទេ, | អាឡែស៊ី"
+  find: "allergy, nuts, egg, shrimp, nut allergy, nut, peanut allergy"
+
+- id: is-this-your-first-child-q
+  km: កូន ទី មួយ ហ្អេ?
+  en: Is this your first child?
+  ctx: 👶 a neighbor, over the garden wall
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "The second is {ទី ពីរ}, the third {ទី បី}."
+  gloss: {ទី: (-th), ហ្អេ: "right?"}
+  reply: បាទ ទី មួយ | Yes, the first
+  scene: A young couple at the clinic is holding a tiny baby, and they look as if they haven't slept in a week.
+  find: "firstborn, oldest"
+
+- id: maybe-hes-hungry
+  km: ឃ្លាន ហើយ ដឹង
+  en: Maybe he's hungry
+  ctx: 😢 vendor, hearing your child cry
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "{ដឹង} at the end turns a statement into a guess."
+  gloss: {ដឹង: (I guess)}
+  reply: អត់ អី ទេ, ងងុយ ដេក ហើយ | It's nothing, he's sleepy
+  find: "crying, wants food, wants milk"
+
+- id: its-nothing-hes-sleepy
+  km: អត់ អី ទេ, ងងុយ ដេក ហើយ
+  en: It's nothing, he's sleepy
+  ctx: 😢 to people worried about your child
+  dir: S
+  band: 2
+  since: 2026-12
+  after: maybe-hes-hungry
+  gloss: {អី: anything, ទេ: (not)}
+  scene: Your toddler is wailing in the middle of the market, and three vendors look worried. He needs his nap.
+  chunks: "អត់ អី ទេ, | ងងុយ ដេក ហើយ"
+  find: "tired, crying, needs a nap, hes fine"
+
+- id: is-this-child-mixed-q
+  km: កូនកាត់ ហ្អេ?
+  en: Is this child mixed?
+  ctx: 🛺 driver, looking at you both
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "{កូនកាត់} means a child with parents from two countries. It's a normal word, mostly said with admiration."
+  gloss: {ហ្អេ: "right?"}
+  find: "half khmer, mixed race"
+
+- id: do-you-want-another-child-q
+  km: ចង់ បាន កូន ទៀត ទេ?
+  en: Do you want another child?
+  ctx: 🛺 driver, asking about your family
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: It's friendly interest, not criticism. A laugh is a complete answer.
+  gloss: {បាន: have, ទៀត: more, ទេ: "?"}
+  reply: ប៉ុណ្ណឹង បាន ហើយ | That's all
+  find: "more kids, more children, second baby"
+
+- id: can-he-walk-yet-q
+  km: ចេះ ដើរ នៅ?
+  en: Can he walk yet?
+  ctx: 👶 a neighbor, admiring your baby
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចេះ: know how to, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  scene: Your friend's baby is pulling himself up on the edge of the table, very pleased with himself.
+  find: "walking, first steps"
+
+- id: please-dont-kiss-my-baby
+  km: កុំ ថើប កូន ខ្ញុំ អី ណា
+  en: Please don't kiss my baby
+  ctx: 👶 to a friendly stranger
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{អី ណា} at the end turns an order into a friendly request. Kissing babies is how people show love here, so say it with a smile."
+  gloss: {កូន: baby, ខ្ញុំ: my, អី: (softens), ណា: "OK?"}
+  scene: A friendly stranger with a bad cough bends down over your newborn, lips first.
+  chunks: កុំ ថើប | កូន ខ្ញុំ | អី ណា
+  find: "germs, sick, newborn"
+
+- id: he-wont-eat
+  km: អត់ ព្រម ញ៉ាំ ទេ
+  en: He won't eat
+  ctx: 👩 the nanny, looking tired
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ព្រម} is being willing: he could, he just doesn't agree."
+  gloss: {ព្រម: willing to, ទេ: (not)}
+  scene: Grandma asks why the bowl is still full. Your son has his lips pressed together and is shaking his head.
+  find: "refuses, picky eater, no appetite"
+
+- id: careful-he-could-choke
+  km: ប្រយ័ត្ន ស្លាក់!
+  en: Careful, he could choke!
+  ctx: 👵 grandma, eyeing your child's snack
+  dir: LS
+  band: 2
+  since: 2026-12
+  scene: A kind uncle is about to hand your one-year-old a whole roasted peanut.
+  find: "choking, small pieces, nuts, grapes"
+
+- id: warm-this-up-for-me
+  km: ជួយ កម្តៅ ឲ្យ ផង
+  en: Please warm this up for me
+  ctx: 🍼 to a waiter
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជួយ: help, កម្តៅ: warm up, ឲ្យ: for (me), ផង: please}
+  scene: Your baby takes one sip from the cold bottle and pushes it away. The café has a kitchen.
+  chunks: ជួយ កម្តៅ | ឲ្យ ផង
+  find: "heat up, microwave, reheat, bottle"
+
+- id: chair-for-kids-q
+  km: មាន កៅអី សម្រាប់ ក្មេង ទេ?
+  en: Do you have a chair for kids?
+  ctx: 🍽️ to a waiter
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Restaurants in the city often have one. At a street stall you'll get a small plastic stool.
+  gloss: {ក្មេង: child, ទេ: "?"}
+  scene: The restaurant table comes up to your one-year-old's forehead, and your lap is full of bags.
+  chunks: "មាន កៅអី | សម្រាប់ ក្មេង ទេ?"
+  find: "high chair, booster seat, baby seat"
+
+- id: put-the-kids-to-bed-at-eight
+  km: ឲ្យ កូន ដេក ម៉ោង ប្រាំបី ណា
+  en: Put the kids to bed at eight, OK?
+  ctx: 🌙 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: have, កូន: (my) kids, ម៉ោង: o'clock, ណា: "OK?"}
+  scene: You're going out for dinner. Last time, everybody was still up watching cartoons when you got home at ten.
+  chunks: ឲ្យ កូន ដេក | ម៉ោង ប្រាំបី ណា
+  find: "bedtime, sleep"
+
+- id: has-he-pooped-yet-q
+  km: ជុះ អាចម៍ នៅ?
+  en: Has he pooped yet?
+  ctx: 👶 the nanny, taking over from you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Blunt, but fine about a small child. Don't ask an adult this way.
+  gloss: {នៅ: "yet?"}
+  scene: The baby is grumpy and pushing, and the nanny has changed all the diapers today.
+  find: "poo, bowel movement, constipated"
+
+- id: he-fell-but-hes-ok
+  km: ដួល តែ អត់ អី ទេ
+  en: He fell, but he's OK
+  ctx: 🏫 teacher, when you come at four
+  dir: L
+  band: 2
+  since: 2026-12
+  note: "Listen for {អត់ អី ទេ}: that's the part that lets you breathe again."
+  gloss: {ដួល: fell, តែ: but, អី: anything, ទេ: (not)}
+  find: "fell down, accident, hurt, not hurt"
+
+- id: dont-let-him-look-at-the-phone-too-long
+  km: កុំ ឲ្យ មើល ទូរស័ព្ទ យូរ ពេក ណា
+  en: Don't let him look at the phone too long, OK?
+  ctx: 📱 to whoever's looking after your child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: let, មើល: look at, ណា: "OK?"}
+  scene: Your son is in the hammock with the screen four inches from his nose, for the third hour now. Grandma is babysitting.
+  chunks: កុំ ឲ្យ មើល ទូរស័ព្ទ | យូរ ពេក ណា
+  find: "screen time, videos, youtube, cartoons"
+
+- id: my-child-has-a-high-fever
+  km: កូន ខ្ញុំ ក្តៅ ខ្លួន ខ្លាំង
+  en: My child has a high fever
+  ctx: 🏥 another parent, at the clinic
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: child, ខ្ញុំ: my, ខ្លួន: body, ខ្លាំង: very}
+  scene: You carry your little girl into the clinic. Her forehead is burning, and the nurse looks up at you.
+  chunks: "កូន ខ្ញុំ | ក្តៅ ខ្លួន ខ្លាំង"
+  find: "hot forehead, temperature, sick kid"
+  woman: same
+
+- id: hes-had-a-fever-since-this-evening
+  km: កូន ក្តៅ ខ្លួន តាំងពី ល្ងាច
+  en: He's had a fever since this evening
+  ctx: 🌡️ your partner, on the phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កូន: he / she (the child), ក្តៅ: hot, ខ្លួន: body, តាំងពី: since, ល្ងាច: evening}
+  scene: The nurse asks when it began. Your son felt hot at dinner, and now it's eleven at night.
+  chunks: "កូន ក្តៅ ខ្លួន | តាំងពី ល្ងាច"
+  find: "temperature, sick child, when did it start, she's had a fever"
+  woman: same
+
+- id: his-temperature-is-thirty-nine
+  km: កូន ក្តៅ ដល់ សាមសិប ប្រាំបួន អង្សា
+  en: His temperature is up to thirty-nine degrees
+  ctx: 🌡️ the nanny, on the phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: my-child-has-a-high-fever
+  gloss: {កូន: he / she (the child), ក្តៅ: hot, ដល់: up to, អង្សា: degrees}
+  note: "In Celsius: 39 is a little over 102 °F."
+  scene: You're calling the doctor late at night. She wants to know what the thermometer says.
+  chunks: "កូន ក្តៅ ដល់ | សាមសិប ប្រាំបួន អង្សា"
+  find: "fever, thermometer, celsius, high temperature, 39"
+  woman: same
+
+- id: say-hello-to-grandma
+  km: ជម្រាបសួរ យាយ ទៅ!
+  en: Say hello to Grandma!
+  ctx: 👩 another mom, to her son
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ជម្រាបសួរ: say hello (respectfully), ទៅ: go on}
+  note: Palms together, small bow. A child who does this gets forgiven for everything else that day.
+  scene: You arrive at an old neighbor's house with your son. She is smiling at him, and he is staring at her dog.
+  chunks: "ជម្រាបសួរ | យាយ ទៅ!"
+  find: "greet, sampeah, be polite"
+  woman: same
+
+- id: dont-go-far-ok
+  km: កុំ ទៅ ឆ្ងាយ ណា!
+  en: Don't go far, OK?
+  ctx: 👨 a dad, to his kids
+  dir: LS
+  band: 1
+  since: 2026-12
+  lv: m
+  gloss: {ណា: "ok?"}
+  scene: At the riverside your son has spotted the balloon man and is already walking off.
+  find: "stay close, stay near me, wander off"
+  woman: same
+
+- id: come-down-youll-fall
+  km: ចុះ មក, ប្រយ័ត្ន ធ្លាក់!
+  en: Come down, careful, you'll fall!
+  ctx: 😱 a mom, to her son
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ចុះ: down, ធ្លាក់: fall (from high up)}
+  note: "{ធ្លាក់} is falling from high up. Tripping over on the ground is {ដួល}."
+  scene: Your daughter is standing on top of the wall and waving at you.
+  also: [careful-youll-fall]
+  chunks: "ចុះ មក, | ប្រយ័ត្ន ធ្លាក់!"
+  find: "get down, dont climb, too high"
+  woman: same
+
+- id: child-fell-and-hit-his-head
+  km: កូន ដួល បោក ក្បាល!
+  en: He fell and hit his head!
+  ctx: 📞 the nanny, calling you
+  cue: 🏥 about your little son
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), បោក: bang}
+  note: About a small child, parents, nannies and nurses just say {កូន} (child) where English says "he" or "she".
+  scene: The doctor looks at the big bump above your son's eye and asks what happened. He tripped at the playground.
+  chunks: "កូន ដួល | បោក ក្បាល!"
+  find: "bumped, head injury, accident"
+  woman: same
+
+- id: my-child-is-choking
+  topic: everyone
+  km: កូន ខ្ញុំ ស្លាក់ ហើយ!
+  en: My child is choking!
+  ctx: 😱 a parent, at the next table
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my, ហើយ: (now)}
+  scene: You're at a noodle shop. Your toddler has gone red in the face over a piece of meat, and no sound is coming out.
+  find: "cant breathe, stuck in throat, heimlich"
+
+- id: i-cant-find-my-child
+  topic: everyone
+  km: ខ្ញុំ រក កូន អត់ ឃើញ!
+  en: I can't find my child!
+  ctx: 😱 to a guard at the market
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: (my) child}
+  scene: The spot at the market where your daughter was standing is empty. You run up to a guard.
+  chunks: "ខ្ញុំ រក កូន | អត់ ឃើញ!"
+  find: "lost child, missing"
+
+- id: childrens-hospital-hurry
+  topic: everyone
+  km: ទៅ ពេទ្យ កុមារ បង, លឿន ឡើង!
+  en: To the children's hospital, hurry!
+  ctx: 🛺 to the driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: go to, ពេទ្យ: hospital, បង: you (the driver), ឡើង: (more)}
+  note: Phnom Penh and Siem Reap both have more than one. Drivers know the big free one by its name, {គន្ធបុប្ផា}. In other towns, just say {ទៅ ពេទ្យ}.
+  scene: Your baby is limp and very hot. You climb into the first tuk-tuk you see, and the driver turns around.
+  chunks: "ទៅ ពេទ្យ កុមារ បង, | លឿន ឡើង!"
+  find: "kantha bopha, emergency, pediatric, kids hospital"
+
+- id: thank-you-nanny-you-can-go-home
+  km: អរគុណ បង, ទៅ ផ្ទះ បាន ហើយ
+  en: Thank you, you can go home now
+  ctx: 🏠 to the nanny, older than you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បង: you (older), បាន: can, ហើយ: now}
+  note: "If she's younger than you, use her name or {ប្អូន} instead of {បង}."
+  scene: You're back from work early. The kids are fed and bathed, and the nanny has nothing left to do.
+  chunks: "អរគុណ បង, | ទៅ ផ្ទះ | បាន ហើយ"
+  find: "finish early, leave early, end of the day"
+  woman: same
+
+- id: nanny-can-i-have-tomorrow-off-q
+  km: ស្អែក ខ្ញុំ សុំ ឈប់ មួយ ថ្ងៃ បាន ទេ?
+  en: Can I take the day off tomorrow?
+  ctx: 🏠 the nanny, on her way out
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: ask to, ឈប់: take off, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  find: "day off, leave, time off"
+  woman: same
+
+- id: i-am-pregnant
+  km: ខ្ញុំ មាន ផ្ទៃពោះ
+  en: I'm pregnant
+  ctx: 💆 to the masseuse
+  dir: S
+  band: 2
+  since: 2026-12
+  only: woman
+  note: The polite way to say it about yourself. {ពពោះ} is the everyday word, and the one people will use about you.
+  scene: The masseuse is about to press hard on your lower back. You have news that nobody can see yet.
+  chunks: "ខ្ញុំ | មាន ផ្ទៃពោះ"
+  find: "expecting, having a baby"
+
+- id: youre-so-clever-to-your-child
+  km: កូន ពូកែ ណាស់!
+  en: You're so clever!
+  ctx: 🧒 to your child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កូន: you (my child), ពូកែ: clever, ណាស់: so}
+  note: "{ពូកែ} is for doing something well. Your child hears it for a clean plate as well as for a good grade."
+  scene: Your little one has just put the last piece in the puzzle, all alone, and looks up at you.
+  also: [so-clever, so-smart-praise]
+  find: "well done, good job, praise, proud, good boy, good girl"
+
+- id: how-many-kilos-does-he-weigh-q
+  km: កូន ទម្ងន់ ប៉ុន្មាន គីឡូ?
+  en: How many kilos does he weigh?
+  ctx: 💊 pharmacist, about your son
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {កូន: he / she (the child), ប៉ុន្មាន: how many}
+  note: The dose goes by weight, so know the number in kilos.
+  reply: ដប់ពីរ គីឡូ | Twelve kilos
+  find: "weight, how heavy"
+
+- id: one-teaspoon-twice-a-day
+  km: ម្តង មួយ ស្លាបព្រា កាហ្វេ, មួយ ថ្ងៃ ពីរ ដង
+  en: One teaspoon at a time, twice a day
+  ctx: 💊 pharmacist, handing you a bottle
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ម្តង: each time, កាហ្វេ: coffee (= teaspoon)}
+  note: "{ស្លាបព្រា កាហ្វេ} (coffee spoon) is a teaspoon. {ស្លាបព្រា បាយ} (rice spoon) is a tablespoon, three times as much, so listen for which one. Kitchen spoons vary in size, so ask for a measuring cup or syringe."
+  find: "syrup, medicine, dose, tablespoon"
+
+- id: hes-still-so-little
+  km: កូន នៅ តូច ណាស់
+  en: He's still so little
+  ctx: 👩 another mom, about her son
+  cue: 🧒 about your own son
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), នៅ: still, ណាស់: so}
+  scene: Your two-year-old has knocked over another boy's sand castle, and the boy's mother asks why he did it.
+  find: "too young, just a baby, small"
+  woman: same
+
+- id: dont-hit-other-kids
+  km: កុំ វាយ គេ!
+  en: Don't hit other kids!
+  ctx: 👨 a teacher, at the swings
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {គេ: other people}
+  scene: At the playground your son wants the swing, and he has just used his fist to say so.
+  find: "stop hitting, punch, be nice"
+
+- id: dont-fight-over-it
+  km: កុំ ដណ្តើម គ្នា!
+  en: Don't fight over it!
+  ctx: 👩 the nanny, to two kids
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដណ្តើម: grab}
+  scene: One toy truck, two kids, four hands on it, and both of them are screaming.
+  find: "share, take turns, snatch"
+
+- id: five-more-minutes-then-home
+  km: ប្រាំ នាទី ទៀត, ទៅ ផ្ទះ ហើយ ណា
+  en: Five more minutes, then we go home, OK?
+  ctx: 🧒 to your daughter
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទៀត: more, ហើយ: (now), ណា: "ok?"}
+  scene: It's getting dark at the playground. You'd like to leave soon, and you want to give your daughter a fair warning.
+  chunks: "ប្រាំ នាទី ទៀត, | ទៅ ផ្ទះ ហើយ ណា"
+  find: "time to go, leaving soon"
+
+- id: can-i-bring-my-kids-q
+  km: យក កូន ទៅ ជាមួយ បាន ទេ?
+  en: Can I bring my kids?
+  ctx: 🏢 to a colleague who invited you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: bring, កូន: (my) kids, ទៅ: (along), បាន: can, ទេ: "?"}
+  reply: បាន, យក មក! | Sure, bring them!
+  reply_by: them
+  scene: A colleague has just asked you to dinner at her house on Saturday, and you have no babysitter.
+  chunks: "យក កូន | ទៅ ជាមួយ | បាន ទេ?"
+  find: "children, son, daughter, take along"
+  woman: same
+
+- id: grandma-no-more-candy
+  km: យាយ, កុំ ឲ្យ ស្ករគ្រាប់ ទៀត អី ណា
+  en: Please, Grandma, no more candy, OK?
+  ctx: 👵 to the old lady next door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: give, ទៀត: more, អី: (softens), ណា: "ok?"}
+  note: "{អី ណា} at the end turns an order into a friendly request. Smile as you say it: the candy is how she shows she likes your child."
+  scene: The old lady next door is reaching into her pocket again, and your son's cheeks are already full.
+  chunks: "យាយ, | កុំ ឲ្យ ស្ករគ្រាប់ | ទៀត អី ណា"
+  find: "sweets, sugar"
+  woman: same
+
+- id: let-me-hold-him-you-eat
+  km: ចាំ ខ្ញុំ បី ឲ្យ, បង ញ៉ាំ បាយ ទៅ
+  en: Let me hold him for you, you go ahead and eat
+  ctx: 👩 waitress, seeing your arms full
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: let, បី: hold (a baby), ឲ្យ: for (you), បង: you, បាយ: (a meal), ទៅ: go ahead}
+  note: "A kind and very common offer. Eat fast: the baby may be touring the kitchen."
+  reply: អរគុណ | Thank you
+  find: "carry the baby, take the baby"
+
+- id: can-your-child-speak-khmer-q
+  km: កូន ចេះ និយាយ ខ្មែរ ទេ?
+  en: Can your child speak Khmer?
+  ctx: 🛺 driver, smiling at your son
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {កូន: (your) child, ចេះ: can, និយាយ: speak, ខ្មែរ: Khmer, ទេ: "?"}
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+
+- id: does-your-mom-know-q
+  km: ម៉ាក់ ដឹង ទេ អូន?
+  en: Does your mom know?
+  ctx: 🧒 to a kid next door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ម៉ាក់: (your) mom, ដឹង: know, ទេ: "?", អូន: (to a child)}
+  note: To a child, plain {ម៉ាក់} is "your mom". If you are much older, end with {កូន} instead of {អូន}.
+  scene: The boy from next door is at your gate at dinnertime and says he's eating with you tonight.
+  also: [go-ask-your-mom]
+  find: "ask permission, told your mother"
+
+- id: the-baby-is-asleep
+  km: កូន ដេក លក់ ហើយ
+  en: The baby is asleep
+  ctx: 👩 your neighbor, at her door
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: the baby, ដេក: sleep, លក់: asleep, ហើយ: (now)}
+  note: Whisper it and people understand. Asking outright, {ស្ងាត់ បន្តិច ណា} (a little quieter, OK?), is for kids and close family.
+  scene: It took you an hour of rocking. Now three cheerful relatives are coming up the stairs.
+  find: "sleeping, quiet, shh, nap"
+  woman: same
+
+- id: how-many-months-pregnant-q
+  km: មាន ផ្ទៃពោះ ប៉ុន្មាន ខែ ហើយ?
+  en: How many months pregnant are you?
+  ctx: 👩 a vendor, to your friend
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, ខែ: months, ហើយ: (so far)}
+  note: Ask only when you know she is pregnant. You may also hear {ពពោះ ប៉ុន្មាន ខែ ហើយ}, the blunter everyday way.
+  reply: ប្រាំ ខែ ហើយ | Five months now
+  reply_by: them
+  scene: Your neighbor is expecting. You've known for a while, and today you see her holding her round belly on the stairs.
+  chunks: "មាន ផ្ទៃពោះ | ប៉ុន្មាន ខែ ហើយ?"
+  find: "expecting, how far along, due date"
+  woman: same
+
+- id: my-wife-is-pregnant
+  km: ប្រពន្ធ ខ្ញុំ មាន ផ្ទៃពោះ ហើយ
+  en: My wife is pregnant
+  ctx: 🏥 to the clinic's front desk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ហើយ: now}
+  note: "{មាន ផ្ទៃពោះ} is the polite way to say it, right for doctors and older people."
+  scene: You're at the clinic together for her first checkup, and the front desk asks which doctor you need.
+  chunks: "ប្រពន្ធ ខ្ញុំ | មាន ផ្ទៃពោះ ហើយ"
+  find: "expecting, were having a baby, going to be a dad"
+  woman: skip
+
+- id: my-girlfriend-is-pregnant
+  km: សង្សារ ខ្ញុំ ពពោះ ហើយ
+  en: My girlfriend is pregnant
+  ctx: 👥 to a close friend
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: partner
+  gloss: {សង្សារ: girlfriend, ខ្ញុំ: my, ហើយ: now}
+  note: "{ពពោះ} is the everyday word, a bit blunt but fine with friends. To her parents or a doctor, say {មាន ផ្ទៃពោះ}."
+  scene: Your best friend asks why you haven't touched your beer. You two found out this morning.
+  chunks: "សង្សារ ខ្ញុំ | ពពោះ ហើយ"
+  find: "gf, expecting, were having a baby, going to be a dad"
+  woman: skip
+
+- id: breast-milk-or-formula-q
+  km: កូន បៅ ដោះ ម្តាយ ឬ ទឹកដោះគោ?
+  en: Is the baby on breast milk or formula?
+  ctx: 👵 an old neighbor, admiring your newborn
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {កូន: the baby, បៅ: suck / drink, ដោះ: breast, ម្តាយ: mother's, ទឹកដោះគោ: formula}
+  note: "{ទឹកដោះគោ} is cow's milk, but about a baby it means formula."
+  reply: បៅ ដោះ ម្តាយ | Breast milk
+  find: "breastfeeding, nursing, bottle"
+
+- id: nanny-child-sick-cant-come-today
+  km: កូន ខ្ញុំ ឈឺ, ថ្ងៃ នេះ មក អត់ បាន ទេ
+  en: My child is sick, I can't come today
+  ctx: 📞 the nanny, at six a.m.
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {កូន: child, ខ្ញុំ: my, ឈឺ: sick, នេះ: this, បាន: can, ទេ: (not)}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: can-you-stay-until-eight-tonight-q
+  km: យប់ នេះ នៅ ដល់ ម៉ោង ប្រាំបី បាន ទេ?
+  en: Can you stay until eight tonight?
+  ctx: 🏠 to the nanny
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, នៅ: stay, ដល់: until, ម៉ោង: "o'clock", បាន: can, ទេ: "?"}
+  note: Naming the hour is kinder than asking her to stay "late".
+  reply: បាន | OK, sure
+  reply_by: them
+  scene: You have a dinner after work, and the nanny usually leaves at six.
+  chunks: "យប់ នេះ | នៅ ដល់ ម៉ោង ប្រាំបី | បាន ទេ?"
+  find: "work late, overtime, babysit"
+  woman: same
+
+- id: no-need-to-come-tomorrow
+  km: ស្អែក អត់ បាច់ មក ទេ
+  en: No need to come tomorrow
+  ctx: 🏠 to the nanny, as she leaves
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បាច់: need to, ទេ: (not)}
+  note: Say why, or it can sound as if she has lost her job.
+  scene: You're all leaving for Kep at six in the morning, and the nanny is saying goodbye for the day.
+  chunks: "ស្អែក | អត់ បាច់ មក ទេ"
+  find: "day off, dont have to come"
+  woman: same
+
+- id: it-wont-hurt-like-an-ant-bite
+  km: អត់ ឈឺ ទេ, ដូច ស្រមោច ខាំ!
+  en: It won't hurt, it's like an ant bite!
+  ctx: 🏥 nurse, to your son
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឈឺ: hurt, ទេ: (not), ដូច: like}
+  note: Children everywhere are told this. They have all met Cambodian ants.
+  scene: The nurse is getting the needle ready, and your son is trying to climb off your lap.
+  chunks: "អត់ ឈឺ ទេ, | ដូច ស្រមោច ខាំ!"
+  find: "shot, injection, vaccine, needle"
+
+- id: hes-cold-put-some-socks-on-him
+  km: កូន រងា ហើយ, ពាក់ ស្រោមជើង ឲ្យ កូន ទៅ!
+  en: He's cold, put some socks on him!
+  ctx: 👵 a market lady, about your baby
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {កូន: [he (the child), him (the child)], រងា: cold, ហើយ: (now), ពាក់: put on, ឲ្យ: for, ទៅ: go on}
+  note: The weather has nothing to do with it.
+  find: "barefoot, feet"
+  woman: same
+
+- id: leave-him-here-grandma-will-watch
+  km: ទុក ចៅ នៅ នេះ ទៅ, យាយ មើល ឲ្យ
+  en: Leave the little one here, Grandma will watch him
+  ctx: 👵 an old neighbor, as you rush out
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ទុក: leave, ចៅ: the little one (grandkid), នៅ: at, នេះ: here, ទៅ: go ahead, យាយ: "I (grandma)", មើល: watch, ឲ្យ: for (you)}
+  note: She calls herself {យាយ} and your child {ចៅ} (grandchild), even if you aren't related.
+  reply: អរគុណ យាយ | Thank you, Grandma
+  find: "babysit, look after"
+  woman: same
+
+- id: childs-birthday-tomorrow-come-over
+  km: ស្អែក ខួប កំណើត កូន ខ្ញុំ, មក លេង ណា!
+  en: Tomorrow is my child's birthday, come over, OK?
+  ctx: 👨 another parent, at your gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ខួប: anniversary, កូន: child, ខ្ញុំ: my, លេង: visit, ណា: "ok?"}
+  note: A small child's birthday is often a party for the grown-ups too, with food, beer and loud music.
+  scene: You meet the neighbors at the gate on Friday. Your daughter turns five on Saturday, and there's far too much cake.
+  chunks: "ស្អែក | ខួប កំណើត កូន ខ្ញុំ, | មក លេង ណា!"
+  find: "invite, birthday party"
+
+- id: blow-out-the-candles
+  km: ផ្លុំ ទៀន ទៅ!
+  en: Blow out the candles!
+  ctx: 🎂 everyone, to the birthday child
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: (go on)}
+  scene: The song is over and everybody's waiting. Your birthday child is only staring at the four little flames.
+  find: "birthday, make a wish"
+
+- id: lets-cut-the-cake
+  km: តោះ, កាត់ នំ!
+  en: Let's cut the cake!
+  ctx: 🎂 a parent, knife in hand
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: blow-out-the-candles
+  gloss: {តោះ: let's, នំ: cake}
+  scene: The candles are out, and ten children are standing around the table with empty plates.
+  find: "birthday, slice, party"
+
+- id: is-there-a-place-to-feed-the-baby-q
+  km: មាន កន្លែង បំបៅ កូន ទេ?
+  en: Is there a place to feed the baby?
+  ctx: 🏥 to the receptionist
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, កូន: the baby, ទេ: "?"}
+  note: "{បំបៅ} is mostly nursing, but it works for a bottle too. Nursing in public is normal here."
+  scene: You're at a clinic with a crying newborn, and you'd like a quiet corner for the next twenty minutes.
+  chunks: "មាន កន្លែង | បំបៅ កូន ទេ?"
+  find: "breastfeeding, nursing room, bottle"
+
+- id: here-to-pick-up-my-child
+  km: ខ្ញុំ មក យក កូន
+  en: I'm here to pick up my child
+  ctx: 🏫 another parent, to the guard
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {មក: come, យក: pick up, កូន: (my) child}
+  scene: You're at your daughter's kindergarten at the end of the day, and a new guard stops you.
+  find: "collect my kid, son, daughter, pickup"
+
+- id: was-he-naughty-today-q
+  km: ថ្ងៃ នេះ វា រពឹស ទេ?
+  en: Was he naughty today?
+  ctx: 👨 a dad, picking up his son
+  cue: 🧒 to the nanny, about your son
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {វា: he / she, ទេ: "?"}
+  note: "{វា} is fine for your own child, but not for someone else's."
+  reply: អត់ ទេ | No
+  reply_by: them
+  scene: You come to get your son. The nanny looks worn out, there's crayon on the wall, and he's hiding behind the sofa.
+  chunks: "ថ្ងៃ នេះ | វា រពឹស ទេ?"
+  find: "was she naughty, did he behave, was he good"
+
+- id: pick-up-my-child-at-three
+  km: ជួយ ទៅ យក កូន ម៉ោង បី ផង
+  en: Please pick up my child at three
+  ctx: 📞 to the nanny, from work
+  dir: S
+  band: 2
+  since: 2026-12
+  after: here-to-pick-up-my-child
+  gloss: {យក: pick up, កូន: (my) child, ម៉ោង: "o'clock", ផង: please}
+  scene: Kindergarten lets out at 3:00, you're stuck at work, and the nanny is on the phone.
+  chunks: "ជួយ ទៅ យក កូន | ម៉ោង បី ផង"
+  find: "collect my kid, son, daughter, pickup, driver"
+
+- id: dont-let-him-ride-on-a-moto
+  km: កុំ ឲ្យ វា ជិះ ម៉ូតូ ណា
+  en: Don't let him ride on a moto, OK?
+  ctx: 🧒 to the nanny, about your son
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ឲ្យ: let, វា: him / her, ណា: "ok?"}
+  note: "Say it kindly: whole families ride together here, so people may find it funny."
+  scene: The nanny is taking your three-year-old to the market, and her cousin has just pulled up with one spare helmet.
+  chunks: "កុំ ឲ្យ វា | ជិះ ម៉ូតូ ណា"
+  find: "on a motorbike, on a motorcycle, on a scooter, not safe, dont let her"
+
+- id: where-did-my-child-go-q
+  km: កូន ខ្ញុំ ទៅ ណា ហើយ?
+  en: Where did my child go?
+  ctx: 👶 to people at the next table
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កូន: child, ខ្ញុំ: my, ទៅ: gone, ណា: where}
+  reply_by: them
+  reply: នៅ ផ្ទះបាយ! | In the kitchen!
+  scene: The chair next to you is empty. You only looked at the menu for ten seconds.
+  chunks: "កូន ខ្ញុំ | ទៅ ណា ហើយ?"
+  find: "my son, my daughter, my kid, have you seen"
+
+- id: what-month-are-you-due-q
+  km: ឆ្លង ទន្លេ ខែ ណា?
+  en: What month are you due?
+  ctx: 👵 a neighbor, to your friend
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: how-many-months-pregnant-q
+  woman: same
+  gloss: {ឆ្លង: cross, ខែ: month, ណា: which}
+  note: "{ឆ្លង ទន្លេ}, \"to cross the river\", is the kind way to say giving birth. Ask only when you know she is pregnant."
+  scene: Your neighbor pats her big belly and tells you the baby's clothes are all washed and folded.
+  also: [how-many-months-pregnant-q]
+  chunks: "ឆ្លង ទន្លេ | ខែ ណា?"
+  find: "due date, pregnant, giving birth, expecting, when is the baby coming"
+
+- id: im-here-for-a-pregnancy-checkup
+  km: ខ្ញុំ មក ពិនិត្យ ផ្ទៃពោះ
+  en: I'm here for a pregnancy checkup
+  ctx: 🏥 to the front desk
+  dir: S
+  band: 4
+  since: 2026-12
+  only: woman
+  gloss: {ពិនិត្យ: check}
+  scene: Somebody new at the clinic counter asks why you've come. Your belly doesn't show yet.
+  chunks: "ខ្ញុំ មក | ពិនិត្យ ផ្ទៃពោះ"
+  find: "prenatal, antenatal, ultrasound, obstetrician, gynecologist, midwife, pregnant"
+
+- id: say-bye-bye-to-daddy
+  km: បាយបាយ [ប៉ា|ម៉ាក់] ទៅ!
+  en: Say bye-bye to [Daddy|Mommy]!
+  ctx: 🚪 the nanny, holding your child's hand
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {"[ប៉ា|ម៉ាក់]": "[Daddy|Mommy]", ទៅ: go on}
+  find: "wave goodbye, leaving for work"
+
+- id: nanny-how-was-he-today-q
+  km: ថ្ងៃ នេះ កូន ម៉េច ដែរ?
+  en: How was he today?
+  ctx: 🏠 to the nanny, about your son
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, កូន: he / she (the child), ម៉េច: how}
+  scene: You're home from work. The nanny opens the gate with your little boy on her arm, and you want the whole report.
+  also: [was-he-naughty-today-q]
+  woman: same
+  chunks: "ថ្ងៃ នេះ | កូន ម៉េច ដែរ?"
+  find: "how did it go, how was the day, pick up, handover"
+
+- id: he-was-good-didnt-cry-at-all
+  km: ថ្ងៃ នេះ កូន ស្លូត ណាស់, អត់ យំ សោះ
+  en: He was very good today. He didn't cry at all
+  ctx: 🏠 the nanny, when you come home
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, កូន: he / she (the child), ស្លូត: well-behaved, ណាស់: very}
+  note: "{ស្លូត} is gentle and no trouble. People say it about adults, too."
+  find: "well behaved, easy baby, no trouble"
+
+- id: he-hasnt-eaten-anything-yet
+  km: កូន អត់ ទាន់ ញ៉ាំ អី ទេ
+  en: He hasn't eaten anything yet
+  ctx: 🏠 the nanny, handing over to you
+  cue: 👶 about your little son
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), ទាន់: yet, អី: anything, ទេ: (not)}
+  scene: The nanny arrives at half past seven. Your son has only just woken up, and breakfast is still on the stove.
+  chunks: "កូន អត់ ទាន់ | ញ៉ាំ អី ទេ"
+  find: "no breakfast, hungry, handover"
+
+- id: dont-worry-ill-watch-him
+  km: កុំ បារម្ភ អី, ខ្ញុំ មើល កូន ឲ្យ
+  en: Don't worry, I'll watch him for you
+  ctx: 🚪 the nanny, as you hesitate
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {អី: (softens), មើល: watch, កូន: he / she (the child), ឲ្យ: for (you)}
+  find: "look after, take care of, babysit"
+
+- id: is-the-little-one-asleep-yet-q
+  km: កូន ដេក លក់ នៅ?
+  en: Is he asleep yet?
+  ctx: 🤫 the nanny, at the bedroom door
+  cue: 🤫 to the nanny, about your son
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), ដេក: sleep, លក់: asleep, នៅ: "yet?"}
+  reply: ទើបតែ ដេក លក់ | He just fell asleep
+  reply_by: them
+  scene: It's nap time. You tiptoe up to the bedroom door and whisper to the nanny.
+  find: "sleeping, nap, fell asleep"
+
+- id: what-time-did-he-have-his-milk-q
+  km: កូន បៅ ពី ម៉ោង ប៉ុន្មាន?
+  en: What time did he have his milk?
+  ctx: 🏠 the nanny, taking over from you
+  cue: 👶 to the nanny, about your baby
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), បៅ: nurse / take a bottle, ពី: at (in the past), ម៉ោង: o'clock, ប៉ុន្មាន: what (number)}
+  note: "{ពី} in front of the time says it's already over."
+  scene: You take over from the nanny. The baby is fussing, and you're wondering if a bottle is due.
+  chunks: "កូន បៅ | ពី ម៉ោង ប៉ុន្មាន?"
+  find: "last bottle, last feed, when did he eat, breastfeed"
+
+- id: almost-out-of-diapers
+  km: ខោទឹកនោម ជិត អស់ ហើយ
+  en: We're almost out of diapers
+  ctx: 👶 the nanny, changing your baby
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ជិត: almost, ហើយ: now}
+  scene: You're changing the baby and reach into the pack. Two left.
+  chunks: "ខោទឹកនោម | ជិត អស់ ហើយ"
+  find: "nappies, pampers, running out, running low, buy more"
+
+- id: he-woke-up-three-times-last-night
+  km: យប់ មិញ កូន ភ្ញាក់ បី ដង
+  en: He woke up three times last night
+  ctx: 🥱 to the nanny, about your baby
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មិញ: last, កូន: he / she (the child)}
+  scene: The nanny looks at the rings under your eyes. Midnight, two o'clock, half past four.
+  chunks: "យប់ មិញ | កូន ភ្ញាក់ បី ដង"
+  find: "bad night, no sleep, didn't sleep, tired"
+
+- id: he-wont-stop-crying
+  km: កូន យំ អត់ ឈប់ សោះ
+  en: He won't stop crying
+  ctx: 📞 the nanny, sounding worn out
+  cue: 👶 about your baby
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child)}
+  scene: You hold up the phone to a friend with four kids. You've tried milk, a clean diaper and every song you know.
+  chunks: "កូន យំ | អត់ ឈប់ សោះ"
+  find: "keeps crying, screaming, colic, fussy"
+
+- id: come-to-daddy-arms-open
+  km: មក រក [ប៉ា|ម៉ាក់] មក!
+  en: Come to [Daddy|Mommy]!
+  ctx: 🧒 to your child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {រក: to (someone), "[ប៉ា|ម៉ាក់]": "[Daddy|Mommy]"}
+  note: "{មក រក} is come looking for someone, so come to them."
+  scene: Your little one is standing at the edge of the mat, wobbling. You crouch down and open your arms.
+  find: "come here, first steps, hug"
+
+- id: tell-me-when-you-need-to-pee
+  km: ឈឺ នោម ប្រាប់ ណា
+  en: Tell me when you need to pee, OK?
+  ctx: 🧒 the nanny, to your toddler
+  cue: 🧒 to your toddler
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: do-you-need-to-pee-q
+  gloss: {ឈឺ: need to, ប្រាប់: tell (me), ណា: "OK?"}
+  note: "Khmer leaves out both \"when\" and \"me\": need to pee, tell, OK?"
+  scene: First day without a diaper. You and your toddler are both looking at the puddle.
+  find: "potty training, toilet, bathroom, accident"
+
+- id: whats-in-your-mouth-spit-it-out
+  km: មាន អី ក្នុង មាត់? ខ្ជាក់ ចេញ មក!
+  en: What's in your mouth? Spit it out!
+  ctx: 😱 a dad, to his toddler
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {មាន: there's, អី: what, ចេញ: out, មក: (this way)}
+  scene: Your toddler has gone very quiet on the floor. One cheek is bulging, and a shirt button is missing.
+  chunks: "មាន អី ក្នុង មាត់? | ខ្ជាក់ ចេញ មក!"
+  find: "swallow, choking, coin, button, small things"
+
+- id: gently-youll-hurt-the-baby
+  km: ថ្នមៗ ណា, ប្រយ័ត្ន ប្អូន ឈឺ!
+  en: Gently, or you'll hurt the baby!
+  ctx: 👩 a mom, to her older child
+  cue: 🧒 to the baby's big brother
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណា: "OK?", ប្អូន: little brother / sister, ឈឺ: hurt}
+  note: "Nobody says \"the baby\" to the big one: it's {ប្អូន}, little brother or sister."
+  scene: Your two-year-old is hugging his new little brother with everything he's got.
+  woman: same
+  chunks: "ថ្នមៗ ណា, | ប្រយ័ត្ន ប្អូន ឈឺ!"
+  find: "be gentle, softly, careful with the baby, sibling"
+
+- id: can-he-crawl-yet-q
+  km: ចេះ វារ នៅ?
+  en: Can he crawl yet?
+  ctx: 👶 a neighbor, over the garden wall
+  cue: 👶 to a friend with a baby
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ចេះ: know how to, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  scene: Your friend's baby is on his belly on the mat, kicking like a swimmer.
+  find: "crawling, on all fours, milestones"
+
+- id: my-little-one-is-shy
+  km: កូន ខ្មាស គេ
+  en: He's shy
+  ctx: 👨 a dad, about his little son
+  cue: 🧒 about your little son
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {កូន: he / she (the child), ខ្មាស: shy, គេ: (of people)}
+  scene: A kind neighbor holds out both arms, and your son buries his face in your neck.
+  find: "bashful, hides, scared of strangers, clingy"
+
+- id: let-me-hold-him-again
+  km: ចាំ ខ្ញុំ បី វិញ
+  en: Let me hold him again
+  ctx: 👶 to a stranger holding your baby
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: let, បី: hold (a baby), វិញ: again}
+  note: "It sounds like \"my turn\", not like \"give him back\"."
+  scene: The fruit seller has had your baby on her arm for ten minutes. You open your arms and smile.
+  woman: same
+  find: "give him back, take the baby back, my turn"
+
+- id: please-dont-pinch-his-cheeks
+  km: កុំ ក្តិច ថ្ពាល់ កូន អី ណា
+  en: Please don't pinch his cheeks
+  ctx: 👶 to a friendly stranger
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {កូន: (the) child's, អី: (softens), ណា: "OK?"}
+  scene: A delighted waitress is reaching for your baby's face with two fingers. He still has a red mark from the last one.
+  chunks: "កុំ ក្តិច | ថ្ពាល់ កូន | អី ណា"
+  find: "dont touch, squeeze, face"
+
+- id: hes-little-he-cant-have-that-yet
+  km: កូន នៅ តូច, អត់ ទាន់ ញ៉ាំ បាន ទេ
+  en: He's still little, he can't have that yet
+  ctx: 👶 to someone offering your baby something
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កូន: he / she (the child), នៅ: still, តូច: little, ទាន់: yet, ញ៉ាំ: eat / drink, បាន: can, ទេ: (not)}
+  scene: A friendly vendor is holding a straw to your baby's lips. At the other end is iced coffee.
+  also: [the-doctor-wont-allow-it]
+  chunks: "កូន នៅ តូច, | អត់ ទាន់ | ញ៉ាំ បាន ទេ"
+  find: "too young, too small, candy, soda, coffee"
+
+- id: the-doctor-wont-allow-it
+  km: ពេទ្យ អត់ ឲ្យ ទេ
+  en: The doctor won't allow it
+  ctx: 👵 to a neighbor with advice
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពេទ្យ: doctor, ឲ្យ: allow, ទេ: (not)}
+  note: "The friendly way out: now it isn't you who's saying no."
+  scene: An older neighbor means well and is coming at your three-month-old with a spoonful of honey.
+  also: [hes-little-he-cant-have-that-yet]
+  find: "not allowed, refuse, doctor said no, honey, water"
+
+- id: before-any-medicine-ask-me-first
+  km: មុន ឲ្យ កូន លេប ថ្នាំ, សួរ ខ្ញុំ សិន ណា
+  en: Before you give him any medicine, ask me first, OK?
+  ctx: 💊 to the nanny, about your son
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មុន: before, ឲ្យ: have, កូន: he / she (the child), ថ្នាំ: medicine, ខ្ញុំ: me, ណា: "OK?"}
+  scene: Your son only has a runny nose, but the new nanny has already been to the pharmacy and come back with four kinds of pills.
+  chunks: "មុន ឲ្យ កូន | លេប ថ្នាំ, | សួរ ខ្ញុំ សិន ណា"
+  find: "pills, pharmacy, check with me, antibiotics"
+
+- id: is-there-a-childrens-doctor-now-q
+  km: ឥឡូវ មាន ពេទ្យ មើល ក្មេង ទេ?
+  en: Is there a doctor for children there now?
+  ctx: 📞 to a clinic, at night
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, ពេទ្យ: doctor, មើល: (who) sees, ក្មេង: children, ទេ: "?"}
+  note: "{ពេទ្យ មើល ក្មេង} is a doctor who sees kids. {ពេទ្យ កុមារ} usually sounds like the children's hospital."
+  scene: Your baby is burning hot at two in the morning. You call a clinic, so that you don't drive there for nothing.
+  chunks: "ឥឡូវ មាន ពេទ្យ | មើល ក្មេង ទេ?"
+  find: "pediatrician, night, emergency, kids doctor, fever"
+
+- id: nanny-ill-be-late-one-more-hour-q
+  km: ជួយ មើល កូន មួយ ម៉ោង ទៀត បាន ទេ?
+  en: Can you watch him for another hour?
+  ctx: 📞 to the nanny, from work
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជួយ: help, មើល: watch, កូន: he / she (the child), ម៉ោង: hour, ទៀត: more, បាន: can, ទេ: "?"}
+  note: Offer to pay for the extra hour. She may not bring it up herself.
+  scene: You call the nanny from the hallway at five. She usually leaves at half past, and your meeting is still going.
+  woman: same
+  chunks: "ជួយ មើល កូន | មួយ ម៉ោង ទៀត | បាន ទេ?"
+  find: "stay longer, overtime, running late, stuck at work"
+
+- id: nanny-cant-today-picking-up-my-child
+  km: ថ្ងៃ នេះ អត់ បាន ទេ, ត្រូវ ទៅ យក កូន ខ្ញុំ
+  en: I can't today, I have to go pick up my child
+  ctx: 🏠 the nanny, asked to stay longer
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, បាន: can, ទេ: (not), ត្រូវ: have to, យក: pick up, កូន: child, ខ្ញុំ: my}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "cannot stay, school run, overtime"
+
+- id: if-you-take-him-anywhere-tell-me
+  km: បើ យក កូន ទៅ ណា, ប្រាប់ ខ្ញុំ សិន ណា
+  en: If you take him anywhere, tell me first, OK?
+  ctx: 🏠 to the nanny, about your son
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: he / she (the child), ណា: [anywhere, "OK?"], ខ្ញុំ: me}
+  scene: You've been looking for your son in an empty house. Now the nanny strolls in with him, back from the noodle shop.
+  chunks: "បើ យក កូន ទៅ ណា, | ប្រាប់ ខ្ញុំ សិន ណា"
+  find: "going out, let me know, ask first, where did you go"
+
+- id: not-angry-tell-me-right-away
+  km: ខ្ញុំ អត់ ខឹង ទេ, មាន អី, ប្រាប់ ខ្ញុំ ភ្លាម ណា
+  en: I'm not angry. If anything happens, tell me right away, OK?
+  ctx: 🏠 to the nanny, who looks worried
+  dir: S
+  band: 3
+  since: 2026-12
+  after: if-anything-happens-call-me
+  gloss: {ខ្ញុំ: [I, me], ទេ: (not), មាន: "(if) there's", អី: anything, ណា: "OK?"}
+  note: Many people keep quiet about a mishap for fear of a scolding. This makes it easier to tell you.
+  scene: The nanny looks at the floor. Your son has a bruise from a fall this morning, and she was afraid to say so.
+  woman: same
+  chunks: "ខ្ញុំ អត់ ខឹង ទេ, | មាន អី, | ប្រាប់ ខ្ញុំ ភ្លាម ណា"
+  find: "not mad, be honest, accident, bruise, mistake"
+
+- id: he-stopped-crying-when-you-left
+  km: បង ចេញ ទៅ ភ្លាម, កូន ឈប់ យំ ភ្លាម
+  en: He stopped crying as soon as you left
+  ctx: 📞 the nanny, ten minutes later
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {បង: you, ចេញ: go out, ទៅ: (away), ភ្លាម: [(as soon as), right away], កូន: he / she (the child)}
+  note: "{ភ្លាម} twice, once in each half, means \"as soon as\"."
+  find: "goodbye, calmed down, hes fine now"
+
+- id: nanny-who-looks-after-your-kids-q
+  km: កូន បង អ្នក ណា មើល ឲ្យ?
+  en: Who looks after your kids?
+  ctx: ☕ to the nanny, older than you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: kids, បង: your, អ្នក: (person), ណា: who, មើល: look after, ឲ្យ: for (you)}
+  note: Often it's their grandmother, in the province.
+  reply: ម្តាយ ខ្ញុំ មើល ឲ្យ នៅ ស្រុក | My mother looks after them in my hometown
+  reply_by: them
+  scene: Over coffee the nanny shows you a photo of her two little ones. She's at your house six days a week.
+  woman: same
+  chunks: "កូន បង | អ្នក ណា មើល ឲ្យ?"
+  find: "her children, take care of, who watches"
+
+- id: he-can-walk-now
+  km: កូន ចេះ ដើរ ហើយ!
+  en: He can walk now!
+  ctx: 🤩 the nanny, running to the gate
+  cue: 👶 about your little son
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: can-he-walk-yet-q
+  gloss: {កូន: he / she (the child), ចេះ: know how to, ហើយ: now}
+  scene: Your son just let go of the sofa and crossed the whole room. You call your neighbor over.
+  find: "first steps, walking, milestone"
+
+- id: hes-teething
+  km: កូន កំពុង ដុះ ធ្មេញ
+  en: He's teething
+  ctx: 👶 a neighbor, about her cranky baby
+  cue: 👶 about your baby
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កូន: he / she (the child), កំពុង: (right now), ធ្មេញ: teeth}
+  note: "By ear it's the same as \"He's brushing his teeth\". With a baby, everybody knows which one you mean."
+  scene: The baby is cranky, drooling and chewing on your collar. A neighbor asks what's wrong with him.
+  woman: same
+  chunks: "កូន កំពុង | ដុះ ធ្មេញ"
+  find: "new tooth, first teeth, drooling, gums"
+
+- id: he-wants-to-be-carried-all-the-time
+  km: កូន ចង់ ឲ្យ គេ បី រហូត
+  en: He wants to be carried all the time
+  ctx: 👩 the nanny, trying to cook
+  cue: 👶 about your baby
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កូន: he / she (the child), ឲ្យ: have, គេ: someone, បី: carry, រហូត: all the time}
+  scene: The moment you put the baby down, he howls. A friend asks why you're eating noodles with one hand.
+  chunks: "កូន ចង់ ឲ្យ គេ | បី រហូត"
+  find: "hold me, pick up, clingy, put down"
+
+- id: burp-him-first
+  km: ឲ្យ កូន ភើ សិន
+  en: Burp him first
+  ctx: 👵 grandma, watching you with the bottle
+  cue: 👶 to the nanny, about your baby
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: have, កូន: he / she (the child)}
+  scene: The bottle is empty, and the nanny is about to lay the baby straight down.
+  find: "burping, after the bottle, gas, spit up"
+
+- id: soak-it-in-hot-water-dont-boil-it
+  km: ត្រាំ ទឹក ក្តៅ បាន ហើយ, កុំ ដាំ ឲ្យ ពុះ ណា
+  en: Just soak it in hot water, don't boil it, OK?
+  ctx: 🍼 to the nanny, about breast milk
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {បាន: (that's), ហើយ: enough, ដាំ: heat, ឲ្យ: until, ពុះ: (it) boils, ណា: "OK?"}
+  scene: The nanny takes the bag of breast milk out of the fridge and reaches for a pot.
+  chunks: "ត្រាំ ទឹក ក្តៅ | បាន ហើយ, | កុំ ដាំ ឲ្យ ពុះ ណា"
+  find: "warm up milk, heat, thaw, frozen, pumped milk"
+
+- id: no-salt-in-his-porridge
+  km: បបរ កូន កុំ ដាក់ អំបិល ណា
+  en: Don't put salt in his porridge, OK?
+  ctx: 🥣 to the nanny, cooking for him
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បបរ: porridge, កូន: (the) child's, ណា: "OK?"}
+  scene: The nanny tastes the baby's lunch, finds it bland, and reaches for the white jar next to the pepper.
+  woman: same
+  chunks: "បបរ កូន | កុំ ដាក់ អំបិល ណា"
+  find: "baby food, rice porridge, bobor, seasoning, unsalted"
+
+- id: if-he-wont-eat-dont-force-him
+  km: បើ អត់ ចង់ ញ៉ាំ, កុំ បង្ខំ ណា
+  en: If he doesn't want to eat, don't force him, OK?
+  ctx: 🥄 to the nanny, about your son
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: Your toddler's lips are shut tight, and the nanny is still coming at him with the spoon.
+  chunks: "បើ អត់ ចង់ ញ៉ាំ, | កុំ បង្ខំ ណា"
+  find: "not hungry, make him eat, feeding, picky eater"
+
+- id: can-he-talk-yet-q
+  km: ចេះ និយាយ នៅ?
+  en: Can he talk yet?
+  ctx: 👨 an older neighbor, about your toddler
+  cue: 🧒 to the parent of a toddler
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ចេះ: know how to, និយាយ: talk, នៅ: "yet?"}
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  scene: Another parent's toddler is pointing at your ice cream and making a lot of noise.
+  find: "talking, first words, speak"
+
+- id: like-his-dad-or-his-mom-q
+  km: មុខ ដូច ប៉ា ឬ ដូច ម៉ាក់?
+  en: Does he look like his dad or his mom?
+  ctx: 🛒 a vendor, studying your baby
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {មុខ: face, ប៉ា: dad, ម៉ាក់: mom}
+  note: They'll decide it among themselves. Your answer is one vote.
+  reply: មុខ ដូច ប៉ា ណាស់ | He looks just like his dad
+  find: "resemble, takes after, father, mother, face"
+
+- id: are-they-both-your-kids-q
+  km: ទាំង ពីរ ហ្នឹង កូន បង ហ្អេ?
+  en: Are they both your kids?
+  ctx: 🛺 driver, looking at your little ones
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ទាំង: all, ហ្នឹង: these, កូន: child(ren), បង: your, ហ្អេ: "right?"}
+  find: "your children, two kids, siblings"
+
+- id: turn-off-the-fan-hell-catch-a-cold
+  km: បិទ កង្ហារ ទៅ, ប្រយ័ត្ន កូន ផ្តាសាយ
+  en: Turn off the fan, or he'll catch a cold
+  ctx: 👵 an older neighbor, visiting your baby
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {បិទ: turn off, ទៅ: go on, កូន: he / she (the child)}
+  find: "wind, draft, air conditioning, sick, advice"
+
+- id: his-bottom-has-turned-red
+  km: គូទ កូន ឡើង ក្រហម ហើយ
+  en: His bottom has turned red
+  ctx: 👶 the nanny, changing your baby
+  cue: 👶 about your baby
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គូទ: bottom, កូន: (the) child's, ឡើង: turn, ហើយ: (now)}
+  note: "Fine for a baby. About an adult, {គូទ} is a crude word."
+  scene: You're changing the baby and don't like what you see. You call the nanny over to look.
+  chunks: "គូទ កូន | ឡើង ក្រហម ហើយ"
+  find: "diaper rash, nappy rash, butt, sore, skin"
+
+- id: brought-my-child-for-his-shots
+  km: ខ្ញុំ យក កូន មក ចាក់ ថ្នាំ
+  en: I brought my child for his shots
+  ctx: 🏥 to the clerk, on vaccination day
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យក: bring, កូន: (my) child, មក: (here), ចាក់: inject, ថ្នាំ: medicine}
+  note: "Sick people get shots, too. {ចាក់ ថ្នាំ បង្ការ} says it's a vaccination."
+  scene: At the health center, the clerk looks from you to the baby on your arm and raises her eyebrows.
+  woman: same
+  chunks: "ខ្ញុំ យក កូន | មក ចាក់ ថ្នាំ"
+  find: "vaccine, vaccination, injection, immunization, jab"
+
+- id: he-might-have-a-fever-tonight
+  km: យប់ នេះ កូន អាច ក្តៅ ខ្លួន
+  en: He might have a fever tonight
+  ctx: 💉 nurse, before you go home
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {នេះ: this, កូន: he / she (the child), អាច: might, ខ្លួន: body}
+  find: "after the vaccine, temperature, side effect"
+
+- id: nanny-sees-her-kids-once-a-month
+  km: មួយ ខែ បាន ជួប កូន តែ ម្តង
+  en: I only get to see my kids once a month
+  ctx: 📱 the nanny, after a video call
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {បាន: get to, ជួប: see, កូន: (my) kids, តែ: only}
+  find: "miss my children, far from family, hometown"
+
+- id: kid-let-me-sleep-a-bit-more
+  km: សុំ ដេក បន្តិច ទៀត!
+  en: Let me sleep a bit more!
+  ctx: 🌅 your child, at 6 a.m.
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: let me, ដេក: sleep, ទៀត: more}
+  find: "wake up, get up, five more minutes, morning"
+
+- id: eat-quickly-late-for-school
+  km: ញ៉ាំ លឿន ឡើង, ទៅ រៀន យឺត ហើយ!
+  en: Eat quickly, you're late for school!
+  ctx: 🌅 the nanny, to your kids
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លឿន: fast, ឡើង: (hurry up), រៀន: (to) school, យឺត: late}
+  scene: It's 6:25. The egg is getting cold, and your son is building a tower out of the rice.
+  chunks: "ញ៉ាំ លឿន ឡើង, | ទៅ រៀន | យឺត ហើយ!"
+  also: [hurry-up, stop-being-naughty]
+  find: "hurry up, breakfast, faster"
+
+- id: put-your-shoes-on-were-leaving
+  km: ពាក់ ស្បែកជើង ទៅ, យើង ទៅ ហើយ ណា!
+  en: Put your shoes on, we're leaving!
+  ctx: 🏠 to your child, at the door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ពាក់: put on, ទៅ: [(go on), go], ហើយ: (now), ណា: "OK?"}
+  scene: You have the bags and the keys. Your child is sitting on the floor, barefoot, busy with a toy car.
+  chunks: "ពាក់ ស្បែកជើង ទៅ, | យើង ទៅ ហើយ ណា!"
+  find: "get ready, time to go, sandals, let's go"
+
+- id: kid-money-for-snacks-q
+  km: "[ប៉ា|ម៉ាក់], សុំ លុយ ទិញ នំ!"
+  en: "[Dad|Mom], can I have some money for snacks?"
+  ctx: 🎒 your child, at the door
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: can I have, ទិញ: (to) buy, នំ: snacks}
+  note: Kids here take a little cash to school every day and spend it on snacks at break.
+  find: "pocket money, allowance, lunch money"
+
+- id: ill-come-get-you-at-eleven
+  km: ម៉ោង ដប់មួយ [ប៉ា|ម៉ាក់] មក យក កូន ណា
+  en: I'll come get you at eleven, OK?
+  ctx: 🏫 to your child, at the gate
+  dir: S
+  band: 2
+  since: 2026-12
+  after: here-to-pick-up-my-child
+  gloss: {ម៉ោង: "o'clock", "[ប៉ា|ម៉ាក់]": "I ([dad|mom])", យក: pick up, កូន: you (my child), ណា: "OK?"}
+  note: "With their own children, parents call themselves {[ប៉ា|ម៉ាក់]}, not {ខ្ញុំ}."
+  scene: You're dropping your child off. Morning school ends an hour before noon.
+  chunks: "ម៉ោង ដប់មួយ | [ប៉ា|ម៉ាក់] មក យក កូន ណា"
+  find: "pick you up, pickup, school run, drop off"
+
+- id: i-love-you-to-your-child
+  km: "[ប៉ា|ម៉ាក់] ស្រលាញ់ កូន"
+  en: "[Daddy|Mommy] loves you"
+  ctx: 🌙 to your child, at bedtime
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {"[ប៉ា|ម៉ាក់]": "[Daddy|Mommy]", កូន: you (my child)}
+  note: "A couple says it with {បង} and {អូន}. Between parent and child, it's {[ប៉ា|ម៉ាក់]} and {កូន}."
+  chunks: "[ប៉ា|ម៉ាក់] | ស្រលាញ់ កូន"
+  find: "i love you, love my son, love my daughter, good night"
+
+- id: homework-first-then-play
+  km: ធ្វើ កិច្ចការ ផ្ទះ សិន, ចាំ លេង
+  en: Do your homework first, then you can play
+  ctx: 🎒 a dad, to his kids
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ធ្វើ: do, កិច្ចការ: work, ចាំ: (only) then, លេង: play}
+  scene: Your daughter is halfway out the door with the ball. The school bag hasn't been opened.
+  chunks: "ធ្វើ កិច្ចការ ផ្ទះ | សិន, | ចាំ លេង"
+  find: "study before playing, schoolwork"
+
+- id: put-the-phone-down-come-eat
+  km: ទុក ទូរស័ព្ទ សិន, មក ញ៉ាំ បាយ!
+  en: Put the phone down and come eat!
+  ctx: 🏠 a mom, to her teenager
+  dir: LS
+  band: 2
+  woman: same
+  since: 2026-12
+  gloss: {ទុក: put down, សិន: (for now), បាយ: (a meal)}
+  scene: Dinner is on the table. Your nephew hasn't looked up from his game.
+  chunks: "ទុក ទូរស័ព្ទ សិន, | មក ញ៉ាំ បាយ!"
+  find: "screen time, dinner time, stop playing"
+
+- id: kid-let-me-play-on-your-phone
+  km: "[ប៉ា|ម៉ាក់], សុំ លេង ទូរស័ព្ទ បន្តិច!"
+  en: "[Dad|Mom], let me play on your phone for a bit!"
+  ctx: 🛋️ your child, as you sit down
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: let me, លេង: play}
+  reply: កន្លះ ម៉ោង | Half an hour
+  find: "screen time, games, tablet"
+
+- id: thats-enough-turn-it-off
+  km: បាន ហើយ, បិទ ទៅ!
+  en: That's enough, turn it off!
+  ctx: 🛋️ a dad, to his kids
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {បាន: enough, ហើយ: (now), បិទ: turn off, ទៅ: (go on)}
+  note: "{បាន ហើយ} here means enough, stop now. {ល្មម ហើយ} is about an amount, like food on your plate."
+  scene: Your child is still watching cartoons, an hour after the half hour you agreed on.
+  find: "screen time, tv, television, tablet, switch off"
+
+- id: kid-buy-me-this-one
+  km: "[ប៉ា|ម៉ាក់], ទិញ អា នេះ ឲ្យ ខ្ញុំ!"
+  en: "[Dad|Mom], buy me this one!"
+  ctx: 🛒 your child, at the corner store
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {អា: (the) one, នេះ: this, ឲ្យ: for, ខ្ញុំ: me}
+  reply: បាន | OK, sure
+  find: "i want this, candy, toy"
+
+- id: kid-give-it-back-to-me
+  km: ឲ្យ ខ្ញុំ វិញ មក!
+  en: Give it back to me!
+  ctx: 😡 one of your kids, to another
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឲ្យ: give, ខ្ញុំ: me, មក: (to me)}
+  find: "thats mine, siblings, return it"
+
+- id: kids-its-bedtime
+  km: ដល់ ម៉ោង ដេក ហើយ!
+  en: It's bedtime!
+  ctx: 🏠 the nanny, to your kids
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដល់: (it has) reached, ម៉ោង: time, ដេក: (to) sleep, ហើយ: (now)}
+  scene: The clock says half past eight, there's school in the morning, and the kids are building a fort.
+  chunks: "ដល់ ម៉ោង | ដេក ហើយ!"
+  also: [go-to-sleep]
+  find: "time to sleep, go to bed, time for bed"
+
+- id: grandma-said-i-could
+  km: យាយ ថា បាន!
+  en: Grandma said I could!
+  ctx: 🥤 your child, holding a soda
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ថា: said, បាន: (I) can}
+  find: "allowed, permission, spoil"
+
+- id: kid-can-i-go-to-my-friends-house-q
+  km: ខ្ញុំ សុំ ទៅ លេង ផ្ទះ មិត្តភក្តិ បាន ទេ?
+  en: Can I go play at my friend's house?
+  ctx: 👟 your child, shoes already on
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ខ្ញុំ: I, សុំ: (may I), លេង: play, ផ្ទះ: (at the) house, មិត្តភក្តិ: "friend's", បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  find: "go over, visit a friend, playdate"
+
+- id: can-your-child-come-over-to-play-q
+  km: ឲ្យ កូន បង មក លេង ផ្ទះ ខ្ញុំ បាន ទេ?
+  en: Can your child come over to play?
+  ctx: 🏫 another parent, at the school gate
+  cue: 🏫 to another parent, at pick-up
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: let, កូន: child, បង: your (bong), លេង: play, ផ្ទះ: house, ខ្ញុំ: my, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  scene: The two girls don't want to let go of each other's hands at the gate. You turn to the other girl's father.
+  chunks: "ឲ្យ កូន បង | មក លេង ផ្ទះ ខ្ញុំ | បាន ទេ?"
+  find: "our house, playdate, visit, invite a friend"
+  woman: same
+
+- id: your-child-has-a-fever-come-get-him
+  km: កូន បង ក្តៅ ខ្លួន, បង មក យក កូន ផង
+  en: Your child has a fever, please come get him
+  ctx: 📞 the school, at ten a.m.
+  dir: L
+  band: 2
+  since: 2026-12
+  after: here-to-pick-up-my-child
+  gloss: {កូន: [child, him (the child)], បង: [your, you], ក្តៅ: hot, ខ្លួន: body, យក: pick up, ផង: please}
+  reply: ខ្ញុំ ទៅ ឥឡូវ ហ្នឹង | I'm coming right now
+  find: "sick at school, nurse, temperature, pick up"
+
+- id: are-the-kids-out-of-school-yet-q
+  km: ក្មេង ចេញ ពី រៀន ហើយ នៅ?
+  en: Are the kids out of school yet?
+  ctx: 👨 another parent, parking beside you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ក្មេង: kids, ចេញ: get out, រៀន: school, ហើយ: already, នៅ: "yet?"}
+  reply: អត់ ទាន់ ទេ | Not yet
+  reply_by: them
+  scene: You're a bit late, and the yard looks empty. The guard is sitting by the gate.
+  chunks: "ក្មេង ចេញ ពី រៀន | ហើយ នៅ?"
+  also: [here-to-pick-up-my-child]
+  find: "pickup, class over, finished school"
+
+- id: which-one-is-your-child-q
+  km: មួយ ណា កូន បង?
+  en: Which one is your child?
+  ctx: 🎂 another parent, at a birthday party
+  cue: 👨 to another parent
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មួយ: one, ណា: which, កូន: child, បង: your}
+  reply: អ្នក ពាក់ អាវ ក្រហម ហ្នឹង | The one in the red shirt
+  scene: You're chatting with a father at a birthday party. Twenty kids are running around.
+  find: "your son, your daughter, your kid, whose"
+
+- id: extra-class-today-q
+  km: ថ្ងៃ នេះ មាន រៀនគួរ ទេ?
+  en: Is there an extra class today?
+  ctx: 🏫 another parent, at the gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, មាន: is there, ទេ: "?"}
+  note: Most public schools are half a day. {រៀនគួរ} is the paid class after it, and many kids go.
+  scene: Lunch is over. Some afternoons your son goes back for the paid lesson, never on the days you think.
+  chunks: "ថ្ងៃ នេះ | មាន រៀនគួរ ទេ?"
+  find: "tutoring, tutor, private lesson, after school"
+
+- id: what-rank-this-month-q
+  km: ខែ នេះ ជាប់ លេខ ប៉ុន្មាន?
+  en: What rank did you get this month?
+  ctx: 👵 a neighbor, to your child
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {នេះ: this, ជាប់: place (in class), លេខ: number, ប៉ុន្មាន: "what (number)"}
+  note: Most schools here rank the whole class every month, and everybody asks.
+  reply: លេខ បី | Third
+  reply_by: them
+  chunks: "ខែ នេះ | ជាប់ លេខ ប៉ុន្មាន?"
+  find: "grades, report card, class ranking, marks, score"
+
+- id: my-child-read-it-to-me
+  km: អាន ឲ្យ [ប៉ា|ម៉ាក់] ស្តាប់ មើល
+  en: Read it to me
+  ctx: 🎒 to your child, over a schoolbook
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: for, "[ប៉ា|ម៉ាក់]": "me ([dad|mom])", ស្តាប់: (to) hear, មើល: (go on)}
+  note: The perfect cover for a parent who can't read Khmer.
+  scene: Your child holds out the Khmer schoolbook. You can't make out a single letter.
+  chunks: "អាន | ឲ្យ [ប៉ា|ម៉ាក់] ស្តាប់ មើល"
+  find: "read aloud, reading practice, homework"
+
+- id: kid-you-said-it-wrong
+  km: "[ប៉ា|ម៉ាក់] និយាយ ខុស ហើយ!"
+  en: "You said it wrong, [Dad|Mom]!"
+  ctx: 😂 your child, hearing your Khmer
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {"[ប៉ា|ម៉ាក់]": "you ([dad|mom])", និយាយ: said, ហើយ: (now)}
+  note: The strictest Khmer teacher you will ever have, and the cheapest.
+  find: "mistake, pronunciation, correct me"
+
+- id: kid-they-make-fun-of-me
+  km: នៅ សាលា គេ ចំអក ឲ្យ ខ្ញុំ
+  en: They make fun of me at school
+  ctx: 😞 your child, in the evening
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {នៅ: at, គេ: they, ចំអក: make fun, ឲ្យ: of, ខ្ញុំ: me}
+  note: "To tell the teacher: {គេ ចំអក ឲ្យ កូន ខ្ញុំ}."
+  find: "bully, bullying, teased, laugh at me, mean kids"
+
+- id: kid-all-my-friends-have-a-phone
+  km: មិត្តភក្តិ ខ្ញុំ មាន ទូរស័ព្ទ គ្រប់ គ្នា!
+  en: All my friends have a phone!
+  ctx: 😤 your child, for the tenth time
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {មិត្តភក្តិ: friends, ខ្ញុំ: my, គ្រប់: every, គ្នា: one (of them)}
+  reply: ចាំ កូន ធំ សិន | When you're older
+  find: "everyone has one, buy me a phone, smartphone"
+
+- id: when-youre-older
+  km: ចាំ កូន ធំ សិន
+  en: When you're older
+  ctx: 🧒 to your child, who can't wait
+  dir: S
+  band: 4
+  since: 2026-12
+  after: kid-all-my-friends-have-a-phone
+  gloss: {ចាំ: wait (until), កូន: you (my child), ធំ: (are) big}
+  note: "Literally: wait until you're big first."
+  scene: Your ten-year-old wants to ride the moto to school.
+  find: "too young, not yet, grow up first, bigger"
+
+- id: who-did-this-q
+  km: អ្នក ណា ធ្វើ ហ្នឹង?
+  en: Who did this?
+  ctx: 😠 the nanny, to all the kids
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: (person), ណា: who, ធ្វើ: did, ហ្នឹង: this}
+  reply: មិន មែន ខ្ញុំ ទេ! | It wasn't me!
+  reply_by: them
+  scene: Three children and one broken glass. The room has gone very quiet.
+  find: "who broke it, whose fault, mess"
+
+- id: dont-be-mean-to-the-little-one
+  km: កុំ ធ្វើបាប ប្អូន!
+  en: Don't be mean to the little one!
+  ctx: 😠 a mom, to her older child
+  cue: 🧒 to your older child
+  dir: LS
+  band: 3
+  woman: same
+  since: 2026-12
+  gloss: {ប្អូន: the little brother or sister}
+  scene: Your younger child is about to cry. Your older one is grinning.
+  also: [stop-being-naughty]
+  find: "tease, bully, hurt, siblings, little brother, little sister"
+
+- id: youre-older-let-the-little-one-have-it
+  km: ឯង ជា បង, ឲ្យ ប្អូន ទៅ!
+  en: You're the older one, let the little one have it!
+  ctx: 👵 grandma, to one of your kids
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ឯង: you, ជា: are, បង: the older one, ឲ្យ: give (it to), ប្អូន: the little one, ទៅ: (go on)}
+  note: "Older children here hear this all day. {ប្អូន} is a younger brother or a younger sister."
+  find: "share, give in, siblings, big brother, big sister"
+
+- id: say-sorry-to-each-other
+  km: សុំ ទោស គ្នា ទៅ!
+  en: Say sorry to each other!
+  ctx: 😤 grandma, to two kids
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, ទៅ: (go on)}
+  scene: The two kids have stopped hitting. Now they stand there with crossed arms, staring at the floor.
+  find: "apologize, make up, siblings"
+
+- id: kid-i-wont-dare-do-it-again
+  km: ខ្ញុំ អត់ ហ៊ាន ទៀត ទេ!
+  en: I won't dare do it again!
+  ctx: 😢 your child, caught
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, អត់: "won't", ទៀត: again, ទេ: (not)}
+  note: What a child here says after being scolded. It lasts until about dinner.
+  find: "promise, never again, sorry"
+
+- id: im-going-to-count-to-three
+  km: "[ប៉ា|ម៉ាក់] រាប់ ដល់ បី ណា!"
+  en: I'm going to count to three!
+  ctx: 🛋️ to your child, the fifth time
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {"[ប៉ា|ម៉ាក់]": "I ([dad|mom])", ដល់: up to, ណា: "OK?"}
+  scene: Your child is still jumping on the sofa. You've said it nicely four times.
+  also: [stop-being-naughty, come-down-youll-fall]
+  chunks: "[ប៉ា|ម៉ាក់] | រាប់ ដល់ បី ណា!"
+  find: "one two three, warning, last chance"
+
+- id: put-your-toys-away
+  km: ប្រមូល របស់ លេង ទុក ទៅ
+  en: Put your toys away
+  ctx: 🏠 the nanny, to the kids
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ប្រមូល: collect, របស់: things, លេង: (to) play (with), ទុក: put away, ទៅ: (go on)}
+  scene: Nobody can cross the living room anymore. You've just stepped on something small and sharp.
+  chunks: "ប្រមូល | របស់ លេង | ទុក ទៅ"
+  find: "clean up, tidy up, pick up, mess, chores"
+
+- id: kid-tell-me-a-story-first
+  km: និទាន រឿង ឲ្យ ខ្ញុំ ស្តាប់ សិន!
+  en: Tell me a story first!
+  ctx: 🛏️ your child, under the blanket
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: story, ឲ្យ: for, ខ្ញុំ: me, ស្តាប់: (to) hear}
+  find: "bedtime story, fairy tale"
+
+- id: kid-i-dont-dare-go-by-myself
+  km: ខ្ញុំ អត់ ហ៊ាន ទៅ ម្នាក់ឯង ទេ
+  en: I don't dare go by myself
+  ctx: 🚽 your child, in the dark hall
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ទេ: (not)}
+  reply: តោះ ទៅ ជាមួយ គ្នា! | Let's go together!
+  find: "scared, afraid of the dark, bathroom, alone"
+
+- id: there-are-no-ghosts
+  km: អត់ មាន ខ្មោច ទេ
+  en: There are no ghosts
+  ctx: 🛏️ to your child, under the blanket
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {អត់: "no", មាន: there are, ខ្មោច: ghosts, ទេ: (not)}
+  note: Don't count on Grandma to back you up on this one.
+  scene: Your child won't let you turn off the light. At school they told a story about a dead woman who walks around at night.
+  chunks: "អត់ មាន | ខ្មោច ទេ"
+  also: [dont-be-scared]
+  find: "scared, afraid, monster, dark, haunted"
+
+- id: kid-can-i-sleep-next-to-you-q
+  km: យប់ នេះ សុំ ដេក ជាមួយ [ប៉ា|ម៉ាក់] បាន ទេ?
+  en: "Can I sleep next to you tonight, [Dad|Mom]?"
+  ctx: 😟 your child, at your door, late
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {នេះ: this, សុំ: (may I), "[ប៉ា|ម៉ាក់]": "you ([dad|mom])", បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  note: "The reason may be {យល់សប្តិ អាក្រក់}, a bad dream."
+  find: "nightmare, scared, your bed"
+
+- id: hes-still-little-let-him-have-his-way
+  km: វា នៅ ក្មេង, តាម ចិត្ត វា ទៅ!
+  en: He's still little, let him have his way!
+  ctx: 👵 grandma, after your "no"
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {វា: [he, his], នៅ: still, ក្មេង: young, តាម: follow, ចិត្ត: heart (wishes), ទៅ: (go on)}
+  find: "spoil, let her, give in, too young"
+
+- id: grandma-you-spoil-your-grandkids
+  km: យាយ តាម ចិត្ត ចៅ ពេក ហើយ!
+  en: You spoil your grandkids too much, Grandma!
+  ctx: 😄 to their grandma, smiling
+  dir: S
+  band: 4
+  since: 2026-12
+  after: hes-still-little-let-him-have-his-way
+  woman: same
+  gloss: {យាយ: you (grandma), តាម: follow, ចិត្ត: heart (wishes), ចៅ: "grandkids'", ពេក: too much, ហើយ: (now)}
+  note: "{តាម ចិត្ត}: you go along with whatever they want. Say it with a smile, she's your elder: without one, it's a scolding."
+  scene: It's ten minutes to dinner. Their grandmother is handing out cake and money again.
+  also: [grandma-no-more-candy]
+  chunks: "យាយ | តាម ចិត្ត ចៅ | ពេក ហើយ!"
+  find: "spoiled, grandchildren, too nice"
+
+- id: speak-khmer-with-grandma
+  km: និយាយ ខ្មែរ ជាមួយ យាយ ណា
+  en: Speak Khmer with Grandma, OK?
+  ctx: 🍚 to your child, at grandma's
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: speak, ខ្មែរ: Khmer, ណា: "OK?"}
+  scene: Your child chats away in English, and the oldest person at the table is smiling and nodding at nothing.
+  chunks: "និយាយ ខ្មែរ | ជាមួយ យាយ ណា"
+  find: "talk to grandma, bilingual, language"
+
+- id: you-can-go-but-home-at-five
+  km: ទៅ បាន, តែ ម៉ោង ប្រាំ មក ផ្ទះ វិញ ណា
+  en: You can go, but come home at five, OK?
+  ctx: 👋 a dad, to his son
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {បាន: can, តែ: but, ម៉ោង: "o'clock", ណា: "OK?"}
+  scene: Your child wants to visit a friend down the street this afternoon. Dinner is at 5:30.
+  chunks: "ទៅ បាន, | តែ ម៉ោង ប្រាំ | មក ផ្ទះ វិញ ណា"
+  find: "curfew, be back by, allowed out"
+
+- id: if-i-call-pick-up-ok
+  km: បើ [ប៉ា|ម៉ាក់] តេ ទៅ, លើក ទូរស័ព្ទ ផង ណា
+  en: If I call, pick up the phone, OK?
+  ctx: 👋 to your teenager, going out
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {"[ប៉ា|ម៉ាក់]": "I ([dad|mom])", តេ: call, ទៅ: (to you), លើក: pick up, ផង: (please), ណា: "OK?"}
+  scene: Your teenager is leaving for the evening. Last week you got no answer all night.
+  chunks: "បើ [ប៉ា|ម៉ាក់] តេ ទៅ, | លើក ទូរស័ព្ទ ផង ណា"
+  find: "answer your phone, answer me, teen"
+
+- id: dont-ride-with-anyone-drunk
+  km: កុំ ជិះ ជាមួយ អ្នក ស្រវឹង ណា
+  en: Don't ride with anyone who's drunk, OK?
+  ctx: 👋 a mom, to her teenager
+  dir: LS
+  band: 4
+  woman: same
+  since: 2026-12
+  gloss: {អ្នក: someone (who is), ណា: "OK?"}
+  scene: Your teenager is off to a wedding party with plenty of beer, and will need a lift home from somebody.
+  chunks: "កុំ ជិះ | ជាមួយ អ្នក ស្រវឹង ណា"
+  find: "drunk driver, drunk driving, moto, safety, drinking"
+
+- id: youre-so-good-at-helping-me
+  km: កូន ពូកែ ជួយ [ប៉ា|ម៉ាក់] ណាស់!
+  en: You're so good at helping me!
+  ctx: 🧽 to your child, doing the dishes
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: you (my child), ជួយ: helping, "[ប៉ា|ម៉ាក់]": "me ([dad|mom])", ណាស់: so}
+  scene: The dishes are done and the floor is swept. You never asked, and your child is beaming.
+  chunks: "កូន ពូកែ | ជួយ [ប៉ា|ម៉ាក់] ណាស់!"
+  find: "well done, good job, praise, chores, proud"
+
+- id: its-ok-try-harder-next-time
+  km: អត់ អី ទេ, លើក ក្រោយ ខំ ទៀត ណា
+  en: It's OK, try harder next time, OK?
+  ctx: 📄 a dad, to his son
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {អត់: (it's), អី: (nothing), ទេ: (not), លើក: time, ក្រោយ: next, ទៀត: more, ណា: "OK?"}
+  scene: The bad report card stayed in the backpack until after dinner. Now you're both looking at it, and there are a few tears.
+  chunks: "អត់ អី ទេ, | លើក ក្រោយ | ខំ ទៀត ណា"
+  also: [kid-dont-cry, study-hard]
+  find: "bad grade, failed, test, exam, cheer up"
+
+- id: is-this-your-own-child-q
+  km: កូន បង្កើត ហ្អេ?
+  en: Is this your own child?
+  ctx: 🛺 driver, looking at you both
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {កូន: child, បង្កើត: your own, ហ្អេ: "?"}
+  note: "Asked without meaning any harm. {កូន បង្កើត} is a child you had yourself."
+  reply: កូន ខ្ញុំ | He's my child
+  find: "biological, adopted, stepchild, real child"
+
+- id: he-understands-but-answers-in-english
+  km: វា ស្តាប់ បាន, តែ ឆ្លើយ ជា ភាសា អង់គ្លេស
+  en: He understands, but he answers in English
+  ctx: 🏡 to a neighbor, about your child
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {វា: he / she, ស្តាប់: listen, បាន: can, តែ: but, ឆ្លើយ: answer, ជា: in}
+  scene: A neighbor asks your son something in Khmer and gets "Yes, please" back.
+  chunks: "វា ស្តាប់ បាន, | តែ ឆ្លើយ | ជា ភាសា អង់គ្លេស"
+  find: "bilingual, she understands, replies, speaks"
+
+- id: my-child-cant-swim-yet
+  km: កូន ខ្ញុំ អត់ ទាន់ ចេះ ហែល ទឹក ទេ
+  en: My child can't swim yet
+  ctx: 👨 another parent, at the pool
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my, ទាន់: yet, ចេះ: know how to, ទេ: (not)}
+  scene: The bigger kids at the hotel pool are waving your little one over to the deep end, and he's only four.
+  chunks: "កូន ខ្ញុំ | អត់ ទាន់ ចេះ | ហែល ទឹក ទេ"
+  find: "swimming pool, lifeguard, drown, watch her, beach"
+
+- id: sorry-i-yelled-at-you
+  km: សុំ ទោស ណា, [ប៉ា|ម៉ាក់] មិន គួរ ស្រែក ដាក់ កូន ទេ
+  en: I'm sorry, I shouldn't have yelled at you
+  ctx: 🛏️ to your child, that same evening
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: ask for, ណា: "(OK?)", "[ប៉ា|ម៉ាក់]": "I ([dad|mom])", ស្រែក: yell, ដាក់: at, កូន: you (my child), ទេ: (not)}
+  scene: The house is quiet, and you sit down on the edge of your son's bed. You lost your temper this afternoon, much too loudly.
+  chunks: "សុំ ទោស ណា, | [ប៉ា|ម៉ាក់] មិន គួរ | ស្រែក ដាក់ កូន ទេ"
+  find: "apologize, shouted, lost my temper, angry"
+
+- id: love-him-like-my-own-child
+  km: ខ្ញុំ ស្រលាញ់ វា ដូច កូន បង្កើត
+  en: I love him like my own child
+  ctx: 🙂 to an aunt who asks
+  dir: S
+  band: 5
+  since: 2026-12
+  after: is-this-your-own-child-q
+  gloss: {ខ្ញុំ: I, វា: him / her, ដូច: like, កូន: child, បង្កើត: my own}
+  note: "{វា} is warm for a small child of the family. For a teenager, use the name instead."
+  scene: An aunt asks about the nephew you're raising, and whether it's different when he isn't yours.
+  chunks: "ខ្ញុំ ស្រលាញ់ វា | ដូច កូន បង្កើត"
+  find: "stepson, stepdaughter, stepchild, adopted, nephew, niece, love her"
+
+- id: my-child-is-having-a-seizure
+  topic: everyone
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ ប្រកាច់!
+  en: My child is having a seizure!
+  ctx: 😱 a parent, running into the clinic
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my}
+  scene: Your feverish toddler's arms and legs are jerking, his eyes roll back, and he doesn't hear you.
+  find: "convulsion, convulsions, fit, shaking, febrile, epilepsy, emergency"
+
+- id: my-child-swallowed-this
+  topic: everyone
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ លេប អា នេះ ហើយ!
+  en: My child swallowed this!
+  ctx: 😱 a parent, holding something small
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my, អា: (thing), ហើយ: (already)}
+  note: Hold up the same thing, or a photo of it.
+  scene: You run into the clinic with a button battery in your hand. There were two of them on the table a minute ago.
+  chunks: "កូន ខ្ញុំ | លេប អា នេះ ហើយ!"
+  find: "battery, coin, pill, button, magnet, ate, choking on, emergency"
+
+- id: my-child-drank-this
+  topic: everyone
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ ផឹក អា នេះ ហើយ!
+  en: My child drank this!
+  ctx: 😱 a parent, with a bottle
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my, អា: (thing), ហើយ: (already)}
+  note: Take the bottle with you and show it.
+  scene: You run into the clinic with an open bottle of floor cleaner. Your toddler's shirt smells of it.
+  chunks: "កូន ខ្ញុំ | ផឹក អា នេះ ហើយ!"
+  find: "bleach, poison, poisoned, cleaner, detergent, medicine, emergency"
+
+- id: my-child-got-burned
+  topic: everyone
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ រលាក ហើយ!
+  en: My child got burned!
+  ctx: 😱 a parent, at the clinic door
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my, ហើយ: (already)}
+  note: "You can add what did it: {រលាក ទឹក ក្តៅ} is burned by hot water."
+  scene: You carry your little girl into the clinic. A bowl of hot soup went down her arm.
+  find: "burn, burnt, hot water, scald, scalded, fire, emergency"
+  woman: same
+
+- id: fever-medicine-for-a-child-q
+  heading: Sick, hurt or lost
+  km: មាន ថ្នាំ ក្តៅ ខ្លួន សម្រាប់ ក្មេង ទេ?
+  en: Do you have fever medicine for a child?
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្នាំ: medicine, ក្តៅ: hot, ខ្លួន: body, ក្មេង: child, ទេ: "?"}
+  scene: You're at the pharmacy, and your daughter's forehead is burning. Everything on the counter looks made for grown-ups.
+  chunks: "មាន ថ្នាំ ក្តៅ ខ្លួន | សម្រាប់ ក្មេង ទេ?"
+  find: "paracetamol, syrup, temperature, pharmacy, baby medicine"
+
+- id: how-much-do-i-give-him-q
+  heading: Sick, hurt or lost
+  km: ឲ្យ កូន លេប ម្តង ប៉ុន្មាន?
+  en: How much do I give him each time?
+  ctx: 💊 to the pharmacist, about your child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: give, កូន: him / her (the child), លេប: take (swallow), ម្តង: each time, ប៉ុន្មាន: how much}
+  scene: The pharmacist hands you a bottle of children's syrup, and the label is all in Khmer.
+  chunks: "ឲ្យ កូន លេប | ម្តង ប៉ុន្មាន?"
+  find: "dose, dosage, how much do i give her, how many, syrup, pharmacy"
+
+- id: my-child-weighs-twelve-kilos
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ ទម្ងន់ ដប់ពីរ គីឡូ
+  en: My child weighs twelve kilos
+  ctx: 💊 to the pharmacist
+  dir: S
+  band: 2
+  since: 2026-12
+  after: how-many-kilos-does-he-weigh-q
+  answers: how-many-kilos-does-he-weigh-q
+  gloss: {កូន: child, ខ្ញុំ: my, ទម្ងន់: weigh}
+  note: Learn it with your own child's number.
+  chunks: "កូន ខ្ញុំ ទម្ងន់ | ដប់ពីរ គីឡូ"
+  find: "weight, he weighs, she weighs, 12 kg, how heavy"
+
+- id: my-child-is-coughing-a-lot
+  heading: Sick, hurt or lost
+  km: កូន ខ្ញុំ ក្អក ច្រើន
+  en: My child is coughing a lot
+  ctx: 🏥 another parent, in the waiting room
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {កូន: child, ខ្ញុំ: my}
+  scene: The doctor asks what's wrong with your son. His chest rattles all night, and nobody at home gets any sleep.
+  find: "cough, cold, chest, cant sleep, sick kid"

@@ -1,0 +1,238 @@
+# In foreigners' homes: the guard, the cleaner, the gardener, the nanny, the plumber, the cook.
+
+- id: en-dlg-house-ice-cream-breakfast
+  title: ព្រឹកនេះញ៉ាំអី?
+  title_en: What's for breakfast?
+  ctx: 👶 ថ្ងៃដំបូង នៅផ្ទះថ្មី
+  heading: ការងារក្នុងផ្ទះ
+  band: 2
+  topic: house
+  lines:
+    - who: ក្មេង
+      spk: m
+      en: Are you my new nanny? I eat ice cream for breakfast.
+      km: មីងជាអ្នកមើលក្មេងថ្មីមែនទេ? ពេលព្រឹក ខ្ញុំញ៉ាំការ៉េម
+      gloss: are you = មីងជា | nanny = អ្នកមើលក្មេង
+    - who: អ្នក
+      spk: f
+      en: Really? Let's ask your mom.
+      km: មែនអី? តោះទៅសួរម៉ាក់
+      gloss: really = មែនអី | your mom = ម៉ាក់
+    - who: ក្មេង
+      spk: m
+      en: No, no! Don't ask her!
+      km: អត់ទេៗ! កុំសួរម៉ាក់!
+      gloss: her = ម៉ាក់
+    - who: អ្នក
+      spk: f
+      en: OK. How about some eggs?
+      km: អូខេ អញ្ចឹងញ៉ាំពងមាន់អត់?
+    - who: ក្មេង
+      spk: m
+      en: OK. With ice cream?
+      km: អូខេ ញ៉ាំជាមួយការ៉េមបានអត់?
+  note: ក្មេងសុំអីដែលអ្នកអត់ដឹងថាបានឬអត់ និយាយលេងៗថា {Let's ask your mom} បានហើយ
+
+- id: en-dlg-house-broken-vase
+  title: ថ្លៃប៉ុន្មាន?
+  title_en: How much was it?
+  ctx: 🏠 ម្ចាស់ផ្ទះទើបមកដល់
+  heading: ការងារក្នុងផ្ទះ
+  band: 2
+  topic: house
+  lines:
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry. I broke your vase.
+      km: ខ្ញុំសុំទោសមែនទែន ខ្ញុំធ្វើបែកថូផ្កាហើយ
+      gloss: so = មែនទែន | broke = ធ្វើបែក
+    - who: ម្ចាស់ផ្ទះ
+      spk: m
+      en: Oh no! Did you cut yourself?
+      km: អូយ! មានមុតដៃអីទេ?
+      gloss: oh no = អូយ
+    - who: អ្នក
+      spk: f
+      en: No, I'm OK. How much was it?
+      km: អត់ទេ ខ្ញុំអត់អីទេ ថូហ្នឹងថ្លៃប៉ុន្មាន?
+      gloss: OK = អត់អី | it = ថូហ្នឹង
+    - who: ម្ចាស់ផ្ទះ
+      spk: m
+      en: Don't worry! See the glue? I already broke it twice.
+      km: កុំបារម្ភអី! ឃើញស្នាមកាវអត់? ខ្ញុំក៏ធ្វើបែកពីរដងមកហើយដែរ
+      gloss: see = ឃើញ | already = មកហើយ | broke = ធ្វើបែក
+  note: សួរថា {How much was it?} គេយល់ថាអ្នកចង់សងថ្លៃរបស់ហ្នឹង
+
+- id: en-dlg-house-guests-friday
+  title: ថ្ងៃសុក្រក្រោយ
+  title_en: Next Friday
+  ctx: 🍳 នៅផ្ទះបាយ ជាមួយម្ចាស់ផ្ទះ
+  heading: ការងារក្នុងផ្ទះ
+  band: 3
+  topic: house
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Can I have next Friday off, please?
+      km: ថ្ងៃសុក្រក្រោយ ខ្ញុំសុំឈប់សម្រាកមួយថ្ងៃបានទេ?
+      gloss: next Friday = ថ្ងៃសុក្រក្រោយ
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Next Friday? But we're having guests that night!
+      km: សុក្រក្រោយ? តែយប់ហ្នឹងមានភ្ញៀវមកផ្ទះ!
+      gloss: next Friday = សុក្រក្រោយ | having = មាន
+    - who: អ្នក
+      spk: m
+      en: I'm sorry. My brother is getting married.
+      km: សុំទោស ប្អូនប្រុសខ្ញុំរៀបការ
+      gloss: brother = ប្អូនប្រុស
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Congratulations! Of course you can. But who's going to cook for us?
+      km: អបអរសាទរ! បានតើ តែអ្នកណាធ្វើម្ហូបឲ្យពួកខ្ញុំញ៉ាំ?
+      gloss: of course = បានតើ | going to = នឹង | for = ឲ្យ | us = ពួកខ្ញុំ
+    - who: អ្នក
+      spk: m
+      en: Bring your guests to the wedding!
+      km: នាំភ្ញៀវមកញ៉ាំការទាំងអស់គ្នាទៅ!
+      gloss: bring = នាំមក | wedding = ការ
+  note: "{next Friday} អ្នកខ្លះយល់ថាសុក្រនេះ អ្នកខ្លះយល់ថាសុក្រក្រោយ។ ប្រាប់ថ្ងៃទីផង កុំឲ្យច្រឡំ"
+
+- id: en-dlg-house-over-the-wall
+  title: ម៉ោងពីរយប់
+  title_en: Two in the morning
+  ctx: 🚪 ព្រឹកព្រលឹម នៅមាត់ទ្វាររបង
+  heading: ការងារក្នុងផ្ទះ
+  band: 3
+  topic: house
+  lines:
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Good morning! Was everything OK last night?
+      km: អរុណសួស្តី! យប់មិញអត់មានរឿងអីទេ?
+      gloss: was = តើ | everything = ទាំងអស់ | OK = អត់មានរឿងអី
+    - who: អ្នក
+      spk: m
+      en: Someone came over the wall at two.
+      km: ម៉ោងពីរយប់ មានគេឡើងរបងចូលមក
+      gloss: came = ចូលមក | wall = របង | at = ម៉ោង
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: What? Did you call the police?
+      km: ហ្អា? តេទៅប៉ូលិសហើយនៅ?
+      gloss: what = ហ្អា | call = តេទៅ
+    - who: អ្នក
+      spk: m
+      en: No, I gave him some fish. He's a cat!
+      km: អត់ទេ ខ្ញុំឲ្យត្រីវាស៊ី ឆ្មាទេតើ!
+      gloss: him = វា | he's = វាជា
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Oh! Is that him, sleeping on my car?
+      km: អូ! អាមួយដេកលើឡានខ្ញុំហ្នឹងមែនទេ?
+      gloss: is = តើ | that = អាហ្នឹង | him = វា | sleeping = ដេក
+  note: ឆ្មាឆ្កែក្នុងផ្ទះ ជនបរទេសហៅ {he} ឬ {she} ដូចមនុស្ស មិនសូវហៅ {it} ទេ
+
+- id: en-dlg-house-todays-list
+  title: បញ្ជីថ្ងៃនេះ
+  title_en: Today's list
+  ctx: 📱 ម្ចាស់ផ្ទះតេមកពេលល្ងាច
+  heading: ការងារក្នុងផ្ទះ
+  band: 3
+  topic: house
+  lines:
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Hi! Did you find my list for today?
+      km: អាឡូ! ឃើញបញ្ជីការងារថ្ងៃនេះទេ?
+      gloss: hi = អាឡូ | find = រកឃើញ
+    - who: អ្នក
+      spk: m
+      en: Yes. I just washed the dog.
+      km: ឃើញហើយ ខ្ញុំទើបងូតទឹកឲ្យឆ្កែរួច
+      gloss: just = ទើប | washed = ងូតទឹកឲ្យ
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Washed him? I wrote "walk the dog"!
+      km: ងូតទឹក? ខ្ញុំសរសេរថា នាំឆ្កែដើរលេងទេតើ!
+      gloss: washed = ងូតទឹកឲ្យ | him = វា | walk = នាំដើរលេង
+    - who: អ្នក
+      spk: m
+      en: Oh, sorry! I'll walk him now.
+      km: អូ សុំទោស! ចាំខ្ញុំនាំវាដើរលេងឥឡូវហ្នឹង
+      gloss: I'll = ចាំខ្ញុំ | walk = នាំដើរលេង | him = វា
+    - who: ម្ចាស់ផ្ទះ
+      spk: f
+      en: Thanks! Sorry, my handwriting is terrible. At least he smells good now!
+      km: អរគុណ! សុំទោស អក្សរខ្ញុំអាក្រក់ណាស់។ យ៉ាងហោចណាស់ ឥឡូវវាក្រអូបហើយ!
+      gloss: terrible = អាក្រក់ណាស់ | at least = យ៉ាងហោចណាស់ | he = វា | smells good = ក្រអូប
+  note: "{walk} និង {wash} មើលទៅស្រដៀងគ្នា។ អានអត់ច្បាស់ ផ្ញើរូបទៅសួរ៖ {What does this say?}"
+
+- id: en-dlg-house-fever-call
+  title: ប៉ាតេមកវិញ
+  title_en: Dad calls back
+  ctx: 👧 មើលក្មេងស្រីម្នាក់នៅផ្ទះ
+  heading: ការងារក្នុងផ្ទះ
+  band: 3
+  topic: house
+  lines:
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Hi, I missed your call. What's wrong?
+      km: អាឡូ អម្បាញ់មិញខ្ញុំលើកទូរស័ព្ទអត់ទាន់ មានរឿងអី?
+      gloss: hi = អាឡូ | missed your call = លើកទូរស័ព្ទអត់ទាន់ | what's wrong = មានរឿងអី
+    - who: អ្នក
+      spk: f
+      en: She feels hot. She wants her daddy.
+      km: កូនដូចជាក្តៅខ្លួន ហើយរកតែប៉ា
+      gloss: she = កូន | feels hot = ដូចជាក្តៅខ្លួន | she = កូន | wants = រក | her = កូន | daddy = ប៉ា
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Oh no! Did you take her temperature?
+      km: អូយ! វាស់កម្តៅឲ្យកូនហើយឬនៅ?
+      gloss: oh no = អូយ | take = វាស់ | her = កូន
+    - who: អ្នក
+      spk: f
+      en: Yes, it's 38.5.
+      km: វាស់ហើយ 38.5
+    - who: ប៉ាក្មេង
+      spk: m
+      en: Hold the phone to her ear. Sweetheart, Daddy's coming home!
+      km: ដាក់ទូរស័ព្ទជិតត្រចៀកកូនបន្តិច។ កូនសម្លាញ់ ប៉ាមកផ្ទះឥឡូវហើយណា!
+      gloss: hold = ដាក់ | to = ជិត | her = កូន
+  note: លេខ 38.5 អានថា {thirty-eight point five}
+
+- id: en-dlg-house-faucet-again
+  title: តេមកម្តងទៀត
+  title_en: One more call
+  ctx: 🔧 អតិថិជនតេមកជាង
+  heading: ជាងជួសជុល
+  band: 3
+  topic: repair
+  lines:
+    - who: អតិថិជន
+      spk: m
+      en: Hi, it's me again. The faucet is still dripping.
+      km: អាឡូ ខ្ញុំទៀតហើយ រ៉ូប៊ីណេនៅតែស្រក់ទឹក
+      gloss: hi = អាឡូ | it's me = ខ្ញុំ | again = ទៀតហើយ
+    - who: អ្នក
+      spk: f
+      en: I'm sorry! Is it all the way off?
+      km: សុំទោស! មួលបិទជិតហើយនៅ?
+      gloss: all the way off = បិទជិត
+    - who: អតិថិជន
+      spk: m
+      en: Of course! Wait, let me check. Oh. It stopped.
+      km: បិទជិតហើយតើ! ចាំសិន ចាំខ្ញុំមើល។ អូ ឈប់ស្រក់ហើយ
+      gloss: wait = ចាំសិន | stopped = ឈប់ស្រក់
+    - who: អ្នក
+      spk: f
+      en: Great! That one's free.
+      km: ល្អហើយ! លើកនេះអត់គិតលុយទេ
+      gloss: great = ល្អហើយ | that one's = លើកនេះ | free = អត់គិតលុយ
+    - who: អតិថិជន
+      spk: m
+      en: Thanks! Don't tell anyone, OK?
+      km: អរគុណ! កុំប្រាប់គេណា!
+      gloss: anyone = គេ | OK = ណា
+  note: សួរថា {Is it all the way off?} សិន មុនជិះម៉ូតូទៅដល់ផ្ទះគេ

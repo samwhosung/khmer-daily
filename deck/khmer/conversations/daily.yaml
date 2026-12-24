@@ -1,0 +1,171 @@
+# Everyday conversations for everyone: the neighbor, the market, the hairdresser, the delivery, a power cut.
+# The other voice is always the one the learner doesn't have (spk: f|m), so the two are easy to tell apart.
+- id: dlg-daily-walking
+  title: Nobody walks here
+  ctx: 🚶 a neighbor slows down beside you
+  band: 2
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: ម៉េច ក៏ ដើរ? ម៉ូតូ ទៅ ណា ហើយ?
+      en: Why are you walking? Where's your moto?
+      gloss: {ម៉េច: why, ក៏: "(then)", ដើរ: walking, ទៅ: gone, ណា: where, ហើយ: "(by now)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ដើរ ហាត់ប្រាណ
+      en: I'm walking for exercise.
+      gloss: {ដើរ: walking, ហាត់ប្រាណ: "(to) exercise"}
+      cue: Explain that you're doing it for your health.
+    - who: neighbor
+      spk: f|m
+      km: ក្តៅ ណាស់! ឡើង មក, ខ្ញុំ ជូន ទៅ ផ្ទះ
+      en: It's so hot! Get on, I'll take you home.
+      gloss: {ណាស់: so, ឡើង: get on, ជូន: take (you)}
+    - who: you
+      spk: m
+      km: អត់ អី ទេ, ខ្ញុំ ចូលចិត្ត ដើរ
+      en: That's OK, I like walking.
+      gloss: {អី: anything (wrong), ទេ: "(not)"}
+    - who: neighbor
+      spk: f|m
+      km: ចឹង ដើរ យឺតៗ ណា!
+      en: Then walk slowly, OK?
+      gloss: {ចឹង: then, ណា: "OK?"}
+  note: "{ជិះ យឺតៗ ណា} (ride slowly) is what people say to anyone who's leaving. Walkers get their own version."
+  find: "going for a walk, a ride home"
+
+- id: dlg-daily-no-scan
+  title: No scan, no cash
+  ctx: 🥬 paying at your usual vegetable stall
+  band: 2
+  lines:
+    - who: vendor
+      spk: f|m
+      km: អស់ មួយ ម៉ឺន ពីរ ពាន់ បង
+      en: That's twelve thousand.
+      gloss: {អស់: comes to, បង: you}
+    - who: you
+      spk: m
+      km: ស្កេន បាន ទេ?
+      en: Can I scan to pay?
+      gloss: {បាន: can, ទេ: "?"}
+      cue: Ask about paying with your phone.
+    - who: vendor
+      spk: f|m
+      km: អត់ មាន ស្កេន ទេ
+      en: We don't take QR payments.
+      gloss: {ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: លុយ អត់ គ្រប់ ទេ
+      en: I don't have enough money.
+      gloss: {គ្រប់: enough, ទេ: "(not)"}
+      cue: You look in your wallet. There's only ten thousand.
+    - who: vendor
+      spk: f|m
+      km: អត់ អី ទេ, ស្អែក ចាំ ឲ្យ! ខ្ញុំ ស្គាល់ ផ្ទះ បង!
+      en: That's OK, pay me tomorrow! I know where you live!
+      gloss: {អី: anything (wrong), ទេ: "(not)", ចាំ: then, ឲ្យ: give (it), ផ្ទះ: house, បង: your}
+  note: It's meant kindly. At the market everybody knows where the foreigner lives.
+  find: "not enough cash, pay later"
+
+- id: dlg-daily-haircut
+  title: Just the ends
+  ctx: 💇 in the hairdresser's chair
+  band: 3
+  lines:
+    - who: hairdresser
+      spk: f|m
+      km: កាត់ ម៉េច បង?
+      en: How do you want it cut?
+      gloss: {បង: you}
+    - who: you
+      spk: m
+      km: កាត់ តែ ចុង បាន ហើយ
+      en: Just trim the ends.
+      gloss: {តែ: only, ចុង: ends, បាន: is fine, ហើយ: "(that's all)"}
+      cue: You want to keep the length. Only the ends!
+    - who: hairdresser
+      spk: f|m
+      km: ខ្លី ប៉ុណ្ណឹង បាន ទេ?
+      en: Is this short enough?
+      gloss: {បាន: OK, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អូយ! ខ្លី ពេក!
+      en: Oh no! Too short!
+      gloss: {អូយ: oh no}
+      cue: You look in the mirror. That was a lot more than the ends.
+    - who: hairdresser
+      spk: f|m
+      km: អត់ អី ទេ បង! មើល ទៅ ក្មេង ជាង មុន!
+      en: That's OK! You look younger than before!
+      gloss: {អី: anything (wrong), ទេ: "(not)", បង: you, មើល: look, ទៅ: "(seems)", មុន: before}
+  note: Show how much with your fingers too, before the scissors come out.
+  find: "haircut, hair salon, barber, trim"
+
+- id: dlg-daily-delivery
+  title: Where's the rider?
+  ctx: 📦 the delivery rider calls
+  band: 2
+  lines:
+    - who: rider
+      spk: f|m
+      km: ឥវ៉ាន់ បង មក ដល់ ហើយ, ចេញ មក យក ផង
+      en: Your package is here. Please come out and get it.
+      gloss: {ឥវ៉ាន់: package, បង: your, ហើយ: "(now)", ចេញ: come out, យក: get (it), ផង: please}
+    - who: you
+      spk: m
+      km: ចាំ បន្តិច ខ្ញុំ ចេញ ទៅ ហើយ
+      en: Wait a moment, I'm coming out.
+      gloss: {ចាំ: wait, ចេញ: go out, ទៅ: "(to you)", ហើយ: "(now)"}
+    - who: rider
+      spk: f|m
+      km: ខ្ញុំ នៅ មុខ ផ្ទះ ហើយ! បង នៅ ណា?
+      en: I'm out in front of your place! Where are you?
+      gloss: {នៅ: [at, are], មុខ: in front of, ផ្ទះ: house, ហើយ: "(now)", បង: you, ណា: where}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ក៏ នៅ មុខ ផ្ទះ ដែរ!
+      en: I'm out in front of my place too!
+      gloss: {ក៏: also, នៅ: at, មុខ: in front of, ផ្ទះ: house, ដែរ: too}
+    - who: rider
+      spk: f|m
+      km: យី! ខ្ញុំ មក ខុស ផ្ទះ ហើយ!
+      en: Oh! I've come to the wrong house!
+      gloss: {ផ្ទះ: house, ហើយ: "(now)"}
+  note: Few people go by house numbers. Send your location, or name something the rider can see.
+  find: "package, parcel, courier, grab"
+
+- id: dlg-daily-power-cut
+  title: Save the ice cream
+  ctx: 🏠 a hot evening with your roommate
+  band: 3
+  lines:
+    - who: roommate
+      spk: f|m
+      km: អូយ! ដាច់ ភ្លើង ហើយ!
+      en: Oh no! The power's out!
+      gloss: {អូយ: oh no, ដាច់: cut off, ភ្លើង: electricity, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ពេល ណា ភ្លើង មក វិញ?
+      en: When will the power come back?
+      gloss: {ពេល: time, ណា: which, ភ្លើង: electricity}
+      cue: Ask how long you'll be in the dark.
+    - who: roommate
+      spk: f|m
+      km: អត់ ដឹង ទេ, ការ៉េម ជិត រលាយ ហើយ!
+      en: I don't know. The ice cream's about to melt!
+      gloss: {ដឹង: know, ទេ: "(not)", ជិត: about to, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: តោះ ញ៉ាំ ការ៉េម!
+      en: Let's have some ice cream!
+    - who: roommate
+      spk: f|m
+      km: ភ្លើង មក វិញ ហើយ! តែ ការ៉េម អស់ ហើយ!
+      en: The power's back! But the ice cream's all gone!
+      gloss: {ភ្លើង: electricity, ហើយ: "(now)", តែ: but, អស់: all gone}
+  note: In the hot season the power can go out for an hour or two. Keep your phone charged.
+  find: "power cut, blackout, electricity"

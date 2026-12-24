@@ -1,0 +1,401 @@
+# ---- girl bars (hostess bars, beer gardens, KTV)
+# Banter, drinks, pool, dice, teasing. Much of the real banter is Khmer-English
+# mix; these are the Khmer lines you hear once they know you speak some.
+
+- id: come-in-handsome
+  km: ចូល មក លេង បង សង្ហា!
+  en: Come on in, handsome!
+  ctx: 🍸 staff at the bar door
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ចូល: in, លេង: (hang out), បង: you (bong)}
+  reply: លើក ក្រោយ ណា | Next time, OK?
+  note: "{មក លេង} is 'come and hang out'. Every man who walks past that door is {បង សង្ហា}."
+  woman: skip
+
+- id: buy-me-a-drink-q
+  km: ឲ្យ អូន ផឹក មួយ បាន អត់ បង?
+  en: Can you buy me a drink?
+  ctx: 🍸 hostess, sitting down next to you
+  dir: L
+  band: 2
+  spk: f
+  note: In English it's just "lady drink?". Hers costs more than yours.
+  reply: បាន, ហៅ មួយ ទៅ | Sure, order one
+  gloss: {ឲ្យ: let, អូន: me (oun), អត់: "or not?", បង: (bong), បាន: can}
+  find: "lady drinks"
+  adult: true
+  woman: skip
+
+- id: one-for-you
+  km: បាន, ហៅ មួយ ទៅ
+  en: Sure, order one
+  ctx: 🍸 to the hostess beside you
+  dir: S
+  band: 2
+  after: buy-me-a-drink-q
+  gloss: {បាន: OK, ហៅ: order, ទៅ: go ahead}
+  scene: The hostess beside you looks at her empty glass, then at you, and you're feeling generous.
+  note: "{ហៅ} is 'order it', {យក} is 'I'll take it'. The {ទៅ} at the end is 'go ahead'."
+  find: "lady drink"
+  adult: true
+  woman: skip
+
+- id: cheers-with-me
+  km: ជល់ ជាមួយ អូន មួយ
+  en: Cheers with me!
+  ctx: 🍸 bar staff, raising a glass
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: me (oun), មួយ: one}
+  reply: ជល់ មួយ! | Cheers!
+
+- id: play-pool-q
+  km: លេង ប៊ីយ៉ា ទេ?
+  en: Do you want to play pool?
+  ctx: 🎱 a friend, looking bored
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ទេ: "?", លេង: play}
+  reply: ភ្នាល់ មួយ កែវ? | Do you want to bet a drink?
+  scene: The table with the cues is free, and your friend is tired of sitting around.
+
+- id: you-lose-drink
+  km: ចាញ់ ហើយ, ផឹក!
+  en: You lose! Drink!
+  ctx: 🎲 any drinking game
+  dir: LS
+  band: 2
+  spk: f
+  scene: Your friend flips the lowest card in the drinking game, and the whole table turns to look at him.
+
+- id: wife-back-home-q
+  km: មាន [ប្រពន្ធ|ប្តី] នៅ ស្រុក ទេ?
+  en: Do you have a [wife|husband] back home?
+  ctx: 🍸 bar staff, curious
+  dir: L
+  band: 2
+  spk: f
+  gloss: {នៅ: at, ស្រុក: home country, ទេ: "?"}
+  reply: អត់ ទេ | No
+
+- id: two-hearts
+  km: បង ចិត្ត ពីរ!
+  en: You two-timer! ("two hearts")
+  ctx: 🍸 bar staff, teasing
+  dir: L
+  band: 3
+  spk: f
+  note: The bar-English version is "butterfly!".
+  gloss: {បង: you (bong), ចិត្ត: heart}
+  find: "playboy, cheater, butterfly man"
+  woman: skip
+
+- id: which-province-q
+  km: អូន មក ពី ខេត្ត ណា?
+  en: Which province are you from?
+  ctx: 🍸 to a younger waiter
+  dir: S
+  band: 3
+  note: Many staff come from the provinces and like being asked about home. {ប្អូន} in place of {អូន} is the safer word.
+  gloss: {អូន: you (oun), ណា: which}
+  chunks: "អូន មក ពី | ខេត្ត ណា?"
+
+- id: from-battambang
+  km: អូន មក ពី បាត់ដំបង
+  en: I'm from Battambang
+  ctx: 🍸 the waitress, about home
+  dir: L
+  band: 3
+  spk: f
+  gloss: {អូន: I (oun)}
+
+- id: men-all-same
+  km: ប្រុសៗ ដូច គ្នា ទាំងអស់
+  en: Men are all the same
+  ctx: 🍸 bar staff, laughing
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ដូច: alike, គ្នា: (each other), ទាំងអស់: all}
+
+- id: dont-forget-me
+  km: កុំ ភ្លេច អូន ណា
+  en: Don't forget me, OK?
+  ctx: 🍸 bar staff, as you leave
+  dir: L
+  band: 3
+  spk: f
+  gloss: {អូន: me (oun), ណា: "ok?"}
+
+- id: miss-you-already
+  km: នឹក បង ហើយ
+  en: I miss you already
+  ctx: 🍸 bar staff, as you pay up
+  dir: L
+  band: 3
+  spk: f
+  gloss: {បង: you (bong)}
+  reply: កុំ កុហក | Don't lie!
+  woman: {ctx: "🍸 a new friend, as you leave"}
+
+- id: let-me-pour
+  km: អូន ចាក់ ឲ្យ បង
+  en: Let me pour for you
+  ctx: 🍸 bar staff, at your table
+  dir: L
+  band: 3
+  spk: f
+  note: Your glass will never be empty here.
+  gloss: {អូន: I (oun), ឲ្យ: for, បង: you (bong)}
+
+- id: play-dice-q
+  km: លេង ឡុកឡាក់ ទេ?
+  en: Do you want to play dice?
+  ctx: 🍸 bar staff, getting playful
+  dir: LS
+  band: 3
+  spk: f
+  note: Same name as the beef dish.
+  gloss: {ឡុកឡាក់: dice game, ទេ: "?", លេង: play}
+
+- id: another-one-for-me
+  km: មួយ ទៀត ឲ្យ អូន ណា
+  en: Another one for me, OK?
+  ctx: 🍸 hostess, sweetly
+  dir: L
+  band: 4
+  spk: f
+  reply: លើក ក្រោយ ណា | Next time, OK?
+  gloss: {ឲ្យ: for, អូន: me (oun), ណា: "ok?"}
+  adult: true
+  woman: skip
+
+- id: bet-a-drink-q
+  km: ភ្នាល់ មួយ កែវ?
+  en: Do you want to bet a drink?
+  ctx: 🎱 a friend, chalking the cue
+  dir: LS
+  band: 4
+  spk: f
+
+- id: let-you-win
+  km: អូន ឲ្យ បង ឈ្នះ
+  en: I let you win
+  ctx: 🎱 a younger friend, after losing
+  dir: L
+  band: 4
+  spk: f
+  gloss: {អូន: I (oun), ឲ្យ: let, បង: you (bong)}
+  reply: កុំ កុហក | Don't lie!
+
+- id: call-me
+  km: ខល មក អូន ណា
+  en: Call me, OK?
+  ctx: 🍸 a new friend, at the door
+  dir: L
+  band: 4
+  spk: f
+  gloss: {មក: to, អូន: me (oun), ណា: "ok?"}
+
+- id: take-me-tonight
+  km: យប់ នេះ យក អូន ទៅ ជាមួយ បាន អត់?
+  en: Can you take me with you tonight?
+  ctx: 🍸 hostess, near closing
+  dir: L
+  band: 4
+  spk: f
+  reply: សង្សារ ចាំ នៅ ផ្ទះ | My girlfriend's waiting at home
+  gloss: {នេះ: this, យក: take, អូន: me (oun), អត់: "or not?", បាន: can}
+  find: "bar fine, barfine"
+  adult: true
+  woman: skip
+
+- id: sing-together
+  km: តោះ ច្រៀង ជាមួយ គ្នា
+  en: Let's sing together
+  ctx: 🎤 a friend, in a karaoke room
+  dir: LS
+  band: 5
+  spk: f
+  chunks: "តោះ ច្រៀង | ជាមួយ គ្នា"
+
+- id: tip-for-the-girls
+  km: ឲ្យ ទឹកតែ ពួក អូន ផង
+  en: Give us a tip, please
+  ctx: 🍸 hostess, when you pay
+  dir: L
+  band: 5
+  spk: f
+  note: Literally "tea water", the word for a tip.
+  gloss: {ឲ្យ: give, ពួក: us (group), អូន: (oun), ផង: please}
+  adult: true
+  woman: {ctx: "🍸 bar staff, when you pay"}
+
+- id: your-friend-is-drunk
+  km: មិត្ត បង ស្រវឹង ហើយ
+  en: Your friend's drunk
+  ctx: 🍸 staff, end of the night
+  dir: L
+  band: 5
+  spk: f
+  gloss: {បង: your (bong)}
+  find: "my friend is wasted"
+
+- id: mom-sick-needs-money
+  km: ម៉ាក់ អូន ឈឺ, ត្រូវការ លុយ ទៅ ពេទ្យ
+  en: My mom's sick, she needs money for the doctor
+  ctx: 📱 hostess, texting you
+  dir: L
+  band: 4
+  spk: f
+  note: Sometimes it's a line, and sometimes her mom really is sick.
+  gloss: {អូន: my (oun), ទៅ: (to go to)}
+  reply: អត់ មាន លុយ ទេ | I have no money
+  adult: true
+  woman: skip
+
+# ---- more
+
+- id: divorced-with-one-kid
+  km: អូន មេម៉ាយ កូន មួយ
+  en: I'm divorced with one kid
+  ctx: 🙂 a woman you've just met
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "{មេម៉ាយ} covers both divorced and widowed, so don't assume which. Fine for her to say, blunt coming from you."
+  gloss: {អូន: I (oun), មេម៉ាយ: divorced, កូន: kid}
+  find: "a single mom, a single mother"
+  woman: same
+
+- id: dont-want-any-trouble
+  km: ខ្ញុំ អត់ ចង់ មាន រឿង ទេ
+  en: I don't want any trouble
+  ctx: 😠 to an angry stranger
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Add {បង} at the end to keep it friendly. Without it, it can sound like a warning.
+  gloss: {អត់: don't, មាន: have, រឿង: trouble, ទេ: (not)}
+  scene: A drunk stranger outside the bar thinks you bumped him on purpose, and he's coming closer.
+  chunks: ខ្ញុំ អត់ ចង់ | មាន រឿង ទេ
+  find: "dont want to fight"
+
+- id: just-came-to-sing
+  km: អត់ បាច់ ទេ, មក ច្រៀង តែ ប៉ុណ្ណឹង
+  en: No need, I just came to sing
+  ctx: 🎤 to the karaoke manager
+  dir: S
+  band: 4
+  since: 2026-12
+  note: In some KTV places, everything that lands on your table goes on your bill.
+  gloss: {អត់: "no", បាច់: need, ទេ: (not), មក: came, តែ: only, ប៉ុណ្ណឹង: that much}
+  scene: The karaoke manager offers you a bigger room, a fruit tower and whiskey. You're only here for the microphone.
+  chunks: អត់ បាច់ ទេ, | មក ច្រៀង | តែ ប៉ុណ្ណឹង
+  find: "ktv, here for karaoke"
+
+- id: theyre-fighting
+  km: គេ វាយ គ្នា ហើយ!
+  en: They're fighting!
+  ctx: 😱 your friend, grabbing your arm
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{វាយ គ្នា} is with fists, {ឈ្លោះ គ្នា} is usually just with words. Good time for {តោះ ទៅ}."
+  gloss: {គេ: they, គ្នា: each other, ហើយ: now}
+  scene: Two tables over, a chair has just gone flying. Your friend is looking at his phone.
+
+- id: say-that-to-every-customer
+  km: ភ្ញៀវ ណា ក៏ អូន និយាយ ចឹង ដែរ!
+  en: You say that to every customer!
+  ctx: 😏 to a younger waitress
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ភ្ញៀវ: customer, ណា: any, ក៏: (also), អូន: you (oun), និយាយ: say, ចឹង: like that, ដែរ: too}
+  scene: The waitress says you're the best-looking person in the whole bar. The last table heard the same line.
+  also: [dont-lie]
+  chunks: ភ្ញៀវ ណា ក៏ | អូន និយាយ | ចឹង ដែរ!
+
+- id: good-at-hitting-on-girls
+  km: បង ពូកែ ញ៉ែ ស្រី ណាស់!
+  en: You're so good at hitting on girls!
+  ctx: 😏 bar staff, after your compliment
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ញ៉ែ} is the everyday word for flirting with someone or hitting on them."
+  reply: អត់ ទេ, តែ អូន ម្នាក់ | No, only you
+  gloss: {បង: you (bong), ញ៉ែ: hit on, ស្រី: girls, ណាស់: so}
+  find: "chatting up girls"
+  woman: skip
+
+- id: came-to-hit-on-me-q
+  km: បង មក ញ៉ែ អូន មែន?
+  en: You came here to hit on me, didn't you?
+  ctx: 😏 bar staff, your third night running
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: បង ចូលចិត្ត អូន | I like you
+  gloss: {បង: you (bong), មក: came, ញ៉ែ: hit on, អូន: me (oun), មែន: "right?"}
+  find: "chatting me up"
+  woman: skip
+
+- id: just-one-drink-ok
+  km: តែ មួយ ទេ ណា!
+  en: Just one, OK?
+  ctx: 🍻 to a friend, ordering a round
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Say it before the first glass, not after the third.
+  gloss: {តែ: only, ទេ: (not more), ណា: "OK?"}
+  scene: Your friends want you to stay for a beer. You'll say yes, but you've seen how these nights end.
+  find: "just one drink"
+
+- id: how-many-girlfriends-q
+  km: បង មាន សង្សារ ប៉ុន្មាន នាក់?
+  en: How many [girlfriends|boyfriends] do you have?
+  ctx: 😏 your friends, all listening
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: A trap. The whole table is waiting for you to hesitate.
+  reply: តែ ម្នាក់ ទេ! | Just one!
+  gloss: {បង: you (bong), សង្សារ: "[girlfriends|boyfriends]", ប៉ុន្មាន: how many}
+
+- id: hostess-glass-how-much-q
+  km: អូន ផឹក មួយ កែវ ថ្លៃ ប៉ុន្មាន?
+  en: "If you drink one glass, how much is it?"
+  ctx: 🍸 to a hostess, before ordering
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អូន: you (oun), ថ្លៃ: price, ប៉ុន្មាន: how much}
+  scene: The hostess wants you to treat her to something. Hers isn't on the menu, and last time the total was a shock.
+  chunks: អូន ផឹក | មួយ កែវ | ថ្លៃ ប៉ុន្មាន?
+  find: "lady drink"
+  adult: true
+  woman: skip
+
+- id: stranger-looking-at-what-q
+  km: មើល អី?
+  en: What are you looking at?
+  ctx: 😠 a drunk stranger
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: From a friend it's a question. From a drunk stranger it's a warning, so look away and stay friendly.
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {អី: what}
+  find: "stop staring at me, why are you staring"
+

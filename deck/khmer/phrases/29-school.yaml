@@ -1,0 +1,2925 @@
+- id: class-hello-teacher
+  km: "ជម្រាបសួរ [លោកគ្រូ|អ្នកគ្រូ]!"
+  en: Hello, teacher!
+  ctx: 🙏 children, as you arrive
+  dir: L
+  band: 1
+  since: 2026-12
+  reply: សួស្តី | Hi / hello
+  note: "A man who teaches is {លោកគ្រូ}, a woman is {អ្នកគ្រូ}. {សួស្តី} back is fine for children, but give a parent {ជម្រាបសួរ} too."
+  gloss: {ជម្រាបសួរ: hello (respectful)}
+
+- id: class-everyone-listen
+  km: ស្តាប់ ទាំងអស់ គ្នា!
+  en: Everyone, listen!
+  ctx: 🏫 to the class
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ទាំងអស់: all, គ្នា: together}
+  scene: You're about to explain a game, and half the class is still looking out the window.
+  also: [class-look-here]
+  find: "attention, pay attention"
+
+- id: class-open-your-books
+  km: បើក សៀវភៅ
+  en: Open your books
+  ctx: 🏫 to the class
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {សៀវភៅ: book}
+  scene: It's time for the reading lesson, and everything on the desks is still shut.
+  find: "textbook"
+
+- id: class-look-here
+  km: មើល មក នេះ!
+  en: Look here!
+  ctx: 🏫 to the class
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {មក: this way, នេះ: here}
+  scene: You're holding up a picture card, but the children are busy with a gecko on the ceiling.
+
+- id: class-say-it-after-me
+  km: ថា តាម គ្រូ
+  en: Say it after me
+  ctx: 🏫 to the class
+  dir: S
+  band: 1
+  since: 2026-12
+  note: "In class a teacher says {គ្រូ} for \"I\" and \"me\". With adult students, {ខ្ញុំ} is fine too."
+  gloss: {ថា: say, តាម: "after (follow)", គ្រូ: me (the teacher)}
+  scene: There's a new word on the board, and you want to hear the whole class pronounce it.
+  find: "repeat"
+
+- id: class-can-i-go-to-the-bathroom
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ សុំ ទៅ បន្ទប់ ទឹក"
+  en: Teacher, can I go to the bathroom?
+  ctx: 🙋 a student, in mid-lesson
+  dir: L
+  band: 1
+  since: 2026-12
+  reply: បាន | OK, sure
+  note: "Small children may say {បត់ ជើង តូច} instead, the polite way to say pee. That's the \"small\" trip; {បត់ ជើង ធំ} is the big one."
+  gloss: {សុំ: ask to}
+  find: "toilet, restroom, pee"
+
+- id: class-stop-talking
+  km: ឈប់ និយាយ គ្នា!
+  en: Stop talking!
+  ctx: 🏫 to two students in the back
+  dir: S
+  band: 1
+  since: 2026-12
+  note: "With {គ្នា} it's \"stop talking to each other\". That's firm, not rude, unlike \"shut up\"."
+  gloss: {និយាយ: talk}
+  scene: You're halfway through explaining, and two boys in the back row are having their own conversation.
+  also: [quiet-down]
+  find: "be quiet, silence, chatting"
+
+- id: class-try-again
+  km: សាក ម្តង ទៀត មើល
+  en: Try again
+  ctx: 🏫 to a student, after a mistake
+  dir: S
+  band: 1
+  since: 2026-12
+  note: "{មើល} makes it encouraging: \"give it another go and see\"."
+  gloss: {សាក: try, ម្តង: once, ទៀត: more, មើល: (and see)}
+  scene: A girl reads the word wrong and looks down at her desk. You know she's close.
+  also: [class-its-ok-if-its-wrong]
+  find: "one more time, have another go"
+  woman: same
+
+- id: class-dont-have-a-pen
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ អត់ មាន ប៊ិច ទេ"
+  en: Teacher, I don't have a pen
+  ctx: 🙋 a student, as everyone else starts
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ទេ: (not)}
+  find: "borrow a pen"
+
+- id: class-write-your-name-here
+  km: សរសេរ ឈ្មោះ នៅ នេះ
+  en: Write your name here
+  ctx: 🏫 to a student, pointing
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ឈ្មោះ: (your) name, នៅ: at, នេះ: here}
+  scene: A student hands you a worksheet, and it could be anybody's. You point at the empty line at the top.
+  chunks: សរសេរ ឈ្មោះ | នៅ នេះ
+
+- id: class-raise-your-hand
+  km: លើក ដៃ សិន
+  en: Raise your hand first
+  ctx: 🏫 to children, all answering at once
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {លើក: raise}
+  scene: You ask one easy question, and thirty children shout the answer at the same time.
+  also: [class-one-at-a-time]
+  find: "hands up"
+
+- id: class-go-back-and-sit-down
+  km: ទៅ អង្គុយ វិញ ទៅ
+  en: Go back and sit down
+  ctx: 🏫 to a small child, wandering around
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ទៅ: [go, (go on)]}
+  scene: In the middle of the lesson, a small boy gets up and wanders over to look at the fish tank.
+  find: "take a seat, back to your seat"
+
+- id: class-line-up
+  km: តម្រង់ ជួរ!
+  en: Line up!
+  ctx: 🏫 to the children, at the door
+  dir: S
+  band: 1
+  since: 2026-12
+  note: "{តម្រង់} is to make straight, {ជួរ} is a row."
+  gloss: {ជួរ: line}
+  scene: It's time to leave the classroom, and the children are a noisy crowd around the door.
+  find: "queue, get in line"
+
+- id: class-go-out-and-play
+  km: ចេញ លេង បាន ហើយ
+  en: You can go out and play now
+  ctx: 🔔 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ចេញ លេង}, \"go out and play\", is also what everybody calls recess."
+  gloss: {ចេញ: go out, លេង: play, បាន: can, ហើយ: now}
+  scene: The bell rings for recess. Nobody dares to get up, and thirty faces are looking at you.
+  find: "break time"
+
+- id: class-back-to-class
+  km: ចូល រៀន វិញ ហើយ!
+  en: Back to class!
+  ctx: 🔔 another teacher, across the yard
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: class-go-out-and-play
+  gloss: {ចូល: go in, រៀន: (to) study, ហើយ: now}
+  scene: Recess is over, but the soccer game in the yard is not.
+  find: "come in, end of recess"
+
+- id: class-one-at-a-time
+  km: ម្តង ម្នាក់ៗ!
+  en: One at a time!
+  ctx: 🏫 to children crowding around you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ម្តង: at a time, ម្នាក់ៗ: one person each}
+  scene: You're giving out stickers, and twenty little hands reach into the box together.
+  also: [class-line-up]
+  find: "one by one, take turns"
+
+- id: class-its-your-turn-now
+  km: ដល់ វេន កូន ហើយ
+  en: It's your turn now
+  ctx: 🧒 to a child waiting to play
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដល់: (it has) come to, វេន: turn, កូន: you (child), ហើយ: now}
+  note: "{កូន} is \"you\" for a small child, also when the child isn't yours."
+  scene: The ball has gone around the circle, and the last little one looks up at you with both hands out.
+  chunks: "ដល់ វេន | កូន ហើយ"
+  find: "you go now, next, go ahead"
+
+- id: class-its-so-hard
+  km: ពិបាក ណាស់!
+  en: It's so hard!
+  ctx: 😩 a student, over an exercise
+  cue: ✏️ about an exercise
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ណាស់: so}
+  scene: A colleague shows you how to write your first Khmer letter. Yours looks like a dropped noodle.
+  find: "difficult, tough"
+
+- id: class-what-page-q
+  km: "ទំព័រ ទី ប៉ុន្មាន, [លោកគ្រូ|អ្នកគ្រូ]?"
+  en: What page, teacher?
+  ctx: 🙋 a student, as the lesson starts
+  dir: L
+  band: 2
+  since: 2026-12
+  after: class-open-your-books
+  reply: ទំព័រ ទី ដប់ | Page ten
+  gloss: {ទី: number, ប៉ុន្មាន: what (how many)}
+
+- id: class-read-this-part
+  km: អាន ត្រង់ នេះ មើល
+  en: Read this part
+  ctx: 🏫 to a student, over their shoulder
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{មើល} at the end is not \"look\" here: it makes it \"go on, let's see\"."
+  gloss: {ត្រង់: (right) at, នេះ: here, មើល: (let's see)}
+  find: "read here, read aloud"
+
+- id: class-who-knows-q
+  km: អ្នក ណា ដឹង?
+  en: Who knows?
+  ctx: 🏫 to the class, after a question
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អ្នក: who, ណា: (which), ដឹង: knows}
+  scene: You've asked what the word on the board means. Silence. You look around the room.
+  find: "who can answer, anyone know"
+
+- id: class-come-write-it-on-the-board
+  km: ឡើង មក សរសេរ លើ ក្តារខៀន
+  en: Come up and write it on the board
+  ctx: 🏫 to a student with the answer
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឡើង: up, មក: come, លើ: "on"}
+  scene: A girl in the back row knows how the word is spelled. You hold the marker out to her.
+  chunks: "ឡើង មក | សរសេរ លើ ក្តារខៀន"
+  find: "whiteboard, blackboard, come to the front, chalk"
+  woman: same
+
+- id: class-its-ok-if-its-wrong
+  km: ខុស ក៏ មិន អី ដែរ
+  en: It's OK if it's wrong
+  ctx: 🏫 to a shy student
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ក៏: even so, អី: anything}
+  scene: A boy clearly has an answer, but he only whispers it to his friend and shakes his head at you.
+  also: [dont-be-shy, dont-be-scared]
+  chunks: ខុស | ក៏ មិន អី ដែរ
+  find: "mistakes are fine, dont worry about mistakes"
+  woman: same
+
+- id: class-clap-for-him
+  km: ទះ ដៃ ឲ្យ គាត់!
+  en: Clap for him!
+  ctx: 🏫 to the class, after good work
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{គាត់} is he or she, so it works for every student."
+  gloss: {ទះ: clap, ដៃ: hands, ឲ្យ: for, គាត់: him / her}
+  scene: A shy boy has just read a whole page out loud in front of everyone, without a mistake.
+  also: [round-of-applause]
+  find: "applause, well done, give her a hand"
+  woman: same
+
+- id: class-dont-know-how
+  km: ខ្ញុំ អត់ ចេះ ធ្វើ ទេ
+  en: I don't know how to do it
+  ctx: 😟 a student, staring at the page
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ធ្វើ: do, ទេ: (not)}
+  scene: The teachers are folding lotus flowers for a ceremony, and they hand you one. You stare at it.
+  also: [how-do-you-do-it]
+  chunks: ខ្ញុំ | អត់ ចេះ ធ្វើ ទេ
+  find: "i cant do it"
+
+- id: class-write-it-down
+  km: កត់ ចូល សៀវភៅ
+  en: Write it down in your notebook
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-open-your-books
+  note: "{កត់} is to write down what you see or hear. {សៀវភៅ} is a book and also a notebook."
+  gloss: {ចូល: into, សៀវភៅ: notebook}
+  scene: Ten new words are on the board, and the students are only looking at them.
+  find: "copy it, take notes"
+
+- id: class-take-out-a-pen-and-paper
+  km: យក ប៊ិច យក ក្រដាស ចេញ មក
+  en: Take out a pen and paper
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: take, ចេញ: out, មក: (toward me)}
+  note: "{យក} is said twice, once for each thing. No word for \"and\" needed."
+  scene: You're about to read out ten words for them to spell, and there's nothing on their desks yet.
+  chunks: "យក ប៊ិច | យក ក្រដាស | ចេញ មក"
+  find: "get your pens ready, sheet of paper, dictation, quiz"
+
+- id: class-finished-writing-q
+  km: សរសេរ ហើយ នៅ?
+  en: Have you finished writing yet?
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: នៅ ទេ | Not yet
+  reply_by: them
+  gloss: {ហើយ: done, នៅ: "yet?"}
+  scene: You want to wipe the board, but a few heads are still bent over the desks.
+  find: "are you done"
+
+- id: class-how-do-you-write-it-q
+  km: សរសេរ ម៉េច?
+  en: How do you write it?
+  ctx: 🙋 a student, stuck on a word
+  dir: LS
+  band: 2
+  since: 2026-12
+  scene: A new student tells you a long name. Your pen is over the attendance list, and you have no idea which letters to use.
+  also: [write-it-for-me]
+  find: "how do you spell it, spelling"
+
+- id: class-im-finished
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ធ្វើ រួច ហើយ!"
+  en: Teacher, I'm finished!
+  ctx: 🙋 a student, waving a worksheet
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ឲ្យ មើល ផង | Let me see!
+  gloss: {ធ្វើ: do}
+  find: "im done"
+
+- id: class-dont-push-each-other
+  km: កុំ រុញ គ្នា!
+  en: Don't push each other!
+  ctx: 🏫 to children, at the door
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-line-up
+  scene: The line at the door has turned into a wrestling match, and the smallest girl is getting squashed.
+  find: "no shoving"
+  woman: same
+
+- id: class-stand-up
+  km: ក្រោក ឈរ
+  en: Stand up
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "In Cambodian schools the class often does this by itself when the teacher walks in. {អង្គុយ} gets them down again."
+  find: "get up, on your feet"
+
+- id: class-no-phones
+  km: កុំ លេង ទូរស័ព្ទ ក្នុង ថ្នាក់
+  en: Don't play on your phone in class
+  ctx: 🏫 to a teenager, in mid-lesson
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "To adults, add {ណា} at the end. Without it, it sounds like a rule for children."
+  gloss: {លេង: play (on), ក្នុង: in, ថ្នាក់: class}
+  scene: A teenager in the second row is smiling at something under his desk, and his face is lit up blue.
+  also: [class-put-your-phone-away]
+  chunks: កុំ លេង ទូរស័ព្ទ | ក្នុង ថ្នាក់
+  find: "no phones, put your phone away"
+
+- id: class-teacher-looks-great
+  km: "[លោកគ្រូ, ថ្ងៃ នេះ សង្ហា ណាស់!|អ្នកគ្រូ, ថ្ងៃ នេះ ស្អាត ណាស់!]"
+  en: "[Teacher, you look so handsome today!|Teacher, you look so pretty today!]"
+  ctx: 😊 children, seeing your new clothes
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: អរគុណ | Thank you
+  note: Children say it to every teacher. Enjoy it, then check who did the homework.
+  gloss: {"[សង្ហា|ស្អាត]": "[handsome|pretty]", នេះ: this, ណាស់: so}
+  find: "compliment"
+
+- id: class-no-class-today
+  km: ថ្ងៃ នេះ អត់ មាន រៀន ទេ
+  en: There's no class today
+  ctx: 🏫 the guard, at the gate
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {នេះ: this, មាន: there is, រៀន: class (study), ទេ: (not)}
+  scene: A student turns up at the gate with his school bag. It's a holiday, and nobody told him.
+  chunks: ថ្ងៃ នេះ | អត់ មាន រៀន ទេ
+  find: "no school, school is closed, day off"
+
+- id: class-who-isnt-here-today-q
+  km: ថ្ងៃ នេះ អ្នក ណា អត់ មក?
+  en: Who isn't here today?
+  ctx: 🏫 to the class, first thing
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, អ្នក: who, ណា: (which), អត់: not, មក: come}
+  scene: You open the attendance book and look up. Two chairs by the window are empty.
+  chunks: "ថ្ងៃ នេះ | អ្នក ណា អត់ មក?"
+  find: "absent, attendance, missing, roll call"
+
+- id: class-homework-done-q
+  km: ធ្វើ កិច្ចការ ផ្ទះ ហើយ នៅ?
+  en: Have you done your homework yet?
+  ctx: 🏫 to a student
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: នៅ ទេ | Not yet
+  reply_by: them
+  gloss: {ធ្វើ: do, កិច្ចការ: work, នៅ: "yet?"}
+  scene: The lesson is starting, and one boy won't look at you. You gave them two pages yesterday.
+  chunks: ធ្វើ កិច្ចការ ផ្ទះ | ហើយ នៅ?
+  find: "did you do your homework, assignment"
+
+- id: what-subject-do-you-teach-q
+  km: បង្រៀន មុខវិជ្ជា អី?
+  en: What subject do you teach?
+  ctx: 🙂 a parent, at the gate
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: which-school-teach-q
+  reply: "ខ្ញុំ បង្រៀន អង់គ្លេស | I teach English"
+  gloss: {អី: "what"}
+  scene: "A new colleague sits down next to you in the teachers' room, with a globe under one arm."
+  find: "class, course, math, science"
+
+- id: class-for-homework-do-page-ten
+  km: កិច្ចការ ផ្ទះ, ធ្វើ ទំព័រ ទី ដប់ ណា
+  en: For homework, do page ten, OK?
+  ctx: 🏫 to the class, at the end
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កិច្ចការ: work, ផ្ទះ: home, ធ្វើ: do, ទី: (number), ណា: "OK?"}
+  scene: The lesson is over and the bags are closing. You hold up the book so they see what to finish tonight.
+  chunks: "កិច្ចការ ផ្ទះ, | ធ្វើ ទំព័រ ទី ដប់ ណា"
+  find: "assignment, give homework, exercise, workbook"
+
+- id: class-dont-copy
+  km: កុំ ចម្លង គ្នា!
+  en: Don't copy from each other!
+  ctx: 🏫 to two students, side by side
+  dir: S
+  band: 2
+  since: 2026-12
+  scene: Two friends have their heads close together over the test. Last week their answers were the same too.
+  find: "cheating, no cheating"
+
+- id: class-want-my-mom
+  km: ចង់ ទៅ រក ម៉ាក់!
+  en: I want to go to my mom!
+  ctx: 😭 a child, first morning at kindergarten
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: កុំ យំ ណា | Don't cry, OK?
+  note: "In a village it may be {ម៉ែ} instead of {ម៉ាក់}."
+  gloss: {រក: to find, ម៉ាក់: (my) mom}
+  find: "mommy, homesick"
+
+- id: class-put-your-shoes-on
+  km: ពាក់ ស្បែកជើង ទៅ
+  en: Put your shoes on
+  ctx: 🧒 to small children, at the door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ពាក់: put on, ទៅ: (go on)}
+  scene: You're taking the little ones out to the yard. The ground is hot, and they're all barefoot.
+  find: "wear your shoes, sandals"
+
+- id: class-share-the-toys
+  km: ចែក គ្នា លេង ណា
+  en: Share the toys, OK?
+  ctx: 🧒 to a small child
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Word for word: divide it among you and play."
+  gloss: {ចែក: share, គ្នា: with each other, លេង: play, ណា: "OK?"}
+  scene: One little girl has both arms around all the building blocks, and three others are close to tears.
+  find: "take turns, play together"
+  woman: same
+
+- id: class-nap-time
+  km: ដល់ ម៉ោង គេង ថ្ងៃ ហើយ
+  en: It's nap time
+  ctx: 🧒 the assistant, after lunch
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{គេង} is a softer word for {ដេក}. {គេង ថ្ងៃ} is \"sleep in the day\"."
+  gloss: {ដល់: reached, ម៉ោង: time, គេង: sleep, ថ្ងៃ: (in the) day}
+  scene: Lunch is finished, the mats are on the floor, and the children are rubbing their eyes.
+  chunks: ដល់ ម៉ោង | គេង ថ្ងៃ ហើយ
+  find: "siesta, naptime, time to sleep"
+
+- id: class-pack-up-your-things
+  km: រៀប ឥវ៉ាន់ ទៅ
+  en: Pack up your things
+  ctx: 🎒 to the children
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {រៀប: pack (put in order), ឥវ៉ាន់: things, ទៅ: (go on)}
+  scene: The parents are already at the gate, and there are pencils, bottles and bags all over the floor.
+  find: "tidy up, clean up, pack your bag"
+
+- id: class-test-tomorrow
+  km: ស្អែក មាន ប្រឡង
+  en: There's a test tomorrow
+  ctx: 🏫 a colleague, at the end of class
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ប្រឡង: test}
+  scene: The students are packing up, and nobody looks worried. The question papers for the morning are on your desk.
+  also: [study-hard]
+  find: "exam, quiz"
+
+- id: class-what-score-q
+  km: បាន ពិន្ទុ ប៉ុន្មាន?
+  en: What score did you get?
+  ctx: 🎒 a parent, to a kid
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  after: class-test-tomorrow
+  gloss: {បាន: got, ពិន្ទុ: points, ប៉ុន្មាន: how many}
+  scene: Your neighbor's daughter comes home waving an exam paper with red ink on it.
+  chunks: បាន ពិន្ទុ | ប៉ុន្មាន?
+  find: "grade, mark, how many points, test result"
+  woman: same
+
+- id: class-he-peed-his-pants
+  km: វា នោម ដាក់ ខោ ហើយ!
+  en: He peed his pants!
+  ctx: 🧒 a child, pointing at another child
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "{វា} is \"it\". Children say it about each other, but never say it about an adult."
+  gloss: {វា: he (it), ដាក់: into, ខោ: (his) pants}
+  find: "wet himself, accident"
+  woman: same
+
+- id: call-teacher-woman
+  km: អ្នកគ្រូ
+  en: Teacher (a woman)
+  ctx: 🏫 [kids, to your colleague|kids, calling you]
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "[Parents and staff call her this too, instead of her name.|Your name from now on: parents and staff say it too.] A man is {លោកគ្រូ}."
+  find: "miss, maam, professor"
+
+- id: call-teacher-man
+  km: លោកគ្រូ
+  en: Teacher (a man)
+  ctx: 🏫 [kids, calling you|kids, to your colleague]
+  dir: LS
+  band: 1
+  since: 2026-12
+  lv: f
+  note: "[Your name from now on: parents and staff say it too.|Parents and staff call him this too, instead of his name.] A woman is {អ្នកគ្រូ}."
+  find: "sir, mister, professor"
+
+- id: off-to-teach
+  km: ទៅ បង្រៀន
+  en: I'm going to teach
+  ctx: 👋 to a neighbor, in the morning
+  dir: S
+  band: 1
+  since: 2026-12
+  after: where-going
+  answers: where-going
+  gloss: {ទៅ: going}
+  scene: Seven in the morning, thirty graded notebooks under your arm, and the neighbor calls out to ask where you're off to.
+  find: "off to work, going to work, going to school"
+
+- id: i-teach-english
+  km: ខ្ញុំ បង្រៀន អង់គ្លេស
+  en: I teach English
+  ctx: 🛺 to a driver, about your job
+  dir: S
+  band: 1
+  since: 2026-12
+  scene: The tuk-tuk driver wants to know what you do for a living here.
+  chunks: "ខ្ញុំ បង្រៀន | អង់គ្លេស"
+  find: "im an english teacher, my job"
+
+- id: going-home-teacher-q
+  km: ទៅ ផ្ទះ ហើយ ហ្អេ, [លោកគ្រូ|អ្នកគ្រូ]?
+  en: Are you going home already, teacher?
+  ctx: 🏫 the guard, as you leave
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ហ្អេ: "?"}
+  note: Not a remark about your working hours, just a friendly goodbye.
+  reply: បាទ, ទៅ ផ្ទះ ហើយ | Yes, I'm going home now
+
+- id: your-mom-is-here
+  km: ម៉ាក់ មក ហើយ!
+  en: Your mom is here!
+  ctx: 🏫 the guard, calling to a kid
+  cue: 🏫 to a kid, at the gate
+  dir: LS
+  band: 1
+  since: 2026-12
+  woman: same
+  lv: m
+  gloss: {ម៉ាក់: (your) mom}
+  note: "No \"your\" needed: to a child, {ម៉ាក់} by itself is the child's own mom."
+  scene: A little girl is waiting by the gate, looking the wrong way. Her mother has just pulled up on a moto behind her.
+  find: "mother, pickup, mommy"
+
+- id: dont-hit-each-other
+  km: កុំ វាយ គ្នា!
+  en: Don't hit each other!
+  ctx: 🏫 to two kids, at recess
+  dir: S
+  band: 1
+  since: 2026-12
+  scene: Two boys are going at it with their fists behind the classroom.
+  find: "stop fighting, no fighting, no hitting"
+
+- id: teacher-he-hit-me
+  km: "[លោកគ្រូ|អ្នកគ្រូ]! វា វាយ ខ្ញុំ!"
+  en: Teacher, he hit me!
+  ctx: 🏫 a kid, running up at recess
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  gloss: {វា: he / she, ខ្ញុំ: me}
+  note: You'll hear this from both of them, usually at the same time.
+
+- id: it-wasnt-me
+  km: មិន មែន ខ្ញុំ ទេ!
+  en: It wasn't me!
+  ctx: 🧒 a kid, looking very innocent
+  dir: LS
+  band: 1
+  since: 2026-12
+  lv: m
+  gloss: {មែន: (is), ខ្ញុំ: me, ទេ: (not)}
+  scene: The last piece of cake in the staff room is gone, and everyone turns to look at you.
+  find: "not me, i didnt do it"
+
+- id: which-school-teach-q
+  km: បង្រៀន នៅ សាលា ណា?
+  en: Which school do you teach at?
+  ctx: 🙂 a neighbor, curious about your job
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: i-teach-english
+  gloss: {នៅ: at, ណា: which}
+  scene: At a wedding, the guest next to you turns out to be a teacher in town too.
+  also: [what-grade-teach-q]
+  chunks: "បង្រៀន | នៅ សាលា ណា?"
+  find: "where do you teach, where do you work"
+  reply: ខ្ញុំ បង្រៀន នៅ សាលា អន្តរជាតិ | I teach at an international school
+
+- id: i-teach-at-an-international-school
+  km: ខ្ញុំ បង្រៀន នៅ សាលា អន្តរជាតិ
+  en: I teach at an international school
+  ctx: 🙂 to a neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  after: which-school-teach-q
+  answers: which-school-teach-q
+  gloss: {នៅ: "at"}
+  chunks: "ខ្ញុំ បង្រៀន | នៅ សាលា អន្តរជាតិ"
+  find: "private school, job, teacher"
+
+- id: what-grade-teach-q
+  km: បង្រៀន ថ្នាក់ ទី ប៉ុន្មាន?
+  en: What grade do you teach?
+  ctx: 🏫 a parent, getting to know you
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: which-school-teach-q
+  gloss: {ថ្នាក់: grade, ទី: (-th), ប៉ុន្មាន: which number}
+  reply: ថ្នាក់ ទី បួន | Fourth grade
+  chunks: "បង្រៀន | ថ្នាក់ ទី ប៉ុន្មាន?"
+  find: "which class, what class, year"
+
+- id: whos-picking-you-up-q
+  km: ថ្ងៃ នេះ អ្នក ណា មក យក កូន?
+  en: Who's picking you up today?
+  ctx: 🏫 a teacher, to the last kid
+  cue: 🏫 to the last kid waiting
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {អ្នក: who, ណា: (which), យក: pick up, កូន: you (child)}
+  note: "To a parent, the same words ask who's coming for their child: {កូន} is the child either way."
+  reply: ប៉ា | Dad
+  reply_by: them
+  scene: One small boy is still on the bench after school. With him it's Grandma one day and an uncle the next.
+  chunks: "ថ្ងៃ នេះ | អ្នក ណា | មក យក កូន?"
+  find: "pickup, collect, who is coming for you"
+
+- id: wait-for-your-mom-here
+  km: ចាំ ម៉ាក់ នៅ នេះ
+  en: Wait for your mom here
+  ctx: 🏫 to a small kid, after class
+  dir: S
+  band: 2
+  since: 2026-12
+  after: your-mom-is-here
+  gloss: {ចាំ: wait for, ម៉ាក់: (your) mom, នៅ: at, នេះ: here}
+  note: In the villages many children say {ម៉ែ}, not {ម៉ាក់}.
+  scene: School is out, and a six-year-old is wandering out of the gate alone. His mother is always a little late.
+  find: "stay here, dont go alone, mother, pickup"
+
+- id: is-there-school-tomorrow-q
+  km: ស្អែក មាន រៀន ទេ?
+  en: Is there school tomorrow?
+  ctx: 🏫 a student, hoping for a holiday
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាន: is there, រៀន: school, ទេ: "?"}
+  note: With about twenty public holidays a year, it's worth asking.
+  reply: អត់ ទេ, ស្អែក ឈប់ សម្រាក | No, we have the day off tomorrow
+  reply_by: them
+  scene: Your colleagues are saying long goodbyes this afternoon, and you suspect a holiday nobody told you about.
+  find: "class tomorrow, is school open, day off"
+
+- id: meeting-today
+  km: ថ្ងៃ នេះ មាន ប្រជុំ
+  en: There's a meeting today
+  ctx: 🏫 a colleague, in the staff room
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាន: there is, ប្រជុំ: a meeting}
+  note: Also your answer to why you can't come to lunch.
+  reply: ម៉ោង ប៉ុន្មាន? | What time?
+  chunks: "ថ្ងៃ នេះ | មាន ប្រជុំ"
+  find: "i have a meeting"
+
+- id: teaching-right-now
+  km: ខ្ញុំ កំពុង បង្រៀន
+  en: I'm teaching right now
+  ctx: 📞 to a friend, whispering
+  dir: S
+  band: 2
+  since: 2026-12
+  after: i-teach-english
+  gloss: {កំពុង: (right now), បង្រៀន: teaching}
+  scene: Your phone rings in front of thirty children. You pick up and whisper.
+  chunks: "ខ្ញុំ | កំពុង បង្រៀន"
+  find: "im in class, busy, cant talk"
+
+- id: he-took-my-pen
+  km: វា យក ប៊ិច ខ្ញុំ!
+  en: He took my pen!
+  ctx: 🏫 a kid, during an exercise
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {វា: he / she, យក: took, ខ្ញុំ: my}
+  note: "{ប៊ិច} is Bic, the brand: any ballpoint pen."
+
+- id: give-it-back-to-him
+  km: ឲ្យ គេ វិញ ទៅ
+  en: Give it back to him
+  ctx: 🏫 to a kid, at recess
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {គេ: him / her, ទៅ: (go on)}
+  scene: A girl has grabbed the little boy's toy car, and he's reaching for it in tears.
+  find: "return it, thats not yours, give it back to her"
+
+- id: say-sorry-to-him
+  km: សុំ ទោស គេ ទៅ
+  en: Say sorry to him
+  ctx: 🏫 to a kid, after a fight
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {សុំ: ask for, ទោស: pardon, គេ: him / her, ទៅ: (go on)}
+  note: "{គេ} is the other kid, boy or girl."
+  scene: The fight is over. One boy is sniffling, and the one who started it is staring at his feet.
+  find: "apologize, say sorry to her"
+
+- id: class-right-or-wrong-q
+  km: ត្រូវ ឬ ខុស?
+  en: Right or wrong?
+  ctx: 🏫 to your class, in a quiz
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: "right"}
+  scene: "You've written \"2 + 2 = 5\" on the board, and you turn around to the kids."
+  find: "true or false, correct, quiz"
+
+- id: they-wont-play-with-me
+  km: គេ អត់ លេង ជាមួយ ខ្ញុំ ទេ
+  en: They won't play with me
+  ctx: 🥺 a kid, alone at recess
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {គេ: they, លេង: play, ខ្ញុំ: me, ទេ: (not)}
+
+- id: how-is-my-child-doing-q
+  km: កូន ខ្ញុំ រៀន ម៉េច ដែរ?
+  en: How is my child doing in school?
+  ctx: 👩 a mom, at the gate
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {កូន: child, ខ្ញុំ: my, រៀន: study, ដែរ: (soft)}
+  reply: គាត់ រៀន ពូកែ ណាស់ | He's doing very well in school
+
+- id: doing-very-well-in-school
+  km: គាត់ រៀន ពូកែ ណាស់
+  en: He's doing very well in school
+  ctx: 👩 to a parent, at the gate
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  after: how-is-my-child-doing-q
+  gloss: {គាត់: he / she, រៀន: study, ណាស់: very}
+  note: "{គាត់} for a child sounds kind and respectful. It covers girls too."
+  scene: A mother at the gate asks about her son, one of your best students.
+  chunks: "គាត់ រៀន | ពូកែ ណាស់"
+  find: "good student, shes doing very well, smart"
+
+- id: if-hes-naughty-tell-me
+  km: បើ វា រពឹស, ប្រាប់ ខ្ញុំ ណា
+  en: If he's naughty, tell me, OK?
+  ctx: 👨 a dad, at drop-off
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {វា: he / she, ខ្ញុំ: me, ណា: "ok?"}
+  note: Parents say {វា} about their own child, but a teacher answers with {គាត់}.
+
+- id: my-child-is-sick-no-school
+  km: កូន ខ្ញុំ ឈឺ, មក រៀន អត់ បាន ទេ
+  en: My child is sick and can't come to school
+  ctx: 📞 a parent, early in the morning
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {កូន: child, ខ្ញុំ: my, ឈឺ: sick, រៀន: school, បាន: can, ទេ: (not)}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: please-call-his-mom
+  km: ជួយ តេ ទៅ ម៉ាក់ គាត់ ផង
+  en: Please call his mom
+  ctx: 🏫 to the office staff
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {តេ: call, ទៅ: to, គាត់: his / her, ផង: please}
+  scene: A boy in your class is burning up with fever, and the office has every family's number.
+  chunks: "ជួយ តេ | ទៅ ម៉ាក់ គាត់ ផង"
+  find: "phone his mother, call her mom, call the parents"
+
+- id: open-the-classroom-please
+  km: ជួយ បើក បន្ទប់ រៀន ផង
+  en: Please open the classroom
+  ctx: 🏫 to the guard, early
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {រៀន: (for) study, ផង: please}
+  scene: You're the first one in, your door is locked, and the guard has all the keys.
+  chunks: "ជួយ បើក | បន្ទប់ រៀន ផង"
+  find: "unlock, key, door"
+
+- id: print-this-for-me
+  km: ជួយ ព្រីន អា នេះ ឲ្យ ផង
+  en: Please print this for me
+  ctx: 🏫 to the office staff
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អា: (thing), នេះ: this, ឲ្យ: for (me), ផង: please}
+  scene: Class starts in ten minutes, and your worksheet is still only a file on your phone.
+  chunks: "ជួយ ព្រីន | អា នេះ | ឲ្យ ផង"
+  find: "printer, copies, photocopy, printout"
+
+- id: careful-ill-tell-your-mom
+  km: ប្រយ័ត្ន គ្រូ ប្រាប់ ម៉ាក់!
+  en: Careful, or I'll tell your mom!
+  ctx: 🏫 to a kid who won't stop
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គ្រូ: I (teacher), ម៉ាក់: (your) mom}
+  note: "A teacher says {គ្រូ} for \"I\". Keep it light: a child could get in real trouble at home."
+  scene: The neighbor's boy is on the table again, grinning at you. You've asked him three times to get off.
+  also: [stop-being-naughty]
+  chunks: "ប្រយ័ត្ន | គ្រូ ប្រាប់ ម៉ាក់!"
+  find: "behave, mother, warning"
+
+- id: teaching-price-per-hour-q
+  km: បង្រៀន មួយ ម៉ោង យក ប៉ុន្មាន?
+  en: How much do you charge for an hour of teaching?
+  ctx: 🙂 a parent, about private lessons
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ម៉ោង: hour, យក: charge, ប៉ុន្មាន: how much}
+  reply: ដប់ ដុល្លារ | Ten dollars
+  find: "tutor, tutoring, private lessons, rate, fee"
+
+- id: go-ahead-and-hit-him
+  km: បើ វា អត់ ស្តាប់, គ្រូ វាយ វា ទៅ
+  en: If he doesn't listen, go ahead and hit him
+  ctx: 👨 a dad, handing over his son
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {វា: [he, him], គ្រូ: you (teacher), ទៅ: (go ahead)}
+  note: An old way of saying "I trust you with him". Teachers aren't allowed to hit students.
+  reply: ខ្ញុំ អត់ វាយ ក្មេង ទេ | I don't hit children
+
+- id: i-dont-hit-children
+  km: ខ្ញុំ អត់ វាយ ក្មេង ទេ
+  en: I don't hit children
+  ctx: 👨 to a dad, kindly
+  dir: S
+  band: 4
+  since: 2026-12
+  after: go-ahead-and-hit-him
+  gloss: {ក្មេង: children, ទេ: (not)}
+  note: "Say it with a smile: the parent means it as trust."
+  scene: A father hands you his son and tells you to use a ruler on him if you need to.
+  chunks: "ខ្ញុំ អត់ វាយ | ក្មេង ទេ"
+  find: "kids, no hitting, punishment"
+
+- id: off-to-teach-q
+  km: ទៅ បង្រៀន ហ្អេ?
+  en: Are you going to teach?
+  ctx: 👋 a neighbor, as you ride past
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ទៅ បង្រៀន | I'm going to teach
+  gloss: {ទៅ: going, ហ្អេ: "?"}
+  note: They know the answer. This is "good morning".
+
+- id: class-one-sheet-each
+  km: ម្នាក់ មួយ សន្លឹក
+  en: One sheet each
+  ctx: 🏫 to your class
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{សន្លឹក} counts flat, thin things: paper, photos, tickets."
+  gloss: {ម្នាក់: "each person"}
+  scene: "You're passing out a pile of copies, and the first kid grabs five."
+  find: "paper, worksheet, handout, page, take one"
+
+- id: class-shoes-on-the-shelf
+  km: ដាក់ ស្បែកជើង លើ ធ្នើ ទៅ
+  en: Put your shoes on the shelf
+  ctx: 🧒 to a small child, arriving
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដាក់: put, លើ: "on", ទៅ: (go on)}
+  scene: It's morning at the classroom door. A girl kicks off her sandals, leaves them in the middle of the step and runs in.
+  chunks: ដាក់ ស្បែកជើង | លើ ធ្នើ ទៅ
+  find: "sandals, shoe rack, tidy"
+  woman: same
+
+- id: class-come-here-ill-help-you
+  km: មក, គ្រូ ជួយ
+  en: Come here, I'll help you
+  ctx: 🧒 to a small child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {គ្រូ: I (the teacher)}
+  scene: A little girl has been fighting with the zipper on her bag for two minutes, and her lip is starting to shake.
+  find: "let me help, need a hand"
+  woman: same
+
+- id: class-open-this-for-me
+  km: "[លោកគ្រូ|អ្នកគ្រូ], បើក ឲ្យ ខ្ញុំ ផង!"
+  en: Teacher, please open this for me!
+  ctx: 🧒 a child, at snack time
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ឲ្យ មើល ផង | Let me see!
+  gloss: {ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  find: "snack, packet, bottle, unwrap"
+
+- id: class-sit-down-and-eat
+  km: អង្គុយ ញ៉ាំ, កុំ ដើរ ញ៉ាំ!
+  en: Sit down and eat, don't walk around eating!
+  ctx: 🧒 to a small child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដើរ: walk around}
+  scene: At snack time a boy is touring the room with a meatball on a stick, visiting all his friends.
+  chunks: អង្គុយ ញ៉ាំ, | កុំ ដើរ ញ៉ាំ!
+  find: "snack time, stay in your seat, lunch"
+
+- id: class-throw-it-in-the-trash-can
+  km: ចោល ក្នុង ធុង សំរាម ទៅ
+  en: Throw it in the trash can
+  ctx: 🧒 to a small child
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចោល: throw, ធុង: can, ទៅ: (go on)}
+  scene: A girl finishes her snack, looks at the empty wrapper, looks at you, and holds it out.
+  chunks: ចោល ក្នុង | ធុង សំរាម ទៅ
+  find: "garbage, bin, wrapper, litter"
+  woman: same
+
+- id: class-who-wants-to-help
+  km: អ្នក ណា ចង់ ជួយ គ្រូ?
+  en: Who wants to help me?
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: ខ្ញុំ! | Me!
+  reply_by: them
+  note: Be ready for twenty arms in the air and no quiet for the next five minutes.
+  gloss: {អ្នក: who, ណា: (which), គ្រូ: me (the teacher)}
+  scene: You have twenty-two cups to hand out and only two hands. The class is sitting on the mat, bored.
+  find: "helper, volunteer, hand out"
+
+- id: class-you-drew-it-so-beautifully
+  km: គូរ ស្អាត ណាស់!
+  en: You drew it so beautifully!
+  ctx: 🧒 to a small child
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Say this first and ask what it is later.
+  gloss: {ស្អាត: beautifully}
+  scene: A girl holds up a sheet covered in purple. It could be a cow or a bus. She's waiting for your face to light up.
+  find: "nice picture, drawing, pretty, praise, art"
+  woman: same
+
+- id: class-look-at-the-picture-i-drew
+  km: "[លោកគ្រូ|អ្នកគ្រូ], មើល រូប ខ្ញុំ គូរ!"
+  en: Teacher, look at the picture I drew!
+  ctx: 🧒 a child, waving a paper
+  dir: L
+  band: 2
+  since: 2026-12
+  after: class-you-drew-it-so-beautifully
+  reply: គូរ ស្អាត ណាស់! | You drew it so beautifully!
+  gloss: {រូប: picture, ខ្ញុំ: I}
+  find: "drawing, art, show"
+
+- id: class-hold-your-pencil-like-this
+  km: កាន់ ខ្មៅដៃ អញ្ចេះ
+  en: Hold your pencil like this
+  ctx: 🧒 to a first grader
+  dir: S
+  band: 3
+  since: 2026-12
+  scene: First grade, the first letters. A boy is gripping his like a hammer, and the paper is already torn.
+  chunks: កាន់ ខ្មៅដៃ | អញ្ចេះ
+  find: "grip, writing, handwriting"
+
+- id: class-my-pencil-broke
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្មៅដៃ ខ្ញុំ បាក់ ហើយ"
+  en: Teacher, my pencil broke
+  ctx: 🧒 a first grader, in mid-lesson
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ឲ្យ មើល ផង | Let me see!
+  gloss: {ខ្ញុំ: my, បាក់: broken}
+  find: "sharpen, sharpener"
+
+- id: class-lets-all-sing
+  km: តោះ, ច្រៀង ទាំងអស់ គ្នា!
+  en: Let's all sing!
+  ctx: 🏫 the assistant, at circle time
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទាំងអស់: all, គ្នា: together}
+  scene: Circle time. The assistant presses play, the music starts, and twenty-two children only stare at you.
+  chunks: តោះ, ច្រៀង | ទាំងអស់ គ្នា!
+  find: "song, music, singing"
+
+- id: class-do-what-i-do
+  km: ធ្វើ តាម គ្រូ
+  en: Do what I do
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ធ្វើ: do, តាម: following, គ្រូ: me (the teacher)}
+  scene: You put your hands on your head for the first line of the song. The children watch politely.
+  find: "copy me, follow me, like me, movements, exercise"
+
+- id: class-read-you-a-story
+  km: គ្រូ អាន រឿង ឲ្យ ស្តាប់ ណា
+  en: I'm going to read you a story, OK?
+  ctx: 🏫 to the class, on the mat
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {គ្រូ: I (the teacher), រឿង: story, ឲ្យ: for (you) to, ណា: "OK?"}
+  scene: Everybody is on the mat at last. You take the one about the elephant off the shelf and sit down.
+  chunks: គ្រូ អាន រឿង | ឲ្យ ស្តាប់ ណា
+  find: "story time, picture book, reading"
+
+- id: class-teacher-i-cant-see
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ មើល អត់ ឃើញ!"
+  en: Teacher, I can't see!
+  ctx: 🧒 a child, at story time
+  dir: L
+  band: 2
+  since: 2026-12
+  note: "{មើល} is to look, {ឃើញ} is to see: looking, but not seeing."
+  gloss: {មើល: look, ខ្ញុំ: I, អត់: not}
+  find: "in my way, blocked, move"
+
+- id: class-move-back-a-little
+  km: ថយ ក្រោយ បន្តិច
+  en: Move back a little
+  ctx: 📸 a friend, taking your picture
+  cue: 🏫 to the children on the mat
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Fine to children and between friends. To an adult you don't know, put {ជួយ} in front and {ផង} at the end.
+  gloss: {ក្រោយ: back, បន្តិច: a little}
+  scene: You hold up a picture book, and the front row has crept so close that their noses touch the page.
+  find: "step back, back up, scoot back, too close"
+
+- id: class-i-want-to-sit-next-to-you
+  km: ខ្ញុំ ចង់ អង្គុយ ជិត [លោកគ្រូ|អ្នកគ្រូ]!
+  en: Teacher, I want to sit next to you!
+  ctx: 🧒 a child, before the story
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: មក អង្គុយ នេះ | Come sit here
+  gloss: {ជិត: next to, "[លោកគ្រូ|អ្នកគ្រូ]": you (teacher)}
+  find: "beside you, sit with you"
+
+- id: class-read-it-again
+  km: "[លោកគ្រូ|អ្នកគ្រូ], អាន ម្តង ទៀត!"
+  en: Teacher, read it again!
+  ctx: 🧒 a child, after the story
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: បាន | OK, sure
+  gloss: {ម្តង: once, ទៀត: more}
+  find: "one more time, another story"
+
+- id: class-lets-tidy-up-together
+  km: តោះ, ជួយ គ្នា រៀបចំ ឲ្យ ស្អាត!
+  en: Let's tidy up together!
+  ctx: 🏫 the assistant, after play time
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គ្នា: together, រៀបចំ: tidy, ឲ្យ: (so it's), ស្អាត: clean}
+  scene: Play time is over. There are blocks under every table, and the children are heading for the door.
+  also: [class-pack-up-your-things]
+  chunks: តោះ, ជួយ គ្នា | រៀបចំ ឲ្យ ស្អាត!
+  find: "clean up, cleanup time, put away, toys"
+
+- id: class-point-and-show-me
+  km: ចង្អុល ឲ្យ គ្រូ មើល
+  en: Point and show me
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Your best friend when a sobbing four-year-old explains something in Khmer at full speed.
+  gloss: {ចង្អុល: point, ឲ្យ: let, គ្រូ: me (the teacher), មើល: see}
+  scene: A sobbing girl tells you a long story in Khmer. You catch nothing, but she keeps looking toward the yard.
+  chunks: ចង្អុល | ឲ្យ គ្រូ មើល
+  find: "where, which one, show me"
+  woman: same
+
+- id: class-he-wont-share-with-me
+  km: "[លោកគ្រូ|អ្នកគ្រូ], វា អត់ ចែក ឲ្យ ខ្ញុំ ទេ!"
+  en: Teacher, he won't share with me!
+  ctx: 🧒 a child, at the crayon box
+  dir: L
+  band: 2
+  since: 2026-12
+  after: class-share-the-toys
+  gloss: {វា: he / she, ឲ្យ: with, ខ្ញុំ: me, ទេ: (not)}
+  find: "she wont share, sharing, toys, not fair"
+
+- id: class-he-fell-down
+  km: "[លោកគ្រូ|អ្នកគ្រូ], វា ដួល ហើយ!"
+  en: Teacher, he fell down!
+  ctx: 🏃 three children, running up
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {វា: he / she, ដួល: fell down}
+  find: "she fell, hurt, accident"
+
+- id: class-i-need-to-pee-cant-hold-it
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ឈឺ នោម, ទ្រាំ លែង បាន ហើយ!"
+  en: Teacher, I need to pee, I can't hold it!
+  ctx: 🧒 a child, legs crossed
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: តោះ ទៅ! | Let's go!
+  note: The long version. The short one is {ឈឺ នោម}, and it's just as urgent.
+  gloss: {ឈឺ: hurt, ទ្រាំ: hold it, លែង: no longer, បាន: can, ហើយ: (now)}
+  find: "toilet, bathroom, urgent, pee"
+
+- id: class-im-not-sleepy
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ អត់ ងងុយ ទេ"
+  en: Teacher, I'm not sleepy
+  ctx: 🧒 a child, after lunch
+  dir: L
+  band: 3
+  since: 2026-12
+  after: class-nap-time
+  reply: បិទ ភ្នែក សិន | Close your eyes
+  note: Usually asleep three minutes later.
+  gloss: {ទេ: (not)}
+  find: "nap, naptime, wide awake"
+
+- id: class-wake-up-time-to-get-up
+  km: ភ្ញាក់ ឡើង កូន, ដល់ ម៉ោង ក្រោក ហើយ
+  en: Wake up, it's time to get up
+  ctx: 🧒 the assistant, opening the curtains
+  cue: 🧒 to a small child
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: class-nap-time
+  note: "{កូន}, \"child\", is what a teacher calls the little ones."
+  gloss: {ឡើង: up, ដល់: reached, ម៉ោង: the time, ហើយ: now}
+  scene: All the mats are rolled up but one. On the last one, a girl is still snoring softly.
+  chunks: ភ្ញាក់ ឡើង កូន, | ដល់ ម៉ោង | ក្រោក ហើយ
+  find: "nap is over, naptime, still asleep"
+  woman: same
+
+- id: class-i-havent-gotten-any-yet
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ អត់ ទាន់ បាន ទេ!"
+  en: Teacher, I haven't gotten any yet!
+  ctx: 🙋 a child, eyeing your sticker box
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: ចាំ បន្តិច | Wait a moment
+  gloss: {ទាន់: yet, បាន: gotten, ទេ: (not)}
+  find: "me too, what about me, stickers, none left"
+
+- id: class-can-i-go-play-now-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ទៅ លេង បាន ហើយ នៅ?"
+  en: Teacher, can I go play now?
+  ctx: 🧒 a child, finished before the others
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: បាន | OK, sure
+  gloss: {លេង: play, បាន: can, ហើយ: already, នៅ: "yet?"}
+  find: "recess, go outside, may i"
+
+- id: class-mommy-will-come-back-for-you
+  km: ល្ងាច ហ្នឹង ម៉ាក់ មក យក កូន វិញ
+  en: Mommy will come back for you this afternoon
+  ctx: 🧒 to a small child, at drop-off
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Ask first who's coming: for many children it's {យាយ}, because their parents work far away."
+  gloss: {ល្ងាច: afternoon, ហ្នឹង: this, ម៉ាក់: Mommy, យក: get, កូន: you (child), វិញ: back}
+  scene: A three-year-old is holding on to the gate and howling as his mother rides off. He thinks she's gone for good.
+  chunks: ល្ងាច ហ្នឹង | ម៉ាក់ មក យក | កូន វិញ
+  find: "crying, first day, miss mom, pick up"
+  woman: same
+
+- id: class-my-mom-isnt-here-yet
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ម៉ាក់ ខ្ញុំ អត់ ទាន់ មក ទេ"
+  en: Teacher, my mom isn't here yet
+  ctx: 🧒 the last child on the bench
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: គ្រូ ចាំ ជាមួយ កូន | I'll wait with you
+  gloss: {ខ្ញុំ: my, ទាន់: yet, ទេ: (not)}
+  find: "late pickup, not picked up, waiting"
+
+- id: class-you-can-do-it-by-yourself-now
+  km: អូហូ, កូន ធ្វើ ខ្លួនឯង បាន ហើយ!
+  en: Wow, you can do it by yourself now!
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: you (child), ខ្លួនឯង: by yourself, បាន: can, ហើយ: now}
+  scene: A little boy comes out of the bathroom with all his buttons closed. Last week he needed you for every one.
+  chunks: អូហូ, កូន ធ្វើ | ខ្លួនឯង បាន ហើយ!
+  find: "on your own, all by yourself, well done, praise"
+
+- id: class-ill-wait-with-you
+  km: គ្រូ ចាំ ជាមួយ កូន
+  en: I'll wait with you
+  ctx: 🧒 to a small child, after school
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-my-mom-isnt-here-yet
+  gloss: {គ្រូ: I (the teacher), កូន: you (child)}
+  scene: Everyone else has been picked up. One girl is left on the bench, watching the gate, and you sit down beside her.
+  chunks: គ្រូ ចាំ | ជាមួយ កូន
+  find: "last one, late pickup, stay with you"
+  woman: same
+
+- id: class-tie-my-shoes
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ចង ខ្សែ ស្បែកជើង ឲ្យ ខ្ញុំ ផង!"
+  en: Teacher, please tie my shoes for me!
+  ctx: 🧒 a child, one foot out
+  dir: L
+  band: 3
+  since: 2026-12
+  after: class-come-here-ill-help-you
+  reply: មក, គ្រូ ជួយ | Come here, I'll help you
+  gloss: {ចង: tie, ខ្សែ: laces, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  find: "shoelaces, laces, untied"
+
+- id: class-sing-loudly
+  km: ច្រៀង ឲ្យ ឮៗ!
+  en: Sing loudly!
+  ctx: 🏫 to the class
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-lets-all-sing
+  note: "{ឮៗ} is so that everybody can hear it. {ច្រៀង ឲ្យ ខ្លាំងៗ} is just as good."
+  gloss: {ឲ្យ: (so it's)}
+  scene: The parents are at the door to listen, and the whole class is mumbling at the floor.
+  find: "louder, speak up, sing louder"
+
+- id: class-sit-with-your-arms-folded
+  km: អង្គុយ ឱប ដៃ
+  en: Sit with your arms folded
+  ctx: 🏫 the assistant, to the class
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ឱប ដៃ}, \"hug your arms\", is how children sit still in Cambodian classrooms. It often works faster than \"quiet\"."
+  gloss: {ឱប: hug, ដៃ: arms}
+  find: "cross your arms, sit still, quiet, calm down"
+
+- id: class-wait-until-hes-done-playing
+  km: ចាំ គេ លេង ហើយ សិន
+  en: Wait until he's done playing
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait, គេ: the other (child), លេង: play, ហើយ: finished}
+  scene: There's one swing. A boy is on it, and a girl is pulling at the rope and looking at you.
+  chunks: ចាំ គេ លេង | ហើយ សិន
+  find: "take turns, your turn, wait your turn, until shes done, swing"
+  woman: same
+
+- id: class-hes-sitting-in-my-spot
+  km: "[លោកគ្រូ|អ្នកគ្រូ], វា អង្គុយ កន្លែង ខ្ញុំ!"
+  en: Teacher, he's sitting in my spot!
+  ctx: 🧒 a child, standing by the mat
+  dir: L
+  band: 3
+  since: 2026-12
+  note: Nobody has a spot of their own on the mat. Everybody knows exactly which one it is.
+  gloss: {វា: he / she, កន្លែង: spot, ខ្ញុំ: my}
+  find: "my seat, my place, shes in my spot"
+
+- id: class-he-cursed-at-me
+  km: "[លោកគ្រូ|អ្នកគ្រូ], វា ជេរ ខ្ញុំ!"
+  en: Teacher, he cursed at me!
+  ctx: 🧒 a child, shocked
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ជេរ} is anything from a bad word to an insult about someone's mother. If you ask which one, you'll learn it."
+  gloss: {វា: he / she, ជេរ: curse at, ខ្ញុំ: me}
+  find: "bad word, swear, insult, she cursed at me"
+
+- id: class-im-telling-the-teacher
+  km: ចាំ មើល, ខ្ញុំ ប្រាប់ [លោកគ្រូ|អ្នកគ្រូ]!
+  en: Just wait, I'm telling the teacher!
+  ctx: 😠 one child, to another
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ចាំ មើល} is \"just wait and see\", the small threat before the big one. You have about five seconds."
+  gloss: {ចាំ: wait, មើល: (and) see, ខ្ញុំ: I}
+  find: "tattle, tell on you, snitch"
+
+- id: class-dont-run-with-the-scissors
+  km: កុំ កាន់ កន្ត្រៃ រត់!
+  en: Don't run with the scissors!
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Word for word: \"don't hold scissors and run\"."
+  chunks: កុំ កាន់ | កន្ត្រៃ រត់!
+  find: "careful, sharp, dangerous, cutting"
+
+- id: class-ill-wipe-your-nose
+  km: មក, គ្រូ ជូត សំបោរ ឲ្យ
+  en: Come here, I'll wipe your nose
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{សំបោរ} is what's in the nose. The nose itself is {ច្រមុះ}."
+  gloss: {គ្រូ: I (the teacher), ជូត: wipe, ឲ្យ: for you}
+  scene: A boy runs up to give you a hug. His upper lip is shining, and your clean shirt is right at that height.
+  chunks: មក, | គ្រូ ជូត សំបោរ ឲ្យ
+  find: "runny nose, tissue, snot, blow your nose"
+
+- id: class-dont-touch-it-it-bites
+  km: កុំ ប៉ះ, វា ខាំ!
+  en: Don't touch it, it bites!
+  ctx: 🏫 the assistant, to the children
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: dont-touch
+  scene: Three heads are bent over a long orange centipede by the wall, and one small finger is moving closer.
+  also: [dont-touch]
+  find: "bug, ant, insect, centipede, dog, dangerous"
+
+- id: class-ill-bandage-your-cut
+  km: មក, គ្រូ បិទ របួស ឲ្យ
+  en: Come here, I'll cover your cut
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{បិទ} is to stick something over it, like a band-aid. To wrap a bandage around it is {រុំ}."
+  gloss: {គ្រូ: I (the teacher), បិទ: cover, របួស: cut, ឲ្យ: for you}
+  scene: A boy is hiding his bleeding finger behind his back, and you're holding out a band-aid.
+  chunks: មក, | គ្រូ បិទ របួស ឲ្យ
+  find: "band-aid, bandage, plaster, scrape, wound, first aid"
+
+- id: class-the-door-pinched-my-hand
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ទ្វារ គៀប ដៃ ខ្ញុំ!"
+  en: Teacher, the door pinched my hand!
+  ctx: 😭 a small child, between sobs
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: ឲ្យ មើល ផង | Let me see!
+  gloss: {ខ្ញុំ: my}
+  find: "fingers, caught in the door, slammed, hurt"
+
+- id: class-his-nose-is-bleeding
+  km: "[លោកគ្រូ|អ្នកគ្រូ], វា ហូរ ឈាម ច្រមុះ!"
+  en: Teacher, his nose is bleeding!
+  ctx: 😱 a child, pointing at another
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {វា: he / she, ហូរ: flow}
+  find: "nosebleed, blood, her nose"
+
+- id: class-im-done-pooping
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ជុះ រួច ហើយ!"
+  en: Teacher, I'm done pooping!
+  ctx: 🚪 a child, from behind a door
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: ចាំ បន្តិច | Wait a moment
+  note: "It's a request: somebody has to come and wash the child. {ជុះ} is fine from a child, but crude about yourself."
+  gloss: {ជុះ: poop, រួច: done, ហើយ: (now)}
+  find: "wipe me, toilet, wash me"
+
+- id: class-dont-forget-to-flush
+  km: កុំ ភ្លេច ចាក់ ទឹក ណា!
+  en: Don't forget to flush, OK?
+  ctx: 🧒 to a child, leaving the bathroom
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ចាក់ ទឹក} is \"pour water\", so it's right for a scoop and a bucket too."
+  gloss: {ចាក់: pour, ណា: "OK?"}
+  chunks: កុំ ភ្លេច | ចាក់ ទឹក ណា!
+  find: "toilet, bathroom, bucket"
+
+- id: class-clothes-to-change-into-q
+  km: គាត់ មាន ខោ អាវ ផ្លាស់ ទេ?
+  en: Does he have clothes to change into?
+  ctx: 🏫 to your assistant, quietly
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ផ្លាស់: to change into, ទេ: "?"}
+  scene: Nap time is over, and there's a wet spot on one mat. You ask your assistant quietly, by the row of bags.
+  chunks: គាត់ មាន | ខោ អាវ ផ្លាស់ ទេ?
+  find: "spare clothes, extra clothes, wet, accident, does she have"
+
+- id: class-lets-go-change-your-pants
+  km: មិន អី ទេ, តោះ ទៅ ប្តូរ ខោ
+  en: It's OK, let's go change your pants
+  ctx: 🧒 to a small child
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អី: anything, ទេ: (not)}
+  scene: A little boy stands very still in a small puddle and won't look at anybody.
+  chunks: មិន អី ទេ, | តោះ ទៅ ប្តូរ ខោ
+  find: "wet pants, accident, peed, clean clothes"
+
+- id: class-do-you-know-him-q
+  km: កូន ស្គាល់ គាត់ ទេ?
+  en: Do you know him?
+  ctx: 🧒 to a small child, at pick-up
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Ask the child quietly, and have somebody call the parents even if the answer is yes. {គាត់} works for a man or a woman.
+  gloss: {កូន: you (child), គាត់: him / her, ទេ: "?"}
+  scene: A man you've never seen says he's here for one of your girls. You bend down to her first.
+  find: "stranger, do you know her, who is that"
+  woman: same
+
+- id: class-youll-grow-a-new-tooth-soon
+  km: បន្តិច ទៀត ដុះ ធ្មេញ ថ្មី ហើយ
+  en: You'll grow a new tooth soon
+  ctx: 🧒 the assistant, to a worried child
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ទៀត: more, ហើយ: now}
+  scene: A first grader came running to show you the gap in his smile. Now he's found a mirror, and he isn't so happy anymore.
+  chunks: បន្តិច ទៀត | ដុះ ធ្មេញ ថ្មី ហើយ
+  find: "lost a tooth, baby tooth, teeth, fell out"
+
+- id: class-can-i-come-in-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ សុំ ចូល"
+  en: Teacher, can I come in?
+  ctx: 🚪 a student, helmet in hand
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ចូល មក! | Come in!
+  note: Students who are late often wait at the door until you answer.
+  gloss: {សុំ: ask to, ចូល: come in}
+  find: "enter, latecomer"
+
+- id: class-close-your-books
+  km: បិទ សៀវភៅ
+  en: Close your books
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-open-your-books
+  gloss: {សៀវភៅ: book}
+  scene: You want to see what they remember, but every answer is lying open on the desk.
+  find: "shut your books"
+
+- id: class-everyone-say-it
+  km: ថា ទាំងអស់ គ្នា!
+  en: Everyone, say it!
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-say-it-after-me
+  gloss: {ថា: say, ទាំងអស់: all, គ្នា: together}
+  scene: "Listen and repeat: three students are doing it, and the rest just move their lips."
+  also: [class-say-it-after-me]
+  find: "all together, in chorus, whole class"
+
+- id: class-what-do-we-do-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ត្រូវ ធ្វើ អី?"
+  en: Teacher, what do we have to do?
+  ctx: 🙋 a student, after your long explanation
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ធ្វើ: do, អី: what}
+  find: "instructions, exercise, task"
+
+- id: class-which-part-dont-you-understand-q
+  km: អត់ យល់ ត្រង់ ណា?
+  en: Which part don't you understand?
+  ctx: 📋 a colleague, after explaining a form
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ត្រង់: at, ណា: which part}
+  scene: A student is staring at the worksheet and slowly shaking his head.
+  find: "what dont you get, confused, where are you stuck"
+  woman: same
+
+- id: class-put-your-phone-away
+  km: ទុក ទូរស័ព្ទ សិន ទៅ
+  en: Put your phone away for now
+  ctx: 🏫 to the class, before a test
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ទុក} is to put something away and keep it. {សិន} makes it kinder: only for now."
+  gloss: {ទុក: put away, សិន: for now, ទៅ: (go on)}
+  scene: You're about to hand out the papers, and half of the desks still have a screen lit up on them.
+  chunks: ទុក ទូរស័ព្ទ | សិន ទៅ
+  find: "phones away, no phones, stop texting, exam"
+
+- id: class-forgot-my-book
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ភ្លេច យក សៀវភៅ មក"
+  en: Teacher, I forgot to bring my book
+  ctx: 🙋 a student, at an empty desk
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: មើល ជាមួយ គ្នា ទៅ | Look at it together
+  gloss: {យក: bring, សៀវភៅ: (my) book, មក: (here)}
+  find: "left my book at home"
+
+- id: class-look-at-it-together
+  km: មើល ជាមួយ គ្នា ទៅ
+  en: Look at it together
+  ctx: 🏫 to two students, one book
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-forgot-my-book
+  gloss: {ជាមួយ: with, គ្នា: each other, ទៅ: (go on)}
+  scene: One student has no book in front of him, and his neighbor's is open at the right page.
+  chunks: មើល ជាមួយ | គ្នា ទៅ
+  find: "share the book, share your book"
+  woman: same
+
+- id: class-bring-me-your-homework
+  km: យក កិច្ចការ ផ្ទះ មក ឲ្យ គ្រូ
+  en: Bring me your homework
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-homework-done-q
+  gloss: {យក: bring, កិច្ចការ: work, មក: (here), ឲ្យ: to, គ្រូ: me (the teacher)}
+  scene: The lesson starts, and Monday's exercises are still in their bags.
+  also: [class-homework-done-q]
+  chunks: យក កិច្ចការ ផ្ទះ | មក ឲ្យ គ្រូ
+  find: "hand in, turn in, collect homework"
+
+- id: class-no-time-to-do-it
+  km: ខ្ញុំ អត់ មាន ពេល ធ្វើ ទេ
+  en: I didn't have time to do it
+  ctx: 😅 an adult student, embarrassed
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: class-homework-done-q
+  gloss: {ពេល: time, ធ្វើ: to do, ទេ: (not)}
+  scene: Your Khmer tutor asks for last week's exercise. You worked late every night, and the page is still blank.
+  chunks: ខ្ញុំ អត់ មាន ពេល | ធ្វើ ទេ
+  find: "homework excuse, too busy, no time"
+
+- id: class-get-into-pairs
+  km: ចាប់ គូ គ្នា
+  en: Get into pairs
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{គូ} is a pair, and also a couple. Add {ពីរ នាក់}, two people, and it's plainly about the exercise."
+  gloss: {ចាប់: grab, គូ: pair, គ្នា: with each other}
+  scene: You want everyone to practice talking, two by two, but they're all still sitting there alone.
+  find: "pair work, partner up, find a partner, in twos"
+
+- id: class-one-asks-one-answers
+  km: ម្នាក់ សួរ, ម្នាក់ ឆ្លើយ
+  en: One asks, the other answers
+  ctx: 🏫 to two students
+  dir: S
+  band: 2
+  since: 2026-12
+  after: class-get-into-pairs
+  gloss: {ម្នាក់: [one person, one person], ឆ្លើយ: answers, សួរ: asks}
+  scene: Two students sit face to face with the list of questions, and both of them wait.
+  chunks: ម្នាក់ សួរ, | ម្នាក់ ឆ្លើយ
+  find: "pair work, question and answer, interview"
+
+- id: class-now-switch
+  km: ឥឡូវ ដូរ គ្នា ម្តង
+  en: Now switch
+  ctx: 🏫 to pairs, halfway through
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-one-asks-one-answers
+  gloss: {ដូរ: switch, គ្នា: with each other, ម្តង: (this time)}
+  scene: 'Your two students look up at you: one has asked all ten questions, and the other has answered them.'
+  chunks: ឥឡូវ | ដូរ គ្នា ម្តង
+  find: "swap, change roles, trade places, your turn"
+
+- id: class-speak-english-not-khmer
+  km: និយាយ អង់គ្លេស, កុំ និយាយ ខ្មែរ!
+  en: Speak English, not Khmer!
+  ctx: 🏫 to the class, smiling
+  dir: S
+  band: 2
+  since: 2026-12
+  note: You are saying this in Khmer. Somebody will point it out.
+  scene: It's pair work, and the whole room is chatting happily in the wrong language.
+  chunks: និយាយ អង់គ្លេស, | កុំ និយាយ ខ្មែរ!
+  find: "english only, in english please"
+
+- id: class-explain-in-khmer-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ពន្យល់ ជា ភាសា ខ្មែរ បាន ទេ?"
+  en: Teacher, can you explain it in Khmer?
+  ctx: 🙋 a student, after two tries
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: បាន | OK, sure
+  gloss: {ជា: in, បាន: can, ទេ: "?"}
+  find: "translate it, say it in khmer"
+
+- id: class-do-we-write-it-down-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ត្រូវ កត់ ទេ?"
+  en: Teacher, do we have to write it down?
+  ctx: 🙋 a student, eyeing the board
+  dir: L
+  band: 3
+  since: 2026-12
+  after: class-write-it-down
+  reply: អត់ ចាំបាច់ ទេ | No need, don't bother
+  gloss: {ត្រូវ: have to, ទេ: "?"}
+  find: "copy it, take notes"
+
+- id: class-scared-of-saying-it-wrong
+  km: ខ្ញុំ ខ្លាច និយាយ ខុស
+  en: I'm scared of saying it wrong
+  ctx: 😟 a quiet student, after class
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: ខុស ក៏ មិន អី ដែរ | It's OK if it's wrong
+  gloss: {ខ្លាច: scared of, និយាយ: speaking}
+  scene: You know plenty of Khmer words by now. A friend wonders why you never open your mouth when the neighbors are around.
+  chunks: ខ្ញុំ ខ្លាច | និយាយ ខុស
+  find: "afraid of mistakes, nervous, shy, embarrassed to speak"
+
+- id: class-dont-laugh-at-him
+  km: កុំ សើច ឲ្យ គាត់
+  en: Don't laugh at him
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: at, គាត់: him / her}
+  scene: A quiet boy gets a word wrong, and the back row starts to giggle.
+  chunks: កុំ សើច | ឲ្យ គាត់
+  find: "dont make fun of her, dont laugh at her, no teasing"
+  woman: same
+
+- id: class-come-on-time-next-time
+  km: លើក ក្រោយ មក ឲ្យ ទាន់ ម៉ោង ណា
+  en: Next time, come on time, OK?
+  ctx: 🏫 to a student, at the door
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-can-i-come-in-q
+  gloss: {លើក: time, ក្រោយ: next, ឲ្យ: (so as to), ទាន់: be in time, ម៉ោង: the hour, ណា: "OK?"}
+  scene: The same teenager walks in twenty minutes into the lesson, for the third day in a row.
+  chunks: លើក ក្រោយ | មក ឲ្យ ទាន់ ម៉ោង ណា
+  find: "dont be late, late again, punctual"
+
+- id: class-thats-all-for-today
+  km: ថ្ងៃ នេះ ប៉ុណ្ណឹង សិន
+  en: That's all for today
+  ctx: 🏫 to the class
+  dir: S
+  band: 2
+  since: 2026-12
+  answers: false
+  gloss: {នេះ: this, សិន: for now}
+  scene: It's five to eight in the evening, everyone is tired, and you shut the book.
+  chunks: ថ្ងៃ នេះ | ប៉ុណ្ណឹង សិន
+  find: "class is over, were done, end of the lesson, finish"
+
+- id: class-teacher-times-up
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ដល់ ម៉ោង ហើយ!"
+  en: Teacher, time's up!
+  ctx: 🎒 a student, bag already packed
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: ថ្ងៃ នេះ ប៉ុណ្ណឹង សិន | That's all for today
+  gloss: {ដល់: reached, ម៉ោង: the hour, ហើយ: now}
+  find: "class is over, end of class"
+
+- id: lesson-change-the-time-q
+  km: ស្អែក ខ្ញុំ រវល់, ដូរ ម៉ោង បាន ទេ?
+  en: I'm busy tomorrow. Can we change the time?
+  ctx: 📱 a private student, calling you
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: បាន | OK, sure
+  gloss: {ដូរ: change, ម៉ោង: the time, បាន: can, ទេ: "?"}
+  scene: You call your private student on Tuesday night. The school wants you in a meeting on Wednesday, right when he comes.
+  chunks: ស្អែក ខ្ញុំ រវល់, | ដូរ ម៉ោង | បាន ទេ?
+  find: "reschedule, postpone, move the lesson, cancel, another time"
+
+- id: class-he-cant-come-today
+  km: "[លោកគ្រូ|អ្នកគ្រូ], គាត់ ផ្តាំ ថា ថ្ងៃ នេះ មក អត់ បាន ទេ"
+  en: Teacher, he asked me to tell you he can't come today
+  ctx: 🙋 a student, about an empty chair
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "You'll usually hear the friend's name instead of {គាត់}."
+  gloss: {ផ្តាំ: asked me to tell you, ថា: that, នេះ: this, បាន: can, ទេ: (not)}
+  find: "absent, message, she cant come"
+  woman: same
+
+- id: class-boss-wouldnt-let-me-leave
+  km: ថៅកែ អត់ ឲ្យ ចេញ មុន ទេ
+  en: My boss wouldn't let me leave early
+  ctx: 😮‍💨 an adult student, out of breath
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ថៅកែ: (my) boss, ឲ្យ: let, ចេញ: leave, មុន: early (before), ទេ: (not)}
+  find: "sorry im late, had to work"
+
+- id: class-what-are-you-laughing-at-q
+  km: សើច អី ហ្នឹង? ប្រាប់ គ្រូ ផង!
+  en: What are you laughing at? Tell me too!
+  ctx: 🏫 to two students in the back
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហ្នឹង: right now, គ្រូ: me (the teacher), ផង: too}
+  scene: Two students in the back row are shaking with giggles, and by now you're smiling yourself.
+  also: [laughing-at-q]
+  chunks: សើច អី ហ្នឹង? | ប្រាប់ គ្រូ ផង!
+  find: "whats so funny, share the joke"
+
+- id: class-who-has-no-partner-q
+  km: អ្នក ណា អត់ ទាន់ មាន គូ?
+  en: Who doesn't have a partner yet?
+  ctx: 🏫 to the class
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-get-into-pairs
+  note: "It also means \"Who's still single?\" Don't be surprised if too many hands go up."
+  gloss: {អ្នក: who, ណា: (which), ទាន់: yet, គូ: partner}
+  scene: Everyone should be working two by two, but there are eleven people in the room.
+  chunks: អ្នក ណា | អត់ ទាន់ មាន គូ?
+  find: "pair work, whos alone, odd one out"
+
+- id: class-four-people-to-a-group
+  km: មួយ ក្រុម បួន នាក់
+  en: Four people to a group
+  ctx: 🏫 to the class
+  dir: S
+  band: 3
+  since: 2026-12
+  after: class-get-into-pairs
+  note: "Change the number and it works for any size: {មួយ ក្រុម បី នាក់} is three."
+  gloss: {ក្រុម: group, នាក់: people}
+  scene: Twenty teenagers, one game, and you want five teams.
+  find: "groups of four, team, group work"
+
+- id: class-let-him-think-first
+  km: ឲ្យ គាត់ គិត សិន
+  en: Let him think first
+  ctx: 🏫 to the class
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: let, គាត់: him / her, គិត: think}
+  scene: You ask one boy, and three others are already shouting.
+  also: [class-raise-your-hand]
+  find: "give her time, let her think, wait, dont help"
+  woman: same
+
+- id: class-much-better-than-before
+  km: ពូកែ ជាង មុន ច្រើន!
+  en: You're much better than before!
+  ctx: 😃 a neighbor, hearing your Khmer
+  cue: 🏫 to a student
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ពូកែ} is about skill. For someone who was sick, it's the wrong word."
+  gloss: {ពូកែ: good at it, ជាង: more than, មុន: before}
+  scene: She gets through a whole story without stopping. Two months ago she only whispered.
+  chunks: ពូកែ ជាង មុន | ច្រើន!
+  find: "improved, progress, getting better, well done"
+  woman: same
+
+- id: class-finish-it-then-you-can-play
+  km: ធ្វើ រួច ទើប បាន លេង
+  en: Finish it, then you can play
+  ctx: 🧒 to a child, over homework
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: "do", រួច: "finished", ទើប: "only then", បាន: "can", លេង: "play"}
+  scene: "Everyone else is outside kicking a ball. One child is looking out the window and has only written a name."
+  chunks: "ធ្វើ រួច | ទើប បាន លេង"
+  find: "once you've finished, when you're done, not until, work first"
+
+- id: class-nothing-goes-in-today
+  km: ថ្ងៃ នេះ រៀន អត់ ចូល សោះ
+  en: Nothing is going into my head today
+  ctx: 😩 an adult student, yawning
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally the learning won't go in. Usually said around seven in the evening, after ten hours at work.
+  gloss: {នេះ: this, រៀន: study, ចូល: go in}
+  scene: Your tutor explains the same word for the fourth time. You slept three hours last night.
+  chunks: ថ្ងៃ នេះ | រៀន អត់ ចូល សោះ
+  find: "cant concentrate, cant focus, too tired to study"
+
+- id: class-i-make-mistakes-in-khmer-too
+  km: គ្រូ និយាយ ខ្មែរ ក៏ ខុស ច្រើន ដែរ
+  en: I make a lot of mistakes in Khmer too
+  ctx: 🏫 to a discouraged student
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គ្រូ: I (the teacher), ក៏: also, ខុស: (get it) wrong, ដែរ: too}
+  scene: An adult student is ashamed of her English and doesn't want to open her mouth anymore.
+  also: [class-its-ok-if-its-wrong]
+  chunks: គ្រូ និយាយ ខ្មែរ | ក៏ ខុស ច្រើន ដែរ
+  find: "everybody gets it wrong, encourage, me too"
+  woman: same
+
+- id: class-looking-up-a-word
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ រក ពាក្យ តើ!"
+  en: Teacher, I was looking up a word!
+  ctx: 📱 a teenager, caught red-handed
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: class-put-your-phone-away
+  note: "{តើ} at the end protests: \"but I was!\" The word was probably \"Game over\"."
+  find: "dictionary, phone excuse"
+
+- id: class-why-call-on-me-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ម៉េច ចេះតែ ហៅ ខ្ញុំ?"
+  en: Teacher, why do you always call on me?
+  ctx: 🙄 a teenager, groaning
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ម៉េច: why, ចេះតែ: always, ហៅ: call on, ខ្ញុំ: me}
+  find: "why me, always me, pick me"
+
+- id: class-not-how-you-say-it-in-khmer
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្មែរ អត់ ថា ចឹង ទេ!"
+  en: Teacher, that's not how you say it in Khmer!
+  ctx: 😂 a student, correcting your translation
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: ខ្មែរ ថា ម៉េច? | How do you say it in Khmer?
+  note: The best moment of their week. Ask, and let them be the teacher.
+  gloss: {ខ្មែរ: Khmer people, ថា: say, ចឹង: like that, ទេ: (not)}
+  find: "wrong word, correct me"
+
+- id: class-lets-play-a-game
+  km: "[លោកគ្រូ|អ្នកគ្រូ], តោះ លេង ហ្គេម!"
+  en: Teacher, let's play a game!
+  ctx: 🙋 a teenager, near the end
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {លេង: play}
+  find: "games, fun, activity"
+
+- id: class-look-at-your-own-paper
+  km: មើល ក្រដាស ខ្លួនឯង ទៅ
+  en: Look at your own paper
+  ctx: 🏫 to a student
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ក្រដាស: paper, ខ្លួនឯង: your own, ទៅ: (go on)}
+  scene: It's quiet in the room, and one boy's eyes keep sliding to his neighbor's answers.
+  also: [class-dont-copy]
+  chunks: មើល ក្រដាស | ខ្លួនឯង ទៅ
+  find: "cheating, no cheating, dont copy, exam"
+  woman: same
+
+- id: class-times-up-give-me-your-papers
+  km: អស់ ម៉ោង ហើយ, យក ក្រដាស មក ឲ្យ គ្រូ
+  en: Time's up, bring me your papers
+  ctx: 🏫 to the class, exam day
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អស់: out of, ម៉ោង: time, យក: bring, ក្រដាស: papers, មក: (here), ឲ្យ: to, គ្រូ: me (the teacher)}
+  scene: You walk to the front at eleven with your hand out, and half the class is still writing answers.
+  chunks: "អស់ ម៉ោង ហើយ, | យក ក្រដាស មក | ឲ្យ គ្រូ"
+  find: "give me your papers, pens down, hand in, collect the tests, stop writing, exam"
+
+- id: class-is-this-on-the-test-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], អា នេះ ចេញ ប្រឡង ទេ?"
+  en: Teacher, will this be on the test?
+  ctx: 🙋 a student, pointing at the board
+  dir: L
+  band: 3
+  since: 2026-12
+  after: class-test-tomorrow
+  note: "A question on a test \"comes out\", {ចេញ}. So do lottery numbers."
+  gloss: {អា: (thing), នេះ: this, ចេញ: come out, ប្រឡង: (on the) test, ទេ: "?"}
+  find: "exam, quiz"
+
+- id: class-minutes-left-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], នៅ ប៉ុន្មាន នាទី ទៀត?"
+  en: Teacher, how many minutes are left?
+  ctx: ✏️ a student, still writing
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: ប្រាំ នាទី ទៀត | In five minutes / five more minutes
+  gloss: {នៅ: left, ប៉ុន្មាន: how many, ទៀត: more}
+  find: "how much time, time left, exam"
+
+- id: class-he-copied-me
+  km: ខ្ញុំ អត់ ចម្លង គេ ទេ! វា ទេ តើ ចម្លង ខ្ញុំ!
+  en: I didn't copy anyone! He's the one who copied me!
+  ctx: 😠 a teenager, pointing at a classmate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: class-dont-copy
+  gloss: {ខ្ញុំ: [I, me], គេ: anyone, វា: he / she, ទេ: [(not), (is the one)]}
+  find: "cheating, cheated, exam, she copied me"
+  woman: same
+
+- id: class-did-i-pass-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ], ខ្ញុំ ប្រឡង ជាប់ ទេ?"
+  en: Teacher, did I pass?
+  ctx: 🤞 a student, eyeing your red pen
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "{ជាប់} is also \"stuck\": whoever sticks has passed, and whoever falls, {ធ្លាក់}, has failed."
+  gloss: {ប្រឡង: take the test, ជាប់: pass, ទេ: "?"}
+  find: "exam, test result, fail, grade"
+
+- id: teacher-were-you-a-good-student-q
+  km: ពី មុន [លោកគ្រូ|អ្នកគ្រូ] រៀន ពូកែ ទេ?
+  en: Teacher, were you a good student?
+  ctx: 😏 a teenager, told to study more
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: អត់ ទេ | No
+  gloss: {ពី: (from), មុន: before, "[លោកគ្រូ|អ្នកគ្រូ]": you (teacher), រៀន: study, ពូកែ: well, ទេ: "?"}
+  find: "good at school"
+
+- id: teacher-used-to-be-lazy-too
+  km: ពី មុន គ្រូ ក៏ ខ្ជិល ដែរ
+  en: I used to be lazy too
+  ctx: 🏫 to a teenager
+  dir: S
+  band: 3
+  since: 2026-12
+  after: teacher-were-you-a-good-student-q
+  answers: false
+  gloss: {ពី: (from), មុន: before, គ្រូ: I (the teacher), ក៏: also, ដែរ: too}
+  scene: A teenager tells you he hates studying, and you remember yourself at fifteen.
+  chunks: ពី មុន | គ្រូ ក៏ ខ្ជិល ដែរ
+  find: "me too, motivate, when i was your age"
+  woman: same
+
+- id: lesson-did-you-forget-q
+  km: ភ្លេច ថា ថ្ងៃ នេះ មាន រៀន ហ្អេ?
+  en: Did you forget we have a lesson today?
+  ctx: 📱 to a private student
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Fine for someone younger or a friend. With someone older, start with {បង}, or it sounds like a reproach."
+  gloss: {ថា: that, នេះ: this, មាន: there is, រៀន: a lesson, ហ្អេ: "?"}
+  scene: You call your private student. You've been sitting at the table with two glasses of water for half an hour.
+  chunks: ភ្លេច ថា | ថ្ងៃ នេះ | មាន រៀន ហ្អេ?
+  find: "no show, didnt come, where are you, tutoring"
+
+- id: lesson-pay-at-the-end-of-the-month
+  km: ចុង ខែ ចាំ បង់ ក៏ បាន
+  en: You can pay at the end of the month
+  ctx: 💵 to a private student's mother
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចុង: end of, ចាំ: (wait and) then, ក៏: (also), បាន: OK}
+  scene: It's the first lesson, and the mother already has her purse in her hand.
+  chunks: ចុង ខែ | ចាំ បង់ ក៏ បាន
+  find: "pay later, monthly, tutoring, fee"
+  woman: same
+
+- id: lesson-not-paid-yet
+  km: ថ្លៃ រៀន ខែ មុន ដូច អត់ ទាន់ បង់ ទេ
+  en: I don't think last month's lessons have been paid for yet
+  ctx: 💵 to a private student's mother
+  dir: S
+  band: 3
+  since: 2026-12
+  after: lesson-pay-at-the-end-of-the-month
+  note: It names the money and not the person, so nobody loses face.
+  gloss: {ថ្លៃ: fee, រៀន: (for) lessons, មុន: last, ដូច: it seems, ទាន់: yet, បង់: paid, ទេ: (not)}
+  scene: It's the tenth, and the mother of your private student still owes you for all of November.
+  chunks: ថ្លៃ រៀន ខែ មុន | ដូច អត់ ទាន់ បង់ ទេ
+  find: "you owe me, unpaid, payment, tutoring, fee, money"
+  woman: same
+
+- id: lesson-how-many-months-to-speak-q
+  km: រៀន ប៉ុន្មាន ខែ ទើប វា ចេះ និយាយ?
+  en: How many months of lessons before he can speak it?
+  ctx: 👩 a mom, after the first week
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: អត់ ច្បាស់ ទេ | I'm not sure
+  gloss: {រៀន: study, ប៉ុន្មាន: how many, ទើប: only then, វា: he / she, ចេះ: can}
+  find: "how long to learn english, fluent"
+  woman: same
+
+- id: class-whoever-is-late-sings
+  km: អ្នក ណា មក យឺត, ត្រូវ ច្រៀង មួយ បទ!
+  en: Whoever comes late has to sing a song!
+  ctx: 😄 to the class
+  dir: S
+  band: 4
+  since: 2026-12
+  after: class-come-on-time-next-time
+  note: "Works in both directions: the day the traffic gets you, they will remember."
+  gloss: {អ្នក: whoever, ណា: (any), យឺត: late, ត្រូវ: has to}
+  scene: The door opens again, ten minutes in. The class grins, because they know your joke punishment.
+  chunks: អ្នក ណា មក យឺត, | ត្រូវ ច្រៀង | មួយ បទ!
+  find: "latecomers, funny rule, penalty"
+
+- id: school-do-you-have-class-now-q
+  km: ឥឡូវ មាន ម៉ោង បង្រៀន ទេ?
+  en: Do you have a class now?
+  ctx: 🏫 a colleague, in the staff room
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: អត់ ទេ | No
+  note: "Teachers count their work in {ម៉ោង}, hours."
+  gloss: {មាន: have, ម៉ោង: hour (of), បង្រៀន: teaching, ទេ: "?"}
+  scene: You want to get a coffee with a colleague. She's sitting next to a tall pile of notebooks, looking at the clock.
+  woman: same
+  chunks: ឥឡូវ មាន | ម៉ោង បង្រៀន ទេ?
+  find: "are you teaching now, are you free, free period, lesson"
+
+- id: school-key-to-room-three
+  km: សុំ សោ បន្ទប់ លេខ បី ផង
+  en: Can I have the key to room three, please?
+  ctx: 🏫 to the office clerk, early
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, សោ: key, ផង: please}
+  scene: It's five to seven. Your class is waiting in front of a locked door, and the clerk is at her desk.
+  also: [open-the-classroom-please]
+  woman: same
+  chunks: សុំ សោ | បន្ទប់ លេខ បី ផង
+  find: "classroom key, unlock"
+
+- id: school-thirty-copies-please
+  km: ជួយ កូពី សាមសិប ច្បាប់ ឲ្យ ខ្ញុំ ផង
+  en: Please make thirty copies for me
+  ctx: 🏫 to the office clerk
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជួយ: (help), កូពី: copy, ច្បាប់: (for papers), ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  scene: You hold out a worksheet at the copy desk. After lunch you teach two groups of fifteen.
+  chunks: ជួយ កូពី | សាមសិប ច្បាប់ | ឲ្យ ខ្ញុំ ផង
+  find: "photocopy, photocopies, xerox, handout"
+
+- id: school-is-this-daras-mom-q
+  km: អាឡូ, ម៉ាក់ ដារ៉ា មែន ទេ?
+  en: Hello, is this Dara's mom?
+  ctx: 📞 to a parent, first call
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Parents often go by their child's name, so this is polite.
+  gloss: {អាឡូ: hello (phone), មែន: right, ទេ: "?"}
+  scene: You're calling a number from the class list about a boy named Dara. A woman picks up.
+  woman: same
+  chunks: អាឡូ, | ម៉ាក់ ដារ៉ា | មែន ទេ?
+  find: "mother, phone a parent, speaking to"
+
+- id: school-hes-ok-dont-worry
+  km: គាត់ អត់ អី ទេ, កុំ បារម្ភ
+  en: He's OK, don't worry
+  ctx: 📞 to a parent
+  dir: S
+  band: 2
+  since: 2026-12
+  after: school-is-this-daras-mom-q
+  note: Say this first, then the rest. When the school calls, parents stop breathing.
+  gloss: {គាត់: he / she, អី: anything (wrong), ទេ: (not)}
+  scene: A mother sees that the school is calling, and she already sounds scared. Her son only forgot his lunch.
+  also: [dont-worry]
+  woman: same
+  chunks: គាត់ អត់ អី ទេ, | កុំ បារម្ភ
+  find: "shes ok, shes fine, hes fine, nothing serious"
+
+- id: school-ill-pick-up-my-child-late
+  km: ថ្ងៃ នេះ ខ្ញុំ ទៅ យក កូន យឺត បន្តិច
+  en: I'll be a little late picking up my child today
+  ctx: 📞 a parent, just before the bell
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  note: "{បន្តិច} is a little. How little depends on the traffic."
+  gloss: {នេះ: this, យក: pick up, កូន: (my) child, យឺត: late, បន្តិច: a little}
+  find: "stuck in traffic, running late"
+
+- id: school-his-moms-number-q
+  km: សុំ លេខ ម៉ាក់ គាត់ បាន ទេ?
+  en: Can I have his mom's number?
+  ctx: 🏫 to the office clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, ម៉ាក់: mom, គាត់: his / her, បាន: can, ទេ: "?"}
+  scene: A boy has left his glasses on your desk. His mother will be looking for them tonight, and the office has the class list.
+  woman: same
+  chunks: សុំ លេខ | ម៉ាក់ គាត់ | បាន ទេ?
+  find: "her moms number, phone number, contact, parents, mother"
+
+- id: school-doing-better-than-before
+  km: គាត់ រៀន ពូកែ ជាង មុន ហើយ
+  en: He's doing better in school than before
+  ctx: 👋 to a parent, at pick-up
+  dir: S
+  band: 3
+  since: 2026-12
+  after: doing-very-well-in-school
+  gloss: {គាត់: he / she, រៀន: study, ពូកែ: well (good at), ជាង: more than, ហើយ: now}
+  scene: A mother asks about her son. He used to get three out of ten, and yesterday he got seven.
+  woman: same
+  chunks: គាត់ រៀន | ពូកែ ជាង មុន ហើយ
+  find: "shes doing better, improved, improving, progress"
+
+- id: school-teach-in-his-place-q
+  km: ថ្ងៃ នេះ ជួយ បង្រៀន ជំនួស គាត់ បាន ទេ [លោកគ្រូ|អ្នកគ្រូ]?
+  en: Can you teach in his place today, teacher?
+  ctx: 🏫 office clerk, a colleague is sick
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: បាន | OK, sure
+  gloss: {នេះ: this, ជួយ: (help), គាត់: him / her, បាន: can, ទេ: "?"}
+  woman: same
+  find: "cover a class, covering, substitute, fill in, her place"
+
+- id: school-someone-teach-in-my-place-q
+  km: មាន អ្នក ណា បង្រៀន ជំនួស ខ្ញុំ បាន ទេ?
+  en: Can someone teach in my place?
+  ctx: 📞 to the office, early morning
+  dir: S
+  band: 3
+  since: 2026-12
+  after: school-teach-in-his-place-q
+  gloss: {មាន: is there, អ្នក: person, ណា: any, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  scene: You call the school, too sick to stand up. Your first lesson starts in an hour, and thirty children are coming.
+  chunks: មាន អ្នក ណា | បង្រៀន ជំនួស ខ្ញុំ | បាន ទេ?
+  find: "cover my class, substitute, sick day, fill in for me"
+
+- id: school-principal-wants-to-see-you
+  km: "[លោកគ្រូ|អ្នកគ្រូ], លោក នាយក ចង់ ជួប"
+  en: Teacher, the principal wants to see you
+  ctx: 🏫 office clerk, at the door
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: ខ្ញុំ ទៅ ឥឡូវ ហ្នឹង | I'm coming right now
+  gloss: {លោក: Mr., ចង់: wants, ជួប: to meet}
+  find: "headmaster, head teacher, director, boss"
+
+- id: school-what-did-the-principal-say-q
+  km: អម្បាញ់មិញ លោក នាយក ថា ម៉េច?
+  en: What did the principal just say?
+  ctx: 🏫 to a colleague, after the meeting
+  dir: S
+  band: 3
+  since: 2026-12
+  after: school-principal-wants-to-see-you
+  note: "{លោក} is for a man. A woman who runs the school is {នាយិកា}."
+  gloss: {អម្បាញ់មិញ: just now, លោក: Mr., ថា: said, ម៉េច: what (how)}
+  scene: The head of the school sits down again, and all you caught was "Friday". Your colleague is right beside you.
+  also: [what-did-he-say]
+  woman: same
+  chunks: អម្បាញ់មិញ | លោក នាយក | ថា ម៉េច?
+  find: "headmaster, head teacher, director, announcement"
+
+- id: school-send-me-the-new-schedule
+  km: ផ្ញើ កាលវិភាគ ថ្មី ឲ្យ ខ្ញុំ ផង
+  en: Please send me the new schedule
+  ctx: 🏫 to the office clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: to, ខ្ញុំ: me, ផង: please}
+  scene: The office has moved your Monday lessons again, and the paper on your wall is from last semester.
+  chunks: ផ្ញើ កាលវិភាគ ថ្មី | ឲ្យ ខ្ញុំ ផង
+  find: "timetable, class times"
+
+- id: school-has-your-salary-come-in-q
+  km: លុយ ខែ ចូល ហើយ នៅ?
+  en: Has your salary come in yet?
+  ctx: 🏫 a colleague, end of the month
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: អត់ ទាន់ ចូល ទេ | It hasn't come in yet
+  note: Near the end of the month, colleagues ask this quite openly.
+  gloss: {លុយ: money, ខែ: monthly, ចូល: come in, នៅ: "yet?"}
+  scene: It's the thirtieth. There's nothing on your bank app, and you wonder if it's only you.
+  find: "payday, paid yet, pay, wages, paycheck"
+
+- id: school-locking-up-now
+  km: ខ្ញុំ ចាក់ សោ ហើយ ណា [លោកគ្រូ|អ្នកគ្រូ]!
+  en: I'm locking up now, teacher!
+  ctx: 🏫 the guard, as it gets dark
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: ចាំ បន្តិច | Wait a moment
+  gloss: {ចាក់: turn, សោ: the lock, ហើយ: now, ណា: "OK?"}
+  find: "closing the school, close the gate"
+
+- id: school-dont-let-the-kids-out
+  km: កុំ ឲ្យ ក្មេងៗ ចេញ ក្រៅ សាលា ណា
+  en: Don't let the kids go outside the school, OK?
+  ctx: 🏫 to the guard, at recess
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "If the guard is older than you, add {ពូ} at the end."
+  gloss: {ឲ្យ: let, ចេញ: go out, ណា: "OK?"}
+  scene: It's recess, the gate is wide open, and trucks are going by. The guard is right there on his chair.
+  woman: same
+  chunks: កុំ ឲ្យ ក្មេងៗ | ចេញ ក្រៅ សាលា ណា
+  find: "keep the children inside, close the gate, security"
+
+- id: school-a-kid-ran-out-the-gate
+  km: មាន ក្មេង រត់ ចេញ ក្រៅ របង ហើយ!
+  en: A kid ran out the gate!
+  ctx: 🏫 to the guard, at recess
+  dir: S
+  band: 3
+  since: 2026-12
+  after: school-dont-let-the-kids-out
+  gloss: {មាន: there's, ក្មេង: a child, ចេញ: out, របង: gate, ហើយ: (already)}
+  scene: A small boy has seen the ice cream cart across the road. The guard is looking the other way.
+  woman: same
+  chunks: មាន ក្មេង | រត់ ចេញ | ក្រៅ របង ហើយ!
+  find: "ran away, child escaped, left the school, street"
+
+- id: school-someones-here-for-a-child
+  km: មាន គេ មក យក ក្មេង, ស្គាល់ គាត់ ទេ [លោកគ្រូ|អ្នកគ្រូ]?
+  en: Someone's here to pick up a child. Do you know them, teacher?
+  ctx: 🏫 the guard, coming from the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: អត់ ស្គាល់ ទេ | No, I don't
+  note: If you don't know the person, call the parents first.
+  gloss: {មាន: there is, គេ: someone, គាត់: them, យក: pick up, ក្មេង: a child, ទេ: "?"}
+  find: "stranger, pickup, who is this person"
+
+- id: school-bathroom-is-out-of-soap
+  km: បន្ទប់ ទឹក អស់ សាប៊ូ ហើយ
+  en: The bathroom is out of soap
+  ctx: 🏫 to the cleaner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អស់: out of, ហើយ: (already)}
+  scene: You sent the whole class to wash up before snack time. They came back with wet hands, still covered in paint.
+  chunks: បន្ទប់ ទឹក | អស់ សាប៊ូ ហើយ
+  find: "toilet, restroom, no soap, hand soap"
+
+- id: school-dont-erase-the-board-yet
+  km: កុំ ទាន់ លុប ក្តារខៀន ណា
+  en: Don't erase the board yet, OK?
+  ctx: 🏫 to the cleaner, after class
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: yet, លុប: erase, ណា: "OK?"}
+  scene: You need everything you wrote again tomorrow, and the cleaner is coming in with a wet cloth.
+  chunks: កុំ ទាន់ លុប | ក្តារខៀន ណា
+  find: "blackboard, whiteboard, wipe, clean the board"
+
+- id: school-come-before-recess
+  km: មក មុន ក្មេងៗ ចេញ លេង, បើ អត់ ទេ អស់ ហើយ
+  en: Come before the kids get out for recess, or it'll all be gone
+  ctx: 🍜 cafeteria lady, scraping out the pot
+  dir: L
+  band: 3
+  since: 2026-12
+  after: class-go-out-and-play
+  gloss: {មុន: before, ចេញ: go out, លេង: to play, អត់: not, ទេ: (then), អស់: all gone}
+  woman: same
+  find: "sold out, food runs out, break time, canteen"
+
+- id: school-does-he-listen-to-you-q
+  km: វា ស្តាប់ [លោកគ្រូ|អ្នកគ្រូ] ទេ?
+  en: Does he listen to you, teacher?
+  ctx: 👋 a parent, at the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: បាទ ស្តាប់ | Yes, he does
+  note: "Often followed by: at home he doesn't."
+  gloss: {វា: he / she, ស្តាប់: listen to, ទេ: "?"}
+  woman: same
+  find: "does she listen, behave, obey"
+
+- id: school-he-has-a-fever-come-get-him-q
+  km: គាត់ ក្តៅ ខ្លួន, មក យក គាត់ បាន ទេ?
+  en: He has a fever. Can you come and get him?
+  ctx: 📞 to a parent
+  dir: S
+  band: 3
+  since: 2026-12
+  after: school-is-this-daras-mom-q
+  gloss: {គាត់: [he / she, him / her], ខ្លួន: body, យក: get, បាន: can, ទេ: "?"}
+  scene: A boy from your class is lying on the office bench, hot and very quiet. You've got his dad on the phone.
+  woman: same
+  chunks: គាត់ ក្តៅ ខ្លួន, | មក យក គាត់ | បាន ទេ?
+  find: "she has a fever, sick at school, pick her up, pick him up"
+
+- id: school-his-grandma-will-get-him
+  km: ចាំ យាយ វា ទៅ យក
+  en: His grandma will come and get him
+  ctx: 📞 a parent, stuck at work
+  dir: L
+  band: 3
+  since: 2026-12
+  after: school-ill-pick-up-my-child-late
+  note: "{ចាំ} plus a person means that person will take care of it: {ចាំ ខ្ញុំ} is \"let me do it\"."
+  gloss: {ចាំ: (let), វា: his / her, យក: get (him / her)}
+  woman: same
+  find: "her grandma, grandmother, pick up, pickup"
+
+- id: school-explain-it-to-his-mom
+  km: ជួយ ពន្យល់ ម៉ាក់ គាត់ ឲ្យ ខ្ញុំ ផង
+  en: Please explain it to his mom for me
+  ctx: 🏫 to a colleague, at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជួយ: (help), ពន្យល់: explain to, ម៉ាក់: mom, គាត់: his / her, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  scene: You're talking with a student's mother at the gate, and your Khmer has just run out. A colleague walks by.
+  woman: same
+  chunks: ជួយ ពន្យល់ | ម៉ាក់ គាត់ | ឲ្យ ខ្ញុំ ផង
+  find: "her mom, translate, interpret, tell his mother"
+
+- id: school-shy-but-understands-everything
+  km: គាត់ អៀន, តែ យល់ ទាំងអស់
+  en: He's shy, but he understands everything
+  ctx: 👋 to a parent, at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: he / she, តែ: but, ទាំងអស់: everything}
+  scene: A father is worried because his son never says a word in class. But the boy gets every answer right on paper.
+  woman: same
+  chunks: គាត់ អៀន, | តែ យល់ ទាំងអស់
+  find: "shes shy, quiet in class, quiet student"
+
+- id: school-is-someone-picking-on-him-q
+  km: មាន គេ ធ្វើបាប វា ទេ?
+  en: Is someone picking on him?
+  ctx: 👋 a parent, speaking quietly
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: ចាំ ខ្ញុំ ជួយ មើល គាត់ | I'll keep an eye on him
+  gloss: {មាន: is there, គេ: someone, ធ្វើបាប: being mean to, វា: him / her, ទេ: "?"}
+  woman: same
+  find: "bully, bullying, picking on her, mean kids"
+
+- id: school-ill-keep-an-eye-on-him
+  km: ចាំ ខ្ញុំ ជួយ មើល គាត់
+  en: I'll keep an eye on him
+  ctx: 👋 to a worried parent
+  dir: S
+  band: 3
+  since: 2026-12
+  after: school-is-someone-picking-on-him-q
+  gloss: {ចាំ: (let), ខ្ញុំ: me, មើល: look after, គាត់: him / her}
+  scene: A mother is scared that the bigger boys will bother her son again at recess.
+  woman: same
+  chunks: ចាំ ខ្ញុំ | ជួយ មើល គាត់
+  find: "watch him, watch her, look after her, bullying"
+
+- id: school-dara-hasnt-come-for-two-weeks
+  km: ដារ៉ា អត់ មក រៀន ពីរ អាទិត្យ ហើយ
+  en: Dara hasn't come to school for two weeks
+  ctx: 🏫 to a colleague, before class
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អត់: hasn't, រៀន: (to) school, អាទិត្យ: weeks, ហើយ: (by now)}
+  scene: A colleague points at the boy's empty chair and asks about him. Today is the fifteenth, and you last saw him on the first.
+  chunks: ដារ៉ា អត់ មក រៀន | ពីរ អាទិត្យ ហើយ
+  find: "absent, missing school, dropped out, stopped coming"
+
+- id: school-his-parents-went-far-to-work
+  km: ឪពុក ម្តាយ គាត់ ទៅ ធ្វើ ការ ឆ្ងាយ
+  en: His parents went far away to work
+  ctx: 🏫 a colleague, about a quiet student
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Many children live with their grandparents while their parents earn money somewhere else.
+  gloss: {គាត់: his / her, ទៅ: went, ធ្វើ: do, ឆ្ងាយ: far away}
+  woman: same
+  find: "her parents, migrant, abroad, thailand"
+
+- id: school-visit-his-house-with-me-q
+  km: ទៅ ផ្ទះ គាត់ ជាមួយ ខ្ញុំ បាន ទេ?
+  en: Can you go to his house with me?
+  ctx: 🏫 to a Khmer colleague
+  dir: S
+  band: 4
+  since: 2026-12
+  after: school-dara-hasnt-come-for-two-weeks
+  gloss: {ផ្ទះ: house, គាត់: his / her, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  scene: A boy has stopped coming to class and nobody answers the phone. You want to visit the family, but not alone.
+  woman: same
+  chunks: ទៅ ផ្ទះ គាត់ | ជាមួយ ខ្ញុំ | បាន ទេ?
+  find: "home visit, her house, come with me"
+
+- id: school-he-stays-home-with-the-little-one
+  km: វា ត្រូវ នៅ ផ្ទះ មើល ប្អូន
+  en: He has to stay home and watch his little brother or sister
+  ctx: 🏡 a grandmother, about your student
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ប្អូន} is a younger brother or sister. Khmer doesn't say which."
+  gloss: {វា: he / she, ត្រូវ: has to, នៅ: stay, មើល: watch, ប្អូន: little brother / sister}
+  woman: same
+  find: "she has to stay home, babysit, sibling"
+
+- id: school-no-money-for-his-school
+  km: ខ្ញុំ អត់ មាន លុយ ឲ្យ វា រៀន ទេ
+  en: I don't have the money for him to go to school
+  ctx: 🏡 a parent, about your student
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  note: School is free on paper. Uniforms, books, gas and extra classes aren't.
+  gloss: {ឲ្យ: for, វា: him / her, រៀន: to study, ទេ: (not)}
+  woman: same
+  find: "cant afford school, poor, school fees, for her"
+
+- id: school-let-him-come-back
+  km: ឲ្យ គាត់ មក រៀន វិញ ណា យាយ
+  en: Let him come back to school, OK, grandma?
+  ctx: 🏡 to a grandmother, at her house
+  dir: S
+  band: 4
+  since: 2026-12
+  after: school-he-stays-home-with-the-little-one
+  note: "If she's about your age, say {បង}, not {យាយ}."
+  gloss: {ឲ្យ: let, គាត់: him / her, រៀន: (to) school, ណា: "OK?"}
+  scene: You're getting up after tea with a student's grandmother. She's told you why he stays home.
+  woman: same
+  chunks: ឲ្យ គាត់ | មក រៀន វិញ | ណា យាយ
+  find: "let her come back, return to school"
+
+- id: school-salary-is-twenty-short
+  km: លុយ ខែ ខ្ញុំ ខ្វះ ម្ភៃ ដុល្លារ
+  en: My salary is twenty dollars short
+  ctx: 🏫 to the office
+  dir: S
+  band: 4
+  since: 2026-12
+  after: school-has-your-salary-come-in-q
+  note: Say it quietly, to one person, and as if it were just a slip.
+  gloss: {លុយ: money, ខែ: monthly, ខ្ញុំ: my, ខ្វះ: is short}
+  scene: You've compared your bank app with your contract, twice. Now you're standing at the office desk.
+  chunks: លុយ ខែ ខ្ញុំ | ខ្វះ ម្ភៃ ដុល្លារ
+  find: "pay is wrong, wages, missing money, underpaid"
+
+- id: school-teach-here-another-year-q
+  km: "[លោកគ្រូ|អ្នកគ្រូ] ចង់ បង្រៀន នៅ នេះ មួយ ឆ្នាំ ទៀត ទេ?"
+  en: Do you want to teach here for another year, teacher?
+  ctx: 🏫 the principal, across his desk
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  reply: ចង់ | I want to
+  gloss: {នៅ: at, នេះ: here, ទៀត: more, ទេ: "?"}
+  woman: same
+  find: "contract, renew, stay on, extend"
+
+- id: school-take-it-home-and-read-it-q
+  km: ខ្ញុំ យក ទៅ អាន នៅ ផ្ទះ សិន បាន ទេ?
+  en: Can I take it home and read it first?
+  ctx: 🏫 to the principal, holding a contract
+  dir: S
+  band: 4
+  since: 2026-12
+  after: school-teach-here-another-year-q
+  gloss: {ទៅ: (away), នៅ: at, បាន: can, ទេ: "?"}
+  scene: The new contract is six pages of Khmer. The principal has already taken the cap off the pen for you.
+  chunks: ខ្ញុំ យក ទៅ អាន | នៅ ផ្ទះ សិន | បាន ទេ?
+  find: "contract, sign later, before signing, paperwork"
+
+- id: school-khmer-outfits-tomorrow
+  km: ស្អែក ពាក់ ឈុត ខ្មែរ ទាំងអស់ គ្នា
+  en: Everyone's wearing Khmer outfits tomorrow
+  ctx: 🏫 a colleague, before New Year
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: You can rent one where people rent wedding clothes. Before New Year, go early.
+  gloss: {ខ្មែរ: Khmer, ទាំងអស់: all, គ្នា: together}
+  find: "traditional clothes, costume, dress up, new year party"
+
+- id: school-come-hit-the-pot
+  km: "[លោកគ្រូ|អ្នកគ្រូ], មក វាយ ក្អម!"
+  en: Teacher, come hit the pot!
+  ctx: 🏫 children, at the New Year party
+  dir: L
+  band: 4
+  since: 2026-12
+  note: "A New Year game: blindfold, stick, clay pot on a rope. Whatever is inside lands on you."
+  find: "pinata, khmer new year game, break the pot"
+
+- id: school-happy-teachers-day
+  km: រីករាយ ទិវា គ្រូ បង្រៀន!
+  en: Happy Teacher's Day!
+  ctx: 💐 children with flowers, in October
+  dir: L
+  band: 4
+  since: 2026-12
+  reply: អរគុណ កូនៗ | Thank you, kids
+  note: "October 5. {គ្រូ បង្រៀន} is the full word for a teacher."
+  gloss: {រីករាយ: happy, បង្រៀន: (who teaches)}
+  find: "teachers day, october 5, holiday"
+
+- id: school-keep-going-almost-there
+  km: តស៊ូ! ជិត ដល់ ហើយ!
+  en: Keep going! You're almost there!
+  ctx: 🏃 people beside the track
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ជិត: almost, ដល់: there (arrive), ហើយ: now}
+  scene: Sports day, the last lap. A girl from your class is red in the face and wants to stop.
+  woman: same
+  chunks: តស៊ូ! | ជិត ដល់ ហើយ!
+  find: "hang in there, dont give up, cheer, race, sports day"
+
+- id: school-back-on-the-bus
+  km: ឡើង ឡាន វិញ ទាំងអស់ គ្នា!
+  en: Everyone, back on the bus!
+  ctx: 🎒 to the children, on a trip
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "{ឡាន} is a car, and a bus too."
+  gloss: {ឡើង: get on, ឡាន: bus, ទាំងអស់: all, គ្នា: together}
+  scene: The class trip is over. The driver has started the engine, and the children are still buying snacks.
+  chunks: ឡើង ឡាន វិញ | ទាំងអស់ គ្នា!
+  find: "field trip, school trip, get on the bus"
+
+- id: school-the-monks-are-coming
+  km: ព្រឹក នេះ លោក សង្ឃ និមន្ត មក
+  en: The monks are coming this morning
+  ctx: 🏫 a colleague, rolling out mats
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: "Monks don't just {មក}. For them it's {និមន្ត មក}."
+  gloss: {នេះ: this, លោក: (title of respect), សង្ឃ: monks, និមន្ត: (for monks), មក: come}
+  find: "blessing, ceremony, monk visit"
+
+- id: school-dont-sit-higher-than-monks
+  km: កុំ អង្គុយ ខ្ពស់ ជាង លោក សង្ឃ
+  en: Don't sit higher than the monks
+  ctx: 🏫 a colleague, eyeing your chair
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  after: school-the-monks-are-coming
+  note: Sit on the floor with everyone else, with your feet pointing away from the monks.
+  gloss: {ខ្ពស់: high, លោក: (title of respect), សង្ឃ: monks}
+  find: "monk etiquette, respect, sit on the floor"
+
+- id: school-coming-back-next-year-q
+  km: ឆ្នាំ ក្រោយ [លោកគ្រូ|អ្នកគ្រូ] មក វិញ ទេ?
+  en: Are you coming back next year, teacher?
+  ctx: 🏫 children, on your last day
+  dir: L
+  band: 4
+  since: 2026-12
+  reply: អត់ ទាន់ ដឹង ទេ | I don't know yet
+  gloss: {ក្រោយ: next, ទេ: "?"}
+  find: "goodbye, leaving, farewell, end of the year"
+
+- id: school-thank-you-for-teaching-my-child
+  km: អរគុណ [លោកគ្រូ|អ្នកគ្រូ] ដែល បង្រៀន កូន ខ្ញុំ
+  en: Thank you for teaching my child, teacher
+  ctx: 👋 a parent, on the last day
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ដែល: for, បង្រៀន: teaching, កូន: child, ខ្ញុំ: my}
+  find: "thanks, goodbye, grateful, end of the year"
+
+- id: school-so-happy-i-got-to-teach-you
+  km: គ្រូ សប្បាយ ចិត្ត ណាស់ ដែល បាន បង្រៀន កូនៗ
+  en: I'm so happy I got to teach you all
+  ctx: 🏫 to your class, last day
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "A teacher calls a class of children {កូនៗ}, my children. With teenagers, a young teacher says {ប្អូនៗ}."
+  gloss: {គ្រូ: I (teacher), សប្បាយ: happy, ចិត្ត: heart, ណាស់: so, ដែល: that, បាន: got to, កូនៗ: you all (children)}
+  scene: It's the last five minutes of the last lesson of the year. Everyone is looking at you.
+  chunks: គ្រូ សប្បាយ ចិត្ត ណាស់ | ដែល បាន បង្រៀន | កូនៗ
+  find: "goodbye, farewell, end of the year, miss you all"
+
+- id: i-teach-science
+  km: ខ្ញុំ បង្រៀន វិទ្យាសាស្ត្រ
+  en: I teach science
+  ctx: 🙂 to a parent
+  dir: S
+  band: 4
+  since: 2026-12
+  after: what-subject-do-you-teach-q
+  answers: what-subject-do-you-teach-q
+  gloss: {បង្រៀន: "teach"}
+  find: "biology, physics, chemistry, subject"
+
+- id: sorry-i-only-teach-at-school
+  heading: Being the teacher
+  km: សុំ ទោស ណា, ខ្ញុំ បង្រៀន តែ នៅ សាលា ទេ
+  en: Sorry, I only teach at school
+  ctx: 🙏 to a neighbor, about private lessons
+  dir: S
+  band: 3
+  since: 2026-12
+  after: teaching-price-per-hour-q
+  answers: teaching-price-per-hour-q
+  gloss: {ណា: (softens it), តែ: only, នៅ: at, ទេ: (only)}
+  scene: The neighbor would like you to give her son private English lessons. You have time, but it isn't something you do.
+  chunks: "សុំ ទោស ណា, | ខ្ញុំ បង្រៀន | តែ នៅ សាលា ទេ"
+  find: "no private lessons, tutoring, tutor, say no, learn english with you"
+  woman: same
+
+- id: class-do-you-have-an-eraser-q
+  heading: What students say
+  km: មាន ជ័រលុប ទេ?
+  en: Do you have an eraser?
+  ctx: ✏️ a student, to the next desk
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: A student has written the whole line in the wrong place and is trying to fix it with a wet finger.
+  find: "rubber, rub out, pencil, correct a mistake"
+
+- id: class-can-i-borrow-your-ruler-q
+  heading: What students say
+  km: សុំ ខ្ចី បន្ទាត់ បន្តិច
+  en: Can I borrow your ruler for a bit?
+  ctx: 🙋 a student, drawing a table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: can I, ខ្ចី: borrow, បន្ទាត់: ruler}
+  reply: យក ទៅ | Go ahead, take it
+  scene: You're drawing a chart on the board, and every line comes out crooked. A student in the front row has just the thing.
+  chunks: "សុំ ខ្ចី | បន្ទាត់ បន្តិច"
+  find: "lend me a ruler, straight line, measure"
+
+- id: class-pass-me-the-glue
+  heading: Little ones, stories, crafts
+  km: ហុច កាវ មក
+  en: Pass me the glue
+  ctx: ✂️ a child, busy with paper flowers
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មក: here}
+  note: "Fine to a child or a friend. To another teacher, start with {ជួយ} and end with {ផង}."
+  scene: At the craft table you're holding a paper flower together with both hands, and the bottle is next to a student.
+  find: "paste, stick, craft, hand me the glue"
+
+- id: class-yes-teacher
+  heading: What students say
+  km: បាទ [លោកគ្រូ|អ្នកគ្រូ]!
+  en: Yes, teacher!
+  ctx: 🙋 a boy, after you call him
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "A girl says {ចាស}. An answer to a teacher without {បាទ} or {ចាស} sounds rude."
+  find: "polite answer, pupil, student"

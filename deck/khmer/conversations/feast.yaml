@@ -1,0 +1,173 @@
+# Celebrations and free time, for everyone: a wedding table, New Year, a ceremony at the neighbor's, volleyball, a hard word.
+# The other voice is always the one the learner doesn't have (spk: f|m), so the two are easy to tell apart.
+- id: dlg-feast-last-chair
+  title: The last empty chair
+  ctx: 💒 a wedding party, looking for a seat
+  woman: same
+  band: 3
+  lines:
+    - who: guest
+      spk: f|m
+      km: មក អង្គុយ នេះ! តុ នេះ នៅ មាន កន្លែង ទំនេរ!
+      en: Come sit here! This table still has room!
+      gloss: {នេះ: [here, this], នៅ: still, មាន: has, កន្លែង: room (a place), ទំនេរ: free}
+    - who: you
+      spk: m
+      km: អរគុណ!
+      en: Thank you!
+    - who: guest
+      spk: f|m
+      km: ខាង ប្រុស ឬ ខាង ស្រី?
+      en: Are you with the groom's side or the bride's side?
+      gloss: {ប្រុស: man (groom), ស្រី: woman (bride)}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ជា មិត្តភក្តិ កូនក្រមុំ
+      en: I'm the bride's friend.
+      gloss: {ខ្ញុំ: I, ជា: am}
+      cue: The bride invited you herself. You two go to the market together every week.
+    - who: guest
+      spk: f|m
+      km: ខាង ណា ក៏ បាន! គ្រប់ ដប់ នាក់ ហើយ, តោះ ញ៉ាំ!
+      en: Either side is fine! There are ten of us now, let's eat!
+      gloss: {ណា: whichever, ក៏: "(also)", បាន: OK, គ្រប់: "(the full)", ហើយ: "(now)", ញ៉ាំ: eat}
+  note: At a wedding the food usually comes when all ten chairs are taken. The welcome was real, and so was the hunger.
+  find: "wedding party, wedding guest, finding a seat"
+
+- id: dlg-feast-phone-dry
+  title: The phone stays dry
+  ctx: 🎉 Khmer New Year, a kid with a bucket
+  band: 3
+  lines:
+    - who: kid next door
+      spk: f|m
+      km: សួស្តី ឆ្នាំ ថ្មី! សុំ ជះ ទឹក បន្តិច!
+      en: Happy New Year! Can I splash you a little?
+      gloss: {សួស្តី: hello, សុំ: may I, បន្តិច: a little}
+    - who: you
+      spk: m
+      km: កុំ ជះ ទឹក! ខ្ញុំ មាន ទូរស័ព្ទ!
+      en: Don't splash me! I have my phone on me!
+      gloss: {ខ្ញុំ: I}
+      cue: Think of what's in your pocket.
+    - who: kid next door
+      spk: f|m
+      km: ចឹង សុំ លាប ម្សៅ បន្តិច! ចាំ ខ្ញុំ កាន់ ទូរស័ព្ទ ឲ្យ!
+      en: Then can I put some powder on you? I'll hold your phone for you!
+      gloss: {ចឹង: then, សុំ: may I, ម្សៅ: powder, បន្តិច: a little, ចាំ: let, ខ្ញុំ: me, ឲ្យ: for (you)}
+    - who: you
+      spk: m
+      km: អរគុណ!
+      en: Thank you!
+    - who: kid next door
+      spk: f|m
+      km: អត់ មាន ទូរស័ព្ទ ហើយ! ឥឡូវ ជះ ទឹក បាន ហើយ!
+      en: You don't have a phone anymore! Now I can splash you!
+      gloss: {អត់: not, ហើយ: ["(anymore)", "(now)"], បាន: can}
+  note: Water and baby powder are how New Year is played, though Phnom Penh and some other places have banned them in recent years. Not everybody asks first, and a plastic bag is safer than a helpful kid.
+  find: "khmer new year, water fight, baby powder, songkran"
+
+- id: dlg-feast-almost-over
+  title: Almost over
+  ctx: 🙏 on the mat, a ceremony at your neighbor's
+  band: 3
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: អង្គុយ បត់ ជើង ណា
+      en: Sit with your legs folded, OK?
+      gloss: {បត់: fold, ជើង: legs, ណា: "OK?"}
+    - who: you
+      spk: m
+      km: អង្គុយ ចឹង បាន ទេ?
+      en: Is it OK to sit like this?
+      gloss: {ចឹង: like this, បាន: OK, ទេ: "?"}
+      cue: You tuck both feet to one side. Check with your neighbor.
+    - who: neighbor
+      spk: f|m
+      km: បាន! ជិត ចប់ ហើយ!
+      en: Yes! It's almost over!
+      gloss: {បាន: OK, ជិត: almost, ចប់: over, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: មាន កៅអី ទេ?
+      en: Is there a chair?
+      gloss: {មាន: is there, ទេ: "?"}
+      cue: An hour later the monks are still chanting, and you can't stay on the floor.
+    - who: neighbor
+      spk: f|m
+      km: មាន! ខ្ញុំ ក៏ ឈឺ ជង្គង់ ដែរ, តោះ!
+      en: Yes! My knees hurt too. Let's go!
+      gloss: {មាន: there is, ខ្ញុំ: "I (my)", ក៏: also, ឈឺ: hurt, ដែរ: too, តោះ: let's go}
+  note: A chair is fine if your knees hurt. Put it at the back, behind the people on the mat.
+  find: "sitting on the floor, monks chanting, blessing, sore knees"
+
+- id: dlg-feast-one-player-short
+  title: One player short
+  ctx: 🏐 a neighbor waves from the net
+  band: 3
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: លេង បាល់ទះ ទេ? ខាង ហ្នឹង ខ្វះ មនុស្ស ម្នាក់ ទៀត!
+      en: Do you want to play volleyball? That side is one person short!
+      gloss: {លេង: play, ទេ: "?", ហ្នឹង: that, ខ្វះ: short (missing), មនុស្ស: person, ម្នាក់: one, ទៀត: more}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ ចេះ លេង ទេ
+      en: I don't know how to play.
+      gloss: {លេង: play, ទេ: "(not)"}
+      cue: Be honest about your volleyball.
+    - who: neighbor
+      spk: f|m
+      km: អត់ អី ទេ, មក! អ្នក ណា ចាញ់ ប៉ាវ ទឹក!
+      en: That's OK, come on! Whoever loses buys the drinks!
+      gloss: {អី: anything, ទេ: "(not)", មក: come, ណា: which(ever), ចាញ់: loses, ប៉ាវ: treats, ទឹក: drinks}
+    - who: you
+      spk: m
+      km: ប៉ុន្មាន ទល់ ប៉ុន្មាន ហើយ?
+      en: What's the score?
+      gloss: {ប៉ុន្មាន: how many, ហើយ: "(by now)"}
+      cue: Twenty minutes later you're out of breath. Ask how it's going.
+    - who: neighbor
+      spk: f|m
+      km: ប្រាំ ទល់ ម្ភៃ! ខ្ញុំ យក ទឹក ដូង, អរគុណ!
+      en: Five to twenty! I'll have a coconut, thank you!
+      gloss: {ខ្ញុំ: I, យក: "(will) take", ទឹក: water, ដូង: coconut}
+  note: The team that's one person short is rarely the one that's winning.
+  find: "playing volleyball, sports, a game with the neighbors, losing"
+
+- id: dlg-feast-hard-word
+  title: One difficult word
+  ctx: 🙂 a new friend, very patient
+  band: 2
+  lines:
+    - who: friend
+      spk: f|m
+      km: ជិត ត្រូវ ហើយ! សាក និយាយ ម្តង ទៀត មើល!
+      en: Almost right! Try saying it one more time!
+      gloss: {ជិត: nearly, ត្រូវ: right, ហើយ: "(now)", សាក: try, និយាយ: say, ម្តង: one time, ទៀត: more, មើល: "(and see)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ និយាយ ខុស ហ្អេ?
+      en: Did I say it wrong?
+      gloss: {ខ្ញុំ: I, និយាយ: say, ហ្អេ: "?"}
+      cue: You try again. Your friend bites back a smile.
+    - who: friend
+      spk: f|m
+      km: អត់ អី ទេ, បន្តិច ម្តងៗ!
+      en: That's OK, little by little!
+      gloss: {អី: anything, ទេ: "(not)", បន្តិច: a bit}
+    - who: you
+      spk: m
+      km: ពាក្យ ហ្នឹង ពិបាក និយាយ ណាស់!
+      en: That word is so hard to say!
+      gloss: {ហ្នឹង: that, ពិបាក: hard, និយាយ: say, ណាស់: so}
+      cue: Fifth try, and it still won't come out right. Complain about it.
+    - who: friend
+      spk: f|m
+      km: ហ្នឹង ជា ឈ្មោះ ខ្ញុំ!
+      en: That's my name!
+      gloss: {ហ្នឹង: that, ជា: is, ខ្ញុំ: my}
+  note: Names are often the hardest words of all. Everybody is happy when you keep trying theirs.
+  find: "learning khmer, pronunciation, practicing, saying a name"

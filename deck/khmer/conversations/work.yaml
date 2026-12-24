@@ -1,0 +1,480 @@
+- id: dlg-work-busy-lunch
+  title: Too busy for lunch
+  ctx: 🏢 noon at the office, you're still typing
+  band: 2
+  topic: work
+  woman: same
+  lines:
+    - who: colleague
+      spk: f|m
+      km: ម៉េច អត់ ទៅ ញ៉ាំ បាយ?
+      en: How come you're not going to lunch?
+      gloss: {ម៉េច: how come, អត់: not, បាយ: a meal}
+    - who: you
+      spk: m
+      km: ខ្ញុំ រវល់
+      en: I'm busy.
+      gloss: {ខ្ញុំ: I}
+    - who: colleague
+      spk: f|m
+      km: ញ៉ាំ សិន ទៅ! មក អង្គុយ ជាមួយ គ្នា!
+      en: Eat first! Come sit with us!
+      gloss: {សិន: first, ទៅ: go on, គ្នា: each other}
+    - who: you
+      spk: m
+      km: អ្នក ណា ធ្វើ? ឆ្ងាញ់ ណាស់!
+      en: Who made this? It's delicious!
+      gloss: {អ្នក: person, ណា: which, ធ្វើ: made, ណាស់: so}
+      cue: You sat down and had a bite. Find out who the cook is, and praise the food.
+    - who: colleague
+      spk: f|m
+      km: ម៉ាក់ ខ្ញុំ! គាត់ ខ្ចប់ ឲ្យ បង ដែរ!
+      en: My mom! She packed some for you too!
+      gloss: {ខ្ញុំ: my, គាត់: she, ខ្ចប់: packed, ឲ្យ: for, បង: you, ដែរ: too}
+  note: "“Busy” rarely gets you out of lunch. {ញ៉ាំ ហើយ}, “I've already eaten”, sometimes does."
+  find: "eat together, lunch break"
+
+- id: dlg-work-almost-finished
+  title: Almost finished
+  ctx: 💻 the boss stops at your desk about the report
+  band: 2
+  topic: work
+  lines:
+    - who: boss
+      spk: f|m
+      km: រួច ហើយ នៅ?
+      en: Is it finished yet?
+      gloss: {រួច: finished, ហើយ: already, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ធ្វើ ជិត រួច ហើយ
+      en: I've almost finished it.
+      gloss: {ខ្ញុំ: I, ធ្វើ: do, ជិត: almost, រួច: finished}
+      cue: Say you're nearly there.
+    - who: boss
+      spk: f|m
+      km: ឲ្យ មើល ផង!
+      en: Let me see!
+      gloss: {ឲ្យ: let, មើល: look, ផង: please}
+    - who: you
+      spk: m
+      km: មាន បញ្ហា បន្តិច
+      en: There's a small problem.
+      gloss: {មាន: there is, បន្តិច: a little}
+      cue: The page is still empty. Admit to a problem, but make it sound tiny.
+    - who: boss
+      spk: f|m
+      km: អត់ ទាន់ ចាប់ផ្តើម ហ្អេ? តោះ, ធ្វើ ជាមួយ គ្នា!
+      en: You haven't started yet, have you? Come on, let's do it together!
+      gloss: {អត់: not, ទាន់: yet, ហ្អេ: "right?", ធ្វើ: do, គ្នា: each other}
+  note: "A “small problem” comes in every size. When someone tells you {មាន បញ្ហា បន្តិច}, smile and ask to see it."
+  find: "deadline, report"
+
+- id: dlg-work-day-off
+  title: Just one day off
+  ctx: 🙏 one of your staff, at closing time
+  band: 3
+  topic: business
+  lines:
+    - who: staff
+      spk: f|m
+      km: បង, ស្អែក សុំ ច្បាប់ បាន ទេ?
+      en: Can I have tomorrow off?
+      gloss: {បង: "(to you, politely)", សុំ: ask for, ច្បាប់: time off, បាន: can, ទេ: "?"}
+    - who: you
+      spk: m
+      km: មាន រឿង អី?
+      en: What's the matter?
+      gloss: {មាន: there is, រឿង: matter, អី: what}
+      cue: You hope it's nothing bad. Ask.
+    - who: staff
+      spk: f|m
+      km: ស្អែក ផ្ទះ ខ្ញុំ មាន បុណ្យ
+      en: There's a ceremony at my house tomorrow.
+      gloss: {ផ្ទះ: house, ខ្ញុំ: my, មាន: there is, បុណ្យ: ceremony}
+    - who: you
+      spk: m
+      km: អ្នក ណា មក ជំនួស បាន?
+      en: Who can come instead?
+      gloss: {អ្នក: person, ណា: which, បាន: can}
+      cue: That's fine with you, but somebody has to cover the shift.
+    - who: staff
+      spk: f|m
+      km: ខ្ញុំ ហៅ គេ អស់ ហើយ! បង មក ដែរ ណា!
+      en: I've invited everybody! You come too, OK?
+      gloss: {ខ្ញុំ: I, ហៅ: invite, គេ: people, អស់: all, បង: you, ដែរ: too, ណា: "OK?"}
+  note: The invitation is real. Close early and go, even for an hour, with a little money in an envelope.
+  find: "time off, leave, cover a shift"
+
+- id: dlg-work-like-this
+  title: The coffee heart
+  ctx: ☕ your café, the new barista's first day
+  band: 2
+  topic: business
+  lines:
+    - who: you
+      spk: m
+      km: មើល ខ្ញុំ ធ្វើ សិន
+      en: Watch me do it first.
+      gloss: {មើល: watch, ខ្ញុំ: me, ធ្វើ: do, សិន: first}
+      cue: Before the barista tries, show how it's done.
+    - who: barista
+      spk: f|m
+      km: អញ្ចេះ ហ្អេ?
+      en: Like this?
+      gloss: {ហ្អេ: "?"}
+    - who: you
+      spk: m
+      km: មិន មែន ចឹង ទេ, អញ្ចេះ វិញ!
+      en: Not like that, like this!
+      gloss: {មែន: "(it is)", ចឹង: like that, ទេ: "(not)", វិញ: instead}
+      cue: Not quite. Show it once more.
+    - who: barista
+      spk: f|m
+      km: ចុះ ឥឡូវ?
+      en: How about now?
+      gloss: {ចុះ: what about}
+    - who: you
+      spk: m
+      km: ស្អាត ជាង ខ្ញុំ ធ្វើ ទៅ ទៀត!
+      en: That's even prettier than mine!
+      gloss: {ស្អាត: pretty, ខ្ញុំ: I, ធ្វើ: make, ទៅ: "(even)", ទៀត: more}
+      cue: This heart beats yours. Admit it.
+  note: Praise counts double when the others can hear it. Talk about real mistakes in private.
+  find: "training, teach, show how"
+
+- id: dlg-work-payday
+  title: Payday at last
+  ctx: 🍜 lunch with a colleague, end of the month
+  band: 3
+  topic: work
+  lines:
+    - who: colleague
+      spk: f|m
+      km: ថ្ងៃ នេះ បើក លុយ ខែ!
+      en: Today is payday!
+      gloss: {នេះ: this, បើក: get paid, ខែ: monthly}
+    - who: you
+      spk: m
+      km: ចឹង បង ប៉ាវ ហ្អេ?
+      en: So you're paying?
+      gloss: {ចឹង: so, បង: you, ប៉ាវ: pay (for us), ហ្អេ: "right?"}
+      cue: Good news! Half joking, ask if that means lunch is on your colleague.
+    - who: colleague
+      spk: f|m
+      km: អត់ ទេ, ផ្ញើ ឲ្យ ម៉ាក់ អស់ ហើយ!
+      en: No, I already sent it all to my mom!
+      gloss: {អត់: "no", ទេ: "(not)", ផ្ញើ: sent, ឲ្យ: to, ម៉ាក់: (my) mom, អស់: all}
+    - who: you
+      spk: m
+      km: ថ្ងៃ នេះ ខ្ញុំ ប៉ាវ
+      en: I'm paying today.
+      gloss: {នេះ: this, ខ្ញុំ: I, ប៉ាវ: pay (for us)}
+      cue: Be nice. Lunch is on you.
+    - who: colleague
+      spk: f|m
+      km: អរគុណ! ចាំ បើក លុយ ខែ សង វិញ!
+      en: Thanks! I'll pay you back on payday!
+      gloss: {ចាំ: wait till, បើក: get paid, ខែ: monthly}
+  note: Most of a salary has a place to go before it arrives, often to the parents in the village.
+  find: "salary, wages, lunch"
+
+- id: dlg-work-unhappy-customer
+  title: Table three isn't happy
+  ctx: 🍽️ your restaurant, the lunch rush
+  band: 3
+  topic: business
+  lines:
+    - who: customer
+      spk: f|m
+      km: ខ្ញុំ ចាំ កន្លះ ម៉ោង ហើយ!
+      en: I've been waiting for half an hour!
+      gloss: {ខ្ញុំ: I, ចាំ: wait, ម៉ោង: hour}
+    - who: you
+      spk: m
+      km: សុំ ទោស ដែល ឲ្យ ចាំ យូរ
+      en: Sorry to keep you waiting so long.
+      gloss: {សុំ: ask for, ដែល: that, ឲ្យ: made (you), ចាំ: wait}
+    - who: customer
+      spk: f|m
+      km: ហើយ មួយ នេះ, ខ្ញុំ អត់ បាន ហៅ ទេ!
+      en: And I didn't order this one!
+      gloss: {ហើយ: and, នេះ: this, ខ្ញុំ: I, បាន: did, ហៅ: order, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: អត់ គិត លុយ ទេ
+      en: It's free.
+      gloss: {អត់: not, គិត: charge, ទេ: "(not)"}
+      cue: Make up for it. The dish is on the house.
+    - who: customer
+      spk: f|m
+      km: អត់ គិត លុយ ហ្អេ? ចឹង ខ្ញុំ ញ៉ាំ!
+      en: It's free? Then I'll eat it!
+      gloss: {អត់: not, គិត: charge, ហ្អេ: "huh?", ចឹង: then, ខ្ញុំ: I}
+  note: A quiet apology and something free will settle most complaints. Raising your voice only makes it worse.
+  find: "complaint, angry customer, wrong order"
+
+- id: dlg-work-first-foreign-customer
+  title: First day, first foreigner
+  ctx: ☕ your café, the new waiter's first day
+  band: 2
+  topic: business
+  lines:
+    - who: new waiter
+      spk: f|m
+      km: ភ្ញៀវ បារាំង មក ហើយ! ខ្ញុំ អត់ ចេះ អង់គ្លេស ទេ!
+      en: A foreign customer's here! I can't speak English!
+      gloss: {ភ្ញៀវ: customer, បារាំង: foreign, មក: come, ខ្ញុំ: I, អត់: not, ចេះ: can (speak), ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: និយាយ ខ្មែរ ទៅ!
+      en: Just speak Khmer!
+      gloss: {ទៅ: go on}
+      cue: You know this customer, a regular who's been in Cambodia for years. Tell your waiter what to do.
+    - who: new waiter
+      spk: f|m
+      km: យក អី ដែរ បង?
+      en: What can I get you?
+      gloss: {យក: have, អី: what, ដែរ: "(softener)", បង: "(to a customer)"}
+    - who: foreign customer
+      spk: m|f
+      km: កាហ្វេ ទឹកដោះគោ ទឹកកក, ស្ករ តិច
+      en: Iced coffee with milk, less sugar.
+      gloss: {តិច: a little}
+    - who: new waiter
+      spk: f|m
+      km: យី! ចេះ និយាយ ខ្មែរ ដែរ!
+      en: Oh! You speak Khmer!
+      gloss: {ចេះ: can, ដែរ: too}
+  note: Many people learn their first English at work. A calm first customer helps more than a lesson.
+  find: "new staff, first day, waiter, foreigner, regular customer"
+
+- id: dlg-work-count-your-pay
+  title: Count it first
+  ctx: 💵 your guesthouse, the last day of the month
+  band: 2
+  topic: business
+  lines:
+    - who: you
+      spk: m
+      km: នេះ លុយ ខែ, រាប់ មើល សិន
+      en: Here's your pay. Count it first.
+      gloss: {ខែ: monthly, មើល: "(and see)", សិន: first}
+      cue: It's payday. Hand over the envelope, and have the money checked right away.
+    - who: housekeeper
+      spk: f|m
+      km: បង រាប់ ខុស ហើយ! លើស ម្ភៃ ដុល្លារ!
+      en: You counted wrong! It's twenty dollars too much!
+      gloss: {បង: you, ខុស: wrong, លើស: too much}
+    - who: you
+      spk: m
+      km: អត់ ខុស ទេ, ខ្ញុំ ថែម ឲ្យ
+      en: It's not wrong. I added some extra for you.
+      gloss: {អត់: not, ខុស: wrong, ទេ: "(not)", ខ្ញុំ: I, ថែម: add extra, ឲ្យ: for (you)}
+      cue: The twenty is on purpose, after a very busy month. Clear that up.
+    - who: housekeeper
+      spk: f|m
+      km: អរគុណ បង! ខែ ក្រោយ រាប់ ខុស ទៀត ណា!
+      en: Thank you! Count wrong again next month, OK?
+      gloss: {បង: "(to you)", ក្រោយ: next, ខុស: wrong, ទៀត: again, ណា: "OK?"}
+  note: "{ថែម} is adding something extra: money, rice, ice."
+  find: "salary, bonus, wages, payday, extra money"
+
+- id: dlg-work-first-one-here
+  title: Ten past six
+  ctx: 🚐 the car in front of the office, a field trip
+  band: 2
+  topic: work
+  lines:
+    - who: you
+      spk: m
+      km: សុំ ទោស មក យឺត
+      en: Sorry I'm late.
+      gloss: {មក: come, យឺត: late}
+      cue: The car was supposed to leave at six. You come running.
+    - who: driver
+      spk: m
+      km: អត់ អី ទេ, បង មក មុន គេ!
+      en: That's OK, you're the first one here!
+      gloss: {អត់: not, អី: anything, ទេ: "(not)", បង: you, មុន: before, គេ: the others}
+    - who: colleague on the phone
+      spk: f
+      km: អាឡូ! ខ្ញុំ ជិត ដល់ ហើយ!
+      en: Hello? I'm almost there!
+      gloss: {ខ្ញុំ: I, ជិត: almost, ដល់: arrive}
+    - who: driver
+      spk: m
+      km: ទើបតែ ក្រោក មែន ទេ?
+      en: You just got up, didn't you?
+      gloss: {ទើបតែ: just, ក្រោក: get up, មែន: right, ទេ: "?"}
+    - who: you
+      spk: m
+      km: តោះ ទៅ ញ៉ាំ កាហ្វេ
+      en: Let's go get some coffee.
+      gloss: {ទៅ: go, ញ៉ាំ: drink}
+      cue: This will take a while, and the stall across the street is open. Invite the driver.
+  note: "{ជិត ដល់ ហើយ}, “almost there”, can mean around the corner or still in the shower."
+  find: "field trip, leaving early, waiting for people, late, car"
+
+- id: dlg-work-too-angry
+  title: After a loud morning
+  ctx: 🏢 at a colleague's desk, almost one o'clock
+  band: 3
+  topic: work
+  lines:
+    - who: you
+      spk: m
+      km: សុំ ទោស, អម្បាញ់មិញ ខ្ញុំ ខឹង ពេក
+      en: Sorry, I got too angry a moment ago.
+      gloss: {ខ្ញុំ: I}
+      cue: You raised your voice about something small. Go and make it right.
+    - who: colleague
+      spk: f|m
+      km: អត់ អី ទេ! ញ៉ាំ បាយ នៅ?
+      en: That's OK! Have you eaten yet?
+      gloss: {អត់: not, អី: anything, ទេ: "(not)", បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: នៅ ទេ
+      en: Not yet.
+      gloss: {នៅ: not yet, ទេ: "(not)"}
+      cue: You haven't had a thing since early this morning.
+    - who: colleague
+      spk: f|m
+      km: ឃើញ ទេ? ខឹង មក ពី ឃ្លាន! តោះ ទៅ ញ៉ាំ បាយ!
+      en: See? You were angry because you were hungry! Let's go eat!
+      gloss: {ទេ: "?", មក: "(comes)", ពី: from, ទៅ: go, បាយ: a meal}
+  note: "{ខឹង} is angry, {ឃ្លាន} is hungry. Some days the second explains the first."
+  find: "apologize, sorry, shouted, angry at work, lunch together"
+
+- id: dlg-work-three-days-off
+  title: Three days off
+  ctx: 🏢 two people from your team at your desk
+  band: 3
+  topic: work
+  lines:
+    - who: colleague
+      spk: f
+      km: ខែ ក្រោយ ប្អូន ស្រី ខ្ញុំ រៀបការ, សុំ ច្បាប់ បី ថ្ងៃ
+      en: My little sister's getting married next month. I'd like three days off.
+      gloss: {ក្រោយ: next, ប្អូន: younger sibling, ស្រី: female, ខ្ញុំ: my, សុំ: ask for, ច្បាប់: time off}
+    - who: you
+      spk: m
+      km: បាន! អបអរសាទរ!
+      en: Sure! Congratulations!
+      gloss: {បាន: "OK"}
+      cue: Of course that's fine, and it's happy news.
+    - who: young colleague
+      spk: m
+      km: ខ្ញុំ ក៏ សុំ បី ថ្ងៃ ដែរ!
+      en: I'd like three days off too!
+      gloss: {ខ្ញុំ: I, ក៏: also, សុំ: ask for, ដែរ: too}
+    - who: you
+      spk: m
+      km: ទៅ ស៊ី ការ ដែរ ហ្អេ?
+      en: You're going to the wedding too?
+      gloss: {ទៅ: go, ស៊ី: eat, ការ: wedding, ដែរ: too, ហ្អេ: "?"}
+      cue: Can it be the same wedding? Ask him.
+    - who: young colleague
+      spk: m
+      km: បាទ, ខ្ញុំ ហ្នឹង ហើយ កូនកំលោះ!
+      en: Yes, I'm the groom!
+      gloss: {ខ្ញុំ: I, ហ្នឹង: "(the one)", ហើយ: "(exactly)"}
+  note: "{ប្អូន} alone can be a sister or a brother. {ប្អូន ស្រី} makes it a sister."
+  find: "day off, leave, wedding, time off, ceremony"
+
+- id: dlg-work-too-salty
+  title: The plate that came back
+  ctx: 🍳 your restaurant's kitchen, noon
+  band: 3
+  topic: business
+  lines:
+    - who: waitress
+      spk: f
+      km: ភ្ញៀវ ថា ប្រៃ ពេក
+      en: The customer says it's too salty.
+      gloss: {ភ្ញៀវ: customer, ថា: say}
+    - who: cook
+      spk: m
+      km: អត់ ប្រៃ ទេ! ភ្លក់ មើល!
+      en: It's not salty! Taste it!
+      gloss: {អត់: not, ទេ: "(not)", មើល: "(and see)"}
+    - who: you
+      spk: m
+      km: ប្រៃ មែន! ធ្វើ ថ្មី ឲ្យ គេ ផង
+      en: It really is salty! Please make them a new one.
+      gloss: {ធ្វើ: make, ថ្មី: new, ឲ្យ: for, គេ: them, ផង: please}
+      cue: One spoonful, and you reach for the water. The customer is right, and still hungry.
+    - who: cook
+      spk: m
+      km: បាន! ទុក អា នេះ ឲ្យ ខ្ញុំ, ខ្ញុំ ចូលចិត្ត ញ៉ាំ ប្រៃ!
+      en: OK! Save this one for me, I like salty food!
+      gloss: {បាន: "OK", ទុក: save, អា: (this) one, នេះ: this, ឲ្យ: for, ខ្ញុំ: [me, I], ញ៉ាំ: eat}
+  note: Taste first, then decide. A new plate costs less than an argument.
+  find: "complaint, food sent back, unhappy customer, cook"
+
+- id: dlg-work-drawer-short
+  title: Twenty dollars short
+  ctx: 🌙 your café after closing, everybody's still there
+  band: 4
+  topic: business
+  lines:
+    - who: you
+      spk: m
+      km: លុយ ក្នុង ថត ខ្វះ ម្ភៃ ដុល្លារ
+      en: The money in the drawer is twenty dollars short.
+      gloss: {ក្នុង: in, ថត: drawer, ខ្វះ: be short}
+      cue: You've counted the cash twice. Say calmly what you found.
+    - who: waiter
+      spk: f|m
+      km: មិន មែន ខ្ញុំ ទេ!
+      en: It wasn't me!
+      gloss: {មិន: not, មែន: "(it is)", ខ្ញុំ: me, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ ចោទ អ្នក ណា ទេ
+      en: I'm not accusing anyone.
+      gloss: {ខ្ញុំ: I, អត់: not, អ្នក: person, ណា: any, ទេ: "(not)"}
+      cue: Nobody should be afraid. Make that clear.
+    - who: cook
+      spk: m|f
+      km: ព្រឹក មិញ បង យក ទៅ ផ្សារ តើ!
+      en: You took it to the market this morning, remember?
+      gloss: {មិញ: "(just past)", បង: you, យក: take, ទៅ: to, តើ: "(remember?)"}
+    - who: waiter
+      spk: f|m
+      km: អត់ អី ទេ, ខ្ញុំ ក៏ អត់ ចោទ អ្នក ណា ដែរ!
+      en: That's OK, I'm not accusing anyone either!
+      gloss: {អត់: not, អី: anything, ទេ: "(not)", ខ្ញុំ: I, ក៏: also, អ្នក: person, ណា: any, ដែរ: either}
+  note: "Now it's your turn: {សុំ ទោស, ខ្ញុំ ខុស}, “Sorry, my mistake.”"
+  find: "missing money, cash register, mistake, blame"
+
+- id: dlg-work-what-we-decided
+  title: What the meeting decided
+  ctx: 🏢 the end of a long meeting, almost noon
+  band: 3
+  topic: work
+  lines:
+    - who: boss
+      spk: f|m
+      km: មាន អី ចង់ សួរ ទេ?
+      en: Is there anything you want to ask?
+      gloss: {មាន: there is, អី: anything, ចង់: want to, ទេ: "?"}
+    - who: you
+      spk: m
+      km: ប្រជុំ លើក ក្រោយ ពេល ណា?
+      en: When is the next meeting?
+      gloss: {ប្រជុំ: meeting, លើក: time, ក្រោយ: next, ពេល: time, ណា: which}
+      cue: You have your calendar open. Find out when you'll all be back here.
+    - who: boss
+      spk: f|m
+      km: ថ្ងៃ ព្រហស្បតិ៍. ចុះ ថ្ងៃ នេះ, យើង សម្រេច ថា ម៉េច?
+      en: On Thursday. And what did we decide today?
+      gloss: {ចុះ: and, នេះ: this, យើង: we, ថា: "(that)", ម៉េច: what}
+    - who: colleague
+      spk: m|f
+      km: សម្រេច ថា, ទៅ ញ៉ាំ បាយ សិន!
+      en: We decided to go eat first!
+      gloss: {ថា: "(that)", ទៅ: go, បាយ: (a meal), សិន: first}
+  note: "{សម្រេច ថា} is \"decided that\". What comes after it is the decision."
+  find: "meeting, next meeting, lunch, office"

@@ -1,0 +1,336 @@
+- id: dlg-rent-water-included
+  title: Water included
+  ctx: 🔑 looking at a ground-floor room
+  band: 3
+  topic: renting
+  lines:
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: មួយ ខែ មួយ រយ ហាសិប, រួម ទាំង ទឹក
+      en: It's a hundred and fifty a month, water included.
+      gloss: {មួយ: [a, one], រួម: include, ទាំង: also}
+    - who: you
+      spk: m
+      km: នៅ នេះ លិច ទឹក ទេ?
+      en: Does it flood here?
+      gloss: {នៅ: at, នេះ: here, លិច: flood, ទេ: "?"}
+      cue: There's a brown line all along the wall, as if from high water. Ask about it.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: អត់ ដែល លិច ទេ!
+      en: It has never flooded!
+      gloss: {អត់: not, លិច: flood, ទេ: "(not)"}
+    - who: "[her husband|his wife]"
+      spk: m|f
+      km: ឆ្នាំ មុន ត្រឹម ជង្គង់!
+      en: Last year it was up to the knees!
+      gloss: {មុន: last}
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ចឹង មួយ រយ ម្ភៃ ទៅ!
+      en: A hundred and twenty, then!
+      gloss: {ចឹង: in that case, ទៅ: go on}
+  note: "{រួម ទាំង ទឹក} means the water bill. The flood is extra."
+  find: "apartment, room for rent, flooding"
+
+- id: dlg-rent-move-the-bed
+  title: Move the bed
+  ctx: 🌧️ calling about your room
+  band: 3
+  topic: renting
+  lines:
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: អាឡូ, មាន ការ អី បង?
+      en: Hello? What do you need?
+      gloss: {ការ: business, អី: what, បង: you}
+    - who: you
+      spk: m
+      km: ដំបូល លេច ទឹក
+      en: The roof is leaking.
+      cue: The rain is coming in from above, right onto your bed. Say what's wrong.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ខិត គ្រែ ចេញ សិន, ស្អែក ជាង មក
+      en: Move the bed away for now. The repairman is coming tomorrow.
+      gloss: {ខិត: move, ចេញ: away, សិន: for now, ជាង: repairman, មក: come}
+    - who: you
+      spk: m
+      km: ខិត បី ដង ហើយ!
+      en: I've already moved it three times!
+      gloss: {ខិត: moved, ហើយ: already}
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ចឹង ចាំ ខ្ញុំ យក ធុង ទៅ ឲ្យ
+      en: Then I'll bring you a bucket.
+      gloss: {ចឹង: in that case, ចាំ: "(let me)", ខ្ញុំ: I, យក: take, ធុង: bucket, ទៅ: "(over)", ឲ្យ: for (you)}
+  note: "In the rainy season every {ជាង} in town is busy on somebody else's roof. Until he comes, there's the bucket."
+  find: "leaky roof, dripping, my landlord, plumber"
+
+- id: dlg-rent-first-day
+  title: The cleaner's first day
+  ctx: 🧹 your kitchen, a new cleaner
+  band: 3
+  topic: renting
+  lines:
+    - who: cleaner
+      spk: f|m
+      km: អា នេះ បោះ ចោល ទេ បង?
+      en: Should I throw this away?
+      gloss: {អា: "(the)", នេះ: this, ចោល: away, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: កុំ! ខ្ញុំ អត់ ទាន់ ញ៉ាំ អស់ ទេ!
+      en: Don't! I haven't finished eating it!
+      gloss: {ទាន់: yet, អស់: all of it, ទេ: "(not)"}
+      cue: "That's your breakfast, and there's still some left! Stop [her|him] and say why."
+    - who: cleaner
+      spk: f|m
+      km: សុំ ទោស! ស្អែក ខ្ញុំ មក ទៀត ទេ?
+      en: Sorry! Should I come again tomorrow?
+      gloss: {សុំ: ask for, ខ្ញុំ: I, មក: come, ទៀត: again, ទេ: "?"}
+    - who: you
+      spk: m
+      km: មក មួយ អាទិត្យ ម្តង បាន ទេ?
+      en: Can you come once a week?
+      gloss: {អាទិត្យ: week, ម្តង: once, បាន: can, ទេ: "?"}
+      cue: Every day is too much. Suggest one day a week.
+    - who: cleaner
+      spk: f|m
+      km: មួយ អាទិត្យ ពីរ ដង ល្អ ជាង!
+      en: Twice a week would be better!
+      gloss: {អាទិត្យ: week, ល្អ: good, ជាង: more}
+  note: "[She|He] has seen the kitchen. Trust [her|him]."
+  find: "housekeeper, maid, cleaning"
+
+- id: dlg-rent-eighty-dollars
+  title: Eighty dollars?!
+  ctx: 🧾 at your door, month's end
+  band: 3
+  topic: renting
+  lines:
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ខែ នេះ ថ្លៃ ភ្លើង ប៉ែតសិប ដុល្លារ
+      en: The electricity is eighty dollars this month.
+      gloss: {នេះ: this, ថ្លៃ: cost, ភ្លើង: electricity}
+    - who: you
+      spk: m
+      km: សុំ មើល វិក្កយបត្រ បាន ទេ?
+      en: Can I see the bill?
+      gloss: {សុំ: may I, មើល: see, បាន: can, ទេ: "?"}
+      cue: You were away for two weeks. Ask to have a look at it in writing.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: បាន, នេះ, បន្ទប់ លេខ ប្រាំបី
+      en: Sure. Here, room eight.
+      gloss: {បាន: sure, នេះ: here}
+    - who: you
+      spk: m
+      km: ខ្ញុំ នៅ បន្ទប់ លេខ បួន!
+      en: I'm in room four!
+      gloss: {ខ្ញុំ: I, នៅ: live in}
+      cue: You live in room four. Say so.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: អូ, ច្រឡំ ហើយ! បន្ទប់ បង តែ ដប់ពីរ ដុល្លារ ទេ
+      en: Oh, I got it mixed up! Your room is only twelve dollars.
+      gloss: {ហើយ: "(already)", បង: your, តែ: only, ទេ: "(no more)"}
+  note: Many buildings have a meter for each room, read by hand. Take a photo of yours every month.
+  find: "electric bill, power bill, my landlord"
+
+- id: dlg-rent-does-it-catch-rats
+  title: Who else is moving in?
+  ctx: 🔑 looking at a room, the owner has questions
+  band: 2
+  topic: renting
+  lines:
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: នៅ ប៉ុន្មាន នាក់?
+      en: How many people will live here?
+      gloss: {នៅ: live (here), ប៉ុន្មាន: how many}
+    - who: you
+      spk: m
+      km: ពីរ នាក់, ហើយ មាន ឆ្មា មួយ
+      en: Two of us, and there's a cat.
+      gloss: {ហើយ: and, មាន: there's, មួយ: one}
+      cue: "You're moving in with a friend, and you're bringing a pet. It says meow. Tell [her|him]."
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ឆ្មា ហ្នឹង ចេះ ចាប់ កណ្តុរ ទេ?
+      en: Does that cat know how to catch rats?
+      gloss: {ហ្នឹង: that, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ ចេះ ទេ, វា ដេក ពេញ មួយ ថ្ងៃ
+      en: No, it doesn't. It sleeps all day.
+      gloss: {អត់: not, ចេះ: know how, ទេ: "(not)", ពេញ: whole, មួយ: "(one)"}
+      cue: Be honest. From morning to evening it lies on the sofa with its eyes shut.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ដូច ខ្ញុំ ចឹង! បាន, មក នៅ មក!
+      en: Just like me! OK, come live here!
+      gloss: {ដូច: like, ខ្ញុំ: me, ចឹង: "(that way)", បាន: OK, មក: [come, "(come on)"], នៅ: live (here)}
+  note: Bringing a pet? Ask before you pay the deposit.
+  find: "pets, apartment, roommate"
+
+- id: dlg-rent-friends-tonight
+  title: A friendly warning
+  ctx: 🏘️ at the neighbor's gate, late afternoon
+  band: 2
+  topic: renting
+  lines:
+    - who: you
+      spk: m
+      km: យប់ នេះ មិត្តភក្តិ មក លេង ផ្ទះ ខ្ញុំ
+      en: Some friends are coming to my house tonight.
+      gloss: {នេះ: this, មក: come, លេង: "(to hang out)", ខ្ញុំ: my}
+      cue: You're having a little party this evening. Let [her|him] know.
+    - who: neighbor
+      spk: f|m
+      km: ច្រៀង ខារ៉ាអូខេ ទៀត ហ្អេ?
+      en: Are you singing karaoke again?
+      gloss: {ទៀត: again, ហ្អេ: "?"}
+    - who: you
+      spk: m
+      km: បើ ឡូឡា ពេក, ប្រាប់ ខ្ញុំ ណា
+      en: If it's too noisy, tell me, OK?
+      gloss: {ខ្ញុំ: me, ណា: "OK?"}
+      cue: "[She|He] heard every song last time. Ask [her|him] to let you know when it's too much."
+    - who: neighbor
+      spk: f|m
+      km: ហើយ បើ សប្បាយ, ហៅ ខ្ញុំ ផង ណា!
+      en: And if it's fun, call me too, OK?
+      gloss: {ហើយ: and, ហៅ: call, ខ្ញុំ: me, ផង: too, ណា: "OK?"}
+  note: Telling the neighbors beforehand is good manners. Inviting them is better.
+  find: "party, noise, housewarming"
+
+- id: dlg-rent-turn-off-the-water
+  title: Wet feet
+  ctx: 📱 calling your [landlady|landlord], almost midnight
+  band: 3
+  topic: renting
+  lines:
+    - who: you
+      spk: m
+      km: លេច ទឹក ខ្លាំង ណាស់! បិទ ទឹក ត្រង់ ណា?
+      en: It's leaking so badly! Where do you turn off the water?
+      gloss: {ខ្លាំង: hard, ណាស់: so, បិទ: turn off, ត្រង់: at, ណា: where}
+      cue: A pipe in the kitchen has burst. Say how bad it is, and ask where to shut it off.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ក្រោយ ផ្ទះ, ក្បែរ របង
+      en: Behind the house, next to the fence.
+      gloss: {ក្រោយ: behind, របង: fence}
+    - who: you
+      spk: m
+      km: បិទ ហើយ, តែ នៅ តែ លេច!
+      en: I turned it off, but it's still leaking!
+      gloss: {បិទ: turned off, ហើយ: "(already)", តែ: [but, "(still)"], នៅ: still}
+      cue: You found the tap outside and closed it. The kitchen floor is as wet as before.
+    - who: neighbor
+      spk: m|f
+      km: អ្នក ណា បិទ ទឹក? ខ្ញុំ កំពុង ងូតទឹក!
+      en: Who turned off the water? I'm taking a shower!
+      gloss: {អ្នក: "(person)", ណា: which, បិទ: turned off, ខ្ញុំ: I}
+  note: Ask where your water shuts off on the day you move in, and which one is the neighbor's.
+  find: "burst pipe, flood, plumber, emergency, shut off valve"
+
+- id: dlg-rent-electrician-almost-there
+  title: Is he coming or not?
+  ctx: 📱 waiting for a repairman, day two
+  band: 3
+  topic: renting
+  lines:
+    - who: you
+      spk: m
+      km: អាឡូ, ខ្ញុំ ចាំ តាំងពី ព្រឹក
+      en: Hello? I've been waiting since this morning.
+      gloss: {ខ្ញុំ: I, ចាំ: wait, ព្រឹក: morning}
+      cue: He said eight o'clock. It's four in the afternoon, and you haven't left the house. Tell him.
+    - who: electrician
+      spk: m
+      km: បាទ បង, ជិត ដល់ ហើយ!
+      en: Yes, I'm almost there!
+      gloss: {បង: "(you)", ជិត: almost, ដល់: arrive, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ម្សិលមិញ ក៏ ថា ចឹង ដែរ!
+      en: You said that yesterday too!
+      gloss: {ក៏: also, ថា: said, ចឹង: that, ដែរ: too}
+      cue: The day before, you heard the very same words, and nobody came.
+    - who: electrician
+      spk: m
+      km: ចឹង បើក របង ឲ្យ ផង! ខ្ញុំ នៅ មុខ ផ្ទះ ហើយ!
+      en: Then please open the gate! I'm in front of your house!
+      gloss: {ចឹង: then, របង: gate, ឲ្យ: for (me), ផង: please, ខ្ញុំ: I, នៅ: at, មុខ: front, ហើយ: "(already)"}
+  note: "{ជិត ដល់ ហើយ} is what everyone says on the phone, however far away they are."
+  find: "late, repair, technician, no power"
+
+- id: dlg-rent-guard-waits-up
+  title: Someone's still awake
+  ctx: 🌙 at your gate, coming home very late
+  band: 3
+  topic: renting
+  lines:
+    - who: you
+      spk: m
+      km: ពូ, ម៉េច អត់ ទាន់ ដេក?
+      en: Uncle, how come you're not asleep yet?
+      gloss: {ពូ: uncle, ម៉េច: how come, អត់: not, ទាន់: yet}
+      cue: The old guard is usually in his hammock by now, but he's sitting there wide awake. Ask him about it.
+    - who: guard
+      spk: m
+      km: ចាំ ក្មួយ ហ្នឹង!
+      en: I'm waiting for you!
+      gloss: {ចាំ: wait for, ក្មួយ: "you ([nephew|niece])", ហ្នឹង: "(right now)"}
+    - who: you
+      spk: m
+      km: អត់ បាច់ ចាំ ខ្ញុំ ទេ, ខ្ញុំ មាន សោ
+      en: You don't need to wait for me, I have a key.
+      gloss: {អត់: not, ចាំ: wait for, ខ្ញុំ: [me, I], ទេ: "(not)", មាន: have, សោ: key}
+      cue: That's kind of him, but you can let yourself in. Tell him so.
+    - who: guard
+      spk: m
+      km: ដឹង! តែ ក្មួយ អត់ ទាន់ មក, ពូ ដេក អត់ លក់
+      en: I know! But I can't sleep until you're home.
+      gloss: {ដឹង: "(I) know", តែ: but, ក្មួយ: "you ([nephew|niece])", អត់: [not, "can't"], ទាន់: yet, មក: come (home), ពូ: I (uncle), លក់: "(fall) asleep"}
+  note: "{ដេក អត់ លក់} is lying down but not falling asleep."
+  find: "security guard, coming home late"
+
+- id: dlg-rent-the-broken-door
+  title: About that door
+  ctx: 📦 moving-out day, a last look around
+  band: 4
+  topic: renting
+  lines:
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: ទ្វារ នេះ ខូច, ត្រូវ កាត់ លុយ កក់ ហាសិប ដុល្លារ
+      en: This door is broken. I have to take fifty dollars out of the deposit.
+      gloss: {នេះ: this, ខូច: broken, ត្រូវ: have to, កាត់: take out, កក់: deposit}
+    - who: you
+      spk: m
+      km: វា ចឹង តាំងពី ដើម! មើល រូប នេះ!
+      en: It's been like that from the start! Look at this photo!
+      gloss: {ចឹង: like that, ដើម: the start, មើល: look at, រូប: photo, នេះ: this}
+      cue: It was broken the day you moved in, and you have the picture on your phone.
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: អ្នក ណា ឈរ ក្បែរ ទ្វារ ហ្នឹង?
+      en: Who's that standing by the door?
+      gloss: {អ្នក: "(person)", ណា: which, ឈរ: stand, ហ្នឹង: that}
+    - who: you
+      spk: m
+      km: "[មីង|ពូ] ហ្នឹង ហើយ!"
+      en: That's you, [auntie|uncle]!
+      gloss: {"[មីង|ពូ]": "you ([auntie|uncle])", ហ្នឹង: that, ហើយ: "(exactly)"}
+      cue: "[She|He] was there when you took it, and doesn't recognize [herself|himself]. Tell [her|him]."
+    - who: "[landlady|landlord]"
+      spk: f|m
+      km: អូ, មែន ហើយ! ចឹង យក លុយ កក់ វិញ ទាំងអស់ ទៅ!
+      en: Oh, that's true! Then take your whole deposit back!
+      gloss: {មែន: "true", ហើយ: "(yes)", ចឹង: then, កក់: deposit, ទាំងអស់: all of it, ទៅ: go on}
+  note: On the day you move in, take pictures of everything that's broken, together with the owner.
+  find: "deposit, damage, moving out, security deposit"

@@ -1,0 +1,224 @@
+# The first weeks, for everyone: four tiny ones (band 1, words of the starter), then the first real small talk (band 2).
+- id: dlg-guard-eaten-yet
+  title: Is that an invitation?
+  ctx: 👋 the guard at the gate, early
+  band: 1
+  lines:
+    - who: you
+      spk: m
+      km: សួស្តី!
+      en: Hello!
+      cue: You're walking past. Greet the guard.
+    - who: guard
+      spk: f|m
+      km: ញ៉ាំ បាយ នៅ?
+      en: Have you eaten yet?
+      gloss: {បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: ញ៉ាំ ហើយ
+      en: I've already eaten.
+  note: Nobody is inviting you to breakfast. That was a hello.
+  find: "greeting, saying hello, good morning"
+
+- id: dlg-neighbor-ladder
+  title: The neighbor with the ladder
+  ctx: 👋 you meet your neighbor on the street
+  band: 1
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: ទៅ ណា ហ្នឹង?
+      en: Where are you going?
+      gloss: {ណា: where, ហ្នឹង: right now}
+    - who: you
+      spk: m
+      km: ដើរ លេង! បង ទៅ ណា ហ្នឹង?
+      en: Just wandering around! Where are you going?
+      gloss: {លេង: for fun, បង: you, ណា: where, ហ្នឹង: right now}
+    - who: neighbor
+      spk: f|m
+      km: ដើរ លេង!
+      en: Just wandering around!
+      gloss: {លេង: for fun}
+  note: "{ដើរ លេង} works for everybody, even with a ladder. Nobody will ask again."
+  find: "greeting, where are you off to"
+
+- id: dlg-small-banana
+  title: One small banana
+  ctx: 🍌 the fruit seller holds one out
+  band: 1
+  lines:
+    - who: you
+      spk: m
+      km: ប៉ុន្មាន?
+      en: How much?
+      cue: Is it a gift? Better ask the price.
+    - who: fruit seller
+      spk: f|m
+      km: អត់ អី ទេ បង, ញ៉ាំ ទៅ!
+      en: It's nothing, go ahead and eat!
+      gloss: {អី: anything, ទេ: "(not)", បង: you, ទៅ: go on}
+    - who: you
+      spk: m
+      km: អរគុណ!
+      en: Thank you!
+  note: A taste is often free. It sells a lot of bananas.
+  find: "a gift, free, at the market"
+
+- id: dlg-old-man-question
+  title: "[An old woman|An old man] at the gate"
+  ctx: "[👵 an old woman calls out to you|👴 an old man calls out to you]"
+  band: 1
+  lines:
+    - who: "[old woman|old man]"
+      spk: f|m
+      km: ហូប បាយ នៅ?
+      en: Have you eaten yet?
+      gloss: {ហូប: eat, បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: សុំ ទោស, ខ្ញុំ អត់ យល់ ទេ
+      en: Sorry, I don't understand.
+      gloss: {សុំ: ask for, ទេ: "(not)"}
+      cue: You don't know the word they started with. Tell them you didn't get it.
+    - who: "[old woman|old man]"
+      spk: f|m
+      km: អត់ អី ទេ! ញ៉ាំ បាយ នៅ?
+      en: That's OK! Have you eaten yet?
+      gloss: {អី: anything, ទេ: "(not)", បាយ: a meal, នៅ: "yet?"}
+  note: "{ហូប} and {ញ៉ាំ} both mean eat. Say so when you don't follow, and people find an easier word."
+  find: "i dont understand"
+
+- id: dlg-laundry-ten-years
+  title: While the laundry dries
+  ctx: 🧺 at the laundry, waiting
+  band: 2
+  lines:
+    - who: customer
+      spk: f|m
+      km: មក ពី ប្រទេស ណា?
+      en: Where are you from?
+      gloss: {ណា: which}
+    - who: you
+      spk: m
+      km: ខ្ញុំ មក ពី អាមេរិក
+      en: I'm from America.
+      gloss: {ខ្ញុំ: I}
+    - who: customer
+      spk: f|m
+      km: មក ស្រុក ខ្មែរ យូរ ហើយ នៅ?
+      en: Have you been in Cambodia long?
+      gloss: {ស្រុក: country, ខ្មែរ: Khmer, នៅ: "or not yet?"}
+    - who: you
+      spk: m
+      km: បាន មួយ ខែ ហើយ
+      en: It's been one month now.
+      gloss: {បាន: "(it's been)", ហើយ: now}
+    - who: customer
+      spk: f|m
+      km: មួយ ខែ ចេះ ខ្មែរ? ខ្ញុំ រៀន អង់គ្លេស ដប់ ឆ្នាំ ហើយ!
+      en: One month and you speak Khmer? I've been learning English for ten years!
+      gloss: {ចេះ: know, ខ្មែរ: Khmer, ខ្ញុំ: I, ហើយ: now}
+  find: "small talk, how long have you been here"
+
+- id: dlg-coffee-no-sugar
+  title: The problem with the milk
+  ctx: ☕ a coffee cart, early morning
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: កាហ្វេ ទឹកដោះគោ ទឹកកក
+      en: Iced coffee with milk.
+      cue: Order it cold, and not black.
+    - who: coffee seller
+      spk: f|m
+      km: ស្ករ ប៉ុន្មាន?
+      en: How much sugar?
+      gloss: {ប៉ុន្មាន: how much}
+    - who: you
+      spk: m
+      km: អត់ ស្ករ
+      en: No sugar.
+      gloss: {អត់: "no"}
+      cue: You don't want any at all.
+    - who: coffee seller
+      spk: f|m
+      km: ទឹកដោះគោ ផ្អែម ណាស់ បង!
+      en: The milk is very sweet!
+      gloss: {ណាស់: very, បង: you}
+    - who: you
+      spk: m
+      km: ចឹង ដាក់ ទឹកដោះគោ តិច
+      en: Then just a little milk.
+      gloss: {ចឹង: then, ដាក់: put in, តិច: a little}
+  note: Milk for coffee usually means thick, sweet condensed milk from a can.
+  find: "ordering coffee, unsweetened, condensed milk"
+
+- id: dlg-other-left
+  title: The other left
+  ctx: 🛺 almost home, pointing the way
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: បត់ ឆ្វេង
+      en: Turn left.
+      cue: Your street is the next one on the left.
+    - who: driver
+      spk: f|m
+      km: ឆ្វេង ឬ ស្តាំ បង?
+      en: Left or right?
+      gloss: {បង: you}
+    - who: you
+      spk: m
+      km: ឆ្វេង! សុំ ទោស, ឆ្វេង!
+      en: Left! Sorry, left!
+      gloss: {សុំ: ask for}
+      cue: Oops, your hand was pointing right. Clear it up.
+    - who: driver
+      spk: f|m
+      km: ត្រង់ នេះ ហ្អេ បង?
+      en: Is it right here?
+      gloss: {ត្រង់: right at, នេះ: here, ហ្អេ: "huh?", បង: you}
+    - who: you
+      spk: m
+      km: បាទ, ឈប់ នៅ នេះ
+      en: Yes, stop here.
+      gloss: {នៅ: at, នេះ: here}
+  note: The driver heard you the first time. It was your hand that said right.
+  find: "directions, tuk-tuk, taking a ride"
+
+- id: dlg-neighbor-three-questions
+  title: Three questions before the gate
+  ctx: 🏘️ the auntie next door sees your full bag
+  band: 2
+  lines:
+    - who: neighbor
+      spk: f
+      km: មក វិញ ហើយ! ទៅ ណា មក?
+      en: You're back! Where have you been?
+      gloss: {មក: [come, "(and back)"], វិញ: back, ហើយ: "(now)", ណា: where}
+    - who: you
+      spk: m
+      km: មក ពី ផ្សារ មីង
+      en: I'm coming from the market, auntie.
+      gloss: {មក: come}
+    - who: neighbor
+      spk: f
+      km: ទិញ អី មក? ប៉ុន្មាន?
+      en: What did you buy? How much?
+      gloss: {ទិញ: bought, អី: what, មក: "(here)", ប៉ុន្មាន: how much}
+    - who: you
+      spk: m
+      km: ត្រី, មួយ គីឡូ បី ម៉ឺន
+      en: Fish, thirty thousand a kilo.
+      gloss: {គីឡូ: a kilo}
+    - who: neighbor
+      spk: f
+      km: ថ្លៃ ពេក! ស្អែក ទៅ ជាមួយ មីង!
+      en: Too expensive! Tomorrow you're coming with me!
+      gloss: {ជាមួយ: with, មីង: me (auntie)}
+  note: Asking what you paid is friendly here, and often the start of a better price.
+  find: "small talk with the neighbor, nosy neighbor"

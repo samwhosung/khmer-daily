@@ -1,0 +1,712 @@
+- id: bigger-one
+  km: មាន ធំ ជាង នេះ ទេ?
+  en: Do you have a bigger one?
+  ctx: 🛒 you, clothes and stuff
+  dir: LS
+  band: 3
+  gloss: {ជាង: than, ទេ: "?"}
+  chunks: "មាន ធំ | ជាង នេះ ទេ?"
+  find: "larger, xl"
+
+- id: smaller-one
+  km: មាន តូច ជាង នេះ ទេ?
+  en: Do you have a smaller one?
+  ctx: 🛒 you, clothes and stuff
+  dir: LS
+  band: 3
+  gloss: {ជាង: than, ទេ: "?"}
+  chunks: "មាន តូច | ជាង នេះ ទេ?"
+
+- id: try-on
+  km: សាក មើល បាន ទេ?
+  en: Can I try it on?
+  ctx: 🛒 you, clothes
+  dir: LS
+  band: 2
+  gloss: {មើល: and see, ទេ: "?", បាន: can, សាក: try}
+  scene: You like a pair of shorts at the stall, but you're not sure they'll fit.
+  find: "fitting room, changing room, wear"
+
+- id: do-you-have-a-mirror-q
+  km: មាន កញ្ចក់ ទេ?
+  en: Do you have a mirror?
+  ctx: 👕 to the seller, trying something on
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: You've pulled a shirt on over your T-shirt at the market. The seller says it's perfect, but you'd like to check.
+  find: "see myself, looking glass"
+
+- id: shop-looks-good-on-you
+  km: ពាក់ សម ណាស់
+  en: It looks so good on you
+  ctx: 🛒 vendor, as you try something on
+  dir: LS
+  band: 3
+  spk: f
+  after: try-on
+  gloss: {សម: suits}
+  scene: Your friend comes out of the fitting room in a dress for a cousin's wedding and turns to you.
+
+- id: too-big
+  km: ធំ ពេក
+  en: Too big
+  ctx: 🛒 you, trying stuff on
+  dir: LS
+  band: 2
+  find: "loose, large, doesnt fit"
+
+- id: too-small
+  km: តូច ពេក
+  en: Too small
+  ctx: 🛒 you, trying stuff on
+  dir: LS
+  band: 3
+  find: "tight, doesnt fit"
+
+- id: shirt
+  km: អាវ
+  en: Shirt / top
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+
+- id: trousers
+  km: ខោ
+  en: Pants / shorts
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+  find: "trousers, jeans"
+
+- id: shoes
+  km: ស្បែកជើង
+  en: Shoes
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+  note: Literally "foot skin".
+  find: "sneakers, trainers"
+
+- id: flip-flops
+  km: ស្បែកជើង ផ្ទាត់
+  en: Flip-flops
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+  find: "sandals, slippers"
+
+- id: hat
+  km: មួក
+  en: Hat / cap / helmet
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+
+- id: krama
+  km: ក្រមា
+  en: Krama (checked scarf)
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 4
+  note: Scarf, towel, sarong, baby sling, hammock. Get two.
+
+- id: sunglasses
+  km: វ៉ែនតា ខ្មៅ
+  en: Sunglasses
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 4
+  gloss: {ខ្មៅ: dark}
+
+- id: what-size
+  km: សាយ ប៉ុន្មាន?
+  en: What size?
+  ctx: 👕 vendor
+  dir: L
+  band: 3
+  spk: f
+
+- id: no-size-for-you
+  km: បង ធំ ពេក អត់ មាន សាយ ទេ
+  en: You're too big, we don't have your size
+  ctx: 👕 clothes vendor, laughing
+  dir: L
+  band: 5
+  spk: f
+  note: Said cheerfully, and nothing personal. Market sizes run small.
+  gloss: {បង: you (bong), ទេ: (not)}
+
+- id: pants-too-long
+  km: វែង ពេក
+  en: Too long (the length)
+  ctx: 👖 a friend, looking you over
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: You're trying on pants at the market, and you're standing on the ends of them.
+  find: "hem, shorten, tailor"
+
+- id: look-good-in-this
+  km: ពាក់ នេះ ស្អាត ទេ?
+  en: Do I look good in this?
+  ctx: 🛍️ a friend, at the clothes stall
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  reply: ស្អាត ណាស់ | It looks so nice
+  gloss: {ទេ: "?", ស្អាត: nice}
+  scene: You come out of the fitting room in a silk shirt and turn around for your friend.
+  find: "outfit"
+
+- id: haircut-how-much-q
+  km: កាត់ សក់ ប៉ុន្មាន?
+  en: How much for a haircut?
+  ctx: 🪑 you, walking into a shop
+  dir: LS
+  band: 3
+  find: "barber, hairdresser, salon, haircut price"
+
+- id: not-too-short
+  km: កុំ ខ្លី ពេក
+  en: Not too short
+  ctx: 💇 you, to the hairdresser
+  cue: 💇 to the hairdresser
+  dir: LS
+  band: 3
+  find: "barber, hairdresser, haircut, salon"
+
+- id: hair-wash-q
+  km: កក់ សក់ ទេ?
+  en: Do you want a hair wash?
+  ctx: 💇 barber or salon
+  dir: L
+  band: 3
+  spk: f
+  note: Say yes. You lie down and get a head massage with it.
+  gloss: {ទេ: "?"}
+  reply: បាទ | Yes
+
+- id: how-want-it-cut-q
+  km: កាត់ ម៉េច បង?
+  en: How do you want it cut?
+  ctx: 💇 hairdresser, as you sit down
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បង: you (bong)}
+  reply: កាត់ តិចៗ បាន ហើយ | Just take a little off
+  find: "barber, hairdresser, haircut, salon"
+
+- id: just-take-a-little-off
+  km: កាត់ តិចៗ បាន ហើយ
+  en: Just take a little off
+  ctx: 💇 to the hairdresser
+  dir: S
+  band: 3
+  since: 2026-12
+  after: how-want-it-cut-q
+  gloss: {បាន: is fine, ហើយ: (already)}
+  scene: The hairdresser has tied the cape around your neck and is looking at you in the mirror, scissors ready.
+  also: [not-too-short]
+  chunks: "កាត់ តិចៗ | បាន ហើយ"
+  find: "trim, barber, hairdresser, haircut, salon"
+
+- id: didnt-you-say-ready-today-q
+  km: ក្រែង បង ថា ថ្ងៃ នេះ រួច?
+  en: Didn't you say it would be ready today?
+  ctx: 🧵 to the tailor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ក្រែង: "didn't … ?", បង: you (bong), ថា: say, រួច: ready}
+  scene: You're back at the tailor on the promised date, and your pants are still a flat piece of cloth.
+  chunks: "ក្រែង បង ថា | ថ្ងៃ នេះ រួច?"
+  find: "you said today, supposed to be ready, it should be ready"
+
+- id: haircut-same-as-last-time
+  km: ដូច លើក មុន
+  en: Same as last time
+  ctx: 💇 to the hairdresser
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {លើក: time, មុន: last}
+  scene: You're back in the chair a month later, and you liked it. The hairdresser is waiting for instructions.
+  find: "barber, hairdresser, haircut, salon"
+
+- id: go-ahead-try-it-on
+  km: សាក មើល ទៅ បង
+  en: Go ahead, try it on
+  ctx: 👕 seller, seeing you hesitate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {សាក: try, មើល: (and see), ទៅ: go ahead, បង: you}
+  find: "fitting room, changing room"
+
+- id: like-in-this-photo
+  km: ដូច ក្នុង រូប នេះ
+  en: Like in this photo
+  ctx: 📱 to the hairdresser, phone out
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this}
+  scene: The hairdresser asks how you want it. You can't explain it, but you saved a picture on your phone.
+  note: Works at the tailor's and the nail salon too.
+  find: "picture, haircut, hairstyle, barber, salon, tailor, copy this"
+
+- id: is-this-short-enough-q
+  km: ខ្លី ប៉ុណ្ណឹង បាន ទេ?
+  en: Is this short enough?
+  ctx: "💇 [barber|hairdresser], holding up the mirror"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m|f
+  gloss: {ប៉ុណ្ណឹង: this much, បាន: OK, ទេ: "?"}
+  note: If it's fine, say {ប៉ុណ្ណឹង បាន ហើយ}. Look first, nod second.
+  reply: ខ្លី បន្តិច ទៀត | A little shorter
+  find: "haircut, hairdresser, salon, length"
+
+- id: haircut-a-little-shorter
+  km: ខ្លី បន្តិច ទៀត
+  en: A little shorter
+  ctx: "💇 to the [barber|hairdresser], at the mirror"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៀត: more}
+  scene: The [barber|hairdresser] holds up the mirror and waits. You were hoping to see more hair on the floor.
+  also: [just-take-a-little-off]
+  find: "haircut, hairdresser, salon, take more off, cut more"
+
+- id: just-trim-the-ends
+  km: កាត់ តែ ចុង បាន ហើយ
+  en: Just trim the ends
+  ctx: 💇 to the hairdresser
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {តែ: only, ចុង: ends, បាន: is fine, ហើយ: (already)}
+  scene: You're growing your hair out. The hairdresser picks up the scissors and looks far too happy.
+  also: [just-take-a-little-off, not-too-short]
+  chunks: កាត់ តែ ចុង | បាន ហើយ
+  find: "haircut, salon, split ends, tips"
+
+- id: cut-the-sides-short
+  km: កាត់ សងខាង ឲ្យ ខ្លី
+  en: Cut the sides short
+  ctx: "💇 to the [barber|hairdresser]"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ឲ្យ: (make it)}
+  scene: Your haircut is growing out. The top is fine, but it's getting bushy around your ears.
+  chunks: កាត់ សងខាង | ឲ្យ ខ្លី
+  find: "haircut, hairdresser, fade, clippers"
+
+- id: barber-shave-too-q
+  km: កោរ ពុកមាត់ ដែរ ទេ?
+  en: Do you want a shave too?
+  ctx: 💈 barber, when the haircut's done
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ដែរ: too, ទេ: "?"}
+  note: Make sure he puts a new blade in the razor first.
+  reply: បាទ | Yes
+  find: "beard, mustache, razor"
+  woman: skip
+
+- id: just-a-hair-wash
+  km: កក់ សក់ ប៉ុណ្ណឹង បាន ហើយ
+  en: Just a hair wash
+  ctx: 💇 to the salon staff
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ុណ្ណឹង: just that, បាន: is fine, ហើយ: (already)}
+  scene: The salon offers you a cut, color and nails, but you only want to lie back at the sink after a hot, dusty day.
+  note: The cheapest treat in town.
+  chunks: កក់ សក់ | ប៉ុណ្ណឹង | បាន ហើយ
+  find: "shampoo, hairdresser, only wash"
+
+- id: how-much-for-nails-q
+  km: ធ្វើ ក្រចក ប៉ុន្មាន?
+  en: How much to get my nails done?
+  ctx: 🛒 to a woman at the market
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, ប៉ុន្មាន: how much}
+  scene: A woman at the market has a tiny stool, a basket of little bottles and nobody in front of her. You hold out your hands.
+  chunks: ធ្វើ ក្រចក | ប៉ុន្មាន?
+  find: "manicure, pedicure, nail polish, price"
+  woman: same
+
+- id: hands-or-feet-q
+  km: ដៃ ឬ ជើង?
+  en: Hands or feet?
+  ctx: 💅 at the nail salon, sitting down
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  after: how-much-for-nails-q
+  gloss: {ដៃ: hands, ជើង: feet}
+  reply: ទាំង ពីរ | Both
+  find: "manicure, pedicure, nails"
+
+- id: want-to-color-my-hair
+  km: ខ្ញុំ ចង់ លាប សក់
+  en: I want to color my hair
+  ctx: 💇 to the hairdresser
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {លាប: color / dye}
+  scene: Your roots are showing. You sit down at the salon, and they ask what you'd like today.
+  find: "dye, highlights, gray hair, blond, colour"
+
+- id: straight-or-curly-q
+  km: យក ត្រង់ ឬ រួញ បង?
+  en: Do you want it straight or curly?
+  ctx: 💇 hairdresser, dryer in hand
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {យក: want, បង: you (bong)}
+  reply: ត្រង់ | Straight
+  find: "blow dry, waves, curls, salon"
+  only: woman
+
+- id: where-hair-done-q
+  km: ធ្វើ សក់ នៅ ណា?
+  en: Where did you get your hair done?
+  ctx: 🙂 a friend, admiring you
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ធ្វើ: do, នៅ: at, ណា: where}
+  scene: Your colleague looks like a shampoo ad this morning, and you've been looking for a good salon for weeks.
+  find: "hairdresser, which salon, hairstyle"
+
+- id: what-color-do-you-want-q
+  km: យក ពណ៌ អី បង?
+  en: What color do you want?
+  ctx: 🛍️ clothes seller, at the rack
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {យក: want, អី: what, បង: you (bong)}
+  note: You'll hear it at the tailor's and the nail salon too.
+  reply: ក្រហម | Red
+  find: "nail polish, which color, colour"
+
+- id: barber-went-to-eat-back-soon
+  km: គាត់ ទៅ ញ៉ាំ បាយ, បន្តិច ទៀត មក វិញ ហើយ
+  en: He went to eat. He'll be back in a little while
+  ctx: 💈 a neighbor, by the empty chair
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {គាត់: he, បាយ: a meal, ទៀត: more, ហើយ: (soon)}
+  note: "{បន្តិច ទៀត} is \"in a little while\". How long that is depends on the lunch."
+  reply: អត់ អី ទេ, ខ្ញុំ ចាំ | That's OK, I'll wait
+  find: "lunch break, closed, not here, barber"
+
+- id: does-it-fit-q
+  km: ពាក់ ល្មម ទេ?
+  en: Does it fit?
+  ctx: 🛍️ seller, as you come out
+  cue: 👕 to a friend, new shirt on
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទេ: "?"}
+  note: For pants and skirts it's {ស្លៀក ល្មម ទេ?}
+  reply: ល្មម | Just right
+  scene: You brought your friend a T-shirt from your trip and guessed the size. She has just pulled it on.
+  find: "right size, how does it fit, try on"
+  woman: same
+
+- id: purple-looks-so-good-on-you
+  km: បង ពាក់ ពណ៌ ស្វាយ សម ណាស់!
+  en: Purple looks so good on you!
+  ctx: 👗 seller, holding it up to you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {បង: you (bong), ស្វាយ: purple, សម: suits}
+  reply: អរគុណ | Thank you
+  note: "{ស្វាយ} is also mango."
+  find: "violet, suits you, colour"
+
+- id: one-more-person-then-your-turn
+  km: នៅ ម្នាក់ ទៀត, ដល់ វេន បង ហើយ
+  en: One more person, then it's your turn
+  ctx: ✂️ [the barber|the hairdresser], scissors in hand
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m|f
+  gloss: {នៅ: still, ទៀត: more, ដល់: reach, បង: your}
+  reply: អត់ អី ទេ, ខ្ញុំ ចាំ | That's OK, I'll wait
+  find: "next, waiting, queue, line, haircut"
+
+- id: cant-try-it-on
+  km: អត់ ឲ្យ ល ទេ បង
+  en: You can't try it on
+  ctx: 🛍️ clothes seller, stopping you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: try-on
+  gloss: {ឲ្យ: let, ទេ: (not), បង: you (bong)}
+  note: "Some market stalls don't allow it. {ល} is \"try on\"; {ល្អ}, \"good\", sounds close."
+  find: "no trying on, fitting room, changing room"
+
+- id: sew-one-like-this-q
+  km: ដេរ មួយ ដូច នេះ បាន ទេ?
+  en: Can you sew one like this?
+  ctx: 🧵 to the tailor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ដូច: like, នេះ: this, បាន: can, ទេ: "?"}
+  note: Leave your favorite one with the tailor as the pattern. It beats explaining.
+  scene: Your favorite shirt is falling apart, and no shop sells it anymore. You put it on the tailor's table.
+  chunks: ដេរ មួយ | ដូច នេះ | បាន ទេ?
+  find: "copy, make, made to measure, dress, seamstress"
+
+- id: let-me-measure-you
+  km: ចាំ ខ្ញុំ វាស់ សិន
+  en: Let me measure you first
+  ctx: 🧵 tailor, before starting
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ចាំ: wait}
+  note: Literally "wait, I measure first". Arms out and stand still.
+  find: "measurements, tape, size"
+
+- id: shorten-these-pants
+  km: កាត់ ជើង ខោ ឲ្យ ផង
+  en: Please shorten these pants
+  ctx: 🧵 to the tailor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជើង: legs, ឲ្យ: (for me), ផង: please}
+  note: "{ជើង ខោ} are the pants' legs. Fold one up to show how short."
+  scene: Your new jeans drag on the floor. You take them to the woman with the sewing machine at the market.
+  chunks: កាត់ ជើង ខោ | ឲ្យ ផង
+  find: "hem, trousers, alterations, too long, seamstress"
+  woman: same
+
+- id: too-tight-here
+  km: ត្រង់ នេះ តឹង ពេក
+  en: It's too tight here
+  ctx: 🧵 to the tailor, pointing
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, តឹង: tight}
+  scene: You're trying on the shirt the tailor made for you. The fit is perfect, as long as you don't lift your arms.
+  find: "too small, doesnt fit, let it out"
+
+- id: below-the-knee
+  km: ក្រោម ជង្គង់
+  en: Below the knee
+  ctx: 🏫 a colleague, about the rules
+  cue: 🧵 to the tailor
+  dir: LS
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ក្រោម: below}
+  note: The minimum for school, offices and the pagoda. For ceremonies most women's skirts go down to the ankle.
+  scene: You're having a skirt made for work. The tailor holds the tape against your leg and looks up at you.
+  find: "skirt length, dress code, modest, how long"
+  only: woman
+
+- id: ok-to-dress-like-this-q
+  km: ស្លៀកពាក់ ចឹង បាន ទេ?
+  en: Is it OK to dress like this?
+  ctx: 🛕 to a neighbor, before leaving
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ស្លៀកពាក់: dress, ចឹង: like this, បាន: OK, ទេ: "?"}
+  note: Ask before you leave the house. After, everyone tells you anyway.
+  scene: You're about to leave for the pagoda with your neighbor, and you're not sure about your short sleeves.
+  chunks: ស្លៀកពាក់ ចឹង | បាន ទេ?
+  find: "can i wear this, clothes, dress code, appropriate, outfit"
+
+- id: clothes-too-short
+  km: ខ្លី ពេក!
+  en: Too short!
+  ctx: 👵 grandma next door, looking you over
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: f
+  scene: The tailor hands you your new pants. You put them on, and everyone can see your ankles. And your socks.
+  find: "skirt, shorts, sleeves, length, not long enough"
+
+- id: skirt
+  km: សំពត់
+  en: Skirt
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Any skirt, and above all the long wrapped one for the pagoda, weddings and school."
+  find: "sampot, sarong, traditional clothes"
+
+- id: what-are-you-wearing-to-the-wedding-q
+  km: ទៅ ស៊ី ការ ស្លៀកពាក់ អី?
+  en: What are you wearing to the wedding?
+  ctx: 👥 a colleague, the week before
+  dir: LS
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទៅ: go, ស៊ី: eat, ការ: wedding, ស្លៀកពាក់: wear, អី: what}
+  note: "{ស៊ី ការ}, \"eat the wedding\", is going to one as a guest. The rough {ស៊ី} is fine here."
+  scene: The whole office is invited to a colleague's big day, and you have no idea how dressed up people get.
+  chunks: ទៅ ស៊ី ការ | ស្លៀកពាក់ អី?
+  find: "clothes, dress, outfit, suit, party"
+
+- id: bra
+  km: អាវទ្រនាប់
+  en: Bra
+  ctx: 🛍️ shopping
+  dir: LS
+  band: 4
+  since: 2026-12
+  find: "underwear, lingerie"
+  only: woman
+
+- id: seller-youre-so-beautiful
+  km: បង ស្អាត ណាស់!
+  en: You're so beautiful!
+  ctx: 🛒 a market seller, out of nowhere
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  gloss: {បង: you (bong), ស្អាត: beautiful}
+  reply: អរគុណ | Thank you
+  find: "pretty, compliment, gorgeous"
+  only: woman
+
+- id: youre-beautiful-too
+  km: បង ក៏ ស្អាត ដែរ!
+  en: You're beautiful too!
+  ctx: 🛒 to a woman around your age
+  dir: S
+  band: 2
+  since: 2026-12
+  after: seller-youre-so-beautiful
+  gloss: {បង: you (bong), ក៏: also, ស្អាត: beautiful, ដែរ: too}
+  note: "To someone clearly older than you, say {មីង} instead of {បង}; to someone younger, {ប្អូន}."
+  scene: The fruit seller, about your age and all dressed up today, tells you how lovely you look.
+  find: "pretty, compliment, so are you"
+  only: woman
+
+- id: your-hair-looks-so-nice
+  km: សក់ ស្អាត ណាស់
+  en: Your hair looks so nice
+  ctx: 🏢 a colleague, as you walk in
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ស្អាត: beautiful}
+  reply: អរគុណ | Thank you
+  scene: Your colleague walks in fresh from the salon and keeps passing your desk.
+  also: [where-hair-done-q]
+  find: "beautiful hair, haircut, hairstyle, compliment"
+
+- id: dont-call-me-fat
+  km: កុំ ថា ខ្ញុំ ធាត់ ណា
+  en: Don't call me fat, OK?
+  ctx: 😄 to a friend, smiling
+  dir: S
+  band: 3
+  since: 2026-12
+  after: you-got-fat
+  gloss: {ថា: say, ខ្ញុំ: I, ណា: "OK?"}
+  note: Here it's small talk, like the weather. Say it with a smile and they'll laugh with you.
+  scene: You're back from two weeks' vacation. Your friend looks at your belly, grins and takes a deep breath.
+  chunks: កុំ ថា | ខ្ញុំ ធាត់ ណា
+  find: "weight, gained weight, chubby"
+
+- id: dark-is-beautiful-too
+  km: ខ្មៅ ក៏ ស្អាត ដែរ!
+  en: Dark is beautiful too!
+  ctx: ☀️ to a neighbor, laughing
+  dir: S
+  band: 3
+  since: 2026-12
+  after: got-dark
+  gloss: {ខ្មៅ: dark, ក៏: also, ស្អាត: beautiful, ដែរ: too}
+  note: "Only as the comeback to {ខ្មៅ ហើយ}: out of the blue it calls the other person dark. Many people here prefer light skin, so expect a laugh."
+  scene: You come back from a week at the beach, and your neighbor looks at your arms and shakes her head.
+  find: "tan, tanned, skin, sunburn"
+  woman: same
+
+- id: natural-hair-color-q
+  km: សក់ បង ពណ៌ ធម្មជាតិ ហ្អេ?
+  en: Is that your natural hair color?
+  ctx: 💇 salon staff, leaning in
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {បង: your (bong), ធម្មជាតិ: natural, ហ្អេ: "right?"}
+  reply: បាទ | Yes
+  find: "real hair, dyed, blond, red hair, colour"
+
+- id: make-it-smaller-here
+  km: កែ ត្រង់ នេះ ឲ្យ តូច បន្តិច ផង
+  en: Please make it a little smaller here
+  ctx: 🧵 to the tailor, pinching the cloth
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {កែ: alter, ត្រង់: right at, នេះ: here, ឲ្យ: so it's, បន្តិច: a little, ផង: please}
+  note: Too loose is {រលុង ពេក}.
+  scene: Your pants only stay up when you hold them. You pinch the waist and show the tailor.
+  chunks: "កែ ត្រង់ នេះ | ឲ្យ តូច បន្តិច ផង"
+  find: "take it in, too loose, too big, alter, alterations"
+
+- id: torn-can-you-sew-it-q
+  km: រហែក ត្រង់ នេះ, ដេរ បាន ទេ?
+  en: It's torn here, can you sew it?
+  ctx: 🧵 to the tailor, pointing
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, បាន: can, ទេ: "?"}
+  scene: Your favorite shirt got caught on a gate. The woman with the sewing machine looks up.
+  also: [can-you-fix-this]
+  chunks: "រហែក ត្រង់ នេះ, | ដេរ បាន ទេ?"
+  find: "mend, repair, hole, ripped, patch, stitch"

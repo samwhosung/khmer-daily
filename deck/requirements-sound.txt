@@ -1,0 +1,3 @@
+# Only to make sounds (npm run deck -- --sounds, which installs this): the computer voices.
+-r requirements.txt
+edge-tts==7.3.1

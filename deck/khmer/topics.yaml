@@ -1,0 +1,149 @@
+# "What do you want Khmer for?" (decisions/0017, STYLE.md "Who it's for"). The learner picks any of these.
+# The phrases of a picked topic come sooner, the others last; nothing is hidden. A phrase without a topic is
+# for everyone. themes: whole themes that belong to the topic (a phrase can say otherwise with `topic:`).
+# Their order is the order of the tiles people see on their first day: what most foreigners here share comes first.
+# blurb: one line on a small phone, 45 characters at most. first: the phrases the topic starts with, in order.
+# About 25: after the first four phrases of a course every second new one is from its topics, so this is the first three
+# weeks at ten minutes a day. What they hear or can say at once comes first, few new words at a time, look-alikes far apart.
+# A few of band 3 may close the list: whoever starts at a higher level skips the easy ones and begins with those.
+# A title must say it alone: the first question shows no blurbs once there are more than ten topics.
+- id: renting
+  emoji: 🔑
+  title: Renting, repairs, cleaner
+  blurb: "Finding a place, the landlord, bills, guard"
+  themes: [renting]
+  first:
+    [its-leaking-here, come-take-a-look-q, open-the-gate-please, power-cut, your-package-is-here,
+     wait-im-coming-out, renting-looking-for-a-house, how-much-a-month-q, when-can-i-move-in-q, hello-phone,
+     bring-two-jugs-of-water, the-ac-isnt-cold, heres-this-months-rent, the-trash-truck-is-here,
+     did-you-just-move-in-q, call-the-repairman, call-you-back, what-floor-are-you-on-q, water-cut,
+     does-that-include-water-q, toilet-blocked, can-you-hear-q, have-the-empty-jugs-q, try-turning-it-on,
+     whats-your-house-number-q, its-working-again, i-rent-a-house-here, deposit-is-one-month, cant-hear-you,
+     how-many-people-will-live-here-q, electricity-per-kilowatt-hour-q, the-roof-is-leaking,
+     dont-understand-well-on-the-phone, the-water-is-so-weak, cut-off-a-moment-ago, pay-when-its-done,
+     please-tell-him-to-call-me-back, sound-keeps-cutting-out]
+- id: travel
+  emoji: 🧳
+  title: Traveling around
+  blurb: Buses, guesthouses, temples, asking the way
+  themes: [travel]
+  first:
+    [speak-english-q, one-ticket-to-siem-reap, stop-here, take-that-one, how-much-to-market, bill-please, n1,
+     has-the-bus-come-yet-q, how-much-is-a-ticket-q, wifi-password-q, n2, tuk-tuk-q, room-per-night-q,
+     can-i-walk-there-q, n3, put-your-bags-in-the-back, i-already-have-a-ticket, one-bed-or-two-q,
+     see-the-room-first-q, how-many-nights-q, bus-leaves-what-time-q, take-this-room, where-do-i-get-on-the-bus-q,
+     bus-twenty-minute-break, tell-me-when-almost-there, let-me-see-your-ticket, van-let-me-off-here, room-free-q,
+     van-bathroom-break, hurry-the-bus-is-leaving, someone-is-picking-me-up, van-where-getting-off-q,
+     go-further-youll-see-it, anywhere-fun-around-here-q, how-many-days-in-cambodia-q, im-staying-three-weeks]
+- id: work
+  emoji: 💼
+  title: At work
+  blurb: "An office or NGO: colleagues, meetings, trips"
+  themes: [work]
+  first:
+    [hello-elders, work-im-new-here, work-is-he-here-yet-q, work-what-time-is-the-meeting-q, work-do-it-like-this,
+     work-for-an-ngo, work-great-job, hello-phone, work-hes-in-a-meeting, work-small-problem,
+     can-i-have-tomorrow-off-q, work-let-me-ask-first, lets-start, work-time-to-go-home, see-you-tomorrow,
+     work-do-you-have-a-minute-q, ordering-coffee-want-one-too-q, work-can-you-do-it-q, call-you-back,
+     work-im-stuck-in-traffic, work-ask-the-boss-first, sick-cant-come-to-work, work-when-do-you-need-it-q,
+     work-almost-finished-it, can-you-hear-q, work-what-are-we-having-for-lunch-q, work-can-you-finish-today-q,
+     work-sorry-my-mistake, going-for-food-buy-you-anything-q, work-who-should-i-ask-q, work-for-a-company,
+     what-day-do-we-get-paid-q, work-i-havent-finished-it-yet, cant-hear-you, if-you-cant-come-tell-me-ahead,
+     work-which-department-q, work-in-the-education-department, work-meet-now-or-in-a-little-while-q,
+     please-tell-him-to-call-me-back, work-the-meeting-moved-to-thursday, work-can-i-have-one-more-day-q,
+     dont-understand-well-on-the-phone, work-thats-not-what-i-meant, work-i-cant-open-the-file,
+     cut-off-a-moment-ago, work-who-are-we-still-waiting-for-q, sound-keeps-cutting-out]
+- id: business
+  emoji: ☕
+  title: Your own business
+  blurb: "Your café, bar, shop or guesthouse"
+  first:
+    [customers-here-shout, the-ice-is-here, wipe-the-tables-please, take-this-to-table-three,
+     staff-what-else-to-do-q, bill-please, please-come-inside-shop, what-do-we-need-to-buy-q,
+     are-you-the-shop-owner-q, im-the-shop-owner, what-did-customers-order-q, staff-can-go-home-now,
+     watch-me-do-it-first, table-three-wants-the-check, what-time-should-i-come-tomorrow-q,
+     sorry-to-keep-you-waiting, almost-out-of-ice, clean-the-bathroom-please, please-come-again-customers,
+     someone-here-to-see-you, out-of-this-dish-today, how-much-did-we-sell-today-q, tell-me-when-youre-done,
+     is-the-room-ready-yet-q, customers-waiting-a-long-time, lets-close-the-shop, clean-room-three-please,
+     customer-says-its-too-salty, make-them-a-new-one, if-anything-happens-tell-me, tell-me-when-its-almost-gone,
+     open-the-shop-tomorrow-morning-q, kitchen-closed-only-drinks, rooms-are-all-full]
+- id: school
+  emoji: 🏫
+  title: Teaching
+  blurb: In class, at recess, with parents and staff
+  themes: [school]
+  first:
+    [class-hello-teacher, class-look-here, call-teacher-woman, class-everyone-listen, class-who-isnt-here-today-q,
+     i-teach-english, class-say-it-after-me, class-can-i-go-to-the-bathroom, great, class-try-again,
+     class-open-your-books, thats-right, class-dont-have-a-pen, class-stop-talking, off-to-teach,
+     going-home-teacher-q, class-line-up, teacher-he-hit-me, class-go-back-and-sit-down, class-im-finished,
+     so-clever, which-school-teach-q, i-teach-at-an-international-school, class-write-your-name-here,
+     your-mom-is-here, class-who-knows-q, class-its-ok-if-its-wrong, class-what-page-q]
+- id: village
+  emoji: 🌾
+  title: Host family & village
+  blurb: Meals, showers, helping out, the neighbors
+  themes: [village]
+  first:
+    [hello-elders, so-delicious, host-go-take-a-shower, where-do-i-shower-q, meal-im-full, addr-ming,
+     where-do-i-sleep, host-sleep-in-this-room, shoes-off, im-full-auntie-it-was-delicious,
+     auntie-how-come-not-eating-q, host-you-eat-first, sleep-under-net, any-toilet-paper-q,
+     what-time-do-we-eat-tonight-q, meal-let-me-help, whose-house-staying-at-q, ill-wash-dishes,
+     host-what-cant-you-eat-q, why-sitting-alone-q, im-just-reading, i-already-took-a-shower, going-to-bed-now,
+     im-a-volunteer, which-organization-q, from-an-organization-that-digs-wells, dont-come-home-too-late,
+     host-wear-a-wrap-to-shower, home-before-dark, come-have-breakfast, host-anything-from-the-market-q, stomachache]
+- id: kids
+  emoji: 🧒
+  title: Kids & nanny
+  blurb: "Your kids, the nanny, the neighbors' kids"
+  themes: [kids]
+  first:
+    [so-cute-baby, can-i-hold-the-baby-q, careful-shout, say-hello-to-grandma, dont-go-far-ok, can-kids-eat-this-q,
+     no-chili-its-for-a-child, how-old-is-your-child-q, child-two-years-old, my-child-has-a-high-fever,
+     if-anything-happens-call-me, hold-my-hand-tight, dont-touch, do-you-need-to-pee-q, what-did-my-child-eat-q,
+     before-any-medicine-ask-me-first, i-cant-find-my-child, one-more-bite, kid-dont-cry, what-playing-q,
+     ill-be-back-at-six, childrens-hospital-hurry, my-child-is-choking, come-down-youll-fall, looks-just-like-dad,
+     here-to-pick-up-my-child, watch-my-child-for-me, dont-run-into-road]
+- id: roots
+  emoji: 🏡
+  title: Your Khmer roots
+  blurb: "Your parents or grandparents are Khmer"
+  first:
+    [hello-elders, roots-whose-child-are-you-q, roots-my-moms-name-is, roots-miss-you-so-much-grandma,
+     roots-khmer-or-foreigner-q, addr-om, roots-my-parents-are-khmer, married-yet, not-yet, addr-yeay,
+     understand-but-cant-get-words-out, roots-grandma-can-you-see-me-q, eat-some-more, meal-im-full, goodbye-elders,
+     grandma-how-are-you, roots-how-come-no-khmer-q, roots-your-turn-whens-the-wedding-q,
+     roots-no-hurry-to-get-married, learning-khmer, roots-i-was-born-in-france, roots-look-just-like-your-mom,
+     addr-ming, roots-im-your-moms-older-sister, roots-my-parents-are-both-doing-well, roots-isnt-my-food-good-q,
+     cant-fit-more, roots-hello-grandma, roots-as-good-as-my-moms, roots-came-to-visit-relatives, not-married-yet,
+     roots-grandma-misses-you-when-visit-q, next-year, roots-speak-like-a-little-kid, roots-hold-my-arm-grandma,
+     roots-how-many-days-this-time-q]
+- id: partner
+  emoji: ❤️
+  title: "Love, dating & in-laws"
+  blurb: Sweet talk, making up, your partner's family
+  themes: [love, bedroom]
+  first:
+    [miss-you, handsome, where-are-you, love-you, have-khmer-gf, im-at-home, babe-eaten-yet, hello-elders,
+     so-beautiful, this-is-my-gf, liar, greet-grandma-first, she-misses-you, parents-eaten-q, introduce-my-spouse,
+     addr-ming, she-loves-you, dont-be-mad, how-meet-q, met-on-facebook, coming-right-now, miss-you-too,
+     my-spouse-is-khmer, your-cooking-is-the-best, love-you-too, call-me-mom]
+- id: night
+  emoji: 🍻
+  title: Bars & nights out
+  blurb: Beers with friends, toasts, just one more
+  themes: [bar, drinking]
+  first:
+    [cheers, one-beer-please, drunk-already, one-more-beer, drink-more, have-to-ride-moto-home, drunk-yet-q,
+     lets-go-drinking, bottoms-up, eat-first-then-drink, not-drunk-yet, done-drinking, ride-going-home, play-pool-q,
+     cheers-with-me, another-can-q, think-im-drunk, drank-too-much, one-more-then-home, finish-it, so-weak,
+     drunk-dont-ride, come-drink-waiting, never-drinking-again, drink-slowly]
+- id: massage
+  emoji: 💆
+  title: Massage & spa
+  blurb: Softer, harder, turn over, how much
+  themes: [massage]
+  first:
+    [massage-q-door, price-per-hour-q, foot-massage, softer, too-hard-q, change-clothes, lie-face-down, turn-over,
+     so-comfy, harder, how-many-hours-q, body-or-foot-q, body-massage, massage-here-too, if-hurts-tell-me,
+     skip-the-head, times-up, right-there, lie-on-back, you-fell-asleep, dont-crack-my-neck, so-ticklish]

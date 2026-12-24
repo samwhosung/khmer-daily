@@ -1,0 +1,838 @@
+- id: en-english-not-good
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: My English isn't very good
+  km: អង់គ្លេសខ្ញុំអត់សូវល្អទេ
+  gloss: very = សូវ
+  ctx: 💬 ប្រាប់ជនបរទេស
+  dir: S
+  band: 2
+  spk: m
+  note: បើចង់ឲ្យគេនិយាយយឺតៗ និយាយបន្តថា {Could you speak more slowly, please?}
+  scene: ជនបរទេសនិយាយលឿនៗ វែងៗដាក់អ្នក។ គាត់គិតថាអ្នកស្តាប់បានទាំងអស់។
+  also: [en-little-english, en-learning-english, en-speak-slowly, en-dont-understand]
+  find: bad English, sorry, a little, អន់, អត់ពូកែ, អត់សូវចេះ
+
+# --- band 2 -----------------------------------------------------------------
+
+- id: en-learning-english
+  heading: រៀនភាសា
+  en: I'm learning English
+  km: ខ្ញុំកំពុងរៀនអង់គ្លេស
+  ctx: 💬 ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {English} ត្រូវឮខ្យល់ចេញពីមាត់ ដូចពេលប្រាប់ក្មេងឲ្យស្ងាត់
+  scene: មិត្តរួមការងារបរទេសឃើញអ្នកសរសេរពាក្យថ្មីៗក្នុងសៀវភៅ សួរថាធ្វើអីហ្នឹង។
+  find: study English, practice, student, ហាត់, រៀនភាសា, អង់គ្លេស
+
+- id: en-english-good
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: Your English is good!
+  km: និយាយអង់គ្លេសពូកែណាស់!
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: m
+  reply: Thanks, I'm still learning | អរគុណ ខ្ញុំកំពុងរៀន
+  note: គេសរសើរ ឆ្លើយតែ {Thank you!} ក៏បាន អត់បាច់ថាខ្លួនឯងអន់ទេ
+  find: compliment, speak well, great English, សរសើរ, ចេះអង់គ្លេស, ពូកែ
+
+- id: en-where-learn-english
+  heading: រៀនភាសា
+  en: Where did you learn English?
+  km: រៀនអង់គ្លេសនៅណា?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: At school | នៅសាលា
+  note: បើរៀនពីភ្ញៀវ ឆ្លើយថា {From my customers}។ រៀនដោយខ្លួនឯង ថា {I taught myself}
+  find: study, school, teacher, class, សាលា, រៀនភាសា, គ្រូ
+
+- id: en-learn-khmer
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Do you want to learn Khmer?
+  km: ចង់រៀនភាសាខ្មែរទេ?
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: បើចង់ជួយបង្រៀន និយាយបន្តថា {I can teach you}
+  reply: Yes! Can you teach me? | ចង់! បង្រៀនខ្ញុំបានទេ?
+  reply_by: them
+  find: study, language, lesson, teach, ភាសា, បង្រៀន, និយាយខ្មែរ
+
+- id: en-teach-me
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Can you teach me?
+  km: បង្រៀនខ្ញុំបានទេ?
+  ctx: 💬 មិត្តបរទេសសួរ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure! | បាន!
+  note: អ្នកអាចប្តូរគ្នាបាន៖ {You teach me English!}
+  find: learn, lesson, show me, teacher, រៀន, គ្រូ, ប្រាប់របៀប
+
+- id: en-how-say-in-khmer
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: How do you say "thank you" in Khmer?
+  km: «Thank you» ភាសាខ្មែរថាម៉េច?
+  ctx: 💬 ជនបរទេសចង់ចេះខ្មែរ
+  dir: L
+  band: 3
+  spk: f
+  note: និយាយឲ្យគេស្តាប់យឺតៗ។ ពេលគេនិយាយត្រូវ សរសើរថា {Perfect!}
+  find: "translate, mean, language, word, អរគុណ, បកប្រែ, មានន័យ"
+  since: 2026-12
+
+- id: en-smalltalk-how-long-learning-english
+  heading: រៀនភាសា
+  en: How long have you been learning English?
+  km: រៀនអង់គ្លេសយូរប៉ុណ្ណាហើយ?
+  gloss: for = បាន
+  ctx: 💬 គេសរសើរអ្នករួច
+  dir: L
+  band: 3
+  spk: f
+  note: ដាក់ {for} មុនចំនួនឆ្នាំ ហើយកុំភ្លេចសំឡេង s ខាងចុង {years}
+  reply: For about two years | ប្រហែលពីរឆ្នាំហើយ
+  find: study English, years, ប៉ុន្មានឆ្នាំ, ភាសាអង់គ្លេស
+  since: 2026-12
+
+- id: en-kh-what-does-bong-mean
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: What does "bong" mean?
+  km: "«បង» មានន័យថាម៉េច?"
+  gloss: What = ថាម៉េច | brother = បងប្រុស | sister = បងស្រី
+  ctx: 💬 គេឮពាក្យនេះញឹកញាប់
+  dir: L
+  band: 2
+  spk: m
+  note: ពន្យល់ថែមបាន៖ {It's for someone older than you}
+  reply: Older brother or sister | បងប្រុស ឬបងស្រី
+  find: meaning, word, brother, sister, ប្អូន, ពាក្យខ្មែរ, ហៅ
+  since: 2026-12
+
+- id: en-kh-khmer-similar-to-thai
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Is Khmer similar to Thai?
+  km: ភាសាខ្មែរស្រដៀងភាសាថៃទេ?
+  gloss: Is = តើ
+  ctx: 💬 គេធ្លាប់ទៅថៃ
+  dir: L
+  band: 3
+  spk: f
+  reply: Some words are the same | មានពាក្យខ្លះដូចគ្នា
+  find: language, same, alike, Thailand, ដូចគ្នា, អក្សរ, និយាយថៃ
+  since: 2026-12
+
+- id: en-kh-who-taught-you-that
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Who taught you that word?
+  km: អ្នកណាបង្រៀនពាក្យហ្នឹង?
+  ctx: 😂 គេនិយាយពាក្យខ្មែរថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: បើជាពាក្យអាក្រក់ ប្រាប់គេលេងៗថា {Don't say that to my mom!}
+  scene: មិត្តបរទេសនិយាយពាក្យអាក្រក់មួយជាខ្មែរ ខ្លាំងៗ។ គ្រប់គ្នាផ្ទុះសំណើច អ្នកអត់ដែលប្រាប់គេទេ។
+  find: teach, learn, bad word, swear, ពាក្យអាក្រក់, រៀនពីណា, ជេរ
+  since: 2026-12
+
+- id: en-youve-improved-so-much
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: You've improved so much!
+  km: ពូកែជាងមុនច្រើនណាស់!
+  ctx: 📚 គ្រូបរទេសសរសើរ
+  dir: L
+  band: 3
+  spk: f
+  reply: Thank you! I practice every day | អរគុណ! ខ្ញុំហាត់រាល់ថ្ងៃ
+  find: better, progress, praise, English, រីកចម្រើន, សរសើរ, ចេះច្រើន
+  since: 2026-12
+
+- id: en-learn-understand-more-than-say
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: I understand more than I can say
+  km: ខ្ញុំស្តាប់បានច្រើន តែនិយាយអត់សូវចេញ
+  gloss: more than = ច្រើនជាង
+  ctx: 💬 ប្រាប់ជនបរទេស
+  dir: S
+  band: 2
+  spk: m
+  scene: មិត្តបរទេសឆ្ងល់ថា អ្នកស្តាប់គាត់បានទាំងអស់ តែម៉េចឆ្លើយតែមួយម៉ាត់ៗ។
+  chunks: I understand more | than I can say
+  also: [en-english-not-good]
+  find: comprehension, listening, speaking is hard, cannot speak, ស្តាប់យល់, និយាយអត់រួច, យល់តែឆ្លើយអត់កើត
+  since: 2026-12
+
+- id: en-learn-forgot-the-word
+  heading: ពេលរកពាក្យ
+  en: I forgot the word
+  km: ខ្ញុំភ្លេចពាក្យហ្នឹងបាត់ហើយ
+  ctx: 💬 និយាយបានពាក់កណ្តាល
+  dir: LS
+  band: 2
+  art: whats-it-called-again-q
+  spk: f
+  note: កុំឈប់ត្រឹមហ្នឹង។ ប្រាប់ថាវាសម្រាប់ធ្វើអី ឬរូបរាងម៉េច គេនឹងជួយរកពាក្យឲ្យ
+  scene: កំពុងនិយាយអង់គ្លេសស្រួលៗ អ្នកទាល់ត្រង់ឈ្មោះរបស់មួយ។ ពីមុនអ្នកធ្លាប់ចេះវា។
+  also: [en-dont-know-the-word]
+  find: cannot remember, what was it, on the tip of my tongue, នឹកអត់ឃើញ, ចាំអត់បាន, ទាល់ពាក្យ
+  since: 2026-12
+
+- id: en-learn-what-do-you-call-this
+  heading: ពេលរកពាក្យ
+  en: What do you call this?
+  km: អានេះគេហៅថាអី?
+  gloss: do you call = គេហៅថា
+  ctx: 👉 ចង្អុលរបស់មួយ
+  dir: LS
+  band: 2
+  art: whats-this-called
+  spk: m
+  note: របស់ច្រើន ឬមួយគូ សួរថា {What do you call these?}
+  reply: It's called a krama | គេហៅថាក្រមា
+  chunks: What do you | call this?
+  same: [en-whats-this-in-english]
+  find: name of this, what is it called, ឈ្មោះរបស់, ហៅម៉េច
+  since: 2026-12
+
+- id: en-learn-did-i-say-that-right
+  heading: និយាយឲ្យត្រូវ
+  en: Did I say that right?
+  km: អម្បាញ់មិញ ខ្ញុំនិយាយត្រូវទេ?
+  ctx: 🗣️ ទើបសាកពាក្យថ្មី
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {right} មានសំឡេង t។ ពេលគេសាកនិយាយខ្មែរ គេក៏សួរអ្នកអញ្ចឹងដែរ
+  reply: Almost! Try it again | ជិតត្រូវហើយ! សាកម្តងទៀត
+  reply_by: them
+  scene: មិត្តបរទេសញញឹម តែអត់ថាអីសោះ។ អ្នកទើបប្រើពាក្យថ្មីមួយលើកដំបូង។
+  chunks: Did I | say that right?
+  find: correct, pronunciation, is this right, ត្រឹមត្រូវ, អានត្រូវអត់, បញ្ចេញសំឡេង
+  since: 2026-12
+
+- id: en-learn-correct-my-mistakes
+  heading: និយាយឲ្យត្រូវ
+  en: Please correct my mistakes
+  km: ខ្ញុំនិយាយខុសត្រង់ណា ជួយកែផងណា
+  gloss: correct = កែ
+  ctx: 🗣️ មុនហាត់និយាយជាមួយគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: "{mistakes} មានសំឡេង s ពីរកន្លែង គឺនៅកណ្តាល និងនៅចុង"
+  scene: មិត្តបរទេសឮអ្នកនិយាយច្រឡំ តែស្ងៀម ខ្លាចអ្នកអន់ចិត្ត។ អ្នកចង់ចេះឲ្យត្រូវ។
+  find: fix, wrong, tell me when I am wrong, កំហុស, ប្រាប់ពេលខុស
+  since: 2026-12
+
+- id: en-learn-why-learn-english
+  heading: រៀនភាសា
+  en: Why do you want to learn English?
+  km: ហេតុអីចង់រៀនអង់គ្លេស?
+  gloss: it = វា | work = ការងារ
+  ctx: 💬 គ្រូ ឬមិត្តថ្មីសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: ប្តូរ {for work} បាន៖ {to study abroad} ឬ {to talk to people}
+  reply: I need it for work | ត្រូវប្រើក្នុងការងារ
+  find: reason, goal, job, មូលហេតុ, ដើម្បីអី, គោលដៅ
+  since: 2026-12
+
+- id: en-learn-english-or-khmer
+  heading: ហាត់និយាយជាមួយគ្នា
+  en: Should I speak English or Khmer?
+  km: ឲ្យខ្ញុំនិយាយអង់គ្លេស ឬក៏ខ្មែរ?
+  gloss: or = ឬក៏
+  ctx: 💬 ទើបស្គាល់ជនបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: មួយណាក៏បាន ឆ្លើយថា {Either one is fine}
+  reply: English, please. I want to practice | អង់គ្លេសចុះ ខ្ញុំចង់ហាត់
+  find: which language, prefer, ភាសាណា, ប្រើភាសាអី
+  since: 2026-12
+
+- id: en-learn-forget-the-s
+  heading: និយាយឲ្យត្រូវ
+  en: Don't forget the S at the end
+  km: កុំភ្លេចសំឡេង S នៅខាងចុង
+  gloss: at the end = នៅខាងចុង
+  ctx: 🗣️ គេជួយកែអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: ខ្មែរយើងច្រើនលេបសំឡេងចុង។ អត់មាន s ពាក្យ {ice} ស្តាប់ទៅដូច {eye}
+  reply: Thanks. Let me try again | អរគុណ ចាំខ្ញុំសាកម្តងទៀត
+  find: pronunciation, final sound, ending, បញ្ចេញសំឡេង, លេបសំឡេង, តួ S
+  since: 2026-12
+
+- id: en-learn-dont-worry-i-understand
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: Don't worry, I understand you
+  km: កុំបារម្ភអី ខ្ញុំស្តាប់បានតើ
+  gloss: understand = ស្តាប់បាន
+  ctx: 💬 អ្នកសុំទោសរឿងភាសា
+  dir: L
+  band: 2
+  spk: m
+  note: គេយល់ហើយ អត់បាច់សុំទោសទៀតទេ និយាយបន្តទៅ
+  reply: Oh good, thank you! | អូ ល្អហើយ អរគុណ!
+  find: your English is fine, no problem, យល់ហើយ, អត់អីទេ
+  since: 2026-12
+
+- id: en-speaking-harder-than-reading
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: Speaking is harder than reading
+  km: និយាយពិបាកជាងអាន
+  gloss: harder = ពិបាក | reading = អាន
+  ctx: 🗣️ និយាយពីការរៀនអង់គ្លេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ពិបាក គឺ {hard}។ ពិបាកជាង គឺ {harder than}
+  scene: មិត្តសួរថារៀនអង់គ្លេសត្រង់ណាពិបាកជាងគេ។ អ្នកមើលសារយល់អស់ តែពេលជួបគេ ពាក្យអត់ចេញពីមាត់។
+  find: difficult, easier, learn, talk, ពិបាក, ងាយជាង, អាន, និយាយ
+  since: 2026-12
+
+- id: en-learn-please-dont-laugh
+  heading: និយាយឲ្យត្រូវ
+  en: Please don't laugh
+  km: កុំសើចណា
+  ctx: 🙈 មុនសាកនិយាយ
+  dir: LS
+  band: 3
+  art: dont-laugh-ok
+  spk: f
+  note: ចុងពាក្យ {laugh} សរសេរ gh តែអានជាសំឡេង f
+  reply: I won't, I promise | អត់សើចទេ ខ្ញុំសន្យា
+  gloss: I won't = ខ្ញុំអត់សើចទេ
+  reply_by: them
+  scene: មិត្តចាំស្តាប់អ្នក ទាំងញញឹម។ អ្នកត្រូវនិយាយពាក្យវែងមួយ ដែលអ្នកខុសរាល់ដង។
+  find: shy, embarrassed, make fun, អៀន, ខ្មាសគេ, សើចចំអក
+  since: 2026-12
+
+- id: en-learn-do-you-mean-tomorrow
+  heading: ពេលរកពាក្យ
+  en: Do you mean tomorrow?
+  km: ចង់និយាយថាស្អែកមែនទេ?
+  gloss: Do you mean = ចង់និយាយថា | Oh yes = អូ មែនហើយ
+  ctx: 💬 គេដូចជាច្រឡំ
+  dir: LS
+  band: 2
+  art: do-you-mean-tomorrow-q
+  spk: m
+  note: ប្តូរ {tomorrow} ជាអ្វីដែលអ្នកគិតថាគេចង់និយាយ៖ {Do you mean this one?}
+  reply: Oh yes, sorry! Tomorrow | អូ មែនហើយ សុំទោស! ស្អែកទេ
+  scene: មិត្តបរទេសថា «ជួបគ្នាយប់នេះ» តែគាត់ណាត់អ្នកថ្ងៃសុក្រ។ ថ្ងៃនេះទើបថ្ងៃព្រហស្បតិ៍។
+  find: check, wrong day, are you sure, ច្រឡំថ្ងៃ, ថ្ងៃស្អែក, បញ្ជាក់
+  since: 2026-12
+
+- id: en-learn-with-an-app
+  heading: រៀនភាសា
+  en: I'm learning with an app
+  km: ខ្ញុំរៀនតាមកម្មវិធីក្នុងទូរស័ព្ទ
+  gloss: with = តាម
+  ctx: 📱 គេសួរពីការរៀន
+  dir: S
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {app} ត្រូវបិទបបូរមាត់ឲ្យឮសំឡេង p។ ថែមបានថា {ten minutes a day}
+  scene: មិត្តបរទេសសួរថាអ្នករៀនអង់គ្លេសម៉េចដែរ។ អ្នកអត់ចូលថ្នាក់ទេ ចុចតែទូរស័ព្ទហាត់រាល់ព្រឹក។
+  find: phone, online, videos, study by myself, អេប, រៀនខ្លួនឯង, រៀនអនឡាញ, វីដេអូ
+  since: 2026-12
+
+- id: en-learned-it-by-myself
+  heading: រៀនភាសា
+  en: I learned it by myself
+  km: ខ្ញុំរៀនខ្លួនឯង
+  gloss: by myself = ខ្លួនឯង
+  ctx: 💬 គេសរសើរអង់គ្លេសអ្នក
+  dir: LS
+  band: 2
+  art: learning-by-myself
+  spk: f
+  answers: en-where-learn-english
+  after: en-where-learn-english
+  find: self-taught, taught myself, no teacher, រៀនខ្លួនឯង, អត់មានគ្រូ
+  since: 2026-12
+
+- id: en-learn-you-speak-khmer-so-well
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: You speak Khmer so well!
+  km: និយាយខ្មែរពូកែម្ល៉េះ!
+  gloss: so well = ពូកែម្ល៉េះ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  note: ជាមួយ {speak} ប្រើ {well}។ {good} ប្រើពេលថា {Your Khmer is good}
+  reply: Thanks, I'm still learning | អរគុណ ខ្ញុំកំពុងរៀនទេ
+  reply_by: them
+  scene: ជនបរទេសម្នាក់តថ្លៃម្នាស់ជាភាសាខ្មែរច្បាស់ៗ។ អ្នកភ្ញាក់ផ្អើល។
+  find: your Khmer is good, praise, fluent, សរសើរ, ច្បាស់, ចេះខ្មែរ
+  since: 2026-12
+
+- id: en-learn-speak-khmer-with-me
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Can you speak Khmer with me?
+  km: និយាយខ្មែរជាមួយខ្ញុំបានទេ?
+  ctx: 💬 គេកំពុងរៀនខ្មែរ
+  dir: L
+  band: 2
+  spk: m
+  note: គេចង់ហាត់ មិនមែនថាអង់គ្លេសអ្នកអន់ទេ
+  reply: Sure! I'll speak slowly | បាន! ចាំខ្ញុំនិយាយយឺតៗ
+  find: practice Khmer, ហាត់និយាយខ្មែរ, ភាសាខ្មែរ
+  since: 2026-12
+
+- id: en-learn-what-are-you-two-talking-about
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: What are you two talking about?
+  km: អ្នកទាំងពីរនិយាយគ្នារឿងអី?
+  gloss: are you two = អ្នកទាំងពីរ | work = ការងារ
+  ctx: 💬 អ្នកកំពុងជជែកជាខ្មែរ
+  dir: L
+  band: 2
+  spk: f
+  note: គេស្តាប់ខ្មែរអត់យល់ ខ្លាចនិយាយពីគេ ឬគ្រាន់តែចង់ជជែកជាមួយ។ ប្រាប់គេបន្តិច គេស្រួលចិត្ត
+  reply: Just work, nothing important | រឿងការងារទេ អត់មានអីសំខាន់ទេ
+  find: conversation, chatting, gossip, ជជែក, និយាយដើម, និយាយពីអី
+  since: 2026-12
+
+- id: en-learn-thats-nice-of-you-to-say
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: That's nice of you to say
+  km: សរសើរខ្ញុំអញ្ចឹង អ្នកចិត្តល្អណាស់
+  gloss: nice of you = អ្នកចិត្តល្អ | to say = ដែលនិយាយអញ្ចឹង
+  ctx: 💬 គេថាអ្នកពូកែ
+  dir: S
+  band: 3
+  spk: f
+  answers: en-english-good
+  note: គេសរសើរ កុំប្រកែកថា {No, no}។ ថែមអរគុណពីមុខក៏ពិរោះ៖ {Thanks, that's nice of you to say}
+  scene: មិត្តរួមការងារបរទេសសរសើរថាអង់គ្លេសអ្នកពិរោះណាស់។ អ្នកអៀន តែចង់ឆ្លើយឲ្យសមរម្យ។
+  chunks: That's nice | of you to say
+  also: [en-thank-you]
+  find: thank you, compliment, praise, ពាក្យសរសើរ, គេសរសើរ, ឆ្លើយពេលគេសរសើរ
+  since: 2026-12
+
+- id: en-learn-practice-together-sometime
+  heading: ហាត់និយាយជាមួយគ្នា
+  en: Can we practice together sometime?
+  km: ថ្ងៃណាទំនេរ ហាត់និយាយជាមួយគ្នាបានទេ?
+  ctx: 👋 មុនលាគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{sometime} គឺថ្ងៃណាមួយ។ ថែម s ជា {sometimes} គឺជួនកាលវិញ"
+  reply: Sure. Are you free on Saturday? | បាន ថ្ងៃសៅរ៍ទំនេរទេ?
+  reply_by: them
+  scene: ជនបរទេសដែលកំពុងរៀនខ្មែរត្រូវទៅហើយ។ អ្នកទាំងពីរជជែកគ្នាត្រូវរ៉ូវណាស់។
+  also: [en-practice-english-with-you]
+  find: language partner, meet up, study together, ដៃគូ, រៀនជាមួយគ្នា, ណាត់គ្នា
+  since: 2026-12
+
+- id: en-learn-help-each-other
+  heading: ហាត់និយាយជាមួយគ្នា
+  en: I'll help you, and you help me
+  km: ខ្ញុំជួយអ្នក អ្នកជួយខ្ញុំវិញ
+  gloss: I'll = ខ្ញុំ | and = ហើយ | Deal = យល់ព្រម
+  ctx: 🤝 ម្នាក់ៗចង់ចេះភាសា
+  dir: LS
+  band: 3
+  spk: f
+  note: រៀនប្តូរភាសាគ្នាបែបនេះ គេហៅថា {language exchange}។ អត់មានអ្នកណាបង់លុយទេ
+  reply: Deal! When do we start? | យល់ព្រម! ចាប់ផ្តើមពេលណា?
+  scene: អ្នកជិតខាងបរទេសចង់ចេះខ្មែរ អ្នកចង់ចេះអង់គ្លេស។ អត់មានអ្នកណាចង់ចំណាយលុយរៀនទេ។
+  also: [en-learn-practice-together-sometime, en-learn-khmer]
+  find: language exchange, swap, teach each other, ដូរភាសា, ជួយគ្នា, បង្រៀនគ្នា
+  since: 2026-12
+
+- id: en-learn-how-practice-speaking
+  heading: ហាត់និយាយជាមួយគ្នា
+  en: How can I practice speaking?
+  km: ចង់ហាត់និយាយ ត្រូវធ្វើម៉េច?
+  gloss: How = ធ្វើម៉េច
+  ctx: 💬 សួរមិត្តបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: ប្តូរខាងចុងបាន៖ {How can I remember new words?}
+  reply: Talk to yourself out loud | និយាយម្នាក់ឯងឲ្យឮៗទៅ
+  reply_by: them
+  find: improve, advice, get better, speak fluently, ចង់ពូកែ, វិធីរៀន, ហ្វឹកហាត់
+  since: 2026-12
+
+- id: en-learn-keep-forgetting-words
+  heading: ហាត់និយាយជាមួយគ្នា
+  en: I keep forgetting new words
+  km: ពាក្យថ្មីៗ ខ្ញុំចេះតែភ្លេច
+  gloss: keep = ចេះតែ | them = វា
+  ctx: 📚 និយាយពីការរៀន
+  dir: LS
+  band: 3
+  spk: f
+  note: "{I keep} ត្រង់នេះគឺ ខ្ញុំចេះតែ មិនមែនទុកទេ។ ដូចជា {I keep losing my keys}"
+  reply: Me too. Use them every day | ខ្ញុំក៏អញ្ចឹង ប្រើវារាល់ថ្ងៃទៅ
+  reply_by: them
+  scene: មិត្តសួរសាកពាក្យ អ្នកចាំបានតែពីរក្នុងដប់។ រាល់អាទិត្យសុទ្ធតែអញ្ចឹង។
+  find: memory, remember, vocabulary, ចាំអត់បាន, វាក្យសព្ទ, ឆាប់ភ្លេច
+  since: 2026-12
+
+- id: en-learn-forget-when-nervous
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  en: I forget everything when I'm nervous
+  km: ពេលភ័យ ខ្ញុំភ្លេចអស់
+  gloss: when = ពេល
+  ctx: 😰 និយាយពីការប្រឡង
+  dir: S
+  band: 3
+  spk: f
+  note: "{nervous} គឺភ័យមុនប្រឡង ឬមុននិយាយមុខគេ។ ខ្លាចឆ្កែ ខ្លាចខ្មោច គេថា {scared}"
+  scene: មិត្តបរទេសសួរថាម៉េចប្រឡងអត់បាន។ យប់មិញអ្នកចាំអស់ តែក្នុងបន្ទប់ប្រឡង ដៃញ័រ ក្បាលទទេស្អាត។
+  find: scared, exam, interview, mind goes blank, ញ័រ, អន្ទះសារ, រន្ធត់
+  since: 2026-12
+
+- id: en-learn-its-for-cutting-bread
+  heading: ពេលរកពាក្យ
+  en: It's for cutting bread
+  km: គេប្រើសម្រាប់ហាន់នំប៉័ង
+  gloss: cutting = ហាន់
+  ctx: 🥖 ភ្លេចឈ្មោះរបស់មួយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ភ្លេចឈ្មោះរបស់អី ប្រាប់ថាវាសម្រាប់ធ្វើអី៖ {It's for opening bottles}
+  scene: មិត្តបរទេសសួរថាចង់ខ្ចីកាំបិតមួយណា។ អ្នកអត់ចេះហៅឈ្មោះវា តែក្នុងដៃមាននំប៉័ងមួយដើម។
+  also: [en-dont-know-the-word]
+  find: knife, used for, explain, កាំបិត, ពន្យល់, ប្រើធ្វើអី
+  since: 2026-12
+
+- id: en-learn-a-kind-of-fruit
+  heading: ពេលរកពាក្យ
+  en: It's a kind of fruit
+  km: ជាផ្លែឈើមួយប្រភេទ
+  ctx: 💬 គេអត់ស្គាល់ពាក្យនេះ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរ {fruit} ជា {fish} ឬ {soup} ក៏បាន។ ងាយពន្យល់ម្ហូបខ្មែរឲ្យគេយល់
+  scene: មិត្តបរទេសទើបឮពាក្យ «ទៀប» លើកដំបូង ហើយសួរថាជាអី។ អ្នកអត់មានរូបបង្ហាញគាត់ទេ។
+  find: type, sort, explain, what is it, ពន្យល់, ម្យ៉ាង
+  since: 2026-12
+
+- id: en-learn-say-it-another-way
+  heading: ពេលរកពាក្យ
+  en: Let me say it another way
+  km: ចាំខ្ញុំនិយាយបែបផ្សេងវិញ
+  gloss: another way = បែបផ្សេង
+  ctx: 💬 គេធ្វើមុខឆ្ងល់
+  dir: S
+  band: 3
+  art: what-i-mean-is
+  spk: m
+  note: គេអត់យល់ កុំនិយាយពាក្យដដែលឲ្យកាន់តែឮ។ រកពាក្យងាយជាងនេះ
+  scene: គាត់នៅតែជ្រួញចិញ្ចើម។ អ្នកប្រាប់ពីរដងហើយ ឥឡូវអ្នកនឹកឃើញពាក្យងាយៗ។
+  find: explain again, rephrase, other words, ពន្យល់ម្តងទៀត, ប្តូរពាក្យ, គេអត់យល់
+  since: 2026-12
+
+- id: en-learn-how-would-you-say-it
+  heading: ពេលរកពាក្យ
+  en: How would you say it?
+  km: បើអ្នកវិញ និយាយថាម៉េច?
+  gloss: would you = អ្នកនឹង
+  ctx: 💬 សួរអ្នកពូកែភាសា
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរអញ្ចឹង បានឃ្លាដែលគេនិយាយមែនទែន ល្អជាងសួរថាត្រូវឬខុស
+  reply: I'd say it like this | បើខ្ញុំ ខ្ញុំនិយាយអញ្ចេះ
+  reply_by: them
+  find: more natural, native speaker, better way, ឲ្យដូចគេ, ធម្មជាតិ
+  since: 2026-12
+
+- id: en-learn-want-me-to-correct-you
+  heading: និយាយឲ្យត្រូវ
+  en: Do you want me to correct you?
+  km: ពេលនិយាយខុស ចង់ឲ្យខ្ញុំកែទេ?
+  gloss: want me to = ចង់ឲ្យខ្ញុំ | correct = កែ
+  ctx: 🗣️ មុនហាត់និយាយជាមួយគ្នា
+  dir: L
+  band: 3
+  spk: m
+  note: ខ្លាចគេកាត់សម្តីញឹកពេក ឆ្លើយថា {Only the big mistakes}
+  reply: Yes, please! Every time | ចង់! កែឲ្យគ្រប់ដងទៅណា
+  find: fix mistakes, wrong, កំហុស, កែតម្រូវ
+  since: 2026-12
+
+- id: en-learn-cant-hear-the-difference
+  heading: និយាយឲ្យត្រូវ
+  en: I can't hear the difference
+  km: ខ្ញុំស្តាប់អត់ដឹងថាខុសគ្នាត្រង់ណាទេ
+  gloss: can't hear = ស្តាប់អត់ដឹង
+  ctx: 👂 ហាត់ស្តាប់ពាក្យពីរ
+  dir: LS
+  band: 3
+  spk: m
+  note: ឧទាហរណ៍ {ship} សំឡេងខ្លី {sheep} សំឡេងវែង។ សុំគេថា {Can you say them both again?}
+  find: sound the same, ship and sheep, listening, ឮដូចគ្នា, ដូចៗគ្នា, សំឡេង
+  since: 2026-12
+
+- id: en-learn-which-more-polite
+  heading: និយាយឲ្យត្រូវ
+  en: Which one's more polite?
+  km: មួយណាគួរសមជាង?
+  ctx: 💬 មានពាក្យពីរ
+  dir: LS
+  band: 3
+  spk: f
+  note: ជាអង់គ្លេស {Could you} គួរសមជាង {Can you} ហើយថែម {please} ទៀតកាន់តែល្អ
+  reply: This one, for older people | មួយនេះ សម្រាប់មនុស្សចាស់
+  find: respectful, formal, manners, ពិរោះ, សុភាព, ពាក្យគួរសម
+  since: 2026-12
+
+- id: en-do-they-mean-the-same
+  heading: និយាយឲ្យត្រូវ
+  en: Do they mean the same thing?
+  km: ពាក្យទាំងពីរហ្នឹងន័យដូចគ្នាទេ?
+  gloss: do they = ពាក្យទាំងពីរ | the same thing = ដូចគ្នា | almost = ប្រហែលគ្នា | one's = ពាក្យ | more polite = គួរសមជាង
+  ctx: 📖 ឆ្ងល់ពីពាក្យពីរ
+  dir: S
+  band: 3
+  spk: f
+  reply: Almost, but this one's more polite | ប្រហែលគ្នា តែពាក្យនេះគួរសមជាង
+  reply_by: them
+  scene: ហាងខ្លះសរសេរ toilet ហាងខ្លះសរសេរ restroom។ អ្នកសួរមិត្តបរទេស។
+  find: difference, mean, word, dictionary, ន័យ, ដូចគ្នា, ខុសគ្នា, ពាក្យ
+  since: 2026-12
+
+- id: en-learn-accent-hard-to-understand
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: Is my accent hard to understand?
+  km: សំនៀងខ្ញុំ ពិបាកស្តាប់ទេ?
+  gloss: Is = តើ | hard to = ពិបាក | understand = ស្តាប់យល់
+  ctx: 🗣️ ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: អ្នកណាក៏មានសំនៀងដែរ។ ជនជាតិអាមេរិក និងអង់គ្លេសក៏និយាយអត់ដូចគ្នា
+  reply: Not at all. I like your accent | អត់ទេ ខ្ញុំចូលចិត្តសំនៀងអ្នក
+  reply_by: them
+  scene: គេនៅតែសួរថា «ហ៎?»។ អ្នកនិយាយមួយឃ្លាបីដងហើយ ឆ្ងល់ថាមកពីសំឡេងអ្នកឬអត់។
+  find: pronunciation, clear, សម្លេង, គ្រាមភាសា, បញ្ចេញសំឡេង, ស្តាប់បាន
+  since: 2026-12
+
+- id: en-not-very-confident-yet
+  heading: ចេះប៉ុណ្ណាហើយ?
+  en: I'm not very confident yet
+  km: ខ្ញុំអត់ទាន់សូវហ៊ានទេ
+  gloss: very = សូវ | confident = ហ៊ាន | yet = ទាន់
+  ctx: 🗣️ គេឲ្យអ្នកនិយាយមុនគេ
+  dir: LS
+  band: 3
+  spk: m
+  scene: ថៅកែចង់ឲ្យអ្នកនិយាយអង់គ្លេសមុខភ្ញៀវសាមសិបនាក់។ អ្នកទើបរៀនបានកន្លះឆ្នាំ។
+  find: shy, nervous, not sure, brave, ជឿជាក់, ហ៊ាន, ខ្លាចខុស, អៀន
+  since: 2026-12
+
+- id: en-learn-translation-is-wrong
+  heading: ពេលរកពាក្យ
+  en: The translation is wrong
+  km: វាបកប្រែខុសហើយ
+  ctx: 📱 មើលអេក្រង់ទូរស័ព្ទ
+  dir: LS
+  band: 3
+  spk: f
+  note: សរសេរឃ្លាខ្លីៗ កម្មវិធីអត់សូវច្រឡំទេ។ អត់ច្បាស់ សួរគេថា {Is this what you mean?}
+  scene: មិត្តបរទេសឲ្យអ្នកអានទូរស័ព្ទ ថា «ខ្ញុំជាមាន់អាំង»។ គាត់គ្រាន់តែចង់កុម្ម៉ង់បាយ។
+  find: translate, translator app, Google Translate, menu, mistake, កម្មវិធីបកប្រែ, អត់ត្រូវ
+  since: 2026-12
+
+- id: en-learn-how-many-languages
+  heading: រៀនភាសា
+  en: How many languages do you speak?
+  km: ចេះនិយាយប៉ុន្មានភាសា?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  reply: Just Khmer and a little English | ចេះតែខ្មែរ ហើយអង់គ្លេសបន្តិចបន្តួច
+  reply_by: you
+  scene: មិត្តបរទេសនិយាយបារាំង អង់គ្លេស ហើយហៅបាយជាខ្មែរទៀត។ អ្នកស្ញើបគាត់ណាស់។
+  find: multilingual, French, Chinese, ភាសាបរទេស, ចេះភាសាអីខ្លះ
+  since: 2026-12
+
+- id: en-learn-not-my-first-language
+  heading: រៀនភាសា
+  en: English isn't my first language either
+  km: អង់គ្លេសក៏មិនមែនជាភាសាកំណើតខ្ញុំដែរ
+  gloss: isn't = មិនមែន | Really = មែន
+  ctx: 💬 ជាមួយជនជាតិអាល្លឺម៉ង់
+  dir: L
+  band: 3
+  spk: f
+  note: «ក៏អត់ដែរ» គេប្រើ {either}។ «ក៏អញ្ចឹងដែរ» ទើបប្រើ {too}
+  reply: Really? What's your first language? | មែន? ចុះភាសាកំណើតអ្នក ភាសាអី?
+  find: native speaker, mother tongue, ភាសាម្តាយ, អត់មែនអ្នកអង់គ្លេស
+  since: 2026-12
+
+- id: en-learn-ill-say-it-in-english
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Sorry, I'll say it in English
+  km: សុំទោស ចាំខ្ញុំនិយាយជាអង់គ្លេសវិញ
+  gloss: in = ជា
+  ctx: 🍜 ញ៉ាំបាយជុំគ្នា
+  dir: S
+  band: 3
+  spk: f
+  scene: អ្នកនិទានរឿងកំប្លែងជាខ្មែរ គេសើចទាំងអស់គ្នា។ នៅតែជនបរទេសម្នាក់អង្គុយស្ងៀម។
+  find: translate, include, leave out, switch, បកប្រែ, ប្តូរភាសា
+  since: 2026-12
+
+- id: en-learn-not-laughing-at-you
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: I'm not laughing at you
+  km: ខ្ញុំអត់មែនសើចឲ្យអ្នកទេណា
+  ctx: 😄 គេមើលទៅអន់ចិត្ត
+  dir: LS
+  band: 3
+  spk: m
+  note: "{laugh at} គឺសើចចំអកឲ្យគេ។ បើសើចជាមួយគ្នា គេថា {laugh with}"
+  scene: មិត្តបរទេសនិយាយខ្មែរច្រឡំមួយម៉ាត់ ក្លាយជារឿងកំប្លែង។ អ្នកទប់អត់បាន ហើយឃើញគាត់ឱនមុខ។
+  chunks: I'm not | laughing at you
+  find: make fun, joke, sorry, funny, ចំអក, កុំអន់ចិត្ត, សើចលេង
+  since: 2026-12
+
+- id: en-learn-no-english-word-for-it
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: There's no English word for it
+  km: ពាក្យហ្នឹង អង់គ្លេសអត់មានទេ
+  ctx: 💬 គេសួរន័យពាក្យខ្មែរ
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់ប្រាប់ថាខ្មែរអត់មាន ថា {There's no Khmer word for it}
+  scene: មិត្តបរទេសសួរថា «ក្រែងចិត្ត» អង់គ្លេសថាម៉េច។ អ្នកបើកវចនានុក្រមហើយ រកអត់ឃើញ។
+  find: translate, meaning, cannot translate, បកប្រែអត់បាន, ន័យ, អត់មានពាក្យ
+  since: 2026-12
+
+- id: en-learn-write-in-english-letters
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Can you write it in English letters?
+  km: សរសេរជាអក្សរអង់គ្លេសបានទេ?
+  gloss: in = ជា
+  ctx: ✍️ គេអានខ្មែរអត់ទាន់ដាច់
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់បានសំឡេងខ្មែរជាអក្សរអង់គ្លេស មិនមែនឲ្យបកប្រែទេ
+  reply: Sure. Here you go | បាន នេះណា
+  find: romanize, Latin alphabet, spelling, អក្សរឡាតាំង, អក្ខរក្រម, ប្រកប
+  since: 2026-12
+
+- id: en-learn-give-khmer-lessons
+  heading: ជនបរទេសរៀនខ្មែរ
+  en: Do you give Khmer lessons?
+  km: អ្នកទទួលបង្រៀនភាសាខ្មែរទេ?
+  gloss: give = បង្រៀន | lessons = ម៉ោងរៀន
+  ctx: 💬 អ្នកជិតខាងបរទេស
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរអញ្ចឹង គឺចង់រៀនបង់លុយ។ ប្រាប់តម្លៃមុនបាន៖ {It's ten dollars an hour}
+  reply: I can try. Twice a week? | ខ្ញុំសាកមើល។ មួយអាទិត្យពីរដងបានទេ?
+  find: teach, teacher, tutor, private class, price, គ្រូ, គ្រូខ្មែរ, រៀនគួរ
+  since: 2026-12
+
+- id: en-learn-my-sons-learning-too
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  en: My son's learning English too
+  km: កូនប្រុសខ្ញុំក៏កំពុងរៀនអង់គ្លេសដែរ
+  gloss: too = ដែរ
+  ctx: 👦 កូនឈរក្បែរអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: កូនស្រី ថា {My daughter's learning English too}
+  find: child, kids, daughter, school, កូនស្រី, ក្មេង
+  since: 2026-12
+
+- id: en-learn-speaks-better-than-me
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  en: He speaks English better than me
+  km: វានិយាយអង់គ្លេសពូកែជាងខ្ញុំទៅទៀត
+  gloss: better than = ពូកែជាង | speaks = និយាយ
+  ctx: 👦 និយាយពីកូនប្រុស
+  dir: S
+  band: 3
+  spk: m
+  note: កូនស្រី ថា {She speaks English better than me}។ កុំភ្លេចសំឡេង s ខាងចុង {speaks}
+  scene: កូនប្រុសអាយុប្រាំបីឆ្នាំកែពាក្យអង់គ្លេសអ្នក មុខមិត្តបរទេស។ អ្នកសើច។
+  find: son, child, kids, daughter, proud, កូន, ចេះជាង
+  since: 2026-12
+
+- id: en-learn-five-too-young
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  en: Is five too young to start?
+  km: អាយុប្រាំឆ្នាំ ចាប់ផ្តើមរៀន ក្មេងពេកទេ?
+  gloss: Is = តើ | five = ប្រាំឆ្នាំ | to start = ដើម្បីចាប់ផ្តើម | make it = ធ្វើឲ្យវា
+  ctx: 👧 ចង់ឲ្យកូនរៀនអង់គ្លេស
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរលេខតាមអាយុកូន៖ {Is four too young to start?}
+  reply: Not at all. Just make it fun | អត់ទេ ឲ្យតែគេរៀនសប្បាយ
+  reply_by: them
+  find: age, child, kids, kindergarten, អាយុ, ក្មេងពេក, កូន, មត្តេយ្យ
+  since: 2026-12
+
+- id: en-learn-try-one-class-first
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  en: Can I try one class first?
+  km: សុំសាករៀនមួយម៉ោងសិនបានទេ?
+  gloss: try = សាក | first = សិន | the first one = ម៉ោងដំបូង
+  ctx: 🏫 មុនបង់លុយរៀន
+  dir: S
+  band: 3
+  spk: m
+  note: សួរតម្លៃវគ្គសិក្សា ថា {How much is the course?}
+  reply: Sure, the first one is free | បាន ម៉ោងដំបូងអត់គិតលុយទេ
+  reply_by: them
+  scene: សាលាភាសាឲ្យបង់លុយបីខែម្តង។ អ្នកអត់ទាន់ដឹងថា គ្រូបង្រៀនត្រូវចិត្តអ្នកឬអត់។
+  find: trial, free lesson, course, language school, price, សាកល្បង, វគ្គសិក្សា, រៀនសាក, ថ្នាក់
+  since: 2026-12
+
+- id: en-learn-what-score-do-you-need
+  heading: ថ្នាក់ ប្រឡង និងកូន
+  topic: school
+  en: What score do you need?
+  km: ត្រូវយកឲ្យបានប៉ុន្មានពិន្ទុ?
+  gloss: What score = ពិន្ទុប៉ុន្មាន | a six = ប្រាំមួយ
+  ctx: 📝 និយាយពីប្រឡងអង់គ្លេស
+  dir: LS
+  band: 4
+  spk: f
+  note: ពិន្ទុ {IELTS} មានពី 0 ដល់ 9។ ពិន្ទុ 6.5 អានថា {six point five}
+  reply: At least a six | យ៉ាងតិចប្រាំមួយ
+  find: IELTS, TOEFL, test, exam, band, result, ប្រឡង, តេស្ត, លទ្ធផល
+  since: 2026-12
+
+- id: en-cant-explain-in-english
+  heading: ពេលរកពាក្យ
+  en: I can't explain it in English
+  km: ខ្ញុំពន្យល់ជាអង់គ្លេសអត់ចេញទេ
+  ctx: 💬 និយាយរឿងសំខាន់
+  dir: S
+  band: 2
+  spk: f
+  gloss: in = ជា
+  note: សុំពេលគិត ឬបើកកម្មវិធីបកប្រែ ថា {Give me a minute}
+  scene: មិត្តបរទេសសួរថាម៉េចអ្នកឈ្លោះជាមួយបងប្អូន។ រឿងស្មុគស្មាញណាស់ អ្នករៀបរាប់បានតែជាខ្មែរ។
+  find: words, translate, difficult, រកពាក្យអត់ឃើញ, បកប្រែ, ភាសាអង់គ្លេស, និយាយអត់ចេញ
+  since: 2026-12

@@ -1,0 +1,167 @@
+# Tiny openers: one per topic that had none, made of the first phrases of that topic.
+
+- id: en-dlg-tired-until-dinner
+  title: ថ្នាំបំបាត់ហត់
+  title_en: The cure for being tired
+  ctx: ❤️ សង្សារទើបមកដល់ផ្ទះ
+  heading: សង្សារ និងគ្រួសារ
+  band: 1
+  topic: partner
+  lines:
+    - who: អ្នក
+      spk: f
+      en: How was your day?
+      km: ថ្ងៃនេះម៉េចដែរ?
+    - who: សង្សារ
+      spk: m
+      en: Good, but I'm so tired.
+      km: ល្អ តែខ្ញុំហត់ណាស់
+    - who: អ្នក
+      spk: f
+      en: Dinner's ready!
+      km: បាយរួចហើយ មកញ៉ាំបាយ!
+    - who: សង្សារ
+      spk: m
+      en: I'm coming! I'm not tired now!
+      km: មកហើយ! ឥឡូវបាត់ហត់ហើយ!
+  find: evening, home, food, tired, ហត់, ញ៉ាំបាយ, ពេលល្ងាច
+
+- id: en-dlg-meeting-at-two
+  title: ប្រជុំម៉ោងពីរ តែ...
+  title_en: What time is it now?
+  ctx: 💼 មិត្តរួមការងារដើរមករក
+  heading: ការិយាល័យ
+  band: 1
+  topic: office
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: Do you have a minute?
+      km: ទំនេរបន្តិចទេ?
+    - who: អ្នក
+      spk: m
+      en: Sorry, I have a meeting at two.
+      km: សុំទោស ខ្ញុំមានប្រជុំម៉ោងពីរ
+      gloss: at = ម៉ោង
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: At two? It's two ten now!
+      km: ម៉ោងពីរ? ឥឡូវម៉ោងពីរដប់នាទីហើយ!
+      gloss: at = ម៉ោង
+    - who: អ្នក
+      spk: m
+      en: Oh no! Thank you!
+      km: ស្លាប់ហើយ! អរគុណណា!
+  note: "{two ten} គឺម៉ោងពីរដប់នាទី។ អង់គ្លេសអត់បាច់ថា «ម៉ោង» ឬ «នាទី» ទេ"
+  find: late, busy, what time, យឺត, ប្រជុំ, រវល់
+
+- id: en-dlg-gate-twelve
+  title: ទ្វារលេខដប់ពីរនៅឯណា?
+  title_en: Where is gate twelve?
+  ctx: ✈️ នៅព្រលានយន្តហោះ
+  heading: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  band: 2
+  topic: travel
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Excuse me, where do I go next?
+      km: សុំទោស ខ្ញុំត្រូវទៅខាងណាទៀត?
+      gloss: where = ខាងណា | next = បន្ទាប់ទៀត
+    - who: បុគ្គលិក
+      spk: m
+      en: Gate twelve.
+      km: ទ្វារលេខដប់ពីរ
+    - who: អ្នក
+      spk: f
+      en: Is it far?
+      km: ឆ្ងាយទេ?
+    - who: បុគ្គលិក
+      spk: m
+      en: No, it's behind you!
+      km: អត់ទេ នៅខាងក្រោយអ្នកហ្នឹង!
+  note: "{gate} គឺទ្វារចេញទៅឡើងយន្តហោះ។ រកអត់ឃើញ សួរបុគ្គលិកភ្លាម កុំដើររកយូរ ក្រែងអត់ទាន់យន្តហោះ"
+  find: airport, gate, transfer, lost, ព្រលាន, ប្តូរយន្តហោះ, វង្វេង
+
+- id: en-dlg-one-more-guest
+  title: មកគ្រប់គ្នាហើយឬនៅ?
+  title_en: One is missing
+  ctx: 🚐 ពេលព្រឹក នៅមុខអូតែល
+  heading: នាំភ្ញៀវដើរលេង
+  band: 1
+  topic: tours
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Good morning! I'm your guide today.
+      km: អរុណសួស្តី! ថ្ងៃនេះ ខ្ញុំជាអ្នកនាំផ្លូវណា
+      gloss: guide = អ្នកនាំផ្លូវ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Good morning! What time do we leave?
+      km: អរុណសួស្តី! យើងចេញម៉ោងប៉ុន្មាន?
+      gloss: leave = ចេញ
+    - who: អ្នក
+      spk: m
+      en: At eight. Is everyone here?
+      km: ម៉ោងប្រាំបី។ មកគ្រប់គ្នាហើយឬនៅ?
+      gloss: at = ម៉ោង | is = តើ | here = មកហើយ
+    - who: ភ្ញៀវ
+      spk: f
+      en: No, my friend is sleeping!
+      km: នៅទេ មិត្តខ្ញុំកំពុងគេងនៅឡើយ!
+
+- id: en-dlg-ice-in-beer
+  title: បៀរដាក់ទឹកកក?
+  title_en: Ice in beer?
+  ctx: 🍺 ភ្ញៀវទើបមកដល់
+  heading: បារ
+  band: 1
+  topic: bar
+  lines:
+    - who: អ្នក
+      spk: f
+      en: What can I get you?
+      km: យកអីដែរ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: A beer, please.
+      km: សុំបៀរមួយ
+    - who: អ្នក
+      spk: f
+      en: A glass with ice?
+      km: យកកែវទឹកកកអត់?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Ice? In beer? OK, I'll try it!
+      km: ទឹកកក? ដាក់ក្នុងបៀរ? អូខេ សាកមើលម្តង!
+  note: ភ្ញៀវខ្លះអត់ដែលដាក់ទឹកកកក្នុងបៀរទេ។ សួរសិន កុំទាន់ដាក់ឲ្យ
+  find: beer, ice, glass, បៀរ, ទឹកកក, កែវ
+
+- id: en-dlg-just-looking
+  title: គ្រាន់តែមើលទេ...
+  title_en: Just looking
+  ctx: 🛍️ ភ្ញៀវចូលហាង
+  heading: លក់ដូរ
+  band: 1
+  topic: shop
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Can I help you?
+      km: មានអីឲ្យខ្ញុំជួយទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: I'm just looking, thanks.
+      km: មើលសិន អរគុណ
+    - who: អ្នក
+      spk: f
+      en: Sure, take your time.
+      km: បាន អត់បាច់ប្រញាប់ទេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: I love this one! I'll take it!
+      km: ខ្ញុំចូលចិត្តមួយនេះណាស់ ខ្ញុំយក!
+      gloss: love = ចូលចិត្តណាស់
+  note: ភ្ញៀវថា {just looking} ទុកឲ្យគាត់មើលស្រួលៗ។ អត់មានអ្នកដើរតាម គាត់ងាយសម្រេចចិត្តទិញជាង
+  find: browse, buy, customer, មើលសិន, ទិញ, ភ្ញៀវ

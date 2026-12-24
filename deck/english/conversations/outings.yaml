@@ -1,0 +1,70 @@
+# Plans and finding each other in town, with everyday words (animals, colors, places).
+
+- id: en-dlg-zoo-for-free
+  title: ទៅលេងណាជាមួយក្មេងៗ?
+  title_en: The free zoo
+  ctx: 👧 គម្រោងថ្ងៃអាទិត្យ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: My kids want to go to the zoo. Is it far?
+      km: កូនៗខ្ញុំចង់ទៅសួនសត្វ។ នៅឆ្ងាយទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes, it's really far. What animals do they like?
+      km: ឆ្ងាយណាស់។ ក្មេងៗចូលចិត្តសត្វអីដែរ?
+      gloss: really = ណាស់ | what = អី | do = តើ | they = ក្មេងៗ
+    - who: មិត្តបរទេស
+      spk: f
+      en: Horses, pigs, ducks. All of them!
+      km: សេះ ជ្រូក ទា ចូលចិត្តទាំងអស់!
+      gloss: all of them = ទាំងអស់
+    - who: អ្នក
+      spk: m
+      en: Come to my parents' farm. It's free!
+      km: មកចម្ការប៉ាម៉ាក់ខ្ញុំទៅ អត់អស់លុយទេ!
+      gloss: free = អត់អស់លុយ
+    - who: មិត្តបរទេស
+      spk: f
+      en: Perfect! Can I leave the kids there?
+      km: ល្អណាស់! ទុកក្មេងៗនៅហ្នឹងតែម្តងបានទេ?
+      gloss: perfect = ល្អណាស់ | can I = ខ្ញុំអាច | leave = ទុក | there = នៅហ្នឹង
+  note: "{Can I leave the kids there?} គាត់និយាយលេងទេ។ {leave} ត្រង់នេះគឺទុក"
+  find: animal, weekend, children, farm, village, សួនសត្វ, សេះ, ចម្ការ, ក្មេងៗ, ដើរលេង
+
+- id: en-dlg-tall-brown-building
+  title: អគារមួយណា?
+  title_en: The tall brown building
+  ctx: 📱 មិត្តរកអ្នកអត់ឃើញ
+  heading: តាមទូរស័ព្ទ
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: I'm on the bridge. Which building is it?
+      km: ខ្ញុំនៅលើស្ពានហើយ។ អគារមួយណា?
+      gloss: I'm on = ខ្ញុំនៅលើ
+    - who: អ្នក
+      spk: f
+      en: The tall brown one, next to the restaurant.
+      km: អាខ្ពស់ពណ៌ត្នោត នៅជាប់ហាងបាយ
+      gloss: one = អា | next to = នៅជាប់
+    - who: មិត្តបរទេស
+      spk: m
+      en: I see three tall brown buildings!
+      km: ខ្ញុំឃើញអាខ្ពស់ពណ៌ត្នោតដល់ទៅបី!
+      gloss: see = ឃើញ
+    - who: អ្នក
+      spk: f
+      en: Look up! I'm wearing a yellow shirt.
+      km: មើលមកលើ! ខ្ញុំពាក់អាវពណ៌លឿង
+      gloss: look up = មើលមកលើ
+    - who: មិត្តបរទេស
+      spk: m
+      en: I see you! Everybody on the bridge can see you!
+      km: ឃើញហើយ! គេនៅលើស្ពានទាំងអស់ក៏ឃើញអ្នកដែរ!
+      gloss: I see = ខ្ញុំឃើញ | you = អ្នក | everybody = គេទាំងអស់ | can see = ឃើញ | on = នៅលើ
+  note: "ពេលតេរកគ្នា ប្រាប់ពណ៌អាវស្រួលបំផុត៖ {I'm wearing a blue shirt}"
+  find: meet, find, color, address, phone call, រកគ្នា, ស្ពាន, អគារ, ពណ៌, ណាត់ជួប

@@ -1,0 +1,2351 @@
+- id: where-to-driver
+  km: ទៅ ណា បង?
+  en: Where are you going?
+  ctx: 🛺 tuk-tuk / moto driver
+  dir: L
+  band: 1
+  spk: m
+  gloss: {ណា: where, បង: you (bong)}
+  reply: ទៅ ផ្សារ ចាស់ | To the Old Market
+
+- id: how-much-to-market
+  km: ទៅ ផ្សារ ប៉ុន្មាន?
+  en: How much to the market?
+  ctx: 🛺 you, before getting on
+  dir: LS
+  band: 2
+  scene: A tuk-tuk driver waves you over. You need fruit and vegetables, and you like to know the fare before you get in.
+  find: "fare, tuk tuk price, tuktuk price"
+
+- id: five-dollars-ok
+  km: ប្រាំ ដុល្លារ បាន អត់?
+  en: Five dollars, OK?
+  ctx: 🛺 you, haggling a fare
+  dir: LS
+  band: 2
+  gloss: {អត់: "or not?", បាន: OK}
+  scene: The driver wants seven for the trip. You smile and hold up one hand, all fingers spread.
+  chunks: "ប្រាំ ដុល្លារ | បាន អត់?"
+
+- id: go-straight
+  km: ទៅ ត្រង់
+  en: Go straight
+  ctx: 🛺 someone showing you the way
+  dir: LS
+  band: 2
+  scene: The driver slows at the crossroads and looks back at you, and the clinic you need is dead ahead.
+  find: "ahead, keep going, forward"
+
+- id: turn-left
+  km: បត់ ឆ្វេង
+  en: Turn left
+  ctx: 🛺 someone showing you the way
+  dir: LS
+  band: 2
+
+- id: turn-right
+  km: បត់ ស្តាំ
+  en: Turn right
+  ctx: 🛺 someone showing you the way
+  dir: LS
+  band: 2
+  find: "go right"
+
+- id: stop-here
+  km: ឈប់ នៅ នេះ
+  en: Stop here
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 2
+  gloss: {នៅ: at}
+  scene: The tuk-tuk is pulling up level with your front gate.
+  also: [right-here]
+  find: "pull over, drop me off, let me off"
+
+- id: moto-q
+  km: ម៉ូតូ ទេ បង?
+  en: Moto?
+  ctx: 🛺 driver on the corner
+  dir: L
+  band: 2
+  spk: m
+  note: To foreigners they'll mostly just shout "tuk-tuk?" in English.
+  gloss: {ទេ: "?", បង: you (bong)}
+  reply: អត់ ទេ អរគុណ | No, thanks
+  find: "moto taxi"
+
+- id: go-old-market
+  km: ទៅ ផ្សារ ចាស់
+  en: To the Old Market
+  ctx: 🛺 you, getting on
+  dir: LS
+  band: 1
+  note: Just {ទៅ} + the place. That's all a driver needs.
+  find: "take me to"
+
+- id: to-the-airport
+  km: ទៅ ព្រលាន យន្តហោះ
+  en: To the airport
+  ctx: 🛺 you, getting on
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ព្រលាន: field, យន្តហោះ: plane}
+  scene: Your flight home leaves in four hours. The tuk-tuk driver ties your suitcase down and looks at you.
+  chunks: "ទៅ ព្រលាន | យន្តហោះ"
+  find: "take me to the airport, flight, terminal, departures"
+
+- id: to-the-riverside
+  km: ទៅ មាត់ ទន្លេ
+  en: To the riverside
+  ctx: 🛺 you, getting on
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាត់: edge, ទន្លេ: river}
+  note: "{មាត់} is \"mouth\", and also the edge of something: a river, a lake, the sea."
+  scene: A tuk-tuk stops for you in Phnom Penh. You'd like to walk where the breeze is and watch the boats.
+  find: "take me to the riverside, riverfront, sisowath quay, promenade"
+
+- id: to-the-bus-station
+  km: ទៅ ចំណត ឡានក្រុង
+  en: To the bus station
+  ctx: 🛺 you, getting on
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចំណត: station}
+  note: Bus companies often leave from their own offices, so show the driver the name on your ticket.
+  scene: You have a ticket to Battambang and twenty minutes to get there. A tuk-tuk driver asks where he's taking you.
+  chunks: "ទៅ ចំណត | ឡានក្រុង"
+  find: "take me to the bus, bus stop, bus terminal, coach station"
+  woman: same
+
+- id: drive-slower
+  km: បើក យឺតៗ បន្តិច
+  en: Drive a bit slower, please
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 2
+  note: "{បើក} is 'open' for a door, 'turn on' for a fan and 'drive' for a tuk-tuk."
+  gloss: {បើក: drive}
+  scene: Your moto taxi is weaving between trucks at full speed on the highway.
+  chunks: "បើក | យឺតៗ បន្តិច"
+  also: [ride-carefully]
+  find: "too fast, slow down"
+
+- id: turn-the-radio-down-q
+  km: បន្ថយ សំឡេង វិទ្យុ បន្តិច បាន ទេ?
+  en: Can you turn the radio down a little?
+  ctx: 🚕 to the driver
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {បន្ថយ: turn down, សំឡេង: volume, បាន: can, ទេ: "?"}
+  scene: You're in the back of a taxi with your mom on the phone, and all you can hear is the evening news.
+  chunks: "បន្ថយ សំឡេង វិទ្យុ | បន្តិច បាន ទេ?"
+  find: "volume, loud, music, quieter"
+
+- id: where-is-market
+  km: ផ្សារ នៅ ណា?
+  en: Where's the market?
+  ctx: 🗺️ you, asking anyone
+  dir: LS
+  band: 2
+  note: Swap in any place. Place + {នៅ ណា?}
+  gloss: {នៅ: is at, ណា: where}
+  scene: You want fresh fruit in a town you don't know, and you can't see a single stall.
+
+- id: over-there
+  km: នៅ ណុះ
+  en: Over there
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  gloss: {នៅ: at}
+  find: "that way"
+
+- id: place-close
+  km: នៅ ជិត
+  en: It's close (nearby)
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  note: "Listen for {ជិត} (near) at the end: {នៅ ទេ} (not yet) starts the same. And \"close\" can mean twenty minutes."
+  gloss: {នៅ: "it's"}
+  scene: "Your friend wants to take the moto to get noodles, and the noodle shop is three doors down."
+  also: [no-need]
+  find: "not far"
+
+- id: place-far
+  km: ឆ្ងាយ
+  en: It's far
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  note: "Ends in a long 'eye', like a road that keeps going. {ឆ្ងាញ់} (tasty) is short and ends in the 'ny' of 'canyon'."
+
+- id: place-far-q
+  km: ឆ្ងាយ ទេ?
+  en: Is it far?
+  ctx: 🗺️ you, asking anyone
+  dir: LS
+  band: 2
+  reply: អត់ ឆ្ងាយ ទេ | It's not far
+  gloss: {ទេ: "?"}
+  reply_by: them
+  scene: Your friend suggests walking to the waterfall, and it's noon on a blazing hot day.
+  also: [take-long-q]
+  find: "how far, distance, can i walk there"
+
+- id: remork
+  km: រ៉ឺម៉ក
+  en: Tuk-tuk (remork)
+  ctx: 🚦 getting around
+  dir: LS
+  band: 2
+  note: Above all the kind pulled by a moto. You'll hear {តុកតុក} too, for any kind.
+  find: "tuk tuk, tuktuk, rickshaw"
+
+- id: ride-going-home
+  km: ទៅ ផ្ទះ
+  en: I'm going home
+  ctx: 👋 anyone, in passing
+  dir: LS
+  band: 2
+  after: where-going
+  answers: where-going
+  find: "take me home"
+
+- id: hop-on
+  km: ឡើង មក
+  en: Get on
+  ctx: 🛺 driver
+  dir: L
+  band: 2
+  spk: m
+  note: "Go up. Before a verb you'll hear another laeng, {លែង}, which means 'not anymore'."
+  find: "hop on, get in"
+
+- id: stop-where
+  km: ឈប់ ត្រង់ ណា?
+  en: Where should I stop?
+  ctx: 🛺 driver, nearly there
+  dir: L
+  band: 2
+  spk: m
+  gloss: {ត្រង់: at, ណា: where}
+  reply: ត្រង់ នេះ | Right here
+
+- id: right-here
+  km: ត្រង់ នេះ
+  en: Right here
+  ctx: 🛺 you or the driver
+  dir: LS
+  band: 2
+  gloss: {ត្រង់: right at}
+
+- id: bit-further
+  km: ទៅ មុខ បន្តិច ទៀត
+  en: A bit further
+  ctx: 🛺 you, to the driver
+  cue: 🛺 to the driver
+  dir: LS
+  band: 2
+  gloss: {មុខ: ahead}
+  scene: The driver starts to pull over, but your gate is still a few houses ahead.
+  chunks: "ទៅ មុខ | បន្តិច ទៀត"
+
+- id: this-way
+  km: មក ខាង នេះ
+  en: Come this way
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  gloss: {ខាង: side, នេះ: this}
+  find: "follow me, over here"
+
+- id: which-way-q
+  km: ទៅ តាម ណា?
+  en: Which way do I go?
+  ctx: 🗺️ you, at a junction
+  dir: LS
+  band: 2
+  gloss: {តាម: by, ណា: which way}
+  find: "directions, how do i get there"
+
+- id: turn-around
+  km: ត្រឡប់ ក្រោយ វិញ
+  en: Go back / turn around
+  ctx: 🛺 you, missed it
+  dir: LS
+  band: 2
+  gloss: {ក្រោយ: backwards}
+  scene: You're in a tuk-tuk, and the café where your friends are waiting has just slid past behind you.
+  also: [youve-gone-past-it]
+  find: "u-turn, u turn, make a u turn, miss the turn"
+
+- id: driver-wait-here
+  km: ចាំ ខ្ញុំ នៅ នេះ
+  en: Wait for me here
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 2
+  gloss: {នៅ: at, ចាំ: wait}
+  scene: You need to run into the bank for five minutes and want the same tuk-tuk afterward.
+  also: [wait-outside]
+  note: "{ចាំ} is 'wait' and also 'remember'. As a question, {ចាំ ខ្ញុំ ទេ?} is 'remember me?'"
+
+- id: wait-long-q
+  km: ចាំ យូរ ទេ?
+  en: Will I have to wait long?
+  ctx: 🛺 driver
+  dir: L
+  band: 2
+  spk: m
+  reply: អត់ យូរ ទេ | Not long
+  gloss: {ទេ: "?", ចាំ: wait}
+
+- id: driver-out-front
+  km: បង, ខ្ញុំ នៅ មុខ ផ្ទះ ហើយ
+  en: I'm out in front of your place
+  ctx: 📱 the driver, calling
+  dir: L
+  band: 2
+  spk: m
+  gloss: {មុខ: in front of, នៅ: at, បង: you (bong)}
+  reply: ចាំ បន្តិច | Wait a moment
+  find: "im outside, at the gate"
+
+- id: driver-add-a-bit
+  km: ថែម បន្តិច បង, ឆ្ងាយ ណាស់
+  en: Add a bit more, it was really far
+  ctx: 🛺 driver, as you pay
+  dir: L
+  band: 3
+  spk: m
+  note: You agreed a price. Smile, and pay what you agreed.
+  gloss: {ថែម: add, បង: you (bong)}
+
+- id: round-trip
+  km: ទៅ មក
+  en: There and back
+  ctx: 🛺 you, agreeing a price
+  dir: LS
+  band: 2
+  note: Settle the price for {ទៅ មក} before you set off.
+  find: "round trip, both ways"
+
+- id: market-first-then-home
+  km: ទៅ ផ្សារ សិន ចាំ ទៅ ផ្ទះ
+  en: Market first, then home
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 2
+  note: "Works for any plan: this {សិន}, {ចាំ} that."
+  gloss: {សិន: first, ចាំ: then}
+  scene: You're in a tuk-tuk heading back to your place, and you remember the fridge is empty.
+  chunks: "ទៅ ផ្សារ សិន | ចាំ ទៅ ផ្ទះ"
+
+- id: have-to-get-cash
+  km: ត្រូវ ទៅ ដក លុយ សិន
+  en: I have to get cash first
+  ctx: 🚪 you, heading out
+  dir: LS
+  band: 2
+  gloss: {ត្រូវ: have to, ដក: take out, សិន: first}
+  scene: Your friend wants to head out for dinner, but your wallet is empty.
+  also: [get-cash]
+  chunks: "ត្រូវ ទៅ | ដក លុយ សិន"
+
+- id: street-number
+  km: ផ្លូវ លេខ ប៉ុន្មាន?
+  en: What street number?
+  ctx: 🛺 driver, in a city
+  dir: L
+  band: 4
+  spk: m
+
+- id: know-the-way
+  km: ស្គាល់ ផ្លូវ ទេ?
+  en: Do you know the way?
+  ctx: 🛺 driver, as you set off
+  dir: LS
+  band: 2
+  note: A yes can be a hopeful yes, so show the pin on your map too.
+  gloss: {ទេ: "?"}
+  scene: You give the driver the name of a small pagoda out in the countryside, and he hesitates.
+  find: "know this place"
+
+- id: dont-know-the-way
+  km: អត់ ស្គាល់ ផ្លូវ ទេ
+  en: I don't know the way
+  ctx: 🗺️ anyone
+  dir: LS
+  band: 2
+  after: know-the-way
+  answers: know-the-way
+  gloss: {ទេ: (not)}
+  find: "directions, lost"
+
+- id: look-map
+  km: មើល ផែនទី នេះ
+  en: Look at this map
+  ctx: 🛺 you, showing your phone
+  dir: LS
+  band: 3
+
+- id: on-the-left
+  km: នៅ ខាង ឆ្វេង
+  en: On the left
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  gloss: {នៅ: at}
+
+- id: on-the-right
+  km: នៅ ខាង ស្តាំ
+  en: On the right
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  gloss: {នៅ: at}
+
+- id: in-front-of-market
+  km: នៅ មុខ ផ្សារ
+  en: In front of the market
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+  answers: false
+  gloss: {នៅ: at}
+
+- id: opposite-market
+  km: ទល់មុខ ផ្សារ
+  en: Opposite the market
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+  find: "across from, across the street"
+
+- id: driver-arrived
+  km: ខ្ញុំ មក ដល់ ហើយ
+  en: I'm here (I've arrived)
+  ctx: 🛺 PassApp driver, calling you
+  dir: LS
+  band: 2
+  spk: m
+  lv: m
+
+- id: next-to-market
+  km: នៅ ក្បែរ ផ្សារ
+  en: Next to the market
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+  gloss: {នៅ: at}
+
+- id: my-house-is-north-of-the-market
+  km: ផ្ទះ ខ្ញុំ នៅ ខាង ជើង ផ្សារ
+  en: My house is north of the market
+  ctx: 📍 a neighbor, explaining the way
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ផ្ទះ: house, នៅ: is, ខាង: (side), ជើង: north}
+  note: "{ជើង} is also leg. With {ខាង} and a place, it's north."
+  scene: A driver asks where you live. On the map, your place is straight up from the big covered stalls.
+  chunks: "ផ្ទះ ខ្ញុំ | នៅ ខាង ជើង ផ្សារ"
+  find: "direction, compass, address"
+
+- id: go-a-bit-further-south
+  km: ទៅ ខាង ត្បូង បន្តិច ទៀត
+  en: Go a bit further south
+  ctx: 📍 an old farmer, pointing
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ខាង: (side), ទៀត: more}
+  note: Outside the city, people often say north and south instead of left and right.
+  find: "direction, compass"
+
+- id: which-way-is-south-q
+  km: ខាង ត្បូង នៅ ខាង ណា?
+  en: Which way is south?
+  ctx: 📍 to the person giving directions
+  dir: S
+  band: 3
+  since: 2026-12
+  after: go-a-bit-further-south
+  gloss: {ខាង: ["(side)", side], នៅ: "is", ណា: which}
+  scene: It's noon, the sun is no help, and an old farmer explains the road as if you had a compass in your pocket.
+  chunks: "ខាង ត្បូង | នៅ ខាង ណា?"
+  find: "direction, compass, where is south"
+
+- id: behind-pagoda
+  km: នៅ ក្រោយ វត្ត
+  en: Behind the pagoda
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+  gloss: {នៅ: at, ក្រោយ: behind}
+
+- id: im-in-front-of-cafe
+  km: ខ្ញុំ នៅ មុខ ហាង កាហ្វេ
+  en: I'm in front of the café
+  ctx: 🛺 you, to a PassApp driver
+  dir: LS
+  band: 2
+  gloss: {នៅ: at}
+  chunks: "ខ្ញុំ នៅ | មុខ ហាង កាហ្វេ"
+  find: "im outside, pick me up here, passapp, grab"
+
+- id: faster-im-late
+  km: លឿន បន្តិច ខ្ញុំ យឺត ហើយ
+  en: A bit faster, I'm late
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 3
+  scene: Your dentist appointment is in ten minutes, and the tuk-tuk is crawling along.
+  gloss: {យឺត: late}
+  chunks: "លឿន បន្តិច | ខ្ញុំ យឺត ហើយ"
+  find: "speed up"
+
+- id: wait-outside
+  km: ចាំ នៅ ខាង ក្រៅ
+  en: Wait outside
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 3
+  gloss: {នៅ: at, ចាំ: wait}
+
+- id: driver-my-number
+  km: នេះ លេខ ខ្ញុំ, ត្រូវការ អី តេ មក
+  en: Here's my number. If you need anything, call me
+  ctx: 🛺 driver, end of the ride
+  dir: L
+  band: 3
+  spk: m
+  note: By the end of the month you'll have eleven of these.
+  gloss: {អី: anything, តេ: call, មក: (me)}
+
+- id: doctor-hospital
+  km: ពេទ្យ
+  en: Doctor / hospital
+  ctx: 📍 places
+  dir: LS
+  band: 2
+  find: "clinic, emergency"
+
+- id: pharmacy
+  km: ហាង លក់ ថ្នាំ
+  en: Pharmacy
+  ctx: 📍 places
+  dir: LS
+  band: 2
+  gloss: {ហាង: shop, លក់: (that) sells, ថ្នាំ: medicine}
+  find: "chemist, drugstore, medicine shop, pharmacist"
+
+- id: bank
+  km: ធនាគារ
+  en: Bank
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "atm, cash machine"
+
+- id: get-cash
+  km: ទៅ ដក លុយ
+  en: I'm going to get cash
+  ctx: 🛵 you, running errands
+  dir: LS
+  band: 3
+  find: "atm, withdraw, cash machine"
+
+- id: cafe
+  km: ហាង កាហ្វេ
+  en: Café
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "coffee shop"
+
+- id: rice-shop
+  km: ហាង បាយ
+  en: Restaurant / rice shop
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "somewhere to eat, place to eat"
+
+- id: pagoda
+  km: វត្ត
+  en: Pagoda / temple
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "wat"
+
+- id: bridge
+  km: ស្ពាន
+  en: Bridge
+  ctx: 📍 places
+  dir: LS
+  band: 3
+
+- id: roundabout
+  km: រង្វង់មូល
+  en: Roundabout
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+
+- id: moto-hold-on
+  km: តោង ឲ្យ ជាប់
+  en: Hold on tight
+  ctx: 🛵 driver or friend
+  cue: 🛵 to your passenger
+  dir: LS
+  band: 3
+  spk: m
+  lv: m
+  gloss: {ឲ្យ: "so it's"}
+
+- id: helmet-on
+  km: ពាក់ មួក
+  en: Put on your helmet
+  ctx: 🛵 anyone
+  dir: LS
+  band: 2
+  note: Police often stop people without a helmet. Wearing one can save your life.
+  gloss: {មួក: helmet}
+  scene: Your roommate climbs onto the back of your moto bareheaded, and there's a police checkpoint up the road.
+
+- id: been-here-before
+  km: ខ្ញុំ ធ្លាប់ មក ហើយ
+  en: I've been here before
+  ctx: 🗺️ you, recognizing the place
+  dir: LS
+  band: 3
+  gloss: {ធ្លាប់: have before}
+
+- id: driver-pay-what-you-like
+  km: ឲ្យ ប៉ុន្មាន ក៏ បាន
+  en: Pay whatever you like
+  ctx: 🛺 driver, when you ask the price
+  dir: L
+  band: 3
+  spk: m
+  note: Often it's just politeness. Agree on a price anyway, before you get on.
+  gloss: {ឲ្យ: give, បាន: OK}
+  reply: ប៉ុន្មាន? | How much?
+
+- id: river
+  km: ទន្លេ
+  en: River
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "riverside"
+
+- id: beach
+  km: ឆ្នេរ
+  en: Beach
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "seaside"
+
+- id: sea
+  km: សមុទ្រ
+  en: Sea
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  find: "ocean"
+
+- id: petrol-station
+  km: ប៉ុម សាំង
+  en: Gas station
+  ctx: 🛵 getting around
+  dir: LS
+  band: 3
+  note: "Both halves come from French: pompe (pump) and essence (gas)."
+  find: "petrol, fuel, gas pump"
+
+- id: traffic-jam
+  km: ស្ទះ ឡាន
+  en: Traffic jam
+  ctx: 🛵 getting around
+  dir: LS
+  band: 3
+  note: In Phnom Penh that's every evening. In the countryside it's three cows and a wedding tent.
+  gloss: {ឡាន: cars}
+
+- id: road-is-bad
+  km: ផ្លូវ ខូច
+  en: The road is bad
+  ctx: 🛵 getting around
+  dir: LS
+  band: 4
+  gloss: {ខូច: broken}
+  find: "bumpy, potholes"
+
+- id: take-long-q
+  km: ទៅ យូរ ទេ?
+  en: Does it take long to get there?
+  ctx: 🗺️ you, asking anyone
+  dir: LS
+  band: 4
+  reply: ប្រហែល ម្ភៃ នាទី | About twenty minutes
+  gloss: {ទេ: "?"}
+  reply_by: them
+  find: "how long is the ride"
+
+- id: about-twenty-minutes
+  km: ប្រហែល ម្ភៃ នាទី
+  en: About twenty minutes
+  ctx: 🗺️ anyone
+  dir: LS
+  band: 3
+  after: take-long-q
+  chunks: "ប្រហែល | ម្ភៃ នាទី"
+
+- id: police-ahead
+  km: មាន ប៉ូលីស ខាង មុខ!
+  en: Police ahead!
+  ctx: 🛵 anyone, on the road
+  dir: LS
+  band: 4
+  chunks: "មាន ប៉ូលីស | ខាង មុខ!"
+  find: "cops, checkpoint"
+
+- id: driver-remember-me
+  km: ចាំ ខ្ញុំ អត់? ម្សិលមិញ ខ្ញុំ ជូន បង
+  en: Do you remember me? I drove you yesterday
+  ctx: 🛺 driver, waving you over
+  dir: L
+  band: 4
+  spk: m
+  note: He remembers the price you paid, too.
+  gloss: {ចាំ: remember, អត់: "or not?", ជូន: took, បង: you (bong)}
+
+- id: turn-next-street
+  km: បត់ ផ្លូវ ខាង មុខ
+  en: Turn at the next street
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 2
+  find: "next left, next right, corner"
+
+- id: car
+  km: ឡាន
+  en: Car
+  ctx: 🚦 getting around
+  dir: LS
+  band: 3
+
+- id: taxi
+  km: តាក់ស៊ី
+  en: Taxi
+  ctx: 🚦 getting around
+  dir: LS
+  band: 3
+  find: "cab, passapp, uber"
+
+- id: airport
+  km: ព្រលាន យន្តហោះ
+  en: Airport
+  ctx: 📍 places
+  dir: LS
+  band: 2
+  gloss: {ព្រលាន: field, យន្តហោះ: plane}
+  find: "flight, airplane"
+
+- id: waiting-extra
+  km: បើ ចាំ ថែម លុយ
+  en: If I wait, it's extra
+  ctx: 🛺 driver, agreeing a price
+  dir: L
+  band: 5
+  spk: m
+  gloss: {ថែម: add, ចាំ: wait}
+  reply: ប៉ុន្មាន? | How much?
+
+- id: upstairs
+  km: ខាង លើ
+  en: Upstairs / up there
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+
+- id: wheres-the-elevator-q
+  km: ជណ្តើរយន្ត នៅ ណា?
+  en: Where's the elevator?
+  ctx: 🏢 a visitor in a tall building
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ជណ្តើរ} is stairs, so this is \"machine stairs\". It's an escalator too."
+  scene: Your meeting is on the ninth floor, your bag is heavy, and all you can see is stairs.
+  chunks: "ជណ្តើរយន្ត | នៅ ណា?"
+  find: "lift, escalator"
+
+- id: downstairs
+  km: ខាង ក្រោម
+  en: Downstairs / down there
+  ctx: 🗺️ someone showing you the way
+  dir: LS
+  band: 3
+
+- id: where-park-q
+  km: ចត ម៉ូតូ នៅ ណា?
+  en: Where do I park my moto?
+  ctx: 🛵 you, pulling up
+  dir: LS
+  band: 2
+  gloss: {ណា: where, នៅ: at}
+  chunks: "ចត ម៉ូតូ | នៅ ណា?"
+  find: "parking, park my motorbike, bike"
+
+- id: park-here
+  km: ចត នៅ នេះ បង
+  en: Park here
+  ctx: 🛵 guard, outside a shop
+  dir: L
+  band: 2
+  spk: m
+  gloss: {នៅ: at, បង: you (bong)}
+
+- id: bank-near-q
+  km: ជិត នេះ មាន ធនាគារ ទេ?
+  en: Is there a bank near here?
+  ctx: 🗺️ you, asking around
+  dir: LS
+  band: 3
+  note: Swap in any place, like {ហាង លក់ ថ្នាំ} for a pharmacy.
+  gloss: {ទេ: "?"}
+  chunks: "ជិត នេះ | មាន ធនាគារ ទេ?"
+  find: "atm, where is an atm"
+
+# ---- more
+
+- id: dont-lock-handlebars
+  km: កុំ ចាក់ ក បង
+  en: Don't lock the handlebars
+  ctx: 🛵 parking guard, as you pull in
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ចាក់: lock, ក: neck (handlebars), បង: you (bong)}
+  note: "{ក} is the neck, and a moto has one too. The guards roll the bikes around all day."
+
+- id: stop-hes-going-to-throw-up
+  km: ឈប់ សិន! គាត់ ចង់ ក្អួត!
+  en: Stop for a second! He's going to throw up!
+  ctx: 🛺 a friend, to the driver
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សិន: for a moment, គាត់: he, ចង់: about to}
+  scene: You're riding home from a big crab dinner in a tuk-tuk, and the friend next to you has gone silent, gray and sweaty.
+  chunks: "ឈប់ សិន! | គាត់ ចង់ ក្អួត!"
+
+- id: crash-up-ahead
+  km: មាន គេ បុក គ្នា ខាង មុខ
+  en: There's a crash up ahead
+  ctx: 🛺 driver, when everything stops
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មាន: there are, គេ: people, បុក: crash into, មុខ: ahead}
+  chunks: "មាន គេ បុក គ្នា | ខាង មុខ"
+  find: "accident"
+
+- id: wrong-way-tuk-tuk
+  km: ខុស ផ្លូវ ហើយ បង
+  en: This is the wrong way
+  ctx: 🛺 you, watching the map
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "The {បង} keeps it from sounding like blame."
+  scene: Your apartment is by the river, and the tuk-tuk is heading confidently for the airport.
+  also: [turn-around]
+  gloss: {ខុស: wrong, ផ្លូវ: way, បង: you (bong)}
+  cue: 🛺 to the driver
+  find: "wrong turn, opposite direction"
+
+- id: cant-park-here
+  km: ចត នៅ នេះ អត់ បាន ទេ បង
+  en: You can't park here
+  ctx: 🛵 guard, outside a bank
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: at, នេះ: here, បាន: can, ទេ: (not), បង: you (bong)}
+  reply: ចត ម៉ូតូ នៅ ណា? | Where do I park my moto?
+  find: no parking
+
+- id: help-me-push-moto
+  km: ជួយ រុញ ម៉ូតូ ផង
+  en: Please help me push the moto
+  ctx: 🛵 a friend, out of breath
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ផង: please}
+  scene: Your engine has died halfway up a hill, and two neighbors are walking past.
+  chunks: "ជួយ រុញ | ម៉ូតូ ផង"
+
+- id: are-we-there-yet-q
+  km: ដល់ នៅ?
+  en: Are we there yet?
+  ctx: 🚐 a friend, on a long drive
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: "yet?"}
+  note: On the phone, the same two words ask whether you've arrived yet.
+  reply: នៅ ទេ | Not yet
+  find: "how much longer"
+
+- id: right-at-traffic-light
+  km: ដល់ ភ្លើងស្តុប បត់ ស្តាំ
+  en: Turn right at the traffic light
+  ctx: 🛺 someone showing you the way
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដល់: when you reach}
+  note: "{ភ្លើងស្តុប} is \"light\" plus the English word \"stop\". Some drivers only act on the first half."
+  chunks: "ដល់ ភ្លើងស្តុប | បត់ ស្តាំ"
+  find: "red light, stoplight, intersection"
+
+- id: you-said-five-dollars
+  km: អម្បាញ់មិញ បង ថា ប្រាំ ដុល្លារ
+  en: You said five dollars a moment ago
+  ctx: 🛺 to the driver, paying
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ថា: said}
+  note: Say it with a smile. Whoever gets angry first loses.
+  scene: You're at your gate, and the driver is asking for eight. That's not what you agreed on.
+  chunks: "អម្បាញ់មិញ | បង ថា | ប្រាំ ដុល្លារ"
+  find: "we agreed, overcharged, scam"
+
+- id: how-much-to-the-airport-q
+  km: ទៅ ព្រលាន យន្តហោះ ប៉ុន្មាន?
+  en: How much to the airport?
+  ctx: 🛺 to a driver, before getting on
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ព្រលាន: field, យន្តហោះ: plane}
+  scene: You're flying home today. A tuk-tuk pulls up next to you and your two suitcases.
+  chunks: "ទៅ ព្រលាន យន្តហោះ | ប៉ុន្មាន?"
+  find: "fare, flight, taxi, tuk tuk price"
+
+- id: police-let-it-go-once
+  km: សុំ អធ្យាស្រ័យ ម្តង ណា បង
+  en: Please let it go this once
+  ctx: 👮 to a policeman
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: please (asking), ម្តង: this once, ណា: "OK?", បង: you (bong)}
+  note: "Polite and humble, so say it that way. Leave your wallet in your pocket: money in your hand looks like a bribe."
+  scene: You rode two blocks bareheaded. The policeman is wagging his finger, but he hasn't reached for his ticket book yet.
+  chunks: "សុំ អធ្យាស្រ័យ | ម្តង ណា បង"
+  find: "got a ticket, just a warning"
+
+- id: atm-swallowed-my-card
+  km: ម៉ាស៊ីន លេប កាត ខ្ញុំ ហើយ
+  en: The machine swallowed my card
+  ctx: 🏧 to the bank guard
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: my}
+  scene: You're at the ATM outside the bank. You typed your PIN, the screen went back to the start, and nothing came out.
+  chunks: ម៉ាស៊ីន | លេប កាត ខ្ញុំ ហើយ
+  find: "atm"
+
+- id: road-so-slippery
+  km: ផ្លូវ រអិល ណាស់
+  en: The road is so slippery
+  ctx: 🛵 a friend, as you leave
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ផ្លូវ: road}
+  scene: It rained all night, and your friend is about to ride home along the red dirt track.
+  also: [ride-carefully, careful-its-slippery]
+
+- id: so-dusty-behind-truck
+  km: ហុយ ណាស់!
+  en: It's so dusty!
+  ctx: 🛵 anyone, out on the road
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: The dry season. You and a friend are on the moto behind a truck on a dirt track, and your white shirt has turned orange.
+
+- id: what-color-shirt-q
+  km: ពាក់ អាវ ពណ៌ អី?
+  en: What color shirt are you wearing?
+  ctx: 📱 PassApp driver, looking for you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ពាក់: wear, អាវ: shirt, អី: what}
+  reply: ពណ៌ ស | White
+
+- id: im-wearing-an-orange-shirt
+  km: ខ្ញុំ ពាក់ អាវ ពណ៌ ទឹក ក្រូច
+  en: I'm wearing an orange shirt
+  ctx: 📞 to your driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពាក់: wear, អាវ: shirt, ទឹក: juice, ក្រូច: orange}
+  note: The color is "orange juice" in Khmer. {ក្រូច} alone is the fruit.
+  scene: Your ride is somewhere on this crowded corner, and so are fifty other people. The driver calls and asks how to spot you.
+  chunks: "ខ្ញុំ ពាក់ អាវ | ពណ៌ ទឹក ក្រូច"
+  find: "colour, which one are you"
+
+- id: no-space-its-full
+  km: ពេញ ហើយ
+  en: It's full
+  ctx: 🛎️ parking guard or guesthouse staff
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ពេញ: full}
+  note: For rooms, buses and parking lots. A full stomach is {ឆ្អែត}.
+
+- id: youve-gone-past-it
+  km: ហួស ហើយ!
+  en: You've gone past it!
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហួស: gone past}
+  scene: Your friend is driving the moto and telling you a story. The noodle shop goes by, and he hasn't noticed.
+  also: [turn-around]
+  find: "we passed it"
+
+- id: brakes-dont-work
+  km: ហ្វ្រាំង អត់ ស៊ី
+  en: The brakes don't work
+  ctx: 🔧 you, testing a rental
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ស៊ី: grip (eat)}
+  note: Literally, the brakes don't eat.
+  scene: You're test-riding a rental moto around the block. You squeeze the lever hard, and nothing much happens.
+
+- id: got-lost
+  km: ខ្ញុំ វង្វេង ផ្លូវ
+  en: I got lost
+  ctx: 🙂 a tourist, asking for help
+  dir: LS
+  band: 2
+  find: "im lost"
+
+- id: ride-carefully
+  topic: everyone
+  km: ជិះ យឺតៗ ណា
+  en: Ride slowly, OK?
+  ctx: 👋 anyone, as you head off
+  dir: LS
+  band: 2
+  spk: f
+  note: People will say it nearly every time you leave.
+  gloss: {យឺតៗ: slowly, ណា: "ok?"}
+  scene: Your colleague is pulling on her helmet to go home on her moto, and the road is wet.
+  find: "drive safely, drive carefully, safe trip"
+  woman: same
+
+# ---- band 2: everyday
+
+- id: ill-take-you-home
+  km: ខ្ញុំ ជូន ទៅ ផ្ទះ
+  en: I'll take you home
+  ctx: 🛵 a friend, keys in hand
+  dir: LS
+  band: 3
+  topic: everyone
+  scene: Your friend has a fever and came here by tuk-tuk. You have your moto and a spare helmet.
+  find: "drive you home, drop you off, give you a ride"
+
+- id: call-tuktuk-for-him
+  km: ហៅ រ៉ឺម៉ក ឲ្យ គាត់ ផង
+  en: Please call a tuk-tuk for him
+  ctx: 🏨 a friend, to the front desk
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  lv: m
+  gloss: {ហៅ: call, រ៉ឺម៉ក: tuk-tuk, ឲ្យ: for, គាត់: him, ផង: please}
+  scene: Your friend twisted his ankle on the guesthouse stairs. He needs a ride to the clinic, and the staff know the drivers.
+  chunks: ហៅ រ៉ឺម៉ក | ឲ្យ គាត់ ផង
+
+- id: leave-moto-overnight-q
+  km: ទុក ម៉ូតូ នៅ នេះ មួយ យប់ បាន ទេ?
+  en: Can I leave my moto here overnight?
+  ctx: 🏪 to a shop owner at closing
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ទុក: leave, នៅ: at, នេះ: here, បាន: can, ទេ: "?"}
+  scene: It's late, your engine won't start, and every mechanic is closed. The family at the shop out front seems friendly.
+  chunks: ទុក ម៉ូតូ | នៅ នេះ | មួយ យប់ | បាន ទេ?
+
+- id: one-month-visa
+  km: សុំ វីសា មួយ ខែ
+  en: I'd like a one-month visa
+  ctx: 🛂 to the officer at the counter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I have}
+  scene: The officer at the airport counter looks up at you. You're flying out again in three and a half weeks.
+  find: "tourist visa, visa on arrival, thirty days, immigration"
+
+- id: stop-a-sec
+  km: ឈប់ សិន
+  en: Stop for a second
+  ctx: 🚶 a friend, with a stone in her sandal
+  dir: LS
+  band: 2
+  gloss: {សិន: for a sec}
+  scene: You're on the back of a moto, and the wind has just taken your hat.
+  also: [stop-here]
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: too-fast
+  km: លឿន ពេក
+  en: Too fast
+  ctx: 🛵 a friend, holding on behind you
+  dir: LS
+  band: 3
+  find: "too quick, speeding"
+  scene: The minivan driver is passing trucks on a bend with one hand on the wheel.
+  also: [drive-slower]
+  adult: false
+  topic: everyone
+
+- id: brother-ride-q
+  km: ជូន ខ្ញុំ ទៅ ផ្សារ បាន ទេ?
+  en: Can you give me a ride to the market?
+  ctx: 🛵 a neighbor, as you're leaving
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ជូន: take, ទេ: "?", បាន: can}
+  chunks: "ជូន ខ្ញុំ | ទៅ ផ្សារ | បាន ទេ?"
+  find: "give me a lift, drive me"
+
+- id: rice-field
+  km: ស្រែ
+  en: Rice field
+  ctx: 🏡 a farmer, pointing
+  dir: LS
+  band: 3
+  find: "paddy"
+
+- id: moto-rent-per-day-q
+  km: ជួល ម៉ូតូ មួយ ថ្ងៃ ប៉ុន្មាន?
+  en: How much is it to rent a moto for a day?
+  ctx: 🛵 you, new in town
+  dir: LS
+  band: 2
+  reply: មួយ ថ្ងៃ ប្រាំ ដុល្លារ | Five dollars a day
+  reply_by: them
+  scene: You walk into a rental shop with a row of scooters out front, and you need one just for tomorrow.
+  chunks: "ជួល ម៉ូតូ | មួយ ថ្ងៃ ប៉ុន្មាន?"
+  find: "hire, scooter, motorbike, motorcycle, rental, bike"
+
+- id: rent-how-many-days-q
+  km: ជួល ប៉ុន្មាន ថ្ងៃ?
+  en: For how many days?
+  ctx: 🛵 rental shop
+  dir: L
+  band: 3
+  spk: m
+  after: moto-rent-per-day-q
+  reply: បី ថ្ងៃ | Three days
+
+- id: fill-the-tank
+  km: ចាក់ ពេញ
+  en: Fill it up
+  ctx: ⛽ you, at the gas station
+  cue: ⛽ at the gas station
+  dir: LS
+  band: 2
+  scene: The gas station attendant has the nozzle ready and looks at you.
+  find: "gas, petrol, fuel, full tank"
+
+- id: out-of-petrol
+  km: អស់ សាំង ហើយ
+  en: I'm out of gas
+  ctx: 🛵 you, stranded
+  dir: LS
+  band: 3
+  scene: Your moto sputters and dies, and the gauge is on empty.
+  find: "petrol, fuel, empty tank"
+
+- id: flat-tyre
+  km: បែក កង់
+  en: Flat tire
+  ctx: 🛵 you, pushing the moto
+  dir: LS
+  band: 2
+  lv: m
+  gloss: {បែក: burst, កង់: tire}
+  find: "puncture, tyre, wheel"
+
+- id: moto-broken
+  km: ម៉ូតូ ខូច
+  en: My moto is broken
+  ctx: 🛵 you, at the mechanic
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ខូច: broken}
+  find: "scooter, motorbike, motorcycle, breakdown, broke down"
+
+- id: moto-wont-start
+  km: ម៉ូតូ អត់ ឆេះ ទេ
+  en: My moto won't start
+  ctx: 🛵 you, kicking it again
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ឆេះ: start (fire), ទេ: (not)}
+  scene: You kick and kick, the engine only coughs, and a neighbor wanders over.
+  chunks: "ម៉ូតូ | អត់ ឆេះ ទេ"
+  find: "scooter, motorbike, motorcycle, breakdown, engine"
+
+- id: where-mechanic-q
+  km: ជាង ម៉ូតូ នៅ ណា?
+  en: Where's a moto mechanic?
+  ctx: 🛵 you, pushing it down the road
+  dir: LS
+  band: 2
+  note: There's one every few hundred meters, under a tarp.
+  gloss: {ជាង: mechanic, នៅ: is at, ណា: where}
+  chunks: "ជាង ម៉ូតូ | នៅ ណា?"
+  find: "repair, repair shop, garage, fix my bike"
+
+- id: fix-how-much-q
+  km: ជួស ប៉ុន្មាន?
+  en: How much to fix it?
+  ctx: 🔧 you, at the repair stall
+  dir: LS
+  band: 2
+  lv: m
+  note: Ask before he starts, not after.
+  scene: The mechanic looks at your moto and reaches for his tools.
+
+- id: fixed-in-an-hour
+  km: ជួស បាន, មួយ ម៉ោង ទៀត មក យក
+  en: I can fix it, come back in an hour
+  ctx: 🔧 mechanic
+  dir: L
+  band: 3
+  spk: m
+  gloss: {ម៉ោង: hour, ទៀត: from now, យក: pick up, បាន: can}
+  reply: ជួស ប៉ុន្មាន? | How much to fix it?
+
+- id: needs-new-part
+  km: ត្រូវ ដូរ ថ្មី
+  en: It needs a new one
+  ctx: 🔧 mechanic, shaking his head
+  dir: L
+  band: 3
+  spk: m
+  gloss: {ត្រូវ: have to, ដូរ: swap (for)}
+  reply: ប៉ុន្មាន? | How much?
+  find: "replace, replacement, spare part"
+
+- id: oil-change
+  km: ដូរ ប្រេង ម៉ាស៊ីន
+  en: Oil change
+  ctx: 🔧 you, at the moto mechanic
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ម៉ាស៊ីន: engine}
+
+- id: licence-q
+  km: មាន ប៉ែរមី ទេ?
+  en: Do you have a driver's license?
+  ctx: 👮 police, at a checkpoint
+  dir: L
+  band: 2
+  spk: m
+  note: "{ប៉ែរមី} comes from the French 'permis'."
+  gloss: {ទេ: "?"}
+
+- id: no-helmet-fine
+  km: អត់ ពាក់ មួក, ត្រូវ ពិន័យ
+  en: No helmet, that's a fine
+  ctx: 👮 police
+  dir: L
+  band: 4
+  spk: m
+  gloss: {មួក: helmet, ត្រូវ: must (get)}
+  reply: ពិន័យ ប៉ុន្មាន? | How much is the fine?
+
+- id: no-mirrors-fine
+  km: អត់ មាន កញ្ចក់, ត្រូវ ពិន័យ
+  en: You have no mirrors, that's a fine
+  ctx: 👮 police
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {មាន: have, ត្រូវ: must (get)}
+  reply: ពិន័យ ប៉ុន្មាន? | How much is the fine?
+  find: "mirror, moto mirror, stopped"
+
+- id: how-much-fine-q
+  km: ពិន័យ ប៉ុន្មាន?
+  en: How much is the fine?
+  ctx: 👮 you, to a policeman
+  dir: LS
+  band: 3
+  note: Stay friendly. An official fine comes with a receipt, so give him a moment to write it.
+  find: "traffic ticket, the police stopped me, pulled over"
+
+- id: night-market
+  km: ផ្សារ រាត្រី
+  en: Night market
+  ctx: 🏙️ by the river, in town
+  dir: LS
+  band: 3
+
+- id: pump-up-tires
+  km: សប់ កង់ ឲ្យ ផង
+  en: Please put some air in the tires
+  ctx: 🔧 to the roadside repairman
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កង់: tire, ឲ្យ: for (me), ផង: please}
+  scene: You're about to ride to Kep, both wheels feel soft and squishy, and there's a repair stall on the corner.
+  find: "tyre, inflate"
+
+- id: order-from-phnom-penh
+  km: ត្រូវ កុម្ម៉ង់ ពី ភ្នំពេញ
+  en: It has to be ordered from Phnom Penh
+  ctx: 🔧 mechanic, checking his shelves
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {ត្រូវ: have to}
+  note: The usual answer in a small town. Ask how many days, then add a few.
+
+- id: its-broken-again
+  km: ខូច ទៀត ហើយ!
+  en: It's broken again!
+  ctx: 😤 a friend, kicking his moto
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ខូច: broken, ទៀត: again}
+  scene: Your moto dies at the first corner this morning. The mechanic only fixed it yesterday.
+  also: [moto-broken, moto-wont-start]
+
+- id: whats-broken-q
+  km: ខូច អី?
+  en: What's broken?
+  ctx: 🔧 mechanic, as you walk up
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ខូច: broken, អី: what}
+  reply: ម៉ូតូ អត់ ឆេះ ទេ | My moto won't start
+
+- id: ten-thousand-riel-of-gas
+  km: ចាក់ មួយ ម៉ឺន
+  en: Put in 10,000 riel's worth
+  ctx: ⛽ to the gas station attendant
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចាក់: fill}
+  note: At the pump, name the money, not the liters.
+  scene: The gas station attendant lifts the nozzle, and all you have on you is one 10,000-riel note.
+  find: "gas, petrol, fuel"
+
+- id: have-you-been-drinking-q
+  km: បង ផឹក ស្រា មក ហ្អេ?
+  en: Have you been drinking?
+  ctx: 🚓 police, at a night checkpoint
+  cue: 🛺 to your driver
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ស្រា: alcohol, មក: (before coming), ហ្អេ: "?"}
+  note: Ask a driver quietly, so he isn't shamed. If you still smell beer, don't get in.
+  reply: អត់ ទេ | No
+  scene: The tuk-tuk you ordered pulls up. The driver's eyes are red, and you think you can smell beer.
+  chunks: "បង ផឹក ស្រា | មក ហ្អេ?"
+  find: "drunk, drunk driving, alcohol, dui"
+
+- id: tuk-tuk-you-ordered-right-q
+  km: បង ហៅ រ៉ឺម៉ក មែន ទេ?
+  en: You ordered a tuk-tuk, right?
+  ctx: 🚦 driver, pulling up beside you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: you (bong), ហៅ: order, រ៉ឺម៉ក: tuk-tuk, មែន: right, ទេ: "?"}
+  reply: បាទ | Yes
+  note: Check the plate against your app before you get in.
+  find: "passapp, grab, did you call, my ride"
+
+- id: driver-right-here-q
+  km: ត្រង់ នេះ ហ្អេ បង?
+  en: Is it right here?
+  ctx: 🛺 driver, slowing down
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ត្រង់: right at, នេះ: here, ហ្អេ: "?", បង: (to you)}
+  reply: ត្រង់ នេះ | Right here
+  find: "this place, stop here"
+
+- id: tuk-tuk-q
+  km: តុកតុក ទេ បង?
+  en: Tuk-tuk?
+  ctx: 🙋 a driver, on the corner
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ទេ: "?", បង: you}
+  reply: អត់ ទេ អរគុណ | No, thanks
+  note: The same thing as {រ៉ឺម៉ក}. You'll hear both.
+  find: "need a ride, taxi"
+
+- id: left-or-right-q
+  km: ឆ្វេង ឬ ស្តាំ បង?
+  en: Left or right?
+  ctx: 🛺 driver, near your place
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: you}
+  reply: បត់ ឆ្វេង | Turn left
+  find: "which way, which side"
+
+- id: are-you-lost-q
+  km: វង្វេង ផ្លូវ ហ្អេ បង?
+  en: Are you lost?
+  ctx: 🙂 a passerby, at a corner
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ហ្អេ: "?", បង: you}
+  reply: ខ្ញុំ វង្វេង ផ្លូវ | I got lost
+  find: "need directions, cant find the way"
+
+- id: gas-pump-how-much-q
+  km: ចាក់ ប៉ុន្មាន បង?
+  en: How much gas do you want?
+  ctx: 🛵 attendant, nozzle in hand
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ចាក់: fill, ប៉ុន្មាន: how much, បង: you (bong)}
+  reply: ចាក់ ពេញ | Fill it up
+  find: "petrol, fuel, gas station"
+
+- id: open-the-moto-seat
+  km: បើក កែប បង
+  en: Open the seat
+  ctx: 🙋 gas station attendant, before filling up
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {កែប: seat (of a moto), បង: you (bong)}
+  note: "On many motos the gas cap is under the seat. {កែប} is also Kep, the crab town."
+  find: "petrol, gas cap, saddle"
+
+- id: sign-here
+  km: ស៊ីញ៉េ ត្រង់ នេះ បង
+  en: Sign here
+  ctx: 🖊️ delivery driver, at your door
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ត្រង់: right at, បង: you (bong)}
+  note: "From the French \"signer\". At a bank you may hear the formal {ចុះ ហត្ថលេខា} instead."
+  find: "signature"
+
+- id: what-do-i-write-here-q
+  km: ត្រង់ នេះ ត្រូវ សរសេរ អី?
+  en: What do I have to write here?
+  ctx: 📝 to a clerk, pointing
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, ត្រូវ: have to, អី: what}
+  scene: The form is all in Khmer. You got your name and birthday right, and now there is one more empty line.
+  chunks: "ត្រង់ នេះ | ត្រូវ សរសេរ អី?"
+  find: "fill in, form, paperwork"
+
+- id: one-copy-please
+  km: សុំ កូពី មួយ ច្បាប់
+  en: One copy, please
+  ctx: 🖨️ to the shop clerk, passport out
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: ask for, ច្បាប់: (for papers)}
+  note: Signs on copy shops use a longer word. Out loud, this one is enough.
+  scene: The office wants to keep your form, but it's the only one you have. There is a shop with a big machine next door.
+  chunks: "សុំ កូពី | មួយ ច្បាប់"
+  find: "photocopy, xerox, print shop"
+
+- id: when-passport-back-q
+  km: ពេល ណា បាន ប៉ាស្ព័រ វិញ?
+  en: When do I get my passport back?
+  ctx: 🛂 to the visa agent
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ពេល: time, ណា: which, បាន: get}
+  scene: The visa agent drops your most important document into a drawer, and you're flying next week.
+  chunks: "ពេល ណា | បាន ប៉ាស្ព័រ វិញ?"
+  find: "visa extension, return"
+
+- id: moto-parking-how-much-q
+  km: ផ្ញើ ម៉ូតូ ប៉ុន្មាន?
+  en: How much is it to park my moto?
+  ctx: 🛵 to the parking guard
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ផ្ញើ: leave (with someone), ប៉ុន្មាន: how much}
+  note: "In a guarded lot you don't just park, you {ផ្ញើ}: you leave the moto in someone's care."
+  scene: The guard at the market waves you into a long row of scooters and holds out a little numbered card.
+  find: "parking fee, park my scooter, park my motorbike"
+
+- id: your-parking-ticket
+  km: សុំ សំបុត្រ ម៉ូតូ បង
+  en: Your parking ticket, please
+  ctx: 🛵 guard, as you ride out
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {សុំ: ask for, បង: you (bong)}
+  note: Don't lose it. It's how they know the moto is yours.
+  find: "parking stub, parking card"
+
+- id: move-your-moto-a-little-q
+  km: ខិត ម៉ូតូ បន្តិច បាន ទេ បង?
+  en: Can you move your moto a little?
+  ctx: 🙋 a guard, squeezing the row together
+  cue: 🙋 to a stranger, politely
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  gloss: {ខិត: move, បាន: can, ទេ: "?", បង: you (bong)}
+  scene: Someone has parked right across your gate and is still sitting there, looking at his phone.
+  chunks: "ខិត ម៉ូតូ បន្តិច | បាន ទេ បង?"
+  find: "blocking, in the way, move your scooter, move your motorbike"
+
+- id: patch-tire-how-much-q
+  km: ប៉ះ កង់ ប៉ុន្មាន?
+  en: How much is it to patch the tire?
+  ctx: 🔧 to the roadside mechanic
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ប៉ះ: patch, កង់: tire, ប៉ុន្មាន: how much}
+  scene: You push your moto to a roadside mechanic. He pulls a nail out of the rubber and reaches for his glue.
+  find: "puncture, flat tire, fix"
+
+- id: leave-passport-at-moto-shop
+  km: ត្រូវ ទុក ប៉ាស្ព័រ នៅ នេះ បង
+  en: You have to leave your passport here
+  ctx: 🛵 rental shop, before the keys
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ត្រូវ: have to, ទុក: leave, នៅ: at, នេះ: here, បង: you (bong)}
+  reply: ទុក លុយ ជំនួស បាន ទេ? | Can I leave money instead?
+  find: "deposit, rent a moto, id"
+
+- id: leave-money-instead-q
+  km: ទុក លុយ ជំនួស បាន ទេ?
+  en: Can I leave money instead?
+  ctx: 🛵 to the rental shop owner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: leave-passport-at-moto-shop
+  gloss: {ទុក: leave, ជំនួស: instead, បាន: can, ទេ: "?"}
+  scene: The rental shop wants to keep your passport until you bring the moto back, and you'd rather not hand it over.
+  chunks: "ទុក លុយ ជំនួស | បាន ទេ?"
+  find: "cash deposit"
+
+- id: bicycle-rent-per-day-q
+  km: ជួល កង់ មួយ ថ្ងៃ ប៉ុន្មាន?
+  en: How much is it to rent a bicycle for a day?
+  ctx: 🏝️ to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កង់: bicycle}
+  note: "{កង់} is a bicycle, and also a tire. In front of a guesthouse nobody mixes them up."
+  scene: You'd like to pedal around the island until evening. Your guesthouse has a row of them out front, with baskets.
+  chunks: "ជួល កង់ | មួយ ថ្ងៃ ប៉ុន្មាន?"
+  find: "bike, cycle, cycling, hire, rental"
+
+- id: registration-card-q
+  km: មាន កាតគ្រី ទេ?
+  en: Do you have the registration card?
+  ctx: 👮 traffic police, looking at your moto
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ទេ: "?"}
+  note: "From the French \"carte grise\", gray card. If you rent, ask the shop for a copy."
+  find: "vehicle papers, moto papers, documents"
+
+- id: im-renting-this-moto
+  km: ម៉ូតូ នេះ ខ្ញុំ ជួល គេ
+  en: I'm renting this moto
+  ctx: 👮 to a police officer
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, គេ: from someone}
+  scene: A police officer asks for the papers. They're at the shop, because the bike isn't yours.
+  chunks: "ម៉ូតូ នេះ | ខ្ញុំ ជួល គេ"
+  find: "rental, not my moto, scooter, motorbike"
+
+- id: same-time-tomorrow
+  km: ស្អែក ម៉ោង ដដែល ណា
+  en: Same time tomorrow, OK?
+  ctx: 🛺 your regular driver, dropping you off
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ម៉ោង: time, ណា: "ok?"}
+  scene: The tuk-tuk driver drops you at work right on schedule. You have to be in just as early in the morning.
+  chunks: "ស្អែក | ម៉ោង ដដែល ណា"
+  find: "come again tomorrow, pick me up tomorrow, same ride"
+
+- id: do-you-have-a-helmet-q
+  km: មាន មួក ទេ?
+  en: Do you have a helmet?
+  ctx: 🛵 you, picking up a rental
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មួក: helmet, ទេ: "?"}
+  note: "{មួក} is any hat. Next to a moto, it's a helmet."
+  scene: The shop owner hands you the key to your rented moto, and nothing else.
+
+- id: one-bottle-of-gas
+  km: ចាក់ សាំង មួយ ដប
+  en: Put in one bottle of gas
+  ctx: 🛵 to a seller by the road
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាក់: fill, សាំង: gas}
+  note: In the countryside, gas often stands by the road in old soda and whiskey bottles. Not a drink.
+  scene: You're almost out of fuel. Outside a small shop, yellow liquid stands in rows on a wooden rack.
+  find: "fuel, petrol, gasoline"
+
+- id: rental-bring-it-back-what-time-q
+  km: ត្រូវ យក មក សង ម៉ោង ប៉ុន្មាន?
+  en: What time do I have to bring it back?
+  ctx: 🚲 to the rental shop owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, យក: bring, មក: (here), សង: return, ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  scene: You've just rented a bicycle for the day. You'd like to watch the sunset, but the owner may want it before then.
+  chunks: "ត្រូវ យក មក សង | ម៉ោង ប៉ុន្មាន?"
+  find: "return, rental, bike"
+
+- id: driver-price-for-a-day-q
+  topic: travel
+  km: មួយ ថ្ងៃ យក ប៉ុន្មាន?
+  en: How much do you want for a day?
+  ctx: 🛺 to a tuk-tuk driver
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: take / charge}
+  note: "{យក ប៉ុន្មាន} asks a driver his price: how much do you take?"
+  scene: You show a friendly tuk-tuk driver your list of six temples. He'd be driving you from morning to evening.
+  find: "hire a driver, full day, day trip"
+
+- id: patch-or-new-inner-tube-q
+  km: ប៉ះ ឬ ដូរ ពោះវៀន?
+  en: Should I patch it or change the inner tube?
+  ctx: 🔧 mechanic, looking at your flat
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ប៉ះ: patch, ដូរ: change, ពោះវៀន: inner tube}
+  note: "An inner tube is {ពោះវៀន}, the same word as intestines. Take one out of a tire and you'll see why."
+  reply: ប៉ះ ទៅ បាន ហើយ | Just patch it
+  find: "puncture, flat tire"
+
+- id: just-patch-the-tire
+  km: ប៉ះ ទៅ បាន ហើយ
+  en: Just patch it
+  ctx: 🔧 to the mechanic
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ះ: patch, ទៅ: (go ahead), បាន: is fine, ហើយ: (already)}
+  after: patch-or-new-inner-tube-q
+  note: "{បាន ហើយ} at the end: that's enough, nothing more needed. {ប៉ះ} is also \"touch\"."
+  find: "puncture, flat tire"
+
+- id: call-a-tuk-tuk-for-me
+  km: ហៅ រ៉ឺម៉ក ឲ្យ ខ្ញុំ ផង
+  en: Please call a tuk-tuk for me
+  ctx: 🏨 to the front desk
+  dir: S
+  band: 2
+  since: 2026-12
+  after: remork
+  gloss: {ហៅ: call, រ៉ឺម៉ក: tuk-tuk, ឲ្យ: for, ផង: please}
+  scene: You're in the hotel lobby with two heavy bags and a dead phone. It's raining, and the woman at the desk knows every driver.
+  chunks: "ហៅ រ៉ឺម៉ក | ឲ្យ ខ្ញុំ ផង"
+  find: "taxi, order a ride, get me a ride, tuktuk"
+  woman: same
+
+- id: where-can-i-get-cash-q
+  km: ដក លុយ នៅ ណា?
+  en: Where can I get cash?
+  ctx: 💵 to anyone, out of cash
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at, ណា: where}
+  note: "{ដក លុយ} is taking money out, at a machine or a bank."
+  scene: You have four dollars left, and nobody on the island takes cards. Your boat leaves in an hour.
+  also: [bank-near-q]
+  find: "atm, cash machine, cashpoint, withdraw, bank"
+
+- id: what-time-van-picking-me-up-q
+  km: មក ទទួល ខ្ញុំ ម៉ោង ប៉ុន្មាន?
+  en: What time are you picking me up?
+  ctx: 🚐 to a van driver, about tomorrow
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "To a driver, add {បង} at the end and it sounds friendlier."
+  reply: ម៉ោង ប្រាំពីរ | Seven o'clock
+  reply_by: them
+  gloss: {មក: come, ទទួល: pick up, ខ្ញុំ: me, ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  scene: The driver who'll collect you for tomorrow's trip to the coast is on the phone, checking your address.
+  also: [what-time-coming]
+  chunks: "មក ទទួល ខ្ញុំ | ម៉ោង ប៉ុន្មាន?"
+  find: "pickup time, when are you coming, collect me"
+
+- id: seatbelt-on
+  km: ពាក់ ខ្សែក្រវាត់ ផង
+  en: Please put your seatbelt on
+  ctx: 🚗 the driver, pulling out
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ពាក់: put on, ខ្សែក្រវាត់: seatbelt, ផង: please}
+  scene: The car is pulling out, your friend in front is busy with his phone, and a warning light is blinking on the dashboard.
+  find: "seat belt, buckle up, fasten"
+
+- id: driver-word
+  km: អ្នក បើក ឡាន
+  en: Driver
+  ctx: 🚐 anyone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: person, បើក: "who drives", ឡាន: a car}
+  note: "The person, not a name to call him by. To his face, say {បង}."
+  find: "chauffeur, who drives, bus driver, van driver"
+
+- id: cant-read-it-dont-dare-sign
+  km: ខ្ញុំ មើល អត់ យល់ ទេ, អត់ ហ៊ាន ស៊ីញ៉េ ទេ
+  en: I don't understand it, so I don't dare to sign it
+  ctx: 📄 to the clerk
+  dir: S
+  band: 4
+  since: 2026-12
+  after: sign-here
+  note: "{អត់ ហ៊ាន} makes it about you, so nobody loses face."
+  gloss: {មើល: look at, ទេ: (not)}
+  scene: The clerk holds out a pen for three pages in Khmer script, with a red stamp. Nobody can tell you what they say.
+  also: [cant-read-khmer, dont-understand]
+  chunks: "ខ្ញុំ មើល | អត់ យល់ ទេ, | អត់ ហ៊ាន | ស៊ីញ៉េ ទេ"
+  find: "contract, signature, refuse, documents, paperwork, what does this say"
+
+- id: be-a-witness-for-me-q
+  km: ធ្វើ សាក្សី ឲ្យ ខ្ញុំ បាន ទេ?
+  en: Can you be a witness for me?
+  ctx: 📄 a neighbor, holding some papers
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  note: It usually means your name, your thumb and some red ink. Ask what the paper is first.
+  reply: ចាំ ខ្ញុំ គិត សិន | Wait, let me think
+  gloss: {ធ្វើ: be, ឲ្យ: for, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  find: "sign, thumbprint, marriage papers, land papers, legal"
+
+- id: call-me-when-its-ready
+  km: ធ្វើ រួច តេ មក ខ្ញុំ ផង
+  en: Please call me when it's ready
+  ctx: 🔧 to the repairman, as you leave
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ធ្វើ: do, មក: (to me), ខ្ញុំ: me, ផង: please}
+  scene: You're leaving your moto at the repair shop, and you don't want to come back for nothing again.
+  also: [when-will-it-be-ready-q, call-me-te]
+  chunks: "ធ្វើ រួច | តេ មក ខ្ញុំ ផង"
+  find: "finished, done, let me know, phone me, pick up"
+
+- id: what-papers-do-i-need-q
+  km: ត្រូវការ ឯកសារ អី ខ្លះ?
+  en: What papers do I need?
+  ctx: 📄 to a clerk or an agent
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឯកសារ: papers, អី: what, ខ្លះ: (which ones)}
+  scene: You're at the visa agent's desk for the first time, and you've brought nothing but yourself.
+  chunks: "ត្រូវការ ឯកសារ | អី ខ្លះ?"
+  find: "documents, paperwork, requirements, what to bring"
+
+- id: did-you-bring-your-passport-q
+  km: មាន យក ប៉ាស្ព័រ មក ទេ បង?
+  en: Did you bring your passport?
+  ctx: 🏛️ clerk, before anything else
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {មាន: (did), យក: bring, មក: (along), ទេ: "?", បង: you (bong)}
+  reply: ភ្លេច នៅ ផ្ទះ | I left it at home
+  find: "id, identification, do you have your passport with you"
+
+- id: which-window-do-i-go-to-q
+  km: ត្រូវ ទៅ បញ្ជរ ណា?
+  en: Which window do I have to go to?
+  ctx: 🏛️ to a guard, inside the hall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ណា: which}
+  reply: បញ្ជរ លេខ បី | Window number three
+  reply_by: them
+  scene: A public office with eight counters, and every sign is in Khmer. A guard is standing nearby.
+  chunks: "ត្រូវ ទៅ | បញ្ជរ ណា?"
+  find: "counter, desk, where do i go, line, queue"
+
+- id: fill-this-form-in-for-me-q
+  km: ជួយ បំពេញ ឲ្យ ខ្ញុំ បាន ទេ?
+  en: Can you fill this in for me?
+  ctx: 📝 to a clerk, form in hand
+  dir: S
+  band: 3
+  since: 2026-12
+  after: what-do-i-write-here-q
+  gloss: {ឲ្យ: for, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  scene: They've handed you two pages of boxes and dotted lines, and you can't read a word.
+  also: [what-do-i-write-here-q, what-does-it-say-here-q]
+  chunks: "ជួយ បំពេញ | ឲ្យ ខ្ញុំ | បាន ទេ?"
+  find: "form, fill out, paperwork, write it for me"
+
+- id: what-number-do-you-have-q
+  km: បាន លេខ ប៉ុន្មាន?
+  en: What number do you have?
+  ctx: 🎫 the person beside you, waiting
+  cue: 🎫 both holding a paper slip
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {បាន: got, ប៉ុន្មាន: what (how many)}
+  reply: លេខ ប្រាំបួន | Number nine
+  scene: You and the person beside you on the bench are both holding a slip of paper. You wonder who's first.
+  find: "queue number, ticket, waiting room, whose turn"
+
+- id: wait-until-they-call-your-number
+  km: ចាំ គេ ហៅ លេខ សិន បង
+  en: Wait for them to call your number
+  ctx: 🎫 guard, as you walk straight up
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ចាំ: wait, គេ: they, ហៅ: call, សិន: first, បង: you (bong)}
+  find: "queue, take a number, ticket, line up, not your turn"
+
+- id: what-number-are-they-on-q
+  km: ឥឡូវ ដល់ លេខ ប៉ុន្មាន ហើយ?
+  en: What number are they on now?
+  ctx: 🎫 to the person beside you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដល់: reached, ប៉ុន្មាន: what (how many), ហើយ: already}
+  scene: You look at your slip, then at the woman beside you. The loudspeaker was much too fast.
+  also: [what-did-he-say, what-number-do-you-have-q]
+  chunks: "ឥឡូវ ដល់ | លេខ ប៉ុន្មាន ហើយ?"
+  find: "queue, whose turn, which number, ticket"
+
+- id: office-what-else-do-i-do-now-q
+  km: ឥឡូវ ត្រូវ ធ្វើ អី ទៀត?
+  en: What else do I have to do now?
+  ctx: 🏛️ to a clerk, one stamp later
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ធ្វើ: do, អី: what, ទៀត: else}
+  scene: The clerk stamps your form, slides it back and looks at the next person. Nobody has said whether you're finished.
+  also: [which-window-do-i-go-to-q]
+  chunks: "ឥឡូវ | ត្រូវ ធ្វើ អី ទៀត?"
+  find: "next step, what next, whats next, then what"
+
+- id: still-missing-one-document
+  km: នៅ ខ្វះ ឯកសារ មួយ ទៀត បង
+  en: You're still missing one document
+  ctx: 🏛️ clerk, going through your papers
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {នៅ: still, ខ្វះ: missing, ឯកសារ: document, ទៀត: more, បង: you (bong)}
+  note: Bring copies of everything, and a few passport photos.
+  find: "not complete, incomplete, paperwork, one more paper"
+
+- id: what-day-can-i-come-back-q
+  km: ខ្ញុំ មក វិញ ថ្ងៃ ណា បាន?
+  en: What day can I come back?
+  ctx: 🏛️ to a clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ណា: which, បាន: can}
+  scene: The boss with the stamp has gone to a wedding, and nothing more will happen this afternoon.
+  also: [when-will-it-be-ready-q]
+  chunks: "ខ្ញុំ មក វិញ | ថ្ងៃ ណា បាន?"
+  find: "when should i return, appointment, another day"
+
+- id: they-told-me-to-come-today
+  km: គេ ប្រាប់ ឲ្យ ខ្ញុំ មក ថ្ងៃ នេះ
+  en: They told me to come today
+  ctx: 🏛️ to a clerk you've never seen
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គេ: they, ឲ្យ: to (let), ខ្ញុំ: me, នេះ: this}
+  scene: The clerk asks why you're here. On Monday somebody else at this desk wrote a date on your slip, and this is it.
+  chunks: "គេ ប្រាប់ ឲ្យ ខ្ញុំ | មក ថ្ងៃ នេះ"
+  find: "appointment, they said today, somebody told me"
+
+- id: open-on-saturday-q
+  km: ថ្ងៃ សៅរ៍ បើក ទេ?
+  en: Are you open on Saturday?
+  ctx: 🏦 to the staff at the door
+  dir: S
+  band: 3
+  since: 2026-12
+  after: saturday
+  gloss: {ទេ: "?"}
+  scene: You're at work from Monday to Friday, and this office shuts before you get off.
+  find: "weekend, opening hours, closed"
+
+- id: lunch-break-come-back-at-two
+  km: ឥឡូវ សម្រាក ថ្ងៃ ត្រង់, ម៉ោង ពីរ ចាំ មក វិញ
+  en: We're on our lunch break now, come back at two
+  ctx: 🏛️ guard at the door, 11:30
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ត្រង់: (noon), ម៉ោង: o'clock, ចាំ: (only then)}
+  note: Public offices often close from about half past eleven until two.
+  find: "closed, noon, midday, siesta, opening hours"
+
+- id: the-system-is-down
+  km: ប្រព័ន្ធ គាំង ហើយ បង
+  en: The system is down
+  ctx: 🏛️ clerk, leaning back with a sigh
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {គាំង: frozen, ហើយ: (now), បង: you (bong)}
+  note: "{គាំង} is also what a frozen phone does."
+  reply: អត់ អី ទេ, ខ្ញុំ ចាំ | That's OK, I'll wait
+  find: "computer, not working, frozen, offline, crashed"
+
+- id: i-was-here-before-you
+  km: សុំ ទោស បង, ខ្ញុំ មក មុន បង
+  en: Excuse me, I was here before you
+  ctx: 🙂 to someone who just cut in
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, បង: [you (bong), you], មក: came, មុន: before}
+  note: Say it lightly, with a smile. If the person is old, just let them go first.
+  scene: Somebody slides in front of you at the counter and holds out their papers. You've been standing there for ten minutes.
+  also: [its-my-turn-now]
+  chunks: "សុំ ទោស បង, | ខ្ញុំ មក មុន បង"
+  find: "cut in line, queue, jump the line, my turn, i was first"
+
+- id: my-name-is-spelled-wrong
+  km: ត្រង់ នេះ សរសេរ ឈ្មោះ ខ្ញុំ ខុស
+  en: My name is spelled wrong here
+  ctx: ✍️ to a clerk, pointing
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, ខ្ញុំ: my}
+  scene: You check your new card before you leave the counter. Two letters have changed places.
+  also: [thats-wrong]
+  chunks: "ត្រង់ នេះ | សរសេរ ឈ្មោះ ខ្ញុំ ខុស"
+  find: "typo, spelling, mistake, misspelled, wrong name"
+
+- id: thank-you-for-explaining
+  km: អរគុណ ដែល ជួយ ពន្យល់ ខ្ញុំ
+  en: Thank you for explaining it to me
+  ctx: 🙏 to a clerk or an official
+  dir: S
+  band: 3
+  since: 2026-12
+  after: please-explain-it-to-me
+  gloss: {ដែល: for, ខ្ញុំ: me}
+  note: With your hands together, it's respectful enough for any official.
+  scene: A patient clerk has gone through the whole list with you, twice. Now you know what to bring.
+  also: [thanks-a-lot, thanks-for-help]
+  chunks: "អរគុណ ដែល | ជួយ ពន្យល់ ខ្ញុំ"
+  find: "thanks, explanation, grateful, polite"
+
+- id: leave-it-here-for-now-q
+  km: ទុក នៅ នេះ សិន បាន ទេ?
+  en: Can I leave it here for now?
+  ctx: 🔧 to the repairman
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទុក: leave, នៅ: at, នេះ: here, សិន: for now, បាន: can, ទេ: "?"}
+  scene: The repairman has four other phones in front of him, and you have to be at work in ten minutes.
+  also: [when-will-it-be-ready-q, call-me-when-its-ready]
+  chunks: "ទុក នៅ នេះ សិន | បាន ទេ?"
+  find: "drop off, pick it up later, come back for it"
+
+- id: if-expensive-call-me-first
+  km: បើ ថ្លៃ, តេ មក ខ្ញុំ សិន
+  en: If it's expensive, call me first
+  ctx: 🔧 to the mechanic, as you leave
+  dir: S
+  band: 3
+  since: 2026-12
+  after: call-me-when-its-ready
+  gloss: {ថ្លៃ: expensive, មក: (to me), ខ្ញុំ: me, សិន: first}
+  scene: The mechanic doesn't know yet what's wrong. You have to go, and you don't want a surprise tonight.
+  also: [dont-charge-too-much]
+  chunks: "បើ ថ្លៃ, | តេ មក ខ្ញុំ សិន"
+  find: "ask me first, before you fix it, cost, price"
+
+- id: engine-strange-noise
+  km: ម៉ាស៊ីន មាន សំឡេង ប្លែកៗ
+  en: The engine is making a strange noise
+  ctx: 🔧 you, starting it for the mechanic
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ម៉ាស៊ីន: engine, មាន: has, សំឡេង: sound}
+  scene: Your moto runs, but it sounds as if there's a spoon in it.
+  chunks: "ម៉ាស៊ីន | មាន សំឡេង ប្លែកៗ"
+  find: "weird sound, rattle, funny noise, motor"
+
+- id: check-the-brakes
+  km: មើល ហ្វ្រាំង ឲ្យ ផង
+  en: Please check the brakes
+  ctx: 🔧 to the moto mechanic
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មើល: look at, ឲ្យ: for (me), ផង: please}
+  scene: You're leaving the moto for an oil change. It also takes longer to stop than it used to.
+  also: [brakes-dont-work]
+  find: "brake pads, have a look, service, inspect"
+
+- id: wash-a-moto-how-much-q
+  km: លាង ម៉ូតូ ប៉ុន្មាន?
+  en: How much is it to wash a moto?
+  ctx: 🚿 to the worker with the hose
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម៉ូតូ: moto, ប៉ុន្មាន: how much}
+  scene: After a week of rain, nobody can tell what color you're riding. You stop at a place with hoses.
+  chunks: "លាង ម៉ូតូ | ប៉ុន្មាន?"
+  find: "moto wash, clean my bike, motorbike, scooter"
+
+- id: print-from-a-phone-q
+  km: ព្រីន ពី ទូរស័ព្ទ បាន ទេ?
+  en: Can you print from a phone?
+  ctx: 🖨️ to the copy shop
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can, ទេ: "?"}
+  reply: បាន, ផ្ញើ តាម តេឡេក្រាម មក | Yes, send it on Telegram
+  reply_by: them
+  scene: The office wants your ticket on paper. All you have is a file, and there's a copy shop across the street.
+  also: [print-this-for-me]
+  chunks: "ព្រីន ពី ទូរស័ព្ទ | បាន ទេ?"
+  find: "printer, printing, pdf, print shop"
+
+- id: color-or-black-and-white-q
+  km: យក ពណ៌ ឬ ស ខ្មៅ បង?
+  en: Do you want color, or black and white?
+  ctx: 🖨️ copy shop clerk, at the machine
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {យក: want (take), បង: you (bong)}
+  reply: ស ខ្មៅ | Black and white
+  find: "photocopy, print, printing, colour"
+
+- id: copy-both-sides
+  km: កូពី ទាំង សងខាង ផង
+  en: Copy both sides, please
+  ctx: 🖨️ to the copy shop, card out
+  dir: S
+  band: 3
+  since: 2026-12
+  after: one-copy-please
+  gloss: {កូពី: copy, ទាំង: (all of), ផង: please}
+  scene: You hand your driver's license across the counter to the woman at the big machine. There's something on the back too.
+  chunks: "កូពី | ទាំង សងខាង ផង"
+  find: "photocopy, front and back, double sided, xerox"
+
+- id: type-in-your-pin
+  km: ចុច លេខ សម្ងាត់ បង
+  en: Type in your PIN
+  ctx: 💳 clerk, turning the machine around
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {បង: you (bong)}
+  note: "{លេខ សម្ងាត់} is any secret number: a PIN, a wifi password, the code on your phone."
+  find: "password, pin code, enter, passcode"
+
+- id: i-forgot-my-pin
+  km: ខ្ញុំ ភ្លេច លេខ សម្ងាត់
+  en: I forgot my PIN
+  ctx: 🏧 you, after the third try
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: type-in-your-pin
+  scene: The machine has said no three times, and there are people behind you.
+  chunks: "ខ្ញុំ ភ្លេច | លេខ សម្ងាត់"
+  find: "password, pin code, passcode, locked out"
+
+- id: lost-my-bank-card
+  km: ខ្ញុំ បាត់ កាត ធនាគារ
+  en: I lost my bank card
+  ctx: 💳 to the bank, on the phone
+  dir: S
+  band: 3
+  since: 2026-12
+  after: bank
+  gloss: {បាត់: lost}
+  scene: You call the hotline. Your wallet has everything in it but one thing.
+  chunks: "ខ្ញុំ បាត់ | កាត ធនាគារ"
+  find: "atm card, debit card, credit card, block my card, missing, stolen"
+
+- id: transfer-and-get-cash-q
+  km: ខ្ញុំ វេរ ឲ្យ បង, ដូរ យក លុយ សុទ្ធ បាន ទេ?
+  en: Can I transfer money to you and get cash?
+  ctx: 💵 to a shop owner you know
+  dir: S
+  band: 3
+  since: 2026-12
+  after: ive-transferred-the-money
+  gloss: {ឲ្យ: to, បង: you (bong), ដូរ: swap, យក: (for), សុទ្ធ: (cash), បាន: can, ទេ: "?"}
+  note: Small shops often do this for people they know, sometimes for a small fee.
+  scene: The tuk-tuk driver doesn't take QR payments, and the nearest ATM is far away. The owner of the corner shop knows you.
+  also: [where-can-i-get-cash-q]
+  chunks: "ខ្ញុំ វេរ ឲ្យ បង, | ដូរ យក លុយ សុទ្ធ | បាន ទេ?"
+  find: "cash out, withdraw, atm, aba, paper money"
+
+- id: photo-for-a-visa
+  km: ខ្ញុំ ចង់ ថត រូប ធ្វើ វីសា
+  en: I want to have my photo taken for a visa
+  ctx: 📷 to the photo shop
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ថត: take, រូប: photo, ធ្វើ: (to get)}
+  chunks: "ខ្ញុំ ចង់ ថត រូប | ធ្វើ វីសា"
+  find: "passport photo, id photo, 4x6, picture"
+
+- id: copy-isnt-ok-need-original
+  km: កូពី អត់ បាន ទេ បង, ត្រូវការ ច្បាប់ ដើម
+  en: A copy isn't OK, we need the original
+  ctx: 🏛️ clerk, sliding your paper back
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {កូពី: a copy, បាន: OK, ទេ: (not), បង: you (bong), ច្បាប់: copy (of a paper), ដើម: original}
+  find: "photocopy, real one, original document"
+
+- id: person-who-signs-isnt-here
+  km: ថ្ងៃ នេះ អ្នក ស៊ីញ៉េ អត់ នៅ ទេ
+  en: The person who signs isn't here today
+  ctx: 🏛️ clerk, handing your papers back
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {នេះ: this, អ្នក: the person who, ស៊ីញ៉េ: signs, នៅ: be here, ទេ: (not)}
+  reply: ខ្ញុំ មក វិញ ថ្ងៃ ណា បាន? | What day can I come back?
+  find: "signature, boss, stamp, not available"
+
+- id: two-keys-like-this
+  km: ធ្វើ កូនសោ ដូច នេះ ពីរ ផង
+  en: Please make two keys like this one
+  ctx: 🔑 to the key maker
+  dir: S
+  band: 4
+  since: 2026-12
+  after: wheres-the-key-q
+  gloss: {ធ្វើ: make, ដូច: like, នេះ: this, ផង: please}
+  note: "{សោ} can be a key or a lock, {កូនសោ} is only the key."
+  scene: You're at the little stand with the copying machine. Two friends are moving in with you, and you have only one of these.
+  chunks: "ធ្វើ កូនសោ | ដូច នេះ | ពីរ ផង"
+  find: "copy a key, cut a key, spare key, duplicate, locksmith"
+
+- id: open-a-bank-account
+  km: ខ្ញុំ ចង់ បើក កុង
+  en: I want to open an account
+  ctx: 🏦 to the bank staff
+  dir: S
+  band: 4
+  since: 2026-12
+  reply: ដុល្លារ ឬ រៀល? | Dollars or riel?
+  reply_by: them
+  note: Bring your passport, and something that shows you live here, like a long-stay visa, your lease or a letter from work. Each bank has its own rules.
+  scene: A young woman at the door of the bank smiles and waits. You're still paying for everything in cash.
+  find: "bank account, aba, acleda, new account, sign up"
+
+- id: transferred-to-wrong-account
+  km: ខ្ញុំ វេរ លុយ ខុស កុង ហើយ
+  en: I transferred the money to the wrong account
+  ctx: 🏦 to the bank staff, phone out
+  dir: S
+  band: 4
+  since: 2026-12
+  after: ive-transferred-the-money
+  gloss: {ហើយ: (done)}
+  scene: The rent has gone to a complete stranger. You mistyped one number.
+  chunks: "ខ្ញុំ វេរ លុយ | ខុស កុង ហើយ"
+  find: "sent money to the wrong person, mistake, get it back, aba"
+
+- id: atm-money-didnt-come-out
+  km: លុយ អត់ ចេញ, តែ កាត់ ពី កុង ហើយ
+  en: The money didn't come out, but it was taken from my account
+  ctx: 🏧 to the bank staff
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ចេញ: come out, តែ: but, កាត់: taken off (cut), ហើយ: already}
+  scene: The ATM hummed for a while and stopped. Your phone says you're a hundred dollars poorer.
+  chunks: "លុយ អត់ ចេញ, | តែ កាត់ ពី កុង ហើយ"
+  find: "atm, cash machine, withdraw, no cash, charged, deducted"
+
+- id: tire-theres-a-nail-in-it
+  km: មុត ដែកគោល បង
+  en: There's a nail in it
+  ctx: 🔧 mechanic, turning your back wheel
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: flat-tyre
+  gloss: {មុត: pierced by, បង: you (bong)}
+  find: "puncture, flat tire, tyre, why is it flat"
+
+- id: can-you-finish-fixing-it-today-q
+  km: ថ្ងៃ នេះ ជួស រួច ទេ?
+  en: Can you finish fixing it today?
+  ctx: 🔧 to the mechanic
+  dir: S
+  band: 3
+  since: 2026-12
+  after: fix-how-much-q
+  gloss: {រួច: finish, ទេ: "?"}
+  reply: ស្អែក មក យក បាន | You can pick it up tomorrow
+  reply_by: them
+  scene: Your moto lies in pieces on the mechanic's floor. It's three o'clock, and you need it in the morning.
+  chunks: "ថ្ងៃ នេះ | ជួស រួច ទេ?"
+  find: "repair, ready today, when will it be ready"
+
+- id: didnt-see-the-traffic-sign
+  km: ខ្ញុំ អត់ ឃើញ ផ្លាក ទេ
+  en: I didn't see the sign
+  ctx: 👮 to a police officer
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: (not)}
+  note: "Helmet off, a smile and {សុំ ទោស បង} first, or it sounds like arguing."
+  scene: A police officer waves you over and points back at the corner you just turned.
+  chunks: "ខ្ញុំ | អត់ ឃើញ ផ្លាក ទេ"
+  find: "no entry, one way, no left turn, traffic police, got pulled over"

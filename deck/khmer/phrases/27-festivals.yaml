@@ -1,0 +1,1617 @@
+- id: get-engaged
+  km: ភ្ជាប់ពាក្យ
+  en: To get engaged
+  ctx: 👪 a colleague, with big news
+  dir: LS
+  band: 5
+  topic: everyone
+  find: "engagement, fiancee"
+  note: The engagement has a ceremony of its own, with both families and trays of fruit.
+
+- id: happy-new-year
+  km: សួស្តី ឆ្នាំ ថ្មី!
+  en: Happy New Year!
+  ctx: 🎉 a neighbor, at the gate
+  dir: LS
+  band: 2
+  reply: ដូច គ្នា | Same / you too
+  scene: It's the first morning of the April holiday, and your neighbor waves from the gate.
+
+- id: khmer-new-year
+  km: ចូល ឆ្នាំ ខ្មែរ
+  en: Khmer New Year
+  ctx: 📅 a colleague, planning days off
+  dir: LS
+  band: 3
+  note: Three days of water fights, food, dancing and visiting family.
+  gloss: {ចូល: enter}
+
+- id: new-year-blessing
+  km: សូម ឲ្យ ពូ មីង មាន សុខភាព ល្អ
+  en: Wishing you good health, uncle, auntie
+  ctx: 🎉 to elders, at New Year
+  dir: S
+  band: 3
+  note: They'll bless you back at length. Sampeah and soak it up.
+  gloss: {សូម: may, ឲ្យ: (it be that), ពូ: you (uncle), មីង: (and auntie)}
+  scene: It's the April holiday, and you're kneeling in front of your friend's parents with your palms together.
+  also: [happy-new-year]
+  chunks: "សូម ឲ្យ ពូ មីង | មាន សុខភាព ល្អ"
+
+- id: new-year-going-home-q
+  km: ចូល ឆ្នាំ ទៅ ស្រុក ទេ?
+  en: Are you going home for New Year?
+  ctx: 🎉 a coworker, before the holiday
+  dir: LS
+  band: 3
+  gloss: {ចូល: enter, ស្រុក: hometown, ទេ: "?"}
+  chunks: "ចូល ឆ្នាំ | ទៅ ស្រុក ទេ?"
+
+- id: come-to-my-wedding
+  km: អញ្ជើញ មក ការ ខ្ញុំ ណា
+  en: Come to my wedding, OK?
+  ctx: 🙂 a friend, beaming
+  dir: L
+  band: 3
+  reply: ច្បាស់ ហើយ! | Of course!
+  gloss: {ការ: wedding, ណា: "OK?"}
+
+- id: who-getting-married-q
+  km: អ្នក ណា រៀបការ?
+  en: Who's getting married?
+  ctx: 💌 anyone, opening an invitation
+  dir: LS
+  band: 3
+  gloss: {ណា: which}
+  find: "whose wedding"
+
+- id: wedding
+  km: មង្គលការ
+  en: Wedding
+  ctx: 🎉 anyone
+  dir: LS
+  band: 3
+  note: In everyday talk it's mostly just {ការ}.
+  find: "marriage"
+
+- id: envelope-how-much-q
+  km: ចង ដៃ ប៉ុន្មាន?
+  en: How much do I give at the wedding?
+  ctx: 💌 you, invitation in hand
+  dir: LS
+  band: 3
+  note: "{ចង ដៃ} is the red-string blessing and the cash envelope that goes with it. About twenty dollars from a friend, more for family."
+  gloss: {ចង: tie, ដៃ: wrist}
+  find: "wedding gift, wedding present, wedding money, envelope money"
+
+- id: pchum-ben
+  km: ភ្ជុំបិណ្ឌ
+  en: Pchum Ben (ancestors' festival)
+  ctx: 🛕 a neighbor, in September or October
+  dir: LS
+  band: 3
+  note: "Phnom Penh empties out: families go home and take food to the pagoda for their ancestors."
+
+- id: throw-rice-balls
+  km: ទៅ បោះ បាយបិណ្ឌ
+  en: We're going to throw the rice balls
+  ctx: 🛕 your neighbors, Pchum Ben, before dawn
+  cue: 🛕 at Pchum Ben
+  dir: LS
+  band: 3
+  note: Sticky rice tossed into the dark for hungry ghosts. Expect a four a.m. wake-up.
+
+- id: pagoda-tomorrow-morning
+  km: ស្អែក ព្រឹក ទៅ វត្ត
+  en: We're going to the pagoda tomorrow morning
+  ctx: 🙏 your neighbors, on holidays
+  dir: LS
+  band: 3
+  find: "go to the temple"
+
+- id: water-festival
+  km: បុណ្យ អុំ ទូក
+  en: Water Festival (boat races)
+  ctx: 📅 a colleague, early in November
+  dir: LS
+  band: 3
+
+- id: circle-dance
+  km: តោះ រាំ វង់!
+  en: Let's do the circle dance!
+  ctx: 🎉 weddings and parties
+  dir: LS
+  band: 3
+  note: Slow steps around a table, graceful hands. Copy the person in front.
+
+- id: happy-birthday
+  km: រីករាយ ថ្ងៃ កំណើត
+  en: Happy birthday
+  ctx: 🎉 friends, at a party
+  dir: LS
+  band: 3
+  scene: Your friend's cake comes out with the candles lit.
+  chunks: "រីករាយ | ថ្ងៃ កំណើត"
+  find: "bday"
+
+- id: going-to-a-wedding
+  km: ទៅ ស៊ី ការ
+  en: I'm going to a wedding
+  ctx: 👋 a neighbor, dressed up
+  dir: LS
+  band: 4
+  note: Literally "eat the wedding". The rough {ស៊ី} is fine in this one.
+  gloss: {ការ: wedding}
+
+- id: bride-so-pretty
+  km: កូនក្រមុំ ស្អាត ណាស់
+  en: The bride's so pretty
+  ctx: 🎉 a guest, at the party
+  dir: LS
+  band: 4
+  gloss: {ស្អាត: pretty}
+  chunks: "កូនក្រមុំ | ស្អាត ណាស់"
+
+- id: can-circle-dance-q
+  km: ចេះ រាំ វង់ អត់?
+  en: Can you do the circle dance?
+  ctx: 🎉 an uncle at a wedding
+  dir: L
+  band: 4
+  spk: m
+  reply: ចេះ បន្តិច | A little
+  note: Whatever you answer, you're dancing.
+  gloss: {អត់: "or not?"}
+
+- id: light-incense
+  km: អុជ ធូប
+  en: Light the incense
+  ctx: 🛕 pagoda or home altar
+  dir: L
+  band: 4
+  find: "joss stick"
+
+- id: sampeah-the-monk
+  km: សំពះ លោក
+  en: Greet the monk (palms together)
+  ctx: 🛕 an older neighbor, at the pagoda
+  dir: L
+  band: 4
+  spk: f
+  gloss: {លោក: the monk}
+
+- id: monk
+  km: លោក សង្ឃ
+  en: Monk
+  ctx: 🙏 a neighbor, at dawn
+  dir: LS
+  band: 4
+  gloss: {លោក: (title of respect), សង្ឃ: monk}
+
+- id: grandpa-passed-away
+  km: តា អូន គាត់ ស្លាប់ ហើយ
+  en: My grandpa passed away
+  ctx: 📱 a younger colleague, voice very quiet
+  dir: L
+  band: 4
+  spk: f
+  note: Say {សូម ចូលរួមរំលែកទុក្ខ} to the family too, and go to the funeral if you can.
+  reply: សូម ចូលរួមរំលែកទុក្ខ | I'm sorry for your loss
+  gloss: {អូន: my (oun)}
+  find: "death, my grandfather died"
+
+- id: funeral
+  km: បុណ្យ សព
+  en: Funeral
+  ctx: 🛕 anyone
+  dir: LS
+  band: 4
+  note: Weddings and funerals both put a tent across the street. If the guests are in white, it's usually a funeral.
+  gloss: {បុណ្យ: ceremony}
+
+- id: day-off-holiday
+  km: ថ្ងៃ ឈប់ សម្រាក
+  en: Public holiday, day off
+  ctx: 📅 anyone
+  dir: LS
+  band: 3
+
+- id: theyll-splash-you
+  km: ប្រយ័ត្ន គេ ជះ ទឹក!
+  en: Watch out, they'll splash you!
+  ctx: 🎉 Khmer New Year, every street
+  dir: L
+  band: 3
+  find: "water fight"
+
+- id: dress-up-nicely
+  km: ស្លៀកពាក់ ឲ្យ ស្អាត ណា
+  en: Dress up nicely, OK?
+  ctx: 💒 a friend, before a wedding
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ឲ្យ: "so it's", ណា: "OK?", ស្អាត: nice}
+  find: "what to wear, what should i wear"
+
+- id: housewarming
+  km: ឡើង ផ្ទះ ថ្មី
+  en: Housewarming
+  ctx: 🎉 anyone, invitations out
+  dir: LS
+  band: 4
+
+- id: food-for-monks
+  km: យក បាយ ទៅ ប្រគេន លោក
+  en: Take the food over to the monks
+  ctx: 🛕 your neighbor, early morning
+  dir: L
+  band: 5
+  spk: f
+  gloss: {បាយ: food, លោក: the monks}
+  find: "alms"
+
+- id: sorry-for-your-loss
+  km: សូម ចូលរួមរំលែកទុក្ខ
+  en: I'm sorry for your loss
+  ctx: 🕯️ you, at a funeral
+  dir: LS
+  band: 3
+  scene: You arrive at the funeral tent, and your colleague's aunt comes over to greet you.
+  chunks: "សូម | ចូលរួមរំលែកទុក្ខ"
+  find: "my condolences, funeral, someone died, rest in peace"
+
+- id: wedding-next-door
+  km: ផ្ទះ ជិតខាង មាន ការ, ឡូឡា ណាស់
+  en: There's a wedding next door, it's so noisy
+  ctx: 🔊 anyone, sighing
+  dir: LS
+  band: 5
+  note: The speakers start again at dawn. Earplugs.
+  gloss: {ជិតខាង: next door, ការ: wedding}
+  chunks: "ផ្ទះ ជិតខាង | មាន ការ, | ឡូឡា ណាស់"
+  find: "loud music, noise"
+
+- id: water-blessing
+  km: ស្រោច ទឹក
+  en: Water blessing (pouring water)
+  ctx: 🛕 New Year, elders and monks
+  dir: L
+  band: 5
+
+- id: fortune-teller-says
+  km: គ្រូ ទាយ ថា ឆ្នាំ នេះ ល្អ
+  en: The fortune teller says this year is good
+  ctx: 👩 your landlady, planning ahead
+  dir: L
+  band: 5
+  spk: f
+  note: Many families also ask a {គ្រូ} for a lucky wedding date.
+  gloss: {គ្រូ: seer}
+
+# ---- more
+
+- id: groom-drunk-already
+  km: កូនកំលោះ ស្រវឹង ហើយ!
+  en: The groom is drunk already!
+  ctx: 🎉 guests, laughing
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: The couple goes from table to table, and every table wants a toast.
+  scene: At a friend's wedding, the man of the hour has toasted forty tables and is now hugging a speaker.
+  chunks: "កូនកំលោះ | ស្រវឹង ហើយ"
+  woman: same
+
+- id: groom-or-bride-side-q
+  km: ខាង ប្រុស ឬ ខាង ស្រី?
+  en: Are you with the groom's side or the bride's side?
+  ctx: 🎉 a stranger at your table
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: Answer {ខាង ប្រុស} or {ខាង ស្រី}. After that you're all friends.
+  gloss: {ប្រុស: man (groom), ស្រី: woman (bride)}
+  scene: At a wedding, you're seated with nine strangers, and you want to know how the person next to you knows the couple.
+  chunks: "ខាង ប្រុស | ឬ ខាង ស្រី?"
+
+- id: light-incense-for-him-q
+  km: ខ្ញុំ សុំ អុជ ធូប ឲ្យ គាត់
+  en: Can I light incense for him?
+  ctx: 🙏 to the family, at a funeral
+  dir: S
+  band: 5
+  since: 2026-12
+  after: light-incense
+  note: Kneel, light it, palms together, stick it in the pot. If you're lost, copy whoever went before you.
+  gloss: {ខ្ញុំ: I, សុំ: ask to, អុជ: light, ឲ្យ: for, គាត់: him}
+  scene: You're at the funeral of your friend's father. The family is sitting by his photo, next to a candle and a box of sticks.
+  chunks: "ខ្ញុំ សុំ | អុជ ធូប | ឲ្យ គាត់"
+  find: "funeral, pay my respects"
+
+- id: everyone-gone-to-hometown
+  km: គេ ទៅ ស្រុក អស់ ហើយ
+  en: Everyone has gone back to their hometown
+  ctx: 🏘️ neighbors, about the empty streets
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: Said at Khmer New Year and Pchum Ben. Phnom Penh empties out, and many family shops close everywhere.
+  gloss: {គេ: people, ស្រុក: hometown, អស់: all}
+  scene: Your friend visits Phnom Penh during Khmer New Year and wonders why the streets are empty and every shop is shut.
+  chunks: "គេ ទៅ ស្រុក | អស់ ហើយ"
+
+- id: grandma-ties-string
+  km: យាយ ចង ដៃ ឲ្យ
+  en: Let me tie a string on your wrist
+  ctx: 👵 a grandmother, holding red thread
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: It's a blessing. Hold out your wrist, and don't cut it off the same evening.
+  reply: អរគុណ យាយ | Thank you, grandma
+  gloss: {យាយ: I (grandma), ដៃ: wrist, ឲ្យ: for you}
+  find: "bracelet"
+
+- id: chinese-new-year
+  km: ចូល ឆ្នាំ ចិន
+  en: Chinese New Year
+  ctx: 📅 a colleague, planning days off
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Not an official holiday, but half the shops in town close anyway, so buy your groceries the day before.
+  gloss: {ចូល: enter}
+
+- id: donate-how-much-q
+  km: ចូល បុណ្យ ប៉ុន្មាន ល្អ?
+  en: How much should I donate?
+  ctx: 🛕 to a friend, at the pagoda
+  dir: S
+  band: 4
+  since: 2026-12
+  note: At a ceremony, {ចូល} means chipping in, not going in. For a wedding envelope it's {ចង ដៃ}.
+  reply: តាម ចិត្ត | Up to you
+  reply_by: them
+  gloss: {ចូល: chip in, បុណ្យ: ceremony, ប៉ុន្មាន: how much, ល្អ: (is) good}
+  scene: A man with a silver bowl full of banknotes is coming down the row toward you. Your friend has done this before.
+  chunks: ចូល បុណ្យ | ប៉ុន្មាន ល្អ?
+  find: "donation"
+  woman: same
+
+- id: sit-legs-folded
+  km: អង្គុយ បត់ ជើង ណា
+  en: Sit with your legs folded, OK?
+  ctx: 🛕 a friend, on the pagoda floor
+  dir: L
+  band: 3
+  since: 2026-12
+  note: Tuck both legs to one side, feet pointing away from monks and elders. Without {អង្គុយ}, {បត់ ជើង} is a polite way to say you need the bathroom.
+  gloss: {បត់: fold, ជើង: legs, ណា: "OK?"}
+  find: "sit cross legged"
+
+- id: ancestor-offerings-today
+  km: ថ្ងៃ នេះ សែន ដូនតា
+  en: We're making offerings to the ancestors today
+  ctx: 🏠 your landlady, busy since dawn
+  dir: L
+  band: 4
+  since: 2026-12
+  note: Here {សែន} means making offerings, not 100,000. The ancestors eat first, then you do.
+  gloss: {នេះ: this, សែន: make offerings}
+
+- id: what-do-i-do-now-q
+  km: ឥឡូវ ត្រូវ ធ្វើ អី?
+  en: What do I do now?
+  ctx: 🛕 to a friend, whispering
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: ធ្វើ តាម អូន ទៅ | Just do what I do
+  reply_by: them
+  gloss: {ត្រូវ: have to, អី: what}
+  scene: Everyone in the pagoda hall kneels with their palms together. Only you are still standing, next to your friend.
+  chunks: ឥឡូវ | ត្រូវ ធ្វើ អី?
+  find: "what should i do, whats next"
+
+- id: just-do-what-i-do
+  km: ធ្វើ តាម អូន ទៅ
+  en: Just do what I do
+  ctx: 🛕 a younger friend, whispering
+  dir: L
+  band: 3
+  since: 2026-12
+  after: what-do-i-do-now-q
+  note: "{តាម} is follow. It gets you through kneeling, incense and most weddings."
+  gloss: {អូន: me, ទៅ: go on}
+
+- id: what-ceremony-q
+  km: បុណ្យ អី ហ្នឹង?
+  en: What ceremony is that?
+  ctx: 📢 a neighbor, hearing loudspeakers
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Wait for the answer before you smile: it could be a funeral."
+  reply: បុណ្យ សព | Funeral
+  reply_by: them
+  gloss: {បុណ្យ: ceremony, អី: what, ហ្នឹង: that}
+  scene: There's a tent across your road, and monks are arriving. Your neighbor is watching too.
+
+- id: wear-white-shirt
+  km: ពាក់ អាវ ស ទៅ
+  en: Wear a white shirt
+  ctx: 🛕 a neighbor, before you leave
+  dir: L
+  band: 4
+  since: 2026-12
+  note: White is the safe color for the pagoda and for funerals.
+  gloss: {អាវ: shirt, ទៅ: go on}
+  find: "what to wear, what should i wear"
+
+- id: what-should-i-wear
+  km: ត្រូវ ស្លៀកពាក់ ម៉េច?
+  en: What should I wear?
+  ctx: 🛕 to a neighbor, before the pagoda
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: should, ស្លៀកពាក់: get dressed, ម៉េច: how}
+  reply: ពាក់ អាវ ស ទៅ | Wear a white shirt
+  reply_by: them
+  scene: Your neighbors are taking you to the pagoda tomorrow, and your closet is all shorts and tank tops.
+  find: "what to wear, dress code, outfit, how should i dress"
+
+- id: bless-your-business
+  km: សូម ឲ្យ រកស៊ី មាន បាន!
+  en: May your business do well!
+  ctx: 👵 an elderly neighbor, at New Year
+  dir: LS
+  band: 4
+  since: 2026-12
+  reply: សាធុ | Amen (after a blessing)
+  gloss: {សូម: may, ឲ្យ: (it be that), រកស៊ី: do business, មាន: have, បាន: get}
+  scene: A friend's café opens this morning, with a red ribbon and incense. Each guest has a few kind words for the owner.
+  chunks: សូម ឲ្យ | រកស៊ី | មាន បាន!
+  note: "{មាន បាន} (have, get) together means well-off."
+
+- id: amen-blessing
+  km: សាធុ
+  en: Amen (after a blessing)
+  ctx: 🙏 everyone, palms together
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Palms together. Also said half joking when someone predicts you'll win the lottery.
+  scene: Your neighbor's grandmother wishes you health, money and a long life, and everyone is waiting for you to answer.
+  find: "pray, prayer"
+
+- id: pagoda-look-inside-q
+  km: ចូល មើល បាន ទេ?
+  en: Can I go in and look?
+  ctx: 🛕 to the caretaker, at the door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចូល: go in, បាន: can, ទេ: "?"}
+  scene: The door of the pagoda hall is half open, and you see paintings all over the ceiling. A caretaker is sweeping the steps.
+  find: "enter, inside, visit, temple"
+
+- id: pagoda-cant-go-in
+  km: ចូល អត់ បាន ទេ
+  en: You can't go in
+  ctx: 🛕 guard, at a small gate
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: សុំ ទោស | Sorry / excuse me
+  gloss: {ចូល: go in, បាន: can, ទេ: (not)}
+  find: "no entry, closed, not allowed"
+
+- id: do-i-take-my-shoes-off-q
+  km: ត្រូវ ដោះ ស្បែកជើង ទេ?
+  en: Do I have to take my shoes off?
+  ctx: 🛕 to the caretaker, at the steps
+  dir: S
+  band: 2
+  since: 2026-12
+  after: shoes-off
+  note: A pile of flip-flops at the door means yes.
+  gloss: {ត្រូវ: have to, ទេ: "?"}
+  scene: You're at the steps of a pagoda hall. Some people have left their flip-flops at the bottom, others haven't.
+  chunks: "ត្រូវ ដោះ | ស្បែកជើង ទេ?"
+  find: "barefoot, sandals"
+
+- id: hat-off-first
+  km: ដោះ មួក សិន
+  en: Take your hat off first
+  ctx: 🛕 an elder, at the pagoda door
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: Hats off for monks, statues of the Buddha and the national anthem.
+  reply: សុំ ទោស | Sorry / excuse me
+  gloss: {មួក: hat}
+  find: "cap, helmet"
+
+- id: use-both-hands
+  km: ប្រើ ដៃ ទាំង ពីរ ណា
+  en: Use both hands, OK?
+  ctx: 🎁 a friend, before you give something
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: One hand is fine between friends. With older people use two, for giving and for taking.
+  gloss: {ដៃ: hands, ទាំង: both, ណា: "OK?"}
+  find: "manners, polite, respect"
+
+- id: bought-this-for-you-auntie
+  km: នេះ ខ្ញុំ ទិញ ជូន មីង
+  en: I bought this for you, auntie
+  ctx: 🎁 to an older neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  note: '{ជូន} is the polite "give". End with {ពូ} for an older man, or {បង} for someone closer to your age.'
+  gloss: {នេះ: this, ខ្ញុំ: I, ទិញ: bought, ជូន: for (politely), មីង: you (auntie)}
+  scene: The older lady next door is sitting in front of her house, and you have a bag of cakes from Kampot for her.
+  also: [little-something]
+  chunks: "នេះ ខ្ញុំ ទិញ | ជូន មីង"
+  find: "gift, present, souvenir"
+  woman: same
+
+- id: is-it-ok-like-this-q
+  km: អង្គុយ ចឹង បាន ទេ?
+  en: Is it OK to sit like this?
+  ctx: 🛕 to a friend, on the mat
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចឹង: like this, បាន: OK, ទេ: "?"}
+  scene: You've copied everyone on the pagoda mat, more or less, and you aren't sure about your feet. You look at your friend.
+  find: "is this right, am i doing it right, feet, legs, floor"
+
+- id: is-there-a-chair-q
+  km: មាន កៅអី ទេ?
+  en: Is there a chair?
+  ctx: 🛕 to your hosts, at a ceremony
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Put it at the back, behind the people on the mat. Sitting high up close to the monks looks disrespectful.
+  gloss: {មាន: is there, ទេ: "?"}
+  scene: Everyone is on the mat with their legs folded. Your knees really hurt, and your hosts are kind people.
+  find: "seat, sit down, cant sit on the floor"
+
+- id: women-cant-touch-monks
+  km: ស្រី ប៉ះ លោក សង្ឃ អត់ បាន ទេ
+  en: Women can't touch monks
+  ctx: 🙏 an older neighbor, explaining the rules
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "It goes for handing things over too: a woman gives it to a man to pass on, or puts it down in front of the monk."
+  gloss: {ស្រី: women, លោក: (title of respect), សង្ឃ: monk, បាន: can, ទេ: (not)}
+  woman: same
+
+- id: pagoda-donate-q
+  km: ចូល បុណ្យ ទេ បង?
+  en: Would you like to donate?
+  ctx: 🛕 helper holding out a silver bowl
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: Any amount is fine. So is a smile and a polite no.
+  reply: បាទ | Yes
+  gloss: {ចូល: chip in, បុណ្យ: ceremony, ទេ: "?", បង: you (bong)}
+  find: "donation, charity, give money"
+
+- id: when-are-we-going-home-q
+  km: ពេល ណា ទៅ ផ្ទះ វិញ?
+  en: When are we going home?
+  ctx: 😴 a kid, hours into a ceremony
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ផ្ទះ} is the house. With {ស្រុក} in its place, the question is about your home country."
+  gloss: {ណា: which}
+  scene: The monks are still chanting after four hours, and your legs have gone to sleep. You whisper to your host sister.
+  chunks: "ពេល ណា | ទៅ ផ្ទះ វិញ?"
+  find: "leave, go back, bored"
+
+- id: new-year-where-going-q
+  km: ចូល ឆ្នាំ ទៅ លេង ណា?
+  en: Where are you going for New Year?
+  ctx: 🎉 a colleague, in early April
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Before Pchum Ben, in September or October, start it with {ភ្ជុំបិណ្ឌ} instead.
+  reply: អត់ ទៅ ណា ទេ | I'm not going anywhere
+  gloss: {ចូល: enter, លេង: for fun, ណា: where}
+  scene: It's early April, the office is emptying out, and your colleague is already looking at bus tickets.
+  also: [new-year-going-home-q]
+  chunks: "ចូល ឆ្នាំ | ទៅ លេង ណា?"
+  find: "holiday plans, vacation, trip"
+
+- id: so-many-people-here
+  km: មនុស្ស ច្រើន ណាស់!
+  en: There are so many people!
+  ctx: 😮 a friend, squeezing past a stall
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មនុស្ស: people, ណាស់: so}
+  scene: It's the first night of Water Festival, and you and your friend are trying to cross the riverside.
+  find: "crowded, crowd, busy, packed"
+
+- id: bring-me-something-back
+  km: ទិញ អី មក ផ្ញើ ខ្ញុំ ផង ណា
+  en: Please bring me something back, OK?
+  ctx: 🧳 a neighbor, as you leave town
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: Half a joke. A bag of local snacks for everyone makes you a hero.
+  reply: បាន | OK, sure
+  gloss: {អី: something, មក: (back here), ផ្ញើ: as a gift, ខ្ញុំ: me, ផង: please, ណា: "OK?"}
+  find: "souvenir, gift, present"
+
+- id: write-name-on-envelope
+  km: សរសេរ ឈ្មោះ លើ ស្រោមសំបុត្រ ផង
+  en: Please write your name on the envelope
+  ctx: 💒 helper, sitting at the money box
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: The family keeps a list of who gave what, so they can give the same back one day.
+  reply: បាទ | Yes
+  gloss: {លើ: "on", ផង: please}
+
+- id: where-give-wedding-money-q
+  km: ចង ដៃ នៅ ណា?
+  en: Where do I give the wedding money?
+  ctx: 💒 to a helper, at the entrance
+  dir: S
+  band: 3
+  since: 2026-12
+  after: envelope-how-much-q
+  note: '{ចង ដៃ} is "tie the hands": wedding money goes by the old custom of tying string around the wrists.'
+  gloss: {ចង: tie, ដៃ: hands, នៅ: at, ណា: where}
+  scene: You walk into the tent where your friend is getting married, envelope in your pocket, and see no box anywhere.
+  find: "gift, present, envelope"
+
+- id: table-still-has-room
+  km: តុ នេះ នៅ មាន កន្លែង ទំនេរ
+  en: This table still has room
+  ctx: 💒 a relative of the couple, waving
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: អរគុណ | Thank you
+  gloss: {នេះ: this, នៅ: still, មាន: has, ទំនេរ: free}
+  find: "seat, sit here, empty seat, space"
+
+- id: im-the-brides-friend
+  km: ខ្ញុំ ជា មិត្តភក្តិ កូនក្រមុំ
+  en: I'm the bride's friend
+  ctx: 💒 the guest beside you, chatting
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: For the groom, swap in {កូនកំលោះ}.
+  gloss: {ខ្ញុំ: I, ជា: am}
+  scene: A wedding guest asks how you ended up at this table. You went to school with the woman in the big dress.
+  chunks: "ខ្ញុំ ជា មិត្តភក្តិ | កូនក្រមុំ"
+  find: "grooms friend, how do you know them"
+  woman: same
+
+- id: you-look-cool-today
+  km: ថ្ងៃ នេះ ឡូយ ម្ល៉េះ!
+  en: You look so cool today!
+  ctx: 🎉 a friend, as you arrive
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ឡូយ} works for women and men, and it isn't flirting. Keep it for people your age or younger."
+  gloss: {នេះ: this, ម្ល៉េះ: so}
+  scene: Your colleague, who lives in flip-flops, turns up at the party in a pressed suit.
+  also: [so-cool, so-incredibly-cool]
+  find: "nice outfit, looking good, compliment, dressed up"
+  woman: same
+
+- id: wish-happy-marriage
+  km: ជូនពរ ឲ្យ មាន សុភមង្គល!
+  en: Wishing you a happy marriage!
+  ctx: 💒 to the bride and groom
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជូនពរ: wish, ឲ្យ: (that you), មាន: have, សុភមង្គល: happiness}
+  scene: The newlyweds have reached your table, glasses raised, and everyone has a kind word for them.
+  also: [congratulations]
+  chunks: "ជូនពរ ឲ្យ | មាន សុភមង្គល!"
+  find: "congratulations, best wishes, just married, newlyweds"
+
+- id: i-cant-dance
+  km: ខ្ញុំ អត់ ចេះ រាំ ទេ
+  en: I can't dance
+  ctx: 🎶 someone shy, being pulled up
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: True or not, it has never gotten anyone out of it.
+  gloss: {ខ្ញុំ: I, ទេ: (not)}
+  scene: The music starts, and an auntie you met five minutes ago has you by the wrist and is walking toward the circle.
+  chunks: "ខ្ញុំ អត់ ចេះ | រាំ ទេ"
+  find: "dancing, dont know how to dance"
+
+- id: no-shorts-inside
+  km: ស្លៀក ខោ ខ្លី ចូល អត់ បាន ទេ
+  en: You can't go in wearing shorts
+  ctx: 🛕 guard, on a hot day
+  dir: L
+  band: 3
+  since: 2026-12
+  after: pagoda-cant-go-in
+  spk: m
+  note: "{ស្លៀក} is for pants, skirts and sarongs, {ពាក់} for everything else."
+  gloss: {ស្លៀក: wear, ចូល: go in, បាន: can, ទេ: (not)}
+  find: "dress code, clothes, knees"
+
+- id: shirt-with-sleeves
+  km: ត្រូវ ពាក់ អាវ មាន ដៃ
+  en: You have to wear a shirt with sleeves
+  ctx: 🛕 guard, eyeing your tank top
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: In Khmer a sleeve is the "hand" of the shirt.
+  gloss: {ត្រូវ: have to, អាវ: shirt, មាន: with, ដៃ: sleeves}
+  find: "dress code, clothes, shoulders"
+
+- id: bow-three-times
+  km: សំពះ បី ដង ណា
+  en: Bow three times, OK?
+  ctx: 🛕 a friend, kneeling beside you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Palms together, then down to the mat, three times. Do what your friend does.
+  gloss: {សំពះ: bow, ណា: "OK?"}
+  find: "pray, buddha, sampeah"
+
+- id: id-like-to-donate
+  km: ខ្ញុំ ចង់ ចូល បុណ្យ
+  en: I'd like to donate
+  ctx: 📢 to the men with the notebook
+  dir: S
+  band: 3
+  since: 2026-12
+  after: pagoda-donate-q
+  note: Often they read your name and the amount over the loudspeaker. Bring small bills or courage.
+  gloss: {ខ្ញុំ: I, ចូល: chip in, បុណ្យ: ceremony}
+  scene: Two men at the village ceremony sit behind a cash box and a notebook, and people line up with bills in their hands.
+  also: [donate-how-much-q]
+  find: "donation, charity, give money"
+
+- id: which-pagoda-q
+  km: ទៅ វត្ត ណា?
+  en: Which pagoda are you going to?
+  ctx: 🙏 a neighbor, seeing your food tins
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Around Pchum Ben people try to visit seven of them.
+  gloss: {ណា: which}
+  scene: It's Pchum Ben, and your neighbor comes out in a white blouse, carrying a stack of food tins.
+  find: "temple, wat"
+
+- id: new-year-my-hometown
+  km: ចូល ឆ្នាំ ទៅ លេង ស្រុក ខ្ញុំ ណា
+  en: Come to my hometown for New Year, OK?
+  ctx: 🙂 a colleague, before the holiday
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ស្រុក} is the home village. Expect a mat, a lot of food and forty relatives."
+  reply: បាន | OK, sure
+  gloss: {ចូល: enter, លេង: for fun, ស្រុក: hometown, ខ្ញុំ: my, ណា: "OK?"}
+  find: "invite, invitation, visit my family"
+
+- id: shop-open-again-what-day-q
+  km: បើក វិញ ថ្ងៃ ណា?
+  en: What day do you open again?
+  ctx: ☕ to the owner, before a holiday
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {វិញ: again, ណា: which}
+  scene: It's two days before Pchum Ben, and your coffee lady is stacking her chairs and tying a tarp over the stall.
+  find: "reopen, closed, opening hours, back in business"
+  woman: same
+
+- id: dont-splash-me-phone
+  km: កុំ ជះ ទឹក! ខ្ញុំ មាន ទូរស័ព្ទ!
+  en: Don't splash me! I have my phone on me!
+  ctx: 🎉 to kids with a bucket
+  dir: S
+  band: 3
+  since: 2026-12
+  after: theyll-splash-you
+  note: It buys you about four seconds. Put your phone in a plastic bag.
+  gloss: {ខ្ញុំ: I}
+  scene: Three kids with a bucket are grinning at you from the side of the road, and everything you own is in your pocket.
+  chunks: "កុំ ជះ ទឹក! | ខ្ញុំ មាន ទូរស័ព្ទ!"
+  find: "water fight, wet, new year"
+
+- id: put-powder-on-you-q
+  km: សុំ លាប ម្សៅ បន្តិច
+  en: Can I put some powder on you?
+  ctx: 🎉 a teenager, at Khmer New Year
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Baby powder on the cheeks is a New Year game. If you don't want it, say {កុំ លាប ម្សៅ ណា}.
+  reply: បាន | OK, sure
+  gloss: {សុំ: may I, ម្សៅ: powder, បន្តិច: a little}
+
+- id: dont-put-powder-on-me
+  km: កុំ លាប ម្សៅ ណា
+  en: Don't put powder on me, OK?
+  ctx: 🎉 to teenagers with white hands
+  dir: S
+  band: 3
+  since: 2026-12
+  after: put-powder-on-you-q
+  gloss: {ម្សៅ: powder, ណា: "OK?"}
+  scene: Two teenagers are walking up to you with white hands. It's the April holiday, and you're in a clean shirt.
+  find: "new year, face, no thanks"
+
+- id: ceremony-at-my-house
+  km: ស្អែក ផ្ទះ ខ្ញុំ មាន បុណ្យ, មក ណា
+  en: There's a ceremony at my house tomorrow. Come, OK?
+  ctx: 🏘️ a neighbor, over the fence
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: They mean it. Ask {បុណ្យ អី?} so you know what to wear, and bring an envelope.
+  reply: បាន | OK, sure
+  gloss: {ផ្ទះ: house, ខ្ញុំ: my, មាន: has, បុណ្យ: ceremony, ណា: "OK?"}
+  find: "invite, invitation, party"
+
+- id: how-we-khmer-do-it
+  km: ខ្មែរ យើង ធ្វើ ចឹង
+  en: That's how we Khmer people do it
+  ctx: 🙂 your host, seeing you puzzled
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: '{ខ្មែរ យើង} is "we Khmer", so it''s theirs to say, not yours.'
+  gloss: {ខ្មែរ: Khmer, យើង: we, ធ្វើ: do, ចឹង: like that}
+  find: "custom, tradition, culture"
+
+- id: say-hi-to-your-family
+  km: ផ្តាំ សួរ សុខទុក្ខ គ្រួសារ ផង
+  en: Say hi to your family for me
+  ctx: 👋 a friend, seeing you off
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ផ្តាំ: pass on a message, សួរ: ask, សុខទុក្ខ: how they are, ផង: please}
+  scene: Your colleague is catching the bus to see her parents and brothers, whom you met last year.
+  chunks: "ផ្តាំ សួរ សុខទុក្ខ | គ្រួសារ ផង"
+  find: "regards, greetings, tell them hello"
+  woman: same
+
+- id: today-is-my-birthday
+  km: ថ្ងៃ នេះ ថ្ងៃ កំណើត ខ្ញុំ
+  en: Today is my birthday
+  ctx: 🙂 a colleague, inviting everyone out
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Careful: the person with the birthday usually pays for everyone."
+  gloss: {នេះ: this, ខ្ញុំ: my}
+  scene: Your colleagues want to know why there's a cake on your desk.
+  chunks: "ថ្ងៃ នេះ | ថ្ងៃ កំណើត ខ្ញុំ"
+  find: "bday, turning, party"
+
+- id: so-happy-for-you
+  km: សប្បាយ ចិត្ត ជំនួស បង ណាស់!
+  en: I'm so happy for you!
+  ctx: 🙂 a younger friend, hearing your news
+  cue: 🙂 to a slightly older friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: To someone younger, say {ប្អូន} instead of {បង}.
+  gloss: {សប្បាយ: happy, ចិត្ត: heart, ជំនួស: for, បង: you (bong), ណាស់: so}
+  scene: Your friend, who's a few years older than you, just got a dream job after a year of looking.
+  also: [congratulations]
+  chunks: "សប្បាយ ចិត្ត | ជំនួស បង ណាស់!"
+  find: "congratulations, good news, proud of you, glad"
+
+- id: congrats-on-new-house
+  km: អបអរសាទរ ផ្ទះ ថ្មី!
+  en: Congratulations on your new house!
+  ctx: 🎉 to the host, at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ផ្ទះ: house}
+  scene: Your colleague is meeting everyone at his brand-new gate, with monks, balloons and two hundred guests.
+  also: [congratulations]
+  chunks: "អបអរសាទរ | ផ្ទះ ថ្មី!"
+  find: "housewarming, congrats, new home"
+
+- id: whose-funeral-q
+  km: បុណ្យ សព អ្នក ណា?
+  en: Whose funeral is it?
+  ctx: 📢 a neighbor, seeing a white tent
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Ask a neighbor, quietly, and never the family.
+  gloss: {បុណ្យ: ceremony, ណា: which}
+  scene: There's a white tent two houses down, and slow music is playing. A neighbor is standing at her gate.
+  also: [what-ceremony-q]
+  find: "who died, death, passed away"
+  woman: same
+
+- id: not-white-or-black
+  km: កុំ ស្លៀកពាក់ ពណ៌ ស ពណ៌ ខ្មៅ ណា
+  en: Don't wear white or black, OK?
+  ctx: 💒 a friend, before a wedding
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  only: woman
+  note: White and black are funeral colors. At a wedding, women go bright.
+  gloss: {ស្លៀកពាក់: wear, ណា: "OK?"}
+  find: "dress code, what to wear, clothes, colors"
+
+- id: waiting-for-full-table
+  km: ចាំ ពេញ តុ សិន
+  en: We're waiting for the table to fill up first
+  ctx: 💒 the hungry guest beside you
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: At a wedding the food usually comes when all ten seats are taken, so a table of eight looks around for two more friends.
+  gloss: {ចាំ: wait, ពេញ: full}
+  find: "no food yet, when do we eat"
+
+- id: watch-boat-races-q
+  km: ទៅ មើល អុំ ទូក ទេ?
+  en: Are you going to watch the boat races?
+  ctx: 🙂 a neighbor, in November
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: water-festival
+  gloss: {មើល: watch, អុំ: row, ទេ: "?"}
+  chunks: "ទៅ មើល | អុំ ទូក ទេ?"
+  find: "water festival, river, rowing"
+
+- id: rest-in-peace-wish
+  km: សូម ឲ្យ គាត់ ទៅ កាន់ សុគតិភព
+  en: May he rest in peace
+  ctx: 🕯️ to the family, at a funeral
+  dir: S
+  band: 4
+  since: 2026-12
+  note: You wish them a good next life. {គាត់} is he or she, so it works for anyone.
+  gloss: {សូម: may, ឲ្យ: (it be that), គាត់: he, កាន់: to}
+  chunks: "សូម ឲ្យ គាត់ | ទៅ កាន់ សុគតិភព"
+  find: "rip, condolences, died, she"
+  woman: same
+
+- id: invitation-brought-for-you
+  km: ខ្ញុំ យក ធៀប មក ជូន
+  en: I've brought you an invitation
+  ctx: 🚪 a neighbor, stopping by your gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: A {ធៀប} comes by hand, and you take it with both of yours.
+  reply: អរគុណ | Thank you
+  gloss: {យក: bring, មក: (over here), ជូន: for you (politely)}
+  find: "invite, wedding card"
+
+- id: invite-you-have-to-come
+  km: មក ឲ្យ បាន ណា
+  en: You have to come, OK?
+  ctx: 🙂 a neighbor, just after inviting you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: It sounds like an order, but it's only warmth.
+  reply: បាទ, ខ្ញុំ ទៅ, កុំ បារម្ភ | Yes, I'll come, don't worry
+  gloss: {ឲ្យ: (so that you), បាន: manage to, ណា: "OK?"}
+  find: "please come, be there, invite"
+
+- id: work-sorry-i-cant-come-to-your-wedding
+  km: សុំ ទោស, ការ បង ខ្ញុំ ទៅ អត់ បាន ទេ
+  en: Sorry, I can't come to your wedding
+  ctx: 🙏 to a colleague, a bit older
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  after: come-to-my-wedding
+  note: "If the one getting married is younger than you, say {ប្អូន} in place of {បង}."
+  gloss: {ការ: wedding, បង: your (bong), បាន: can, ទេ: (not)}
+  scene: A colleague gives you a pretty envelope with your name on it. That week you'll be in another country.
+  chunks: "សុំ ទោស, | ការ បង | ខ្ញុំ ទៅ អត់ បាន ទេ"
+  find: "decline, invitation, cant make it, miss"
+
+- id: invite-yes-ill-come-dont-worry
+  km: បាទ, ខ្ញុំ ទៅ, កុំ បារម្ភ
+  en: Yes, I'll come, don't worry
+  ctx: 💌 to the neighbor who invited you
+  dir: S
+  band: 3
+  since: 2026-12
+  after: invite-you-have-to-come
+  note: Khmer says "go" ({ទៅ}) here, because the party is at their place.
+  scene: Your neighbor has handed you the envelope and isn't leaving. You've already picked out what to wear.
+  chunks: "បាទ, ខ្ញុំ ទៅ, | កុំ បារម្ភ"
+  find: "accept an invitation, ill be there, count me in, definitely"
+  woman: same
+
+- id: invite-please-read-it-to-me
+  km: ជួយ អាន ធៀប នេះ ឲ្យ ផង
+  en: Please read this invitation to me
+  ctx: ☕ to the coffee seller
+  dir: S
+  band: 3
+  since: 2026-12
+  after: invitation-brought-for-you
+  gloss: {នេះ: this, ឲ្យ: for me, ផង: please}
+  scene: You're holding a card with curly gold letters and can't make out a word. The coffee seller has her glasses on.
+  chunks: "ជួយ អាន | ធៀប នេះ | ឲ្យ ផង"
+  find: "wedding card, what does it say, khmer script"
+  woman: same
+
+- id: wedding-house-or-restaurant-q
+  km: ការ នៅ ផ្ទះ ឬ នៅ ហាង?
+  en: Is the wedding at the house or at a restaurant?
+  ctx: 💌 to the person inviting you
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ការ} is also \"work\", but with an invitation in your hand nobody will think of the office."
+  reply: នៅ ផ្ទះ | At the house
+  reply_by: them
+  gloss: {ការ: wedding, នៅ: at, ផ្ទះ: house, ហាង: restaurant}
+  scene: A colleague tells you the date of her big day. You wonder if you should look for a tent in her street or a big hall.
+  chunks: "ការ នៅ ផ្ទះ | ឬ នៅ ហាង?"
+  find: "where is the wedding, venue, wedding hall"
+  woman: same
+
+- id: card-says-five-come-at-six
+  km: ដាក់ ម៉ោង ប្រាំ តែ គេ មក ម៉ោង ប្រាំមួយ
+  en: It says five o'clock, but people come at six
+  ctx: 💌 a friend, looking at the card
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: Come at five and you'll be helping with the chairs.
+  gloss: {ដាក់: put (on the card), តែ: but, គេ: people}
+  find: "when to arrive, on time, wedding, late"
+
+- id: go-to-another-wedding-that-day
+  km: ថ្ងៃ ហ្នឹង ខ្ញុំ ត្រូវ ទៅ ស៊ី ការ មួយ ទៀត
+  en: I have to go to another wedding that day
+  ctx: 💼 a colleague, checking the date
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  note: "{ថ្ងៃ ហ្នឹង} is \"that day\" when you're talking about a date. By itself it can also mean \"today\". If you can't come, send an envelope along."
+  gloss: {ហ្នឹង: that, ត្រូវ: have to, ស៊ី: eat, ការ: wedding, មួយ: one, ទៀត: more}
+  scene: It's January, and a colleague hands you a pink envelope. You already have a gold one at home for the same Saturday.
+  chunks: "ថ្ងៃ ហ្នឹង | ខ្ញុំ ត្រូវ ទៅ | ស៊ី ការ មួយ ទៀត"
+  find: "decline, cant come, turn down an invitation, two weddings"
+
+- id: ill-come-but-cant-stay-long
+  km: ខ្ញុំ ទៅ ដែរ, តែ នៅ យូរ អត់ បាន ទេ
+  en: I'll come, but I can't stay long
+  ctx: 💌 to the person inviting you
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Showing up for half an hour counts. Not showing up is remembered.
+  gloss: {តែ: but, នៅ: stay, បាន: can, ទេ: (not)}
+  scene: Your neighbor invites you to a party on Thursday night. You'd like to show your face, but your bus leaves at five.
+  chunks: "ខ្ញុំ ទៅ ដែរ, | តែ នៅ យូរ | អត់ បាន ទេ"
+  find: "leave early, just for a bit, short visit, stop by"
+
+- id: housewarming-sunday-come-and-eat
+  km: ថ្ងៃ អាទិត្យ ខ្ញុំ ឡើង ផ្ទះ ថ្មី, មក ញ៉ាំ បាយ ណា
+  en: I'm having a housewarming on Sunday. Come and eat, OK?
+  ctx: 🏘️ a colleague, in a great mood
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ឡើង ផ្ទះ} is \"going up into the house\": the old wooden ones stand on stilts."
+  reply: បាន | OK, sure
+  gloss: {អាទិត្យ: Sunday, ឡើង: go up into, ផ្ទះ: house, បាយ: (a meal), ណា: "OK?"}
+  find: "invite, new house, moving in, party"
+
+- id: no-present-needed-just-come
+  km: អត់ បាច់ ទិញ កាដូ ទេ, មក លេង បាន ហើយ!
+  en: You don't have to buy a present, just come!
+  ctx: 🎂 a friend, inviting you over
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាច់: need to, កាដូ: present, ទេ: (not), លេង: (for fun), បាន: "that's enough", ហើយ: (already)}
+  scene: You're having a small birthday dinner. The colleague you've invited is asking what size shirt you wear.
+  chunks: "អត់ បាច់ | ទិញ កាដូ ទេ, | មក លេង | បាន ហើយ!"
+  find: "gift, no gifts, bring nothing, birthday party, invite"
+
+- id: where-do-i-sit-q
+  km: ខ្ញុំ អង្គុយ កន្លែង ណា?
+  en: Where do I sit?
+  ctx: 🎉 to a helper, in the tent
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: អង្គុយ កន្លែង ណា ក៏ បាន បង | You can sit anywhere
+  reply_by: them
+  gloss: {ណា: which}
+  scene: You walk into a wedding tent with fifty round tables. A young man with a flower on his shirt is showing people around.
+  chunks: "ខ្ញុំ អង្គុយ | កន្លែង ណា?"
+  find: "seat, my place, which table, chair"
+  woman: same
+
+- id: clink-glasses-with-the-couple
+  km: តោះ ជល់ កែវ ជាមួយ កូនកំលោះ កូនក្រមុំ!
+  en: Let's clink glasses with the bride and groom!
+  ctx: 🎉 someone at your table, jumping up
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  scene: The newlyweds are finally on their way to your table, drinks in hand. Everyone around you is still busy with the fish.
+  chunks: "តោះ ជល់ កែវ | ជាមួយ កូនកំលោះ | កូនក្រមុំ!"
+  find: "cheers, toast, newlyweds"
+  woman: same
+
+- id: dont-just-sit-go-and-dance
+  km: ទៅ រាំ ទៅ, កុំ អង្គុយ ស្ងៀម!
+  en: Go and dance, don't just sit there!
+  ctx: 🎶 an uncle, out of breath
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: Not knowing how is no excuse. They'll take you by the hand.
+  reply: ខ្ញុំ អត់ ចេះ រាំ ទេ | I can't dance
+  gloss: {ទៅ: [go, go on], ស្ងៀម: doing nothing}
+  find: "dancing, get up, join in"
+
+- id: follow-the-person-in-front
+  km: ដើរ តាម អ្នក ខាង មុខ ទៅ
+  en: Just follow the person in front
+  ctx: 🎶 a guest, in the circle
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{រាំ វង់} goes slowly around a table with flowers on it. Your feet walk, and your hands do their best."
+  gloss: {ខាង: (side), មុខ: in front, ទៅ: go on}
+  find: "circle dance, how to dance, steps"
+
+- id: can-we-leave-the-party-yet-q
+  km: ទៅ វិញ បាន ហើយ នៅ?
+  en: Can we go home yet?
+  ctx: 🥱 to a friend at your table
+  dir: S
+  band: 3
+  since: 2026-12
+  note: At a wedding dinner the fruit comes last. After that the tables empty in minutes.
+  reply: ចាំ ផ្លែឈើ សិន | Wait for the fruit first
+  reply_by: them
+  gloss: {បាន: can, ហើយ: already, នៅ: "yet?"}
+  scene: Your ears are ringing from the speakers, and some of the guests are already standing. You lean over to your friend.
+  also: [when-are-we-going-home-q, want-go-home, lets-go-home]
+  chunks: "ទៅ វិញ | បាន ហើយ នៅ?"
+  find: "leave, tired, bored, is it ok to leave now"
+
+- id: whose-birthday-pays
+  km: ថ្ងៃ កំណើត អ្នក ណា អ្នក ហ្នឹង ប៉ាវ!
+  en: Whoever's birthday it is pays!
+  ctx: 😄 your friends, looking at you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: today-is-my-birthday
+  note: In Cambodia the birthday person invites everyone.
+  reply: ថ្ងៃ នេះ ខ្ញុំ ប៉ាវ | I'm paying today
+  gloss: {ណា: which, ហ្នឹង: that, ប៉ាវ: pays}
+  find: "who pays, bill, check, treat, bday"
+
+- id: how-come-you-missed-my-wedding-q
+  km: ម៉េច អត់ មក ការ ខ្ញុំ?
+  en: How come you didn't come to my wedding?
+  ctx: 😕 a colleague, a little hurt
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  after: come-to-my-wedding
+  note: Every envelope is written down, so they know who didn't come. One handed over late still counts.
+  reply: សុំ ទោស ខ្ញុំ រវល់ | Sorry, I was busy
+  gloss: {ម៉េច: how come, ការ: wedding, ខ្ញុំ: my}
+  find: "missed, why werent you there"
+
+- id: be-in-my-wedding-party-q
+  km: ធ្វើ អ្នក កំដរ ឲ្យ ខ្ញុំ បាន ទេ?
+  en: Can you be my [groomsman|bridesmaid]?
+  ctx: 💍 a friend, a few weeks before
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m|f
+  after: come-to-my-wedding
+  note: "{អ្នក កំដរ} keep the bride or groom company, and they're usually young and not married yet. It starts before sunrise, and the clothes are not your choice."
+  reply: ច្បាស់ ហើយ! | Of course!
+  gloss: {ធ្វើ: be, ឲ្យ: for, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  find: "best man, groomsman, bridesmaid, maid of honor"
+
+- id: love-each-other-until-old
+  km: ជូនពរ ឲ្យ ស្រលាញ់ គ្នា រហូត ដល់ ចាស់
+  en: I hope you'll love each other until you're old
+  ctx: 💒 to the newlyweds, saying goodbye
+  dir: S
+  band: 4
+  since: 2026-12
+  after: wish-happy-marriage
+  note: Khmer wedding wishes think long-term.
+  gloss: {ជូនពរ: wish, ឲ្យ: (that you), រហូត: all the way, ដល់: until}
+  scene: The party is over. The newlyweds are standing at the gate, thanking everyone one by one, and it's your turn.
+  also: [wish-happy-marriage, congratulations]
+  chunks: "ជូនពរ ឲ្យ | ស្រលាញ់ គ្នា | រហូត ដល់ ចាស់"
+  find: "wedding wish, best wishes, grow old together, toast, just married"
+
+- id: what-to-give-for-a-housewarming-q
+  km: ឡើង ផ្ទះ ថ្មី គេ ជូន អី ដែរ?
+  en: What do people give for a housewarming?
+  ctx: 🎁 to a friend, before you go
+  dir: S
+  band: 4
+  since: 2026-12
+  after: housewarming-sunday-come-and-eat
+  reply: ជូន លុយ ក៏ បាន | You can give money
+  reply_by: them
+  gloss: {ឡើង: go up into, ផ្ទះ: house, គេ: people, ជូន: give (politely), អី: what, ដែរ: (softener)}
+  scene: Your colleague is moving into a new place, and you're invited. You don't want to turn up with the wrong thing.
+  chunks: "ឡើង ផ្ទះ ថ្មី | គេ ជូន អី ដែរ?"
+  find: "gift, present, new house, what to bring"
+
+- id: this-is-from-all-of-us
+  km: នេះ ពួក ខ្ញុំ ទាំងអស់ គ្នា ជូន
+  en: This is from all of us
+  ctx: ✉️ a colleague, with one envelope
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: "{ពួក ខ្ញុំ} is \"we\" without the person you're talking to, so it's right for a gift."
+  gloss: {នេះ: this, ពួក: (group), ខ្ញុំ: we, ទាំងអស់: all, គ្នា: together, ជូន: give you (politely)}
+  scene: You've been picked to hand over the envelope. Eight people at work put money in it, for a colleague with a new baby.
+  chunks: "នេះ ពួក ខ្ញុំ | ទាំងអស់ គ្នា ជូន"
+  find: "group gift, present, everyone chipped in, on behalf of"
+
+- id: when-do-the-monks-come-q
+  km: លោក និមន្ត មក ម៉ោង ប៉ុន្មាន?
+  en: What time are the monks coming?
+  ctx: 🙏 to neighbors, before their ceremony
+  dir: S
+  band: 4
+  since: 2026-12
+  after: monk
+  note: Monks have their own words. They never just {មក}, they {និមន្ត មក}.
+  reply: ម៉ោង ប្រាំពីរ ព្រឹក | Seven in the morning
+  reply_by: them
+  gloss: {លោក: the monks, និមន្ត: (said of monks), ម៉ោង: "o'clock", ប៉ុន្មាន: what}
+  scene: There'll be a blessing at your neighbors' house tomorrow. You want to be on the mat before the orange robes arrive.
+  also: [what-time-start-q]
+  chunks: "លោក និមន្ត មក | ម៉ោង ប៉ុន្មាន?"
+  find: "blessing, ceremony, when does it start"
+
+- id: monks-eat-first-then-us
+  km: លោក ឆាន់ មុន, ចាំ យើង ញ៉ាំ
+  en: The monks eat first, then us
+  ctx: 🍚 the host, seeing your hungry face
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  after: monk
+  note: "{ឆាន់} is eating, but only for monks. They're done before noon, so your turn comes soon."
+  gloss: {លោក: the monks, មុន: first, ចាំ: then, យើង: we}
+  find: "ceremony, when do we eat, blessing, lunch"
+
+- id: do-i-have-to-chant-along-q
+  km: ខ្ញុំ ត្រូវ សូត្រ តាម ទេ?
+  en: Do I have to chant along?
+  ctx: 🛕 to a friend, whispering
+  dir: S
+  band: 4
+  since: 2026-12
+  reply: អត់ ទេ, អង្គុយ ស្តាប់ ទៅ | No, just sit and listen
+  reply_by: them
+  gloss: {ត្រូវ: have to, តាម: along, ទេ: "?"}
+  scene: Everyone on the mat suddenly answers the monks in one voice. You look at your friend, your mouth still shut.
+  chunks: "ខ្ញុំ ត្រូវ | សូត្រ តាម ទេ?"
+  find: "pray, prayer, repeat, monks, blessing"
+
+- id: funeral-just-heard-the-news
+  km: ខ្ញុំ ទើបតែ ដឹង ដំណឹង
+  en: I just heard the news
+  ctx: 🕯️ to a colleague in mourning
+  dir: S
+  band: 3
+  since: 2026-12
+  after: sorry-for-your-loss
+  note: "Don't stop here: {សូម ចូលរួមរំលែកទុក្ខ} comes right after it."
+  gloss: {ទើបតែ: just, ដឹង: found out}
+  scene: You have your colleague on the phone. Her father died last night, and someone told you a minute ago.
+  also: [sorry-for-your-loss, just-found-out]
+  chunks: "ខ្ញុំ ទើបតែ | ដឹង ដំណឹង"
+  find: "condolences, someone died, death, passed away, found out"
+  woman: same
+
+- id: funeral-can-i-wear-a-black-shirt-q
+  km: ពាក់ អាវ ខ្មៅ បាន ទេ?
+  en: Can I wear a black shirt?
+  ctx: 🕯️ to a neighbor, before a funeral
+  dir: S
+  band: 4
+  since: 2026-12
+  after: wear-white-shirt
+  note: Most guests come in a white shirt with something dark below. Never wear red.
+  reply: ពាក់ អាវ ស ល្អ ជាង | A white shirt is better
+  reply_by: them
+  gloss: {អាវ: shirt, បាន: can, ទេ: "?"}
+  scene: You hold up a dark top and look at your neighbor. The funeral is this afternoon, and your white one has a stain.
+  also: [what-should-i-wear]
+  chunks: "ពាក់ អាវ ខ្មៅ | បាន ទេ?"
+  find: "what to wear, dress code, clothes, color"
+
+- id: funeral-have-some-porridge-first
+  km: មក ញ៉ាំ បបរ សិន មក
+  en: Come and have some rice porridge first
+  ctx: 🕯️ a relative, at a funeral
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: You eat at a Khmer funeral. Sitting down with a bowl is a way of being there for them.
+  reply: អរគុណ | Thank you
+  gloss: {មក: [come, (come on)]}
+  find: "food, eat"
+
+- id: funeral-she-was-a-very-good-person
+  km: គាត់ ជា មនុស្ស ល្អ ណាស់
+  en: She was a very good person
+  ctx: 🕯️ a neighbor, by the photo
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The same words work for a man. Add one small memory if you can.
+  gloss: {គាត់: she, ជា: was, មនុស្ស: person, ណាស់: very}
+  scene: Your friend is sitting beside his late mother's photo. She used to send you home with bags of mangoes.
+  chunks: "គាត់ ជា | មនុស្ស ល្អ ណាស់"
+  find: "he was a good person, kind, condolences, died, remember"
+  woman: same
+
+- id: baby-has-a-name-yet-q
+  km: ដាក់ ឈ្មោះ ឲ្យ កូន ហើយ នៅ?
+  en: Have you given the baby a name yet?
+  ctx: 👶 a neighbor, to the new parents
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: អត់ ទាន់ ទេ | Not yet
+  reply_by: them
+  gloss: {ដាក់: give (put), ឲ្យ: to, កូន: the baby, នៅ: "yet?"}
+  scene: Your neighbors show you their newborn. So far everyone just says "the tiny one".
+  chunks: "ដាក់ ឈ្មោះ | ឲ្យ កូន | ហើយ នៅ?"
+  find: "whats the babys name, newborn, called"
+
+- id: have-a-cold-dont-dare-hold-the-baby
+  km: ខ្ញុំ ផ្តាសាយ, អត់ ហ៊ាន បី ទេ
+  en: I have a cold, so I don't dare to hold the baby
+  ctx: 👶 to the baby's parents
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ផ្តាសាយ: have a cold, បី: hold (a baby), ទេ: (not)}
+  scene: Your neighbor is about to put her newborn in your arms. You've been sneezing since yesterday.
+  chunks: "ខ្ញុំ ផ្តាសាយ, | អត់ ហ៊ាន បី ទេ"
+  find: "newborn, sick, carry"
+  woman: same
+
+- id: grandchild-one-month-come-and-eat
+  km: ថ្ងៃ សៅរ៍ ចៅ ខ្ញុំ បាន មួយ ខែ, មក ញ៉ាំ បាយ ណា
+  en: My grandchild will be a month old on Saturday. Come and eat, OK?
+  ctx: 👵 a neighbor, all smiles
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: Many families, above all Chinese-Khmer ones, celebrate the first month. Bring a small envelope.
+  reply: បាន | OK, sure
+  gloss: {ខ្ញុំ: my, បាន: reach, បាយ: (a meal), ណា: "OK?"}
+  find: "first month, one month party, baby, invite, invitation"
+
+- id: new-year-starts-what-time-q
+  km: ចូល ឆ្នាំ ម៉ោង ប៉ុន្មាន?
+  en: What time does the New Year start?
+  ctx: 🎉 to a neighbor, in April
+  dir: S
+  band: 4
+  since: 2026-12
+  after: khmer-new-year
+  note: "Not at midnight: every April has its own hour, down to the minute. That's when the New Year angel comes down."
+  reply: ម៉ោង បួន ល្ងាច | Four in the afternoon
+  reply_by: them
+  gloss: {ចូល: enter, ម៉ោង: "o'clock", ប៉ុន្មាន: what}
+  scene: It's April, and your neighbor is setting up a little table with fruit and candles. You don't want to miss the big moment.
+  also: [what-time-start-q]
+  chunks: "ចូល ឆ្នាំ | ម៉ោង ប៉ុន្មាន?"
+  find: "khmer new year, angel, when, midnight"
+  woman: same
+
+- id: road-is-closed-you-have-to-walk
+  km: ផ្លូវ បិទ ហើយ, ត្រូវ ដើរ ទៅ
+  en: The road is closed, you have to walk
+  ctx: 🛺 driver, during Water Festival
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  note: During Water Festival the streets near the river are closed to traffic. A big wedding tent can close a street too.
+  gloss: {បិទ: closed, ហើយ: (already), ត្រូវ: have to, ទៅ: (go)}
+  find: "blocked, street, traffic, detour, on foot"
+
+- id: lose-each-other-wait-here
+  km: បើ រក គ្នា អត់ ឃើញ, ចាំ នៅ នេះ ណា
+  en: If we can't find each other, wait here, OK?
+  ctx: 🚣 a friend, in the crowd
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait, នៅ: at, នេះ: here, ណា: "OK?"}
+  scene: You and your friends are under a big clock at Water Festival. It's packed, and the phones have stopped working.
+  chunks: "បើ រក គ្នា | អត់ ឃើញ, | ចាំ នៅ នេះ ណា"
+  find: "lost, meet here, meeting point, get separated"
+
+- id: how-many-pagodas-so-far-q
+  km: ទៅ បាន ប៉ុន្មាន វត្ត ហើយ?
+  en: How many pagodas have you been to so far?
+  ctx: 🙏 a colleague, during Pchum Ben
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: pchum-ben
+  note: "The full number is seven: the ancestors are said to go from pagoda to pagoda, looking for the food their family brought."
+  reply: បី ហើយ | Three already
+  gloss: {បាន: (managed), ប៉ុន្មាន: how many, ហើយ: so far}
+  scene: Your neighbor climbs off her moto with an empty rice pot, for the fourth morning in a row. It's Pchum Ben.
+  chunks: "ទៅ បាន | ប៉ុន្មាន វត្ត ហើយ?"
+  find: "temples, wat, seven"
+  woman: same
+
+- id: christmas-in-your-country-q
+  km: បុណ្យ ណូអែល នៅ ស្រុក បង គេ ធ្វើ អី ដែរ?
+  en: What do people do at Christmas in your country?
+  ctx: 🙂 a colleague, in December
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: "Khmer New Year is the easiest comparison: people go home, eat a lot and see the whole family."
+  reply: ដូច ចូល ឆ្នាំ ខ្មែរ ដែរ | It's like Khmer New Year
+  gloss: {នៅ: in, ស្រុក: country, បង: your (bong), គេ: people, អី: what, ដែរ: (softener)}
+  find: "xmas, holidays, tradition, santa"
+
+- id: borrow-a-sarong-q
+  km: សុំ ខ្ចី សារុង បាន ទេ?
+  en: Can I borrow a sarong?
+  ctx: 🛕 to a woman at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  after: no-shorts-inside
+  gloss: {សុំ: may I, ខ្ចី: borrow, បាន: can, ទេ: "?"}
+  note: Sometimes they lend you one, sometimes you rent or buy it.
+  scene: The guard at the temple gate looks at your bare knees and shakes his head. The woman beside him has a pile of cloth.
+  chunks: "សុំ ខ្ចី សារុង | បាន ទេ?"
+  find: "wrap, skirt, cover up, dress code, knees, cloth"
+  woman: same
+
+- id: can-i-photograph-the-monks-q
+  km: សុំ ថត រូប លោក សង្ឃ បាន ទេ?
+  en: Can I take a photo of the monks?
+  ctx: 🛕 to an old man sweeping
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I, លោក: (title of respect), សង្ឃ: monk, បាន: can, ទេ: "?"}
+  scene: A row of orange robes is crossing the pagoda yard. You have your phone out, and an old man is sweeping next to you.
+  also: [photos-allowed-here-q]
+  chunks: "សុំ ថត រូប | លោក សង្ឃ | បាន ទេ?"
+  find: "picture, photograph, camera"
+  woman: same
+
+- id: the-monks-are-eating-wait
+  km: លោក កំពុង ឆាន់, ចាំ បន្តិច ណា
+  en: The monks are eating, wait a moment, OK?
+  ctx: 🛕 an old man, at eleven
+  dir: L
+  band: 4
+  after: monks-eat-first-then-us
+  spk: m
+  since: 2026-12
+  gloss: {លោក: the monks, កំពុង: (now), ចាំ: wait, បន្តិច: a little, ណា: "OK?"}
+  note: Come back a little after noon. By then their last meal of the day is over.
+  find: "lunch, mealtime, noon"
+  woman: same
+
+- id: have-the-monks-come-by-yet-q
+  km: លោក និមន្ត មក ហើយ នៅ?
+  en: Have the monks come by yet?
+  ctx: 🙏 to a neighbor, early morning
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {លោក: the monks, មក: (this way), នៅ: "yet?"}
+  note: "Monks don't just come: they {និមន្ត មក}. Take your shoes off before you put anything in the bowl."
+  reply: នៅ ទេ | Not yet
+  reply_by: them
+  scene: You're standing barefoot at the gate at six with a pot of rice, and the street is still empty.
+  chunks: "លោក និមន្ត | មក ហើយ នៅ?"
+  find: "alms, buddhist, offering, give rice, pagoda"
+
+- id: why-is-everything-closed-today-q
+  km: ម៉េច ថ្ងៃ នេះ គេ បិទ អស់?
+  en: How come everything's closed today?
+  ctx: 🏨 to someone at your guesthouse
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម៉េច: how come, គេ: they, បិទ: closed, អស់: all}
+  note: On most public holidays the shops stay open. When everything is shut, it's probably Khmer New Year, Pchum Ben or Chinese New Year.
+  scene: You've walked around for an hour looking for breakfast. Every shutter is down, and the streets are empty.
+  chunks: "ម៉េច ថ្ងៃ នេះ | គេ បិទ អស់?"
+  find: "shops closed, public holiday, nothing open"

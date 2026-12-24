@@ -1,0 +1,829 @@
+- id: en-want-your-receipt
+  heading: ទិញឥវ៉ាន់
+  en: Do you want your receipt?
+  km: យកវិក្កយបត្រទេ?
+  ctx: 🧾 បង់លុយរួច
+  dir: L
+  band: 2
+  spk: f
+  note: អក្សរ p ក្នុងពាក្យ {receipt} គេអត់អានទេ
+  reply: Yes, please | បាទ/ចាស យក
+  find: bill, invoice, paper, វិក្កយបត្រ, បុង, ក្រដាសគិតលុយ
+  since: 2026-12
+
+- id: en-get-a-discount
+  heading: ទិញឥវ៉ាន់
+  en: Can I get a discount?
+  km: បញ្ចុះតម្លៃឲ្យខ្ញុំបានទេ?
+  gloss: off = ចុះថ្លៃ
+  ctx: 🛍️ ទិញបីមុខពីហាងមួយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ទិញច្រើន ប្រាប់ចំនួនដែរ៖ {Can I get a discount if I buy three?}
+  reply: Sure, 10% off | បាន ចុះឲ្យដប់ភាគរយ
+  reply_by: them
+  scene: អ្នកទិញអាវបីនៅហាងទំនើប។ អ្នកចង់ឲ្យគេដកឲ្យប៉ុន្មានភាគរយ។
+  find: cheaper, lower price, best price, bargain, percent, ចុះថ្លៃ, តថ្លៃ, ថោក
+  since: 2026-12
+
+- id: en-is-this-on-sale
+  heading: ទិញឥវ៉ាន់
+  en: Is this on sale?
+  km: អានេះចុះថ្លៃមែនទេ?
+  gloss: off = ចុះថ្លៃ
+  ctx: 🏷️ ឃើញស្លាកក្រហម
+  dir: LS
+  band: 2
+  spk: m
+  note: "{for sale} គឺដាក់លក់ធម្មតា តែ {on sale} គឺលក់ថោកជាងមុន"
+  reply: Yes, 20% off | បាទ/ចាស ចុះម្ភៃភាគរយ
+  reply_by: them
+  find: discount, promotion, cheaper, percent off, ប្រូម៉ូសិន, បញ្ចុះតម្លៃ, ចុះតម្លៃ
+  since: 2026-12
+
+- id: en-still-in-good-condition
+  heading: ទិញឥវ៉ាន់
+  en: Is it still in good condition?
+  km: សភាពនៅល្អទេ?
+  gloss: still = នៅ | like = ដូច
+  ctx: 🛵 ទិញរបស់គេប្រើហើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: សួរបែបនេះពេលទិញម៉ូតូ ទូរស័ព្ទ ឬតុទូ ដែលគេប្រើរួច
+  reply: Yes, it's like new | បាទ/ចាស នៅដូចថ្មី
+  scene: ជនបរទេសម្នាក់ជិតទៅស្រុកវិញ លក់ទូរទឹកកក 80 ដុល្លារ។ អ្នកឃើញតែរូប។
+  find: used, second-hand, old, works well, មួយទឹក, របស់ចាស់, ជជុះ
+  since: 2026-12
+
+- id: en-is-20-dollars-enough
+  heading: លុយ និងថ្លៃសេវា
+  en: Is $20 enough?
+  km: 20 ដុល្លារគ្រប់ទេ?
+  ctx: 💵 មុនចេញពីផ្ទះ
+  dir: LS
+  band: 2
+  spk: m
+  reply: Yes, that's enough | គ្រប់ហើយ
+  scene: មិត្តបរទេសបបួលទៅញ៉ាំសាច់អាំង។ អ្នកមានតែ 20 ដុល្លារ អត់ដឹងល្មមឬអត់។
+  find: money, how much, bring, budget, ល្មម, យកលុយ, ចំណាយ
+  since: 2026-12
+
+- id: en-have-this-in-medium
+  heading: ទិញឥវ៉ាន់
+  en: Do you have this in a medium?
+  km: អានេះមានសាយ M ទេ?
+  gloss: in a = ជា | in the back = នៅខាងក្រោយ
+  ctx: 👕 នៅហាងខោអាវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរសាយបាន៖ {in a small}, {in a large}, {in an extra large}
+  reply: Let me check in the back | ចាំខ្ញុំទៅមើលខាងក្រោយសិន
+  reply_by: them
+  scene: អ្នកចូលចិត្តអាវមួយ តែនៅសល់តែតូចពេក ឬធំពេក។ អ្នកកាន់វាទៅសួរបុគ្គលិក។
+  chunks: Do you have this | in a medium?
+  find: size, small, large, XL, shirt, ខ្នាត, អាវ, លេខ
+  since: 2026-12
+
+- id: en-whats-good-here
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: What's good here?
+  km: នៅនេះមានអីឆ្ងាញ់?
+  gloss: what's = មានអី | good = ឆ្ងាញ់
+  ctx: ☕ ជនបរទេសឈរក្បែរអ្នក
+  dir: L
+  band: 2
+  spk: m
+  reply: The iced coffee | កាហ្វេទឹកកក
+  find: recommend, best, menu, delicious, ណែនាំ, ម្ហូប, ពិសេស
+  since: 2026-12
+
+- id: en-how-much-is-the-fee
+  heading: លុយ និងថ្លៃសេវា
+  en: How much is the fee?
+  km: ថ្លៃសេវាប៉ុន្មាន?
+  gloss: each time = ម្តង
+  ctx: 🏦 មុនវេរលុយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{fee} គឺថ្លៃសេវា តែថ្លៃឡាន ថ្លៃតុកតុក គេថា {fare}"
+  reply: $2 each time | ម្តងពីរដុល្លារ
+  reply_by: them
+  find: charge, service fee, transfer, cost, ATM, សេវា, វេរលុយ, កាត់លុយ
+  since: 2026-12
+
+- id: en-has-it-started
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Has it started yet?
+  km: ចាប់ផ្តើមហើយឬនៅ?
+  gloss: has = តើ | not yet = អត់ទាន់ទេ
+  ctx: 🎬 មកដល់មុខរោងកុន
+  dir: LS
+  band: 3
+  spk: m
+  reply: Not yet | អត់ទាន់ទេ
+  scene: អ្នកមកដល់រោងកុនយឺតដប់នាទី។ ជនបរទេសម្នាក់ឈរកាន់ពោតលីងនៅមុខទ្វារ។
+  find: movie, begin, late, film, កុន, រឿង, យឺត, មកទាន់
+  since: 2026-12
+
+- id: en-like-to-return-this
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: I'd like to return this
+  km: ខ្ញុំចង់យកអានេះមកសងវិញ
+  ctx: 🛍️ នៅហាងដែលទិញម្សិលមិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{return} គឺសងយកលុយវិញ។ ចង់ដូរយកផ្សេង ប្រើ {exchange}"
+  reply: Do you have the receipt? | មានវិក្កយបត្រទេ?
+  reply_by: them
+  scene: អ្នកដាក់កង្ហារដែលទិញម្សិលមិញលើតុអ្នកលក់។ វាអត់ដើរ អ្នកអត់ចង់បានវាទៀតទេ។
+  chunks: I'd like | to return this
+  find: refund, money back, give back, broken, សងលុយ, ឥវ៉ាន់ខូច, អត់យក
+  since: 2026-12
+
+- id: en-whats-wrong-with-it
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: What's wrong with it?
+  km: មានបញ្ហាត្រង់ណាដែរ?
+  ctx: 🛍️ យកឥវ៉ាន់ទៅហាងវិញ
+  dir: L
+  band: 3
+  art: whats-broken-q
+  spk: m
+  note: គេសួរពីរបស់ មិនមែនបន្ទោសអ្នកទេ
+  reply: It won't turn on | វាបើកអត់ដើរទេ
+  find: broken, problem, not working, damaged, ខូច, អត់ដើរ, ម៉េចដែរ
+  since: 2026-12
+
+- id: en-lost-the-receipt
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: I lost the receipt
+  km: ខ្ញុំធ្វើបាត់វិក្កយបត្រហើយ
+  ctx: 🛍️ ចង់ដូរឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: មានរូបថត ឬសារពីធនាគារ ប្រាប់គេដែរ៖ {I have a photo of it}
+  scene: អ្នកយកកាបូបទៅដូរ។ អ្នកលក់សុំមើលក្រដាសដែលគេឲ្យពេលបង់លុយ តែអ្នករកអត់ឃើញទេ។
+  find: bill, invoice, no receipt, បាត់បុង, ក្រដាសគិតលុយ, រកអត់ឃើញ
+  since: 2026-12
+
+- id: en-no-refunds-unless-receipt
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: Sorry, I can't refund it unless you have the receipt
+  km: សុំទោស បើអត់មានវិក្កយបត្រ សងលុយវិញអត់បានទេ
+  gloss: refund = សងលុយវិញ
+  ctx: 🏬 នៅតុគិតលុយ
+  dir: L
+  band: 3
+  spk: m
+  reply: I have it right here | មាន នេះណា វិក្កយបត្រ
+  find: return, money back, receipt, exchange, no refunds, បង្កាន់ដៃ, ដូរ
+  since: 2026-12
+
+- id: en-exchange-no-refunds
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: You can exchange it, but no refunds
+  km: ដូរបាន តែអត់សងលុយវិញទេ
+  gloss: no = អត់ | another one = មួយផ្សេង
+  ctx: 🛍️ អ្នកលក់ឆ្លើយ
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, I'll pick another one | អូខេ ខ្ញុំរើសមួយផ្សេង
+  after: en-like-to-return-this
+  find: money back, return, change, policy, សងលុយ, ប្តូរឥវ៉ាន់
+  since: 2026-12
+
+- id: en-excuse-me-i-was-next
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: Excuse me, I was next
+  km: សុំទោស ដល់វេនខ្ញុំហើយ
+  gloss: next = អ្នកបន្ទាប់
+  ctx: 🧍 មានគេមកឈរពីមុខ
+  dir: S
+  band: 3
+  spk: f
+  note: ញញឹមបន្តិចពេលនិយាយ។ ថា {Excuse me, it's my turn} ក៏ត្រូវដែរ
+  reply: Oh, sorry! | អូ សុំទោស!
+  reply_by: them
+  scene: ស្រាប់តែមានម្នាក់ដើរមកឈរមុខអ្នក។ អ្នកចាំយូរហើយ អ្នកមុខទើបតែចេញ។
+  find: line, queue, my turn, cut in line, តម្រង់ជួរ, វេន, កាត់ជួរ
+  since: 2026-12
+
+- id: en-is-parking-free
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Is parking free here?
+  km: ចតនៅនេះអត់គិតលុយមែនទេ?
+  gloss: is = តើ
+  ctx: 🅿️ នៅផ្សារទំនើប
+  dir: LS
+  band: 3
+  spk: m
+  reply: Only for two hours | តែពីរម៉ោងទេ
+  reply_by: them
+  find: park, car, motorbike, parking lot, ចតឡាន, ចតម៉ូតូ, កន្លែងចត, ថ្លៃផ្ញើ
+  since: 2026-12
+
+- id: en-sit-by-the-window
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Can we sit by the window?
+  km: សុំអង្គុយក្បែរបង្អួចបានទេ?
+  gloss: by = ក្បែរ
+  ctx: 🍽️ ទើបចូលដល់ហាង
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sure, follow me | បាន អញ្ជើញតាមខ្ញុំ
+  scene: គេឲ្យតុខាងក្នុងងងឹតៗ។ តុជាប់កញ្ចក់មើលឃើញទន្លេនៅទំនេរ។
+  find: table, seat, view, restaurant, តុ, កៅអី, កញ្ចក់
+  since: 2026-12
+
+- id: en-watch-my-laptop
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Could you watch my laptop for a minute?
+  km: ជួយមើលកុំព្យូទ័រខ្ញុំបន្តិចបានទេ?
+  ctx: ☕ អ្នកអង្គុយតុក្បែរ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{watch} នៅនេះគឺមើលកុំឲ្យបាត់ មិនមែនមើលលេងទេ"
+  reply: Sure, take your time | បាន កុំប្រញាប់
+  scene: អ្នកចង់ទៅបន្ទប់ទឹក តែកុំព្យូទ័រនៅលើតុហាងកាហ្វេ។ ជនបរទេសម្នាក់អង្គុយតុក្បែរ។
+  chunks: Could you watch my laptop | for a minute?
+  find: computer, keep an eye on, bag, café, កុំព្យូទ័រយួរដៃ, ឡេបថប, មើលឥវ៉ាន់
+  since: 2026-12
+
+- id: en-were-together
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: We're together
+  km: ពួកយើងមកជាមួយគ្នា
+  ctx: 🚪 នៅមាត់ទ្វារហាង
+  dir: LS
+  band: 3
+  spk: m
+  note: គូស្នេហ៍ក៏និយាយអញ្ចឹង មានន័យថាជាសង្សារគ្នា។ បើគេយល់ច្រឡំ ថា {We're just friends}
+  scene: អ្នកទៅញ៉ាំបាយជាមួយមិត្តបរទេស។ បុគ្គលិកនាំអ្នកទៅតុមួយ ហើយនាំគេទៅតុមួយទៀត។
+  find: couple, table for two, same group, គ្នា, តុ, មកពីរនាក់
+  since: 2026-12
+
+- id: en-paying-separately
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: We're paying separately
+  km: ពួកយើងគិតលុយរៀងខ្លួនណា
+  gloss: separately = រៀងខ្លួន
+  ctx: 🧾 ញ៉ាំជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  art: split-the-bill
+  spk: f
+  note: ខ្លីជាងនេះ៖ {Separate checks, please}
+  scene: អ្នករត់តុយកវិក្កយបត្រមកតែមួយ។ អ្នក និងមិត្តបីនាក់ ម្នាក់ៗចេញថ្លៃអីដែលខ្លួនហៅ។
+  find: split the bill, separate checks, pay for myself, ចែកគ្នា, រៀងៗខ្លួន, បង់លុយ
+  since: 2026-12
+
+- id: en-the-usual
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: The usual?
+  km: យកដូចរាល់ដងទេ?
+  ctx: ☕ ហាងដែលទៅញឹកញាប់
+  dir: L
+  band: 3
+  art: same-as-always-q
+  spk: m
+  note: គេចាំបានហើយថាអ្នកចូលចិត្តហៅអី។ ចង់ប្តូរ ថា {Not today}
+  reply: Yes, please! | បាទ/ចាស!
+  find: same as always, regular, coffee, order, ដូចធម្មតា, ដូចមុន, ហៅកាហ្វេ
+  since: 2026-12
+
+- id: en-test-it-first
+  heading: ទិញឥវ៉ាន់
+  en: Can I test it first?
+  km: ខ្ញុំសុំសាកមើលសិនបានទេ?
+  gloss: test = សាកមើល | first = សិន
+  ctx: 📱 ទិញទូរស័ព្ទមួយទឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: សាកម្ហូប ថា {Can I try it?} សាកខោអាវ ថា {Can I try it on?}
+  reply: Sure, go ahead | បាន សាកទៅ
+  reply_by: them
+  scene: ជនបរទេសម្នាក់លក់កង្ហារចាស់របស់គេ។ គេថានៅល្អ តែអត់ទាន់ដោតភ្លើងឲ្យអ្នកឃើញទេ។
+  find: try, check, used, second hand, phone, លមើល, សាកល្បង, មួយទឹក, ជជុះ
+  since: 2026-12
+
+- id: en-instructions-only-in-english
+  heading: ទិញឥវ៉ាន់
+  en: The instructions are only in English
+  km: ក្រដាសណែនាំមានតែភាសាអង់គ្លេស
+  gloss: only = តែ | in = ជា | them = វា | to you = ឲ្យអ្នក
+  ctx: 📦 ទើបបើកប្រអប់ថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: "{instructions} គឺក្រដាស ឬសៀវភៅប្រាប់របៀបប្រើ"
+  reply: I'll explain them to you | ចាំខ្ញុំពន្យល់ប្រាប់
+  reply_by: them
+  scene: មិត្តបរទេសសួរថាម៉េចអត់ទាន់ប្រើឆ្នាំងអគ្គិសនីថ្មី។ សៀវភៅក្នុងប្រអប់អត់មានខ្មែរមួយម៉ាត់។
+  chunks: The instructions are | only in English
+  find: manual, how to use, translate, box, របៀបប្រើ, ណែនាំ, បកប្រែ
+  since: 2026-12
+
+- id: en-whats-your-budget
+  heading: ទិញឥវ៉ាន់
+  en: What's your budget?
+  km: ចង់បានតម្លៃប្រហែលប៉ុន្មានដែរ?
+  gloss: what's = អី
+  ctx: 📱 រកមើលទូរស័ព្ទថ្មី
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ដឹងថាត្រូវបង្ហាញរបស់តម្លៃប៉ុនណា។ ប្រាប់តិចជាងបន្តិចក៏បាន
+  reply: Around $200 | ប្រហែលពីររយដុល្លារ
+  find: how much, price range, spend, money, ថវិកា, លុយប៉ុន្មាន, តម្លៃ
+  since: 2026-12
+
+- id: en-look-ok-on-me
+  heading: ទិញឥវ៉ាន់
+  en: Does this look OK on me?
+  km: ខ្ញុំពាក់អានេះសមទេ?
+  gloss: OK = សម
+  ctx: 👗 ចេញពីកន្លែងសាកខោអាវ
+  dir: LS
+  band: 3
+  art: look-good-in-this
+  spk: f
+  reply: Yes, it looks great! | សមណាស់!
+  scene: អ្នកសាកអាវថ្មី ហើយដើរចេញមករកមិត្តបរទេស។ អ្នកអត់ទាន់ដាច់ចិត្តទិញទេ។
+  also: [en-how-does-it-look]
+  chunks: Does this | look OK on me?
+  find: clothes, dress, fit, suit, nice, ខោអាវ, ស្អាត, សម
+  since: 2026-12
+
+- id: en-told-me-a-different-price
+  heading: សងឥវ៉ាន់ និងត្អូញត្អែរ
+  en: You told me a different price
+  km: មុននេះ អ្នកប្រាប់ខ្ញុំតម្លៃផ្សេងតើ
+  ctx: 💵 មើលវិក្កយបត្រ
+  dir: LS
+  band: 3
+  art: you-said-five-dollars
+  spk: m
+  note: ប្រាប់តម្លៃមុនបន្ថែម៖ {You said $40}
+  scene: ជាងសុំ 60 ដុល្លារ ថ្លៃធ្វើទូរស័ព្ទ។ ព្រឹកមិញគាត់ថាតែ 40 ដុល្លារទេ។
+  find: more expensive, overcharge, too much, you said, ឡើងថ្លៃ, ថ្លៃជាង, គិតលើស
+  since: 2026-12
+
+- id: en-atm-out-of-cash
+  heading: លុយ និងថ្លៃសេវា
+  en: The ATM is out of cash
+  km: ម៉ាស៊ីន ATM អស់លុយហើយ
+  gloss: another one = មួយទៀត
+  ctx: 🏧 មានគេចាំខាងក្រោយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{out of} គឺអស់។ ប្រើនៅផ្ទះក៏បាន៖ {We're out of rice}"
+  reply: Is there another one nearby? | នៅជិតនេះមានមួយទៀតទេ?
+  reply_by: them
+  scene: អ្នកចុចដកលុយ តែម៉ាស៊ីនថាអត់មានសល់ទេ។ ក្រោយអ្នក មានជនបរទេសម្នាក់កំពុងចាំ។
+  find: no money, empty, machine, bank, ដកលុយ, ធនាគារ, អេធីអឹម
+  since: 2026-12
+
+- id: en-is-this-the-right-amount
+  heading: លុយ និងថ្លៃសេវា
+  en: Is this the right amount?
+  km: លុយហ្នឹងគ្រប់ចំនួនហើយឬនៅ?
+  ctx: 💵 ពេលបង់លុយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{amount} គឺចំនួនលុយ។ ក្នុង ABA ក៏ឃើញពាក្យនេះដែរ"
+  reply: Yes, that's right | បាទ/ចាស គ្រប់ហើយ
+  scene: អ្នករាប់លុយថ្លៃបន្ទប់ ភ្លើង និងទឹក ឲ្យម្ចាស់ផ្ទះបរទេស។ អ្នកចង់ឲ្យគាត់មើលម្តងទៀត។
+  find: total, pay, correct, count, រាប់លុយ, ត្រូវអត់, បង់លុយ
+  since: 2026-12
+
+- id: en-no-money-came-out
+  heading: លុយ និងថ្លៃសេវា
+  en: No money came out
+  km: លុយអត់ចេញមកទេ
+  gloss: no = អត់
+  ctx: 🏧 ប្រាប់បុគ្គលិកធនាគារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់បន្ថែម៖ {But it took $100 from my account}
+  scene: អ្នកទៅប្រាប់បុគ្គលិកធនាគារ។ ម៉ាស៊ីន ATM កាត់ 100 ដុល្លារពីគណនី តែដៃអ្នកនៅទទេ។
+  find: ATM, cash, machine, bank, withdraw, ដកលុយ, ធនាគារ, អេធីអឹម, កាត់លុយ
+  since: 2026-12
+
+- id: en-exchange-some-money
+  heading: លុយ និងថ្លៃសេវា
+  en: I'd like to exchange some money
+  km: ខ្ញុំចង់ប្តូរលុយបន្តិច
+  ctx: 💱 ទើបចុះពីយន្តហោះ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: exchange = ប្តូរ
+  note: ប្រាប់ថាពីលុយអីទៅលុយអី៖ {Dollars to baht, please}
+  reply: Sure. How much? | បាន ប៉ុន្មានដែរ?
+  reply_by: them
+  find: change money, currency, dollars, baht, riel, rate, ដូរលុយ, លុយដុល្លារ, លុយបាត
+  since: 2026-12
+
+- id: en-charged-me-even-though
+  heading: លុយ និងថ្លៃសេវា
+  en: They charged me even though I canceled
+  km: ខ្ញុំលុបការកក់ហើយ តែគេនៅតែកាត់លុយខ្ញុំ
+  ctx: 💳 មើលលុយក្នុងគណនី
+  dir: LS
+  band: 3
+  spk: f
+  note: "{charge} មានន័យច្រើន៖ កាត់លុយ គិតលុយ ហើយសាកថ្មក៏ថា {charge} ដែរ"
+  reply: Call them and ask for a refund | តេទៅគេ សុំលុយវិញទៅ
+  scene: មិត្តបរទេសសួរថាម៉េចខឹងអូតែល។ 30 ដុល្លារចេញពីកាតអ្នក តែអាទិត្យមុន អ្នកលែងយកបន្ទប់ហើយ។
+  chunks: They charged me | even though I canceled
+  find: refund, booking, card, money, លុបចោល, ខេនសល, សុំលុយវិញ
+  since: 2026-12
+
+- id: en-have-a-seat-call-your-name
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: Have a seat. We'll call your name
+  km: អញ្ជើញអង្គុយសិន ចាំយើងហៅឈ្មោះ
+  gloss: we'll call = យើងនឹងហៅ
+  ctx: 🏛️ ឲ្យឯកសារគេរួច
+  dir: L
+  band: 3
+  spk: f
+  note: គេអាចអានឈ្មោះខ្មែរអត់ចំ អញ្ចឹងស្តាប់ឲ្យដិតដល់
+  find: wait, sit down, turn, embassy, bank, រង់ចាំ, អង្គុយចាំ, វេន
+  since: 2026-12
+
+- id: en-missing-one-document
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: You're missing one document
+  km: នៅខ្វះឯកសារមួយ
+  gloss: missing = ខ្វះ
+  ctx: 🛂 នៅកន្លែងធ្វើវីសា
+  dir: L
+  band: 3
+  spk: m
+  note: "{missing} នៅទីនេះគឺខ្វះ មិនមែននឹកទេ"
+  reply: Which one? | មួយណា?
+  find: paper, visa, not enough, passport, ក្រដាសស្នាម, វីសា, អត់គ្រប់
+  since: 2026-12
+
+- id: en-five-business-days
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: It takes five business days
+  km: ត្រូវចាំប្រាំថ្ងៃ គិតតែថ្ងៃធ្វើការ
+  ctx: 📄 អ្នកសួរថាពេលណារួច
+  dir: L
+  band: 3
+  spk: f
+  note: "{business days} អត់គិតថ្ងៃសៅរ៍ ថ្ងៃអាទិត្យ និងថ្ងៃបុណ្យទេ អញ្ចឹងប្រហែលមួយអាទិត្យពេញ"
+  find: working days, how long, visa, when ready, ប៉ុន្មានថ្ងៃ, វីសា, ថ្ងៃសៅរ៍
+  since: 2026-12
+
+- id: en-is-there-a-khmer-version
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: Is there a Khmer version?
+  km: មានជាភាសាខ្មែរទេ?
+  ctx: 📄 គេឲ្យបំពេញក្រដាស
+  dir: S
+  band: 3
+  spk: f
+  note: បើអត់មាន សួរថា {Can I translate it first?}
+  reply: Sorry, only English | សុំទោស មានតែអង់គ្លេសទេ
+  reply_by: them
+  scene: កន្លែងហាត់ប្រាណឲ្យក្រដាសបីទំព័រ សុទ្ធតែអង់គ្លេស។ ភ្ញៀវចិនម្នាក់ក្បែរអ្នកបានក្រដាសជាភាសាចិន។
+  find: language, translate, form, contract, បកប្រែ, អក្សរខ្មែរ, ក្រដាស
+  since: 2026-12
+
+- id: en-might-need-your-passport
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: You might need your passport
+  km: ប្រហែលត្រូវយកលិខិតឆ្លងដែនទៅដែរណា
+  gloss: bring = យកទៅ
+  ctx: 📱 គេចេញទៅទិញស៊ីម
+  dir: LS
+  band: 3
+  spk: f
+  reply: OK, I'll bring it | អូខេ ចាំខ្ញុំយកទៅ
+  scene: មិត្តបរទេសចង់ទិញស៊ីមទូរស័ព្ទ។ អ្នកអត់ច្បាស់ទេ តែហាងខ្លះសុំមើលឯកសារ។
+  find: bring, document, ID, maybe, ប៉ាស្ព័រ, ឯកសារ, អត្តសញ្ញាណប័ណ្ណ
+  since: 2026-12
+
+- id: en-picking-up-a-package
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: I'm picking up a package
+  km: ខ្ញុំមកយកឥវ៉ាន់ដែលគេផ្ញើមក
+  gloss: picking up = មកយក
+  ctx: 📦 នៅបញ្ជរឥវ៉ាន់
+  dir: LS
+  band: 3
+  art: here-to-pick-up-package
+  spk: m
+  note: "{pick up} គឺទៅយក។ ទៅទទួលមនុស្សក៏ប្រើពាក្យនេះដែរ"
+  reply: Can I see your ID? | សុំមើលអត្តសញ្ញាណប័ណ្ណបន្តិច
+  reply_by: them
+  find: parcel, collect, delivery, post office, box, កញ្ចប់, ឥវ៉ាន់, អីវ៉ាន់, ប្រៃសណីយ៍
+  since: 2026-12
+
+- id: en-sending-this-to-australia
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: I'm sending this to Australia
+  km: ខ្ញុំផ្ញើអានេះទៅអូស្ត្រាលី
+  ctx: 📦 ដាក់ប្រអប់លើបញ្ជរ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរប្រទេសបាន៖ {to Korea}, {to France}
+  reply: By air or by sea? | តាមយន្តហោះ ឬតាមកប៉ាល់?
+  reply_by: them
+  chunks: I'm sending this | to Australia
+  find: ship, mail, parcel, abroad, post, ប្រៃសណីយ៍, បរទេស, ឥវ៉ាន់, អីវ៉ាន់
+  since: 2026-12
+
+- id: en-how-much-to-send-this
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: How much is it to send this?
+  km: ផ្ញើអានេះអស់ប៉ុន្មាន?
+  gloss: is it = អស់ | to send = ផ្ញើ | this = អានេះ | depends on = អាស្រ័យលើ | the weight = ទម្ងន់
+  ctx: 📦 ប្រអប់នៅលើជញ្ជីង
+  dir: LS
+  band: 3
+  spk: m
+  note: "ប្រាប់កន្លែងថែមក៏បាន៖ {How much is it to send this to Korea?}"
+  reply: It depends on the weight | អាស្រ័យលើទម្ងន់
+  reply_by: them
+  scene: បុគ្គលិកប្រៃសណីយ៍ថ្លឹងប្រអប់ដែលអ្នកផ្ញើទៅបារាំង។ អ្នកខ្លាចលុយអត់គ្រប់។
+  chunks: How much is it | to send this?
+  find: "post office, ship, mail, package, delivery, cost, ប្រៃសណីយ៍, ថ្លៃផ្ញើ, កញ្ចប់"
+  since: 2026-12
+
+- id: en-whats-in-the-box
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: What's in the box?
+  km: ក្នុងប្រអប់នេះមានអី?
+  gloss: what's = មានអី
+  ctx: 📦 មុនគេថ្លឹង
+  dir: LS
+  band: 3
+  spk: m
+  note: ពាក្យ {clothes} ពិបាកអាន។ អានដូចពាក្យទីមួយក្នុង {Close the door} ក៏គេយល់ដែរ
+  reply: Just clothes | មានតែខោអាវទេ
+  find: parcel, package, inside, contents, កេស, កញ្ចប់, ខាងក្នុង
+  since: 2026-12
+
+- id: en-water-electricity-included
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: Are water and electricity included?
+  km: តម្លៃហ្នឹងគិតទាំងទឹកភ្លើងហើយមែនទេ?
+  gloss: are = តើ
+  ctx: 🔑 មើលបន្ទប់ជួល
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរពីអ៊ីនធឺណិតដែរ៖ {Is Wi-Fi included?}
+  reply: Only the water | តែទឹកទេ
+  reply_by: them
+  scene: បន្ទប់ថ្លៃ 120 ដុល្លារមួយខែ។ អ្នកចង់ដឹងថាចុងខែនៅត្រូវបង់អីថែមទៀតឬអត់។
+  also: [en-any-extra-fees]
+  chunks: Are water and electricity | included?
+  find: bills, utilities, rent, room, ថ្លៃទឹក, ថ្លៃភ្លើង, បន្ទប់ជួល, ផ្ទះជួល
+  since: 2026-12
+
+- id: en-how-much-is-the-deposit
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: How much is the deposit?
+  km: ត្រូវកក់លុយប៉ុន្មាន?
+  gloss: rent = ថ្លៃជួល
+  ctx: 🔑 ចូលចិត្តបន្ទប់ហ្នឹងហើយ
+  dir: LS
+  band: 3
+  art: how-much-deposit-q
+  spk: m
+  note: សួរបន្តទៀត៖ {Do I get it back?}
+  reply: Two months' rent | ថ្លៃជួលពីរខែ
+  reply_by: them
+  after: en-how-much-is-the-fee
+  find: rent, room, pay first, apartment, ប្រាក់កក់, លុយកក់, ផ្ទះជួល
+  since: 2026-12
+
+- id: en-when-move-in
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: When do you want to move in?
+  km: ចង់ចូលនៅថ្ងៃណា?
+  gloss: on the first = ថ្ងៃទីមួយ
+  ctx: 🔑 ម្ចាស់ផ្ទះសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ចូលនៅថា {move in} រើចេញថា {move out}
+  reply: On the first | ថ្ងៃទីមួយ
+  find: rent, room, apartment, move out, រើចូល, ផ្ទះជួល, បន្ទប់ជួល
+  since: 2026-12
+
+- id: en-broken-since-monday
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: It's been broken since Monday
+  km: ខូចតាំងពីថ្ងៃច័ន្ទមកម្ល៉េះ
+  gloss: been broken = ខូច
+  ctx: 🔧 តេទៅម្ចាស់ផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  note: តាំងពីថ្ងៃណា ថា {since Monday}។ បានប៉ុន្មានថ្ងៃ ថា {for three days}
+  reply: I'm sorry. I'll send someone today | សុំទោស ថ្ងៃនេះខ្ញុំឲ្យគេទៅមើល
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះបរទេសសួរថាម៉ាស៊ីនទឹកក្តៅអត់ដើរយូរប៉ុណ្ណាហើយ។ វាឈប់ដើរពីដើមអាទិត្យ។
+  chunks: It's been broken | since Monday
+  find: repair, landlord, how long, not working, ជួសជុល, ម្ចាស់ផ្ទះ, អត់ដើរ
+  since: 2026-12
+
+- id: en-does-it-flood-here
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: Does it flood here?
+  km: នៅនេះលិចទឹកទេ?
+  ctx: 🌧️ មើលបន្ទប់ជាន់ក្រោម
+  dir: LS
+  band: 3
+  art: does-it-flood-here-q
+  spk: f
+  reply: Only the street | លិចតែផ្លូវទេ
+  scene: បន្ទប់ជាន់ផ្ទាល់ដី ផ្លូវខាងមុខទាប ជិតដល់រដូវភ្លៀងហើយ។ ម្ចាស់ផ្ទះសួរថាចង់ដឹងអីទៀតទេ។
+  find: rain, water, rainy season, street, ភ្លៀង, ជន់, ទឹកឡើង
+  since: 2026-12
+
+- id: en-start-with-one-month
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: I'll start with one month
+  km: ខ្ញុំយកមួយខែសិន
+  ctx: 🏋️ ចុះឈ្មោះហាត់ប្រាណ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រកែកបែបទន់ៗ អត់បាច់ថា {No} ទេ
+  reply: Sure, no problem | បាន អត់អីទេ
+  reply_by: them
+  scene: គេចង់ឲ្យអ្នកបង់លុយមួយឆ្នាំតែម្តង។ អ្នកអត់ទាន់ដឹងថាខ្លួនឯងនឹងទៅហាត់ញឹកញាប់ប៉ុណ្ណាទេ។
+  find: gym, sign up, membership, join, course, ចុះឈ្មោះ, ហាត់ប្រាណ, រៀន
+  since: 2026-12
+
+- id: en-any-extra-fees
+  heading: លុយ និងថ្លៃសេវា
+  en: Are there any extra fees?
+  km: មានគិតលុយអីថែមទៀតទេ?
+  ctx: 💵 មុនបង់លុយ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: any = អី
+  reply: No, that's everything | អត់ទេ ប៉ុណ្ណឹងឯង
+  reply_by: them
+  scene: ភ្នាក់ងារវីសាថាអស់ 50 ដុល្លារ។ លើកមុន បង់រួចហើយ គេនៅសុំលុយទៀត។
+  find: hidden, more to pay, charge, total, លុយថែម, សេវា, គិតលើស
+  since: 2026-12
+
+- id: en-not-enough-money-with-me
+  heading: លុយ និងថ្លៃសេវា
+  en: I don't have enough cash on me
+  km: ខ្ញុំយកលុយសុទ្ធមកអត់គ្រប់ទេ
+  gloss: on me = នៅនឹងខ្លួន
+  ctx: 👛 មើលក្នុងកាបូប
+  dir: LS
+  band: 2
+  art: not-enough-money-on-me
+  spk: f
+  note: "{on me} គឺនៅនឹងខ្លួនឥឡូវ។ នៅផ្ទះមាន ក៏និយាយបែបនេះបាន។ ថា {with me} ក៏បាន"
+  reply: No problem. You can pay by QR code | អត់អីទេ ស្កេនបង់ក៏បាន
+  reply_by: them
+  scene: អ្នកលក់គិតថ្លៃអាវ 25 ដុល្លារ។ ក្នុងកាបូបអ្នកមានតែ 18 ដុល្លារ។
+  chunks: I don't have | enough cash | on me
+  find: money, short, pay later, wallet, ខ្វះលុយ, លុយអត់គ្រប់, កាបូប
+  since: 2026-12
+
+- id: en-does-that-include-tax
+  heading: លុយ និងថ្លៃសេវា
+  en: Does that include tax?
+  km: ហ្នឹងគិតទាំងពន្ធហើយឬនៅ?
+  gloss: extra = ថែម
+  ctx: 🧾 សួរតម្លៃសរុប
+  dir: LS
+  band: 3
+  spk: f
+  reply: No, tax is an extra 10% | នៅទេ ត្រូវថែមពន្ធ 10% ទៀត
+  scene: អ្នកចង់រៀបខួបកំណើតនៅអូតែលមួយ។ គេថា 12 ដុល្លារម្នាក់ តែក្រោមម៉ឺនុយមានអក្សរ VAT តូចៗ។
+  also: [en-any-extra-fees]
+  find: VAT, total, price, extra, ពន្ធអាករ, តម្លៃសរុប, បន្ថែម
+  since: 2026-12
+
+- id: en-price-for-locals
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Is there a price for locals?
+  km: មានតម្លៃសម្រាប់ខ្មែរទេ?
+  ctx: 🎟️ មើលតារាងតម្លៃ
+  dir: S
+  band: 3
+  art: khmer-price
+  spk: m
+  note: "{locals} គឺអ្នកដែលរស់នៅកន្លែងហ្នឹង"
+  reply: Yes, can I see your ID? | មាន សុំមើលអត្តសញ្ញាណប័ណ្ណបន្តិច
+  reply_by: them
+  scene: អាងហែលទឹកមួយសរសេរតម្លៃ 20 ដុល្លារសម្រាប់ទេសចរ។ អ្នករស់នៅភ្នំពេញតាំងពីតូច។
+  also: [en-get-a-discount]
+  find: local price, resident, Cambodian, discount, ticket, ជនជាតិខ្មែរ, សំបុត្រ, ថ្លៃចូល
+  since: 2026-12
+
+- id: en-bring-our-own-food
+  heading: ញ៉ាំក្រៅ និងដើរលេង
+  en: Can we bring our own food?
+  km: យកម្ហូបពីផ្ទះទៅបានទេ?
+  gloss: bring = យកទៅ | our own = យើងផ្ទាល់
+  ctx: 🏖️ តេទៅផ្ទះសំណាក់
+  dir: S
+  band: 3
+  spk: f
+  note: ភេសជ្ជៈក៏សួរអញ្ចឹងដែរ៖ {our own drinks}
+  reply: Sure, no problem | បាន អត់អីទេ
+  reply_by: them
+  scene: អ្នកតេសួរម្ចាស់កន្លែងលេងនៅកែប។ ម៉ាក់ចង់យកឆ្នាំងបាយ និងមាន់អាំងទៅជាមួយ។
+  find: outside food, drinks, picnic, cook, ខ្ចប់បាយ, ភេសជ្ជៈ, ម្ហូបខាងក្រៅ
+  since: 2026-12
+
+- id: en-where-do-i-sign
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: Where do I sign?
+  km: ខ្ញុំស៊ីញ៉េត្រង់ណា?
+  gloss: where = ត្រង់ណា
+  ctx: 📝 អានក្រដាសចប់ហើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: អក្សរ g ក្នុងពាក្យ {sign} គេអត់អានទេ
+  reply: Right here | ត្រង់នេះ
+  find: signature, name, paper, contract, form, ហត្ថលេខា, ចុះហត្ថលេខា, កិច្ចសន្យា
+  since: 2026-12
+
+- id: en-read-it-at-home
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: Can I read it at home?
+  km: ខ្ញុំយកទៅមើលនៅផ្ទះសិនបានទេ?
+  gloss: no rush = អត់ប្រញាប់
+  ctx: 📝 គេឲ្យស៊ីញ៉េ
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេជំរុញឲ្យស៊ីញ៉េភ្លាម ថា {I'm not ready to sign yet}
+  reply: Of course, no rush | បាន អត់ប្រញាប់ទេ
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះដាក់កិច្ចសន្យាអង់គ្លេសប្រាំទំព័រមុខអ្នក។ អ្នកចង់ឲ្យបងស្រីជួយមើលសិន។
+  also: [en-job-read-contract-first]
+  find: contract, take it home, sign later, think, កិច្ចសន្យា, អាន, គិតសិន
+  since: 2026-12
+
+- id: en-one-months-notice
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: You need to give one month's notice
+  km: ត្រូវប្រាប់មុនមួយខែ
+  ctx: 🔑 និយាយរឿងរើចេញ
+  dir: L
+  band: 4
+  spk: f
+  note: "{notice} នៅទីនេះគឺប្រាប់ទុកមុន។ សុំឈប់ធ្វើការក៏ប្រើពាក្យនេះដែរ"
+  find: move out, leave, landlord, rent, រើចេញ, ឈប់ជួល, ជូនដំណឹង
+  since: 2026-12
+
+- id: en-passport-expires-too-soon
+  heading: ផ្ញើឥវ៉ាន់ និងឯកសារ
+  en: Your passport expires too soon
+  km: លិខិតឆ្លងដែនអ្នកជិតផុតកំណត់ហើយ អញ្ចឹងអត់បានទេ
+  gloss: too soon = ឆាប់ពេក
+  ctx: 🛂 គេបើកមើលទំព័ររូបថត
+  dir: L
+  band: 4
+  art: visa-about-to-run-out
+  spk: m
+  note: ប្រទេសជាច្រើនចង់ឲ្យវានៅសល់យ៉ាងតិចប្រាំមួយខែ គិតពីថ្ងៃទៅដល់
+  find: expired, renew, visa, six months, ប៉ាស្ព័រ, ផុតកំណត់, ធ្វើថ្មី
+  since: 2026-12
+
+- id: en-not-in-the-contract
+  heading: ជួលបន្ទប់ និងកិច្ចសន្យា
+  en: That's not in the contract
+  km: រឿងហ្នឹងអត់មានក្នុងកិច្ចសន្យាទេ
+  ctx: 🔑 ម្ចាស់ផ្ទះសុំលុយថែម
+  dir: LS
+  band: 4
+  spk: m
+  scene: ម្ចាស់ផ្ទះចង់យក 30 ដុល្លារថ្លៃលាបថ្នាំ។ ពេលស៊ីញ៉េ អត់មានសរសេរអញ្ចឹងទេ។
+  chunks: That's not | in the contract
+  find: agreement, landlord, extra money, we signed, កិច្ចព្រមព្រៀង, ម្ចាស់ផ្ទះ, លុយថែម
+  since: 2026-12

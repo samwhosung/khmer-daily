@@ -1,0 +1,96 @@
+- id: dlg-phone-passapp
+  title: The driver can't find you
+  ctx: 📱 waiting for your PassApp ride
+  band: 3
+  lines:
+    - who: driver
+      spk: m
+      km: អាឡូ បង, បង នៅ ណា?
+      en: Hello? Where are you?
+      gloss: {បង: you, នៅ: at, ណា: where}
+    - who: you
+      spk: m
+      km: ខ្ញុំ នៅ មុខ ហាង កាហ្វេ
+      en: I'm in front of the café.
+      gloss: {ខ្ញុំ: I, នៅ: at, មុខ: in front of}
+    - who: driver
+      spk: m
+      km: ហាង កាហ្វេ ណា? មាន ច្រើន ណាស់
+      en: Which café? There are so many.
+      gloss: {ណា: which, មាន: there are, ណាស់: so}
+    - who: you
+      spk: m
+      km: ចាំ ផ្ញើ ទីតាំង ទៅ
+      en: I'll send you my location.
+      gloss: {ចាំ: wait (I'll), ទៅ: "(to you)"}
+    - who: driver
+      spk: m
+      km: បាន, ខ្ញុំ ជិត ដល់ ហើយ
+      en: OK, I'm almost there.
+      gloss: {បាន: OK, ខ្ញុំ: I, ជិត: almost, ហើយ: "(now)"}
+  find: "my passapp, grab"
+
+- id: dlg-phone-come-drink
+  title: Your friends are calling
+  ctx: 📱 a friend calls, seven pm
+  band: 3
+  topic: night
+  lines:
+    - who: friend
+      spk: m
+      km: នៅ ណា ហើយ[ ម៉ាក|]?
+      en: Where are you[, bro|]?
+      gloss: {នៅ: "(you're) at", ហើយ: "(now)", ណា: where, "[ម៉ាក|ណា]": "[bro|where]"}
+    - who: you
+      spk: m
+      km: នៅ ផ្ទះ, ម៉េច?
+      en: At home. Why?
+      gloss: {នៅ: at, ម៉េច: why}
+    - who: friend
+      spk: m
+      km: មក ផឹក! យើង ចាំ នៅ មាត់ ទន្លេ
+      en: Come drink! We're waiting by the river.
+      gloss: {យើង: we, ចាំ: are waiting, នៅ: at, មាត់: edge}
+    - who: you
+      spk: m
+      km: ស្អែក ត្រូវ ធ្វើ ការ
+      en: I have to work tomorrow.
+      gloss: {ត្រូវ: have to, ធ្វើ: do}
+    - who: friend
+      spk: m
+      km: តែ មួយ កំប៉ុង ទេ! មក ឥឡូវ ហ្នឹង!
+      en: Just one can! Come right now!
+      gloss: {តែ: only, ទេ: "(no more)", ហ្នឹង: right now}
+
+- id: dlg-phone-missed-calls
+  title: Why didn't you pick up?
+  ctx: 📱 [she|he] is calling, again
+  band: 2
+  topic: partner
+  lines:
+    - who: "[her|him]"
+      spk: f|m
+      km: ម៉េច អត់ លើក ទូរស័ព្ទ?
+      en: Why didn't you pick up?
+      gloss: {ម៉េច: why, លើក: pick up}
+    - who: you
+      spk: m
+      km: សុំ ទោស, កំពុង ជិះ ម៉ូតូ
+      en: Sorry, I was on the moto.
+      gloss: {សុំ: ask for}
+    - who: "[her|him]"
+      spk: f|m
+      km: ឥឡូវ នៅ ណា? នៅ ជាមួយ អ្នក ណា?
+      en: Where are you now? Who are you with?
+      gloss: {នៅ: [at, are], ណា: [where, which]}
+    - who: you
+      spk: m
+      km: នៅ ជាមួយ ពួក ម៉ាក
+      en: With my buddies.
+      gloss: {នៅ: "(I'm)", ពួក: group (of)}
+    - who: "[her|him]"
+      spk: f|m
+      km: មក ផ្ទះ ឆាប់ៗ ណា!
+      en: Come home soon, OK?
+      gloss: {ឆាប់ៗ: soon, ណា: "OK?"}
+  find: "missed calls"

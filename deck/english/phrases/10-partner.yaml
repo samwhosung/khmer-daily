@@ -1,0 +1,2502 @@
+# A Khmer person with a foreign partner, and the partner meeting the family.
+# Warm and everyday, nothing sexual. Plain sorry and greetings live in
+# 01-basics; phone basics in the phone file.
+
+# --- band 1 -----------------------------------------------------------------
+
+- id: en-i-love-you
+  heading: ពាក្យផ្អែម
+  en: I love you
+  km: ខ្ញុំស្រឡាញ់អ្នក
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 1
+  spk: m
+  note: គេប្រាប់មក ឆ្លើយវិញថា {I love you too}។ ជនបរទេសខ្លះនិយាយរាល់ថ្ងៃ ខ្លះយូរៗម្តង
+  scene: ថ្ងៃនេះខួបមួយឆ្នាំដែលស្គាល់គ្នា។ អ្នកចាប់ដៃសង្សារ មើលមុខគេ។
+  find: partner, sweetheart, romantic, ស្រលាញ់, បងស្រឡាញ់អូន, អូនស្រឡាញ់បង
+  art: love-you
+
+- id: en-i-miss-you
+  heading: ពាក្យផ្អែម
+  en: I miss you
+  km: ខ្ញុំនឹកអ្នក
+  ctx: ❤️ សង្សារនៅឆ្ងាយ
+  dir: LS
+  band: 1
+  spk: f
+  note: កុំភ្លេចសំឡេង s នៅចុង {miss}
+  scene: យប់នេះអ្នកតេឃើញមុខសង្សារ។ គេទៅក្រៅប្រទេសបីអាទិត្យហើយ។
+  also: [en-i-love-you]
+  find: far away, long distance, lonely, នឹកបង, នឹកអូន, ឆ្ងាយគ្នា
+  art: miss-you
+
+# --- band 2 -----------------------------------------------------------------
+
+- id: en-good-morning-honey
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Good morning, honey
+  km: អរុណសួស្តី សម្លាញ់
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: m
+  note: ជនបរទេសហៅសង្សារថា {honey}, {babe} ឬ {sweetheart}។ ហៅតែសង្សារបានហើយ កុំហៅភ្ញៀវ
+  scene: ព្រឹកហើយ សង្សារទើបបើកភ្នែក។ អ្នកកាន់កាហ្វេមួយកែវមកឲ្យគេនៅលើគ្រែ។
+  also: [en-good-morning, en-sleep-well]
+  find: babe, darling, wake up, អូនសម្លាញ់, ភ្ញាក់ពីគេង, ពេលព្រឹក
+  art: good-morning-darling
+
+- id: en-sleep-well
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Did you sleep well?
+  km: គេងលក់ស្រួលទេ?
+  gloss: well = ស្រួល | really = ណាស់
+  ctx: ☀️ ពេលព្រឹក
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគេងអត់សូវលក់ ឆ្លើយថា {Not really}
+  reply: Yes, really well | លក់ស្រួលណាស់
+  scene: មិត្តបរទេសមកស្នាក់ផ្ទះអ្នកយប់ដំបូង។ ព្រឹកឡើង គេចេញពីបន្ទប់មក។
+  also: [en-good-morning]
+  find: rest, night, morning, bed, គេងស្រួលអត់, ដេកលក់អត់
+  art: slept-well-q
+
+- id: en-go-to-sleep
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: It's late, let's go to bed
+  km: យប់ហើយ តោះចូលគេង
+  gloss: late = យប់ជ្រៅ
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{late} ត្រង់នេះគឺយប់ជ្រៅ មិនមែនមកយឺតទេ។ ចង់ឲ្យគេគេងតែម្នាក់ ថា {Go to sleep}"
+  scene: ម៉ោងមួយយប់ហើយ សង្សារនៅមើលទូរស័ព្ទ។ ស្អែកត្រូវក្រោកពីព្រលឹម។
+  find: go to sleep, bedtime, night, tired, យប់ជ្រៅ, ចូលគេង, ងងុយ
+  art: going-to-bed-now
+
+- id: en-are-you-tired
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Are you tired?
+  km: ហត់ទេ?
+  ctx: 💬 ជាមួយមិត្ត ឬសង្សារ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  note: "{tired} គឺហត់ ឬអស់កម្លាំង។ បើងងុយគេង ថា {sleepy}"
+  reply: A little | បន្តិច
+  scene: មិត្តបរទេសអង្គុយចុះ ដកដង្ហើមធំ។ អ្នកទាំងពីរដើរលេងពេញមួយថ្ងៃហើយ។
+  also: [en-are-you-ok]
+  find: sleepy, exhausted, rest, អស់កម្លាំង, ងងុយ, សម្រាក
+  art: tired-q
+
+- id: en-lets-go-eat
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Let's go eat
+  km: តោះទៅញ៉ាំបាយ
+  ctx: 💬 ជាមួយមិត្ត ឬសង្សារ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: m
+  note: ខ្មែរថា ញ៉ាំបាយ តែអង់គ្លេសថាតែ {eat} បានហើយ អត់បាច់ថែម {rice} ទេ
+  scene: ថ្ងៃត្រង់ហើយ អ្នកនិងមិត្តឃ្លានដូចគ្នា។ ហាងបាយនៅក្បែរនេះ អ្នកក្រោកឈរបបួលគេ។
+  find: hungry, food, lunch, dinner, restaurant, បាយ, ឃ្លាន, បបួល
+  art: lets-go-eat-friends
+
+- id: en-what-want-eat
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: What do you want to eat?
+  km: ចង់ញ៉ាំអី?
+  gloss: anything = អីក៏ | is fine = បាន
+  ctx: 💬 ជាមួយមិត្ត ឬសង្សារ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  note: ចង់ឲ្យគេរើសឲ្យ ឆ្លើយថា {You choose}
+  reply: Anything is fine | អីក៏បាន
+  scene: អ្នកនិងមិត្តដើររកកន្លែងញ៉ាំល្ងាច។ មានម្ហូបខ្មែរ មានភីហ្សា អ្នកចង់ឲ្យគេរើស។
+  find: hungry, food, restaurant, lunch, ម្ហូបអី, បាយ, រើសម្ហូប
+  art: what-to-eat-q
+
+- id: en-look-beautiful
+  heading: ពាក្យផ្អែម
+  en: You look beautiful
+  km: អ្នកមើលទៅស្អាតណាស់
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: LS
+  band: 2
+  spk: m
+  note: សម្រាប់ស្រី {beautiful} សម្រាប់ប្រុស {handsome}។ {You look nice} ប្រើបានទាំងពីរ
+  scene: សង្សារស្រីស្លៀករ៉ូបថ្មី ដើរចេញពីបន្ទប់មក។ អ្នកមើលគេអត់ដាក់ភ្នែក។
+  cue: ❤️ ប្រាប់សង្សារស្រី
+  find: pretty, gorgeous, nice, dress, compliment, ស្រីស្អាត, សរសើរ
+  art: so-beautiful
+
+- id: en-look-handsome
+  heading: ពាក្យផ្អែម
+  en: You look handsome
+  km: អ្នកមើលទៅសង្ហាណាស់
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{You look good} ក៏បាន ស្រីប្រុសប្រើបានដូចគ្នា"
+  scene: សង្សារប្រុសទើបកាត់សក់ ពាក់អាវថ្មី ងាកមកមើលអ្នក ចាំស្តាប់ពាក្យសរសើរ។
+  cue: ❤️ ប្រាប់សង្សារប្រុស
+  find: good-looking, nice, cute, compliment, សរសើរ, ប្រុសស្អាត, ឡូយ
+
+- id: en-careful-road
+  heading: ចេញទៅ និងមកវិញ
+  en: Be careful on the road
+  km: ប្រយ័ត្នតាមផ្លូវណា
+  ctx: 👋 គេហៀបចេញទៅ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  chunks: Be careful | on the road
+  note: បើគេបើកបរ ក៏អាចថា {Drive safe!}
+  scene: មិត្តបរទេសពាក់មួកសុវត្ថិភាព ហៀបជិះម៉ូតូទៅផ្ទះ។ ភ្លៀងធ្លាក់ ថ្នល់រអិល។
+  also: [en-be-careful, en-tour-safe-trip-home]
+  find: safe, drive, motorbike, trip, ជិះម៉ូតូ, បើកឡាន, សុវត្ថិភាព
+  art: ride-carefully
+
+- id: en-when-coming-back
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: When are you coming back?
+  km: ពេលណាមកវិញ?
+  gloss: next = ក្រោយ
+  ctx: ❤️ សង្សារត្រូវទៅឆ្ងាយ
+  dir: LS
+  band: 2
+  spk: m
+  note: អត់ទាន់ច្បាស់ ឆ្លើយថា {I don't know yet}
+  reply: Next month | ខែក្រោយ
+  scene: សង្សាររៀបវ៉ាលីទៅលេងគ្រួសារនៅប្រទេសគេ។ អ្នកចង់ដឹងថាត្រូវនៅម្នាក់ឯងយូរប៉ុណ្ណា។
+  find: return, trip, leave, how long, ត្រឡប់មកវិញ, ទៅយូរអត់, ថ្ងៃណាមក
+  art: time-when-back
+
+# --- band 3 -----------------------------------------------------------------
+
+- id: en-im-home
+  heading: ចេញទៅ និងមកវិញ
+  en: I'm home!
+  km: ខ្ញុំមកដល់ផ្ទះហើយ!
+  gloss: home = មកដល់ផ្ទះ
+  ctx: ❤️ ពេលល្ងាច
+  dir: LS
+  band: 3
+  spk: f
+  note: ដល់ផ្ទះហើយ ចង់ផ្ញើសារប្រាប់គេ ក៏ថា {I'm home} ដែរ
+  scene: អ្នកបើកទ្វារផ្ទះ ដោះស្បែកជើង។ សង្សារនៅផ្ទះបាយ អត់ទាន់ដឹងថាអ្នកមកទេ។
+  find: arrive, back, got home, house, ដល់ផ្ទះ, ត្រឡប់មក, ចូលផ្ទះ
+  art: just-got-home
+
+- id: en-come-home-early
+  heading: ចេញទៅ និងមកវិញ
+  en: Come home soon
+  km: ឆាប់មកផ្ទះវិញណា
+  gloss: soon = ឆាប់
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: S
+  band: 3
+  spk: m
+  note: ថែម {please} ឬ {honey} នៅចុង ស្តាប់ទៅផ្អែមជាង
+  scene: សង្សារហៀបចេញទៅញ៉ាំបៀរជាមួយមិត្ត។ អ្នកអត់ចង់អង្គុយចាំគេដល់យប់ជ្រៅទេ។
+  find: early, back, tonight, after work, កុំមកយប់, ត្រឡប់មក, ប្រញាប់មក
+
+- id: en-sweet-dreams
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Sweet dreams
+  km: យល់សប្តិល្អណា
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: L
+  band: 3
+  spk: m
+  note: ជនបរទេសច្រើននិយាយបន្ទាប់ពី {Good night}។ ឆ្លើយវិញថា {You too}
+  find: sleep, night, bed, គេង, រាត្រីសួស្តី, សុបិន្ត
+
+- id: en-happy-with-you
+  heading: ពាក្យផ្អែម
+  en: You make me happy
+  km: អ្នកធ្វើឲ្យខ្ញុំសប្បាយចិត្ត
+  gloss: make = ធ្វើឲ្យ
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: បញ្ចេញសំឡេង k នៅចុង {make} ឲ្យឮ
+  scene: សង្សារសួរថាតាំងពីស្គាល់គ្នាមក អ្នកម៉េចដែរ។ អ្នកទាំងពីរមើលថ្ងៃលិចជាមួយគ្នា។
+  also: [en-i-love-you]
+  find: happy with you, love, lucky, relationship, មានសុភមង្គល, មានគ្នា, សង្សារ
+  art: happy-with-you
+
+- id: en-mom-wants-meet
+  heading: នាំសង្សារមកផ្ទះ
+  en: My mom wants to meet you
+  km: ម៉ាក់ខ្ញុំចង់ជួបអ្នក
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: "{mom} ដូចម៉ាក់ ឯ {mother} ដូចម្តាយ"
+  scene: អ្នកប្រាប់សង្សារថាម៉ាក់សួររកគេរាល់ថ្ងៃ។ ម៉ាក់អន្ទះសារណាស់។
+  find: parents, introduce, family, mother, ម្តាយ, ម៉ែ, នាំទៅផ្ទះ
+
+- id: en-this-is-my-mother
+  heading: នាំសង្សារមកផ្ទះ
+  en: This is my mom
+  km: នេះម៉ាក់ខ្ញុំ
+  ctx: 👪 ណែនាំឲ្យស្គាល់គ្នា
+  topic: everyone
+  dir: S
+  band: 2
+  spk: m
+  note: ពេលនិយាយ {This} ដាក់ចុងអណ្តាតរវាងធ្មេញ
+  scene: ម៉ាក់អ្នកញញឹមដាក់មិត្តបរទេសដែលមកលេងផ្ទះ តែគេអត់ស្គាល់គាត់ទេ។
+  find: mother, introduce, parents, family, ម្តាយ, ម៉ែ, ណែនាំ
+
+- id: en-this-is-my-father
+  heading: នាំសង្សារមកផ្ទះ
+  en: This is my dad
+  km: នេះប៉ាខ្ញុំ
+  ctx: 👪 ណែនាំឲ្យស្គាល់គ្នា
+  topic: everyone
+  dir: S
+  band: 2
+  spk: f
+  note: "{father} ក៏ត្រូវ តែនិយាយលេងជាមួយគ្នា គេច្រើនថា {dad}"
+  find: father, papa, introduce, parents, family, ឪពុក, ពុក, ណែនាំ
+
+- id: en-my-older-sister
+  heading: នាំសង្សារមកផ្ទះ
+  en: This is my sister
+  km: នេះបងស្រីខ្ញុំ
+  ctx: 👪 ណែនាំឲ្យស្គាល់គ្នា
+  topic: everyone
+  dir: S
+  band: 3
+  spk: m
+  note: អង់គ្លេសថា {my sister} ទាំងបង ទាំងប្អូន។ ចង់ប្រាប់ថាជាបង ថា {my older sister}
+  find: older sister, introduce, siblings, family, ចែ, បងប្អូន, ណែនាំ
+
+- id: en-my-younger-brother
+  heading: នាំសង្សារមកផ្ទះ
+  en: This is my brother
+  km: នេះប្អូនប្រុសខ្ញុំ
+  ctx: 👪 ណែនាំឲ្យស្គាល់គ្នា
+  topic: everyone
+  dir: S
+  band: 3
+  spk: f
+  note: ទាំងបង ទាំងប្អូន ថា {my brother} ដូចគ្នា។ ចង់ប្រាប់ថាជាប្អូន ថា {my little brother}
+  scene: មិត្តបរទេសចង់ស្គាល់ប្រុសម្នាក់ក្បែរអ្នក។ គេមុខដូចអ្នកបេះបិទ តែក្មេងជាងពីរឆ្នាំ។
+  find: younger brother, little brother, introduce, siblings, family, បងប្អូន, ណែនាំ
+
+- id: en-family-likes-you
+  heading: នាំសង្សារមកផ្ទះ
+  en: My family likes you
+  km: គ្រួសារខ្ញុំចូលចិត្តអ្នក
+  ctx: 👪 ក្រោយជួបគ្រួសារ
+  dir: S
+  band: 3
+  spk: m
+  note: កុំភ្លេចសំឡេង s នៅចុង {likes}
+  scene: សង្សារខ្លាចម៉ាក់ប៉ាអ្នកអត់ពេញចិត្តគេ។ តាមពិត ម៉ាក់សរសើរគេរហូត។
+  find: parents, meet, accept, happy, ឪពុកម្តាយ, ពេញចិត្ត, ត្រូវចិត្ត
+
+- id: en-please-eat-more
+  heading: នាំសង្សារមកផ្ទះ
+  en: Have some more!
+  km: ញ៉ាំថែមទៀតទៅ
+  gloss: have = ញ៉ាំ
+  ctx: 👪 នៅតុបាយ
+  topic: everyone
+  dir: S
+  band: 3
+  spk: f
+  note: "បើគេថា {I'm full, thanks} គឺគេឆ្អែតមែន មិនមែនក្រែងចិត្តទេ"
+  scene: មិត្តបរទេសមកញ៉ាំបាយផ្ទះអ្នក។ ចានគេអស់រលីងហើយ តែម្ហូបនៅពេញតុ។
+  also: [en-food-more-rice]
+  find: eat more, food, serve, guest, rice, ញ៉ាំឲ្យឆ្អែត, ថែមម្ហូប, ដួសបាយ
+  art: more-rice
+
+- id: en-family-so-kind
+  heading: នាំសង្សារមកផ្ទះ
+  en: Your family is so kind
+  km: គ្រួសារអ្នកចិត្តល្អណាស់
+  ctx: 👪 សង្សារនិយាយ
+  dir: L
+  band: 3
+  spk: m
+  note: ឆ្លើយបាន៖ {Thank you! They like you too}
+  find: nice, friendly, parents, សប្បុរស, រាក់ទាក់, ឪពុកម្តាយ
+
+- id: en-are-you-angry
+  heading: និយាយគ្នាឲ្យយល់
+  en: Are you upset?
+  km: អន់ចិត្តមែនទេ?
+  ctx: ❤️ សួរសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{upset} គឺអន់ចិត្ត ឬខឹង ស្តាប់ទៅទន់ជាង {angry}"
+  reply: No, just tired | អត់ទេ គ្រាន់តែហត់
+  scene: សង្សារឆ្លើយតែមួយម៉ាត់ៗ អត់មើលមុខអ្នកសោះ។ គេអញ្ចឹងតាំងពីព្រឹក។
+  also: [en-are-you-ok]
+  find: mad, angry, fight, ខឹង, មួម៉ៅ, ឈ្លោះ
+  art: whats-wrong-q
+
+- id: en-sorry-was-wrong
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: Sorry, that was my fault
+  km: សុំទោស រឿងហ្នឹងកំហុសខ្ញុំ
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: S
+  band: 3
+  spk: m
+  note: "{my fault} គឺទទួលថាខ្ញុំខុស មិនមែនគេខុសទេ"
+  scene: អ្នកឃើញសោក្នុងកាបូបខ្លួនឯង។ ម្សិលមិញ អ្នកស្តីឲ្យសង្សារថាធ្វើបាត់។
+  also: [en-sorry-my-mistake, en-so-sorry-about-that, en-sorry-i-was-wrong]
+  find: apologize, I was wrong, mistake, argue, សុំអភ័យទោស, ខ្ញុំខុស, ឈ្លោះ
+  art: i-was-wrong
+
+- id: en-dont-be-angry
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: Please don't be angry
+  km: កុំខឹងណា
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ឲ្យចំថាកុំខឹងខ្ញុំ៖ {Please don't be angry with me}
+  find: mad, upset, forgive, calm, កុំខឹងខ្ញុំ, មួម៉ៅ, អត់ទោស
+  art: dont-be-mad
+
+- id: en-lets-talk
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: Let's talk about it
+  km: តោះនិយាយគ្នាពីរឿងហ្នឹង
+  gloss: it = រឿងហ្នឹង
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយគ្នាឲ្យចប់រឿង ល្អជាងនៅស្ងៀមដាក់គ្នា
+  scene: អ្នកចង់អង្គុយដោះស្រាយជាមួយសង្សារ។ ខឹងគ្នាតាំងពីម្សិលមិញ អត់មាត់រករគ្នាសោះ។
+  find: discuss, problem, argue, fight, ពិភាក្សា, ដោះស្រាយ, ឈ្លោះ
+  art: dont-be-angry-lets-talk-first
+
+- id: en-text-me-get-there
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: Text me when you get there
+  km: ដល់ហើយផ្ញើសារប្រាប់ផង
+  ctx: 👋 គេហៀបចេញដំណើរ
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: f
+  note: "{text} ត្រង់នេះគឺផ្ញើសារ។ ចង់ឲ្យតេវិញ ថា {Call me when you get there}"
+  scene: មិត្តបរទេសហៀបជិះឡានទៅសៀមរាប។ អ្នកចង់បានដំណឹងពីគេ ពេលឡានដល់ អត់បាច់តេក៏បាន។
+  find: message, arrive, trip, safe, ឆាត, មកដល់, ទៅដល់
+  art: text-when-there
+
+- id: en-ill-miss-you
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: I'll miss you
+  km: ខ្ញុំនឹងនឹកអ្នកណាស់
+  ctx: ❤️ មុនលាគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយ {I'll miss you} មុនលាគ្នា {I miss you} ពេលនៅឆ្ងាយគ្នាហើយ
+  scene: នៅព្រលានយន្តហោះ សង្សារហៀបចូលទៅខាងក្នុង។ ពួកអ្នកនឹងអត់ជួបគ្នាបីខែ។
+  also: [en-i-love-you]
+  find: goodbye, leave, trip, far, លាគ្នា, ទៅឆ្ងាយ, នឹកគ្នា
+
+- id: en-call-me-tonight
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: Call me tonight
+  km: យប់នេះតេមកណា
+  ctx: ❤️ មុនលាគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {Call me tomorrow} ស្អែក {Call me when you're free} ពេលទំនេរ
+  scene: សង្សារហៀបចូលធ្វើការ ហើយថ្ងៃនេះគេរវល់រហូតដល់ល្ងាច។ អ្នកចង់ឮសំឡេងគេមុនចូលគេង។
+  find: phone, video call, later, ទូរស័ព្ទ, តេរកគ្នា, ខល
+
+- id: en-new-year-home
+  heading: នាំសង្សារមកផ្ទះ
+  en: We're going to my hometown for Khmer New Year
+  km: ចូលឆ្នាំខ្មែរ យើងទៅស្រុកកំណើតខ្ញុំ
+  gloss: going to = ទៅ | for = ពេល
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: S
+  band: 3
+  spk: m
+  note: កុំថាតែ {New Year} ព្រោះជនបរទេសគិតថាខែមករា។ {in April} គឺខែមេសា
+  scene: សង្សារសួរថាខែមេសាឈប់បួនថ្ងៃទៅណា។ ម៉ាក់ប៉ាអ្នកនៅខេត្តចាំជួប។
+  find: holiday, April, go home, trip, ចូលឆ្នាំថ្មី, មេសា, ខេត្ត
+
+- id: en-partner-how-was-your-day
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: How was your day?
+  km: ថ្ងៃនេះម៉េចដែរ?
+  ctx: ❤️ ពេលល្ងាចនៅផ្ទះ
+  dir: LS
+  band: 2
+  spk: f
+  note: ឆ្លើយហើយ កុំភ្លេចសួរគេវិញ៖ {And yours?}
+  reply: Good, thanks. And yours? | ល្អ អរគុណ ចុះអ្នកវិញ?
+  scene: សង្សារទើបមកពីធ្វើការវិញ។ អ្នកចង់ដឹងរឿងរ៉ាវគេថ្ងៃនេះ។
+  find: work, evening, home, ថ្ងៃនេះធ្វើការម៉េចដែរ, ហត់អត់
+  since: 2026-12
+  art: good-day-q
+
+- id: en-i-love-you-too
+  heading: ពាក្យផ្អែម
+  en: I love you too
+  km: ខ្ញុំក៏ស្រឡាញ់អ្នកដែរ
+  gloss: you = អ្នក | too = ដែរ
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  after: en-i-love-you
+  answers: en-i-love-you
+  note: ប្តូរបាន៖ {I miss you too} ខ្ញុំក៏នឹកអ្នកដែរ
+  find: partner, sweetheart, answer, សង្សារ, ស្រលាញ់
+  since: 2026-12
+  art: love-you-too
+
+- id: en-partner-dinner-ready
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Dinner's ready!
+  km: បាយរួចហើយ មកញ៉ាំបាយ!
+  ctx: 🍚 ពេលល្ងាចនៅផ្ទះ
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្មែរឆ្លើយ មកហើយ ក៏បាន ទៅហើយ ក៏បាន តែអង់គ្លេសថាតែ {I'm coming!}
+  reply: I'm coming! | មកហើយ!
+  scene: អ្នករៀបម្ហូបលើតុអស់ហើយ តែសង្សារនៅជាន់លើ។
+  find: food, eat, come and eat, ម្ហូបឆ្អិនហើយ, ហៅញ៉ាំបាយ
+  since: 2026-12
+  art: meal-come-eat
+
+- id: en-partner-whats-for-dinner
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: What's for dinner?
+  km: ល្ងាចនេះញ៉ាំអី?
+  ctx: 🍚 ពេលល្ងាចនៅផ្ទះ
+  cue: 🍚 សង្សារកំពុងធ្វើម្ហូប
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {breakfast} បាយព្រឹក {lunch} បាយថ្ងៃត្រង់
+  reply: Rice and fish | បាយជាមួយត្រី
+  scene: អ្នកមកដល់ផ្ទះ ឃ្លានណាស់។ សង្សារកំពុងចម្អិនម្ហូប។
+  find: eat, food, cook, supper, ម្ហូប, បាយល្ងាច
+  since: 2026-12
+  art: cooking-what-q
+
+- id: en-partner-what-time-home
+  heading: ចេញទៅ និងមកវិញ
+  en: What time will you be home?
+  km: ម៉ោងប៉ុន្មានមកដល់ផ្ទះ?
+  ctx: 📱 ឆាតជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  note: មុខ {home} អត់ដាក់ {to} ទេ៖ {go home} {come home}
+  reply: Around six | ប្រហែលម៉ោងប្រាំមួយ
+  scene: អ្នករៀបធ្វើម្ហូប។ អ្នកអត់ដឹងថាត្រូវចាំសង្សារដល់ពេលណា។
+  also: [en-when-coming-back]
+  find: come back, arrive, late, មកវិញ, ត្រឡប់មកផ្ទះ
+  since: 2026-12
+
+- id: en-partner-my-girlfriend
+  heading: នាំសង្សារមកផ្ទះ
+  en: This is my girlfriend
+  km: នេះសង្សារខ្ញុំ (ស្រី)
+  ctx: 👋 ណែនាំឲ្យស្គាល់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: សង្សារប្រុស គឺ {my boyfriend}។ បើថា {my friend} គេគិតថាគ្រាន់តែជាមិត្ត
+  find: introduce, boyfriend, partner, មិត្តស្រី, ណែនាំ
+  since: 2026-12
+  art: this-is-my-gf
+
+- id: en-my-boyfriend-is-from
+  heading: នាំសង្សារមកផ្ទះ
+  en: My boyfriend's from Australia
+  km: សង្សារខ្ញុំ (ប្រុស) មកពីអូស្ត្រាលី
+  ctx: 💬 មិត្តសួរពីសង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  note: ដាក់ស្រុករបស់គាត់ជំនួស {Australia}។ សង្សារស្រី គឺ {girlfriend}
+  find: girlfriend, partner, country, where, សង្សារប្រុស, មិត្តប្រុស, ស្រុក
+  since: 2026-12
+
+- id: en-partner-are-you-ready
+  heading: ចេញទៅ និងមកវិញ
+  en: Are you ready?
+  km: រួចរាល់ហើយនៅ?
+  ctx: 🚪 ហៀបនឹងចេញទៅ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: m
+  note: បើរួចហើយ ឆ្លើយថា {I'm ready!} កុំភ្លេច {I'm}
+  reply: Almost! Two minutes | ជិតហើយ! ពីរនាទីទៀត
+  scene: អ្នកឈរចាំមិត្តនៅមាត់ទ្វារ តែគេនៅក្នុងបន្ទប់។ ត្រូវទៅញ៉ាំការម៉ោងប្រាំ។
+  find: let's go, go out, leave, dressed, រួចនៅ, ចេញទៅ, តោះ
+  since: 2026-12
+  art: ready-yet-q
+
+- id: en-partner-do-this-weekend
+  heading: ចេញទៅ និងមកវិញ
+  en: What do you want to do this weekend?
+  km: ចុងសប្តាហ៍នេះចង់ធ្វើអី?
+  gloss: what = អី | do you want to do = ចង់ធ្វើ | this weekend = ចុងសប្តាហ៍នេះ
+  ctx: ❤️ ល្ងាចថ្ងៃសុក្រ
+  dir: LS
+  band: 2
+  spk: f
+  note: "សួរពីយប់នេះ ប្តូរខាងចុង៖ {What do you want to do tonight?}"
+  reply: Let's go to the beach! | តោះទៅសមុទ្រ!
+  scene: ស្អែក និងខានស្អែក អ្នក និងសង្សារឈប់សម្រាក តែអត់ទាន់គិតថាទៅណាទេ។
+  chunks: What do you want to do | this weekend?
+  find: "plans, Saturday, Sunday, go out, date, គម្រោង, ដើរលេង, ថ្ងៃសៅរ៍, ថ្ងៃអាទិត្យ"
+  since: 2026-12
+
+- id: en-partner-pick-me-up
+  heading: ចេញទៅ និងមកវិញ
+  en: Can you pick me up?
+  km: មកយកខ្ញុំបានទេ?
+  ctx: 📱 តាមទូរស័ព្ទ
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  note: "{pick me up} គឺមកយកខ្ញុំ មិនមែនលើកខ្ញុំឡើងទេ"
+  reply: Sure, where are you? | បាន នៅណាហ្នឹង?
+  scene: អ្នកតេទៅមិត្តដែលមានឡាន។ ភ្លៀងខ្លាំង អ្នកចេញពីធ្វើការ អត់មានម៉ូតូ។
+  find: ride, come get me, drive, មកទទួល, ជូនទៅផ្ទះ
+  since: 2026-12
+  art: come-pick-me-up
+
+- id: en-partner-is-that-ok
+  heading: និយាយគ្នាឲ្យយល់
+  en: Is that OK?
+  km: អញ្ចឹងអូខេទេ?
+  gloss: is = តើ | fine = បាន
+  ctx: 💬 កំពុងសម្រេចចិត្តជាមួយគ្នា
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: m
+  note: បើអត់ចង់ ឆ្លើយត្រង់ៗថា {Not really}។ បើឆ្លើយ {Yes} គេគិតថាយល់ព្រមពិតៗ
+  reply: Yes, that's fine | បាទ/ចាស បាន
+  scene: អ្នកប្រាប់មិត្តបរទេសថា ប្អូនអ្នកចង់ទៅញ៉ាំបាយជាមួយដែរ។ គេស្ងៀមបន្តិច។
+  find: agree, okay, permission, យល់ព្រម, បានអត់, ព្រមទេ
+  since: 2026-12
+  art: is-that-ok-q
+
+- id: en-partner-heard-so-much-about-you
+  heading: ជួបគ្រួសារសង្សារ
+  en: We've heard so much about you!
+  km: ឮកូននិយាយពីក្មួយច្រើនណាស់!
+  gloss: we've = យើង
+  ctx: 👪 ជួបឪពុកម្តាយសង្សារ
+  dir: L
+  band: 3
+  spk: f
+  note: ជាពាក្យរាក់ទាក់ មានន័យថាសង្សារនិយាយល្អពីអ្នក មិនមែននិយាយដើមទេ
+  reply: Nice to meet you! | រីករាយដែលបានស្គាល់!
+  find: parents, mother-in-law, first meeting, ឪពុកម្តាយក្មេក, ម្តាយសង្សារ
+  since: 2026-12
+
+- id: en-partner-what-call-you
+  heading: ជួបគ្រួសារសង្សារ
+  en: What should I call you?
+  km: ឲ្យខ្ញុំហៅថាម៉េចដែរ?
+  gloss: what = ថាម៉េច | call me = ហៅខ្ញុំ
+  ctx: 👪 ជួបឪពុកម្តាយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: អង់គ្លេសអត់ហៅ អ៊ំ ឬមីង ដូចខ្មែរទេ។ គេច្រើនឲ្យហៅឈ្មោះ មិនមែនអត់គោរពទេ
+  reply: Just call me Linda | ហៅខ្ញុំថា លីនដា បានហើយ
+  reply_by: them
+  scene: អ្នកជួបម្តាយសង្សារលើកដំបូង ហើយខ្លាចប្រើពាក្យខុសជាមួយគាត់។
+  find: name, mother-in-law, Mrs, ឈ្មោះ, ហៅគាត់ម៉េច, ម្តាយក្មេក
+  since: 2026-12
+  art: what-should-i-call-you-q
+
+- id: en-partner-how-did-you-meet
+  heading: ជួបគ្រួសារសង្សារ
+  en: How did you two meet?
+  km: ម៉េចបានស្គាល់គ្នាដែរ?
+  gloss: did = បាន | you two = អ្នកទាំងពីរ | meet = ស្គាល់គ្នា | a = ម្នាក់
+  ctx: 💬 គេជួបអ្នកនិងសង្សារ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {At work} នៅកន្លែងធ្វើការ {Online} តាមអនឡាញ។ ពេលសុំវីសា គេក៏សួរដែរ
+  reply: Through a friend | តាមរយៈមិត្តម្នាក់
+  find: couple, know each other, visa interview, ជួបគ្នា, វីសា
+  since: 2026-12
+
+- id: en-partner-how-long-together
+  heading: ជួបគ្រួសារសង្សារ
+  en: How long have you been together?
+  km: ស្រឡាញ់គ្នាយូរប៉ុណ្ណាហើយ?
+  gloss: for = រយៈពេល
+  ctx: 💬 ជាមួយមិត្តរបស់សង្សារ
+  dir: L
+  band: 3
+  spk: m
+  note: លើសពីមួយឆ្នាំ ត្រូវមានសំឡេង s នៅចុង {years}
+  reply: For two years | ពីរឆ្នាំហើយ
+  find: couple, dating, married, visa interview, ទាក់ទងគ្នា, វីសា
+  since: 2026-12
+  art: known-each-other-long-q
+
+- id: en-partner-parents-do
+  heading: ជួបគ្រួសារសង្សារ
+  en: What do your parents do?
+  km: ឪពុកម្តាយធ្វើការអីដែរ?
+  gloss: do = តើ | do = ធ្វើការ | they're = ពួកគាត់
+  ctx: 💬 ទើបស្គាល់គ្នា
+  topic: everyone
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរពីមុខរបរ មិនមែនសួរថាកំពុងធ្វើអីទេ។ អាចសួរដែរថា {What does your husband do?}
+  reply: They're farmers | ពួកគាត់ធ្វើស្រែ
+  find: mother, father, job, work, មុខរបរ, ម៉ាក់ប៉ា
+  since: 2026-12
+
+- id: en-partner-weather-there
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: How's the weather there?
+  km: អាកាសធាតុខាងនោះម៉េចដែរ?
+  gloss: really = ណាស់
+  ctx: 📱 តេពីបរទេស
+  cue: 📱 តេទៅសង្សារនៅបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: ជារឿងដែលគេចូលចិត្តជជែកមុនគេ ឆ្លើយហើយ សួរគេវិញ
+  reply: Really hot! How is it there? | ក្តៅណាស់! ចុះខាងនោះវិញ?
+  find: cold, rain, video call, មេឃ, ត្រជាក់, ភ្លៀង
+  since: 2026-12
+
+- id: en-partner-say-hi-family
+  heading: ជួបគ្រួសារសង្សារ
+  en: Say hi to your family
+  km: ផ្តាំសួរសុខទុក្ខគ្រួសារផងណា
+  gloss: to = ដល់ | I will = ចាំខ្ញុំប្រាប់
+  ctx: 👋 ជិតលាគ្នា
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I will} ត្រង់នេះគឺ ចាំខ្ញុំប្រាប់គាត់ឲ្យ"
+  reply: I will, thanks | បាទ/ចាស អរគុណ
+  scene: មិត្តបរទេសលាអ្នក។ ស្អែកគេទៅលេងម៉ាក់ប៉ាគេ ដែលអ្នកធ្លាប់ស្គាល់។
+  find: greetings, goodbye, parents, ជម្រាបសួរ, លាគ្នា, ជូនពរ
+  since: 2026-12
+  art: say-hi-to-your-family
+
+- id: en-partner-help-yourself
+  heading: ជួបគ្រួសារសង្សារ
+  en: Help yourself!
+  km: អញ្ជើញញ៉ាំតាមសម្រួលណា!
+  ctx: 🍽️ នៅផ្ទះជនបរទេស
+  topic: everyone
+  dir: L
+  band: 3
+  spk: f
+  note: មិនមែនឲ្យជួយអីទេ។ ដួសខ្លួនឯងបាន កុំចាំគេដួសឲ្យ
+  find: eat, food, serve, guest, ដួសម្ហូប, កុំក្រែងចិត្ត
+  since: 2026-12
+
+- id: en-partner-thanks-for-having-us
+  heading: ជួបគ្រួសារសង្សារ
+  en: Thank you for having us
+  km: អរគុណដែលបានអញ្ជើញពួកខ្ញុំមក
+  ctx: 👋 មុនចេញពីផ្ទះគេ
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: m
+  note: "{having us} គឺទទួលយើងជាភ្ញៀវ។ បើមកម្នាក់ឯង ថា {Thank you for having me}"
+  scene: អ្នកនិងគ្រួសារញ៉ាំបាយនៅផ្ទះមិត្តបរទេសរួច ហើយកំពុងពាក់ស្បែកជើងត្រៀមទៅវិញ។
+  find: dinner, visit, host, invite, goodbye, បបួល, ម្ចាស់ផ្ទះ, លាគ្នា
+  since: 2026-12
+
+- id: en-partner-how-was-school
+  heading: ជាមួយកូន
+  en: How was school?
+  km: ថ្ងៃនេះរៀនម៉េចដែរ?
+  ctx: 🎒 កូនមកពីសាលា
+  dir: LS
+  band: 2
+  spk: f
+  note: បើកូនឆ្លើយខ្លីពេក សួរបន្តថា {What did you do today?}
+  reply: It was fun! | សប្បាយណាស់!
+  reply_by: them
+  scene: កូនមកពីសាលា បោះកាបូបលើសាឡុង។ អ្នកចង់ដឹងរឿងរ៉ាវក្នុងថ្នាក់ថ្ងៃនេះ។
+  also: [en-partner-how-was-your-day]
+  find: kid, child, class, homework, សាលា, ទៅរៀន
+  since: 2026-12
+
+- id: en-partner-how-old-is-she
+  heading: ជាមួយកូន
+  en: How old is she?
+  km: កូនអាយុប៉ុន្មានហើយ?
+  gloss: she = កូន (ស្រី) | she's = កូន (ស្រី)
+  ctx: 👶 និយាយពីក្មេងស្រី
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: f
+  note: អាយុអត់ប្រើ {have} ទេ។ ក្មេងប្រុស៖ {How old is he?} {He's three}
+  reply: She's three | បីឆ្នាំ
+  scene: អ្នកឃើញកូនស្រីរបស់ម្តាយបរទេសម្នាក់ មាឌប៉ុនកូនអ្នក។ អ្នកឆ្ងល់ថាអ្នកណាបង។
+  find: age, daughter, girl, baby, years old, កូនស្រី, ក្មេង
+  since: 2026-12
+  art: how-old-is-your-child-q
+
+- id: en-partner-dont-touch
+  heading: ជាមួយកូន
+  en: Don't touch that!
+  km: កុំប៉ះអាហ្នឹង!
+  ctx: 👶 ជាមួយក្មេង
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: m
+  note: បើរបស់ហ្នឹងក្តៅ ថែមថា {It's hot!}
+  scene: កូនលូកដៃទៅរកឆ្នាំងដែលទើបលើកចុះពីចង្ក្រាន។
+  also: [en-be-careful]
+  find: kid, hot, dangerous, stop, កុំចាប់, គ្រោះថ្នាក់, ក្តៅ
+  since: 2026-12
+  art: dont-touch
+
+- id: en-partner-watch-the-kids
+  heading: ជាមួយកូន
+  en: Can you watch the kids?
+  km: ជួយមើលកូនបន្តិចបានទេ?
+  gloss: the kids = កូនៗ
+  ctx: 👶 ជាមួយសង្សារ
+  cue: 👶 មានកូនពីរនាក់
+  dir: LS
+  band: 2
+  spk: m
+  note: "{watch} ត្រង់នេះគឺមើលថែ មិនមែនអង្គុយមើលទេ"
+  reply: Sure, no problem | បាន អត់បញ្ហាទេ
+  scene: អ្នកត្រូវទៅផ្សារមួយភ្លែត។ កូនពីរនាក់លេងនៅផ្ទះ ហើយសង្សារទំនេរ។
+  find: babysit, look after, children, មើលក្មេង, មើលថែ, ផ្ញើកូន
+  since: 2026-12
+  art: watch-my-child-for-me
+
+- id: en-partner-she-has-fever
+  heading: ជាមួយកូន
+  topic: everyone
+  en: She has a fever
+  km: កូនក្តៅខ្លួន
+  gloss: she = កូន (ស្រី)
+  ctx: 👶 និយាយពីកូនស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេអត់ទាន់ដឹងថានិយាយពីអ្នកណា ថា {My daughter has a fever}។ កូនប្រុស៖ {He has a fever}
+  scene: ម៉ោងពីរយប់ កូនស្រីយំ។ អ្នកដាក់ដៃលើថ្ងាសកូន រួចដាស់សង្សារឲ្យក្រោក។
+  find: sick, hot, temperature, child, daughter, គ្រុន, កូនឈឺ
+  since: 2026-12
+  art: my-child-has-a-high-fever
+
+- id: en-partner-worried-about-you
+  heading: និយាយគ្នាឲ្យយល់
+  en: I'm worried about you
+  km: ខ្ញុំបារម្ភពីអ្នក
+  gloss: OK = អត់អីទេ
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: m
+  note: បារម្ភពីអ្នកផ្សេង ក៏ថាអញ្ចឹងដែរ៖ {I'm worried about my mom}
+  reply: Don't worry, I'm OK | កុំបារម្ភអី ខ្ញុំអត់អីទេ
+  scene: សង្សារក្អកមួយអាទិត្យហើយ អត់ព្រមសម្រាក។ អ្នកប្រាប់គេពីអារម្មណ៍អ្នក។
+  find: care, sick, late, ព្រួយបារម្ភ, ព្រួយ
+  since: 2026-12
+  art: im-worried-about-you
+
+- id: en-partner-talk-later
+  heading: និយាយគ្នាឲ្យយល់
+  en: Can we talk later?
+  km: ចាំនិយាយគ្នាពេលក្រោយបានទេ?
+  ctx: 💬 ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើកំពុងខឹង កុំនៅស្ងៀម ប្រាប់គេថា {I need a little time} ខ្ញុំសុំពេលបន្តិច
+  scene: សង្សារចាប់ផ្តើមនិយាយរឿងធំមួយ។ អ្នកទើបមកពីធ្វើការ ហត់ អត់ទាន់ចង់ឆ្លើយ។
+  find: argue, tired, angry, ឈ្លោះ, ហត់, ខឹង
+  since: 2026-12
+
+- id: en-partner-not-what-i-meant
+  heading: និយាយគ្នាឲ្យយល់
+  en: That's not what I meant
+  km: ខ្ញុំមិនមែនចង់និយាយអញ្ចឹងទេ
+  ctx: 💬 កំពុងនិយាយគ្នា
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: m
+  chunks: That's not | what I meant
+  note: "{meant} អានខ្លី ហើយមានសំឡេង t នៅចុង"
+  scene: អ្នកនិយាយលេងមួយម៉ាត់ តែមិត្តបរទេសយល់ខុស ទឹកមុខគេប្រែភ្លាម។
+  find: misunderstand, wrong, យល់ខុស, យល់ច្រឡំ
+  since: 2026-12
+  art: youve-misunderstood
+
+- id: en-partner-send-money-home
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: I send money home every month
+  km: ខ្ញុំផ្ញើលុយទៅស្រុករាល់ខែ
+  gloss: home = ទៅស្រុក
+  ctx: 💬 និយាយពីលុយកាក់
+  topic: everyone
+  dir: S
+  band: 3
+  spk: f
+  note: "{home} ត្រង់នេះគឺគ្រួសារនៅស្រុក។ បើនៅជិតគ្នា និយាយថា {I help my parents every month}"
+  find: parents, support, remittance, ជួយឪពុកម្តាយ, វេរលុយ
+  since: 2026-12
+
+- id: en-partner-why-not-tell-me
+  heading: និយាយគ្នាឲ្យយល់
+  en: Why didn't you tell me?
+  km: ម៉េចក៏អត់ប្រាប់ខ្ញុំ?
+  gloss: didn't = អត់
+  ctx: ❤️ សង្សារទើបដឹងរឿង
+  cue: ❤️ អ្នកទើបដឹងរឿង
+  dir: LS
+  band: 3
+  spk: f
+  note: គេអាចសួរព្រោះបារម្ភ ឬព្រោះអន់ចិត្តដែលអ្នកអត់ប្រាប់
+  reply: I didn't want to worry you | ខ្ញុំអត់ចង់ឲ្យអ្នកបារម្ភ
+  scene: អ្នកមកដល់ពេទ្យ មើលមុខសង្សារ។ គេដេកនៅនេះពីម្សិលមិញ តែលាក់អ្នក។
+  find: secret, hide, លាក់, ហេតុអីអត់ប្រាប់
+  since: 2026-12
+
+- id: en-partner-hurt-my-feelings
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: That hurt my feelings
+  km: អ្នកនិយាយអញ្ចឹង ធ្វើឲ្យខ្ញុំអន់ចិត្តណាស់
+  ctx: 💬 ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើអ្នកនៅស្ងៀម គេអាចអត់ដឹងខ្លួនទេ ប្រាប់ត្រង់ៗល្អជាង
+  scene: អ្នកប្រាប់សង្សារត្រង់ៗ។ អម្បាញ់មិញ គេសើចចំអកភាសាអង់គ្លេសអ្នកមុខមិត្តភក្តិ។
+  find: sad, upset, rude, ខូចចិត្ត, តូចចិត្ត, ឈឺចិត្ត
+  since: 2026-12
+
+- id: en-partner-sister-stay
+  heading: និយាយគ្នាឲ្យយល់
+  en: Can my sister stay with us?
+  km: ឲ្យប្អូនស្រីខ្ញុំមកស្នាក់ជាមួយយើងបានទេ?
+  gloss: for = រយៈពេល
+  ctx: 🏠 ជាមួយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់រយៈពេលផង ដូចជា {for a week} មួយអាទិត្យ។ {sister} ប្រើបានទាំងបង ទាំងប្អូន
+  reply: Sure, for how long? | បាន នៅយូរប៉ុណ្ណា?
+  reply_by: them
+  scene: ប្អូនស្រីអ្នកមករកការងារ អត់ទាន់មានបន្ទប់។ ផ្ទះអ្នកនិងសង្សារនៅទំនេរបន្ទប់មួយ។
+  find: brother, relative, visit, guest, បងប្អូន, សាច់ញាតិ, មកលេង
+  since: 2026-12
+
+- id: en-partner-almost-home
+  heading: ចេញទៅ និងមកវិញ
+  en: I'm almost home
+  km: ខ្ញុំជិតដល់ផ្ទះហើយ
+  gloss: almost = ជិត | home = ដល់ផ្ទះ
+  ctx: 📱 ឆាតជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  note: ចេញមកហើយ តែនៅឆ្ងាយ ថា {I'm on my way} គឺកំពុងមក
+  find: on my way, nearly home, arrive, តាមផ្លូវ, ជិតមកដល់, មកផ្ទះ
+  since: 2026-12
+
+- id: en-partner-thanks-for-cooking
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Thanks for cooking
+  km: អរគុណដែលធ្វើម្ហូបឲ្យញ៉ាំ
+  gloss: for = ដែល
+  ctx: 🍚 ញ៉ាំបាយល្ងាចរួច
+  dir: LS
+  band: 2
+  spk: m
+  scene: សង្សាររៀបសម្លក្តៅៗចាំអ្នក។ អ្នកញ៉ាំឆ្អែតហើយ ងាកទៅរកគេ។
+  also: [en-thank-you]
+  find: food, dinner, meal, ចម្អិន, ម្ហូបឆ្ងាញ់, អរគុណសម្រាប់ម្ហូប
+  since: 2026-12
+
+- id: en-partner-i-trust-you
+  heading: និយាយគ្នាឲ្យយល់
+  en: I trust you
+  km: ខ្ញុំទុកចិត្តអ្នក
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: បញ្ចេញសំឡេង st នៅចុងពាក្យ {trust} ឲ្យឮ
+  scene: សង្សារទៅជប់លៀង សួរថាអ្នកបារម្ភអីអត់។ អ្នកអត់សង្ស័យគេសោះ។
+  find: believe, faith, honest, ជឿចិត្ត, ជឿជាក់, ស្មោះត្រង់
+  since: 2026-12
+
+- id: en-partner-work-late-tonight
+  heading: ចេញទៅ និងមកវិញ
+  en: I have to work late tonight
+  km: ថ្ងៃនេះខ្ញុំត្រូវធ្វើការដល់យប់
+  gloss: save = ទុក | you = ឲ្យអ្នក
+  ctx: 📱 ឆាតជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{work late} គឺធ្វើការដល់យប់ មិនមែនទៅធ្វើការយឺតទេ"
+  reply: OK. I'll save you some food | អូខេ ខ្ញុំទុកម្ហូបឲ្យ
+  scene: សង្សារចាំញ៉ាំបាយល្ងាច។ ថៅកែទើបឲ្យការងារមួយដុំធំទៀត អ្នកផ្ញើសារប្រាប់គេ។
+  chunks: I have to | work late tonight
+  find: overtime, busy, office, ថែមម៉ោង, មកផ្ទះយឺត, ការងារច្រើន
+  since: 2026-12
+
+- id: en-partner-not-mad-just-tired
+  heading: និយាយគ្នាឲ្យយល់
+  en: I'm not mad, just tired
+  km: ខ្ញុំអត់ខឹងទេ គ្រាន់តែហត់
+  ctx: ❤️ ពេលម្នាក់អង្គុយស្ងៀម
+  dir: LS
+  band: 2
+  spk: f
+  note: "{mad} នៅទីនេះគឺខឹង មិនមែនឆ្កួតទេ"
+  scene: សង្សារខ្លាចថាធ្វើអីខុសនឹងអ្នក ព្រោះអ្នកអង្គុយស្ងៀម។ អ្នកគ្រាន់តែឈរលក់ដូរពេញមួយថ្ងៃ។
+  find: angry, upset, exhausted, មួម៉ៅ, អន់ចិត្ត, អស់កម្លាំង
+  since: 2026-12
+
+- id: en-partner-grab-some-milk
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Can you grab some milk on your way home?
+  km: ពេលមកផ្ទះវិញ ឆៀងទិញទឹកដោះគោមកផងបានទេ?
+  gloss: grab = ឆៀងទិញ
+  ctx: 📱 សារពីសង្សារ
+  dir: L
+  band: 2
+  spk: m
+  note: "{grab} នៅទីនេះគឺឆៀងទិញមួយភ្លែត មិនមែនហៅ Grab ទេ"
+  reply: Sure. Anything else? | បាន ត្រូវការអីទៀតទេ?
+  find: buy, pick up, store, shopping, ទិញឥវ៉ាន់, អីវ៉ាន់, ផ្សារ, តាមផ្លូវ
+  since: 2026-12
+
+- id: en-partner-take-your-medicine
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Did you take your medicine?
+  km: ញ៉ាំថ្នាំហើយនៅ?
+  gloss: take = ញ៉ាំ
+  ctx: 🤒 ពេលម្នាក់ឈឺ
+  dir: LS
+  band: 2
+  art: took-pill-q
+  spk: f
+  note: និយាយពីថ្នាំ អង់គ្លេសប្រើ {take} អត់ប្រើ {eat} ទេ
+  reply: Yes, after lunch | ញ៉ាំហើយ ក្រោយបាយថ្ងៃត្រង់
+  scene: ល្ងាចហើយ អ្នកមកដល់ផ្ទះ សង្សារនៅផ្តាសាយ។ ពេទ្យឲ្យលេបថ្នាំក្រោយបាយថ្ងៃត្រង់។
+  find: pills, sick, tablet, លេបថ្នាំ, ផឹកថ្នាំ, ឈឺ
+  since: 2026-12
+
+- id: en-partner-can-i-have-a-hug
+  heading: ពាក្យផ្អែម
+  en: Can I have a hug?
+  km: ឱបខ្ញុំបន្តិចបានទេ?
+  gloss: hug = ឱប | of course = បានតើ | here = ណេះ
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Of course. Come here | បានតើ មកណេះមក
+  find: cuddle, hold me, sad, ឱបគ្នា, អោប, លួងចិត្ត
+  since: 2026-12
+
+- id: en-partner-call-in-five-minutes
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: I have a call in five minutes
+  km: ប្រាំនាទីទៀត ខ្ញុំមានប្រជុំតាមទូរស័ព្ទ
+  gloss: call = ប្រជុំតាមទូរស័ព្ទ | in = ទៀត
+  ctx: 💻 សង្សារធ្វើការនៅផ្ទះ
+  dir: L
+  band: 2
+  spk: m
+  note: គេច្រើនចង់សុំឲ្យអ្នកបន្ថយសំឡេង ហើយកុំទាន់ហៅគេ
+  reply: OK, I'll be quiet | អូខេ ខ្ញុំនឹងនៅស្ងៀម
+  find: meeting, work from home, online, Zoom, ប្រជុំអនឡាញ, ធ្វើការពីផ្ទះ, កុំរំខាន
+  since: 2026-12
+
+- id: en-partner-you-cooked-ill-clean-up
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: You cooked, so I'll clean up
+  km: អ្នកធ្វើម្ហូបហើយ ចាំខ្ញុំលាងចានវិញ
+  gloss: so = អញ្ចឹង
+  ctx: 🍽️ ញ៉ាំបាយរួច
+  dir: L
+  band: 2
+  spk: f
+  note: "{clean up} ក្រោយញ៉ាំបាយ គឺប្រមូលចាន លាងចាន ហើយជូតតុ"
+  reply: Thanks, honey | អរគុណ សម្លាញ់
+  find: wash the dishes, kitchen, លាងចាន, ចានឆ្នាំង, ជួយការងារផ្ទះ
+  since: 2026-12
+
+- id: en-partner-so-sweet-of-you
+  heading: ពាក្យផ្អែម
+  en: That's so sweet of you
+  km: អ្នកល្អចំពោះខ្ញុំណាស់
+  ctx: ❤️ ពេលធ្វើអីឲ្យគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: "{sweet} នៅទីនេះគឺចិត្តល្អ គួរឲ្យស្រឡាញ់ មិនមែនផ្អែមទេ"
+  chunks: That's | so sweet of you
+  find: kind, nice, thank you, gift, សប្បុរស, គួរឲ្យស្រឡាញ់, កាដូ
+  since: 2026-12
+
+- id: en-why-are-you-smiling
+  heading: ពាក្យផ្អែម
+  en: Why are you smiling?
+  km: ញញឹមអីហ្នឹង?
+  gloss: are you smiling = ញញឹម | here = នៅក្បែរខ្ញុំ
+  ctx: 😊 សង្សារសម្លឹងមើលអ្នក
+  dir: LS
+  band: 2
+  art: why-smiling-by-yourself
+  spk: f
+  reply: Because you're here | ព្រោះអ្នកនៅក្បែរខ្ញុំ
+  scene: សង្សារអង្គុយទល់មុខ អត់និយាយអី តែមើលមុខអ្នក ធ្មេញសស្ងាច។
+  find: happy, smile, flirt, ញញឹម, សប្បាយ, ញ៉ែ
+  since: 2026-12
+
+- id: en-partner-lets-not-fight
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: Let's not fight
+  km: កុំឈ្លោះគ្នាអី
+  gloss: fight = ឈ្លោះគ្នា
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 2
+  art: lets-not-fight
+  spk: m
+  note: "{fight} នៅទីនេះគឺឈ្លោះមាត់ មិនមែនវាយគ្នាទេ"
+  scene: អ្នក និងសង្សារចាប់ផ្តើមឡើងសំឡេងដាក់គ្នា ព្រោះរឿងញ៉ាំភីហ្សា ឬបាយ។
+  also: [en-dont-be-angry, en-lets-talk]
+  find: argue, argument, stop, ប្រកែកគ្នា, ទាស់គ្នា, ឈប់ឈ្លោះ
+  since: 2026-12
+
+- id: en-partner-are-we-ok
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: Are we OK?
+  km: យើងត្រូវគ្នាវិញហើយ មែនទេ?
+  gloss: OK = ត្រូវគ្នាវិញ
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: គេចង់ដឹងថាអ្នកលែងខឹងហើយនៅ មិនមែនសួរសុខទុក្ខទេ។ ខ្លះថា {Are we good?}
+  reply: Yes, we're OK | ត្រូវគ្នាវិញហើយតើ
+  scene: សង្សារញញឹមវិញហើយ។ ព្រឹកមិញប្រកែកគ្នាខ្លាំង អ្នកអត់ច្បាស់ថារឿងចប់ហើយឬនៅ។
+  also: [en-are-you-angry]
+  find: are we good, make up, forgive, ផ្សះផ្សា, បាត់ខឹង, ត្រូវគ្នា
+  since: 2026-12
+
+- id: en-partner-got-you-something
+  heading: ពាក្យផ្អែម
+  en: I got you something
+  km: ខ្ញុំមានទិញអីមកឲ្យ
+  gloss: got you = បានទិញឲ្យអ្នក | What is it = អីហ្នឹង
+  ctx: 🎁 មកដល់ផ្ទះ
+  dir: LS
+  band: 3
+  art: this-is-for-you
+  spk: m
+  reply: Thank you! What is it? | អរគុណ! អីហ្នឹង?
+  find: gift, present, surprise, កាដូ, អំណោយ, ទិញឲ្យ
+  since: 2026-12
+
+- id: en-partner-bathroom-all-yours
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: The bathroom's all yours
+  km: ខ្ញុំរួចហើយ ចូលបន្ទប់ទឹកទៅ
+  ctx: 🚿 ពេលព្រឹកនៅផ្ទះ
+  dir: L
+  band: 3
+  spk: m
+  note: "{all yours} នៅទីនេះមានន័យថា គេប្រើរួចហើយ ដល់វេនអ្នក"
+  find: toilet, shower, finished, your turn, បង្គន់, ងូតទឹក, ដល់វេន
+  since: 2026-12
+
+- id: en-partner-you-were-snoring
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: You were snoring last night
+  km: យប់មិញអ្នកគេងស្រមុក
+  gloss: Really = មែនអី
+  ctx: ☀️ ពេលព្រឹកនៅផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Really? Sorry! | មែនអី? សុំទោស!
+  scene: សង្សារសួរថាម៉េចមុខអ្នកស្លេក។ អ្នកគេងអត់លក់ ព្រោះសំឡេងពីច្រមុះគេពេញមួយយប់។
+  find: snore, sleep, noise, loud, ស្រមុក, គេងអត់លក់, សំឡេងខ្លាំង
+  since: 2026-12
+
+- id: en-partner-friends-coming-over
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: My friends are coming over tonight
+  km: យប់នេះមិត្តភក្តិខ្ញុំមកលេងផ្ទះ
+  ctx: 🏠 ប្រាប់សង្សារជាមុន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{come over} គឺមកលេងផ្ទះ។ បើមកតែម្នាក់៖ {My friend is coming over}"
+  reply: How many people? | ប៉ុន្មាននាក់?
+  find: visitors, guests, visit, party, មានភ្ញៀវ, មកលេង, ជប់លៀង
+  since: 2026-12
+
+- id: en-partner-share-the-housework
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: Let's share the housework
+  km: យើងចែកគ្នាធ្វើការងារផ្ទះណា
+  gloss: share = ចែកគ្នាធ្វើ
+  ctx: 🧹 ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{housework} គឺបោសផ្ទះ លាងចាន បោកខោអាវ។ {homework} គឺកិច្ចការសាលា"
+  scene: សង្សារអង្គុយលេងទូរស័ព្ទ អ្នកបោស លាង បោកម្នាក់ឯង។ អ្នកទាំងពីរទៅធ្វើការដូចគ្នា។
+  also: [en-partner-cant-do-everything]
+  find: chores, clean, help, sweep, បោសផ្ទះ, លាងចាន, បោកខោអាវ, ជួយគ្នា
+  since: 2026-12
+
+- id: en-partner-cant-do-everything
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: I can't do everything by myself
+  km: ខ្ញុំធ្វើទាំងអស់ហ្នឹងម្នាក់ឯងអត់កើតទេ
+  ctx: 🧺 ការងារពេញផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  scene: សង្សារសួរថាម៉េចហ្នឹង។ ខោអាវពេញកន្ត្រក ចានពេញឡាបូ អ្នកហត់ចង់យំ។
+  also: [en-partner-share-the-housework, en-can-you-help-me]
+  find: help me, chores, tired, too much, ជួយផង, ហត់, ការងារផ្ទះ
+  since: 2026-12
+
+- id: en-partner-dont-have-to-do-that
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: You don't have to do that
+  km: អត់បាច់ធ្វើឲ្យខ្ញុំទេ
+  gloss: It's OK = អត់អីទេ
+  ctx: ❤️ អ្នកជួយធ្វើអីឲ្យគេ
+  dir: L
+  band: 3
+  spk: m
+  note: គេក្រែងចិត្តអ្នក មិនមែនបន្ទោស ឬហាមទេ
+  reply: It's OK, I want to | អត់អីទេ ខ្ញុំចង់ធ្វើ
+  find: no need, chores, leave it, អត់ចាំបាច់, ក្រែងចិត្ត, ទុកចោលទៅ
+  since: 2026-12
+
+- id: en-partner-besides-rice
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Can we have something besides rice tonight?
+  km: ល្ងាចនេះ កុំញ៉ាំបាយ ញ៉ាំអីផ្សេងវិញបានទេ?
+  gloss: something = អីផ្សេង | tonight = ល្ងាចនេះ
+  ctx: 🍚 គិតពីម្ហូបល្ងាច
+  dir: L
+  band: 3
+  spk: m
+  note: គេមិនមែនថាម្ហូបអ្នកអត់ឆ្ងាញ់ទេ។ ជនបរទេសខ្លះអត់ទម្លាប់ញ៉ាំបាយរាល់ថ្ងៃ
+  reply: Sure. How about noodles? | បាន ចុះញ៉ាំមីវិញ ម៉េចដែរ?
+  find: dinner, food, bored, noodles, bread, ម្ហូបល្ងាច, ធុញបាយ, ប្តូរម្ហូប
+  since: 2026-12
+
+- id: en-partner-turn-on-subtitles
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Can you turn on the subtitles?
+  km: ជួយបើកអក្សររត់ពីក្រោមបានទេ?
+  ctx: 📺 មើលកុនជាមួយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់បានអក្សរអង់គ្លេស ថា {English subtitles}។ មើលបណ្តើរ ស្តាប់បណ្តើរ ឆាប់ចេះ
+  scene: អ្នកនិងសង្សារមើលកុនអង់គ្លេស។ គេនិយាយលឿនណាស់ តែបើបានអាន អ្នកយល់។
+  find: movie, film, TV, captions, Netflix, រឿង, ទូរទស្សន៍, អក្សរខាងក្រោម
+  since: 2026-12
+
+- id: en-partner-go-to-the-vet
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: She needs to go to the vet
+  km: ត្រូវយកវាទៅពេទ្យសត្វ
+  gloss: She = វា | take = យកទៅ | her = វា
+  ctx: 🐈 និយាយពីឆ្មានៅផ្ទះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{She} ត្រង់នេះគឺឆ្មា។ ជនបរទេសច្រើនរាប់សត្វចិញ្ចឹមដូចជាម្នាក់ក្នុងគ្រួសារ"
+  reply: I'll take her | ចាំខ្ញុំយកវាទៅ
+  find: cat, dog, pet, sick, animal, ឆ្មា, ឆ្កែ, សត្វចិញ្ចឹម, សត្វឈឺ
+  since: 2026-12
+
+- id: en-partner-what-happened-to-your-back
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: What happened to your back?
+  km: ខ្នងអ្នកកើតអីហ្នឹង?
+  ctx: 😟 សង្សារឃើញខ្នងអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: ជនបរទេសខ្លះអត់ដែលឃើញស្នាមកោសខ្យល់ទេ គេអាចស្មានថាមានគេវាយអ្នក
+  reply: It's from coining. It doesn't hurt | ស្នាមកោសខ្យល់ទេ អត់ឈឺទេ
+  find: marks, bruise, red, hurt, ស្នាម, ជាំ, កោសខ្យល់
+  since: 2026-12
+  gloss: from = មកពី
+
+- id: en-partner-its-called-coining
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: It's called coining
+  km: គេហៅថាកោសខ្យល់
+  ctx: 😟 សង្សារឃើញស្នាមក្រហម
+  dir: S
+  band: 3
+  art: coining
+  spk: f
+  note: ពន្យល់ថែម៖ {We rub the skin with a coin} យើងយកកាក់កោសលើស្បែក
+  scene: សង្សារភ័យ ព្រោះឃើញស្នាមក្រហមពេញខ្នងអ្នក។ ម្សិលមិញអ្នករងា ម៉ាក់យកកាក់និងប្រេងមកជួយ។
+  find: coin, rubbing, traditional medicine, red marks, ខ្យល់គ, ផ្តាសាយ, ស្នាម, ខ្នងក្រហម
+  since: 2026-12
+  answers: en-partner-what-happened-to-your-back
+
+- id: en-neither-of-us-can-cook
+  heading: រាល់ថ្ងៃនៅផ្ទះ
+  en: Neither of us can cook
+  km: យើងទាំងពីរអត់ចេះធ្វើម្ហូបទេ
+  gloss: neither of us = យើងទាំងពីរអត់ | can = ចេះ
+  ctx: 🍳 និយាយពីជីវិតនៅផ្ទះ
+  dir: LS
+  band: 3
+  spk: m
+  note: ក្នុង {neither} មានពាក្យអត់ស្រាប់ហើយ កុំថា {can't} ទៀត
+  scene: មិត្តសួរថាម៉េចបានអ្នក និងសង្សារហៅម្ហូបពីក្រៅរាល់ល្ងាច។ ចង្ក្រាននៅផ្ទះអត់ដែលបើកសោះ។
+  find: both, cooking, order food, us two, ទាំងពីរ, ធ្វើម្ហូប, អត់ចេះ
+  since: 2026-12
+
+- id: en-partner-dont-wait-up
+  heading: ចេញទៅ និងមកវិញ
+  en: Don't wait up for me
+  km: អត់បាច់ចាំខ្ញុំទេ ចូលគេងមុនទៅ
+  ctx: 👋 សង្សារចេញទៅពេលយប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{wait up} គឺចាំគេមកវិញសិន ទើបចូលគេង"
+  reply: OK. Have fun! | អូខេ លេងឲ្យសប្បាយណា!
+  find: late, go to sleep, going out, មកយប់ជ្រៅ, គេងមុន, ចេញលេង
+  since: 2026-12
+
+- id: en-partner-asking-if-were-married
+  heading: រៀបការ
+  en: They're asking if we're married
+  km: គេសួរថាយើងរៀបការហើយនៅ
+  gloss: if = ថាតើ | asking = សួរ
+  ctx: 🛍️ នៅផ្សារជាមួយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: បើសង្សារអត់ស្រួលចិត្ត ប្រាប់គេថា {They're just curious} គេគ្រាន់តែចង់ដឹងទេ
+  scene: សង្សារចង់ដឹងថាអ្នកលក់និយាយអី។ អ្នកលក់ចង្អុលអ្នកទាំងពីរ សួរជាខ្មែរថា «ការហើយនៅ?»
+  find: husband, wife, wedding, curious, ប្តី, ប្រពន្ធ, ការគ្នា, គេសួរ
+  since: 2026-12
+
+- id: en-partner-need-time-alone
+  heading: និយាយគ្នាឲ្យយល់
+  en: I need some time alone
+  km: ខ្ញុំចង់នៅម្នាក់ឯងបន្តិចសិន
+  ctx: 🛋️ ហត់ពេញមួយថ្ងៃ
+  dir: LS
+  band: 3
+  spk: m
+  note: ថែមថា {I'm not mad at you} ខ្ញុំអត់ខឹងអ្នកទេ គេនឹងអត់បារម្ភ
+  scene: សង្សារចង់ជជែកលេង។ អ្នកហត់ខួរក្បាលណាស់ ចង់ចូលបន្ទប់អង្គុយស្ងៀមៗសិន។
+  also: [en-partner-talk-later]
+  find: space, quiet, rest, leave me, នៅស្ងៀម, សម្រាក, កុំរំខាន
+  since: 2026-12
+
+- id: en-partner-need-to-tell-you-something
+  heading: និយាយគ្នាឲ្យយល់
+  en: I need to tell you something
+  km: ខ្ញុំមានរឿងចង់ប្រាប់អ្នក
+  gloss: something = រឿងមួយ | What is it = រឿងអី
+  ctx: 💬 ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  art: something-to-tell-you
+  spk: m
+  note: គេឮហើយ ច្រើនភ័យ។ បើមិនមែនរឿងធ្ងន់ ថែម {Don't worry}
+  reply: What is it? | រឿងអីហ្នឹង?
+  chunks: I need to | tell you something
+  find: talk, secret, serious, important, និយាយរឿង, រឿងសំខាន់, អាថ៌កំបាំង
+  since: 2026-12
+
+- id: en-partner-just-listen
+  heading: និយាយគ្នាឲ្យយល់
+  en: I just want you to listen
+  km: ខ្ញុំគ្រាន់តែចង់ឲ្យអ្នកស្តាប់ខ្ញុំប៉ុណ្ណឹង
+  ctx: ❤️ ប្រាប់រឿងពិបាកចិត្ត
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយមុនចាប់ផ្តើមរឿងក៏បាន គេនឹងដឹងថាអត់បាច់រកដំណោះស្រាយឲ្យទេ
+  scene: អ្នកកំពុងរៀបរាប់រឿងពិបាកចិត្ត។ សង្សារប្រាប់ថាត្រូវធ្វើអញ្ចេះ ត្រូវធ្វើអញ្ចុះ។
+  chunks: I just | want you to listen
+  find: advice, hear me, talk, sad, ដំបូន្មាន, ពិបាកចិត្ត, រឿងក្នុងចិត្ត
+  since: 2026-12
+
+- id: en-partner-a-little-homesick
+  heading: និយាយគ្នាឲ្យយល់
+  en: I'm feeling a little homesick
+  km: ខ្ញុំរាងនឹកស្រុក
+  gloss: call = តេទៅ
+  ctx: ❤️ សង្សារអង្គុយស្ងៀម
+  dir: L
+  band: 3
+  spk: f
+  note: "{homesick} គឺនឹកស្រុក នឹកផ្ទះ មិនមែនឈឺទេ"
+  reply: Do you want to call your mom? | ចង់តេទៅម៉ាក់ទេ?
+  find: miss home, family, sad, far away, នឹកផ្ទះ, នឹកគ្រួសារ, ឆ្ងាយផ្ទះ
+  since: 2026-12
+
+- id: en-partner-lonely-sometimes
+  heading: និយាយគ្នាឲ្យយល់
+  en: I feel lonely sometimes
+  km: ពេលខ្លះខ្ញុំមានអារម្មណ៍ឯកា
+  ctx: ❤️ និយាយពីចិត្តជាមួយសង្សារ
+  dir: LS
+  band: 3
+  art: so-lonely
+  spk: f
+  find: alone, sad, by myself, ម្នាក់ឯង, កណ្តោច, អផ្សុក
+  since: 2026-12
+
+- id: en-partner-feel-left-out
+  heading: និយាយគ្នាឲ្យយល់
+  en: I feel left out when you all speak Khmer
+  km: ពេលគ្រប់គ្នានិយាយខ្មែរ ខ្ញុំដូចជាអ្នកក្រៅអញ្ចឹង
+  gloss: for = ឲ្យ
+  ctx: 👥 ក្រោយជួបមិត្តភក្តិអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: "{left out} គឺគេអង្គុយជាមួយដែរ តែអត់បានចូលរួមនិយាយជាមួយគេ"
+  reply: Sorry, I'll translate for you | សុំទោស ចាំខ្ញុំបកប្រែឲ្យ
+  find: ignored, translate, language, alone, ភាសាខ្មែរ, ស្តាប់អត់បាន, អត់មានគេនិយាយជាមួយ
+  since: 2026-12
+
+- id: en-partner-not-listening-to-me
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: You're not listening to me
+  km: អ្នកអត់ស្តាប់ខ្ញុំសោះ
+  ctx: ❤️ កំពុងប្រកែកគ្នា
+  dir: LS
+  band: 3
+  art: you-never-listen-to-me
+  spk: f
+  note: ទន់ជាងនេះ ថា {Please listen to me} ស្តាប់ខ្ញុំសិនណា
+  chunks: You're not | listening to me
+  find: hear, ignore, attention, argue, អត់យកចិត្តទុកដាក់, ប្រកែក, ឈ្លោះ
+  since: 2026-12
+
+- id: en-partner-cool-down-first
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: I need to cool down first
+  km: ឲ្យខ្ញុំស្ងប់ចិត្តសិន
+  gloss: first = សិន
+  ctx: 😤 កំពុងប្រកែកគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{cool down} នៅទីនេះគឺឲ្យចិត្តស្ងប់សិន។ ថែម {Give me ten minutes} គេនឹងដឹងថាអ្នកមកវិញ"
+  scene: សង្សារចង់និយាយឲ្យចប់ឥឡូវ តែអ្នកខឹងឡើងញ័រដៃ។ អ្នកខ្លាចចេញពាក្យធ្ងន់ៗ។
+  also: [en-partner-talk-later, en-partner-need-time-alone, en-i-need-a-minute]
+  chunks: I need to | cool down first
+  find: calm down, angry, break, ស្ងប់, មួម៉ៅ, ក្តៅ, ឈ្លោះ
+  since: 2026-12
+
+- id: en-partner-i-overreacted
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: I'm sorry, I overreacted
+  km: សុំទោស ខ្ញុំធ្វើហួសហេតុពេក
+  gloss: It's OK = អត់អីទេ
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: L
+  band: 3
+  spk: m
+  reply: It's OK | អត់អីទេ
+  find: apologize, angry, too much, ខឹងពេក, សុំអភ័យទោស, ជ្រុល
+  since: 2026-12
+
+- id: en-partner-shouldnt-have-said-that
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: I shouldn't have said that
+  km: ខ្ញុំមិនគួរនិយាយអញ្ចឹងសោះ
+  gloss: said = និយាយ | that = អញ្ចឹង | shouldn't have = មិនគួរ
+  ctx: ❤️ ក្រោយឈ្លោះគ្នា
+  dir: LS
+  band: 3
+  art: shouldnt-have-said-that
+  spk: m
+  scene: សង្សារស្ងៀម ទឹកភ្នែករលីងរលោង។ អ្នកទើបថាគេមួយម៉ាត់ធ្ងន់ណាស់ ហើយស្តាយក្រោយ។
+  also: [en-sorry-was-wrong, en-so-sorry-about-that]
+  chunks: I shouldn't have | said that
+  find: regret, sorry, words, apologize, ស្តាយក្រោយ, ជ្រុលមាត់, សុំទោស
+  since: 2026-12
+
+- id: en-partner-still-a-little-upset
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: I'm still a little upset
+  km: ខ្ញុំនៅតែអន់ចិត្តបន្តិច
+  ctx: ❤️ ក្រោយសុំទោសគ្នារួច
+  dir: LS
+  band: 3
+  spk: f
+  note: បើក្នុងចិត្តនៅអន់ កុំថា {I'm fine} គេនឹងជឿថារឿងចប់ហើយ
+  find: sad, hurt, angry, not over it, ខឹង, ពិបាកចិត្ត, មិនទាន់បាត់
+  since: 2026-12
+
+- id: en-partner-wasnt-funny
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: That wasn't funny
+  km: រឿងហ្នឹងអត់គួរឲ្យសើចទេ
+  gloss: wasn't = អត់
+  ctx: 😐 ក្រោយលេងសើចជាមួយសង្សារ
+  dir: LS
+  band: 3
+  art: joke-went-too-far
+  spk: f
+  scene: សង្សារលាក់ទូរស័ព្ទអ្នក ឲ្យអ្នករកឡើងស្លន់ស្លោកន្លះម៉ោង រួចយកមកឲ្យវិញទាំងសើចក្អាកក្អាយ។
+  find: joke, tease, prank, mean, លេងសើច, កំប្លែង, ចំអន់
+  since: 2026-12
+
+- id: en-partner-said-youd-pick-me-up
+  heading: ឈ្លោះគ្នា ហើយត្រូវគ្នាវិញ
+  en: You said you'd pick me up
+  km: អ្នកថានឹងមកយកខ្ញុំតើ
+  ctx: 🌧️ ទើបមកដល់ផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  note: រំឭកគេពីអីដែលគេសន្យា ប្រើ {You said you'd} ដូចជា {You said you'd call}
+  reply: I'm so sorry, I forgot | សុំទោសណា ខ្ញុំភ្លេច
+  scene: ដល់ផ្ទះ អ្នកឃើញសង្សារអង្គុយមើលទូរទស្សន៍។ អ្នកឈរចាំគេក្រោមភ្លៀងកន្លះម៉ោង។
+  find: forgot, promise, waiting, ride, សន្យា, ភ្លេច, មកទទួល, ចាំយូរ
+  since: 2026-12
+
+- id: en-partner-who-are-you-texting
+  heading: និយាយគ្នាឲ្យយល់
+  en: Who are you texting?
+  km: ឆាតជាមួយអ្នកណាហ្នឹង?
+  gloss: texting = ឆាតជាមួយ | sister = ប្អូនស្រី
+  ctx: 📱 អង្គុយក្បែរសង្សារ
+  dir: LS
+  band: 3
+  art: who-chatting-with-q
+  spk: f
+  note: សួរដោយសំឡេងធម្មតា គេយល់ថាគ្រាន់តែចង់ដឹង។ សំឡេងធ្ងន់ គេយល់ថាអ្នកសង្ស័យ
+  reply: My sister | ប្អូនស្រីខ្ញុំ
+  find: message, chat, phone, jealous, ផ្ញើសារ, សារ, ប្រច័ណ្ឌ
+  since: 2026-12
+
+- id: en-partner-just-a-friend
+  heading: និយាយគ្នាឲ្យយល់
+  en: She's just a friend
+  km: គេគ្រាន់តែជាមិត្តភក្តិធម្មតាទេ
+  ctx: 📱 ឃើញឈ្មោះស្រីលើទូរស័ព្ទ
+  dir: LS
+  band: 3
+  art: just-a-friend
+  spk: m
+  note: និយាយពីស្រី {She's} និយាយពីប្រុស {He's}៖ {He's just a friend}
+  find: jealous, girl, relationship, មិត្តស្រី, ប្រច័ណ្ឌ, អត់មានអី
+  since: 2026-12
+  gloss: she's = គេ (ស្រី) | a = ម្នាក់
+
+- id: en-partner-felt-a-little-jealous
+  heading: និយាយគ្នាឲ្យយល់
+  en: I felt a little jealous
+  km: ពេលហ្នឹងខ្ញុំប្រច័ណ្ឌបន្តិច
+  gloss: jealous = ប្រច័ណ្ឌ
+  ctx: ❤️ និយាយពីរឿងយប់មិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{jealous} គឺប្រច័ណ្ឌផង ច្រណែនផង។ ពេលអ្នកបានទៅលេងឆ្ងាយ មិត្តថា {I'm so jealous!} គឺគេច្រណែនលេងទេ"
+  find: envy, girl, boy, trust, ហួងហែង, ច្រណែន, សង្ស័យ
+  since: 2026-12
+
+- id: en-partner-nothing-to-worry-about
+  heading: និយាយគ្នាឲ្យយល់
+  en: You have nothing to worry about
+  km: អត់មានអីត្រូវបារម្ភទេ
+  ctx: ❤️ អ្នកសួរពីមិត្តគេ
+  dir: L
+  band: 3
+  spk: m
+  note: "{nothing} គឺអត់មានអីសោះ អញ្ចឹងកុំថែម {not} ឬ {don't} ទៀត"
+  find: don't worry, relax, trust me, កុំបារម្ភ, កុំខ្វល់, ទុកចិត្ត
+  since: 2026-12
+
+- id: en-partner-not-comfortable-with-that
+  heading: និយាយគ្នាឲ្យយល់
+  en: I'm not comfortable with that
+  km: រឿងហ្នឹង ខ្ញុំអត់ស្រួលក្នុងចិត្តទេ
+  gloss: comfortable = ស្រួលចិត្ត
+  ctx: 💬 ពិភាក្សាគ្នាជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: f
+  note: ជាពាក្យគួរសម ប្រាប់ថាអត់យល់ព្រម ដោយអត់បាច់ខឹង
+  scene: សង្សារសុំឲ្យសង្សារចាស់គេមកស្នាក់ផ្ទះអ្នកមួយអាទិត្យ។ អ្នកចង់ប្រាប់ត្រង់ៗ តែអត់ចង់ឈ្លោះ។
+  chunks: I'm not | comfortable with that
+  find: uncomfortable, say no, refuse, ពិបាកចិត្ត, អត់យល់ព្រម, បដិសេធ
+  since: 2026-12
+
+- id: en-partner-do-we-really-need-it
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: Do we really need it?
+  km: យើងត្រូវការមែនអី?
+  ctx: 🛒 មើលឥវ៉ាន់លើអនឡាញ
+  dir: LS
+  band: 3
+  spk: m
+  find: buy, expensive, save money, shopping, ទិញ, ខ្ជះខ្ជាយ, ថ្លៃ, សន្សំ
+  since: 2026-12
+
+- id: en-partner-save-more-money
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: We should save more money
+  km: យើងគួរសន្សំលុយឲ្យច្រើនជាងមុន
+  gloss: save = សន្សំ
+  ctx: 💵 ចុងខែជាមួយសង្សារ
+  dir: LS
+  band: 3
+  art: lets-save-money
+  spk: f
+  find: savings, spend less, bank, budget, ទុកលុយ, ចាយ, ប្រាក់សន្សំ
+  since: 2026-12
+
+- id: en-partner-pay-my-share
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: I want to pay my share
+  km: ខ្ញុំចង់ចេញលុយចំណែកខ្ញុំដែរ
+  gloss: share = ចំណែក
+  ctx: 💵 គិតលុយជាមួយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: "{share} នៅទីនេះគឺចំណែកម្នាក់ៗ។ ចង់ចេញម្នាក់ពាក់កណ្តាល ថា {Let's split it}"
+  scene: រាល់ខែ សង្សារបង់ថ្លៃជួលផ្ទះម្នាក់ឯង។ ឥឡូវអ្នកក៏មានប្រាក់ខែដែរ អត់ចង់ពឹងគេរហូតទេ។
+  find: split, half, bill, ចែកគ្នាបង់, ពាក់កណ្តាល, បង់លុយ
+  since: 2026-12
+
+- id: en-partner-figure-it-out
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: We'll figure it out
+  km: យើងគង់តែរកវិធីបានទេ
+  ctx: ❤️ មានរឿងពិបាកដោះស្រាយ
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់ទាន់ដឹងធ្វើម៉េចទេ តែចង់ឲ្យអ្នកកុំបារម្ភ ចាំគិតជាមួយគ្នា
+  find: solve, problem, find a way, don't worry, ដោះស្រាយ, បញ្ហា, រកផ្លូវ
+  since: 2026-12
+
+- id: en-partner-talk-to-the-landlord
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: Can you talk to the landlord for me?
+  km: ជួយនិយាយជាមួយម្ចាស់ផ្ទះឲ្យខ្ញុំបានទេ?
+  gloss: for = ឲ្យ | should I = ឲ្យខ្ញុំ
+  ctx: 🏠 ផ្ទះជួលមានបញ្ហា
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure. What should I say? | បាន ឲ្យខ្ញុំនិយាយថាម៉េច?
+  find: owner, rent, house, apartment, translate, ថៅកែផ្ទះ, ផ្ទះជួល, ថ្លៃផ្ទះ
+  since: 2026-12
+
+- id: en-partner-lucky-to-have-you
+  heading: ពាក្យផ្អែម
+  en: I'm so lucky to have you
+  km: ខ្ញុំសំណាងណាស់ដែលមានអ្នក
+  ctx: ❤️ ប្រាប់សង្សារ
+  dir: LS
+  band: 3
+  art: lucky-to-have-you
+  spk: m
+  find: grateful, love, happy, sweet, ស្រឡាញ់, សប្បាយចិត្ត, ដឹងគុណ
+  since: 2026-12
+
+- id: en-cant-imagine-life-without-you
+  heading: ពាក្យផ្អែម
+  en: I can't imagine life without you
+  km: បើគ្មានអ្នក ខ្ញុំអត់ដឹងរស់យ៉ាងម៉េចទេ
+  gloss: imagine = ស្រមៃ | life = ជីវិត | without = គ្មាន
+  ctx: ❤️ ជាមួយសង្សារ
+  dir: LS
+  band: 3
+  spk: m
+  chunks: I can't imagine | life without you
+  scene: ខួបប្រាំឆ្នាំហើយ។ អ្នកកាន់ដៃសង្សារ គេនៅក្បែរអ្នករាល់ថ្ងៃ ទាំងសុខទាំងទុក្ខ។
+  also: [en-partner-lucky-to-have-you]
+  find: love, need you, forever, ស្រលាញ់, រស់អត់បាន, ខ្វះអ្នក
+  since: 2026-12
+
+- id: en-partner-never-see-each-other
+  heading: និយាយគ្នាឲ្យយល់
+  en: I feel like we never see each other
+  km: យើងដូចជាអត់សូវបានជួបគ្នាទេ
+  gloss: see = ជួប | on = នៅ
+  ctx: ❤️ អ្នកទាំងពីររវល់រាល់ថ្ងៃ
+  dir: L
+  band: 4
+  spk: f
+  note: "{never} នៅទីនេះគឺកម្របានជួបគ្នា មិនមែនអត់ដែលជួបសោះទេ"
+  reply: Let's go out on Sunday | ថ្ងៃអាទិត្យ តោះចេញទៅលេង
+  find: busy, work, no time, miss you, រវល់, អត់មានពេល, ជួបគ្នា
+  since: 2026-12
+
+- id: en-partner-us-in-five-years
+  heading: រៀបការ
+  en: Where do you see us in five years?
+  km: ប្រាំឆ្នាំទៀត អ្នកគិតថាយើងទៅជាម៉េចដែរ?
+  gloss: Where = ទៅជាម៉េច | see = គិតឃើញ | in five years = ប្រាំឆ្នាំទៀត
+  ctx: ❤️ អង្គុយលេងជាមួយសង្សារ
+  dir: L
+  band: 4
+  spk: m
+  note: គេអត់សួររកទីកន្លែងទេ គេចង់ដឹងថាអ្នកគិតពីអនាគតជាមួយគេម៉េចដែរ
+  reply: Together, in our own house | នៅជាមួយគ្នា ក្នុងផ្ទះផ្ទាល់ខ្លួន
+  find: future, plan, dream, children, អនាគត, គម្រោង, ក្តីស្រមៃ, ក្តីសុបិន
+  since: 2026-12
+
+- id: en-partner-can-you-see-us
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: Can you see us?
+  km: ឃើញពួកយើងទេ?
+  gloss: can you see = ឃើញទេ | us = ពួកយើង
+  ctx: 📱 ចាប់ផ្តើមតេវីដេអូ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើនៅតែម្នាក់ឯង និយាយថា {Can you see me?}
+  reply: Yes! Hi, everyone! | ឃើញហើយ! សួស្តីទាំងអស់គ្នា!
+  find: video call, camera, screen, តេឃើញមុខ, វីដេអូខល, កាមេរ៉ា
+  since: 2026-12
+
+- id: en-partner-what-time-there
+  heading: ពេលនៅឆ្ងាយគ្នា
+  topic: everyone
+  en: What time is it there?
+  km: ឥឡូវខាងនោះម៉ោងប៉ុន្មានហើយ?
+  gloss: what time is it = ម៉ោងប៉ុន្មានហើយ | there = ខាងនោះ | it's nine = ម៉ោងប្រាំបួន | here = ខាងនេះ
+  ctx: 🕒 តេគ្នាឆ្លងប្រទេស
+  dir: LS
+  band: 2
+  spk: m
+  chunks: What time | is it there?
+  note: "{there} គឺខាងគេ {here} គឺខាងយើង។ ពេលឆ្លើយ កុំភ្លេចប្តូរ"
+  reply: It's nine at night here | ខាងនេះម៉ោងប្រាំបួនយប់
+  scene: អ្នកតេទៅមិត្តនៅអាមេរិក ឃើញមេឃក្រៅបង្អួចងងឹតសូន្យ។ នៅនេះទើបថ្ងៃត្រង់។
+  find: time difference, time zone, hour, ម៉ោងខុសគ្នា, ខុសម៉ោង, នៅស្រុកគេ
+  since: 2026-12
+
+- id: en-partner-say-hi-grandma
+  heading: ជាមួយកូន
+  en: Say hi to Grandma!
+  km: ជម្រាបសួរយាយទៅកូន!
+  gloss: say hi to = ជម្រាបសួរ
+  ctx: 👶 កូននៅមុខកាមេរ៉ា
+  dir: LS
+  band: 2
+  art: say-hello-to-grandma
+  spk: f
+  note: បង្រៀនកូនឲ្យអរគុណ ក៏និយាយអញ្ចឹងដែរ៖ {Say thank you to Grandma!}
+  scene: កំពុងតេវីដេអូ ម្តាយក្មេកបក់ដៃញញឹម។ កូនអ្នកពួនក្រោយខ្នងអ្នក អត់មាត់សោះ។
+  find: grandmother, hello, greet, kid, ចៅ, ជីដូន, លើកដៃសំពះ, សួស្តី
+  since: 2026-12
+
+- id: en-partner-wish-you-were-here
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: I wish you were here
+  km: ចង់ឲ្យអ្នកនៅទីនេះជាមួយខ្ញុំណាស់
+  gloss: were = នៅ | here = ទីនេះ
+  ctx: ❤️ សង្សារនៅឆ្ងាយ
+  dir: LS
+  band: 2
+  spk: f
+  chunks: false
+  note: "{I wish} គឺចង់ឲ្យមាន តែពេលនេះអត់មាន។ ទោះនិយាយពីពេលនេះ ក៏នៅតែប្រើ {were}"
+  scene: អ្នកផ្ញើរូបថ្ងៃលិចនៅមាត់ទន្លេឲ្យសង្សារ។ អ្នកអង្គុយម្នាក់ឯង គេនៅឯស្រុកគេ។
+  also: [en-i-miss-you]
+  find: far away, long distance, lonely, នឹក, ឆ្ងាយគ្នា, ម្នាក់ឯង
+  since: 2026-12
+
+- id: en-partner-did-i-wake-you
+  heading: ពេលនៅឆ្ងាយគ្នា
+  topic: everyone
+  en: Did I wake you up?
+  km: ខ្ញុំធ្វើឲ្យអ្នកភ្ញាក់ពីគេងមែនទេ?
+  gloss: did I = ខ្ញុំ | I was = ខ្ញុំ | wake you up = ធ្វើឲ្យអ្នកភ្ញាក់
+  ctx: 📱 តេចំយប់ជ្រៅ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I was still up} គឺនៅអត់ទាន់គេង មិនមែនឡើងទៅណាទេ"
+  reply: No, I was still up | អត់ទេ ខ្ញុំអត់ទាន់គេងទេ
+  scene: មិត្តនៅបរទេសលើកទូរស័ព្ទ សំឡេងស្អកៗ។ អ្នកគិតម៉ោងច្រឡំ ខាងគេយប់ជ្រៅ។
+  find: sleeping, asleep, late, call, ដាស់, គេង, យប់ជ្រៅ, រំខាន
+  since: 2026-12
+
+- id: en-partner-speak-khmer-with-grandma
+  heading: ជាមួយកូន
+  en: Speak Khmer with Grandma
+  km: និយាយខ្មែរជាមួយយាយណាកូន
+  ctx: 👵 ប្រាប់កូន
+  dir: S
+  band: 3
+  spk: f
+  note: បើយាយខាងបរទេសវិញ ប្តូរជា {Speak English with Grandma}
+  scene: ចៅឆ្លើយយាយជាអង់គ្លេសយ៉ាងវែង។ យាយញញឹម តែស្តាប់អត់បានមួយម៉ាត់។
+  find: grandmother, language, bilingual, kid, ចៅ, ជីដូន, ភាសាខ្មែរ, កូនកាត់
+  since: 2026-12
+
+- id: en-partner-cant-wait-to-see-you
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: I can't wait to see you
+  km: អន្ទះសារចង់ជួបអ្នកណាស់
+  gloss: see you = ជួបអ្នក
+  ctx: ❤️ ជិតដល់ថ្ងៃមកលេង
+  dir: LS
+  band: 2
+  spk: m
+  chunks: I can't wait | to see you
+  note: "{can't wait} គឺចង់ឲ្យឆាប់ដល់ មិនមែនប្រាប់ថាចាំអត់បានទេ"
+  find: excited, soon, looking forward, visit, អន្ទះសារ, រង់ចាំ, នឹក
+  since: 2026-12
+
+- id: en-partner-finally-meet-you
+  heading: ជួបគ្រួសារសង្សារ
+  en: It's so nice to finally meet you!
+  km: ទីបំផុតបានជួបគ្នាហើយ សប្បាយចិត្តណាស់!
+  gloss: nice to = សប្បាយចិត្តដែលបាន | too = ដែរ
+  ctx: 🤗 ជួបម្តាយសង្សារលើកដំបូង
+  dir: L
+  band: 3
+  spk: f
+  note: "{finally} គឺចាំយូរហើយ ទើបបាន។ គេអាចឱបអ្នកភ្លាម ស្រុកគេធម្មតាទេ"
+  reply: It's so nice to meet you too! | ខ្ញុំក៏សប្បាយចិត្តណាស់ដែរ!
+  find: first meeting, mother-in-law, parents, ម្តាយក្មេក, ស្គាល់គ្នា, លើកដំបូង
+  since: 2026-12
+
+- id: en-partner-did-you-book-flight
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: Did you book your flight?
+  km: កក់សំបុត្រយន្តហោះហើយនៅ?
+  gloss: flight = សំបុត្រយន្តហោះ | land = ទៅដល់ | on Friday = ថ្ងៃសុក្រ
+  ctx: ✈️ រៀបផែនការទៅលេងគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: "{book} ត្រង់នេះគឺកក់ទុក មិនមែនសៀវភៅទេ"
+  reply: Yes, I land on Friday | កក់ហើយ ថ្ងៃសុក្រខ្ញុំទៅដល់
+  find: ticket, plane, airline, reserve, ទិញសំបុត្រ, កប៉ាល់ហោះ, ជើងហោះហើរ
+  since: 2026-12
+
+- id: en-partner-gift-for-your-parents
+  heading: ជួបគ្រួសារសង្សារ
+  en: What should I get your parents?
+  km: គួរទិញអីជូនប៉ាម៉ាក់អ្នក?
+  gloss: get = ទិញឲ្យ | always = តែងតែ
+  ctx: 🎁 មុនទៅលេងគេ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{get} ត្រង់នេះគឺទិញឲ្យ។ អាចសួរពីម្នាក់ក៏បាន៖ {What should I get your mom?}"
+  reply: Fruit is always nice | ទិញផ្លែឈើទៅ ល្អហើយ
+  scene: អាទិត្យក្រោយអ្នកជួបម៉ាក់ប៉ាសង្សារ។ អ្នកអត់ចង់ទៅដៃទទេ តែអត់ដឹងគាត់ចូលចិត្តអី។
+  find: gift, present, bring, buy, កាដូ, អំណោយ, ឪពុកម្តាយក្មេក
+  since: 2026-12
+
+- id: en-partner-this-is-from-my-mom
+  heading: ជួបគ្រួសារសង្សារ
+  en: This is from my mom
+  km: នេះម៉ាក់ខ្ញុំផ្ញើមកជូន
+  ctx: 🎁 ដល់ផ្ទះឪពុកម្តាយសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរបាន ដូចជា {from my family} គឺពីគ្រួសារខ្ញុំ
+  scene: អ្នកហុចម្រេចកំពតមួយកញ្ចប់ឲ្យម្តាយសង្សារ។ មុនឡើងយន្តហោះ ម្តាយអ្នកខ្ចប់វាទុកឲ្យគាត់។
+  find: gift, present, souvenir, កាដូ, អំណោយ, ផ្ញើ, ម្តាយ
+  since: 2026-12
+
+- id: en-partner-speak-both-languages
+  heading: ជាមួយកូន
+  en: Does she speak both languages?
+  km: កូនចេះនិយាយទាំងពីរភាសាទេ?
+  gloss: she = កូន (ស្រី) | both languages = ទាំងពីរភាសា
+  ctx: 👶 គេសួរពីកូនស្រី
+  dir: L
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {both} ដាក់ចុងអណ្តាតប៉ះធ្មេញ ហើយផ្លុំខ្យល់ស្រាលៗ
+  reply: Yes, Khmer and English | បាទ/ចាស ទាំងខ្មែរ ទាំងអង់គ្លេស
+  find: bilingual, two languages, kid, ពីរភាសា, កូនកាត់, អង់គ្លេស
+  since: 2026-12
+
+- id: en-visa-when-married
+  heading: សម្ភាសវីសា
+  en: When did you get married?
+  km: រៀបការពីពេលណា?
+  gloss: in = នៅ
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{did} ប្រាប់ថាសួររឿងកន្លងទៅហើយ។ បើគេសួរថា {When are you getting married?} គឺមិនទាន់ការ"
+  reply: Last year, in March | ឆ្នាំមុន ខែមីនា
+  find: interview, embassy, wedding, សម្ភាស, ស្ថានទូត, ថ្ងៃការ
+  since: 2026-12
+
+- id: en-visa-first-meet-in-person
+  heading: សម្ភាសវីសា
+  en: When did you first meet in person?
+  km: ជួបគ្នាផ្ទាល់លើកដំបូងពីពេលណា?
+  gloss: in person = ផ្ទាល់មុខ | in = នៅ
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{in person} គឺជួបផ្ទាល់មុខ។ ពេលឆាត ឬតេវីដេអូ អត់រាប់ទេ"
+  reply: Two years ago, in Siem Reap | ពីរឆ្នាំមុន នៅសៀមរាប
+  find: interview, embassy, online, face to face, សម្ភាស, ស្ថានទូត, ស្គាល់គ្នា
+  since: 2026-12
+
+- id: en-partner-go-ahead-open-it
+  heading: ជួបគ្រួសារសង្សារ
+  en: Go ahead, open it!
+  km: បើកមើលទៅ អត់អីទេ!
+  gloss: go ahead = ធ្វើទៅ អត់អីទេ
+  ctx: 🎁 ទើបហុចកាដូឲ្យគេ
+  dir: LS
+  band: 3
+  spk: m
+  note: ស្រុកគេច្រើនបើកកាដូនៅមុខអ្នកឲ្យតែម្តង ហើយអ្នកឲ្យចង់ឃើញគេសប្បាយចិត្ត
+  scene: ម្តាយសង្សារកាន់កាដូអ្នកជាប់ដៃ មើលមុខអ្នក ដូចចាំអ្នកប្រាប់អី។
+  find: gift, present, unwrap, box, កាដូ, អំណោយ, ប្រអប់
+  since: 2026-12
+
+- id: en-partner-can-i-open-it-now
+  heading: ជួបគ្រួសារសង្សារ
+  en: Can I open it now?
+  km: ខ្ញុំបើកមើលឥឡូវបានទេ?
+  gloss: can I = ខ្ញុំអាច | of course = បានតើ
+  ctx: 🎁 ទើបទទួលកាដូ
+  dir: S
+  band: 3
+  spk: f
+  note: សួរសិនអញ្ចេះ ស្តាប់ទៅគួរសម។ បើកមើលហើយ កុំភ្លេចថា {I love it, thank you!}
+  reply: Of course! | បានតើ!
+  reply_by: them
+  scene: ម្តាយសង្សារហុចប្រអប់កាដូមួយឲ្យអ្នក។ អ្នកអត់ដឹងថាស្រុកគេត្រូវទុកសិនឬអត់។
+  find: gift, present, unwrap, box, កាដូ, អំណោយ, ស្រាយ
+  since: 2026-12
+
+- id: en-partner-you-shouldnt-have
+  heading: ជួបគ្រួសារសង្សារ
+  en: Oh, you shouldn't have!
+  km: អូយ ពិបាកទិញធ្វើអី!
+  gloss: oh = អូយ | something small = របស់តិចតួច | shouldn't have = អត់បាច់ទិញមកទេ
+  ctx: 🎁 គេទទួលកាដូពីអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: គេអរគុណដោយក្រែងចិត្ត មិនមែនបន្ទោសទេ។ កុំសុំទោស ហើយកុំយកទៅវិញណា
+  reply: It's just something small | របស់តិចតួចទេ
+  find: gift, present, thank you, កាដូ, អំណោយ, ក្រែងចិត្ត
+  since: 2026-12
+
+- id: en-partner-what-time-land
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: What time do you land?
+  km: យន្តហោះចុះម៉ោងប៉ុន្មាន?
+  gloss: do you = អ្នក | ten = ម៉ោងដប់
+  ctx: ✈️ មុនថ្ងៃហោះមួយថ្ងៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{land} គឺយន្តហោះចុះដល់ដី។ ពេលហោះឡើងវិញ គេថា {take off}"
+  reply: At ten in the morning | ម៉ោងដប់ព្រឹក
+  find: arrive, arrival, plane, flight, airport, មកដល់, កប៉ាល់ហោះ, ព្រលានយន្តហោះ
+  since: 2026-12
+
+- id: en-partner-meet-you-at-airport
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: I'll meet you at the airport
+  km: ខ្ញុំទៅចាំអ្នកនៅព្រលានយន្តហោះណា
+  gloss: meet = ទៅចាំទទួល | at the airport = នៅព្រលានយន្តហោះ
+  ctx: ✈️ សង្សារជិតមកដល់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{meet} ត្រង់នេះគឺទៅរង់ចាំទទួល។ ក៏ឮ {I'll pick you up} ដែរ ពេលមានឡានឬម៉ូតូទៅយក"
+  scene: សង្សារបារម្ភ ព្រោះយន្តហោះមកដល់យប់ជ្រៅ។ អ្នកទំនេរ អត់ចង់ឲ្យគេរកឡានម្នាក់ឯងទេ។
+  find: pick up, arrive, plane, flight, ទៅយក, មកដល់, កប៉ាល់ហោះ
+  since: 2026-12
+
+- id: en-partner-would-you-like-seconds
+  heading: ជួបគ្រួសារសង្សារ
+  en: Would you like seconds?
+  km: ញ៉ាំមួយចានទៀតទេ?
+  gloss: seconds = ថែមទៀត | please = សុំ | good = ឆ្ងាញ់
+  ctx: 🍽️ ចានអ្នកអស់ហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: "{seconds} ត្រង់នេះមិនមែនវិនាទីទេ គឺម្ហូបដែលដួសលើកទីពីរ"
+  reply: Yes, please. It's so good! | បាទ/ចាស សុំថែម ឆ្ងាញ់ណាស់!
+  find: more food, second helping, eat, dinner, ថែមបាយ, ដួស, ម្ហូប
+  since: 2026-12
+
+- id: en-partner-dont-have-to-finish
+  heading: ជួបគ្រួសារសង្សារ
+  en: You don't have to finish it
+  km: ញ៉ាំអត់អស់ក៏អត់អីដែរ
+  gloss: finish = ញ៉ាំឲ្យអស់ | full = ឆ្អែត
+  ctx: 🍽️ ចានអ្នកនៅសល់ច្រើន
+  dir: L
+  band: 3
+  spk: f
+  note: គេនិយាយដោយចិត្តល្អ មិនមែនអន់ចិត្តទេ។ {don't have to} គឺអត់បាច់ មិនមែនហាមទេ
+  reply: It's delicious, but I'm full | ឆ្ងាញ់ណាស់ តែខ្ញុំឆ្អែតហើយ
+  find: full, leftovers, plate, eat, ឆ្អែត, សល់, ចាន, បាយ
+  since: 2026-12
+
+- id: en-partner-let-me-do-dishes
+  heading: ជួបគ្រួសារសង្សារ
+  topic: everyone
+  en: Let me do the dishes
+  km: ចាំខ្ញុំលាងចានឲ្យ
+  ctx: 🍽️ ញ៉ាំរួចនៅផ្ទះគេ
+  dir: LS
+  band: 3
+  art: ill-wash-dishes
+  spk: m
+  note: "{Let me} ប្រើពេលស្នើជួយគេ។ {do the dishes} គឺលាងទាំងចាន ទាំងឆ្នាំង"
+  scene: ម្តាយមិត្តបរទេសដើរសំដៅឡាបូ ពេលញ៉ាំបាយរួច។ អ្នកចង់ឲ្យគាត់អង្គុយសម្រាក។
+  find: wash, plates, help, kitchen, clean up, លាងឆ្នាំង, ជួយ, ផ្ទះបាយ
+  since: 2026-12
+
+- id: en-partner-when-getting-married
+  heading: រៀបការ
+  en: When are you two getting married?
+  km: ពេលណារៀបការ?
+  gloss: are = នឹង
+  ctx: 💍 មិត្តសង្សារសួរលេង
+  dir: L
+  band: 3
+  spk: f
+  note: បើអត់ចង់ឆ្លើយ ញញឹមហើយថា {We'll see!} គឺចាំមើលសិន
+  reply: Maybe next year | ប្រហែលឆ្នាំក្រោយ
+  find: wedding, engaged, marriage, ការ, អាពាហ៍ពិពាហ៍, មង្គលការ, ភ្ជាប់ពាក្យ
+  since: 2026-12
+
+- id: en-partner-ask-my-parents-first
+  heading: រៀបការ
+  en: Please ask my parents first
+  km: ទៅសួរប៉ាម៉ាក់ខ្ញុំសិនណា
+  gloss: first = សិន
+  ctx: 💍 សង្សារចង់រៀបការ
+  dir: S
+  band: 4
+  spk: f
+  note: ចុងពាក្យ {ask} មានទាំង s ទាំង k។ អានយឺតៗសិន កុំឲ្យបាត់
+  scene: សង្សារលុតជង្គង់ ហុចចិញ្ចៀនមក។ អ្នកសប្បាយចិត្ត តែរឿងហ្នឹងចាស់ៗត្រូវដឹងមុន។
+  find: proposal, permission, marry, ring, ចូលស្តី, ដណ្តឹង, រៀបការ, ចិញ្ចៀន
+  since: 2026-12
+
+- id: en-partner-they-say-handsome
+  heading: នាំសង្សារមកផ្ទះ
+  en: They say you're very handsome
+  km: គេថាអ្នកសង្ហាណាស់
+  gloss: they = គេ | say = ថា
+  ctx: 👪 បកប្រែឲ្យសង្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: បើសង្សារជាស្រី ថា {They say you're very beautiful}
+  scene: សង្សារបារម្ភថាមីងៗនិយាយដើមគេ។ តាមពិត មីងៗសរសើរមុខគាត់អត់ដាច់ពីមាត់។
+  find: translate, compliment, good-looking, relatives, បកប្រែ, សរសើរ, បងប្អូន
+  since: 2026-12
+
+- id: en-partner-what-call-your-dad
+  heading: នាំសង្សារមកផ្ទះ
+  en: What should I call your dad?
+  km: ឲ្យខ្ញុំហៅប៉ាអ្នកថាម៉េច?
+  gloss: what = ថាម៉េច | call = ហៅ
+  ctx: 👪 មុនទៅផ្ទះអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: "{Uncle} គឺពូ ឬអ៊ំប្រុស។ បើគេសួរពីម៉ាក់ ឆ្លើយថា {Just call her Auntie}"
+  reply: Just call him Uncle | ហៅគាត់ថាពូបានហើយ
+  find: name, father, uncle, address, ពូ, អ៊ំ, ឪពុក, ហៅឈ្មោះ
+  since: 2026-12
+
+- id: en-visa-photos-together
+  heading: សម្ភាសវីសា
+  en: Do you have any photos together?
+  km: មានរូបថតជាមួយគ្នាទេ?
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ច្រើនសន្លឹក ថា {here they are}។ មួយសន្លឹក ថា {here it is}
+  reply: Yes, here they are | មាន នៅនេះ
+  find: picture, proof, evidence, interview, ភស្តុតាង, សម្ភាស, ស្ថានទូត
+  since: 2026-12
+
+- id: en-visa-met-your-parents
+  heading: សម្ភាសវីសា
+  en: Has he met your parents?
+  km: គាត់ជួបប៉ាម៉ាក់អ្នកហើយនៅ?
+  gloss: has = តើ
+  ctx: 🛂 គេសួរពីសង្សារអ្នក
+  dir: L
+  band: 4
+  spk: f
+  note: បើសង្សារជាស្រី គេសួរថា {Has she met your parents?}
+  reply: Yes, many times | ជួបហើយ ច្រើនដង
+  find: interview, family, boyfriend, husband, សម្ភាស, ឪពុកម្តាយ, សង្សារ
+  since: 2026-12
+
+- id: en-partner-getting-so-big
+  heading: ជាមួយកូន
+  en: She's getting so big!
+  km: ឆាប់ធំណាស់ហ្ន៎!
+  gloss: she's = កូន (ស្រី) | she'll be = កូននឹងគម្រប់ | five = ប្រាំឆ្នាំ | getting = ឡើង
+  ctx: 👶 ជីតាឃើញចៅតាមវីដេអូ
+  dir: L
+  band: 3
+  spk: m
+  note: "{big} ត្រង់នេះគឺធំ មិនមែនធាត់ទេ។ ក្មេងប្រុស គេថា {He's getting so big!}"
+  reply: She'll be five next month | ខែក្រោយគម្រប់ប្រាំឆ្នាំហើយ
+  find: grow up, tall, grandchild, age, ធំឡើង, ចៅ, អាយុ
+  since: 2026-12
+
+- id: en-partner-can-we-talk-money
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: Can we talk about money?
+  km: និយាយគ្នារឿងលុយបន្តិចបានទេ?
+  gloss: what's = អីគេ | on your mind = ក្នុងចិត្តអ្នក
+  ctx: 💬 អង្គុយជាមួយសង្សារពេលល្ងាច
+  dir: LS
+  band: 3
+  spk: f
+  note: "{What's on your mind?} គឺសួរថាកំពុងគិតឬបារម្ភរឿងអី"
+  reply: Sure. What's on your mind? | បាន កំពុងគិតរឿងអី?
+  find: budget, spend, save, couple, លុយកាក់, ចំណាយ, សន្សំ, ប្តីប្រពន្ធ
+  since: 2026-12
+
+- id: en-partner-whats-money-for
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: What's the money for this time?
+  km: លុយលើកនេះសម្រាប់អី?
+  gloss: this time = លើកនេះ
+  ctx: 💬 អ្នកផ្ញើលុយទៅស្រុក
+  dir: L
+  band: 3
+  spk: m
+  note: "{this time} គឺលើកនេះ។ ច្រើនតែគេគ្រាន់តែចង់យល់ ប្រាប់គេត្រង់ៗទៅល្អជាង"
+  reply: My mom needs medicine | ម៉ាក់ខ្ញុំត្រូវការថ្នាំ
+  find: send money, support, transfer, home, វេរលុយ, ផ្ញើលុយ, ជួយគ្រួសារ
+  since: 2026-12
+
+- id: en-partner-for-brothers-school
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: It's for my brother's school
+  km: សម្រាប់ប្អូនប្រុសខ្ញុំរៀន
+  gloss: my brother's school = សាលាប្អូនប្រុសខ្ញុំ
+  ctx: 💬 សង្សារសួររឿងលុយ
+  dir: S
+  band: 3
+  spk: f
+  note: ចុង {brother's} មានសំឡេង s ស្រាលៗ។ ប្តូរបាន ដូចជា {my mom's medicine} ថ្នាំម៉ាក់ខ្ញុំ
+  answers: en-partner-whats-money-for
+  scene: សង្សារឆ្ងល់ថាអ្នកផ្ញើលុយទៅស្រុកធ្វើអី។ ប្អូនប្រុសអ្នកទើបចូលសាកលវិទ្យាល័យ។
+  find: school fees, tuition, support, send money, ថ្លៃរៀន, បង់ថ្លៃសាលា, ផ្ញើលុយ
+  since: 2026-12
+
+- id: en-partner-cant-afford-it
+  heading: លុយកាក់ និងការងារផ្ទះ
+  en: We can't afford it right now
+  km: ឥឡូវយើងអត់ទាន់មានលទ្ធភាពទេ
+  gloss: can't = អត់
+  ctx: 💬 សម្រេចចិត្តរឿងលុយ
+  dir: LS
+  band: 3
+  spk: m
+  note: សង្កត់សំឡេងលើ {can't} ឲ្យច្បាស់ បើអត់ទេ គេស្តាប់ច្រឡំជា {can}
+  scene: សង្សារសួរថាជួយបងប្អូនទិញម៉ូតូថ្មីល្អអត់។ ខែនេះបង់ថ្លៃពេទ្យ ក្នុងកុងស្ទើរអស់រលីង។
+  find: expensive, too much, budget, no money, អត់លុយ, ថ្លៃពេក, ខ្វះលុយ
+  since: 2026-12
+
+- id: en-partner-you-must-be-exhausted
+  heading: ជួបគ្រួសារសង្សារ
+  en: You must be exhausted
+  km: ច្បាស់ជាហត់ណាស់ហើយ
+  gloss: it was = គឺ | a long flight = ជិះយន្តហោះយូរ
+  ctx: ✈️ ទើបចុះពីយន្តហោះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{must} ត្រង់នេះគឺច្បាស់ជា មិនមែនត្រូវតែទេ។ {exhausted} ហត់ខ្លាំងជាង {tired}"
+  reply: A little. It was a long flight | ហត់បន្តិច ជិះយន្តហោះយូរណាស់
+  find: tired, trip, plane, arrive, អស់កម្លាំង, ធ្វើដំណើរ, ងងុយ
+  since: 2026-12
+
+- id: en-partner-still-jet-lagged
+  heading: ជួបគ្រួសារសង្សារ
+  en: I'm still jet-lagged
+  km: ខ្ញុំអត់ទាន់ស៊ាំម៉ោងខាងនេះទេ
+  ctx: 😴 ទើបមកពីប្រទេសឆ្ងាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{jet-lagged} គឺងងុយខុសម៉ោង ព្រោះជិះយន្តហោះទៅកន្លែងម៉ោងខុសគ្នា"
+  scene: ម្តាយសង្សារសួរថាម៉េចអ្នកងោកលើតុបាយ។ អ្នកមកដល់ប្រទេសគេពីរថ្ងៃ ម៉ោងបីភ្លឺភ្ញាក់ហើយ។
+  find: sleepy, time difference, tired, plane, ខុសម៉ោង, គេងអត់លក់, ងងុយ
+  since: 2026-12
+
+- id: en-partner-close-to-your-family
+  heading: ជួបគ្រួសារសង្សារ
+  topic: everyone
+  en: Are you close to your family?
+  km: ស្និទ្ធនឹងគ្រួសារទេ?
+  gloss: close to = ស្និទ្ធនឹង | very close = ស្និទ្ធណាស់
+  ctx: 💬 គេចង់ស្គាល់អ្នកច្បាស់
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួររឿងស្រឡាញ់រាប់អានគ្នា មិនមែនផ្ទះនៅជិតទេ។ ចុងពាក្យ close ត្រង់នេះឮ s
+  reply: Yes, we're very close | បាទ/ចាស ស្និទ្ធណាស់
+  find: relationship, siblings, parents, ជិតស្និទ្ធ, រាប់អាន, បងប្អូន
+  since: 2026-12
+
+- id: en-partner-parents-still-around
+  heading: ជួបគ្រួសារសង្សារ
+  topic: everyone
+  en: Are your parents still around?
+  km: ប៉ាម៉ាក់នៅរស់ទាំងពីរទេ?
+  gloss: are = តើ | still around = នៅរស់ | is = នៅរស់ | passed away = លាចាកលោក
+  ctx: 💬 គេសួរពីគ្រួសារ
+  dir: L
+  band: 4
+  spk: m
+  note: "{still around} ត្រង់នេះគឺនៅរស់ មិនមែននៅក្បែរនេះទេ។ គេសួរអញ្ចេះ ព្រោះស្តាប់ទៅទន់ជាង"
+  reply: My mom is. My dad passed away | ម៉ាក់នៅ តែប៉ាលាចាកលោកហើយ
+  find: alive, dead, passed away, mother, father, ស្លាប់, ឪពុកម្តាយ, មរណភាព
+  since: 2026-12
+
+- id: en-visa-married-before
+  heading: សម្ភាសវីសា
+  en: Have you been married before?
+  km: ធ្លាប់រៀបការពីមុនទេ?
+  gloss: have you been = តើអ្នកធ្លាប់ | before = ពីមុន
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 4
+  spk: m
+  note: បើធ្លាប់ ថា {Yes, once. I'm divorced} គឺធ្លាប់ម្តង លែងលះគ្នាហើយ
+  reply: No, never | អត់ដែលទេ
+  find: divorced, ex-husband, ex-wife, interview, លែងលះ, ប្តីចាស់, ប្រពន្ធចាស់, សម្ភាស
+  since: 2026-12
+
+- id: en-visa-wedding-guests
+  heading: សម្ភាសវីសា
+  en: How many guests came to your wedding?
+  km: ពេលរៀបការ មានភ្ញៀវប៉ុន្មាននាក់?
+  gloss: came to = បានមក
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 4
+  spk: f
+  note: អត់ចាំចំនួនច្បាស់ក៏អត់អី ដាក់ {about} ពីមុខ គឺប្រហែល
+  reply: About two hundred | ប្រហែលពីររយនាក់
+  find: interview, party, how big, people, សម្ភាស, ញ៉ាំការ, មង្គលការ
+  since: 2026-12
+
+- id: en-visa-marriage-certificate
+  heading: សម្ភាសវីសា
+  en: Here's our marriage certificate
+  km: នេះសំបុត្រអាពាហ៍ពិពាហ៍ពួកខ្ញុំ
+  gloss: our = របស់ពួកខ្ញុំ
+  ctx: 🛂 នៅបញ្ជរវីសា
+  dir: S
+  band: 4
+  spk: f
+  note: ឯកសារផ្សេងទៀតដែលគេសុំញឹកញាប់៖ {birth certificate} គឺសំបុត្រកំណើត
+  scene: មន្ត្រីសុំភស្តុតាងថាអ្នកទាំងពីរជាប្តីប្រពន្ធ។ អ្នកដកក្រដាសពីសាលាសង្កាត់ចេញពីថង់។
+  find: documents, paper, proof, embassy, ឯកសារ, ប្តីប្រពន្ធ, សំបុត្រការ, ស្ថានទូត
+  since: 2026-12
+
+- id: en-visa-dont-remember-date
+  heading: សម្ភាសវីសា
+  en: I don't remember the exact date
+  km: ខ្ញុំចាំថ្ងៃអត់ច្បាស់ទេ
+  ctx: 🛂 ឆ្លើយមន្ត្រីវីសា
+  dir: S
+  band: 4
+  spk: m
+  chunks: I don't | remember | the exact date
+  note: រួចប្រាប់អីដែលអ្នកចាំ៖ {I think it was in January} គឺខ្ញុំគិតថាខែមករា
+  scene: មន្ត្រីសួរថាជួបគ្នាដំបូងនៅថ្ងៃទីប៉ុន្មាន។ អ្នកដឹងតែខែមករា គិតយ៉ាងណាក៏លេខហ្នឹងអត់ចេញ។
+  find: forget, forgot, day, interview, ភ្លេច, ថ្ងៃខែ, សម្ភាស
+  since: 2026-12
+
+- id: en-visa-one-more-document
+  heading: សម្ភាសវីសា
+  en: We need one more document from you
+  km: យើងត្រូវការឯកសារមួយទៀតពីអ្នក
+  ctx: 🛂 ជិតចប់សម្ភាស
+  dir: L
+  band: 4
+  spk: f
+  note: "{one more} គឺមួយទៀត។ គេសុំឯកសារថែមទេ មិនមែនបដិសេធទេ"
+  reply: Which one do you need? | ត្រូវការឯកសារណា?
+  find: paper, form, missing, embassy, ក្រដាស, ខ្វះឯកសារ, ស្ថានទូត, សម្ភាស
+  since: 2026-12
+
+- id: en-visa-when-answer
+  heading: សម្ភាសវីសា
+  en: When will I get an answer?
+  km: ពេលណាទើបខ្ញុំដឹងចម្លើយ?
+  gloss: in = ក្នុងរយៈពេល
+  ctx: 🛂 ចប់សម្ភាស
+  dir: S
+  band: 3
+  spk: f
+  note: បើចង់ឲ្យទន់ជាង ថា {Do you know when I'll get an answer?}
+  reply: In two to four weeks | ពីរទៅបួនអាទិត្យទៀត
+  reply_by: them
+  scene: មន្ត្រីថាសម្ភាសវីសាចប់ហើយ។ គាត់អត់ប្រាប់ថាត្រូវចាំប៉ុន្មានថ្ងៃទេ។
+  find: result, decision, how long, wait, embassy, ចម្លើយ, រង់ចាំ, ស្ថានទូត
+  since: 2026-12
+
+- id: en-visa-we-got-it
+  heading: សម្ភាសវីសា
+  en: We got the visa!
+  km: យើងបានវីសាហើយ!
+  gloss: the visa = វីសា
+  ctx: 🎉 អ៊ីមែលទើបមកដល់
+  dir: LS
+  band: 4
+  spk: m
+  note: បើនិយាយពីខ្លួនឯង ថា {I got the visa!}
+  scene: អ្នកស្រែកហៅសង្សារ។ អ៊ីមែលពីស្ថានទូតមកដល់ហើយ អ្នកទាំងពីរចាំប្រាំមួយខែ។
+  find: approved, embassy, good news, congratulations, ជាប់វីសា, ស្ថានទូត, ដំណឹងល្អ
+  since: 2026-12
+
+- id: en-partner-hard-being-apart
+  heading: ពេលនៅឆ្ងាយគ្នា
+  en: It's hard being so far apart
+  km: នៅឆ្ងាយគ្នាអញ្ចេះ ពិបាកណាស់
+  gloss: hard = ពិបាក | so far apart = ឆ្ងាយគ្នាអញ្ចេះ
+  ctx: ❤️ តេគ្នាពេលយប់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{apart} មានសំឡេង t នៅចុង កុំឲ្យបាត់"
+  find: long distance, miss, lonely, far away, នឹក, ឯកា, សង្សារនៅឆ្ងាយ
+  since: 2026-12
+
+- id: en-partner-blow-grandma-kiss
+  heading: ជាមួយកូន
+  en: Blow Grandma a kiss!
+  km: ថើបយាយមួយទៅកូន!
+  gloss: a kiss = ថើបមួយ
+  ctx: 👶 ជិតបិទតេវីដេអូ
+  cue: 👶 ថើបបាតដៃ ផ្លុំទៅកាមេរ៉ា
+  dir: LS
+  band: 3
+  spk: f
+  note: "{blow} គឺផ្លុំ៖ ថើបបាតដៃខ្លួនឯង រួចផ្លុំទៅរកគេ"
+  find: video call, bye-bye, grandmother, kid, ចៅ, ជីដូន, ផ្លុំថើប, លា
+  since: 2026-12
+
+- id: en-as-tall-as-his-dad
+  heading: ជាមួយកូន
+  en: He's as tall as his dad now!
+  km: ឥឡូវវាខ្ពស់ស្មើប៉ាវាហើយ!
+  topic: everyone
+  gloss: he's = វា | as = ស្មើ | as = នឹង | his = របស់វា
+  ctx: 👦 ឃើញកូនគេធំឡើង
+  dir: LS
+  band: 3
+  spk: f
+  scene: កូនប្រុសរបស់មិត្តបរទេសឈរក្បែរប៉ាវា។ ឆ្នាំទៅនៅត្រឹមស្មា ឥឡូវមើលអត់ដឹងអ្នកណាខ្ពស់ជាង។
+  find: grow, big, son, height, ខ្ពស់, ធំឡើង, កូនប្រុស, ស្មើគ្នា
+  since: 2026-12
+
+- id: en-partner-her-mom-not-nanny
+  heading: ជាមួយកូន
+  en: I'm her mom, not the nanny
+  km: ខ្ញុំជាម៉ាក់វា មិនមែនអ្នកមើលក្មេងទេ
+  gloss: her = វា | not = មិនមែន | the nanny = អ្នកមើលក្មេង
+  ctx: 🎒 នៅមុខសាលាកូន
+  dir: S
+  band: 4
+  spk: f
+  note: និយាយធម្មតា ញញឹមបន្តិច គេច្រើនតែសុំទោសខ្លួនឯង។ ឪពុកថា {I'm her dad}
+  scene: មានគេសួរថាអ្នកធ្វើការមើលក្មេងនេះយូរហើយនៅ។ វាជាកូនអ្នក សក់ពណ៌មាសដូចប៉ាវា។
+  find: babysitter, mother, maid, daughter, អ្នកមើលកូន, ម្តាយ, អ្នកបម្រើ, កូនកាត់
+  since: 2026-12
+
+- id: en-partner-she-didnt-mean-it
+  heading: និយាយគ្នាឲ្យយល់
+  en: She didn't mean it like that
+  km: គាត់អត់មានន័យអញ្ចឹងទេ
+  gloss: didn't = អត់ | mean it = មានន័យ | like that = អញ្ចឹង
+  ctx: 💬 សង្សារអន់ចិត្តនឹងម៉ាក់
+  dir: LS
+  band: 3
+  spk: m
+  chunks: She didn't | mean it | like that
+  note: "{mean} ត្រង់នេះគឺមានន័យ ឬចង់និយាយ។ និយាយពីប្រុស ថា {He didn't mean it like that}"
+  scene: សង្សារមុខស្រពោន ព្រោះម៉ាក់អ្នកថាគេឡើងធាត់។ អ្នកដឹងថាម៉ាក់និយាយលេងដោយរាប់អាន។
+  find: misunderstand, upset, offended, mother-in-law, យល់ច្រឡំ, អន់ចិត្ត, ម្តាយក្មេក
+  since: 2026-12
+
+- id: en-tell-me-the-truth
+  heading: និយាយគ្នាឲ្យយល់
+  en: Tell me the truth
+  km: ប្រាប់ការពិតមក
+  topic: everyone
+  ctx: 💬 អ្នកអត់ជឿរឿងដែលឮ
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយតិចៗ ស្តាប់ទៅដូចយកចិត្តទុកដាក់។ និយាយខ្លាំង ស្តាប់ទៅដូចចោទ
+  scene: ប្អូនថាដួលម៉ូតូខ្លួនឯង តែមុខវាជាំ ហើយវាអត់ហ៊ានមើលមុខអ្នក។
+  find: honest, lie, really, ការពិត, កុហក, និយាយត្រង់
+  since: 2026-12
+
+- id: en-you-didnt-forget-did-you
+  heading: និយាយគ្នាឲ្យយល់
+  en: You didn't forget, did you?
+  km: អត់ភ្លេចទេហ្ន៎?
+  gloss: did you = មែនទេ | of course not = ភ្លេចម៉េចបាន | happy = រីករាយ
+  ctx: 🎂 សង្សារញញឹមចាំអ្នកឆ្លើយ
+  dir: L
+  band: 3
+  spk: f
+  note: គេសង្ឃឹមថាអ្នកចាំថ្ងៃសំខាន់។ អត់ភ្លេច ត្រូវឆ្លើយថា {No}
+  reply: Of course not! Happy anniversary! | ភ្លេចម៉េចបាន! រីករាយខួបស្នេហ៍!
+  find: remember, anniversary, birthday, important day, ចាំ, ខួប, ថ្ងៃសំខាន់
+  since: 2026-12
+
+- id: en-partner-parents-want-khmer-wedding
+  heading: រៀបការ
+  en: My parents want a Khmer wedding
+  km: ប៉ាម៉ាក់ខ្ញុំចង់ឲ្យរៀបការតាមបែបខ្មែរ
+  gloss: want = ចង់ឲ្យមាន | Khmer wedding = ការតាមបែបខ្មែរ
+  ctx: 💍 រៀបផែនការជាមួយសង្សារ
+  dir: S
+  band: 4
+  spk: f
+  note: ប្តូរបាន ដូចជា {a small wedding} ការតូចមួយ ឬ {a big wedding} ការធំ
+  find: marry, tradition, ceremony, ទំនៀមទម្លាប់, អាពាហ៍ពិពាហ៍, មង្គលការ
+  since: 2026-12
+
+- id: en-partner-you-english-i-khmer
+  heading: ជាមួយកូន
+  en: You speak English, I'll speak Khmer
+  km: អ្នកនិយាយអង់គ្លេស ខ្ញុំនិយាយខ្មែរណា
+  gloss: I'll = ខ្ញុំ
+  ctx: 👶 គិតរឿងភាសារបស់កូន
+  dir: S
+  band: 4
+  spk: f
+  note: គ្រួសារច្រើនធ្វើអញ្ចឹង៖ ប៉ាម៉ាក់ម្នាក់ៗនិយាយភាសាខ្លួនឯងជាមួយកូន
+  find: bilingual, two languages, raise, kids, ពីរភាសា, បង្រៀនកូន, កូនកាត់
+  since: 2026-12
+
+- id: en-partner-say-grace-first
+  heading: ជួបគ្រួសារសង្សារ
+  en: Let's say grace first
+  km: តោះ អធិស្ឋានសិន ចាំញ៉ាំ
+  gloss: first = សិន
+  ctx: 🍽️ ម្ហូបដាក់លើតុហើយ
+  dir: L
+  band: 4
+  spk: m
+  note: គ្រួសារគ្រិស្តខ្លះធ្វើអញ្ចឹងមុនញ៉ាំបាយ។ អ្នកគ្រាន់តែឱនក្បាល នៅស្ងៀមបន្តិច ក៏គួរសមហើយ
+  find: pray, prayer, Christian, church, dinner, បន់ស្រន់, គ្រិស្ត, មុនញ៉ាំបាយ
+  since: 2026-12
+
+- id: en-partner-part-of-the-family
+  heading: ជួបគ្រួសារសង្សារ
+  en: You're part of the family now
+  km: ឥឡូវយើងជាគ្រួសារតែមួយហើយ
+  gloss: part of = ជាម្នាក់ក្នុង | the family = គ្រួសារយើង | means a lot = មានតម្លៃណាស់
+  ctx: 👪 ឪពុកម្តាយសង្សារនិយាយ
+  dir: L
+  band: 4
+  spk: m
+  note: "{That means a lot} គឺពាក្យហ្នឹងមានតម្លៃណាស់សម្រាប់ខ្ញុំ"
+  reply: Thank you. That means a lot | អរគុណ ខ្ញុំរំភើបណាស់
+  find: welcome, in-laws, son-in-law, daughter-in-law, កូនប្រសា, ឪពុកម្តាយក្មេក, រាប់អាន
+  since: 2026-12
+
+- id: en-visa-refused-before
+  heading: សម្ភាសវីសា
+  en: Have you ever been refused a visa?
+  km: ធ្លាប់ត្រូវគេបដិសេធវីសាទេ?
+  gloss: have you ever been = តើអ្នកធ្លាប់ត្រូវគេ | first application = ការដាក់ពាក្យលើកទីមួយ
+  ctx: 🛂 មន្ត្រីវីសាសួរ
+  dir: L
+  band: 4
+  spk: m
+  note: "{refused} គឺគេអត់ឲ្យ។ ជួនកាលគេប្រើ {denied} ន័យដូចគ្នា"
+  reply: No, this is my first application | អត់ទេ ខ្ញុំទើបដាក់ពាក្យលើកទីមួយ
+  find: denied, rejected, embassy, interview, ធ្លាក់វីសា, អត់ឲ្យវីសា, ស្ថានទូត, សម្ភាស
+  since: 2026-12

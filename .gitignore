@@ -1,0 +1,18 @@
+node_modules
+.DS_Store
+
+# Made by the build (app/.gitignore and deck/.gitignore have more)
+dist/
+
+# Of one computer or one server, never in here: databases and their copies, which server it is, people's voices
+*.sqlite*
+*.db
+backups/
+server.env
+.env
+recorded
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+# Words that must never get in here, one pattern a line (scripts/check-public.sh)
+never-public.txt

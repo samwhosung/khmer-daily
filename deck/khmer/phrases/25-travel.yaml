@@ -1,0 +1,2072 @@
+- id: guesthouse
+  km: ផ្ទះសំណាក់
+  en: Guesthouse
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  topic: travel
+  find: "hotel, hostel, accommodation, place to stay"
+
+- id: old-bridge
+  km: ស្ពាន ចាស់
+  en: The Old Bridge
+  ctx: 🛺 a driver in Kampot
+  dir: LS
+  band: 3
+  topic: travel
+
+- id: durian-roundabout
+  km: រង្វង់មូល ធូរេន
+  en: The Durian Roundabout
+  ctx: 🛺 a driver in Kampot
+  dir: LS
+  band: 3
+  topic: travel
+  note: Every Kampot driver knows it. Give directions from here.
+  chunks: "រង្វង់មូល | ធូរេន"
+
+- id: bokor
+  km: ភ្នំ បូកគោ
+  en: Bokor Mountain
+  ctx: 🛵 a friend, planning a day trip
+  dir: LS
+  band: 3
+  topic: travel
+  note: Literally "ox-hump mountain".
+
+- id: driver-bokor-q
+  km: ស្អែក ទៅ បូកគោ អត់? ថោក!
+  en: Do you want to go to Bokor tomorrow? It's cheap!
+  ctx: 🛺 driver, every single day
+  dir: L
+  band: 3
+  topic: travel
+  spk: m
+  note: Bokor is the mountain near Kampot, cool and often in the clouds. Agree on the price before you go.
+  gloss: {អត់: "or not?"}
+  reply: ពេល ក្រោយ | Later / another time
+
+- id: crab-market
+  km: ផ្សារ ក្តាម
+  en: The crab market (Kep)
+  ctx: 🛺 a driver by the sea
+  dir: LS
+  band: 3
+  topic: travel
+
+- id: rabbit-island
+  km: កោះ ទន្សាយ
+  en: Rabbit Island
+  ctx: 🛏️ a guesthouse owner in Kep
+  dir: LS
+  band: 4
+  topic: travel
+  gloss: {កោះ: island}
+
+- id: bus-station
+  km: ចំណត ឡានក្រុង
+  en: Bus station
+  ctx: 📍 places
+  dir: LS
+  band: 3
+  topic: travel
+  find: "bus stop, coach, getting around"
+
+- id: bus-to-pp-time
+  km: ឡានក្រុង ទៅ ភ្នំពេញ ម៉ោង ប៉ុន្មាន?
+  en: What time is the bus to Phnom Penh?
+  ctx: 🎫 you, booking a ticket
+  dir: LS
+  band: 4
+  topic: travel
+  note: In fast speech Phnom Penh shrinks to "m'Penh".
+  chunks: "ឡានក្រុង | ទៅ ភ្នំពេញ | ម៉ោង ប៉ុន្មាន?"
+  find: "bus times, schedule, timetable, getting around"
+
+- id: sihanoukville
+  km: កំពង់សោម
+  en: Sihanoukville
+  ctx: 📍 places
+  dir: LS
+  band: 4
+  topic: travel
+  note: Locals still use its old name, Kampong Som.
+
+- id: where-buy-bus-ticket-q
+  km: ទិញ សំបុត្រ ឡាន នៅ ណា?
+  en: Where do I buy a bus ticket?
+  ctx: 🧳 you, planning a trip
+  dir: LS
+  band: 4
+  topic: travel
+  gloss: {ឡាន: bus, ណា: where, នៅ: at}
+  chunks: "ទិញ សំបុត្រ ឡាន | នៅ ណា?"
+  find: "coach, minibus, van, getting around, take the bus"
+
+- id: bus
+  km: ឡានក្រុង
+  en: Bus
+  ctx: 🚦 getting around
+  dir: LS
+  band: 3
+  topic: travel
+  find: "coach, getting around, take the bus, public transport"
+
+- id: boat
+  km: ទូក
+  en: Boat
+  ctx: 🚦 getting around
+  dir: LS
+  band: 3
+  topic: travel
+  find: "ferry"
+
+- id: life-jacket-q
+  km: មាន អាវពោង ទេ?
+  en: Is there a life jacket?
+  ctx: 🌊 you, about to leave the pier
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {មាន: there is, ទេ: "?"}
+  scene: The boat to Rabbit Island is small, the waves are not, and nobody on board is wearing anything that floats.
+  also: [actually-cant-swim, im-scared]
+  find: "life vest, safety vest"
+
+- id: van-to-kampot-right-q
+  km: ឡាន នេះ ទៅ កំពត មែន ទេ?
+  en: This van goes to Kampot, right?
+  ctx: 🚐 you, about to get on
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {ឡាន: van / bus, នេះ: this, មែន: right, ទេ: "?"}
+  scene: Three minibuses without a sign are idling at the station in Phnom Penh. You're off to see the pepper farms.
+  chunks: "ឡាន នេះ | ទៅ កំពត | មែន ទេ?"
+  find: "van, minivan, minibus"
+
+- id: im-carsick
+  km: ខ្ញុំ ពុល ឡាន
+  en: I'm carsick
+  ctx: 🚐 passenger next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {ពុល: sick from (poisoned)}
+  note: Literally poisoned by the car. On a boat it's {ពុល រលក}, poisoned by the waves.
+  scene: A friend asks why you've turned green. It's been an hour of bends in the back of a minivan.
+  find: "travel sick, seasick, motion sickness"
+
+- id: van-where-getting-off-q
+  km: បង ចុះ នៅ ណា?
+  en: Where are you getting off?
+  ctx: 🚐 van driver, close to town
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: travel
+  spk: m
+  gloss: {បង: you (bong), ចុះ: get off, នៅ: at, ណា: where}
+  note: "{ឡើង} is get on, {ចុះ} is get off. The same two words work for prices going up and down."
+  reply: នៅ មុខ ផ្សារ | In front of the market
+
+- id: van-let-me-off-here
+  km: សុំ ចុះ ត្រង់ នេះ
+  en: Let me off here, please
+  ctx: 🚐 another passenger, to the driver
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: travel
+  gloss: {សុំ: please (asking), ចុះ: get off, ត្រង់: right at, នេះ: here}
+  scene: The van from Phnom Penh is rolling through town toward the station, and your friend's house is coming up on the left.
+  also: [stop-here, right-here]
+  find: "van, my stop, let me out"
+
+- id: van-bathroom-break
+  km: សុំ ឈប់ បត់ ជើង បន្តិច
+  en: Can we stop for a quick bathroom break?
+  ctx: 🚐 another passenger, to the driver
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: travel
+  gloss: {សុំ: please (asking), បត់: fold, ជើង: legs}
+  note: "{បត់ ជើង} is literally to fold your legs, the polite way to say why you're getting out."
+  scene: Hour three in the minivan, and that second iced coffee was a mistake.
+  chunks: "សុំ ឈប់ | បត់ ជើង បន្តិច"
+  find: "toilet stop, rest stop"
+
+- id: what-time-get-there-q
+  km: ទៅ ដល់ ម៉ោង ប៉ុន្មាន?
+  en: What time do we get there?
+  ctx: 🎫 you, buying a ticket
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: travel
+  gloss: {ទៅ: go, ដល់: arrive, ប៉ុន្មាន: what (number)}
+  scene: Your friend is picking you up and wants to know when to be at the station. The van driver would know.
+  chunks: "ទៅ ដល់ | ម៉ោង ប៉ុន្មាន?"
+
+- id: train-to-pp-time
+  km: រថភ្លើង ទៅ ភ្នំពេញ ម៉ោង ប៉ុន្មាន?
+  en: What time is the train to Phnom Penh?
+  ctx: 🎫 you, at the ticket window
+  dir: LS
+  band: 4
+  since: 2026-12
+  topic: travel
+  chunks: "រថភ្លើង | ទៅ ភ្នំពេញ | ម៉ោង ប៉ុន្មាន?"
+
+- id: rub-some-on-my-back
+  km: លាប ខ្នង ឲ្យ ផង
+  en: Please rub some on my back
+  ctx: 🏖️ a friend, holding a bottle
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {ឲ្យ: for (me), ផង: please}
+  note: "{លាប} is for anything you spread on: sunscreen, balm, even paint."
+  scene: You're at the beach with a friend and a bottle of sunscreen. You've done everything you can reach.
+  cue: 🧴 with a bottle of sunscreen
+  find: "put sun cream on"
+
+- id: room-free-q
+  km: មាន បន្ទប់ ទំនេរ ទេ?
+  en: Do you have a free room?
+  ctx: 🏨 you, at a guesthouse
+  dir: LS
+  band: 2
+  topic: travel
+  gloss: {ទំនេរ: free (empty), ទេ: "?"}
+  scene: You walk into a guesthouse late at night with your backpack.
+  chunks: "មាន បន្ទប់ | ទំនេរ ទេ?"
+  find: "hotel, hostel, vacancy, availability, available"
+
+- id: room-per-night-q
+  km: បន្ទប់ មួយ យប់ ប៉ុន្មាន?
+  en: How much is a room per night?
+  ctx: 🏨 you, at a guesthouse
+  dir: LS
+  band: 2
+  topic: travel
+  reply: ដប់ ដុល្លារ | Ten dollars
+  reply_by: them
+  scene: The guesthouse looks nice, but there's no price list anywhere.
+  chunks: "បន្ទប់ | មួយ យប់ ប៉ុន្មាន?"
+  find: "hotel, room rate"
+
+- id: how-many-nights-q
+  km: ស្នាក់នៅ ប៉ុន្មាន យប់?
+  en: How many nights are you staying?
+  ctx: 🏨 guesthouse owner
+  dir: L
+  band: 2
+  topic: travel
+  spk: f
+  reply: ពីរ យប់ | Two nights
+
+- id: book-a-room
+  km: ខ្ញុំ ចង់ កក់ បន្ទប់ មួយ
+  en: I'd like to book a room
+  ctx: 📱 someone, on the phone
+  dir: LS
+  band: 4
+  topic: travel
+  gloss: {កក់: book}
+  chunks: "ខ្ញុំ ចង់ | កក់ បន្ទប់ មួយ"
+  find: "hotel, reservation, reserve, booking"
+
+- id: ac-or-fan-room-q
+  km: យក ម៉ាស៊ីន ត្រជាក់ ឬ កង្ហារ?
+  en: Do you want AC or a fan?
+  ctx: 🏨 guesthouse owner, as you check in
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {យក: take, ម៉ាស៊ីន: machine, ត្រជាក់: cold}
+  note: The fan room is usually the cheaper one.
+  reply: កង្ហារ បាន ហើយ | A fan is fine
+  find: "aircon, air con, air conditioning, air conditioner"
+
+- id: see-the-room-first-q
+  km: សុំ មើល បន្ទប់ សិន
+  en: Can I see the room first?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {សុំ: may I}
+  scene: The guesthouse price sounds too good, and the owner is waiting for your money.
+  chunks: សុំ មើល | បន្ទប់ | សិន
+
+- id: your-passport-please
+  km: សុំ ប៉ាស្ព័រ បង
+  en: Your passport, please
+  ctx: 🏨 guesthouse owner, as you check in
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {សុំ: may I have, បង: your (bong)}
+  note: "They usually just copy it: guesthouses have to report who's staying. Check that you get it back."
+  find: "id, id card, check in"
+
+- id: leave-my-things-here-q
+  km: សុំ ផ្ញើ ឥវ៉ាន់ នៅ នេះ សិន
+  en: Can I leave my things here for now?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {សុំ: may I, ផ្ញើ: leave (with you), នៅ: at, នេះ: here, សិន: for now}
+  note: "{ផ្ញើ} is also \"send\". Here it means leaving something in someone's care."
+  scene: You're checking out of the guesthouse, but your bus isn't until five and your backpack weighs a ton.
+  chunks: សុំ ផ្ញើ | ឥវ៉ាន់ | នៅ នេះ | សិន
+  find: "luggage, baggage, backpack, suitcase"
+
+- id: stay-one-more-night
+  km: ខ្ញុំ នៅ មួយ យប់ ទៀត
+  en: I'll stay one more night
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: travel
+  gloss: {នៅ: stay, ទៀត: more}
+  scene: You're supposed to check out of the Kep guesthouse today, but the sea looks too good.
+  chunks: ខ្ញុំ នៅ | មួយ យប់ | ទៀត
+  find: "another night, an extra night, extend my stay"
+
+- id: clean-room-q
+  km: សម្អាត បន្ទប់ ទេ?
+  en: Should I clean your room?
+  ctx: 🏨 guesthouse staff, knocking
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ទេ: "?"}
+  reply: អត់ ចាំបាច់ ទេ | No need, don't bother
+  find: "housekeeping"
+  topic: travel
+
+- id: another-blanket
+  km: សុំ ភួយ មួយ ទៀត
+  en: Another blanket, please
+  ctx: 🏨 you, freezing under the AC
+  dir: LS
+  band: 4
+  find: "duvet"
+  topic: travel
+
+- id: bokor-cold-foggy
+  km: បូកគោ ត្រជាក់, មាន អ័ព្ទ
+  en: Bokor is cold and foggy
+  ctx: ⛰️ anyone, before you ride up
+  dir: LS
+  band: 3
+  note: Bring a jacket, seriously.
+  chunks: "បូកគោ ត្រជាក់, | មាន អ័ព្ទ"
+  topic: travel
+
+- id: salt-fields
+  km: ស្រែ អំបិល
+  en: The salt fields
+  ctx: 🚗 between Kampot and Kep
+  dir: LS
+  band: 5
+  gloss: {ស្រែ: field}
+  topic: travel
+
+- id: pepper-farm
+  km: ចម្ការ ម្រេច
+  en: Pepper farm
+  ctx: 🚗 a day trip, outside town
+  dir: LS
+  band: 5
+  topic: travel
+
+- id: fireflies
+  km: អំពិលអំពែក
+  en: Fireflies
+  ctx: 🚤 Kampot river boat trip
+  dir: LS
+  band: 5
+  find: "firefly"
+  topic: travel
+
+- id: another-pillow
+  km: សុំ ខ្នើយ មួយ ទៀត
+  en: Another pillow, please
+  ctx: 🏨 you, at a guesthouse
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ទៀត: more}
+  scene: You're checking in for two, and there's only one thing on the bed to lay a head on.
+  topic: travel
+
+- id: is-this-house-haunted-q
+  km: ផ្ទះ នេះ មាន ខ្មោច លង ទេ?
+  en: Is this house haunted?
+  ctx: 🌙 a friend, wide awake
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ផ្ទះ: house, នេះ: this, មាន: "is there", លង: haunting, ទេ: "?"}
+  note: Plenty of people here take ghosts seriously. Ask a friend, not the owner.
+  scene: It's midnight in an old wooden guesthouse, something upstairs just creaked, and your Khmer friend has gone very quiet.
+  also: [scared-of-ghosts-q]
+  chunks: "ផ្ទះ នេះ | មាន ខ្មោច លង ទេ?"
+  topic: travel
+
+- id: mattress-too-hard
+  km: ពូក រឹង ពេក
+  en: The mattress is too hard
+  ctx: 🏨 a friend, in a cheap guesthouse
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {រឹង: hard}
+  scene: First night in a cheap guesthouse, and it feels like sleeping on a door.
+  find: "hard bed, uncomfortable bed"
+  topic: travel
+
+- id: one-ticket-to-siem-reap
+  km: ទិញ សំបុត្រ ទៅ សៀមរាប មួយ
+  en: I'd like to buy one ticket to Siem Reap
+  ctx: 🚌 to the clerk at the counter
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ទិញ: buy, ទៅ: to}
+  scene: You're at the bus counter in Phnom Penh. You're traveling alone, and you want to see Angkor Wat.
+  chunks: "ទិញ សំបុត្រ | ទៅ សៀមរាប មួយ"
+  find: "bus ticket, book a seat"
+
+- id: where-do-i-get-on-the-bus-q
+  km: ឡើង ឡាន នៅ ណា?
+  en: Where do I get on the bus?
+  ctx: 🎫 another traveler, outside the office
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ឡើង: get on, ឡាន: bus, នៅ: at, ណា: where}
+  scene: The clerk hands you your ticket, and there's nothing parked outside the office.
+  find: "boarding, pick-up point, bus stop"
+
+- id: has-the-bus-come-yet-q
+  km: ឡាន មក ដល់ នៅ?
+  en: Has the bus come yet?
+  ctx: 🧳 someone waiting with you
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ឡាន: bus, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  reply_by: them
+  scene: You're at the station, and it's ten minutes past the time on your ticket. A few people are sitting on their suitcases.
+  find: "arrived, late"
+
+- id: let-me-see-your-ticket
+  km: សុំ មើល សំបុត្រ បន្តិច
+  en: Let me see your ticket for a moment, please
+  ctx: 🛕 guard, at the temple entrance
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {សុំ: ask to, មើល: see, បន្តិច: a moment}
+  reply: នេះ បង | Here you go
+
+- id: i-already-have-a-ticket
+  km: ខ្ញុំ មាន សំបុត្រ ហើយ
+  en: I already have a ticket
+  ctx: 🚌 you, to a seller at the station
+  dir: LS
+  band: 1
+  since: 2026-12
+  scene: A seller with a booklet comes straight at you at the bus station. You booked online last night.
+
+- id: put-your-bags-in-the-back
+  km: ដាក់ ឥវ៉ាន់ ខាង ក្រោយ ទៅ បង
+  en: Put your bags in the back
+  ctx: 🚐 driver, as you get on
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ឥវ៉ាន់: bags, ក្រោយ: back, ទៅ: (go ahead), បង: you (bong)}
+
+- id: tell-me-when-almost-there
+  km: ជិត ដល់ ប្រាប់ ខ្ញុំ ផង
+  en: Please tell me when we're almost there
+  ctx: 🚐 to the driver
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ជិត: almost, ខ្ញុំ: me, ផង: please}
+  scene: You've just boarded, and you have no idea what your stop looks like. The driver seems friendly.
+  chunks: "ជិត ដល់ | ប្រាប់ ខ្ញុំ ផង"
+  find: "my stop, let me know"
+
+- id: bus-stopping-how-many-minutes-q
+  km: ឈប់ ប៉ុន្មាន នាទី?
+  en: How many minutes are we stopping for?
+  ctx: 🚌 another passenger, to the driver
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, នាទី: minutes}
+  reply: ម្ភៃ នាទី | Twenty minutes
+  reply_by: them
+  scene: The bus pulls in at a roadside restaurant. You'd like to know if there's time for noodles.
+  find: "how long, rest stop, break"
+
+- id: bus-twenty-minute-break
+  km: ឈប់ សម្រាក ម្ភៃ នាទី
+  en: We're stopping for a twenty-minute break
+  ctx: 🚌 driver, to everyone on board
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {នាទី: minutes}
+  note: "Remember which bus is yours. {ឈប់ សម្រាក} is also what people say for a day off."
+  find: "rest stop"
+
+- id: can-i-walk-there-q
+  km: ដើរ ទៅ បាន ទេ?
+  en: Can I walk there?
+  ctx: 🗺️ you, to the guesthouse owner
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ទៅ: (there), បាន: can, ទេ: "?"}
+  reply: បាន, នៅ ជិត | Yes, it's close
+  reply_by: them
+  scene: The guesthouse owner shows you the temple on a map. It looks close, and you'd rather not pay for a tuk-tuk.
+  also: [place-far-q]
+  find: "on foot, walking distance"
+
+- id: hurry-the-bus-is-leaving
+  km: លឿន ឡើង! ឡាន ចេញ ហើយ!
+  en: Hurry! The bus is leaving!
+  ctx: 🍜 driver's helper, at the rest stop
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ឡើង: (more), ឡាន: bus, ចេញ: leave, ហើយ: now}
+
+- id: any-seats-left-q
+  km: នៅ សល់ កៅអី ទេ?
+  en: Are there any seats left?
+  ctx: 🎫 another traveler, at the counter
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: still, សល់: left, កៅអី: seats, ទេ: "?"}
+  reply: ពេញ ហើយ | It's full
+  reply_by: them
+  scene: You finally reach the counter at the bus office. Tomorrow is a big holiday, and half the city is in line behind you.
+  find: "sold out, available, space"
+
+- id: van-picks-you-up-at-seven
+  km: ម៉ោង ប្រាំពីរ ឡាន ទៅ ទទួល បង
+  en: The van will come pick you up at seven
+  ctx: 🎫 ticket seller, after you book
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ម៉ោង: "o'clock", ឡាន: van, ទទួល: pick up, បង: you (bong)}
+  find: "pickup"
+
+- id: how-many-hours-is-the-bus-ride-q
+  km: ជិះ ឡាន ប៉ុន្មាន ម៉ោង?
+  en: How many hours is the bus ride?
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជិះ: ride, ឡាន: bus, ប៉ុន្មាន: how many, ម៉ោង: hours}
+  scene: You're booking a seat to Siem Reap, and you're wondering how much food to bring for the way.
+  also: [what-time-get-there-q, take-long-q]
+  chunks: "ជិះ ឡាន | ប៉ុន្មាន ម៉ោង?"
+  find: "how long, travel time, duration, van"
+  note: "{ប៉ុន្មាន ម៉ោង} is how many hours. The other way around, {ម៉ោង ប៉ុន្មាន} is what time."
+
+- id: bus-leaves-what-time-q
+  km: ឡានក្រុង ចេញ ម៉ោង ប៉ុន្មាន?
+  en: What time does the bus leave?
+  ctx: 🎫 you, at the ticket counter
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចេញ: leave, ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  note: "{ឡាន} alone works too, and covers a van."
+  scene: You've paid for a seat to Kampot, and you wonder if you can get some noodles first.
+  also: [what-time-leave-q]
+  chunks: "ឡានក្រុង | ចេញ ម៉ោង ប៉ុន្មាន?"
+  find: "departure, bus times, schedule, timetable, van, when does it leave"
+
+- id: last-bus-leaves-what-time-q
+  km: ឡាន ចុងក្រោយ ចេញ ម៉ោង ប៉ុន្មាន?
+  en: What time does the last bus leave?
+  ctx: 🎫 you, planning a day trip
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឡាន: bus, ចេញ: leave, ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  scene: You're at the ticket counter in a small town. You'd like to stay for dinner, but not for the night.
+  chunks: "ឡាន ចុងក្រោយ | ចេញ ម៉ោង ប៉ុន្មាន?"
+
+- id: boat-leaves-what-time-q
+  km: កាណូត ចេញ ម៉ោង ប៉ុន្មាន?
+  en: What time does the boat leave?
+  ctx: 🌊 another traveler, at the pier
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {កាណូត: boat (with a motor), ចេញ: leave, ម៉ោង: "o'clock", ប៉ុន្មាន: what (number)}
+  cue: 🚤 an island speedboat, at the pier
+  note: "{កាណូត} has an engine. {ទូក} is any boat, down to a wooden one with a paddle."
+  scene: You're at the pier with your backpack. The speedboat to the island is tied up, and nobody is moving.
+  chunks: "កាណូត | ចេញ ម៉ោង ប៉ុន្មាន?"
+  find: "ferry, speedboat"
+
+- id: which-pier-does-the-boat-leave-from-q
+  km: កាណូត ចេញ ពី ផែ ណា?
+  en: Which pier does the boat leave from?
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចេញ: leave, ណា: which}
+  scene: You have your ticket to the island. In front of you are three long docks, and no signs.
+  chunks: "កាណូត ចេញ | ពី ផែ ណា?"
+  find: "port, dock, harbor, jetty, island, ferry"
+
+- id: van-waiting-for-more-passengers
+  km: ចាំ ភ្ញៀវ ពីរ បី នាក់ ទៀត
+  en: We're waiting for two or three more passengers
+  ctx: 🚐 driver of a parked van
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ចាំ: wait for, ភ្ញៀវ: passengers, ទៀត: more}
+  note: "A shared van or taxi often leaves when it's full, not at a set time. {ភ្ញៀវ} is any customer, passengers too."
+
+- id: this-is-the-wrong-place
+  km: ខុស កន្លែង ហើយ បង
+  en: This is the wrong place
+  ctx: 🚐 you, looking out of the window
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong)}
+  cue: 🚐 to the driver
+  scene: The van driver opens the door and points outside, but your map says your guesthouse is on the other side of town.
+  find: "wrong stop, not here"
+
+- id: this-road-to-the-waterfall-q
+  km: ផ្លូវ នេះ ទៅ ទឹកជ្រោះ មែន ទេ?
+  en: This road goes to the waterfall, right?
+  ctx: 🗺️ you, to a farmer by the road
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, មែន: right, ទេ: "?"}
+  note: "Ask a second person too: a question with {មែន ទេ} makes it easy to just say yes."
+  reply: មែន ហើយ, ទៅ ត្រង់ | That's right, go straight
+  reply_by: them
+  scene: Your map says turn here for the place where the river drops off a cliff, but there's no sign. A farmer looks up.
+  chunks: "ផ្លូវ នេះ | ទៅ ទឹកជ្រោះ | មែន ទេ?"
+  find: "is this the way, right way"
+
+- id: how-many-more-kilometers-q
+  km: ប៉ុន្មាន គីឡូ ទៀត?
+  en: How many more kilometers is it?
+  ctx: 🛵 friend, on the back of your moto
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, គីឡូ: kilometers, ទៀត: more}
+  note: "{គីឡូ} is both a kilo and a kilometer. On the road, nobody thinks you mean mangoes."
+  scene: You stop for water, and your back is sore from an hour of riding. The seller knows the next town.
+  also: [place-far-q, take-long-q]
+  find: "how far, distance, km"
+
+- id: go-further-youll-see-it
+  km: ទៅ មុខ បន្តិច ទៀត ឃើញ ហើយ
+  en: Go a bit further and you'll see it
+  ctx: 🌾 villager, when you ask the way
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {មុខ: ahead, ទៀត: more, ហើយ: (then)}
+  note: "\"A bit\" can be 200 meters or five kilometers."
+
+- id: follow-me-this-way
+  km: តាម ខ្ញុំ មក
+  en: Follow me
+  ctx: 🛵 stranger on a moto, helping
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ខ្ញុំ: me, មក: (this way)}
+  note: "Someone on a moto may ride ahead to show you the way. If you'd rather not, smile and say {អត់ អី ទេ}."
+
+- id: is-the-road-good-q
+  km: ផ្លូវ ល្អ ទេ?
+  en: Is the road good?
+  ctx: 🛵 you, to your host
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  reply: ផ្លូវ ខូច | The road is bad
+  reply_by: them
+  scene: You're about to ride a small moto to a village your host knows well. It rained all night.
+  find: "road condition"
+
+- id: theyre-fixing-the-road
+  km: គេ កំពុង ធ្វើ ផ្លូវ
+  en: They're fixing the road
+  ctx: 🚐 driver, slowing down
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {គេ: they, កំពុង: (right now), ធ្វើ: make / fix}
+  note: "{ធ្វើ ផ្លូវ} covers building a road and repairing one. From behind a truck, both taste of dust."
+  find: "roadworks, construction, repair"
+
+- id: can-a-moto-get-through-q
+  km: ម៉ូតូ ទៅ រួច ទេ?
+  en: Can a moto get through?
+  ctx: 🌧️ another rider, stopping beside you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {រួច: get through, ទេ: "?"}
+  reply: ទៅ អត់ រួច ទេ | You can't get through
+  reply_by: them
+  scene: A truck is stuck sideways across the road, with a narrow gap beside it. You're on two wheels, and a farmer is watching.
+  find: "flooded, mud, passable"
+  also: [can-i-get-through-q]
+
+- id: you-cant-get-through
+  km: ទៅ អត់ រួច ទេ
+  en: You can't get through
+  ctx: 🌧️ villager, waving at you
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {អត់: "can't", រួច: get through, ទេ: (not)}
+  after: can-a-moto-get-through-q
+  note: When someone waves you back with these words, believe them.
+  find: "blocked, flooded, closed road"
+
+- id: change-vans-here
+  km: ត្រូវ ដូរ ឡាន នៅ នេះ
+  en: You have to change vans here
+  ctx: 🧳 driver, halfway, in a junction town
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ត្រូវ: have to, ដូរ: change, ឡាន: vans, នៅ: at, នេះ: here}
+  find: "transfer, change buses"
+
+- id: wheres-the-border-q
+  km: ព្រំដែន នៅ ណា?
+  en: Where's the border?
+  ctx: 🧳 to a noodle vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: at, ណា: where}
+  scene: The van has let everybody out in a dusty town full of casinos. You want to be in Vietnam by noon.
+  find: "crossing, checkpoint, immigration, vietnam, laos, thailand"
+
+- id: no-boat-today-big-waves
+  km: ថ្ងៃ នេះ កាណូត អត់ ចេញ ទេ, រលក ធំ
+  en: The boat isn't going out today, the waves are big
+  ctx: 🏝️ pier staff, shaking his head
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នេះ: this, កាណូត: boat (with a motor), អត់: not, ចេញ: go out, ទេ: (not), រលក: waves}
+  after: boat-leaves-what-time-q
+  find: "canceled, ferry, storm"
+
+- id: photos-allowed-here-q
+  topic: everyone
+  km: ថត រូប នៅ នេះ បាន ទេ?
+  en: Can I take photos here?
+  ctx: 🛕 to a guard at a temple
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at, នេះ: here, បាន: can, ទេ: "?"}
+  scene: The painted walls of the old temple hall are stunning. You have your phone out, and a guard is watching you.
+  chunks: "ថត រូប នៅ នេះ | បាន ទេ?"
+  find: "picture, pictures, photography, camera, is it ok to film"
+
+- id: what-time-does-the-museum-open-q
+  km: សារមន្ទីរ បើក ម៉ោង ប៉ុន្មាន?
+  en: What time does the museum open?
+  ctx: 🎫 to a guard at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  scene: The gate is still locked, and you want to see the old statues. A guard is drinking his coffee beside it.
+  chunks: "សារមន្ទីរ | បើក ម៉ោង ប៉ុន្មាន?"
+  find: "national museum, opening hours"
+
+- id: no-ride-just-wandering
+  topic: everyone
+  km: អត់ អី ទេ, ខ្ញុំ ដើរ លេង
+  en: That's OK, I'm just wandering around
+  ctx: 🛺 to a driver offering a ride
+  dir: S
+  band: 2
+  since: 2026-12
+  after: just-wandering
+  gloss: {អី: anything, ទេ: (not), លេង: for fun}
+  note: "Going on foot by choice takes some explaining here. {ដើរ លេង} is walking for fun."
+  scene: The third driver in a row slows down next to you and points at the empty seat. You're only out for a stroll.
+  also: [no-thanks, no-need, just-wandering]
+  chunks: "អត់ អី ទេ, | ខ្ញុំ ដើរ លេង"
+  find: "no thank you, i want to walk, im walking, on foot"
+
+- id: guesthouse-around-here-q
+  km: ម្តុំ នេះ មាន ផ្ទះសំណាក់ ទេ?
+  en: Is there a guesthouse around here?
+  ctx: 🏘️ to a shopkeeper
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ម្តុំ: area, នេះ: this, មាន: there is, ទេ: "?"}
+  note: "{ម្តុំ នេះ} is the area around here, {ជិត នេះ} is near here. Both work, for anything you're looking for."
+  scene: You're stuck in a small town at dusk, with no van until morning. A shopkeeper is pulling down the shutters.
+  chunks: "ម្តុំ នេះ | មាន ផ្ទះសំណាក់ ទេ?"
+  find: "hotel, hostel, place to stay, place to sleep, somewhere to sleep, nearby"
+
+- id: one-bed-or-two-q
+  km: យក គ្រែ មួយ ឬ ពីរ?
+  en: Do you want one bed or two?
+  ctx: 🏨 guesthouse owner, as you check in
+  dir: L
+  band: 1
+  spk: f
+  since: 2026-12
+  gloss: {យក: take}
+  reply: គ្រែ មួយ បាន ហើយ | One bed is fine
+  find: "double, twin, double room, twin room"
+
+- id: take-this-room
+  topic: everyone
+  km: យក បន្ទប់ នេះ
+  en: I'll take this room
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: take, នេះ: this}
+  scene: The guesthouse owner holds up the key and waits. Clean sheets, a good fan, and eight dollars is fair.
+
+- id: pay-for-the-room-first-q
+  km: ត្រូវ បង់ លុយ មុន ទេ?
+  en: Do I have to pay first?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, មុន: first, ទេ: "?"}
+  scene: The owner holds out the key for your three nights. You're not sure if the money is due now or when you leave.
+  chunks: "ត្រូវ បង់ លុយ | មុន ទេ?"
+  find: "pay in advance, pay up front, upfront, prepay, pay now or later"
+  note: "{បង់} is 'pay' here. It only looks like the {បង} you call people."
+
+- id: park-my-moto-inside-q
+  km: ចត ម៉ូតូ ខាង ក្នុង បាន ទេ?
+  en: Can I park my moto inside?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can, ទេ: "?"}
+  note: The answer is usually yes. At many guesthouses the motos sleep in the lobby.
+  scene: You're at the guesthouse desk, and the motorbike you rented is out on the street with nothing but its own little lock.
+  chunks: "ចត ម៉ូតូ | ខាង ក្នុង | បាន ទេ?"
+  find: "parking, motorbike, scooter, safe overnight"
+
+- id: we-close-the-door-at-ten
+  km: ម៉ោង ដប់ បិទ ទ្វារ ហើយ ណា
+  en: We close the door at ten, OK?
+  ctx: 🏨 guesthouse owner, as you leave
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ម៉ោង: o'clock, ហើយ: now, ណា: "OK?"}
+  note: Coming back later than that? Say so now, and somebody will wait up or show you the side door.
+  reply: យល់ ហើយ | I understand
+  find: "curfew, locked out, lock the gate"
+
+- id: when-to-leave-the-room-q
+  km: ត្រូវ ចេញ ពី បន្ទប់ ម៉ោង ប៉ុន្មាន?
+  en: What time do I have to leave the room?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ចេញ: leave}
+  note: At a bigger place the English words "check out" work too.
+  scene: It's your last night. Your bus isn't until the afternoon, and you'd like to sleep in without someone knocking.
+  chunks: "ត្រូវ ចេញ ពី បន្ទប់ | ម៉ោង ប៉ុន្មាន?"
+  find: "check out, checkout, check-out time"
+
+- id: leaving-at-dawn-tomorrow
+  km: ស្អែក ខ្ញុំ ចេញ ពី ព្រលឹម
+  en: I'm leaving at dawn tomorrow
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចេញ: leave, ពី: from}
+  note: "{ព្រលឹម} is when it's just getting light. Tell them the night before, or you'll be waking someone up to let you out."
+  scene: You catch the guesthouse owner before he locks up for the night. Your bus goes at half past five.
+  also: [get-up-early-tomorrow]
+  chunks: "ស្អែក | ខ្ញុំ ចេញ | ពី ព្រលឹម"
+  find: "very early, early bus, check out early, sunrise, first light"
+  woman: same
+
+- id: take-your-photo-auntie-q
+  topic: everyone
+  km: សុំ ថត រូប មីង បាន ទេ?
+  en: Can I take your photo, auntie?
+  ctx: 🍍 to a seller at the market
+  dir: S
+  band: 3
+  since: 2026-12
+  after: photos-allowed-here-q
+  gloss: {សុំ: may I, បាន: can, ទេ: "?"}
+  note: "Change {មីង} to fit the person: {បង} for someone around your age, {ពូ} for an older man, {យាយ} or {តា} for someone old."
+  scene: A fruit seller a good bit older than you is laughing behind her mountain of pineapples, and the light is perfect.
+  chunks: "សុំ ថត រូប មីង | បាន ទេ?"
+  find: "picture, portrait, photograph someone"
+  woman: same
+
+- id: lets-climb-the-hill-for-sunset
+  km: តោះ ឡើង ភ្នំ មើល ថ្ងៃ លិច
+  en: Let's climb the hill to watch the sunset
+  ctx: 🎒 a new friend at the guesthouse
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឡើង: climb, ភ្នំ: hill, ថ្ងៃ: sun}
+  note: "{ភ្នំ} is any hill or mountain, even a small one."
+  scene: It's five o'clock, the sky is turning gold, and there's a path going up behind the guesthouse. Your friend has no plans.
+  chunks: "តោះ ឡើង ភ្នំ | មើល ថ្ងៃ លិច"
+  find: "mountain, hike, sundown"
+
+- id: want-to-see-the-photo-q
+  km: ចង់ មើល រូប ទេ?
+  en: Do you want to see the photo?
+  ctx: 📱 to someone who posed for you
+  dir: S
+  band: 3
+  since: 2026-12
+  after: take-your-photo-auntie-q
+  gloss: {មើល: see, រូប: photo, ទេ: "?"}
+  note: "Showing it is good manners. To someone old, add {តា} or {យាយ} at the end."
+  scene: The noodle seller posed for you with her ladle in the air, and now she's trying to peek at your phone.
+  find: "picture, show the picture"
+  woman: same
+
+- id: no-photos-in-here
+  km: ថត រូប នៅ នេះ អត់ បាន ទេ
+  en: You can't take photos here
+  ctx: 🏛️ guard, inside a museum
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: photos-allowed-here-q
+  gloss: {នៅ: at, នេះ: here, បាន: can, ទេ: (not)}
+  reply: សុំ ទោស | Sorry / excuse me
+  find: "no photos, no pictures, no photography, camera, not allowed"
+
+- id: do-we-have-to-get-off-the-bus-q
+  km: ត្រូវ ចុះ ពី ឡាន ទេ?
+  en: Do we have to get off the bus?
+  ctx: 🚌 the passenger next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ចុះ: get down, ពី: from, ឡាន: bus, ទេ: "?"}
+  scene: Your bus is standing at the border. Half of the passengers are getting up, and the other half are still asleep.
+  chunks: "ត្រូវ ចុះ | ពី ឡាន ទេ?"
+  find: "get out, stay on the bus, stay in my seat"
+
+- id: someone-is-picking-me-up
+  km: មាន គេ មក ទទួល ខ្ញុំ
+  en: Someone's coming to pick me up
+  ctx: 🚌 to drivers at the bus station
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: there is, គេ: someone}
+  note: Drivers let go of you faster for this than for a plain no.
+  scene: Four drivers want to know where you're going as you step off the bus. Your friend is parking around the corner.
+  also: [no-thanks]
+  chunks: "មាន គេ | មក ទទួល ខ្ញុំ"
+  find: "no thank you, i have a ride, my friend is coming"
+
+- id: already-booked-a-room
+  km: ខ្ញុំ កក់ បន្ទប់ ហើយ
+  en: I already booked a room
+  ctx: 🛺 to a driver recommending a hotel
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កក់: book}
+  note: Works on drivers with a hotel to show you, and at the front desk.
+  scene: The driver at the station wants to take you to a hotel he knows. Yours has been paid for since Tuesday.
+  also: [no-thanks]
+  chunks: "ខ្ញុំ | កក់ បន្ទប់ ហើយ"
+  find: "reservation, reserved, have a booking, check in"
+  woman: same
+
+- id: this-is-my-seat
+  km: នេះ កៅអី ខ្ញុំ
+  en: This is my seat
+  ctx: 🚌 to the man sitting in it
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, កៅអី: seat, ខ្ញុំ: my}
+  note: "Put {សុំ ទោស បង} in front and show your ticket: then it's friendly."
+  scene: Your ticket says 12. There's a man asleep on number 12.
+  find: "wrong seat, my place, seat number, you're in my seat"
+  woman: same
+
+- id: bus-about-to-leave
+  km: ឡាន ជិត ចេញ ហើយ!
+  en: The bus is about to leave!
+  ctx: 🥤 the driver, at a rest stop
+  dir: LS
+  topic: everyone
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ឡាន} is anything with four wheels or more: car, van or bus."
+  gloss: {ឡាន: bus / van, ជិត: almost, ចេញ: leave, ហើយ: already}
+  scene: Ten minutes are up at the rest stop. The driver is starting the engine, and your friend is still choosing snacks.
+  also: [hurry-up]
+  chunks: "ឡាន | ជិត ចេញ ហើយ!"
+  find: "departing, leaving soon, get on, all aboard"
+
+- id: photo-with-you-q
+  km: សុំ ថត រូប ជាមួយ បាន ទេ?
+  en: Can I take a photo with you?
+  ctx: 🙂 strangers, surprisingly often
+  dir: LS
+  topic: everyone
+  band: 3
+  spk: f
+  reply: បាន | OK, sure
+  gloss: {ទេ: "?", បាន: can}
+  chunks: "សុំ ថត រូប | ជាមួយ បាន ទេ?"
+  find: "picture, selfie, pic"
+
+- id: take-our-photo
+  km: ជួយ ថត រូប ឲ្យ ផង
+  en: Could you take a photo of us?
+  ctx: 🙂 a couple, holding out a phone
+  dir: LS
+  topic: everyone
+  band: 2
+  gloss: {ឲ្យ: for (us), ផង: please}
+  scene: You and your friends are all squeezed together at the top of Bokor mountain, and a stranger is walking past.
+  chunks: "ជួយ ថត រូប | ឲ្យ ផង"
+  find: "take our picture"
+
+- id: which-bus-goes-to-battambang-q
+  km: ឡាន មួយ ណា ទៅ បាត់ដំបង?
+  en: Which bus goes to Battambang?
+  ctx: 🎫 to a worker at the station
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឡាន: bus, មួយ: one, ណា: which, ទៅ: goes to}
+  note: Works for any town. Just change the last word.
+  reply: ឡាន នេះ | This bus
+  reply_by: them
+  scene: Five white buses stand in a row, all with the same name on the side. You're off to the town with the bamboo train.
+  chunks: "ឡាន មួយ ណា | ទៅ បាត់ដំបង?"
+  find: "right bus, which coach, where is my bus"
+
+- id: come-half-an-hour-early
+  km: មក មុន កន្លះ ម៉ោង ណា បង
+  en: Come half an hour early, OK?
+  ctx: 🎫 ticket seller, as you pay
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {មុន: early (before), ម៉ោង: hour, ណា: "OK?"}
+  note: Be there on time, even if the bus leaves late.
+  find: "thirty minutes before, be on time, departure"
+
+- id: whats-your-seat-number-q
+  km: កៅអី លេខ ប៉ុន្មាន បង?
+  en: What's your seat number?
+  ctx: 🚌 driver's helper, at the door
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {កៅអី: seat, ប៉ុន្មាន: what (number)}
+  reply: លេខ ដប់ពីរ | Number twelve
+  find: "which seat, where do i sit"
+
+- id: is-anyone-sitting-here-q
+  km: កន្លែង នេះ មាន គេ អង្គុយ ទេ?
+  en: Is anyone sitting here?
+  ctx: 🚌 another passenger, still standing
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {កន្លែង: place, មាន: is there, គេ: someone, ទេ: "?"}
+  note: "[Women don't sit next to monks, so you may be asked to trade seats.|Don't sit down next to a monk: the helper will find you another seat.]"
+  reply: មាន គេ អង្គុយ ហើយ | Someone's sitting here already
+  scene: The bus is nearly full. There's one free spot by an older man, but his bag is on it.
+  chunks: "កន្លែង នេះ | មាន គេ អង្គុយ ទេ?"
+  find: "is this seat taken, is this seat free, empty seat"
+
+- id: can-i-sit-up-front-q
+  km: អង្គុយ ខាង មុខ បាន ទេ?
+  en: Can I sit up front?
+  ctx: 🚐 to the van driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មុខ: front, បាន: can, ទេ: "?"}
+  scene: The van is still empty. Last time you were in the back row, and your stomach remembers every curve.
+  chunks: "អង្គុយ ខាង មុខ | បាន ទេ?"
+  find: "front seat, passenger seat, next to the driver"
+
+- id: van-no-more-room
+  km: អស់ កន្លែង ហើយ
+  en: There's no more room
+  ctx: 🚐 anyone in a packed van
+  dir: LS
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {អស់: used up, កន្លែង: place, ហើយ: already}
+  scene: Four of you share three seats. The van stops again, and the helper opens the door to squeeze in somebody else.
+  find: "it's full, no space, no seats left, too many people"
+
+- id: move-over-one-more-person
+  km: ខិត បន្តិច បង, មាន ម្នាក់ ទៀត
+  en: Move over a bit, there's one more person
+  ctx: 🚐 driver's helper, to your row
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {មាន: there is, ទៀត: more}
+  note: A full van is only an opinion.
+  reply: អស់ កន្លែង ហើយ | There's no more room
+  find: "scoot over, squeeze in, make room"
+
+- id: why-did-we-stop-q
+  km: ម៉េច ក៏ ឈប់?
+  en: Why did we stop?
+  ctx: 🚌 passenger in the next seat
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ម៉េច: why, ក៏: (then)}
+  reply: ឡាន ខូច ហើយ | The bus broke down
+  reply_by: them
+  scene: The bus has been standing by a rice field for ten minutes, and nobody has said a word.
+  find: "what happened, why aren't we moving, breakdown"
+
+- id: are-we-stopping-to-eat-q
+  km: មាន ឈប់ ញ៉ាំ បាយ ទេ?
+  en: Are we stopping to eat?
+  ctx: 🚌 to the driver's helper
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: (is there), ទេ: "?"}
+  reply: កន្លះ ម៉ោង ទៀត | In half an hour
+  reply_by: them
+  scene: The bus isn't slowing down, it's eleven, and you've had no breakfast.
+  chunks: "មាន ឈប់ | ញ៉ាំ បាយ ទេ?"
+  find: "lunch break, food stop, rest stop, restaurant"
+
+- id: wake-me-when-we-get-there
+  km: ដល់ ហើយ ដាស់ ខ្ញុំ ផង
+  en: Please wake me up when we get there
+  ctx: 🚌 to the passenger beside you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដល់: get there, ហើយ: (once), ខ្ញុំ: me, ផង: please}
+  scene: You can't keep your eyes open on the bus, and you don't want to end up in the next province.
+  also: [tell-me-when-almost-there]
+  chunks: "ដល់ ហើយ | ដាស់ ខ្ញុំ ផង"
+  find: "sleep on the bus, miss my stop"
+
+- id: will-the-bus-wait-for-us-q
+  km: ឡាន ចាំ យើង ទេ?
+  en: Will the bus wait for us?
+  ctx: 🚌 another passenger, getting out
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឡាន: bus, ចាំ: wait for, យើង: us, ទេ: "?"}
+  scene: Everybody has to go inside at the border, and the line is long. Your suitcase is staying behind with the driver.
+  find: "leave without us, border, how long will it wait"
+
+- id: do-you-sell-gas-q
+  km: មាន លក់ សាំង ទេ?
+  en: Do you sell gas?
+  ctx: 🛵 to a seller by the road
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: (is there), លក់: sell, ទេ: "?"}
+  scene: Your needle is almost on empty. The village shop has rice, soap and cigarettes out front, but no yellow bottles.
+  find: "petrol, fuel, gasoline, gas in bottles"
+  woman: same
+
+- id: where-did-you-ride-from-q
+  km: ជិះ ម៉ូតូ មក ពី ណា?
+  en: Where did you ride from?
+  ctx: ☕ man at a coffee stand
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {មក: come, ណា: where}
+  reply: មក ពី ភ្នំពេញ | I came from Phnom Penh
+  find: "road trip, where have you come from, motorbike"
+  woman: same
+
+- id: is-there-another-road-q
+  km: មាន ផ្លូវ ផ្សេង ទេ?
+  en: Is there another road?
+  ctx: 🛵 to a villager
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, ផ្លូវ: road, ទេ: "?"}
+  scene: "A man waves you back: the way ahead is under water. You still have to get to the other side."
+  find: "detour, other way, way around, alternative route, road closed"
+  woman: same
+
+- id: can-i-shelter-from-the-rain-q
+  km: សុំ ជ្រក ភ្លៀង បន្តិច
+  en: Can I take shelter from the rain for a bit?
+  ctx: 🏠 to a family under their house
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I, បន្តិច: for a bit}
+  reply: មក អង្គុយ សិន | Come have a seat
+  reply_by: them
+  scene: The sky opens. You stop at the nearest stilt house, already soaked, and a family looks up.
+  chunks: "សុំ ជ្រក ភ្លៀង | បន្តិច"
+  find: "wait out the rain, storm, stay dry, get out of the rain"
+
+- id: can-i-lie-in-the-hammock-q
+  km: សុំ ដេក អង្រឹង បន្តិច បាន ទេ?
+  en: Can I lie in the hammock for a bit?
+  ctx: 🥥 to the drink stand owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I, ដេក: lie down, បន្តិច: for a bit, បាន: can, ទេ: "?"}
+  note: "At a drink stand they're for customers: buy a coconut and it's yours."
+  scene: You've finished your coconut after five hours on the moto, and nobody is using the thing between the two posts.
+  chunks: "សុំ ដេក អង្រឹង | បន្តិច | បាន ទេ?"
+  find: "nap, rest, take a break"
+
+- id: go-in-east-come-out-west
+  km: ចូល ខាង កើត, ចេញ ខាង លិច
+  en: Go in on the east side, come out on the west side
+  ctx: 🛺 your driver, dropping you at a temple
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ចូល: go in, កើត: east, ចេញ: come out, លិច: west}
+  note: At the big temples the driver often picks you up on the other side. {កើត} is where the sun is "born", {លិច} is where it sinks.
+  find: "gate, angkor, direction, compass"
+
+- id: window-seat-please
+  km: សុំ កៅអី ក្បែរ បង្អួច
+  en: I'd like a window seat, please
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: please (asking), កៅអី: seat}
+  scene: The ticket seller turns the plan of the bus toward you. It's a long ride, and you want to see the rice fields.
+  chunks: "សុំ កៅអី | ក្បែរ បង្អួច"
+  find: "by the window, choose a seat, not the aisle"
+
+- id: nine-is-full-another-at-eleven
+  km: ម៉ោង ប្រាំបួន ពេញ ហើយ, នៅ មាន ម៉ោង ដប់មួយ ទៀត
+  en: The nine o'clock one is full. There's another one at eleven
+  ctx: 🎫 ticket seller, checking the list
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {ម៉ោង: o'clock, ពេញ: full, នៅ: still, មាន: there is, ទៀត: another}
+  find: "sold out, next bus, later bus, no seats"
+
+- id: get-your-passport-stamped-first
+  km: ទៅ បោះ ត្រា ប៉ាស្ព័រ សិន
+  en: Go and get your passport stamped first
+  ctx: 🚌 driver's helper, as you get out
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បោះ: (put on), ត្រា: stamp, សិន: first}
+  find: "border, immigration, exit stamp, entry stamp"
+
+- id: is-there-a-night-bus-q
+  km: មាន ឡាន យប់ ទេ?
+  en: Is there a night bus?
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, ឡាន: bus, ទេ: "?"}
+  note: "Many night buses have beds, and some beds are doubles: ask who gets the other half."
+  scene: The ride takes nine hours, and you don't want to lose a whole day on the road.
+  find: "sleeper bus, overnight bus, hotel bus, bed"
+
+- id: where-does-the-bus-let-people-off-q
+  km: ឡាន ឈប់ ដាក់ ភ្ញៀវ នៅ ណា?
+  en: Where does the bus stop to let people off?
+  ctx: 🎫 to the ticket seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឡាន: bus, ដាក់: drop off, ភ្ញៀវ: passengers, នៅ: at, ណា: where}
+  note: "Worth asking: some buses leave you on the highway outside town."
+  chunks: "ឡាន ឈប់ | ដាក់ ភ្ញៀវ | នៅ ណា?"
+  find: "drop-off, where does it arrive, bus stop, get off"
+
+- id: i-missed-the-bus
+  km: ខ្ញុំ មក អត់ ទាន់ ឡាន ទេ
+  en: I missed the bus
+  ctx: 🎫 to the clerk at the counter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: in time (for), ឡាន: bus, ទេ: (not)}
+  note: "Word for word: I didn't come in time for the bus."
+  scene: Traffic was terrible. You run up to the counter with your bags, and the parking lot is empty.
+  chunks: "ខ្ញុំ មក | អត់ ទាន់ ឡាន ទេ"
+  find: "too late, it left without me, late for the bus"
+
+- id: change-my-ticket-to-tomorrow-q
+  km: ដូរ សំបុត្រ ទៅ ស្អែក បាន ទេ?
+  en: Can I change my ticket to tomorrow?
+  ctx: 🎫 to the clerk at the counter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដូរ: change, ទៅ: to, បាន: can, ទេ: "?"}
+  scene: You're supposed to leave today, but you woke up with a fever.
+  chunks: "ដូរ សំបុត្រ | ទៅ ស្អែក | បាន ទេ?"
+  find: "reschedule, another day, change the date, postpone"
+
+- id: ill-hold-this-bag-myself
+  km: កាបូប នេះ ខ្ញុំ កាន់ ខ្លួនឯង
+  en: I'll hold this bag myself
+  ctx: 🚌 to the driver's helper
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កាបូប: bag, ខ្លួនឯង: myself}
+  scene: The helper is loading everything into the back. Now he reaches for the small one with your passport and laptop.
+  chunks: "កាបូប នេះ | ខ្ញុំ កាន់ ខ្លួនឯង"
+  find: "keep my bag with me, backpack, luggage, valuables"
+
+- id: my-bag-is-on-the-bus
+  km: កាបូប ខ្ញុំ នៅ លើ ឡាន!
+  en: My bag is on the bus!
+  ctx: 🚌 to the driver's helper, shouting
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កាបូប: bag, ខ្ញុំ: my, នៅ: is (at), លើ: "on", ឡាន: bus}
+  scene: The door closes, the engine starts, and your hands are empty. You've just gotten off.
+  chunks: "កាបូប ខ្ញុំ | នៅ លើ ឡាន!"
+  find: "forgot my bag, left my luggage, backpack, stop the bus"
+
+- id: wait-my-friend-isnt-here-yet
+  km: ចាំ សិន! មិត្តភក្តិ ខ្ញុំ អត់ ទាន់ មក ទេ!
+  en: Wait! My friend isn't here yet!
+  ctx: 🚌 to the driver
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait, សិន: (for now), ខ្ញុំ: my, ទាន់: yet, ទេ: (not)}
+  scene: After the rest stop the bus starts rolling. The seat beside you is empty, and the bathroom line was long.
+  chunks: "ចាំ សិន! | មិត្តភក្តិ ខ្ញុំ | អត់ ទាន់ មក ទេ!"
+  find: "don't leave, someone is missing, hold the bus"
+
+- id: phone-will-make-you-carsick
+  km: កុំ មើល ទូរស័ព្ទ, ប្រយ័ត្ន ពុល ឡាន
+  en: Don't look at your phone, you might get carsick
+  ctx: 🚐 passenger beside you, winding road
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  after: im-carsick
+  gloss: {ប្រយ័ត្ន: careful (or), ពុល: get sick from, ឡាន: car}
+  find: "motion sickness, feel sick, dizzy"
+
+- id: need-a-bag-going-to-throw-up
+  km: មាន ថង់ ទេ? ខ្ញុំ ចង់ ក្អួត
+  en: Do you have a bag? I'm going to throw up
+  ctx: 🚐 to the driver's helper
+  dir: S
+  band: 3
+  since: 2026-12
+  after: feel-like-vomiting
+  gloss: {ថង់: plastic bag, ទេ: "?", ចង់: about to}
+  note: Say the first half fast. The helper knows the rest.
+  scene: A mountain road, the back row, one curve after another. You've gone pale and there's no time to stop.
+  also: [im-carsick, feel-like-vomiting]
+  chunks: "មាន ថង់ ទេ? | ខ្ញុំ ចង់ ក្អួត"
+  find: "vomit, puke, plastic bag, motion sickness, carsick"
+
+- id: will-it-take-long-to-fix-q
+  km: ជួស យូរ ទេ?
+  en: Will it take long to fix?
+  ctx: 🔧 to the driver, under the van
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យូរ: long, ទេ: "?"}
+  reply: អត់ យូរ ទេ | Not long
+  reply_by: them
+  scene: Everyone is standing in the shade, and the driver's legs stick out from under the van.
+  find: "how long, repair, breakdown, broke down"
+
+- id: take-a-moto-across-how-much-q
+  km: យក ម៉ូតូ ឆ្លង ប៉ុន្មាន?
+  en: How much is it to take a moto across?
+  ctx: ⛴️ to the ferry worker
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ឆ្លង: across, ប៉ុន្មាន: how much}
+  reply: ពីរ ពាន់ | 2,000 riel
+  reply_by: them
+  scene: You roll down to the river. The ferry is loading cows, a pickup, and soon you.
+  chunks: "យក ម៉ូតូ ឆ្លង | ប៉ុន្មាន?"
+  find: "ferry, cross the river, mekong, ferry price"
+
+- id: at-the-fork-turn-left
+  km: ដល់ ផ្លូវ បំបែក, បត់ ឆ្វេង
+  en: When you get to the fork, turn left
+  ctx: 🌾 farmer, pointing down the road
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: turn-left
+  gloss: {ដល់: when you get to, ផ្លូវ: road, បំបែក: fork (split)}
+  find: "directions, junction, road splits, intersection"
+
+- id: when-you-get-there-ask-again
+  km: ទៅ ដល់ នោះ, សួរ គេ ទៀត ទៅ
+  en: When you get there, ask someone again
+  ctx: 🌾 farmer, done explaining the way
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ទៅ: [go, (go on)], ដល់: arrive, នោះ: there, គេ: someone, ទៀត: again}
+  note: The local navigation system. It works.
+  find: "directions, lost, ask the way"
+
+- id: is-it-paved-all-the-way-q
+  km: ផ្លូវ កៅស៊ូ រហូត ទេ?
+  en: Is it paved all the way?
+  ctx: 🛵 to a guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: is-the-road-good-q
+  gloss: {ផ្លូវ: road, កៅស៊ូ: rubber (asphalt), រហូត: all the way, ទេ: "?"}
+  note: "A paved road is a \"rubber road\": {ផ្លូវ កៅស៊ូ}. The other kind is {ផ្លូវ ដី}, a dirt road."
+  scene: You're about to set off, your back still sore from yesterday's potholes. The guesthouse owner knows the next stretch.
+  also: [is-the-road-good-q]
+  chunks: "ផ្លូវ កៅស៊ូ | រហូត ទេ?"
+  find: "asphalt, dirt road, gravel, tarmac, road conditions"
+
+- id: if-it-rains-you-cant-get-through
+  km: បើ ភ្លៀង, ទៅ អត់ រួច ទេ
+  en: If it rains, you can't get through
+  ctx: 🌾 villager, about the hill road
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  after: you-cant-get-through
+  gloss: {ភ្លៀង: it rains, ទៅ: go, រួច: can (manage), ទេ: (not)}
+  find: "mud, muddy road, impassable, rainy season"
+
+- id: the-water-is-up-to-your-knees
+  km: ទឹក ត្រឹម ជង្គង់
+  en: The water is up to your knees
+  ctx: 🌾 villager, about the road ahead
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  note: Ask whose knees.
+  find: "how deep, flood, flooded road, knee-deep"
+  after: how-deep-is-the-water-q
+
+- id: almost-dark-dont-go-any-further
+  km: ជិត ងងឹត ហើយ, កុំ ទៅ ទៀត អី
+  en: It's almost dark, don't go any further
+  ctx: 🌾 villager, looking at the sky
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ជិត: almost, ហើយ: (now), ទៀត: any further, អី: (softens it)}
+  find: "night, sunset, too late to ride, stay here tonight"
+
+- id: how-many-cc-is-this-moto-q
+  km: ម៉ូតូ នេះ ប៉ុន្មាន សេសេ?
+  en: How many cc is this moto?
+  ctx: 🛵 young man, walking around yours
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many}
+  reply: មួយ រយ ម្ភៃប្រាំ | A hundred and twenty-five
+  find: "engine size, how big is the engine, motorbike"
+  woman: same
+
+- id: no-gas-up-ahead
+  km: ខាង មុខ អត់ មាន សាំង ទេ
+  en: There's no gas up ahead
+  ctx: 🛵 seller in the last village
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  after: do-you-sell-gas-q
+  gloss: {មុខ: ahead, មាន: there is, ទេ: (not)}
+  find: "petrol, fuel, gas station, next gas station"
+
+- id: does-anyone-know-how-to-fix-a-moto-q
+  km: មាន អ្នក ណា ចេះ ជួស ម៉ូតូ ទេ?
+  en: Does anyone know how to fix a moto?
+  ctx: 🔧 to people at a village shop
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: is there, អ្នក: person, ណា: any, ទេ: "?"}
+  scene: The engine died, and there's no repair stand in this village. Six people at the shop are watching you.
+  also: [where-mechanic-q, moto-broken, moto-wont-start]
+  chunks: "មាន អ្នក ណា | ចេះ ជួស ម៉ូតូ ទេ?"
+  find: "mechanic, repair, breakdown, motorbike broke down"
+
+- id: leave-your-moto-ill-watch-it
+  km: ទុក ម៉ូតូ នៅ នេះ ទៅ, ខ្ញុំ មើល ឲ្យ
+  en: Leave your moto here, I'll watch it
+  ctx: 🥤 shopkeeper where the road ends
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {ទុក: leave, នៅ: at, នេះ: here, ទៅ: (go ahead), មើល: watch, ឲ្យ: for (you)}
+  note: Buy a drink from her when you come back.
+  reply: អរគុណ | Thank you
+  find: "parking, is it safe to park, look after my motorbike"
+  woman: same
+
+- id: can-i-sleep-here-for-one-night-q
+  km: សុំ ដេក នៅ នេះ មួយ យប់ បាន ទេ?
+  en: Can I sleep here for one night?
+  ctx: 🏠 to an old couple, at home
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: may I, ដេក: sleep, នៅ: at, នេះ: here, បាន: can, ទេ: "?"}
+  note: Your hosts may tell the village chief you're staying. That's normal, they're supposed to.
+  reply: បាន! ញ៉ាំ បាយ នៅ? | Yes! Have you eaten yet?
+  reply_by: them
+  scene: It's dark, the road is a river, and the nearest guesthouse is forty kilometers away. An old couple has let you in.
+  chunks: "សុំ ដេក នៅ នេះ | មួយ យប់ | បាន ទេ?"
+  find: "stay the night, stay over, place to sleep, stranded"
+
+- id: moto-on-my-leg-help-lift-it
+  km: ម៉ូតូ សង្កត់ ជើង ខ្ញុំ! ជួយ លើក ផង!
+  en: The moto is on my leg! Please help lift it!
+  ctx: 🛵 to anyone near you
+  dir: S
+  band: 4
+  since: 2026-12
+  after: help
+  gloss: {សង្កត់: is pressing on, ជើង: leg, ខ្ញុំ: my, លើក: lift, ផង: please}
+  scene: You slipped on loose sand and you're on the ground, stuck. Two men come running.
+  also: [help]
+  chunks: "ម៉ូតូ សង្កត់ ជើង ខ្ញុំ! | ជួយ លើក ផង!"
+  find: "accident, crash, fell off, trapped, motorbike"
+  woman: same
+
+- id: rest-first-dont-ride-yet
+  km: សម្រាក សិន, កុំ ទាន់ ជិះ
+  en: Rest first, don't ride yet
+  ctx: 🛵 villager, after you fell
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {ទាន់: yet}
+  find: "accident, take a break, sit down, wait a while"
+
+- id: driver-sleepy-get-coffee-first
+  km: ងងុយ ហើយ ហ្អេ បង? តោះ រក កាហ្វេ ញ៉ាំ សិន
+  en: Are you getting sleepy? Let's get a coffee first
+  ctx: 🚐 to your driver
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ហើយ: already, ហ្អេ: "right?", បង: you (bong), រក: go find, ញ៉ាំ: (to drink)}
+  scene: In the mirror you see your driver's eyes close, open, and close again.
+  chunks: "ងងុយ ហើយ ហ្អេ បង? | តោះ រក កាហ្វេ | ញ៉ាំ សិន"
+  find: "tired driver, falling asleep, take a break, dangerous"
+
+- id: room-has-hot-water-q
+  km: បន្ទប់ មាន ទឹក ក្តៅ ទេ?
+  en: Does the room have hot water?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: has, ទេ: "?"}
+  reply: មាន | Yes, we have it
+  reply_by: them
+  scene: The owner is showing you a place up in the hills. It's cold outside, and you've been dreaming of a long shower since noon.
+  chunks: "បន្ទប់ | មាន ទឹក ក្តៅ ទេ?"
+  find: "warm water, heated shower, hot shower"
+  woman: same
+
+- id: anywhere-fun-around-here-q
+  km: ម្តុំ នេះ មាន កន្លែង ដើរ លេង ទេ?
+  en: Is there anywhere fun to go around here?
+  ctx: ☕ to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ម្តុំ: area, មាន: is there, ដើរ: (go) around, លេង: for fun, ទេ: "?"}
+  note: "{ដើរ លេង} is any outing for fun, even when nobody walks a step."
+  scene: You have a whole free day in a small town and no plan. The owner is drinking her coffee downstairs.
+  chunks: "ម្តុំ នេះ | មាន កន្លែង | ដើរ លេង ទេ?"
+  find: "things to do, sights, what to see, attractions, day trip"
+  woman: same
+
+- id: only-fan-rooms-left
+  km: នៅ សល់ តែ បន្ទប់ កង្ហារ ទេ
+  en: Only the fan rooms are left
+  ctx: 🏨 guesthouse owner, late in the day
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {នៅ: still, សល់: left, តែ: only, ទេ: (only that)}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "no ac, no air con, fully booked"
+
+- id: leaving-today-or-staying-longer-q
+  km: បង ចេញ ថ្ងៃ នេះ ឬ នៅ ទៀត?
+  en: Are you leaving today or staying longer?
+  ctx: 🏨 guesthouse owner, at ten a.m.
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {បង: you, ចេញ: leave, នៅ: stay, ទៀត: longer}
+  reply: ខ្ញុំ នៅ មួយ យប់ ទៀត | I'll stay one more night
+  find: "check out, extend, another night"
+
+- id: can-i-check-out-late-q
+  km: សុំ ចេញ យឺត បន្តិច បាន ទេ?
+  en: Can I check out a bit late?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: when-to-leave-the-room-q
+  gloss: {សុំ: may I, ចេញ: leave, យឺត: late, បាន: can, ទេ: "?"}
+  note: Say the time too. It's usually fine, but a few hours can cost extra.
+  reply: បាន | OK, sure
+  reply_by: them
+  scene: Your bus goes at three, but the rooms have to be empty by noon. You stop at the front desk after breakfast.
+  chunks: "សុំ ចេញ | យឺត បន្តិច | បាន ទេ?"
+  find: "late checkout, leave later, keep the room longer"
+
+- id: i-already-booked-online
+  km: ខ្ញុំ កក់ តាម អនឡាញ ហើយ
+  en: I already booked online
+  ctx: 🏨 to the clerk at the desk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កក់: book, តាម: "by (follow)"}
+  scene: The clerk tells you they're full tonight. You hold out your phone with the email from the website.
+  also: [already-booked-a-room]
+  chunks: "ខ្ញុំ កក់ | តាម អនឡាញ ហើយ"
+  find: "reservation, booking, reserved, website, app"
+
+- id: does-that-room-come-with-breakfast-q
+  km: បន្ទប់ ហ្នឹង មាន បាយ ព្រឹក ដែរ ទេ?
+  en: Does that room come with breakfast?
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហ្នឹង: that, មាន: has, បាយ: meal, ដែរ: too, ទេ: "?"}
+  scene: The owner says it's fifteen dollars a night. There's a nice smell of eggs and coffee coming from the terrace.
+  chunks: "បន្ទប់ ហ្នឹង | មាន បាយ ព្រឹក | ដែរ ទេ?"
+  find: "breakfast included, morning meal"
+  woman: same
+
+- id: you-can-pay-when-you-leave
+  km: ពេល ចេញ ចាំ បង់ លុយ ក៏ បាន
+  en: You can pay when you leave
+  ctx: 🏨 guesthouse owner, as you check in
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: pay-for-the-room-first-q
+  gloss: {ពេល: when, ចេញ: leave, ចាំ: then, ក៏: (also), បាន: OK}
+  note: "Here {ចាំ} doesn't mean wait or remember. It pushes something to later: leave, then pay."
+  find: "pay later, pay at checkout"
+
+- id: how-do-you-turn-on-the-hot-water-q
+  km: ទឹក ក្តៅ បើក ម៉េច?
+  en: How do you turn on the hot water?
+  ctx: 🚿 to the guesthouse owner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: room-has-hot-water-q
+  gloss: {បើក: turn on}
+  note: "{បើក} opens a door, turns on the water, the AC and the lights, and drives a car."
+  scene: You're wrapped in a towel at the bathroom door. You've flipped every switch, and the shower is still freezing.
+  chunks: "ទឹក ក្តៅ | បើក ម៉េច?"
+  find: "shower, water heater, switch, warm water"
+
+- id: do-you-have-a-mosquito-net-q
+  km: មាន មុង ទេ?
+  en: Do you have a mosquito net?
+  ctx: 🏝️ to the bungalow owner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: You're looking at a bungalow with gaps in the walls, and something is already buzzing around your ear.
+  find: "mosquitoes, bugs, bed net"
+
+- id: can-i-change-rooms-q
+  km: សុំ ដូរ បន្ទប់ បាន ទេ?
+  en: Can I change rooms?
+  ctx: 🏨 to the front desk, at night
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I, ដូរ: change, បាន: can, ទេ: "?"}
+  scene: It's eleven, and karaoke is coming through the wall behind your bed. You go down to the front desk.
+  chunks: "សុំ ដូរ បន្ទប់ | បាន ទេ?"
+  find: "different room, switch rooms, move, noisy"
+
+- id: room-above-is-so-noisy
+  km: បន្ទប់ ខាង លើ ឡូឡា ណាស់
+  en: The room upstairs is so noisy
+  ctx: 🛎️ to the guesthouse owner, late
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខាង: (side), លើ: above}
+  scene: It's one in the morning, and a whole party is singing and shouting right over your ceiling.
+  chunks: "បន្ទប់ ខាង លើ | ឡូឡា ណាស់"
+  find: "above, loud, noise, can't sleep"
+
+- id: how-old-is-this-temple-q
+  km: ប្រាសាទ នេះ ប៉ុន្មាន ឆ្នាំ ហើយ?
+  en: How old is this temple?
+  ctx: 🛕 to a guard at the ruins
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, ហើយ: (by now)}
+  note: "{ប្រាសាទ} is an old stone temple like Angkor. The one with monks living in it is a {វត្ត}."
+  scene: You're looking at a mossy stone tower with a tree growing out of the roof. The guard has worked here all his life.
+  chunks: "ប្រាសាទ នេះ | ប៉ុន្មាន ឆ្នាំ ហើយ?"
+  find: "ancient, ruins, what century, history"
+  woman: same
+
+- id: which-way-is-out-q
+  km: ចេញ តាម ណា?
+  en: Which way is out?
+  ctx: 🛕 to a guard, inside
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចេញ: go out, តាម: by, ណា: which way}
+  scene: You've passed the same headless statue three times now. A guard is leaning on a wall, watching you.
+  also: [which-way-q]
+  find: "exit, way out, lost, get out"
+
+- id: do-i-need-a-guide-q
+  km: ចាំបាច់ មាន អ្នកនាំផ្លូវ ទេ?
+  en: Do I need a guide?
+  ctx: 🌳 to a ranger
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ចាំបាច់: "is it necessary", មាន: to have, ទេ: "?"}
+  note: "{អ្នកនាំផ្លូវ} is literally 'person who leads the way.' For a long walk in the big forests, take one."
+  scene: The trail into the forest starts behind the ranger's hut. You'd rather walk it alone, but he's looking at your sandals.
+  chunks: "ចាំបាច់ | មាន អ្នកនាំផ្លូវ ទេ?"
+  find: "trekking, hike alone, jungle, national park, forest"
+  woman: same
+
+- id: how-many-hours-there-and-back-q
+  km: ទៅ មក អស់ ប៉ុន្មាន ម៉ោង?
+  en: How many hours is it, there and back?
+  ctx: 🌳 to a ranger or guide
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: go, មក: come (back), អស់: takes (uses up), ម៉ោង: hours}
+  note: "{អស់} means used up. It counts the hours or the money a thing costs you."
+  scene: A ranger points at a trail on his map. It's already one o'clock, and you don't want to walk home in the dark.
+  chunks: "ទៅ មក | អស់ ប៉ុន្មាន ម៉ោង?"
+  find: "how long, round trip, return trip, hike, trek"
+  woman: same
+
+- id: is-it-still-far-to-the-top-q
+  km: ទៅ ខាង លើ នៅ ឆ្ងាយ ទៀត ទេ?
+  en: Is it still far to the top?
+  ctx: ⛰️ to someone coming down
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: to, ខាង: (side), លើ: top, នៅ: still, ទៀត: more, ទេ: "?"}
+  note: The answer is nearly always {ជិត ដល់ ហើយ}, almost there. It is meant to be kind, not exact.
+  scene: You've been climbing for half an hour, your shirt is soaked, and a family is coming down past you.
+  chunks: "ទៅ ខាង លើ | នៅ ឆ្ងាយ ទៀត ទេ?"
+  find: "how much further, climb, summit, are we close"
+
+- id: you-go-up-ill-wait-below
+  km: បង ឡើង ទៅ, ខ្ញុំ ចាំ នៅ ខាង ក្រោម
+  en: You go up, I'll wait down below
+  ctx: 🛕 to a slightly older friend
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: you, ទៅ: go on, ចាំ: wait, នៅ: at, ខាង: (side), ក្រោម: below}
+  scene: The temple stairs are as steep as a ladder. Your friend already has one foot on them, and your knees are saying no.
+  chunks: "បង ឡើង ទៅ, | ខ្ញុំ ចាំ | នៅ ខាង ក្រោម"
+  find: "wait here, stairs, climb, heights"
+
+- id: see-the-elephants-not-ride-them
+  km: ខ្ញុំ ចង់ មើល ដំរី, អត់ ចង់ ជិះ ទេ
+  en: I want to see the elephants, not ride them
+  ctx: 🐾 to a guide in Mondulkiri
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មើល: see, អត់: "don't", ទេ: "(not)"}
+  scene: A guide shows you photos of tourists sitting high up on big gray backs. You'd rather keep your feet on the ground.
+  chunks: "ខ្ញុំ ចង់ មើល ដំរី, | អត់ ចង់ ជិះ ទេ"
+  find: "elephant, sanctuary, sen monorom, animals"
+
+- id: monkeys-will-snatch-your-things
+  km: ប្រយ័ត្ន ស្វា ឆក់ ឥវ៉ាន់!
+  en: Careful, the monkeys will snatch your things!
+  ctx: 🍌 a seller near a temple
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {ឥវ៉ាន់: things}
+  note: "{ឆក់} is also what bag snatchers do. The monkeys like phones, glasses and anything in a plastic bag."
+  find: "animals, steal, grab"
+
+- id: lets-go-see-the-cave
+  km: តោះ ទៅ មើល រូងភ្នំ! ខ្ញុំ នាំ ទៅ!
+  en: Let's go see the cave! I'll take you!
+  ctx: 🔦 a boy with a flashlight
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {មើល: see, នាំ: take (you), ទៅ: [go, there]}
+  note: Kids do this for tips. On a school day, an adult from the village is the better guide.
+  find: "guide, bats, show you around"
+  woman: same
+
+- id: dont-you-have-school-today-q
+  km: ថ្ងៃ នេះ អត់ រៀន ទេ ហ្អេ?
+  en: Don't you have school today?
+  ctx: 🔦 to a boy, about nine
+  dir: S
+  band: 4
+  since: 2026-12
+  after: lets-go-see-the-cave
+  gloss: {ថ្ងៃ: day, អត់: not, រៀន: have school, ទេ: (not), ហ្អេ: "?"}
+  note: Many schools teach in half-day shifts, so a kid who's free at ten may have class in the afternoon.
+  scene: It's ten on a Tuesday morning, and a boy of about nine is offering to be your guide.
+  chunks: "ថ្ងៃ នេះ | អត់ រៀន ទេ ហ្អេ?"
+  find: "no class, skipping school, day off"
+  woman: same
+
+- id: where-are-you-going-next-q
+  km: ចេញ ពី នេះ ទៅ ណា ទៀត?
+  en: Where are you going next?
+  ctx: 🧳 someone you just met
+  dir: LS
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {ចេញ: leaving, ពី: from, នេះ: here, ណា: where, ទៀត: next}
+  note: Literally 'leaving here, go where else?'
+  reply: អត់ ទាន់ ដឹង ទេ | I don't know yet
+  chunks: "ចេញ ពី នេះ | ទៅ ណា ទៀត?"
+  find: "next stop, travel plans, after this"
+
+- id: what-is-this-place-famous-for-q
+  km: កន្លែង នេះ ល្បី ខាង អី?
+  en: What is this place famous for?
+  ctx: 🛺 to a local, just arrived
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខាង: for (side), អី: what}
+  note: "Every town has an answer: noodles, pepper, cakes, durian. It's usually something you can eat."
+  reply: ម្រេច | Pepper (peppercorns)
+  reply_by: them
+  scene: You've just arrived in a town you know nothing about, and the man beside you is clearly proud of it.
+  chunks: "កន្លែង នេះ | ល្បី ខាង អី?"
+  find: "known for, specialty, speciality, must see"
+  woman: same
+
+- id: my-child-has-never-seen-a-foreigner
+  km: កូន ខ្ញុំ អត់ ដែល ឃើញ បារាំង ទេ
+  en: My child has never seen a foreigner
+  ctx: 🏘️ a mother, in a village
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {ដែល: ever, បារាំង: foreigner, ទេ: (not)}
+  note: "{បារាំង} means French, but it covers any Westerner. No harm meant."
+  find: "westerner, staring, barang"
+  woman: same
+
+- id: my-kid-wants-a-photo-with-you
+  km: កូន ខ្ញុំ ចង់ ថត រូប ជាមួយ បង តែ អៀន
+  en: My kid wants a photo with you, but is shy
+  ctx: 🏞️ a parent, at the waterfall
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {កូន: child, បង: you, តែ: but}
+  reply: កុំ អៀន ណា | Don't be shy
+  find: "picture, selfie"
+
+- id: something-on-my-face-q
+  km: មុខ ខ្ញុំ ប្រឡាក់ អី ហ្អេ?
+  en: Is there something on my face?
+  ctx: 😄 to students at the next table
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មុខ: face, ប្រឡាក់: dirty with, អី: something, ហ្អេ: "?"}
+  note: Say it with a smile and they'll laugh. With older people, end it with {មែន ទេ} instead.
+  scene: The students at the next table have stopped eating to look at you. They seem friendly, so you make a joke of it.
+  chunks: "មុខ ខ្ញុំ | ប្រឡាក់ អី ហ្អេ?"
+  find: "staring, why are you looking at me, dirty"
+
+- id: im-going-home-tomorrow
+  km: ស្អែក ខ្ញុំ ទៅ ស្រុក វិញ ហើយ
+  en: I'm going back home tomorrow (to my country)
+  ctx: 🍜 to the owner of your stall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: go, ស្រុក: home country, វិញ: back, ហើយ: (now)}
+  note: "{ទៅ ផ្ទះ} is going home to your house. {ទៅ ស្រុក វិញ} is going back to where you're from."
+  scene: The owner of your breakfast stall says she'll keep your seat for you, but your flight is in the morning.
+  chunks: "ស្អែក | ខ្ញុំ ទៅ ស្រុក វិញ ហើយ"
+  find: "leaving, last day, flying home, goodbye"
+  woman: same
+
+- id: take-this-to-eat-on-the-way
+  km: យក ទៅ ញ៉ាំ តាម ផ្លូវ ណា
+  en: Take this to eat on the way, OK?
+  ctx: 🎒 your host, as you leave
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {យក: take (it), តាម: along, ផ្លូវ: the way, ណា: "OK?"}
+  note: You can say no once. The bananas are coming with you anyway.
+  reply: អរគុណ ច្រើន | Thank you very much
+  find: "snack, food for the road, bananas"
+
+- id: how-much-is-a-ticket-q
+  km: សំបុត្រ មួយ ប៉ុន្មាន?
+  en: How much is a ticket?
+  ctx: 🚌 to the clerk at the counter
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {មួយ: one, ប៉ុន្មាន: how much}
+  scene: You're at a bus company's counter. There are seats left, but nothing on the wall says what they cost.
+  also: [how-much]
+  find: "bus fare, boat fare, price, entrance fee, cost"

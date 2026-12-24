@@ -1,0 +1,2332 @@
+# English for Khmer speakers: basics.
+# Owns greetings, thanks, sorry, please, yes/no, understanding and repeating,
+# names, goodbye, "wait a moment" and "I don't know" (STYLE.md "Ownership").
+# Most essential first.
+
+# --- band 1 ---
+
+- id: en-hello
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Hello
+  km: សួស្តី
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: ជនបរទេសច្រើននិយាយខ្លីៗថា {Hi}
+  find: hey, greeting, ជំរាបសួរ, រាក់ទាក់
+  art: hello
+
+- id: en-how-are-you
+  heading: ជួបគ្នា និងលាគ្នា
+  en: How are you?
+  km: សុខសប្បាយទេ?
+  ctx: 👋 ជួបអ្នកស្គាល់គ្នា
+  dir: LS
+  band: 1
+  spk: m
+  note: ភាគច្រើន គេសួរដូចជាសួស្តីអញ្ចឹង ឆ្លើយខ្លីៗបានហើយ អត់បាច់រៀបរាប់ទេ
+  reply: I'm fine, thanks | ខ្ញុំសុខសប្បាយ អរគុណ
+  find: how are you doing, are you well, សុខទុក្ខ, ជំរាបសួរ, ម៉េចដែរ
+  art: how-are-you
+
+- id: en-im-fine
+  heading: ជួបគ្នា និងលាគ្នា
+  en: I'm fine, thanks. And you?
+  km: សុខសប្បាយ អរគុណ ចុះអ្នកវិញ?
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: គេច្រើនឆ្លើយថា {I'm good, thanks} ក៏ដូចគ្នា
+  scene: អ្នកជិតខាងបរទេសសួរសុខទុក្ខអ្នក។ អ្នកអត់កើតអីទេ ហើយចង់ដឹងពីគាត់ដែរ។
+  find: I'm good, I'm OK, how about you, ធម្មតា, សុខទុក្ខ
+
+- id: en-thank-you
+  heading: អរគុណ និងសុំទោស
+  en: Thank you
+  km: អរគុណ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ពេលនិយាយ {thank} ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ
+  scene: អ្នកកាន់របស់ពេញដៃ បើកទ្វារអត់បាន។ ជនបរទេសម្នាក់បើកទ្វារឲ្យ។
+  find: thanks, thanks a lot, អរគុណច្រើន, សូមអរគុណ
+  art: thanks
+
+- id: en-youre-welcome
+  heading: អរគុណ និងសុំទោស
+  en: You're welcome
+  km: អត់អីទេ
+  ctx: 💬 ពេលគេអរគុណ
+  dir: LS
+  band: 1
+  scene: អ្នកជួយលើកវ៉ាលីឲ្យគេ ហើយគេថា «Thank you!»
+  also: [en-no-problem]
+  spk: f
+  note: ពេលគេអរគុណ កុំគ្រាន់តែងក់ក្បាល ឆ្លើយបែបនេះគួរសមជាង
+  find: my pleasure, no problem, don't mention it, មិនអីទេ, គេអរគុណ
+
+- id: en-sorry
+  heading: អរគុណ និងសុំទោស
+  en: Sorry
+  km: សុំទោស
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ពេលធ្វើខុសធំ គេនិយាយថា {I'm so sorry}
+  scene: អ្នកដើរអត់បានមើល ហើយជាន់ជើងជនបរទេសម្នាក់។
+  also: [en-so-sorry-about-that, en-excuse-me]
+  find: apologize, my fault, អភ័យទោស, ខុស
+  art: sorry
+
+- id: en-yes
+  heading: យល់ព្រម ឬអត់
+  en: "Yes"
+  km: បាទ/ចាស
+  ctx: 💬 ពេលគេសួរ
+  dir: LS
+  band: 1
+  spk: f
+  note: គេយក {Yes} ជាពាក្យសន្យា មិនមែនគ្រាន់តែ «ឮហើយ» ទេ។ បើអត់ច្បាស់ ថា {I'm not sure} ឬ {Let me check} វិញ
+  find: yeah, yep, right, ហ្នឹងហើយ, មែន
+  art: yes-male
+
+- id: en-no
+  heading: យល់ព្រម ឬអត់
+  en: "No"
+  km: អត់ទេ
+  ctx: 💬 ពេលគេសួរ
+  dir: LS
+  band: 1
+  spk: m
+  note: គេសួរថា {You don't eat pork?} បើអ្នកអត់ញ៉ាំមែន ត្រូវឆ្លើយ {No} អត់ដូចខ្មែរយើងថា «បាទ/ចាស» ទេ
+  find: nope, not, មិនមែន, អត់
+  art: no-nope
+
+- id: en-ok
+  heading: យល់ព្រម ឬអត់
+  en: OK
+  km: បាន
+  gloss: OK = បាន
+  ctx: 💬 គេសុំអីមួយ
+  dir: LS
+  band: 1
+  spk: f
+  note: ថា {OK} គេយល់ថាអ្នកព្រមហើយ។ បើអត់ទាន់ច្បាស់ ថា {Let me check} វិញ
+  find: okay, all right, fine, sure, អូខេ, យល់ព្រម
+  art: ok-can-do
+
+- id: en-no-thanks
+  heading: យល់ព្រម ឬអត់
+  en: No, thanks
+  km: អត់ទេ អរគុណ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ឆ្លើយ {No} ម៉ាត់មួយ ស្តាប់ទៅមិនសូវគួរសមទេ ថែម {thanks} ល្អជាង
+  scene: មិត្តបរទេសចាក់បៀរឲ្យអ្នក តែថ្ងៃនេះអ្នកអត់ផឹកទេ។
+  also: [en-maybe-next-time]
+  find: I'm good, I don't want it, អត់យកទេ, មិនយកទេ, អត់ត្រូវការ
+  art: no-thanks
+
+- id: en-dont-understand
+  heading: ពេលស្តាប់អត់យល់
+  en: I don't understand
+  km: ខ្ញុំអត់យល់ទេ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {Sorry, I don't understand} ស្តាប់ទៅគួរសមជាង។ ជាមួយមិត្ត ថា {I don't get it} ក៏បាន
+  scene: ជនបរទេសម្នាក់និយាយវែងណាស់ តែអ្នកស្តាប់ចេញតែពីរបីពាក្យ។
+  also: [en-say-again, en-speak-slowly, en-use-easier-words]
+  find: don't get it, confused, មិនយល់, ស្តាប់មិនបាន, ឆ្ងល់
+  art: dont-understand
+
+- id: en-say-again
+  heading: ពេលស្តាប់អត់យល់
+  en: Could you say that again?
+  km: និយាយម្តងទៀតបានទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  scene: ជនបរទេសកំពុងនិយាយជាមួយអ្នក ម៉ូតូមួយបើកកាត់ឮខ្លាំង។ អ្នកស្តាប់អត់ឮ។
+  spk: m
+  note: ខ្លីៗ អាចនិយាយថា {Sorry?}
+  chunks: Could you | say that again?
+  find: repeat, pardon, one more time, ថាម្តងទៀត, ស្តាប់អត់ទាន់
+  art: one-more-time
+
+- id: en-speak-slowly
+  heading: ពេលស្តាប់អត់យល់
+  en: Could you speak more slowly, please?
+  km: និយាយយឺតៗជាងនេះបន្តិចបានទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  chunks: Could you speak | more slowly, | please?
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្លីជាងនេះ និយាយថា {Slowly, please} ក៏បាន
+  find: slow down, too fast, slower, លឿនពេក, កុំលឿនពេក
+  art: speak-slowly
+
+- id: en-little-english
+  heading: ពេលស្តាប់អត់យល់
+  en: I speak a little English
+  km: ខ្ញុំចេះអង់គ្លេសបន្តិចបន្តួច
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 1
+  spk: m
+  note: កុំភ្លេច {a} ព្រោះ {I speak little English} មានន័យថាស្ទើរតែអត់ចេះសោះ
+  scene: ជនបរទេសម្នាក់ដើររកអ្នកជួយបកប្រែ។ អ្នកចេះខ្លះដែរ តែអត់ពូកែទេ។
+  also: [en-english-not-good]
+  find: my English, basic, not fluent, ចេះតិចតួច, ចេះខ្លះ
+
+- id: en-dont-speak-english
+  heading: ពេលស្តាប់អត់យល់
+  en: Sorry, I don't speak English
+  km: សុំទោស ខ្ញុំអត់ចេះអង់គ្លេសទេ
+  gloss: don't = អត់ | speak = ចេះនិយាយ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  note: បើចេះខ្លះដែរ ថា {I speak a little English} ល្អជាង។ អាចប្រាប់ភាសាអ្នកបន្តបាន៖ {I speak Khmer}
+  scene: ជនបរទេសម្នាក់ឈប់សួរអ្នកតាមផ្លូវ។ អ្នកស្តាប់អត់បានមួយម៉ាត់សោះ។
+  also: [en-dont-understand, en-english-not-good]
+  find: no English, can't speak, language, Khmer only, អត់ចេះអង់គ្លេស, មិនចេះភាសាអង់គ្លេស, និយាយអត់បាន
+  since: 2026-12
+
+- id: en-i-understand
+  heading: ពេលស្តាប់អត់យល់
+  en: I understand
+  km: ខ្ញុំយល់ហើយ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនបរទេសក៏និយាយថា {Got it} ដែរ
+  find: I see, I get it, got it, ដឹងហើយ, ចាប់បានហើយ
+  art: got-it
+
+- id: en-dont-know
+  heading: ពេលស្តាប់អត់យល់
+  en: I don't know
+  km: ខ្ញុំអត់ដឹងទេ
+  ctx: 💬 ពេលគេសួរ
+  dir: LS
+  band: 1
+  spk: m
+  note: និយាយ {Sorry, I'm not sure} ស្តាប់ទៅគួរសមជាង
+  scene: ជនបរទេសម្នាក់សួរថា ឡានក្រុងទៅមណ្ឌលគិរីចេញម៉ោងប៉ុន្មាន។ អ្នកអត់ដែលជិះម្តងណាទេ។
+  also: [en-im-not-sure, en-let-me-check]
+  find: no idea, not sure, មិនដឹង, អត់ដឹងផង
+  art: dont-know
+
+- id: en-wait-a-moment
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Please wait a moment
+  km: សូមចាំបន្តិច
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  scene: មិត្តបរទេសហៅអ្នក តែដៃអ្នកទាំងពីរកាន់របស់ពេញ។
+  spk: f
+  note: ឬនិយាយថា {One moment, please}
+  find: hold on, just a minute, one second, ចាំមួយភ្លែត, រង់ចាំ
+  art: wait-a-sec
+
+- id: en-please
+  heading: អរគុណ និងសុំទោស
+  en: Please
+  km: សូម
+  ctx: 💬 ពេលសុំអីមួយ
+  dir: LS
+  band: 1
+  spk: m
+  note: សុំអី បើអត់មាន {please} ឬ {Can I} ស្តាប់ទៅដូចបញ្ជាគេ។ និយាយថា {Water, please}
+  find: polite, ask nicely, សុំ, គួរសម
+
+- id: en-excuse-me
+  heading: អរគុណ និងសុំទោស
+  en: Excuse me
+  km: សុំទោស (ហៅគេ ឬសុំផ្លូវ)
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: ហៅអ្នកអត់ស្គាល់ ថាអញ្ចេះ កុំហៅ {brother}, {sister} ឬ {you}។ បើធ្វើខុស ថា {Sorry} វិញ
+  scene: ជនបរទេសពីរនាក់ឈរជជែកគ្នាបាំងផ្លូវ។ អ្នកកាន់របស់ពេញដៃ ហើយត្រូវដើរកាត់។
+  also: [en-sorry]
+  find: pardon, get past, get attention, let me through, ហៅភ្ញៀវ, សុំដើរកាត់
+  art: coming-through
+
+- id: en-good-morning
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Good morning
+  km: អរុណសួស្តី
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ប្រើបានរហូតដល់ថ្ងៃត្រង់
+  find: morning, hello, ពេលព្រឹក, ជំរាបសួរ
+  art: good-morning
+
+- id: en-nice-to-meet-you
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Nice to meet you
+  km: រីករាយដែលបានស្គាល់
+  gloss: you = អ្នក | too = ដែរ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: សម្រាប់តែជួបគ្នាលើកដំបូង។ លើកក្រោយ និយាយថា {Nice to see you again}
+  reply: Nice to meet you too | រីករាយដែលបានស្គាល់ដែរ
+  scene: មិត្តអ្នកនាំជនបរទេសម្នាក់មក ហើយប្រាប់ឈ្មោះគាត់ឲ្យអ្នកដឹង។
+  also: [en-hello]
+  find: pleased to meet you, first time, introduce, ជួបគ្នាលើកដំបូង, ស្គាល់គ្នា
+  art: nice-to-meet-you
+
+- id: en-whats-your-name
+  heading: ជួបគ្នា និងលាគ្នា
+  en: What's your name?
+  km: ឈ្មោះអីដែរ?
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: សួរឲ្យគួរសមជាងនេះ ថា {May I have your name?}
+  reply: My name is Sokha | ខ្ញុំឈ្មោះសុខា
+  reply_by: you
+  scene: អ្នកជជែកជាមួយជនបរទេសម្នាក់មួយម៉ោងហើយ តែនៅអត់ដឹងត្រូវហៅគាត់ម៉េចទេ។
+  find: who are you, your name, ឈ្មោះអ្វី, ហៅថាម៉េច
+  art: whats-your-name
+
+- id: en-my-name-is
+  heading: ជួបគ្នា និងលាគ្នា
+  en: My name is Sokha
+  km: ខ្ញុំឈ្មោះសុខា
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: ដាក់ឈ្មោះខ្លួនឯង ឬនិយាយខ្លីៗថា {I'm Sokha}
+  find: I'm, call me, introduce myself, ណែនាំខ្លួន, ឈ្មោះខ្ញុំ
+  art: my-name-is
+
+- id: en-see-you-later
+  heading: ជួបគ្នា និងលាគ្នា
+  en: See you later
+  km: ជួបគ្នាពេលក្រោយ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ខ្លីជាងនេះ {See you!}
+  find: see you, see you soon, bye, លាសិន, ចាំជួបគ្នា
+  art: see-you-later
+
+- id: en-goodbye
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Goodbye
+  km: លាហើយ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: គេច្រើនតែនិយាយថា {Bye!}
+  find: bye, bye bye, leave, ជំរាបលា, លាសិន
+  art: bye-bye
+
+# --- band 2 ---
+
+- id: en-no-problem
+  heading: អរគុណ និងសុំទោស
+  en: No problem
+  km: អត់បញ្ហាទេ
+  ctx: 💬 គេសុំអីមួយ
+  dir: LS
+  band: 1
+  spk: m
+  note: គេថា {Thank you} ឬ {Sorry} ក៏ឆ្លើយបែបនេះបាន
+  scene: មិត្តបរទេសណាត់ម៉ោងប្រាំ តែមកយឺតដប់នាទី ហើយសុំទោសអ្នក។ អ្នកអត់ប្រកាន់ទេ។
+  also: [en-dont-worry]
+  find: no worries, it's fine, sure, មិនអីទេ, គ្មានបញ្ហា
+
+- id: en-good-afternoon
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Good afternoon
+  km: ទិវាសួស្តី
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: ប្រើពីថ្ងៃត្រង់ ដល់ប្រហែលម៉ោងប្រាំល្ងាច
+  find: afternoon, hello, ពេលរសៀល, ជំរាបសួរ
+
+- id: en-good-evening
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Good evening
+  km: សាយ័ណ្ហសួស្តី
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: "{Good night} សម្រាប់តែពេលលាគ្នា ឬទៅគេង"
+  scene: ម៉ោងប្រាំពីរយប់ មិត្តបរទេសមកដល់មុខផ្ទះអ្នក។ អ្នកចេញទៅទទួលគាត់។
+  also: [en-hello]
+  find: evening, hello, ពេលល្ងាច, ពេលយប់, ជំរាបសួរ
+
+- id: en-good-night
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Good night
+  km: រាត្រីសួស្តី
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: និយាយតែពេលលាគ្នា ឬទៅគេង។ ជួបគេពេលយប់ និយាយ {Good evening}
+  scene: យប់ជ្រៅហើយ មិត្តបរទេសងងុយ ដើរចូលបន្ទប់គាត់។
+  also: [en-see-you-tomorrow]
+  find: sleep well, bedtime, គេងឲ្យស្រួល, ទៅគេង
+  art: good-night
+
+- id: en-hows-it-going
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Hi, how's it going?
+  km: សួស្តី សុខសប្បាយទេ?
+  gloss: good = សុខសប្បាយ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: ដូច {How are you?} ដែរ តែស្និទ្ធស្នាលជាង
+  reply: Good, thanks | សុខសប្បាយ អរគុណ
+  find: how are you doing, what's up, សុខទុក្ខ, ម៉េចដែរ
+
+- id: en-yes-please
+  heading: យល់ព្រម ឬអត់
+  en: Yes, please
+  km: បាទ/ចាស យក
+  gloss: please = សុំ
+  ctx: 💬 គេជូនអីមួយ
+  dir: LS
+  band: 1
+  spk: f
+  note: ឆ្លើយ {Yes} ម៉ាត់មួយ គេក៏យល់ តែថែម {please} គួរសមជាង
+  scene: បុគ្គលិកលើយន្តហោះសួរថាត្រូវការទឹកទេ។ អ្នកស្រេកណាស់។
+  find: I'd like that, I want it, ចង់បាន, យកមក
+
+- id: en-of-course
+  heading: យល់ព្រម ឬអត់
+  en: Of course
+  km: បានតើ!
+  gloss: of course = បានតើ
+  ctx: 💬 គេសុំអីមួយ
+  dir: LS
+  band: 2
+  spk: m
+  note: ពេលគេសុំអីមួយ ឆ្លើយបែបនេះ ស្តាប់ទៅដូចអ្នករីករាយជួយ
+  find: sure, certainly, definitely, ប្រាកដហើយ, ពិតមែនហើយ, ច្បាស់ហើយ
+  art: of-course
+
+- id: en-maybe
+  heading: យល់ព្រម ឬអត់
+  en: Maybe
+  km: ប្រហែលជា
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: បើអត់ចង់ទៅ ប្រាប់ត្រង់ៗល្អជាង ព្រោះជនបរទេសអាចនៅចាំចម្លើយអ្នក
+  find: perhaps, might, possibly, មិនច្បាស់, អាច
+  art: maybe
+
+- id: en-just-a-second
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Just a second
+  km: ចាំមួយភ្លែត
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: គេថា {second} តែពេលខ្លះត្រូវចាំពីរបីនាទី
+  find: wait, hold on, one moment, just a minute, ចាំបន្តិច
+  art: just-a-moment-busy
+
+- id: en-speak-khmer
+  heading: ពេលស្តាប់អត់យល់
+  en: Do you speak Khmer?
+  km: ចេះនិយាយខ្មែរទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: Just a little | បន្តិចបន្តួច
+  reply_by: them
+  scene: ជនបរទេសម្នាក់ជម្រាបសួរអ្នកជាភាសាខ្មែរ ច្បាស់ណាស់។
+  find: Cambodian, language, ភាសាខ្មែរ, ចេះខ្មែរ
+
+- id: en-what-does-that-mean
+  heading: ពេលស្តាប់អត់យល់
+  en: What does that mean?
+  km: ហ្នឹងមានន័យថាម៉េច?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ចង្អុលពាក្យហ្នឹងឲ្យគេឃើញផង គេងាយពន្យល់
+  cue: 💬 ឃើញពាក្យថ្មីមួយ
+  scene: មិត្តបរទេសផ្ញើសារមក។ ក្នុងហ្នឹងមានពាក្យមួយ អ្នកអត់ដែលឃើញទេ។
+  also: [en-dont-understand]
+  find: meaning, explain, new word, ន័យ, ប្រែថាម៉េច
+  art: what-does-it-mean
+
+- id: en-whats-this-in-english
+  heading: ពេលស្តាប់អត់យល់
+  en: What's this in English?
+  km: នេះ ភាសាអង់គ្លេសហៅថាម៉េច?
+  gloss: in = ជា
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  note: ជនបរទេសអាចសួរវិញថា {What's this in Khmer?}
+  scene: អ្នកកាន់ផ្លែមៀនមួយចង្កោម។ មិត្តបរទេសនៅក្បែរ ហើយអ្នកចង់រៀនពាក្យថ្មី។
+  also: [en-dont-know-the-word]
+  find: how do you say, translate, new word, បកប្រែ, ពាក្យអង់គ្លេស
+  art: how-say-in-english-q
+
+- id: en-write-it-down
+  heading: ពេលស្តាប់អត់យល់
+  en: Can you write it down?
+  km: សរសេរឲ្យខ្ញុំមើលបានទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ចង់ឲ្យវាយក្នុងទូរស័ព្ទវិញ និយាយថា {Can you type it here?}
+  scene: ជនបរទេសម្នាក់ប្រាប់ឈ្មោះអូតែល ពិបាកស្តាប់ណាស់។ នៅលើតុមានក្រដាស និងប៊ិច។
+  also: [en-type-it-here, en-say-again, en-how-spell-that]
+  find: write, spell, note, paper, កត់ទុក, ក្រដាស, ប៊ិច
+  art: write-it-for-me
+
+- id: en-come-in
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Come in
+  km: អញ្ជើញចូល
+  ctx: 🚪 មានគេមកដល់
+  dir: LS
+  band: 2
+  spk: f
+  note: ថែម {please} គួរសមជាង៖ {Please come in}
+  scene: មិត្តបរទេសឈរនៅមុខទ្វារផ្ទះអ្នក។ ទ្វារបើកចំហ តែគាត់អត់ហ៊ានចូល។
+  also: [en-hello]
+  find: enter, inside, ចូលមក, ចូលក្នុង
+  art: come-in
+  gloss: come in = អញ្ជើញចូល
+
+- id: en-sit-down
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Have a seat
+  km: អញ្ជើញអង្គុយ
+  ctx: 🪑 មានគេមកលេង
+  dir: LS
+  band: 2
+  spk: m
+  note: "{Please sit down} ក៏ត្រូវ តែ {Have a seat} ស្តាប់ទៅទន់ជាង"
+  scene: មិត្តបរទេសមកលេងផ្ទះ តែនៅឈរ។ កៅអីទំនេរនៅក្បែរគាត់។
+  find: sit down, please sit down, take a seat, chair, កៅអី, អង្គុយសិន
+  art: sit-a-while
+
+- id: en-welcome-to-cambodia
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Welcome to Cambodia
+  km: សូមស្វាគមន៍មកកាន់កម្ពុជា
+  ctx: ✈️ គេទើបមកដល់
+  dir: S
+  band: 2
+  spk: f
+  note: នៅហាង ឬផ្ទះសំណាក់ និយាយខ្លីៗថា {Welcome!}
+  scene: អ្នកទៅទទួលជនបរទេសម្នាក់នៅព្រលាន។ គាត់ទើបមកស្រុកយើងលើកដំបូង។
+  also: [en-nice-to-meet-you, en-hello]
+  find: arrive, first time, airport, ស្រុកខ្មែរ, ទទួលភ្ញៀវ
+
+- id: en-see-you-tomorrow
+  heading: ជួបគ្នា និងលាគ្នា
+  en: See you tomorrow
+  km: ជួបគ្នាថ្ងៃស្អែក
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  scene: មិត្តរួមការងារបរទេសរៀបទៅផ្ទះហើយ។ ព្រឹកឡើង អ្នកទាំងពីរមកធ្វើការទៀត។
+  also: [en-goodbye, en-see-you-later, en-good-night]
+  find: tomorrow, bye, leave work, លាសិន, ស្អែក
+  art: see-you-tomorrow
+
+- id: en-have-a-nice-day
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Have a nice day
+  km: សូមឲ្យមានថ្ងៃល្អ
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ពេលខ្លះគេថា {Have a good one!} ក៏មានន័យដូចគ្នា
+  reply: You too! | អ្នកក៏ដូចគ្នាដែរ
+  find: have a good day, enjoy your day, bye, ជូនពរ, លាភ្ញៀវ
+
+# --- band 3 ---
+
+- id: en-take-care
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Take care
+  km: ថែរក្សាខ្លួនផង
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: និយាយពេលលាគ្នា ជាពិសេសពេលអត់ជួបគ្នាយូរ
+  scene: មិត្តបរទេសឡើងឡានទៅស្រុកវិញ។ ច្រើនខែទៀតទើបជួបគ្នា។
+  also: [en-goodbye, en-ill-miss-you, en-enjoy-trip]
+  find: look after yourself, stay safe, bye, លាគ្នា, សុខភាព
+  art: take-care
+
+- id: en-no-worries
+  heading: អរគុណ និងសុំទោស
+  en: No worries
+  km: អត់អីទេ
+  ctx: 💬 ពេលអ្នកសុំទោស
+  dir: L
+  band: 2
+  spk: f
+  note: ដូចគ្នានឹង {That's OK}
+  find: no problem, it's fine, that's all right, មិនអីទេ, កុំបារម្ភ
+
+- id: en-thats-perfect-thanks
+  heading: ឆ្លើយខ្លីៗ
+  en: That's perfect, thanks
+  km: ប៉ុណ្ណឹងល្អហើយ អរគុណ
+  ctx: 💬 ពេលគេសួរយោបល់
+  dir: LS
+  band: 3
+  spk: f
+  note: មានន័យថាល្មមហើយ កុំប្តូរអីទៀត
+  scene: ជាងបត់ជើងខោឲ្យមើល ប្រវែងត្រូវចិត្តអ្នកណាស់។ អ្នកយកខោមកកាត់ឲ្យខ្លី។
+  also: [en-i-love-it-thank-you]
+  find: just right, good, great, ល្មម, ត្រូវចិត្ត
+  since: 2026-12
+
+- id: en-me-too
+  heading: ឆ្លើយខ្លីៗ
+  en: Me too
+  km: ខ្ញុំក៏អញ្ចឹងដែរ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 1
+  spk: f
+  note: បើគេនិយាយថា «អត់» ដូចជា {I don't like it} ត្រូវឆ្លើយ {Me neither}
+  scene: មិត្តបរទេសថា គេឃ្លានបាយហើយ។ អ្នកក៏ឃ្លានដូចគេ។
+  find: "same here, me neither, so do I, ដូចគ្នា, ខ្ញុំដែរ"
+  since: 2026-12
+  art: me-too
+
+- id: en-really-like-it
+  heading: ឆ្លើយខ្លីៗ
+  en: I really like it
+  km: ខ្ញុំចូលចិត្តណាស់
+  gloss: really = ណាស់
+  ctx: 🎁 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: «ចូលចិត្តណាស់» គេដាក់ {really} នៅមុខ {like} អត់ប្រើ {very} ទេ
+  find: "love it, very good, nice, ស្រឡាញ់, ពេញចិត្ត"
+  since: 2026-12
+  art: like-it-a-lot
+
+- id: en-can-you-help-me
+  heading: សុំ និងពឹងគេ
+  en: Can you help me?
+  km: ជួយខ្ញុំបន្តិចបានទេ?
+  ctx: 🙋 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: បើអត់ស្គាល់គ្នា និយាយ {Could you help me, please?} គួរសមជាង
+  reply: Sure! | បាន!
+  scene: ថង់ផ្លែឈើអ្នករហែក ក្រូចរមៀលពេញដី។ មិត្តបរទេសឈរនៅក្បែរ។
+  find: "please help, give me a hand, assist, ជួយផង, ជំនួយ"
+  since: 2026-12
+  art: can-you-help-me
+
+- id: en-thats-right
+  heading: ឆ្លើយខ្លីៗ
+  en: That's right
+  km: ត្រូវហើយ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ពេលគេបញ្ជាក់ម៉ោង ឬតម្លៃ ឆ្លើយបែបនេះច្បាស់ជាងថា {Yes} ម៉ាត់មួយ
+  cue: 💬 គេសួរបញ្ជាក់
+  find: "correct, exactly, yes, ត្រឹមត្រូវ, ហ្នឹងហើយ"
+  since: 2026-12
+  art: thats-right
+
+- id: en-im-not-sure
+  heading: ឆ្លើយខ្លីៗ
+  en: I'm not sure
+  km: ខ្ញុំអត់ច្បាស់ទេ
+  gloss: sure = ច្បាស់
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ល្អជាងឆ្លើយ {Yes} ទាំងអត់ច្បាស់ អាចថែមថា {Let me check}
+  cue: 💬 យល់សំណួរ តែមិនប្រាកដចម្លើយ
+  scene: ជនបរទេសម្នាក់សួរថា សារមន្ទីរបិទម៉ោងប៉ុន្មាន។ អ្នកស្មានថាម៉ោងប្រាំ ឬប្រាំមួយ តែខ្លាចច្រឡំ។
+  also: [en-dont-know, en-let-me-check]
+  find: "maybe, let me check, not certain, ប្រហែល, អត់ដឹងច្បាស់"
+  since: 2026-12
+  art: not-sure
+
+- id: en-which-one
+  heading: សួរខ្លីៗ
+  en: Which one?
+  km: មួយណា?
+  ctx: 💬 មានច្រើនមុខ
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេងខ្យល់ខាងចុង {which}
+  scene: មិត្តបរទេសសុំឲ្យអ្នកហុចសៀវភៅឲ្យគាត់ តែនៅលើតុមានសៀវភៅបីក្បាល។
+  also: [en-shop-this-one]
+  find: choose, អាណា, រើស
+  since: 2026-12
+  art: which-one
+
+- id: en-use-easier-words
+  heading: ពេលស្តាប់អត់យល់
+  en: Can you use easier words?
+  km: និយាយពាក្យងាយៗជាងនេះបន្តិចបានទេ?
+  ctx: 💬 គេកំពុងពន្យល់
+  dir: S
+  band: 3
+  spk: f
+  note: បើនៅតែអត់យល់ សុំឲ្យគេបង្ហាញរូបក្នុងទូរស័ព្ទ
+  scene: គ្រូបរទេសពន្យល់មេរៀន។ គាត់និយាយយឺតៗដែរ តែសុទ្ធតែពាក្យដែលអ្នកអត់ដែលរៀន។
+  also: [en-dont-understand]
+  chunks: Can you use | easier words?
+  find: simple, understand, difficult, ពិបាកយល់, ពាក្យពិបាក, ពន្យល់
+  since: 2026-12
+  art: say-it-easier-q
+
+- id: en-why
+  heading: សួរខ្លីៗ
+  en: Why?
+  km: ហេតុអី?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: ចម្លើយផ្តើមដោយ {Because} ដូចជា {Because it's too far}។ សួរឲ្យទន់ជាងនេះ ថា {Why is that?}
+  find: "because, how come, what for, reason, ម៉េចបានជា, ព្រោះ, មូលហេតុ"
+  since: 2026-12
+  art: why-q
+
+- id: en-im-good-no-thanks
+  heading: យល់ព្រម ឬអត់
+  en: I'm good, thanks
+  km: អត់យកទេ អរគុណ
+  gloss: I'm good = អត់យកទេ
+  ctx: 🥤 អ្នកជូនទឹកគេ
+  dir: L
+  band: 2
+  spk: f
+  note: នៅទីនេះមានន័យថា {No, thanks} គេអត់យកទេ មិនមែនប្រាប់ថាសុខសប្បាយទេ
+  find: "no thank you, no need, not for me, អត់យកទេ, មិនបាច់ទេ"
+  since: 2026-12
+
+- id: en-thats-enough-thanks
+  heading: យល់ព្រម ឬអត់
+  en: That's enough, thanks
+  km: ល្មមហើយ អរគុណ
+  gloss: that's = ប៉ុណ្ណឹង
+  ctx: 🍚 គេដាក់ម្ហូបឲ្យ
+  dir: LS
+  band: 2
+  art: thats-enough
+  spk: m
+  note: "ត្រូវថែម {thanks}។ {That's enough!} តែម្នាក់ឯង ស្តាប់ទៅដូចស្តីឲ្យគេ"
+  scene: មិត្តបរទេសដាក់បាយឲ្យអ្នកពេញចានហើយ តែគេលើកវែកមកទៀត។
+  also: [en-no-thanks, en-thats-perfect-thanks]
+  find: "stop, no more, full, that's plenty, គ្រប់គ្រាន់, បានហើយ, ប៉ុណ្ណឹងបានហើយ"
+  since: 2026-12
+
+- id: en-not-now-maybe-later
+  heading: យល់ព្រម ឬអត់
+  en: Not now, maybe later
+  km: ឥឡូវអត់ទាន់បានទេ ចាំពេលក្រោយណា
+  gloss: not now = ឥឡូវអត់ទាន់បានទេ
+  ctx: 💬 ពេលគេបបួល
+  dir: LS
+  band: 2
+  spk: f
+  note: "ជនបរទេសខ្លះនិយាយអញ្ចេះ ដើម្បីប្រកែកទន់ៗ។ កុំសួរគេម្តងទៀតភ្លាម"
+  scene: មិត្តបរទេសបបួលលេងបៀរ។ អ្នកចង់លេងដែរ តែកំពុងជាប់ការងារ។
+  also: [en-no-thanks, en-sorry-im-working]
+  find: "busy, another time, no thanks, next time, រវល់, លើកក្រោយ, អត់ទាន់ទំនេរ"
+  since: 2026-12
+
+- id: en-type-it-here
+  heading: ពេលស្តាប់អត់យល់
+  en: Can you type it here, please?
+  km: ជួយវាយអក្សរនៅនេះបន្តិចបានទេ?
+  ctx: 📱 ហុចទូរស័ព្ទឲ្យគេ
+  dir: S
+  band: 2
+  spk: m
+  note: "{type} គឺវាយលើទូរស័ព្ទ បើសរសេរដោយប៊ិច ប្រើ {write}"
+  scene: ជនបរទេសម្នាក់និយាយពីរដងហើយ អ្នកនៅតែស្តាប់អត់បាន។ អ្នកបើកកម្មវិធីបកប្រែ។
+  also: [en-write-it-down]
+  find: "translate, translator, Google Translate, write, keyboard, បកប្រែ, សរសេរ"
+  since: 2026-12
+
+- id: en-have-some-water
+  heading: សុំ និងពឹងគេ
+  en: Can I have some water, please?
+  km: សុំទឹកបន្តិចបានទេ?
+  gloss: some = បន្តិច
+  ctx: 🏠 នៅផ្ទះមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ចង់សុំអីផ្សេង ប្តូរពាក្យបាន ដូចជា {Can I have a pen, please?}
+  scene: អ្នកទៅលេងផ្ទះមិត្តបរទេស ក្តៅណាស់ ហើយអ្នកស្រេកខ្លាំង។
+  find: "drink, thirsty, a glass of water, ស្រេកទឹក, ផឹកទឹក, សុំប៊ិច"
+  since: 2026-12
+  art: water-please
+
+- id: en-its-the-same
+  heading: ឆ្លើយខ្លីៗ
+  en: It's the same
+  km: ដូចគ្នា
+  ctx: 🛍️ គេសួរពីមួយទៀត
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំថា «same same»។ បើនិយាយពីរបស់ពីរ ឬច្រើន ថា {They're the same}
+  find: "same same, no difference, equal, different, ដូចតែគ្នា, មិនខុសគ្នា"
+  since: 2026-12
+  art: same-same
+
+- id: en-not-really
+  heading: ឆ្លើយខ្លីៗ
+  en: Not really
+  km: អត់សូវទេ
+  ctx: 💬 គេសួរថាចូលចិត្តទេ
+  dir: LS
+  band: 3
+  spk: f
+  note: នេះជាពាក្យ «ទេ» បែបទន់ៗ កុំឮ {really} ហើយគិតថាគេថា {Yes}
+  scene: មិត្តសួរថា ចូលចិត្តកាហ្វេខ្មៅទេ។ អ្នកផឹកបាន តែអត់ចូលចិត្តប៉ុន្មាន។
+  find: "not much, not so much, no, a little, មិនសូវ, អត់ប៉ុន្មាន"
+  since: 2026-12
+  art: dont-really-like-it
+
+- id: en-show-me-how
+  heading: សុំ និងពឹងគេ
+  en: Can you show me how?
+  km: ធ្វើឲ្យខ្ញុំមើលបន្តិចបានទេ?
+  gloss: how = ធ្វើម៉េច
+  ctx: 🙋 មានអីថ្មីត្រូវធ្វើ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើអត់ចេះធ្វើ កុំឆ្លើយ {Yes} សួរបែបនេះល្អជាង
+  scene: ថៅកែឲ្យអ្នកប្រើម៉ាស៊ីនថ្មី ហើយឈរមើលក្បែរ។ អ្នកអត់ដែលប្រើវាទេ។
+  also: [en-can-you-show-me, en-house-how-use, en-can-you-help-me]
+  find: "teach me, demonstrate, how does it work, use it, បង្រៀន, បង្ហាញ, របៀបធ្វើ"
+  since: 2026-12
+  art: how-do-you-do-it
+
+- id: en-turn-on-the-light
+  heading: សុំ និងពឹងគេ
+  en: Can you turn on the light?
+  km: ជួយបើកភ្លើងបន្តិចបានទេ?
+  ctx: 🏠 នៅក្នុងបន្ទប់
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្លើង កង្ហារ ម៉ាស៊ីនត្រជាក់ បើកថា {turn on} បិទថា {turn off} អត់ប្រើ {open} ទេ
+  scene: អ្នកលើកកេសទឹកពេញដៃ ដើរចូលបន្ទប់ងងឹតសូន្យ។ មិត្តបរទេសឈរក្បែរកុងតាក់។
+  chunks: Can you turn on | the light?
+  find: "turn off, switch, lamp, fan, AC, បិទភ្លើង, កង្ហារ, ម៉ាស៊ីនត្រជាក់, អំពូល"
+  since: 2026-12
+  art: so-dark-light-on
+
+- id: en-never-mind
+  heading: ឆ្លើយខ្លីៗ
+  en: Never mind
+  km: អត់អីទេ បំភ្លេចវាទៅ
+  ctx: 💬 អ្នកស្តាប់គេអត់ទាន់
+  dir: L
+  band: 3
+  spk: m
+  note: គេច្រើនតែអត់ខឹងទេ គ្រាន់តែឈប់និយាយរឿងហ្នឹង បើចង់ដឹង និយាយថា {No, please tell me}
+  find: "forget it, no matter, not important, មិនអីទេ, ភ្លេចវាទៅ"
+  since: 2026-12
+
+- id: en-anyone-speak-english
+  heading: ពេលស្តាប់អត់យល់
+  en: Does anyone here speak English?
+  km: នៅនេះមានអ្នកណាចេះអង់គ្លេសទេ?
+  ctx: 🙋 គេសួរមនុស្សច្រើនគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: គេប្រហែលកំពុងមានបញ្ហា ចេះតិចតួចក៏ជួយបានដែរ
+  reply: A little. Can I help you? | ចេះបន្តិចបន្តួច មានអីឲ្យខ្ញុំជួយទេ?
+  find: "someone, translator, emergency, ភាសាអង់គ្លេស, អ្នកបកប្រែ"
+  since: 2026-12
+
+- id: en-how-about-you
+  heading: សួរខ្លីៗ
+  en: How about you?
+  km: ចុះអ្នកវិញ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: និយាយ {And you?} ក៏បានដែរ
+  scene: គេសួរថាអ្នករស់នៅណា អ្នកប្រាប់រួចហើយ។ អ្នកចង់សួរគេដូចគ្នា តែខ្លីៗ។
+  find: what about you, and you
+  since: 2026-12
+  art: and-you-bong
+
+- id: en-not-yet
+  heading: ឆ្លើយខ្លីៗ
+  en: Not yet
+  km: អត់ទាន់ទេ
+  gloss: not yet = អត់ទាន់ទេ
+  ctx: 💬 គេសួរថារួចឬនៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើជិតរួចហើយ ឆ្លើយថា {Almost}
+  answers: false
+  scene: ថៅកែសួរថាធ្វើរួចឬនៅ។ អ្នកទើបធ្វើបានពាក់កណ្តាល។
+  also: [en-soon, en-in-ten-minutes]
+  find: almost done, still working on it, នៅទេ, មិនទាន់
+  since: 2026-12
+  art: not-yet
+
+- id: en-im-ready
+  heading: ឆ្លើយខ្លីៗ
+  en: I'm ready
+  km: ខ្ញុំរួចរាល់ហើយ
+  ctx: 🛵 មិត្តចាំនៅមុខផ្ទះ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{ready} គឺរួចរាល់។ កុំច្រឡំនឹង {already} ដែលមានន័យថា «ហើយ»"
+  scene: មិត្តបរទេសចាំអ្នកនៅមាត់ទ្វារ។ អ្នកពាក់ស្បែកជើង កាន់កាបូបហើយ។
+  find: "let's go, all set, prepared, dressed, រួចហើយ, ត្រៀមខ្លួន, តោះទៅ"
+  since: 2026-12
+
+- id: en-really
+  heading: សួរខ្លីៗ
+  en: Really?
+  km: មែនអី?
+  gloss: really = មែនអី
+  ctx: 💬 ពេលស្តាប់គេនិយាយ
+  dir: LS
+  band: 2
+  spk: m
+  note: គេចាប់អារម្មណ៍នឹងរឿងអ្នក មិនមែនថាអ្នកកុហកទេ
+  scene: មិត្តបរទេសប្រាប់ថា គាត់ចេះនិយាយប្រាំភាសា។ អ្នកភ្ញាក់ផ្អើល។
+  find: seriously, is that true, ពិតមែន
+  since: 2026-12
+  art: oh-really
+
+- id: en-how-spell-that
+  heading: សួរខ្លីៗ
+  en: How do you spell that?
+  km: ប្រកបម៉េចដែរ?
+  gloss: A = អក្សរ A
+  ctx: ✍️ ពេលគេសរសេរឈ្មោះអ្នក
+  chunks: How do you | spell that?
+  scene: អ្នកត្រូវសរសេរឈ្មោះមិត្តរួមការងារថ្មី តែអត់ដឹងប្រើអក្សរអីខ្លះ។
+  also: [en-write-it-down, en-type-it-here]
+  cue: ✍️ ពេលសរសេរឈ្មោះគេ
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្រាប់ម្តងមួយអក្សរ យឺតៗ។ ហាត់ប្រកបឈ្មោះខ្លួនឯងទុកមុន
+  reply: S, O, K, H, A | S, O, K, H, A (សុខា)
+  reply_by: you
+  find: spelling, letters, name, អក្សរ, ឈ្មោះ
+  since: 2026-12
+  art: class-how-do-you-write-it-q
+
+- id: en-didnt-catch-that
+  heading: ពេលស្តាប់អត់យល់
+  en: Sorry, I didn't catch that
+  km: សុំទោស ខ្ញុំស្តាប់អត់ទាន់ទេ
+  ctx: 💬 ពេលអ្នកកំពុងនិយាយ
+  cue: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: និយាយហើយ សុំគេផង៖ {Could you say that again?}។ បើគេនិយាយមករកអ្នក គឺគេចង់ឲ្យអ្នកថាម្តងទៀត យឺតៗ
+  scene: ភ្ញៀវប្រាប់ឈ្មោះគាត់លឿនពេក អ្នកចាប់បានតែអក្សរដំបូង។
+  also: [en-say-again, en-fast-sorry-what-was-that, en-speak-slowly]
+  find: didn't hear, didn't understand, say again, ស្តាប់មិនបាន, ស្តាប់អត់បាន
+  since: 2026-12
+  art: cant-catch-it
+
+- id: en-think-so
+  heading: ឆ្លើយខ្លីៗ
+  en: I think so
+  km: ខ្ញុំគិតថាអញ្ចឹង
+  ctx: 💬 ពេលគេសួរ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគិតថាអត់ទេ និយាយថា {I don't think so}
+  scene: គេសួរថាហាងបើកថ្ងៃអាទិត្យទេ។ អ្នកស្មានថាបើក តែអត់ច្បាស់មួយរយភាគរយទេ។
+  also: [en-maybe, en-im-not-sure]
+  find: i believe so, probably, ប្រហែល
+  since: 2026-12
+
+- id: en-borrow-your-charger
+  heading: សុំ និងពឹងគេ
+  en: Can I borrow your charger?
+  km: សុំខ្ចីឆ្នាំងសាកបន្តិចបានទេ?
+  ctx: 🔌 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: f
+  note: ខ្ចីពីគេ ប្រើ {borrow}។ ឲ្យគេខ្ចី ប្រើ {lend}
+  reply: Sure, here you are | បាន នេះ អញ្ជើញ
+  scene: ទូរស័ព្ទជិតអស់ថ្ម ហើយអ្នកភ្លេចយករបស់សាកមក។ មិត្តរួមការងារមានមួយ។
+  find: lend, cable, battery, phone charger, ខ្សែសាក, សាកថ្ម, អស់ថ្ម
+  since: 2026-12
+
+- id: en-take-picture-of-us
+  heading: សុំ និងពឹងគេ
+  en: Can you take a picture of us?
+  km: ជួយថតរូបឲ្យពួកខ្ញុំបន្តិចបានទេ?
+  gloss: us = ពួកខ្ញុំ
+  ctx: 📸 ជាមួយអ្នកទេសចរ
+  dir: L
+  band: 3
+  spk: m
+  note: ថតរួច ឲ្យគេមើលសិន ហើយសួរថា {Is that OK?}
+  reply: Sure! One, two, three! | បាន! មួយ ពីរ បី!
+  find: photo, camera, group photo, រូបថត
+  since: 2026-12
+
+- id: en-are-you-sure
+  heading: សួរខ្លីៗ
+  en: Are you sure?
+  km: ប្រាកដទេ?
+  gloss: sure = ប្រាកដ
+  ctx: 💬 និយាយពីតម្លៃ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{sure} ចាប់ផ្តើមដោយសំឡេងដូច {she} មិនមែន s ទេ"
+  reply: Yes, I'm sure | បាទ/ចាស ប្រាកដ
+  find: certain, is that right, ច្បាស់ទេ
+  since: 2026-12
+  art: sure-q
+
+- id: en-does-that-make-sense
+  heading: ពេលស្តាប់អត់យល់
+  en: Does that make sense?
+  km: យល់ដែរទេ?
+  ctx: 💬 គេពន្យល់អ្នករួច
+  dir: L
+  band: 3
+  spk: f
+  note: សួរដូច {Do you understand?} តែស្រាលជាង។ គេចង់ឲ្យប្រាប់ត្រង់ៗ។ បើយល់ និយាយថា {Yes, thanks}
+  reply: Not really, sorry | អត់សូវយល់ទេ សុំទោស
+  find: understand, get it, is that clear, ច្បាស់ទេ
+  since: 2026-12
+  art: can-you-follow
+
+- id: en-do-me-a-favor
+  heading: សុំ និងពឹងគេ
+  en: Can you do me a favor?
+  km: ខ្ញុំសុំពឹងបន្តិចបានទេ?
+  ctx: 💬 ជាមួយអ្នកស្គាល់គ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: គេសុំពឹងរឿងតូចតាច។ សួរសិនថារឿងអី ចាំយល់ព្រមក៏បាន
+  reply: Sure, what is it? | បាន មានការអីដែរ?
+  find: help, ask for help, ជួយ
+  since: 2026-12
+
+- id: en-practice-english-with-you
+  heading: សុំ និងពឹងគេ
+  en: Can I practice English with you?
+  km: ខ្ញុំសុំហាត់និយាយអង់គ្លេសជាមួយបានទេ?
+  ctx: 💬 ជួបជនបរទេសកំពុងទំនេរ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយខុសក៏អត់អីដែរ ជនបរទេសច្រើនតែចូលចិត្តជួយ
+  reply: Sure, have a seat | បាន អញ្ជើញអង្គុយ
+  reply_by: them
+  scene: ជនបរទេសម្នាក់អង្គុយលេងក្បែរអ្នក មើលទៅទំនេរ។ អ្នករៀនអង់គ្លេស តែកម្រមានគូនិយាយ។
+  find: speak english, learn english, language exchange, រៀនអង់គ្លេស
+  since: 2026-12
+
+- id: en-take-your-picture
+  heading: សុំ និងពឹងគេ
+  en: Can I take your picture?
+  km: ខ្ញុំសុំថតរូបអ្នកបានទេ?
+  ctx: 📸 ជាមួយអ្នកទេសចរ
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកមានសិទ្ធិថាអត់។ បើព្រម និយាយថា {Sure}
+  reply: Sorry, no photos | សុំទោស កុំថតអី
+  find: photo, portrait, no photos, រូបថត, ហាមថត
+  since: 2026-12
+
+- id: en-just-kidding
+  heading: ឆ្លើយខ្លីៗ
+  en: Just kidding!
+  km: និយាយលេងទេ!
+  ctx: 😄 មិត្តឃើញអ្នកភ្ញាក់
+  dir: L
+  band: 3
+  spk: m
+  note: គេក៏និយាយខ្លីៗថា {Kidding!} ដែរ
+  find: joking, joke, កំប្លែង, លេងសើច
+  since: 2026-12
+
+- id: en-mind-if-open-window
+  heading: សុំ និងពឹងគេ
+  en: Do you mind if I open the window?
+  km: ខ្ញុំបើកបង្អួចបន្តិចណា អត់អីទេ?
+  gloss: no = អត់អីទេ | go ahead = បើកចុះ
+  ctx: 🪟 នៅក្នុងបន្ទប់ជាមួយគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: ប្រយ័ត្ន៖ ត្រង់នេះ {No} គឺឲ្យបើក។ ខ្លាចច្រឡំ ឆ្លើយតែ {Go ahead} ក៏បាន
+  reply: No, go ahead | អត់អីទេ បើកចុះ
+  find: air, hot, close the window, ខ្យល់, ក្តៅ
+  since: 2026-12
+
+- id: en-so-sorry-about-that
+  heading: អរគុណ និងសុំទោស
+  en: I'm so sorry about that
+  km: រឿងហ្នឹង ខ្ញុំសុំទោសមែនទែន
+  gloss: so = មែនទែន
+  ctx: 💬 ពេលមានរឿងអត់ល្អ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំញញឹមពេលនិយាយ ព្រោះជនបរទេសអាចគិតថាយើងអត់ខ្វល់
+  scene: អ្នកធ្វើកាហ្វេកំពប់ប្រឡាក់អាវសរបស់មិត្តរួមការងារបរទេស។
+  also: [en-sorry, en-sorry-my-mistake, en-it-was-an-accident]
+  find: "apologize, very sorry, សូមអភ័យទោស, sorry for the trouble, sorry for the inconvenience, សុំទោសចំពោះបញ្ហា, ភ្ញៀវខឹង, ត្អូញត្អែរ, complain"
+  since: 2026-12
+
+- id: en-sorry-my-mistake
+  heading: អរគុណ និងសុំទោស
+  en: Sorry, my mistake
+  km: សុំទោស ខ្ញុំច្រឡំ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ជាមួយមិត្តភក្តិ គេច្រើននិយាយខ្លីៗថា {My bad}
+  scene: មិត្តបរទេសថាឆ័ត្រដែលអ្នកយកជារបស់គេ។ អ្នកស្មានថារបស់អ្នក។
+  also: [en-sorry, en-so-sorry-about-that]
+  find: my fault, my bad, wrong, error, ខុស
+  since: 2026-12
+  art: work-sorry-my-mistake
+
+- id: en-sorry-for-the-wait
+  heading: អរគុណ និងសុំទោស
+  en: Sorry for the wait
+  km: សុំទោសដែលឲ្យចាំយូរ
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយថា {Thank you for waiting} ក៏ល្អដែរ
+  scene: អ្នកលើកម្ហូបមកដល់តុ ភ្ញៀវកំពុងមើលនាឡិកា។ ថ្ងៃនេះភ្ញៀវច្រើនណាស់។
+  also: [en-sorry, en-so-sorry-about-that]
+  find: late, delay, slow, waiting, យឺត
+  since: 2026-12
+  art: sorry-to-keep-you-waiting
+
+- id: en-let-me-check
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Let me check
+  km: ចាំខ្ញុំមើលឲ្យសិន
+  ctx: 💬 ពេលគេសួរ
+  dir: LS
+  band: 2
+  spk: f
+  note: ល្អជាងឆ្លើយថា {I don't know} ព្រោះគេដឹងថាយើងកំពុងជួយ
+  scene: គេសួរថាថ្ងៃសុក្រអ្នកទំនេរទេ។ អត់ទាន់ដឹងទេ អ្នកបើកប្រតិទិនក្នុងទូរស័ព្ទ។
+  also: [en-wait-a-moment, en-im-not-sure, en-basics-let-me-think]
+  find: look, find out, ពិនិត្យ, ឆែក
+  since: 2026-12
+  art: wait-let-me-look-it-up
+
+- id: en-sorry-cant-do-that
+  heading: យល់ព្រម ឬអត់
+  en: Sorry, I can't do that
+  km: សុំទោស ខ្ញុំធ្វើអញ្ចឹងអត់បានទេ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {can't} ឲ្យច្បាស់ ខ្លាចគេស្តាប់ឮថា {can}
+  scene: ភ្ញៀវសុំឲ្យអ្នកសរសេរវិក្កយបត្រឲ្យច្រើនជាងលុយដែលគាត់បង់។
+  find: refuse, not possible, ធ្វើមិនបាន
+  since: 2026-12
+
+- id: en-let-me-ask-my-boss
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Let me ask my boss
+  km: ចាំខ្ញុំសួរថៅកែសិន
+  ctx: 💬 គេសុំអីមួយ
+  dir: S
+  band: 2
+  spk: m
+  note: ពាក្យ {ask} កុំភ្លេចសំឡេង s និង k នៅខាងចុង
+  scene: ភ្ញៀវសុំចុះថ្លៃច្រើនណាស់។ អ្នកធ្វើការឲ្យគេ អត់ហ៊ានសម្រេចខ្លួនឯងទេ។
+  also: [en-let-me-check, en-ill-get-my-manager]
+  find: owner, manager, ម្ចាស់ហាង, មេ
+  since: 2026-12
+  art: work-ask-the-boss-first
+
+- id: en-can-you-show-me
+  heading: សុំ និងពឹងគេ
+  en: Can you show me?
+  km: បង្ហាញឲ្យខ្ញុំមើលបានទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តរួមការងារបរទេសថាម៉ាស៊ីនព្រីនមានបញ្ហា។ អ្នកមើលទៅ អត់ឃើញខូចត្រង់ណាទេ។
+  also: [en-show-me-how, en-let-me-check, en-whats-wrong, en-what-happened]
+  find: see, look, let me see
+  since: 2026-12
+
+- id: en-understand-let-me-help
+  heading: ជួយគ្នា
+  en: I understand. Let me help.
+  km: ខ្ញុំយល់ហើយ ចាំខ្ញុំជួយណា
+  ctx: 💬 ជាមួយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេកំពុងខឹង កុំថា {Please calm down} ព្រោះគេអាចខឹងថែម
+  scene: ភ្ញៀវកក់បន្ទប់ហើយ តែរកឈ្មោះអត់ឃើញ។ គាត់ចាប់ផ្តើមខឹង។
+  also: [en-i-can-help, en-let-me-check, en-so-sorry-about-that]
+  find: angry, upset, assist, ខឹង
+  since: 2026-12
+
+- id: en-ill-get-my-manager
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: I'll get my manager
+  km: ចាំខ្ញុំទៅហៅអ្នកគ្រប់គ្រង
+  ctx: 💬 ជាមួយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: នៅទីនេះ {I'll get} មានន័យថា ទៅហៅមក
+  scene: ភ្ញៀវអត់ព្រមស្តាប់អ្នកទេ គាត់ចង់និយាយជាមួយអ្នកដែលធំជាងអ្នក។
+  also: [en-let-me-ask-my-boss]
+  find: boss, call, ថៅកែ, មេ
+  since: 2026-12
+
+- id: en-sorry-im-working
+  heading: យល់ព្រម ឬអត់
+  en: Sorry, I'm working
+  km: សុំទោស ខ្ញុំជាប់ធ្វើការ
+  gloss: working = កំពុងធ្វើការ
+  ctx: 💬 ភ្ញៀវហៅអង្គុយជាមួយ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយដោយគួរសម តែឲ្យច្បាស់។ បើគេនៅតែហៅ ថា {No, thank you}
+  scene: ភ្ញៀវហៅឲ្យអង្គុយផឹកជាមួយគាត់ តែភ្ញៀវតុផ្សេងកំពុងចាំ។
+  also: [en-no-thanks, en-bar-dont-drink-at-work]
+  find: busy, on duty, no thanks, រវល់
+  since: 2026-12
+  art: im-busy
+
+- id: en-can-i-get-your-number
+  heading: សុំ និងពឹងគេ
+  en: Can I get your number?
+  km: សុំលេខទូរស័ព្ទបានទេ?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើគេចង់កក់ ឲ្យលេខហាងវិញ៖ {Here's the shop's number}
+  reply: Sorry, I don't give it out | សុំទោស ខ្ញុំអត់ឲ្យលេខទេ
+  find: phone number, contact, Telegram, លេខតេឡេក្រាម
+  since: 2026-12
+
+- id: en-ill-take-care-of-it
+  heading: ជួយគ្នា
+  en: I'll take care of it
+  km: ចាំខ្ញុំចាត់ការឲ្យ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: ផ្សេងពី {Take care} ដែលគេនិយាយពេលលាគ្នា
+  scene: មិត្តរួមការងារបរទេសថា អំពូលបន្ទប់ប្រជុំខូច។ អ្នកចេះដូរ ហើយនឹងដូរឲ្យឥឡូវហ្នឹង។
+  also: [en-i-can-help, en-understand-let-me-help]
+  chunks: I'll | take care of it
+  find: handle, deal with, fix, ដោះស្រាយ
+  since: 2026-12
+  art: leave-that-to-me
+
+- id: en-it-was-an-accident
+  heading: អរគុណ និងសុំទោស
+  en: It was an accident
+  km: រឿងអចេតនាទេ
+  ctx: 💥 ពេលមានអីបែក
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយថា {I didn't mean to} ក៏ត្រូវដែរ
+  scene: ថៅកែស្មានថាអ្នកខឹង គប់កែវចោល។ តាមពិត អ្នកដើរបុកតុ កែវធ្លាក់បែក។
+  also: [en-sorry, en-sorry-my-mistake, en-so-sorry-about-that]
+  find: didn't mean to, on purpose, ធ្វើបែក
+  since: 2026-12
+  art: didnt-mean-to
+
+- id: en-didnt-realize
+  heading: អរគុណ និងសុំទោស
+  en: Sorry, I didn't realize
+  km: សុំទោស ខ្ញុំអត់ដឹងសោះ
+  gloss: realize = ដឹង
+  ctx: 😳 ធ្វើខុសដោយអត់ដឹងខ្លួន
+  dir: LS
+  band: 2
+  spk: m
+  scene: ជនបរទេសម្នាក់កាន់កែវដើរមកវិញ ថាអ្នកអង្គុយកន្លែងគាត់។ អ្នកស្មានថាទំនេរ។
+  also: [en-sorry, en-sorry-my-mistake]
+  find: I didn't know, my mistake, didn't notice, អត់ដឹង, អត់ចាប់អារម្មណ៍, ច្រឡំ
+  since: 2026-12
+
+- id: en-speak-english
+  heading: ពេលស្តាប់អត់យល់
+  en: Do you speak English?
+  km: ចេះនិយាយអង់គ្លេសទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេង k ចុងពាក្យ {speak} និងសំឡេង sh ចុងពាក្យ {English}
+  reply: Yes, a little | បាទ/ចាស ចេះបន្តិចបន្តួច
+  scene: ជនបរទេសម្នាក់សួរអ្នក តែគាត់និយាយភាសាដែលអ្នកស្តាប់អត់បាន។
+  find: language, talk, ភាសា, ចេះភាសាអង់គ្លេស
+  since: 2026-12
+  art: speak-english-q
+
+- id: en-let-me-show-you
+  heading: ជួយគ្នា
+  en: Let me show you
+  km: ចាំខ្ញុំបង្ហាញ
+  ctx: 👉 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រើពេលពន្យល់ជាពាក្យមិនចេញ ហើយធ្វើឲ្យគេមើលតែម្តង
+  scene: មិត្តបរទេសប្រើម៉ាស៊ីនបោកខោអាវអត់ចេះ។ អ្នកឈរនៅក្បែរ ហើយអ្នកចេះ។
+  also: [en-i-can-help]
+  find: explain, demonstrate, ឲ្យមើល, ពន្យល់, របៀប
+  since: 2026-12
+  art: watch-me-do-it-first
+
+- id: en-basics-do-you-understand
+  heading: ពេលស្តាប់អត់យល់
+  en: Do you understand?
+  km: យល់ទេ?
+  ctx: 📚 គេពន្យល់រួច
+  dir: L
+  band: 2
+  spk: m
+  note: បើអត់យល់ កុំងក់ក្បាល ប្រាប់គេត្រង់ៗ គេនឹងពន្យល់ម្តងទៀត
+  reply: Sorry, not really | សុំទោស អត់សូវយល់ទេ
+  find: clear, get it, ស្តាប់បាន, យល់អត់
+  since: 2026-12
+  art: can-you-follow
+
+- id: en-basics-let-me-think
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Let me think
+  km: ចាំខ្ញុំគិតសិន
+  gloss: think = គិត
+  ctx: 💭 គេសួរ នៅរកចម្លើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ល្អជាងនៅស្ងៀម គេដឹងថាអ្នកឮហើយ។ ពេលថា {think} ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ
+  scene: គ្រូសួរអ្នក តែអ្នកអត់ទាន់រកចម្លើយឃើញ។
+  also: [en-wait-a-moment]
+  find: thinking, hmm, គិតមើល, រកចម្លើយ
+  since: 2026-12
+  art: wait-let-me-think
+
+- id: en-basics-ask-a-question
+  heading: សួរខ្លីៗ
+  en: Can I ask a question?
+  km: សុំសួរបន្តិចបានទេ?
+  gloss: go ahead = សួរមក
+  ctx: 🙋 ក្នុងថ្នាក់ ឬពេលប្រជុំ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Sure, go ahead | បាន សួរមក
+  scene: អ្នកលើកដៃក្នុងថ្នាក់។ គ្រូពន្យល់ត្រង់មួយ អ្នកឆ្ងល់។
+  also: [en-dont-understand, en-what-does-that-mean]
+  find: may I, សំណួរ, ឆ្ងល់
+  since: 2026-12
+  art: can-i-ask
+
+- id: en-basics-ill-try
+  heading: យល់ព្រម ឬអត់
+  en: I'll try
+  km: ខ្ញុំនឹងសាកមើល
+  ctx: 💬 គេសុំឲ្យធ្វើអីមួយ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើអញ្ជើញគេទៅលេង ហើយគេថា {I'll try} ប្រហែលជាគេមកអត់បានទេ
+  scene: គ្រូសួរថា អ្នកណាហ៊ានអានមុនគេ។ អ្នកអត់ប្រាកដថាបានល្អទេ តែហ៊ានធ្វើ។
+  find: give it a try, សាកល្បង, ព្យាយាម
+  since: 2026-12
+
+- id: en-what-happened
+  heading: សួរខ្លីៗ
+  en: What happened?
+  km: មានរឿងអីហ្នឹង?
+  ctx: 💬 ពេលមានបញ្ហា
+  dir: LS
+  band: 2
+  spk: f
+  note: គេចង់ដឹងរឿងដែលកើតឡើង អត់ទាន់បន្ទោសអ្នកទេ
+  reply: The printer stopped working | ម៉ាស៊ីនព្រីនឈប់ដើរ
+  scene: មិត្តរួមការងារបរទេសដើរចូលមក ដៃរុំបង់។ ម្សិលមិញគាត់នៅធម្មតា។
+  also: [en-whats-wrong, en-are-you-ok, en-are-you-hurt]
+  find: what's wrong, problem, accident, កើតអី, បញ្ហា
+  since: 2026-12
+  art: whats-going-on-q
+
+- id: en-ill-let-you-know
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: I'll let you know
+  km: ចាំខ្ញុំប្រាប់វិញណា
+  ctx: 💬 អត់ទាន់មានចម្លើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ខ្លះនិយាយថា {I'll get back to you}។ និយាយហើយ កុំភ្លេចប្រាប់គេមែនទែន
+  scene: អតិថិជនសួរថាទំនិញមកដល់ថ្ងៃណា។ អ្នកត្រូវទៅសួរគេសិន។
+  also: [en-let-me-check, en-im-not-sure]
+  find: get back to you, tell you later, find out, ប្រាប់តាមក្រោយ, ឆ្លើយតប
+  since: 2026-12
+
+- id: en-what-do-you-mean
+  heading: ពេលស្តាប់អត់យល់
+  en: What do you mean?
+  km: ចង់និយាយថាម៉េចដែរ?
+  gloss: mean = ចង់និយាយ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយសំឡេងទន់ៗ ឬថែម {Sorry} ពីមុខ បើអត់ទេ ស្តាប់ទៅដូចខឹង
+  scene: អ្នកឮគ្រប់ពាក្យដែលគេនិយាយ តែអត់ដឹងថាគេចង់សំដៅទៅលើរឿងអី។
+  also: [en-what-does-that-mean]
+  find: confused, explain, point, អត់យល់, មានន័យម៉េច, ពន្យល់
+  since: 2026-12
+  art: trying-to-say-what
+
+- id: en-up-to-you
+  heading: ឆ្លើយខ្លីៗ
+  en: It's up to you
+  km: ស្រេចតែអ្នក
+  ctx: 💬 កំពុងសម្រេចចិត្តជាមួយគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំថា {I don't care} ព្រោះស្តាប់ទៅដូចអត់ខ្វល់
+  scene: សង្សារសួរថា ទៅសមុទ្រ ឬទៅភ្នំ។ អ្នកចូលចិត្តទាំងពីរ ហើយចង់ឲ្យគេជាអ្នករើស។
+  find: choose, decide, you choose, រើសទៅ, តាមចិត្ត, សម្រេចចិត្ត
+  since: 2026-12
+  art: up-to-you
+
+- id: en-youre-right
+  heading: ឆ្លើយខ្លីៗ
+  en: You're right
+  km: និយាយត្រូវហើយ
+  ctx: 💬 កំពុងជជែកគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: "{That's right} គឺព័ត៌មានហ្នឹងត្រូវ។ {You're right} គឺខ្ញុំយល់ស្របនឹងអ្នក"
+  scene: ភ្លៀងធ្លាក់មែន។ អម្បាញ់មិញមិត្តឲ្យយកឆ័ត្រមក តែអ្នកថាអត់ភ្លៀងទេ។
+  also: [en-sorry-was-wrong]
+  find: agree, correct, true, យល់ស្រប, ត្រឹមត្រូវ
+  since: 2026-12
+  art: thats-right
+
+- id: en-no-reason-just-asking
+  heading: ឆ្លើយខ្លីៗ
+  en: No reason, just asking
+  km: អត់មានអីទេ គ្រាន់តែសួរលេង
+  gloss: no reason = អត់មានអី | asking = សួរលេង
+  ctx: 💬 គេឆ្ងល់ថាម៉េចបានសួរ
+  dir: LS
+  band: 3
+  art: im-just-asking
+  spk: f
+  answers: en-why-do-you-ask
+  find: why, curious, wondering, សួរលេង, ចង់ដឹង, ហេតុផល
+  since: 2026-12
+
+- id: en-dont-know-the-word
+  heading: ពេលស្តាប់អត់យល់
+  en: I don't know the English word
+  km: ពាក្យនេះ ខ្ញុំអត់ដឹងអង់គ្លេសហៅថាម៉េចទេ
+  ctx: 💬 កំពុងជជែកគ្នា
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយហើយ ពន្យល់បន្ត ឬបង្ហាញរូបក្នុងទូរស័ព្ទ ល្អជាងនៅស្ងៀម
+  scene: អ្នកកំពុងប្រាប់មិត្តបរទេសពីម្ហូបមួយ។ ដល់ឈ្មោះគ្រឿងមួយមុខ អ្នកទាល់។
+  also: [en-whats-this-in-english]
+  find: vocabulary, translate, forget, ពាក្យអង់គ្លេស, បកប្រែ
+  since: 2026-12
+
+- id: en-what-did-she-say
+  heading: សួរខ្លីៗ
+  en: What did she say?
+  km: គាត់ថាម៉េច? (ស្រី)
+  ctx: 💬 ស្តាប់អ្នកផ្សេងនិយាយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ស្រី {she} ប្រុស {he}។ មាន {did} ហើយ ប្រើ {say} កុំថា {said}
+  find: hear, he said, tell, គាត់និយាយអី, ស្តាប់អត់បាន
+  since: 2026-12
+
+- id: en-take-your-time
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Take your time
+  km: អត់បាច់ប្រញាប់ទេ
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ស្តាប់ទៅរាក់ទាក់ ហើយគេអត់ពិបាកចិត្ត
+  scene: មិត្តបរទេសកំពុងរើសអាវ ហើយសុំទោសដែលឲ្យអ្នកចាំយូរ។
+  also: [en-no-problem]
+  find: no rush, no hurry, កុំប្រញាប់, យឺតៗ
+  since: 2026-12
+  art: no-rush
+
+- id: en-get-home-safe
+  heading: ជួបគ្នា និងលាគ្នា
+  en: Get home safe!
+  km: ទៅផ្ទះប្រយ័ត្នផងណា!
+  ctx: 🌙 លាគ្នាពេលយប់
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេជិះយន្តហោះទៅស្រុកវិញ និយាយថា {Have a safe trip home!}។ កុំភ្លេចសំឡេង f នៅចុង {safe}
+  scene: មិត្តរួមការងារបរទេសពាក់មួកសុវត្ថិភាព ត្រៀមជិះម៉ូតូទៅវិញ។ ម៉ោងជិតមួយយប់ ហើយភ្លៀងទៀត។
+  also: [en-careful-road, en-be-careful, en-good-night]
+  gloss: get = ទៅដល់ | safe = ដោយសុវត្ថិភាព
+  find: goodbye, drive safe, take care, bye, លាហើយ, ធ្វើដំណើរ, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-let-me-fix-that
+  heading: ជួយគ្នា
+  en: Let me fix that
+  km: ចាំខ្ញុំកែឲ្យ
+  gloss: fix = កែ
+  ctx: 💬 មានអីខុសបន្តិច
+  dir: LS
+  band: 3
+  spk: f
+  note: "{that} គឺអីដែលខុសហ្នឹង។ កុំភ្លេចសំឡេង x នៅចុង {fix}"
+  scene: អ្នកសរសេរឈ្មោះមិត្តបរទេសលើបញ្ជី ខុសអក្សរមួយ។ គាត់ចង្អុលឲ្យមើល ហើយប៊ិចនៅក្នុងដៃអ្នក។
+  also: [en-sorry-my-mistake]
+  find: correct, mistake, wrong, កែតម្រូវ, ខុស, ច្រឡំ
+  since: 2026-12
+
+- id: en-get-someone-speaks-english
+  heading: ពេលស្តាប់អត់យល់
+  en: I'll get someone who speaks English
+  km: ចាំខ្ញុំទៅហៅអ្នកចេះអង់គ្លេសមក
+  gloss: get = ទៅហៅ | someone = គេម្នាក់ | who = ដែល
+  ctx: 💬 ស្តាប់ជនបរទេសអត់យល់
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយ {One moment, please} ពីមុខសិន គួរសមជាងដើរចេញស្ងាត់ៗ
+  reply: Oh, thank you! | អូ អរគុណ!
+  reply_by: them
+  scene: ជនបរទេសសួរអ្នកវែងណាស់ អ្នកចាប់បានតែពីរបីម៉ាត់។ បងស្រីម្នាក់នៅខាងក្នុងពូកែខាងនេះ។
+  also: [en-dont-understand, en-speak-slowly]
+  find: translate, interpreter, អ្នកបកប្រែ, អត់ចេះអង់គ្លេស, ភាសាអង់គ្លេស
+  since: 2026-12
+
+- id: en-is-this-for-me
+  heading: សួរខ្លីៗ
+  en: Is this for me?
+  km: នេះឲ្យខ្ញុំមែនទេ?
+  ctx: 🎁 ពេលឲ្យរបស់គ្នា
+  dir: LS
+  band: 3
+  art: is-this-for-me-q
+  spk: f
+  note: អ្នកធ្វើការនៅអូតែល ឃើញលុយទុកក្នុងបន្ទប់ភ្ញៀវ តែអត់ច្បាស់ថាជាធីប ក៏សួរបែបនេះបាន
+  reply: Yes, it's for you | បាទ/ចាស ឲ្យអ្នកហ្នឹង
+  reply_by: them
+  scene: មិត្តបរទេសទើបមកពីស្រុកគេ។ គេញញឹម ហើយហុចប្រអប់ចងបូស្អាតមួយមកអ្នក អត់និយាយអីសោះ។
+  find: gift, present, tip, កាដូ, អំណោយ, ធីប
+  since: 2026-12
+
+- id: en-learn-what-was-the-last-part
+  heading: ពេលស្តាប់អត់យល់
+  en: What was the last part?
+  km: អម្បាញ់មិញ ខាងចុងថាម៉េចដែរ?
+  gloss: What = ថាម៉េច | last = ខាងចុង | part = កន្លែង
+  ctx: 💬 គេនិយាយលឿន
+  dir: LS
+  band: 3
+  spk: m
+  note: សួរចំកន្លែងដែលអត់ឮ គេអត់បាច់និយាយពីដើមវិញទេ។ ខាងដើម ថា {the first part}
+  scene: គេប្រាប់ផ្លូវថា បត់ឆ្វេង រួចត្រង់ទៅ រួច... ឡានស៊ីផ្លេកាត់ អ្នកអត់ឮបន្តទេ។
+  also: [en-say-again]
+  find: repeat, missed, did not hear, the end, ស្តាប់អត់ទាន់, ខាងចុង, ម្តងទៀត
+  since: 2026-12
+
+- id: en-learn-got-most-of-that
+  heading: ពេលស្តាប់អត់យល់
+  en: I got most of that
+  km: ខ្ញុំស្តាប់បានភាគច្រើន
+  gloss: got = ស្តាប់បាន
+  ctx: 💬 គេទើបនិយាយចប់
+  dir: LS
+  band: 4
+  spk: m
+  answers: en-basics-do-you-understand
+  note: "{got} ត្រង់នេះគឺស្តាប់យល់។ កន្លែងដែលនៅសល់ សួរបន្តថា {What was the last part?}"
+  scene: មិត្តបរទេសនិទានរឿងយ៉ាងវែង រួចសួរថាអ្នកតាមទាន់ទេ។ អ្នកយល់សាច់រឿង ខ្វះតែពីរបីពាក្យ។
+  find: understand, almost everything, follow, យល់ច្រើន, យល់ខ្លះ
+  since: 2026-12
+
+- id: en-learn-please-be-patient
+  heading: ពេលស្តាប់អត់យល់
+  en: Please be patient with me
+  km: សុំយោគយល់ខ្ញុំបន្តិចណា
+  gloss: be patient = យោគយល់
+  ctx: 😤 គេចាប់ផ្តើមមួម៉ៅ
+  dir: S
+  band: 3
+  spk: f
+  note: ថែមថា {I'm still learning} គេកាន់តែយល់ចិត្ត
+  scene: មនុស្សម្នាក់កំពុងប្រញាប់។ អ្នកស្តាប់គាត់អត់ទាន់ គាត់ក៏ដកដង្ហើមធំ ហើយមើលនាឡិកា។
+  also: [en-speak-slowly, en-english-not-good, en-learning-english]
+  find: wait, angry customer, slow, អត់ធ្មត់, អធ្យាស្រ័យ, កុំទាន់ខឹង
+  since: 2026-12
+
+- id: en-sorry-to-bother-you
+  heading: អរគុណ និងសុំទោស
+  en: Sorry to bother you
+  km: សុំទោស រំខានបន្តិច
+  gloss: sorry to = សុំទោសដែល | that's OK = អត់អីទេ
+  ctx: 💬 គេកំពុងរវល់
+  dir: LS
+  band: 3
+  art: sorry-to-bother
+  spk: m
+  note: និយាយឃ្លានេះសិន ចាំប្រាប់ថាត្រូវការអី។ ពេលគេគោះទ្វារមករកអ្នក គេអាចថា {I hope I'm not disturbing you}
+  reply: That's OK. What do you need? | អត់អីទេ ត្រូវការអីដែរ?
+  reply_by: them
+  scene: មិត្តរួមការងារបរទេសកំពុងវាយកុំព្យូទ័រញាប់ដៃ។ អ្នកត្រូវការឲ្យគាត់ជួយបន្តិច។
+  also: [en-excuse-me, en-are-you-busy, en-office-have-a-minute, en-sorry-to-interrupt]
+  find: disturb, interrupt, busy, រំខាន, ខាន
+  since: 2026-12
+
+- id: en-thanks-for-your-help
+  heading: អរគុណ និងសុំទោស
+  en: Thank you for your help
+  km: អរគុណដែលបានជួយ
+  gloss: for your help = ដែលបានជួយ
+  ctx: 💬 ក្រោយគេជួយរួច
+  dir: LS
+  band: 2
+  art: thanks-for-help
+  spk: f
+  note: ដូរពាក្យខាងក្រោយបាន៖ {Thank you for your time}។ កុំភ្លេចសំឡេង p ខាងចុង {help}
+  scene: ជនបរទេសម្នាក់ជួយរុញម៉ូតូអ្នករហូតដល់កន្លែងជួសជុល។ ឥឡូវគាត់ត្រូវទៅហើយ។
+  also: [en-thank-you]
+  find: thanks for helping, helped me, thank you for your time, អរគុណ, ជួយ
+  since: 2026-12
+
+- id: en-close-the-door-please
+  heading: សុំ និងពឹងគេ
+  en: Could you close the door, please?
+  km: ជួយបិទទ្វារបន្តិចបានទេ?
+  ctx: ❄️ កំពុងបើកម៉ាស៊ីនត្រជាក់
+  dir: LS
+  band: 2
+  art: shut-door-mosquitoes
+  spk: f
+  note: ដាក់ {could you} ខាងមុខ {please} ខាងក្រោយ ពឹងគេបានគ្រប់រឿង៖ {Could you open the window, please?}
+  reply: Sure, sorry! | បាន សុំទោស!
+  find: shut, open, window, air con, បិទទ្វារ, បង្អួច, ម៉ាស៊ីនត្រជាក់
+  since: 2026-12
+
+- id: en-id-like-this-one
+  heading: សុំ និងពឹងគេ
+  en: I'd like this one, please
+  km: ខ្ញុំយកមួយនេះណា
+  ctx: 👉 ចង្អុលរបស់ដែលចង់បាន
+  dir: S
+  band: 2
+  spk: f
+  note: "{I want this} ស្តាប់ទៅដូចបញ្ជាគេ។ {I'd like} គួរសមជាង ហើយកុំភ្លេច {please}"
+  scene: អ្នកលក់នំបរទេសសួរថាយកអី។ អ្នកឃើញនំមួយចង់ញ៉ាំ តែអត់ស្គាល់ឈ្មោះទេ។
+  find: I want, I'll take, buy, order, ចង់បាន, ទិញ, កុម្ម៉ង់
+  since: 2026-12
+
+- id: en-thats-ok
+  heading: អរគុណ និងសុំទោស
+  en: That's OK
+  km: អត់អីទេ កុំគិតអី
+  gloss: OK = អត់អីទេ
+  ctx: 💬 ពេលមានគេសុំទោស
+  cue: 💬 គេសុំទោសអ្នក
+  dir: LS
+  band: 2
+  art: no-worries
+  spk: m
+  note: គេថា {Sorry} កុំឆ្លើយ {You're welcome}។ ឃ្លាហ្នឹងសម្រាប់តែពេលគេអរគុណ
+  same: [en-no-problem]
+  find: it's OK, no problem, forgive, មិនអីទេ, កុំគិតអី, គេសុំទោស
+  since: 2026-12
+
+- id: en-let-me-help-with-that
+  heading: ជួយគ្នា
+  en: Let me help you with that
+  km: ចាំខ្ញុំជួយ
+  gloss: with that = រឿងហ្នឹង
+  ctx: 📦 គេលើកអីធ្ងន់
+  dir: LS
+  band: 2
+  art: meal-let-me-help
+  spk: m
+  note: កុំទាញយកពីដៃគេភ្លាម។ និយាយសិន ចាំគេហុចមក
+  reply: That would be great, thanks | បានអញ្ចឹងល្អណាស់ អរគុណ
+  reply_by: them
+  scene: អ្នកជិតខាងបរទេសឡើងជណ្តើរ ដៃម្ខាងបីកូន ដៃម្ខាងយួរថង់បួនប្រាំ។
+  also: [en-need-help, en-i-can-help]
+  chunks: Let me help you | with that
+  find: carry, lift, heavy, bags, ជួយលើក, យួរ, ធ្ងន់
+  since: 2026-12
+
+- id: en-somebody-left-their-phone
+  heading: ជួយគ្នា
+  en: Somebody left their phone here
+  km: មានគេភ្លេចទូរស័ព្ទនៅទីនេះ
+  gloss: left = ភ្លេច | their = គេ
+  ctx: 📱 ឃើញរបស់មួយលើតុ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{somebody} និង {someone} ប្រើដូចគ្នា។ អត់ដឹងថាប្រុសឬស្រី ទើបថា {their}"
+  scene: អ្នកហៅបុគ្គលិកហាងកាហ្វេ។ លើតុមានអាយហ្វូនមួយកំពុងរោទ៍ តែអត់មានម្ចាស់។
+  find: lost, forgot, found, someone, ភ្លេចទូរស័ព្ទ, បាត់, រើសបាន
+  since: 2026-12
+
+- id: en-that-would-be-great
+  heading: ជួយគ្នា
+  en: That would be great, thanks
+  km: បានអញ្ចឹងល្អណាស់ អរគុណ
+  ctx: 💬 ពេលមានគេចង់ជួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: ខ្មែរយើងច្រើនប្រកែកសិន។ ជនបរទេសឮ {No} គេឈប់ជួយមែន ដូច្នេះចង់បាន ឆ្លើយឃ្លានេះតែម្តង
+  find: yes please, accept, kind of you, យល់ព្រម, ឲ្យគេជួយ
+  since: 2026-12
+
+- id: en-excuse-me-sir
+  heading: អរគុណ និងសុំទោស
+  en: Excuse me, sir
+  km: សុំទោស លោក
+  ctx: 👋 ហៅបុរសអត់ស្គាល់
+  dir: S
+  band: 2
+  spk: f
+  note: ហៅស្រី ថា {Excuse me, ma'am}។ កុំហៅថា {Hey you!} ស្តាប់ទៅដូចគំហក
+  scene: បុរសបរទេសម្នាក់ដើរចេញ ភ្លេចមួកលើតុ។ អ្នកចង់ហៅគាត់ពីក្រោយ។
+  also: [en-excuse-me]
+  find: ma'am, madam, mister, call someone, ហៅគេ, លោកស្រី, អ្នកស្រី
+  since: 2026-12
+
+- id: en-after-you
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: After you
+  km: អញ្ជើញទៅមុន
+  gloss: after you = អញ្ជើញមុន
+  ctx: 🚪 ដល់មាត់ទ្វារព្រមគ្នា
+  dir: LS
+  band: 3
+  art: please-go-ahead
+  spk: m
+  note: មិនមែនថា ខ្ញុំចង់តាមក្រោយអ្នកទេ គឺឲ្យអ្នកចូលមុន។ ឆ្លើយ {Thank you} ហើយចូលទៅ
+  reply: Thank you | អរគុណ
+  reply_by: them
+  scene: អ្នកនិងស្ត្រីបរទេសម្នាក់ដើរមកដល់ជណ្តើរយន្តព្រមគ្នា។ អ្នកចង់ឲ្យគាត់ចូលសិន។
+  find: go first, ladies first, door, elevator, ចូលមុន, ជណ្តើរយន្ត
+  since: 2026-12
+
+- id: en-may-i-use-your-restroom
+  heading: សុំ និងពឹងគេ
+  en: May I use your restroom?
+  km: សុំប្រើបន្ទប់ទឹកបន្តិចបានទេ?
+  ctx: 🏪 នៅហាងគេ
+  dir: LS
+  band: 2
+  art: can-i-use-bathroom
+  spk: f
+  note: "{May I} គួរសមជាង {Can I} បន្តិច។ បើនៅផ្ទះគេ ថា {bathroom} វិញ"
+  reply: Of course, it's over there | បាន នៅខាងណោះ
+  scene: អ្នកចូលហាងតូចមួយរបស់ជនបរទេស។ អ្នកផឹកទឹកច្រើនពេក ហើយទ្រាំលែងបាន។
+  also: [en-where-restroom]
+  chunks: May I use | your restroom?
+  find: toilet, bathroom, wc, បង្គន់, បត់ជើង
+  since: 2026-12
+
+- id: en-my-pleasure
+  heading: អរគុណ និងសុំទោស
+  en: My pleasure
+  km: អត់អីទេ រីករាយដែលបានជួយ
+  gloss: my pleasure = រីករាយដែលបានជួយ
+  ctx: 💬 ពេលមានគេអរគុណ
+  dir: LS
+  band: 3
+  spk: f
+  note: គួរសមជាង {You're welcome} បន្តិច។ អ្នកធ្វើការអូតែលប្រើញឹកញាប់
+  find: you're welcome, glad to help, happy to help, គេអរគុណ, មិនអីទេ
+  since: 2026-12
+
+- id: en-i-mean-she-not-he
+  heading: ពេលស្តាប់អត់យល់
+  en: Sorry, I mean she, not he
+  km: សុំទោស ខ្ញុំចង់ថា គាត់ (ស្រី) អត់មែនគាត់ (ប្រុស) ទេ
+  gloss: mean = ចង់ថា | not = អត់មែន
+  ctx: 💬 ច្រឡំពាក្យអង់គ្លេស
+  dir: S
+  band: 3
+  spk: f
+  note: ខ្មែរថា គាត់ ទាំងប្រុសទាំងស្រី។ អង់គ្លេស ប្រុស {he} ស្រី {she}។ {I mean} ប្រើកែពាក្យអីក៏បាន
+  scene: អ្នកនិយាយពីម្តាយអ្នក តែច្រឡំហៅគាត់ដូចហៅមនុស្សប្រុស។ មិត្តបរទេសធ្វើមុខឆ្ងល់។
+  also: [en-sorry-my-mistake]
+  chunks: Sorry, | I mean she, | not he
+  find: him, her, wrong word, correct myself, និយាយខុស, កែពាក្យ, ស្រី, ប្រុស
+  since: 2026-12
+
+- id: en-help-you-find-something
+  heading: ជួយគ្នា
+  en: Can I help you find something?
+  km: ចង់ឲ្យខ្ញុំជួយរកអីទេ?
+  gloss: find = រក
+  ctx: 👀 គេដើរមើលឆ្វេងមើលស្តាំ
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេរកមនុស្ស ដូរជា {Can I help you find someone?}
+  reply: Yes, where's the exit? | បាទ/ចាស ទ្វារចេញនៅណា?
+  reply_by: them
+  scene: ជនបរទេសម្នាក់ដើរចុះដើរឡើងបីដងហើយ។ គេអានស្លាកតាមទ្វារមួយៗ។
+  also: [en-need-help, en-i-can-help, en-shop-help, en-are-you-lost]
+  chunks: Can I help you | find something?
+  find: look for, looking for, lost, រកមើល, ត្រូវការអី
+  since: 2026-12
+
+- id: en-would-you-like-me-to-help
+  heading: ជួយគ្នា
+  en: Can I help you with that?
+  km: ចង់ឲ្យខ្ញុំជួយទេ?
+  gloss: can I = ឲ្យខ្ញុំ | with = លើ | that = អាហ្នឹង
+  ctx: 🧳 ជាមួយមនុស្សចាស់
+  dir: LS
+  band: 3
+  spk: f
+  note: "សមសម្រាប់មនុស្សចាស់ ឬអ្នកអត់ស្គាល់។ {Would you like some help?} ក៏គួរសមដូចគ្នា"
+  reply: Yes, please. You're very kind | បាទ/ចាស អរគុណ ចិត្តល្អណាស់
+  scene: លោកយាយបរទេសម្នាក់ឈរនៅជើងជណ្តើរ ជាមួយវ៉ាលីធំពីរ។ អ្នកអត់ស្គាល់គាត់ទេ។
+  same: [en-need-help, en-fast-need-a-hand]
+  chunks: Can I help you | with that?
+  find: "need a hand, can I help you, offer, polite, ត្រូវការជំនួយ, ជួយលើក, គួរសម"
+  since: 2026-12
+
+- id: en-give-me-a-minute
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Could you give me a minute, please?
+  km: ចាំខ្ញុំបន្តិចបានទេ?
+  ctx: 💻 គេកំពុងជាប់ដៃ
+  dir: L
+  band: 3
+  spk: m
+  note: មិនមែនមួយនាទីគត់ទេ។ គេនៅរវល់ ទុកឲ្យគេធ្វើចប់សិន
+  reply: Sure, take your time | បាន អត់បាច់ប្រញាប់ទេ
+  find: wait, hold on, one minute, busy, ចាំបន្តិច, រវល់, មួយនាទី
+  since: 2026-12
+
+- id: en-im-afraid-i-cant
+  heading: យល់ព្រម ឬអត់
+  en: I'm afraid I can't
+  km: ស្តាយណាស់ ខ្ញុំអត់បានទេ
+  gloss: I'm afraid = ស្តាយណាស់
+  ctx: 💬 គេសុំអីមួយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I'm afraid} ត្រង់នេះមិនមែនខ្លាចទេ។ គេប្រើឲ្យពាក្យប្រកែកស្តាប់ទៅទន់ជាងមុន"
+  find: refuse, not possible, unable, ប្រកែក, បដិសេធ, អត់អាច
+  since: 2026-12
+
+- id: en-was-wondering-help-me
+  heading: សុំ និងពឹងគេ
+  en: I was wondering if you could help me
+  km: រំខានបន្តិច ជួយខ្ញុំបានទេ?
+  ctx: 💬 គេចូលមករកអ្នក
+  dir: L
+  band: 4
+  spk: f
+  note: វែង តែន័យស្មើ {Can you help me?}។ រឿងដែលគេត្រូវការ នៅឃ្លាបន្ទាប់
+  reply: Sure, what do you need? | បាន ត្រូវការអីដែរ?
+  find: can you help me, ask for help, favor, ពឹង, សុំជួយ
+  since: 2026-12
+
+- id: en-not-for-me
+  heading: យល់ព្រម ឬអត់
+  en: Not for me, thanks
+  km: ខ្ញុំអត់ទេ អរគុណ
+  ctx: 🍷 គេហុចអីមួយឲ្យ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រើពេលអ្នកអត់ញ៉ាំ ឬអត់ផឹករបស់ហ្នឹង។ អត់បាច់ប្រាប់មូលហេតុទេ
+  scene: ក្នុងពិធីជប់លៀង គេចាក់ស្រាឲ្យម្នាក់មួយកែវ។ ដល់វេនអ្នក តែអ្នកអត់ផឹកស្រាទេ។
+  also: [en-no-thanks, en-i-dont-drink]
+  same: [en-no-thanks]
+  find: no thanks, I don't drink, I don't smoke, អត់ផឹក, អត់ញ៉ាំ, ប្រកែក
+  since: 2026-12
+
+- id: en-already-have-plans
+  heading: យល់ព្រម ឬអត់
+  en: I'm sorry, I already have plans
+  km: សុំទោស ខ្ញុំមានគម្រោងហើយ
+  gloss: another time = ពេលក្រោយ
+  ctx: 📅 គេបបួលទៅលេង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{plans} គឺមានអីត្រូវធ្វើហើយ។ អត់បាច់ប្រាប់ថាធ្វើអីទេ ហើយគេក៏អត់សួរដែរ"
+  reply: No problem. Another time! | អត់អីទេ ចាំពេលក្រោយ!
+  reply_by: them
+  scene: មិត្តបរទេសបបួលទៅមើលកុនយប់ថ្ងៃសៅរ៍។ យប់ហ្នឹង អ្នកត្រូវទៅខួបកំណើតក្មួយ។
+  also: [en-maybe-next-time, en-sorry-cant-make-it]
+  find: busy, invite, can't come, refuse, ជាប់រវល់, អត់ទំនេរ, បបួល
+  since: 2026-12
+
+- id: en-mind-speaking-up
+  heading: សុំ និងពឹងគេ
+  en: Would you mind speaking up a little?
+  km: និយាយឮៗបន្តិចបានទេ?
+  gloss: better = ឮច្បាស់ជាង
+  ctx: 📞 អ្នកនិយាយតិចៗពេក
+  dir: L
+  band: 3
+  spk: m
+  note: "{speak up} គឺនិយាយឲ្យឮជាងមុន។ គេអត់ខឹងទេ គេស្តាប់អត់ឮ"
+  reply: Sorry! Is this better? | សុំទោស! អញ្ចេះឮទេ?
+  find: louder, loud, can't hear, volume, ឮ, ខ្លាំងៗ, ស្តាប់អត់ឮ
+  since: 2026-12
+
+- id: en-sorry-to-interrupt
+  heading: អរគុណ និងសុំទោស
+  en: Sorry to interrupt
+  km: សុំទោស សុំកាត់សម្តីបន្តិច
+  gloss: sorry to = សុំទោសដែល
+  ctx: 💬 គេកំពុងជជែកគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: "{interrupt} គឺកាត់សម្តី ឬមកចំពេលគេកំពុងធ្វើអីមួយ"
+  scene: ប្រធានបរទេសកំពុងនិយាយជាមួយភ្ញៀវ។ ប្រពន្ធគាត់តេមក ថាមានរឿងបន្ទាន់។
+  also: [en-excuse-me, en-sorry-to-bother-you]
+  find: cut in, disturb, talking, រំខាន, កាត់រឿង
+  since: 2026-12
+
+- id: en-may-i-take-a-look
+  heading: សុំ និងពឹងគេ
+  en: May I take a look?
+  km: សុំខ្ញុំមើលបន្តិចបានទេ?
+  ctx: 📄 អ្នកកាន់អីមួយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{take a look} គឺមើលមួយភ្លែត។ កុំទាញពីដៃគេ សួរសិន"
+  reply: Sure, here you are | បាន នេះ
+  scene: ជនបរទេសមើលក្រដាសជាភាសាខ្មែរ ហើយធ្វើមុខឆ្ងល់។ អ្នកអាចអានឲ្យគាត់បាន។
+  also: [en-i-can-help, en-need-help]
+  cue: 📄 គេកាន់អីមួយ
+  find: can I see, show me, let me see, សុំមើល, បង្ហាញ
+  since: 2026-12
+
+- id: en-tell-me-if-dont-understand
+  heading: ពេលស្តាប់អត់យល់
+  en: Just tell me if you don't understand
+  km: បើអត់យល់ ប្រាប់ខ្ញុំមក
+  gloss: don't = អត់
+  ctx: 📚 គេពន្យល់ អ្នកងក់ក្បាល
+  dir: L
+  band: 3
+  spk: f
+  note: គេអត់គិតថាអ្នកល្ងង់ទេ។ គេចូលចិត្តឲ្យសួរ ជាងឲ្យងក់ក្បាលហើយធ្វើខុស
+  reply: Could you explain that again? | ជួយពន្យល់ម្តងទៀតបានទេ?
+  find: ask, question, explain, confused, អត់យល់, សួរ, ពន្យល់
+  since: 2026-12
+
+- id: en-is-this-a-bad-time
+  heading: សួរខ្លីៗ
+  en: Is this a bad time?
+  km: ខ្ញុំមកចំពេលរវល់មែនទេ?
+  gloss: a bad time = ចំពេលរវល់ | it's fine = បានតើ | what's up = មានការអី
+  ctx: 📞 ពេលតេ ឬគោះទ្វារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{bad time} ត្រង់នេះ គឺមកចំពេលគេអត់ទំនេរ។ បើទំនេរ ឆ្លើយថា {No, it's fine}"
+  reply: No, it's fine. What's up? | អត់ទេ និយាយមក មានការអី?
+  same: [en-are-you-busy]
+  chunks: Is this | a bad time?
+  find: busy, free, call later, disturb, ទំនេរ, រំខាន
+  since: 2026-12
+
+- id: en-sorry-go-ahead
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Sorry, go ahead
+  km: សុំទោស និយាយមុនទៅ
+  ctx: 💬 និយាយឡើងព្រមគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: បើទូរស័ព្ទអ្នករោទ៍កាត់រឿងគេ ចប់ហើយសួរថា {Sorry, you were saying?}
+  scene: អ្នកនិងមិត្តបរទេសបើកមាត់ព្រមគ្នា ហើយឈប់ព្រមគ្នា។ អ្នកចង់ស្តាប់គាត់សិន។
+  find: you first, continue, speak, បន្តទៅ, អ្នកនិយាយមុន
+  since: 2026-12
+  gloss: go ahead = និយាយមុនទៅ
+
+- id: en-happen-to-know-bank
+  heading: សុំ និងពឹងគេ
+  en: Do you happen to know where the bank is?
+  km: ដឹងធនាគារនៅណាទេ?
+  ctx: 📍 ជនបរទេសសួរតាមផ្លូវ
+  dir: L
+  band: 4
+  spk: m
+  note: "{happen to} គ្រាន់តែធ្វើឲ្យសំណួរគួរសម។ ស្តាប់យកតែខាងចុង៖ {where the bank is}"
+  reply: Yes, it's next to the market | ដឹង នៅជាប់ផ្សារ
+  find: where is, directions, do you know, ធនាគារ, សួរផ្លូវ
+  since: 2026-12
+
+- id: en-mind-waiting-here
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Would you mind waiting here?
+  km: ចាំនៅនេះបន្តិច បានទេ?
+  gloss: waiting = ចាំ
+  ctx: 💬 ម្នាក់ត្រូវទៅមួយភ្លែត
+  dir: LS
+  band: 3
+  spk: f
+  note: ក្រោយ {Would you mind} ពាក្យត្រូវមាន ing៖ {waiting}, {closing}
+  reply: No, not at all | អត់អីទេ
+  reply_by: them
+  chunks: Would you mind | waiting here?
+  find: wait for me, stay here, please wait, រង់ចាំ, ចាំខ្ញុំ
+  since: 2026-12
+
+- id: en-no-not-at-all
+  heading: យល់ព្រម ឬអត់
+  en: No, not at all
+  km: អត់អីទេ ខ្ញុំអត់ប្រកាន់ទេ
+  gloss: not at all = អត់សោះ
+  ctx: 🙏 គេសុំធ្វើអីមួយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រយ័ត្នច្រឡំ៖ {Would you mind?} សួរថា ប្រកាន់ទេ។ ឆ្លើយ {Yes} គឺប្រកាន់ អត់ចង់ធ្វើទេ
+  answers: en-mind-if-open-window
+  scene: ជនបរទេសម្នាក់ចង់អង្គុយក្បែរអ្នក សួរថា «Do you mind if I sit here?»។ អ្នកអត់ថាអីទេ។
+  find: I don't mind, would you mind, do you mind, ប្រកាន់, អត់ថាអី
+  since: 2026-12
+
+- id: en-like-to-join-us
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Would you like to join us?
+  km: មកអង្គុយជាមួយគ្នាទេ?
+  ctx: 🍜 ម្នាក់អង្គុយតែឯង
+  dir: LS
+  band: 3
+  art: come-sit-with-us
+  spk: f
+  note: "{join us} គឺមកធ្វើអីមួយជាមួយយើង។ ញ៉ាំបាយ លេងបាល់ ឬដើរលេង ក៏ប្រើបាន"
+  reply: I'd love to, thanks! | បាន អរគុណណា!
+  scene: អ្នកនិងមិត្តភក្តិកំពុងញ៉ាំគុយទាវ។ គ្រូបរទេសរបស់អ្នកចូលមក ហើយតុពេញអស់។
+  also: [en-sit-down]
+  chunks: Would you like | to join us?
+  find: eat together, sit with us, come with us, invite, បបួល, ញ៉ាំជាមួយ
+  since: 2026-12
+
+- id: en-ask-him-for-you
+  heading: ជួយគ្នា
+  en: Should I ask him for you?
+  km: ឲ្យខ្ញុំសួរគាត់ឲ្យទេ?
+  gloss: for you = ឲ្យអ្នក
+  ctx: 💬 គេនិយាយគ្នាអត់យល់
+  dir: S
+  band: 3
+  spk: m
+  note: បើគាត់ជាស្រី ថា {Should I ask her for you?} សំឡេង s និង k ខាងចុង {ask} ត្រូវឲ្យឮ
+  reply: Oh yes, please! | អូ បានអញ្ចឹងល្អណាស់!
+  reply_by: them
+  scene: ជនបរទេសចង់ដឹងម៉ោងបិទ តែសន្តិសុខចេះតែខ្មែរ។ អ្នកឈរក្បែរនោះ ហើយចេះទាំងពីរភាសា។
+  also: [en-need-help, en-i-can-help, en-i-can-translate-for-you]
+  find: translate, interpreter, ask her, បកប្រែ, សួរជំនួស
+  since: 2026-12
+
+- id: en-have-to-take-this
+  heading: អញ្ជើញ និងឲ្យចាំ
+  en: Sorry, I have to take this
+  km: សុំទោស ខ្ញុំសុំលើកទូរស័ព្ទសិន
+  gloss: take this = លើកទូរស័ព្ទនេះ
+  ctx: 📱 កំពុងជជែក ទូរស័ព្ទរោទ៍
+  dir: L
+  band: 3
+  spk: m
+  note: "{take this} ត្រង់នេះ គឺលើកទូរស័ព្ទ មិនមែនយករបស់អីទេ"
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: phone call, answer, ringing, ទូរស័ព្ទរោទ៍, ទទួលទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-dont-just-say-yes
+  heading: ទម្លាប់គួរសម
+  en: Don't just say yes to be polite
+  km: កុំថាបាន ព្រោះតែក្រែងចិត្តណា
+  gloss: say = ថា | yes = បាន | then = អញ្ចឹង
+  ctx: 💬 អ្នកឆ្លើយលឿនពេក
+  dir: L
+  band: 4
+  spk: f
+  note: គេចង់ដឹងការពិត។ ប្រាប់ថាអត់ គេអត់អន់ចិត្តទេ
+  reply: OK. Then no, sorry | អូខេ អញ្ចឹងអត់ទេ សុំទោស
+  find: honest, truth, shy, no, កុំក្រែងចិត្ត, និយាយត្រង់ៗ, ការពិត
+  since: 2026-12
+
+- id: en-no-trouble-at-all
+  heading: ជួយគ្នា
+  en: It's no trouble at all
+  km: អត់ពិបាកអីទេ
+  ctx: 💬 ពេលមានគេក្រែងចិត្ត
+  dir: LS
+  band: 3
+  spk: f
+  note: "{trouble} ត្រង់នេះគឺការលំបាក មិនមែនរឿងរ៉ាវទេ"
+  scene: អ្នកថានឹងជូនមិត្តបរទេសទៅចំណត។ គេខ្លាចអ្នកហត់ តែអ្នកទៅផ្លូវហ្នឹងស្រាប់។
+  also: [en-no-problem]
+  find: no problem, easy, happy to, ក្រែងចិត្ត, អត់បញ្ហា, ងាយ
+  since: 2026-12
+
+- id: en-id-rather-not
+  heading: យល់ព្រម ឬអត់
+  en: I'd rather not
+  km: ខ្ញុំអត់សូវចង់ផង
+  gloss: I'd rather not = ខ្ញុំអត់សូវចង់
+  ctx: 💬 គេបបួលធ្វើអីមួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: ទន់ភ្លន់ជាង {I don't want to}។ គេនិយាយអញ្ចេះ កុំបង្ខំគេទៀត
+  scene: មិត្តបរទេសបបួលមើលរឿងខ្មោចយប់នេះ។ អ្នកខ្លាចណាស់ តែអត់ចង់ឲ្យគេអន់ចិត្ត។
+  also: [en-no-thanks, en-i-dont-want-to, en-not-for-me]
+  find: I don't want to, no, refuse, អត់ចង់, ប្រកែក
+  since: 2026-12
+
+- id: en-how-we-say-hello
+  heading: ទម្លាប់គួរសម
+  en: It's how we say hello
+  km: ខ្មែរយើងសួរសុខទុក្ខគ្នាអញ្ចឹងឯង
+  gloss: it's = នេះ | how = របៀបដែល | say hello = សួរសុខទុក្ខ
+  ctx: 💬 គេឆ្ងល់ពីទម្លាប់ខ្មែរ
+  dir: S
+  band: 4
+  spk: f
+  note: ឮ {Where are you going?} ជនបរទេសគិតថាអ្នកចង់ដឹងរឿងគេមែន។ ប្រាប់ឃ្លានេះ គេយល់ភ្លាម
+  scene: អ្នកជិតខាងបរទេសសួរថា ម៉េចបានអ្នករាល់គ្នាចេះតែសួរគាត់ថាទៅណា ញ៉ាំបាយហើយនៅ។
+  chunks: It's how | we say hello
+  find: greeting, culture, where are you going, custom, ទៅណា, ញ៉ាំបាយ, ទម្លាប់, ទំនៀមទម្លាប់
+  since: 2026-12
+
+- id: en-when-you-get-a-chance
+  heading: សុំ និងពឹងគេ
+  en: When you get a chance, could you look at this?
+  km: ពេលណាទំនេរ ជួយមើលអានេះបន្តិចបានទេ?
+  gloss: look at = មើល
+  ctx: 💬 គេពឹងអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: គេអត់ប្រញាប់ទេ តែគេនៅតែចាំ។ បើអត់ច្បាស់ សួរថា {When do you need it?}
+  reply: Sure, I'll look at it today | បាន ថ្ងៃនេះខ្ញុំមើលឲ្យ
+  find: when you're free, check, review, no rush, ពេលទំនេរ, ពឹង, មើលឲ្យ
+  since: 2026-12
+
+- id: en-dont-call-me-sir
+  heading: ទម្លាប់គួរសម
+  en: You don't have to call me sir
+  km: អត់បាច់ហៅខ្ញុំថាលោកទេ
+  gloss: don't have to = អត់បាច់ | call me = ហៅខ្ញុំ
+  ctx: 💬 អ្នកហៅគេគួរសមពេក
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ឲ្យហៅឈ្មោះគេ។ ហៅឈ្មោះទទេៗ អត់ឈ្លើយទេ។ បើអត់ដឹងឈ្មោះ សួរថា {What should I call you?}
+  reply: OK. What should I call you? | អូខេ អញ្ចឹងឲ្យខ្ញុំហៅម៉េច?
+  find: name, mister, madam, formal, ឈ្មោះ, ហៅឈ្មោះ
+  since: 2026-12
+
+- id: en-bless-you
+  heading: ទម្លាប់គួរសម
+  en: Bless you!
+  km: សុខសប្បាយណា!
+  ctx: 🤧 មានគេកណ្តាស់
+  dir: LS
+  band: 3
+  spk: m
+  note: "ឮគេកណ្តាស់ ជនបរទេសច្រើននិយាយអញ្ចេះភ្លាម ទោះអត់ស្គាល់គ្នាក៏ដោយ"
+  reply: Thank you! | អរគុណ!
+  scene: មិត្តរួមការងារបរទេសកណ្តាស់ខ្លាំងៗ។ នៅស្រុកគេ អ្នកនៅក្បែរតែងនិយាយអីមួយភ្លាម។
+  find: "sneeze, achoo, polite, cold, កណ្តាស់, ផ្តាសាយ, ជូនពរ"
+  since: 2026-12
+
+- id: en-let-me-know-either-way
+  heading: ទម្លាប់គួរសម
+  en: Please let me know either way
+  km: បានឬអត់ ប្រាប់ខ្ញុំផងណា
+  ctx: 📅 គេបបួលអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: "{either way} គឺទោះបាន ឬអត់។ ស្ងាត់អត់ឆ្លើយ គេគិតថាអ្នកអត់គួរសម"
+  reply: OK, I'll tell you tonight | អូខេ យប់នេះខ្ញុំប្រាប់
+  find: yes or no, answer, reply, confirm, ឆ្លើយ, សម្រេចចិត្ត, មកឬអត់
+  since: 2026-12
+
+- id: en-how-we-show-respect
+  heading: ទម្លាប់គួរសម
+  en: It's how we show respect
+  km: ខ្មែរយើងគោរពគ្នាអញ្ចឹងឯង
+  gloss: it's = នេះ | how = របៀបដែល | show respect = គោរព
+  ctx: 🙏 គេឆ្ងល់ពីទម្លាប់ខ្មែរ
+  dir: S
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសឃើញក្មេងៗឱនខ្លួនពេលដើរកាត់មុខចាស់ៗ ហើយសួរថាម៉េចបានធ្វើអញ្ចឹង។
+  chunks: It's how | we show respect
+  find: polite, culture, elders, sampeah, bow, គោរព, សំពះ, ចាស់ទុំ, ទំនៀមទម្លាប់
+  since: 2026-12
+
+- id: en-appreciate-on-time
+  heading: ទម្លាប់គួរសម
+  en: I'd appreciate it if you were on time
+  km: មកឲ្យទាន់ម៉ោងផងណា
+  ctx: 🕒 អ្នកមកដល់យឺត
+  dir: L
+  band: 4
+  spk: m
+  note: ស្តាប់ទៅផ្អែម តែនេះគេរិះគន់អ្នក។ {I'd appreciate it} គឺគេចង់ឲ្យអ្នកធ្វើអញ្ចឹង
+  reply: I'm sorry. I'll be on time | សុំទោស ខ្ញុំនឹងមកឲ្យទាន់ម៉ោង
+  find: late, punctual, early, មកយឺត, ទៀងម៉ោង
+  since: 2026-12
+
+- id: en-i-owe-you-one
+  heading: អរគុណ និងសុំទោស
+  en: I owe you one!
+  km: អរគុណណា ចាំថ្ងៃក្រោយខ្ញុំជួយវិញ!
+  gloss: one = ម្តង | don't worry about it = កុំគិតអី
+  ctx: 🤝 អ្នកជួយគេបាន
+  dir: L
+  band: 4
+  spk: m
+  note: "{owe} គឺជំពាក់ តែមិនមែនជំពាក់លុយទេ។ គេចង់ថា ថ្ងៃក្រោយដល់វេនគេជួយអ្នកវិញ"
+  reply: Don't worry about it | កុំគិតអី
+  find: thank you, favor, return, debt, ជំពាក់, សងគុណ, អរគុណ
+  since: 2026-12
+
+- id: en-meant-as-compliment
+  heading: ទម្លាប់គួរសម
+  en: I meant it as a compliment
+  km: ខ្ញុំសរសើរទេតើ
+  ctx: 😳 គេយល់ច្រឡំអ្នក
+  dir: S
+  band: 4
+  spk: f
+  note: កុំថា {You got fat!} ទោះចង់សរសើរក៏ដោយ ជនបរទេសច្រើនអន់ចិត្ត។ ថា {You look great!} វិញ
+  scene: មិត្តបរទេសអន់ចិត្ត។ អ្នកទើបប្រាប់គាត់ថាធាត់ជាងមុន មើលទៅមានសំណាង។
+  also: [en-so-sorry-about-that]
+  find: fat, praise, offended, misunderstand, សរសើរ, ធាត់, យល់ច្រឡំ, អន់ចិត្ត
+  since: 2026-12
+
+- id: en-ask-help-me-lift-this
+  heading: សុំ និងពឹងគេ
+  en: Can you help me lift this?
+  km: ជួយលើកអានេះបន្តិចបានទេ?
+  ctx: 💬 ជាមួយអ្នកនៅក្បែរ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុង {lift} មានពីរសំឡេង៖ f រួច t។ កុំឲ្យបាត់
+  reply: Sure, no problem | បាន អត់អីទេ
+  scene: វ៉ាលីអ្នកធ្ងន់ណាស់ ហើយកន្លែងដាក់ខ្ពស់ជាងក្បាល។ មានបុរសមាឌធំម្នាក់ឈរនៅក្បែរ។
+  also: [en-can-you-help-me]
+  find: heavy, suitcase, bag, carry, up, ធ្ងន់, វ៉ាលី, លើកឥវ៉ាន់, ដាក់លើ
+  since: 2026-12

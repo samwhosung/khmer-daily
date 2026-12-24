@@ -1,0 +1,154 @@
+- id: dlg-mango-haggle
+  title: Haggling over mangoes
+  ctx: 🥭 at the fruit stall
+  band: 2
+  lines:
+    - who: vendor
+      spk: f
+      km: យក ស្វាយ អត់ បង? ផ្អែម ណាស់
+      en: Do you want some mangoes? They're really sweet.
+      gloss: {អត់: "?", បង: you, ណាស់: so}
+    - who: you
+      spk: m
+      km: មួយ គីឡូ ប៉ុន្មាន?
+      en: How much for a kilo?
+      gloss: {ប៉ុន្មាន: how much}
+    - who: vendor
+      spk: f
+      km: មួយ គីឡូ ប្រាំបី ពាន់
+      en: Eight thousand a kilo.
+    - who: you
+      spk: m
+      km: ប្រាំមួយ ពាន់ បាន អត់?
+      en: Six thousand, OK?
+      gloss: {បាន: OK, អត់: "?"}
+    - who: vendor
+      spk: f
+      km: ខាត ដើម ហើយ បង! ប្រាំពីរ ពាន់ ទៅ
+      en: I'd be losing money! Make it seven.
+      gloss: {ដើម: capital, បង: you, ទៅ: go on}
+  note: "{ខាត ដើម} (I'd lose money) is part of the dance, not a real no."
+  find: "how to haggle, how to bargain"
+
+- id: dlg-half-kilo
+  title: A bit over half a kilo
+  ctx: 🛒 at the scales
+  band: 2
+  lines:
+    - who: vendor
+      spk: f
+      km: យក ប៉ុន្មាន បង?
+      en: How much do you want?
+      gloss: {ប៉ុន្មាន: how much, បង: you}
+    - who: you
+      spk: m
+      km: កន្លះ គីឡូ
+      en: Half a kilo.
+    - who: vendor
+      spk: f
+      km: លើស បន្តិច បាន ទេ?
+      en: It's a little over, is that OK?
+      gloss: {លើស: over, បាន: OK, ទេ: "?"}
+    - who: you
+      spk: m
+      km: បាន, អត់ អី ទេ
+      en: Sure, that's fine.
+      gloss: {បាន: OK, អី: anything (wrong), ទេ: "(not)"}
+    - who: vendor
+      spk: f
+      km: អស់ ប្រាំ ពាន់ ប្រាំ
+      en: That's five thousand five hundred.
+      gloss: {អស់: comes to, ប្រាំ: [five, five (hundred)]}
+  note: "{ប្រាំ ពាន់ ប្រាំ} is 5,500 riel: vendors drop the word for hundred."
+
+- id: dlg-shirt-haggle
+  title: The Khmer price
+  ctx: 👕 at the T-shirt stall
+  band: 3
+  lines:
+    - who: vendor
+      spk: f
+      km: សាក មើល សិន បង, ស្អាត ណាស់
+      en: Try it on, it looks great.
+      gloss: {សាក: try, មើល: and see, បង: you, ស្អាត: nice, ណាស់: so}
+    - who: you
+      spk: m
+      km: មួយ នេះ ប៉ុន្មាន?
+      en: How much is this one?
+      gloss: {នេះ: this, ប៉ុន្មាន: how much}
+    - who: vendor
+      spk: f
+      km: ប្រាំ ដុល្លារ
+      en: Five dollars.
+    - who: you
+      spk: m
+      km: ថ្លៃ ពេក! ថ្លៃ ខ្មែរ បាន ទេ?
+      en: Too expensive! Khmer price, OK?
+      gloss: {ថ្លៃ: [expensive, price], ខ្មែរ: Khmer, បាន: OK, ទេ: "?"}
+    - who: vendor
+      spk: f
+      km: ចេះ និយាយ ខ្មែរ ដែរ! យក បី ដុល្លារ ទៅ
+      en: Oh, you speak Khmer! Take it for three.
+      gloss: {និយាយ: speak, ខ្មែរ: Khmer, ដែរ: "too!", ទៅ: go on}
+  note: Speaking Khmer is the best discount there is.
+  find: "to buy clothes, to go shopping"
+
+- id: dlg-first-sale
+  title: The first sale of the day
+  ctx: 🌅 the market, just after dawn
+  band: 3
+  lines:
+    - who: vendor
+      spk: f
+      km: បង! ជួយ បើក ឆ្នុក ផង
+      en: Hey! Be my first sale of the day!
+      gloss: {បង: you, ឆ្នុក: first sale, ផង: please}
+    - who: you
+      spk: m
+      km: មាន អី ខ្លះ?
+      en: What do you have?
+      gloss: {អី: what, ខ្លះ: "(things)"}
+    - who: vendor
+      spk: f
+      km: មាន ចេក មាន ម្នាស់ មាន ស្វាយ
+      en: Bananas, pineapple, mangoes.
+    - who: you
+      spk: m
+      km: យក ម្នាស់ មួយ
+      en: I'll take one pineapple.
+    - who: vendor
+      spk: f
+      km: អរគុណ បង! មក ទិញ ទៀត ណា
+      en: Thank you! Come again, OK?
+      gloss: {បង: you, ទៀត: again, ណា: "OK?"}
+  note: Vendors believe the first sale sets the day's luck, so don't haggle hard.
+
+- id: dlg-dress-for-her
+  title: "[A dress|A shirt] for your [girlfriend|boyfriend]"
+  ctx: "[👗 at the dress rack|👕 at the shirt rack]"
+  band: 4
+  topic: partner
+  lines:
+    - who: vendor
+      spk: f
+      km: ទិញ ឲ្យ សង្សារ ហ្អេ?
+      en: Are you buying it for your [girlfriend|boyfriend]?
+      gloss: {ឲ្យ: for, សង្សារ: "[girlfriend|boyfriend]", ហ្អេ: "right?"}
+    - who: you
+      spk: m
+      km: បាទ, មាន សាយ តូច ទេ?
+      en: Yes. Do you have a small size?
+      gloss: {ទេ: "?"}
+    - who: vendor
+      spk: f
+      km: មាន! ពណ៌ ក្រហម ឬ ពណ៌ ខ្មៅ?
+      en: Sure! Red or black?
+    - who: you
+      spk: m
+      km: ក្រហម
+      en: Red.
+    - who: vendor
+      spk: f
+      km: សង្សារ បង សំណាង ណាស់
+      en: Your [girlfriend|boyfriend] is so lucky.
+      gloss: {សង្សារ: "[girlfriend|boyfriend]", បង: your, ណាស់: so}

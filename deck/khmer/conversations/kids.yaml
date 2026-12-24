@@ -1,0 +1,441 @@
+- id: dlg-kids-nanny-nap
+  title: Did he take his nap?
+  ctx: 🏠 you're home, the nanny reports
+  band: 2
+  topic: kids
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ថ្ងៃ នេះ កូន ញ៉ាំ អី ខ្លះ?
+      en: What did my child eat today?
+      gloss: {កូន: my child, អី: what, ខ្លះ: "(all)"}
+      cue: You've just come in. Start with today's meals.
+    - who: nanny
+      spk: f
+      km: ញ៉ាំ បបរ អស់ ពីរ ចាន!
+      en: He ate two whole bowls of rice porridge!
+      gloss: {អស់: finished, ចាន: bowls}
+    - who: you
+      spk: m
+      km: ដេក បាន ប៉ុន្មាន ម៉ោង?
+      en: How many hours did he sleep?
+      gloss: {ដេក: sleep, បាន: got, ប៉ុន្មាន: how many, ម៉ោង: hours}
+      cue: Lunch went well. Ask how long the nap was.
+    - who: nanny
+      spk: f
+      km: កូន អត់ ព្រម ដេក ទេ, តែ ខ្ញុំ ងងុយ ដេក ហើយ!
+      en: He wouldn't sleep, but I'm sleepy now!
+      gloss: {កូន: the child, ព្រម: be willing, ដេក: [sleep, (to sleep)], ទេ: "(not)", តែ: but, ខ្ញុំ: I, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: អរគុណ បង, ទៅ ផ្ទះ បាន ហើយ
+      en: Thank you, you can go home now.
+      gloss: {បង: you (older), បាន: can, ហើយ: "(now)"}
+      cue: She's had a long day, and you're back. Send her off with a kind word.
+  note: "She just says {កូន} (child), as you do. Nannies, teachers and nurses all talk about your child that way."
+  find: "babysitter, nap"
+
+- id: dlg-kids-hold-baby
+  title: You go ahead and eat
+  ctx: 🍜 at a noodle place, baby on your arm
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: young waiter
+      spk: m
+      km: ចាំ ខ្ញុំ បី ឲ្យ, បង ញ៉ាំ បាយ ទៅ
+      en: Let me hold him for you, you go ahead and eat.
+      gloss: {ចាំ: let, ខ្ញុំ: me, បី: hold (a child), ឲ្យ: for you, បង: you, បាយ: a meal, ទៅ: go on}
+    - who: you
+      spk: m
+      km: អរគុណ
+      en: Thank you.
+    - who: cook
+      spk: f
+      km: មក ឲ្យ មីង បី!
+      en: Come, let auntie hold you!
+      gloss: {មក: come, ឲ្យ: let, មីង: auntie (me), បី: hold (a child)}
+    - who: you
+      spk: m
+      km: កូន ខ្ញុំ ទៅ ណា ហើយ?
+      en: Where did my child go?
+      gloss: {កូន: child, ខ្ញុំ: my, ណា: where, ហើយ: "(now)"}
+      cue: Your bowl is empty. So are the waiter's arms.
+    - who: young waiter
+      spk: m
+      km: នៅ ផ្ទះបាយ! គ្រប់គ្នា ចង់ បី!
+      en: In the kitchen! Everyone wants to hold him!
+      gloss: {នៅ: in, បី: hold (a child)}
+  note: It's meant with love, and you get to eat with both hands. Keep him in sight, or smile and say {ខ្មាស គេ} (he's shy).
+  find: "carry the baby, restaurant with a baby"
+
+- id: dlg-kids-playground
+  title: One more hour!
+  ctx: 🛝 at the playground, getting late
+  band: 2
+  topic: kids
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: ប្រាំ នាទី ទៀត, ទៅ ផ្ទះ ហើយ ណា
+      en: Five more minutes, then we go home, OK?
+      gloss: {ទៀត: more, ហើយ: "(then)", ណា: "OK?"}
+      cue: Your daughter can play a tiny bit longer, then it's time to leave. Tell her.
+    - who: your daughter
+      spk: f
+      km: អត់ ទេ! មួយ ម៉ោង ទៀត!
+      en: No! One more hour!
+      gloss: {អត់: "no", ទេ: "(not)", ម៉ោង: hour, ទៀត: more}
+    - who: you
+      spk: m
+      km: ញ៉ាំ ការ៉េម ទេ?
+      en: Do you want some ice cream?
+      gloss: {ញ៉ាំ: eat, ទេ: "?"}
+      cue: Time for a bribe. Offer something cold and sweet.
+    - who: your daughter
+      spk: f
+      km: ញ៉ាំ! តោះ ទៅ!
+      en: Yes! Let's go!
+      gloss: {ញ៉ាំ: "(yes, I'll) eat"}
+    - who: dad on the bench
+      spk: m
+      km: ចុះ ខ្ញុំ វិញ?
+      en: What about me?
+      gloss: {ចុះ: what about, ខ្ញុំ: me, វិញ: "(then)"}
+  note: "To say yes, people often just repeat the verb: {ញ៉ាំ}!"
+  find: "leaving the playground, time to go home"
+
+- id: dlg-kids-medicine
+  title: Coffee for a two-year-old?
+  ctx: 💊 at the pharmacy, your son has a fever
+  band: 2
+  topic: kids
+  woman: same
+  lines:
+    - who: pharmacist
+      spk: m
+      km: កូន ទម្ងន់ ប៉ុន្មាន គីឡូ?
+      en: How many kilos does he weigh?
+      gloss: {កូន: your child, ប៉ុន្មាន: how many}
+    - who: you
+      spk: m
+      km: ដប់ពីរ គីឡូ
+      en: Twelve kilos.
+      cue: The scale at home says twelve.
+    - who: pharmacist
+      spk: m
+      km: ម្តង មួយ ស្លាបព្រា កាហ្វេ, មួយ ថ្ងៃ ពីរ ដង
+      en: One teaspoon at a time, twice a day.
+      gloss: {ម្តង: each time, មួយ: [one, a], កាហ្វេ: "coffee (-size)"}
+    - who: you
+      spk: m
+      km: កាហ្វេ? ក្មេង ញ៉ាំ បាន ទេ?
+      en: Coffee? Can kids have that?
+      gloss: {ក្មេង: kids, ញ៉ាំ: have (eat), បាន: can, ទេ: "?"}
+      cue: The only word you understood was "coffee". Ask if that's right for a child.
+    - who: pharmacist
+      spk: m
+      km: អត់ មែន កាហ្វេ ទេ! ស្លាបព្រា តូច ហ្នឹង!
+      en: Not coffee! This small spoon!
+      gloss: {អត់: not, មែន: really, ទេ: "(not)", ហ្នឹង: this}
+  note: "A teaspoon is a \"coffee spoon\", {ស្លាបព្រា កាហ្វេ}. A tablespoon, three times as much, is a \"rice spoon\": {ស្លាបព្រា បាយ}. Spoons at home vary in size, so ask the pharmacist for a measuring cup or syringe."
+  find: "sick child, fever, dose, clinic"
+
+- id: dlg-kids-no-baby-today
+  title: Something's missing today
+  ctx: 🥬 your usual vegetable stall, you're by yourself
+  band: 2
+  topic: kids
+  woman: same
+  lines:
+    - who: vegetable seller
+      spk: f|m
+      km: កូន ទៅ ណា ហើយ?
+      en: Where's the little one?
+      gloss: {កូន: the child, ណា: where, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: កូន ដេក លក់ ហើយ
+      en: He's asleep.
+      gloss: {កូន: he (the child), លក់: asleep, ហើយ: "(now)"}
+      cue: You left your baby napping at home. Say so.
+    - who: vegetable seller
+      spk: f|m
+      km: ខ្ញុំ ចង់ បី ណាស់! អស់ មួយ ម៉ឺន បង
+      en: I really wanted to hold him! That's ten thousand.
+      gloss: {ខ្ញុំ: I, បី: hold (a child), ណាស់: so much, អស់: "(it comes to)", បង: "you (polite)"}
+    - who: you
+      spk: m
+      km: ចុះ ថ្លៃ បន្តិច មក
+      en: Lower the price a bit.
+      gloss: {ចុះ: lower, ថ្លៃ: the price, មក: "(come on)"}
+      cue: That's more than last time. Bargain a little.
+    - who: vegetable seller
+      spk: f|m
+      km: អត់ យក កូន មក, អត់ ចុះ ថ្លៃ ទេ!
+      en: You didn't bring the baby, so no discount!
+      gloss: {អត់: not, កូន: the child, មក: here, ចុះ: lower, ថ្លៃ: the price, ទេ: "(not)"}
+  note: "{បី} is only for carrying a child in your arms. A bag you {កាន់}."
+  find: "everyone wants to hold the baby, market, discount"
+
+- id: dlg-kids-cake-isnt-candy
+  title: She kept her promise
+  ctx: 👵 the old lady next door, your son beside you
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: យាយ, កុំ ឲ្យ ស្ករគ្រាប់ ទៀត អី ណា
+      en: Please, Grandma, no more candy, OK?
+      gloss: {ឲ្យ: give, ទៀត: more, អី: "(softens it)", ណា: "OK?"}
+      cue: She slips your son candy every single day. Ask her nicely to stop.
+    - who: grandmother next door
+      spk: f
+      km: បាន! យាយ អត់ ឲ្យ ទៀត ទេ
+      en: All right! I won't give him any more.
+      gloss: {បាន: all right, យាយ: I (Grandma), អត់: not, ឲ្យ: give, ទៀត: more, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: កូន, មាន អី ក្នុង មាត់?
+      en: What's in your mouth, sweetie?
+      gloss: {កូន: "(calling your child)", មាន: there is, អី: what}
+      cue: Your son's cheeks are very round, and he isn't saying a word. Ask him.
+    - who: your son
+      spk: m
+      km: នំ! យាយ ឲ្យ!
+      en: Cake! Grandma gave it to me!
+      gloss: {នំ: cake, ឲ្យ: gave}
+    - who: grandmother next door
+      spk: f
+      km: នំ តើ, អត់ មែន ស្ករគ្រាប់ ទេ!
+      en: It's cake, not candy!
+      gloss: {នំ: cake, តើ: "(you see!)", អត់: not, មែន: really, ទេ: "(not)"}
+  note: "{នំ} is any cake, cookie or snack, so there's always something left to give."
+  find: "sweets, sugar, neighbor feeding my child, spoiling"
+
+- id: dlg-kids-nanny-calls
+  title: A call from the nanny
+  ctx: 📞 you're at work, it's the nanny
+  band: 2
+  topic: kids
+  woman: same
+  lines:
+    - who: nanny
+      spk: f
+      km: បង, កូន ដួល, តែ អត់ អី ទេ!
+      en: He fell, but he's OK!
+      gloss: {បង: "(calling you)", កូន: he (the child), តែ: but, អត់: not, អី: anything, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ចេញ ឈាម ទេ?
+      en: Is he bleeding?
+      gloss: {ចេញ: come out, ទេ: "?"}
+      cue: Your heart stops. Ask if there's blood.
+    - who: nanny
+      spk: f
+      km: បន្តិច, ខ្ញុំ លាប ថ្នាំ ឲ្យ ហើយ
+      en: A little. I've already put some medicine on it.
+      gloss: {ខ្ញុំ: I, លាប: "put on (rub on)", ថ្នាំ: medicine, ឲ្យ: for him, ហើយ: already}
+    - who: you
+      spk: m
+      km: កូន យំ ទេ?
+      en: Did he cry?
+      gloss: {កូន: he (the child), ទេ: "?"}
+      cue: The scrape is taken care of. Now you picture his little face. Ask about tears.
+    - who: nanny
+      spk: f
+      km: កូន អត់ យំ ទេ! មាន តែ ខ្ញុំ ទេ យំ!
+      en: He didn't cry! I'm the only one who cried!
+      gloss: {កូន: he (the child), អត់: not, ទេ: ["(not)", "(only)"], មាន: there is, តែ: only, ខ្ញុំ: me}
+  note: "{អត់ អី ទេ} is \"it's nothing\", \"no problem\" and, after a fall, \"he's OK\"."
+  find: "he fell, scraped knee, blood, hurt, accident, phone"
+
+- id: dlg-kids-first-steps
+  title: Come to me!
+  ctx: 🏠 you're home, the nanny is all excited
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: nanny
+      spk: f
+      km: បង! កូន ចេះ ដើរ ហើយ!
+      en: She can walk now!
+      gloss: {បង: "(calling you)", កូន: she (the child), ចេះ: know how to, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: មក រក [ប៉ា|ម៉ាក់] មក!
+      en: Come to [Daddy|Mommy]!
+      gloss: {មក: come, រក: "to (look for)"}
+      cue: You have to see this. Kneel down, hold out your arms and call her over.
+    - who: nanny
+      spk: f
+      km: អត់ ព្រម ដើរ ទេ! យក ទូរស័ព្ទ ឲ្យ កូន មើល ទៅ!
+      en: She won't walk! Show her your phone.
+      gloss: {អត់: not, ព្រម: be willing, ទេ: "(not)", យក: take, ឲ្យ: let, កូន: her (the child), មើល: look, ទៅ: go on}
+    - who: you
+      spk: m
+      km: យី! ដើរ ហើយ!
+      en: Oh! She's walking!
+      gloss: {ហើយ: "(now)"}
+      cue: It works! Look at those little legs go. Say what you see.
+    - who: nanny
+      spk: f
+      km: មក រក ទូរស័ព្ទ, អត់ មក រក [ប៉ា|ម៉ាក់] ទេ!
+      en: She's coming for the phone, not for [Daddy|Mommy]!
+      gloss: {មក: come, រក: "to (look for)", អត់: not, ទេ: "(not)"}
+  note: "With small children everybody says {ប៉ា} and {ម៉ាក់} for the parents, the nanny too."
+  find: "first steps, learning to walk, baby walking"
+
+- id: dlg-kids-red-car
+  title: Somebody's crying
+  ctx: 🛝 a bench at the playground
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: "[mom|dad] on the bench"
+      spk: f|m
+      km: មួយ ណា កូន បង?
+      en: Which one is your child?
+      gloss: {ណា: which, កូន: child, បង: your}
+    - who: you
+      spk: m
+      km: មួយ កំពុង យំ ហ្នឹង
+      en: The one who's crying there.
+      gloss: {មួយ: the one, កំពុង: "(right now)", ហ្នឹង: there}
+      cue: Your boy is easy to spot. He's in tears.
+    - who: "[mom|dad] on the bench"
+      spk: f|m
+      km: អាណិត ណាស់! ម៉េច ចឹង?
+      en: Aww, poor thing! What happened?
+      gloss: {អាណិត: feel sorry, ណាស់: so, ម៉េច: how come, ចឹង: like that}
+    - who: you
+      spk: m
+      km: គេ យក ឡាន វា
+      en: Somebody took his car.
+      gloss: {គេ: somebody, យក: take, វា: his}
+      cue: His toy car is gone, and another kid has it. Explain.
+    - who: "[mom|dad] on the bench"
+      spk: f|m
+      km: ឡាន ក្រហម ហ្អេ? យី! កូន ខ្ញុំ ហ្នឹង ហើយ!
+      en: A red car? Oh no! That's my kid!
+      gloss: {ហ្អេ: "?", យី: oh no, កូន: child, ខ្ញុំ: my, ហ្នឹង: that, ហើយ: "(exactly)"}
+  note: "{គេ} is \"someone\" or \"they\": handy when you'd rather not point at anybody."
+  find: "playground, toy, sharing, other parents, fight"
+
+- id: dlg-kids-little-interpreter
+  title: Your little interpreter
+  ctx: 🍜 at a noodle stall with your daughter
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: noodle seller
+      spk: f|m
+      km: ខ្ចប់ ឬ ញ៉ាំ នៅ នេះ បង?
+      en: To go or for here?
+      gloss: {ខ្ចប់: wrap it up, ញ៉ាំ: eat, នៅ: at, នេះ: here, បង: "you (polite)"}
+    - who: you
+      spk: m
+      km: គាត់ ថា ម៉េច កូន?
+      en: What did [she|he] say, sweetie?
+      gloss: {គាត់: "[she|he]", ថា: say, ម៉េច: what, កូន: "(calling your child)"}
+      cue: That was too fast for you. Your daughter gets everything. Ask her.
+    - who: your daughter
+      spk: f
+      km: គាត់ ថា, ទិញ ការ៉េម ឲ្យ កូន ទៅ!
+      en: "[She|He] says: buy your child some ice cream!"
+      gloss: {គាត់: "[she|he]", ថា: say, ឲ្យ: for, កូន: your child, ទៅ: go on}
+    - who: noodle seller
+      spk: f|m
+      km: "[មីង|ពូ] អត់ បាន ថា ចឹង ទេ!"
+      en: I didn't say that!
+      gloss: {"[មីង|ពូ]": "I ([auntie|uncle])", អត់: not, បាន: "(did)", ថា: say, ចឹង: that, ទេ: "(not)"}
+    - who: your daughter
+      spk: f
+      km: កុំ ប្រាប់! [ប៉ា|ម៉ាក់] អត់ យល់ ទេ!
+      en: Don't tell! [Dad|Mom] doesn't understand!
+      gloss: {អត់: not, ទេ: "(not)"}
+  note: Many children here learn Khmer faster than their parents. You heard it all, though.
+  find: "translate, translator, bilingual, mixed family, wrong translation"
+
+- id: dlg-kids-party-pickup
+  title: Time to go home
+  ctx: 🎂 your child's birthday party, almost over
+  band: 3
+  topic: kids
+  woman: same
+  lines:
+    - who: a guest's mom
+      spk: f
+      km: ខ្ញុំ មក យក កូន! វា ចង់ ទៅ ផ្ទះ ទេ?
+      en: I'm here to pick up my child! Does he want to go home?
+      gloss: {ខ្ញុំ: I, យក: pick up, កូន: my child, វា: he (a child), ចង់: want to, ទេ: "?"}
+    - who: you
+      spk: m
+      km: កូន បង ពាក់ ស្បែកជើង ហើយ
+      en: Your son already has his shoes on.
+      gloss: {កូន: child, បង: your, ពាក់: wear, ហើយ: already}
+      cue: Is he ready? He's at the door, shoes and all. Tell her about the shoes.
+    - who: a guest's mom
+      spk: f
+      km: ចុះ ប៉ា វា?
+      en: And his dad?
+      gloss: {ចុះ: and what about, វា: his}
+    - who: you
+      spk: m
+      km: កំពុង ច្រៀង
+      en: He's singing.
+      gloss: {កំពុង: "(right now)"}
+      cue: He found the microphone an hour ago. Break it to her.
+    - who: his dad
+      spk: m
+      km: សុំ មួយ បទ ទៀត!
+      en: Just one more song, please!
+      gloss: {សុំ: please let me, ទៀត: more}
+  note: "At a child's birthday party the grown-ups often stay, eat and sing. Children beg the same way: {សុំ បន្តិច ទៀត}, \"just a bit more\"."
+  find: "birthday, party, karaoke, pick up, parents"
+
+- id: dlg-kids-red-string
+  title: What is she doing?
+  ctx: 👵 the grandmother next door, holding your baby's hand
+  band: 4
+  topic: kids
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: យាយ ធ្វើ អី ហ្នឹង?
+      en: What are you doing, Grandma?
+      gloss: {យាយ: you (Grandma), ធ្វើ: do, អី: what, ហ្នឹង: "(there)"}
+      cue: She's doing something to your baby's wrist. Ask.
+    - who: grandmother next door
+      spk: f
+      km: ចង ខ្សែ ក្រហម, កុំ ឲ្យ ចៅ ភ្ញាក់ ពេល យប់
+      en: Tying a red string, so the little one won't wake up at night.
+      gloss: {ខ្សែ: string, កុំ: don't, ឲ្យ: let, ចៅ: the little one (grandkid), ពេល: at, យប់: night}
+    - who: you
+      spk: m
+      km: យប់ មិញ កូន ភ្ញាក់ បី ដង
+      en: He woke up three times last night.
+      gloss: {យប់: night, មិញ: this past, កូន: he (the child), ដង: times}
+      cue: She's come just in time. Tell her about last night, all three times.
+    - who: grandmother next door
+      spk: f
+      km: "[ប៉ា|ម៉ាក់] អត់ បាន ដេក ដែរ! មក, យាយ ចង ដៃ ឲ្យ"
+      en: "[Daddy|Mommy] didn't get any sleep either! Come, let me tie a string on your wrist."
+      gloss: {មក: come, អត់: not, បាន: get to, ដេក: sleep, ដែរ: either, យាយ: I (Grandma), ដៃ: wrist, ឲ្យ: for you}
+    - who: you
+      spk: m
+      km: អរគុណ យាយ! ចង ពីរ ផង!
+      en: Thank you, Grandma! Two, please!
+      gloss: {ចង: tie, ពីរ: two, ផង: please}
+      cue: You're so tired that one won't be enough. Thank her and ask for double.
+  note: "A string tied on the wrist with a good wish is an old blessing. You wear it until it falls off."
+  find: "blessing, wrist, red thread, baby wakes up at night, tired parents"

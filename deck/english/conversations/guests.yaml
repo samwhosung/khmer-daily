@@ -1,0 +1,137 @@
+# Guests: a room, a dish, a bill and a bar where something goes a bit wrong (04-hotel, 05-food, 07-bar).
+
+- id: en-dlg-raining-on-bed
+  title: ភ្លៀងក្នុងបន្ទប់
+  title_en: Rain in the room
+  ctx: 🏨 យប់ជ្រៅ ភ្ញៀវតេមក
+  heading: ផ្ទះសំណាក់
+  band: 3
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Hi, it's raining on my bed!
+      km: សួស្តី ភ្លៀងធ្លាក់លើគ្រែខ្ញុំហើយ!
+      gloss: it's = កំពុង | raining = ភ្លៀង
+    - who: អ្នក
+      spk: f
+      en: Sorry, what do you mean?
+      km: សុំទោស ចង់និយាយថាម៉េចដែរ?
+      gloss: what = ម៉េច | do you = អ្នក | mean = ចង់និយាយ
+    - who: ភ្ញៀវ
+      spk: m
+      en: The AC is leaking. There's water everywhere!
+      km: ម៉ាស៊ីនត្រជាក់ស្រក់ទឹក ទឹកពេញបន្ទប់ហើយ!
+      gloss: is = កំពុង | leaking = ស្រក់ទឹក
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry. I'll move you to another room.
+      km: សុំទោសណាស់ ចាំខ្ញុំប្តូរបន្ទប់ផ្សេងឲ្យ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Thank you so much. No rain this time, please!
+      km: អរគុណច្រើនណាស់ ម្តងនេះកុំឲ្យភ្លៀងទៀតណា!
+      gloss: no = កុំឲ្យមាន
+  note: "គាត់និយាយលេងថាភ្លៀង តែចង់ប្រាប់ថាមានបញ្ហា។ ស្តាប់អត់យល់ កុំគ្រាន់តែថា {Yes} សួរវិញ៖ {Sorry, what do you mean?}"
+
+- id: en-dlg-one-peanut
+  title: មួយនេះ ញ៉ាំបានឬអត់?
+  title_en: Can she eat this one?
+  ctx: 🍜 ភ្ញៀវមើលម៉ឺនុយ
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 2
+  topic: food
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Excuse me, does this have peanuts?
+      km: សុំទោស មួយនេះមានសណ្តែកដីអត់?
+    - who: អ្នក
+      spk: m
+      en: I'm not sure. Let me ask the kitchen.
+      km: ខ្ញុំអត់ច្បាស់ទេ ចាំខ្ញុំសួរខាងផ្ទះបាយសិន
+      gloss: sure = ច្បាស់
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thanks. Just one peanut, and I can't breathe.
+      km: អរគុណ ខ្ញុំញ៉ាំតែមួយគ្រាប់ ក៏ដកដង្ហើមអត់រួចដែរ
+      gloss: just = តែ | one = មួយគ្រាប់ | and = ក៏ | can't = អត់រួច
+    - who: អ្នក
+      spk: m
+      en: Sorry, it has peanuts in it. The fish amok is OK.
+      km: សុំទោស ក្នុងហ្នឹងមានសណ្តែកដី តែអាម៉ុកត្រីញ៉ាំបាន
+      gloss: OK = ញ៉ាំបាន
+    - who: ភ្ញៀវ
+      spk: f
+      en: Then the amok, please. You just saved my life!
+      km: អញ្ចឹងយកអាម៉ុក អ្នកជួយជីវិតខ្ញុំហើយ!
+      gloss: then = អញ្ចឹង | just = ទើបតែ
+  note: កុំទាយ។ អ្នកអាឡែស៊ី ញ៉ាំតែបន្តិចក៏អាចស្លាប់ដែរ។ ម្ហូបគ្រប់មុខ សូម្បីអាម៉ុក សួរខាងផ្ទះបាយសិន ភ្ញៀវចាំបាន
+
+- id: en-dlg-twelve-beers
+  title: បៀរដប់ពីរកំប៉ុង
+  title_en: Twelve beers
+  ctx: 🏨 ពេលព្រឹក នៅតុទទួលភ្ញៀវ
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Good morning! We're checking out. Room thirteen.
+      km: អរុណសួស្តី! ពួកយើងចេញពីបន្ទប់ហើយ បន្ទប់លេខដប់បី
+    - who: អ្នក
+      spk: m
+      en: Two nights and twelve beers, right?
+      km: ស្នាក់ពីរយប់ បៀរដប់ពីរ មែនទេ?
+      gloss: right = មែនទេ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Twelve beers? We don't even drink!
+      km: បៀរដប់ពីរ? ពួកយើងអត់ចេះផឹកផង!
+      gloss: even = ផង
+    - who: អ្នក
+      spk: m
+      en: Sorry, my mistake. Thirteen or thirty?
+      km: សុំទោស ខ្ញុំច្រឡំ ដប់បី ឬសាមសិប?
+      gloss: my = ខ្ញុំ | mistake = ច្រឡំ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thirteen. But room thirty sounds fun!
+      km: ដប់បី តែបន្ទប់សាមសិបហ្នឹង ដូចជាសប្បាយណាស់!
+      gloss: sounds = ដូចជា
+  note: "{Thirteen} និង {thirty} ស្តាប់ស្រដៀងគ្នា។ អត់ច្បាស់ សួរម្តងទៀតមុនគិតលុយ"
+
+- id: en-dlg-wheres-my-phone
+  title: ទូរស័ព្ទបាត់ទៅណា?
+  title_en: Where did the phone go?
+  ctx: 🍺 យប់ជ្រៅ នៅបារ
+  heading: បារ
+  band: 3
+  topic: bar
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Same thing again, please! Hey, where's my phone?
+      km: យកដូចមុនមួយទៀត! អូ ចុះទូរស័ព្ទខ្ញុំនៅណា?
+      gloss: same thing = ដូចមុន | again = មួយទៀត | hey = អូ
+    - who: អ្នក
+      spk: f
+      en: It's in your hand.
+      km: នៅក្នុងដៃអ្នកហ្នឹង
+    - who: ភ្ញៀវ
+      spk: m
+      en: See? I'm fine. One more, then I'll drive home.
+      km: ឃើញទេ? ខ្ញុំអត់អីទេ មួយទៀត ហើយខ្ញុំបើកឡានទៅផ្ទះ
+      gloss: see = ឃើញទេ | fine = អត់អីទេ | drive = បើកឡាន | home = ទៅផ្ទះ
+    - who: អ្នក
+      spk: f
+      en: Sorry, no more drinks tonight. Let me call you a tuk-tuk.
+      km: សុំទោស យប់នេះអត់លក់ឲ្យទៀតទេ ចាំខ្ញុំហៅតុកតុកឲ្យណា
+      gloss: no = អត់ | more = ទៀត | you = ឲ្យអ្នក
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK, thanks. Hey, where's my phone?
+      km: អូខេ អរគុណ អូ ចុះទូរស័ព្ទខ្ញុំនៅណា?
+      gloss: hey = អូ
+  note: "កុំប្រាប់ភ្ញៀវថាគាត់ស្រវឹង ក្រែងគាត់ខឹង។ និយាយថា {Sorry, no more drinks tonight} ច្បាស់ ហើយនៅតែគួរសម"

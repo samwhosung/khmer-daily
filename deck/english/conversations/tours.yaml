@@ -1,0 +1,186 @@
+- id: en-dlg-one-guest-missing
+  title: ខ្វះអ្នកណា?
+  title_en: Who's missing?
+  ctx: 🚐 រាប់ភ្ញៀវ មុនចេញដំណើរ
+  heading: នាំភ្ញៀវដើរលេង
+  band: 3
+  topic: tours
+  lines:
+    - who: អ្នក
+      spk: f
+      en: We're missing one guest.
+      km: នៅខ្វះភ្ញៀវម្នាក់ទៀត
+      gloss: missing = ខ្វះ | one = ម្នាក់
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh no! I'll help you look. What does he look like?
+      km: ស្លាប់ហើយ! ចាំខ្ញុំជួយរក គាត់រូបរាងម៉េចដែរ?
+      gloss: look = រក | what = ម៉េច | look like = រូបរាង
+    - who: អ្នក
+      spk: f
+      en: He's wearing a big red hat.
+      km: គាត់ពាក់មួកធំ ពណ៌ក្រហម
+      gloss: he's = គាត់
+    - who: ភ្ញៀវ
+      spk: m
+      en: Like the one in my bag? Wait, that's me!
+      km: ដូចមួកក្នុងកាបូបខ្ញុំមែនទេ? ចាំសិន ខ្ញុំហ្នឹងហើយ!
+      gloss: like = ដូច | the one = មួក | wait = ចាំសិន | that's = ហ្នឹង
+
+- id: en-dlg-lucky-chicken
+  title: មាន់នៅក្បែរផ្ទះបាយ
+  title_en: The chicken by the kitchen
+  ctx: 🏡 ថ្ងៃត្រង់ ភ្ញៀវមកលេងភូមិ
+  heading: នាំភ្ញៀវដើរលេង
+  band: 2
+  topic: tours
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Are we eating that chicken? Sorry, I'm vegetarian.
+      km: យើងញ៉ាំមាន់នោះមែនទេ? សុំទោស ខ្ញុំតមសាច់
+      gloss: that = នោះ | chicken = មាន់
+    - who: អ្នក
+      spk: f
+      en: No problem! Do you eat fish?
+      km: អត់អីទេ! ញ៉ាំត្រីទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: No, but I eat eggs.
+      km: អត់ទេ តែខ្ញុំញ៉ាំពងមាន់
+    - who: អ្នក
+      spk: f
+      en: Then how about fried eggs?
+      km: អញ្ចឹង យកពងមាន់ចៀនទេ?
+      gloss: then = អញ្ចឹង | how about = យក...ទេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Perfect! What a lucky chicken!
+      km: ល្អណាស់! មាន់នោះសំណាងមែន!
+      gloss: chicken = មាន់
+  note: "ទឹកត្រីក៏ធ្វើពីត្រីដែរ។ មុនធ្វើម្ហូប សួរគេថា {Is fish sauce OK?}"
+
+- id: en-dlg-photo-for-everybody
+  title: ភ្ញៀវពីឆ្នាំមុន
+  title_en: The guest from last year
+  ctx: 🏡 ភ្ញៀវម្នាក់ត្រឡប់មកភូមិវិញ
+  heading: នាំភ្ញៀវដើរលេង
+  band: 2
+  topic: tours
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Hi! Do you remember me?
+      km: សួស្តី! នៅចាំខ្ញុំទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes! You took our picture last year.
+      km: ចាំបាន! ឆ្នាំមុន អ្នកថតរូបឲ្យពួកខ្ញុំ
+      gloss: took = ថត | our = ពួកខ្ញុំ
+    - who: ភ្ញៀវ
+      spk: f
+      en: I did! Look, I have one for everybody.
+      km: ហ្នឹងហើយ! មើលនេះ ខ្ញុំមានរូបឲ្យម្នាក់មួយសន្លឹក
+      gloss: did = ថតមែន | look = មើលនេះ | one = មួយសន្លឹក | for = ឲ្យ
+    - who: អ្នក
+      spk: m
+      en: Thank you! Is that Grandma? She's smiling!
+      km: អរគុណណា! យាយមែនហ្នឹង? គាត់ញញឹមផង!
+      gloss: is = មែន | that = ហ្នឹង | she's = គាត់
+    - who: ភ្ញៀវ
+      spk: f
+      en: She was laughing at my Khmer!
+      km: គាត់សើចខ្ញុំនិយាយខ្មែរហ្នឹងណា!
+      gloss: was = កំពុង
+
+- id: en-dlg-men-too
+  title: ប្រុសៗក៏ត្រូវដែរ?
+  title_en: Men, too?
+  ctx: 🛕 មុនចូលវត្ត
+  heading: នាំភ្ញៀវដើរលេង
+  band: 3
+  topic: tours
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Do men have to cover their shoulders, too?
+      km: ប្រុសៗក៏ត្រូវបិទស្មាដែរ មែនទេ?
+      gloss: do = តើ | their = របស់ខ្លួន | too = ដែរ
+    - who: អ្នក
+      spk: f
+      en: Yes. You can borrow this scarf.
+      km: បាទ/ចាស ខ្ចីកន្សែងនេះបង់សិនក៏បាន
+    - who: ភ្ញៀវ
+      spk: m
+      en: It has flowers on it! OK, how do I look?
+      km: មានផ្កាទៀតផង! អូខេ ខ្ញុំមើលទៅម៉េចដែរ?
+    - who: អ្នក
+      spk: f
+      en: Beautiful! One, two, three, smile!
+      km: ស្អាតណាស់! មួយ ពីរ បី ញញឹម!
+
+- id: en-dlg-storm-bananas
+  title: ថ្ងៃចុងក្រោយ
+  title_en: The last day
+  ctx: 🛶 មេឃងងឹត នៅកំពង់ទូក
+  heading: នាំភ្ញៀវដើរលេង
+  band: 3
+  topic: tours
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Look, a storm's coming! Is the boat still going out?
+      km: មើលនោះ ជិតមានព្យុះហើយ! ទូកនៅតែចេញមែនទេ?
+      gloss: look = មើលនោះ | coming = ជិតមក | is = តើ | going out = ចេញទៅ
+    - who: អ្នក
+      spk: m
+      en: It's too windy to go out.
+      km: ខ្យល់ខ្លាំងពេក ចេញទូកអត់បានទេ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oh no, it's our last day! What do we do now?
+      km: ស្លាប់ហើយ ថ្ងៃនេះថ្ងៃចុងក្រោយរបស់ពួកខ្ញុំផង! ឥឡូវធ្វើម៉េច?
+      gloss: what = ម៉េច
+    - who: អ្នក
+      spk: m
+      en: Come eat fried bananas with my family!
+      km: មកញ៉ាំចេកចៀនជាមួយគ្រួសារខ្ញុំ!
+    - who: ភ្ញៀវ
+      spk: f
+      en: Really? I hope it rains all day!
+      km: មែនអី? អញ្ចឹងសុំឲ្យភ្លៀងពេញមួយថ្ងៃទៅ!
+      gloss: really = មែនអី
+
+- id: en-dlg-walking-home
+  title: សំណួរមួយអំពីគ្រួសារ
+  title_en: A question about family
+  ctx: 🏛️ ចេញពីសារមន្ទីរទួលស្លែង
+  heading: នាំភ្ញៀវដើរលេង
+  band: 4
+  topic: tours
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Did your family live through that time?
+      km: គ្រួសារអ្នកធ្លាប់ឆ្លងកាត់សម័យនោះទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes, my parents did.
+      km: បាទ/ចាស ឪពុកម្តាយខ្ញុំធ្លាប់ឆ្លងកាត់
+      gloss: did = ធ្លាប់ឆ្លងកាត់
+    - who: ភ្ញៀវ
+      spk: f
+      en: I'm so sorry. We don't have to talk about it.
+      km: ខ្ញុំសោកស្តាយណាស់ អត់និយាយពីរឿងហ្នឹងក៏បានដែរ
+      gloss: sorry = សោកស្តាយ | have to = បាច់
+    - who: អ្នក
+      spk: m
+      en: It's OK. They met after that, walking home.
+      km: អត់អីទេ ចប់សម័យហ្នឹង ពួកគាត់ជួបគ្នាដំបូង ពេលដើរទៅស្រុកវិញ
+      gloss: it's OK = អត់អីទេ | met = ជួបគ្នា | that = សម័យហ្នឹង | home = ទៅស្រុកវិញ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Walking home? I'd love to hear that story.
+      km: ពេលដើរទៅស្រុកវិញ? ខ្ញុំចង់ស្តាប់រឿងហ្នឹងណាស់
+      gloss: home = ទៅស្រុកវិញ | hear = ស្តាប់
+  note: "បើអត់ចង់និយាយពីរឿងហ្នឹង ឆ្លើយថា {I'd rather not talk about it} ក៏បាន អត់ឈ្លើយទេ"

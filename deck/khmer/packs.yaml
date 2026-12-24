@@ -1,0 +1,827 @@
+# "Heading out": small warm-up sets for one occasion (STYLE.md "Packs").
+# Each one walks through the place in the order it happens: they speak first, then you. A dialogue last.
+# hear: lines the learner says elsewhere but is told here; Warm up plays them (and every line with an answer of their own).
+# say: lines with an answer that the learner says here ("Are you ready yet?" on date night).
+# topic: x is the set's topic (topics.yaml). A set without one is for everyone and uses no topic's phrases.
+
+- id: first-days
+  emoji: 🧳
+  title: First days in Cambodia
+  blurb: SIM card, bathroom, and where you're from. Again.
+  find: arriving, just arrived, first week, new here
+  cover: i-just-got-here
+  hear: [shoes-off]
+  say: [thanks]
+  notes: [where-can-i-get-cash-q, sim-card, can-i-photograph-passport-q, top-up-how-much-q, tuk-tuk-you-ordered-right-q, left-or-right-q,
+    stop-here, how-much, thanks, shoes-off, wifi-password-q, where-toilet-q,
+    can-i-drink-this-water-q, hello, from-where, i-just-got-here, whats-your-name, my-name-is,
+    my-name-is-sarah, have-you-eaten-houp-q, not-yet, dont-understand, speak-slowly, can-you-help-me,
+    dlg-old-man-question]
+
+- id: eating-out
+  emoji: 🍜
+  title: Eating out
+  blurb: Get fed, and only as spicy as you meant.
+  find: restaurant, ordering food, at a restaurant
+  notes: [how-many-people-q, sit-anywhere, see-menu, whats-good, what-meat-is-this-q, what-to-eat,
+    ill-have-fried-rice, not-too-much-oil, want-chili-in-it-q, little-spicy, no-meat-please, cant-eat-peanuts-allergic, water-please,
+    with-ice-q, anything-else, thats-all, call-staff, my-food-not-here-yet, another-plate-please, didnt-order-this,
+    so-delicious, finished-eating-q, take-away, bill-please, cash-or-scan-q, dlg-wrong-dish]
+
+- id: market-run
+  emoji: 🥭
+  title: Market run
+  blurb: Two kilos of mangoes, one small victory.
+  find: grocery shopping, buying fruit, bargaining
+  notes: [what-buying, just-looking, how-much-do-they-usually-sell-it-for-q, its-so-sweet-fruit, taste-q, how-much-kilo, kilo-8000,
+    too-expensive, bit-cheaper, was-cheaper-last-time, khmer-price, handsome-discount, pretty-discount,
+    vendor-says-that-to-everyone, cant-go-any-lower, ok-take-it, how-many-want, half-kilo, pick-good-ones-for-me, is-this-fish-fresh-q, ten-eggs-please,
+    total-price, small-notes-q, can-scan, scan-here, money-in, want-a-bag,
+    no-bag, dlg-mango-haggle]
+
+# send: only lines the learner can text as they are (nothing the other one would say), good morning to good night.
+# A woman sends other lines than a man, so she has her own list.
+- id: sweet-texts
+  emoji: 💌
+  title: Sweet texts
+  blurb: A reason to smile at their phone at work.
+  find: texting her, texting him, love messages, romantic texts
+  say: [whatcha-doing, work-tiring-q, home-yet-q, sleep-well]
+  topic: partner
+  send: true
+  notes: [good-morning-darling, up-yet, sorry-i-fell-asleep, miss-you, babe-eaten-yet, dont-forget-to-eat,
+    whatcha-doing, send-a-photo, how-come-so-pretty, thinking-only-of-you, miss-me-q, want-to-see-you,
+    off-work-yet-q, work-tiring-q, sorry-was-busy, ill-pick-you-up, home-yet-q, video-call-me,
+    miss-so-much, love-you, call-before-sleep, dream-of-me, sleep-well, cant-sleep-miss-you]
+  woman:
+    notes: [good-morning-darling, up-yet, sorry-fell-asleep-friend, she-misses-you, she-asks-eaten, dont-forget-to-eat,
+      whatcha-doing, send-a-photo, want-to-see-your-face, do-you-miss-me, off-work-yet-q, work-tiring-q,
+      just-off-work, what-time-picking-me-up, she-text-when-there, home-yet-q, video-call-me, miss-so-much,
+      she-loves-you, she-dream-of-me, sleep-well, cant-sleep-without-you]
+
+- id: tuk-tuk-rides
+  emoji: 🛺
+  title: Tuk-tuks and rides
+  blurb: Get there, at the price you agreed on.
+  find: taxi, grab, passapp, taking a tuk-tuk
+  notes: [where-to-driver, to-the-riverside, how-much-to-market, how-much-to-the-airport-q, five-dollars-ok, what-are-you-near-q, im-in-front-of-cafe,
+    what-color-shirt-q, im-wearing-an-orange-shirt,
+    tuk-tuk-you-ordered-right-q, hop-on, careful-with-your-bag, drive-slower, wrong-way-tuk-tuk, left-or-right-q,
+    go-straight, turn-left, turn-right, youve-gone-past-it, bit-further, driver-right-here-q,
+    stop-here, driver-wait-here, wait-long-q, driver-add-a-bit, you-said-five-dollars, dlg-tuktuk-price]
+
+- id: meeting-people
+  emoji: 👋
+  title: Meeting new people
+  blurb: The same ten questions, every single time.
+  find: small talk, making friends, introductions, introduce myself
+  notes: [you-speak-khmer, tiny-bit, whats-your-name, my-name-is, my-name-is-sarah, nice-to-meet-you,
+    from-where, im-from-america, how-many-months-here-q, one-month-now, what-brought-you-to-cambodia-q, where-live,
+    what-work, how-old, guess, married-yet, not-yet, have-kids-q,
+    how-come-no-kids-yet-q, i-have-one-older-brother, well-see, like-cambodia, like-it-a-lot, which-province-are-you-from-q, who-taught-you,
+    my-friends-taught-me, dlg-laundry-ten-years]
+
+- id: drinking-friends
+  emoji: 🍻
+  title: Drinking with friends
+  blurb: One beer. You said one beer.
+  find: drinking, drinks with friends, beer garden
+  topic: night
+  hear: [eat-first-then-drink, glass-not-empty-yet, drunk-dont-ride, give-me-the-keys, tell-me-when-youre-home]
+  notes: [come-drink-waiting, sorry-im-late, one-beer-please, late-penalty-three-glasses, not-drinking-tonight, eat-first-then-drink, cheers,
+    bottoms-up, more-ice, glass-not-empty-yet, drink-more, just-a-little, red-face,
+    not-drunk-yet, sing-a-song, good-at-khmer-when-drunk, from-today-were-brothers, drunk-already, one-more-then-home,
+    let-me-pay-the-check, drunk-dont-ride, give-me-the-keys, tell-me-when-youre-home, tonight-was-so-much-fun, never-drinking-again,
+    dlg-drink-one-more]
+
+- id: date-night
+  emoji: 🌹
+  title: Date night
+  blurb: Ready at seven. On the moto by half past.
+  find: dating, first date, dinner date
+  say: [ready-yet-q, what-to-eat-q, river-ride, lets-eat-out-tonight]
+  topic: partner
+  notes: [what-time-picking-me-up, ill-pick-you-up, ready-yet-q, lets-eat-out-tonight, makeup-first, so-pretty-in-this-dress, handsome,
+    bought-you-flowers, where-want-to-go, what-to-eat-q, anything-is-fine, order-for-me, feed-me-a-bite,
+    smile-is-beautiful, take-a-picture-of-me, river-ride, lets-have-ice-cream, hold-my-hand, happy-with-me-q,
+    happy-with-you, heart-beating-fast, kiss-please, see-you-again-q, she-text-when-there, dlg-am-i-fat]
+
+- id: massage
+  emoji: 💆
+  title: Massage
+  blurb: Know "softer" before you need it.
+  find: spa, getting a massage
+  topic: massage
+  notes: [price-per-hour-q, body-or-foot-q, body-massage, female-masseuse-please, how-many-hours-q, oil-q,
+    change-clothes, lie-face-down, strong-or-soft-q, where-hurts-q, neck-shoulders-hurt, if-hurts-tell-me,
+    too-hard-q, softer, right-there, dont-crack-my-neck, so-ticklish, turn-over,
+    you-fell-asleep, wasnt-asleep, massage-good, so-comfy, heres-a-tip, dlg-massage-tight]
+
+- id: bedroom
+  emoji: 🔥
+  title: Lights off
+  blurb: Phone on silent. After this, obviously.
+  find: sex, in bed
+  say: [just-cuddle-tonight, where-do-you-like-it]
+  topic: partner
+  adult: true
+  notes: [early-night-wink, want-to-wink-q, shower-then-kiss, lock-door-first, lights-off, not-tonight,
+    just-cuddle-tonight, she-is-shy, shes-not-ready-yet, its-ok-ill-wait-for-you, so-sexy, kiss-me-first-dont-rush,
+    have-a-condom-q, wear-a-condom, want-to-stop-tell-me, gently, where-do-you-like-it, dont-stop,
+    shh-theyll-hear, do-that-again-bed, hold-me-tight, head-on-my-arm, where-are-my-pants, they-heard-everything]
+
+- id: bar-night
+  emoji: 🍸
+  title: Night at the bar
+  blurb: Everyone's [handsome|gorgeous] until the check comes.
+  find: bar, pub, club, nightclub, bar girl
+  topic: night
+  hear: [come-sit-here, drinking-what-q]
+  notes: [come-in-handsome, come-sit-here, drinking-what-q, got-cold-beer, let-me-pour, cheers-with-me,
+    whats-your-name-bong, which-province-q, from-battambang, play-pool-q, you-lose-drink, let-you-win,
+    ill-buy-you-a-beer, just-one-drink-ok, where-toilet-q, dont-want-any-trouble, bill-please, think-check-is-wrong,
+    miss-you-already, say-that-to-every-customer, come-back-tomorrow, maybe-next-time, call-a-tuk-tuk-for-me, dlg-bar-secret]
+
+- id: her-parents
+  emoji: 🍚
+  title: Their parents' house
+  blurb: Arrive with fruit, leave twice as heavy.
+  find: meeting the parents, in-laws, mother-in-law, father-in-law
+  topic: partner
+  cover: brought-fruit
+  hear: [shoes-off, meal-eat-lots]
+  notes: [dont-hold-my-hand-mom, shoes-off, greet-grandma-first, hello-elders, boyfriend-mom-intro, what-should-i-call-him-q,
+    brought-fruit, why-buy-waste-money, come-sit-on-the-mat, anything-i-can-help-q, too-thin-eat-more, meal-eat-lots,
+    your-food-tastiest-auntie, cant-fit-more, known-each-other-long-q, when-wedding-q, well-see, take-care-of-her,
+    nephew-promise, take-leave, stay-longer, goodbye-elders, mom-likes-you, dlg-couple-parents]
+
+- id: making-up
+  emoji: 🧋
+  title: Making up
+  blurb: Somebody was wrong. Bubble tea helps.
+  find: argument, fight with my girlfriend, fight with my boyfriend, apologizing
+  topic: partner
+  cover: bubble-tea-peace-deal
+  hear: [not-mad-anymore]
+  notes: [whatever-you-want, mad-at-me-q, she-mad-at-you, what-did-i-do-wrong, you-forgot-didnt-you, im-sorry-babe,
+    not-talking-to-you, listen-first, she-hurt, shouldnt-have-said-that, i-was-wrong, dont-be-mad,
+    coax-me, what-can-i-do-so-not-mad, bubble-tea-peace-deal, smile-for-me, lets-not-fight, forgive-this-once,
+    wont-do-it-again, only-love-you, lets-make-up, not-mad-anymore, dlg-gf-sulking]
+  woman: {hear: []}  # she says "I'm not mad anymore" herself
+
+- id: feeling-sick
+  emoji: 🤒
+  title: Feeling sick
+  blurb: For when pointing and groaning isn't enough.
+  find: sick, not feeling well, food poisoning
+  hear: [took-pill-q, drink-lots-of-water, get-well-soon]
+  notes: [sick-with-what-q, im-sick, headache, fever, stomachache, whole-body-hurts,
+    diarrhoea, how-many-days-sick-q, no-ice-when-sick, eat-porridge-get-better-soon, do-you-want-coining-q, headache-medicine-q,
+    one-pill-three-times, after-meals, took-pill-q, drink-lots-of-water, want-to-see-doctor, let-me-take-you-to-the-doctor,
+    anyone-speak-english-q, take-me-to-hospital, you-should-get-some-rest, get-well-soon, better-yet-q, im-fine-now, dlg-pharmacy-fever]
+
+- id: clinic-pharmacy
+  emoji: 💊
+  title: Clinic and pharmacy
+  blurb: How many, how often, before or after meals.
+  find: seeing a doctor, drugstore, at the doctor
+  hear: [its-nothing-serious]
+  notes: [pharmacy-near-here-q, is-the-doctor-in-q, is-there-a-woman-doctor-q, how-much-is-the-examination-q, have-to-pay-first,
+    sit-and-wait-ill-call-your-name, is-it-my-turn-yet-q, check-your-blood-pressure-first, where-hurts-q,
+    hurts-here, diarrhoea, how-many-days-sick-q, since-yesterday, does-it-hurt-a-lot-q, hurts-more-than-before,
+    its-nothing-serious, come-back-in-three-days, can-i-have-a-receipt, do-you-have-this-medicine-q, i-need-blood-pressure-medicine, my-medicine-ran-out, do-you-have-stomach-medicine-q, face-masks-q,
+    i-have-high-blood-pressure,
+    allergic-to-this-medicine, how-many-days-of-pills-q, what-is-this-medicine-for-q, how-do-i-take-this-medicine-q,
+    one-morning-one-evening, take-it-before-meals, write-down-medicine-name, dlg-pharmacy-for-a-friend]
+
+- id: at-the-door
+  emoji: 📦
+  title: Somebody at the door
+  blurb: Packages, repairmen, and one lost rider.
+  find: delivery, courier, package, knocking
+  hear: [cant-find-the-house, tomorrow-morning, done-finished]
+  notes: [your-package-is-here, cant-find-the-house, what-are-you-near-q, driver-out-front, wait-im-coming-out, rider-have-you-paid-q,
+    paid-already, sign-here, where-should-i-put-it-q, just-put-it-here, leave-it-in-front-of-house, home-after-five, can-you-come-today-q,
+    tomorrow-morning, whos-there-q, can-i-come-in-q, come-in, gate-isnt-locked-come-in, it-doesnt-work, can-you-fix-this,
+    fix-how-much-q, needs-new-part, done-finished, can-scan, heres-a-tip, dlg-daily-delivery]
+
+- id: on-the-phone
+  emoji: 📞
+  title: On the phone
+  blurb: No face, no hands, and a bad line.
+  find: phone call, calling, call someone, who is this, hang up
+  cover: cant-hear-you
+  hear: [hes-not-here-right-now, sound-keeps-cutting-out]
+  notes: [hello-phone, sorry-who-is-this-q, can-you-hear-q, cant-hear-you, sound-keeps-cutting-out, cut-off-a-moment-ago, speak-slowly,
+    dont-understand-well-on-the-phone, talk-to-him-for-me, hes-not-here-right-now, anything-to-tell-him-q, please-tell-him-to-call-me-back,
+    where-are-you-on-the-phone-q, im-at-home-on-the-phone, riding-cant-talk, call-you-back, did-you-call-me-q, sorry-didnt-hear-my-phone,
+    wrong-number, thats-all-for-now-phone, dlg-phone-someone-answers]
+
+- id: weddings-new-year
+  emoji: 💒
+  title: A Khmer wedding
+  blurb: One envelope, one full table, one circle dance.
+  find: wedding guest, wedding party
+  hear: [groom-or-bride-side-q, circle-dance]
+  notes: [come-to-my-wedding, card-says-five-come-at-six, envelope-how-much-q, what-are-you-wearing-to-the-wedding-q, dress-up-nicely, not-white-or-black, going-to-a-wedding,
+    where-give-wedding-money-q, write-name-on-envelope, table-still-has-room, waiting-for-full-table, groom-or-bride-side-q, im-the-brides-friend,
+    bride-so-pretty, this-couple-is-such-a-good-match, clink-glasses-with-the-couple, cheers, wish-happy-marriage, groom-drunk-already, can-circle-dance-q, circle-dance,
+    i-cant-dance, follow-the-person-in-front, so-much-fun, can-we-leave-the-party-yet-q, dlg-feast-last-chair]
+
+- id: khmer-new-year
+  emoji: 💦
+  title: Khmer New Year
+  blurb: Put your phone in a plastic bag. You will get wet.
+  find: water fight
+  say: [happy-new-year]
+  cover: theyll-splash-you
+  notes: [new-year-where-going-q, new-year-going-home-q, new-year-my-hometown, why-is-everything-closed-today-q, shop-open-again-what-day-q, have-a-safe-trip, everyone-gone-to-hometown, new-year-starts-what-time-q,
+    happy-new-year, new-year-blessing, amen-blessing, play-klah-klok-q, dont-know-how-to-play, theyll-splash-you,
+    dont-splash-me-phone, put-powder-on-you-q, dont-put-powder-on-me, soaked, so-much-fun, dlg-feast-phone-dry]
+
+# The rest: first for everyone, then by topic (topics.yaml).
+- id: haircut
+  emoji: 💇
+  title: Getting a haircut
+  blurb: 'Learn "not too short" before you sit down.'
+  find: barber, hairdresser, salon
+  hear: [happy-with-it-q]
+  notes: [haircut-how-much-q, hair-wash-q, just-a-hair-wash, how-want-it-cut-q, like-in-this-photo, haircut-same-as-last-time,
+    just-trim-the-ends, just-take-a-little-off, cut-the-sides-short, not-too-short, is-this-short-enough-q, haircut-a-little-shorter,
+    natural-hair-color-q, want-to-color-my-hair, what-color-do-you-want-q, straight-or-curly-q, barber-shave-too-q, happy-with-it-q,
+    just-right, hands-or-feet-q, how-much-all, your-hair-looks-so-nice, dlg-daily-haircut]
+
+- id: being-teased
+  emoji: 😄
+  title: They're teasing you
+  blurb: It means they like you. Have an answer ready.
+  find: teasing, joking, banter, making fun of me
+  cover: old-now
+  hear: [getting-shy-teasing, old-now, suspicious-teasing]
+  notes: [you-got-fat, eat-too-much, dont-call-me-fat, fat-but-handsome, married-yet, why-not-married-q, havent-found-one,
+    single-is-more-fun, im-not-telling, you-speak-so-clearly, tiny-bit, i-pretended-to-understand, old-now, old-but-still-strong,
+    getting-shy-teasing, its-not-like-that, suspicious-teasing, not-true-teasing, stingy, saving-not-stingy, laughing-belly-hurts, dlg-bread-lady]
+  woman:
+    notes: [you-got-fat, eat-too-much, dont-call-me-fat, fat-but-pretty, married-yet, why-not-married-q, havent-found-one,
+      single-is-more-fun, im-not-telling, you-speak-so-clearly, tiny-bit, i-pretended-to-understand, old-now, old-but-still-strong,
+      getting-shy-teasing, its-not-like-that, suspicious-teasing, not-true-teasing, stingy, saving-not-stingy, laughing-belly-hurts, dlg-bread-lady]
+
+- id: ceremony-next-door
+  emoji: 🙏
+  title: The neighbors' ceremony
+  blurb: Loudspeakers at dawn. Sit low, do what the others do.
+  find: monks, loud music, noisy neighbors
+  cover: what-ceremony-q
+  hear: [eat-dont-be-shy]
+  notes: [neighbor-ceremony-three-days-noisy, what-ceremony-q, ceremony-at-my-house, what-should-i-wear, wear-white-shirt, do-i-need-to-bring-anything-q,
+    hello-elders, come-sit-on-the-mat, sit-legs-folded, is-it-ok-like-this-q, is-there-a-chair-q, when-do-the-monks-come-q,
+    bow-three-times, what-do-i-do-now-q, just-do-what-i-do, do-i-have-to-chant-along-q, amen-blessing, donate-how-much-q,
+    id-like-to-donate, use-both-hands, monks-eat-first-then-us, eat-dont-be-shy, take-leave, dlg-feast-almost-over]
+
+- id: morning-walk
+  emoji: 🌅
+  title: A morning walk
+  blurb: You walk for fun. Everyone would like a word about that.
+  find: exercise, jogging
+  cover: walking-for-exercise
+  hear: [up-so-early, come-sit-with-us]
+  notes: [up-so-early, good-morning, slept-well-q, where-going, walking-for-exercise, why-walking-wheres-your-moto,
+    i-like-walking, no-ride-just-wandering, walk-every-day-q, nice-weather, fierce-dog, please-call-your-dog,
+    dont-run-from-the-dog, going-to-work-q, just-wandering, come-sit-with-us, iced-coffee-milk, same-as-always-q,
+    how-much, see-you-tomorrow, youre-sweating-so-much, so-hot, youre-back, dlg-daily-walking]
+
+- id: khmer-lesson
+  emoji: ✏️
+  title: My Khmer lesson
+  blurb: 'An hour of "almost right!"'
+  find: khmer class, khmer teacher, tutor, learning khmer
+  hear: [little-by-little]
+  notes: [want-to-practice-khmer, why-learn-khmer-q, twice-a-week, can-you-follow, correct-me-if-wrong, speak-slowly, one-more-time,
+    what-does-it-mean,
+    how-say-in-khmer, wait-let-me-look-it-up, try-saying-it, saying-it-right-q, almost-right, people-dont-say-it-like-that, how-say-it-politely-q,
+    ok-to-say-that-q, whats-the-difference, these-two-words-are-so-similar, try-making-a-sentence, still-dont-get-it, say-it-easier-q, write-it-for-me, that-word-is-hard-to-say,
+    little-by-little, got-it, clearer-than-before, learned-a-new-word-today, is-seven-oclock-ok-q, coming-again-next-week, dlg-feast-hard-word]
+
+- id: first-day-teaching
+  emoji: 🍎
+  title: First day at school
+  blurb: Forty new names for you, one for them.
+  find: teaching english, new teacher
+  topic: school
+  hear: [which-school-teach-q]
+  say: [whats-your-name]
+  notes: [off-to-teach-q, which-school-teach-q, who-are-you-looking-for-q, what-subject-do-you-teach-q, i-teach-english, meeting-today, print-this-for-me,
+    open-the-classroom-please, class-hello-teacher, call-teacher-woman, call-teacher-man, class-teacher-looks-great, whats-your-name,
+    my-name-is, my-name-is-sarah, how-old, class-write-your-name-here, class-want-my-mom, your-mom-is-here,
+    whos-picking-you-up-q, what-grade-teach-q, how-is-my-child-doing-q, is-there-school-tomorrow-q, going-home-teacher-q, dlg-school-day-off]
+
+- id: a-lesson
+  emoji: 📚
+  title: A lesson, start to finish
+  blurb: 'From "line up" to "go out and play."'
+  find: classroom, teaching a class
+  topic: school
+  hear: [class-how-do-you-write-it-q]
+  notes: [class-line-up, class-go-back-and-sit-down, class-everyone-listen, class-who-isnt-here-today-q, class-homework-done-q,
+    class-open-your-books, class-what-page-q,
+    class-look-here, class-say-it-after-me, class-who-knows-q, class-raise-your-hand, class-come-write-it-on-the-board, class-try-again,
+    class-its-ok-if-its-wrong, class-right-or-wrong-q,
+    class-clap-for-him, class-write-it-down, class-how-do-you-write-it-q, class-dont-have-a-pen, class-stop-talking, class-no-phones,
+    class-can-i-go-to-the-bathroom, class-finished-writing-q, class-im-finished, class-for-homework-do-page-ten, class-pack-up-your-things,
+    class-go-out-and-play,
+    dlg-school-somebody-knows]
+
+- id: recess
+  emoji: 🏐
+  title: Recess and pickup
+  blurb: Somebody hit somebody. Nobody did it.
+  find: playground
+  topic: school
+  cover: teacher-he-hit-me
+  hear: [it-wasnt-me, class-back-to-class]
+  notes: [class-go-out-and-play, class-put-your-shoes-on, class-he-fell-down, class-share-the-toys, class-its-your-turn-now,
+    they-wont-play-with-me, teacher-he-hit-me, it-wasnt-me,
+    dont-hit-each-other, he-took-my-pen, give-it-back-to-him, say-sorry-to-him, careful-ill-tell-your-mom, please-call-his-mom,
+    class-back-to-class, class-line-up, class-dont-push-each-other, class-one-at-a-time, wait-for-your-mom-here, your-mom-is-here,
+    if-hes-naughty-tell-me, go-ahead-and-hit-him, i-dont-hit-children, dlg-school-pen]
+
+- id: a-meeting
+  emoji: 🗓️
+  title: A meeting
+  blurb: It starts at two. It starts when the boss comes.
+  find: business meeting
+  topic: work
+  cover: work-who-are-we-still-waiting-for-q
+  hear: [work-the-meeting-moved-to-thursday, work-im-stuck-in-traffic, work-which-part-is-hard-q, work-ask-the-boss-first]
+  say: [work-can-i-have-one-more-day-q, work-have-you-told-him-yet-q]
+  notes: [work-what-time-is-the-meeting-q, work-the-meeting-moved-to-thursday, work-meet-now-or-in-a-little-while-q,
+    work-who-are-we-still-waiting-for-q, work-have-you-told-him-yet-q, work-im-stuck-in-traffic, sorry-im-late,
+    lets-start, work-introduce-yourself, work-when-do-you-need-it-q, work-can-you-finish-today-q, work-i-havent-finished-it-yet,
+    work-which-part-is-hard-q,
+    work-can-i-have-one-more-day-q, speak-slowly, work-thats-not-what-i-meant, do-you-have-any-suggestions-q, what-do-you-think, thats-a-good-idea, work-ask-the-boss-first,
+    work-so-what-did-we-decide-q, any-questions-q, work-when-is-the-next-meeting-q, thank-you-all-for-coming, dlg-work-what-we-decided]
+
+- id: new-at-work
+  emoji: 🪪
+  title: Your first day at work
+  blurb: Smile, nod, find the coffee.
+  find: new job, new coworkers, coworkers
+  topic: work
+  hear: [work-which-department-q, work-do-it-like-this, work-do-this-one-first, lets-eat-together-all-of-us, work-time-to-go-home]
+  say: [work-sorry-my-mistake]
+  notes: [work-are-you-new-here-q, work-im-new-here, work-introduce-yourself, nice-to-meet-you, work-which-department-q, what-should-i-call-you-q,
+    work-what-time-is-the-meeting-q, wifi-password-q, where-toilet-q, work-can-you-do-it-q, work-do-it-like-this, work-who-should-i-ask-q,
+    work-let-me-ask-first, work-do-this-one-first, please-explain-it-to-me, work-sorry-my-mistake, lets-eat-together-all-of-us, ordering-coffee-want-one-too-q,
+    work-almost-finished-it, work-great-job, what-day-do-we-get-paid-q, work-time-to-go-home, work-see-you-on-monday, dlg-work-almost-finished]
+
+- id: your-cafe
+  emoji: ☕
+  title: Your café or guesthouse
+  blurb: Open at seven, out of ice by noon.
+  find: running a cafe, serving customers
+  topic: business
+  cover: take-this-to-table-three
+  hear: [customers-here-shout, almost-out-of-ice, is-the-room-ready-yet-q]
+  say: [work-go-eat-ill-watch-the-shop]
+  notes: [what-do-we-need-to-buy-q, sweep-in-front-of-the-shop, keep-the-receipt-for-me, the-ice-is-here, how-many-bags-q,
+    this-one-has-gone-bad, please-come-inside-shop,
+    customers-here-shout, what-did-customers-order-q, out-of-this-dish-today, take-this-to-table-three, almost-out-of-ice,
+    sorry-to-keep-you-waiting, table-three-wants-the-check,
+    please-come-again-customers, is-the-room-ready-yet-q, work-have-you-booked-a-room-yet-q, clean-room-three-please, rooms-are-all-full,
+    someone-here-to-see-you, work-go-eat-ill-watch-the-shop,
+    are-you-the-shop-owner-q,
+    im-the-shop-owner, how-much-did-we-sell-today-q, lets-close-the-shop, dlg-work-unhappy-customer]
+
+- id: new-staff
+  emoji: 🙋
+  title: New on your team
+  blurb: Show it twice, say it once, praise early.
+  find: training staff, new employee, hiring
+  topic: business
+  cover: watch-me-do-it-first
+  hear: [how-much-do-you-pay-a-month-q, like-this-q, please-explain-it-to-me]
+  say: [what-should-i-call-you-q]
+  notes: [any-work-for-me-q, have-you-done-this-before-q, how-much-do-you-pay-a-month-q, lets-try-it-for-a-week-first, what-day-can-you-start-work-q, what-should-i-call-you-q,
+    just-call-me-bong, watch-me-do-it-first, now-you-try-doing-it, like-this-q, work-do-it-like-this, please-explain-it-to-me,
+    staff-what-else-to-do-q, wipe-the-tables-please, tell-me-when-youre-done, ask-me-first-ok, if-anything-happens-tell-me, sorry-i-broke-it,
+    everyone-has-made-mistakes, be-careful-next-time, better-now-than-before, what-time-should-i-come-tomorrow-q, staff-can-go-home-now, dlg-work-like-this]
+
+- id: pay-day
+  emoji: 💵
+  title: Pay day and days off
+  blurb: Count the money twice and the days off once.
+  find: salary, vacation, day off
+  topic: business
+  hear: [payday-today, eating-together-tonight-coming-too-q]
+  notes: [payday-today, heres-your-pay-count-it-first, is-that-enough-money-q, count-it-again, can-i-have-your-aba-number-q, ive-transferred-the-money,
+    money-not-in, money-in, work-thank-you-everyone, can-i-get-my-pay-early-q, can-i-have-tomorrow-off-q, moms-sick-have-to-go-to-hometown,
+    who-can-come-instead-q, can-you-come-to-work-on-sunday-q, if-you-cant-come-tell-me-ahead, work-next-time-tell-me-first, eating-together-tonight-coming-too-q, work-dont-work-too-hard,
+    staff-can-go-home-now, dlg-work-count-your-pay]
+
+- id: something-broken
+  emoji: 🔧
+  title: Something is broken
+  blurb: It worked yesterday. It always worked yesterday.
+  find: repairs, repairman, plumber, electrician
+  topic: renting
+  hear: [tomorrow-morning, its-working-again]
+  say: [did-your-power-go-out-too-q]
+  notes: [its-leaking-here, toilet-blocked, the-sink-is-clogged, the-water-is-so-weak, no-hot-water, the-roof-is-leaking, the-ac-isnt-cold,
+    power-cut, light-bulb-burned-out, did-your-power-go-out-too-q, the-breaker-tripped-again, come-take-a-look-q, call-the-repairman,
+    can-you-come-today-q, dont-come-today-come-tomorrow, tomorrow-morning, said-that-yesterday-too,
+    can-i-come-in-q, whats-broken-q, have-to-go-buy-a-part-first, how-much-to-clean-the-ac-q, pay-when-its-done, try-turning-it-on,
+    its-working-again, its-broken-again, dlg-rent-move-the-bed]
+
+- id: moving-in
+  emoji: 🔑
+  title: Moving in
+  blurb: Ask about floods before you pay.
+  find: new apartment, renting an apartment, new house
+  topic: renting
+  cover: when-can-i-move-in-q
+  notes: [rent-room-q, see-the-room-first-q, renting-come-with-a-bed-q, how-much-a-month-q, does-that-include-water-q, electricity-per-kilowatt-hour-q, does-it-flood-here-q, does-this-door-lock-q,
+    how-many-people-will-live-here-q, deposit-is-one-month, renting-at-least-six-months, pay-one-month-up-front, when-can-i-move-in-q, register-me-with-immigration, where-should-i-put-it-q,
+    just-put-it-here, help-me-carry, moving-gate-key-and-door-key, have-another-key-q, wifi-password-q, bring-two-jugs-of-water, have-the-empty-jugs-q,
+    exchange-a-tank-of-gas, where-throw-out-the-trash-q, need-anything-tell-me, heres-this-months-rent, dlg-rent-water-included]
+
+- id: host-first-night
+  emoji: 🏡
+  title: First night with a host family
+  blurb: Eat, shower, eat, sleep under the net.
+  find: homestay, host family
+  topic: village
+  cover: sleep-under-net
+  hear: [shoes-off, meal-eat-lots]
+  notes: [hello-elders, shoes-off, hot-come-sit-by-the-fan, what-should-i-call-him-q, where-do-i-shower-q, host-sleep-in-this-room,
+    host-go-take-a-shower, host-wear-a-wrap-to-shower, the-water-is-so-cold, host-what-cant-you-eat-q, what-time-do-we-eat-tonight-q, meal-let-me-help, host-you-eat-first,
+    so-delicious, meal-eat-lots, cant-fit-more, im-full-auntie-it-was-delicious, auntie-how-come-not-eating-q, ill-wash-dishes, why-sitting-alone-q, im-just-reading,
+    any-toilet-paper-q, walk-me-to-the-toilet-so-dark, dont-come-in-changing-clothes, sleep-under-net, mosquito-inside-the-net, going-to-bed-now-q, sleep-well, dlg-village-shower]
+
+- id: village-day
+  emoji: 🌾
+  title: A day in the village
+  blurb: Up with the roosters. You didn't get a vote.
+  find: countryside
+  topic: village
+  cover: close-the-gate-cows
+  hear: [close-the-gate-cows]
+  notes: [why-up-so-late-q, slept-well-q, host-give-me-your-clothes, i-can-wash-them-myself, host-anything-from-the-market-q,
+    village-market-buy-you-anything-auntie-q, village-can-i-borrow-the-bicycle-q, dont-come-home-too-late,
+    home-before-dark, village-im-back-auntie, whose-house-staying-at-q, im-a-volunteer, get-on-ill-take-you, not-allowed-to-ride-motos,
+    come-up-to-the-house,
+    going-to-the-rice-field-q, what-do-you-grow-q, what-animals-you-raise-q, help-lift-this, rest-uncle-ill-do-it, go-lie-in-hammock,
+    close-the-gate-cows, host-come-help-me-cook, how-much-do-i-put-in-q, take-a-flashlight-snakes, host-saved-you-some-food,
+    village-what-time-get-up-tomorrow-q, dlg-village-field]
+
+- id: nanny-day
+  emoji: 🧸
+  title: A day with the nanny
+  blurb: What to tell her in the morning, what to ask at six.
+  find: babysitter, nanny
+  topic: kids
+  cover: put-the-kids-to-bed-at-eight
+  hear: [mommy-will-be-back-soon, child-fell-and-hit-his-head, he-wont-eat, has-he-pooped-yet-q, the-baby-is-asleep]
+  notes: [ill-be-back-at-six, if-anything-happens-call-me, mommy-will-be-back-soon, my-child-cant-eat-peanuts, before-any-medicine-ask-me-first, dont-leave-my-child-alone, dont-let-him-ride-on-a-moto,
+    make-formula-for-my-child, change-the-babys-diaper, pick-up-my-child-at-three, child-fell-and-hit-his-head, can-you-stay-until-eight-tonight-q, give-my-child-a-bath,
+    put-the-kids-to-bed-at-eight, nanny-how-was-he-today-q, what-did-my-child-eat-q, how-many-hours-did-he-sleep-q, he-wont-eat, has-he-pooped-yet-q, was-he-naughty-today-q,
+    the-baby-is-asleep, nanny-can-i-have-tomorrow-off-q, nanny-child-sick-cant-come-today, no-need-to-come-tomorrow, thank-you-nanny-you-can-go-home, dlg-kids-nanny-nap]
+
+- id: out-with-kids
+  emoji: 🧒
+  title: Out with the kids
+  blurb: Everyone wants to hold the baby. Everyone has candy.
+  find: with kids, with the baby
+  topic: kids
+  cover: hold-my-hand-tight
+  notes: [say-hello-to-grandma, how-old-is-your-child-q, child-two-years-old, can-your-child-speak-khmer-q, can-i-hold-the-baby-q, please-dont-kiss-my-baby,
+    grandma-no-more-candy, hold-my-hand-tight, dont-run-into-road, chair-for-kids-q, can-kids-eat-this-q, no-chili-its-for-a-child,
+    warm-this-up-for-me, one-more-bite, do-you-need-to-pee-q, dont-go-far-ok, i-cant-find-my-child, come-down-youll-fall,
+    dont-fight-over-it, kid-dont-cry, maybe-hes-hungry, its-nothing-hes-sleepy, five-more-minutes-then-home, dlg-kids-playground]
+
+- id: neighbors-kids
+  emoji: 🪁
+  title: The neighbors' kids
+  blurb: They found out you speak Khmer. Now you work here.
+  find: playing with kids
+  topic: kids
+  cover: play-with-me
+  hear: [hide-and-seek, catch, once-more]
+  notes: [barang, sampeah-uncle, scared-of-foreigner, dont-be-scared, nose-so-big, what-grade-q,
+    not-at-school-q, kid-english-q, what-playing-q, can-i-play-too, play-with-me, lets-play,
+    hide-and-seek, catch, uncle-pick-me-up, once-more, kid-dont-cry, uncle-blow-on-it,
+    give-me-candy, go-ask-your-mom, say-thanks-uncle, study-hard, go-home-its-late, dlg-kids-candy]
+
+- id: on-the-bus
+  emoji: 🚌
+  title: On the bus
+  blurb: It leaves at seven. Or when it's full.
+  find: bus trip, minivan
+  topic: travel
+  cover: hurry-the-bus-is-leaving
+  hear: [theyre-fixing-the-road]
+  notes: [how-much-is-a-ticket-q, one-ticket-to-siem-reap, any-seats-left-q, how-many-hours-is-the-bus-ride-q, what-time-get-there-q,
+    van-picks-you-up-at-seven, where-do-i-get-on-the-bus-q, has-the-bus-come-yet-q,
+    let-me-see-your-ticket, i-already-have-a-ticket, put-your-bags-in-the-back, van-to-kampot-right-q, van-waiting-for-more-passengers, im-carsick,
+    van-bathroom-break, bus-twenty-minute-break, bus-stopping-how-many-minutes-q, hurry-the-bus-is-leaving, change-vans-here, theyre-fixing-the-road,
+    tell-me-when-almost-there, van-where-getting-off-q, van-let-me-off-here, this-is-the-wrong-place, someone-is-picking-me-up, dlg-trip-van-waiting]
+
+- id: moto-trip
+  emoji: 🛵
+  title: A moto trip
+  blurb: Full tank, dry phone, ask a farmer.
+  find: road trip, renting a scooter
+  topic: travel
+  cover: is-the-road-good-q
+  hear: [follow-me-this-way]
+  notes: [moto-rent-per-day-q, rent-how-many-days-q, leave-passport-at-moto-shop, leave-money-instead-q, do-you-have-a-helmet-q, rental-bring-it-back-what-time-q,
+    gas-pump-how-much-q, open-the-moto-seat, fill-the-tank, one-bottle-of-gas, no-gas-up-ahead, is-the-road-good-q, if-it-rains-you-cant-get-through, this-road-to-the-waterfall-q,
+    go-further-youll-see-it, how-many-more-kilometers-q, follow-me-this-way, can-a-moto-get-through-q, you-cant-get-through, got-lost,
+    flat-tyre, where-mechanic-q, patch-tire-how-much-q, registration-card-q, im-renting-this-moto, dlg-trip-waterfall]
+
+- id: temples
+  emoji: 🛕
+  title: Seeing the temples
+  blurb: Shoulders and knees covered, and a full bottle of water.
+  find: angkor wat, sightseeing
+  topic: travel
+  cover: been-angkor-q
+  notes: [driver-price-for-a-day-q, ok-to-dress-like-this-q, driver-wait-here, go-in-east-come-out-west, let-me-see-your-ticket, no-shorts-inside, shirt-with-sleeves, borrow-a-sarong-q,
+    hat-off-first, do-i-take-my-shoes-off-q, pagoda-look-inside-q, pagoda-cant-go-in, photos-allowed-here-q, no-photos-in-here,
+    place-so-beautiful, monkeys-will-snatch-your-things, women-cant-touch-monks, sampeah-the-monk, light-incense, pagoda-donate-q, bottle-of-water,
+    already-have-one-of-those, no-ride-just-wandering, take-your-photo-auntie-q, want-to-see-the-photo-q, been-angkor-q, lets-climb-the-hill-for-sunset,
+    dlg-driver-wait]
+
+- id: island
+  emoji: 🏝️
+  title: A few days on an island
+  blurb: Bring cash. Forget what day it is.
+  find: island, boat trip, snorkeling, ferry
+  topic: travel
+  cover: life-jacket-q
+  hear: [hand-me-your-hand]
+  notes: [where-can-i-get-cash-q, boat-leaves-what-time-q, which-pier-does-the-boat-leave-from-q, life-jacket-q, hand-me-your-hand, room-free-q, one-bed-or-two-q,
+    room-per-night-q, bicycle-rent-per-day-q, wifi-password-q, no-signal, can-i-swim-here-q, dont-swim-strong-current, is-the-water-deep-here-q,
+    actually-cant-swim, rub-some-on-my-back, watch-my-things, coconut, whats-good, grilled-fish,
+    is-it-fresh, place-so-beautiful, leave-my-things-here-q, no-boat-today-big-waves, stay-one-more-night, dlg-trip-no-boat]
+
+# More days to get through, each with only its own topic's phrases where it can.
+- id: cooking-with-a-friend
+  emoji: 🍳
+  title: Cooking with a friend
+  blurb: One recipe, no measurements, a lot of garlic.
+  find: cooking, cooking together, recipe
+  cover: keep-stirring-dont-stop
+  hear: [please-peel-the-garlic, chop-vegetables, pan-is-hot-put-the-oil-in, keep-stirring-dont-stop, turn-the-heat-down-a-little]
+  notes: [what-cook-tonight-q, can-you-cook-khmer-food-q, i-can-only-fry-eggs, teach-me-cook, what-will-you-cook-with-it-q,
+    is-this-enough-for-four-people-q,
+    whats-this-called, please-peel-the-garlic, chop-vegetables, not-crying-its-the-onions, do-i-cut-it-big-or-small-q, how-much-water-for-the-rice-q, careful-its-hot, pan-is-hot-put-the-oil-in,
+    keep-stirring-dont-stop, how-long-does-it-take-to-cook-q, turn-the-heat-down-a-little, its-burning, cooked-yet-q,
+    not-cooked-through-yet, taste-it-what-does-it-need-q,
+    add-a-little-more-salt, tastes-good-now-doesnt-need-anything, eat-it-while-its-hot, let-me-wash-the-dishes, dlg-free-tell-you-when]
+
+- id: saying-no-kindly
+  emoji: 🙂
+  title: Saying no kindly
+  blurb: To someone you'll see again tomorrow.
+  find: saying no, turning down, refusing
+  cover: dont-be-offended
+  say: [short-of-money-this-month]
+  notes: [just-a-little-rice-please, im-full-auntie-it-was-delicious, taking-medicine-cant-drink, not-drinking-tonight, just-a-little,
+    no-ride-just-wandering, hurry-another-day-ok, something-to-do-another-day, like-to-go-but-i-cant, maybe-next-time, dont-be-offended,
+    dont-need-it-yet-thank-you, short-of-money-this-month, sorry-no-money-to-lend-you, sorry-no-time-to-teach, already-have-a-partner,
+    lets-be-like-brother-and-sister, dlg-family-stay-over]
+
+- id: soccer-with-neighbors
+  emoji: ⚽
+  title: Soccer with the neighbors
+  blurb: They're one person short. You're one person.
+  find: football, playing soccer
+  cover: give-me-the-ball
+  hear: [whoever-loses-buys-drinks, lets-play-again-tomorrow]
+  notes: [one-person-short, come-play-with-us, dont-play-very-well, havent-played-in-a-long-time, whoever-loses-buys-drinks, which-side-am-i-on-q,
+    give-me-the-ball, kick-the-ball-back, hooray-cheer, whats-the-score-q, are-you-ok-fall, im-ok-keep-playing,
+    i-twisted-my-ankle, put-some-ice-on-it, im-tired-take-my-place, what-time-do-you-usually-play-q, lets-play-again-tomorrow, coming-to-play-soccer-q,
+    change-it-to-five-oclock-q, dlg-free-soccer-at-six]
+
+- id: weekend-story
+  emoji: 💬
+  title: A weekend story
+  blurb: It rained, it was closed, everybody laughed.
+  find: talking about my weekend
+  cover: suddenly-it-rained
+  hear: [what-did-you-do-over-the-weekend-q, go-on-im-listening, and-then, thats-happened-to-me-too]
+  say: [have-i-told-you-this-yet-q]
+  notes: [didnt-see-you-yesterday-q, what-did-you-do-over-the-weekend-q, where-have-you-been-q, kep-yesterday, was-your-trip-fun-q,
+    have-i-told-you-this-yet-q, go-on-im-listening,
+    got-lost, whats-it-called-again-q, suddenly-it-rained, and-then, already-closed-when-i-got-there, called-him-uncle-he-got-mad,
+    and-what-did-you-do-then-q, everyone-laughed, so-hard-to-explain, after-that-i-went-home, so-much-fun, thats-happened-to-me-too,
+    next-time-lets-go-together, dlg-bread-lady]
+
+- id: a-funeral
+  emoji: 🕯️
+  title: A funeral
+  blurb: You don't need many words. You need to be there.
+  find: somebody died, condolences
+  cover: light-incense-for-him-q
+  notes: [whose-funeral-q, grandpa-passed-away, sorry-for-your-loss, what-should-i-wear, wear-white-shirt, funeral-can-i-wear-a-black-shirt-q,
+    donate-how-much-q, funeral-just-heard-the-news, use-both-hands, light-incense-for-him-q, bow-three-times, rest-in-peace-wish,
+    funeral-she-was-a-very-good-person, when-do-the-monks-come-q, sit-legs-folded, do-i-have-to-chant-along-q, funeral-have-some-porridge-first, anything-i-can-help-q,
+    its-ok-im-here-friend, take-leave, dlg-free-what-she-always-asked]
+
+- id: papers-and-offices
+  emoji: 🗂️
+  title: Papers and offices
+  blurb: Bring your passport, two copies and a book.
+  find: visa, immigration, paperwork
+  cover: what-number-do-you-have-q
+  notes: [visa-about-to-run-out, which-window-do-i-go-to-q, what-papers-do-i-need-q, photo-for-a-visa, what-number-do-you-have-q, wait-until-they-call-your-number,
+    what-number-are-they-on-q, i-was-here-before-you, did-you-bring-your-passport-q, what-do-i-write-here-q, fill-this-form-in-for-me-q, my-name-is-spelled-wrong,
+    still-missing-one-document, copy-isnt-ok-need-original, one-copy-please, sign-here, thumbprint-here, office-what-else-do-i-do-now-q,
+    person-who-signs-isnt-here, lunch-break-come-back-at-two, the-system-is-down, they-told-me-to-come-today, what-day-can-i-come-back-q, when-passport-back-q,
+    thank-you-for-explaining]
+
+- id: meeting-the-relatives
+  emoji: 👪
+  title: Meeting the relatives
+  blurb: Twenty new names before lunch. Nod.
+  find: relatives, family reunion
+  topic: roots
+  cover: roots-look-just-like-your-mom
+  notes: [hello-elders, roots-whose-child-are-you-q, roots-my-moms-name-is, roots-look-just-like-your-mom, roots-im-your-moms-older-sister,
+    roots-dont-call-me-ming, roots-older-is-om-younger-is-ming,
+    roots-my-niece-from-france, roots-moms-side-or-dads-side-q, roots-younger-but-call-her-bong, roots-cant-remember-all-the-names,
+    roots-mom-sent-this-for-you, roots-mom-says-hello-to-you, roots-my-parents-are-both-doing-well, roots-why-didnt-your-mom-come-q,
+    roots-mom-wanted-to-come-but, roots-call-your-mom-let-me-talk, roots-how-many-days-this-time-q, roots-how-come-no-khmer-q,
+    roots-speak-like-a-little-kid, too-thin-eat-more,
+    roots-isnt-my-food-good-q, roots-as-good-as-my-moms, roots-were-family-no-thank-you, roots-your-turn-whens-the-wedding-q,
+    roots-no-hurry-to-get-married, goodbye-elders, dlg-roots-call-her-bong]
+
+- id: day-with-grandma
+  emoji: 👵
+  title: A day with Grandma
+  blurb: She isn't sick, she isn't tired, and you're too thin.
+  find: visiting grandma
+  topic: roots
+  cover: roots-hold-my-arm-grandma
+  notes: [roots-hello-grandma, grandma-how-are-you, too-thin-eat-more, roots-grandma-ill-get-it-myself, roots-miss-your-cooking-grandma,
+    roots-never-measure-just-taste, roots-hold-my-arm-grandma,
+    roots-not-sick-just-old, roots-grandma-lets-see-the-doctor, roots-learning-to-talk-with-grandma, roots-who-is-this-in-the-photo-q,
+    roots-how-did-you-meet-grandpa-q, roots-what-was-mom-like-little-q,
+    roots-mom-never-told-me-that, roots-can-i-record-your-voice-q, roots-dont-have-to-talk-about-it, roots-massage-your-legs-grandma,
+    roots-going-out-grandma-back-to-eat, roots-sleep-first-dont-wait-for-me, roots-grandma-keep-this-for-food,
+    roots-keep-your-money-i-have-some, roots-take-it-grandma, roots-you-wont-see-me-anymore, roots-dont-say-that-wait-for-me,
+    roots-love-you-so-much-grandma, dlg-roots-seven-names]
+
+- id: exam-day
+  emoji: 📝
+  title: Exam day
+  blurb: Very quiet. Too quiet.
+  find: test day
+  topic: school
+  cover: class-look-at-your-own-paper
+  hear: [class-what-score-q]
+  notes: [class-test-tomorrow, class-is-this-on-the-test-q, class-can-i-come-in-q, class-go-back-and-sit-down, class-close-your-books,
+    class-take-out-a-pen-and-paper, class-put-your-phone-away,
+    class-write-your-name-here, class-read-this-part, class-what-do-we-do-q, class-dont-have-a-pen, class-stop-talking, class-look-at-your-own-paper,
+    class-dont-copy, class-he-copied-me, class-minutes-left-q, class-finished-writing-q, class-im-finished,
+    class-times-up-give-me-your-papers, class-thats-all-for-today,
+    class-did-i-pass-q, class-what-score-q, class-much-better-than-before, dlg-school-finished-already]
+
+- id: parents-at-the-gate
+  emoji: 🏫
+  title: Parents at the gate
+  blurb: '"How is my child doing?" You have ten seconds.'
+  find: talking to parents, parents
+  topic: school
+  cover: how-is-my-child-doing-q
+  notes: [if-hes-naughty-tell-me, my-child-is-sick-no-school, school-is-this-daras-mom-q, school-he-has-a-fever-come-get-him-q, school-his-grandma-will-get-him, school-ill-pick-up-my-child-late,
+    class-my-mom-isnt-here-yet, class-ill-wait-with-you, school-someones-here-for-a-child, class-do-you-know-him-q, how-is-my-child-doing-q, doing-very-well-in-school,
+    school-does-he-listen-to-you-q, school-shy-but-understands-everything, school-is-someone-picking-on-him-q, school-ill-keep-an-eye-on-him, school-explain-it-to-his-mom, school-doing-better-than-before,
+    teaching-price-per-hour-q, school-thank-you-for-teaching-my-child, going-home-teacher-q, dlg-school-parent]
+
+- id: field-trip
+  emoji: 🚐
+  title: A field trip
+  blurb: Two hours of road for ten good questions.
+  find: field visit
+  topic: work
+  cover: work-the-car-is-already-waiting
+  hear: [leave-at-seven]
+  notes: [out-to-the-villages-tomorrow, leave-at-seven, work-the-car-is-already-waiting, work-lets-stop-and-rest-a-bit, work-where-are-we-stopping-to-eat-q, ngo-are-you-the-village-chief-q,
+    ngo-what-have-you-come-here-for-q, ngo-were-here-to-visit-this-village, ngo-dara-will-translate-for-me, visit-how-many-live-in-this-house-q, visit-can-i-write-this-down-q, visit-what-are-you-writing-it-down-for-q,
+    visit-you-dont-have-to-answer, visit-where-do-you-get-drinking-water-q, ngo-what-did-they-ask-q, can-you-help-our-village-q, ngo-ill-ask-for-you-but-cant-promise, visit-one-more-question-and-were-done,
+    visit-thank-you-auntie-bothered-you-long, work-stop-and-buy-something-for-the-others, dlg-work-first-one-here]
+
+- id: landlady-comes-by
+  emoji: 🧾
+  title: The landlady comes by
+  blurb: The rent, the meter, the roof, in that order.
+  find: landlady
+  topic: renting
+  cover: can-i-see-the-bill-q
+  say: [whos-there-q]
+  notes: [whos-there-q, come-in, rent-is-due, can-i-pay-the-rent-tomorrow-q, heres-this-months-rent, here-to-read-the-electricity-meter,
+    electricity-how-much-q, why-so-expensive-this-month-q, can-i-see-the-bill-q, didnt-use-that-much-electricity, the-roof-is-leaking, only-leaks-when-it-rains-hard,
+    who-pays-for-the-repair-q, you-pay-first-take-it-off-the-rent, my-friend-is-staying-a-few-days, too-noisy-at-my-house-last-night-sorry, coming-home-late-call-me, have-you-registered-me-yet-q,
+    rent-is-going-up, keep-it-at-the-old-price-q, dlg-gh-rent]
+
+- id: moving-out
+  emoji: 🚚
+  title: Moving out
+  blurb: Take photos of everything. Especially the door.
+  find: getting the deposit back
+  topic: renting
+  cover: moving-a-lot-of-things-q
+  hear: [moving-wont-go-in-door-too-small, forgot-anything-q, take-care, come-visit-again]
+  notes: [how-many-months-notice-q, moving-out-next-month, renting-leave-early-lose-deposit, moving-how-much-for-one-trip-q,
+    moving-a-lot-of-things-q, help-me-carry,
+    moving-careful-this-one-breaks, so-heavy-to-carry, moving-wont-go-in-door-too-small, dont-throw-this-away,
+    dont-use-it-anymore-want-it-q, it-still-works,
+    where-throw-out-the-trash-q, forgot-anything-q, can-i-see-the-bill-q, its-been-like-that-from-the-start, can-i-have-my-deposit-back-q,
+    moving-here-are-the-keys-back, thanks-for-help,
+    take-care, come-visit-again, dlg-rent-the-broken-door]
+
+- id: kitchen-help
+  emoji: 🧄
+  title: Helping in the kitchen
+  blurb: Sit low, pound hard, cry over the smoke.
+  find: washing dishes
+  topic: village
+  cover: host-pound-the-curry-paste
+  hear: [please-peel-the-garlic, keep-stirring-dont-stop]
+  notes: [meal-let-me-help, host-come-help-me-cook, host-light-the-fire-for-me, the-smoke-got-in-my-eyes,
+    how-many-cans-of-rice-do-i-cook-q, how-much-water-for-the-rice-q,
+    please-peel-the-garlic, do-i-cut-it-big-or-small-q, host-pound-the-curry-paste, keep-pounding-not-fine-enough-yet, go-buy-ice-for-me,
+    how-much-do-i-put-in-q,
+    keep-stirring-dont-stop, salty-enough-q, i-burned-the-rice, host-roll-out-the-mat, host-go-call-grandma-to-eat, ill-serve-the-rice,
+    lunch-does-everyone-have-rice-yet-q, auntie-how-come-not-eating-q, ill-wash-dishes, village-sorry-auntie-i-broke-a-plate, dlg-village-kitchen]
+
+- id: rice-field-day
+  emoji: 🌱
+  title: Planting and harvest
+  blurb: The rice is easy. It's your back that's hard.
+  find: farming, rice field
+  topic: village
+  cover: can-i-help-you-plant-the-rice-q
+  notes: [rice-harvest-help, going-to-the-rice-field-q, let-the-cows-go-first, can-i-help-you-plant-the-rice-q,
+    village-how-do-i-cut-the-rice-q, why-no-hat-in-this-sun-q, not-like-that-like-this,
+    like-this-q, rice-good-this-year-q, back-hurts, let-me-rest-first, neighbor-come-sit-in-the-shade, have-some-water-first,
+    help-lift-this, rest-uncle-ill-do-it, dont-ride-on-the-rice, going-to-rain, quick-bring-in-the-rice, dont-stand-under-the-tree-lightning,
+    moto-stuck-in-the-mud, farmer-back-from-the-rice-field-q, host-go-take-a-shower, dlg-village-crooked-row]
+
+- id: childs-birthday
+  emoji: 🎂
+  title: A child's birthday
+  blurb: Everyone gets cake. Someone gets it in their hair.
+  find: kids party
+  topic: kids
+  cover: happy-birthday
+  hear: [can-kids-eat-this-q, here-to-pick-up-my-child]
+  notes: [childs-birthday-tomorrow-come-over, come-in, happy-birthday, how-old-is-your-child-q, got-you-a-present, so-big-now,
+    my-little-one-is-shy, lets-play, hide-and-seek, kid-give-it-back-to-me, dont-fight-over-it, who-did-this-q,
+    say-sorry-to-each-other, meal-wash-hands, blow-out-the-candles, lets-cut-the-cake, snack-cake, can-kids-eat-this-q,
+    careful-he-could-choke, look-here-smile,
+    come-down-youll-fall, here-to-pick-up-my-child, thanks-for-coming-over, dlg-kids-party-pickup]
+
+- id: feverish-child
+  emoji: 🌡️
+  title: A feverish child at night
+  blurb: Two in the morning is no time to look up words.
+  find: sick child, sick baby
+  topic: kids
+  cover: my-child-has-a-high-fever
+  hear: [its-nothing-serious, work-is-your-child-feeling-better-q]
+  notes: [he-wont-stop-crying, work-my-child-is-sick, my-child-has-a-high-fever, hes-had-a-fever-since-this-evening, his-temperature-is-thirty-nine, throwing-up,
+    is-there-a-childrens-doctor-now-q, childrens-hospital-hurry, how-many-days-sick-q,
+    since-yesterday, my-child-is-coughing-a-lot, fever-medicine-for-a-child-q, how-many-kilos-does-he-weigh-q, my-child-weighs-twelve-kilos, how-much-do-i-give-him-q, he-hasnt-eaten-anything-yet, allergic-to-any-medicine-q, can-i-go-in-with-him-q,
+    going-to-draw-a-little-blood,
+    hold-still-ok, it-wont-hurt-like-an-ant-bite, are-the-results-out-yet-q, its-nothing-serious, one-teaspoon-twice-a-day,
+    do-i-have-to-come-back-again-q,
+    is-the-little-one-asleep-yet-q, he-woke-up-three-times-last-night, work-is-your-child-feeling-better-q, dlg-kids-medicine]
+
+- id: night-bus
+  emoji: 🌙
+  title: The night bus
+  blurb: Bring a sweater. The AC is on until sunrise.
+  find: sleeper bus
+  topic: travel
+  cover: wake-me-when-we-get-there
+  hear: [take-a-warm-jacket-with-you, bus-about-to-leave]
+  say: [are-we-there-yet-q]
+  notes: [is-there-a-night-bus-q, nine-is-full-another-at-eleven, window-seat-please, come-half-an-hour-early, where-does-the-bus-let-people-off-q, take-a-warm-jacket-with-you, whats-your-seat-number-q,
+    this-is-my-seat, ill-hold-this-bag-myself, aircon-too-cold, another-blanket, wake-me-when-we-get-there, phone-will-make-you-carsick,
+    need-a-bag-going-to-throw-up, why-did-we-stop-q, bus-stopping-how-many-minutes-q, where-toilet-q, bus-about-to-leave, wait-my-friend-isnt-here-yet,
+    are-we-there-yet-q, my-bag-is-on-the-bus, someone-is-picking-me-up, dlg-trip-night-bus-nap]
+
+- id: crossing-the-border
+  emoji: 🛂
+  title: Crossing the border
+  blurb: Two lines, two stamps. Ask if your bag comes with you.
+  find: border, border crossing
+  topic: travel
+  cover: did-you-bring-your-passport-q
+  hear: [follow-me-this-way]
+  notes: [did-you-bring-your-passport-q, why-did-we-stop-q, do-we-have-to-get-off-the-bus-q, will-the-bus-wait-for-us-q,
+    follow-me-this-way, get-your-passport-stamped-first, wheres-the-border-q, which-window-do-i-go-to-q, i-was-here-before-you,
+    one-month-visa, what-do-i-write-here-q, holiday-or-work-q, just-travelling, how-many-days-in-cambodia-q, thumbprint-here,
+    when-passport-back-q, where-change-money-q, change-vans-here, wait-my-friend-isnt-here-yet, my-bag-is-on-the-bus]

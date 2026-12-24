@@ -1,0 +1,633 @@
+- id: cheers
+  km: ជល់ មួយ!
+  en: Cheers!
+  ctx: 👥 everyone at the table
+  dir: LS
+  band: 1
+  topic: everyone
+  note: With elders, clink with your glass a little lower than theirs.
+  scene: Everyone at the table raises their glass and looks at you.
+  find: "toast"
+
+- id: bottoms-up
+  km: មួយ រយ ភាគរយ!
+  en: A hundred percent! (Drink it all)
+  ctx: 🍻 drinking
+  dir: LS
+  band: 2
+  note: Bargain it down to {ហាសិប} (50%, half a glass).
+  reply: ហាសិប | Fifty (50)
+  scene: You raise your full glass and want the whole table to down theirs in one go.
+  find: "down it, chug, in one go"
+
+- id: one-more-beer
+  km: ស្រាបៀរ មួយ ទៀត
+  en: One more beer
+  ctx: 🍽️ a friend, to the waiter
+  dir: LS
+  band: 1
+  scene: Your bottle is empty, the night is young, and the waiter is passing by.
+  also: [one-more]
+  find: "another round, same again"
+
+- id: drink-more
+  km: ផឹក ទៀត ទៅ!
+  en: Come on, drink more!
+  ctx: 🍻 friends pushing you
+  dir: L
+  band: 2
+  spk: m
+  gloss: {ទៅ: "go on!"}
+  reply: ស្រវឹង ហើយ | I'm drunk already
+
+- id: drunk-already
+  km: ស្រវឹង ហើយ
+  en: I'm drunk already
+  ctx: 🍻 you, trying to escape
+  dir: LS
+  band: 1
+  scene: Your friends keep refilling your glass, and the room is starting to spin.
+  also: [done-drinking, think-im-drunk]
+  note: "{ស្រា} is alcohol, {ស្រវឹង} is what it does to you. Friends will check with {ស្រវឹង នៅ?}"
+  find: got drunk, tipsy, im pissed, im wasted, im hammered
+
+- id: come-drink-waiting
+  km: មក ផឹក, យើង ចាំ!
+  en: Come drink, we're waiting!
+  ctx: 📱 friends, calling you
+  dir: L
+  band: 2
+  spk: m
+  gloss: {យើង: we, ចាំ: are waiting}
+  reply: បន្តិច ទៀត | In a minute
+
+# ---- drinking, parties & karaoke
+
+- id: drunk-yet-q
+  km: ស្រវឹង នៅ?
+  en: Are you drunk yet?
+  ctx: 🍻 friends
+  dir: LS
+  band: 2
+  spk: m
+  lv: m
+  reply: អត់ ទាន់ ស្រវឹង ទេ | I'm not drunk yet
+  gloss: {នៅ: "yet?"}
+
+- id: not-drunk-yet
+  km: អត់ ទាន់ ស្រវឹង ទេ
+  en: I'm not drunk yet
+  ctx: 🍻 you, bravely
+  dir: LS
+  band: 2
+  after: drunk-yet-q
+  gloss: {ទាន់: yet, ទេ: (not)}
+  scene: Your friends are laughing that you're wobbly after two cans, but you feel fine.
+  chunks: "អត់ ទាន់ | ស្រវឹង ទេ"
+  find: "im sober"
+
+- id: finish-it
+  km: ផឹក ឲ្យ អស់!
+  en: Finish it!
+  ctx: 🍻 friends, pointing at your glass
+  cue: 🍻 to a friend, glass half full
+  dir: LS
+  band: 2
+  spk: m
+  lv: m
+  gloss: {ឲ្យ: till, អស់: empty}
+  reply: ផឹក បន្តិច បាន ហើយ | Just a little to drink for me
+  scene: Your friend has been nursing the same half glass for an hour.
+
+- id: another-can-q
+  km: មួយ កំប៉ុង ទៀត?
+  en: Do you want another can?
+  ctx: 🍻 friends
+  dir: LS
+  band: 2
+  lv: m
+  reply: មួយ ទៀត ហើយ ទៅ ផ្ទះ | One more, then I'm going home
+
+- id: done-drinking
+  km: ឈប់ ផឹក ហើយ
+  en: I'm done drinking
+  ctx: 🍻 you, covering your glass
+  dir: LS
+  band: 2
+  scene: It's midnight, and your friend reaches over to top up your glass again. You put your hand over it.
+  find: "no more beer, had enough, can't drink any more, no more, enough beer, no more drinks, cant drink any more, cant drink anymore"
+
+- id: so-weak
+  km: ខ្សោយ ម្ល៉េះ!
+  en: You're so weak!
+  ctx: 🍻 friends, teasing you
+  dir: LS
+  band: 2
+  spk: m
+  lv: m
+  reply: ផឹក អត់ កើត ទេ | I can't drink (much)
+
+- id: drinking-snacks
+  km: ម្ហូប ក្លែម
+  en: Snacks to go with drinks
+  ctx: 🍻 you, ordering with the beer
+  dir: LS
+  band: 3
+  note: Grilled squid, peanuts, beef skewers. People usually eat something like this with beer.
+  find: "bar food"
+
+- id: drink-slowly
+  km: ផឹក យឺតៗ
+  en: Drink slowly
+  ctx: 🍻 friends
+  dir: LS
+  band: 3
+
+- id: one-more-then-home
+  km: មួយ ទៀត ហើយ ទៅ ផ្ទះ
+  en: One more, then I'm going home
+  ctx: 🍻 you, not meaning it
+  dir: LS
+  band: 3
+  gloss: {ហើយ: then}
+  scene: It's late and you're tired, but your friend is holding out another can. You'll take it, but it's your last of the night.
+  chunks: "មួយ ទៀត | ហើយ ទៅ ផ្ទះ"
+  find: "one for the road, call it a night, last one, last beer, one last beer"
+
+- id: drunk-dont-ride
+  km: ស្រវឹង ហើយ, កុំ ជិះ ម៉ូតូ
+  en: You're drunk, don't ride the moto
+  ctx: 🍻 friends, taking the keys
+  dir: LS
+  band: 3
+  woman: same
+  lv: m
+  scene: Your friend can barely stand, and she's fumbling for her bike keys.
+  also: [ill-take-you-home]
+  chunks: "ស្រវឹង ហើយ, | កុំ ជិះ ម៉ូតូ"
+  find: "dont drive, too drunk to drive, drink driving"
+
+- id: good-drinker
+  km: ផឹក ពូកែ ម្ល៉េះ!
+  en: Wow, you can really drink!
+  ctx: 🍻 friends, impressed
+  dir: LS
+  band: 3
+  lv: m
+
+- id: bottoms-up-lift
+  km: លើក ដាច់!
+  en: Bottoms up!
+  ctx: 🍻 everyone, glasses up
+  dir: L
+  band: 3
+  spk: m
+  gloss: {ដាច់: "till it's gone"}
+  reply: ជល់ មួយ! | Cheers!
+
+- id: what-kind-of-man
+  km: ប្រុស អី ផឹក អត់ កើត?
+  en: What kind of man can't drink?
+  ctx: 🍻 the uncles, pushing you
+  dir: L
+  band: 3
+  woman: skip
+  spk: m
+  note: Smile and say {ផឹក បន្តិច បាន ហើយ}.
+  gloss: {អី: what kind, កើត: manage}
+  reply: ផឹក បន្តិច បាន ហើយ | Just a little to drink for me
+
+- id: drink-dont-be-shy
+  km: ផឹក ទៅ, កុំ អៀន!
+  en: Drink up, don't be shy!
+  ctx: 🍻 the uncles, filling your glass
+  dir: L
+  band: 3
+  spk: m
+  gloss: {ទៅ: go on}
+  reply: ផឹក អត់ កើត ទេ | I can't drink (much)
+
+- id: how-many-cans-q
+  km: ផឹក បាន ប៉ុន្មាន កំប៉ុង ហើយ?
+  en: How many cans have you had?
+  ctx: 🍻 an uncle, sizing you up
+  dir: L
+  band: 3
+  spk: m
+  gloss: {បាន: managed, ប៉ុន្មាន: how many, ហើយ: so far}
+  find: "how much did you drink"
+
+- id: red-face
+  km: មុខ ក្រហម ហើយ!
+  en: Your face is all red!
+  ctx: 🍻 friends, two beers in
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {មុខ: face}
+  reply: អត់ ទាន់ ស្រវឹង ទេ | I'm not drunk yet
+
+- id: scared-of-wife
+  km: ខ្លាច ប្រពន្ធ មែន?
+  en: You're scared of your wife, aren't you?
+  ctx: 🍻 friends, when you leave early
+  dir: LS
+  band: 3
+  woman: {dir: S, spk: null, lv: null, ctx: 🍻 to a married friend, reply: null}
+  spk: m
+  lv: m
+  gloss: {មែន: "right?"}
+  reply: បាទ ខ្លាច ណាស់! | Yes, very scared!
+  scene: Your married friend stands up to leave at nine, glancing at his phone.
+  find: "whipped, under the thumb"
+
+- id: yes-terrified
+  km: បាទ ខ្លាច ណាស់!
+  en: Yes, very scared!
+  ctx: 🍻 you, owning it
+  dir: S
+  band: 3
+  woman: skip
+  after: scared-of-wife
+  note: Owning it gets a bigger laugh than denying it.
+
+- id: last-one-really
+  km: កែវ ចុងក្រោយ ហើយ!
+  en: This is my last glass!
+  ctx: 🍻 you, at midnight
+  dir: LS
+  band: 4
+  note: It never is.
+  find: "last drink, last round, last one, last beer, one last beer"
+
+- id: rice-wine-strong
+  km: ស្រាស ខ្លាំង ណាស់!
+  en: Rice wine is so strong!
+  ctx: 🍻 village parties
+  dir: LS
+  band: 4
+  note: A bad batch can contain methanol, and people here have died of it. Beer is safer.
+
+- id: sober-yet-q
+  km: ស្វាង នៅ?
+  en: Are you sober yet?
+  ctx: 🍻 friends, the morning after
+  dir: LS
+  band: 5
+  lv: m
+  reply: ស្វាង ហើយ | Yes, I'm sober
+  gloss: {នៅ: "yet?"}
+
+- id: never-mind-him
+  km: កុំ ខ្វល់, គាត់ ស្រវឹង ហើយ
+  en: Never mind him, he's drunk
+  ctx: 🍻 friends
+  dir: LS
+  band: 5
+  gloss: {ខ្វល់: worry, គាត់: he}
+  chunks: "កុំ ខ្វល់, | គាត់ ស្រវឹង ហើយ"
+
+- id: party-all-night
+  km: លេង ពេញ មួយ យប់!
+  en: Party all night!
+  ctx: 🍻 friends, fired up
+  dir: LS
+  band: 5
+  gloss: {លេង: party, ពេញ: whole}
+
+# ---- more
+
+- id: one-case-of-beer
+  km: ស្រាបៀរ មួយ កេស
+  en: One case of beer
+  ctx: 🛒 a friend, to the shopkeeper
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {កេស: case}
+  scene: You're at the shop buying drinks for tonight's party, and single cans won't last ten minutes.
+  find: "crate, carton, six pack"
+
+- id: glass-not-empty-yet
+  km: អត់ ទាន់ អស់ ទេ!
+  en: It's not empty yet!
+  ctx: 🍻 the table, inspecting your glass
+  cue: 🍻 about your friend's glass
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ទាន់: yet, អស់: used up, ទេ: (not)}
+  scene: One friend puts the glass down early and hopes nobody checks. It was supposed to be bottoms up.
+  also: [finish-it]
+
+- id: late-penalty-three-glasses
+  km: មក យឺត, ពិន័យ បី កែវ!
+  en: You're late! The penalty is three glasses!
+  ctx: 🍻 the table, as you walk in
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  reply: សុំ ទោស មក យឺត | Sorry I'm late
+  gloss: {មក: come, យឺត: late, ពិន័យ: penalty, កែវ: glasses}
+  scene: Your friend finally walks in, an hour after everyone else. The table has rules about this.
+  also: [why-so-late-friends]
+  chunks: មក យឺត, | ពិន័យ បី កែវ!
+
+- id: beer-spilled
+  km: កំពប់ ស្រាបៀរ ហើយ!
+  en: The beer spilled!
+  ctx: 😱 someone at the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: (already)}
+  scene: Your friend's elbow meets a full mug, and it's heading for everyone's phones.
+  chunks: កំពប់ | ស្រាបៀរ ហើយ!
+
+- id: came-by-moto-cant-drink
+  km: ខ្ញុំ ជិះ ម៉ូតូ មក, ផឹក អត់ បាន ទេ
+  en: I came by moto, I can't drink
+  ctx: 🍻 you, helmet under your chair
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជិះ: ride, មក: here, បាន: can, ទេ: (not)}
+  scene: The beer tower arrives, and your helmet and keys are lying right next to your plate.
+  also: [have-to-ride-moto-home, not-drinking-tonight, cant-drink]
+  chunks: ខ្ញុំ ជិះ ម៉ូតូ មក, | ផឹក អត់ បាន ទេ
+  find: "driving, drink and drive, drunk driving, designated driver, im driving"
+
+- id: last-to-finish-pays
+  km: អ្នក ណា អស់ ក្រោយ គេ ចេញ លុយ!
+  en: Whoever finishes last pays!
+  ctx: 🍻 a friend, glass in hand
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {អ្នក: person, ណា: which, អស់: finishes, ក្រោយ: after, គេ: everyone, ចេញ: pays}
+  scene: Everyone has a full glass in hand and you want to turn it into a race, with the check at stake.
+  chunks: អ្នក ណា | អស់ ក្រោយ គេ | ចេញ លុយ!
+
+- id: think-im-drunk
+  km: ខ្ញុំ ដូច ជា ស្រវឹង ហើយ
+  en: I think I'm drunk
+  ctx: 🍻 a friend, holding the wall
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  note: "{ដូច ជា} makes it \"it seems\": handy whenever you're not sure."
+  gloss: {ដូច: seem, ជា: (like), ហើយ: (already)}
+  scene: You stand up to go to the bathroom and the floor moves.
+  also: [drunk-already]
+  chunks: ខ្ញុំ ដូច ជា | ស្រវឹង ហើយ
+
+- id: have-to-ride-moto-home
+  km: ខ្ញុំ ត្រូវ ជិះ ម៉ូតូ ទៅ ផ្ទះ
+  en: I have to ride my moto home
+  ctx: 🍻 you, to the friends pouring
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to}
+  scene: You've been on soda all evening, your helmet is on the chair, and someone reaches over to pour you a beer.
+  also: [came-by-moto-cant-drink, not-drinking-tonight]
+  chunks: ខ្ញុំ ត្រូវ | ជិះ ម៉ូតូ | ទៅ ផ្ទះ
+  find: "have to drive, designated driver"
+
+- id: ill-buy-you-a-beer
+  km: ខ្ញុំ ប៉ាវ បង ផឹក ស្រាបៀរ មួយ
+  en: I'll buy you a beer
+  ctx: 🍻 someone you've just met
+  cue: 🍻 to someone a bit older
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ប៉ាវ: treat, បង: you (bong)}
+  scene: You bump into someone at the bar, and most of their drink lands on their shirt. They're laughing.
+  chunks: ខ្ញុំ ប៉ាវ បង | ផឹក ស្រាបៀរ មួយ
+  find: "drinks on me, my round"
+
+- id: drink-it-for-me
+  km: ផឹក ជំនួស ខ្ញុំ ផង
+  en: Please drink it for me
+  ctx: 🍻 a friend, sliding a glass over
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Your stand-in is drinking too, so don't use him up early.
+  gloss: {ខ្ញុំ: me, ផង: please}
+  scene: A full glass too many has landed in front of you, and the friend next to you is still going strong.
+  chunks: ផឹក | ជំនួស ខ្ញុំ ផង
+
+- id: good-at-khmer-when-drunk
+  km: ពេល ស្រវឹង ខ្ញុំ ពូកែ និយាយ ខ្មែរ ណាស់!
+  en: When I'm drunk, I'm so good at Khmer!
+  ctx: 😂 to the whole table
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពេល: when, និយាយ: speaking, ណាស់: so}
+  scene: Five cans in, you're chatting away and the whole table is cheering your pronunciation.
+  chunks: ពេល ស្រវឹង | ខ្ញុំ ពូកែ | និយាយ ខ្មែរ ណាស់!
+
+- id: who-said-im-drunk
+  km: អ្នក ណា ថា ខ្ញុំ ស្រវឹង?
+  en: Who said I'm drunk?
+  ctx: 🍻 a friend, missing the chair
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {អ្នក: person, ណា: which, ថា: said}
+  scene: You miss the chair, stand back up proudly, and everyone is giving you that look.
+  also: [not-drunk-yet]
+  chunks: អ្នក ណា ថា | ខ្ញុំ ស្រវឹង?
+
+- id: from-today-were-brothers
+  km: ពី ថ្ងៃ នេះ ទៅ យើង ជា បងប្អូន គ្នា!
+  en: From today on, we're [brothers|brother and sister]!
+  ctx: 🍻 a drunk uncle, raising his glass
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Binding until about nine the next morning.
+  reply: ជល់ មួយ! | Cheers!
+  gloss: {នេះ: this, ទៅ: "on", យើង: we, ជា: are, បងប្អូន: "[brothers|siblings]", គ្នា: (to each other)}
+  chunks: ពី ថ្ងៃ នេះ ទៅ | យើង ជា | បងប្អូន គ្នា!
+
+- id: eat-first-then-drink
+  km: ញ៉ាំ សិន ចាំ ផឹក
+  en: Eat first, then drink
+  ctx: 🍻 a friend, as the plates land
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ចាំ: then}
+  scene: They're raising their glasses, the food has just arrived, and your stomach is empty.
+
+- id: give-me-the-keys
+  km: យក សោ មក!
+  en: Give me the keys!
+  ctx: 🍻 a friend, blocking your moto
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Fine with a drunk friend. It's a bare order, so don't say it to anyone older.
+  gloss: {យក: bring, សោ: keys, មក: (here)}
+  scene: Your friend is swaying next to his moto and digging in his pocket.
+  also: [drunk-dont-ride, ill-take-you-home]
+
+- id: only-drank-one-can
+  km: ផឹក តែ មួយ កំប៉ុង ទេ!
+  en: I only drank one can!
+  ctx: 😅 to your roommate, at the door
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: night
+  gloss: {តែ: only, ទេ: just}
+  note: Swap in any number. Nobody will believe that one either.
+  scene: You get home late. Your roommate leans in, sniffs, and raises an eyebrow.
+  chunks: "ផឹក តែ | មួយ កំប៉ុង ទេ"
+  find: "only had one beer"
+
+- id: if-wife-calls-say-with-you
+  km: បើ ប្រពន្ធ ខល មក, ថា ខ្ញុំ នៅ ជាមួយ បង ណា
+  en: If my wife calls, say I'm with you, OK?
+  ctx: 😏 a married buddy, slipping away
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  note: Agree, and you're part of the story.
+  reply: អត់ បាន ទេ | That's not possible
+  gloss: {ប្រពន្ធ: (my) wife, ខល: call, មក: (to you), ថា: say, នៅ: am, បង: you (bong), ណា: "OK?"}
+  topic: night
+  woman: skip
+
+- id: what-did-i-do-last-night
+  km: យប់ មិញ ខ្ញុំ ធ្វើ អី ខ្លះ?
+  en: What did I do last night?
+  ctx: 😅 a friend, very hungover
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មិញ: (last), ខ្ញុំ: I, ធ្វើ: did, អី: what, ខ្លះ: (all)}
+  scene: You wake up to thirty messages in the group chat, all laughing faces, and remember nothing after ten.
+  chunks: យប់ មិញ | ខ្ញុំ ធ្វើ អី ខ្លះ?
+  topic: night
+
+- id: who-brought-me-home
+  km: យប់ មិញ អ្នក ណា ជូន ខ្ញុំ មក ផ្ទះ?
+  en: Who brought me home last night?
+  ctx: 😅 a friend, the morning after
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មិញ: (last), អ្នក: who, ណា: (which), ជូន: brought, ខ្ញុំ: me, មក: (here)}
+  scene: You wake up in your own bed with one shoe on. Your moto is still at the bar.
+  also: [what-did-i-do-last-night, drank-too-much]
+  chunks: យប់ មិញ | អ្នក ណា | ជូន ខ្ញុំ | មក ផ្ទះ?
+  topic: night
+
+- id: porridge-to-sober-up
+  km: តោះ ញ៉ាំ បបរ ឲ្យ ស្វាង
+  en: Let's have rice porridge to sober up
+  ctx: 😅 friends, the morning after
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ញ៉ាំ: eat, ឲ្យ: so (we get)}
+  scene: It's six in the morning, nobody slept, everybody's head is spinning, and a breakfast stall is opening.
+  chunks: តោះ ញ៉ាំ បបរ | ឲ្យ ស្វាង
+  find: "hangover, im hungover"
+  topic: night
+
+- id: drank-too-much
+  km: យប់ មិញ ផឹក ច្រើន ពេក
+  en: I drank too much last night
+  ctx: 🕶️ you, the morning after
+  dir: LS
+  band: 2
+  lv: m
+  note: The all-purpose excuse. Everyone nods.
+  scene: It's the morning after the wedding, and your friend asks why you're wearing sunglasses indoors.
+  also: [headache]
+  chunks: "យប់ មិញ | ផឹក ច្រើន ពេក"
+  find: "im hungover, hangover"
+  topic: night
+
+- id: serves-you-right
+  km: សម មុខ!
+  en: Serves you right!
+  ctx: 😏 a friend, seeing your hangover
+  dir: L
+  band: 2
+  spk: f
+  after: drank-too-much
+  gloss: {សម: deserve, មុខ: face}
+  reply: ស្បថ លែង ផឹក ទៀត ហើយ | I swear I'm never drinking again
+  note: Good for any trouble you were warned about, not only a hangover.
+  topic: night
+
+- id: never-drinking-again
+  km: ស្បថ លែង ផឹក ទៀត ហើយ
+  en: I swear I'm never drinking again
+  ctx: 😩 you, holding your head
+  dir: LS
+  band: 2
+  lv: m
+  note: Valid until about five in the afternoon.
+  chunks: "ស្បថ | លែង ផឹក ទៀត ហើយ"
+  topic: night
+
+- id: still-drunk
+  km: នៅ ស្រវឹង ទៀត
+  en: I'm still drunk
+  ctx: 🍳 you, at breakfast
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {នៅ: still, ទៀត: (still)}
+  topic: night
+
+- id: one-beer-please
+  heading: Beer, ice and snacks
+  km: សុំ ស្រាបៀរ មួយ
+  en: One beer, please
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {សុំ: please}
+  note: "Put {ពីរ} at the end instead, and it's two."
+  scene: You've just sat down with your friends by the river, and the waiter is looking at you first.
+  find: "a beer, two beers, order a beer, beer please"
+
+- id: im-driving-cant-drink
+  heading: Slowing down, going home
+  km: ខ្ញុំ បើក ឡាន, ផឹក អត់ បាន ទេ
+  en: I'm driving, so I can't drink
+  ctx: 🍻 you, car keys on the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បើក: drive, បាន: can, ទេ: (not)}
+  note: "On a moto it's {ខ្ញុំ ជិះ ម៉ូតូ មក}."
+  scene: Everyone's glass is being filled, and your car is parked outside.
+  also: [came-by-moto-cant-drink, not-drinking-tonight, cant-drink]
+  chunks: "ខ្ញុំ បើក ឡាន, | ផឹក អត់ បាន ទេ"
+  find: "driving, drink and drive, drunk driving, designated driver, car"

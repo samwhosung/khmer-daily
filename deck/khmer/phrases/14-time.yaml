@@ -1,0 +1,845 @@
+- id: time-now
+  km: ឥឡូវ
+  en: Now
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+  note: Right now = {ឥឡូវ ហ្នឹង}.
+  find: "do this right now, immediately"
+
+- id: in-a-bit
+  km: បន្តិច ទៀត
+  en: In a minute
+  ctx: ⏰ anyone
+  cue: "⏰ they ask when you'll be ready"
+  dir: LS
+  band: 2
+  note: "Literally 'a bit more', which can be five minutes or two hours. {ចាំ បន្តិច} is 'wait a moment'."
+  gloss: {ទៀត: more}
+  scene: Your friends are at the door asking when you'll be ready, and you still have half a coffee to finish.
+  also: [wait-a-sec, five-more-minutes]
+  find: "in a sec"
+
+- id: time-today
+  km: ថ្ងៃ នេះ
+  en: Today
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: time-tomorrow
+  km: ស្អែក
+  en: Tomorrow
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: time-tonight
+  km: យប់ នេះ
+  en: Tonight
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: time-yesterday
+  km: ម្សិលមិញ
+  en: Yesterday
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+  note: "{មិញ} at the end means just gone: {យប់ មិញ} is last night."
+
+- id: what-time
+  km: ម៉ោង ប៉ុន្មាន?
+  en: What time?
+  ctx: ⏰ making plans
+  dir: LS
+  band: 2
+  reply: ម៉ោង ប្រាំពីរ | Seven o'clock
+  gloss: {ប៉ុន្មាន: how many}
+  scene: Your friend says the party is tomorrow night but doesn't say when it starts.
+  also: [time-when, what-time-start-q]
+  note: "For when something happens. Add {ហើយ} to ask the time right now: {ម៉ោង ប៉ុន្មាន ហើយ?}"
+
+- id: time-when
+  km: ពេល ណា?
+  en: When?
+  ctx: ⏰ making plans
+  dir: LS
+  band: 2
+  gloss: {ពេល: time, ណា: which}
+  reply: ស្អែក | Tomorrow
+  scene: A new friend says you should come over for dinner sometime soon.
+  note: "{ពេល} is time and {ណា} is which: 'which time?' For the hour on the clock, ask {ម៉ោង ប៉ុន្មាន?}"
+
+- id: what-time-now
+  km: ម៉ោង ប៉ុន្មាន ហើយ?
+  en: What time is it?
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+  gloss: {ប៉ុន្មាន: how many, ហើយ: now}
+  reply: ម៉ោង ប្រាំពីរ កន្លះ | Seven thirty
+  scene: Your phone is dead, and you're not sure if the bank has closed yet.
+  note: "{ហើយ} makes it 'by now'. Without it, {ម៉ោង ប៉ុន្មាន?} asks what time something happens."
+
+- id: seven-oclock
+  km: ម៉ោង ប្រាំពីរ
+  en: Seven o'clock
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 2
+  after: what-time
+  note: The hour word comes first. Swap in any number.
+  find: "7 oclock, 7pm, 7am, 7 00, 5pm 6pm 8pm, 6am 8am 9am 10am"
+
+- id: seven-thirty
+  km: ម៉ោង ប្រាំពីរ កន្លះ
+  en: Seven thirty
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 2
+  chunks: "ម៉ោង ប្រាំពីរ | កន្លះ"
+  note: "Literally 'hour seven half'. Half an hour is the other way round: {កន្លះ ម៉ោង}."
+  scene: Your friend asks when to pick you up. The movie starts at eight, and the theater is half an hour away.
+  find: "7 30, at half past"
+
+- id: seven-fifteen
+  km: ម៉ោង ប្រាំពីរ ដប់ប្រាំ
+  en: Seven fifteen
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The minutes come after the hour. There's no word for "a quarter".
+  find: "quarter past seven, a quarter past, 715, 7 15"
+
+- id: a-quarter-to-eight
+  km: ម៉ោង ប្រាំបី ខ្វះ ដប់ប្រាំ
+  en: A quarter to eight
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្វះ: short of}
+  note: "It's \"eight o'clock, short fifteen\"."
+  chunks: "ម៉ោង ប្រាំបី | ខ្វះ ដប់ប្រាំ"
+  find: "quarter to, 745, 7 45, fifteen to eight"
+
+- id: morning
+  km: ព្រឹក
+  en: Morning (time of day)
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: afternoon
+  km: រសៀល
+  en: Afternoon
+  ctx: ⏰ time of day
+  dir: LS
+  band: 2
+  note: The hot, sleepy part of the day, roughly 1 to 4.
+
+- id: evening
+  km: ល្ងាច
+  en: Evening
+  ctx: ⏰ time of day
+  dir: LS
+  band: 2
+
+- id: night
+  km: យប់
+  en: Night (time of day)
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: midday
+  km: ថ្ងៃ ត្រង់
+  en: Midday / noon
+  ctx: ⏰ time of day
+  dir: LS
+  band: 2
+  note: Literally "the sun is straight up".
+  gloss: {ថ្ងៃ: sun, ត្រង់: straight}
+  find: "lunchtime, lunch time, 12 oclock, 12pm, 12 pm"
+
+- id: day-off-tomorrow
+  km: ស្អែក ឈប់ សម្រាក
+  en: I have the day off tomorrow
+  ctx: ⏰ a friend, making plans
+  dir: LS
+  band: 2
+  gloss: {ឈប់: off (work)}
+  scene: Your friends are going to Kep in the morning and think you have to work. Your office is closed.
+  find: "not working tomorrow"
+
+- id: get-up-early-tomorrow
+  km: ស្អែក ត្រូវ ក្រោក ពី ព្រឹក
+  en: I have to get up early tomorrow
+  ctx: 🥱 you, trying to leave
+  find: "work early tomorrow, work early, early start, work tomorrow"
+  dir: LS
+  band: 2
+  note: The universal excuse to leave a party. Nobody believes it.
+  gloss: {ត្រូវ: have to, ព្រឹក: early morning}
+  scene: It's eleven at night, the wedding band is just warming up, and you want a polite way out.
+  also: [have-to-go]
+  chunks: "ស្អែក | ត្រូវ ក្រោក ពី ព្រឹក"
+
+- id: what-time-leave-q
+  km: ចេញ ម៉ោង ប៉ុន្មាន?
+  en: What time are we leaving?
+  ctx: ⏰ before a trip
+  dir: LS
+  band: 2
+  gloss: {ចេញ: leave}
+  reply: ត្រូវ ចេញ ម៉ោង ប្រាំពីរ | We have to leave at seven
+  scene: You're riding to Phnom Penh with your neighbors in the morning, and nobody has said when you set off.
+  also: [what-time]
+  find: "when do we set off"
+
+- id: leave-at-seven
+  km: ត្រូវ ចេញ ម៉ោង ប្រាំពីរ
+  en: We have to leave at seven
+  ctx: ⏰ before a trip
+  dir: LS
+  band: 2
+  after: what-time-leave-q
+  note: With friends, seven can turn into eight. A bus won't wait.
+  gloss: {ត្រូវ: have to, ចេញ: leave}
+  chunks: "ត្រូវ ចេញ | ម៉ោង ប្រាំពីរ"
+
+- id: coffee-first-then-go
+  km: ផឹក កាហ្វេ សិន ចាំ ទៅ
+  en: Coffee first, then we go
+  ctx: 🌅 a friend, before a trip
+  dir: LS
+  band: 2
+  gloss: {សិន: first, ចាំ: then}
+  scene: It's six in the morning, your friend is ready to ride, and you've barely opened your eyes.
+  chunks: "ផឹក កាហ្វេ សិន | ចាំ ទៅ"
+
+- id: late-again
+  km: យឺត ទៀត ហើយ!
+  en: Late again!
+  ctx: ⏰ a friend, arms crossed
+  dir: L
+  band: 2
+  spk: f
+  note: Everyone's late sometimes. Somehow only yours counts.
+  gloss: {ទៀត: again}
+  reply: សុំ ទោស | Sorry / excuse me
+
+- id: this-evening
+  km: ល្ងាច នេះ
+  en: This evening
+  ctx: ⏰ anyone, making plans
+  dir: LS
+  band: 2
+  note: Roughly four till dark. After dark it's {យប់ នេះ}.
+
+- id: this-afternoon
+  km: រសៀល នេះ
+  en: This afternoon
+  ctx: ⏰ anyone, making plans
+  dir: LS
+  band: 2
+
+- id: just-got-home
+  km: ទើបតែ មក ដល់ ផ្ទះ
+  en: I just got home
+  ctx: 📱 a friend, texting
+  dir: LS
+  band: 2
+  scene: Your friend texts to ask if you made it back all right, and you're kicking off your shoes inside your front door.
+  chunks: "ទើបតែ | មក ដល់ ផ្ទះ"
+  find: "im back, home safe"
+
+- id: this-morning
+  km: ព្រឹក នេះ
+  en: This morning
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: last-night
+  km: យប់ មិញ
+  en: Last night
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: time-how-long
+  km: យូរ ប៉ុណ្ណា?
+  en: How long?
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+  reply: បាន ពីរ ឆ្នាំ ហើយ | It's been two years now
+  find: "how much longer"
+
+- id: time-so-long
+  km: យូរ ណាស់
+  en: Such a long time
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "for ages, it takes forever"
+
+- id: a-moment-ago
+  km: អម្បាញ់មិញ
+  en: Just now / a moment ago
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "earlier"
+
+- id: time-soon
+  km: ឆាប់ៗ នេះ
+  en: Soon (any day now)
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  gloss: {ឆាប់ៗ: soon, នេះ: this}
+
+- id: day-after-tomorrow
+  km: ខានស្អែក
+  en: The day after tomorrow
+  ctx: ⏰ anyone
+  dir: LS
+  band: 2
+
+- id: this-week
+  km: អាទិត្យ នេះ
+  en: This week
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  gloss: {អាទិត្យ: week, នេះ: this}
+
+- id: next-week
+  km: អាទិត្យ ក្រោយ
+  en: Next week
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  gloss: {អាទិត្យ: week, ក្រោយ: next}
+
+- id: every-day
+  km: រាល់ ថ្ងៃ
+  en: Every day
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "daily"
+
+- id: time-late-already
+  km: យឺត ហើយ
+  en: We're late!
+  ctx: ⏰ anyone, grabbing their keys
+  dir: LS
+  band: 2
+  scene: Your friend is still combing his hair in the mirror, and the wedding started ten minutes ago.
+  find: "running behind"
+
+- id: time-night-already
+  km: យប់ ហើយ
+  en: It's getting late (it's night)
+  ctx: ⏰ anyone, at a friend's place
+  dir: LS
+  band: 3
+  note: "{យប់} = night. With an 'ah' it's {យ៉ាប់ ហើយ}, trouble."
+  find: "its late, getting dark"
+
+- id: time-here-early
+  km: មក ឆាប់ ម្ល៉េះ!
+  en: You're here so early!
+  ctx: ⏰ anyone, as you arrive
+  dir: LS
+  band: 3
+  spk: f
+  scene: Your friend shows up at the café twenty minutes before you agreed.
+
+- id: five-more-minutes
+  km: ប្រាំ នាទី ទៀត
+  en: In five minutes / five more minutes
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  note: Khmer five minutes are like everyone's five minutes. Could be twenty.
+  find: "5 mins"
+
+- id: time-when-back
+  km: មក វិញ ពេល ណា?
+  en: When are you coming back?
+  ctx: 👋 a friend, as you head off
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ណា: which}
+  reply: អាទិត្យ ក្រោយ | Next week
+
+- id: have-a-date
+  km: យប់ នេះ មាន ណាត់
+  en: I have plans tonight
+  ctx: 📱 a friend, turning down your invite
+  dir: LS
+  band: 3
+  note: "{ណាត់} is any arranged meeting: a date, a dentist, dinner with a friend."
+  gloss: {ណាត់: appointment}
+  find: "busy tonight, i have a date"
+
+- id: two-pm
+  km: ម៉ោង ពីរ រសៀល
+  en: Two in the afternoon
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 3
+  find: "2pm, 2 pm, 2 oclock, 1pm 3pm 4pm"
+
+- id: two-hours
+  km: ពីរ ម៉ោង
+  en: Two hours
+  ctx: ⏰ how long
+  dir: LS
+  band: 3
+  note: Careful. {ម៉ោង ពីរ} is two o'clock, {ពីរ ម៉ោង} is two hours.
+  gloss: {ម៉ោង: hours}
+
+- id: ten-pm
+  km: ម៉ោង ដប់ យប់
+  en: Ten at night
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 2
+  find: "10pm, 10 pm, 10 at night, midnight, 8pm 9pm 11pm"
+
+- id: weekend
+  km: សៅរ៍ អាទិត្យ នេះ
+  en: This weekend
+  ctx: ⏰ making plans
+  dir: LS
+  band: 3
+  gloss: {សៅរ៍: Saturday, អាទិត្យ: Sunday}
+
+- id: last-week
+  km: អាទិត្យ មុន
+  en: Last week
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  gloss: {អាទិត្យ: week, មុន: last}
+  find: "a week ago"
+
+- id: day-before-yesterday
+  km: ម្សិលម្ង៉ៃ
+  en: The day before yesterday
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "two days ago, 2 days ago"
+
+- id: next-month
+  km: ខែ ក្រោយ
+  en: Next month
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+
+- id: time-sometimes
+  km: ពេល ខ្លះ
+  en: Sometimes
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "occasionally, every now and then"
+
+- id: time-always
+  km: រហូត
+  en: Always / all the time
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  note: Also means "until", as in {រហូត ដល់ ស្អែក} (till tomorrow).
+
+- id: time-never
+  km: អត់ ដែល ទេ
+  en: Never (not once)
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  after: ever-tried-it
+  gloss: {ទេ: (not)}
+
+- id: before-back-then
+  km: ពី មុន
+  en: Before / back then
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  find: "in the past, long ago, a long time ago"
+
+- id: later-another-time
+  km: ពេល ក្រោយ
+  en: Later / another time
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  answers: false
+  note: Also a soft way to say no to an invite.
+  scene: Your friend asks you to come to the gym with him, and you're not in the mood today.
+  find: "not now, some other time"
+
+- id: what-day-today
+  km: ថ្ងៃ នេះ ថ្ងៃ អី?
+  en: What day is it today?
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+  reply: ថ្ងៃ សៅរ៍ | Saturday
+
+- id: monday
+  km: ថ្ងៃ ចន្ទ
+  en: Monday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+  note: "{ចន្ទ} is the moon: Moon-day, like English."
+
+- id: saturday
+  km: ថ្ងៃ សៅរ៍
+  en: Saturday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+
+- id: sunday
+  km: ថ្ងៃ អាទិត្យ
+  en: Sunday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+  note: "{អាទិត្យ} alone also means week."
+  gloss: {អាទិត្យ: Sunday / sun}
+
+- id: in-two-days
+  km: ពីរ ថ្ងៃ ទៀត
+  en: In two days
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+
+- id: half-an-hour
+  km: កន្លះ ម៉ោង
+  en: Half an hour
+  ctx: ⏰ how long
+  dir: LS
+  band: 2
+  gloss: {ម៉ោង: hour}
+  find: "30 minutes, 30 mins, thirty minutes"
+
+- id: ten-minutes
+  km: ដប់ នាទី
+  en: Ten minutes
+  ctx: ⏱️ driver, cook, anyone
+  dir: LS
+  band: 2
+  find: "10 mins"
+
+- id: tuesday
+  km: ថ្ងៃ អង្គារ
+  en: Tuesday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+
+- id: wednesday
+  km: ថ្ងៃ ពុធ
+  en: Wednesday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+
+- id: thursday
+  km: ថ្ងៃ ព្រហស្បតិ៍
+  en: Thursday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+
+- id: friday
+  km: ថ្ងៃ សុក្រ
+  en: Friday
+  ctx: 📅 days
+  dir: LS
+  band: 3
+  answers: false
+
+- id: last-year
+  km: ឆ្នាំ មុន
+  en: Last year
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+
+- id: next-year
+  km: ឆ្នាំ ក្រោយ
+  en: Next year
+  ctx: ⏰ anyone
+  dir: LS
+  band: 3
+
+- id: five-am
+  km: ម៉ោង ប្រាំ ព្រឹក
+  en: Five in the morning
+  ctx: ⏰ telling the time
+  dir: LS
+  band: 3
+  note: When markets open and the pagoda loudspeakers start up.
+  find: "5am, 5 am, 5 oclock, 4am 6am 8am 9am"
+
+- id: whats-the-date-q
+  km: ថ្ងៃ នេះ ថ្ងៃ ទី ប៉ុន្មាន?
+  en: What's the date today?
+  ctx: 💬 anyone
+  dir: LS
+  band: 3
+  reply: ថ្ងៃ ទី ដប់ ប្រាំបី | The 18th
+  gloss: {ទី: number}
+  chunks: "ថ្ងៃ នេះ | ថ្ងៃ ទី ប៉ុន្មាន?"
+
+- id: month-ten
+  km: ខែ ដប់
+  en: October
+  ctx: 📅 dates
+  cue: 🙂 a new friend; answer by number
+  dir: LS
+  band: 3
+  note: People mostly just number the months, so {ខែ មួយ} is January and {ខែ ដប់ ពីរ} December.
+  find: "january february, march april, may june, july august, september november"
+
+- id: khmer-new-year-is-in-april
+  km: ចូល ឆ្នាំ ខ្មែរ នៅ ខែ មេសា
+  en: Khmer New Year is in April
+  ctx: 📅 a friend, looking at the calendar
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: enter, ឆ្នាំ: year, នៅ: in}
+  note: Months have names, but many people just count them. {ខែ បួន} is April too.
+  scene: Your teacher is quizzing you on the holidays, and the question is when the big one with the water fights is.
+  chunks: "ចូល ឆ្នាំ ខ្មែរ | នៅ ខែ មេសា"
+  find: "songkran, when is khmer new year, month four"
+
+- id: going-back-home-in-december
+  km: ខែ ធ្នូ ខ្ញុំ ទៅ ស្រុក វិញ
+  en: I'm going back home in December
+  ctx: 📅 to a curious neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខែ: month, ស្រុក: home country, វិញ: back}
+  note: "{ខែ ដប់ពីរ} (month twelve) works as well."
+  scene: A neighbor asks when you're leaving. Your flight is just in time for Christmas with your family.
+  chunks: "ខែ ធ្នូ | ខ្ញុំ ទៅ ស្រុក វិញ"
+  find: "month twelve, christmas, dec"
+
+- id: birthday-month-q
+  km: ថ្ងៃ កំណើត ខែ ណា?
+  en: What month is your birthday?
+  ctx: 🙂 a new friend
+  dir: LS
+  band: 3
+  reply: ខែ ដប់ | October
+  gloss: {ណា: which}
+  chunks: "ថ្ងៃ កំណើត | ខែ ណា?"
+
+# ---- more
+
+- id: any-time-is-fine
+  km: ពេល ណា ក៏ បាន
+  en: Any time is fine
+  ctx: 👥 a friend, making plans
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ពេល: time, ណា: which, ក៏: (ever), បាន: is fine}
+  scene: Your friend wants to meet up and asks when. You have nothing planned all week.
+  also: [up-to-you]
+  find: "whenever you want, im flexible"
+
+- id: its-over-ended
+  km: ចប់ ហើយ
+  en: It's over
+  ctx: 🥊 a friend, as you arrive
+  cue: 🥊 about a match or movie
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ចប់: over}
+  note: "For anything that comes to an end: a movie, a party, a vacation. A finished job is {រួច ហើយ}."
+  scene: A friend rushes into the café to watch the match. You just saw the last minute.
+
+- id: what-time-start-q
+  km: ចាប់ផ្តើម ម៉ោង ប៉ុន្មាន?
+  en: What time does it start?
+  ctx: ⚽ a friend, about tonight's match
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ម៉ោង: time, ប៉ុន្មាន: what}
+  scene: There's a big soccer match on TV tonight, and you don't want to miss the first goal.
+  chunks: ចាប់ផ្តើម | ម៉ោង ប៉ុន្មាន?
+
+- id: going-for-how-many-days-q
+  km: ទៅ ប៉ុន្មាន ថ្ងៃ?
+  en: How many days are you going for?
+  ctx: 🧳 a neighbor, seeing your bag
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many}
+  reply: ពីរ បី ថ្ងៃ | Two or three days
+  scene: Your neighbor is tying a big bag onto his moto. He says he's off to Siem Reap.
+
+- id: two-or-three-days
+  km: ពីរ បី ថ្ងៃ
+  en: Two or three days
+  ctx: 🧳 a friend, about his trip
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: going-for-how-many-days-q
+  scene: You're off to Phnom Penh, and a friend asks how long. You don't have a return ticket, but it won't be a week.
+  find: "a few days, 2 or 3 days"
+
+- id: light-out-already
+  km: ភ្លឺ ហើយ!
+  en: It's light out already!
+  ctx: 🪟 a friend, opening the shutters
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ភ្លឺ: light out}
+  note: "{ភ្លឺ} is \"bright\". You'll hear it at the end of a very long night, and also from someone trying to get you out of bed."
+  scene: You and your friends have been talking all night. Somebody opens the shutters, and the roosters are at it.
+
+- id: hour-and-a-half
+  km: មួយ ម៉ោង កន្លះ
+  en: An hour and a half
+  ctx: ⏰ how long
+  answers: time-how-long
+  dir: LS
+  band: 2
+  note: Not {ម៉ោង មួយ កន្លះ}, which is half past one.
+  scene: A friend asks how long you were on the road. The bus left at nine and pulled in at ten thirty.
+  find: "90 minutes, 90 mins"
+  topic: everyone
+
+- id: talk-tomorrow
+  km: ស្អែក ចាំ និយាយ គ្នា
+  en: Let's talk tomorrow
+  ctx: 🌙 a colleague, too tired to go on
+  dir: LS
+  band: 5
+  topic: everyone
+  gloss: {ចាំ: then, គ្នា: together}
+  chunks: "ស្អែក | ចាំ និយាយ គ្នា"
+  scene: It's almost midnight, and you and your roommate are still arguing about the electricity bill. Nobody makes sense anymore.
+
+- id: get-up-its-late
+  km: ក្រោក ឡើង! ថ្ងៃ ហើយ!
+  en: Get up! It's late already!
+  ctx: 😴 a friend, opening the curtains
+  cue: ☀️ at nine in the morning
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ឡើង: up, ថ្ងៃ: daytime}
+  note: "{ថ្ងៃ ហើយ} says the sun is well up. In Cambodia that can mean seven."
+  scene: There's still snoring from the other bed. The sun is blazing at half past nine, and you had plans at nine.
+  also: [up-yet]
+  find: "wake up, out of bed"
+
+- id: only-ten-oclock
+  km: ទើបតែ ម៉ោង ដប់ ទេ!
+  en: It's only ten o'clock!
+  ctx: 👥 friends, as you stand up
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  lv: m
+  gloss: {ទើបតែ: only just, ម៉ោង: o'clock, ទេ: (not more)}
+  scene: Your friend stands up and looks for his helmet, and the night has hardly started.
+  also: [not-letting-you-go]
+  chunks: ទើបតែ | ម៉ោង ដប់ ទេ!
+  find: "still early, dont leave yet"
+
+- id: tomorrow-morning
+  km: ចាំ ស្អែក ព្រឹក ណា
+  en: Tomorrow morning, OK?
+  ctx: 🔧 the repairman, on the phone
+  dir: LS
+  band: 4
+  gloss: {ចាំ: wait (till), ណា: "ok?"}
+  answers: false
+  scene: Your neighbor offers to come over at ten at night to look at your broken fan. You can barely keep your eyes open.
+  adult: false
+  topic: everyone
+
+- id: what-about-tomorrow-q
+  km: ចុះ ស្អែក?
+  en: What about tomorrow?
+  ctx: 📅 a friend, after you say you can't today
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចុះ: what about}
+  reply: ស្អែក បាន! | Tomorrow works!
+  scene: The repairman can't make it today, and your shower only drips.
+  find: "how about tomorrow, another day, reschedule"
+
+- id: walk-in-front-of-the-palace-q
+  km: ល្ងាច នេះ ទៅ ដើរ លេង មុខ វាំង ទេ?
+  en: Do you want to go for a walk in front of the palace this evening?
+  ctx: 🌇 a friend in Phnom Penh
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ល្ងាច: evening, មុខ: in front of, ទេ: "?"}
+  reply: តោះ ទៅ | Let's go!
+  note: The big lawn in front of the Royal Palace fills up in the evening with families, snacks and pigeons.
+  find: "royal palace, riverside, phnom penh"
+
+- id: lets-go-eat-by-the-lake
+  km: តោះ ទៅ ញ៉ាំ បាយ មាត់ បឹង
+  en: Let's go eat by the lake
+  ctx: 🧺 a friend with a free afternoon
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ញ៉ាំ: eat, បាយ: (rice), មាត់: by (mouth)}
+  scene: It's Sunday, everybody is hungry, and you know a place with hammocks over the water.
+  chunks: "តោះ ទៅ ញ៉ាំ បាយ | មាត់ បឹង"
+  find: "lakeside, picnic, hammock"
+
+- id: its-almost-over
+  km: ជិត ចប់ ហើយ
+  en: It's almost over
+  ctx: 🙏 a neighbor, whispering on the mat
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជិត: nearly, ចប់: finished, ហើយ: ""}
+  scene: Five minutes left in the match. Your friend is already at the door with the keys.
+  find: "nearly finished, about to end, won't be long"

@@ -1,0 +1,7 @@
+.venv/
+audio
+out/
+__pycache__/
+# People's voices: never in git (khmer/STYLE.md "Recordings"). No slash, so that a link to a folder elsewhere counts too.
+recorded
+recorded-staging

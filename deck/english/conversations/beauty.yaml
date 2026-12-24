@@ -1,0 +1,230 @@
+# Hair, nails, tailor, laundry and wedding makeup: a trim, a cut that was too short, orange hair, a dress for tomorrow, one sock, a husband who only waits, a bride at dawn.
+
+- id: en-dlg-hair-whose-little
+  title: «បន្តិច» របស់អ្នកណា?
+  title_en: How much is a little?
+  ctx: 💇 ភ្ញៀវសក់វែង
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 3
+  topic: beauty
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Just a trim, please.
+      km: កាត់តម្រឹមបន្តិចបានហើយ
+    - who: អ្នក
+      spk: m
+      en: This much?
+      km: យកប៉ុណ្ណឹងមែនទេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: No, no! That's half my hair! Just this much.
+      km: អត់ទេៗ! ប៉ុណ្ណឹងពាក់កណ្តាលសក់ខ្ញុំហើយ! យកតែប៉ុណ្ណេះបានហើយ
+      gloss: just = តែ | this much = ប៉ុណ្ណេះ
+    - who: អ្នក
+      spk: m
+      en: OK, just a little.
+      km: បាន តែបន្តិចទេ
+      gloss: OK = បាន | just = តែ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thank you for asking! The last guy didn't!
+      km: អរគុណណាដែលសួរ! ជាងកាត់លើកមុន អត់សួរផង!
+      gloss: the last guy = ជាងលើកមុន | didn't = អត់បានសួរ
+  note: "{a trim} គឺកាត់តែចុងសក់បន្តិច។ បង្ហាញដោយម្រាមដៃ ហើយសួរថា {This much?} មុនកាត់ គ្មានអ្នកណាខឹងទេ"
+  find: trim, long hair, haircut, split ends, កាត់សក់, តម្រឹម, សក់វែង
+
+- id: en-dlg-hair-too-short-again
+  title: លើកមុនម៉េចដែរ?
+  title_en: How was it last time?
+  ctx: 💈 ភ្ញៀវធ្លាប់មកកាត់
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 2
+  topic: beauty
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Same cut as last time?
+      km: កាត់ដូចលើកមុនមែនទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: It was too short last time.
+      km: លើកមុនខ្លីពេក
+    - who: អ្នក
+      spk: f
+      en: I'm sorry. A little longer today?
+      km: សុំទោសណា ថ្ងៃនេះទុកវែងជាងមុនបន្តិចទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: No, the same, please. My daughter says I look younger!
+      km: អត់ទេ យកដដែល កូនស្រីថា ខ្ញុំមើលទៅក្មេងជាងមុន!
+      gloss: the same = ដដែល | look = មើលទៅ | younger = ក្មេងជាងមុន
+  find: too short, regular, haircut, daughter, ខ្លីពេក, កាត់សក់, ដូចលើកមុន
+
+- id: en-dlg-laundry-one-sock
+  title: ម្ខាងទៀតនៅណា?
+  title_en: Where's the other one?
+  ctx: 🧺 ភ្ញៀវមកយកខោអាវ
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 2
+  topic: beauty
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: There's only one sock here.
+      km: ស្រោមជើងមានតែម្ខាង
+    - who: អ្នក
+      spk: f
+      en: I'm sorry. What color is it?
+      km: សុំទោសណា ពណ៌អីដែរ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Blue, with little cats on it.
+      km: ពណ៌ខៀវ មានរូបឆ្មាតូចៗ
+      gloss: with = មាន | little = តូចៗ | cats = រូបឆ្មា | on it = លើវា
+    - who: អ្នក
+      spk: f
+      en: Look! It's on your foot!
+      km: មើល! នៅជើងអ្នកហ្នឹងតើ!
+      gloss: look = មើល | on = នៅ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh no! I got dressed in the dark this morning!
+      km: ស្លាប់ហើយ! ព្រឹកមិញខ្ញុំស្លៀកពាក់ទាំងងងឹត!
+      gloss: this morning = ព្រឹកមិញ
+  note: "បើបាត់មែន ប្រាប់ថា {I'll look for the other one} គឺ ចាំខ្ញុំរកម្ខាងទៀតឲ្យ"
+  find: sock, missing, laundry, lost, ស្រោមជើង, បាត់, បោកខោអាវ
+
+- id: en-dlg-nails-husband-waits
+  title: ប្តីអង្គុយចាំ
+  title_en: He's only waiting
+  ctx: 💅 ប្រពន្ធគាត់កំពុងធ្វើក្រចក
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 2
+  topic: beauty
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Would you like a pedicure too?
+      km: ចង់ធ្វើក្រចកជើងដែរទេ?
+      gloss: too = ដែរ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Me? No, thanks. I'm just waiting for my wife.
+      km: ខ្ញុំហ្អេ? អត់ទេ អរគុណ ខ្ញុំគ្រាន់តែចាំប្រពន្ធខ្ញុំទេ
+    - who: អ្នក
+      spk: f
+      en: Try one foot. It's free!
+      km: សាកម្ខាងសិនទៅ អត់គិតលុយទេ!
+      gloss: one foot = ជើងម្ខាង | free = អត់គិតលុយ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, that feels great! How much for the other foot?
+      km: អូ ស្រួលណាស់! ចុះម្ខាងទៀតប៉ុន្មាន?
+      gloss: the other foot = ជើងម្ខាងទៀត
+  find: pedicure, husband, men, waiting, free, ក្រចកជើង, ប្តី, អង្គុយចាំ
+
+- id: en-dlg-hair-orange
+  title: ពណ៌អីហ្នឹង?
+  title_en: What color is this?
+  ctx: 💇 ភ្ញៀវមើលកញ្ចក់
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 3
+  topic: beauty
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh no! My hair is orange!
+      km: ស្លាប់ហើយ! សក់ខ្ញុំឡើងពណ៌ទឹកក្រូច!
+    - who: អ្នក
+      spk: f
+      en: Don't worry. I'm not finished yet.
+      km: កុំបារម្ភអី ខ្ញុំអត់ទាន់ធ្វើរួចទេ
+      gloss: finished = ធ្វើរួច | yet = នៅឡើយ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Really? Will it look like the photo?
+      km: មែនអី? ចេញមកដូចក្នុងរូបទេ?
+      gloss: really = មែនអី | look = មើលទៅ | like = ដូច
+    - who: អ្នក
+      spk: f
+      en: Yes. Twenty more minutes.
+      km: បាទ/ចាស ម្ភៃនាទីទៀត
+      gloss: more = ទៀត
+    - who: ភ្ញៀវ
+      spk: m
+      en: Good! I was about to buy a hat!
+      km: ល្អហើយ! ខ្ញុំហៀបនឹងទៅទិញមួកហើយ!
+  note: សក់ខ្មៅបំបាត់ពណ៌ ច្រើនឡើងពណ៌ទឹកក្រូចសិន។ ប្រាប់ភ្ញៀវមុនធ្វើ គាត់អត់ភ្ញាក់ពេលមើលកញ្ចក់ទេ
+  find: dye, color, blond, bleach, orange, លាបសក់, ពណ៌សក់, បំបាត់ពណ៌
+
+- id: en-dlg-tailor-dress-tomorrow
+  title: ហេតុអីប្រញាប់ម្ល៉េះ?
+  title_en: Why the hurry?
+  ctx: 👗 នៅហាងកាត់ដេរ
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 3
+  topic: beauty
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Can you take this dress in? I need it tomorrow.
+      km: បង្រួមរ៉ូបនេះឲ្យបានទេ? ស្អែកខ្ញុំត្រូវការហើយ
+      gloss: take = បង្រួម | in = ឲ្យតូច
+    - who: អ្នក
+      spk: m
+      en: Sorry, I'm going to a wedding tomorrow.
+      km: សុំទោស ស្អែកខ្ញុំទៅញ៉ាំការគេ
+      gloss: going to = ទៅ | a wedding = ការ
+    - who: ភ្ញៀវ
+      spk: f
+      en: The one on this street? That's why I need the dress!
+      km: ការនៅផ្លូវនេះមែនទេ? អញ្ចឹងហើយបានខ្ញុំត្រូវការរ៉ូប!
+      gloss: the one = ការ | on = នៅ
+    - who: អ្នក
+      spk: m
+      en: Then I'll do it tonight!
+      km: អញ្ចឹង យប់នេះខ្ញុំធ្វើឲ្យ!
+      gloss: then = អញ្ចឹង
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thank you! I'll save you a seat!
+      km: អរគុណណា! ចាំខ្ញុំទុកកន្លែងអង្គុយឲ្យ!
+  note: "{take in} នៅហាងដេរ គឺបង្រួមឲ្យតូច។ ធ្វើអត់ទាន់មែន ប្រាប់ត្រង់ៗថា {Sorry, I can't finish it by tomorrow}"
+  find: dress, tailor, urgent, alter, wedding, រ៉ូប, បង្រួម, ប្រញាប់, ទៅការ
+
+- id: en-dlg-makeup-bride-call
+  title: ព្រឹកព្រលឹម មុនចូលរោងការ
+  title_en: Early on the wedding morning
+  ctx: 💄 ផាត់មុខកូនក្រមុំ
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 3
+  topic: beauty
+  lines:
+    - who: កូនក្រមុំ
+      spk: f
+      en: I'm so nervous. I wish my mom was here.
+      km: ខ្ញុំភ័យណាស់ ចង់ឲ្យម៉ាក់ខ្ញុំនៅទីនេះ
+      gloss: was = នៅ
+    - who: អ្នក
+      spk: m
+      en: Do you want to call her?
+      km: ចង់តេទៅគាត់ទេ?
+      gloss: call = តេទៅ | her = គាត់
+    - who: កូនក្រមុំ
+      spk: f
+      en: It's midnight there. Oh! She's calling me!
+      km: នៅស្រុកគាត់ម៉ោងដប់ពីរយប់ហើយ អូ! គាត់តេមកហើយ!
+      gloss: she's = គាត់កំពុង | calling = តេមក
+    - who: អ្នក
+      spk: m
+      en: Answer it! But please don't cry!
+      km: លើកទៅ! តែកុំយំណា!
+      gloss: answer it = លើកទូរស័ព្ទ
+    - who: កូនក្រមុំ
+      spk: f
+      en: Too late! Sorry about the makeup!
+      km: ហួសពេលហើយ! សុំទោសណា ខំផាត់មុខឲ្យ ឥឡូវខូចអស់ហើយ!
+      gloss: about = រឿង | makeup = ផាត់មុខ
+  note: "{I wish my mom was here} គឺម៉ាក់អត់នៅទីនេះទេ តែនឹកគាត់ ចង់ឲ្យគាត់មក"
+  find: bride, wedding, makeup, nervous, mom, កូនក្រមុំ, ផាត់មុខ, រៀបការ, ម៉ាក់

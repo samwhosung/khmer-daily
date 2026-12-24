@@ -1,0 +1,1287 @@
+# English for Khmer speakers: numbers and prices.
+# Owns numbers, prices, how much, change, discounts and paying (cash, QR).
+# Number cards are words; prices are written as on signs ($5, 2,000 riel).
+# Most essential first.
+
+# --- band 1 ---
+
+- id: en-how-much
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: How much is it?
+  km: ថ្លៃប៉ុន្មាន?
+  gloss: is it = វា
+  ctx: 🛍️ ភ្ញៀវសួរ
+  cue: 🛍️ អ្នកជាអ្នកទិញ
+  dir: LS
+  band: 1
+  spk: m
+  note: ខ្លីៗ គេនិយាយថា {How much?}
+  reply: It's $5 | ប្រាំដុល្លារ
+  scene: អ្នកឃើញអាវមួយស្អាតណាស់ក្នុងហាងនៅក្រៅប្រទេស តែអត់មានស្លាកតម្លៃទេ។
+  find: how much is this, how much is this one, how much is that, price, cost, how much money, តម្លៃ, ប៉ុន្មានលុយ
+  art: how-much
+
+- id: en-one
+  en: one
+  km: មួយ (1)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: សំឡេងដូច {won} ដែលមានន័យថា ឈ្នះ
+  find: "1, ១, number, លេខ, រាប់លេខ"
+  art: n1
+  heading: លេខ 0 ដល់ 19
+
+- id: en-two
+  en: two
+  km: ពីរ (2)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  note: សំឡេងដូច {too} អក្សរ w គេអត់អានទេ
+  find: "2, ២, number, លេខ, រាប់លេខ"
+  art: n2
+  heading: លេខ 0 ដល់ 19
+
+- id: en-three
+  en: three
+  km: បី (3)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ កុំឲ្យដូច {tree}
+  find: "3, ៣, number, លេខ, រាប់លេខ"
+  art: n3
+  heading: លេខ 0 ដល់ 19
+
+- id: en-four
+  en: four
+  km: បួន (4)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  note: បត់អណ្តាតបន្តិចនៅខាងចុង សំឡេងដូច {for}
+  find: "4, ៤, number, លេខ, រាប់លេខ"
+  art: n4
+  heading: លេខ 0 ដល់ 19
+
+- id: en-five
+  en: five
+  km: ប្រាំ (5)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: ចុងពាក្យ ខាំបបូរមាត់ក្រោមស្រាលៗ
+  find: "5, ៥, number, លេខ, រាប់លេខ"
+  art: n5
+  heading: លេខ 0 ដល់ 19
+
+- id: en-six
+  en: six
+  km: ប្រាំមួយ (6)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  note: កុំភ្លេចសំឡេង s នៅចុងពាក្យ កុំឲ្យដូច {sick} ដែលមានន័យថា ឈឺ
+  find: "6, ៦, number, លេខ, រាប់លេខ"
+  art: n6
+  heading: លេខ 0 ដល់ 19
+
+- id: en-seven
+  en: seven
+  km: ប្រាំពីរ (7)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: សង្កត់សំឡេងខាងដើម ហើយកុំភ្លេចសំឡេង n នៅចុងពាក្យ
+  find: "7, ៧, number, លេខ, រាប់លេខ"
+  art: n7
+  heading: លេខ 0 ដល់ 19
+
+- id: en-eight
+  en: eight
+  km: ប្រាំបី (8)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  note: សំឡេងដូច {ate} កុំភ្លេចសំឡេង t នៅចុងពាក្យ
+  find: "8, ៨, number, លេខ, រាប់លេខ"
+  art: n8
+  heading: លេខ 0 ដល់ 19
+
+- id: en-nine
+  en: nine
+  km: ប្រាំបួន (9)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: ចុងពាក្យជាសំឡេង n កុំឲ្យដូច {night} ដែលមានន័យថា យប់
+  find: "9, ៩, number, លេខ, រាប់លេខ"
+  art: n9
+  heading: លេខ 0 ដល់ 19
+
+- id: en-ten
+  en: ten
+  km: ដប់ (10)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  find: "10, ១០, number, លេខ, រាប់លេខ"
+  art: n10
+  heading: លេខ 0 ដល់ 19
+
+- id: en-its-5-dollars
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's $5
+  km: ប្រាំដុល្លារ
+  ctx: 🛍️ ប្រាប់តម្លៃ
+  dir: LS
+  band: 1
+  spk: f
+  note: កុំភ្លេចសំឡេង s នៅចុងពាក្យ {dollars}
+  find: five dollars, price, cost, តម្លៃ, ថ្លៃ
+
+- id: en-its-10-dollars
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's $10
+  km: ដប់ដុល្លារ
+  ctx: 🛍️ ប្រាប់តម្លៃ
+  dir: LS
+  band: 1
+  spk: m
+  answers: false
+  note: និយាយហើយ លើកម្រាមដៃទាំងដប់ផង ភ្ញៀវយល់ភ្លាម
+  find: ten dollars, price, cost, តម្លៃ, ថ្លៃ
+  since: 2026-12
+
+- id: en-twenty
+  en: twenty
+  km: ម្ភៃ (20)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: អក្សរ t ទីពីរ ជនជាតិអាមេរិកច្រើនអត់បញ្ចេញសំឡេងទេ
+  find: "20, ២០, number, លេខ, រាប់លេខ"
+  art: n20
+  heading: លេខធំ និងចំនួន
+
+- id: en-fifty
+  en: fifty
+  km: ហាសិប (50)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: m
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {fifteen}
+  find: "50, ៥០, number, លេខ, រាប់លេខ"
+  art: n50
+  heading: លេខធំ និងចំនួន
+
+- id: en-a-hundred
+  en: a hundred
+  km: មួយរយ (100)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 1
+  spk: f
+  note: ឬនិយាយថា {one hundred}
+  find: "100, ១០០, one hundred, number, លេខ, រាប់លេខ"
+  art: n100
+  heading: លេខធំ និងចំនួន
+
+- id: en-a-thousand
+  en: a thousand
+  km: មួយពាន់ (1,000)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: ឬនិយាយថា {one thousand}
+  find: "1000, ១០០០, one thousand, number, លេខ, រាប់លេខ"
+  heading: លេខធំ និងចំនួន
+
+- id: en-its-2000-riel
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's 2,000 riel
+  km: ពីរពាន់រៀល
+  gloss: "2,000 = ពីរពាន់"
+  ctx: 🛍️ ប្រាប់តម្លៃ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប៉ុន្មានពាន់ក៏ដោយ {riel} អត់ថែមសំឡេង s នៅចុងដូច {dollars} ទេ
+  find: two thousand, riels, price, តម្លៃ, លុយខ្មែរ
+  art: price-2000
+
+- id: en-too-expensive
+  heading: តថ្លៃ
+  en: That's too expensive
+  km: ថ្លៃពេក
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: L
+  band: 2
+  spk: f
+  note: គេច្រើនតែចង់តថ្លៃ មិនមែនខឹងទេ។ បើចុះអត់បាន ថា {Sorry, I can't}
+  reply: How about $12? | ដប់ពីរដុល្លារ ម៉េចដែរ?
+  find: too much, pricey, bargain, តថ្លៃ, ថ្លៃណាស់
+
+- id: en-make-it-cheaper
+  heading: តថ្លៃ
+  en: Can you make it cheaper?
+  km: ចុះថ្លៃបន្តិចបានទេ?
+  gloss: make it = ធ្វើឲ្យវា
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: L
+  band: 2
+  spk: m
+  note: ខ្លះសួរថា {Can I get a discount?}
+  reply: OK, $3 | អូខេ បីដុល្លារ
+  find: discount, lower price, bargain, តថ្លៃ, បញ្ចុះតម្លៃ
+
+# --- band 2 ---
+
+- id: en-ok-3-dollars
+  heading: តថ្លៃ
+  en: OK, $3
+  km: អូខេ បីដុល្លារ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  after: en-make-it-cheaper
+  spk: f
+  note: ពេលយល់ព្រមតម្លៃគ្នាហើយ គេក៏និយាយថា {It's a deal}
+  find: deal, agree, three dollars, តថ្លៃ, យល់ព្រម
+
+- id: en-zero
+  en: zero
+  km: សូន្យ (0)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: ក្នុងលេខទូរស័ព្ទ ជនបរទេសច្រើននិយាយ {oh} ជំនួស {zero}
+  find: "0, ០, oh, number, លេខ, លេខទូរស័ព្ទ"
+  art: n0
+  heading: លេខ 0 ដល់ 19
+
+- id: en-eleven
+  en: eleven
+  km: ដប់មួយ (11)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងនៅកណ្តាលពាក្យ
+  find: "11, ១១, number, លេខ, រាប់លេខ"
+  art: n11
+  heading: លេខ 0 ដល់ 19
+
+- id: en-twelve
+  en: twelve
+  km: ដប់ពីរ (12)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ ខាំបបូរមាត់ក្រោមស្រាលៗ ដូចពាក្យ {five}
+  find: "12, ១២, number, លេខ, រាប់លេខ"
+  art: n12
+  heading: លេខ 0 ដល់ 19
+
+- id: en-fifteen
+  en: fifteen
+  km: ដប់ប្រាំ (15)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {fifty}
+  find: "15, ១៥, number, លេខ, រាប់លេខ"
+  art: n15
+  heading: លេខ 0 ដល់ 19
+
+- id: en-thirty
+  en: thirty
+  km: សាមសិប (30)
+  ctx: 🔢 រាប់លេខ
+  dir: LS
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {thirteen} (ដប់បី)
+  find: "30, ៣០, number, លេខ, រាប់លេខ"
+  art: n30
+  heading: លេខធំ និងចំនួន
+
+- id: en-10-in-total
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: That's $10 in total
+  km: សរុបដប់ដុល្លារ
+  ctx: 🍜 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: និយាយខ្លីៗថា {That's $10} ក៏បាន
+  scene: ភ្ញៀវសួរថាត្រូវបង់ប៉ុន្មាន។ អាវ 6 ដុល្លារ មួក 4 ដុល្លារ។
+  find: altogether, all together, sum, bill, ទាំងអស់, គិតលុយ
+
+- id: en-dollars-or-riel
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: Dollars or riel?
+  km: ដុល្លារ ឬរៀល?
+  ctx: 🛍️ ពេលបង់លុយ
+  dir: LS
+  band: 2
+  spk: f
+  note: លើកសំឡេងឡើងត្រង់ {dollars} រួចទម្លាក់ចុះត្រង់ {riel}
+  reply: Dollars, please | ដុល្លារ
+  scene: អ្នកត្រូវអាប់លុយឲ្យភ្ញៀវ។ ក្នុងថតមានទាំងលុយខ្មែរ ទាំងលុយអាមេរិក។
+  also: [en-ride-change-in-riel]
+  find: currency, US dollars, លុយខ្មែរ, លុយអាមេរិក, លុយដុល្លារ
+  art: dollars-or-riel
+
+- id: en-have-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: Do you have change?
+  km: មានលុយអាប់ទេ?
+  gloss: I do = ខ្ញុំមាន
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: បើគេចង់ដូរលុយធំយកលុយរាយ គេសួរថា {Do you have change for a twenty?}
+  reply: Yes, I do | បាទ/ចាស មាន
+  find: small bills, small money, លុយរាយ, ដូរលុយ
+
+- id: en-no-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: I don't have change
+  km: ខ្ញុំអត់មានលុយអាប់ទេ
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  note: ថែម {Sorry} នៅខាងមុខ ស្តាប់ទៅគួរសមជាង
+  scene: តម្លៃ 2 ដុល្លារ ភ្ញៀវហុចលុយ 100 ដុល្លារមក។ ក្នុងថតអ្នកនៅសល់តែ 5 ដុល្លារ។
+  spk: f
+  also: [en-smaller-bills]
+  find: small bills, no small money, លុយរាយ, អត់មានអាប់
+  art: no-change
+
+- id: en-smaller-bills
+  heading: បង់លុយ និងអាប់លុយ
+  en: Do you have smaller bills?
+  km: មានលុយរាយទេ?
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: លុយក្រដាស ជនជាតិអាមេរិកហៅថា {bills} អង់គ្លេសហៅថា {notes}
+  chunks: Do you have | smaller bills?
+  find: small money, change, notes, លុយតូច, លុយអាប់
+  art: small-notes-q
+
+- id: en-color-in-green
+  heading: ពណ៌
+  en: Do you have this in green?
+  km: មានពណ៌បៃតងទេ?
+  gloss: only = មានតែ | this = អានេះ | in = ពណ៌ | or = ឬ
+  ctx: 🛍️ ទិញអាវនៅបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរពណ៌បាន៖ {in yellow}, {in brown}, {in pink}
+  reply: Sorry, only brown or gray | សុំទោស មានតែពណ៌ត្នោត ឬប្រផេះ
+  reply_by: them
+  scene: អ្នកចូលចិត្តអាវមួយក្នុងហាង តែវាពណ៌ក្រហម។ អ្នកចង់បានពណ៌ដូចស្លឹកឈើ។
+  find: color, clothes, shop, size, ពណ៌, បៃតង, ទិញអាវ, ត្នោត, ប្រផេះ
+  chunks: Do you have this | in green?
+  since: 2026-12
+
+- id: en-whats-your-favorite-color
+  heading: ពណ៌
+  en: What's your favorite color?
+  km: ចូលចិត្តពណ៌អីជាងគេ?
+  gloss: what's = អី | favorite = ចូលចិត្តជាងគេ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: Purple. How about you? | ពណ៌ស្វាយ ចុះអ្នកវិញ?
+  scene: អ្នកចង់ទិញកាបូបជូនមិត្តបរទេស។ មានក្រហម ខៀវ លឿង អត់ដឹងយកមួយណា។
+  find: like, gift, purple, ពណ៌ស្វាយ, ចូលចិត្ត, កាដូ
+  since: 2026-12
+
+- id: en-pink-looks-good-on-you
+  heading: ពណ៌
+  en: Pink looks good on you
+  km: ពណ៌ផ្កាឈូកសមនឹងអ្នកណាស់
+  gloss: really = មែនអី | looks good on = សមនឹង
+  ctx: 👗 មិត្តពាក់អាវថ្មី
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរពណ៌បាន៖ {Blue looks good on you}
+  reply: Really? Thank you! | មែនអី? អរគុណ!
+  scene: មិត្តបរទេសស្លៀករ៉ូបថ្មី ពណ៌ដូចត្របកឈូក ស្អាតណាស់។
+  also: [en-shop-looks-good]
+  find: compliment, dress, clothes, beautiful, សរសើរ, ស្អាត, ផ្កាឈូក, សម
+  since: 2026-12
+
+- id: en-wearing-a-yellow-shirt
+  heading: ពណ៌
+  en: I'm wearing a yellow shirt
+  km: ខ្ញុំពាក់អាវពណ៌លឿង
+  ctx: 📱 ណាត់ជួបលើកដំបូង
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរតាមពណ៌អាវអ្នក៖ {a black shirt}, {a green dress}
+  scene: ជនបរទេសដែលអ្នកណាត់ជួប រកអ្នកអត់ឃើញ។ អាវអ្នកពណ៌ដូចស្វាយទុំ។
+  find: clothes, meet, find me, ពណ៌លឿង, អាវ, ណាត់ជួប, រកគ្នា
+  since: 2026-12
+
+- id: en-the-lights-green
+  heading: ពណ៌
+  en: The light's green!
+  km: ភ្លើងបៃតងហើយ!
+  gloss: light's = ភ្លើងស្តុប
+  ctx: 🚦 នៅភ្លើងស្តុប
+  dir: LS
+  band: 2
+  spk: m
+  note: "ខ្មែរខ្លះហៅភ្លើងខៀវ តែអង់គ្លេសហៅ {green} មិនមែន {blue} ទេ"
+  scene: ឡានពីក្រោយស៊ីផ្លេខ្លាំងៗ។ មិត្តបរទេសបើកឡាន តែនៅមើលទូរស័ព្ទ អត់មើលភ្លើងស្តុប។
+  find: traffic light, red light, go, drive, ភ្លើងស្តុប, បៃតង, ភ្លើងខៀវ, ទៅបាន, បើកឡាន
+  since: 2026-12
+
+- id: en-your-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: Here's your change
+  km: នេះលុយអាប់
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s នៅចុងពាក្យ {Here's}
+  scene: ភ្ញៀវទិញអស់ 7 ដុល្លារ គាត់ឲ្យលុយ 10 ដុល្លារ។ អ្នកហុច 3 ដុល្លារទៅគាត់វិញ។
+  also: [en-food-here-you-are]
+  find: money back, give back, លុយសល់, អាប់លុយ
+
+- id: en-keep-the-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: Keep the change
+  km: អត់បាច់អាប់ទេ
+  ctx: 🛺 ភ្ញៀវបង់លុយ
+  dir: L
+  band: 2
+  spk: m
+  note: លុយដែលនៅសល់ ភ្ញៀវឲ្យជាធីប
+  reply: Thank you! | អរគុណ
+  find: tip, extra money, ធីប, លុយអាប់, លុយសល់
+
+- id: en-pay-by-card
+  heading: បង់លុយ និងអាប់លុយ
+  en: Can I pay by card?
+  km: បង់តាមកាតបានទេ?
+  ctx: ☕ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះសួរថា {Do you take cards?}
+  reply: Sorry, cash only | សុំទោស យកតែលុយសុទ្ធ
+  find: credit card, Visa, debit card, កាតធនាគារ, ឆូតកាត
+
+- id: en-cash-only
+  heading: បង់លុយ និងអាប់លុយ
+  en: Sorry, cash only
+  km: សុំទោស យកតែលុយសុទ្ធ
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ភ្ញៀវអត់មានលុយសុទ្ធ ប្រាប់គាត់ថា {There's an ATM nearby}
+  scene: ភ្ញៀវហុចកាតធនាគារមក។ ហាងអ្នកអត់មានម៉ាស៊ីនឆូតកាត អត់មាន QR ទេ។
+  find: no cards, no credit card, សាច់ប្រាក់, បង់លុយ
+
+- id: en-pay-with-aba
+  heading: បង់លុយ និងអាប់លុយ
+  en: You can pay by QR code
+  km: អាចស្កេនបង់លុយបាន
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  note: ភ្ញៀវទើបមកដល់ ច្រើនអត់ទាន់មានកម្មវិធីបង់លុយទេ។ សួរសិនក៏បាន៖ {Do you have ABA?}
+  scene: ភ្ញៀវអស់លុយសុទ្ធហើយ តែគាត់កាន់ទូរស័ព្ទ។ គាត់រស់នៅភ្នំពេញយូរហើយ។
+  also: [en-scan-here]
+  find: QR, KHQR, ABA, bank transfer, វេរលុយ, ស្កេន, ចូល ABA, ចូលABA
+  spk: f
+
+- id: en-scan-here
+  heading: បង់លុយ និងអាប់លុយ
+  en: Scan here, please
+  km: សូមស្កេនត្រង់នេះ
+  gloss: here = ត្រង់នេះ
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  scene: ភ្ញៀវលើកទូរស័ព្ទចង់បង់លុយ តែរកកូដ QR អត់ឃើញ។ អ្នកចង្អុលឲ្យគាត់មើល។
+  also: [en-right-here]
+  find: QR code, KHQR, ABA, pay, បង់លុយ, ស្កេនបង់លុយ
+
+# --- band 3 ---
+
+- id: en-best-price
+  heading: តថ្លៃ
+  en: That's the lowest price
+  km: ហ្នឹងថោកបំផុតហើយ
+  gloss: the lowest = ថោកបំផុត
+  ctx: 🛍️ ភ្ញៀវតថ្លៃ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយ {Sorry, that's my best price} ស្តាប់ទៅគួរសមជាង
+  scene: ភ្ញៀវតថ្លៃបីដងហើយ នៅតែចង់ឲ្យចុះទៀត។ បើចុះទៀត អ្នកខាតហើយ។
+  also: [en-shop-final-price]
+  find: best price, final price, last price, តថ្លៃ, ដាច់តម្លៃ
+
+- id: en-its-free
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's free
+  km: អត់គិតលុយទេ
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{free} មានន័យថា ទំនេរ ក៏បាន ដូចជា {Are you free tomorrow?}"
+  scene: ភ្ញៀវសុំទឹកមួយកែវទៀត ហើយសួរថាថ្លៃប៉ុន្មាន។ ហាងអ្នកឲ្យភ្ញៀវផឹកទឹកតាមចិត្ត។
+  find: no charge, free of charge, complimentary, ឥតគិតថ្លៃ, មិនយកលុយ
+  art: free-no-charge
+
+- id: en-how-much-should-i-tip
+  heading: បង់លុយ និងអាប់លុយ
+  en: How much should I tip?
+  km: គួរឲ្យធីបប៉ុន្មាន?
+  gloss: tip = ឲ្យធីប
+  ctx: 💵 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{It's up to you} គឺឲ្យគេសម្រេចខ្លួនឯង ស្តាប់ទៅគួរសម មិនមែនធ្វើព្រងើយទេ"
+  reply: It's up to you | ស្រេចតែអ្នក
+  find: tipping, service charge, extra money, លុយទឹកតែ, ឲ្យលុយ
+  since: 2026-12
+
+- id: en-its-40000-riel
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's 40,000 riel
+  km: បួនម៉ឺនរៀល
+  gloss: "40,000 = បួនម៉ឺន"
+  ctx: 🛍️ ប្រាប់តម្លៃ
+  dir: LS
+  band: 2
+  spk: f
+  note: ម៉ឺន អង់គ្លេសរាប់ជាដប់ពាន់៖ មួយម៉ឺន {ten thousand} បួនម៉ឺន {forty thousand}
+  find: "40000, forty thousand, price, តម្លៃ, លុយខ្មែរ"
+  since: 2026-12
+
+- id: en-fifteen-or-fifty
+  heading: លេខធំ និងចំនួន
+  en: Fifteen or fifty?
+  km: ដប់ប្រាំ ឬហាសិប?
+  ctx: 🔢 ស្តាប់លេខអត់ច្បាស់
+  dir: S
+  band: 2
+  spk: m
+  note: "{fifteen} សង្កត់សំឡេងខាងចុង {fifty} សង្កត់ខាងដើម"
+  reply: Fifteen. One five. | ដប់ប្រាំ លេខមួយ លេខប្រាំ
+  reply_by: them
+  scene: គេប្រាប់តម្លៃ តែអ្នកស្តាប់អត់ច្បាស់ថា 15 ឬ 50។
+  also: [en-say-again]
+  find: "15, 50, which number, លេខ, តម្លៃ"
+  since: 2026-12
+
+- id: en-payment-didnt-go-through
+  heading: បញ្ហាបង់លុយ
+  en: The payment didn't go through
+  km: លុយអត់ចូលទេ
+  gloss: didn't = អត់ | go through = ចូល
+  ctx: 📱 ពេលស្កេនបង់លុយ
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយពីលុយ អត់និយាយពីភ្ញៀវ អញ្ចឹងគេអត់អន់ចិត្តទេ
+  find: QR, failed, scan, transfer, ABA, វេរលុយ, ស្កេន
+  since: 2026-12
+
+- id: en-dark-blue-or-black
+  heading: ពណ៌
+  en: Is this dark blue or black?
+  km: អានេះពណ៌ខៀវចាស់ ឬពណ៌ខ្មៅ?
+  gloss: this = អានេះ | dark = ចាស់ | dark = ចាស់
+  ctx: 👕 មើលពណ៌អត់ច្បាស់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{dark blue} ខៀវចាស់ {light blue} ខៀវខ្ចី"
+  reply: Dark blue | ខៀវចាស់
+  reply_by: them
+  scene: អ្នកកាន់អាវមួយ ងាកទៅរកអ្នកលក់។ ហាងងងឹតបន្តិច មើលពណ៌អត់ដាច់។
+  find: color, light blue, navy, ពណ៌, ខៀវ, ខ្មៅ, ខៀវខ្ចី
+  since: 2026-12
+
+- id: en-have-a-lighter-color
+  heading: ពណ៌
+  en: Do you have a lighter color?
+  km: មានពណ៌ខ្ចីជាងនេះទេ?
+  gloss: lighter = ខ្ចីជាង | light = ខ្ចី | or = ឬ
+  ctx: 🛍️ កំពុងរើសពណ៌
+  dir: LS
+  band: 3
+  spk: f
+  note: ចង់បានពណ៌ចាស់ជាង និយាយថា {a darker color}
+  reply: Yes, light green or pink | មាន បៃតងខ្ចី ឬផ្កាឈូក
+  reply_by: them
+  scene: អ្នករើសថ្នាំលាបជញ្ជាំង។ ពណ៌បៃតងដែលគេឲ្យមើលចាស់ពេក លាបទៅបន្ទប់មុខជាងងឹត។
+  find: darker, paint, clothes, nails, ពណ៌ខ្ចី, ពណ៌ចាស់, រើសពណ៌
+  since: 2026-12
+
+- id: en-the-gold-one-or-the-silver-one
+  heading: ពណ៌
+  en: The gold one or the silver one?
+  km: យកអាពណ៌មាស ឬអាពណ៌ប្រាក់?
+  gloss: gold = ពណ៌មាស | one = អា | or = ឬ | silver = ពណ៌ប្រាក់ | one = អា | gold = ពណ៌មាស | one = អា
+  ctx: ⌚ មានពីរពណ៌
+  dir: LS
+  band: 3
+  spk: m
+  note: "{gold} ជាពណ៌ក៏បាន ជាមាសពិតក៏បាន៖ {Is it real gold?}"
+  reply: The gold one, please | យកអាពណ៌មាស
+  scene: មិត្តបរទេសសុំឲ្យអ្នកជួយរើសនាឡិកា។ ក្នុងទូមានពីរ ម៉ូតដូចគ្នា ពណ៌ផ្សេងគ្នា។
+  find: jewelry, watch, ring, color, មាស, ប្រាក់, នាឡិកា, គ្រឿងអលង្ការ
+  since: 2026-12
+
+- id: en-i-already-paid
+  heading: បញ្ហាបង់លុយ
+  en: I already paid
+  km: ខ្ញុំបង់លុយហើយ
+  ctx: 🛍️ ពេលគិតលុយ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Can you show me? | បង្ហាញឲ្យខ្ញុំមើលបានទេ?
+  scene: បុគ្គលិកម្នាក់មកសុំលុយអ្នក។ អម្បាញ់មិញ អ្នកហុចលុយឲ្យម្នាក់ទៀតហើយ។
+  find: pay, bill, check, ឲ្យលុយរួចហើយ
+  since: 2026-12
+  art: paid-already
+
+- id: en-did-you-already-pay
+  heading: បញ្ហាបង់លុយ
+  en: Excuse me, did you already pay?
+  km: សុំទោសបន្តិច គិតលុយហើយឬនៅ?
+  ctx: 🍜 ភ្ញៀវហៀបនឹងទៅ
+  dir: S
+  band: 3
+  spk: f
+  note: សួរបែបនេះ ភ្ញៀវអត់អន់ចិត្តទេ។ បើគេអត់ទាន់បង់មែន គេនឹងនឹកឃើញឯង
+  scene: ភ្ញៀវញ៉ាំរួច ក្រោកដើរចេញទៅមាត់ទ្វារ។ អ្នកអត់ឃើញលុយនៅលើតុទេ។
+  find: bill, check, forgot to pay, haven't paid, បង់លុយ
+  since: 2026-12
+
+- id: en-wrong-change
+  heading: បញ្ហាបង់លុយ
+  en: You gave me the wrong change
+  km: អាប់លុយខុសហើយ
+  ctx: 🛍️ ភ្ញៀវរាប់លុយ
+  dir: L
+  band: 3
+  spk: m
+  reply: Sorry, let me check | សុំទោស ចាំខ្ញុំមើលសិន
+  find: short, missing money, លុយខ្វះ, លុយអាប់
+  since: 2026-12
+
+- id: en-you-said-three-dollars
+  heading: បញ្ហាបង់លុយ
+  en: You said $3!
+  km: ក្រែងអម្បាញ់មិញថាបីដុល្លារ!
+  ctx: 🛺 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: លើកក្រោយ បង្ហាញលេខលើទូរស័ព្ទសិន ហើយសួរថា {Is $5 OK?}
+  reply: Sorry, I said $5 | សុំទោស ខ្ញុំថាប្រាំដុល្លារ
+  find: price, wrong price, agreed, តម្លៃ
+  since: 2026-12
+
+- id: en-you-gave-me-too-much
+  heading: បញ្ហាបង់លុយ
+  en: You gave me too much
+  km: ឲ្យលុយលើសហើយ
+  ctx: 🛍️ ពេលរាប់លុយ
+  dir: LS
+  band: 3
+  spk: m
+  scene: តម្លៃប្រាំដុល្លារ តែភ្ញៀវហុចប្រាំដុល្លារពីរសន្លឹកជាប់គ្នា។
+  find: extra, money back, overpaid, អាប់លុយ
+  since: 2026-12
+
+- id: en-ill-pay-you-tomorrow
+  heading: បញ្ហាបង់លុយ
+  en: I'll pay you tomorrow
+  km: ស្អែកចាំខ្ញុំបង់ឲ្យណា
+  gloss: you = ឲ្យអ្នក
+  ctx: 💬 ជនបរទេសប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  reply: Sorry, I need it today | សុំទោស ខ្ញុំត្រូវការថ្ងៃនេះ
+  find: owe, later, debt, ជំពាក់, ថ្ងៃស្អែក
+  since: 2026-12
+
+- id: en-get-a-receipt
+  heading: បង់លុយ និងអាប់លុយ
+  en: Can I get a receipt, please?
+  km: សុំវិក្កយបត្រមួយបានទេ?
+  ctx: 🧾 ពេលបង់លុយ
+  dir: LS
+  band: 2
+  spk: m
+  note: អក្សរ p ក្នុងពាក្យ {receipt} គេអត់អានទេ
+  reply: Sure, one moment | បាន ចាំបន្តិច
+  scene: អ្នកទិញសម្ភារៈឲ្យកន្លែងធ្វើការ។ ថៅកែចង់ឃើញក្រដាសបញ្ជាក់តម្លៃ។
+  find: bill, invoice, proof, ប៊ុង, ក្រដាសបង់លុយ, បង្កាន់ដៃ
+  since: 2026-12
+  art: can-i-have-a-receipt
+
+- id: en-how-much-are-these
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: How much are these?
+  km: ទាំងនេះប៉ុន្មាន?
+  gloss: are = តើ | they're = វា
+  ctx: 🛍️ ភ្ញៀវសួរ
+  cue: 🛍️ អ្នកជាអ្នកទិញ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{these} ប្រើពេលសួរថ្លៃរបស់ច្រើន។ ពេលឆ្លើយ ថែម {each} នៅខាងចុង គេដឹងថាជាថ្លៃមួយៗ"
+  reply: They're $3 each | មួយ បីដុល្លារ
+  find: price, cost, how much for these, តម្លៃ, ថ្លៃប៉ុន្មាន
+  since: 2026-12
+
+- id: en-its-1-50
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: It's $1.50
+  km: មួយដុល្លារកន្លះ
+  gloss: "$1.50 = មួយដុល្លារកន្លះ"
+  ctx: 🛍️ ប្រាប់តម្លៃ
+  dir: LS
+  band: 2
+  spk: m
+  note: គេនិយាយថា {a dollar fifty} ឬខ្លីៗថា {one fifty}
+  find: a dollar fifty, one fifty, price, តម្លៃ, ១.៥០
+  since: 2026-12
+  art: price-1-50
+
+- id: en-pay-by-qr
+  heading: បង់លុយ និងអាប់លុយ
+  en: Can I pay by QR code?
+  km: ស្កេនបង់លុយបានទេ?
+  ctx: ☕ នៅកន្លែងគិតលុយ
+  dir: LS
+  band: 2
+  spk: m
+  note: ខ្លះសួរខ្លីៗថា {Can I scan?}
+  reply: Yes, scan here | បាន ស្កេនត្រង់នេះ
+  scene: អ្នកលក់កាហ្វេនៅក្រៅប្រទេសប្រាប់តម្លៃ។ អ្នកអត់មានលុយសុទ្ធ មានតែទូរស័ព្ទ។
+  find: scan, KHQR, ABA, Bakong, ឃ្យូអ័រ, បាគង
+  since: 2026-12
+  art: can-scan
+
+- id: en-cash-or-qr
+  heading: បង់លុយ និងអាប់លុយ
+  en: Cash or QR?
+  km: លុយសុទ្ធ ឬស្កេន?
+  ctx: 🛍️ នៅកន្លែងគិតលុយ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេងខ្យល់ខាងចុង {cash} កុំឲ្យដូច {cat}
+  reply: QR, please | ស្កេន
+  reply_by: them
+  scene: ភ្ញៀវរើសឥវ៉ាន់រួចហើយ គាត់បើកកាបូបលុយ។ អ្នកចង់ដឹងថាគាត់បង់លុយតាមណា។
+  find: payment, scan, KHQR, ABA, បង់លុយ, សាច់ប្រាក់
+  since: 2026-12
+  also: [en-how-like-to-pay]
+
+- id: en-can-you-do-8
+  heading: តថ្លៃ
+  topic: shop
+  en: Can you do $8?
+  km: ប្រាំបីដុល្លារបានទេ?
+  gloss: do = លក់
+  ctx: 🛍️ ពេលតថ្លៃ
+  dir: L
+  band: 2
+  spk: m
+  note: "{do} នៅទីនេះ គឺសួរថាលក់ថ្លៃហ្នឹងបានអត់។ ខ្លះសួរថា {How about $8?}"
+  reply: Sorry, I can't | សុំទោស អត់បានទេ
+  find: bargain, how about, discount, តថ្លៃ, ចុះថ្លៃ
+  since: 2026-12
+
+- id: en-whats-your-best-price
+  heading: តថ្លៃ
+  topic: shop
+  en: What's your best price?
+  km: ដាច់ប៉ុន្មាន?
+  gloss: what's = អី | do = លក់
+  ctx: 🛍️ ពេលតថ្លៃ
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះសួរខ្លីៗថា {Best price?} គឺចង់ឲ្យចុះថ្លៃ
+  reply: I can do $8 | លក់ឲ្យប្រាំបីដុល្លារ
+  find: last price, lowest price, bargain, discount, តថ្លៃ, ចុះថ្លៃ
+  since: 2026-12
+
+- id: en-how-much-for-two
+  heading: តថ្លៃ
+  topic: shop
+  en: How much for two?
+  km: យកពីរប៉ុន្មាន?
+  gloss: for = សម្រាប់ | for = ក្នុងតម្លៃ
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវប្រហែលចង់បានថ្លៃពិសេស ព្រោះគាត់ទិញច្រើនជាងមួយ
+  reply: Two for $5 | ពីរ យកប្រាំដុល្លារ
+  find: two for, discount, bargain, ទិញពីរ, តថ្លៃ
+  since: 2026-12
+
+- id: en-how-much-per-kilo
+  heading: សួរ និងប្រាប់តម្លៃ
+  topic: shop
+  en: How much per kilo?
+  km: មួយគីឡូប៉ុន្មាន?
+  gloss: a = ក្នុងមួយ
+  ctx: 🥭 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: ក៏អាចឮ {How much is a kilo?}
+  reply: It's $2 a kilo | មួយគីឡូពីរដុល្លារ
+  find: kilogram, kg, weight, គីឡូក្រាម, ថ្លឹង
+  since: 2026-12
+
+- id: en-it-went-through
+  heading: បង់លុយ និងអាប់លុយ
+  en: OK, it went through
+  km: អូខេ វេររួចហើយ
+  gloss: went through = វេររួចហើយ | got it = ទទួលបានហើយ
+  ctx: 📱 ភ្ញៀវកំពុងបង់លុយ
+  dir: L
+  band: 2
+  spk: m
+  note: "{went through} និយាយពេលវេរលុយ ឬឆូតកាតបានហើយ"
+  reply: Got it, thank you! | ចូលហើយ អរគុណ!
+  find: payment, transfer, paid, បង់រួច, ផ្ទេរលុយ
+  since: 2026-12
+
+- id: en-havent-received-it
+  heading: បញ្ហាបង់លុយ
+  en: I haven't received it yet
+  km: ខ្ញុំអត់ទាន់ទទួលបានទេ
+  gloss: haven't = អត់ទាន់ | yet = នៅឡើយ
+  ctx: 📱 ចាំលុយវេរចូល
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង t និង d ខាងចុង {haven't received}។ ខ្លីជាងនេះ {Not yet}
+  scene: ភ្ញៀវថាវេរលុយហើយ តែទូរស័ព្ទអ្នកអត់ទាន់លោតសារទេ។
+  also: [en-not-yet, en-payment-didnt-go-through]
+  find: payment, transfer, not yet, លុយអត់ទាន់ចូល, ផ្ទេរលុយ
+  since: 2026-12
+
+- id: en-thirteen
+  heading: លេខ 0 ដល់ 19
+  en: thirteen
+  km: ដប់បី (13)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {thirty} (សាមសិប)
+  find: number, លេខ, ១៣, fourteen, sixteen, seventeen, eighteen, nineteen
+  since: 2026-12
+
+- id: en-fourteen
+  heading: លេខ 0 ដល់ 19
+  en: fourteen
+  km: ដប់បួន (14)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {forty} (សែសិប)
+  find: "14, ១៤, number, លេខ"
+  since: 2026-12
+
+- id: en-sixteen
+  heading: លេខ 0 ដល់ 19
+  en: sixteen
+  km: ដប់ប្រាំមួយ (16)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {sixty} (ហុកសិប)
+  find: "16, ១៦, number, លេខ"
+  since: 2026-12
+
+- id: en-seventeen
+  heading: លេខ 0 ដល់ 19
+  en: seventeen
+  km: ដប់ប្រាំពីរ (17)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {seventy} (ចិតសិប)
+  find: "17, ១៧, number, លេខ"
+  since: 2026-12
+
+- id: en-eighteen
+  heading: លេខ 0 ដល់ 19
+  en: eighteen
+  km: ដប់ប្រាំបី (18)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {eighty} (ប៉ែតសិប)
+  find: "18, ១៨, number, លេខ"
+  since: 2026-12
+
+- id: en-nineteen
+  heading: លេខ 0 ដល់ 19
+  en: nineteen
+  km: ដប់ប្រាំបួន (19)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងចុង កុំឲ្យច្រឡំនឹង {ninety} (កៅសិប)
+  find: "19, ១៩, number, លេខ"
+  since: 2026-12
+
+- id: en-forty
+  heading: លេខធំ និងចំនួន
+  en: forty
+  km: សែសិប (40)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {fourteen}
+  find: number, លេខ, ៤០
+  since: 2026-12
+  art: n40
+
+- id: en-sixty
+  heading: លេខធំ និងចំនួន
+  en: sixty
+  km: ហុកសិប (60)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {sixteen}
+  find: number, លេខ, ៦០
+  since: 2026-12
+  art: n60
+
+- id: en-seventy
+  heading: លេខធំ និងចំនួន
+  en: seventy
+  km: ចិតសិប (70)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {seventeen}
+  find: number, លេខ, ៧០
+  since: 2026-12
+  art: n70
+
+- id: en-eighty
+  heading: លេខធំ និងចំនួន
+  en: eighty
+  km: ប៉ែតសិប (80)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {eighteen}
+  find: number, លេខ, ៨០
+  since: 2026-12
+  art: n80
+
+- id: en-ninety
+  heading: លេខធំ និងចំនួន
+  en: ninety
+  km: កៅសិប (90)
+  ctx: 🔢 រាប់លេខ
+  dir: L
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងខាងដើម កុំឲ្យច្រឡំនឹង {nineteen}
+  find: number, លេខ, ៩០
+  since: 2026-12
+  art: n90
+
+- id: en-how-much-for-both-of-us
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: How much for both of us?
+  km: ពីរនាក់អស់ប៉ុន្មាន?
+  ctx: 💵 មកពីរនាក់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{both} គឺទាំងពីរ។ ចុងពាក្យ ដាក់ចុងអណ្តាតរវាងធ្មេញ ហើយផ្លុំខ្យល់"
+  reply: It's $8 for both | ពីរនាក់ប្រាំបីដុល្លារ
+  scene: អ្នកទៅលេងកោះជាមួយមិត្តម្នាក់។ អ្នកចង់ដឹងថ្លៃទូកសរុប មុនឡើង។
+  also: [en-how-much]
+  find: two people, price, total, cost, តម្លៃ, ថ្លៃពីរនាក់, សរុប
+  since: 2026-12
+
+- id: en-does-that-cost-extra
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: Does that cost extra?
+  km: អាហ្នឹងគិតលុយថែមទេ?
+  ctx: 💵 មុនយល់ព្រម
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង t នៅចុង {cost}
+  reply: No, it's included | អត់ទេ គិតរួមហើយ
+  scene: អ្នកទិញទូរស័ព្ទថ្មី។ អ្នកលក់ថាចាំគាត់បិទកញ្ចក់ការពារអេក្រង់ឲ្យដែរ តែអត់និយាយពីលុយទេ។
+  find: additional, more money, free, included, ថែមលុយ, គិតថែម, ថ្លៃបន្ថែម
+  since: 2026-12
+
+- id: en-whats-included-in-the-price
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: What's included in the price?
+  km: តម្លៃហ្នឹងគិតទាំងអីខ្លះ?
+  ctx: 💵 មុនកក់
+  dir: LS
+  band: 3
+  spk: m
+  note: សួរមុនបង់លុយ ដើម្បីកុំឲ្យគេគិតថែមពេលក្រោយ។ កុំភ្លេចសំឡេង d នៅចុង {included}
+  scene: បន្ទប់ជួល 100 ដុល្លារមួយខែ តែម្ចាស់ផ្ទះអត់និយាយពីទឹក ភ្លើង ឬវ៉ាយហ្វាយសោះ។
+  find: include, extra, package, rent, គិតទាំង, រួមទាំង, បង់ផ្សេង
+  since: 2026-12
+
+- id: en-how-like-to-pay
+  heading: បង់លុយ និងអាប់លុយ
+  en: How would you like to pay?
+  km: ចង់បង់លុយតាមអីដែរ?
+  ctx: 💵 ពេលគិតលុយ
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរខ្លីៗថា {Cash or card?} ក៏បាន
+  reply: By card, please | តាមកាត
+  reply_by: them
+  scene: ភ្ញៀវយល់ព្រមតម្លៃហើយ។ កន្លែងអ្នកទទួលលុយសុទ្ធ កាត និងស្កេន។
+  also: [en-cash-or-qr]
+  chunks: How would you like | to pay?
+  gloss: how = តាមអី | would you like to = អ្នកចង់
+  find: payment, cash, card, QR, លុយសុទ្ធ, ស្កេន, គិតលុយ
+  since: 2026-12
+
+- id: en-think-theres-a-mistake
+  heading: បញ្ហាបង់លុយ
+  en: I think there's a mistake
+  km: ដូចជាមានច្រឡំអីបន្តិចហើយ
+  gloss: mistake = ច្រឡំ | really = មែនអី | check = មើល
+  ctx: 💵 ពេលមើលលុយ ឬវិក្កយបត្រ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយបែបនេះគួរសម ព្រោះអត់បន្ទោសអ្នកណាទេ។ ប្រើពេលវិក្កយបត្រខុសក៏បាន
+  reply: Really? Let me check | មែនអី? ចាំខ្ញុំមើល
+  reply_by: them
+  scene: ក្រដាសប្រាក់ខែថាអ្នកឈប់បីថ្ងៃ តែអ្នកឈប់តែមួយថ្ងៃទេ។ អ្នកទៅប្រាប់ថៅកែ អត់ចង់បន្ទោសគេ។
+  also: [en-job-pay-short]
+  find: wrong, bill, salary, error, ខុស, គិតលុយខុស, លុយខ្វះ, ប្រាក់ខែ
+  since: 2026-12
+
+- id: en-you-forgot-your-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: You forgot your change!
+  km: ភ្លេចយកលុយអាប់ហើយ!
+  ctx: 💵 គេកំពុងដើរចេញ
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវយកថង់ ដើរចេញភ្លាម។ លុយ 7 ដុល្លាររបស់គាត់នៅក្នុងដៃអ្នកនៅឡើយ។
+  also: [en-your-change]
+  find: money back, come back, left, លុយសល់, លុយអាប់, អាប់លុយ
+  since: 2026-12
+
+- id: en-how-much-in-riel
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: How much is that in riel?
+  km: គិតជារៀលប៉ុន្មាន?
+  gloss: in = ជា | 20,000 = ពីរម៉ឺន
+  ctx: 💵 គេចង់បង់លុយ
+  dir: L
+  band: 2
+  spk: m
+  reply: 20,000 riel | ពីរម៉ឺនរៀល
+  find: exchange, dollars, convert, local money, លុយខ្មែរ, លុយរៀល, ដុល្លារ
+  since: 2026-12
+
+- id: en-ill-go-get-change
+  heading: បង់លុយ និងអាប់លុយ
+  en: I'll go get change
+  km: ចាំខ្ញុំទៅរកលុយអាប់
+  gloss: get = រក | change = លុយអាប់
+  ctx: 💵 ជាមួយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: ត្រង់នេះ {change} គឺលុយអាប់ មិនមែនផ្លាស់ប្តូរទេ
+  reply: OK, I'll wait here | អូខេ ខ្ញុំចាំនៅនេះ
+  reply_by: them
+  scene: ឥវ៉ាន់ថ្លៃ 3 ដុល្លារ ភ្ញៀវហុច 50 ដុល្លារមក។ ក្នុងថតអ្នកអត់មានគ្រប់ទេ តែតូបក្បែរមាន។
+  also: [en-no-change, en-smaller-bills, en-wait-a-moment, en-be-right-back]
+  find: break a bill, small bills, next stall, ដូរលុយ, លុយរាយ, លុយតូច
+  since: 2026-12
+
+- id: en-show-me-the-payment
+  heading: បញ្ហាបង់លុយ
+  en: Can you show me the payment?
+  km: សុំមើលរូបវេរលុយបន្តិចបានទេ?
+  ctx: 📱 ភ្ញៀវថាស្កេនហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយ {Could you} ជំនួស {Can you} ស្តាប់ទៅគួរសមជាង
+  scene: ភ្ញៀវស្កេន ហើយថាបង់រួច តែទូរស័ព្ទអ្នកអត់លោតសារអីទេ។ គាត់នៅកាន់ទូរស័ព្ទនៅដៃ។
+  also: [en-havent-received-it, en-payment-didnt-go-through]
+  find: transfer, screenshot, ABA, QR, receipt, proof, ស្កេន, វេរលុយ, ចូលលុយ
+  since: 2026-12
+
+- id: en-not-paid-for-yet
+  heading: បញ្ហាបង់លុយ
+  en: Sorry, this isn't paid for yet
+  km: សុំទោស អានេះអត់ទាន់គិតលុយទេ
+  gloss: isn't = អត់ទាន់ | paid for = គិតលុយ | yet = នៅឡើយ
+  ctx: 🧣 ភ្ញៀវកំពុងដើរចេញ
+  dir: S
+  band: 4
+  spk: f
+  note: និយាយបែបនេះ អ្នកអត់បន្ទោសគេទេ គ្រាន់តែប្រាប់ថាអត់ទាន់គិតលុយ។ ភាគច្រើនគេគ្រាន់តែភ្លេច
+  reply: Oh! I'm so sorry! | អូ! សុំទោសណា!
+  reply_by: them
+  scene: ភ្ញៀវសាកព័ទ្ធក្រមានៅក រួចរើសអាវពីរ។ គាត់បង់តែថ្លៃអាវ ហើយដើរចេញទាំងក្រមានៅក។
+  also: [en-did-you-already-pay]
+  chunks: Sorry, | this isn't paid for yet
+  find: forgot to pay, take, steal, ភ្លេចបង់លុយ, អត់ទាន់បង់, លួច
+  since: 2026-12
+
+- id: en-whats-that-in-dollars
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: What's that in dollars?
+  km: គិតជាដុល្លារប៉ុន្មាន?
+  gloss: what's = អី | in = គិតជា
+  ctx: 💵 ឮតម្លៃជារៀល
+  dir: L
+  band: 3
+  spk: m
+  note: គិតងាយៗ 4,000 រៀលប្រហែលមួយដុល្លារ។ បើគិតមិនជាក់ ថែម {about} ពីមុខ
+  reply: About five dollars | ប្រហែលប្រាំដុល្លារ
+  find: exchange, convert, riel, USD, ប្តូរលុយ, រៀល, អត្រាប្តូរប្រាក់
+  since: 2026-12
+
+- id: en-hundred-thousand-riel
+  heading: សួរ និងប្រាប់តម្លៃ
+  en: A hundred thousand riel
+  km: ដប់ម៉ឺនរៀល
+  ctx: 💵 ប្រាប់តម្លៃធំ
+  dir: S
+  band: 3
+  art: n100000
+  spk: m
+  note: អង់គ្លេសអត់មានពាក្យម៉ឺនទេ គេរាប់ជាពាន់។ មួយម៉ឺនគឺ {ten thousand} ដប់ម៉ឺនគឺ {a hundred thousand}
+  find: big price, 100k, ten thousand, មួយសែន, មួយម៉ឺន, លុយរៀល
+  since: 2026-12
+
+- id: en-just-a-few
+  heading: លេខធំ និងចំនួន
+  en: Just a few
+  km: តែពីរបីទេ
+  gloss: just = តែ
+  ctx: 🔢 គេសួរថាយកប៉ុន្មាន
+  dir: LS
+  band: 3
+  spk: f
+  note: របស់រាប់បានប្រើ {a few}។ ទឹក ស្ករ ឬបាយ ប្រើ {a little}
+  scene: មិត្តហុចនំតូចៗមួយចានធំឲ្យ ហើយសួរថាយកប៉ុន្មាន។ យកតែមួយតិចពេក តែអ្នកក៏អត់ចង់យកច្រើនដែរ។
+  find: some, a little, how many, two or three, បន្តិចបន្តួច, ពីរបី, ខ្លះ
+  since: 2026-12
+
+- id: en-about-this-big
+  heading: លេខធំ និងចំនួន
+  en: About this big
+  km: ធំប្រហែលប៉ុណ្ណេះ
+  gloss: this = ប៉ុណ្ណេះ
+  ctx: 📏 គេសួរទំហំ
+  dir: LS
+  band: 3
+  spk: f
+  note: កម្ពស់ថា {this tall} ប្រវែងថា {this long}។ និយាយផង លើកដៃបង្ហាញផង
+  scene: អ្នកបាត់កាបូប មិត្តសួរថាទំហំប៉ុណ្ណា។ អ្នកអត់ដឹងជាសង់ទីម៉ែត្រទេ ក៏លើកដៃទាំងពីរបង្ហាញ។
+  find: size, how big, tall, long, ទំហំ, ប៉ុនណា, ប៉ុណ្ណា
+  since: 2026-12
+
+- id: en-how-tall-are-you
+  heading: លេខធំ និងចំនួន
+  en: How tall are you?
+  km: កម្ពស់ប៉ុន្មាន?
+  gloss: are you = អ្នក | meter = ម៉ែត្រ
+  ctx: 📏 គេសួរអ្នក
+  dir: L
+  band: 3
+  art: how-tall-are-you
+  spk: m
+  note: សួរទម្ងន់ គេថា {How much do you weigh?} ឆ្លើយថា {Fifty-two kilos}
+  reply: One meter sixty | មួយម៉ែត្រហុកសិប
+  find: height, weight, weigh, size, ទម្ងន់, ខ្ពស់, ម៉ែត្រ
+  since: 2026-12
+
+- id: en-couple-of-those
+  heading: លេខធំ និងចំនួន
+  topic: shop
+  en: Can I get a couple of those?
+  km: យកអាហ្នឹងពីរ
+  gloss: a couple of = ពីរ | those = អាហ្នឹង
+  ctx: 🛍️ ភ្ញៀវចង្អុលឥវ៉ាន់
+  dir: L
+  band: 3
+  spk: f
+  note: "{a couple} គឺពីរ។ ជួនកាលគេចង់បានពីរបី មិនច្បាស់ទេ សួរថា {Two?}"
+  reply: Sure. Here you go | បាន នេះណា
+  find: two, pair, buy, some, ពីរបី, ទិញ, យកពីរ
+  since: 2026-12

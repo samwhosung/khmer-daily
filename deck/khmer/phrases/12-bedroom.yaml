@@ -1,0 +1,804 @@
+# For adults: what couples say to each other in bed. The app hides all of this until someone turns it on in Settings.
+# Every phrase here counts as `adult: true` unless it says `adult: false`. What we don't write at all: STYLE.md "Limits".
+
+- id: kiss-me
+  km: ថើប បង មួយ
+  en: Give me a kiss
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong), មួយ: one}
+  scene: Your girlfriend is about to ride off to work, and you lean in and pucker up.
+  also: [kiss-please, kiss-cheek, kiss-lips]
+  woman: flip
+
+- id: kiss-cheek
+  km: ថើប ថ្ពាល់ បង មួយ
+  en: Kiss me on the cheek
+  ctx: 🔥 to her
+  dir: S
+  band: 3
+  note: "The classic Khmer kiss is a sniff: nose to cheek, breathe in ({ហិត})."
+  gloss: {ថ្ពាល់: cheek, បង: me (bong), មួយ: one}
+  woman: flip
+
+- id: come-hug
+  km: មក ឱប បង
+  en: Come give me a hug
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  gloss: {បង: me (bong)}
+  scene: Your girlfriend walks in after a terrible day, and you open your arms.
+  note: "Literally 'come hug me'. There's no 'give': {បង} at the end is you."
+  woman:
+    flip: true
+    note: "Literally 'come hug me'. There's no 'give': {បង} at the end is him."
+
+- id: lets-go-to-bed
+  km: តោះ ទៅ ដេក
+  en: Let's go to bed
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  scene: It's past eleven, the movie's over, and you're both yawning on the couch.
+  also: [come-to-bed]
+  note: "{តោះ} is 'let's', so it takes you both. {ទៅ ដេក ហើយ ណា} is only you, saying goodnight."
+
+# ---- bedroom & intimacy (partner)
+
+- id: come-to-bed
+  km: មក ដេក ណា
+  en: Come to bed
+  ctx: 🔥 either of you
+  dir: LS
+  band: 3
+  gloss: {ណា: "ok?"}
+  note: "{មក} = come here to me. {ទៅ} = go off. {តោះ} = let's."
+  scene: You're under the covers at midnight, and your [girlfriend|boyfriend] is still on the couch, scrolling on [her|his] phone.
+
+- id: lets-cuddle
+  km: តោះ ដេក ឱប គ្នា
+  en: Let's cuddle
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  answers: false
+  gloss: {ដេក: lie, គ្នា: each other}
+  find: "snuggle"
+
+- id: she-is-shy
+  km: អូន អៀន
+  en: I'm shy
+  ctx: 🔥 she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun)}
+  reply: កុំ អៀន ណា | Don't be shy
+  woman:
+    flip: true
+    scene: He wants to see your new swimsuit, and you're still behind the bathroom door.
+
+- id: so-sexy
+  km: អូន សិចស៊ី ណាស់
+  en: You're so sexy
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  gloss: {អូន: you (oun)}
+  scene: Your girlfriend comes out of the bathroom in a new silk nightie.
+  also: [nice-figure]
+  find: "youre hot, you look hot"
+  woman: flip
+
+- id: i-want-you
+  km: បង ចង់ បាន អូន
+  en: I want you
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  gloss: {បង: I (bong), បាន: have, អូន: you (oun)}
+  find: "horny, you turn me on"
+  woman: flip
+
+- id: she-wants-you
+  km: អូន ចង់ បាន បង
+  en: I want you
+  ctx: 🔥 she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), បាន: have, បង: you (bong)}
+  woman: flip
+
+- id: not-tonight
+  km: យប់ នេះ អត់ ទេ, អូន ហត់ ហើយ
+  en: Not tonight, I'm tired
+  ctx: 🔥 her, as you lean in
+  dir: L
+  band: 2
+  spk: f
+  gloss: {នេះ: this, អូន: I (oun), ទេ: (not)}
+  reply: អត់ អី ទេ, ដេក លក់ ស្រួល ណា | That's OK, sleep well
+  find: "not in the mood"
+  woman:
+    flip: true
+    ctx: 🔥 to him, as he leans in
+    scene: He's kissing your shoulder hopefully, and you've been on your feet since five this morning.
+    chunks: យប់ នេះ អត់ ទេ, | អូន ហត់ ហើយ
+
+- id: kiss-lips
+  km: ថើប មាត់ មក
+  en: Kiss me on the lips
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  gloss: {មាត់: lips, មក: (to me)}
+  find: "lets make out, snog"
+
+- id: shower-then-kiss
+  km: ងូតទឹក សិន ចាំ ថើប
+  en: Shower first, then kisses
+  ctx: 🔥 her, pushing you away
+  dir: L
+  band: 2
+  spk: f
+  gloss: {សិន: first, ចាំ: then}
+  woman:
+    flip: true
+    ctx: 🔥 to him, pushing him away
+    scene: He's back from soccer, dripping with sweat, and he's leaning in with his lips out.
+    chunks: ងូតទឹក សិន | ចាំ ថើប
+
+- id: early-night-wink
+  km: យប់ នេះ ដេក ឆាប់ ណា
+  en: Let's go to bed early tonight, OK?
+  ctx: 🔥 [her|him], with a look
+  dir: L
+  band: 2
+  spk: f|m
+  note: Not about sleep.
+  gloss: {នេះ: this, ឆាប់: early, ណា: "ok?"}
+
+- id: sleep-over-tonight
+  km: យប់ នេះ ដេក ជាមួយ បង ណា
+  en: Sleep with me tonight, OK?
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  note: "{ដេក ជាមួយ} also means exactly what it sounds like."
+  gloss: {នេះ: this, ដេក: sleep, បង: me (bong), ណា: "ok?"}
+  chunks: "យប់ នេះ | ដេក ជាមួយ បង ណា"
+  find: "stay over, stay the night, spend the night"
+  woman: flip
+
+- id: dont-go-stay
+  km: កុំ ទៅ ណា, នៅ ជាមួយ អូន
+  en: Don't go, stay with me
+  ctx: 🔥 her, as you get up
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ណា: anywhere, នៅ: stay, អូន: me (oun)}
+  woman:
+    flip: true
+    ctx: 🔥 to him, as he gets up
+    scene: It's late, and he's sitting on the edge of your bed, feeling around for his shoes.
+    chunks: កុំ ទៅ ណា, | នៅ ជាមួយ អូន
+
+- id: harder-bed
+  km: ខ្លាំងៗ
+  en: Harder
+  ctx: 🔥 either of you
+  cue: 🔥 in bed
+  dir: LS
+  band: 2
+
+- id: dont-stop
+  km: កុំ ឈប់
+  en: Don't stop
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+
+- id: you-ok-q
+  km: អូន អត់ អី ទេ?
+  en: Are you OK?
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  note: "If you're not sure of the answer, stop."
+  gloss: {អូន: you (oun), អី: anything, ទេ: "?"}
+  find: "are you alright, did i hurt you"
+  woman:
+    flip: true
+    note: "If you're not, say {ឈប់}: stop."
+    reply: អត់ អី ទេ | That's OK / it's nothing
+
+- id: on-my-period
+  km: អូន មក រដូវ
+  en: I've got my period
+  ctx: 🔥 she says it to you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អូន: I (oun), មក: came, រដូវ: period}
+  reply: តោះ ដេក ឱប គ្នា | Let's cuddle
+  find: "menstruation, tampon, pads"
+  woman:
+    flip: true
+    scene: He's in the mood, and you're curled up with cramps and a hot-water bottle.
+
+- id: wear-a-condom
+  km: ពាក់ ស្រោមអនាម័យ សិន
+  en: Put a condom on first
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  note: The joke word is {អាវ ភ្លៀង}, "raincoat". Expect giggles every rainy season.
+  scene: Clothes are coming off, and you want to be safe.
+  find: "protection, safe sex"
+
+- id: kiss-me-here
+  km: ថើប ត្រង់ នេះ
+  en: Kiss me here
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  gloss: {ត្រង់: right at, នេះ: here}
+
+- id: take-top-off
+  km: ដោះ អាវ ចេញ
+  en: Take your top off
+  ctx: 🔥 either of you
+  dir: LS
+  band: 2
+  gloss: {ចេញ: "off"}
+  find: "get your clothes off, get undressed, naked, strip, bra"
+
+- id: not-here
+  km: កុំ! គេ ឃើញ
+  en: Don't! People will see
+  ctx: 🔥 her, you getting frisky outside
+  dir: L
+  band: 3
+  spk: f
+  gloss: {គេ: people}
+  reply: សុំ ទោស | Sorry / excuse me
+  find: "not in public"
+  woman:
+    flip: true
+    ctx: 🔥 to him, getting frisky outside
+    scene: You're walking through the night market, and his hand is sliding down your back.
+
+- id: nobody-looking
+  km: អត់ មាន អ្នក ណា ឃើញ ទេ
+  en: Nobody can see us
+  ctx: 🔥 either of you, finally alone
+  dir: LS
+  band: 3
+  gloss: {មាន: is, អ្នក: anyone, ណា: (at all), ឃើញ: seeing, ទេ: (not)}
+  chunks: "អត់ មាន អ្នក ណា | ឃើញ ទេ"
+
+- id: shh-theyll-hear
+  km: ស្ងាត់ៗ, គេ ឮ
+  en: Shh! They'll hear
+  ctx: 🔥 her, family next door
+  dir: L
+  band: 3
+  spk: f
+  gloss: {គេ: they}
+  reply: គេ ដេក លក់ អស់ ហើយ | They're all asleep
+  woman:
+    flip: true
+    ctx: 🔥 to him, family next door
+    scene: His parents are in the next room, the wall is thin wood, and he's laughing out loud.
+
+- id: theyre-all-asleep
+  km: គេ ដេក លក់ អស់ ហើយ
+  en: They're all asleep
+  ctx: 🔥 either of you, whispering
+  dir: LS
+  band: 3
+  after: shh-theyll-hear
+  gloss: {គេ: they, លក់: asleep, អស់: all}
+  chunks: "គេ ដេក លក់ | អស់ ហើយ"
+
+- id: turn-around-bed
+  km: បែរ ខ្នង មក
+  en: Turn your back to me
+  ctx: 🔥 either of you
+  cue: 🔥 in bed
+  dir: LS
+  band: 3
+  gloss: {មក: to me}
+  find: "from behind, doggy style"
+
+- id: hold-me-tight
+  km: ឱប ឲ្យ ណែន
+  en: Hold me tight
+  ctx: 🔥 either of you
+  dir: LS
+  band: 3
+  gloss: {ឲ្យ: (make it)}
+
+- id: cold-hold-me
+  km: រងា ណាស់ ឱប មក
+  en: I'm cold, hold me
+  ctx: 🔥 either of you, rainy night
+  dir: LS
+  band: 3
+  gloss: {មក: (me) come on}
+  chunks: "រងា ណាស់ | ឱប មក"
+
+- id: shower-together
+  km: តោះ ងូតទឹក ជាមួយ គ្នា
+  en: Let's shower together
+  ctx: 🔥 either of you
+  dir: LS
+  band: 3
+  chunks: "តោះ ងូតទឹក | ជាមួយ គ្នា"
+
+- id: head-on-my-arm
+  km: មក កើយ ដៃ បង
+  en: Come, rest your head on my arm
+  ctx: 🔥 to her, cuddling
+  dir: S
+  band: 3
+  gloss: {ដៃ: arm, បង: my (bong)}
+  woman: flip
+
+- id: stole-a-kiss
+  km: បង លួច ថើប អូន!
+  en: You stole a kiss!
+  ctx: 🔥 her, pretending to be mad
+  dir: L
+  band: 3
+  spk: f
+  gloss: {បង: you (bong), លួច: sneakily, អូន: me (oun)}
+  woman:
+    flip: true
+    ctx: 🔥 to him, pretending to be mad
+    scene: Your hands are full of dishes, and he pecks you on the lips and runs.
+
+- id: dirty-mind
+  km: គំនិត ខូច!
+  en: Dirty mind!
+  ctx: 😏 teasing each other
+  dir: LS
+  band: 3
+  gloss: {ខូច: naughty}
+  find: "pervert"
+
+- id: make-a-baby
+  km: តោះ ធ្វើ កូន
+  en: Let's make a baby (wink)
+  ctx: 🔥 either of you, joking
+  dir: LS
+  band: 3
+  note: The jokey way to say "let's have sex". Baby plans optional.
+  gloss: {ធ្វើ: make}
+
+- id: soft-skin
+  km: ស្បែក អូន ទន់ ណាស់
+  en: Your skin is so soft
+  ctx: 🔥 to her
+  dir: S
+  band: 3
+  gloss: {អូន: your (oun)}
+  woman: flip
+
+- id: nice-figure
+  km: រាង អូន ស្អាត ណាស់
+  en: You have a beautiful figure
+  ctx: 🔥 to her
+  dir: S
+  band: 3
+  gloss: {អូន: your (oun), ស្អាត: beautiful}
+  find: "nice body"
+  woman: flip
+
+- id: want-more
+  km: ចង់ ទៀត
+  en: I want more
+  ctx: 🔥 either of you
+  dir: LS
+  band: 3
+
+- id: stay-in-bed
+  km: ដេក លេង បន្តិច ទៀត
+  en: Stay in bed a little longer
+  ctx: 🔥 either of you, morning
+  dir: LS
+  band: 4
+  gloss: {លេង: lazily, ទៀត: more}
+  chunks: "ដេក លេង | បន្តិច ទៀត"
+
+# ---- more
+
+- id: cheat-ill-cut-it-off
+  km: ហ៊ាន តែ ក្បត់ អូន, អូន កាត់ ចោល!
+  en: If you dare cheat on me, I'll cut it off!
+  ctx: 😤 her, joking, holding scissors
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: She doesn't say what "it" is. The scissors gesture does.
+  reply: បង ស្រលាញ់ អូន តែ ម្នាក់ | You're the only one I love
+  gloss: {តែ: just, អូន: [me (oun), I (oun)], ចោល: "off"}
+  woman:
+    flip: true
+    ctx: 😤 to him, joking, holding scissors
+    note: No need to say what "it" is. The scissors do.
+    scene: You have the kitchen scissors in your hand, and he jokes that two girlfriends would be nice.
+    chunks: ហ៊ាន តែ ក្បត់ អូន, | អូន កាត់ ចោល!
+
+- id: kiss-me-first-dont-rush
+  km: ថើប អូន សិន, កុំ ប្រញាប់
+  en: Kiss me first, don't rush
+  ctx: 🔥 her, catching your hands
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {អូន: me (oun), ប្រញាប់: rush}
+  woman:
+    flip: true
+    ctx: 🔥 to him, catching his hands
+    scene: You've barely sat down on the bed, and he's already pulling at your buttons.
+    chunks: ថើប អូន សិន, | កុំ ប្រញាប់
+
+- id: where-are-my-pants
+  km: ខោ បង នៅ ណា?
+  en: Where are my pants?
+  ctx: 😳 to her, searching the floor
+  dir: S
+  band: 2
+  since: 2026-12
+  adult: true
+  note: "If it's the underwear that's missing: {ខោក្នុង}."
+  reply: នៅ ក្រោម គ្រែ | Under the bed
+  reply_by: them
+  gloss: {បង: my (bong), នៅ: at, ណា: where}
+  scene: Someone knocks on the bedroom door, and all you can find is your shirt.
+  find: "trousers"
+  woman: flip
+
+- id: they-heard-everything
+  km: យប់ មិញ គេ ឮ អស់ ហើយ!
+  en: They heard everything last night!
+  ctx: 😳 [her|him], back from the neighbors
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f|m
+  after: shh-theyll-hear
+  gloss: {មិញ: last, គេ: they, ឮ: heard, អស់: all}
+
+- id: just-cuddle-tonight
+  km: យប់ នេះ ឱប គ្នា ប៉ុណ្ណឹង បាន ហើយ
+  en: Let's just cuddle tonight
+  ctx: 🔥 either of you, worn out
+  dir: LS
+  band: 2
+  since: 2026-12
+  adult: true
+  after: lets-cuddle
+  note: "{ប៉ុណ្ណឹង បាន ហើយ} is what you tell a vendor when that's all you want."
+  reply: មក ឱប បង | Come give me a hug
+  reply_by: you
+  gloss: {នេះ: this, បាន: OK, ហើយ: "(that's it)"}
+  scene: You're both worn out after a long day, but you still want [her|him] close.
+  also: [lets-cuddle]
+  chunks: យប់ នេះ | ឱប គ្នា | ប៉ុណ្ណឹង បាន ហើយ
+  woman:
+    reply: តោះ ដេក ឱប គ្នា | Let's cuddle
+    reply_by: null
+
+- id: want-to-stop-tell-me
+  km: បើ ចង់ ឈប់, ប្រាប់ បង ណា
+  en: If you want to stop, tell me, OK?
+  ctx: 🔥 to her, trying something new
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បង: me (bong), ណា: "ok?"}
+  scene: You two are about to try something new, and you want her to know she's in charge of how far it goes.
+  chunks: បើ ចង់ ឈប់, | ប្រាប់ បង ណា
+  woman: flip
+
+- id: want-to-wink-q
+  km: ចង់ អត់?
+  en: Do you want to? (wink)
+  ctx: 🔥 either of you, eyebrow raised
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Over food it just means \"Do you want some?\" Said with that look, keep it for your [girlfriend|boyfriend]: to anyone else it's crude."
+  reply: ចង់ | I want to
+  gloss: {អត់: "or not?"}
+  scene: The lights are low, [she|he]'s very close, and you raise an eyebrow.
+  find: "want to have sex, lets make love"
+
+- id: what-want-me-to-do
+  km: ចង់ ឲ្យ បង ធ្វើ អី?
+  en: What do you want me to do?
+  ctx: 😏 to her, giving in
+  dir: S
+  band: 2
+  since: 2026-12
+  adult: true
+  note: Say it with a smile. In a flat voice, it's what people say in an argument.
+  reply: ឱប អូន មក | Hug me
+  reply_by: them
+  gloss: {ឲ្យ: have, បង: me (bong), ធ្វើ: do, អី: what}
+  scene: She smiles slowly and says you're all hers for the evening.
+  chunks: ចង់ ឲ្យ បង | ធ្វើ អី?
+  woman:
+    flip: true
+    note: "With a smile, it's an offer. In a flat voice, it's what people say in an argument."
+
+- id: wait-until-tonight
+  km: ចាំ យប់ នេះ ណា
+  en: Wait until tonight, OK?
+  ctx: 🔥 either of you, texting from work
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: wait (till), នេះ: this, ណា: "ok?"}
+  scene: "[She|He] sends you a very daring text while you're both still at work."
+
+- id: its-ok-ill-wait-for-you
+  km: អត់ អី ទេ, បង ចាំ អូន
+  en: That's OK, I'll wait for you
+  ctx: ❤️ to her, she isn't ready
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អី: anything, ទេ: (not), បង: I (bong), ចាំ: wait for, អូន: you (oun)}
+  scene: She says she isn't ready yet, and she looks worried about how you'll take it.
+  chunks: អត់ អី ទេ, | បង ចាំ អូន
+  find: "take your time, no pressure"
+  woman:
+    flip: true
+    ctx: ❤️ him, when you aren't ready
+
+- id: feels-better-like-this
+  km: ធ្វើ ចឹង ស្រួល ជាង
+  en: It feels better like this
+  ctx: 🔥 either of you, changing position
+  cue: 🔥 in bed, changing position
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ធ្វើ: do, ចឹង: like this, ស្រួល: feels good, ជាង: more}
+  find: "position, change position"
+
+- id: do-that-again-bed
+  km: ធ្វើ ចឹង ម្តង ទៀត
+  en: Do that again
+  ctx: 🔥 either of you, eyes closed
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "With {កុំ} in front, it turns into a scolding: don't do that again."
+  gloss: {ធ្វើ: do, ចឹង: like that, ម្តង: one time, ទៀត: more}
+  scene: "[She|He] kisses the back of your neck, and a shiver goes all the way down your spine."
+  also: [once-more]
+  chunks: ធ្វើ ចឹង | ម្តង ទៀត
+
+- id: where-do-you-like-it
+  km: ចូលចិត្ត ត្រង់ ណា?
+  en: Where do you like it?
+  ctx: 🔥 either of you, in bed
+  cue: 🔥 in bed
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Outside the bedroom it means "What do you like about it?"
+  reply: ថើប ត្រង់ នេះ | Kiss me here
+  gloss: {ត្រង់: at (exactly), ណា: where}
+
+- id: about-to-come-bed
+  km: ជិត ចេញ ហើយ
+  en: I'm about to come
+  ctx: 🔥 to her, in bed
+  dir: S
+  band: 3
+  since: 2026-12
+  note: At a bus station, {ជិត ចេញ ហើយ} means it's about to leave. {ជិត ដល់ ហើយ} (almost there) is softer, and she can say it too.
+  gloss: {ជិត: nearly, ចេញ: come (go out), ហើយ: now}
+  find: "cum, cumming, orgasm"
+  woman:
+    flip: true
+    note: At a bus station, {ជិត ចេញ ហើយ} means it's about to leave. {ជិត ដល់ ហើយ} (almost there) is softer, and you can say it too.
+
+- id: deeper-bed
+  km: ជ្រៅ ទៀត
+  en: Deeper
+  ctx: 🔥 her, in bed
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទៀត: more}
+  woman:
+    flip: true
+
+- id: come-yet-q
+  km: ចេញ នៅ?
+  en: Have you come yet?
+  ctx: 🔥 her, catching her breath
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ចេញ} is just \"go out\". On the phone, the same question asks if you've left yet."
+  gloss: {ចេញ: come, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  woman:
+    flip: true
+    ctx: 🔥 to him, catching your breath
+
+- id: breasts-so-beautiful
+  km: ដោះ អូន ស្អាត ណាស់
+  en: Your breasts are so beautiful
+  ctx: 🔥 to her
+  dir: S
+  band: 4
+  since: 2026-12
+  note: For her ears only. It's the same {ដោះ} as in {ទឹកដោះគោ}, milk.
+  gloss: {ដោះ: breasts, អូន: your (oun), ស្អាត: beautiful, ណាស់: so}
+  woman:
+    flip: true
+    note: It's the same {ដោះ} as in {ទឹកដោះគោ}, milk.
+
+- id: shes-not-ready-yet
+  km: អូន អត់ ទាន់ ត្រៀមខ្លួន រួច ទេ
+  en: I'm not ready yet
+  ctx: 🔥 her, as you move closer
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: Understand this one the first time. It means stop, and be nice about it.
+  gloss: {អូន: I (oun), ទាន់: yet, ត្រៀមខ្លួន: get ready, ទេ: (not)}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  woman:
+    flip: true
+    ctx: 🔥 to him, as he moves closer
+    note: null
+    scene: You like him, but things are moving fast tonight, and it's too soon for you.
+    chunks: អូន អត់ ទាន់ | ត្រៀមខ្លួន រួច ទេ
+
+- id: forgot-my-pill
+  km: អូន ភ្លេច លេប ថ្នាំ
+  en: I forgot to take my pill
+  ctx: 🔥 her, suddenly sitting up
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ថ្នាំ} is any kind of medicine, so ask if you're not sure which one she means."
+  gloss: {អូន: I (oun), លេប: take (swallow), ថ្នាំ: pill}
+  woman:
+    flip: true
+    ctx: 🔥 to him, suddenly sitting up
+    note: "{ថ្នាំ} is any kind of medicine, so he may ask which one you mean."
+    scene: You're lying next to him at midnight, and you think of the little packet in your bag. You haven't touched it today.
+
+- id: period-hasnt-come
+  km: អូន អត់ ទាន់ មក រដូវ ទេ
+  en: I haven't gotten my period yet
+  ctx: 🔥 her, quiet all day
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Usually said when it should have come by now. Put the phone down and listen.
+  gloss: {អូន: I (oun), ទាន់: yet, រដូវ: period, ទេ: (not)}
+  woman:
+    flip: true
+    ctx: 🔥 to him, after a quiet day
+    note: Usually said when it should have come by now.
+    scene: You've counted the days on the calendar three times, and he asks why you're so quiet.
+    chunks: អូន អត់ ទាន់ | មក រដូវ ទេ
+
+- id: so-big-giggle
+  km: ធំ ម្ល៉េះ!
+  en: So big!
+  ctx: 🔥 her, giggling
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Also said about durians. Stay humble.
+  woman:
+    flip: true
+    ctx: 🔥 to him, giggling
+    note: Also said about durians.
+
+- id: hold-still-ill-do-it
+  km: នៅ ឲ្យ ស្ងៀម, ចាំ អូន ធ្វើ ឲ្យ
+  en: Hold still, I'll do it
+  ctx: 🔥 her, pushing you back down
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: stay, ឲ្យ: [(make it), for you], ស្ងៀម: still, ចាំ: leave it to, អូន: me (oun)}
+  woman:
+    flip: true
+    ctx: 🔥 to him, pushing him back down
+    chunks: នៅ ឲ្យ ស្ងៀម, | ចាំ អូន ធ្វើ ឲ្យ
+
+- id: sit-on-my-lap
+  km: មក អង្គុយ លើ ភ្លៅ បង
+  en: Come sit on my lap
+  ctx: 🔥 to her
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Only when you're alone. In front of friends or family it would embarrass her.
+  gloss: {លើ: "on", បង: my (bong)}
+  scene: There's only one chair on your balcony. You're in it, and your girlfriend has just come out with her coffee.
+  chunks: មក អង្គុយ | លើ ភ្លៅ បង
+  also: [come-sit-here]
+  woman:
+    flip: true
+    note: Only when you're alone. In front of friends or family it's embarrassing.
+
+- id: faster-bed
+  km: លឿនៗ
+  en: Faster
+  ctx: 🔥 either of you
+  cue: 🔥 in bed
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Anywhere else, it just means "hurry up".
+
+- id: hurry-moms-here
+  km: លឿន ឡើង! ម៉ាក់ មក ហើយ!
+  en: Hurry up! Mom's here!
+  ctx: 🛵 [her|him], hearing a moto outside
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f|m
+  adult: true
+  note: Shirt first, questions later.
+  gloss: {ឡើង: (more)}
+
+- id: have-a-condom-q
+  km: មាន ស្រោម អត់?
+  en: Do you have a condom?
+  ctx: 🔥 her, stopping for a second
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "Bring your own: asking her if she has one can offend. At a pharmacy, say the full word, {ស្រោមអនាម័យ}."
+  gloss: {ស្រោម: condom, អត់: "?"}
+  woman:
+    flip: true
+    ctx: 🔥 to him, stopping for a second
+    note: At a pharmacy, say the full word, {ស្រោមអនាម័យ}.
+    scene: He's kissing your neck, and you want to know he came prepared before this goes any further.
+    also: [wear-a-condom]
+
+- id: wet-already
+  km: សើម ហើយ
+  en: I'm wet already
+  ctx: 🔥 her, whispering
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: On the back of a moto in October, it's only the rain.
+  gloss: {សើម: wet}
+  woman:
+    flip: true
+    ctx: 🔥 to him, whispering

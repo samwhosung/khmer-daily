@@ -1,0 +1,3168 @@
+- id: en-house-kitchen-first
+  heading: បោសសម្អាត និងបោកគក់
+  en: Could you clean the kitchen first?
+  km: ជួយសម្អាតផ្ទះបាយសិនបានទេ?
+  gloss: first = សិន | the kitchen = ផ្ទះបាយ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ប្តូរបាន៖ {bathroom} បន្ទប់ទឹក {bedroom} បន្ទប់គេង {living room} បន្ទប់ទទួលភ្ញៀវ
+  reply: OK. And then the bathroom? | បាទ/ចាស រួចសម្អាតបន្ទប់ទឹកមែនទេ?
+  find: tidy, chores, បោសសម្អាត, អនាម័យ, ចង្ក្រាន
+  since: 2026-12
+
+- id: en-house-where-put
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: Where should I put this?
+  km: មួយនេះឲ្យខ្ញុំដាក់នៅណា?
+  gloss: should I = ឲ្យខ្ញុំ | this = មួយនេះ | there = ត្រង់ហ្នឹង
+  ctx: 📦 កាន់ឥវ៉ាន់ក្នុងដៃ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{Leave it there} គឺទុកវានៅហ្នឹង មិនមែនឲ្យចេញទៅទេ"
+  reply: Just leave it there, thanks | ទុកនៅហ្នឹងបានហើយ អរគុណ
+  reply_by: them
+  scene: អ្នកជួយគេរើផ្ទះ។ អ្នកលើកប្រអប់ធំមួយមកដល់ ធ្ងន់ណាស់។
+  find: box, furniture, ទុកកន្លែងណា, ប្រអប់
+  since: 2026-12
+  art: where-should-i-put-it-q
+
+- id: en-house-how-was-he
+  heading: មើលក្មេង
+  en: How was he today?
+  km: ថ្ងៃនេះកូនម៉េចដែរ?
+  gloss: he = កូន (ប្រុស) | good = ស្លូត
+  ctx: 👶 ម៉ាក់ប៉ាក្មេងមកដល់
+  dir: L
+  band: 2
+  spk: f
+  note: ក្មេងប្រុសប្រើ {he} ក្មេងស្រីប្រើ {she}៖ {How was she today?}
+  reply: He was good. He ate a lot | កូនស្លូតណាស់ ញ៉ាំបានច្រើន
+  find: nanny, babysitter, behave, មើលក្មេង, មើលកូន
+  since: 2026-12
+
+- id: en-house-who-visiting
+  heading: យាមមាត់ទ្វារ
+  en: Who are you visiting?
+  km: មករកអ្នកណាដែរ?
+  gloss: are you = អ្នក | visiting = មករក | in = នៅ | apartment = បន្ទប់
+  ctx: 🚪 នៅមាត់ទ្វារ
+  dir: S
+  band: 2
+  spk: m
+  note: ដាក់ {Hi} ឬ {Good evening} ពីមុខ ស្តាប់ទៅគួរសមជាង។ សួរបន្តបាន៖ {Which apartment?}
+  reply: Anna, in apartment twelve | អាណា បន្ទប់លេខដប់ពីរ
+  reply_by: them
+  scene: ជនបរទេសម្នាក់ចង់ឡើងទៅលេងមិត្តក្នុងអគារ។ អ្នកជាអ្នកយាម ត្រូវសួរមុនឲ្យឡើង។
+  find: security, guard, visitor, សន្តិសុខ, អ្នកយាម
+  since: 2026-12
+
+- id: en-house-dishes
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Could you do the dishes, please?
+  km: ជួយលាងចានផងបានទេ?
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{Do the dishes} គឺលាងចាន។ អ្នកខ្លះថា {wash the dishes} ក៏ដូចគ្នា"
+  find: plates, washing up, ចានឆ្នាំង
+  since: 2026-12
+  art: your-turn-dishes
+
+- id: en-house-how-use
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: How do I use this?
+  km: មួយនេះប្រើម៉េច?
+  gloss: this = មួយនេះ | this = នេះ
+  ctx: 🏠 នៅមុខម៉ាស៊ីនថ្មី
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយហើយ ចង្អុលទៅរបស់ហ្នឹង។ កុំឲ្យបាត់ពាក្យ {do I}
+  reply: Press this button | ចុចប៊ូតុងនេះ
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះឲ្យអ្នកបោកខោអាវ ហើយចង្អុលទៅម៉ាស៊ីន។ វាមានប៊ូតុងច្រើន អ្នកមិនដែលឃើញសោះ។
+  find: work, machine, turn on, របៀបប្រើ, បើកម៉ាស៊ីន
+  since: 2026-12
+  art: how-to-use-q
+
+- id: en-house-she-didnt-eat
+  heading: មើលក្មេង
+  en: She didn't eat much today
+  km: ថ្ងៃនេះកូនអត់សូវញ៉ាំទេ
+  gloss: she = កូន (ស្រី) | didn't = អត់
+  ctx: 👶 ប្រាប់ម៉ាក់ ពីកូនស្រី
+  dir: S
+  band: 2
+  spk: f
+  note: ក្មេងប្រុស៖ {He didn't eat much today}
+  scene: ម៉ាក់របស់ក្មេងស្រីមកពីធ្វើការវិញ ហើយសួរអំពីកូន។ បាយកូននៅសល់ពេញចាន។
+  find: hungry, appetite, មិនសូវហូប, ញ៉ាំបាយតិច, អត់ឃ្លាន
+  since: 2026-12
+
+- id: en-house-here-to-fix-ac
+  heading: ជួសជុល
+  topic: repair
+  en: I'm here to fix the AC
+  km: ខ្ញុំមកជួសជុលម៉ាស៊ីនត្រជាក់
+  gloss: the AC = ម៉ាស៊ីនត្រជាក់
+  ctx: 🔧 នៅមាត់ទ្វារផ្ទះអតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {the sink} ឡាបូ {the light} ភ្លើង {the washing machine} ម៉ាស៊ីនបោកខោអាវ
+  scene: អតិថិជនបើកទ្វារ សួរថាមកមានការអី។ ម៉ាស៊ីនត្រជាក់ផ្ទះគាត់ខូច។
+  find: repair, air conditioner, technician, ជាងម៉ាស៊ីនត្រជាក់, អែរ
+  since: 2026-12
+
+- id: en-house-open-gate
+  heading: យាមមាត់ទ្វារ
+  en: Can you open the gate, please?
+  km: ជួយបើកទ្វាររបងផងបានទេ?
+  gloss: the gate = ទ្វាររបង
+  ctx: 🚪 អ្នកជិះឡានមកដល់
+  dir: L
+  band: 2
+  spk: f
+  note: "{Gate} គឺទ្វាររបង ឯ {door} គឺទ្វារផ្ទះ"
+  reply: Sure, one moment | បាទ/ចាស ចាំបន្តិច
+  find: guard, security, car, បើកទ្វារ, អ្នកយាម
+  since: 2026-12
+
+- id: en-house-trash
+  heading: បោសសម្អាត និងបោកគក់
+  en: Could you take out the trash?
+  km: ជួយយកសំរាមទៅចោលផងបានទេ?
+  gloss: the trash = សំរាម
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: អ្នកអង់គ្លេសហៅសំរាមថា {rubbish}
+  reply: Sure, I'll do it now | បាទ/ចាស ខ្ញុំធ្វើឥឡូវហ្នឹង
+  find: garbage, bin, ធុងសំរាម
+  since: 2026-12
+
+- id: en-house-shes-sleeping
+  heading: មើលក្មេង
+  topic: everyone
+  en: She's sleeping
+  km: កូនកំពុងគេង
+  gloss: she's = កូន (ស្រី)
+  ctx: 👶 និយាយពីក្មេងស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង s ក្នុង {she's}។ ក្មេងប្រុស៖ {He's sleeping}
+  scene: ម៉ាក់តេមកសួររកកូនស្រី។ កូនញ៉ាំរួច ឥឡូវនៅលើគ្រែ ស្ងាត់ឈឹង។
+  find: asleep, nap, baby, គេងលក់, ដេក
+  since: 2026-12
+  art: the-baby-is-asleep
+
+- id: en-house-ac-not-cold
+  heading: ជួសជុល
+  topic: repair
+  en: The AC is on, but it's not cold
+  km: ម៉ាស៊ីនត្រជាក់ដើរ តែអត់ត្រជាក់ទេ
+  gloss: is = កំពុង | on = ដើរ | it's = វា | the AC = ម៉ាស៊ីនត្រជាក់
+  ctx: 🔧 ម្ចាស់ផ្ទះប្រាប់ជាង
+  dir: L
+  band: 2
+  spk: f
+  note: "ឆ្លើយថា {Let me take a look} ក៏បាន។ {cold} កុំបាត់សំឡេង d នៅចុង"
+  reply: Let me check | ចាំខ្ញុំមើលឲ្យសិន
+  find: air conditioner, hot, អែរ, ម៉ាស៊ីនត្រជាក់ខូច
+  since: 2026-12
+
+- id: en-house-package
+  heading: យាមមាត់ទ្វារ
+  en: Your package is here
+  km: ឥវ៉ាន់មកដល់ហើយ
+  gloss: is here = មកដល់ហើយ
+  ctx: 📦 តាមទូរស័ព្ទ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {Your food is here} {Your taxi is here}។ បើមានភ្ញៀវមករក៖ {You have a visitor}
+  reply: Thanks, I'm coming down | អរគុណ ខ្ញុំចុះទៅឥឡូវ
+  reply_by: them
+  scene: អ្នកដឹកជញ្ជូនទុកប្រអប់មួយនៅកន្លែងយាម។ តេប្រាប់ម្ចាស់គេ។
+  find: delivery, parcel, box, ឥវ៉ាន់, អីវ៉ាន់, កញ្ចប់, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-house-mop
+  heading: បោសសម្អាត និងបោកគក់
+  en: Can you mop the floor today?
+  km: ថ្ងៃនេះជួយជូតផ្ទះផងបានទេ?
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{Mop} គឺជូតនឹងទឹក ឯ {sweep} គឺបោសនឹងអំបោស"
+  find: clean, tiles, លាងផ្ទះ, ជូតឥដ្ឋ
+  since: 2026-12
+
+- id: en-house-diaper
+  heading: មើលក្មេង
+  en: Can you change her diaper?
+  km: ជួយដូរខោទឹកនោមឲ្យកូនផងបានទេ?
+  gloss: change = ដូរ | her = របស់កូន (ស្រី)
+  ctx: 👶 ម៉ាក់ប៉ាក្មេងប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: អ្នកអង់គ្លេសនិងអូស្ត្រាលីហៅថា {nappy}
+  reply: Sure. Where are the diapers? | បាន ខោទឹកនោមនៅឯណា?
+  find: baby, nappies, ប៉ាំប៉ឺស, កន្ទប
+  since: 2026-12
+
+- id: en-house-when-can-you-come
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: When can you come?
+  km: ពេលណាមកបាន?
+  ctx: 🔧 ម្ចាស់ផ្ទះតេរកជាង
+  dir: L
+  band: 2
+  spk: m
+  note: បើមិនមែនថ្ងៃនេះ ប្រាប់ថ្ងៃផង ដូចជា {Tomorrow at nine}
+  reply: I can come at four | ម៉ោងបួនខ្ញុំទៅបាន
+  find: repairman, appointment, មកម៉ោងប៉ុន្មាន, មកថ្ងៃណា
+  since: 2026-12
+
+- id: en-house-wash-your-hands
+  heading: និយាយជាមួយក្មេង
+  en: Wash your hands, please
+  km: ទៅលាងដៃសិនណា
+  ctx: 👶 មុនញ៉ាំបាយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ដៃទាំងពីរ ត្រូវមាន s នៅចុង៖ {hands}
+  scene: ក្មេងៗទើបលេងដីខ្សាច់មក ហើយរត់មករកបាយញ៉ាំ។
+  find: soap, dirty, សាប៊ូ, ដៃប្រឡាក់
+  since: 2026-12
+  art: meal-wash-hands
+
+- id: en-house-cant-park
+  heading: យាមមាត់ទ្វារ
+  en: Sorry, you can't park here
+  km: សុំទោស ចតនៅនេះអត់បានទេ
+  ctx: 🚪 នៅមុខអគារ
+  dir: S
+  band: 2
+  spk: m
+  note: កុំបាត់ t ក្នុង {can't} ព្រោះ {can} គឺចតបាន។ ចង្អុលប្រាប់បន្ត៖ {Over there, please}
+  scene: មានគេឈប់ឡានបាំងផ្លូវចេញចូល ហើយបម្រុងដើរចេញ។
+  chunks: Sorry, | you can't | park here
+  find: parking, car, motorbike, ចំណត, ចតឡាន, ចតម៉ូតូ
+  since: 2026-12
+
+- id: en-house-pick-her-up
+  heading: មើលក្មេង
+  en: Can you pick her up at three?
+  km: ម៉ោងបីជួយទៅយកកូនផងបានទេ?
+  gloss: pick her up = ទៅយកកូន (ស្រី) | at = ម៉ោង | at = នៅ
+  ctx: 👶 ម៉ាក់ប៉ាក្មេងប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  note: "{Her} គឺកូនស្រី {him} គឺកូនប្រុស។ តែ {pick up some milk} គឺឆៀងទិញទឹកដោះគោ"
+  reply: Sure. At school? | បាន នៅសាលាមែនទេ?
+  find: school, kid, collect, ទទួលកូន, សាលារៀន
+  since: 2026-12
+
+- id: en-house-its-fixed
+  heading: ជួសជុល
+  topic: repair
+  en: It's fixed. Give it a try
+  km: ជួសជុលរួចហើយ អញ្ជើញសាកមើល
+  gloss: it's = វា
+  ctx: 🔧 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 2
+  spk: m
+  note: "{Fixed} កុំបាត់សំឡេង t ខ្លីនៅចុង"
+  scene: អ្នកធ្វើម៉ាស៊ីនឲ្យដើរវិញហើយ។ អ្នកចង់ឲ្យម្ចាស់ផ្ទះចុចមើលខ្លួនឯង។
+  find: repaired, working, test, ធ្វើរួច, ដើរវិញហើយ
+  since: 2026-12
+
+- id: en-house-need-to-pee
+  heading: និយាយជាមួយក្មេង
+  en: I need to pee!
+  km: ឈឺនោមហើយ!
+  gloss: need to = ចង់ | come with = មកជាមួយ
+  ctx: 👶 ក្មេងប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ក្មេងតូចៗខ្លះថា {I need to go potty}។ មនុស្សធំនិយាយថា {I need to use the restroom}
+  reply: OK, come with me | អូខេ មកជាមួយខ្ញុំ
+  find: toilet, bathroom, wc, បង្គន់, បន្ទប់ទឹក, ចុះនោម
+  since: 2026-12
+
+- id: en-house-hold-my-hand
+  heading: និយាយជាមួយក្មេង
+  en: Hold my hand
+  km: មក កាន់ដៃខ្ញុំណា
+  ctx: 👶 ជាមួយក្មេង
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំឲ្យបាត់សំឡេង d ខាងចុង {hold} និង {hand}។ និយាយបែបនេះតែជាមួយក្មេង ឬសង្សារ
+  scene: នាំក្មេងឆ្លងផ្លូវ ឡានច្រើនណាស់។
+  find: cross the road, street, ឆ្លងថ្នល់, កាន់ដៃគ្នា
+  since: 2026-12
+  art: hold-my-hand-tight
+
+- id: en-house-call-if-problem
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: Call me if there's a problem
+  km: មានបញ្ហាអី តេមកខ្ញុំណា
+  ctx: 📱 មុនចេញទៅ
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តបរទេសទើបរើមកនៅក្បែរផ្ទះអ្នក។ អ្នកឲ្យលេខទូរស័ព្ទគេ ក្រែងលោមានអីខូច។
+  find: phone, emergency, ទូរស័ព្ទ, បន្ទាន់
+  since: 2026-12
+  art: if-anything-happens-call-me
+
+- id: en-house-no-need-tomorrow
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: You don't need to come tomorrow
+  km: ស្អែកអត់បាច់មកទេ
+  gloss: should I = ខ្ញុំត្រូវ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ស្តាប់ឲ្យបានពាក្យ {don't}។ ភាគច្រើនគេឲ្យសម្រាក មិនមែនបញ្ឈប់ពីការងារទេ
+  reply: OK. When should I come back? | បាទ/ចាស អញ្ចឹងថ្ងៃណាខ្ញុំត្រូវមកវិញ?
+  find: day off, holiday, ឈប់សម្រាក, ថ្ងៃសម្រាក
+  since: 2026-12
+
+- id: en-house-done-for-today
+  heading: ម៉ោង និងប្រាក់ខែ
+  topic: everyone
+  en: I'm done for today
+  km: ការងារថ្ងៃនេះ ខ្ញុំធ្វើរួចអស់ហើយ
+  gloss: done = ធ្វើរួចហើយ
+  ctx: 🕔 ជិតទៅផ្ទះវិញ
+  dir: S
+  band: 3
+  spk: m
+  note: "{I'm done} គឺធ្វើការរួចហើយ។ ខ្លី ហើយធម្មជាតិ"
+  scene: ល្ងាចហើយ ការងារអស់ពីដៃ អ្នករៀបកាបូបចេញ។ មុនទៅ អ្នកប្រាប់ថៅកែបរទេសមួយម៉ាត់។
+  find: finished, go home, leave, ចប់ការងារ, ទៅផ្ទះ
+  since: 2026-12
+  art: just-finished-work
+
+- id: en-house-stay-late
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can you stay late tonight?
+  km: យប់នេះនៅធ្វើការយូរបន្តិចបានទេ?
+  ctx: 🏠 ម្ចាស់ផ្ទះសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: បើអត់បាន៖ {Sorry, I can't tonight}។ {Stay late} គឺចេញយឺត មិនមែនមកយឺតទេ
+  reply: Sure, until what time? | បាន ដល់ម៉ោងប៉ុន្មាន?
+  find: overtime, extra hours, ថែមម៉ោង, អូធី
+  since: 2026-12
+
+- id: en-house-time-for-bath
+  heading: និយាយជាមួយក្មេង
+  en: Time for your bath!
+  km: ដល់ម៉ោងងូតទឹកហើយ!
+  ctx: 👶 ជាមួយក្មេង ពេលល្ងាច
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {Time for lunch!} {Time for bed!}។ ពាក្យ {bath} ដាក់អណ្តាតចន្លោះធ្មេញ
+  scene: ល្ងាចហើយ ក្មេងប្រឡាក់ពេញខ្លួន តែនៅតែលេង។
+  find: shower, wash, មុជទឹក
+  since: 2026-12
+
+- id: en-house-out-of-dish-soap
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: We're out of dish soap
+  km: អស់សាប៊ូលាងចានហើយ
+  ctx: 🏠 នៅផ្ទះបាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {rice} អង្ករ {drinking water} ទឹកផឹក {trash bags} ថង់សំរាម
+  scene: ម្ចាស់ផ្ទះសួរថាម៉េចចាននៅពេញឡាបូ។ អ្នកច្របាច់ដបក្បែរឡាបូ តែអត់ចេញអីសោះ។
+  chunks: We're out of | dish soap
+  find: run out, finished, no more, អត់មានទៀត, ទិញសាប៊ូ
+  since: 2026-12
+
+- id: en-house-sink-leaking
+  heading: ភ្លើង និងទឹក
+  topic: everyone
+  en: The sink is leaking
+  km: ឡាបូលេចទឹក
+  gloss: is = កំពុង
+  ctx: 🔧 មានអីខូចក្នុងផ្ទះ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្តូរបាន៖ {the roof} ដំបូល {the washing machine} ម៉ាស៊ីនបោកខោអាវ។ បង្គន់ស្ទះ៖ {The toilet is clogged}
+  scene: ម្ចាស់ផ្ទះសួរថាម៉េចឥដ្ឋផ្ទះបាយសើម។ ពេលអ្នកលាងចាន មានទឹកហូរពីក្រោម។
+  find: plumber, pipe, water, ទុយោ, បែកទុយោ, ជាងទឹក
+  since: 2026-12
+
+- id: en-house-change-sheets
+  heading: បោសសម្អាត និងបោកគក់
+  en: Can you change the sheets today?
+  km: ថ្ងៃនេះជួយដូរកម្រាលពូកផងបានទេ?
+  gloss: change = ដូរ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{Sheets} ត្រូវអូសសំឡេង អ៊ី ឲ្យវែង"
+  reply: Yes. Where are the clean ones? | បាទ/ចាស កម្រាលស្អាតនៅឯណា?
+  find: bed, bedding, linen, កម្រាលគ្រែ, រៀបគ្រែ
+  since: 2026-12
+
+- id: en-house-pool-alone
+  heading: មើលក្មេង
+  en: Don't leave them alone at the pool
+  km: កុំទុកក្មេងៗឲ្យនៅអាងហែលទឹកតែឯងណា
+  gloss: them = ក្មេងៗ | alone = តែឯង | stay with them = នៅជាមួយក្មេងៗ
+  ctx: 👶 ម៉ាក់ប៉ាក្មេងផ្តាំ
+  dir: L
+  band: 3
+  spk: m
+  note: "{Alone} គឺតែឯង គ្មានអ្នកមើល។ ឃើញក្មេងរត់ក្បែរអាង ប្រាប់ថា {No running!}"
+  reply: OK. I'll stay with them | បាទ/ចាស ខ្ញុំនៅជាមួយក្មេងៗ
+  find: swim, children, kids, watch, លង់ទឹក, មើលក្មេង
+  since: 2026-12
+
+- id: en-house-receipt-change
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Here's the receipt and the change
+  km: នេះវិក្កយបត្រ នេះលុយអាប់
+  ctx: 🛒 ទិញឥវ៉ាន់មកវិញ
+  dir: S
+  band: 3
+  spk: f
+  note: អក្សរ p ក្នុង {receipt} អត់អានទេ
+  scene: អ្នកទិញឥវ៉ាន់ឲ្យម្ចាស់ផ្ទះរួច នៅសល់លុយបន្តិច។ អ្នកហុចលុយ និងក្រដាសគិតលុយឲ្យគេ។
+  find: money, market, shopping, លុយនៅសល់, ប័ណ្ណ, ផ្សារ
+  since: 2026-12
+
+- id: en-house-dont-throw-away
+  heading: បោសសម្អាត និងបោកគក់
+  en: Please don't throw this away
+  km: មួយនេះសុំកុំបោះចោលណា
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: ស្តាប់ពាក្យ {don't} ឲ្យច្បាស់ ព្រោះគេនិយាយលឿន។ បើអត់ច្បាស់ សួរសិន៖ {Can I throw this away?}
+  find: trash, keep, garbage, សំរាម, ទុក
+  since: 2026-12
+
+- id: en-house-she-threw-up
+  heading: ឈឺ ឬមានរឿង
+  en: She threw up
+  km: អម្បាញ់មិញកូនក្អួត
+  gloss: she = កូន (ស្រី)
+  ctx: 👶 និយាយពីក្មេងស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: បើកំពុងក្អួតឥឡូវ៖ {She's throwing up}
+  scene: កូនស្រីគេញ៉ាំបាយរួចបន្តិច ក៏ចេញមកវិញអស់។ តេប្រាប់ម៉ាក់គេ។
+  find: vomit, sick, stomach, ឈឺពោះ, ចង់ក្អួត
+  since: 2026-12
+
+- id: en-house-lock-the-door
+  heading: យាមមាត់ទ្វារ
+  topic: everyone
+  en: Don't forget to lock the door
+  km: កុំភ្លេចចាក់សោទ្វារណា
+  ctx: 🚪 មុនចេញពីផ្ទះ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Lock} កុំបាត់សំឡេង k នៅចុង។ បើគេថា {Don't let anyone in} គឺកុំឲ្យអ្នកណាចូល"
+  scene: អ្នកចេញទៅមុន មិត្តបរទេសនៅក្រោយគេ។ ខ្លាចចោរចូល អ្នកផ្តាំគេមួយម៉ាត់មុនទៅ។
+  chunks: Don't forget | to lock | the door
+  find: key, close, សោរ, កូនសោ, បិទទ្វារ
+  since: 2026-12
+
+- id: en-house-twice-a-week
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can you come twice a week?
+  km: មួយអាទិត្យមកពីរដងបានទេ?
+  gloss: a = ក្នុងមួយ
+  ctx: 🏠 ម្ចាស់ផ្ទះថ្មីសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{Once} ម្តង {twice} ពីរដង {three times} បីដង"
+  reply: Yes. Which days? | បាន ថ្ងៃណាខ្លះ?
+  find: schedule, days, សប្តាហ៍, ប៉ុន្មានដង
+  since: 2026-12
+
+- id: en-house-wash-by-hand
+  heading: បោសសម្អាត និងបោកគក់
+  en: Please wash this by hand
+  km: មួយនេះសុំបោកដៃណា
+  gloss: wash = បោក | this = មួយនេះ
+  ctx: 🧺 ម្ចាស់ផ្ទះហុចអាវឲ្យ
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ប្រាប់ថា កុំដាក់ម៉ាស៊ីន។ បើគេថា {no bleach} គឺកុំដាក់ទឹកសាវែល
+  find: laundry, clothes, បោកខោអាវ, បោកគក់
+  since: 2026-12
+
+- id: en-house-give-medicine
+  heading: ឈឺ ឬមានរឿង
+  en: Please give her this medicine after lunch
+  km: ញ៉ាំបាយថ្ងៃត្រង់រួច ឲ្យកូនញ៉ាំថ្នាំនេះផង
+  gloss: her = កូន (ស្រី)
+  ctx: 👶 ម៉ាក់ប៉ាក្មេងផ្តាំ
+  dir: L
+  band: 3
+  spk: m
+  note: "{Before} គឺមុន {after} គឺក្រោយ។ សួរឲ្យច្បាស់ទៀត៖ {How many times a day?}"
+  reply: OK, after lunch. How much? | បាទ/ចាស បាយថ្ងៃត្រង់រួច។ ឲ្យប៉ុន្មាន?
+  find: pill, syrup, sick, ឈឺ, លេបថ្នាំ
+  since: 2026-12
+
+- id: en-house-buy-a-part
+  heading: ជួសជុល
+  topic: repair
+  en: I need to buy a part first
+  km: ខ្ញុំត្រូវទៅទិញគ្រឿងបន្លាស់សិន
+  ctx: 🔧 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  gloss: first = សិន
+  band: 3
+  spk: m
+  note: ប្រាប់តម្លៃមុនទៅ៖ {It's $10}។ រួចប្រាប់ថា {I'll be back in an hour}
+  scene: ម្ចាស់ផ្ទះសួរថាជួសជុលឥឡូវបានអត់។ ក្នុងម៉ាស៊ីនខូចមួយកន្លែង តែអ្នកអត់មានអីប្តូរ។
+  find: spare part, repair, ជួសជុល
+  since: 2026-12
+
+- id: en-house-water-plants
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Can you water the plants?
+  km: ជួយស្រោចទឹកផ្កាផងបានទេ?
+  gloss: water = ស្រោចទឹក
+  ctx: 🪴 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{Water} ត្រង់នេះគឺស្រោចទឹក មិនមែនទឹកផឹកទេ។ {Plants} គឺទាំងផ្កា ទាំងដើមឈើ"
+  reply: Sure. Every day? | បាន រាល់ថ្ងៃមែនទេ?
+  find: garden, flowers, gardener, សួន, អ្នកថែសួន
+  since: 2026-12
+
+- id: en-house-dinner-for-six
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Could you make dinner for six tonight?
+  km: ល្ងាចនេះជួយធ្វើម្ហូបឲ្យប្រាំមួយនាក់ញ៉ាំផងបានទេ?
+  gloss: for = ឲ្យ | six = ប្រាំមួយនាក់ | tonight = ល្ងាចនេះ
+  ctx: 🍳 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{For six} គឺសម្រាប់ប្រាំមួយនាក់ តែ {at six} គឺម៉ោងប្រាំមួយ"
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មាន?
+  find: cook, food, guests, ចុងភៅ, ចម្អិន, បាយល្ងាច
+  since: 2026-12
+
+- id: en-house-tell-him-khmer
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: Can you tell him in Khmer?
+  km: ជួយប្រាប់គាត់ជាភាសាខ្មែរផងបានទេ?
+  gloss: should I = ឲ្យខ្ញុំ
+  ctx: 💬 ជនបរទេសសុំឲ្យជួយ
+  dir: L
+  band: 3
+  spk: m
+  note: ពេលបកប្រែត្រឡប់មកវិញ និយាយថា {He says it's $20}
+  reply: Sure. What should I say? | បាន ឲ្យខ្ញុំប្រាប់ថាម៉េច?
+  find: translate, interpreter, បកភាសា
+  since: 2026-12
+
+- id: en-house-away-next-week
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: We'll be away next week
+  km: អាទិត្យក្រោយ យើងអត់នៅផ្ទះទេ
+  gloss: should I = ខ្ញុំត្រូវ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{Away} គឺអត់នៅ ទៅកន្លែងផ្សេង។ គេអាចផ្តាំថែម៖ {Can you feed the cat?} (ជួយឲ្យចំណីឆ្មា)"
+  reply: OK. Should I still come? | បាទ/ចាស ចុះខ្ញុំត្រូវមកទេ?
+  find: travel, trip, vacation, ដើរលេង, ទៅឆ្ងាយ
+  since: 2026-12
+
+- id: en-house-hit-his-head
+  heading: ឈឺ ឬមានរឿង
+  en: He hit his head
+  km: កូនបុកក្បាល
+  gloss: he = កូន (ប្រុស) | his = របស់កូន (ប្រុស) | is he = តើកូន (ប្រុស) | OK = អត់អីទេ
+  ctx: 🚑 និយាយពីក្មេងប្រុស
+  dir: LS
+  band: 3
+  spk: f
+  note: ក្មេងស្រី៖ {She hit her head}។ បើដួល តែអត់អីទេ៖ {He fell, but he's OK}
+  reply: Is he OK? | កូនអត់អីទេ?
+  reply_by: them
+  scene: ម៉ាក់ក្មេងតេមក សួរថាមានរឿងអី។ ក្មេងប្រុសរត់លេង ទង្គិចជ្រុងតុ ឡើងពកលើថ្ងាស។
+  find: fall, hurt, accident, bump, ទង្គិច
+  since: 2026-12
+  art: child-fell-and-hit-his-head
+
+- id: en-house-come-home-now
+  heading: ឈឺ ឬមានរឿង
+  en: Please come home now
+  km: មកផ្ទះវិញឥឡូវហ្នឹងណា
+  gloss: on my way = កំពុងទៅ
+  ctx: 🚑 តាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  spk: f
+  note: រួចប្រាប់ភ្លាមថាមានរឿងអី ដូចជា {He hit his head}
+  reply: I'm on my way! | ខ្ញុំកំពុងទៅហើយ!
+  reply_by: them
+  scene: នៅផ្ទះមានរឿងធំ ហើយនៅម្នាក់ឯងជាមួយក្មេង។ តេទៅម៉ាក់ប៉ាគេ ចង់ឲ្យគេមកដល់ភ្លាម។
+  find: emergency, urgent, hurry, បន្ទាន់, ប្រញាប់
+  since: 2026-12
+
+- id: en-house-smell-gas
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: I smell gas
+  km: ធុំក្លិនហ្គាស
+  ctx: 🚑 ក្នុងផ្ទះបាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Gas} នេះគឺហ្គាសចម្អិនម្ហូប។ ជនជាតិអាមេរិកហៅសាំងថា {gas} ដែរ"
+  reply: Open the windows! | បើកបង្អួចភ្លាម!
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះសួរថាម៉េចអ្នកប្រញាប់បើកបង្អួច។ អ្នកធុំអីចម្លែកចេញពីធុងក្បែរចង្ក្រាន។
+  find: leak, stove, fire, danger, លេចហ្គាស, ឆេះ, គ្រោះថ្នាក់, សាំង
+  since: 2026-12
+  art: i-smell-gas
+
+- id: en-nanny-were-they-good
+  heading: មើលក្មេង
+  en: Were they good today?
+  km: ថ្ងៃនេះក្មេងៗស្លូតទេ?
+  gloss: they = ក្មេងៗ | good = ស្លូត | were = តើ | were = គឺ
+  ctx: 🏠 ម្តាយក្មេងមកដល់ផ្ទះ
+  dir: L
+  band: 2
+  spk: f
+  note: និយាយពីក្មេង {good} មានន័យថាស្លូត ស្តាប់បង្គាប់។ គេខ្លះសួរថា {Did anything happen today?} គឺសួរថាថ្ងៃនេះមានរឿងអីទេ
+  reply: Yes, they were very good | បាទ/ចាស ស្លូតណាស់
+  find: behave, kids, nice, ស្លូតបូត, ស្តាប់បង្គាប់, ក្មេងម៉េចដែរ
+  since: 2026-12
+
+- id: en-house-what-cook-tonight
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: What should I cook tonight?
+  km: ល្ងាចនេះឲ្យខ្ញុំធ្វើម្ហូបអី?
+  gloss: tonight = ល្ងាចនេះ | is fine = ក៏បាន
+  ctx: 🍳 នៅផ្ទះបាយ ពេលរសៀល
+  dir: S
+  band: 2
+  art: what-cook-tonight-q
+  spk: f
+  reply: Fried rice is fine | បាយឆាក៏បាន
+  reply_by: them
+  scene: ម៉ោងបួនរសៀលហើយ។ ម្ចាស់ផ្ទះអត់ទាន់ប្រាប់ថាចង់ញ៉ាំអីទេ។
+  find: dinner, menu, make for dinner, ធ្វើម្ហូប, ម្ហូបល្ងាច, ចម្អិន
+  since: 2026-12
+
+- id: en-house-fix-electrician
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Are you the electrician?
+  km: ជាងភ្លើងមែនទេ?
+  gloss: are you = អ្នកជា | I am = មែនហើយ
+  ctx: 🚪 អតិថិជនសួរនៅមុខផ្ទះ
+  dir: L
+  band: 2
+  spk: m
+  note: ជាងទឹកហៅថា {plumber} តែអក្សរ b អត់អានទេ
+  reply: Yes, I am | បាទ/ចាស មែនហើយ
+  find: plumber, repairman, handyman, ជាងទឹក, ជាងអគ្គិសនី
+  since: 2026-12
+
+- id: en-nanny-come-here
+  heading: និយាយជាមួយក្មេង
+  en: Come here, please
+  km: មកនេះសិនណា
+  gloss: here = នេះ | please = ណា
+  ctx: 🧒 ក្មេងកំពុងរត់លេង
+  dir: LS
+  band: 2
+  art: come-here
+  spk: f
+  note: នេះសម្រាប់ក្មេង។ ហៅមនុស្សធំ និយាយឲ្យគួរសមជាងនេះ៖ {Could you come here for a second?}
+  scene: ក្មេងរត់ជុំវិញផ្ទះ ស្លៀកខោបានតែមួយជើង។ អ្នកកាន់អាវចាំពាក់ឲ្យ។
+  also: [en-nanny-get-dressed]
+  find: call, child, មកណេះ, ហៅក្មេង
+  since: 2026-12
+
+- id: en-house-do-the-bathrooms
+  heading: បោសសម្អាត និងបោកគក់
+  en: Could you do the bathrooms today?
+  km: ថ្ងៃនេះជួយសម្អាតបន្ទប់ទឹកផងបានទេ?
+  gloss: do = សម្អាត | do = សម្អាត | them = វា | first = មុនគេ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: និយាយពីការងារផ្ទះ {do} អាចមានន័យថាសម្អាត ឬលាង ដូចជា {do the dishes}
+  reply: Sure, I'll do them first | បាន ខ្ញុំធ្វើបន្ទប់ទឹកមុនគេ
+  find: clean, toilet, restroom, បង្គន់, លាងបន្ទប់ទឹក, បោសសម្អាត
+  since: 2026-12
+
+- id: en-house-fix-come-today-urgent
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Could you come today? It's urgent
+  km: ថ្ងៃនេះមកបានទេ? បន្ទាន់ណាស់
+  gloss: could you = អាច | it's = វា | come = មក | yes = បាន | come = ទៅ | at = ម៉ោង
+  ctx: 📱 អតិថិជនតេមក
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, I can come at four | បាន ម៉ោងបួនខ្ញុំទៅ
+  find: emergency, hurry, as soon as possible, ប្រញាប់, មកភ្លាម
+  since: 2026-12
+
+- id: en-house-wait-ill-call-her
+  heading: យាមមាត់ទ្វារ
+  en: Please wait here. I'll call her
+  km: សូមចាំនៅនេះសិន ខ្ញុំតេទៅគាត់
+  gloss: call = តេទៅ
+  ctx: 🚪 មានគេមករកម្ចាស់ផ្ទះស្រី
+  dir: S
+  band: 2
+  spk: m
+  note: បើម្ចាស់ផ្ទះជាប្រុស និយាយថា {call him}
+  scene: មានគេមកថាជាមិត្តម្ចាស់ផ្ទះស្រី តែអ្នកអត់ស្គាល់។ អ្នកត្រូវសួរម្ចាស់ផ្ទះសិន។
+  find: guard, security, visitor, phone, អ្នកយាម, សន្តិសុខ, ភ្ញៀវ
+  since: 2026-12
+
+- id: en-nanny-when-last-eat
+  heading: មើលក្មេង
+  en: When did she last eat?
+  km: កូនញ៉ាំលើកចុងក្រោយម៉ោងប៉ុន្មាន?
+  gloss: did she = តើកូន (ស្រី) | last = លើកចុងក្រោយ
+  ctx: 🍼 ប្តូរគ្នាមើលកូនស្រី
+  dir: LS
+  band: 2
+  spk: f
+  reply: About an hour ago | ប្រហែលមួយម៉ោងមុន
+  scene: ម៉ាក់ក្មេងស្រីរៀបទៅធ្វើការ។ កូនចាប់ផ្តើមយំ អ្នកអត់ដឹងថាឃ្លានឬអត់។
+  find: hungry, milk, feed, bottle, ញ៉ាំពីម៉ោងប៉ុន្មាន, បៅ, ទឹកដោះគោ
+  since: 2026-12
+
+- id: en-house-having-guests
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: We're having guests tonight
+  km: យប់នេះមានភ្ញៀវមកផ្ទះ
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  reply: How many people? | ប៉ុន្មាននាក់?
+  find: visitors, friends coming, party, dinner party, ភ្ញៀវមក, ជប់លៀង
+  since: 2026-12
+
+- id: en-house-fix-come-at-four
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: I can come at four
+  km: ម៉ោងបួនខ្ញុំទៅបាន
+  gloss: come = ទៅ | at = ម៉ោង
+  ctx: 📱 ណាត់ម៉ោងជាមួយអតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  note: ទៅរកអ្នកដែលកំពុងនិយាយជាមួយ អង់គ្លេសប្រើ {come} មិនមែន {go} ទេ
+  answers: en-house-when-can-you-come
+  scene: អតិថិជនសួរថាអ្នកមកជួសជុលម៉ោងប៉ុន្មាន។ អ្នកទំនេរចាប់ពីម៉ោង 4 ទៅ។
+  find: appointment, what time, ណាត់ម៉ោង, ទៅម៉ោងប៉ុន្មាន
+  since: 2026-12
+
+- id: en-nanny-shoes-on
+  heading: និយាយជាមួយក្មេង
+  en: Put your shoes on, please
+  km: ពាក់ស្បែកជើងសិនណា
+  gloss: put = ពាក់ | on = លើជើង | please = ណា
+  ctx: 🚪 ជិតចេញពីផ្ទះ
+  dir: LS
+  band: 2
+  art: class-put-your-shoes-on
+  spk: f
+  chunks: Put your | shoes on, please
+  note: ពេលចូលផ្ទះវិញ៖ {Take your shoes off, please} ដោះស្បែកជើង
+  scene: តុកតុកចាំនៅមុខផ្ទះ។ ក្មេងស្ពាយកាបូបហើយ តែជើងនៅទទេ។
+  find: wear, get ready, sandals, ស្បែកជើងផ្ទាត់, ពាក់ស្បែកជើង
+  since: 2026-12
+
+- id: en-house-how-many-for-dinner
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: How many people for dinner?
+  km: ល្ងាចនេះញ៉ាំបាយប៉ុន្មាននាក់?
+  gloss: with = ទាំង
+  ctx: 🍳 មុនធ្វើម្ហូប
+  dir: S
+  band: 2
+  spk: f
+  note: បើសួរពីបាយថ្ងៃត្រង់ ដូរទៅ {How many people for lunch?}
+  reply: Six, with the kids | ប្រាំមួយនាក់ ទាំងក្មេងៗ
+  reply_by: them
+  scene: អ្នកកំពុងវាល់អង្ករ។ ម្ចាស់ផ្ទះថាមានមិត្តមក តែអត់ប្រាប់ចំនួន។
+  also: [en-food-how-many, en-hotel-people]
+  find: guests, lunch, cook, ប៉ុន្មាននាក់, បាយថ្ងៃត្រង់, ភ្ញៀវ
+  since: 2026-12
+
+- id: en-house-what-time-dinner
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: What time do you want dinner?
+  km: ល្ងាចនេះ ចង់ញ៉ាំបាយម៉ោងប៉ុន្មាន?
+  gloss: around = ប្រហែលម៉ោង
+  ctx: 🍳 មុនធ្វើម្ហូប
+  dir: S
+  band: 2
+  spk: f
+  note: ពេលព្រឹក ប្តូរទៅ {What time do you want breakfast?}
+  reply: Around seven, please | ប្រហែលម៉ោងប្រាំពីរ
+  reply_by: them
+  scene: រសៀលហើយ ម្ចាស់ផ្ទះចូលមកផ្ទះបាយ។ អ្នកហាន់បន្លែរួច ចង់លើកម្ហូបឲ្យចំពេលគាត់ឃ្លាន។
+  chunks: What time | do you want dinner?
+  find: when, eat, cook, evening, ម្ហូបល្ងាច, ម៉ោងបាយ, ញ៉ាំល្ងាច
+  since: 2026-12
+
+- id: en-nanny-wont-stop-crying
+  heading: មើលក្មេង
+  en: She won't stop crying
+  km: កូនយំអត់ឈប់សោះ
+  gloss: she = កូន (ស្រី) | is = តើ
+  ctx: 📱 តេទៅម្តាយក្មេងស្រី
+  dir: S
+  band: 2
+  spk: f
+  note: "{won't} ត្រង់នេះ មានន័យថាធ្វើម៉េចក៏នៅតែអត់ឈប់"
+  reply: Is she hungry? | កូនឃ្លានមែន?
+  reply_by: them
+  scene: អ្នកតេទៅម្តាយក្មេង។ អ្នកបី ឲ្យទឹកដោះ ច្រៀងឲ្យស្តាប់ កូនស្រីគេនៅតែស្រែក។
+  find: cry, baby, scream, យំខ្លាំង, លួងអត់បាត់, ស្រែកយំ
+  since: 2026-12
+
+- id: en-house-fix-tomorrow-morning-ok
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Is tomorrow morning OK?
+  km: ព្រឹកស្អែកបានទេ?
+  gloss: is = តើ | OK = បានទេ
+  ctx: 📱 ណាត់ថ្ងៃគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {tomorrow afternoon} រសៀលស្អែក {Monday morning} ព្រឹកថ្ងៃច័ន្ទ
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មាន?
+  find: appointment, afternoon, schedule, ណាត់, ស្អែកព្រឹក, រសៀលស្អែក
+  since: 2026-12
+
+- id: en-house-iron-these
+  heading: បោសសម្អាត និងបោកគក់
+  en: Can you iron these shirts?
+  km: ជួយអ៊ុតអាវទាំងនេះឲ្យខ្ញុំផងបានទេ?
+  gloss: them = វា
+  ctx: 🧺 ម្ចាស់ផ្ទះសុំឲ្យជួយ
+  dir: L
+  band: 2
+  art: want-them-ironed-too-q
+  spk: m
+  note: "{iron} អានប្រហែល «អាយអឺន» មិនមែន «អាយរ៉ុន» ទេ"
+  reply: Sure. When do you need them? | បាន ត្រូវការពេលណា?
+  find: ironing, clothes, press, អ៊ុតខោអាវ, ឆ្នាំងអ៊ុត, អាវធំ
+  since: 2026-12
+
+- id: en-nanny-nap-time
+  heading: និយាយជាមួយក្មេង
+  en: It's nap time
+  km: ដល់ម៉ោងគេងថ្ងៃហើយ
+  gloss: it's = ដល់
+  ctx: 😴 ជាមួយក្មេង
+  dir: LS
+  band: 2
+  art: class-nap-time
+  spk: f
+  note: "{nap} គឺគេងបន្តិចពេលថ្ងៃ។ ពេលយប់និយាយថា {It's bedtime}"
+  scene: ក្មេងញីភ្នែក ស្ងាប រួចរករឿងយំ។ បាយថ្ងៃត្រង់រួចហើយ។
+  find: sleep, rest, bedtime, គេងថ្ងៃត្រង់, ដេកថ្ងៃ, បំពេគេង
+  since: 2026-12
+
+- id: en-house-fix-send-photo-first
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Please send me a photo first
+  km: ផ្ញើរូបមកខ្ញុំមើលសិនណា
+  gloss: first = សិន
+  ctx: 📱 មុនទៅផ្ទះអតិថិជន
+  dir: S
+  band: 2
+  art: send-a-photo
+  spk: m
+  note: "{First} ត្រូវមានសំឡេង s និង t នៅចុង"
+  scene: អតិថិជនតេថាមានអីខូចក្នុងបន្ទប់ទឹក តែពន្យល់អត់ច្បាស់។ អ្នកចង់ឃើញមុននឹងទៅ។
+  find: picture, message, Telegram, រូបថត, ថតរូបផ្ញើ
+  since: 2026-12
+
+- id: en-house-should-i-come-back
+  heading: បោសសម្អាត និងបោកគក់
+  en: Should I come back later?
+  km: ចង់ឲ្យខ្ញុំមកវិញបន្តិចទៀតទេ?
+  gloss: later = បន្តិចទៀត | in an hour = មួយម៉ោងទៀត
+  ctx: 🧹 នៅមាត់ទ្វារបន្ទប់
+  dir: S
+  band: 2
+  spk: f
+  reply: Yes, in an hour, please | បាទ/ចាស មួយម៉ោងទៀតណា
+  reply_by: them
+  scene: អ្នកកាន់អំបោសមកដល់មាត់ទ្វារ តែម្ចាស់ផ្ទះកំពុងរវល់ធ្វើការ។ អ្នកអត់ចង់រំខានគេទេ។
+  also: [en-hotel-clean-room-now]
+  find: busy, clean later, return, រវល់, មកម្តងទៀត
+  since: 2026-12
+
+- id: en-nanny-finished-everything
+  heading: មើលក្មេង
+  en: She finished everything
+  km: កូនញ៉ាំអស់រលីង
+  gloss: she = កូន (ស្រី) | finished = ញ៉ាំអស់ | everything = ទាំងអស់
+  ctx: 🥣 ប្រាប់ម្តាយ ពីកូនស្រី
+  dir: S
+  band: 2
+  spk: f
+  note: បើនិយាយពីទឹកដោះគោ អាចថា {She drank the whole bottle} គឺអស់មួយដប
+  scene: ម្តាយសួរថាថ្ងៃនេះកូនស្រីញ៉ាំបានអត់។ ចានស្អាត គ្មានសល់អីសោះ។
+  find: ate it all, empty, appetite, ញ៉ាំអស់, អស់ចាន, ហូបអស់
+  since: 2026-12
+
+- id: en-house-let-him-in
+  heading: យាមមាត់ទ្វារ
+  en: Can you let him in?
+  km: ជួយបើកទ្វារឲ្យគាត់ចូលផងបានទេ?
+  gloss: can you = ជួយ | in = ចូល
+  ctx: 📱 ម្ចាស់ផ្ទះតេមក
+  dir: L
+  band: 2
+  spk: f
+  note: គេនិយាយលឿន {let him in} ជាប់គ្នា សំឡេង h ស្ទើរតែអត់ឮ
+  reply: Sure, I'll open the gate | បាន ចាំខ្ញុំបើកទ្វាររបង
+  find: open the door, gate, visitor, allow, បើកទ្វារ, ឲ្យចូល
+  since: 2026-12
+
+- id: en-house-fix-when-did-it-start
+  heading: ជួសជុល
+  topic: repair
+  en: When did it start?
+  km: វាចាប់ផ្តើមតាំងពីពេលណា?
+  ctx: 🔧 សួរអតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  reply: About a week ago | ប្រហែលមួយអាទិត្យមុន
+  reply_by: them
+  scene: អតិថិជនថាម៉ាស៊ីនត្រជាក់មានសំឡេងប្លែក។ អ្នកចង់ដឹងថាឮដំបូងថ្ងៃណា។
+  find: since when, how long, problem, ខូចពីពេលណា, យូរហើយនៅ
+  since: 2026-12
+
+- id: en-house-just-mopped
+  heading: បោសសម្អាត និងបោកគក់
+  en: Careful, I just mopped
+  km: ប្រយ័ត្នណា ខ្ញុំទើបជូតផ្ទះរួច
+  gloss: just = ទើប
+  ctx: 🧹 ម្ចាស់ផ្ទះដើរមក
+  dir: S
+  band: 2
+  spk: f
+  note: ចុង {mopped} មានសំឡេង t ស្រាលៗ កុំឲ្យបាត់
+  scene: ម្ចាស់ផ្ទះរៀបដើរចូលមក។ អ្នកទើបយកធុងទឹក និងអំបោសជូតឥដ្ឋទៅទុក។
+  also: [en-be-careful, en-floor-is-wet]
+  find: wet floor, slippery, ឥដ្ឋសើម, រអិល, ជូតឥដ្ឋ
+  since: 2026-12
+
+- id: en-nanny-take-to-park
+  heading: មើលក្មេង
+  en: Can you take them to the park?
+  km: ជួយនាំក្មេងៗទៅលេងសួនបានទេ?
+  gloss: can you = ជួយ | take = នាំ | them = ក្មេងៗ | the park = សួន
+  ctx: 🌳 ប៉ាក្មេងប្រាប់ពេលព្រឹក
+  dir: L
+  band: 2
+  spk: m
+  reply: Sure, before it gets hot | បាន ទៅមុនថ្ងៃក្តៅ
+  find: play, outside, playground, សួនច្បារ, ដើរលេង, កន្លែងលេង
+  since: 2026-12
+
+- id: en-house-fix-no-power-bedroom
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: There's no power in the bedroom
+  km: នៅបន្ទប់គេងដាច់ភ្លើង
+  gloss: there's no = អត់មាន | in = នៅ | do = តើ | the other rooms = បន្ទប់ផ្សេង | the bedroom = បន្ទប់គេង
+  ctx: 💡 អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 2
+  spk: f
+  note: "{Power} នៅទីនេះគឺភ្លើងអគ្គិសនី មិនមែនអំណាចទេ"
+  reply: Do the other rooms have power? | បន្ទប់ផ្សេងមានភ្លើងទេ?
+  find: electricity, power cut, light, អគ្គិសនី, អត់ភ្លើង
+  since: 2026-12
+
+- id: en-house-can-i-throw-out
+  heading: បោសសម្អាត និងបោកគក់
+  en: Can I throw this out?
+  km: មួយនេះខ្ញុំបោះចោលបានទេ?
+  gloss: throw = បោះ | this = មួយនេះ | out = ចោល
+  ctx: 🗑️ កាន់របស់ក្នុងដៃ
+  dir: S
+  band: 2
+  spk: m
+  note: "{throw this out} និង {throw this away} ន័យដូចគ្នា"
+  reply: No, keep it, please | កុំអី ទុកសិន
+  reply_by: them
+  scene: អ្នករៀបទូទឹកកកជាមួយម្ចាស់ផ្ទះ។ មានបាយមួយចានទុកយូរហើយ តែអ្នកខ្លាចគាត់នៅចង់បាន។
+  chunks: Can I | throw this out?
+  find: throw away, trash, garbage, rubbish, ចោល, សំរាម
+  since: 2026-12
+
+- id: en-nanny-look-both-ways
+  heading: និយាយជាមួយក្មេង
+  en: Look both ways
+  km: មើលឆ្វេងមើលស្តាំសិន
+  gloss: look = មើល
+  ctx: 🛵 មុនឆ្លងផ្លូវជាមួយក្មេង
+  dir: LS
+  band: 2
+  spk: f
+  note: "{both ways} គឺទាំងសងខាង។ ម៉ូតូអាចមកពីខាងណាក៏បាន"
+  scene: ក្មេងបម្រុងឆ្លងផ្លូវភ្លាម តែម៉ូតូច្រើនណាស់។
+  also: [en-be-careful, en-house-hold-my-hand]
+  find: cross the road, street, left, right, ឆ្លងផ្លូវ, ឆ្លងថ្នល់, មើលឡាន
+  since: 2026-12
+
+- id: en-nanny-can-i-watch-tv
+  heading: និយាយជាមួយក្មេង
+  en: Can I watch TV?
+  km: សុំមើលទូរទស្សន៍បានទេ?
+  gloss: can I = សុំ | not now = ឥឡូវអត់ទាន់ទេ
+  ctx: 🌧️ ក្មេងសុំអ្នក
+  dir: L
+  band: 2
+  spk: m
+  note: បើក្មេងថា {But Mommy lets me!} គឺគេថាម៉ាក់គេឲ្យ។ អ្នកអាចតបថា {Let's ask your mom}
+  reply: Not now. After dinner | អត់ទាន់ទេ ចាំញ៉ាំបាយល្ងាចរួច
+  find: cartoon, screen, television, ទីវី, តុក្កតា, មើលរឿង
+  since: 2026-12
+
+- id: en-house-need-from-store
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: What do we need from the store?
+  km: ត្រូវទិញអីខ្លះនៅហាង?
+  gloss: do we = យើង | rice = អង្ករ
+  ctx: 🛒 ម្ចាស់ផ្ទះហៀបចេញទៅ
+  dir: L
+  band: 2
+  spk: m
+  reply: Eggs, rice and dish soap | ពងមាន់ អង្ករ និងសាប៊ូលាងចាន
+  find: shopping, supermarket, buy, ទិញឥវ៉ាន់, ផ្សារ, ផ្សារទំនើប
+  since: 2026-12
+
+- id: en-house-fix-found-the-problem
+  heading: ជួសជុល
+  topic: repair
+  en: I found the problem
+  km: ខ្ញុំរកឃើញបញ្ហាហើយ
+  gloss: found = រកឃើញ
+  ctx: 🔧 ប្រាប់អតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  note: "{Found} ត្រូវឮសំឡេង d នៅចុង។ បន្តបាន៖ {Come and see}"
+  scene: អ្នកឃើញខ្សែដាច់មួយក្នុងម៉ាស៊ីនបូមទឹកហើយ។ ម្ចាស់ផ្ទះកំពុងរង់ចាំ។
+  find: cause, reason, find, ដឹងមូលហេតុ, ឃើញហើយ
+  since: 2026-12
+
+- id: en-nanny-can-she-have-this
+  heading: មើលក្មេង
+  en: Can she have this?
+  km: មួយនេះឲ្យកូនញ៉ាំបានទេ?
+  gloss: she = កូន (ស្រី) | have = ញ៉ាំ | this = មួយនេះ | honey = ទឹកឃ្មុំ
+  ctx: 🍪 មុនឲ្យចំណីកូនស្រី
+  dir: S
+  band: 2
+  art: can-kids-eat-this-q
+  spk: f
+  note: "{have} ត្រង់នេះ មានន័យថាញ៉ាំ ឬផឹក"
+  reply: No, it has honey in it | អត់បានទេ មានទឹកឃ្មុំ
+  reply_by: them
+  scene: អ្នកជិតខាងឲ្យនំមកកូនស្រីគេ។ អ្នកយកនំទៅបង្ហាញម៉ាក់វាសិន។
+  find: eat, snack, candy, ឲ្យញ៉ាំ, នំ, ស្ករគ្រាប់
+  since: 2026-12
+
+- id: en-house-they-didnt-have-it
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: They didn't have it today
+  km: ថ្ងៃនេះគេអត់មានលក់ទេ
+  gloss: they = គេ | didn't = អត់
+  ctx: 🛒 ទិញឥវ៉ាន់មកវិញ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយពីហាងឬផ្សារ គេប្រើ {they} ទោះអ្នកលក់មានតែម្នាក់ក៏ដោយ
+  scene: ម្ចាស់ផ្ទះសួរថាឈីសដែលផ្តាំទិញនៅឯណា។ អ្នករកពេញហាងអត់ឃើញ។
+  find: sold out, out of stock, not available, អស់ពីហាង, រកអត់ឃើញ
+  since: 2026-12
+
+- id: en-house-fix-just-needs-cleaning
+  heading: ជួសជុល
+  topic: repair
+  en: It just needs cleaning
+  km: គ្រាន់តែត្រូវលាងទេ
+  gloss: it = វា
+  ctx: ❄️ ប្រាប់អតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  scene: អតិថិជនខ្លាចត្រូវទិញម៉ាស៊ីនត្រជាក់ថ្មី។ អ្នកបើកមើល ឃើញតែធូលីពេញ អត់មានអីខូច។
+  find: dirty, dust, filter, AC, លាងម៉ាស៊ីនត្រជាក់, ធូលី, កខ្វក់
+  since: 2026-12
+
+- id: en-house-fix-needs-refrigerant
+  heading: ជួសជុល
+  topic: repair
+  en: It needs more refrigerant
+  km: ខ្វះហ្គាស ត្រូវថែមហ្គាស
+  ctx: ❄️ ប្រាប់អតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  note: "{refrigerant} គឺហ្គាសម៉ាស៊ីនត្រជាក់ សង្កត់សំឡេងលើព្យាង្គទីពីរ។ បើថាតែ {gas} គេអាចច្រឡំនឹងសាំង ឬហ្គាសធ្វើម្ហូប"
+  reply: How much will it cost? | អស់ប៉ុន្មាន?
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះសួរថាម៉េចម៉ាស៊ីនត្រជាក់លាងហើយនៅតែអត់ត្រជាក់។ នាឡិកាវាស់ហ្គាសចុះទាបណាស់។
+  find: gas, Freon, AC, air conditioner, low on refrigerant, refill, ហ្គាស, ថែមហ្គាស, បញ្ចូលហ្គាស, អស់ហ្គាស, អែរ, ម៉ាស៊ីនត្រជាក់
+  since: 2026-12
+
+- id: en-house-move-your-car
+  heading: យាមមាត់ទ្វារ
+  en: Excuse me, you're blocking the gate
+  km: សុំទោស អ្នកចតឡានបាំងទ្វាររបងហើយ
+  gloss: move = រំកិល
+  ctx: 🚗 នៅមុខទ្វាររបង
+  dir: S
+  band: 2
+  spk: m
+  note: អាចសុំគេបន្តថា {Can you move your car, please?} គឺជួយរំកិលឡានបន្តិច
+  reply: Sorry! I'll move it now | សុំទោស! ខ្ញុំរំកិលឥឡូវហ្នឹង
+  reply_by: them
+  scene: មានគេចតឡានបិទច្រកចេញចូល ហើយនៅអង្គុយក្នុងនោះ។ ម្ចាស់ផ្ទះត្រូវចេញឥឡូវ។
+  also: [en-house-cant-park]
+  find: parking, move your car, park, ចតឡាន, បាំងផ្លូវ, ដកឡាន, រំកិលឡាន
+  since: 2026-12
+
+- id: en-nanny-when-pick-up
+  heading: មើលក្មេង
+  en: When should I pick him up?
+  km: ខ្ញុំត្រូវទៅយកកូនម៉ោងប៉ុន្មាន?
+  gloss: should I = ខ្ញុំត្រូវ | pick him up = ទៅយកកូន (ប្រុស) | at = ម៉ោង
+  ctx: 🏫 សួរម្តាយក្មេងប្រុស
+  dir: S
+  band: 2
+  spk: f
+  chunks: When | should I | pick him up?
+  reply: At two today | ថ្ងៃនេះម៉ោងពីរ
+  reply_by: them
+  scene: ម្តាយក្មេងជិតចេញទៅធ្វើការហើយ។ ថ្ងៃនេះសាលាកូនប្រុសគាត់ឈប់មុនធម្មតា អត់ដឹងម៉ោង។
+  find: school, collect, what time, ទទួលកូន, សាលា, ទៅយកពីសាលា
+  since: 2026-12
+
+- id: en-house-grab-eggs
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Can you pick up some eggs on your way?
+  km: តាមផ្លូវមក ជួយទិញពងមាន់មកផងបានទេ?
+  gloss: can you = ជួយ | pick up = ទិញយកមក | some = ខ្លះ
+  ctx: 📱 ម្ចាស់ផ្ទះតេមកពេលព្រឹក
+  dir: L
+  band: 2
+  art: buy-me-eggs
+  spk: f
+  note: "{pick up} នៅទីនេះគឺទិញយកមក។ តែ {pick her up} គឺទៅទទួលគាត់"
+  reply: Sure. How many? | បាន ប៉ុន្មានគ្រាប់?
+  find: buy, grab, bring, egg, ទិញ, ស៊ុត, ពងទា
+  since: 2026-12
+
+- id: en-house-fix-price-first
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Can you give me a price first?
+  km: ប្រាប់តម្លៃខ្ញុំសិនបានទេ?
+  gloss: give me = ប្រាប់ខ្ញុំ | first = សិន
+  ctx: 💵 មុនចាប់ផ្តើមធ្វើ
+  dir: L
+  band: 2
+  spk: f
+  note: "{Parts} នៅទីនេះគឺគ្រឿងបន្លាស់។ បើអត់ទាន់គិតគ្រឿង៖ {Parts are extra}"
+  reply: It's $20, parts included | 20 ដុល្លារ គិតទាំងគ្រឿងហើយ
+  find: quote, cost, how much, សួរតម្លៃ, ថ្លៃឈ្នួល, ប៉ុន្មាន
+  since: 2026-12
+
+- id: en-nanny-brush-your-teeth
+  heading: និយាយជាមួយក្មេង
+  en: Brush your teeth
+  km: ទៅដុសធ្មេញទៅ
+  ctx: 🪥 ព្រឹក និងមុនគេង
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {teeth} ដាក់ចុងអណ្តាតរវាងធ្មេញ ហើយផ្លុំខ្យល់។ ធ្មេញតែមួយ ថា {tooth}
+  scene: ក្មេងញ៉ាំនំផ្អែមរួច ហើយរត់ឡើងគ្រែតែម្តង។
+  find: toothbrush, toothpaste, bedtime, ច្រាសដុសធ្មេញ, ថ្នាំដុសធ្មេញ
+  since: 2026-12
+
+- id: en-house-dinner-in-fridge
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Your dinner is in the fridge
+  km: ម្ហូបល្ងាចនៅក្នុងទូទឹកកក
+  gloss: dinner = ម្ហូបល្ងាច | is = នៅ
+  ctx: 🍲 មុនទៅផ្ទះវិញ
+  dir: S
+  band: 2
+  spk: f
+  note: អាចប្រាប់បន្តថា {Just heat it up} មានន័យថាគ្រាន់តែកម្តៅ
+  scene: អ្នកឆាតទៅម្ចាស់ផ្ទះមុនចេញទៅ។ គាត់មកយឺត អ្នកទុកម្ហូបកុំឲ្យផ្អូម។
+  find: refrigerator, leftovers, heat up, ទូទឹកកក, ទុកម្ហូប, កម្តៅ
+  since: 2026-12
+
+- id: en-nanny-its-ok-im-here
+  heading: និយាយជាមួយក្មេង
+  en: It's OK, I'm here
+  km: អត់អីទេ ខ្ញុំនៅនេះហើយ
+  gloss: it's = វា | OK = អត់អីទេ | here = នៅនេះ
+  ctx: 🌙 ក្មេងភ្ញាក់យំ
+  dir: S
+  band: 2
+  art: its-ok-im-here-friend
+  spk: f
+  scene: ក្មេងយល់សប្តិអាក្រក់ ស្រែកហៅម៉ាក់។ អ្នករត់ចូលទៅឱប។
+  also: [en-dont-worry]
+  find: comfort, nightmare, scared, លួង, ភ័យ, កុំខ្លាច, កុំយំ
+  since: 2026-12
+
+- id: en-house-fix-go-ahead
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: OK, go ahead
+  km: អូខេ ធ្វើចុះ
+  gloss: go ahead = ធ្វើចុះ
+  ctx: 🔧 ក្រោយប្រាប់តម្លៃ
+  dir: L
+  band: 2
+  spk: f
+  note: "{Go ahead} គឺអនុញ្ញាតឲ្យចាប់ផ្តើម មិនមែនឲ្យដើរទៅមុខទេ"
+  find: start, agree, yes, យល់ព្រម, ចាប់ផ្តើម
+  since: 2026-12
+
+- id: en-house-less-salt
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: A little less salt next time, please
+  km: លើកក្រោយ ដាក់អំបិលតិចជាងនេះបន្តិចណា
+  gloss: was = តើ
+  ctx: 🍲 ក្រោយញ៉ាំបាយ
+  dir: L
+  band: 2
+  spk: f
+  note: គេនិយាយបែបនេះ មិនមែនខឹងទេ។ ក៏អាចឮ {less sugar} ឬ {less oil}
+  reply: OK. Was it too salty? | បាទ/ចាស ប្រៃពេកមែនទេ?
+  find: salty, too much, sugar, oil, ប្រៃ, ស្ករ, ប្រេង
+  since: 2026-12
+
+- id: en-nanny-read-me-a-story
+  heading: និយាយជាមួយក្មេង
+  en: Read me a story!
+  km: អានរឿងឲ្យស្តាប់ផង!
+  gloss: me = ឲ្យខ្ញុំ | just = តែ
+  ctx: 📖 មុនក្មេងចូលគេង
+  dir: L
+  band: 2
+  spk: m
+  reply: OK, just one | បាន តែមួយរឿងទេណា
+  find: book, bedtime, tell a story, សៀវភៅ, និទានរឿង, រឿងនិទាន
+  since: 2026-12
+
+- id: en-house-fix-about-two-hours
+  heading: ជួសជុល
+  topic: repair
+  en: It'll take about two hours
+  km: ប្រហែលពីរម៉ោងរួច
+  ctx: 🕒 ប្រាប់អតិថិជន
+  dir: S
+  band: 2
+  art: two-hours
+  after: en-how-long-does-it-take
+  spk: m
+  note: ឆ្លើយខ្លីៗ {About two hours} ក៏ត្រូវ។ ប្តូរបាន៖ {half an hour} កន្លះម៉ោង {all day} ពេញមួយថ្ងៃ
+  answers: en-how-long-does-it-take
+  scene: ម្ចាស់ផ្ទះសួរថាជួសជុលយូរអត់។ ឥឡូវម៉ោង 9 អ្នកគិតថាម៉ោង 11 រួច។
+  find: how long, finish, time, យូរប៉ុន្មាន, ពេលណារួច
+  since: 2026-12
+
+- id: en-house-clean-or-dirty
+  heading: បោសសម្អាត និងបោកគក់
+  en: Is this clean or dirty?
+  km: មួយនេះនៅស្អាត ឬប្រឡាក់ហើយ?
+  gloss: clean = ស្អាត | wash = បោក
+  ctx: 🧺 កាន់អាវមួយ
+  dir: S
+  band: 2
+  spk: m
+  note: បើមានច្រើន សួរថា {Are these clean or dirty?}
+  reply: It's dirty. Please wash it | ប្រឡាក់ ជួយបោកផង
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះឲ្យអ្នករៀបខោអាវ ខ្លះយកទៅបោក ខ្លះបត់ដាក់ទូ។ អ្នកកាន់អាវមួយ មើលអត់ដឹងសោះ។
+  find: laundry, wash, shirt, ខោអាវ, បោក, កខ្វក់
+  since: 2026-12
+
+- id: en-nanny-five-more-minutes
+  heading: និយាយជាមួយក្មេង
+  en: Five more minutes!
+  km: សុំប្រាំនាទីទៀតណា!
+  gloss: more = ទៀត | only = ត្រឹមតែ
+  ctx: 🧒 ក្មេងអត់ចង់ឈប់លេង
+  dir: L
+  band: 2
+  spk: m
+  reply: OK, but only five | បាន តែប្រាំនាទីទេណា
+  find: wait, longer, play, លេងបន្តិចទៀត, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-house-dont-let-dog-out
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Please don't let the dog out
+  km: កុំឲ្យឆ្កែចេញក្រៅណា
+  ctx: 🐕 ពេលបើកទ្វាររបង
+  dir: LS
+  band: 2
+  spk: f
+  scene: ភ្ញៀវម្នាក់កំពុងបើកទ្វាររបងចូល ហើយឆ្កែរត់តម្រង់ទៅរកផ្លូវ។
+  find: gate, puppy, escape, run away, ឆ្កែរត់, បិទទ្វារ
+  since: 2026-12
+
+- id: en-house-walk-the-dog
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Can you walk the dog?
+  km: ជួយនាំឆ្កែទៅដើរលេងបានទេ?
+  gloss: walk = នាំទៅដើរលេង | for = ប្រហែល
+  ctx: 🐕 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 2
+  spk: f
+  note: "{walk the dog} គឺចងខ្សែនាំវាទៅដើរ។ កុំច្រឡំជាមួយ {wash the dog} ងូតទឹកឲ្យវា"
+  reply: Sure. For how long? | បាន យូរប៉ុណ្ណាដែរ?
+  find: leash, puppy, outside, pet, exercise, ឆ្កែ, ដើរលេង, ខ្សែឆ្កែ
+  since: 2026-12
+
+- id: en-house-fix-turning-off-power
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: I'm turning off the power now
+  km: ខ្ញុំផ្តាច់ភ្លើងឥឡូវហើយណា
+  gloss: turning off = ផ្តាច់ | the power = ភ្លើង
+  ctx: 💡 ប្រាប់អ្នកក្នុងផ្ទះ
+  dir: S
+  band: 2
+  spk: m
+  chunks: I'm | turning off the power | now
+  note: ទឹកក៏ដូចគ្នា៖ {I'm turning off the water now}
+  scene: អ្នកឈរនៅមុខប្រអប់ឌីសុងទ័រ បម្រុងប្តូរអំពូល។ ម្ចាស់ផ្ទះកំពុងប្រើកុំព្យូទ័រ។
+  find: electricity, water, cut, បិទភ្លើង, បិទទឹក, ដាច់ភ្លើង
+  since: 2026-12
+
+- id: en-house-house-looks-great
+  heading: បោសសម្អាត និងបោកគក់
+  en: The house looks great, thank you!
+  km: ផ្ទះស្អាតណាស់ អរគុណណា!
+  gloss: great = ស្អាតណាស់
+  ctx: 🏠 ម្ចាស់ផ្ទះមកដល់
+  dir: L
+  band: 2
+  spk: f
+  reply: You're welcome. I'm glad you like it | អត់អីទេ សប្បាយចិត្តដែលចូលចិត្ត
+  find: clean, good job, praise, ស្អាត, សរសើរ, ធ្វើបានល្អ
+  since: 2026-12
+
+- id: en-nanny-not-in-your-mouth
+  heading: និយាយជាមួយក្មេង
+  en: Don't put that in your mouth!
+  km: កុំយកអាហ្នឹងដាក់មាត់!
+  gloss: that = អាហ្នឹង
+  ctx: ⚠️ ក្មេងរើសអីមួយពីដី
+  dir: LS
+  band: 2
+  art: not-in-your-mouth
+  spk: f
+  chunks: Don't put that | in your mouth!
+  scene: នៅសួន ក្មេងរើសគ្រាប់អីមួយពីដី ហើយលើកមកជិតបបូរមាត់។
+  find: dirty, eat, swallow, កុំញ៉ាំ, បៀម, កខ្វក់
+  since: 2026-12
+
+- id: en-house-fix-come-back-tomorrow
+  heading: ជួសជុល
+  topic: repair
+  en: I have to come back tomorrow
+  km: ស្អែកខ្ញុំត្រូវមកម្តងទៀត
+  ctx: 🔧 ប្រាប់អតិថិជន
+  dir: S
+  band: 2
+  spk: m
+  note: ចង់ប្រាប់មូលហេតុ៖ {I need one more part} ខ្វះគ្រឿងមួយទៀត
+  scene: ម្ចាស់ផ្ទះសួរថារួចឬនៅ។ ម៉ោង 6 ល្ងាច នៅខ្វះគ្រឿងមួយ តែហាងលក់បិទអស់ហើយ។
+  chunks: I have to | come back tomorrow
+  find: not finished, return, មកវិញ, អត់ទាន់រួច, ថ្ងៃស្អែក
+  since: 2026-12
+
+- id: en-house-back-on-monday
+  heading: ម៉ោង និងប្រាក់ខែ
+  topic: everyone
+  en: I'll be back on Monday
+  km: ថ្ងៃច័ន្ទខ្ញុំមកវិញ
+  gloss: on = នៅ
+  ctx: 👋 មុនឈប់សម្រាក
+  dir: LS
+  band: 2
+  art: work-see-you-on-monday
+  spk: f
+  note: ដូរថ្ងៃបាន៖ {on Friday}
+  scene: មិត្តរួមការងារបរទេសសួរថាពេលណាជួបគ្នាទៀត។ ល្ងាចនេះអ្នកទៅស្រុក ចូលធ្វើការវិញដើមអាទិត្យក្រោយ។
+  also: [en-monday]
+  find: return, day off, holiday, vacation, ត្រឡប់មកវិញ, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-nanny-put-toys-away
+  heading: និយាយជាមួយក្មេង
+  en: Let's put the toys away
+  km: តោះ ប្រមូលប្រដាប់ក្មេងលេងទុក!
+  gloss: put = យក | away = ទៅទុក
+  ctx: 🧸 ក្មេងលេងរួចហើយ
+  dir: LS
+  band: 2
+  spk: f
+  chunks: false
+  note: "{put away} គឺយកទៅទុកកន្លែងវិញ។ {throw away} គឺបោះចោល។ កុំច្រឡំ!"
+  scene: មុនញ៉ាំបាយល្ងាច ឡានតូចៗ និងតុក្កតារាយពេញផ្ទះ ដើរសឹងតែអត់រួច។
+  find: clean up, tidy, pick up, រៀបចំ, តុក្កតា, រើទុក
+  since: 2026-12
+
+- id: en-nanny-hold-her
+  heading: មើលក្មេង
+  en: Can you hold her, please?
+  km: ជួយបីកូនបន្តិចបានទេ?
+  gloss: can you = ជួយ | hold = បី | her = កូន (ស្រី) | please = ផង | I've got = ខ្ញុំបី
+  ctx: 👶 និយាយពីកូនស្រី
+  dir: LS
+  band: 3
+  spk: m
+  chunks: Can you | hold her, please?
+  reply: Sure, I've got her | បាន ចាំខ្ញុំបី
+  scene: អ្នកកំពុងបីកូនស្រីគេ តែត្រូវទៅលាងដបទឹកដោះ។ ម្តាយក្មេងឈរក្បែរនោះ។
+  find: carry, baby, pick up, ពរ, បីក្មេង, បីជួយ
+  since: 2026-12
+
+- id: en-house-fix-friend-gave-number
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: My friend gave me your number
+  km: មិត្តខ្ញុំឲ្យលេខនេះមក
+  gloss: my friend = មិត្តខ្ញុំ | your number = លេខអ្នក | how can I help = មានអីឲ្យខ្ញុំជួយទេ
+  ctx: 📱 អតិថិជនថ្មីតេមក
+  dir: L
+  band: 3
+  spk: f
+  reply: Hi! How can I help? | សួស្តី! មានអីឲ្យខ្ញុំជួយទេ?
+  find: recommend, contact, phone number, ណែនាំ, លេខទូរស័ព្ទ, អតិថិជនថ្មី
+  since: 2026-12
+
+- id: en-house-write-me-a-list
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Can you write me a list?
+  km: ជួយសរសេរបញ្ជីឥវ៉ាន់ឲ្យខ្ញុំបានទេ?
+  gloss: me = ឲ្យខ្ញុំ | text = ផ្ញើសារប្រាប់ | to you = ដល់អ្នក
+  ctx: 🛒 មុនទៅផ្សារ
+  dir: S
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {list} មានសំឡេង s និង t កុំឲ្យបាត់
+  reply: Sure, I'll text it to you | បាន ចាំខ្ញុំផ្ញើសារឲ្យ
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះប្រាប់ឈ្មោះឥវ៉ាន់ដប់មុខ លឿនៗ។ អ្នកខ្លាចភ្លេច ហើយទិញខ្វះ។
+  find: shopping list, market, groceries, បញ្ជី, កត់ទុក, ផ្សារ
+  since: 2026-12
+
+- id: en-nanny-get-dressed
+  heading: និយាយជាមួយក្មេង
+  en: Let's get dressed
+  km: តោះ ស្លៀកខោអាវ!
+  ctx: 🌅 ពេលព្រឹកជាមួយក្មេង
+  dir: LS
+  band: 3
+  spk: f
+  scene: ក្មេងនៅពាក់ឈុតគេង អង្គុយលេងលើគ្រែ។ កន្លះម៉ោងទៀតត្រូវទៅសាលា។
+  find: clothes, wear, put on, ពាក់អាវ, ស្លៀកពាក់, ផ្លាស់ខោអាវ
+  since: 2026-12
+
+- id: en-house-seen-my-glasses
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Have you seen my glasses?
+  km: ឃើញវ៉ែនតាខ្ញុំទេ?
+  gloss: have you = តើអ្នក | glasses = វ៉ែនតា
+  ctx: 🔎 ម្ចាស់ផ្ទះកំពុងរក
+  dir: L
+  band: 3
+  spk: m
+  note: "{glasses} គឺវ៉ែនតា តែ {a glass} គឺកែវ"
+  reply: Yes, I put them in the drawer | ឃើញ ខ្ញុំដាក់ក្នុងថត
+  find: lost, looking for, sunglasses, eyeglasses, រកអត់ឃើញ, បាត់
+  since: 2026-12
+
+- id: en-house-fix-ac-dripping
+  heading: ជួសជុល
+  topic: repair
+  en: The AC is dripping water
+  km: ម៉ាស៊ីនត្រជាក់ស្រក់ទឹក
+  gloss: is = កំពុង | it = វា | the AC = ម៉ាស៊ីនត្រជាក់
+  ctx: ❄️ អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: f
+  reply: It probably just needs cleaning | ប្រហែលត្រូវលាងតែប៉ុណ្ណឹងទេ
+  find: leak, air conditioner, wet, លេចទឹក, អែរ, ម៉ាស៊ីនត្រជាក់ខូច
+  since: 2026-12
+
+- id: en-house-got-this-instead
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: I got this one instead
+  km: ខ្ញុំទិញមួយនេះមកជំនួសវិញ
+  gloss: got = ទិញ
+  ctx: 🛒 បង្ហាញឥវ៉ាន់ទើបទិញ
+  dir: S
+  band: 3
+  spk: m
+  scene: អ្នកបង្ហាញទឹកដោះគោឲ្យម្ចាស់ផ្ទះ។ ម៉ាកដែលគេកត់ក្នុងបញ្ជីអស់ អ្នកយកម៉ាកផ្សេងមក។
+  find: another brand, replace, substitute, ជំនួស, ម៉ាកផ្សេង
+  since: 2026-12
+
+- id: en-nanny-almost-out-diapers
+  heading: មើលក្មេង
+  en: We're almost out of diapers
+  km: ខោទឹកនោមជិតអស់ហើយ
+  gloss: we're = យើង | almost = ជិត | out of = អស់ | some = ខ្លះ
+  ctx: 📦 ក្នុងបន្ទប់កូនង៉ែត
+  dir: S
+  band: 3
+  spk: f
+  chunks: We're almost out of | diapers
+  note: ប្តូរពាក្យចុងក្រោយបាន៖ {milk} ទឹកដោះគោ {wipes} ក្រដាសសើម
+  reply: OK, I'll buy some today | អូខេ ថ្ងៃនេះចាំខ្ញុំទិញ
+  reply_by: them
+  scene: អ្នកបើកប្រអប់ ឃើញនៅសល់តែបី។ ល្ងាចនេះម្តាយក្មេងនឹងទៅផ្សារទំនើប។
+  find: nappies, run out, wipes, ប៉ាំប៉ឺស, កន្ទប, ក្រដាសសើម
+  since: 2026-12
+
+- id: en-house-fix-outlet
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: This outlet doesn't work
+  km: ព្រីភ្លើងនេះអត់ដើរទេ
+  gloss: work = ដើរ
+  ctx: 🔌 អតិថិជនចង្អុលប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកអង់គ្លេសហៅព្រីភ្លើងថា {socket}។ ឯឌុយគឺ {plug}
+  reply: OK, let me take a look | អូខេ ចាំខ្ញុំមើលសិន
+  find: socket, plug, electricity, ឌុយ, ដោត, ព្រីខូច
+  since: 2026-12
+
+- id: en-nanny-she-feels-hot
+  heading: ឈឺ ឬមានរឿង
+  en: She feels hot
+  km: កូនដូចជាក្តៅខ្លួន
+  gloss: she = កូន (ស្រី) | feels = ដូចជា | hot = ក្តៅខ្លួន
+  ctx: 🤒 ដៃលើថ្ងាសកូនស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: នេះនិយាយពេលស្ទាបដឹង។ វាស់ឃើញថាក្តៅខ្លួនមែន ទើបថា {She has a fever}
+  scene: ម្តាយសួរថាម៉េចកូនស្រីអត់ព្រមលេង។ អ្នកដាក់ដៃលើថ្ងាសវា ដឹងថាខុសធម្មតា។
+  also: [en-partner-she-has-fever]
+  find: fever, temperature, sick, គ្រុនក្តៅ, ឈឺ, ស្ទាបថ្ងាស
+  since: 2026-12
+
+- id: en-house-fix-include-parts
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Does that include the parts?
+  km: ហ្នឹងគិតទាំងគ្រឿងហើយមែនទេ?
+  gloss: that = តម្លៃហ្នឹង | the parts = គ្រឿងបន្លាស់
+  ctx: 💵 ក្រោយប្រាប់តម្លៃ
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, everything's included | បាទ/ចាស គិតទាំងអស់ហើយ
+  find: spare parts, extra, total, គ្រឿងបន្លាស់, គិតបញ្ចូល
+  since: 2026-12
+
+- id: en-house-more-money-groceries
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Can I have more money for groceries?
+  km: ខ្ញុំសុំលុយថែមទិញឥវ៉ាន់បានទេ?
+  gloss: can I have = សុំ | for = សម្រាប់ទិញ
+  ctx: 🛒 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: f
+  note: "{groceries} គឺម្ហូបអាហារ និងរបស់ប្រើក្នុងផ្ទះ។ បើអ្នកចេញលុយខ្លួនឯងសិន ប្រាប់គេថា {I paid $3 of my own money}"
+  scene: អ្នកទៅរកម្ចាស់ផ្ទះមុនទៅផ្សារ។ លុយដែលគេទុកឲ្យ សល់តែពីរដុល្លារ។
+  find: shopping money, budget, market money, លុយផ្សារ, លុយទិញម្ហូប, អស់លុយ
+  since: 2026-12
+
+- id: en-nanny-take-temperature
+  heading: ឈឺ ឬមានរឿង
+  en: Did you take her temperature?
+  km: វាស់កម្តៅឲ្យកូនហើយឬនៅ?
+  gloss: did you = តើអ្នក | take = វាស់ | her = កូន (ស្រី)
+  ctx: 🤒 ម្តាយក្មេងតេមកសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: អានថា {thirty-eight point five}។ ជនជាតិអាមេរិកប្រើលេខផ្សេង៖ {a hundred and one} របស់គេ គឺប្រហែល 38.3
+  reply: Yes, it's 38.5 | ហើយ 38.5
+  find: fever, thermometer, hot, ក្តៅខ្លួន, ទែម៉ូម៉ែត្រ, គ្រុន
+  since: 2026-12
+
+- id: en-house-windows-if-rains
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Close the windows if it rains, please
+  km: បើភ្លៀង ជួយបិទបង្អួចផងណា
+  ctx: 🏠 មុនម្ចាស់ផ្ទះចេញទៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure. All of them? | បាទ/ចាស បិទទាំងអស់មែនទេ?
+  find: rain, shut, window, ភ្លៀង, បិទទ្វារ
+  since: 2026-12
+
+- id: en-house-fix-is-the-power-off
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: Is the power off?
+  km: ផ្តាច់ភ្លើងហើយនៅ?
+  gloss: is = តើ | off = ផ្តាច់ហើយ | it's = វា
+  ctx: ⚡ មុនប៉ះខ្សែភ្លើង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Off} ត្រូវឮសំឡេង f នៅចុង កុំឲ្យបាត់"
+  reply: Yes, it's off | បាទ/ចាស ផ្តាច់ហើយ
+  find: electricity, safe, breaker, បិទភ្លើង, កាត់ភ្លើង
+  since: 2026-12
+
+- id: en-nanny-allergic-to-anything
+  heading: ឈឺ ឬមានរឿង
+  en: Is she allergic to anything?
+  km: កូនអាឡែស៊ីអីទេ?
+  gloss: is she = តើកូន (ស្រី) | allergic to = អាឡែស៊ី | anything = អី | not sure = អត់ច្បាស់ | her mom = ម៉ាក់គេ
+  ctx: 👶 សួរពីកូនស្រីគេ
+  dir: LS
+  band: 3
+  spk: f
+  reply: I'm not sure. I'll ask her mom | ខ្ញុំអត់ច្បាស់ទេ ចាំខ្ញុំសួរម៉ាក់គេ
+  scene: អ្នករៀបធ្វើម្ហូបឲ្យកូនស្រីគេថ្ងៃដំបូង។ អ្នកខ្លាចមានម្ហូបខ្លះញ៉ាំទៅរមាស់ខ្លួន។
+  find: allergy, peanuts, eggs, seafood, ទាស់, រមាស់ខ្លួន, អាលែកស៊ី
+  since: 2026-12
+
+- id: en-house-eating-out
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: We're eating out tonight
+  km: ល្ងាចនេះយើងទៅញ៉ាំនៅក្រៅ
+  gloss: tonight = ល្ងាចនេះ | I won't = ខ្ញុំអត់ | then = អញ្ចឹង
+  ctx: 🏠 ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{eat out} គឺទៅញ៉ាំនៅហាង មិនមែនញ៉ាំក្នុងសួនមុខផ្ទះទេ"
+  reply: OK, I won't cook then | បាទ/ចាស អញ្ចឹងខ្ញុំអត់ធ្វើម្ហូបទេ
+  find: restaurant, go out for dinner, អត់បាច់ធ្វើម្ហូប, ហាងបាយ
+  since: 2026-12
+
+- id: en-house-fix-where-want-it
+  heading: ជួសជុល
+  topic: repair
+  en: Where do you want it?
+  km: ចង់ដាក់ត្រង់ណា?
+  gloss: want it = ចង់ដាក់វា
+  ctx: 🖼️ សួរម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  art: where-should-i-put-it-q
+  spk: m
+  chunks: Where | do you want it?
+  reply: Right here, please | ដាក់ត្រង់នេះ
+  reply_by: them
+  find: place, put, install, hang, ដាក់កន្លែងណា, ព្យួរ, ដំឡើង
+  since: 2026-12
+
+- id: en-nanny-one-more-bite
+  heading: និយាយជាមួយក្មេង
+  en: Just one more bite
+  km: មួយម៉ាត់ទៀតណា
+  gloss: just = តែ
+  ctx: 🍚 ពេលញ៉ាំបាយ
+  dir: LS
+  band: 3
+  art: one-more-bite
+  spk: f
+  scene: ក្មេងចង់ឈប់ញ៉ាំហើយ តែក្នុងស្លាបព្រានៅសល់បាយបន្តិច។
+  find: eat, spoon, food, មួយស្លាបព្រា, បញ្ចុក, ញ៉ាំទៀត
+  since: 2026-12
+
+- id: en-house-fix-another-job
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: I'm on another job right now
+  km: ឥឡូវខ្ញុំជាប់ធ្វើការនៅកន្លែងផ្សេង
+  gloss: I'm on = ខ្ញុំជាប់ | another job = ការងារកន្លែងផ្សេង
+  ctx: 📱 អតិថិជនតេមក
+  dir: S
+  band: 3
+  spk: m
+  note: "{Job} នៅទីនេះគឺការងារមួយកន្លែង មិនមែនមុខរបរទេ។ បន្តបាន៖ {Can I call you back?}"
+  scene: អតិថិជនម្នាក់តេមក ចង់ឲ្យទៅភ្លាម។ អ្នកនៅលើជណ្តើរ កំពុងតភ្លើងឲ្យផ្ទះផ្សេង។
+  also: [en-phone-busy, en-phone-call-back]
+  find: busy, not free, working, រវល់, អត់ទំនេរ
+  since: 2026-12
+
+- id: en-house-take-leftovers
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Take the leftovers home if you want
+  km: ម្ហូបនៅសល់ បើចង់យកទៅផ្ទះ យកទៅចុះ
+  gloss: home = ទៅផ្ទះ | want = ចង់ | love = ចូលចិត្តណាស់ | them = វា
+  ctx: 🍲 ក្រោយជប់លៀង
+  dir: L
+  band: 3
+  art: take-some-home
+  spk: f
+  note: "{leftovers} គឺម្ហូបសល់ដែលនៅល្អ មិនមែនរបស់ចោលទេ។ គេឲ្យដោយចិត្តល្អ"
+  reply: Thank you! My kids will love them | អរគុណ! កូនខ្ញុំច្បាស់ជាចូលចិត្ត
+  find: food, extra, take home, សល់ម្ហូប, ខ្ចប់
+  since: 2026-12
+
+- id: en-nanny-gentle-with-baby
+  heading: និយាយជាមួយក្មេង
+  en: Be gentle with the baby
+  km: ថ្នមដៃជាមួយប្អូនណា
+  gloss: the baby = ប្អូន
+  ctx: 👶 បងឱបប្អូនខ្លាំង
+  dir: LS
+  band: 3
+  spk: f
+  scene: បងអាយុប្រាំឆ្នាំស្រឡាញ់ប្អូនណាស់ ក៏ឱបប្អូនខ្លាំងពេក។
+  find: careful, soft, brother, sister, ថ្នម, កុំធ្វើប្អូន, ខ្លាំងពេក
+  since: 2026-12
+
+- id: en-house-dont-let-anyone-in
+  heading: យាមមាត់ទ្វារ
+  en: Please don't let anyone in
+  km: សុំកុំឲ្យអ្នកណាចូលណា
+  gloss: in = ចូល
+  ctx: 🚪 មុនម្ចាស់ផ្ទះចេញទៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, I'll keep the gate closed | បាទ/ចាស ខ្ញុំបិទទ្វាររបងទុក
+  find: stranger, security, gate, alone, មនុស្សចម្លែក, អត់ស្គាល់
+  since: 2026-12
+
+- id: en-house-fix-charge-to-look
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: Do you charge to come and look?
+  km: មកមើលគិតលុយទេ?
+  gloss: charge = គិតលុយ | to come and look = មកមើល | only if = តែពេល
+  ctx: 📱 អតិថិជនសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{Charge} នៅទីនេះគឺគិតលុយ មិនមែនសាកថ្មទេ"
+  reply: No, only if I fix it | អត់ទេ គិតតែពេលជួសជុល
+  find: fee, free, cost, ថ្លៃមើល, អត់គិតលុយ, ថ្លៃសេវា
+  since: 2026-12
+
+- id: en-nanny-up-three-times
+  heading: មើលក្មេង
+  en: She was up three times last night
+  km: យប់មិញកូនភ្ញាក់បីដង
+  gloss: she = កូន (ស្រី) | up = ភ្ញាក់ | oh no = អូ
+  ctx: ☕ ម្តាយក្មេងប្រាប់ពេលព្រឹក
+  dir: L
+  band: 3
+  spk: f
+  note: "{was up} ត្រង់នេះ មានន័យថាភ្ញាក់ អត់គេង"
+  reply: Oh no! You must be tired | អូ! ច្បាស់ជាហត់ហើយ
+  find: wake up, sleep, night, tired, ភ្ញាក់យប់, គេងអត់លក់, អត់គេង
+  since: 2026-12
+
+- id: en-house-trash-bags
+  heading: បោសសម្អាត និងបោកគក់
+  en: Where do you keep the trash bags?
+  km: ថង់សំរាមទុកនៅណា?
+  ctx: 🏠 ទើបចូលធ្វើការថ្មី
+  dir: S
+  band: 3
+  spk: f
+  note: ដូរបាន៖ {Where do you keep the clean towels?} សួររកកន្សែងស្អាត
+  reply: Under the sink | ក្រោមឡាបូ
+  reply_by: them
+  scene: អ្នកសួរម្ចាស់ផ្ទះ។ ធុងសំរាមទទេ ត្រូវការអីដាក់ក្នុងវា តែអ្នកបើកទូពីរបីហើយ រកអត់ឃើញ។
+  find: garbage bags, plastic bag, rubbish, towels, ថង់ប្លាស្ទិក, ធុងសំរាម, កន្សែង
+  since: 2026-12
+
+- id: en-nanny-is-she-yours
+  heading: មើលក្មេង
+  en: She's so cute! Is she yours?
+  km: គួរឲ្យស្រឡាញ់ម្ល៉េះ! កូនខ្លួនឯងមែន?
+  gloss: she's = កូន (ស្រី) | so = ណាស់ | is she = តើកូន (ស្រី) | yours = កូនអ្នក | her = របស់គេ | nanny = អ្នកមើលក្មេង
+  ctx: 🌳 គេឃើញអ្នកបីកូនង៉ែត
+  dir: L
+  band: 3
+  spk: f
+  note: "{nanny} ធ្វើការមើលក្មេងជាប្រចាំ។ {babysitter} មើលតែពីរបីម៉ោងម្តងៗ"
+  reply: No, I'm her nanny | អត់ទេ ខ្ញុំជាអ្នកមើលក្មេង
+  find: daughter, mother, babysitter, ស្អាត, កូនអ្នកណា, អ្នកមើលក្មេង
+  since: 2026-12
+
+- id: en-house-fix-breaker-tripping
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: The breaker keeps tripping
+  km: ឌីសុងទ័រចេះតែលោត
+  ctx: 💡 អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: m
+  note: "{Trip} នៅទីនេះគឺលោតដាច់ភ្លើង មិនមែនដើរលេងទេ។ {Keeps} គឺចេះតែ"
+  reply: Let me check | ចាំខ្ញុំឆែកមើល
+  find: fuse, electricity, power, ឌីសុងទ័រលោត, ដាច់ភ្លើង, កុងទ័រ
+  since: 2026-12
+
+- id: en-nanny-babysit-friday
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can you babysit Friday night?
+  km: យប់ថ្ងៃសុក្រ ជួយមើលកូនបានទេ?
+  gloss: can you = ជួយ
+  ctx: 🌙 ម្តាយក្មេងចង់ចេញក្រៅ
+  dir: L
+  band: 3
+  spk: f
+  note: "{babysit} គឺមើលកូនឲ្យគេពីរបីម៉ោង ពេលឪពុកម្តាយអត់នៅ។ អត់ទាក់ទងនឹងអង្គុយទេ"
+  reply: Sure. Until what time? | បាន ដល់ម៉ោងប៉ុន្មាន?
+  find: evening, extra hours, watch the kids, មើលក្មេង, ថែមម៉ោង, ថ្ងៃសុក្រ
+  since: 2026-12
+
+- id: en-house-already-fed-dog
+  heading: ក្នុងផ្ទះ និងសួន
+  en: I already fed the dog
+  km: ខ្ញុំឲ្យចំណីឆ្កែហើយ
+  gloss: already = ហើយ
+  ctx: 🐕 ម្ចាស់ផ្ទះកាន់ចានឆ្កែ
+  dir: S
+  band: 3
+  spk: m
+  note: មុនធ្វើគេថា {feed} ធ្វើរួចហើយគេថា {fed}
+  scene: ឆ្កែស៊ីឆ្អែតហើយ តែនៅអង្គុយសម្លឹងម្ចាស់ផ្ទះ ធ្វើដូចឃ្លាន។ គេហៀបចាក់ឲ្យម្តងទៀត។
+  find: feed, dog food, puppy, eat, ចំណីឆ្កែ, បាយឆ្កែ
+  since: 2026-12
+
+- id: en-house-clean-with-what
+  heading: បោសសម្អាត និងបោកគក់
+  en: What should I clean this with?
+  km: មួយនេះត្រូវប្រើអីសម្អាត?
+  gloss: clean = សម្អាត | with = ប្រើ | should I = ខ្ញុំត្រូវ
+  ctx: 🧴 នៅមុខតុឈើថ្មី
+  dir: S
+  band: 3
+  spk: f
+  reply: Just a damp cloth | ក្រណាត់សើមបន្តិចបានហើយ
+  reply_by: them
+  scene: តុឈើថ្មីរបស់គេមានស្នាមកាហ្វេ។ អ្នកអត់ដឹងថាប្រើទឹកធម្មតា ឬទឹកថ្នាំ ខ្លាចខូចតុ។
+  chunks: What should I | clean this with?
+  find: product, spray, cleaner, cloth, rag, ទឹកថ្នាំ, ក្រណាត់ជូត
+  since: 2026-12
+
+- id: en-house-fix-drain-clogged
+  heading: ភ្លើង និងទឹក
+  topic: everyone
+  en: The drain is clogged
+  km: លូទឹកស្ទះហើយ
+  ctx: 🚿 នៅបន្ទប់ទឹក
+  dir: LS
+  band: 3
+  art: the-sink-is-clogged
+  spk: m
+  note: "{Drain} គឺលូទឹក ឬរន្ធបង្ហូរទឹក។ {Clogged} ត្រូវមានសំឡេង d ខ្លីនៅចុង"
+  scene: ម្ចាស់ផ្ទះសួរថាបន្ទប់ទឹកមានរឿងអី។ ងូតរួចយូរហើយ ទឹកនៅតែដក់ពេញបាត អត់ព្រមចុះ។
+  find: blocked, pipe, plumber, ស្ទះលូ, ទុយោ, ទឹកអត់ចុះ, ជាងទឹក
+  since: 2026-12
+
+- id: en-nanny-back-around-ten
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: We'll be back around ten
+  km: ពួកខ្ញុំមកវិញប្រហែលម៉ោងដប់
+  gloss: we'll be back = ពួកខ្ញុំមកវិញ | ten = ម៉ោងដប់ | have fun = លេងឲ្យសប្បាយ
+  ctx: 🌙 ឪពុកម្តាយក្មេងចេញក្រៅ
+  dir: L
+  band: 3
+  spk: m
+  note: "{around ten} គឺប្រហែលម៉ោងដប់ អាចមុន ឬក្រោយបន្តិច"
+  reply: OK. Have fun! | បាទ/ចាស ដើរលេងឲ្យសប្បាយណា!
+  find: return, come home, late, ត្រឡប់មកវិញ, មកដល់ម៉ោងប៉ុន្មាន, យប់
+  since: 2026-12
+
+- id: en-house-fix-water-pressure
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: The water pressure is really low
+  km: ទឹកខ្សោយណាស់
+  gloss: really = ណាស់ | low = ខ្សោយ
+  ctx: 🚿 អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: f
+  reply: In the whole house? | ខ្សោយពេញផ្ទះហ្អេ?
+  find: weak, shower, pump, ទឹកហូរតិច, ម៉ាស៊ីនបូមទឹក
+  since: 2026-12
+
+- id: en-house-on-a-call-vacuum
+  heading: បោសសម្អាត និងបោកគក់
+  en: I'm on a call. Can you vacuum later?
+  km: ខ្ញុំកំពុងនិយាយទូរស័ព្ទ ចាំបន្តិចទៀតបូមធូលីបានទេ?
+  gloss: later = បន្តិចទៀត | later = បន្តិចទៀត
+  ctx: 🧹 ម្ចាស់ផ្ទះធ្វើការនៅផ្ទះ
+  dir: L
+  band: 3
+  spk: m
+  note: "{on a call} អាចជានិយាយទូរស័ព្ទ ឬប្រជុំតាមកុំព្យូទ័រ"
+  reply: Sure, I'll do it later | បាន ចាំបន្តិចទៀតខ្ញុំធ្វើ
+  find: busy, meeting, vacuum cleaner, ម៉ាស៊ីនបូមធូលី, ប្រជុំ, រវល់
+  since: 2026-12
+
+- id: en-nanny-leave-by-six
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: I have to leave by six
+  km: យ៉ាងយូរត្រឹមម៉ោងប្រាំមួយ ខ្ញុំត្រូវទៅវិញ
+  gloss: leave = ទៅវិញ | by = ត្រឹម | six = ម៉ោងប្រាំមួយ | by then = មុនហ្នឹង | I'll be home = ខ្ញុំនឹងមកដល់ផ្ទះ
+  ctx: 🕕 គេសុំឲ្យនៅបន្តិចទៀត
+  dir: S
+  band: 3
+  spk: f
+  chunks: I have to | leave by six
+  note: "{by six} គឺយ៉ាងយូរម៉ោងប្រាំមួយ។ {at six} គឺចំម៉ោងប្រាំមួយ"
+  reply: No problem. I'll be home by then | អត់អីទេ ខ្ញុំមកដល់ផ្ទះមុនហ្នឹង
+  reply_by: them
+  scene: ម្តាយក្មេងសុំឲ្យអ្នកនៅយូរបន្តិច។ ម៉ោងប្រាំមួយកន្លះ អ្នកត្រូវដាំបាយឲ្យកូនខ្លួនឯង។
+  find: go home, finish work, time, ទៅផ្ទះ, ចេញពីធ្វើការ, ម៉ោងចេញ
+  since: 2026-12
+
+- id: en-house-fix-breaker-box
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: Where's the breaker box?
+  km: ប្រអប់ឌីសុងទ័រនៅណា?
+  gloss: it's = វានៅ | behind = ក្រោយ
+  ctx: 💡 សួរម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  reply: It's behind the front door | នៅក្រោយទ្វារមុខ
+  reply_by: them
+  find: fuse box, electricity, panel, កុងទ័រ, ទូភ្លើង
+  since: 2026-12
+
+- id: en-nanny-shes-choking
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: She's choking!
+  km: ក្មេងស្លាក់ហើយ!
+  gloss: she's = ក្មេង (ស្រី)
+  ctx: 🚨 ក្មេងស្រីនៅតុបាយ
+  dir: LS
+  band: 3
+  art: my-child-is-choking
+  spk: f
+  note: ពាក្យនេះគឺមានអីជាប់ក ដកដង្ហើមអត់រួច។ បើគ្រាន់តែក្អក ប្រើ {She's coughing}។ ក្មេងប្រុស ឬបុរស៖ {He's choking!}
+  scene: ក្មេងស្រីម្នាក់ញ៉ាំផ្លែឈើ ស្រាប់តែមុខឡើងស្វាយ យំអត់ចេញសំឡេង។ អ្នកស្រែកហៅអ្នកក្នុងផ្ទះ។
+  also: [en-help, en-call-an-ambulance]
+  find: emergency, can't breathe, throat, ជាប់ក, ដកដង្ហើមអត់រួច, ឈ្លក់
+  since: 2026-12
+
+- id: en-house-lock-back-door
+  heading: យាមមាត់ទ្វារ
+  en: Did you lock the back door?
+  km: ចាក់សោទ្វារក្រោយហើយនៅ?
+  gloss: just = ទើប
+  ctx: 🔑 មុនចេញពីផ្ទះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{lock} គឺចាក់សោ កុំច្រឡំនឹង {look} គឺមើល"
+  reply: Yes, I just checked | បាទ/ចាស ខ្ញុំទើបទៅមើល
+  find: locked, key, close, សោ, កូនសោ, ចាក់សោ
+  since: 2026-12
+
+- id: en-house-brought-laundry-in
+  heading: បោសសម្អាត និងបោកគក់
+  en: I brought the laundry in
+  km: ខ្ញុំប្រមូលខោអាវចូលហើយ
+  gloss: brought = ប្រមូល | laundry = ខោអាវ | in = ចូល
+  ctx: 🌧️ ឆ្លើយសារម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: f
+  note: "{laundry} គឺខោអាវដែលត្រូវបោក ឬទើបបោករួច"
+  scene: ម្ចាស់ផ្ទះផ្ញើសារមក បារម្ភពីខោអាវហាលនៅក្រៅ។ ភ្លៀងធ្លាក់ តែខោអាវនៅស្ងួតទាំងអស់។
+  find: clothes, rain, drying, clothesline, ខោអាវហាល, ភ្លៀង
+  since: 2026-12
+
+- id: en-house-fix-water-valve
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: Where's the water valve?
+  km: វ៉ានទឹកនៅណា?
+  gloss: it's = វានៅ | by the gate = ក្បែរទ្វាររបង
+  ctx: 🚰 សួរម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: "{Valve} ដើមពាក្យនិងចុងពាក្យជាសំឡេង v៖ យកធ្មេញលើប៉ះបបូរមាត់ក្រោម"
+  reply: It's outside, by the gate | នៅខាងក្រៅ ក្បែរទ្វាររបង
+  reply_by: them
+  find: tap, shut off, pipe, រ៉ូប៊ីណេ, បិទទឹក, ទុយោ
+  since: 2026-12
+
+- id: en-nanny-cut-the-grapes
+  heading: មើលក្មេង
+  en: Please cut the grapes in half
+  km: ទំពាំងបាយជូរ ជួយកាត់ជាពីរផងណា
+  ctx: 🍇 ពេលរៀបចំចំណីក្មេង
+  dir: L
+  band: 3
+  spk: f
+  note: គេខ្លាចក្មេងតូចស្លាក់ផ្លែមូលៗ។ ត្រូវកាត់តាមបណ្តោយ កាត់ជាបួនកាន់តែល្អ។ {in half} គឺជាពីរចំណែកស្មើគ្នា
+  find: fruit, snack, choke, small pieces, ផ្លែឈើ, ស្លាក់, កាត់តូចៗ
+  since: 2026-12
+
+- id: en-house-fix-how-long-power-off
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: How long will the power be off?
+  km: ផ្តាច់ភ្លើងយូរប៉ុន្មាន?
+  gloss: be off = ដាច់
+  ctx: 💡 ម្ចាស់ផ្ទះសួរជាង
+  dir: L
+  band: 3
+  spk: f
+  reply: About ten minutes | ប្រហែលដប់នាទី
+  find: electricity, power cut, ដាច់ភ្លើង, យូរអត់, ប៉ុន្មាននាទី
+  since: 2026-12
+
+- id: en-nanny-swallowed-something
+  heading: ឈឺ ឬមានរឿង
+  en: He swallowed something!
+  km: កូនលេបអីមួយចូលហើយ!
+  gloss: he = កូន (ប្រុស)
+  ctx: 🚨 ប្រាប់ម្តាយក្មេងប្រុស
+  dir: S
+  band: 3
+  spk: f
+  note: បើដឹងថាអី ប្រាប់តែម្តង៖ {He swallowed a button!} ឡេវអាវ
+  reply: What was it? | លេបអី?
+  reply_by: them
+  scene: របស់លេងតូចមួយបាត់ ក្មេងប្រុសចង្អុលពោះខ្លួនឯង។ អ្នករត់ទៅប្រាប់ម៉ាក់គេ។
+  also: [en-call-an-ambulance]
+  find: button, battery, toy, emergency, លេបឡេវ, លេបថ្ម, ចូលពោះ
+  since: 2026-12
+
+- id: en-house-broke-a-glass
+  heading: ឈឺ ឬមានរឿង
+  en: Sorry, I broke a glass
+  km: សុំទោស ខ្ញុំធ្វើបែកកែវមួយហើយ
+  gloss: broke = ធ្វើបែក
+  ctx: 🏠 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: f
+  note: អាចប្រាប់បន្តថា {It slipped out of my hands} គឺរបូតពីដៃ
+  scene: ម្ចាស់ផ្ទះសួរពីក្រៅមកថាមានរឿងអី។ អ្នកកំពុងលាងកែវ ដៃរអិល ឮសូរខ្លាំងលើឥដ្ឋ។
+  find: broken, dropped, plate, accident, បែកចាន, ធ្លាក់បែក
+  since: 2026-12
+
+- id: en-house-fix-wifi-reach
+  heading: ជួសជុល
+  topic: repair
+  en: The Wi-Fi doesn't reach the bedroom
+  km: វ៉ាយហ្វាយមកអត់ដល់បន្ទប់គេងទេ
+  gloss: reach = មកដល់
+  ctx: 📶 អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរបាន៖ {the kitchen} ផ្ទះបាយ {upstairs} ជាន់លើ
+  reply: You need another router | ត្រូវថែមរ៉ោតទ័រមួយទៀត
+  find: internet, signal, router, weak, អ៊ីនធឺណិត, សេវាខ្សោយ
+  since: 2026-12
+
+- id: en-nanny-which-hospital
+  heading: ឈឺ ឬមានរឿង
+  en: Which hospital should we go to?
+  km: យើងត្រូវទៅពេទ្យណា?
+  gloss: which = ណា | should we = យើងត្រូវ | the one = ពេទ្យ | near = ក្បែរ
+  ctx: 📱 តេទៅឪពុកម្តាយក្មេង
+  dir: S
+  band: 3
+  spk: f
+  chunks: Which hospital | should we go to?
+  reply: The one near our house | ពេទ្យក្បែរផ្ទះយើង
+  reply_by: them
+  scene: ក្មេងដួលឈឺដៃខ្លាំង តុកតុកមកដល់ហើយ។ អ្នកតេសួរម៉ាក់គេ ព្រោះអត់ដឹងបើកទៅណា។
+  find: doctor, clinic, emergency, មន្ទីរពេទ្យ, គ្លីនិក, យកទៅពេទ្យ
+  since: 2026-12
+
+- id: en-house-repairman-here
+  heading: យាមមាត់ទ្វារ
+  en: The repairman is here
+  km: ជាងមកដល់ហើយ
+  gloss: great = ល្អហើយ | in = ចូល
+  ctx: 🔧 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: ជាងទឹកគេហៅ {the plumber} ជាងភ្លើងគេហៅ {the electrician}
+  reply: Great, let him in | ល្អហើយ ឲ្យគាត់ចូលមក
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះហៅគេមកមើលម៉ាស៊ីនត្រជាក់។ ឥឡូវគេឈរនៅមាត់ទ្វារ កាន់ប្រអប់ឧបករណ៍។
+  find: plumber, electrician, technician, fix, ជាងទឹក, ជាងភ្លើង, ជាងម៉ាស៊ីនត្រជាក់
+  since: 2026-12
+
+- id: en-house-pay-this-month
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Here's your pay for this month
+  km: នេះប្រាក់ខែខែនេះណា
+  gloss: pay = ប្រាក់ខែ | very = ណាស់
+  ctx: 💵 ម្ចាស់ផ្ទះហុចស្រោមសំបុត្រ
+  dir: L
+  band: 3
+  spk: f
+  note: ចង់រាប់នៅមុខគេ និយាយថា {Let me just count it} គេអត់ប្រកាន់ទេ
+  reply: Thank you very much | អរគុណច្រើន
+  find: salary, wages, money, payday, បើកប្រាក់ខែ, ប្រាក់បៀវត្ស
+  since: 2026-12
+
+- id: en-house-fix-going-to-be-loud
+  heading: ជួសជុល
+  topic: repair
+  en: It's going to be loud
+  km: បន្តិចទៀតឮសូរខ្លាំងណា
+  gloss: it's = វា
+  ctx: 🔧 ប្រាប់ម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: ខួងរួច ហុយពេញផ្ទះ អាចសុំទោសថា៖ {Sorry about the dust}
+  scene: អ្នកកាន់ម៉ាស៊ីនខួង បម្រុងខួងជញ្ជាំង។ ម្ចាស់ផ្ទះកំពុងអង្គុយធ្វើការនៅក្បែរហ្នឹង។
+  chunks: It's going | to be loud
+  find: noise, drill, dust, សំឡេង, ខួង, ធូលី
+  since: 2026-12
+
+- id: en-nanny-how-much-medicine
+  heading: ឈឺ ឬមានរឿង
+  en: How much should I give her?
+  km: ឲ្យកូនញ៉ាំម្តងប៉ុន្មាន?
+  gloss: should I = ខ្ញុំត្រូវ | give = ឲ្យញ៉ាំ | her = កូន (ស្រី) | just = តែ
+  ctx: 💊 ម្តាយក្មេងស្រីហុចថ្នាំឲ្យ
+  dir: S
+  band: 3
+  spk: f
+  chunks: How much | should I | give her?
+  note: បើស្តាប់អត់ច្បាស់ សុំគេសរសេរ៖ {Can you write it down?}
+  reply: Just one spoonful | តែមួយស្លាបព្រាទេ
+  reply_by: them
+  scene: ម្តាយក្មេងស្រីប្រញាប់ទៅធ្វើការ ហុចដបថ្នាំទឹកមកឲ្យអ្នក តែអត់ប្រាប់ថាមួយស្លាបព្រា ឬពីរ។
+  find: medicine, dose, spoon, syrup, pill, ថ្នាំ, ប៉ុន្មានស្លាបព្រា, កម្រិតថ្នាំ, ថ្នាំទឹក
+  since: 2026-12
+
+- id: en-nanny-sunscreen
+  heading: មើលក្មេង
+  en: Please put sunscreen on them
+  km: ជួយលាបឡេការពារកម្តៅថ្ងៃឲ្យក្មេងៗផង
+  gloss: put = លាប | on = លើ | them = ក្មេងៗ
+  ctx: ☀️ មុនចេញទៅលេងក្រៅ
+  dir: L
+  band: 3
+  spk: f
+  note: គេក៏អាចថា {bug spray} គឺថ្នាំបាញ់លើខ្លួនការពារមូស។ មូសគ្រុនឈាមខាំពេលថ្ងៃដែរ
+  reply: OK, I'll do it now | បាទ/ចាស ចាំខ្ញុំលាបឥឡូវ
+  find: sun cream, beach, pool, bug spray, ឡេការពារថ្ងៃ, ឡេលាបខ្លួន, ថ្នាំបាញ់មូស
+  since: 2026-12
+
+- id: en-house-fix-is-it-straight
+  heading: ជួសជុល
+  topic: repair
+  en: Is it straight?
+  km: ត្រង់ហើយនៅ?
+  gloss: down = ចុះក្រោម
+  ctx: 🖼️ ពេលព្យួររូប
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Straight} ត្រូវឮសំឡេង t នៅចុង"
+  reply: Down a little on the left | ខាងឆ្វេងចុះបន្តិចទៀត
+  scene: អ្នកកាន់ស៊ុមរូបធំមួយទល់នឹងជញ្ជាំង មើលខ្លួនឯងអត់ឃើញ។ ម្ចាស់ផ្ទះឈរមើលពីក្រោយ។
+  find: level, crooked, hang, វៀច, ព្យួររូប
+  since: 2026-12
+
+- id: en-house-an-hour-late
+  heading: ម៉ោង និងប្រាក់ខែ
+  topic: everyone
+  en: I'll be an hour late
+  km: ខ្ញុំទៅយឺតមួយម៉ោង
+  gloss: I'll be = ខ្ញុំនឹង
+  ctx: 📱 តាមទូរស័ព្ទ ពេលព្រឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: អក្សរ h ក្នុង {hour} អត់អានទេ ឮដូច {our}
+  scene: អ្នកតេទៅម្ចាស់ផ្ទះ។ ត្រូវចូលម៉ោងប្រាំបី តែផ្លូវលិចទឹក ម៉ោងប្រាំបួនទើបទៅដល់។
+  find: delay, traffic, on my way, មកយឺត, យឺតម៉ោង, ស្ទះផ្លូវ
+  since: 2026-12
+
+- id: en-nanny-stay-where-i-see
+  heading: និយាយជាមួយក្មេង
+  en: Stay where I can see you
+  km: នៅជិតៗនេះណា ឲ្យខ្ញុំមើលឃើញ
+  gloss: stay = នៅ | where = កន្លែងដែល | see = មើលឃើញ
+  ctx: 🌳 នៅសួន ឬផ្សារ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: Stay where | I can see you
+  scene: នៅសួនមានមនុស្សច្រើន។ ក្មេងសុំទៅលេង ហើយអ្នកត្រូវអង្គុយមើលប្អូនគេនៅលើកៅអី។
+  find: don't go far, close, lost, កុំទៅឆ្ងាយ, នៅក្បែរ, វង្វេង
+  since: 2026-12
+
+- id: en-house-is-she-expecting-you
+  heading: យាមមាត់ទ្វារ
+  en: Is she expecting you?
+  km: គាត់ដឹងមុនថាអ្នកមកទេ?
+  gloss: is = តើ | expecting = កំពុងចាំ | coming = មក
+  ctx: 🚪 មានគេសុំជួបម្ចាស់ផ្ទះស្រី
+  dir: S
+  band: 3
+  spk: m
+  note: "សួរងាយៗក៏បាន៖ {Does she know you're coming?}។ បើឮ {She's expecting} តែប៉ុណ្ណឹង ន័យថាគាត់មានផ្ទៃពោះ"
+  reply: Yes, she knows I'm coming | បាទ/ចាស គាត់ដឹងថាខ្ញុំមក
+  reply_by: them
+  scene: ជនបរទេសម្នាក់មករកម្ចាស់ផ្ទះស្រី។ ម្ចាស់ផ្ទះអត់បានប្រាប់អ្នកថាថ្ងៃនេះមានភ្ញៀវទេ។
+  also: [en-house-wait-ill-call-her]
+  find: visitor, guard, appointment, security, អ្នកយាម, ណាត់ទុក, សន្តិសុខ
+  since: 2026-12
+
+- id: en-house-sign-in-here
+  heading: យាមមាត់ទ្វារ
+  en: Can you sign in here, please?
+  km: សូមចុះឈ្មោះនៅនេះបន្តិច
+  gloss: sign in = ចុះឈ្មោះ
+  ctx: 🚪 ភ្ញៀវមកដល់អគារ
+  dir: S
+  band: 3
+  spk: m
+  note: "{sign in} គឺសរសេរឈ្មោះពេលចូល។ ពេលចេញ ថា {sign out}"
+  reply: Sure. Do you have a pen? | បាន មានប៊ិចទេ?
+  reply_by: them
+  scene: បុរសម្នាក់មករកមិត្តនៅជាន់ទីបួន។ អ្នកជាអ្នកយាម ត្រូវឲ្យភ្ញៀវកត់ឈ្មោះក្នុងសៀវភៅ។
+  chunks: Can you | sign in here, please?
+  find: visitor, guard, name, book, security, register, កត់ឈ្មោះ, អ្នកយាម, សៀវភៅ
+  since: 2026-12
+
+- id: en-house-fix-a-little-higher
+  heading: ជួសជុល
+  topic: repair
+  en: A little higher
+  km: ខ្ពស់បន្តិចទៀត
+  ctx: 🖼️ ពេលព្យួររូប
+  dir: LS
+  band: 3
+  spk: f
+  note: បញ្ច្រាស់មកវិញ៖ {A little lower} ទាបបន្តិចទៀត
+  find: up, lower, hang, លើកឡើង, ទាប, ព្យួរ
+  since: 2026-12
+
+- id: en-house-guest-allergic-shrimp
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Our guest is allergic to shrimp
+  km: ភ្ញៀវយើងអាឡែស៊ីបង្គា
+  gloss: no = អត់ | allergic to = អាឡែស៊ី
+  ctx: 🍳 មុនធ្វើម្ហូបឲ្យភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: "{allergic} មិនមែនគ្រាន់តែអត់ចូលចិត្តទេ ញ៉ាំហើយអាចហើម ពិបាកដកដង្ហើម។ កាពិក៏ធ្វើពីបង្គាដែរ"
+  reply: OK, no shrimp tonight | បាទ/ចាស យប់នេះអត់ដាក់បង្គាទេ
+  find: allergy, seafood, prawn, ទាស់អាហារ, គ្រឿងសមុទ្រ, កាពិ
+  since: 2026-12
+
+- id: en-nanny-not-past-three
+  heading: មើលក្មេង
+  en: Don't let her sleep past three
+  km: កុំឲ្យកូនគេងហួសម៉ោងបីណា
+  gloss: her = កូន (ស្រី) | three = ម៉ោងបី | wake her up = ដាស់កូន (ស្រី)
+  ctx: 😴 ម្តាយក្មេងផ្តាំ
+  dir: L
+  band: 3
+  spk: f
+  note: "{past three} គឺហួសម៉ោងបី។ គេខ្លាចយប់កូនអត់ព្រមគេង"
+  reply: OK, I'll wake her up | បាទ/ចាស ចាំខ្ញុំដាស់
+  find: nap, wake, bedtime, គេងថ្ងៃ, ដាស់, គេងយូរ
+  since: 2026-12
+
+- id: en-house-fix-send-price-tonight
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: I'll send you a price tonight
+  km: យប់នេះខ្ញុំផ្ញើតម្លៃឲ្យ
+  gloss: a price = តម្លៃ
+  ctx: 💵 ក្រោយមើលការងាររួច
+  dir: S
+  band: 3
+  spk: m
+  chunks: I'll send you a price | tonight
+  note: គេក៏អាចសុំថា៖ {Can you send me a quote?} {Quote} គឺតម្លៃដែលជាងប៉ាន់ឲ្យ
+  find: quote, estimate, cost, ប៉ាន់តម្លៃ, គិតលុយ
+  since: 2026-12
+
+- id: en-nanny-did-she-poop
+  heading: មើលក្មេង
+  en: Did she poop today?
+  km: ថ្ងៃនេះកូនបត់ជើងធំហើយឬនៅ?
+  gloss: did she = តើកូន (ស្រី)
+  ctx: 👶 ប៉ាក្មេងសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{poop} ជាពាក្យធម្មតាសម្រាប់ក្មេង។ ក្មេងខ្លួនឯងអាចប្រាប់ថា {I need to poop!}"
+  reply: Yes, twice | ហើយ ពីរដង
+  find: toilet, diaper, stomach, ជុះ, អាចម៍, ទល់លាមក, បន្ទោរបង់
+  since: 2026-12
+
+- id: en-house-fix-money-for-parts
+  heading: ហៅជាង និងតម្លៃ
+  topic: repair
+  en: I need a deposit for parts
+  gloss: I need = សុំ
+  km: សុំលុយកក់ទៅទិញគ្រឿងសិន
+  ctx: 💵 ប្រាប់អតិថិជន
+  dir: S
+  band: 3
+  spk: m
+  note: ការងារធំ ចង់បានលុយពាក់កណ្តាលមុន៖ {I need half before I start}
+  find: money, advance, half, spare parts, កក់លុយ, លុយមុន, គ្រឿងបន្លាស់
+  since: 2026-12
+
+- id: en-house-even-a-little-sick
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Even a little can make her sick
+  km: គាត់ញ៉ាំតែបន្តិច ក៏អាចឈឺដែរ
+  gloss: make = ធ្វើឲ្យ | her = គាត់ | separate = ផ្សេង
+  ctx: 🍳 និយាយពីភ្ញៀវអាឡែស៊ី
+  dir: L
+  band: 3
+  spk: f
+  note: កាំបិត ជ្រញ់ និងខ្ទះ ត្រូវលាងឲ្យស្អាត ឬប្រើផ្សេងពីគ្នា
+  reply: I'll use a separate pan | ខ្ញុំប្រើខ្ទះផ្សេង
+  find: allergy, allergic, dangerous, អាឡែស៊ី, ទាស់អាហារ
+  since: 2026-12
+
+- id: en-house-peel-potatoes-carrots
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Can you peel the potatoes and carrots?
+  km: ជួយចិតដំឡូងបារាំង និងការ៉ុតផងបានទេ?
+  ctx: 🥕 ម្ចាស់ផ្ទះរៀបធ្វើម្ហូប
+  dir: L
+  band: 3
+  spk: f
+  gloss: peel = ចិតសំបក | them = វា | too = ដែរ | cut = ហាន់
+  reply: Sure. Should I cut them, too? | បាន ត្រូវហាន់ដែរទេ?
+  find: vegetables, knife, cook, skin, ចិតសំបក, ដំឡូង, ការ៉ុត, បន្លែ
+  since: 2026-12
+
+- id: en-house-no-metal-in-microwave
+  heading: ផ្ទះបាយ និងទិញឥវ៉ាន់
+  en: Don't put metal in the microwave
+  km: កុំដាក់ដែកក្នុងមីក្រូវ៉េវ
+  ctx: ⚠️ ម្ចាស់ផ្ទះប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ស្លាបព្រា សម និងក្រដាសអាលុយមីញ៉ូម សុទ្ធតែ {metal}។ ដាក់ចូល អាចឆេះ
+  find: spoon, foil, fire, danger, heat up, ដែក, កម្តៅម្ហូប, ឆេះ
+  since: 2026-12
+
+- id: en-nanny-has-a-rash
+  heading: ឈឺ ឬមានរឿង
+  en: She has a rash
+  km: កូនចេញកន្ទួល
+  gloss: she = កូន (ស្រី) | has a = ចេញ | where = ត្រង់ណា | let me = ឲ្យខ្ញុំ
+  ctx: 🛁 ងូតទឹកឲ្យកូនស្រីគេ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{rash} គឺកន្ទួលក្រហមៗលើស្បែក។ កុំច្រឡំនឹង {trash} សំរាម"
+  reply: Where? Let me see | ត្រង់ណា? ឲ្យខ្ញុំមើល
+  reply_by: them
+  scene: ពេលដោះអាវឲ្យកូនស្រីគេ អ្នកឃើញចំណុចក្រហមៗពេញខ្នង។ អ្នកហៅម្តាយគេមកប្រាប់។
+  find: red spots, skin, itchy, allergy, រមាស់, កន្ទួលកម្តៅ, ក្រហមៗ, ស្បែក
+  since: 2026-12
+
+- id: en-house-electric-bill-came
+  heading: យាមមាត់ទ្វារ
+  en: The electric bill came
+  km: វិក្កយបត្រភ្លើងមកដល់ហើយ
+  gloss: came = មកដល់
+  ctx: 📄 កាន់ក្រដាសឲ្យម្ចាស់ផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: បើជាទឹក និយាយថា {The water bill came}
+  scene: អ្នកយកក្រដាសពីអគ្គិសនីទៅឲ្យម្ចាស់ផ្ទះ។ លើនោះសរសេរលុយដែលត្រូវបង់ខែនេះ។
+  find: electricity bill, water bill, invoice, pay, ថ្លៃភ្លើង, ថ្លៃទឹក, បង់លុយ
+  since: 2026-12
+
+- id: en-house-fix-clean-up-when-done
+  heading: ជួសជុល
+  topic: repair
+  en: Please clean up when you're done
+  km: ធ្វើរួច ជួយសម្អាតឲ្យផងណា
+  gloss: done = ធ្វើរួច | of course = បាន
+  ctx: 🧹 ម្ចាស់ផ្ទះប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: f
+  reply: Of course | បាទ/ចាស បាន
+  find: tidy, mess, dust, បោសសម្អាត, សំរាម, ធូលី
+  since: 2026-12
+
+- id: en-nanny-scraped-his-knee
+  heading: ឈឺ ឬមានរឿង
+  en: He fell and scraped his knee
+  km: កូនដួលរលាត់ជង្គង់
+  gloss: he = កូន (ប្រុស) | his = របស់កូន (ប្រុស) | oh no = អូ | is he = តើកូន (ប្រុស) | OK = អត់អីទេ
+  ctx: 🩹 ប្រាប់ម្តាយក្មេងប្រុស
+  dir: S
+  band: 3
+  spk: f
+  chunks: He fell | and scraped | his knee
+  note: "{scraped} គឺរលាត់ស្បែក។ បើមុតកាំបិត ឬកញ្ចក់ ប្រើ {cut} វិញ"
+  reply: Oh no! Is he OK? | អូ! កូនអត់អីទេ?
+  reply_by: them
+  scene: ម្តាយក្មេងសួរថាជង្គង់កូនប្រុសកើតអី។ ព្រឹកមិញវារត់លេង ជំពប់ជើង។
+  find: fall, hurt, cut, bandage, របួស, មុត, បង់រុំ, ដាច់ស្បែក
+  since: 2026-12
+
+- id: en-house-careful-breaks-easily
+  heading: បោសសម្អាត និងបោកគក់
+  en: Please be careful with this. It breaks easily
+  km: មួយនេះប្រយ័ត្នផងណា វាងាយបែក
+  ctx: 🏺 មុនជូតធូលី
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, I'll be careful | បាទ/ចាស ខ្ញុំប្រយ័ត្ន
+  find: fragile, vase, glass, expensive, ផុយ, ថូ, របស់ថ្លៃ
+  since: 2026-12
+
+- id: en-house-fix-guarantee
+  heading: ជួសជុល
+  topic: repair
+  en: Is there a guarantee?
+  km: ជួសជុលហើយ មានធានាទេ?
+  gloss: is there a = មាន
+  ctx: 🔧 អតិថិជនសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ឆ្លើយបន្តបាន៖ {If it breaks again, call me} ខូចទៀត តេមកខ្ញុំ
+  reply: Yes, three months | បាទ/ចាស មាន បីខែ
+  find: warranty, promise, free repair, ការធានា, ខូចវិញ
+  since: 2026-12
+
+- id: en-nanny-cant-find-him
+  heading: ឈឺ ឬមានរឿង
+  en: I can't find him anywhere!
+  km: រកកូនគ្រប់កន្លែងហើយ អត់ឃើញសោះ!
+  gloss: him = កូន (ប្រុស) | anywhere = គ្រប់កន្លែង | did you = តើអ្នក | last = លើកចុងក្រោយ | see = ឃើញ
+  ctx: 😰 ប្រាប់ប៉ាក្មេងប្រុស
+  dir: S
+  band: 3
+  spk: f
+  chunks: I can't find him | anywhere!
+  reply: When did you last see him? | ឃើញលើកចុងក្រោយពេលណា?
+  reply_by: them
+  scene: អ្នករត់ទៅប្រាប់ប៉ាក្មេង។ អ្នកមើលក្នុងបន្ទប់ ផ្ទះបាយ សួនច្បារអស់ហើយ អត់មានកូនប្រុសគេ។
+  also: [en-help, en-can-you-help-me]
+  find: lost child, missing, search, បាត់ក្មេង, បាត់កូន, វង្វេង
+  since: 2026-12
+
+- id: en-house-fix-broke-again
+  heading: ជួសជុល
+  topic: repair
+  en: It broke again after you left
+  km: ក្រោយជាងទៅវិញ វាខូចទៀតហើយ
+  gloss: left = ទៅវិញ | broke = ខូច
+  ctx: 📱 អតិថិជនតេមកវិញ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sorry, I'll fix it for free | សុំទោស ខ្ញុំជួសជុលឲ្យវិញ អត់គិតលុយទេ
+  find: broken, not working, complain, ខូចវិញ, ខូចម្តងទៀត
+  since: 2026-12
+
+- id: en-house-never-mix-these
+  heading: បោសសម្អាត និងបោកគក់
+  en: Never mix these two. It's dangerous
+  km: ពីរមុខនេះកុំលាយចូលគ្នាឲ្យសោះ គ្រោះថ្នាក់
+  gloss: never = កុំ…ឲ្យសោះ | two = ពីរមុខ
+  ctx: 🧴 ម្ចាស់ផ្ទះបង្ហាញដបពីរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{bleach} គឺទឹកថ្នាំធ្វើឲ្យខោអាវស។ បើលាយជាមួយទឹកលាងបង្គន់ វាចេញជាតិពុល"
+  find: bleach, chemicals, cleaner, poison, ទឹកថ្នាំ, សាប៊ូ, ជាតិពុល
+  since: 2026-12
+
+- id: en-house-use-rubber-gloves
+  heading: បោសសម្អាត និងបោកគក់
+  en: Wear rubber gloves for this
+  km: ប្រើអាហ្នឹងត្រូវពាក់ស្រោមដៃកៅស៊ូណា
+  ctx: 🧤 ម្ចាស់ផ្ទះហុចទឹកថ្នាំលាង
+  dir: L
+  band: 3
+  spk: f
+  gloss: this = អាហ្នឹង
+  reply: OK. Where are they? | អូខេ ស្រោមដៃនៅណា?
+  find: cleaning, hands, chemicals, bleach, ស្រោមដៃ, កៅស៊ូ, ទឹកថ្នាំ, លាងបន្ទប់ទឹក
+  since: 2026-12
+
+- id: en-house-recycle-plastic-glass
+  heading: បោសសម្អាត និងបោកគក់
+  en: We recycle plastic and glass
+  km: ផ្ទះយើងញែកដបជ័រ ដបកែវទុកដោយឡែក
+  ctx: ♻️ ម្ចាស់ផ្ទះប្រាប់ពីសំរាម
+  dir: L
+  band: 3
+  spk: m
+  gloss: recycle = ញែកទុកដោយឡែក | plastic = ដបជ័រ | glass = ដបកែវ | bag = ថង់
+  note: "{recycle} គឺឲ្យគេយកទៅធ្វើរបស់ថ្មី។ កុំចោលលាយជាមួយសំរាមផ្សេង"
+  reply: OK. Which bag do I use? | អូខេ ដាក់ថង់មួយណា?
+  find: trash, bottles, bin, sort, អេតចាយ, សំរាម, ដប, កំប៉ុង
+  since: 2026-12
+
+- id: en-nanny-nobody-else-pick-up
+  heading: មើលក្មេង
+  en: Don't let anyone else pick him up
+  km: កុំឲ្យអ្នកផ្សេងទៅយកកូនណា
+  gloss: pick him up = ទៅយកកូន (ប្រុស) | only = មានតែ
+  ctx: 🏫 ម្តាយក្មេងផ្តាំរឿងសាលា
+  dir: L
+  band: 3
+  spk: f
+  note: "{anyone else} គឺអ្នកផ្សេងណាក៏ដោយ ទោះគេថាជាមិត្តភក្តិឪពុកម្តាយក៏ដោយ"
+  reply: OK, only you or me | បាទ/ចាស មានតែយើងពីរនាក់ទេ
+  find: school, stranger, safe, សាលា, ទទួលកូន, អ្នកដទៃ
+  since: 2026-12
+
+- id: en-house-where-my-ring
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Do you know where my ring is?
+  km: ដឹងចិញ្ចៀនខ្ញុំនៅណាទេ?
+  gloss: look = រក | is = នៅ
+  ctx: 🏠 ម្ចាស់ផ្ទះសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ភាគច្រើនគេសួរព្រោះរកអត់ឃើញ មិនមែនចោទអ្នកទេ។ ឆ្លើយធម្មតា ហើយជួយរក
+  reply: No, but I'll help you look | អត់ដឹងទេ ចាំខ្ញុំជួយរក
+  find: lost, jewelry, missing, looking for, រកអត់ឃើញ, បាត់, គ្រឿងអលង្ការ
+  since: 2026-12
+
+- id: en-house-fix-shock-shower
+  heading: ភ្លើង និងទឹក
+  topic: repair
+  en: I got a shock from the shower
+  km: ពេលងូតទឹក ភ្លើងឆក់ខ្ញុំ
+  gloss: it's = វា
+  ctx: 🚿 អតិថិជនប្រាប់ជាង
+  dir: L
+  band: 3
+  spk: f
+  note: "{Shock} នៅទីនេះគឺភ្លើងឆក់ មិនមែនភ្ញាក់ផ្អើលទេ"
+  reply: Don't use it. It's not safe | កុំប្រើវាណា គ្រោះថ្នាក់
+  find: electric shock, water heater, dangerous, ឆក់, ម៉ាស៊ីនទឹកក្តៅ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-nanny-keep-them-quiet
+  heading: មើលក្មេង
+  en: I have a call. Can you keep them quiet?
+  km: ខ្ញុំមានប្រជុំតាមទូរស័ព្ទ ជួយមើលកុំឲ្យក្មេងៗឡូឡាផង
+  gloss: call = ប្រជុំតាមទូរស័ព្ទ | can you = ជួយ | keep = ធ្វើឲ្យ | them = ក្មេងៗ
+  ctx: 💻 ម្តាយក្មេងធ្វើការនៅផ្ទះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{I have a call} មានន័យថាគេត្រូវនិយាយ ឬប្រជុំតាមទូរស័ព្ទ ឬកុំព្យូទ័រ"
+  reply: Sure, we'll go outside | បាន ចាំខ្ញុំនាំក្មេងៗទៅក្រៅ
+  find: noise, meeting, loud, work from home, កុំឲ្យឮ, ស្ងាត់, ប្រជុំ
+  since: 2026-12
+
+- id: en-house-washing-machine-wont-start
+  heading: ជួសជុល
+  en: The washing machine won't start
+  km: ម៉ាស៊ីនបោកខោអាវបើកអត់ដើរទេ
+  gloss: start = ដើរ
+  ctx: 🔧 មានអីខូចក្នុងផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{won't} កុំច្រឡំនឹង {want}។ ដូរបាន៖ {The car won't start}"
+  scene: ម្ចាស់ផ្ទះសួរថាម៉េចខោអាវអត់ទាន់បោក។ អ្នកចុចប៊ូតុងប៉ុន្មានដង ម៉ាស៊ីននៅតែស្ងាត់ឈឹង។
+  chunks: The washing machine | won't start
+  find: broken, not working, laundry, ម៉ាស៊ីនបោក, ខូច
+  since: 2026-12
+
+- id: en-nanny-no-screens
+  heading: និយាយជាមួយក្មេង
+  en: No screens before dinner
+  km: អត់ទាន់ញ៉ាំបាយល្ងាច អត់ឲ្យមើលទូរស័ព្ទ មើលទូរទស្សន៍ទេ
+  gloss: no = ហាមមើល
+  ctx: 📱 ច្បាប់ក្នុងផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: No screens | before dinner
+  note: "{screens} រាប់បញ្ចូលទាំងទូរស័ព្ទ ថេប្លេត កុំព្យូទ័រ និងទូរទស្សន៍"
+  scene: ម៉ោងប្រាំល្ងាច ក្មេងមកសុំថេប្លេត។ ម្តាយគេផ្តាំថា ចាំញ៉ាំបាយរួចសិន។
+  find: phone, tablet, iPad, TV, ហាមមើលទូរស័ព្ទ, ទីវី, ថេប្លេត
+  since: 2026-12
+
+- id: en-house-fix-something-burning
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: It smells like something's burning
+  km: ធុំក្លិនដូចមានអីឆេះ
+  ctx: ⚠️ នៅក្នុងផ្ទះ
+  dir: LS
+  band: 3
+  art: smell-something-burnt
+  spk: f
+  chunks: It smells like | something's burning
+  note: និយាយខ្លីក៏បាន៖ {Something's burning!}
+  scene: អ្នកហិតៗក្បែរព្រីភ្លើងដែលឡើងខ្មៅ ហើយភ័យ។ អ្នករួមផ្ទះសួរថាមានរឿងអី។
+  also: [en-i-smell-smoke]
+  find: smoke, fire, burn, ខ្លោច, ផ្សែង, ភ្លើងឆេះ
+  since: 2026-12
+
+- id: en-nanny-turn-it-off
+  heading: និយាយជាមួយក្មេង
+  en: Time to turn it off
+  km: អស់ម៉ោងមើលហើយ បិទសិនណា
+  gloss: time to = ដល់ម៉ោង
+  ctx: 📺 ក្មេងកំពុងមើលទូរទស្សន៍
+  dir: LS
+  band: 3
+  spk: f
+  chunks: Time to | turn it off
+  scene: អ្នកឲ្យក្មេងមើលរឿងកន្លះម៉ោង។ ឥឡូវគ្រប់កន្លះម៉ោងហើយ តែក្មេងនៅមើលទៀត។
+  find: TV, tablet, stop, screen, បិទទូរទស្សន៍, បិទទូរស័ព្ទ, ឈប់មើល
+  since: 2026-12
+
+- id: en-house-feed-cat-while-away
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Can you feed the cat while we're away?
+  km: ពេលយើងអត់នៅ ជួយឲ្យចំណីឆ្មាផងបានទេ?
+  gloss: can you = ជួយ | a day = ក្នុងមួយថ្ងៃ | while = ពេល
+  ctx: 🏠 ម្ចាស់ផ្ទះសុំឲ្យជួយ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure. How many times a day? | បាន មួយថ្ងៃប៉ុន្មានដង?
+  find: pet, cat food, vacation, trip, ចំណីឆ្មា, ទៅលេងឆ្ងាយ
+  since: 2026-12
+
+- id: en-house-power-out-tomorrow
+  heading: ភ្លើង និងទឹក
+  en: The power will be out tomorrow
+  km: ស្អែកដាច់ភ្លើងណា
+  gloss: be out = ដាច់
+  ctx: 🔌 ប្រាប់ដំណឹងទុកមុន
+  dir: LS
+  band: 3
+  art: power-will-be-out-tomorrow
+  spk: m
+  note: បើជាទឹក និយាយថា {The water will be off tomorrow}
+  scene: ម្ចាស់ផ្ទះថាស្អែកធ្វើការតាមកុំព្យូទ័រនៅផ្ទះ។ ស្អែកគេជួសជុលខ្សែភ្លើងពេញមួយថ្ងៃ។
+  chunks: The power will | be out tomorrow
+  find: electricity, power cut, blackout, water off, ដាច់ភ្លើង, ភ្លើងដាច់, ដាច់ទឹក
+  since: 2026-12
+
+- id: en-house-fix-turn-water-off
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: Turn the water off, quick!
+  km: បិទទឹកភ្លាម លឿនឡើង!
+  gloss: quick = លឿនឡើង
+  ctx: ⚠️ ពេលមានរឿងបន្ទាន់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Quick} ត្រូវឮសំឡេង k នៅចុង"
+  scene: បំពង់បែក ទឹកបាញ់ពេញផ្ទះបាយ។ អ្នកយកដៃខ្ទប់ ហើយមានគេម្នាក់ទៀតឈរនៅក្បែរវ៉ាន។
+  find: leak, burst pipe, flood, emergency, បែកទុយោ, លេចទឹក, វ៉ាន
+  since: 2026-12
+
+- id: en-nanny-fussy-all-day
+  heading: មើលក្មេង
+  en: She's been fussy all day
+  km: កូនរករឿងយំពេញមួយថ្ងៃហើយ
+  gloss: she's been = កូន (ស្រី)
+  ctx: 👶 និយាយគ្នាពីកូនស្រី
+  dir: LS
+  band: 3
+  spk: f
+  chunks: She's been fussy | all day
+  note: និយាយពីកូនង៉ែត {fussy} គឺពិបាកលួង ឆាប់យំ។ មូលហេតុដែលឮញឹកញាប់៖ {She's teething} កូនកំពុងដុះធ្មេញ
+  find: cranky, crying, teething, whiny, រអ៊ូ, ដុះធ្មេញ, ពិបាកលួង
+  since: 2026-12
+
+- id: en-house-site-hard-hat
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Put on your hard hat
+  km: ពាក់មួកសុវត្ថិភាពសិន
+  ctx: 🏗️ មេការប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{Hard hat} គឺមួកការដ្ឋាន។ មួកជិះម៉ូតូហៅថា {helmet}"
+  reply: OK, I'll put it on now | អូខេ ខ្ញុំពាក់ឥឡូវហ្នឹង
+  gloss: put it on = ពាក់វា
+  find: helmet, safety, construction, មួកការដ្ឋាន, សំណង់
+  since: 2026-12
+
+- id: en-house-new-year-off
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can I have Khmer New Year off?
+  km: ចូលឆ្នាំខ្មែរ ខ្ញុំសុំឈប់សម្រាកបានទេ?
+  gloss: of course = បាន
+  ctx: 📅 និយាយទុកមុនមួយខែ
+  dir: S
+  band: 3
+  spk: f
+  note: ដូរបាន៖ {Can I have Friday off?}
+  reply: Of course. How many days? | បាន ប៉ុន្មានថ្ងៃ?
+  reply_by: them
+  scene: អ្នកសួរម្ចាស់ផ្ទះទុកមុន។ ខែមេសា អ្នកចង់ទៅលេងស្រុកជាមួយគ្រួសារ ពេលគេសម្រាកទាំងប្រទេស។
+  find: day off, holiday, Friday off, leave, ឈប់សម្រាក, ទៅស្រុក, ថ្ងៃបុណ្យ
+  since: 2026-12
+
+- id: en-nanny-open-wide
+  heading: និយាយជាមួយក្មេង
+  en: Open wide!
+  km: ហាមាត់ធំៗណា!
+  gloss: open = ហាមាត់
+  ctx: 🥄 ពេលបញ្ចុកបាយ
+  dir: LS
+  band: 3
+  art: open-your-mouth
+  spk: f
+  note: ពេទ្យធ្មេញក៏និយាយពាក្យនេះជាមួយមនុស្សធំដែរ
+  scene: អ្នកលើកស្លាបព្រាបបរមកជិត តែកូនង៉ែតបិទបបូរមាត់ញញឹម។
+  find: mouth, spoon, feed, dentist, ហាមាត់, បញ្ចុកបាយ, ពេទ្យធ្មេញ
+  since: 2026-12
+
+- id: en-nanny-can-i-have-a-cookie
+  heading: និយាយជាមួយក្មេង
+  en: Can I have a cookie?
+  km: សុំខូគីមួយបានទេ?
+  ctx: 🍪 ក្មេងសុំ
+  dir: L
+  band: 2
+  spk: f
+  gloss: just one = បានតែមួយ
+  reply: Just one. It's almost dinnertime | បានតែមួយទេ ជិតញ៉ាំបាយល្ងាចហើយ
+  find: snack, sweet, biscuit, hungry, នំ, ខូគី, ចំណី
+  since: 2026-12
+
+- id: en-nanny-pajamas-on
+  heading: និយាយជាមួយក្មេង
+  en: Put your pajamas on
+  km: ស្លៀកខោអាវគេងទៅ
+  ctx: 🌙 ក្មេងងូតទឹករួច
+  dir: LS
+  band: 3
+  spk: f
+  gloss: put = ស្លៀក | on = ទៅ
+  scene: ម៉ោងប្រាំបីយប់។ ក្មេងងូតទឹករួច រត់លេងពេញផ្ទះដោយរុំតែកន្សែង។
+  find: sleep, bedtime, clothes, get dressed, ខោអាវគេង, ចូលគេង, ស្លៀកពាក់
+  since: 2026-12
+
+- id: en-house-site-hold-ladder
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Hold the ladder for me, please
+  km: ជួយកាន់ជណ្តើរឲ្យខ្ញុំផង
+  gloss: for me = ឲ្យខ្ញុំ
+  ctx: 🏗️ ជាមួយអ្នករួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយជាមួយអតិថិជន ឲ្យគួរសមជាង៖ {Can you hold the ladder for me, please?}
+  scene: អ្នកបម្រុងឡើងទៅដូរអំពូល តែជណ្តើរដាក់អត់នឹងទេ។ មិត្តរួមការងារឈរនៅក្បែរ ដៃទំនេរ។
+  chunks: Hold the ladder | for me, please
+  find: help, climb, steady, ឡើងជណ្តើរ, កាន់ឲ្យនឹង
+  since: 2026-12
+
+- id: en-nanny-what-if-wakes
+  heading: មើលក្មេង
+  en: What if she wakes up?
+  km: ចុះបើកូនភ្ញាក់ ធ្វើម៉េច?
+  gloss: she = កូន (ស្រី) | just = គ្រាន់តែ | her = កូន (ស្រី)
+  ctx: 🌙 មើលកូនស្រីឲ្យគេពេលយប់
+  dir: S
+  band: 3
+  spk: f
+  chunks: What if | she wakes up?
+  note: "{What if} ប្រើសួរពីរឿងដែលអាចកើត៖ {What if she cries?} ចុះបើកូនយំ?"
+  reply: Just give her some milk | ឲ្យទឹកដោះគោបន្តិចទៅ
+  reply_by: them
+  scene: ឪពុកម្តាយក្មេងជិតចេញទៅក្រៅ កូនស្រីគេងលក់ហើយ។ អ្នកខ្លាចយប់នេះវាគេងអត់ស្រួល។
+  find: sleep, night, cry, babysit, កូនភ្ញាក់, យប់, ធ្វើម៉េច
+  since: 2026-12
+
+- id: en-house-dont-swim-yet
+  heading: ក្នុងផ្ទះ និងសួន
+  en: Please don't swim yet
+  km: កុំទាន់ហែលទឹកណា
+  gloss: yet = ទាន់
+  ctx: 🏊 នៅមាត់អាង
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មូលហេតុបាន៖ {I just put chemicals in} គឺទើបដាក់ថ្នាំក្នុងអាង។ ប្រាប់ម៉ោងតាមផ្លាកថ្នាំ ដូចជា {Please wait two hours}
+  scene: អ្នកទើបដាក់ថ្នាំសម្លាប់មេរោគក្នុងអាង ត្រូវទុកឲ្យសព្វសិន។ ម្ចាស់ផ្ទះកាន់កន្សែងដើរមក។
+  find: pool, chemicals, chlorine, wait, អាងហែលទឹក, ក្លរ, ថ្នាំ
+  since: 2026-12
+
+- id: en-when-pick-up-the-garbage
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: When do they pick up the garbage?
+  km: គេមកយកសំរាមពេលណា?
+  ctx: 🚛 ជាមួយអ្នកជិតខាង
+  dir: LS
+  band: 3
+  spk: f
+  gloss: pick up = មកយក | around = ប្រហែល
+  note: "{garbage} និង {trash} ដូចគ្នា"
+  reply: Every night, around nine | រាល់យប់ ប្រហែលម៉ោងប្រាំបួន
+  scene: ថង់សំរាមពីរពេញហើយ អត់ដឹងដាក់មុខផ្ទះថ្ងៃណា។ អ្នកសួរអ្នកជិតខាងបរទេស។
+  find: trash, truck, rubbish, what day, សំរាម, ឡានសំរាម, ចោលសំរាម
+  since: 2026-12
+
+- id: en-help-move-the-furniture
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: Can you help me move some furniture?
+  km: ជួយខ្ញុំរើតុទូផងបានទេ?
+  ctx: 🛋️ រៀបចំបន្ទប់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: move = រើ | does it go = ត្រូវដាក់ | where = ត្រង់ណា
+  note: "{furniture} អត់ដែលថែម s ទេ ទោះតុ ទូ គ្រែច្រើនក៏ដោយ"
+  reply: Sure. Where does it go? | បាន ដាក់ត្រង់ណា?
+  scene: អ្នកចង់រុញសាឡុង និងតុ តែធ្ងន់ណាស់។ អ្នកជិតខាងបរទេសឈរនៅមាត់ទ្វារ។
+  find: table, sofa, bed, heavy, lift, គ្រឿងសង្ហារឹម, តុ, ទូ, រើផ្ទះ
+  since: 2026-12
+
+- id: en-close-the-curtains
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: Can you close the curtains?
+  km: ជួយបិទវាំងននផងបានទេ?
+  ctx: 🪟 ក្នុងបន្ទប់
+  dir: LS
+  band: 3
+  spk: f
+  gloss: too = ពេក | bright = ចាំង
+  note: ចង់ឲ្យបើកវិញ ថា {open the curtains}
+  reply: Sure. Is it too bright? | បាន ចាំងពេកមែនទេ?
+  scene: ថ្ងៃចាំងពីបង្អួច មើលកុនអត់ឃើញសោះ។ មិត្តបរទេសអង្គុយជិតបង្អួចជាងអ្នក។
+  find: window, light, sun, dark, sleep, វាំងនន, បង្អួច, ចាំង
+  since: 2026-12
+
+- id: en-do-you-have-some-rope
+  heading: ក្នុងផ្ទះ និងសួន
+  topic: everyone
+  en: Do you have any rope?
+  km: មានខ្សែពួរទេ?
+  ctx: 📦 ដឹករបស់លើម៉ូតូ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{rope} ខ្សែធំ {string} ខ្សែតូច"
+  reply: Yes. What's it for? | មាន យកទៅធ្វើអី?
+  scene: អ្នកដាក់ប្រអប់ធំមួយលើម៉ូតូ តែវារអិលចង់ធ្លាក់។ អ្នកជិតខាងបរទេសកំពុងរៀបឃ្លាំងរបស់គាត់។
+  find: tie, string, motorbike, carry, ខ្សែ, ចង, ប្រអប់
+  since: 2026-12
+
+- id: en-house-sister-can-come
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: My sister can come instead
+  km: បងស្រីខ្ញុំមកធ្វើជំនួសខ្ញុំបាន
+  gloss: sister = បងស្រី ប្អូនស្រី
+  ctx: 🏠 មុនសុំឈប់ប៉ុន្មានថ្ងៃ
+  dir: S
+  band: 3
+  spk: f
+  note: "{sister} ប្រើបានទាំងបងស្រី ទាំងប្អូនស្រី"
+  scene: ម្ចាស់ផ្ទះព្រួយ ព្រោះអ្នកត្រូវឈប់បីថ្ងៃ។ បងស្រីអ្នកធ្លាប់ធ្វើការផ្ទះ ហើយទំនេរ។
+  find: replace, substitute, someone else, ជំនួស, ប្អូនស្រី, អ្នកជំនួស
+  since: 2026-12
+
+- id: en-house-site-measure-again
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Measure again before you cut
+  km: វាស់ម្តងទៀតសិន ចាំកាត់
+  ctx: 🏗️ មេការប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  reply: OK, I'll measure again | អូខេ ខ្ញុំវាស់ម្តងទៀត
+  find: tape measure, length, saw, ម៉ែត្រ, កាត់ខុស, ប្រវែង
+  since: 2026-12
+
+- id: en-nanny-come-with-us
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: We're going to Kep. Can you come with us?
+  km: ពួកខ្ញុំទៅលេងកែប ទៅជាមួយបានទេ?
+  gloss: can you = តើអ្នកអាច | come = ទៅ
+  ctx: 🏖️ គ្រួសារគេរៀបចំដើរលេង
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ឲ្យអ្នកទៅជួយមើលកូន គឺទៅធ្វើការ។ មុនទៅ សួរពីលុយ និងបន្ទប់គេងឲ្យច្បាស់
+  reply: Sure. For how many nights? | បាន ទៅប៉ុន្មានយប់?
+  find: trip, travel, beach, vacation, ដើរលេង, សមុទ្រ, ទៅជាមួយគេ
+  since: 2026-12
+
+- id: en-house-site-two-meters-forty
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: It's two meters forty
+  km: ពីរម៉ែត្រសែសិប
+  ctx: 📏 ពេលវាស់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Forty} សង្កត់សំឡេងខាងដើម {fourteen} សង្កត់ខាងចុង។ ខ្លាចច្រឡំ ថាបន្ថែម៖ {Four zero}"
+  find: measure, length, size, 2.40, 2.4, វាស់, ប្រវែង
+  since: 2026-12
+
+- id: en-nanny-two-extra-evenings
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: I worked two extra evenings
+  km: ខ្ញុំបានធ្វើការថែមពីរល្ងាច
+  gloss: I worked = ខ្ញុំបានធ្វើការ | extra = ថែម
+  ctx: 💵 ថ្ងៃបើកប្រាក់ខែ
+  dir: S
+  band: 3
+  spk: f
+  chunks: I worked | two extra evenings
+  note: ចុងពាក្យ {worked} មានសំឡេង t តិចៗ។ បើបាត់សំឡេងហ្នឹង គេឮតែ {work} អត់ដឹងថាធ្វើរួចហើយទេ
+  scene: ម្តាយក្មេងបើកប្រាក់ខែឲ្យអ្នក តែភ្លេចគិតពីរល្ងាច ដែលអ្នកនៅមើលកូនឲ្យគេបន្ថែម។
+  also: [en-think-theres-a-mistake]
+  find: overtime, salary, payday, ថែមម៉ោង, អូធី, ប្រាក់ខែ
+  since: 2026-12
+
+- id: en-house-emergency-at-home
+  heading: ឈឺ ឬមានរឿង
+  topic: everyone
+  en: There's an emergency at home
+  km: នៅផ្ទះខ្ញុំមានរឿងបន្ទាន់
+  ctx: 🚑 កំពុងធ្វើការ មានគេតេមក
+  dir: LS
+  band: 3
+  spk: f
+  note: អាចនិយាយបន្តថា {I have to go now} គឺខ្ញុំត្រូវទៅឥឡូវ
+  scene: ថៅកែបរទេសសួរថាមានការអី។ ប្អូនតេមកថាម៉ាក់ដួលសន្លប់ អ្នកត្រូវទៅភ្លាម។
+  also: [en-have-to-go-now]
+  find: urgent, accident, leave early, បន្ទាន់, សុំទៅផ្ទះ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-house-site-dont-stand-under
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Don't stand under there!
+  km: កុំឈរក្រោមហ្នឹង!
+  ctx: ⚠️ នៅការដ្ឋាន
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយឲ្យឮច្បាស់ ពាក្យ {don't}។ បន្តបាន៖ {It could fall}
+  scene: វិស្វករបរទេសមើលទូរស័ព្ទ ចំពីក្រោមដែកធំៗដែលម៉ាស៊ីនស្ទូចកំពុងលើក។
+  also: [en-be-careful, en-watch-out]
+  find: danger, crane, fall, careful, គ្រោះថ្នាក់, ធ្លាក់, ស្ទូច
+  since: 2026-12
+
+- id: en-nanny-paid-extra
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Will I be paid extra?
+  km: ខ្ញុំបានលុយថែមទេ?
+  ctx: 🗓️ គេសុំឲ្យធ្វើការថ្ងៃឈប់
+  dir: S
+  band: 3
+  spk: f
+  reply: Yes, of course | បាន ប្រាកដហើយ
+  reply_by: them
+  scene: ម្តាយក្មេងសុំឲ្យអ្នកមកថ្ងៃអាទិត្យ ដែលជាថ្ងៃឈប់របស់អ្នក។ គាត់អត់និយាយពីលុយទេ។
+  find: overtime, holiday, day off, bonus, លុយថែមម៉ោង, ថ្ងៃឈប់, អូធី
+  since: 2026-12
+
+- id: en-house-fine-at-the-house
+  heading: យាមមាត់ទ្វារ
+  en: Everything's fine at the house
+  km: នៅផ្ទះអត់មានបញ្ហាអីទេ
+  gloss: fine = ធម្មតា
+  ctx: 📱 ម្ចាស់ផ្ទះទៅឆ្ងាយ តេមក
+  dir: S
+  band: 3
+  spk: m
+  scene: ម្ចាស់ផ្ទះទៅលេងស្រុកគេពីរអាទិត្យ ហើយតេមកសួរអ្នក។ អ្នកទើបដើរមើលជុំវិញរួច ធម្មតាទាំងអស់។
+  find: no problem, OK, all good, everything is fine, ធម្មតា, សុខសប្បាយ
+  since: 2026-12
+
+- id: en-house-pay-back-next-month
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: I'll pay you back next month
+  km: ខែក្រោយខ្ញុំសងវិញ
+  gloss: pay = សង | back = វិញ | next month = ខែក្រោយ
+  ctx: 💵 ម្ចាស់ផ្ទះឲ្យខ្ចីលុយ
+  dir: S
+  band: 3
+  spk: m
+  note: ឬថា {You can take it out of my pay} គឺកាត់ពីប្រាក់ខែខ្ញុំក៏បាន
+  scene: ម្ចាស់ផ្ទះឲ្យអ្នកខ្ចី 100 ដុល្លារ ព្រោះម្តាយអ្នកចូលពេទ្យ។ ចុងខែក្រោយអ្នកមានលុយ។
+  chunks: I'll pay you back | next month
+  find: borrow, lend, loan, debt, advance, ខ្ចីលុយ, សងលុយ, ជំពាក់
+  since: 2026-12
+
+- id: en-house-site-wire-is-live
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Careful, that wire is live
+  km: ប្រយ័ត្ន ខ្សែហ្នឹងមានភ្លើង
+  gloss: is live = មានភ្លើង
+  ctx: ⚠️ នៅក្បែរខ្សែភ្លើង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{A live wire} គឺខ្សែដែលមានភ្លើងរត់។ ពាក្យ live នៅទីនេះអានឲ្យចុងដូច {five} មិនមែនរស់នៅទេ"
+  scene: ខ្សែដាច់មួយចេញពីជញ្ជាំង អត់ទាន់បានផ្តាច់ឌីសុងទ័រទេ។ មិត្តរួមការងារបរទេសលូកដៃទៅជិត។
+  also: [en-be-careful, en-watch-out, en-partner-dont-touch]
+  find: electricity, shock, cable, danger, ឆក់, ខ្សែភ្លើង
+  since: 2026-12
+
+- id: en-nanny-still-get-paid
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Will I still get paid?
+  km: ខ្ញុំនៅតែបានប្រាក់ខែធម្មតាទេ?
+  gloss: get paid = បានប្រាក់ខែ | same as always = ដូចរាល់ខែ
+  ctx: ✈️ គ្រួសារគេអត់នៅពីរអាទិត្យ
+  dir: S
+  band: 3
+  spk: f
+  reply: Yes, same as always | បាន ដូចរាល់ខែ
+  reply_by: them
+  scene: ម្តាយក្មេងថាពីរអាទិត្យនេះអត់បាច់មកធ្វើការ។ គេទៅលេងស្រុក អ្នកបារម្ភរឿងលុយខែនេះ។
+  find: salary, vacation, away, holiday, ប្រាក់ខែ, ថ្ងៃឈប់, គេអត់នៅ
+  since: 2026-12
+
+- id: en-nanny-write-a-reference
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Could you write me a reference?
+  km: ជួយសរសេរលិខិតបញ្ជាក់ការងារឲ្យខ្ញុំបានទេ?
+  gloss: me = ឲ្យខ្ញុំ | you've been = អ្នក | great = ធ្វើការល្អណាស់
+  ctx: ✉️ គ្រួសារគេរើចេញពីកម្ពុជា
+  dir: S
+  band: 4
+  spk: f
+  chunks: Could you | write me | a reference?
+  note: "{reference} គឺលិខិតដែលថៅកែចាស់សរសេរថាអ្នកធ្វើការល្អ។ ថៅកែថ្មីជនបរទេសច្រើនតែសុំមើល"
+  reply: Of course! You've been great | បានតើ! អ្នកធ្វើការល្អណាស់
+  reply_by: them
+  scene: ម្ចាស់ផ្ទះជិតទៅរស់នៅស្រុកគេវិញ។ អ្នកចង់បានក្រដាសមួយពីគេ ថាអ្នកធ្វើការល្អ សម្រាប់រកការងារថ្មី។
+  also: [en-job-reference]
+  find: recommendation letter, new job, លិខិតបញ្ជាក់, សំបុត្របញ្ជាក់, រកការងារ
+  since: 2026-12
+
+- id: en-house-site-dont-touch-him
+  heading: នៅការដ្ឋាន
+  topic: repair
+  en: Don't touch him! Cut the power!
+  km: កុំប៉ះគាត់! ផ្តាច់ភ្លើងភ្លាម!
+  gloss: cut = ផ្តាច់
+  ctx: ⚠️ មានគ្រោះថ្នាក់
+  dir: LS
+  band: 4
+  spk: m
+  note: បើមនុស្សស្រី៖ {Don't touch her!}
+  find: electric shock, accident, emergency, ឆក់, គ្រោះថ្នាក់, ជួយសង្គ្រោះ
+  since: 2026-12

@@ -1,0 +1,1905 @@
+- id: en-study-repeat-after-me
+  heading: គ្រូប្រាប់សិស្ស
+  en: Repeat after me
+  km: ថាតាមខ្ញុំ
+  ctx: 📚 ពេលរៀនភាសា
+  dir: LS
+  band: 2
+  spk: f
+  note: ដាក់ {please} ខាងចុង ស្តាប់ទៅទន់ជាង
+  scene: អ្នកបង្រៀនមិត្តបរទេសឲ្យថា «អរគុណ»។ គេថាអត់ទាន់ច្បាស់ ហើយមើលមាត់អ្នក។
+  find: say it, pronunciation, និយាយតាម, អានតាម
+  since: 2026-12
+  art: class-say-it-after-me
+
+- id: en-study-how-do-you-say-this-word
+  heading: សួរ និងប្រាប់គ្រូ
+  en: How do you say this word?
+  km: ពាក្យនេះអានថាម៉េច?
+  ctx: 📖 ចង្អុលលើសៀវភៅ
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំភ្លេចពាក្យ {do you} ក្រោយ {How}
+  scene: អ្នកកំពុងអានឮៗឲ្យគ្រូបរទេសស្តាប់។ ដល់ពាក្យវែងមួយ អ្នកអានអត់ចេញ គ្រូរង់ចាំ។
+  gloss: say = អានថា
+  topic: everyone
+  find: pronounce, pronunciation, read, បញ្ចេញសំឡេង, អានយ៉ាងម៉េច
+  since: 2026-12
+
+- id: en-study-not-quite-try-again
+  heading: គ្រូប្រាប់សិស្ស
+  en: Not quite. Try again.
+  km: នៅខុសបន្តិច សាកម្តងទៀត
+  ctx: 📚 ទើបឆ្លើយរួច
+  dir: LS
+  band: 2
+  spk: f
+  note: ស្តាប់ទៅទន់ជាង {wrong} ហើយកុំច្រឡំ {quite} នឹង {quiet} ស្ងាត់
+  scene: មិត្តបរទេសរាប់លេខខ្មែរឲ្យអ្នកស្តាប់។ ជិតត្រូវអស់ហើយ ច្រឡំតែមួយ។
+  find: wrong, almost, incorrect, ខុស
+  since: 2026-12
+  art: class-try-again
+
+- id: en-study-dont-be-shy
+  heading: គ្រូប្រាប់សិស្ស
+  en: Don't be shy
+  km: កុំអៀនអី
+  ctx: 💬 គេអត់ហ៊ាននិយាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: គេលើកទឹកចិត្តទេ មិនមែនស្តីឲ្យទេ
+  reply: OK, I'll try | អូខេ ខ្ញុំនឹងសាកមើល
+  topic: everyone
+  scene: មិត្តបរទេសចង់ច្រៀងខារ៉ាអូខេដែរ តែមុខឡើងក្រហម អត់ហ៊ានកាន់មីក្រូ។
+  find: nervous, speak up, ខ្មាស, ខ្លាច
+  since: 2026-12
+  art: dont-be-shy
+
+- id: en-study-work-with-a-partner
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Work with a partner
+  km: ចាប់គូគ្នា ធ្វើពីរនាក់ៗ
+  ctx: 📚 គ្រូប្រាប់សិស្ស
+  dir: L
+  band: 2
+  spk: m
+  note: ក្នុងថ្នាក់ {partner} គឺមិត្តរួមថ្នាក់ដែលធ្វើជាមួយអ្នក មិនមែនសង្សារទេ
+  gloss: work = ធ្វើ
+  find: pair, pairs, classmate, group, ដៃគូ, មិត្តរួមថ្នាក់
+  since: 2026-12
+
+- id: en-study-go-to-the-restroom
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can I go to the bathroom?
+  km: សុំទៅបន្ទប់ទឹកបានទេ?
+  ctx: 🙋 សុំគ្រូ
+  dir: S
+  band: 2
+  spk: f
+  note: នៅហាង ឬព្រលានយន្តហោះ គេច្រើនហៅថា {restroom}
+  reply: Yes, go ahead | បាន ទៅចុះ
+  reply_by: them
+  scene: កំពុងរៀន អ្នកលើកដៃ គ្រូសួរថាមានការអី។ អ្នកឈឺនោមណាស់។
+  gloss: go ahead = ទៅចុះ | the bathroom = បន្ទប់ទឹក
+  find: toilet, restroom, wc, បង្គន់, ឈឺនោម
+  since: 2026-12
+
+- id: en-study-finish-your-homework
+  heading: កិច្ចការផ្ទះ
+  en: Did you finish your homework?
+  km: ធ្វើកិច្ចការផ្ទះរួចនៅ?
+  ctx: 📚 មុនចូលរៀន
+  dir: LS
+  band: 2
+  spk: m
+  note: បើរួចហើយ ឆ្លើយថា {Yes, here it is} រួចហុចឲ្យគ្រូ
+  reply: Not yet. I need more time | នៅទេ ខ្ញុំត្រូវការពេលថែម
+  find: exercise, assignment, លំហាត់, កិច្ចការសាលា
+  since: 2026-12
+  art: class-homework-done-q
+
+- id: en-study-no-class-tomorrow
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: There's no class tomorrow
+  km: ស្អែកអត់មានរៀនទេ
+  ctx: 📚 មុនចេញពីរៀន
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង {class}
+  scene: គ្រូប្រាប់ថាស្អែកគាត់រវល់។ មិត្តរួមថ្នាក់អត់បានមក អ្នកឆាតប្រាប់គេ។
+  find: day off, school closed, ឈប់រៀន, សាលាបិទ
+  since: 2026-12
+
+- id: en-study-what-are-you-studying
+  heading: និយាយពីការរៀន
+  en: What are you studying?
+  km: រៀនខាងអីដែរ?
+  ctx: 🎓 ទើបស្គាល់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ពេលឆ្លើយ ប្តូរ {accounting} ជា {tourism} {nursing} ឬ {English} តែកុំភ្លេចពាក្យ {I'm} ខាងដើម
+  reply: I'm studying accounting | ខ្ញុំរៀនគណនេយ្យ
+  scene: អ្នកជួបនិស្សិតបរទេសម្នាក់ ចង់ដឹងថាគេរៀនខាងណា។
+  find: major, ជំនាញ, subject, university, មុខវិជ្ជា, សាកលវិទ្យាល័យ
+  since: 2026-12
+
+- id: en-study-what-year-are-you-in
+  heading: និយាយពីការរៀន
+  en: What year are you in?
+  km: រៀនឆ្នាំទីប៉ុន្មានហើយ?
+  ctx: 🎓 និស្សិតជួបគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: សួរពីឆ្នាំរៀននៅសាកលវិទ្យាល័យ មិនមែនឆ្នាំកំណើតទេ
+  reply: I'm in my second year | ខ្ញុំរៀនឆ្នាំទីពីរ
+  gloss: in = នៅ
+  chunks: false
+  find: grade, freshman, university, ថ្នាក់ទីប៉ុន្មាន, សាកលវិទ្យាល័យ
+  since: 2026-12
+  art: what-grade-q
+
+- id: en-study-in-eleventh-grade
+  heading: និយាយពីការរៀន
+  en: I'm in eleventh grade
+  km: ខ្ញុំរៀនថ្នាក់ទីដប់មួយ
+  gloss: in = រៀន | grade = ថ្នាក់
+  ctx: 🎒 ជនបរទេសសួរពីសាលា
+  dir: S
+  band: 2
+  spk: m
+  note: ទីដប់ {tenth} ទីដប់ពីរ {twelfth}។ ឆ្នាំទីមួយនៅសាកលវិទ្យាល័យ ថា {I'm in my first year at university}
+  scene: ជនបរទេសសួរថាអ្នករៀនដល់ណាហើយ។ ឆ្នាំក្រោយទើបអ្នកប្រឡងបាក់ឌុប។
+  find: high school, class, tenth grade, twelfth grade, student, first year, ថ្នាក់ទី 10, ថ្នាក់ទី 11, ថ្នាក់ទី 12, វិទ្យាល័យ
+  since: 2026-12
+
+- id: en-study-favorite-subject
+  heading: និយាយពីការរៀន
+  en: What's your favorite subject?
+  km: ចូលចិត្តមុខវិជ្ជាអីជាងគេ?
+  gloss: subject = មុខវិជ្ជា
+  topic: everyone
+  ctx: 🎒 និយាយលេងពីសាលា
+  dir: LS
+  band: 2
+  spk: f
+  reply: Science. How about you? | វិទ្យាសាស្ត្រ ចុះអ្នកវិញ?
+  scene: អ្នកជួបសិស្សបរទេសម្នាក់ ហើយចង់ដឹងថានៅសាលា គាត់រៀនម៉ោងណាសប្បាយជាងគេ។
+  find: math, science, history, class, like, មុខវិជ្ជា, គណិត, ប្រវត្តិ, មេរៀន
+  since: 2026-12
+
+- id: en-study-due-on-friday
+  heading: កិច្ចការផ្ទះ
+  en: It's due on Friday
+  km: ត្រូវប្រគល់ឲ្យគ្រូថ្ងៃសុក្រ
+  ctx: 📝 និយាយពីកិច្ចការ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{due} គឺថ្ងៃចុងក្រោយ ប្រើនឹងការបង់លុយក៏បាន ដូចជា {Rent is due on Friday}"
+  scene: មិត្តរួមថ្នាក់ភ្លេចថា កិច្ចការត្រូវឲ្យគ្រូថ្ងៃណា។ អ្នកចាំថាថ្ងៃសុក្រ។
+  find: deadline, hand in, homework, ផុតកំណត់, កិច្ចការផ្ទះ
+  since: 2026-12
+
+- id: en-study-class-tonight
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: I have class tonight
+  km: យប់នេះខ្ញុំមានរៀន
+  ctx: 💬 គេបបួលទៅក្រៅ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន ដូចជា {I have a test tomorrow} ស្អែកខ្ញុំមានប្រឡង
+  scene: មិត្តបរទេសបបួលទៅញ៉ាំបាយយប់នេះ តែអ្នកត្រូវទៅសាលា។
+  find: evening class, night school, busy, រៀនយប់, ជាប់រៀន
+  since: 2026-12
+
+- id: en-study-exam-tomorrow
+  heading: ប្រឡង និងពិន្ទុ
+  en: I have an exam tomorrow
+  km: ស្អែកខ្ញុំប្រឡង
+  topic: everyone
+  ctx: 📚 យប់នេះត្រូវរៀន
+  dir: LS
+  band: 2
+  spk: f
+  note: "{exam} ច្រើនជាប្រឡងធំ {test} ជាប្រឡងតូច"
+  reply: Good luck! | សំណាងល្អ!
+  reply_by: them
+  scene: មិត្តបរទេសបបួលដើរលេងយប់នេះ។ ព្រឹកឡើង អ្នកត្រូវអង្គុយសរសេរចម្លើយបីម៉ោង។
+  find: test, study, school, busy, ប្រឡង, រៀន, សាលា
+  since: 2026-12
+
+- id: en-study-failed-the-test
+  heading: ប្រឡង និងពិន្ទុ
+  en: I failed the test
+  km: ខ្ញុំប្រឡងធ្លាក់
+  gloss: you can always = នៅតែអាច | try = ប្រឡង
+  topic: everyone
+  ctx: 😞 ទើបដឹងលទ្ធផល
+  dir: LS
+  band: 2
+  spk: m
+  reply: That's too bad! You can always try again | ស្តាយណាស់! ប្រឡងម្តងទៀតបានតើ
+  reply_by: them
+  scene: មិត្តសួរថាប្រឡងបើកបរម៉េចដែរ។ អ្នកមើលក្រដាស ខ្វះពីរពិន្ទុ។
+  find: exam, not pass, score, bad result, ធ្លាក់, អត់ជាប់, ពិន្ទុ
+  since: 2026-12
+
+- id: en-study-when-is-the-test
+  heading: ប្រឡង និងពិន្ទុ
+  en: When's the test?
+  km: ប្រឡងថ្ងៃណា?
+  ctx: 📝 ជាមួយមិត្តរួមថ្នាក់
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រឡងធំចុងឆមាស គេហៅថា {exam}
+  reply: Next Monday | ថ្ងៃច័ន្ទក្រោយ
+  scene: គ្រូនិយាយពីប្រឡង តែអ្នកស្តាប់អត់ទាន់ថ្ងៃខែ។
+  gloss: When's = ថ្ងៃណា | next = ក្រោយ | the test = ប្រឡង
+  find: exam, quiz, តេស្ត, ថ្ងៃប្រឡង
+  since: 2026-12
+
+- id: en-study-after-graduation
+  heading: និយាយពីការរៀន
+  en: What do you want to do after graduation?
+  km: ពេលរៀនចប់ ចង់ធ្វើអី?
+  ctx: 🎓 និយាយពីអនាគត
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរមុខរបរបាន តែទុក {a} ដដែល ដូចជា {a nurse} {a chef}
+  reply: I want to be a teacher | ខ្ញុំចង់ធ្វើគ្រូបង្រៀន
+  find: future, dream job, graduate, អនាគត, បញ្ចប់ការសិក្សា, ក្តីស្រមៃ
+  since: 2026-12
+
+- id: en-study-what-page
+  heading: សួរ និងប្រាប់គ្រូ
+  en: What page are we on?
+  km: យើងដល់ទំព័រណាហើយ?
+  ctx: 📖 ក្នុងថ្នាក់
+  dir: LS
+  gloss: what = ណា
+  band: 3
+  spk: f
+  note: ប្រើ {on} ជាមួយទំព័រ អត់ប្រើ {in} ទេ
+  scene: អ្នកចូលថ្នាក់យឺត។ គេបើកសៀវភៅរៀនអស់ហើយ អ្នកអត់ដឹងបើកត្រង់ណា។
+  reply: Page ten | ទំព័រដប់
+  reply_by: them
+  find: book, lesson, ទំព័រ, សៀវភៅ, មេរៀន
+  since: 2026-12
+
+- id: en-study-open-your-books
+  heading: គ្រូប្រាប់សិស្ស
+  en: Open your books to page ten
+  km: បើកសៀវភៅទំព័រដប់
+  ctx: 📚 គ្រូប្រាប់សិស្ស
+  dir: L
+  band: 2
+  spk: m
+  note: ស្តាប់លេខឲ្យច្បាស់។ គ្រូខ្លះថា {turn to page ten} ក៏ដូចគ្នា
+  find: turn to, page, lesson, ទំព័រ, មេរៀន
+  since: 2026-12
+
+- id: en-study-dont-know-answer
+  heading: សួរ និងប្រាប់គ្រូ
+  en: I don't know the answer
+  km: ខ្ញុំអត់ដឹងចម្លើយទេ
+  gloss: the answer = ចម្លើយ
+  ctx: 🙋 គ្រូសួរអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: ថាអញ្ចឹង ល្អជាងនៅស្ងៀម។ គ្រូនឹងជួយអ្នក
+  find: question, ឆ្លើយ, ចម្លើយ, សំណួរ
+  since: 2026-12
+  art: dont-know
+
+- id: en-study-im-finished
+  heading: សួរ និងប្រាប់គ្រូ
+  en: I'm finished
+  km: ខ្ញុំធ្វើរួចហើយ
+  ctx: 🙋 ប្រាប់គ្រូ
+  dir: S
+  band: 3
+  spk: m
+  note: ថា {I'm done} ក៏ដូចគ្នា
+  scene: អ្នកធ្វើលំហាត់រួចមុនគេ។ គ្រូដើរមកដល់តុអ្នក។
+  also: [en-office-its-done]
+  find: done, ready, រួច, ចប់
+  since: 2026-12
+
+- id: en-study-check-this
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can you check this, please?
+  km: ជួយមើលឲ្យខ្ញុំបន្តិចបានទេ?
+  ctx: 📝 ចង់ដឹងថាសរសេរត្រូវអត់
+  dir: S
+  band: 2
+  spk: f
+  note: "{check} គឺមើលឲ្យដឹងថាត្រូវ ឬខុស"
+  scene: អ្នកសរសេរអ៊ីមែលជាអង់គ្លេសរួច តែខ្លាចខុស។ មិត្តបរទេសនៅក្បែរ។
+  chunks: Can you | check this, please?
+  find: correct, mistake, look at, កែ, ពិនិត្យ, ត្រូវ, ខុស
+  topic: everyone
+  since: 2026-12
+
+- id: en-study-forgot-my-book
+  heading: សួរ និងប្រាប់គ្រូ
+  en: I forgot my book
+  km: ខ្ញុំភ្លេចយកសៀវភៅមក
+  ctx: 🙋 ប្រាប់គ្រូ
+  dir: S
+  band: 3
+  spk: m
+  note: "{forgot} គឺភ្លេចហើយ។ កុំឲ្យភ្លេចទៀត ថា {forget}"
+  scene: គ្រូឲ្យបើកសៀវភៅ តែក្នុងកាបូបអ្នកអត់មានសៀវភៅសោះ។
+  find: forget, bring, ភ្លេច, សៀវភៅ
+  since: 2026-12
+
+- id: en-study-borrow-a-pen
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can I borrow a pen?
+  km: សុំខ្ចីប៊ិចមួយបានទេ?
+  gloss: a = មួយ
+  ctx: 📝 ក្នុងថ្នាក់
+  dir: LS
+  band: 2
+  spk: f
+  note: "{pen} គឺប៊ិច {pencil} គឺខ្មៅដៃ"
+  reply: Sure, here you go | បាន នេះណា
+  scene: ប៊ិចអ្នកអស់ទឹក តែគ្រូឲ្យសរសេរចម្លើយ។ មិត្តអង្គុយក្បែរមានបីដើម។
+  chunks: Can I | borrow a pen?
+  find: pencil, write, lend, ink, ខ្ចីប៊ិច, ខ្មៅដៃ, សរសេរ
+  since: 2026-12
+
+- id: en-study-help-with-this-one
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can you help me with this one?
+  km: ជួយពន្យល់ខ្ញុំអាមួយនេះបន្តិចបានទេ?
+  gloss: with = ពន្យល់ | this one = អាមួយនេះ | part = ត្រង់
+  ctx: 📝 កំពុងធ្វើលំហាត់
+  dir: LS
+  band: 2
+  spk: m
+  note: "{this one} គឺចង្អុលប្រាប់ថាលំហាត់មួយណា"
+  reply: Sure. Which part? | បាន ត្រង់ណាដែរ?
+  scene: លំហាត់មួយ អ្នកធ្វើបីដងហើយនៅតែខុស។ មិត្តអង្គុយក្បែរធ្វើរួចអស់ហើយ។
+  chunks: Can you help me | with this one?
+  find: exercise, question, homework, difficult, explain, លំហាត់, ពិបាក, ពន្យល់
+  since: 2026-12
+
+- id: en-study-can-i-come-in
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  topic: everyone
+  en: Can I come in?
+  km: សុំចូលបានទេ?
+  ctx: 🚪 នៅមាត់ទ្វារ
+  dir: LS
+  band: 2
+  art: can-i-come-in-q
+  spk: f
+  note: ចូលបន្ទប់ធ្វើការអ្នកណាក៏ប្រើបាន គោះទ្វារសិន រួចសួរ
+  reply: Yes, come on in | បាន ចូលមក
+  reply_by: them
+  scene: អ្នកមកយឺតដប់នាទី។ គ្រូកំពុងបង្រៀន ងាកមកមើលអ្នកនៅមាត់ទ្វារ។
+  also: [en-sorry-im-late, en-excuse-me]
+  gloss: come on in = ចូលមក
+  find: enter, may i, late, knock, ចូលបន្ទប់, គោះទ្វារ, មកយឺត
+  since: 2026-12
+
+- id: en-study-whats-the-homework
+  heading: កិច្ចការផ្ទះ
+  en: What's the homework?
+  km: កិច្ចការផ្ទះមានអីខ្លះ?
+  gloss: the homework = កិច្ចការផ្ទះ
+  ctx: 📚 មុនចេញពីរៀន
+  dir: LS
+  band: 2
+  spk: m
+  note: "{homework} អត់ដែលថែម s ទេ ទោះមានច្រើនក៏ដោយ"
+  reply: Just page twelve | តែទំព័រដប់ពីរទេ
+  scene: គ្រូចេញទៅបាត់ អ្នកកត់អត់ទាន់ថាយប់នេះត្រូវធ្វើលំហាត់ណា។ មិត្តក្បែរកត់ទាន់។
+  find: assignment, exercise, លំហាត់, មេរៀន, ធ្វើអីនៅផ្ទះ
+  since: 2026-12
+
+- id: en-study-lets-get-started
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Let's get started
+  km: តោះ ចាប់ផ្តើម
+  ctx: 📚 គ្រូទើបចូលថ្នាក់
+  dir: L
+  band: 2
+  spk: f
+  note: ឮពាក្យនេះ ឈប់និយាយគ្នាបានហើយ។ ពេលប្រជុំ គេក៏និយាយអញ្ចឹងដែរ
+  find: begin, start, ចូលរៀន, ចាប់ផ្ដើម, ប្រជុំ
+  since: 2026-12
+
+- id: en-study-what-time-class-start
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: What time does class start?
+  km: ចូលរៀនម៉ោងប៉ុន្មាន?
+  gloss: start = ចូលរៀន | at = ម៉ោង | eight = ប្រាំបី
+  ctx: 📚 មករៀនថ្ងៃដំបូង
+  dir: LS
+  band: 2
+  spk: f
+  note: ចង់សួរម៉ោងចេញ ថា {What time does class end?}
+  reply: At eight | ម៉ោងប្រាំបី
+  scene: គ្រូបរទេសថាល្ងាចស្អែករៀនថ្ងៃដំបូង។ អ្នកខ្លាចមកយឺត។
+  chunks: What time | does class start?
+  find: when, begin, schedule, lesson, ម៉ោងចូលរៀន, ចាប់ផ្តើមរៀន, កាលវិភាគ
+  since: 2026-12
+
+- id: en-study-join-your-group
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Can I join your group?
+  km: សុំចូលក្រុមជាមួយបានទេ?
+  ctx: 👥 គ្រូឲ្យធ្វើជាក្រុម
+  dir: LS
+  band: 3
+  spk: f
+  note: "{join} ប្រើផ្ទាល់ អត់ត្រូវការ {with} ទេ"
+  reply: Sure, we need one more | បាន ពួកយើងនៅខ្វះម្នាក់ទៀត
+  scene: គ្រូឲ្យចាប់ក្រុមបួននាក់។ មិត្តអ្នកអត់មក ហើយតុក្បែរនោះមានតែបីនាក់។
+  gloss: one more = ម្នាក់ទៀត
+  find: team, together, ក្រុម, ចូលរួម, ធ្វើជាក្រុម
+  since: 2026-12
+
+- id: en-study-you-go-first
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  topic: everyone
+  en: You go first
+  km: អ្នកមុនទៅ
+  ctx: 👥 ធ្វើលំហាត់ពីរនាក់
+  dir: LS
+  band: 2
+  spk: m
+  note: នៅមាត់ទ្វារ ឬពេលតម្រង់ជួរក៏ប្រើបាន
+  scene: គូអ្នកញញឹមចាំអ្នកនិយាយ តែអ្នកអត់ទាន់គិតឃើញទេ។ អ្នកចង់ស្តាប់គេសិន។
+  find: after you, start, អញ្ជើញមុន, ចាប់ផ្តើម, តម្រង់ជួរ
+  since: 2026-12
+
+- id: en-study-hand-in-homework
+  heading: កិច្ចការផ្ទះ
+  en: Hand in your homework, please
+  km: យកកិច្ចការផ្ទះមកឲ្យគ្រូណា
+  ctx: 📚 ទើបចូលរៀន
+  dir: L
+  band: 2
+  spk: m
+  note: "{hand in} និង {turn in} គឺប្រគល់ឲ្យគ្រូដូចគ្នា។ {hand out} វិញគឺចែកឲ្យគេ"
+  find: turn in, submit, assignment, ប្រគល់, លំហាត់
+  since: 2026-12
+
+- id: en-study-cant-see-the-board
+  heading: សួរ និងប្រាប់គ្រូ
+  en: I can't see the board
+  km: ខ្ញុំមើលក្តារខៀនអត់ឃើញទេ
+  gloss: the board = ក្តារខៀន
+  ctx: 🙋 អង្គុយក្រោយគេ
+  dir: LS
+  band: 2
+  spk: m
+  note: សង្កត់សំឡេងលើ {can't} ឲ្យច្បាស់ បើអត់ទេ គេស្តាប់ឮជា {can} គឺមើលឃើញ
+  scene: គ្រូសរសេរច្រើនណាស់ តែម្នាក់ខ្ពស់អង្គុយបាំងពីមុខអ្នក។
+  find: whiteboard, blackboard, screen, ក្តារខៀន, មើលអត់ឃើញ, បាំង
+  since: 2026-12
+
+- id: en-study-fill-in-the-blanks
+  heading: គ្រូប្រាប់សិស្ស
+  en: Fill in the blanks
+  km: បំពេញចន្លោះ
+  ctx: 📝 គ្រូចែកក្រដាសលំហាត់
+  dir: L
+  band: 3
+  spk: f
+  note: "{blank} គឺកន្លែងទំនេរ។ ក្នុងបែបបទ {Leave it blank} មានន័យថាទុកទំនេរ"
+  find: exercise, worksheet, gap, លំហាត់, កន្លែងទំនេរ
+  since: 2026-12
+
+- id: en-study-play-it-again
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can you play it again?
+  km: ចាក់ម្តងទៀតបានទេ?
+  ctx: 🎧 ពេលហាត់ស្តាប់
+  dir: S
+  band: 2
+  spk: f
+  note: "{play} ត្រង់នេះគឺចាក់សំឡេង ចាក់ចម្រៀង ឬវីដេអូ មិនមែនលេងទេ"
+  reply: Sure. Listen carefully | បាន ស្តាប់ឲ្យច្បាស់ណា
+  reply_by: them
+  scene: គ្រូបើកសំឡេងឲ្យស្តាប់ តែគេនិយាយលឿនពេក។ អ្នកចាប់បានតែពីរបីពាក្យ។
+  find: listening, audio, repeat, replay, ហាត់ស្តាប់, បើកសំឡេង
+  since: 2026-12
+
+- id: en-study-go-over-the-answers
+  heading: គ្រូប្រាប់សិស្ស
+  en: Let's go over the answers
+  km: តោះ កែលំហាត់ទាំងអស់គ្នា
+  ctx: 📝 ធ្វើលំហាត់រួច
+  dir: L
+  band: 2
+  spk: m
+  note: "{go over} គឺមើលម្តងមួយៗពីដើមដល់ចប់ មិនមែនទៅណាទេ"
+  find: check, correct, review, ចម្លើយ, កែ
+  since: 2026-12
+
+- id: en-study-whats-on-the-test
+  heading: ប្រឡង និងពិន្ទុ
+  en: What's on the test?
+  km: ប្រឡងចេញអីខ្លះ?
+  ctx: 📝 អាទិត្យក្រោយប្រឡង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{on the test} គឺចេញប្រឡង។ អត់ចេញ គេថា {That's not on the test}"
+  reply: Everything from chapter three | គ្រប់យ៉ាងក្នុងមេរៀនទីបី
+  reply_by: them
+  scene: គ្រូទើបប្រាប់ថាថ្ងៃពុធប្រឡង។ សៀវភៅក្រាស់ណាស់ អ្នកអត់ដឹងត្រូវមើលមេរៀនណា។
+  gloss: What's = មានអី | on = ក្នុង
+  find: exam, quiz, chapter, តេស្ត, ចេញប្រឡង, មេរៀន
+  since: 2026-12
+
+- id: en-class-five-minutes-left
+  heading: ប្រឡង និងពិន្ទុ
+  en: You have five minutes left
+  km: នៅសល់ប្រាំនាទីទៀត
+  gloss: left = នៅសល់
+  ctx: 📝 កំពុងប្រឡង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{left} នៅទីនេះ គឺនៅសល់ មិនមែនខាងឆ្វេងទេ"
+  scene: សិស្សនៅសរសេរក្រដាសប្រឡង។ ឥឡូវម៉ោង 9:55 ម៉ោងដប់ត្រូវប្រមូល។
+  chunks: You have | five minutes left
+  find: time, almost done, exam, remaining, hurry, ជិតអស់ម៉ោង, ប្រឡង, 5 នាទី
+  since: 2026-12
+
+- id: en-class-times-up-pencils-down
+  heading: ប្រឡង និងពិន្ទុ
+  en: Time's up. Pencils down, please.
+  km: អស់ម៉ោងហើយ ដាក់ខ្មៅដៃចុះណា
+  gloss: time's up = អស់ម៉ោងហើយ | down = ដាក់ចុះ
+  ctx: 📝 ក្នុងបន្ទប់ប្រឡង
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រើប៊ិចក៏គេនិយាយអញ្ចឹងដែរ គឺឲ្យឈប់សរសេរទាំងអស់គ្នា
+  scene: កណ្តឹងរោទ៍ហើយ តែសិស្សបួនប្រាំនាក់នៅប្រញាប់សរសេរក្រដាសប្រឡង។ អ្នកជាគ្រូ។
+  chunks: Time's up. | Pencils down, please.
+  find: stop writing, exam over, finish, end, ឈប់សរសេរ, ចប់ម៉ោង, ប្រឡងចប់
+  since: 2026-12
+
+- id: en-study-i-passed
+  heading: ប្រឡង និងពិន្ទុ
+  en: I passed!
+  km: ខ្ញុំប្រឡងជាប់ហើយ!
+  ctx: 🎉 ទើបដឹងលទ្ធផល
+  dir: LS
+  band: 3
+  spk: f
+  note: ធ្លាក់វិញ ថា {I failed}។ {passed} មានសំឡេង t ខាងចុង
+  scene: អ្នករត់ទៅប្រាប់មិត្ត។ លទ្ធផលប្រឡងចេញហើយ អ្នកសប្បាយចិត្តណាស់។
+  find: pass, exam, result, failed, ជាប់, លទ្ធផល, ធ្លាក់
+  since: 2026-12
+
+- id: en-study-dont-worry-about-grammar
+  heading: គ្រូប្រាប់សិស្ស
+  en: Don't worry about grammar. Just talk.
+  km: កុំខ្វល់ពីវេយ្យាករណ៍ និយាយមកចុះ
+  ctx: 💬 អ្នកឈប់និយាយពាក់កណ្តាល
+  dir: L
+  band: 3
+  spk: m
+  note: គ្រូចង់ឲ្យអ្នកហ៊ាននិយាយ។ ខុសបន្តិចបន្តួច គេនៅតែស្តាប់យល់
+  gloss: about = ពី | talk = និយាយ
+  find: speak, mistake, shy, និយាយខុស, ហ៊ាននិយាយ
+  since: 2026-12
+
+- id: en-study-is-this-sentence-correct
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Is this sentence correct?
+  km: ប្រយោគនេះត្រូវទេ?
+  gloss: sentence = ប្រយោគ
+  ctx: 📝 បង្ហាញសៀវភៅឲ្យគ្រូ
+  dir: S
+  band: 2
+  spk: m
+  note: សួរថា {Is this sentence right?} ក៏ត្រូវដែរ
+  reply: Almost. You forgot the S | ជិតត្រូវហើយ ភ្លេចអក្សរ S
+  reply_by: them
+  scene: គ្រូដើរមកក្បែរតុអ្នក។ អ្នកទើបសរសេរបានមួយឃ្លា អត់ដឹងថាត្រូវឬខុស។
+  also: [en-study-check-this]
+  find: right, wrong, check, grammar, ឃ្លា, ខុស, កែ
+  since: 2026-12
+
+- id: en-study-whose-turn
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  topic: everyone
+  en: Whose turn is it?
+  km: ឥឡូវដល់វេនអ្នកណាលេង?
+  ctx: 🎲 លេងហ្គេមក្នុងថ្នាក់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Whose} អានដូច {who's} ហើយមានសំឡេង z ខាងចុង"
+  reply: It's my turn | វេនខ្ញុំ
+  scene: អ្នកលេងហ្គេមជាមួយមិត្តបីនាក់។ ស្ងាត់មួយសន្ទុះ អត់ដឹងអ្នកណាលេងទៀត។
+  gloss: Whose = អ្នកណា | is it = ហ្នឹង
+  find: next, game, cards, វេន, លេង, ល្បែង
+  since: 2026-12
+
+- id: en-study-what-did-i-miss
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: What did I miss?
+  km: ពេលខ្ញុំអត់មក រៀនអីខ្លះហើយ?
+  ctx: 📚 មករៀនវិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{miss} ត្រង់នេះគឺខកអត់បានរៀន មិនមែននឹកទេ"
+  reply: Not much. We just reviewed | អត់មានអីច្រើនទេ គ្រាន់តែរំលឹកមេរៀនចាស់
+  reply_by: them
+  scene: អ្នកអង្គុយក្បែរមិត្តរួមថ្នាក់។ ម្សិលមិញអ្នកឈឺ អត់បានមករៀន។
+  gloss: did I = ខ្ញុំ | miss = ខកអត់បានរៀន | not much = អត់មានអីច្រើន
+  also: [en-study-see-your-notes]
+  find: absent, sick, lesson, អវត្តមាន, ខករៀន, មេរៀន
+  since: 2026-12
+
+- id: en-study-turn-your-camera-on
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Can you turn your camera on?
+  km: បើកកាមេរ៉ាបានទេ?
+  ctx: 💻 ក្នុងថ្នាក់អនឡាញ
+  dir: L
+  band: 3
+  spk: f
+  note: អត់ចង់បើក ក៏ប្រាប់បានថា {Can I keep it off today?}
+  reply: Sorry, my camera isn't working | សុំទោស កាមេរ៉ាខ្ញុំខូច
+  gloss: turn = បើក | on = ឡើង
+  find: video, zoom, online class, វីដេអូ, រៀនអនឡាញ
+  since: 2026-12
+
+- id: en-study-type-it-in-the-chat
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Type it in the chat
+  km: សរសេរក្នុងឆាតមក
+  ctx: 💻 ក្នុងថ្នាក់អនឡាញ
+  dir: L
+  band: 3
+  spk: m
+  note: គេនិយាយអញ្ចឹង ពេលសំឡេងអ្នកដាច់ៗ ឬចង់ឃើញចម្លើយគ្រប់គ្នា
+  find: write, message, online class, វាយ, សារ, រៀនអនឡាញ
+  since: 2026-12
+
+- id: en-study-thats-it-for-today
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: That's it for today
+  km: ថ្ងៃនេះប៉ុណ្ណឹងសិន
+  ctx: 📚 គ្រូប្រាប់សិស្ស
+  dir: L
+  band: 2
+  spk: m
+  note: មានន័យថាចប់ម៉ោងហើយ ទៅផ្ទះបាន
+  find: finished, class is over, that's all, ចប់ម៉ោង, ចេញពីរៀន
+  since: 2026-12
+
+- id: en-study-whats-your-major
+  heading: និយាយពីការរៀន
+  en: What's your major?
+  km: រៀនជំនាញអី?
+  ctx: 🎓 និស្សិតជួបគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: "{major} គឺជំនាញដែលរៀននៅសាកលវិទ្យាល័យ។ សួរដូច {What are you studying?} ដែរ"
+  reply: Accounting. How about you? | គណនេយ្យ ចុះអ្នកវិញ?
+  find: subject, university, degree, មុខវិជ្ជា, សាកលវិទ្យាល័យ, មហាវិទ្យាល័យ
+  since: 2026-12
+
+- id: en-study-see-your-notes
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Can I see your notes?
+  km: សុំមើលមេរៀនដែលអ្នកកត់ទុកបានទេ?
+  ctx: 📝 ជាមួយមិត្តរួមថ្នាក់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{notes} គឺមេរៀនដែលកត់ទុក។ ចង់យកទៅចម្លងនៅផ្ទះ ថា {Can I borrow your notes?}"
+  reply: Sure, I'll send you a photo | បាន ចាំខ្ញុំថតផ្ញើឲ្យ
+  find: copy, borrow, lesson, កត់មេរៀន, ចម្លង, ខ្ចីសៀវភៅ
+  since: 2026-12
+
+- id: en-study-everybody-with-me
+  heading: គ្រូប្រាប់សិស្ស
+  en: Everybody with me so far?
+  km: មកដល់ហ្នឹង យល់ទាំងអស់គ្នាទេ?
+  ctx: 📚 គ្រូកំពុងពន្យល់
+  dir: L
+  band: 3
+  spk: f
+  note: "{with me} ត្រង់នេះគឺតាមទាន់ មិនមែនទៅជាមួយទេ។ អត់យល់ ប្រាប់ត្រង់ៗបាន គ្រូអត់ខឹងទេ"
+  reply: Sorry, I'm a little lost | សុំទោស ខ្ញុំតាមអត់សូវទាន់ទេ
+  gloss: with = តាមទាន់ | lost = តាមអត់ទាន់ | so far = មកដល់ហ្នឹង
+  find: understand, follow, clear, យល់អត់, តាមទាន់
+  since: 2026-12
+
+- id: en-study-come-back-to-me
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can you come back to me?
+  km: ចាំបន្តិចទៀត សួរខ្ញុំម្តងទៀតបានទេ?
+  ctx: 🙋 គ្រូហៅឈ្មោះអ្នក
+  dir: S
+  band: 3
+  spk: m
+  note: ល្អជាងនៅស្ងៀម។ គ្រូសួរអ្នកផ្សេងសិន ហើយអ្នកមានពេលគិត
+  reply: Sure, take your time | បាន អត់ប្រញាប់ទេ
+  reply_by: them
+  scene: គ្រូសួរអ្នកមុខគេទាំងអស់។ អ្នកប្រហែលជាឆ្លើយបាន តែត្រូវការពេលគិតមួយភ្លែត។
+  gloss: come back to = ត្រឡប់មកសួរ
+  find: think, not ready, later, គិតសិន, អត់ទាន់គិតឃើញ
+  since: 2026-12
+
+- id: en-study-wont-be-in-class
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: I won't be in class tomorrow
+  km: ស្អែកខ្ញុំអត់បានមករៀនទេ
+  ctx: 🙋 ប្រាប់គ្រូមុន
+  dir: S
+  band: 3
+  spk: f
+  note: កុំច្រឡំ {won't} នឹង {want}។ {won't} អានមាត់មូល ហើយមានសំឡេង t ខាងចុង
+  reply: OK, thanks for telling me | អូខេ អរគុណដែលប្រាប់
+  reply_by: them
+  scene: អ្នកជួបគ្រូពេលចេញពីថ្នាក់។ ស្អែកអ្នកត្រូវជូនម្តាយទៅពេទ្យពេញមួយព្រឹក។
+  gloss: I won't be = ខ្ញុំអត់នៅ
+  find: absent, miss class, day off, សុំច្បាប់, ឈប់រៀន, អវត្តមាន
+  since: 2026-12
+
+- id: en-study-left-homework-at-home
+  heading: កិច្ចការផ្ទះ
+  en: I left my homework at home
+  km: ខ្ញុំភ្លេចកិច្ចការនៅផ្ទះ
+  ctx: 🙋 គ្រូដើរប្រមូលសៀវភៅ
+  dir: S
+  band: 3
+  spk: m
+  note: ភ្លេចរបស់នៅកន្លែងណា គេប្រើ {left}។ {forgot} ប្រើពេលអត់ប្រាប់កន្លែង ដូចជា {I forgot my homework}
+  reply: OK, bring it tomorrow | អូខេ ស្អែកយកមក
+  reply_by: them
+  scene: គ្រូសុំមើលលំហាត់។ អ្នកធ្វើរួចអស់ហើយ តែក្នុងកាបូបអត់មាន នៅលើគ្រែឯណោះ។
+  find: forgot, forget, ភ្លេចយក, លំហាត់
+  since: 2026-12
+
+- id: en-study-turn-it-in-tomorrow
+  heading: កិច្ចការផ្ទះ
+  en: Can I turn it in tomorrow?
+  km: ចាំស្អែកប្រគល់បានទេ?
+  ctx: 📝 និយាយពីកិច្ចការ
+  dir: S
+  band: 3
+  spk: f
+  note: "{turn it in} អានភ្ជាប់គ្នា។ សុំមុនថ្ងៃកំណត់ គ្រូងាយយល់ព្រមជាង"
+  reply: OK, but no later | បាន តែកុំឲ្យលើសស្អែក
+  reply_by: them
+  scene: គ្រូដើរប្រមូលសៀវភៅ។ យប់មិញដាច់ភ្លើង អ្នកធ្វើបានតែពាក់កណ្តាល។
+  gloss: no later = កុំឲ្យលើសហ្នឹង
+  find: hand in, submit, late, deadline, ឲ្យគ្រូ, ពន្យារពេល, យឺត
+  since: 2026-12
+
+- id: en-study-what-did-you-put
+  heading: ប្រឡង និងពិន្ទុ
+  en: What did you put for number five?
+  km: លេខប្រាំ អ្នកឆ្លើយថាម៉េច?
+  ctx: 📝 ជាមួយមិត្តរួមថ្នាក់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{put} ត្រង់នេះគឺសរសេរចម្លើយ។ សួរក្រោយប្រឡងចប់ មិនមែនពេលកំពុងប្រឡងទេ"
+  reply: I left it blank | ខ្ញុំទុកទំនេរ
+  scene: អ្នកជួបមិត្តមុខបន្ទប់ប្រឡង។ សំណួរទីប្រាំពិបាកជាងគេ អ្នកចង់ដឹងថាគេសរសេរអី។
+  gloss: put = សរសេរ | left = ទុក
+  find: answer, question, test, ចម្លើយ, សំណួរ
+  since: 2026-12
+
+- id: en-study-whos-doing-what
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Who's doing what?
+  km: អ្នកណាធ្វើផ្នែកណា?
+  ctx: 👥 ប្រជុំក្រុមលើកដំបូង
+  dir: LS
+  band: 3
+  spk: f
+  note: ចង់យកផ្នែកណា ប្រាប់ថា {I'll do} រួចប្រាប់ផ្នែកហ្នឹង
+  reply: I'll do the slides | ខ្ញុំធ្វើស្លាយ
+  gloss: doing = ធ្វើ | what = ផ្នែកណា
+  scene: កិច្ចការក្រុមត្រូវរួចថ្ងៃសុក្រ។ ជជែកគ្នាមួយម៉ោងហើយ តែការងារអត់ទាន់ចែកសោះ។
+  find: divide, group work, share, ចែកការងារ, ធ្វើជាក្រុម
+  since: 2026-12
+
+- id: en-study-use-it-in-a-sentence
+  heading: គ្រូប្រាប់សិស្ស
+  en: Can you use it in a sentence?
+  km: យកពាក្យហ្នឹងមកតែងប្រយោគមើល
+  gloss: sentence = ប្រយោគ
+  ctx: 📖 ទើបរៀនពាក្យថ្មី
+  dir: L
+  band: 3
+  spk: f
+  note: គ្រូចង់ឮឃ្លាមួយដែលមានពាក្យហ្នឹង មិនមែនសួរន័យទេ
+  find: new word, example, ឃ្លា, ឧទាហរណ៍
+  since: 2026-12
+
+- id: en-study-make-or-do
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Is it "make" or "do"?
+  km: ត្រូវប្រើ make ឬ do?
+  ctx: 📝 កំពុងសរសេរ
+  dir: S
+  band: 3
+  spk: f
+  note: ខ្មែរថា ធ្វើ ទាំងពីរ តែអង់គ្លេសថា {do your homework} និង {make a mistake}។ ប្តូរជា {in} ឬ {on} ក៏បាន
+  reply: It's "do," like "do your homework" | ប្រើ do ដូចជា do your homework
+  reply_by: them
+  gloss: like = ដូចជា
+  find: grammar, which word, ធ្វើ, ពាក្យណា, វេយ្យាករណ៍
+  since: 2026-12
+
+- id: en-study-how-long-should-it-be
+  heading: កិច្ចការផ្ទះ
+  en: How long should it be?
+  km: ត្រូវសរសេរវែងប៉ុណ្ណា?
+  ctx: 📝 គ្រូឲ្យតែងសេចក្តី
+  dir: S
+  band: 3
+  spk: m
+  note: "{How long} សួរពីប្រវែងក៏បាន សួរពីពេលវេលាក៏បាន។ {at least} គឺយ៉ាងតិច"
+  reply: At least two hundred words | យ៉ាងតិចពីររយពាក្យ
+  reply_by: them
+  gloss: how long = វែងប៉ុណ្ណា
+  find: essay, words, pages, length, តែងសេចក្តី, ប៉ុន្មានពាក្យ, ប៉ុន្មានទំព័រ
+  since: 2026-12
+
+- id: en-study-count-toward-our-grade
+  heading: ប្រឡង និងពិន្ទុ
+  en: Does this count toward our grade?
+  km: អានេះមានពិន្ទុទេ?
+  ctx: 📝 គ្រូឲ្យលំហាត់ថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: "{count} ត្រង់នេះគឺយកទៅគិតពិន្ទុ មិនមែនរាប់លេខទេ"
+  reply: No, it's just practice | អត់ទេ គ្រាន់តែហាត់ធ្វើ
+  reply_by: them
+  scene: គ្រូចែកលំហាត់មួយសន្លឹក។ អ្នកចង់ដឹងថាធ្វើលេង ឬប៉ះពាល់ដល់លទ្ធផលចុងឆមាស។
+  gloss: practice = ហាត់ធ្វើ
+  find: score, points, marks, លំហាត់, គិតពិន្ទុ, និទ្ទេស
+  since: 2026-12
+
+- id: en-study-why-did-i-lose-points
+  heading: ប្រឡង និងពិន្ទុ
+  en: Why did I lose points here?
+  km: ត្រង់នេះ ម៉េចបានដកពិន្ទុខ្ញុំ?
+  ctx: 📝 ទើបបានក្រដាសប្រឡងវិញ
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់ទន់ជាង ថា {Can I ask about this one?} សិន
+  reply: You forgot the last part | អ្នកភ្លេចធ្វើផ្នែកចុងក្រោយ
+  reply_by: them
+  gloss: did I = ខ្ញុំ | here = ត្រង់នេះ | part = ផ្នែក
+  find: score, marks, mistake, wrong, ខុស, កាត់ពិន្ទុ
+  since: 2026-12
+
+- id: en-study-take-the-test-again
+  heading: ប្រឡង និងពិន្ទុ
+  en: Can I take the test again?
+  km: សុំប្រឡងម្តងទៀតបានទេ?
+  ctx: 🙋 និយាយជាមួយគ្រូ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រឡង គេថា {take a test}។ {pass a test} វិញគឺប្រឡងជាប់
+  reply: Yes, next Tuesday | បាន ថ្ងៃអង្គារក្រោយ
+  reply_by: them
+  scene: អ្នកទៅជួបគ្រូ។ ថ្ងៃប្រឡងអ្នកគ្រុនក្តៅ បានតែ 40 ពិន្ទុ អ្នកចង់បានឱកាសមួយទៀត។
+  gloss: next = ក្រោយ
+  find: retake, exam, fail, ប្រឡងសង, ប្រឡងធ្លាក់
+  since: 2026-12
+
+- id: en-study-make-it-up-next-week
+  heading: ប្រឡង និងពិន្ទុ
+  en: You can make it up next week
+  km: អាទិត្យក្រោយមកប្រឡងសងក៏បាន
+  ctx: 📝 អ្នកខកប្រឡង
+  dir: L
+  band: 3
+  spk: f
+  note: "{make it up} ត្រង់នេះគឺធ្វើសង មិនមែនតុបតែងមុខ ឬប្រឌិតរឿងទេ"
+  reply: Thank you. What day? | អរគុណ ថ្ងៃណាដែរ?
+  find: missed test, make-up exam, ខកប្រឡង, ប្រឡងសង
+  since: 2026-12
+
+- id: en-study-my-presentation-is-about
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: My presentation is about street food
+  km: បទបង្ហាញរបស់ខ្ញុំ គឺអំពីម្ហូបតាមផ្លូវ
+  ctx: 🎤 ឡើងនិយាយមុខថ្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរ {street food} ជា {my hometown} ឬ {tourism} តាមរឿងដែលអ្នកនិយាយ
+  gloss: about = អំពី
+  find: present, topic, speech, ឡើងនិយាយ, ប្រធានបទ
+  since: 2026-12
+
+- id: en-study-thanks-for-listening
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: That's all. Thanks for listening.
+  km: ខ្ញុំសូមបញ្ចប់ត្រឹមនេះ អរគុណដែលបានស្តាប់
+  ctx: 🎤 ដល់ស្លាយចុងក្រោយ
+  dir: S
+  band: 3
+  spk: m
+  note: ចង់ឲ្យគេសួរ ថែមថា {Any questions?}
+  scene: ស្លាយចុងក្រោយនិយាយរួចហើយ តែគេនៅអង្គុយចាំស្តាប់អ្នក។
+  find: presentation, the end, finish, ចប់, បទបង្ហាញ
+  since: 2026-12
+
+- id: en-study-is-class-online-today
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Is class online today?
+  km: ថ្ងៃនេះរៀនអនឡាញទេ?
+  ctx: 🌧️ ព្រឹកភ្លៀងធំ
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់សួរពីថ្ងៃស្អែក ថា {Is class online tomorrow?}
+  reply: Yes, I'll send you the link | បាទ/ចាស ចាំខ្ញុំផ្ញើលីងឲ្យ
+  scene: ភ្លៀងតាំងពីយប់ ផ្លូវលិចអស់។ អ្នកអត់ដឹងថាត្រូវទៅសាលា ឬបើកកុំព្យូទ័រនៅផ្ទះ។
+  gloss: is = តើ | class = រៀន
+  find: zoom, link, rain, flood, រៀនតាមអនឡាញ, ភ្លៀង, លីង
+  since: 2026-12
+
+- id: en-study-is-there-a-recording
+  heading: ចូលរៀន និងរៀនអនឡាញ
+  en: Is there a recording?
+  km: មានថតទុកទេ?
+  ctx: 💻 ខកថ្នាក់អនឡាញ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Yes, it's in the group | មាន នៅក្នុងគ្រុប
+  reply_by: them
+  scene: អ្នកសួរគ្រូ។ ម្សិលមិញដាច់ភ្លើង អ្នកចូលថ្នាក់អនឡាញអត់បាន ចង់មើលមេរៀនហ្នឹងតាមក្រោយ។
+  gloss: group = គ្រុប | recording = វីដេអូថតទុក
+  find: video, record, watch later, វីដេអូ, មើលក្រោយ
+  since: 2026-12
+
+- id: en-study-call-me-emma
+  heading: គ្រូប្រាប់សិស្ស
+  en: You can just call me Emma
+  km: ហៅខ្ញុំថា អេម៉ា បានហើយ
+  ctx: 👋 គ្រូបរទេសថ្មី
+  dir: L
+  band: 3
+  spk: f
+  note: គ្រូបរទេសច្រើនឲ្យហៅតែឈ្មោះ មិនមែនឈ្លើយទេ។ ជាភាសាអង់គ្លេស គេអត់សូវហៅ {Teacher} ទេ
+  reply: OK, thanks, Emma | អូខេ អរគុណ អេម៉ា
+  gloss: call me = ហៅខ្ញុំថា
+  find: name, teacher, ឈ្មោះ, គ្រូ, ហៅ
+  since: 2026-12
+
+- id: en-study-did-you-use-ai
+  heading: កិច្ចការផ្ទះ
+  en: Did you use AI for this?
+  km: អានេះប្រើ AI ធ្វើមែនទេ?
+  ctx: 📝 គ្រូកាន់កិច្ចការអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: បើប្រើតែឆែកកំហុស ប្រាប់ត្រង់ៗថា {Only to check my grammar}
+  reply: No, I wrote it myself | អត់ទេ ខ្ញុំសរសេរខ្លួនឯង
+  find: chatbot, copy, cheat, ចម្លង, បញ្ញាសិប្បនិម្មិត
+  since: 2026-12
+
+- id: en-study-whats-school-like
+  heading: និយាយពីការរៀន
+  en: What's school like in your country?
+  km: រៀននៅស្រុកអ្នក ម៉េចដែរ?
+  ctx: 🍜 ញ៉ាំបាយជាមួយនិស្សិតបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: "{What's it like?} គឺសួរថាម៉េចដែរ មិនមែនសួរថាចូលចិត្តអីទេ"
+  reply: We don't wear uniforms | យើងអត់ស្លៀកពាក់ឯកសណ្ឋានទេ
+  reply_by: them
+  scene: និស្សិតអាល្លឺម៉ង់ម្នាក់ឆ្ងល់ពីឯកសណ្ឋានអ្នក។ អ្នកក៏ចង់ដឹងពីសាលាខាងគេវិញដែរ។
+  chunks: What's school like | in your country?
+  gloss: What's = តើ | like = ម៉េចដែរ
+  find: education, uniform, ឯកសណ្ឋាន, សាលា, ប្រទេស
+  since: 2026-12
+
+- id: en-study-why-accounting
+  heading: និយាយពីការរៀន
+  en: Why did you choose accounting?
+  km: ម៉េចបានរើសរៀនគណនេយ្យ?
+  ctx: 🎓 ជាមួយជនបរទេស
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ស្គាល់អ្នក មិនមែនថារើសខុសទេ។ បើឪពុកម្តាយរើសឲ្យ ថា {My parents chose it}
+  reply: It's easy to find a job | វាងាយរកការងារធ្វើ
+  gloss: find = រក
+  find: reason, major, ហេតុអី, ជំនាញ, ជ្រើស
+  since: 2026-12
+
+- id: en-study-next-course-start
+  heading: និយាយពីការរៀន
+  en: When does the next course start?
+  km: វគ្គក្រោយចាប់ផ្តើមថ្ងៃណា?
+  ctx: 🏫 សួរការិយាល័យសាលា
+  dir: S
+  band: 3
+  spk: f
+  note: "{course} គឺវគ្គសិក្សា។ {class} គឺម៉ោងរៀន ឬថ្នាក់រៀន"
+  reply: January fifth | ថ្ងៃទីប្រាំ មករា
+  reply_by: them
+  scene: អ្នកសួរបុគ្គលិកសាលា។ អាទិត្យនេះរៀនចប់កម្រិតនេះហើយ អ្នកចង់រៀនបន្ត។
+  find: class, term, level, enroll, ចុះឈ្មោះ, បើកវគ្គ, កម្រិត
+  since: 2026-12
+
+- id: en-study-how-do-i-apply
+  heading: អាហារូបករណ៍
+  topic: everyone
+  en: How do I apply?
+  km: ចង់ដាក់ពាក្យ ត្រូវធ្វើម៉េចដែរ?
+  ctx: 🎓 សួរការិយាល័យ
+  dir: LS
+  band: 3
+  spk: f
+  note: ដាក់ពាក្យសុំការងារ ឬទិដ្ឋាការក៏ប្រើ {apply} ដែរ
+  reply: Fill out the form online | បំពេញពាក្យសុំតាមអនឡាញ
+  reply_by: them
+  scene: អ្នកឃើញគេផ្សាយពីអាហារូបករណ៍ទៅជប៉ុន។ អ្នកចង់បាន តែអត់ដឹងចាប់ផ្តើមពីណា។
+  find: application, sign up, scholarship, visa, job, អាហារូបករណ៍, ពាក្យសុំ, ចុះឈ្មោះ
+  since: 2026-12
+
+- id: en-study-whens-the-deadline
+  heading: អាហារូបករណ៍
+  en: When's the deadline?
+  km: ផុតកំណត់ថ្ងៃណា?
+  ctx: 📝 មុនដាក់ពាក្យ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{deadline} គឺថ្ងៃចុងក្រោយដែលគេទទួល។ ហួសថ្ងៃហ្នឹង គេអត់យកទេ"
+  reply: The end of this month | ចុងខែនេះ
+  gloss: When's = ថ្ងៃណា
+  find: due date, last day, apply, ថ្ងៃចុងក្រោយ, ថ្ងៃកំណត់
+  since: 2026-12
+
+- id: en-study-why-this-scholarship
+  heading: អាហារូបករណ៍
+  en: Why did you apply for this scholarship?
+  km: ហេតុអីបានដាក់ពាក្យសុំអាហារូបករណ៍នេះ?
+  ctx: 🎓 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: m
+  note: គេចង់ស្តាប់គោលដៅអ្នក មិនមែនគ្រាន់តែថាចង់ទៅក្រៅប្រទេសទេ។ ប្តូរ {accounting} ជាជំនាញអ្នក
+  reply: I want to teach accounting here someday | ថ្ងៃក្រោយ ខ្ញុំចង់បង្រៀនគណនេយ្យនៅស្រុកយើង
+  find: interview, reason, សម្ភាស, សម្ភាសន៍, មូលហេតុ
+  since: 2026-12
+
+- id: en-study-when-you-come-back
+  heading: អាហារូបករណ៍
+  en: What will you do when you come back?
+  km: ពេលត្រឡប់មកស្រុកវិញ គិតធ្វើអី?
+  ctx: 🎓 សម្ភាសទៅរៀនក្រៅប្រទេស
+  dir: L
+  band: 4
+  spk: f
+  note: សំណួរនេះជួបញឹកញាប់ ព្រោះគេចង់ដឹងថាអ្នកមកជួយស្រុកវិញម៉េចខ្លះ
+  reply: I want to start a business here | ខ្ញុំចង់បើកមុខជំនួញនៅស្រុកយើង
+  gloss: start = បើក
+  find: interview, scholarship, future, plan, សម្ភាស, សម្ភាសន៍, អនាគត, គម្រោង
+  since: 2026-12
+
+- id: en-study-write-me-a-recommendation
+  heading: អាហារូបករណ៍
+  en: Could you write me a recommendation?
+  km: គ្រូជួយសរសេរលិខិតណែនាំឲ្យខ្ញុំបានទេ?
+  ctx: 🎓 នៅបន្ទប់ធ្វើការគ្រូ
+  dir: S
+  band: 4
+  spk: f
+  note: គឺលិខិតដែលគ្រូសរសេរប្រាប់គេថាអ្នករៀនល្អ។ សុំមុនយ៉ាងតិចពីរអាទិត្យ គ្រូមានពេលសរសេរ
+  reply: Of course. When do you need it? | បានតើ ត្រូវការនៅពេលណា?
+  reply_by: them
+  scene: អ្នកទៅជួបគ្រូដែលបង្រៀនអ្នកពីរឆ្នាំ។ អាហារូបករណ៍ត្រូវការសំបុត្រពីគ្រូម្នាក់។
+  gloss: me = ឲ្យខ្ញុំ
+  find: reference, letter, scholarship, លិខិត, សំបុត្រ, អាហារូបករណ៍
+  since: 2026-12
+
+- id: en-class-quiet-down
+  heading: គ្រូប្រាប់សិស្ស
+  en: Quiet down, please
+  km: ស្ងាត់បន្តិចណា
+  ctx: 📚 មុនចាប់ផ្តើមរៀន
+  dir: LS
+  band: 2
+  art: class-stop-talking
+  spk: f
+  note: "{Be quiet!} ស្តាប់ទៅខ្លាំងជាង ដូចស្រែកឲ្យគេ"
+  scene: សិស្សសាមសិបនាក់ជជែកគ្នាអឺងកង។ ដល់ម៉ោងរៀនហើយ។
+  also: [en-class-eyes-on-me]
+  find: be quiet, silence, noisy, too loud, កុំមាត់, អឺងកង, ឈប់និយាយ
+  since: 2026-12
+
+- id: en-class-eyes-on-me
+  heading: គ្រូប្រាប់សិស្ស
+  en: Eyes on me, please
+  km: មើលមកគ្រូទាំងអស់គ្នា
+  gloss: on me = មកខ្ញុំ
+  ctx: 📚 គ្រូប្រាប់សិស្ស
+  dir: LS
+  band: 2
+  spk: f
+  note: ចុងពាក្យ {eyes} ត្រូវឲ្យឮសំឡេង s ស្រាលៗ បើអត់ទេ ស្តាប់ទៅដូច {I}
+  find: look at me, attention, listen, ស្តាប់, យកចិត្តទុកដាក់, មើលមកខ្ញុំ
+  since: 2026-12
+
+- id: en-class-sit-down
+  heading: គ្រូប្រាប់សិស្ស
+  en: Everybody sit down, please
+  km: អង្គុយចុះទាំងអស់គ្នា
+  ctx: 📚 គ្រូចូលដល់ថ្នាក់
+  dir: LS
+  band: 2
+  spk: f
+  note: ជាមួយមនុស្សធំ ឬភ្ញៀវ ថា {Have a seat} ស្តាប់ទៅគួរសមជាង
+  find: take a seat, have a seat, អង្គុយ, អញ្ជើញអង្គុយ
+  since: 2026-12
+
+- id: en-class-well-done
+  heading: គ្រូប្រាប់សិស្ស
+  en: Well done!
+  km: ពូកែណាស់!
+  ctx: 📚 គ្រូនិយាយទៅសិស្ស
+  dir: LS
+  band: 2
+  art: class-clap-for-him
+  spk: m
+  note: ប្រើពេលគេធ្វើអីមួយបានសម្រេច។ {Good job!} ក៏បានដែរ
+  find: good job, great, excellent, bravo, សរសើរ, ល្អណាស់, ធ្វើបានល្អ
+  since: 2026-12
+
+- id: en-class-raise-your-hand
+  heading: គ្រូប្រាប់សិស្ស
+  en: Raise your hand, please
+  km: លើកដៃសិនណា
+  ctx: 🙋 គ្រូទើបសួរសំណួរ
+  dir: LS
+  band: 2
+  art: class-raise-your-hand
+  spk: f
+  find: hands up, put up your hand, question, answer, សួរ, ឆ្លើយ
+  since: 2026-12
+
+- id: en-class-put-your-phone-away
+  heading: គ្រូប្រាប់សិស្ស
+  en: Put your phone away, please
+  km: ទុកទូរស័ព្ទសិនទៅ
+  gloss: put = ទុក | away = ឲ្យផុតពីដៃ
+  ctx: 📚 ជាមួយសិស្សជំទង់
+  dir: LS
+  band: 2
+  art: class-no-phones
+  spk: m
+  chunks: false
+  note: "{put away} គឺទុកក្នុងកាបូប ឬហោប៉ៅ មិនមែនគ្រាន់តែដាក់លើតុទេ"
+  scene: អ្នកកំពុងពន្យល់មេរៀន។ សិស្សម្នាក់ឱនមុខ លួចលេងទូរស័ព្ទនៅក្រោមតុ។
+  find: no phones, turn off, stop playing, ឈប់លេងទូរស័ព្ទ, កុំលេងទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-class-dont-get-it
+  heading: សួរ និងប្រាប់គ្រូ
+  topic: everyone
+  en: I don't get it
+  km: អត់យល់ទេ
+  gloss: get it = យល់
+  ctx: 🤔 អ្នកពន្យល់លំហាត់ឲ្យមិត្ត
+  dir: L
+  band: 2
+  spk: m
+  note: "{get} ត្រង់នេះគឺយល់ មិនមែនយក ឬបានទេ។ ដូច {I don't understand} ដែរ តែនិយាយលេងៗជាង"
+  reply: Let's try it together | តោះ ធ្វើជាមួយគ្នា
+  find: understand, confused, explain, អត់យល់, ពន្យល់, ច្រឡំ
+  since: 2026-12
+
+- id: en-class-in-english-please
+  heading: គ្រូប្រាប់សិស្ស
+  en: In English, please!
+  km: និយាយជាភាសាអង់គ្លេសណា!
+  gloss: In = ជា
+  ctx: 🗣️ សិស្សហាត់និយាយជាគូ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{Speak English, please!} ក៏ត្រូវដែរ តែ {In English, please!} ស្តាប់ទៅទន់ជាង"
+  scene: សិស្សពីរនាក់នៅក្រោយថ្នាក់ជជែកគ្នាជាភាសាខ្មែរ។ អ្នកកំពុងឲ្យគេហាត់និយាយ។
+  find: speak english, no khmer, កុំនិយាយខ្មែរ, ភាសាអង់គ្លេស
+  since: 2026-12
+
+- id: en-class-whos-not-here
+  heading: គ្រូប្រាប់សិស្ស
+  en: Who's not here today?
+  km: ថ្ងៃនេះអ្នកណាអត់មក?
+  gloss: here = នៅទីនេះ
+  ctx: 📋 ពេលស្រង់វត្តមាន
+  dir: LS
+  band: 2
+  spk: m
+  note: បើដឹងថាគេឈឺ ឆ្លើយថា {He's out sick today}
+  reply: Dara. He's sick | ដារ៉ា គេឈឺ
+  find: absent, attendance, roll call, sick, អវត្តមាន, ឈប់រៀន, ស្រង់ឈ្មោះ
+  since: 2026-12
+
+- id: en-class-open-this-for-me
+  heading: ជាមួយក្មេងតូច
+  en: Can you open this for me?
+  km: ជួយបើកឲ្យខ្ញុំបន្តិចបានទេ?
+  gloss: for me = ឲ្យខ្ញុំ
+  ctx: 🍱 ក្មេងហុចប្រអប់បាយមក
+  dir: L
+  band: 2
+  spk: f
+  reply: Sure. Here you go | បាន នេះណា
+  find: lunch box, bottle, help, lid, ប្រអប់បាយ, ដប, គម្រប
+  since: 2026-12
+
+- id: en-class-line-up
+  heading: ជាមួយក្មេងតូច
+  en: Line up at the door
+  km: ទៅតម្រង់ជួរនៅមាត់ទ្វារ
+  gloss: the door = ទ្វារ
+  ctx: 🔔 ដល់ម៉ោងចេញលេង
+  dir: LS
+  band: 2
+  art: class-line-up
+  spk: f
+  note: "{Line up, please} ប្រើបានគ្រប់កន្លែង"
+  scene: ដល់ម៉ោងចេញលេង ក្មេងៗរត់ប្រជ្រៀតគ្នាទៅរកទ្វារ។ អ្នកចង់ឲ្យមានរបៀបសិន។
+  also: [en-class-one-at-a-time]
+  find: queue, get in line, row, ឈរជួរ, តម្រៀបជួរ, ចូលជួរ
+  since: 2026-12
+
+- id: en-class-one-at-a-time
+  heading: ជាមួយក្មេងតូច
+  en: One at a time, please
+  km: ម្តងម្នាក់ៗណា
+  ctx: 🙋 ក្មេងៗចោមរោមគ្រូ
+  dir: LS
+  band: 2
+  art: class-one-at-a-time
+  spk: f
+  scene: ក្មេងប្រាំនាក់មកឈរជុំតុអ្នក ហើយនិយាយព្រមគ្នាទាំងអស់។
+  also: [en-class-quiet-down]
+  find: wait your turn, one by one, queue, កុំដណ្តើមគ្នា, រង់ចាំវេន, ម្នាក់ម្តង
+  since: 2026-12
+
+- id: en-class-dont-cry
+  heading: ជាមួយក្មេងតូច
+  en: Don't cry. It's OK.
+  km: កុំយំអី អត់អីទេ
+  gloss: It's OK = អត់អីទេ
+  ctx: 🧒 ក្មេងទើបដួល
+  dir: LS
+  band: 2
+  art: kid-dont-cry
+  spk: f
+  find: crying, sad, comfort, hurt, យំ, លួង, ឈឺ
+  since: 2026-12
+
+- id: en-class-mom-back-soon
+  heading: ជាមួយក្មេងតូច
+  en: Your mom will be back soon
+  km: បន្តិចទៀតម៉ាក់មកវិញហើយ
+  ctx: 🏫 ព្រឹកនៅមុខថ្នាក់
+  dir: S
+  band: 3
+  art: mommy-will-be-back-soon
+  spk: f
+  note: បើប៉ាជាអ្នកមកយក ថា {Your dad will be back soon}
+  scene: ព្រឹកនេះ ក្មេងប្រុសម្នាក់យំ ព្រោះម៉ាក់គេទើបតែចេញទៅធ្វើការ។
+  also: [en-class-dont-cry]
+  find: mother, parents, crying, miss, ម្តាយ, ឪពុកម្តាយ, នឹកម៉ាក់, យំ
+  since: 2026-12
+
+- id: en-class-go-potty
+  heading: ជាមួយក្មេងតូច
+  en: Do you need to go potty?
+  km: ចង់ទៅបន្ទប់ទឹកអត់?
+  gloss: Do you need to = ចង់
+  ctx: 🧒 ជាមួយក្មេងតូច
+  dir: S
+  band: 2
+  art: do-you-need-to-pee-q
+  spk: f
+  note: "{potty} ប្រើតែជាមួយក្មេងតូច។ ជាមួយក្មេងធំ ថា {Do you need to use the restroom?}"
+  scene: ក្មេងបីឆ្នាំម្នាក់គៀបជើង រេទៅរេមក អង្គុយអត់ស្ងៀមសោះ។
+  find: toilet, bathroom, restroom, pee, wc, បង្គន់, នោម, ឈឺនោម
+  since: 2026-12
+
+- id: en-class-took-my-pencil
+  heading: ជាមួយក្មេងតូច
+  en: He took my pencil!
+  km: គេយកខ្មៅដៃខ្ញុំ!
+  ctx: 🙋 ក្មេងមកប្តឹងគ្រូ
+  dir: L
+  band: 2
+  spk: m
+  note: ក្មេងមកប្តឹង ច្រើនឮទៀតថា {He pushed me!} គឺគេរុញខ្ញុំ ឬ {He hit me!} គឺគេវាយខ្ញុំ
+  find: steal, grab, give back, pen, ដណ្តើម, លួច, ប៊ិច, ប្តឹងគ្រូ
+  since: 2026-12
+
+- id: en-class-need-to-share
+  heading: ជាមួយក្មេងតូច
+  en: You need to share
+  km: ត្រូវចេះចែកគ្នាណា
+  gloss: share = ចែកគ្នា
+  ctx: 🖍️ ក្មេងពីរនាក់ដណ្តើមគ្នា
+  dir: LS
+  band: 2
+  art: class-share-the-toys
+  spk: f
+  find: take turns, toys, together, ចែករំលែក, របស់លេង, ដណ្តើម
+  since: 2026-12
+
+- id: en-class-hand-these-out
+  heading: ជាមួយគ្រូបរទេស
+  en: Can you hand these out?
+  km: ជួយចែកឲ្យសិស្សផងបានទេ?
+  gloss: hand = ចែក | out = ឲ្យគេ | each = ម្នាក់ៗ
+  ctx: 📚 គ្រូបរទេសហុចក្រដាសមក
+  dir: L
+  band: 2
+  spk: m
+  note: គេថា {Can you pass these out?} ក៏មាន
+  reply: Sure. One each? | បាន ម្នាក់មួយមែនទេ?
+  find: pass out, distribute, worksheets, papers, ចែកក្រដាស, សន្លឹកកិច្ចការ
+  since: 2026-12
+
+- id: en-class-do-they-understand-me
+  heading: ជាមួយគ្រូបរទេស
+  en: Do they understand me?
+  km: គេស្តាប់ខ្ញុំយល់ទេ?
+  ctx: 📚 គ្រូបរទេសសួរតិចៗ
+  dir: L
+  band: 2
+  spk: m
+  reply: Yes, but they're shy | យល់ តែគេអៀន
+  find: follow, too fast, students, ស្តាប់បាន, លឿនពេក, សិស្ស
+  since: 2026-12
+
+- id: en-class-what-did-you-tell-them
+  heading: ជាមួយគ្រូបរទេស
+  en: What did you tell them?
+  km: មិញប្រាប់គេថាម៉េច?
+  gloss: to = ឲ្យ
+  ctx: 📚 អ្នកទើបពន្យល់ជាខ្មែរ
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរព្រោះចង់ដឹង មិនមែនស្តីឲ្យអ្នកទេ
+  reply: I told them to wait | ខ្ញុំប្រាប់ឲ្យគេចាំ
+  find: say, translate, explain, បកប្រែ, ពន្យល់, និយាយថាម៉េច
+  since: 2026-12
+
+- id: en-class-hows-my-daughter-doing
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: How's my daughter doing in class?
+  km: កូនស្រីខ្ញុំរៀនម៉េចដែរ?
+  gloss: doing = រៀន | works = រៀន | hard = ខំ
+  ctx: 🏫 ឪពុកម្តាយសួរគ្រូ
+  dir: L
+  band: 3
+  art: how-is-my-child-doing-q
+  spk: m
+  note: សួរពីកូនប្រុស គេថា {my son}
+  reply: Great. She works really hard | ល្អណាស់ គេខំរៀនណាស់
+  find: progress, grades, study, son, រៀនពូកែ, លទ្ធផល, កូនប្រុស
+  since: 2026-12
+
+- id: en-class-doing-really-well
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: She's doing really well
+  km: គេរៀនបានល្អណាស់
+  gloss: doing = រៀនបាន
+  ctx: 🏫 ប្រាប់ឪពុកម្តាយសិស្ស
+  dir: S
+  band: 3
+  art: doing-very-well-in-school
+  spk: f
+  note: បើសិស្សត្រូវខំបន្ថែម ថា {She needs more practice} ស្តាប់ទៅទន់ជាងថារៀនខ្សោយ
+  answers: en-class-hows-my-daughter-doing
+  find: good student, progress, smart, រៀនពូកែ, រីកចម្រើន, សរសើរសិស្ស
+  since: 2026-12
+
+- id: en-class-her-stomach-hurts
+  heading: ក្មេងឈឺ ឬត្រូវរបួស
+  en: She says her stomach hurts
+  km: គេថាឈឺពោះ
+  gloss: her = របស់គាត់ (ស្រី)
+  ctx: 🤒 និយាយពីសិស្សស្រី
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s ចុងពាក្យ {hurts}។ ឈឺកន្លែងផ្សេង ប្តូរ {her stomach} ជា {her head} ឬ {her tooth}
+  scene: ក្មេងស្រីម្នាក់ក្តោបពោះ ខ្សឹបប្រាប់អ្នកជាខ្មែរ។ គ្រូបរទេសចង់ដឹងថាគេកើតអី។
+  find: stomachache, sick, pain, tummy, ចុកពោះ, ឈឺក្បាល, ឈឺធ្មេញ
+  since: 2026-12
+
+- id: en-class-a-little-louder
+  heading: គ្រូប្រាប់សិស្ស
+  en: A little louder, please
+  km: និយាយឮៗបន្តិច
+  ctx: 📚 សិស្សកំពុងឆ្លើយ
+  dir: LS
+  band: 3
+  art: speak-a-little-louder
+  spk: f
+  note: ចង់ឲ្យគេយឺតជាងនេះ ថា {A little slower, please}
+  find: speak up, can't hear, loud, volume, ស្តាប់អត់ឮ, និយាយខ្លាំងៗ, សំឡេង
+  since: 2026-12
+
+- id: en-class-groups-of-four
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Get into groups of four
+  km: ចាប់ក្រុមគ្នា បួននាក់ៗ
+  gloss: Get into = ចាប់គ្នាជា | of four = បួននាក់
+  ctx: 📚 មុនធ្វើលំហាត់
+  dir: LS
+  band: 3
+  spk: m
+  chunks: Get into | groups of four
+  note: ប្តូរលេខបាន៖ {Get into groups of three}។ បើពីរនាក់ៗ ថា {Get into pairs}
+  find: team, pairs, group work, ធ្វើជាក្រុម, បែងចែកក្រុម, គូ
+  since: 2026-12
+
+- id: en-class-play-a-game
+  heading: សួរ និងប្រាប់គ្រូ
+  en: Can we play a game?
+  km: សុំលេងហ្គេមបានអត់?
+  gloss: Can we = យើងសុំ
+  ctx: 🙋 សិស្សសុំគ្រូ
+  dir: L
+  band: 3
+  spk: f
+  reply: After this page | ចប់ទំព័រនេះសិន
+  find: fun, break, bored, ល្បែង, ធុញ, សម្រាក, លេងសើច
+  since: 2026-12
+
+- id: en-class-who-goes-first
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Who wants to go first?
+  km: អ្នកណាចង់ធ្វើមុនគេ?
+  gloss: go first = ធ្វើមុនគេ
+  ctx: 📚 ក្នុងថ្នាក់ គ្រូសួរ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{go first} គឺចាប់ផ្តើមមុនគេ មិនមែនចេញទៅណាទេ"
+  reply: I'll go first | ចាំខ្ញុំធ្វើមុន
+  find: start, turn, volunteer, ចាប់ផ្តើម, វេន, ស្ម័គ្រចិត្ត
+  since: 2026-12
+
+- id: en-study-discuss-in-groups
+  heading: ធ្វើជាក្រុម និងឡើងបង្ហាញ
+  en: Discuss this topic in your groups
+  km: ពិភាក្សាប្រធានបទនេះតាមក្រុមណា
+  ctx: 🏫 ក្នុងថ្នាក់រៀន
+  dir: LS
+  band: 3
+  spk: f
+  note: គ្រូចង់ឲ្យគ្រប់គ្នានិយាយ មិនមែនស្តាប់តែម្នាក់ទេ
+  scene: អ្នកជាគ្រូ សរសេរពាក្យ «ម្ហូបតាមផ្លូវ» លើក្តារខៀន។ សិស្សអង្គុយបួននាក់ៗរួចហើយ នៅស្ងៀម។
+  find: talk about, group work, teacher, ពិភាក្សា, ប្រធានបទ, ធ្វើជាក្រុម
+  since: 2026-12
+
+- id: en-class-back-to-your-seats
+  heading: គ្រូប្រាប់សិស្ស
+  en: Go back to your seats, please
+  km: ទៅអង្គុយកន្លែងរៀងៗខ្លួនវិញ
+  gloss: go back to = ត្រឡប់ទៅ
+  ctx: 📚 លេងហ្គេមចប់
+  dir: LS
+  band: 3
+  art: class-go-back-and-sit-down
+  spk: m
+  note: "{seat} អានវែងបន្តិច បើអានខ្លី ក្លាយជា {sit}"
+  scene: ហ្គេមចប់ហើយ តែសិស្សនៅដើរពេញថ្នាក់។ អ្នកចង់បន្តមេរៀន។
+  also: [en-class-sit-down]
+  find: sit down, return, places, អង្គុយវិញ, ត្រឡប់ទៅកន្លែង
+  since: 2026-12
+
+- id: en-class-youll-do-great
+  heading: ប្រឡង និងពិន្ទុ
+  topic: everyone
+  en: You'll do great!
+  km: ប្រាកដជាធ្វើបានល្អមិនខាន!
+  ctx: 📝 ព្រឹកថ្ងៃប្រឡង
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយមុនពេលគេប្រឡង សម្តែង ឬសម្ភាស។ ចប់ហើយ ថា {You did great!}
+  scene: មិត្តរួមការងារបរទេសដៃត្រជាក់អស់ ខ្លាចភ្លេចពាក្យ។ បន្តិចទៀតគេឡើងនិយាយលើឆាក។
+  also: [en-good-luck, en-dont-worry, en-you-can-do-it]
+  find: good luck, nervous, encourage, exam, លើកទឹកចិត្ត, សំណាងល្អ, ប្រឡង, សម្ភាស
+  since: 2026-12
+
+- id: en-class-no-running-inside
+  heading: ជាមួយក្មេងតូច
+  en: No running inside!
+  km: កុំរត់លេងក្នុងនេះ!
+  gloss: No = កុំ
+  ctx: 🏫 ក្មេងដេញគ្នាក្នុងថ្នាក់
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់ហាមអីផ្សេង ប្តូរពាក្យក្រោយ {No}៖ {No eating inside!}
+  scene: ក្មេងៗដេញគ្នាជុំតុក្នុងថ្នាក់ ជិតបុកគេដែលកំពុងអង្គុយគូររូប។ លេងអញ្ចឹង ត្រូវទៅខាងក្រៅ។
+  also: [en-be-careful]
+  find: don't run, stop running, walk, careful, កុំរត់, ដេញគ្នា, ដើរ
+  since: 2026-12
+
+- id: en-class-lets-clean-up
+  heading: ជាមួយក្មេងតូច
+  en: Let's clean up!
+  km: តោះ ជួយគ្នារៀបចំទុកដាក់!
+  gloss: clean up = រៀបចំទុកដាក់
+  ctx: 🎨 គូររូបចប់ តុរាយប៉ាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{clean up} គឺរៀបចំឲ្យស្អាតទាំងអស់។ បើប្រមូលតែរបស់លេង ថា {Let's put the toys away}"
+  find: tidy, toys, put away, សម្អាត, របស់លេង, រៀបចំ
+  since: 2026-12
+
+- id: en-class-he-started-it
+  heading: ជាមួយក្មេងតូច
+  en: He started it!
+  km: វារករឿងខ្ញុំមុន!
+  gloss: started it = រករឿងមុន
+  ctx: 🧒 គ្រូមកឃាត់ក្មេង
+  dir: L
+  band: 3
+  spk: m
+  note: បើនិយាយពីក្មេងស្រី ថា {She started it!}
+  reply: Tell me what happened | ប្រាប់មើល មានរឿងអី
+  find: fight, blame, argue, ឈ្លោះ, វាយគ្នា, ចាប់ផ្តើមមុន
+  since: 2026-12
+
+- id: en-class-stop-it-both
+  heading: ជាមួយក្មេងតូច
+  en: Stop it, both of you!
+  km: ឈប់ភ្លាម ទាំងពីរនាក់!
+  ctx: 🏫 ពេលចេញលេង
+  dir: LS
+  band: 3
+  art: dont-hit-each-other
+  spk: f
+  note: "{Stop it} អានភ្ជាប់គ្នា ហើយឲ្យឮ t ខាងចុងបន្តិច"
+  scene: ពេលចេញលេង ក្មេងប្រុសពីរនាក់ទាញអាវគ្នា ននៀលលើដី។
+  also: [en-please-stop]
+  find: fight, fighting, enough, ឈ្លោះគ្នា, វាយគ្នា, កុំឈ្លោះ
+  since: 2026-12
+
+- id: en-class-not-fair
+  heading: ជាមួយក្មេងតូច
+  en: That's not fair!
+  km: អត់យុត្តិធម៌សោះ!
+  gloss: gets = បាន | a turn = វេនម្នាក់ម្តង
+  ctx: 🎲 ក្មេងខឹងពេលលេងហ្គេម
+  dir: L
+  band: 3
+  spk: f
+  note: ក្មេងនិយាយពេលគិតថាគេបានច្រើនជាង ឬគ្រូលម្អៀង
+  reply: Everyone gets a turn | គ្រប់គ្នាបានលេងម្នាក់ម្តង
+  find: unfair, cheat, turn, លម្អៀង, អយុត្តិធម៌, លេងបន្លំ, វេន
+  since: 2026-12
+
+- id: en-class-understands-but-shy
+  heading: ជាមួយគ្រូបរទេស
+  en: She understands, but she's shy
+  km: គេយល់ តែគេអៀន
+  ctx: 📚 និយាយពីសិស្សស្រីម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយពីក្មេងប្រុស ថា {He understands, but he's shy}
+  scene: គ្រូបរទេសសួរក្មេងស្រីម្នាក់ តែគេឱនមុខអត់ឆ្លើយ។ មិញគេប្រាប់អ្នកជាខ្មែរត្រូវអស់។
+  also: [en-study-dont-be-shy]
+  find: quiet, nervous, afraid to speak, អត់ហ៊ាននិយាយ, ខ្មាស, យល់ហើយ
+  since: 2026-12
+
+- id: en-class-always-like-this
+  heading: ជាមួយគ្រូបរទេស
+  en: Is he always like this?
+  km: គេអញ្ចឹងរហូតមែនទេ?
+  ctx: 📚 និយាយពីសិស្សម្នាក់
+  dir: L
+  band: 3
+  spk: m
+  reply: No, just today | អត់ទេ មានតែថ្ងៃនេះ
+  find: behavior, naughty, every day, រពឹស, រាល់ថ្ងៃ, ធម្មតា
+  since: 2026-12
+
+- id: en-class-keep-an-eye-on-leo
+  heading: ជាមួយគ្រូបរទេស
+  en: Can you keep an eye on Leo?
+  km: ជួយមើលលីអូផងបានទេ?
+  ctx: 📚 គ្រូបរទេសសុំអ្នកជួយ
+  dir: L
+  band: 3
+  art: host-watch-my-child-for-a-bit
+  spk: f
+  note: "{keep an eye on} គឺតាមមើល កុំឲ្យមានរឿង។ ប្តូរឈ្មោះក្មេងបាន"
+  reply: Sure. I'll sit with him | បាន ចាំខ្ញុំអង្គុយជាមួយគេ
+  find: watch, look after, take care, តាមមើល, ថែទាំ, មើលក្មេង
+  since: 2026-12
+
+- id: en-class-watch-my-class
+  heading: ជាមួយគ្រូបរទេស
+  en: Can you watch my class?
+  km: ជួយមើលថ្នាក់ខ្ញុំបន្តិចបានទេ?
+  gloss: class = ថ្នាក់ | go ahead = ទៅចុះ
+  ctx: 🏫 ជាមួយគ្រូថ្នាក់ក្បែរ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{watch my class} គឺគ្រាន់តែនៅមើលសិស្សមួយភ្លែត។ ចង់ឲ្យគេបង្រៀនជំនួស ថា {Can you cover my class?}"
+  reply: Sure, go ahead | បាន ទៅចុះ
+  scene: ពេទ្យតេមករឿងម៉ាក់អ្នក ពេលអ្នកកំពុងបង្រៀន។ គ្រូថ្នាក់ក្បែរទំនេរ។
+  also: [en-partner-watch-the-kids]
+  find: look after, for a minute, busy, រវល់, មើលសិស្ស, មើលជំនួស
+  since: 2026-12
+
+- id: en-class-cover-my-class
+  heading: ជាមួយគ្រូបរទេស
+  en: Can you cover my class this afternoon?
+  km: រសៀលនេះ ជួយបង្រៀនជំនួសខ្ញុំបានទេ?
+  gloss: cover = បង្រៀនជំនួស | class = ថ្នាក់
+  ctx: ☕ ក្នុងបន្ទប់គ្រូ
+  dir: L
+  band: 3
+  spk: m
+  note: "{cover my class} គឺបង្រៀនជំនួស មិនមែនយកអីមកគ្របទេ"
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មាន?
+  find: substitute, replace, teach for me, គ្រូជំនួស, សុំច្បាប់
+  since: 2026-12
+
+- id: en-class-her-mom-wants-to-see-you
+  heading: ជាមួយគ្រូបរទេស
+  en: Her mom wants to see you
+  km: ម៉ាក់គេចង់ជួបគ្រូ
+  gloss: Her = របស់គាត់ (ស្រី) | see you = ជួបអ្នក
+  ctx: 🏫 ប្រាប់គ្រូ រឿងសិស្សស្រី
+  dir: S
+  band: 3
+  spk: f
+  note: ខ្មែរថា គេ ទាំងប្រុសទាំងស្រី។ អង់គ្លេសត្រូវបែងចែក៖ សិស្សស្រី {her mom} សិស្សប្រុស {his mom}
+  scene: ម្តាយសិស្សស្រីម្នាក់ឈរចាំក្រៅថ្នាក់។ គាត់អត់ចេះអង់គ្លេស សុំឲ្យអ្នកប្រាប់គ្រូបរទេស។
+  find: parent, meet, talk to, mother, ម្តាយ, ឪពុកម្តាយសិស្ស, និយាយជាមួយ
+  since: 2026-12
+
+- id: en-class-forgot-his-lunch
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: He forgot his lunch. Can you give him this?
+  km: កូនខ្ញុំភ្លេចបាយថ្ងៃត្រង់ ជួយយកទៅឲ្យគេផងបានទេ?
+  ctx: 🏫 នៅមាត់ទ្វារសាលា
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure. No problem | បាន អត់អីទេ
+  find: lunch box, food, drop off, ប្រអប់បាយ, ម្ហូប, ផ្ញើឲ្យកូន
+  since: 2026-12
+
+- id: en-class-what-to-bring-tomorrow
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: What does she need to bring tomorrow?
+  km: ស្អែកកូនខ្ញុំត្រូវយកអីមកខ្លះ?
+  ctx: 🎒 មុនថ្ងៃដើរលេងជាមួយសាលា
+  dir: L
+  band: 3
+  spk: f
+  reply: A hat and some water | មួក និងទឹក
+  find: field trip, pack, school bag, ទស្សនកិច្ច, ដើរលេង, កាបូប, ត្រៀម
+  since: 2026-12
+
+- id: en-class-english-getting-better
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: His English is getting better
+  km: អង់គ្លេសគេពូកែជាងមុនហើយ
+  ctx: 🏫 និយាយពីសិស្សប្រុស
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយពីខ្លួនឯង ថា {My English is getting better}
+  find: improve, progress, improving, រីកចម្រើន, ចេះជាងមុន, ភាសាអង់គ្លេស
+  since: 2026-12
+
+- id: en-class-getting-along
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: Is he getting along with the other kids?
+  km: កូនខ្ញុំត្រូវគ្នាជាមួយក្មេងឯទៀតទេ?
+  gloss: kids = ក្មេងៗ
+  ctx: 🏫 ឪពុកម្តាយសិស្សថ្មីសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{get along} គឺត្រូវគ្នា អត់ឈ្លោះគ្នា"
+  reply: Yes, he has lots of friends | បាទ/ចាស គេមានមិត្តច្រើន
+  find: friends, classmates, new student, មិត្តភក្តិ, រាប់អាន, ចុះសម្រុង, សិស្សថ្មី
+  since: 2026-12
+
+- id: en-class-dont-post-photos
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: Please don't post photos of my kids
+  km: សុំកុំបង្ហោះរូបកូនខ្ញុំណា
+  gloss: photos of my kids = រូបកូនខ្ញុំ
+  ctx: 📱 ឪពុកម្តាយប្រាប់គ្រូ
+  dir: L
+  band: 3
+  spk: m
+  note: ឪពុកម្តាយបរទេសច្រើនប្រកាន់រឿងនេះ។ មុនបង្ហោះ សួរសិន៖ {Can I post this photo?}
+  reply: Of course. I won't | បាទ/ចាស ខ្ញុំអត់បង្ហោះទេ
+  find: facebook, picture, share, privacy, រូបថត, ហ្វេសប៊ុក, ផុស
+  since: 2026-12
+
+- id: en-class-call-his-mom-first
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: I have to call his mom first
+  km: ខ្ញុំត្រូវតេសួរម៉ាក់គេសិន
+  gloss: call = តេទៅ | first = សិន
+  ctx: 🏫 មានគេមកយកក្មេងប្រុស
+  dir: S
+  band: 3
+  spk: f
+  chunks: I have to | call his mom first
+  note: ដាក់ {Sorry,} ខាងមុខ ស្តាប់ទៅគួរសម តែនៅច្បាស់លាស់
+  scene: បុរសម្នាក់អ្នកអត់ដែលស្គាល់ ថាមកយកលីអូ។ អត់មានអ្នកណាប្រាប់អ្នកមុនទេ។
+  also: [en-wait-a-moment]
+  find: pick up, permission, stranger, មកយកក្មេង, អនុញ្ញាត, មនុស្សចម្លែក, ម្តាយ
+  since: 2026-12
+
+- id: en-class-take-her-to-the-nurse
+  heading: ក្មេងឈឺ ឬត្រូវរបួស
+  en: Can you take her to the nurse?
+  km: ជួយនាំគេទៅបន្ទប់ពេទ្យផងបានទេ?
+  gloss: take = នាំ
+  ctx: 🤒 គ្រូបរទេសសុំអ្នកជួយ
+  dir: L
+  band: 3
+  spk: m
+  note: សាលាអន្តរជាតិច្រើនមាន {nurse} ប្រចាំសាលា មើលក្មេងឈឺ ឬមុតដៃជើង
+  reply: Sure. I'll take her now | បាន ខ្ញុំនាំគេទៅឥឡូវ
+  find: sick, clinic, hurt, គិលានុបដ្ឋាយិកា, ឈឺ, របួស
+  since: 2026-12
+
+- id: en-class-first-aid-kit
+  heading: ក្មេងឈឺ ឬត្រូវរបួស
+  topic: everyone
+  en: Where's the first-aid kit?
+  km: ប្រអប់ថ្នាំនៅណា?
+  ctx: 🩹 មានគេមុតដៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើឈាមច្រមុះ ប្រាប់គេថា {His nose is bleeding}
+  scene: ក្មេងម្នាក់ដួលរលាត់ជង្គង់ ឈាមចេញ។ អ្នកចង់បិទបង់ឲ្យ តែអត់ដឹងគេទុករបស់នៅទូណា។
+  find: bandage, medicine box, bleeding, cut, បង់រុំ, បង់បិទដំបៅ, ឈាម, របួស, សង្គ្រោះបឋម
+  since: 2026-12
+
+- id: en-class-come-and-get-her
+  heading: ក្មេងឈឺ ឬត្រូវរបួស
+  en: Could you come and get her?
+  km: ជួយមកយកកូនបានទេ?
+  gloss: and = ហើយ | get = យក
+  ctx: 📱 តេទៅម៉ាក់សិស្សស្រី
+  dir: S
+  band: 3
+  spk: f
+  chunks: Could you | come and get her?
+  note: ប្រាប់មូលហេតុសិន៖ {She has a fever}។ បើកូនប្រុស ប្តូរ {her} ជា {him}
+  scene: អ្នកតេទៅម៉ាក់ក្មេងស្រីម្នាក់។ វាក្តៅខ្លួនខ្លាំង ដេកនៅបន្ទប់ពេទ្យសាលា។
+  find: pick up, sick, fever, go home, ក្តៅខ្លួន, មកទទួល, ទៅផ្ទះ
+  since: 2026-12
+
+- id: en-class-little-accident
+  heading: ក្មេងឈឺ ឬត្រូវរបួស
+  en: She had a little accident. Can you help?
+  km: គេនោមដាក់ខោហើយ ជួយគេផងបានទេ?
+  gloss: had a little accident = នោមដាក់ខោ | change = ប្តូរខោអាវ
+  ctx: 🤫 គ្រូបរទេសប្រាប់តិចៗ
+  dir: L
+  band: 3
+  spk: f
+  note: និយាយពីក្មេងតូច {a little accident} គឺនោម ឬជុះដាក់ខោ មិនមែនគ្រោះថ្នាក់ទេ។ គេនិយាយអញ្ចឹង កុំឲ្យក្មេងខ្មាស
+  reply: Sure. I'll help her change | បាន ចាំខ្ញុំជួយប្តូរខោអាវឲ្យគេ
+  find: pee, wet, wet pants, toilet, ទឹកនោម, ប្តូរខោ, ទទឹកខោ
+  since: 2026-12
+
+- id: en-class-missing-one
+  heading: ជាមួយគ្រូបរទេស
+  en: We're missing one!
+  km: នៅខ្វះម្នាក់ទៀត!
+  gloss: missing = ខ្វះ | one = ម្នាក់
+  ctx: 🚌 រាប់ក្មេងមុនឡើងឡាន
+  dir: LS
+  band: 4
+  spk: f
+  note: បើគ្រប់គ្នាហើយ ថា {Everyone's here}
+  scene: អ្នកនាំក្មេងម្ភៃនាក់ទៅសារមន្ទីរ។ មុនឡើងឡានមកវិញ អ្នករាប់បានតែដប់ប្រាំបួន។
+  find: count, lost child, field trip, absent, រាប់, បាត់ក្មេង, អត់គ្រប់
+  since: 2026-12
+
+- id: en-class-someone-hitting-him
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: My son says someone's hitting him
+  km: កូនប្រុសខ្ញុំថា មានគេវាយវា
+  ctx: 🏫 ឪពុកម្តាយមករកគ្រូ
+  dir: L
+  band: 4
+  spk: m
+  reply: I'm sorry. I'll keep an eye on him | សុំទោស ចាំខ្ញុំតាមមើលគេឲ្យជាប់
+  find: bully, bullying, fight, hurt, ធ្វើបាប, វាយគ្នា, សម្លុត
+  since: 2026-12
+
+- id: en-class-find-out-what-happened
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: I'll find out what happened
+  km: ចាំខ្ញុំសួរមើលសិន ថាមានរឿងអី
+  ctx: 🏫 ឆ្លើយនឹងឪពុកម្តាយសិស្ស
+  dir: S
+  band: 4
+  spk: f
+  note: រួចប្រាប់ថានឹងតេទៅវិញ៖ {I'll call you tomorrow}
+  answers: en-class-someone-hitting-him
+  find: check, ask, look into, សាកសួរ, រកមើល, ស៊ើបសួរ
+  since: 2026-12
+
+- id: en-class-why-didnt-anyone-call
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: Why didn't anyone call me?
+  km: ម៉េចអត់មានអ្នកណាតេប្រាប់ខ្ញុំ?
+  ctx: 😟 ម្តាយសិស្សខឹង
+  dir: L
+  band: 4
+  spk: f
+  reply: I'm sorry. I forgot to call | សុំទោស ខ្ញុំភ្លេចតេប្រាប់
+  gloss: forgot to call = ភ្លេចតេប្រាប់
+  find: angry, inform, tell me, phone, ខឹង, អត់ប្រាប់, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-class-should-have-called-you
+  heading: ជាមួយឪពុកម្តាយសិស្ស
+  en: I should have called you
+  km: ខ្ញុំគួរតែតេប្រាប់តាំងពីមិញ
+  ctx: 😟 ម្តាយសិស្សខឹង
+  dir: S
+  band: 4
+  spk: f
+  note: "{should have} គឺគួរធ្វើ តែអត់បានធ្វើ។ ថា {I'm sorry} មុនសិន"
+  answers: en-class-why-didnt-anyone-call
+  scene: ម៉ាក់ក្មេងមកដល់ ឃើញរបួសលើជង្គង់កូន។ វាដួលពីព្រឹក តែអ្នករវល់ ភ្លេចប្រាប់គាត់។
+  also: [en-sorry]
+  find: sorry, my fault, forgot, សុំទោស, ភ្លេចតេ, កំហុស
+  since: 2026-12

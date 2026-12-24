@@ -1,0 +1,1961 @@
+# English for Khmer speakers: help and problems.
+# Owns problems, sick, lost, police, hospital, pharmacy, safety.
+# Most essential first.
+
+# --- band 2 ---
+
+- id: en-are-you-ok
+  heading: ជួយគេ
+  en: Are you OK?
+  km: អត់អីទេ?
+  gloss: OK = អត់អីទេ
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  scene: ជនបរទេសម្នាក់ដួលម៉ូតូនៅមុខអ្នក។ អ្នករត់ទៅរកគេ។
+  also: [en-need-help, en-are-you-hurt]
+  spk: m
+  reply: I'm OK, thanks | ខ្ញុំអត់អីទេ អរគុណ
+  note: គេថា {I'm fine} តែបើមើលទៅឈឺ សួរទៀត៖ {Are you sure?}
+  find: all right, fine, hurt, អត់អីមែនទេ, ម៉េចហើយ, ដួល
+  art: are-you-ok-anyone-q
+
+- id: en-need-help
+  heading: ជួយគេ
+  en: Do you need help?
+  km: ត្រូវការឲ្យខ្ញុំជួយទេ?
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: Yes, please | បាទ/ចាស ជួយផង
+  reply_by: them
+  note: បើគេថា {No, I'm good} គឺគេអត់ត្រូវការទេ
+  scene: ជនបរទេសម្នាក់មើលផែនទី មើលឆ្វេងមើលស្តាំ។ អ្នកដើរទៅរកគាត់។
+  also: [en-i-can-help]
+  find: assist, support, ជួយទេ, ឲ្យជួយអី
+  art: want-me-to-help-q
+  gloss: please = ជួយផង
+
+- id: en-i-can-help
+  heading: ជួយគេ
+  en: I can help you
+  km: ខ្ញុំអាចជួយបាន
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: មុនជួយ សួរសិនក៏បាន៖ {Can I help you?}
+  scene: ជនបរទេសម្នាក់លើកវ៉ាលីធ្ងន់ឡើងជណ្តើរអត់រួច។ ដៃអ្នកទំនេរ។
+  also: [en-need-help, en-hotel-help-with-bags]
+  find: assist, let me help, ចាំខ្ញុំជួយ
+  art: offer-let-me-help
+
+- id: en-help
+  heading: មានអាសន្ន
+  en: Help!
+  km: ជួយផង!
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើចង់ឲ្យគេយល់ច្បាស់ ស្រែកថា {Please help me!}
+  scene: អ្នកធ្លាក់ទឹកជ្រៅ ហែលអត់រួច។ មានជនបរទេសឈរនៅមាត់ច្រាំង។
+  find: emergency, save me, SOS, ជួយខ្ញុំផង, អាសន្ន
+  art: help
+
+- id: en-be-careful
+  heading: ប្រយ័ត្ន
+  en: Be careful!
+  km: ប្រុងប្រយ័ត្នផង!
+  ctx: ⚠️ ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  cue: 🛵 មុនគេចេញដំណើរ
+  note: ប្រើផ្តាំគេទុកមុន។ បើគ្រោះថ្នាក់មកដល់មុខហើយ ស្រែកថា {Watch out!}
+  scene: មិត្តបរទេសរៀបជិះម៉ូតូទៅលេងភ្នំ។ ផ្លូវរអិលណាស់។
+  also: [en-careful-road, en-take-care]
+  find: caution, safe, danger, ប្រយ័ត្ន, គ្រោះថ្នាក់
+  art: careful-youll-fall
+
+- id: en-watch-out
+  heading: ប្រយ័ត្ន
+  en: Watch out!
+  km: ប្រយ័ត្ន!
+  ctx: 🛺 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  cue: ⚠️ ម៉ូតូជិតបុកគេ
+  note: ស្រែកពេលគ្រោះថ្នាក់មកដល់មុខហើយ។ {Look out!} ក៏ដូចគ្នា
+  scene: ម៉ូតូមួយបើកមកលឿន។ ជនបរទេសម្នាក់ដើរមើលទូរស័ព្ទ ជិតត្រូវបុកហើយ។
+  also: [en-be-careful]
+  find: look out, danger, careful, គ្រោះថ្នាក់, មើលផ្លូវ
+  art: careful-shout
+
+- id: en-hold-your-phone
+  heading: ប្រយ័ត្ន
+  en: Be careful with your phone
+  km: ប្រយ័ត្នទូរស័ព្ទផងណា
+  ctx: 📱 ប្រាប់ជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  note: បើកាបូប ថា {Be careful with your bag}
+  scene: មិត្តបរទេសលូកដៃចេញពីតុកតុកថតរូប។ តាមផ្លូវនេះ ចោរឆក់ច្រើន។
+  also: [en-be-careful]
+  find: snatch, thief, stolen, ចោរ, ឆក់, កាន់ឲ្យជាប់
+
+- id: en-dont-worry
+  heading: ជួយគេ
+  en: Don't worry
+  km: កុំបារម្ភអី
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រើពេលគេភ័យ ឬពេលគេសុំទោសក៏បាន
+  scene: មិត្តបរទេសខ្លាចទៅអត់ទាន់ឡានក្រុង។ តាមពិត នៅសល់ពេលច្រើន។
+  find: it's OK, relax, afraid, កុំភ័យ, កុំខ្លាច, អត់អីទេ
+  art: dont-worry
+
+- id: en-pharmacy-near-here
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Is there a pharmacy near here?
+  km: នៅជិតនេះមានហាងលក់ថ្នាំទេ?
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 2
+  find: drugstore, medicine, ឱសថស្ថាន
+  spk: f
+  reply: Yes, over there | មាន នៅខាងនោះ
+  note: ខ្លះហៅហាងលក់ថ្នាំថា {drugstore} ឬ {chemist}
+  gloss: yes = មាន
+
+# --- band 3 ---
+
+- id: en-dont-feel-well
+  heading: ឈឺ ឬត្រូវរបួស
+  en: I don't feel well
+  km: ខ្ញុំអត់ស្រួលខ្លួនទេ
+  ctx: 🤒 ប្រាប់គេ
+  dir: LS
+  band: 2
+  spk: m
+  note: ឈឺ ឬគ្រាន់តែអត់ស្រួល ក៏គេថាបែបនេះ។ សួរបន្ត {What's wrong?}
+  reply: Do you want to sit down? | ចង់អង្គុយសិនទេ?
+  find: sick, ill, unwell, ឈឺ, អត់ស្រួល
+
+- id: en-feel-sick
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Are you feeling OK?
+  km: ស្រួលខ្លួនទេ?
+  ctx: 🤒 គេមុខស្លេក
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេឆ្លើយថា {I feel sick} គឺគេឈឺ ឬចង់ក្អួត
+  scene: មិត្តបរទេសមុខស្លេក ឱបពោះ អត់ចង់ញ៉ាំអីសោះ។
+  also: [en-whats-wrong, en-are-you-ok]
+  find: feel sick, ill, nausea, vomit, unwell, ឈឺ, អត់ស្រួលខ្លួន, ចង់ក្អួត
+  gloss: feeling = ក្នុងខ្លួន | OK = ស្រួល
+  art: sick-with-what-q
+
+- id: en-where-does-it-hurt
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Where does it hurt?
+  km: ឈឺត្រង់ណា?
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  reply: My leg hurts | ឈឺជើង
+  reply_by: them
+  note: បើគេប្រាប់អ្នកអត់យល់ ឲ្យគេចង្អុល៖ {Show me where}
+  scene: ជនបរទេសដួលជណ្តើរ អង្គុយក្រោកអត់រួច។ អ្នកអត់ដឹងថាជើង ឬខ្នងទេ។
+  find: pain, hurt, injury, ឈឺកន្លែងណា, របួស
+  gloss: where = ត្រង់ណា
+  art: where-hurts-q
+
+- id: en-take-you-to-hospital
+  heading: ឈឺ ឬត្រូវរបួស
+  en: I'll take you to the hospital
+  km: ចាំខ្ញុំជូនទៅមន្ទីរពេទ្យ
+  chunks: I'll take you | to the hospital
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  find: doctor, clinic, គ្រូពេទ្យ
+  spk: f
+  note: "{take you} នៅទីនេះគឺ «ជូនទៅ»"
+  scene: មិត្តបរទេសមុតជើង ឈាមហូរ តែនៅដឹងខ្លួន។ អ្នកមានឡាននៅមុខផ្ទះ ហើយពេទ្យនៅជិត។
+  also: [en-call-ambulance]
+  art: let-me-take-you-to-the-doctor
+
+- id: en-call-ambulance
+  heading: មានអាសន្ន
+  en: I'll call an ambulance
+  km: ចាំខ្ញុំហៅឡានពេទ្យ
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: នៅភ្នំពេញ ឡានពេទ្យលេខ 119។ នៅខេត្ត តេទៅមន្ទីរពេទ្យជិតបំផុត
+  scene: ជនបរទេសម្នាក់ដេកលើផ្លូវ កម្រើកអត់រួច។ គេបុកគ្នាធ្ងន់ អ្នកលើកទូរស័ព្ទឡើង។
+  also: [en-dont-move-help-coming]
+  find: emergency, 119, hospital, អាសន្ន, គ្រោះថ្នាក់, មន្ទីរពេទ្យ
+
+- id: en-call-the-police
+  heading: មានអាសន្ន
+  en: Call the police!
+  km: ហៅប៉ូលិសមក!
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: f
+  note: នៅស្រុកខ្មែរ ប៉ូលិសលេខ 117
+  scene: អ្នកចាប់ចោរឆក់កាបូបជាប់ ដៃអត់ទំនេរ។ មិត្តបរទេសឈរនៅក្បែរ។
+  also: [en-help]
+  find: cops, 117, thief, emergency, ចោរ, ប៉ុស្តិ៍
+  art: call-the-police
+
+- id: en-pharmacy-nearby
+  heading: ឈឺ ឬត្រូវរបួស
+  en: There's a pharmacy nearby
+  km: មានហាងលក់ថ្នាំនៅជិតនេះ
+  ctx: 💊 ប្រាប់ជនបរទេស
+  dir: S
+  band: 2
+  spk: m
+  note: បើគេចង់ដឹងថានៅណា ថា {It's next to the market}
+  scene: ជនបរទេសម្នាក់ឈឺក្បាល តែអត់មានថ្នាំ។ អ្នកស្គាល់កន្លែងលក់ ដើរពីរនាទីដល់។
+  find: drugstore, medicine, ឱសថស្ថាន, ទិញថ្នាំ
+
+- id: en-drink-some-water
+  heading: ប្រយ័ត្ន
+  en: Drink some water, it's very hot
+  km: ផឹកទឹកខ្លះទៅ ក្តៅណាស់
+  ctx: 🥵 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: ជនបរទេសខ្លះអត់ធ្លាប់ក្តៅបែបនេះ អាចវិលមុខ
+  scene: មិត្តបរទេសមុខក្រហម បែកញើសជោក។ ថ្ងៃត្រង់ហើយ គាត់ដើរមើលប្រាសាទតាំងពីព្រឹក។
+  find: thirsty, heat, sun, hydrate, ស្រេកទឹក, កម្តៅថ្ងៃ
+  gloss: it's = អាកាស
+  art: have-some-water-first
+
+- id: en-lose-something
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Did you lose something?
+  km: បាត់អីមែនទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: រួចថា {I can help you look} គឺខ្ញុំជួយរក
+  scene: ជនបរទេសម្នាក់ឱនមើលក្រោមតុ ក្រោមកៅអី ហើយបើកកាបូបមើលម្តងហើយម្តងទៀត។
+  find: missing, looking for, lost, រកអី, បាត់របស់
+  also: [en-need-help, en-i-can-help]
+
+- id: en-lost-my-phone
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I lost my phone
+  km: ខ្ញុំបាត់ទូរស័ព្ទ
+  ctx: 📱 ប្រាប់គេ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: call = តេទៅ
+  note: "{I lost} គឺបាត់ខ្លួនឯង។ បើមានគេលួច គេថា {Someone stole my phone}"
+  reply: I'll call your number | ចាំខ្ញុំតេទៅលេខអ្នក
+  find: missing, find my phone, បាត់របស់, រកទូរស័ព្ទ
+
+- id: en-looking-for-my-phone
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I'm looking for my phone
+  km: ខ្ញុំកំពុងរកទូរស័ព្ទ
+  ctx: 🔎 រកពេញផ្ទះ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{look for} គឺកំពុងរក។ {find} គឺរកឃើញហើយ"
+  reply: I'll call it for you | ចាំខ្ញុំតេចូលឲ្យ
+  scene: មិត្តបរទេសសួរថាអ្នកលើកខ្នើយ បើកថតធ្វើអី។ អ្នកចង់តេទៅម៉ាក់ តែអត់មានអីតេ។
+  chunks: I'm looking for | my phone
+  find: "lost, search, can't find, missing, បាត់ទូរស័ព្ទ, រកអត់ឃើញ, ភ្លេចទុកនៅណា"
+  since: 2026-12
+
+- id: en-i-looked-everywhere
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I looked everywhere
+  km: ខ្ញុំរកគ្រប់កន្លែងហើយ
+  gloss: looked = រក | look = រក
+  ctx: 😟 គេបាត់របស់
+  dir: L
+  band: 3
+  spk: m
+  note: "ពេលខ្លះគេថា {I've looked everywhere}។ ន័យដូចគ្នា"
+  reply: Let me help you look | ចាំខ្ញុំជួយរក
+  find: "can't find, search, lost, missing, រកអត់ឃើញ, បាត់, រកសព្វកន្លែង"
+  since: 2026-12
+
+- id: en-have-you-seen-my-keys
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Have you seen my keys?
+  km: ឃើញកូនសោខ្ញុំទេ?
+  gloss: have you = តើអ្នក | they're = កូនសោ | on = នៅលើ
+  ctx: 🛵 ប្រញាប់ចេញពីផ្ទះ
+  dir: LS
+  band: 2
+  art: wheres-the-key-q
+  spk: m
+  note: "ប្តូរបាន៖ {Have you seen my glasses?} វ៉ែនតា"
+  reply: They're on the table | នៅលើតុ
+  scene: អ្នករៀបទៅធ្វើការ តែរបស់សម្រាប់បើកម៉ូតូបាត់។ មិត្តរួមផ្ទះបរទេសអង្គុយក្បែរ។
+  find: "key, lost, where, find, looking for, សោម៉ូតូ, សោផ្ទះ, បាត់សោ, រកសោ"
+  since: 2026-12
+
+- id: en-found-your-phone
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I found your phone
+  km: ខ្ញុំរើសបានទូរស័ព្ទអ្នក
+  ctx: 📱 ជាមួយជនបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: គេអាចចង់ឲ្យលុយអរគុណ។ បើអត់យក ថា {It's OK, really}
+  scene: ជនបរទេសម្នាក់រត់មកវិញ រកទូរស័ព្ទចុះឡើង។ វាធ្លាក់ក្រោមកៅអី ហើយអ្នកទុកឲ្យគាត់។
+  find: lost and found, pick up, រកឃើញ, រើសបាន
+  also: [en-is-this-yours]
+
+- id: en-stole-my-bag
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Someone stole my bag
+  km: មានគេលួចកាបូបខ្ញុំ
+  ctx: 🚨 សុំឲ្យគេជួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: គេអាចថា {My bag was stolen} ក៏ដូចគ្នា
+  reply: I'll call the police | ចាំខ្ញុំហៅប៉ូលិស
+  find: thief, robbed, snatched, steal, ចោរ, ឆក់កាបូប
+
+- id: en-motorcycle-was-stolen
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: My motorcycle was stolen
+  km: គេលួចម៉ូតូខ្ញុំបាត់ហើយ
+  ctx: 😰 ចេញមក រកអត់ឃើញ
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយថា {It was stolen} ពេលអត់ដឹងថាអ្នកណាយកទៅ
+  reply: Where was it parked? | ចតនៅណា?
+  scene: មិត្តបរទេសសួរថាមានរឿងអី។ កន្លែងអ្នកចតម៉ូតូ នៅសល់តែសោដាច់មួយ។
+  find: thief, steal, motorbike, police, ចោរ, លួច, បាត់ម៉ូតូ
+  since: 2026-12
+
+- id: en-calm-down
+  heading: ជួយគេ
+  en: Please calm down
+  km: ត្រជាក់ចិត្តសិន
+  ctx: 💬 ជនបរទេសប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: កុំនិយាយពាក្យនេះទៅភ្ញៀវដែលកំពុងខឹង គេខឹងថែម។ ថា {I understand. Let me help.} វិញ
+  find: relax, angry, upset, fight, កុំខឹង, ស្ងប់ចិត្ត, ឈ្លោះ
+  art: calm-down-first
+
+- id: en-leave-me-alone
+  heading: ពេលមានគេរំខាន
+  en: Please leave me alone
+  km: សុំកុំមករំខានខ្ញុំទៀត
+  ctx: ✋ គេតាមអ្នកអត់ឈប់
+  dir: S
+  band: 2
+  spk: f
+  note: ប្រើពេលប្រាប់ល្អៗហើយ គេនៅតែអត់ស្តាប់។ និយាយរួច ដើរទៅកន្លែងមានមនុស្សច្រើន
+  scene: មនុស្សម្នាក់ដើរតាមអ្នកយូរហើយ។ អ្នកថាទេពីរដង គេនៅតែអត់ឈប់។
+  also: [en-please-stop, en-im-calling-the-police]
+  find: "go away, stop, stop following me, harass, bother, ឈប់, ទៅឲ្យឆ្ងាយ, កុំតាមខ្ញុំ"
+  gloss: leave me alone = កុំរំខានខ្ញុំ
+  since: 2026-12
+  art: dont-bother-me
+
+- id: en-its-not-working
+  heading: និយាយជាមួយថៅកែ
+  en: It's not working
+  km: អត់ដើរទេ
+  ctx: 🔧 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រើបានទាំងតេឡេ វ៉ាយហ្វាយ កាត ឬទឹកផ្កាឈូក
+  reply: Let me check | ចាំខ្ញុំមើលឲ្យសិន
+  find: broken, out of order, ខូច
+  gloss: it's = វា | working = ដើរ
+  scene: មិត្តបរទេសសួរថាម៉េចហើយ។ អ្នកចុចប៊ូតុងម៉ាស៊ីនព្រីនបីដង នៅតែស្ងាត់ឈឹង។
+  also: [en-office-machine-broken]
+  since: 2026-12
+  art: it-doesnt-work
+
+- id: en-its-broken
+  heading: និយាយជាមួយថៅកែ
+  en: It's broken
+  km: ខូចហើយ
+  gloss: it's = វា
+  ctx: 🪑 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: "របស់បាក់ បែក ឬខូច និយាយអញ្ចេះបានទាំងអស់"
+  scene: មិត្តបរទេសសួរថាម៉េចអត់មានអ្នកណាអង្គុយកៅអីហ្នឹង។ វាបាក់ជើងម្ខាង។
+  find: "not working, out of order, damaged, break, បាក់, បែក, អត់ដើរ, ជួសជុល"
+  since: 2026-12
+
+- id: en-are-you-hurt
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Are you hurt?
+  km: ត្រូវរបួសទេ?
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  reply: No, I'm OK | អត់ទេ ខ្ញុំអត់អីទេ
+  scene: ជនបរទេសម្នាក់រអិលជើងដួល។ អ្នកឃើញឈាមនៅលើខោគាត់។
+  also: [en-are-you-ok, en-need-help]
+  find: injured, accident, fall, គ្រោះថ្នាក់, ដួល
+  gloss: hurt = ត្រូវរបួស | OK = អត់អីទេ
+  note: បើគេត្រូវរបួស សួរបន្ត {Where does it hurt?}
+  since: 2026-12
+
+- id: en-call-an-ambulance
+  heading: មានអាសន្ន
+  en: Call an ambulance!
+  km: ហៅឡានពេទ្យមក!
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{ambulance} និយាយឲ្យឮខ្លាំងនៅខាងដើម"
+  find: emergency, hospital, មន្ទីរពេទ្យ, គ្រោះថ្នាក់, seizure, unconscious, child, ប្រកាច់, សន្លប់, កូន
+  scene: មានគេរបួស ហូរឈាមខ្លាំង។ អ្នកជាប់ដៃឃាត់ឈាមឲ្យគេ ជនបរទេសម្នាក់កាន់ទូរស័ព្ទ។
+  also: [en-help]
+  since: 2026-12
+  art: call-an-ambulance
+
+- id: en-please-stop
+  heading: ពេលមានគេរំខាន
+  en: Please stop
+  km: ឈប់ធ្វើអញ្ចឹងទៅ
+  ctx: ✋ ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: អាចថែមរឿងដែលគេធ្វើ ដូចជា {Please stop filming} គឺកុំថតទៀត។ តែបើភ្ញៀវជិះតុកតុកថា {Please stop!} គឺសុំឲ្យឈប់តុកតុក
+  scene: ជនបរទេសម្នាក់និយាយលេងធ្ងន់ៗដាក់អ្នកមិនឈប់។ អ្នកអត់សប្បាយទេ។
+  also: [en-massage-respectful, en-i-dont-want-to]
+  find: quit it, enough, កុំធ្វើ
+  since: 2026-12
+  art: stop-it
+
+- id: en-please-dont-touch-me
+  heading: ពេលមានគេរំខាន
+  en: Please don't touch me
+  km: សូមកុំប៉ះខ្ញុំ
+  ctx: ✋ ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយធម្មតា តែកុំញញឹម។ បើញញឹម គេអាចគិតថានិយាយលេង
+  scene: មនុស្សម្នាក់ដាក់ដៃលើស្មាអ្នកម្តងហើយម្តងទៀត។ អ្នកអត់ចូលចិត្តទេ។
+  also: [en-please-stop, en-massage-respectful]
+  find: hands off, stop, ប៉ះពាល់, ចាប់
+  since: 2026-12
+  art: dont-touch-me
+
+- id: en-taking-so-long
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: What's taking so long?
+  km: ម៉េចក៏យូរម្ល៉េះ?
+  ctx: 🍜 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: គេចាំធុញហើយ។ សុំទោសសិន រួចប្រាប់ថានៅប៉ុន្មាននាទីទៀត
+  reply: Sorry, five more minutes | សុំទោស ប្រាំនាទីទៀត
+  find: slow, late, how much longer, យឺត, complain, complaint, angry, ភ្ញៀវខឹង, ត្អូញត្អែរ
+  gloss: What's = អី | more = ទៀត
+  since: 2026-12
+
+- id: en-waiting-thirty-minutes
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: I've been waiting for 30 minutes
+  km: ខ្ញុំចាំកន្លះម៉ោងហើយ
+  gloss: I've been = ខ្ញុំ | waiting for = ចាំអស់
+  ctx: 🏨 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  reply: I'm sorry. Let me check | សុំទោស ចាំខ្ញុំមើលឲ្យសិន
+  find: half an hour, slow, late, យឺត, សាមសិបនាទី, complain, complaint, angry, ភ្ញៀវខឹង, ត្អូញត្អែរ
+  note: "{I've been waiting} គឺចាំតាំងពីមុន ហើយឥឡូវនៅតែចាំ"
+  since: 2026-12
+
+- id: en-speak-to-the-manager
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: Can I speak to the manager?
+  km: សុំជួបអ្នកគ្រប់គ្រងបានទេ?
+  ctx: 💬 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវខ្លះសួរងាយៗថា {Where's the boss?}
+  reply: Sure, I'll get my manager | បាន ចាំខ្ញុំទៅហៅអ្នកគ្រប់គ្រង
+  find: boss, complain, ថៅកែ, ត្អូញត្អែរ
+  since: 2026-12
+
+- id: en-we-have-a-problem
+  heading: និយាយជាមួយថៅកែ
+  en: We have a problem
+  km: មានបញ្ហាហើយ
+  ctx: 📱 ជាមួយថៅកែ
+  dir: LS
+  band: 2
+  spk: m
+  note: បន្ទាប់មកប្រាប់រឿងខ្លីៗ ដូចជា {The power is out}
+  scene: ទឹកលិចផ្ទះបាយ ហើយថៅកែអត់នៅទេ។ អ្នកតេទៅគាត់ភ្លាម។
+  find: trouble, something is wrong, issue, មានរឿង
+  since: 2026-12
+  art: work-small-problem
+
+- id: en-drive-safely
+  heading: ប្រយ័ត្ន
+  en: Drive safely!
+  km: បើកបរប្រយ័ត្នៗផងណា!
+  ctx: 👋 គេឡើងឡានទៅ
+  dir: LS
+  band: 2
+  art: ride-carefully
+  spk: f
+  reply: Thanks, I will | បាទ/ចាស អរគុណ
+  scene: មិត្តបរទេសពាក់មួក លើកដៃលាអ្នក។ គាត់ជិះម៉ូតូទៅកំពត មេឃជិតភ្លៀង។
+  also: [en-get-home-safe]
+  find: careful, road, trip, goodbye, ធ្វើដំណើរ, តាមផ្លូវ, លាគ្នា
+  since: 2026-12
+
+- id: en-im-sick-cant-come-in
+  heading: និយាយជាមួយថៅកែ
+  en: I'm sick. I can't come in today
+  km: ខ្ញុំឈឺ ថ្ងៃនេះទៅធ្វើការអត់បានទេ
+  ctx: 📱 ប្រាប់ថៅកែ
+  dir: S
+  band: 2
+  spk: f
+  note: "{come in} នៅទីនេះគឺមកធ្វើការ"
+  scene: អ្នកតេទៅថៅកែពីព្រលឹម។ អ្នកក្តៅខ្លួនខ្លាំង ក្រោកអត់រួច។
+  find: sick day, day off, call in sick, សុំច្បាប់, ឈប់សម្រាក
+  gloss: come in = ទៅធ្វើការ
+  chunks: I'm sick. | I can't come in today
+  since: 2026-12
+  art: sick-cant-come-to-work
+
+- id: en-do-you-need-a-doctor
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Do you need a doctor?
+  km: ត្រូវការគ្រូពេទ្យទេ?
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  find: hospital, clinic, មន្ទីរពេទ្យ, គ្លីនិក
+  scene: មិត្តបរទេសក្អួតពេញមួយយប់។ ព្រឹកនេះគាត់ដើរអត់សូវរួច។
+  also: [en-you-should-see-a-doctor, en-feel-sick, en-take-you-to-hospital]
+  since: 2026-12
+
+- id: en-i-cant-breathe
+  heading: មានអាសន្ន
+  en: I can't breathe
+  km: ខ្ញុំដកដង្ហើមអត់រួចទេ
+  ctx: 🚑 ប្រាប់គេ
+  dir: LS
+  band: 2
+  spk: m
+  reply: I'll call an ambulance | ចាំខ្ញុំហៅឡានពេទ្យ
+  find: breathing, asthma, ហឺត, ថប់ដង្ហើម
+  note: រឿងនេះបន្ទាន់ ហៅឡានពេទ្យ 119 ភ្លាម។ បើគ្មានគេលើក ឬនៅខេត្ត នាំទៅមន្ទីរពេទ្យជិតបំផុតភ្លាម
+  since: 2026-12
+
+- id: en-dont-move-help-coming
+  heading: មានអាសន្ន
+  en: Don't move. Help is coming.
+  km: កុំកម្រើកណា គេកំពុងមកជួយហើយ
+  ctx: 🚑 នៅលើផ្លូវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{help} កុំភ្លេចសំឡេង l និង p នៅខាងចុង"
+  find: stay still, accident, នៅស្ងៀម, គ្រោះថ្នាក់
+  gloss: Help = អ្នកជួយ
+  scene: ជនបរទេសដួលម៉ូតូ ឈឺក ហើយចង់ក្រោក។ ឡានពេទ្យជិតមកដល់ហើយ។
+  since: 2026-12
+
+- id: en-fire-everyone-out
+  heading: មានអាសន្ន
+  en: Fire! Everyone out!
+  km: ភ្លើងឆេះ! ចេញក្រៅទាំងអស់គ្នា!
+  ctx: 🚨 ស្រែកប្រាប់គេ
+  dir: LS
+  band: 2
+  spk: m
+  find: burning, smoke, emergency, អគ្គិភ័យ, ផ្សែង
+  note: នៅស្រុកខ្មែរ ភ្លើងឆេះតេ 118
+  scene: ផ្សែងខ្មៅចេញពីផ្ទះបាយ។ គេនៅអង្គុយញ៉ាំធម្មតា អត់ដឹងអីទេ។
+  since: 2026-12
+
+- id: en-is-this-yours
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Is this yours?
+  km: នេះរបស់អ្នកមែនទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: "{yours} កុំភ្លេចសំឡេង s នៅខាងចុង"
+  reply: Yes, that's mine | បាទ/ចាស របស់ខ្ញុំ
+  find: found, belongs to you, រើសបាន
+  scene: ជនបរទេសម្នាក់ទើបក្រោកពីតុ។ អ្នកឃើញមួកមួយនៅលើកៅអី យកទៅបង្ហាញគាត់។
+  since: 2026-12
+
+- id: en-you-forgot-your-bag
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: You forgot your bag!
+  km: ភ្លេចកាបូបហើយ!
+  ctx: 🛺 ពេលគេហៀបនឹងទៅ
+  dir: LS
+  band: 2
+  spk: m
+  note: ដូរពាក្យបាន៖ {You forgot your phone!}
+  scene: ជនបរទេសម្នាក់ចុះពីតុកតុក ដើរចេញទៅ តែកាបូបគាត់នៅលើកៅអី។
+  find: left behind, luggage, purse, ឥវ៉ាន់
+  also: [en-is-this-yours]
+  since: 2026-12
+
+- id: en-my-wallet-is-gone
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: My wallet is gone!
+  km: បាត់កាបូបលុយខ្ញុំហើយ!
+  ctx: 💬 ជនបរទេសភ័យ
+  dir: L
+  band: 3
+  spk: m
+  note: "{gone} នៅទីនេះគឺរកអត់ឃើញ ឬមានគេយកបាត់"
+  reply: I'll help you look | ចាំខ្ញុំជួយរក
+  find: lost, stolen, purse, ចោរលួច
+  gloss: look = រក
+  since: 2026-12
+
+- id: en-i-dont-want-to
+  heading: ពេលមានគេរំខាន
+  en: I don't want to
+  km: ខ្ញុំអត់ចង់ទេ
+  ctx: 💬 គេចេះតែបបួល
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគេនៅតែបង្ខំ និយាយខ្លាំងជាងនេះថា {I said no}
+  find: refuse, no, leave me, បដិសេធ
+  scene: គេចេះតែឲ្យអ្នកឡើងច្រៀងមុខមនុស្សច្រើន។ អ្នកអត់ចូលចិត្តសោះ។
+  also: [en-no-thanks]
+  since: 2026-12
+  art: dont-want-to
+
+- id: en-please-dont-yell-at-me
+  heading: ពេលមានគេរំខាន
+  en: Please don't yell at me
+  km: កុំស្រែកដាក់ខ្ញុំអី
+  ctx: ✋ ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: អ្នកខ្លះប្រើពាក្យ {shout} ជំនួស {yell}
+  find: shout, angry, scream, គំហក
+  scene: គេគំហកដាក់អ្នក មនុស្សមើលទាំងអស់គ្នា។ អ្នកសុំទោសគេរួចហើយ។
+  also: [en-please-stop]
+  since: 2026-12
+  art: dont-yell-at-me-friend
+
+- id: en-can-i-get-a-refund
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: Can I get a refund?
+  km: សុំលុយវិញបានទេ?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{refund} គឺសុំលុយវិញ។ បើចង់ដូរឥវ៉ាន់ គេថា {exchange}"
+  reply: Let me ask my boss | ចាំខ្ញុំសួរថៅកែសិន
+  find: money back, return, សងលុយ, ប្តូរ
+  since: 2026-12
+
+- id: en-want-my-money-back
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: I want my money back
+  km: ខ្ញុំចង់បានលុយវិញ
+  ctx: 💬 ភ្ញៀវខឹង
+  dir: L
+  band: 3
+  spk: m
+  reply: I understand. Let me help. | ខ្ញុំយល់ហើយ ចាំខ្ញុំជួយណា
+  find: refund, return, សងលុយ
+  note: ខ្លាំងជាង {Can I get a refund?} គេខឹងហើយ កុំប្រកែក
+  since: 2026-12
+
+- id: en-havent-been-paid-yet
+  heading: និយាយជាមួយថៅកែ
+  en: I haven't been paid yet
+  km: ខ្ញុំអត់ទាន់បានបើកប្រាក់ខែទេ
+  ctx: 💬 ជាមួយថៅកែ
+  dir: S
+  band: 3
+  spk: f
+  note: បើចង់សួរថ្ងៃ និយាយបន្តថា {When can you pay me?}
+  scene: អ្នកទៅសួរថៅកែ។ ដើមខែបានមួយអាទិត្យហើយ លុយខែមុនអត់ទាន់ចូល។
+  find: salary, wages, payday, ប្រាក់ឈ្នួល, លុយខែ
+  gloss: yet = នៅឡើយ
+  since: 2026-12
+
+- id: en-i-didnt-take-it
+  heading: និយាយជាមួយថៅកែ
+  en: I didn't take it
+  km: ខ្ញុំអត់បានយកទេ
+  ctx: 💬 គេសង្ស័យអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេសួរថា {You didn't take it?} កុំឆ្លើយ {Yes}។ ត្រូវថា {No, I didn't}
+  scene: អ្នកសម្អាតបន្ទប់រួចហើយ ភ្ញៀវថាបាត់នាឡិកា។ គាត់មើលមុខអ្នក ដូចជាសង្ស័យ។
+  find: steal, stole, blame, លួច, ចោទ
+  since: 2026-12
+
+- id: en-i-lost-my-passport
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I lost my passport
+  km: ខ្ញុំបាត់លិខិតឆ្លងដែនហើយ
+  ctx: 🛂 ប្រាប់គេ
+  dir: LS
+  band: 3
+  spk: f
+  note: គេប្រហែលត្រូវការ {a police report} គឺលិខិតពីប៉ូលិស
+  reply: Where did you last see it? | ឃើញលើកចុងក្រោយនៅណា?
+  find: embassy, document, ប៉ាស្ព័រ, ស្ថានទូត
+  gloss: last = លើកចុងក្រោយ | see = ឃើញ
+  since: 2026-12
+
+- id: en-a-dog-bit-me
+  heading: ឈឺ ឬត្រូវរបួស
+  en: A dog bit me
+  km: ឆ្កែខាំខ្ញុំ
+  ctx: 🚑 ជនបរទេសប្រាប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{bit} គឺខាំហើយ។ ឆ្កែខាំ ត្រូវលាងរបួសនឹងសាប៊ូ និងទឹកភ្លាម ឲ្យបាន 15 នាទី រួចទៅពេទ្យចាក់ថ្នាំការពារឆ្កែឆ្កួត ទោះមុខរបួសតូចក៏ដោយ"
+  reply: I'll take you to the hospital | ចាំខ្ញុំជូនទៅមន្ទីរពេទ្យ
+  find: bite, rabies, ឆ្កែឆ្កួត
+  since: 2026-12
+
+- id: en-im-calling-the-police
+  heading: ពេលមានគេរំខាន
+  en: I'm calling the police
+  km: ខ្ញុំហៅប៉ូលិសឥឡូវហ្នឹង
+  ctx: ✋ នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{I'm calling} គឺហៅឥឡូវហ្នឹង មិនមែនចាំពេលក្រោយទេ"
+  find: cops, help, ប៉ូលីស, ប៉ុស្តិ៍
+  scene: មនុស្សស្រវឹងម្នាក់គោះទ្វារផ្ទះអ្នកកណ្តាលយប់ ដេញក៏អត់ទៅ។ អ្នកលើកទូរស័ព្ទឡើង។
+  also: [en-leave-me-alone]
+  since: 2026-12
+  art: calling-the-police-now
+
+- id: en-not-what-we-agreed-on
+  heading: និយាយជាមួយថៅកែ
+  en: That's not what we agreed on
+  km: អត់ដូចដែលយើងព្រមព្រៀងគ្នាទេ
+  ctx: 💬 ជាមួយថៅកែ
+  dir: LS
+  band: 3
+  spk: m
+  note: រួចប្រាប់រឿងដែលបាននិយាយគ្នា ដូចជា {You said $20 a day}
+  scene: ថៅកែថាត្រូវនៅដល់ម៉ោងប្រាំបី។ មុនចូលធ្វើការ គាត់ថាធ្វើតែដល់ម៉ោងប្រាំទេ។
+  find: deal, promise, contract, សន្យា, កិច្ចសន្យា
+  chunks: That's not | what we agreed on
+  since: 2026-12
+
+- id: en-dont-give-out-my-number
+  heading: ពេលមានគេរំខាន
+  topic: everyone
+  en: I don't give out my number
+  km: ខ្ញុំអត់ឲ្យលេខទៅអ្នកណាទេ
+  ctx: 📱 គេសុំម្តងហើយម្តងទៀត
+  dir: S
+  band: 2
+  art: dont-give-anyone-my-number
+  spk: f
+  note: "{give out} គឺឲ្យទៅអ្នកណាៗ អញ្ចឹងគេយល់ថាអ្នកអត់ឲ្យអ្នកណាទាំងអស់ មិនមែនតែគេទេ។ ថែម {Sorry} ពីមុខ ស្តាប់ទៅទន់ជាង"
+  scene: ជនបរទេសម្នាក់ហុចទូរស័ព្ទមក ឲ្យអ្នកវាយលេខរបស់អ្នក។ អ្នកអត់ចង់ឲ្យគាត់តេរកទេ។
+  also: [en-sorry-cant-do-that]
+  chunks: I don't | give out my number
+  gloss: give out = ឲ្យទៅគេ
+  find: phone number, contact, refuse, no, លេខទូរស័ព្ទ, សុំលេខ, បដិសេធ
+  since: 2026-12
+
+- id: en-please-let-go-of-me
+  heading: ពេលមានគេរំខាន
+  en: Please let go of me
+  km: សុំលែងដៃខ្ញុំទៅ
+  ctx: ✋ គេចាប់ដៃអ្នក
+  dir: S
+  band: 3
+  art: let-go-of-me
+  spk: f
+  note: បើគេអត់ស្តាប់ ស្រែកខ្លីៗឲ្យខ្លាំង៖ {Let go!} ឲ្យអ្នកនៅជិតឮដែរ
+  scene: មនុស្សម្នាក់កាន់កដៃអ្នកជាប់ អត់ឲ្យដើរទៅណា។ អ្នកទាញដៃមកវិញអត់រួច។
+  also: [en-please-dont-touch-me, en-please-stop]
+  chunks: Please | let go of me
+  find: don't touch me, grab, stop, hand, កុំចាប់, ឈប់, ចាប់ដៃ, លែង
+  since: 2026-12
+
+- id: en-im-calling-security
+  heading: ពេលមានគេរំខាន
+  en: I'm calling security
+  km: ខ្ញុំហៅសន្តិសុខឥឡូវហ្នឹង
+  ctx: 🏬 ប្រាប់ហើយ គេនៅតែអត់ឈប់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{security} គឺអ្នកយាមនៅផ្សារទំនើប អូតែល ឬធនាគារ"
+  scene: បុរសម្នាក់ដើរតាមអ្នកក្នុងផ្សារទំនើប អត់ព្រមទៅណាសោះ។ អ្នកឃើញអ្នកយាមនៅជិតទ្វារ។
+  also: [en-im-calling-the-police]
+  find: guard, help, bother, police, អ្នកយាម, រំខាន, ជួយ
+  since: 2026-12
+
+- id: en-fight-outside
+  heading: មានអាសន្ន
+  en: There's a fight outside!
+  km: គេវាយគ្នានៅខាងក្រៅ!
+  ctx: 😱 រត់ចូលមកប្រាប់
+  dir: LS
+  band: 3
+  art: theyre-fighting
+  spk: m
+  note: ប្រាប់អ្នកនៅខាងក្នុងថា {Stay inside, please} គឺកុំទាន់ចេញទៅក្រៅ។ កុំទៅឃាត់គេតែម្នាក់ឯង
+  scene: បុរសពីរនាក់ដាល់គ្នាមុខហាង។ អ្នករត់ចូលទៅប្រាប់អ្នកគ្រប់គ្រងបរទេស។
+  also: [en-call-the-police]
+  find: fighting, hit, trouble, police, ឈ្លោះ, ដាល់គ្នា, វ៉ៃគ្នា
+  since: 2026-12
+
+- id: en-he-wont-wake-up
+  heading: មានអាសន្ន
+  en: He won't wake up!
+  km: ដាស់គាត់អត់ភ្ញាក់ទេ!
+  ctx: 🚑 មនុស្សម្នាក់ផ្កាប់លើតុ
+  dir: LS
+  band: 3
+  art: cant-wake-him-up
+  spk: f
+  note: "{won't} នៅទីនេះគឺធ្វើម៉េចក៏អត់បាន។ កុំភ្លេចសំឡេង t នៅចុង ហើយបើជាស្រី ថា {She won't wake up!}"
+  scene: អ្នករត់ទៅប្រាប់អ្នកគ្រប់គ្រងបរទេស។ បុរសម្នាក់ផ្កាប់មុខលើតុ ហៅ អង្រួន ក៏នៅស្ងៀម។
+  also: [en-help, en-call-an-ambulance]
+  gloss: won't = អត់ព្រម
+  find: unconscious, passed out, faint, ambulance, សន្លប់, ស្រវឹង, អត់ដឹងខ្លួន
+  since: 2026-12
+
+- id: en-bar-something-in-my-drink
+  heading: មានអាសន្ន
+  topic: bar
+  en: I think someone put something in my drink
+  km: ដូចមានគេដាក់អីក្នុងកែវខ្ញុំ
+  ctx: 😰 ភ្ញៀវមុខស្លេក
+  dir: L
+  band: 3
+  spk: f
+  note: គេខ្លាចថាមានគេលួចដាក់ថ្នាំក្នុងស្រា។ កុំទុកគេឲ្យនៅម្នាក់ឯង ហើយហៅអ្នកគ្រប់គ្រងភ្លាម។ បើគេងងុយខ្លាំង ឬវង្វេងវង្វាន់ នាំទៅពេទ្យភ្លាម
+  reply: Stay with me. I'll get help | នៅជាមួយខ្ញុំណា ខ្ញុំហៅគេមកជួយ
+  gloss: drink = កែវស្រា | get = ហៅ | help = គេមកជួយ
+  find: drugged, spiked, sick, dizzy, ថ្នាំ, ពុល, វិលក្បាល
+  since: 2026-12
+
+- id: en-bar-left-my-card
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  topic: bar
+  en: I left my card here last night
+  km: យប់មិញខ្ញុំភ្លេចកាតនៅនេះ
+  ctx: 🍺 ភ្ញៀវត្រឡប់មកវិញ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវខ្លះផ្ញើកាតធនាគារនៅបារពេលបើក {tab} ហើយភ្លេចយកទៅវិញ។ មើលឈ្មោះលើកាតឲ្យត្រូវ មុនប្រគល់ឲ្យ
+  reply: What's the name on the card? | កាតឈ្មោះអី?
+  find: forgot, credit card, bank card, lost, បាត់កាត, កាតធនាគារ, ភ្លេចយក
+  since: 2026-12
+
+- id: en-did-anyone-find-a-wallet
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Did anyone find a wallet?
+  km: មានអ្នកណារើសបានកាបូបលុយទេ?
+  ctx: 🔍 ត្រឡប់មករកវិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្តូរតាមរបស់ដែលបាត់៖ {a phone}, {a bag}, {some keys}
+  reply: What does it look like? | រាងម៉េចដែរ?
+  scene: អ្នកត្រឡប់ទៅសួរបុគ្គលិកបរទេសនៅហាងកាហ្វេព្រឹកមិញ។ ហោប៉ៅអ្នកទទេហើយ។
+  chunks: Did anyone | find a wallet?
+  gloss: did = តើ | what = ម៉េច | look like = រាង
+  find: lost, purse, missing, lost and found, បាត់, ជ្រុះ, កាបូប
+  since: 2026-12
+
+- id: en-what-does-it-look-like
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: What does it look like?
+  km: រាងម៉េចដែរ?
+  ctx: 🔍 គេបាត់ឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: f
+  note: ឲ្យគេប្រាប់សិន កុំទាន់យកចេញមកបង្ហាញ អញ្ចឹងទើបដឹងថាជារបស់គេមែន។ បើសួររកមនុស្ស ថា {What does he look like?}
+  reply: It's small and black | តូច ពណ៌ខ្មៅ
+  scene: ជនបរទេសម្នាក់មករកកាបូបដែលបាត់។ ក្នុងទូអ្នកមានកាបូបបីដែលគេភ្លេច។
+  gloss: what = ម៉េច | look like = រាង
+  find: describe, color, size, lost, ពណ៌អី, រូបរាង, បាត់
+  since: 2026-12
+
+- id: en-where-were-you-sitting
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Where were you sitting?
+  km: ពេលហ្នឹងអង្គុយនៅត្រង់ណា?
+  ctx: 🔍 ជួយរកឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{were} គឺនិយាយពីពេលមុន។ {Where are you sitting?} គឺសួរថាឥឡូវអង្គុយនៅណា"
+  reply: By the window | ក្បែរបង្អួច
+  scene: ជនបរទេសម្នាក់មករកទូរស័ព្ទដែលភ្លេចម្សិលមិញ។ ហាងមានតុម្ភៃ អត់ដឹងឆែកតុណាមុន។
+  gloss: were = ពេលហ្នឹង | by = ក្បែរ
+  find: seat, table, lost, look for, តុ, កៅអី, បាត់
+  since: 2026-12
+
+- id: en-this-isnt-mine
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: This isn't mine
+  km: មួយនេះមិនមែនរបស់ខ្ញុំទេ
+  ctx: 🧺 ពេលឆែកឥវ៉ាន់
+  dir: LS
+  band: 3
+  art: this-isnt-mine
+  spk: f
+  gloss: this = មួយនេះ | isn't = មិនមែន
+  scene: អ្នកក្រោកចេញពីហាងកាហ្វេ។ អ្នករត់តុហុចឆ័ត្រមួយឲ្យអ្នក តែអ្នកអត់បានយកឆ័ត្រមកទេ។
+  find: not my, wrong bag, someone else, អត់មែនរបស់ខ្ញុំ, ច្រឡំ, របស់គេ
+  since: 2026-12
+
+- id: en-floor-is-wet
+  heading: ប្រយ័ត្ន
+  en: Careful, the floor is wet
+  km: ប្រយ័ត្នណា ការ៉ូសើម
+  gloss: floor = ការ៉ូ
+  ctx: 💧 នៅមាត់ទ្វារផ្ទះ
+  dir: LS
+  band: 2
+  art: careful-its-slippery
+  spk: f
+  note: ស្លាកពណ៌លឿងសរសេរថា {Wet floor} ក៏ប្រាប់រឿងនេះដែរ
+  scene: មិត្តបរទេសដើរលឿនៗសំដៅមក។ ភ្លៀងសាច ទឹកដក់ពេញមាត់ទ្វារ។
+  also: [en-be-careful, en-house-just-mopped]
+  find: slippery, mop, រអិល, ជូតផ្ទះ, ឥដ្ឋ
+  since: 2026-12
+
+- id: en-that-sign-says-danger
+  heading: ប្រយ័ត្ន
+  en: That sign says "Danger"
+  km: ផ្លាកហ្នឹងសរសេរថា «គ្រោះថ្នាក់»
+  gloss: sign = ផ្លាក | says = សរសេរថា
+  ctx: 🪧 គេដើរទៅជិតរបង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{danger} គឺគ្រោះថ្នាក់។ និយាយពីរបស់ ឬកន្លែង ថា {It's dangerous}"
+  scene: ជនបរទេសម្នាក់ចង់ដើរចូលក្រោយរបង។ នៅលើរបងមានផ្លាកពណ៌ក្រហម ជាអក្សរខ្មែរ គាត់អានអត់ដាច់។
+  find: dangerous, warning, keep out, safe, ផ្លាក, ព្រមាន, ហាមចូល
+  since: 2026-12
+
+- id: en-press-this-button
+  heading: ជួយគេ
+  en: Press this button
+  km: ចុចប៊ូតុងនេះ
+  ctx: 👉 នៅមុខម៉ាស៊ីន
+  dir: LS
+  band: 2
+  art: press-right-here
+  spk: m
+  note: ប្រើ {push} ជំនួស {press} ក៏បាន។ បើត្រូវចុចឲ្យជាប់ និយាយថា {Press and hold}
+  scene: មិត្តបរទេសបើកម៉ាស៊ីនត្រជាក់អត់ចេះ។ អ្នកចង្អុលលើតេឡេឲ្យគេមើល។
+  find: push, switch, turn on, remote, បើកម៉ាស៊ីន, កុងតាក់, តេឡេ
+  since: 2026-12
+
+- id: en-put-it-on-the-table
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I put it on the table
+  km: ខ្ញុំដាក់វានៅលើតុ
+  ctx: 🔎 កំពុងរករបស់
+  cue: 🔎 គេសួររករបស់
+  dir: LS
+  band: 2
+  art: its-on-the-table
+  spk: f
+  note: "{put} និយាយពីរឿងឥឡូវ ឬរឿងហើយទៅហើយ ក៏នៅ {put} ដដែល"
+  scene: មិត្តបរទេសសួររកកូនសោដែលភ្លេចនៅផ្ទះអ្នក។ អ្នករើសទៅទុកក្បែរថូផ្កា កន្លែងញ៉ាំបាយ។
+  find: where is it, left it, ទុកនៅណា, លើតុ
+  since: 2026-12
+  gloss: put = ដាក់ | on = នៅលើ
+
+- id: en-dont-move-broken-glass
+  heading: ប្រយ័ត្ន
+  en: Don't move! There's broken glass
+  km: កុំកម្រើក! មានអំបែងកែវ
+  gloss: broken = បែក
+  ctx: ⚠️ នៅក្នុងផ្ទះបាយ
+  cue: ⚠️ គេដើរជើងទទេ
+  dir: LS
+  band: 3
+  spk: m
+  note: បន្ទាប់មកប្រាប់ថា {I'll clean it up} គឺចាំខ្ញុំបោសសម្អាត
+  scene: កែវមួយធ្លាក់បែកខ្ទេចពេញផ្ទះបាយ។ មិត្តបរទេសអត់ពាក់ស្បែកជើង បម្រុងដើរមកជួយ។
+  also: [en-be-careful]
+  find: careful, sharp, cut, បែកកែវ, មុតជើង, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-where-last-see-it
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: Where did you last see it?
+  km: លើកចុងក្រោយឃើញនៅណា?
+  gloss: last = លើកចុងក្រោយ | see = ឃើញ
+  ctx: 🔎 គេរករបស់អត់ឃើញ
+  dir: LS
+  band: 3
+  spk: f
+  reply: On the table, I think | ខ្ញុំគិតថានៅលើតុ
+  scene: មិត្តបរទេសរកវ៉ែនតាពេញផ្ទះអត់ឃើញ។ អ្នកចង់ជួយរក តែអត់ដឹងចាប់ផ្តើមពីកន្លែងណា។
+  chunks: Where | did you last see it?
+  find: lost, find, missing, បាត់របស់, រកអត់ឃើញ, ភ្លេច
+  since: 2026-12
+
+- id: en-could-you-stop-that
+  heading: ពេលមានគេរំខាន
+  en: Could you stop that, please?
+  km: ឈប់ធ្វើអញ្ចឹងបានទេ?
+  ctx: 😣 មានគេធ្វើឲ្យរំខាន
+  dir: LS
+  band: 3
+  art: stop-it
+  spk: f
+  note: សំឡេងធម្មតា នេះគួរសម។ បើគេនៅតែធ្វើ និយាយខ្លីៗថា {Please stop}
+  find: don't do that, annoying, noise, កុំធ្វើ, រំខាន, ធុញ
+  since: 2026-12
+  scene: មិត្តរួមការងារបរទេសយកប៊ិចគោះតុតុកៗឥតឈប់។ អ្នកកំពុងធ្វើការ គិតអីអត់ចេញ។
+  also: [en-please-stop]
+
+- id: en-knock-first
+  heading: ពេលមានគេរំខាន
+  en: Could you knock first next time?
+  km: លើកក្រោយ គោះទ្វារសិនបានទេ?
+  gloss: first = សិន
+  ctx: 🚪 អ្នកចូលបន្ទប់គេ
+  dir: L
+  band: 3
+  spk: m
+  note: អក្សរ K ខាងមុខ {knock} អត់អានទេ។ ជនបរទេសប្រកាន់រឿងនេះ សូម្បីតែក្នុងគ្រួសារ
+  reply: Sorry, I will | សុំទោស លើកក្រោយខ្ញុំគោះ
+  find: come in, bedroom, privacy, ចូលបន្ទប់, គោះទ្វារ
+  since: 2026-12
+
+- id: en-some-privacy
+  heading: ពេលមានគេរំខាន
+  en: Could I have some privacy, please?
+  km: សុំខ្ញុំនៅម្នាក់ឯងបន្តិចបានទេ?
+  gloss: some = បន្តិច
+  ctx: 💬 អ្នកឈរក្បែរគេ
+  dir: L
+  band: 4
+  spk: f
+  note: "{privacy} គឺពេលដែលអត់មានអ្នកណាមើល ឬស្តាប់។ គេអត់ខឹងអ្នកទេ ចេញក្រៅ ហើយបិទទ្វារឲ្យគេ"
+  reply: Of course. I'll be outside | បាន ខ្ញុំនៅខាងក្រៅណា
+  find: alone, leave the room, change clothes, private, ម្នាក់ឯង, ប្តូរខោអាវ
+  since: 2026-12
+
+- id: en-dont-pinch-her-cheeks
+  heading: ពេលមានគេរំខាន
+  en: Please don't pinch her cheeks
+  km: កុំក្តិចថ្ពាល់កូនខ្ញុំអីណា
+  gloss: her = របស់កូន (ស្រី) | she's = កូន (ស្រី)
+  ctx: 👶 ជួបកូនជនបរទេស
+  dir: L
+  band: 4
+  spk: f
+  note: ជនបរទេសច្រើនអត់ចូលចិត្តឲ្យអ្នកអត់ស្គាល់ប៉ះកូនគេ។ កូនប្រុស គេថា {his cheeks}
+  reply: Sorry! She's so cute | សុំទោស! ក្មេងគួរឲ្យស្រឡាញ់ណាស់
+  find: touch, baby, kid, child, ប៉ះ, ក្មេង, ទារក
+  since: 2026-12
+
+- id: en-help-ill-come-get-you
+  heading: ជួយគេ
+  topic: everyone
+  en: I'll come get you
+  km: ចាំខ្ញុំទៅទទួល
+  ctx: 📞 គេតេមកឲ្យជួយ
+  dir: LS
+  band: 3
+  art: ill-come-get-you
+  spk: f
+  note: ភាសាអង់គ្លេសប្រើ {come} ព្រោះអ្នកទៅរកគាត់។ មុននេះ អាចប្រាប់ថា {Stay there} គឺនៅហ្នឹងសិន
+  scene: មិត្តបរទេសតេមកថា ម៉ូតូគាត់ខូចនៅក្រៅក្រុង មេឃជិតងងឹត រកជាងអត់មាន។ អ្នកមានម៉ូតូនៅផ្ទះ។
+  find: pick you up, stuck, broke down, ride, wait there, ទៅយក, មកយក, រង់ចាំ
+  since: 2026-12
+
+- id: en-not-breathing
+  heading: មានអាសន្ន
+  en: He's not breathing!
+  km: គាត់អត់ដកដង្ហើមទេ!
+  ctx: 🚑 មានគេដេកស្តូកស្តឹង
+  dir: LS
+  band: 3
+  spk: f
+  note: បើជាស្រី ថា {She's not breathing!} ហើយស្រែកភ្លាម៖ {Call an ambulance!}
+  scene: អ្នកតេទៅពេទ្យ។ គេទើបយកបុរសម្នាក់ឡើងពីទឹក អ្នកដាក់ដៃក្បែរច្រមុះគាត់ អត់មានខ្យល់សោះ។
+  find: emergency, unconscious, drowning, ambulance, cpr, សន្លប់, លង់ទឹក, ពេទ្យ, អាសន្ន
+  since: 2026-12
+
+- id: en-nearest-hospital
+  heading: ឈឺ ឬត្រូវរបួស
+  en: How far is the nearest hospital?
+  km: ពេទ្យដែលនៅជិតជាងគេ ឆ្ងាយប៉ុណ្ណា?
+  ctx: 🚑 ជនបរទេសបារម្ភ
+  dir: L
+  band: 3
+  spk: f
+  note: ពេលប្រញាប់ គេចង់ដឹងប៉ុន្មាននាទី ជាងប៉ុន្មានគីឡូ
+  reply: About forty minutes by car | ជិះឡានប្រហែលសែសិបនាទី
+  find: emergency, clinic, doctor, distance, ambulance, មន្ទីរពេទ្យ, គ្លីនិក, អាសន្ន, ចម្ងាយ
+  since: 2026-12
+
+- id: en-take-small-sips
+  heading: ឈឺ ឬត្រូវរបួស
+  en: Take small sips
+  km: ក្រេបម្តងបន្តិចៗណា
+  gloss: take = ផឹក
+  ctx: 🤢 មើលថែអ្នកឈឺ
+  dir: LS
+  band: 4
+  spk: f
+  note: "{sip} គឺក្រេបតិចៗ។ កុំភ្លេចសំឡេង s នៅចុង {sips}"
+  scene: មិត្តបរទេសលើកដបទឹក ចង់ផឹកឲ្យអស់តែម្តង។ គេក្អួតពេញមួយយប់។
+  find: drink, water, vomit, sick, slowly, ផឹកទឹក, ក្អួត, ឈឺ, ទឹកអំបិល
+  since: 2026-12
+
+- id: en-dont-talk-to-me-like-that
+  heading: ពេលមានគេរំខាន
+  en: Don't talk to me like that
+  km: កុំនិយាយដាក់ខ្ញុំអញ្ចឹង
+  gloss: talk to = និយាយដាក់ | like that = អញ្ចឹង
+  ctx: 😠 គេថាឲ្យអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយម្តង ដោយសំឡេងធម្មតា គ្រប់ហើយ។ ចង់ទន់ជាងនេះ ថែម {Please} ខាងមុខ
+  scene: បុរសម្នាក់ថាអ្នកល្ងង់ នៅមុខមនុស្សច្រើន។ គេអត់បានស្រែកទេ តែសម្តីគេមើលងាយអ្នក។
+  find: rude, respect, insult, angry, stop, ឈ្លើយ, មើលងាយ, ជេរ, គោរព
+  since: 2026-12
+
+- id: en-i-said-no
+  heading: ពេលមានគេរំខាន
+  en: I said no
+  km: ខ្ញុំប្រាប់ហើយថាអត់ទេ
+  gloss: said = ប្រាប់ហើយថា | no = អត់ទេ
+  ctx: ✋ គេចេះតែទទូច
+  dir: S
+  band: 2
+  spk: f
+  note: សង្កត់សំឡេងលើពាក្យ {no}។ លើកទីមួយ និយាយថា {No, thank you} សិន
+  scene: មនុស្សម្នាក់នៅតែទទូចឲ្យអ្នកទៅផឹកជាមួយ។ អ្នកប្រាប់គេល្អៗពីរដងហើយ។
+  also: [en-leave-me-alone, en-i-dont-want-to]
+  find: refuse, push, insist, enough, អត់ទេ, បដិសេធ, បង្ខំ
+  since: 2026-12
+
+- id: en-are-you-lost
+  heading: ជួយគេ
+  en: Are you lost?
+  km: វង្វេងផ្លូវមែនទេ?
+  gloss: lost = វង្វេង
+  ctx: 🗺️ ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: m
+  note: ជាមួយក្មេងតូច សួរបន្តបានថា {What's your mom's name?} គឺម៉ាក់ឈ្មោះអី
+  reply: Yes, I can't find my hotel | បាទ/ចាស ខ្ញុំរកអូតែលអត់ឃើញ
+  reply_by: them
+  scene: ជនបរទេសម្នាក់ដើរកាត់មុខផ្ទះអ្នកបីដងហើយ មើលទូរស័ព្ទ មើលផ្លូវ។
+  also: [en-need-help, en-i-can-help]
+  find: way, map, direction, find, ផែនទី, រកផ្លូវ
+  since: 2026-12
+
+- id: en-its-a-scam-dont-pay
+  heading: គេបោក ឬអត់សងលុយ
+  en: It's a scam. Don't pay.
+  km: គេបោកហើយ កុំឲ្យលុយគេ
+  ctx: 📱 មិត្តបង្ហាញសារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{scam} គឺការបោកយកលុយ។ មនុស្សបោក ហៅថា {a scammer}"
+  scene: មិត្តបរទេសហៀបនឹងវេរ 50 ដុល្លារឲ្យមនុស្សអត់ស្គាល់ ដើម្បីយកកញ្ចប់ឥវ៉ាន់។ អ្នកដឹងថាអត់មែនរឿងពិតទេ។
+  also: [en-sounds-like-a-scam]
+  find: fraud, cheat, fake, transfer, ចោរបោក, វេរលុយ, បោកប្រាស់
+  since: 2026-12
+
+- id: en-my-account-got-hacked
+  heading: គេបោក ឬអត់សងលុយ
+  en: My account got hacked
+  km: គេហេកគណនីខ្ញុំហើយ
+  ctx: 📱 ប្រាប់មិត្តភក្តិ
+  dir: LS
+  band: 3
+  spk: m
+  note: បន្ថែមភ្លាមថា {Don't send any money} គឺកុំឲ្យអ្នកណាវេរលុយ
+  reply: Oh no! I'll tell everyone | អូ! ចាំខ្ញុំប្រាប់គេទាំងអស់គ្នា
+  reply_by: them
+  scene: អ្នកតេទៅមិត្តបរទេស។ មានគេប្រើ Facebook អ្នកឆាតទៅខ្ចីលុយគេឯង អ្នកចូលអត់បាន។
+  find: facebook, password, telegram, stolen account, អាខោន, លួចគណនី, ហេក
+  since: 2026-12
+  gloss: oh no = អូ
+
+- id: en-i-got-home-safe
+  heading: ប្រយ័ត្ន
+  en: I got home safe
+  km: ខ្ញុំដល់ផ្ទះដោយសុវត្ថិភាពហើយណា
+  gloss: safe = ដោយសុវត្ថិភាព
+  ctx: 📱 ផ្ញើសារប្រាប់គេ
+  dir: LS
+  band: 2
+  spk: f
+  note: មុនបែកគ្នា គេច្រើនផ្តាំថា {Text me when you get home}
+  scene: មិត្តបរទេសឆាតសួរ ព្រោះអ្នកជិះម៉ូតូយប់ជ្រៅ។ ឥឡូវអ្នកចូលផ្ទះ ចាក់សោរួចហើយ។
+  also: [en-im-home]
+  find: arrive, text, message, back home, មកដល់, ដល់ហើយ
+  since: 2026-12
+
+- id: en-im-trying-to-help-you
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: I'm trying to help you
+  km: ខ្ញុំកំពុងព្យាយាមជួយហ្នឹងណា
+  ctx: 😤 ជនបរទេសកំពុងខឹង
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយតិចៗ យឺតៗ។ ចង់ឲ្យទន់ជាងនេះ ថា {I want to help. Give me a minute}
+  scene: ជនបរទេសម្នាក់ស្រែកដាក់អ្នក អត់ឲ្យអ្នកនិយាយចប់សោះ។ អ្នកកំពុងរកវិធីដោះស្រាយឲ្យគាត់។
+  also: [en-please-dont-yell-at-me, en-i-can-help]
+  chunks: I'm trying | to help you
+  find: angry, customer, shout, calm, ខឹង, ស្រែក, ដោះស្រាយ
+  since: 2026-12
+
+- id: en-youre-safe-now
+  heading: ជួយគេ
+  en: It's OK. You're safe now
+  km: អត់អីទេ មានសុវត្ថិភាពហើយ
+  gloss: OK = អត់អីទេ
+  ctx: 🤗 គេកំពុងភ័យ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{safe} ចុងពាក្យត្រូវឲ្យឮ f ដោយធ្មេញប៉ះបបូរមាត់ក្រោម"
+  scene: មិត្តបរទេសរត់ចូលផ្ទះអ្នក ដង្ហក់ ដៃញ័រ ព្រោះមានគេដេញតាម។ អ្នកចាក់សោទ្វាររួចហើយ។
+  also: [en-dont-worry]
+  find: scared, afraid, calm, okay, ខ្លាច, ភ័យ, លួងលោម
+  since: 2026-12
+
+- id: en-can-you-walk
+  heading: ជួយគេ
+  en: Can you walk?
+  km: ដើររួចទេ?
+  ctx: 🚑 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  reply: I think so. Help me up | ប្រហែលរួច។ ជួយទាញខ្ញុំឡើងផង
+  reply_by: them
+  scene: ជនបរទេសម្នាក់រអិលដួលលើជណ្តើរ ជើងហើមបន្តិច។ អ្នកចង់នាំគាត់ទៅកៅអី។
+  also: [en-are-you-hurt, en-are-you-ok, en-where-does-it-hurt]
+  find: leg, foot, fall, hurt, stand, ឈឺជើង, ដួល, របួស
+  since: 2026-12
+
+- id: en-theres-been-an-accident
+  heading: ពេលបុកគ្នា
+  en: There's been an accident
+  km: មានគេបុកគ្នា
+  gloss: There's been = មាន | accident = ការបុកគ្នា | is = តើ | anyone = មានអ្នកណា | hurt = ត្រូវរបួស
+  ctx: 📱 តេប្រាប់គេ
+  dir: LS
+  band: 3
+  art: crash-up-ahead
+  spk: m
+  note: ប្រាប់កន្លែងបន្តភ្លាម៖ {near the Russian Market}, {on Street 63}
+  reply: Is anyone hurt? | មានអ្នករបួសទេ?
+  reply_by: them
+  scene: ឡានមួយបុកម៉ូតូមួយនៅមុខអ្នក។ អ្នកតេទៅគ្លីនិកបរទេស គេលើកទូរស័ព្ទ ហើយសួរថាកើតអី។
+  find: crash, car, motorbike, hit, គ្រោះថ្នាក់, ចរាចរណ៍, ឡានបុក
+  since: 2026-12
+
+- id: en-theyre-on-their-way
+  heading: មានអាសន្ន
+  en: They're on their way
+  km: គេកំពុងមកហើយ
+  ctx: 🚑 អ្នករបួសសួរ
+  dir: S
+  band: 3
+  spk: f
+  note: មនុស្សតែម្នាក់ ថា {He's on his way} ឬ {She's on her way}
+  scene: អ្នកហៅឡានពេទ្យឲ្យជនបរទេសម្នាក់ប្រាំនាទីហើយ។ គាត់ឈឺ ហើយសួរម្តងហើយម្តងទៀតថាពេទ្យនៅឯណា។
+  also: [en-dont-move-help-coming]
+  find: ambulance, coming, arrive, wait, ឡានពេទ្យ, ជិតដល់
+  since: 2026-12
+
+- id: en-whats-number-for-police
+  heading: មានអាសន្ន
+  en: What's the number for the police?
+  km: តេទៅប៉ូលិស លេខប៉ុន្មាន?
+  gloss: What's = អី | the number = លេខ | for = សម្រាប់ហៅ | the police = ប៉ូលិស
+  ctx: 📱 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាប់ម្តងមួយខ្ទង់។ ឡានពេទ្យ {one one nine} ពន្លត់អគ្គីភ័យ {one one eight}
+  reply: It's one one seven | លេខមួយមួយប្រាំពីរ
+  find: 117, 118, 119, emergency, phone, ambulance, លេខប៉ូលិស, លេខសង្គ្រោះ
+  since: 2026-12
+
+- id: en-i-cant-find-my-son
+  heading: មានអាសន្ន
+  en: I can't find my son!
+  km: ខ្ញុំរកកូនប្រុសខ្ញុំអត់ឃើញទេ!
+  ctx: 😰 ជនបរទេសរត់មករក
+  dir: L
+  band: 3
+  spk: f
+  note: កូនស្រី គេថា {daughter}។ សួរបន្តបានថា {What's his name?}
+  reply: What does he look like? | រូបរាងគេម៉េចដែរ?
+  find: lost child, kid, missing, daughter, កូនបាត់, វង្វេងកូន, ក្មេង
+  since: 2026-12
+
+- id: en-what-does-he-look-like
+  heading: មានអាសន្ន
+  en: What does he look like?
+  km: រូបរាងគេម៉េចដែរ?
+  gloss: What = ម៉េច | he = គេ (ប្រុស) | look like = រូបរាង | He's = គេ (ប្រុស) | in = ពាក់
+  ctx: 🔍 ជួយគេរកមនុស្ស
+  dir: LS
+  band: 3
+  spk: m
+  note: គេប្រាប់កម្ពស់ សក់ និងពណ៌ខោអាវ។ មនុស្សស្រី ប្តូរទៅ {What does she look like?}
+  reply: He's tall, in a red shirt | គេខ្ពស់ ពាក់អាវក្រហម
+  reply_by: them
+  scene: ចោរឆក់កាបូបជនបរទេសម្នាក់ រត់ចូលក្នុងផ្សារ។ អ្នកចង់ជួយរក តែអត់បានឃើញចោរហ្នឹងទេ។
+  find: describe, tall, clothes, thief, child, សម្គាល់, កម្ពស់, ខោអាវ
+  since: 2026-12
+
+- id: en-where-last-see-him
+  heading: មានអាសន្ន
+  en: Where did you last see him?
+  km: លើកចុងក្រោយឃើញកូននៅណា?
+  gloss: last = លើកចុងក្រោយ | see = ឃើញ | him = កូន (ប្រុស)
+  ctx: 😰 ជួយឪពុកម្តាយរកកូន
+  dir: LS
+  band: 3
+  spk: f
+  note: "កូនស្រី ប្តូរទៅ {her}។ ចង់ដឹងម៉ោង ប្តូរ {Where} ជា {When}"
+  reply: Near the front gate | នៅជិតខ្លោងទ្វារមុខ
+  reply_by: them
+  scene: ប៉ាបរទេសម្នាក់បាត់កូនប្រុសក្នុងផ្សារ។ អ្នកអត់ដឹងថាត្រូវចាប់ផ្តើមរកពីណា។
+  chunks: Where | did you last see him?
+  find: "lost child, missing, son, search, កូនបាត់, វង្វេង, ក្មេងបាត់, រកកូន"
+  since: 2026-12
+
+- id: en-we-found-him
+  heading: មានអាសន្ន
+  en: We found him!
+  km: រកកូនឃើញហើយ!
+  gloss: found = រកឃើញហើយ | him = កូន (ប្រុស)
+  ctx: 🥳 រត់មកប្រាប់ឪពុកម្តាយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "រកឃើញកូនស្រី ថា {We found her!}។ {found} មានសំឡេង d នៅចុង"
+  scene: អ្នករត់ទៅប្រាប់ម៉ាក់ដែលបាត់កូនប្រុស។ កូនគេកំពុងញ៉ាំការ៉េមជាមួយមិត្តអ្នក។
+  find: "lost child, safe, son, good news, កូនបាត់, ឃើញកូន, សុវត្ថិភាព"
+  since: 2026-12
+
+- id: en-stop-following-me
+  heading: ពេលមានគេរំខាន
+  en: Stop following me!
+  km: ឈប់តាមខ្ញុំទៅ!
+  ctx: ✋ នៅលើផ្លូវ
+  dir: S
+  band: 3
+  art: dont-follow-me
+  spk: f
+  note: និយាយឲ្យឮៗ ឲ្យអ្នកនៅជុំវិញងាកមកមើល
+  scene: បុរសម្នាក់ដើរពីក្រោយអ្នក អ្នកបត់ គេក៏បត់ដែរ។ នៅតាមផ្លូវមានមនុស្សច្រើន អ្នកងាកទៅរកគេ។
+  also: [en-leave-me-alone]
+  find: stalker, stranger, behind, ដើរតាម, មនុស្សចម្លែក
+  since: 2026-12
+
+- id: en-someones-following-me
+  heading: ពេលមានគេរំខាន
+  en: Someone's following me
+  km: មានគេដើរតាមខ្ញុំ
+  ctx: 🌙 ចូលហាងសុំគេជួយ
+  dir: LS
+  band: 3
+  art: that-person-keeps-following-me
+  spk: f
+  note: និយាយហើយ សួរបន្តបានថា {Can I wait in here?} គឺសុំចាំនៅទីនេះបន្តិច
+  reply: Come in. You can wait here | ចូលមក ចាំនៅនេះសិនទៅ
+  reply_by: them
+  scene: អ្នករត់ចូលហាងកាហ្វេ ម្ចាស់ហាងបរទេសសួរថាកើតអី។ មនុស្សម្នាក់នៅពីក្រោយអ្នកពីរផ្លូវហើយ។
+  find: stalker, stranger, behind me, scared, ដើរតាមក្រោយ, ខ្លាច, សុំជួយ
+  since: 2026-12
+
+- id: en-is-this-guy-bothering-you
+  heading: ពេលមានគេរំខាន
+  en: Is this guy bothering you?
+  km: ម្នាក់ហ្នឹងមករំខានមែនទេ?
+  gloss: guy = ប្រុសម្នាក់
+  ctx: 💬 មានគេចូលមកជួយ
+  dir: L
+  band: 3
+  spk: m
+  note: គេសួរដើម្បីជួយអ្នក។ បើអត់មានបញ្ហាទេ ឆ្លើយថា {No, he's my friend}
+  reply: Yes. Can you stay with me? | បាទ/ចាស នៅជាមួយខ្ញុំសិនបានទេ?
+  find: harass, annoy, man, help, រំខាន, រឿង
+  since: 2026-12
+
+- id: en-that-man-touched-me
+  heading: ពេលមានគេរំខាន
+  en: That man touched me
+  km: ប្រុសម្នាក់ហ្នឹងមកប៉ះខ្លួនខ្ញុំ
+  gloss: which one = ម្នាក់ណា | man = ប្រុសម្នាក់
+  ctx: 🚨 ប្រាប់សន្តិសុខ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {touched} ឮដូច t។ មិនមែនកំហុសអ្នកទេ ប្រាប់គេភ្លាមទៅ
+  reply: Which one? Show me | ម្នាក់ណា? ចង្អុលប្រាប់ខ្ញុំមក
+  reply_by: them
+  scene: អ្នករត់ទៅរកសន្តិសុខបរទេស ចង្អុលទៅមនុស្សម្នាក់។ គេទើបលូកដៃមកលើខ្លួនអ្នក។
+  find: harass, grope, guard, security, ចាប់, ស្ទាប, រំលោភ
+  since: 2026-12
+
+- id: en-get-away-from-me
+  heading: ពេលមានគេរំខាន
+  en: Get away from me!
+  km: ចេញឲ្យឆ្ងាយពីខ្ញុំ!
+  ctx: ✋ នៅលើផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ពាក្យនេះខ្លាំង ទុកប្រើតែពេលអ្នកភ័យ ឬមានគ្រោះថ្នាក់
+  scene: យប់ហើយ មនុស្សស្រវឹងម្នាក់ដើរចូលមកកៀកអ្នក ហើយលូកដៃមក។ អ្នកប្រាប់ឲ្យឈប់ហើយ គេអត់ស្តាប់។
+  also: [en-please-dont-touch-me, en-leave-me-alone, en-stay-back]
+  find: back off, drunk, danger, go away, ថយចេញ, ស្រវឹង, កុំមកជិត
+  since: 2026-12
+
+- id: en-stay-back
+  heading: ប្រយ័ត្ន
+  en: Stay back!
+  km: កុំចូលទៅជិត!
+  gloss: stay = នៅ | back = ឲ្យឆ្ងាយ
+  ctx: ⚡ ខ្សែភ្លើងដាច់លើផ្លូវ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើចង់ប្រាប់មូលហេតុ បន្ថែមថា {That wire is live} គឺខ្សែហ្នឹងមានចរន្តភ្លើង
+  scene: ខ្សែភ្លើងដាច់ធ្លាក់លើចិញ្ចើមផ្លូវ។ ជនបរទេសម្នាក់ដើរតម្រង់ទៅរក អត់បានមើលទេ។
+  also: [en-watch-out, en-be-careful]
+  find: danger, power line, wire, electric, ខ្សែភ្លើង, ឆក់, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-i-smell-smoke
+  heading: មានអាសន្ន
+  en: I smell smoke
+  km: ធុំក្លិនផ្សែង
+  gloss: smoke = ផ្សែង
+  ctx: 🏢 នៅក្នុងអគារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{smoke} នៅទីនេះគឺផ្សែង។ បើគេសួរ {Do you smoke?} គឺសួរថាជក់បារីទេ"
+  reply: Me too. Let's go outside | ខ្ញុំក៏ធុំដែរ តោះចេញក្រៅ
+  reply_by: them
+  scene: អ្នកក្អក ខ្យល់ក្នុងបន្ទប់ដូចមានអីឆេះ តែមើលអត់ឃើញភ្លើងទេ។ មិត្តបរទេសនៅក្បែរ។
+  find: fire, burning, ភ្លើងឆេះ, ឆេះ, ក្លិន
+  since: 2026-12
+
+- id: en-she-just-fainted
+  heading: មានអាសន្ន
+  en: She just fainted
+  km: គាត់ទើបតែដួលសន្លប់
+  gloss: just = ទើបតែ
+  ctx: 🚑 មានគេរត់មកសួរ
+  dir: LS
+  band: 3
+  art: she-fainted
+  spk: f
+  note: ប្រុស ថា {He just fainted}
+  scene: គ្រូពេទ្យបរទេសម្នាក់រត់មកសួរថាកើតអី។ ស្ត្រីម្នាក់កំពុងឈរ ស្រាប់តែដួល ហៅអត់ឆ្លើយ។
+  find: passed out, unconscious, collapse, ខ្យល់គ, បាត់ស្មារតី
+  since: 2026-12
+
+- id: en-is-he-breathing
+  heading: មានអាសន្ន
+  en: Is he breathing?
+  km: គាត់នៅដកដង្ហើមទេ?
+  ctx: 🚑 តាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  art: is-he-still-breathing-q
+  spk: f
+  cue: 🚑 មានគេដួលសន្លប់
+  note: ពេលហៅសុំជួយ គេច្រើនសួរអញ្ចឹង។ គេក៏អាចសួរថា {Is he awake?} គឺនៅដឹងខ្លួនទេ
+  reply: Yes, but he won't wake up | នៅដក តែដាស់អត់ភ្ញាក់ទេ
+  find: unconscious, ambulance, alive, awake, សន្លប់, ដង្ហើម, ដឹងខ្លួន
+  since: 2026-12
+
+- id: en-shes-bleeding-a-lot
+  heading: មានអាសន្ន
+  en: She's bleeding a lot
+  km: គាត់ហូរឈាមច្រើនណាស់
+  gloss: a lot = ច្រើន | with = ដោយប្រើ | clean = ស្អាត
+  ctx: 🚑 តាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រុស ថា {He's bleeding a lot}
+  reply: Press on it with a clean cloth | យកក្រណាត់ស្អាតសង្កត់ពីលើ
+  reply_by: them
+  scene: គ្លីនិកសួរតាមទូរស័ព្ទថាស្ត្រីដែលដួលម៉ូតូម៉េចហើយ។ អាវដែលរុំជើងគាត់ទទឹកក្រហមអស់។
+  find: blood, cut, wound, injury, ចេញឈាម, របួស, មុត
+  since: 2026-12
+
+- id: en-stay-on-the-line
+  heading: មានអាសន្ន
+  en: Stay on the line, please
+  km: កុំទាន់បិទទូរស័ព្ទណា
+  gloss: stay = នៅ | on the line = លើខ្សែទូរស័ព្ទ
+  ctx: 📱 កំពុងហៅសុំជួយ
+  dir: L
+  band: 4
+  spk: f
+  note: "{line} នៅទីនេះគឺខ្សែទូរស័ព្ទ មិនមែនតម្រង់ជួរទេ។ ពេលអ្នកតេទៅធនាគារ គេក៏និយាយអញ្ចឹងដែរ"
+  reply: OK, I'm still here | បាទ/ចាស ខ្ញុំនៅស្តាប់
+  find: don't hang up, phone, call, hold, កុំដាក់ទូរស័ព្ទ, រង់ចាំ
+  since: 2026-12
+
+- id: en-lets-move-off-the-road
+  heading: ពេលបុកគ្នា
+  en: Let's move off the road
+  km: តោះ ចូលគែមផ្លូវសិន
+  gloss: move off = ចេញពី
+  ctx: 🛵 ក្រោយបុកគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយអញ្ចឹងតែពេលអត់មានអ្នកណារបួសធ្ងន់
+  scene: អ្នកនិងជនបរទេសម្នាក់ប៉ះម៉ូតូគ្នាតិចតួច ឈរជជែកកណ្តាលផ្លូវ។ ឡានពីក្រោយស៊ីផ្លេឥតឈប់។
+  chunks: Let's move | off the road
+  find: crash, side of the road, traffic, ចិញ្ចើម, ចំហៀងផ្លូវ, ចរាចរណ៍
+  since: 2026-12
+
+- id: en-take-a-picture-first
+  heading: ពេលបុកគ្នា
+  en: Take a picture first
+  km: ថតរូបទុកសិន
+  gloss: take a picture = ថតរូប | first = ជាមុនសិន
+  ctx: 📱 ក្រោយបុកគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុងពាក្យ {first} មាន s និង t។ បើអានធ្លាក់អស់ គេស្តាប់អត់បាន
+  scene: ជនបរទេសម្នាក់ត្រូវឡានគេបុកកៀនម៉ូតូ។ គាត់ហៀបនឹងរុញម៉ូតូចេញ ហើយអត់មានអីជាភស្តុតាងទេ។
+  find: photo, proof, evidence, crash, ភស្តុតាង, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-was-turning-when-he-hit-me
+  heading: ពេលបុកគ្នា
+  en: I was turning when he hit me
+  km: ខ្ញុំកំពុងបត់ ស្រាប់តែគាត់មកបុកខ្ញុំ
+  gloss: when = ពេល
+  ctx: 🚓 ប្រាប់ថារឿងកើតម៉េច
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រាប់ថាកំពុងធ្វើអីពេលមានរឿង៖ {I was turning} {I was waiting} {I was sleeping}
+  scene: អ្នកជិតខាងបរទេសសួរថាបុកគ្នាម៉េច។ អ្នកកំពុងបង្វែរចង្កូតទៅឆ្វេង ម៉ូតូមួយមកពីក្រោយ។
+  chunks: I was turning | when he hit me
+  find: accident, crash, what happened, turn, គ្រោះថ្នាក់, បុក, បត់
+  since: 2026-12
+
+- id: en-did-you-get-the-plate-number
+  heading: ពេលបុកគ្នា
+  en: Did you get the plate number?
+  km: មើលស្លាកលេខទាន់ទេ?
+  gloss: get = មើលទាន់ | only = តែ | last = ខាងចុង
+  ctx: 🚗 អ្នកបុករត់បាត់
+  dir: LS
+  band: 4
+  spk: m
+  note: "{get} នៅទីនេះគឺមើលទាន់ ឬកត់ទាន់ មិនមែនបានយកស្លាកទេ"
+  reply: Only the last two numbers | មើលទាន់តែលេខពីរខាងចុង
+  scene: ឡានមួយបុកកង់ជនបរទេស ហើយបើករត់បាត់។ អ្នកចង់ជួយគាត់ប្តឹងប៉ូលិស។
+  find: license plate, hit and run, car, ផ្លាកលេខ, លេខឡាន, បុករត់
+  since: 2026-12
+
+- id: en-ill-pay-for-the-damage
+  heading: ពេលបុកគ្នា
+  en: I'll pay for the damage
+  km: ខូចអី ខ្ញុំសងឲ្យ
+  gloss: pay for = សងថ្លៃ | damage = ការខូចខាត
+  ctx: 🛵 ក្រោយបុកគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{damage} សង្កត់សំឡេងលើព្យាង្គទីមួយ។ និយាយតែពេលអ្នកពិតជាខុស"
+  scene: អ្នកថយម៉ូតូ ទៅប៉ះភ្លើងក្រោយឡានជនបរទេសបែក។ អ្នកដឹងថាខ្លួនឯងខុស។
+  chunks: I'll pay | for the damage
+  find: broke, fix, repair, crash, ជួសជុល, ខូចខាត, សងថ្លៃ
+  since: 2026-12
+
+- id: en-settle-how-much-do-you-want
+  heading: ពេលបុកគ្នា
+  en: How much do you want?
+  km: ចង់បានប៉ុន្មាន?
+  ctx: 🛵 គេបុកម៉ូតូអ្នក
+  dir: L
+  band: 4
+  spk: m
+  note: គេចង់ដោះស្រាយគ្នានៅកន្លែងហ្នឹង។ គេក៏អាចថា {Can we just settle this here?}
+  reply: $20 for the light | ថ្លៃអំពូលភ្លើង 20 ដុល្លារ
+  find: settle, compensation, crash, repair, សំណង, ដោះស្រាយ, ខូច
+  since: 2026-12
+
+- id: en-i-saw-the-whole-thing
+  heading: ពេលបុកគ្នា
+  en: I saw the whole thing
+  km: ខ្ញុំឃើញតាំងពីដើមដល់ចប់
+  gloss: saw = ឃើញ
+  ctx: 👀 គេប្រកែកគ្នា
+  dir: LS
+  band: 4
+  spk: f
+  note: បើអ្នកអត់បានឃើញទេ ប្រាប់ត្រង់ៗថា {I didn't see anything}
+  reply: Can you tell the police? | ជួយប្រាប់ប៉ូលិសបានទេ?
+  reply_by: them
+  scene: អ្នកបើកឡានដែលបុកកង់ជនបរទេសថាគាត់អត់ខុស។ អ្នកអង្គុយហាងកាហ្វេ មើលទៅចំកន្លែងហ្នឹង។
+  find: witness, crash, police, សាក្សី, បានឃើញ
+  since: 2026-12
+
+- id: en-dont-walk-home-alone
+  heading: ប្រយ័ត្ន
+  en: Don't walk home alone
+  km: កុំដើរទៅផ្ទះម្នាក់ឯងណា
+  gloss: home = ទៅផ្ទះ | get = ហៅ
+  ctx: 🌙 មុនគេចេញទៅ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចង់ជួយគេបន្ថែម ថា {I'll call you a tuk-tuk}
+  reply: OK, I'll get a tuk-tuk | អូខេ ខ្ញុំហៅតុកតុក
+  reply_by: them
+  scene: កណ្តាលអធ្រាត្រហើយ មិត្តបរទេសថាផ្ទះគាត់នៅជិត ដើរតែដប់ប្រាំនាទី។ ផ្លូវងងឹត អត់មានមនុស្ស។
+  also: [en-bar-tuk-tuk]
+  find: night, dark, safe, danger, យប់, ងងឹត, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-can-you-walk-with-me
+  heading: ប្រយ័ត្ន
+  en: Can you walk with me?
+  km: ដើរទៅជាមួយខ្ញុំបន្តិចបានទេ?
+  gloss: are you = អ្នក
+  ctx: 🌙 អត់ហ៊ានទៅម្នាក់ឯង
+  dir: LS
+  band: 3
+  art: come-with-me-q
+  spk: f
+  note: សំឡេង l ក្នុងពាក្យ {walk} អត់អានទេ។ បើឲ្យឮ r គេច្រឡំជា {work} គឺធ្វើការ
+  reply: Sure. Where are you parked? | បាន។ ចតនៅឯណា?
+  reply_by: them
+  scene: កន្លែងចតម៉ូតូងងឹត មានគេឈរនៅហ្នឹង។ មិត្តរួមការងារបរទេសក៏ហៀបចេញដែរ។
+  find: night, scared, dark, parking, ជូនទៅ, ខ្លាច, ងងឹត
+  since: 2026-12
+
+- id: en-are-you-ok-to-drive
+  heading: ប្រយ័ត្ន
+  en: Are you OK to drive?
+  km: បើកឡានទៅរួចទេ?
+  gloss: OK = អាច | to drive = បើកឡានទៅ | it = ឡាន
+  ctx: 🍺 មុនគេចេញទៅ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេជិះម៉ូតូ ថា {Are you OK to ride?}។ បើគេស្រវឹង ប្រាប់ថា {Let's get a tuk-tuk}
+  reply: No, I'll leave it here | អត់ទេ ខ្ញុំទុកឡាននៅនេះសិន
+  scene: មិត្តបរទេសរកសោឡានក្នុងហោប៉ៅ។ ញ៉ាំការមិញ គេផឹកបៀរបួនកំប៉ុង។
+  also: [en-bar-tuk-tuk]
+  find: drunk, tired, beer, ride, ស្រវឹង, បើកបរ, ងងុយ
+  since: 2026-12
+
+- id: en-that-street-isnt-safe
+  heading: ប្រយ័ត្ន
+  en: That street isn't safe at night
+  km: ផ្លូវហ្នឹង យប់ៗអត់មានសុវត្ថិភាពទេ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់ផ្លូវផ្សេងបន្តថា {Take the main road} គឺទៅតាមផ្លូវធំ
+  scene: ជនបរទេសចង់ដើរកាត់ផ្លូវតូចមួយម៉ោងដប់មួយយប់។ ទីហ្នឹងចោរឆក់ញឹកញាប់។
+  chunks: That street | isn't safe | at night
+  find: danger, dark, thief, road, ចោរ, គ្រោះថ្នាក់, ងងឹត
+  since: 2026-12
+
+- id: en-dont-run-walk-slowly
+  heading: ប្រយ័ត្ន
+  en: Don't run. Walk slowly.
+  km: កុំរត់ ដើរយឺតៗ
+  ctx: 🐕 ឆ្កែព្រុស
+  dir: S
+  band: 4
+  spk: m
+  scene: ឆ្កែបីក្បាលព្រុសដាក់ជនបរទេសម្នាក់ គាត់ហៀបស្ទុះចេញ។ អ្នកស្គាល់ឆ្កែហ្នឹង។
+  also: [en-dont-worry]
+  find: dog, bite, bark, scared, ឆ្កែខាំ, ខ្លាចឆ្កែ
+  since: 2026-12
+
+- id: en-just-ignore-him
+  heading: ជួយគេ
+  en: Just ignore him
+  km: កុំខ្វល់ពីគេអី
+  ctx: 🍺 មនុស្សស្រវឹងស្រែកដាក់
+  dir: LS
+  band: 3
+  art: never-mind-him
+  spk: m
+  note: មនុស្សស្រី ថា {Just ignore her}
+  scene: មនុស្សស្រវឹងម្នាក់ស្រែកពីម្ខាងផ្លូវមក។ មិត្តបរទេសហៀបនឹងស្រែកតបទៅវិញ។
+  find: drunk, don't listen, fight, shout, កុំតប, មនុស្សស្រវឹង, កុំយកចិត្តទុកដាក់
+  since: 2026-12
+
+- id: en-please-delete-that-photo
+  heading: ពេលមានគេរំខាន
+  en: Please delete that photo
+  km: សុំលុបរូបហ្នឹងចេញ
+  gloss: that = ហ្នឹង
+  ctx: 📷 ជាមួយជនបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេកំពុងថតវីដេអូ ថា {Please don't film me}
+  scene: ជនបរទេសម្នាក់ថតមុខកូនអ្នកនៅផ្សារ អត់បានសុំសិនទេ។ អ្នកអត់ចង់ឲ្យគេទុកក្នុងទូរស័ព្ទ។
+  find: picture, video, film, privacy, ថតរូប, ថតកូន, វីដេអូ
+  since: 2026-12
+
+- id: en-dont-send-pictures-like-that
+  heading: ពេលមានគេរំខាន
+  en: Don't send me pictures like that
+  km: កុំផ្ញើរូបបែបហ្នឹងមកខ្ញុំ
+  gloss: me = មកខ្ញុំ | like that = បែបហ្នឹង
+  ctx: 📱 ឆាតជាមួយមនុស្សអត់ស្គាល់
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយម្តងបានហើយ រួចប្លុកគេទៅ អត់បាច់ពន្យល់ទេ
+  scene: មនុស្សអត់ស្គាល់ម្នាក់ឆាតមក។ ស្រាប់តែគេផ្ញើរូបអាសអាភាសមកអ្នក។
+  also: [en-leave-me-alone, en-please-stop]
+  chunks: Don't send me | pictures like that
+  find: block, chat, message, photo, ឆាត, ប្លុក, រូបអាសអាភាស
+  since: 2026-12
+
+- id: en-call-your-bank-right-away
+  heading: គេបោក ឬអត់សងលុយ
+  en: Call your bank right away
+  km: តេទៅធនាគារភ្លាមទៅ
+  gloss: call = តេទៅ
+  ctx: 💳 មិត្តបាត់កាបូបលុយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{right away} គឺភ្លាមៗ ឥឡូវហ្នឹង។ អត់ទាក់ទងនឹងខាងស្តាំទេ"
+  scene: កាបូបលុយមិត្តបរទេសបាត់មួយម៉ោងហើយ មានកាតពីរនៅក្នុងហ្នឹង។ គាត់នៅអង្គុយរកក្នុងកាបូបធំ។
+  chunks: Call your bank | right away
+  find: card, stolen, block, lost wallet, កាតបាត់, បិទកាត, ABA
+  since: 2026-12
+
+- id: en-you-need-to-call-your-embassy
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: You need to call your embassy
+  km: ត្រូវតេទៅស្ថានទូតប្រទេសខ្លួន
+  gloss: call = តេទៅ
+  ctx: 🛂 ជនបរទេសសុំយោបល់
+  dir: S
+  band: 4
+  spk: m
+  note: "{embassy} គឺស្ថានទូត។ សង្កត់សំឡេងលើព្យាង្គទីមួយ"
+  scene: ជនបរទេសម្នាក់បាត់លិខិតឆ្លងដែន ថ្ងៃសុក្រត្រូវឡើងយន្តហោះ។ គាត់អត់ដឹងទៅរកអ្នកណាធ្វើថ្មី។
+  chunks: You need | to call | your embassy
+  find: lost passport, foreigner, consulate, បាត់ប៉ាស្ព័រ, លិខិតឆ្លងដែន
+  since: 2026-12
+
+- id: en-i-need-a-police-report
+  heading: បាត់ ឬភ្លេចឥវ៉ាន់
+  en: I need a police report
+  km: ខ្ញុំត្រូវការលិខិតបញ្ជាក់ពីប៉ូលិស
+  ctx: 👮 ក្រោយបាត់ឥវ៉ាន់
+  dir: L
+  band: 4
+  spk: m
+  note: គេត្រូវការក្រដាសនេះឲ្យក្រុមហ៊ុនធានារ៉ាប់រង ឬស្ថានទូត
+  reply: I'll go with you | ចាំខ្ញុំទៅជាមួយ
+  find: stolen, insurance, paper, station, ប្តឹង, បាត់ឥវ៉ាន់, ធានារ៉ាប់រង
+  since: 2026-12
+
+- id: en-is-this-really-you
+  heading: គេបោក ឬអត់សងលុយ
+  en: Is this really you?
+  km: ហ្នឹងអ្នកឯងមែនអត់?
+  gloss: really = មែនៗ
+  ctx: 📱 មិត្តឆាតមកប្លែកៗ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេអត់ហ៊ានឲ្យតេទៅ ឬនិយាយតែរឿងលុយ អាចជាចោរប្រើគណនីមិត្តអ្នក
+  reply: Yes, it's me. Call me | មែន ខ្ញុំហ្នឹង តេមក
+  reply_by: them
+  scene: គណនីមិត្តបរទេសឆាតមក ពាក្យសម្តីអត់ដូចធម្មតាទេ ហើយសុំខ្ចីលុយភ្លាមៗ។ អ្នកចាប់ផ្តើមសង្ស័យ។
+  find: fake account, scam, chat, friend, គណនីក្លែងក្លាយ, បោក, ខ្ចីលុយ
+  since: 2026-12
+
+- id: en-wallet-stolen-send-me-money
+  heading: គេបោក ឬអត់សងលុយ
+  en: My wallet got stolen. Can you send me money?
+  km: គេលួចកាបូបលុយខ្ញុំ វេរលុយឲ្យខ្ញុំសិនបានទេ?
+  gloss: send me = ផ្ញើឲ្យខ្ញុំ | first = សិន
+  ctx: 📱 សារពីគណនីមិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: អ្នកបោកច្រើនប្រើឈ្មោះមិត្តយើង។ ស្តាប់សំឡេងគេសិន ចាំវេរ
+  reply: Can you call me first? | តេមកខ្ញុំសិនបានទេ?
+  find: scam, fake friend, transfer, borrow, បោក, ខ្ចីលុយ, ផ្ញើលុយ
+  since: 2026-12
+
+- id: en-your-account-will-be-closed-today
+  heading: គេបោក ឬអត់សងលុយ
+  en: Your account will be closed today
+  km: គណនីរបស់អ្នកនឹងត្រូវបិទនៅថ្ងៃនេះ
+  gloss: will be = នឹងត្រូវ
+  ctx: 📱 សារពីលេខអត់ស្គាល់
+  dir: L
+  band: 3
+  spk: f
+  note: អ្នកបោកចង់ឲ្យអ្នកភ័យ ហើយចុចលីង។ កុំចុចអី កុំតេលេខក្នុងសារ។ តេលេខក្នុងកម្មវិធីធនាគារ ឬលើកាតវិញ
+  find: scam, bank, link, fake message, បោក, ធនាគារ, លីង
+  since: 2026-12
+
+- id: en-i-got-ripped-off
+  heading: គេបោក ឬអត់សងលុយ
+  en: I got ripped off
+  km: ខ្ញុំត្រូវគេបោកហើយ
+  ctx: 😤 ជនបរទេសរអ៊ូ
+  dir: L
+  band: 3
+  art: ripped-off
+  spk: m
+  note: "{rip off} ធម្មតាគឺហែកចេញ តែនៅទីនេះគឺគេយកថ្លៃហួសហេតុ"
+  reply: Oh no! How much did you pay? | អូ! អស់ប៉ុន្មាន?
+  find: overcharged, expensive, cheat, tourist price, យកថ្លៃ, ថ្លៃពេក, កាប់ក្បាល
+  since: 2026-12
+  gloss: oh no = អូ
+
+- id: en-you-said-youd-pay-today
+  heading: គេបោក ឬអត់សងលុយ
+  en: You said you'd pay today
+  km: ក្រែងថាឲ្យលុយថ្ងៃនេះ
+  gloss: said = ថា
+  ctx: 💬 ដល់ថ្ងៃកំណត់
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយធម្មតាៗ កុំឲ្យដូចខឹង។ ចង់ឲ្យទន់ជាងនេះ ចាប់ផ្តើមថា {Sorry, but}
+  reply: Sorry! Can I pay you next week? | សុំទោស! អាទិត្យក្រោយឲ្យបានទេ?
+  reply_by: them
+  scene: ជនបរទេសសន្យាឲ្យលុយថ្លៃជួសជុលថ្ងៃសុក្រ។ ល្ងាចសុក្រហើយ នៅតែស្ងាត់។
+  also: [en-havent-been-paid-yet]
+  find: money, late, promise, owe, សន្យា, បើកលុយ, សងលុយ
+  since: 2026-12
+
+- id: en-you-still-owe-me-20
+  heading: គេបោក ឬអត់សងលុយ
+  en: You still owe me $20
+  km: នៅជំពាក់ខ្ញុំ 20 ដុល្លារទៀត
+  gloss: right = មែនហើយ
+  ctx: 💬 គេឲ្យលុយអត់គ្រប់
+  dir: LS
+  band: 3
+  art: still-owe-me
+  spk: m
+  note: "{owe} អានដូច {oh}។ ជាមួយមិត្តភក្តិ ថា {I think you still owe me $20} ស្តាប់ទៅទន់ជាង"
+  reply: Oh, right! Here you go | អូ មែនហើយ! នេះណា
+  reply_by: them
+  scene: មិត្តបរទេសធ្វើដូចសងលុយអ្នករួចអស់។ គេខ្ចី 50 ដុល្លារ សងមកតែ 30។
+  find: debt, pay back, borrow, lend, ខ្ចីលុយ, សងលុយ, លុយខ្វះ
+  since: 2026-12
+
+- id: en-this-is-ridiculous
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: This is ridiculous!
+  km: ហួសហេតុពេកហើយ!
+  ctx: 😤 គេចាំយូរ
+  dir: L
+  band: 3
+  spk: m
+  note: គេខឹងនឹងរឿង មិនមែនខឹងនឹងអ្នកទេ។ កុំសើច ទោះភ័យក៏ដោយ គេអាចយល់ច្រឡំ
+  reply: I'm sorry. Let me help | សុំទោស ចាំខ្ញុំជួយ
+  find: angry, complain, wait, unacceptable, ខឹង, រអ៊ូ, អត់សម
+  since: 2026-12
+
+- id: en-sorry-i-lost-my-temper
+  heading: ភ្ញៀវអត់ពេញចិត្ត
+  en: Sorry I lost my temper
+  km: សុំទោស មិញហ្នឹងខ្ញុំខឹងពេក
+  gloss: OK = អត់អីទេ
+  ctx: 😌 គេត្រឡប់មកវិញ
+  dir: L
+  band: 4
+  spk: m
+  note: "{temper} គឺចរិតឆាប់ខឹង។ {lose my temper} គឺទប់កំហឹងអត់បាន មិនមែនបាត់អីទេ"
+  reply: It's OK. I understand | អត់អីទេ ខ្ញុំយល់
+  find: angry, apologize, shout, ខឹង, ស្រែក, សុំទោស
+  since: 2026-12

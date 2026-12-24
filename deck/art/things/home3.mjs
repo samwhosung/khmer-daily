@@ -1,0 +1,17 @@
+export default {
+  mirror: '<path fill="var(--paper)" d="M-4 8H4L7 25Q8 30 3 30H-3Q-8 30-7 25Z"/><ellipse fill="FILL" cx="0" cy="-10" rx="18" ry="20"/><path stroke="CONTRAST" d="M-8-8L2-20M-2 1L9-12"/>',
+  chair: '<path d="M-15 10L-19 29M15 10L19 29M-14-14V4M14-14V4"/><path fill="var(--paper)" d="M-13-29H13Q18-29 18-24V-18Q18-13 13-13H-13Q-18-13-18-18V-24Q-18-29-13-29Z"/><rect fill="FILL" x="-23" y="1" width="46" height="12" rx="5"/>',
+  hammock: '<path d="M-15 29C-20 14-20-2-17-17Q-27-24-30-9M-17-17Q-20-29-8-29M-17-17Q-5-22-2-9M28-22V29"/><path fill="FILL" d="M-18 0C-6 13 15 12 28-9C29 28-14 32-18 0Z"/>',
+  plug: '<path d="M-9-16V-29M9-16V-29M0 14C0 30 22 30 26 16"/><path fill="FILL" d="M-17-16H17V-6C17 6 10 14 0 14S-17 6-17-6Z"/>',
+  charger: '<path d="M-24-18V-28M-11-18V-28M-17 10C-17 34 18 34 18 14V6"/><rect fill="FILL" x="-30" y="-18" width="26" height="28" rx="6"/><path fill="var(--paper)" d="M12-27H24V-12H12Z"/><rect fill="FILL" x="8" y="-14" width="20" height="21" rx="4"/>',
+  mosquitonet: '<path d="M0-30V-23"/><path fill="var(--paper)" d="M-10-23H10C11-6 27 0 28 28H-28C-27 0-11-6-10-23Z"/><path sw="4.5" d="M-3-14Q-4-7-8-3M3-14Q4-7 8-3"/><path d="M-14 19V28M14 19V28"/><rect fill="var(--paper)" x="-15" y="4" width="13" height="10" rx="4"/><rect fill="FILL" x="-18" y="10" width="36" height="10" rx="2"/>',
+  mosquito: '<path sw="4.5" d="M-19 2L-29 22M-5 4L-13 14L-11 28M4 5L12 15L10 28"/><path fill="FILL" d="M-6-3C-18-14-16-27-7-29C1-25 2-13-3-3Z"/><path fill="FILL" d="M-4-3C-1-18 13-27 25-23C25-11 12-2-4-3Z"/><path fill="var(--ink)" d="M-9-3C6-4 21 2 28 14C15 13 3 8-9 3Z"/><circle fill="var(--ink)" cx="-16" cy="0" r="6"/>',
+  spray: '<path d="M-6-14C-6-7-9-5-14-3"/><path fill="FILL" d="M0-10H13C13-2 21 0 21 10V25Q21 29 17 29H-7Q-11 29-11 25V10C-11 0 0-2 0-10Z"/><path fill="var(--paper)" d="M-11-29H9Q19-29 19-20V-11H-1V-18H-11Z"/><path d="M-20-24H-20.100M-28-30H-28.100M-28-18H-28.100"/>',
+  iron: '<path fill="FILL" d="M28 13H-28C-26-5-12-11 6-11H22Z"/><path d="M-9-10C-9-21-3-26 6-26H16Q25-26 23-11M-28 24H28"/>',
+  toothbrush: '<g transform="translate(5 2) rotate(45)"><path fill="var(--paper)" d="M-33-8H-11V2H-33Z"/><path fill="FILL" d="M-32-8C-37-15-29-20-22-18Q-17-17-15-21C-10-18-8-13-11-8Z"/><path fill="FILL" d="M-31 1H-8C-2 1 2-1 8-1H26Q32-1 32 5T26 11H8C2 11-2 9-8 9H-31Q-35 9-35 5T-31 1Z"/></g>',
+  soap: '<path fill="FILL" d="M-18 2H18Q29 2 29 12V17Q29 28 18 28H-18Q-29 28-29 17V12Q-29 2-18 2Z"/><path stroke="CONTRAST" d="M-14 15H14"/><circle fill="var(--paper)" cx="13" cy="-17" r="11"/><circle fill="var(--paper)" cx="-12" cy="-11" r="6"/><path d="M-10-28H-10.100"/>',
+  towel: '<path fill="FILL" d="M8-23H20V10H8Z"/><path fill="FILL" d="M-20-23H11V28H-20Z"/><path stroke="CONTRAST" d="M-16 9H7M-16 18H7"/><path d="M-29-23H29M-29-28V-18M29-28V-18"/>',
+  basket: '<path d="M-20-4C-20-38 20-38 20-4"/><path fill="FILL" d="M-25 0H25L20 25Q19 29 15 29H-15Q-19 29-20 25Z"/><path stroke="CONTRAST" sw="4.5" d="M-18 15H18M-8 7V23M8 7V23"/><rect fill="var(--paper)" x="-29" y="-7" width="58" height="10" rx="5"/>',
+  stairs: '<path d="M-21 18V-2L21-29V-8M-7 9V-11M7 0V-20"/><path fill="FILL" d="M-28 28V19H-14V10H0V1H14V-8H28V28Z"/>',
+  box: '<path fill="FILL" d="M0-29L27-15V14L0 29L-27 14V-15Z"/><path d="M-27-15L0-1L27-15M0-1V29"/><path stroke="CONTRAST" d="M-10-20L13.500-8V5"/>',
+}

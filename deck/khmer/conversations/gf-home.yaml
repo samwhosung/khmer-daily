@@ -1,0 +1,268 @@
+- id: dlg-gf-dinner-plan
+  title: What do you want to eat?
+  ctx: 🏠 late afternoon at home
+  band: 2
+  lines:
+    - who: roommate
+      spk: f
+      km: យប់ នេះ ចង់ ញ៉ាំ អី?
+      en: What do you want for dinner?
+      gloss: {នេះ: this, អី: what}
+    - who: you
+      spk: m
+      km: អី ក៏ បាន
+      en: Anything is fine.
+      gloss: {អី: anything, ក៏: also, បាន: OK}
+    - who: roommate
+      spk: f
+      km: ប្រាប់ មក! សម្ល ម្ជូរ ឬ ត្រី អាំង?
+      en: Just tell me! Sour soup or grilled fish?
+      gloss: {មក: "(to me)", សម្ល: soup}
+    - who: you
+      spk: m
+      km: ត្រី អាំង
+      en: Grilled fish.
+    - who: roommate
+      spk: f
+      km: ចឹង បង ទៅ ទិញ ត្រី ទៅ
+      en: Then you go buy the fish.
+      gloss: {ចឹង: then, បង: you}
+
+- id: dlg-gf-long-day
+  title: "[Her|Your] long day"
+  ctx: 🛵 [she's|you're] just home from work
+  band: 4
+  topic: partner
+  lines:
+    - who: you
+      spk: m
+      km: ថ្ងៃ នេះ ហត់ ទេ អូន?
+      en: Was today tiring, babe?
+      gloss: {នេះ: this, ទេ: "?", អូន: you (babe)}
+      cue: Ask how her day at work went.
+    - who: her
+      spk: f
+      km: ហត់ ណាស់, ភ្ញៀវ ច្រើន ពេក
+      en: So tired. Too many customers.
+      gloss: {ណាស់: so, ភ្ញៀវ: customers}
+    - who: you
+      spk: m
+      km: មក, បង ច្របាច់ ឲ្យ
+      en: Come here, I'll give you a massage.
+      gloss: {បង: I, ច្របាច់: massage, ឲ្យ: for you}
+      cue: Offer to rub her tired shoulders.
+    - who: her
+      spk: f
+      km: បង ល្អ ណាស់… ចង់ បាន អី?
+      en: You're so good to me… What do you want?
+      gloss: {បង: you, ល្អ: good (to me), ណាស់: so, បាន: "(to get)", អី: what}
+  woman:  # the same lines, and she is the one who's asked
+    lines:
+      - who: him
+        spk: m
+        km: ថ្ងៃ នេះ ហត់ ទេ អូន?
+        en: Was today tiring, babe?
+        gloss: {នេះ: this, ទេ: "?", អូន: you (babe)}
+      - who: you
+        spk: f
+        km: ហត់ ណាស់, ភ្ញៀវ ច្រើន ពេក
+        en: So tired. Too many customers.
+        gloss: {ណាស់: so, ភ្ញៀវ: customers}
+      - who: him
+        spk: m
+        km: មក, បង ច្របាច់ ឲ្យ
+        en: Come here, I'll give you a massage.
+        gloss: {បង: I, ច្របាច់: massage, ឲ្យ: for you}
+      - who: you
+        spk: f
+        km: បង ល្អ ណាស់… ចង់ បាន អី?
+        en: You're so good to me… What do you want?
+        gloss: {បង: you, ល្អ: good (to me), ណាស់: so, បាន: "(to get)", អី: what}
+
+- id: dlg-gf-k-drama
+  title: The Korean drama
+  ctx: 📺 on a friend's couch, evening
+  band: 3
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: មើល អី ហ្នឹង?
+      en: What are you watching?
+      gloss: {មើល: watch, អី: what, ហ្នឹង: right now}
+      cue: Ask your friend about the show on TV.
+    - who: friend
+      spk: f
+      km: រឿង កូរ៉េ, ស្ងៀម សិន!
+      en: A Korean drama. Shh!
+      gloss: {រឿង: drama, កូរ៉េ: Korean}
+    - who: you
+      spk: m
+      km: ម៉េច ក៏ យំ?
+      en: Why are you crying?
+      gloss: {ម៉េច: why, ក៏: "(then)"}
+      cue: Your friend is in tears. Find out why.
+    - who: friend
+      spk: f
+      km: គាត់ ស្លាប់ ហើយ… អាណិត ណាស់
+      en: He died… poor thing.
+      gloss: {គាត់: he, ណាស់: so much}
+    - who: you
+      spk: m
+      km: មួយ ភាគ ទៀត សិន ចាំ ដេក!
+      en: One more episode, then bed!
+      gloss: {ទៀត: more, ចាំ: then}
+      cue: Three hours later your friend is yawning, and you have to know what happens next.
+
+- id: dlg-gf-laundry-rain
+  title: Rain on the laundry
+  ctx: 🏠 a shout from the kitchen
+  band: 3
+  lines:
+    - who: host sister
+      spk: f
+      km: បង! ភ្លៀង ហើយ! ប្រមូល ខោ អាវ ផង
+      en: Hey! It's raining! Please bring the laundry in!
+      gloss: {បង: hey (you), ហើយ: "(now)", ប្រមូល: bring in, អាវ: shirt, ផង: please}
+    - who: you
+      spk: m
+      km: អើ, ចាំ បន្តិច
+      en: Yes, wait a moment.
+      gloss: {ចាំ: wait}
+    - who: host sister
+      spk: f
+      km: ឆាប់ៗ! កុំ ឲ្យ ទទឹក!
+      en: Quick! Don't let it get wet!
+      gloss: {ឲ្យ: let}
+    - who: you
+      spk: m
+      km: យឺត ហើយ, ទទឹក ជោក អស់ ហើយ
+      en: Too late, it's all soaked.
+      gloss: {យឺត: late, អស់: all}
+      cue: The rain beat you to it. Break the news.
+  find: "bring the washing in"
+
+- id: dlg-gf-how-much
+  title: How much do you love me?
+  ctx: 🌙 lights off, almost asleep
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|you]"
+      spk: f
+      km: បង ស្រលាញ់ អូន ទេ?
+      en: Do you love me?
+      gloss: {បង: you, អូន: me, ទេ: "?"}
+    - who: "[you|him]"
+      spk: m
+      km: ស្រលាញ់ ណាស់
+      en: Very much.
+      gloss: {ណាស់: very much}
+    - who: "[her|you]"
+      spk: f
+      km: ស្រលាញ់ ប៉ុណ្ណា?
+      en: How much?
+    - who: "[you|him]"
+      spk: m
+      km: ស្រលាញ់ ជាង ជីវិត
+      en: I love you more than life.
+    - who: "[her|you]"
+      spk: f
+      km: មាត់ ផ្អែម! ដេក ទៅ
+      en: Smooth talker! Go to sleep.
+      gloss: {ដេក: sleep, ទៅ: go on}
+  note: "{មាត់ ផ្អែម} (sweet mouth) = smooth talker."
+
+- id: dlg-gf-who-likes
+  title: Who's that girl?
+  ctx: 📱 [she picks up your|you pick up his] phone
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|you]"
+      spk: f
+      km: ស្រី ណា ហ្នឹង?
+      en: Who's that girl?
+      gloss: {ស្រី: girl, ណា: which, ហ្នឹង: that}
+    - who: "[you|him]"
+      spk: m
+      km: មិត្ត ធម្មតា ទេ
+      en: Just a friend.
+      gloss: {ធម្មតា: ordinary, ទេ: just}
+    - who: "[her|you]"
+      spk: f
+      km: ម៉េច ក៏ ឡាយ រូប បង រាល់ ថ្ងៃ?
+      en: Then why does she like your photos every day?
+      gloss: {ម៉េច: why, ក៏: "(then)", រូប: photo, បង: your}
+    - who: "[you|him]"
+      spk: m
+      km: បង អត់ ដឹង ទេ!
+      en: I don't know!
+      gloss: {បង: I, ដឹង: know, ទេ: "(not)"}
+    - who: "[her|you]"
+      spk: f
+      km: អូ… គាត់ ឡាយ រូប អូន ដែរ!
+      en: Oh… she likes my photos too!
+      gloss: {គាត់: she, រូប: photo, អូន: my, ដែរ: too}
+
+- id: dlg-gf-sulking
+  title: "[She's|You're] not mad. [She says|So you say]."
+  ctx: 😶 [she's|you've] gone very quiet
+  band: 3
+  topic: partner
+  lines:
+    - who: you
+      spk: m
+      km: ខឹង បង មែន?
+      en: You're mad at me, aren't you?
+      gloss: {ខឹង: angry (at), បង: me, មែន: "right?"}
+      cue: Ask if she's upset with you.
+    - who: her
+      spk: f
+      km: អត់ ទេ
+      en: No.
+      gloss: {អត់: "no", ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ចឹង ម៉េច ក៏ អត់ និយាយ?
+      en: Then why aren't you talking?
+      gloss: {ចឹង: so, ម៉េច: why, ក៏: "(then)", និយាយ: talk}
+    - who: her
+      spk: f
+      km: បង ដឹង ខ្លួនឯង!
+      en: You know why!
+      gloss: {បង: you, ដឹង: know, ខ្លួនឯង: yourself}
+    - who: you
+      spk: m
+      km: បង សុំ ទោស ណា អូន
+      en: I'm sorry, babe, OK?
+      gloss: {បង: I, សុំ: ask for, ណា: "OK?", អូន: you (babe)}
+  woman:  # the same lines, and she is the one who's asked
+    lines:
+      - who: him
+        spk: m
+        km: ខឹង បង មែន?
+        en: You're mad at me, aren't you?
+        gloss: {ខឹង: angry (at), បង: me, មែន: "right?"}
+      - who: you
+        spk: f
+        km: អត់ ទេ
+        en: No.
+        gloss: {អត់: "no", ទេ: "(not)"}
+      - who: him
+        spk: m
+        km: ចឹង ម៉េច ក៏ អត់ និយាយ?
+        en: Then why aren't you talking?
+        gloss: {ចឹង: so, ម៉េច: why, ក៏: "(then)", និយាយ: talk}
+      - who: you
+        spk: f
+        km: បង ដឹង ខ្លួនឯង!
+        en: You know why!
+        gloss: {បង: you, ដឹង: know, ខ្លួនឯង: yourself}
+      - who: him
+        spk: m
+        km: បង សុំ ទោស ណា អូន
+        en: I'm sorry, babe, OK?
+        gloss: {បង: I, សុំ: ask for, ណា: "OK?", អូន: you (babe)}
+  note: The silence was the real answer. An apology is a good place to start.
+  find: "the silent treatment, [she wont talk to me|sulking]"

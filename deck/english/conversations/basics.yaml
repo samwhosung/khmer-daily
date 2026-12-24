@@ -1,0 +1,111 @@
+# English for Khmer speakers: dialogues for the basics, numbers,
+# time-places and help files.
+
+- id: en-dlg-meeting-someone
+  title: ជួបគ្នាលើកដំបូង
+  title_en: Meeting someone new
+  ctx: 👋 ជាមួយជនបរទេស
+  heading: ជួបជនបរទេស
+  band: 1
+  art: nice-to-meet-you
+  lines:
+    - who: ជនបរទេស
+      spk: m
+      en: Hi! What's your name?
+      km: សួស្តី! ឈ្មោះអីដែរ?
+    - who: អ្នក
+      spk: f
+      en: My name is Sokha. And you?
+      km: ខ្ញុំឈ្មោះសុខា ចុះអ្នកវិញ?
+    - who: ជនបរទេស
+      spk: m
+      en: I'm Tom. Nice to meet you.
+      km: ខ្ញុំឈ្មោះថម រីករាយដែលបានស្គាល់
+    - who: អ្នក
+      spk: f
+      en: Nice to meet you too.
+      km: រីករាយដែលបានស្គាល់ដែរ
+      gloss: you = អ្នក | too = ដែរ
+
+- id: en-dlg-paying-change
+  title: បង់លុយ និងអាប់លុយ
+  title_en: Paying and getting change
+  ctx: 💵 ពេលបង់លុយ
+  heading: លក់ដូរ
+  band: 2
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: How much is it?
+      km: ថ្លៃប៉ុន្មាន?
+    - who: អ្នក
+      spk: m
+      en: It's $5.
+      km: ប្រាំដុល្លារ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Here's $20. Do you have change?
+      km: នេះម្ភៃដុល្លារ មានលុយអាប់ទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes. Here's your change, $15.
+      km: មាន នេះលុយអាប់ ដប់ប្រាំដុល្លារ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thank you!
+      km: អរគុណ
+
+- id: en-dlg-restroom
+  title: សួររកបន្ទប់ទឹក
+  title_en: Asking for the restroom
+  ctx: 🍜 ជាមួយភ្ញៀវ
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 2
+  topic: food
+  art: class-can-i-go-to-the-bathroom
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Excuse me, where's the restroom?
+      km: សុំទោស បន្ទប់ទឹកនៅណា?
+    - who: អ្នក
+      spk: f
+      en: It's upstairs, over there.
+      km: នៅជាន់លើ ខាងនោះ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Upstairs? OK, thanks.
+      km: ជាន់លើមែនទេ? អូខេ អរគុណ
+    - who: អ្នក
+      spk: f
+      en: You're welcome.
+      km: អត់អីទេ
+
+- id: en-dlg-moto-fall
+  title: ជួយអ្នកដួលម៉ូតូ
+  title_en: Helping someone who fell off a moto
+  ctx: 🚑 នៅលើផ្លូវ
+  heading: តាមផ្លូវ
+  band: 3
+  art: can-you-get-up-q
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Are you OK?
+      km: អត់អីទេ?
+    - who: ជនបរទេស
+      spk: f
+      en: I fell. My leg hurts.
+      km: ខ្ញុំដួល ឈឺជើង
+    - who: អ្នក
+      spk: m
+      en: Don't worry. Can you stand up?
+      km: កុំបារម្ភអី ក្រោកឈរបានទេ?
+    - who: ជនបរទេស
+      spk: f
+      en: No, it hurts a lot.
+      km: អត់ទេ ឈឺខ្លាំងណាស់
+    - who: អ្នក
+      spk: m
+      en: I'll call an ambulance.
+      km: ចាំខ្ញុំហៅឡានពេទ្យ

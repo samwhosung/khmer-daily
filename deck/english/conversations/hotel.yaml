@@ -1,0 +1,225 @@
+- id: en-dlg-one-coffee-sofa
+  title: កាហ្វេមួយ ឬពីរ?
+  title_en: One coffee or two?
+  ctx: 🏨 ម៉ោងប្រាំមួយព្រឹក នៅតុទទួលភ្ញៀវ
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Can we check in early? We were on the bus all night.
+      km: សុំចូលបន្ទប់មុនម៉ោងបានទេ? ពួកយើងជិះឡានក្រុងពេញមួយយប់
+      gloss: early = មុនម៉ោង | were on = ជិះ
+    - who: អ្នក
+      spk: m
+      en: Sorry, your room isn't ready yet.
+      km: សុំទោស បន្ទប់អត់ទាន់រួចទេ
+      gloss: isn't = អត់ទាន់ | yet = នៅឡើយ
+    - who: ភ្ញៀវ
+      spk: f
+      en: That's OK. Can we wait here?
+      km: អត់អីទេ ពួកយើងចាំនៅនេះបានទេ?
+      gloss: that's OK = អត់អីទេ
+    - who: អ្នក
+      spk: m
+      en: Sure. Tea or coffee?
+      km: បាន យកតែ ឬកាហ្វេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Just one coffee. My husband's already asleep on your sofa!
+      km: យកកាហ្វេមួយបានហើយ ប្តីខ្ញុំគេងលក់លើសាឡុងបាត់ហើយ!
+      gloss: just = បានហើយ | one = មួយ | husband's = ប្តី | on = លើ
+
+- id: en-dlg-next-month-booking
+  title: រឿងសម្ងាត់នៅតុទទួលភ្ញៀវ
+  title_en: A secret at the front desk
+  ctx: 🏨 ភ្ញៀវទើបមកដល់
+  heading: ផ្ទះសំណាក់
+  band: 3
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Hi! We have a booking under Miller.
+      km: សួស្តី! ពួកយើងកក់បន្ទប់ទុកហើយ ឈ្មោះ Miller
+    - who: អ្នក
+      spk: f
+      en: Sorry, your booking is for next month.
+      km: សុំទោស អ្នកកក់ទុកសម្រាប់ខែក្រោយឯណោះ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh no! My wife told me to check the dates!
+      km: ស្លាប់ហើយ! ប្រពន្ធខ្ញុំប្រាប់ឲ្យមើលថ្ងៃឲ្យច្បាស់ហើយតើ!
+      gloss: to = ឲ្យ | check = មើលឲ្យច្បាស់ | dates = ថ្ងៃខែ
+    - who: អ្នក
+      spk: f
+      en: Don't worry. We have a room for tonight.
+      km: កុំបារម្ភអី យប់នេះនៅមានបន្ទប់
+    - who: ភ្ញៀវ
+      spk: m
+      en: Great! Here she comes. Please don't tell her!
+      km: ល្អណាស់! គាត់មកហើយ កុំប្រាប់គាត់ណា!
+  note: ជនជាតិអាមេរិកសរសេរខែនៅមុខថ្ងៃ។ 3/4 របស់គេ គឺថ្ងៃទី 4 ខែមីនា។ សួរឈ្មោះខែឲ្យច្បាស់
+
+- id: en-dlg-noisy-frogs
+  title: អ្នកណាមាត់ខ្លាំងម្ល៉េះ?
+  title_en: Who's making that noise?
+  ctx: 🌙 យប់ជ្រៅ ភ្ញៀវចុះមកតុ
+  heading: ផ្ទះសំណាក់
+  band: 3
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: It's too noisy. I can't sleep.
+      km: សំឡេងខ្លាំងពេក ខ្ញុំគេងអត់លក់ទេ
+    - who: អ្នក
+      spk: m
+      en: I'm so sorry. I'll talk to them.
+      km: សុំទោសណាស់ ចាំខ្ញុំទៅប្រាប់គេ
+    - who: ភ្ញៀវ
+      spk: f
+      en: It's not the guests. It's the frogs!
+      km: មិនមែនភ្ញៀវទេ កង្កែបទេតើ!
+    - who: អ្នក
+      spk: m
+      en: Sorry, they don't speak English!
+      km: សុំទោស ពួកវាអត់ចេះអង់គ្លេសទេ!
+      gloss: they = ពួកវា | don't = អត់
+    - who: ភ្ញៀវ
+      spk: f
+      en: Then can you tell them in Khmer?
+      km: អញ្ចឹង ជួយប្រាប់វាជាភាសាខ្មែរផងបានទេ?
+      gloss: then = អញ្ចឹង | them = ពួកវា
+  note: "បើភ្ញៀវបន្ទប់ក្បែរជាអ្នកឮខ្លាំង ទៅប្រាប់គេថា {Please keep the noise down after 10}"
+
+- id: en-dlg-key-four-bars
+  title: សោបាត់ទៅណា?
+  title_en: Where was the key?
+  ctx: 🌙 ម៉ោងពីរយប់ នៅតុទទួលភ្ញៀវ
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Sorry to wake you. I lost my room key.
+      km: សុំទោសដែលមកដាស់ ខ្ញុំបាត់សោបន្ទប់ហើយ
+      gloss: to = ដែល | wake = ដាស់
+    - who: អ្នក
+      spk: f
+      en: Don't worry. What's your room number?
+      km: កុំបារម្ភអី បន្ទប់លេខប៉ុន្មាន?
+      gloss: What's = អី
+    - who: ភ្ញៀវ
+      spk: m
+      en: Two oh four. I looked everywhere!
+      km: 204 ខ្ញុំរកគ្រប់កន្លែងហើយ!
+      gloss: oh = សូន្យ | looked = រក
+    - who: អ្នក
+      spk: f
+      en: Here's your key. I found it in your door!
+      km: នេះសោបន្ទប់ ខ្ញុំឃើញវាដោតនៅទ្វារបន្ទប់អ្នក!
+      gloss: found = ឃើញ | in = នៅ
+    - who: ភ្ញៀវ
+      spk: m
+      en: In my door? I went back and checked four bars!
+      km: ដោតនៅទ្វារខ្ញុំ? ខ្ញុំត្រឡប់ទៅរកនៅបារបួនកន្លែងឯណោះ!
+      gloss: in = នៅ | went back = ត្រឡប់ទៅ | and = ហើយ | checked = រក
+  note: ភ្ញៀវថាបាត់សោ សួរលេខបន្ទប់ និងឈ្មោះសិន មុនឲ្យសោគាត់
+
+- id: en-dlg-blue-is-hot
+  title: ក្រហម ឬខៀវ?
+  title_en: Red or blue?
+  ctx: 🔧 ភ្ញៀវហៅអ្នកជួសជុល
+  heading: ផ្ទះសំណាក់
+  band: 3
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Excuse me, there's no hot water.
+      km: សុំទោស អត់មានទឹកក្តៅទេ
+    - who: អ្នក
+      spk: m
+      en: Let it run for a minute.
+      km: បើកទឹកឲ្យហូរចោលមួយភ្លែតសិន
+    - who: ភ្ញៀវ
+      spk: f
+      en: I did. Red is hot, right?
+      km: បើកហើយ ពណ៌ក្រហមគឺទឹកក្តៅ មែនទេ?
+      gloss: did = ធ្វើហើយ | right = មែនទេ
+    - who: អ្នក
+      spk: m
+      en: Sorry, in this room, blue is hot!
+      km: សុំទោស បន្ទប់នេះ ពណ៌ខៀវទើបទឹកក្តៅ!
+    - who: ភ្ញៀវ
+      spk: f
+      en: Blue? I've been taking cold showers for three days!
+      km: ពណ៌ខៀវ? ខ្ញុំងូតទឹកត្រជាក់បីថ្ងៃហើយ!
+      gloss: I've been = ខ្ញុំ | taking cold showers = ងូតទឹកត្រជាក់ | for = អស់
+
+- id: en-dlg-one-more-week
+  title: ហេតុអីគាត់អត់ទៅផ្ទះវិញ?
+  title_en: Why doesn't he go home?
+  ctx: 🍳 នៅតុបាយព្រឹក
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Me again! Can I stay one more night?
+      km: ខ្ញុំទៀតហើយ! ស្នាក់មួយយប់ទៀតបានទេ?
+      gloss: again = ទៀតហើយ
+    - who: អ្នក
+      spk: f
+      en: Sure, same room!
+      km: បាន បន្ទប់ដដែល!
+    - who: ភ្ញៀវ
+      spk: m
+      en: I love breakfast here. At home, I eat alone.
+      km: ខ្ញុំចូលចិត្តញ៉ាំបាយព្រឹកនៅនេះណាស់ នៅផ្ទះ ខ្ញុំញ៉ាំម្នាក់ឯង
+      gloss: love = ចូលចិត្តខ្លាំង
+    - who: អ្នក
+      spk: f
+      en: Then come and eat with us!
+      km: អញ្ចឹង មកញ៉ាំជាមួយពួកយើងមក!
+      gloss: then = អញ្ចឹង
+    - who: ភ្ញៀវ
+      spk: m
+      en: Really? Then can I stay one more week?
+      km: មែនអី? អញ្ចឹង ស្នាក់មួយអាទិត្យទៀតបានទេ?
+      gloss: really = មែនអី | then = អញ្ចឹង
+
+- id: en-dlg-booking-by-phone
+  title: កក់បន្ទប់តាមទូរស័ព្ទ
+  title_en: Booking a room by phone
+  ctx: 📞 មានគេតេមកអូតែល
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Hi, I'd like to book a room for the 25th.
+      km: អាឡូ ខ្ញុំចង់កក់បន្ទប់មួយ ថ្ងៃទី 25
+    - who: អ្នក
+      spk: f
+      en: Sure. How many nights?
+      km: បាទ/ចាស បាន ស្នាក់ប៉ុន្មានយប់?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Three nights, for two people. My name is Lee.
+      km: បីយប់ ពីរនាក់ ខ្ញុំឈ្មោះលី
+      gloss: for = សម្រាប់
+    - who: អ្នក
+      spk: f
+      en: Can you spell your name, please?
+      km: ជួយប្រកបឈ្មោះឲ្យបន្តិចបានទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: L, E, E. That's it! It's a very short name!
+      km: L, E, E ប៉ុណ្ណឹងឯង! ឈ្មោះខ្ញុំខ្លីណាស់!
+  find: reservation, phone call, spell, name, កក់បន្ទប់តាមទូរស័ព្ទ, ប្រកបឈ្មោះ, តេ, ថ្ងៃទី

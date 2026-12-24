@@ -1,0 +1,247 @@
+- id: en-dlg-mom-is-lost
+  title: អ្នកណាវង្វេងផ្លូវ?
+  title_en: Who's lost?
+  ctx: 🏮 ផ្សាររាត្រី ក្មេងស្រីបរទេសម្នាក់
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Are you lost?
+      km: វង្វេងផ្លូវមែនទេ?
+    - who: ក្មេងស្រី
+      spk: f
+      en: No! My mom is lost!
+      km: អត់ទេ! ម៉ាក់ទេតើ ដែលវង្វេង!
+      gloss: lost = វង្វេង
+    - who: អ្នក
+      spk: m
+      en: What does she look like?
+      km: រូបរាងគាត់ម៉េចដែរ?
+      gloss: what = ម៉េច | look like = រូបរាង
+    - who: ក្មេងស្រី
+      spk: f
+      en: Like me, but big. There she is! Mom, don't get lost again!
+      km: ដូចខ្ញុំ តែធំ។ នុ៎ះ ម៉ាក់នៅនោះ! ម៉ាក់ កុំវង្វេងទៀតណា!
+      gloss: like = ដូច | there = នៅនោះ | get lost = វង្វេង | again = ទៀត
+
+- id: en-dlg-hotel-key-siem-reap
+  title: រកអូតែលអត់ឃើញ
+  title_en: Where's his hotel?
+  ctx: 🗺️ តាមផ្លូវ នៅភ្នំពេញ
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: អ្នកទេសចរ
+      spk: m
+      en: Can you help me? I can't find my hotel.
+      km: ជួយខ្ញុំបន្តិចបានទេ? ខ្ញុំរកអូតែលអត់ឃើញ
+      gloss: hotel = អូតែល
+    - who: អ្នក
+      spk: f
+      en: What's the name of the hotel?
+      km: អូតែលហ្នឹងឈ្មោះអី?
+      gloss: hotel = អូតែល
+    - who: អ្នកទេសចរ
+      spk: m
+      en: It's on my key. Here, look.
+      km: មាននៅលើសោខ្ញុំ នេះ មើលទៅ
+      gloss: it's = វានៅ | here = នេះ
+    - who: អ្នក
+      spk: f
+      en: This hotel is in Siem Reap!
+      km: អូតែលនេះនៅសៀមរាបតើ!
+      gloss: hotel = អូតែល | is = នៅ
+    - who: អ្នកទេសចរ
+      spk: m
+      en: Oh no! That was my hotel yesterday. I still have their key!
+      km: ស្លាប់ហើយ! ហ្នឹងអូតែលខ្ញុំពីម្សិលមិញ! ខ្ញុំនៅកាន់សោគេទៀត!
+      gloss: hotel = អូតែល
+
+- id: en-dlg-rather-not-photo
+  title: សុំថតរូបមួយ
+  title_en: Just one photo
+  ctx: 📷 នៅផ្សារ ជាមួយអ្នកទេសចរ
+  heading: តាមផ្លូវ
+  band: 3
+  lines:
+    - who: អ្នកទេសចរ
+      spk: f
+      en: Can I take your picture?
+      km: ខ្ញុំសុំថតរូបអ្នកបានទេ?
+    - who: អ្នក
+      spk: m
+      en: Sorry, I'd rather not.
+      km: សុំទោស ខ្ញុំអត់សូវចង់ផង
+      gloss: I'd rather not = ខ្ញុំអត់សូវចង់
+    - who: អ្នកទេសចរ
+      spk: f
+      en: No problem! Can you take one of me, then?
+      km: អត់អីទេ! អញ្ចឹង ជួយថតខ្ញុំមួយវិញបានទេ?
+      gloss: can you = ជួយ | take = ថត | then = អញ្ចឹង
+    - who: អ្នក
+      spk: m
+      en: Sure! One, two, three, smile!
+      km: បាន! មួយ ពីរ បី ញញឹម!
+    - who: អ្នកទេសចរ
+      spk: f
+      en: Look, that's your finger! Now you're in my picture, too!
+      km: មើលនេះ ម្រាមដៃអ្នកហ្នឹង! ឥឡូវអ្នកក៏នៅក្នុងរូបខ្ញុំដែរ!
+      gloss: you're = អ្នកនៅ | too = ដែរ
+
+- id: en-dlg-not-one-mistake
+  title: ហាត់និយាយបានមួយម៉ោង
+  title_en: One hour of practice
+  ctx: ☕ ហាត់អង់គ្លេសជាមួយមិត្តបរទេស
+  heading: តាមផ្លូវ
+  band: 2
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Did I make any mistakes today?
+      km: ថ្ងៃនេះ ខ្ញុំនិយាយមានខុសអីអត់?
+      gloss: make = មាន | any = អី | mistakes = ពាក្យខុស
+    - who: មិត្តបរទេស
+      spk: m
+      en: No, not one! And we talked for an hour!
+      km: អត់ទេ អត់មានខុសអីសោះ! ហើយយើងនិយាយគ្នាអស់មួយម៉ោងណា!
+      gloss: for = អស់
+    - who: អ្នក
+      spk: f
+      en: I only said "OK" and "Really?"
+      km: ខ្ញុំនិយាយតែ «អូខេ» ហើយនិង «មែនអី?» ទេ
+      gloss: only = តែ | said = និយាយ | really = មែនអី
+    - who: មិត្តបរទេស
+      spk: m
+      en: Oh no, you're right! Sorry! Your turn. Now I'll listen!
+      km: អូយ មែនហើយ! សុំទោស! ដល់វេនអ្នកម្តង ឥឡូវខ្ញុំស្តាប់វិញ!
+      gloss: oh no = អូយ | right = មែន
+
+- id: en-dlg-way-to-the-bank
+  title: ធនាគារនៅណា?
+  title_en: Where's the bank?
+  ctx: 🏦 នៅមុខផ្សារ អ្នកទេសចរសួរ
+  heading: តាមផ្លូវ
+  band: 3
+  lines:
+    - who: អ្នកទេសចរ
+      spk: f
+      en: Excuse me, do you happen to know where the bank is?
+      km: សុំទោស ដឹងធនាគារនៅណាទេ?
+      gloss: is = នៅ
+    - who: អ្នក
+      spk: m
+      en: Yes. Come with me.
+      km: ដឹង មកជាមួយខ្ញុំ
+      gloss: yes = ដឹង | come with = មកជាមួយ
+    - who: អ្នកទេសចរ
+      spk: f
+      en: Oh, here it is! Thank you! Do you work here?
+      km: អូ នៅនេះហើយ! អរគុណ! ធ្វើការនៅនេះមែនទេ?
+    - who: អ្នក
+      spk: m
+      en: No, I work at the market.
+      km: អត់ទេ ខ្ញុំធ្វើការនៅផ្សារ
+    - who: អ្នកទេសចរ
+      spk: f
+      en: At the market? But that's where we met! You're so kind!
+      km: នៅផ្សារ? តែហ្នឹងកន្លែងដែលយើងជួបគ្នាមិញតើ! ចិត្តល្អម្ល៉េះ!
+      gloss: where = កន្លែងដែល
+
+- id: en-dlg-one-to-ten
+  title: ពីមួយដល់ដប់
+  title_en: From one to ten
+  ctx: 🩺 គ្រូពេទ្យនិយាយអង់គ្លេស
+  heading: តាមផ្លូវ
+  band: 3
+  lines:
+    - who: គ្រូពេទ្យ
+      spk: f
+      en: How bad is the pain, from one to ten?
+      km: ពីមួយដល់ដប់ ឈឺប៉ុណ្ណា?
+      gloss: how bad = ខ្លាំងប៉ុណ្ណា | is = គឺ | pain = ការឈឺចាប់ | to = ដល់
+    - who: អ្នក
+      spk: m
+      en: About three.
+      km: ប្រហែលបី
+    - who: គ្រូពេទ្យ
+      spk: f
+      en: OK. You need a blood test.
+      km: អូខេ ត្រូវពិនិត្យឈាម
+      gloss: need = ត្រូវ
+    - who: អ្នក
+      spk: m
+      en: With a needle? Now it's a ten!
+      km: ប្រើម្ជុលហ្អី? ឥឡូវឡើងដល់ដប់ហើយ!
+      gloss: with = ប្រើ | it's = ឡើងដល់
+    - who: គ្រូពេទ្យ
+      spk: f
+      en: Look at me, not at the needle. See? All done!
+      km: មើលមកខ្ញុំ កុំមើលម្ជុល ឃើញទេ? រួចហើយ!
+      gloss: not = កុំ | see = ឃើញទេ
+  note: គ្រូពេទ្យឧស្សាហ៍សួរអញ្ចឹង។ {One} គឺឈឺតិចតួច {ten} គឺឈឺខ្លាំងបំផុត
+
+- id: en-dlg-stolen-bag-one-number
+  title: តេទៅអ្នកណាមុន?
+  title_en: Who to call first?
+  ctx: 🚨 មាត់ទន្លេ អ្នកទេសចររត់មក
+  heading: តាមផ្លូវ
+  band: 3
+  lines:
+    - who: អ្នកទេសចរ
+      spk: m
+      en: Someone stole my bag! My phone was in it!
+      km: មានគេលួចកាបូបខ្ញុំ! ទូរស័ព្ទខ្ញុំនៅក្នុងហ្នឹង!
+      gloss: was = នៅ
+    - who: អ្នក
+      spk: f
+      en: Oh no! Here, use my phone.
+      km: ស្លាប់ហើយ! នេះ យកទូរស័ព្ទខ្ញុំប្រើទៅ
+      gloss: here = នេះ
+    - who: អ្នកទេសចរ
+      spk: m
+      en: Thanks, but I only remember one number. My mom's.
+      km: អរគុណ តែខ្ញុំចាំតែលេខមួយទេ លេខម៉ាក់ខ្ញុំ
+      gloss: only = តែ
+    - who: អ្នក
+      spk: f
+      en: Call her first. Then we'll call the police.
+      km: តេទៅគាត់សិនទៅ រួចចាំយើងតេទៅប៉ូលិស
+      gloss: call = តេទៅ | first = សិន
+    - who: អ្នកទេសចរ
+      spk: m
+      en: Hi, Mom! Don't worry, I'm OK. I'm with a friend.
+      km: អាឡូ ម៉ាក់! កុំបារម្ភអី កូនអត់អីទេ កូននៅជាមួយមិត្តម្នាក់
+
+- id: en-dlg-motorcycle-wont-start
+  title: ម៉ូតូខូចអី?
+  title_en: Why won't it start?
+  ctx: 🏍️ ជួបគ្នានៅចំណតម៉ូតូ
+  heading: តាមផ្លូវ
+  band: 3
+  art: moto-wont-start
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: What's wrong with your motorcycle?
+      km: ម៉ូតូខូចអីហ្នឹង?
+    - who: អ្នក
+      spk: m
+      en: The engine won't start. It might be the battery.
+      km: បញ្ឆេះម៉ាស៊ីនអត់ឆេះទេ ប្រហែលមកពីអាគុយ
+      gloss: start = ឆេះ | be = មកពី | battery = អាគុយ
+    - who: ជនបរទេស
+      spk: f
+      en: It still has two wheels! Is there gas in it?
+      km: កង់នៅគ្រប់ពីរតើ! ចុះសាំង នៅមានទេ?
+      gloss: gas = សាំង
+    - who: អ្នក
+      spk: m
+      en: Gas! I knew I forgot something!
+      km: សាំង! ថាហើយ ដូចភ្លេចអីអញ្ចឹង!
+      gloss: gas = សាំង
+    - who: ជនបរទេស
+      spk: f
+      en: OK, you push. I'll ride!
+      km: អូខេ អ្នករុញទៅ ចាំខ្ញុំជិះ!
+  note: ពេលអត់ទាន់ដឹងច្បាស់ ថា {It might be the battery}។ បើច្បាស់ហើយ ថា {It's the battery}

@@ -1,0 +1,275 @@
+- id: en-dlg-talk-chicken-motorbike
+  title: ម៉េចបានមកយឺត?
+  title_en: Why so late?
+  ctx: ☕ មិត្តរួមការងារទើបមកដល់
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: Sorry I'm late! There was a chicken on my motorbike.
+      km: សុំទោស ខ្ញុំមកយឺត! មានមាន់មួយនៅលើម៉ូតូខ្ញុំ
+      gloss: there was = មាន | chicken = មាន់
+    - who: អ្នក
+      spk: m
+      en: A chicken? What did you do?
+      km: មាន់? ចុះអ្នកធ្វើម៉េច?
+      gloss: chicken = មាន់ | what = ម៉េច
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: I waited. She was laying an egg!
+      km: ខ្ញុំចាំវាសិន វាកំពុងពងណា!
+      gloss: waited = ចាំ | she = វា | was laying an egg = កំពុងពង
+    - who: អ្នក
+      spk: m
+      en: And then what happened?
+      km: ហើយម៉េចទៀត?
+    - who: មិត្តរួមការងារ
+      spk: f
+      en: Here! I brought you the egg!
+      km: ណេះ! ខ្ញុំយកពងហ្នឹងមកឲ្យអ្នក!
+      gloss: here = ណេះ | brought = យកមកឲ្យ | egg = ពង
+  note: មកយឺត និយាយ {Sorry I'm late} សិន ហើយប្រាប់មូលហេតុខ្លីៗ។ ចង់ឲ្យគេនិទានតទៀត សួរថា {And then what happened?}
+  find: late, work, story, excuse, hen, មកយឺត, មាន់, ពងមាន់, ម៉ូតូ
+
+- id: en-dlg-talk-nine
+  title: លេខប្រាំមួយមានរឿងអី?
+  title_en: What's the matter with six?
+  ctx: ☕ ពេលសម្រាក នៅកន្លែងធ្វើការ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: Why is six afraid of seven?
+      km: ម៉េចបានលេខប្រាំមួយខ្លាចលេខប្រាំពីរ?
+      gloss: why = ម៉េចបាន | afraid of = ខ្លាច
+    - who: អ្នក
+      spk: f
+      en: I don't know. Why?
+      km: ខ្ញុំអត់ដឹងទេ ម៉េចអញ្ចឹង?
+      gloss: why = ម៉េចអញ្ចឹង
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: Because seven ate nine! Seven, eight, nine!
+      km: ព្រោះលេខប្រាំពីរស៊ីលេខប្រាំបួន! ប្រាំពីរ ប្រាំបី ប្រាំបួន!
+      gloss: ate = ស៊ី
+    - who: អ្នក
+      spk: f
+      en: I don't get it.
+      km: ខ្ញុំអត់យល់សោះ
+      gloss: get it = យល់
+    - who: មិត្តរួមការងារ
+      spk: m
+      en: '"Ate" sounds like "eight"! It''s OK, my kids don''t laugh, either.'
+      km: «Ate» ឮដូច «eight»! អត់អីទេ កូនខ្ញុំក៏អត់សើចដែរ
+      gloss: ate = ស៊ី | sounds like = ឮដូច | it's OK = អត់អីទេ | don't = អត់ | either = ក៏ដែរ
+  note: "{ate} (ស៊ី) និង {eight} (ប្រាំបី) អានដូចគ្នាបេះបិទ។ ស្តាប់ទៅ {seven, eight, nine} ក្លាយជា «ប្រាំពីរស៊ីប្រាំបួន»"
+  find: joke, funny, numbers, laugh, explain, រឿងកំប្លែង, សើច, លេខ, អត់យល់
+
+- id: en-dlg-talk-saturday-plan
+  title: ថ្ងៃសៅរ៍ទៅណា?
+  title_en: Where to on Saturday?
+  ctx: 📱 មិត្តបរទេសតេមក
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: Are you free on Saturday?
+      km: ថ្ងៃសៅរ៍ទំនេរទេ?
+      gloss: free = ទំនេរ
+    - who: អ្នក
+      spk: f
+      en: Yes! Where are we going?
+      km: ទំនេរ! យើងទៅណា?
+      gloss: yes = ទំនេរ
+    - who: មិត្តបរទេស
+      spk: m
+      en: To my new house! Can you bring some friends?
+      km: ទៅផ្ទះថ្មីខ្ញុំ! នាំមិត្តភក្តិមកផងបានទេ?
+      gloss: bring = នាំមក
+    - who: អ្នក
+      spk: f
+      en: Sure! Is it a party?
+      km: បាន! មានជប់លៀងមែនទេ?
+      gloss: sure = បាន | is it = មែនទេ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Yes! First we move the fridge, then we eat!
+      km: មែនហើយ! យើងលើកទូទឹកកកសិន រួចបានញ៉ាំ!
+      gloss: yes = មែនហើយ | first = សិន | move = លើក | then = រួចបាន
+  note: "{free} នៅទីនេះមានន័យថា ទំនេរ មិនមែនអត់យកលុយទេ។ អ្នកអាចសួរសិនថា {What are we doing?} មុនឆ្លើយថាទំនេរ!"
+  find: weekend, plans, moving, help, party, ចុងសប្តាហ៍, រើផ្ទះ, ទំនេរ, ជប់លៀង
+
+- id: en-dlg-talk-for-grandmother
+  title: ម្ហូបនេះសម្រាប់អ្នកណា?
+  title_en: Who is this food for?
+  ctx: 🏡 អ្នកជិតខាងមកលេងផ្ទះ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Wow, so much food! Who's it for?
+      km: អូហូ ម្ហូបច្រើនម្ល៉េះ! ធ្វើឲ្យអ្នកណា?
+      gloss: so much = ច្រើនម្ល៉េះ | for = ឲ្យ
+    - who: អ្នក
+      spk: m
+      en: It's for our ancestors. It's Pchum Ben.
+      km: ធ្វើជូនដូនតាយើង។ បុណ្យភ្ជុំហើយណា!
+      gloss: for = ជូន
+    - who: អ្នកជិតខាង
+      spk: f
+      en: My grandmother passed away in May. Can I bring something for her?
+      km: យាយខ្ញុំគាត់លាចាកលោកកាលខែឧសភា។ ខ្ញុំយកអីមកជូនគាត់ដែរបានទេ?
+      gloss: passed away = លាចាកលោក | something = អី | for = ជូន | her = គាត់
+    - who: អ្នក
+      spk: m
+      en: Of course! What did she like to eat?
+      km: បានតើ! គាត់ចូលចិត្តញ៉ាំអី?
+      gloss: of course = បានតើ | like = ចូលចិត្ត | to eat = ញ៉ាំ
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Chocolate cake. We always made it together.
+      km: នំខេកសូកូឡា។ ពីមុន ខ្ញុំធ្វើជាមួយគាត់រហូត
+      gloss: always = រហូត | made = ធ្វើ
+  note: គេសួរថា {What's Pchum Ben?} ឆ្លើយខ្លីៗថា {It's for our ancestors} គេយល់ហើយ
+  find: holiday, pagoda, grandma, tradition, offering, explain, ភ្ជុំបិណ្ឌ, វត្ត, ដូនតា, យាយ
+
+- id: en-dlg-talk-both-eyes
+  title: រឿងហ្នឹងម៉េចដែរ?
+  title_en: How was the movie?
+  ctx: 🎬 ទើបចេញពីរោងកុន
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: That movie was so sad! Are you crying?
+      km: រឿងហ្នឹងកម្សត់ណាស់! អ្នកយំមែនទេ?
+      gloss: movie = រឿង | so = ណាស់ | sad = កម្សត់
+    - who: អ្នក
+      spk: m
+      en: No! Something's in my eye.
+      km: អត់ទេ! មានអីចូលភ្នែកខ្ញុំ
+    - who: មិត្តបរទេស
+      spk: f
+      en: In both eyes?
+      km: ចូលភ្នែកទាំងពីរម៉ង?
+      gloss: in = ចូល
+    - who: អ្នក
+      spk: m
+      en: OK, I cried a little. And you?
+      km: អូខេ ខ្ញុំយំបន្តិច។ ចុះអ្នកវិញ?
+      gloss: OK = អូខេ
+    - who: មិត្តបរទេស
+      spk: f
+      en: I cried the whole time! Let's watch it again!
+      km: ខ្ញុំយំតាំងពីដើមដល់ចប់! តោះមើលម្តងទៀត!
+      gloss: the whole time = តាំងពីដើមដល់ចប់
+  note: "{Something's in my eye} ប្រើពេលមានអីចូលភ្នែកមែន តែគេក៏និយាយលេងអញ្ចឹង ពេលអៀនប្រាប់ថាកំពុងយំ"
+  find: cinema, film, cry, tears, friend, មើលកុន, យំ, កម្សត់, ទឹកភ្នែក
+
+- id: en-dlg-talk-which-room
+  title: បន្ទប់មួយណា?
+  title_en: Which room?
+  ctx: 🌙 មិត្តមកគេងផ្ទះអ្នក
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: Do you believe in ghosts?
+      km: ជឿរឿងខ្មោចទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes. My grandma saw one here.
+      km: ជឿ យាយខ្ញុំធ្លាប់ឃើញនៅនេះ
+      gloss: yes = ជឿ | saw = ធ្លាប់ឃើញ | one = ខ្មោច | here = នៅនេះ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Here? In this house? Which room?
+      km: នៅនេះ? ក្នុងផ្ទះនេះ? បន្ទប់មួយណា?
+      gloss: here = នៅនេះ
+    - who: អ្នក
+      spk: f
+      en: Your room. Sleep well!
+      km: បន្ទប់អ្នកហ្នឹងហើយ គេងឲ្យស្រួលណា!
+      gloss: sleep well = គេងឲ្យស្រួល
+    - who: មិត្តបរទេស
+      spk: m
+      en: Wait! Don't turn off the light!
+      km: ចាំសិន! កុំបិទភ្លើងណា!
+      gloss: wait = ចាំសិន
+  note: "{one} នៅទីនេះគឺខ្មោចមួយ។ ជនបរទេសខ្លះអត់ជឿរឿងខ្មោចទេ តែយប់ឡើង ខ្លាចដូចគ្នា!"
+  find: ghost story, scared, night, house, spirit, ខ្មោច, ខ្លាច, យប់, យាយ
+
+- id: en-dlg-talk-twin-brother
+  title: ហៅហើយអត់ឆ្លើយ!
+  title_en: You just walked away!
+  ctx: 🏘️ ជាមួយអ្នកជិតខាងបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: អ្នកជិតខាង
+      spk: f
+      en: I said hello at the market, but you just walked away!
+      km: នៅផ្សារ ខ្ញុំនិយាយសួស្តី តែអ្នកដើរចេញបាត់!
+      gloss: said hello = និយាយសួស្តី | just walked away = ដើរចេញបាត់
+    - who: អ្នក
+      spk: m
+      en: At the market? That wasn't me.
+      km: នៅផ្សារ? ហ្នឹងមិនមែនខ្ញុំទេ
+      gloss: wasn't = មិនមែន
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Tell me the truth! Same face, same hair, same shirt!
+      km: ប្រាប់ការពិតមក! មុខដូច សក់ដូច អាវក៏ដូច!
+      gloss: same = ដូច | same = ដូច | same = ដូច
+    - who: អ្នក
+      spk: m
+      en: It's true! I have a twin brother.
+      km: មែនទែន! ខ្ញុំមានបងប្អូនភ្លោះម្នាក់
+      gloss: it's true = មែនទែន | twin brother = បងប្អូនភ្លោះ
+    - who: អ្នកជិតខាង
+      spk: f
+      en: Oh! So which one of you has my umbrella?
+      km: អូ! អញ្ចឹង ពីរនាក់ហ្នឹង អ្នកណាយកឆ័ត្រខ្ញុំ?
+      gloss: so = អញ្ចឹង | which one of you = ពីរនាក់ហ្នឹង អ្នកណា | has = យក
+  note: "{twins} គឺកូនភ្លោះទាំងពីរនាក់។ ម្នាក់ៗ គឺ {twin}៖ {my twin sister}"
+  find: twins, brother, neighbor, truth, same, កូនភ្លោះ, អ្នកជិតខាង, ការពិត
+
+- id: en-dlg-talk-honest-opinion
+  title: ភ្លក់មើល ម៉េចដែរ?
+  title_en: So, how does it taste?
+  ctx: 🍲 មិត្តឲ្យភ្លក់ម្ហូប
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: I made this myself! Be honest. What do you think?
+      km: ម្ហូបនេះខ្ញុំធ្វើខ្លួនឯង! និយាយត្រង់ៗមក ម៉េចដែរ?
+      gloss: made = ធ្វើ | this = ម្ហូបនេះ | be honest = និយាយត្រង់ៗ
+    - who: អ្នក
+      spk: f
+      en: It's… interesting.
+      km: វា… ប្លែកដែរ
+      gloss: interesting = ប្លែក
+    - who: មិត្តបរទេស
+      spk: m
+      en: Interesting? Is it that bad?
+      km: ប្លែក? អត់ឆ្ងាញ់ដល់ថ្នាក់ហ្នឹងមែន?
+      gloss: interesting = ប្លែក | that = ដល់ថ្នាក់ហ្នឹង | bad = អត់ឆ្ងាញ់
+    - who: អ្នក
+      spk: f
+      en: No, no! It's not as salty as last time.
+      km: អត់ទេៗ! អត់ប្រៃដូចលើកមុនទេ
+    - who: មិត្តបរទេស
+      spk: m
+      en: OK, I've decided. Tomorrow we're eating out!
+      km: អូខេ ខ្ញុំសម្រេចហើយ។ ស្អែកយើងទៅញ៉ាំក្រៅវិញ!
+      gloss: decided = សម្រេច
+  note: មិនចង់ឲ្យគេខូចចិត្ត ជនបរទេសច្រើនថា {interesting}។ គេយល់ថា អត់សូវឆ្ងាញ់ទេ
+  find: cooking, food, taste, salty, bad, ម្ហូប, ភ្លក់, ប្រៃ, គំនិត, និយាយត្រង់

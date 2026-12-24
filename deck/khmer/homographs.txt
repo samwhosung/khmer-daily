@@ -1,0 +1,46 @@
+# Words our spelling writes the same though they sound different: another vowel, a longer one, or a puff of air (ថា, ធំ, ផង).
+# One line per spelling: the words, with spaces between them. The app's sheet about a word says so ("Also written taa"), and so do
+# the web pages. Only words you're sure about: those that really sound the same (ពីរ and ពី, ចិត្ត and ចិត) don't belong here.
+បើ បែរ
+បើក បែក
+បក បក់ បុក
+បំពង បំពង់
+បង បង់
+ឆាត ឆ័ត្រ
+ឈឺ ឈើ
+ដើរ ដែរ
+ដប ដប់
+ចឹង ជើង
+ចុក ជោក
+ចង ចង់ ចុង
+ក្នុង ខ្នង
+កក់ គោក
+កង់ កុង
+លែង ឡើង
+លើ ឮ
+លត លោត
+មិន មីន
+ពាក់ ពាក្យ ភាគ
+ពេទ្យ ភេទ
+ភ្លឺ ភ្លើ
+ផ្នែក ភ្នែក
+ប៉ុស្តិ៍ ផុស
+ផង ផុង ពង
+ពុក ពូក
+ពួក ភក់
+រាង រាំង
+រើ ឬ
+សក់ សុក្រ
+សម សុំ
+សង សង់
+សង សង្ឃ
+ស្រក ស្រក់ ស្រុក
+តា ថា
+តើ តែ ថែ
+ទៀប ធៀប
+ទាត់ ធាត់
+តក់ៗ តុកតុក
+តម ធំ
+ត្រង ត្រង់
+ទុក ទូក
+ទុំ ធុំ

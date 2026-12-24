@@ -1,0 +1,4 @@
+# Everything may be read except the app's own requests. The pages that aren't for everyone say noindex
+# themselves (src/server/static.ts), which a search engine only sees if it may open them.
+User-agent: *
+Disallow: /api/

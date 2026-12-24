@@ -1,0 +1,2 @@
+# People who helped, one name a line: checked phrases, lent their voice, sent corrections. Shown on /help.
+# A name goes in only if the person typed it for this list (app/deploy/checks.sh --save prints them) or was asked.

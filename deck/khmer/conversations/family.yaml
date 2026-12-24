@@ -1,0 +1,161 @@
+- id: dlg-family-arrive
+  title: Visiting a friend's parents
+  ctx: 🏠 your friend's mom opens the door
+  band: 2
+  lines:
+    - who: friend's mom
+      spk: f
+      km: ក្មួយ មក ដល់ ហើយ! ញ៉ាំ បាយ នៅ?
+      en: You're here! Have you eaten yet?
+      gloss: {ក្មួយ: "you ([nephew|niece])", បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: នៅ ទេ មីង
+      en: Not yet, auntie.
+      gloss: {នៅ: still, ទេ: not}
+    - who: friend's mom
+      spk: f
+      km: មក អង្គុយ ញ៉ាំ ជាមួយ គ្នា
+      en: Come sit and eat with us.
+      gloss: {គ្នា: "(us)"}
+    - who: you
+      spk: m
+      km: យក ផ្លែឈើ មក ជូន មីង
+      en: I brought you some fruit, auntie.
+      gloss: {យក: bring, មក: "(here)", ជូន: give (to elders), មីង: you (auntie)}
+      cue: Hand her the fruit you're carrying.
+    - who: friend's mom
+      spk: f
+      km: ទិញ មក ធ្វើ អី? ខាត លុយ!
+      en: Why did you buy this? It's a waste of money!
+      gloss: {មក: "(bring here)", ធ្វើ: "(for)", អី: what, ខាត: waste}
+  note: She's pleased. The scolding is how she says thank you.
+  find: "visiting the family, visiting parents"
+
+- id: dlg-family-rice-wine
+  title: The landlord's rice wine
+  ctx: 🍺 dinner at your landlord's, a bottle appears
+  band: 3
+  lines:
+    - who: landlord
+      spk: m
+      km: ក្មួយ ផឹក ស្រាស បាន អត់?
+      en: Can you drink rice wine?
+      gloss: {ក្មួយ: "you ([nephew|niece])", បាន: can, អត់: "?"}
+    - who: you
+      spk: m
+      km: បាន បន្តិច ពូ
+      en: A little, uncle.
+      gloss: {បាន: can}
+    - who: landlord
+      spk: m
+      km: មក! ជល់ មួយ!
+      en: Come on, cheers!
+      gloss: {មក: come on}
+    - who: landlady
+      spk: f
+      km: កុំ ឲ្យ គាត់ ផឹក ច្រើន ពេក!
+      en: Don't make [him|her] drink too much!
+      gloss: {ឲ្យ: make, គាត់: "[him|her]"}
+    - who: landlord
+      spk: m
+      km: មួយ កែវ ទៀត ក្មួយ!
+      en: One more glass!
+      gloss: {ទៀត: more, ក្មួយ: "you ([nephew|niece])"}
+
+- id: dlg-family-eat-more
+  title: You eat so little!
+  ctx: 🍚 halfway through dinner at a neighbor's
+  band: 2
+  woman: same
+  lines:
+    - who: auntie
+      spk: f
+      km: ញ៉ាំ ទៀត ទៅ, ញ៉ាំ តិច ម្ល៉េះ!
+      en: Eat more! You eat so little!
+      gloss: {ទៀត: more, ទៅ: go on, តិច: little, ម្ល៉េះ: so}
+    - who: you
+      spk: m
+      km: ឆ្អែត ហើយ មីង
+      en: I'm full, auntie.
+    - who: auntie
+      spk: f
+      km: ស្គម ពេក ហើយ, ថែម បាយ ទៀត
+      en: You're too thin. Have more rice.
+      gloss: {ថែម: add, បាយ: rice, ទៀត: more}
+    - who: you
+      spk: m
+      km: ញ៉ាំ លែង ចូល ហើយ
+      en: I can't eat any more.
+      gloss: {ចូល: fit}
+    - who: her daughter
+      spk: f
+      km: ម៉ាក់ ចង់ ឲ្យ បង ធាត់!
+      en: Mom wants to fatten you up!
+      gloss: {ឲ្យ: make, បង: you}
+
+- id: dlg-family-wedding-q
+  title: So when's the wedding?
+  ctx: 👵 [her|his] aunt, across the table
+  band: 4
+  topic: partner
+  lines:
+    - who: "[her|his] aunt"
+      spk: f
+      km: ស្គាល់ គ្នា យូរ ហើយ នៅ?
+      en: Have you two known each other long?
+      gloss: {នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: បាន មួយ ឆ្នាំ ហើយ មីង
+      en: It's been a year now, auntie.
+      gloss: {បាន: "(it's been)"}
+    - who: "[her|his] aunt"
+      spk: f
+      km: ចឹង ពេល ណា ការ?
+      en: So when's the wedding?
+      gloss: {ចឹង: so, ពេល: time, ណា: which, ការ: marry}
+    - who: you
+      spk: m
+      km: ចាំ មើល សិន
+      en: We'll see.
+      gloss: {ចាំ: wait, មើល: and see}
+    - who: "[her|his] aunt"
+      spk: f
+      km: ម៉ាក់ វា ចង់ បាន ចៅ ហើយ ណា
+      en: "[Her|His] mom wants grandkids already, you know."
+      gloss: {វា: "[her|his]", បាន: have, ណា: you know}
+  note: Older relatives call [her|him] {វា} (it). From them it's family-casual, from you it would be rude.
+
+- id: dlg-family-stay-over
+  title: Sleep here tonight
+  ctx: 🌙 late, you stand up to go
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: សុំ លា សិន ហើយ
+      en: I'll be going now.
+      gloss: {សុំ: ask to, លា: say goodbye, ហើយ: "(now)"}
+      cue: Let your colleague's parents know you're heading off.
+    - who: colleague's mom
+      spk: f
+      km: នៅ សិន, ម៉េច ប្រញាប់ ម្ល៉េះ?
+      en: Stay a bit! What's the rush?
+      gloss: {នៅ: stay, សិន: a bit longer, ម៉េច: why}
+    - who: colleague's dad
+      spk: m
+      km: យប់ ហើយ, ដេក នៅ នេះ ទៅ
+      en: It's late, just sleep here.
+      gloss: {ដេក: sleep, នៅ: at, នេះ: here, ទៅ: go on}
+    - who: you
+      spk: m
+      km: អត់ អី ទេ ពូ, ផ្ទះ នៅ ជិត
+      en: It's OK, uncle, I live close.
+      gloss: {អី: anything (wrong), ទេ: "(not)", នៅ: is}
+    - who: colleague's mom
+      spk: f
+      km: ចឹង ជិះ យឺតៗ ណា
+      en: Then ride slowly, OK?
+      gloss: {ចឹង: then, ណា: "OK?"}
+  note: Good hosts always say it's too early to go. Thank them, and go anyway.

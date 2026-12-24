@@ -1,0 +1,28 @@
+# The browser tests, a third of them on each of three machines. Only by hand (Actions > Browser tests > Run workflow): they
+# drive two real browsers, and until they've shown that they never fail here for no reason, a red cross would mean nothing.
+name: Browser tests
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix: { part: [1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with: { node-version-file: .nvmrc, cache: npm }
+      - uses: actions/setup-python@v7.1.0
+        with: { python-version: '3.13' }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run e2e -- --shard=${{ matrix.part }}/3
+      - uses: actions/upload-artifact@v7.0.2
+        if: failure()
+        with: { name: 'browser-tests-${{ matrix.part }}', path: app/test-results, retention-days: 5 }

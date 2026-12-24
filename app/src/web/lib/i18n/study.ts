@@ -1,0 +1,207 @@
+// Interface text: study (top bar, card faces, rating bar, toasts, the ⋯ and flag sheets, session end,
+// dialogues). English is the Khmer course's interface; km is the English course's (Khmer UI). See GLOSSARY.md.
+const en = {
+  backToToday: 'Back to Today',
+  topBar: {
+    progress: 'Session progress',
+    end: 'End session',
+    undo: 'Undo',
+    flag: 'Flag this card',
+    more: 'More actions',
+  },
+  faces: {
+    playAgain: 'Play again',
+    showSpelling: 'Show spelling',
+    /** Helps are orders to the app: a question read like the task itself. */
+    showTheirs: 'Show what they said',
+    /** The bubble above an answer's Say prompt: what was said to him (decisions/0010). */
+    theySay: 'They say',
+    anIdea: 'Give me an idea',
+    youCouldSay: 'You could say',
+    theySaid: 'They said',
+    alsoWorks: 'Also works',
+    /** Before phrases that mean the same (note.same). */
+    alsoRight: 'Also right:',
+    /** The chip on the front of a phrase he keeps missing (isTricky), and its free help on a say card. */
+    tricky: 'Tricky one',
+    firstWord: 'First word',
+    /** "Build it up": the phrase in growing pieces, and the button for the next one. */
+    buildUp: 'Build it up',
+    nextPiece: 'Next piece',
+    noSound: 'Can’t load the sound',
+    noSoundOffline: 'You’re offline, so no sound',
+    saveSounds: 'Save the sounds for offline',
+  },
+  /** Ratings by FSRS value: 1 and 3 are the buttons; Hard and Easy only appear in old history. */
+  rating: { 1: 'Not yet', 2: 'Hard', 3: 'Got it', 4: 'Easy' },
+  bar: { didYouGetIt: 'Did you get it?' },
+  /** A phrase he has never seen: its answer side comes first, with nothing to rate. */
+  firstLook: { next: 'Next' },
+  toast: {
+    // Both stand over the next card already.
+    buried: 'Previous card skipped for today',
+    suspended: 'Previous card hidden',
+    known: 'Previous phrase: you know it',
+    alreadySynced: 'Already backed up, so it can’t be undone',
+  },
+  more: {
+    title: 'This card',
+    /** On a first look: he knew this phrase before the app. */
+    known: 'I know this one',
+    knownSub: 'It comes back in a week or two, to make sure',
+    /** A phrase he hears and says: saying it is a card of its own, and still new. */
+    knownSay: 'You’re asked to say it once, then it rests for a week or two',
+    bury: 'Skip for today',
+    burySub: 'It comes back tomorrow',
+    suspend: 'Don’t show this again',
+    suspendSub: 'Only this card: the phrase can still come up another way',
+    open: 'Open in Phrases',
+    openSub: 'Words, notes and learning status',
+  },
+  flag: {
+    titleCard: 'Flag a problem',
+    kinds: { wrong: 'Wrong', unnatural: 'Unnatural', comment: 'Note' },
+    kindGroup: 'What kind of problem?',
+    whatsOff: 'What’s off? (optional)',
+    whatsOffHint: 'e.g. the audio says something different',
+    howSay: 'How would you say it? (optional)',
+    howSayHint: 'Khmer script or English letters',
+    failed: 'Couldn’t send that. Please try again.',
+    send: 'Send flag',
+    thanks: 'Thanks, flagged',
+    thanksBody: 'A real person reads it: Sam, who makes the app.',
+    /** On the phrase's page from then on, on this device. */
+    flagged: 'You flagged this',
+  },
+  end: {
+    complete: 'Session complete',
+    /** In front of the numbers when part of it was in an earlier session: they are the whole day's. */
+    today: 'Today',
+    // Under it, what he did, in Today's words (counts.ts).
+    seconds: (n: number) => `${n} sec`,
+    /** Above up to three phrases he missed today: a tap plays one. (The Khmer says "listen once more".) */
+    onceMore: 'Missed today',
+    /** A phrase he knows well, to use on a real person. */
+    sayToday: 'Say this to someone today',
+    another: 'Another one',
+    allDone: 'All done for today',
+    noNewLeft: 'No new phrases left',
+    metEvery: 'You’ve met them all. Reviews will keep them fresh.',
+    comeBack: 'Come back tomorrow to keep your streak going.',
+    tomorrow: 'Tomorrow',
+    /** New phrases, and some to say for the first time: each is another phrase. */
+    learnMore: (n: number) => `Learn ${n} more`,
+    practiceMore: (n: number) => `Practice ${n} more ${n === 1 ? 'situation' : 'situations'}`,
+  },
+  dialogue: {
+    playAll: 'Play the conversation',
+    transcript: 'Transcript',
+    playLine: (line: string) => `Play “${line}”`,
+    tapLine: 'Tap a line to see its words',
+    openPhrase: 'Open this phrase',
+    // The your-turn card.
+    showMyLine: 'Show my line',
+    skip: 'Skip to my turn',
+    skipToEnd: 'Skip to the end',
+    goOn: 'Go on',
+    start: 'Start the conversation',
+    replay: 'Hear that again',
+    you: 'You',
+  },
+}
+
+const km: typeof en = {
+  backToToday: 'ត្រឡប់ទៅទំព័រថ្ងៃនេះ',
+  topBar: {
+    progress: 'រៀនដល់ណាហើយ',
+    end: 'បញ្ចប់មេរៀន',
+    undo: 'ត្រឡប់វិញ',
+    flag: 'រាយការណ៍បញ្ហាឃ្លានេះ',
+    more: 'ជម្រើសផ្សេងទៀត',
+  },
+  faces: {
+    playAgain: 'ចាក់ម្តងទៀត',
+    showSpelling: 'បង្ហាញអក្សរ',
+    showTheirs: 'បង្ហាញអ្វីដែលគេនិយាយ',
+    theySay: 'គេថា',
+    anIdea: 'សុំគំនិតមួយ',
+    youCouldSay: 'អាចនិយាយថា',
+    theySaid: 'គេនិយាយថា',
+    alsoWorks: 'និយាយបែបនេះក៏បាន',
+    alsoRight: 'បែបនេះក៏ត្រូវ៖',
+    tricky: 'ឃ្លាពិបាកចាំ',
+    firstWord: 'ពាក្យដំបូង',
+    buildUp: 'ហាត់ម្តងបន្តិចៗ',
+    nextPiece: 'ផ្នែកបន្ទាប់',
+    noSound: 'ចាក់សំឡេងមិនបានទេ',
+    noSoundOffline: 'គ្មានអ៊ីនធឺណិត ចាក់សំឡេងមិនបានទេ',
+    saveSounds: 'ទាញយកសំឡេងទុក សម្រាប់ពេលគ្មានអ៊ីនធឺណិត',
+  },
+  rating: { 1: 'មិនទាន់ចាំ', 2: 'ពិបាក', 3: 'ចាំបាន', 4: 'ងាយស្រួល' },
+  bar: { didYouGetIt: 'ចាំបានទេ?' },
+  firstLook: { next: 'បន្ទាប់' },
+  toast: {
+    buried: 'បានរំលងសំណួរមុនសម្រាប់ថ្ងៃនេះ',
+    suspended: 'បានលាក់សំណួរមុនហើយ',
+    known: 'ឃ្លាមុន៖ អ្នកចេះហើយ',
+    alreadySynced: 'បានបម្រុងទុករួចហើយ មិនអាចត្រឡប់វិញបានទេ',
+  },
+  more: {
+    title: 'ឃ្លានេះ',
+    known: 'ខ្ញុំចេះហើយ',
+    knownSub: 'មួយ ឬពីរអាទិត្យទៀត វាមកវិញម្តង',
+    knownSay: 'អ្នកនឹងសាកនិយាយវាម្តង រួចមួយ ឬពីរអាទិត្យទៀត ទើបវាមកវិញ',
+    bury: 'រំលងថ្ងៃនេះ',
+    burySub: 'ថ្ងៃស្អែកវាមកវិញ',
+    suspend: 'កុំបង្ហាញទៀត',
+    suspendSub: 'លាក់តែសំណួរនេះទេ ឃ្លានេះនៅតែអាចចេញជាសំណួរផ្សេង',
+    open: 'បើកមើលក្នុងទំព័រឃ្លា',
+    openSub: 'ន័យពាក្យ ការពន្យល់ និងរៀនបានដល់ណា',
+  },
+  flag: {
+    titleCard: 'រាយការណ៍បញ្ហាឃ្លានេះ',
+    kinds: { wrong: 'ខុស', unnatural: 'ស្តាប់ទៅចម្លែក', comment: 'យោបល់' },
+    kindGroup: 'មានបញ្ហាអី?',
+    whatsOff: 'ខុសត្រង់ណា? (មិនសរសេរក៏បាន)',
+    // A Khmer speaker is the best judge of the Khmer meaning: invite how a Cambodian would say it.
+    whatsOffHint: 'ឧ. ខ្មែរយើងអត់និយាយអីចឹងទេ',
+    howSay: 'ខ្មែរយើងនិយាយម៉េចវិញ? (មិនសរសេរក៏បាន)',
+    howSayHint: 'សរសេរជាខ្មែរ ឬអង់គ្លេសក៏បាន',
+    failed: 'ផ្ញើមិនបានទេ។ សូមសាកម្តងទៀត។',
+    send: 'ផ្ញើ',
+    thanks: 'អរគុណ! បានរាយការណ៍ហើយ',
+    thanksBody: 'អ្នកបង្កើតកម្មវិធីនេះ នឹងអានវាដោយខ្លួនឯង។',
+    flagged: 'អ្នកបានរាយការណ៍ហើយ',
+  },
+  end: {
+    complete: 'មេរៀនចប់ហើយ',
+    today: 'ថ្ងៃនេះ',
+    seconds: (n) => `${n} វិនាទី`,
+    onceMore: 'ស្តាប់ម្តងទៀត',
+    sayToday: 'ថ្ងៃនេះ សាកនិយាយឃ្លានេះជាមួយគេ',
+    another: 'ឃ្លាផ្សេង',
+    allDone: 'ថ្ងៃនេះរៀនរួចហើយ',
+    noNewLeft: 'អស់ឃ្លាថ្មីហើយ',
+    metEvery: 'បានរៀនគ្រប់ឃ្លាហើយ។ ការរំលឹកនឹងជួយកុំឲ្យភ្លេច។',
+    comeBack: 'ស្អែកមករៀនទៀតណា កុំឲ្យដាច់។',
+    tomorrow: 'ថ្ងៃស្អែក',
+    learnMore: (n) => `រៀន ${n} ទៀត`,
+    practiceMore: (n) => `ហាត់ឆ្លើយ ${n} ស្ថានការណ៍ទៀត`,
+  },
+  dialogue: {
+    playAll: 'ចាក់ការសន្ទនា',
+    transcript: 'អត្ថបទសន្ទនា',
+    playLine: (line) => `ចាក់ “${line}”`,
+    tapLine: 'ចុចលើឃ្លាណាមួយ ដើម្បីមើលន័យពាក្យនីមួយៗ',
+    openPhrase: 'បើកឃ្លានេះ',
+    showMyLine: 'បង្ហាញចម្លើយ',
+    skip: 'រំលងទៅវេនខ្ញុំ',
+    skipToEnd: 'រំលងទៅចុងបញ្ចប់',
+    goOn: 'បន្ត',
+    start: 'ចាប់ផ្តើមការសន្ទនា',
+    replay: 'ស្តាប់ម្តងទៀត',
+    you: 'អ្នក',
+  },
+}
+
+export default { en, km }

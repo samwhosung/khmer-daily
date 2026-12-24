@@ -1,0 +1,6 @@
+# Files that git ignores and a second working folder (git worktree) needs too. Tools that make one read this.
+CLAUDE.local.md
+.claude/settings.local.json
+never-public.txt
+app/deploy/server.env
+deck/recorded

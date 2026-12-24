@@ -1,0 +1,743 @@
+- id: n1
+  km: មួយ
+  en: One (1)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n2
+  km: ពីរ
+  en: Two (2)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n3
+  km: បី
+  en: Three (3)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n4
+  km: បួន
+  en: Four (4)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n5
+  km: ប្រាំ
+  en: Five (5)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n6
+  km: ប្រាំមួយ
+  en: Six (6)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+  note: Literally "five-one". 7, 8 and 9 are five-two, five-three, five-four.
+
+- id: n7
+  km: ប្រាំពីរ
+  en: Seven (7)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n8
+  km: ប្រាំបី
+  en: Eight (8)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n9
+  km: ប្រាំបួន
+  en: Nine (9)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n10
+  km: ដប់
+  en: Ten (10)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: price-1000
+  km: មួយ ពាន់
+  en: 1,000 riel
+  ctx: 🧊 shopkeeper, a bag of ice
+  dir: L
+  band: 1
+  spk: f
+  note: Prices in riel skip the word "riel". {ពាន់} = thousand.
+  find: "25 cents"
+
+- id: price-1500
+  km: មួយ ពាន់ ប្រាំ
+  en: 1,500 riel
+  ctx: 🥖 bread seller, one roll
+  dir: L
+  band: 1
+  spk: f
+  note: Literally "one thousand five". Vendors drop the "hundred".
+
+- id: price-10000
+  km: មួយ ម៉ឺន
+  en: 10,000 riel
+  ctx: 🛺 driver, short ride in town
+  dir: L
+  band: 1
+  spk: m
+  note: Khmer has its own word for ten thousand, {ម៉ឺន}.
+
+- id: price-15000
+  km: មួយ ម៉ឺន ប្រាំ
+  en: 15,000 riel
+  ctx: 🥤 shopkeeper, adding up your cans
+  dir: L
+  band: 1
+  spk: f
+  note: Literally "one ten-thousand five". Same trick as 1,500.
+
+- id: price-1-dollar-2000
+  km: មួយ ដុល្លារ ពីរ ពាន់
+  en: $1.50 (a dollar and 2,000 riel)
+  ctx: 🥥 coconut seller, by the river
+  dir: L
+  band: 2
+  spk: f
+  note: Cents get paid in riel, so mixed prices like this are everywhere.
+
+- id: n100
+  km: មួយ រយ
+  en: One hundred (100)
+  ctx: 🔢 number
+  dir: LS
+  band: 2
+
+- id: price-500
+  km: ប្រាំ រយ
+  en: 500 riel
+  ctx: 🍬 kids' snack stall
+  dir: L
+  band: 2
+  spk: f
+
+- id: price-2000
+  km: ពីរ ពាន់
+  en: 2,000 riel
+  ctx: ☕ street coffee stall
+  dir: L
+  band: 2
+  spk: f
+  find: "50 cents, fifty cents"
+
+- id: price-5000
+  km: ប្រាំ ពាន់
+  en: 5,000 riel
+  ctx: 🍜 noodle seller, one bowl
+  dir: L
+  band: 1
+  spk: f
+
+- id: price-6000
+  km: ប្រាំមួយ ពាន់
+  en: 6,000 riel
+  ctx: 🍚 rice shop, paying up
+  dir: L
+  band: 2
+  spk: f
+  note: Don't mix it up with {មួយ ពាន់ ប្រាំ}, 1,500.
+
+- id: price-20000
+  km: ពីរ ម៉ឺន
+  en: 20,000 riel
+  ctx: 💅 salon, a pedicure
+  dir: L
+  band: 2
+  spk: f
+
+- id: price-1-dollar
+  km: មួយ ដុល្លារ
+  en: $1
+  ctx: 🥭 fruit vendor, a bag of rambutans
+  dir: L
+  band: 2
+  spk: f
+  find: "a dollar"
+
+- id: price-1-50
+  km: មួយ ដុល្លារ កន្លះ
+  en: $1.50
+  ctx: ☕ café counter, iced latte
+  dir: L
+  band: 2
+  spk: f
+  find: "a dollar fifty"
+
+- id: riel
+  km: រៀល
+  en: Riel (Cambodian money)
+  ctx: 🛒 prices
+  dir: LS
+  band: 2
+  note: About 4,000 riel to the dollar, and change under a dollar always comes in riel. People also say {លុយ ខ្មែរ}.
+
+- id: n11
+  km: ដប់មួយ
+  en: Eleven (11)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+  note: 11–19 are "ten-one, ten-two…".
+  find: "thirteen, fourteen, sixteen, seventeen, nineteen"
+
+- id: n12
+  km: ដប់ពីរ
+  en: Twelve (12)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+  find: "dozen"
+
+- id: n15
+  km: ដប់ប្រាំ
+  en: Fifteen (15)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n20
+  km: ម្ភៃ
+  en: Twenty (20)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n25
+  km: ម្ភៃប្រាំ
+  en: Twenty-five (25)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n30
+  km: សាមសិប
+  en: Thirty (30)
+  ctx: 🔢 number
+  dir: LS
+  band: 2
+  note: 30–90 end in {សិប}. People often swallow it in fast speech.
+
+- id: n40
+  km: សែសិប
+  en: Forty (40)
+  ctx: 🔢 number
+  dir: LS
+  band: 2
+
+- id: n50
+  km: ហាសិប
+  en: Fifty (50)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+  answers: false
+
+- id: n35
+  km: សាមប្រាំ
+  en: Thirty-five (35)
+  ctx: 🔢 ages, prices
+  cue: 🗣️ the short, spoken way
+  dir: LS
+  band: 1
+  note: The {សិប} gets dropped in speech. Same for 41, 52, and so on.
+
+- id: half
+  km: កន្លះ
+  en: Half
+  ctx: 🔢 prices, kilos, time
+  dir: LS
+  band: 2
+  note: Half a kilo = {កន្លះ គីឡូ}. Half past = {កន្លះ} after the hour.
+
+- id: how-much-each
+  km: មួយ ប៉ុន្មាន?
+  en: How much each?
+  ctx: 🛒 you, at the market
+  dir: LS
+  band: 2
+  scene: The vendor has a pile of mangoes, and you only want one or two.
+  find: "price per piece, apiece, how much for one"
+
+- id: how-much-kilo
+  km: មួយ គីឡូ ប៉ុន្មាន?
+  en: How much for a kilo?
+  ctx: 🛒 you, fruit, meat, fish
+  dir: LS
+  band: 2
+  scene: The fruit stall has a big scale and a heap of rambutans.
+  chunks: "មួយ គីឡូ | ប៉ុន្មាន?"
+  find: "price per kilo, kg, per kg"
+
+- id: change-money
+  km: លុយ អាប់
+  en: Change (the money back)
+  ctx: 🛒 vendor, as you pay
+  dir: LS
+  band: 2
+  spk: f
+
+- id: small-notes-q
+  km: មាន លុយ រាយ ទេ?
+  en: Do you have any small bills?
+  ctx: 🛒 vendor, as you pay
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ទេ: "?"}
+  reply: អត់ មាន លុយ រាយ ទេ | I don't have any small bills
+  find: "small change, small notes"
+
+- id: no-change
+  km: អត់ មាន លុយ អាប់ ទេ
+  en: I don't have change
+  ctx: 🛒 vendor, looking at your big bill
+  dir: LS
+  note: "This is the change a seller gives back. If you're the one without small bills, say {អត់ មាន លុយ រាយ ទេ}."
+  band: 2
+  spk: f
+  after: small-notes-q
+  gloss: {ទេ: (not)}
+  chunks: "អត់ មាន | លុយ អាប់ ទេ"
+  find: no change
+
+- id: forgot-wallet
+  km: ខ្ញុំ ភ្លេច កាបូប
+  en: I forgot my wallet
+  ctx: 😬 you, at the checkout
+  dir: LS
+  band: 3
+  gloss: {កាបូប: wallet}
+  scene: Your groceries are on the counter, and you've patted every pocket you have. Nothing.
+
+- id: n60
+  km: ហុកសិប
+  en: Sixty (60)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n70
+  km: ចិតសិប
+  en: Seventy (70)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n80
+  km: ប៉ែតសិប
+  en: Eighty (80)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+  note: "Nothing like {ប្រាំបី} (8): from 30 up, the tens have names of their own."
+
+- id: n90
+  km: កៅសិប
+  en: Ninety (90)
+  ctx: 🔢 number
+  dir: LS
+  band: 1
+
+- id: n100000
+  km: មួយ សែន
+  en: 100,000 (riel)
+  ctx: 🔢 big money
+  dir: L
+  band: 2
+  spk: f
+  note: Also heard as {ដប់ ម៉ឺន}, ten ten-thousands.
+
+- id: n0
+  km: សូន្យ
+  en: Zero (0)
+  ctx: 🔢 phone numbers
+  dir: LS
+  band: 2
+
+- id: three-for-10000
+  km: បី មួយ ម៉ឺន
+  en: Three for 10,000
+  ctx: 👕 T-shirt stall, mid-haggle
+  dir: L
+  band: 3
+  spk: f
+
+- id: kilo-8000
+  km: មួយ គីឡូ ប្រាំបី ពាន់
+  en: 8,000 a kilo
+  ctx: 🥭 fruit vendor, at the scales
+  dir: L
+  band: 3
+  spk: f
+  reply: កន្លះ គីឡូ | Half a kilo
+
+- id: total-price
+  km: អស់ ពីរ ម៉ឺន
+  en: That comes to 20,000
+  ctx: 🛒 market vendor, bagging it all up
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អស់: comes to}
+
+- id: how-much-did-you-pay
+  km: ទិញ ប៉ុន្មាន?
+  en: How much did you pay for it?
+  ctx: 🙂 a neighbor, curious about your stuff
+  dir: LS
+  band: 3
+  spk: f
+  note: Prices are a favorite small-talk topic. Expect a verdict.
+  gloss: {ទិញ: bought}
+  reply: ពីរ ម៉ឺន | 20,000 riel
+  scene: Your friend shows off the brand-new phone he just bought.
+  find: "how much was it, how much did it cost, what did you pay"
+
+- id: paid-already
+  km: ឲ្យ លុយ ហើយ
+  en: I've already paid
+  ctx: 💵 you, at a busy stall
+  dir: LS
+  band: 2
+  gloss: {ឲ្យ: gave}
+  scene: The stall owner asks you for the money, but the kid out front has it in his pocket.
+
+- id: payday-pay-back
+  km: ចាំ បើក លុយ ខែ សង វិញ
+  en: I'll pay you back on payday
+  ctx: 💸 friend, still short
+  dir: L
+  band: 3
+  spk: m
+  note: Word for word, payday is when you "open" your month's money.
+  gloss: {ចាំ: wait till, បើក: get paid, ខែ: monthly}
+  reply: អត់ បាច់ សង ទេ | No need to pay me back
+
+- id: take-it-for-now
+  km: យក ទៅ ប្រើ សិន
+  en: Take it, use it for now
+  ctx: 🤝 you, helping a friend out
+  dir: LS
+  band: 3
+  note: Lend only what you'd be happy never to see again.
+  gloss: {សិន: for now}
+  find: "i can lend you some money"
+
+- id: no-need-pay-back
+  km: អត់ បាច់ សង ទេ
+  en: No need to pay me back
+  ctx: 🤝 you, to a friend
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {បាច់: need to, ទេ: (not)}
+  find: "you dont owe me anything"
+
+- id: too-many
+  km: ច្រើន ពេក
+  en: Too much / too many
+  ctx: 🍚 anyone, piling up your plate
+  dir: LS
+  band: 3
+
+- id: half-kilo
+  km: កន្លះ គីឡូ
+  en: Half a kilo
+  ctx: 🛒 you, buying fruit or meat
+  dir: LS
+  band: 2
+  after: how-many-want
+  find: "500 grams, 500g, a pound"
+
+- id: keep-the-change
+  km: អត់ បាច់ អាប់ ទេ
+  en: Keep the change
+  ctx: 💵 you, paying
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: The bill is nineteen thousand, and you hand the waiter twenty.
+  find: "tip"
+
+- id: torn-note
+  km: រហែក អត់ យក ទេ
+  en: It's torn, I can't take it
+  ctx: 💵 vendor, as you pay in dollars
+  dir: L
+  band: 4
+  spk: f
+  note: Shops often refuse a dollar bill with even a tiny tear. A bank should take it, with no fee.
+  gloss: {ទេ: (not)}
+  find: "ripped bill"
+
+- id: dollars-or-riel
+  km: ដុល្លារ ឬ រៀល?
+  en: Dollars or riel?
+  ctx: 💵 anyone
+  dir: LS
+  band: 4
+  reply: រៀល | Riel (Cambodian money)
+  find: "usd, which currency, do you take dollars"
+
+- id: only-big-note
+  km: មាន តែ លុយ ធំ
+  en: I only have a big bill
+  ctx: 🛒 you, paying
+  dir: LS
+  band: 4
+  gloss: {តែ: only, ធំ: big}
+  scene: The noodle seller wants five thousand, and all you have is a crisp fifty from the ATM.
+
+- id: break-big-note
+  km: ដូរ លុយ រាយ បាន ទេ?
+  en: Can you change this into small bills?
+  ctx: 🏪 you, at a shop
+  dir: LS
+  band: 4
+  gloss: {ទេ: "?", បាន: can}
+  chunks: "ដូរ លុយ រាយ | បាន ទេ?"
+  find: "break a bill, break a 20, break a twenty, break a 100, break a hundred"
+
+- id: free-no-charge
+  km: អត់ គិត លុយ ទេ
+  en: No charge / it's free
+  ctx: 💵 anyone
+  dir: LS
+  band: 4
+  spk: f
+  gloss: {គិត: charge, ទេ: (not)}
+  find: "on the house"
+
+- id: n18-casual
+  km: ប្រាំបី ដណ្តប់
+  en: Eighteen (old-style)
+  ctx: 🔢 older people, ages
+  dir: L
+  band: 4
+  spk: f
+  note: Teens said back to front, "eight-ten". Older people use it, mostly for ages.
+  gloss: {ដណ្តប់: -teen (old-style)}
+
+- id: ripped-off
+  km: ត្រូវ គេ បោក ហើយ!
+  en: You got ripped off!
+  ctx: 😅 friends, hearing what you paid
+  dir: LS
+  band: 4
+  note: Whatever you paid, somebody's cousin pays less.
+  gloss: {គេ: them, ត្រូវ: got}
+  scene: Your friend proudly shows you the sandals he paid twenty dollars for, and you saw them for five.
+  find: "scam, scammed, overcharged, overpaid"
+
+- id: million
+  km: មួយ លាន
+  en: A million
+  ctx: 🔢 big money
+  dir: LS
+  band: 3
+  note: A million riel is about $250, so you may well be a millionaire here.
+
+# ---- more
+
+- id: you-gave-wrong-change
+  km: អាប់ លុយ ខុស ហើយ បង
+  en: You gave me the wrong change
+  ctx: 🛒 to the shopkeeper
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ហើយ: (already), បង: (polite)}
+  note: Smile while you say it. It's usually an honest slip, not a plot.
+  scene: You've counted the money in your hand twice, and it doesn't add up. You paid with a ten.
+  chunks: អាប់ លុយ | ខុស ហើយ បង
+  find: "shortchanged, you short changed me, not enough change, the rest of my change"
+
+- id: i-just-gave-you-twenty
+  km: អម្បាញ់មិញ ខ្ញុំ ឲ្យ ម្ភៃ ដុល្លារ
+  en: I just gave you twenty dollars
+  ctx: 🛒 to the cashier
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អម្បាញ់មិញ: just now, ឲ្យ: gave}
+  scene: The cashier hands you change as if you'd paid with a ten. You know exactly which bill you handed over.
+  also: [you-gave-wrong-change]
+  chunks: អម្បាញ់មិញ | ខ្ញុំ ឲ្យ | ម្ភៃ ដុល្លារ
+
+- id: two-thousand-short
+  km: ខ្វះ ពីរ ពាន់
+  en: It's 2,000 short
+  ctx: 🛒 cashier, counting your bills
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្វះ: short}
+  note: "{ខ្វះ} is \"short\" or \"missing\". Swap in any amount."
+  scene: Your friend asks you to check the money for lunch. The total is 40,000 riel, and the pile is only 38,000.
+
+- id: can-i-have-your-aba-number-q
+  topic: everyone
+  km: សុំ លេខ អេប៊ីអេ បាន ទេ?
+  en: Can I have your ABA number?
+  ctx: 📱 a friend, paying you back
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: ask for, បាន: can, ទេ: "?"}
+  note: ABA is a bank, and lots of people pay each other with its app. Some will just show you their QR code.
+  scene: You owe your colleague six dollars for lunch and you have no cash, only your phone.
+  chunks: "សុំ លេខ អេប៊ីអេ | បាន ទេ?"
+  find: "bank account, transfer money, qr code, khqr, pay by phone"
+
+- id: how-much-was-mine-q
+  topic: everyone
+  km: របស់ ខ្ញុំ អស់ ប៉ុន្មាន?
+  en: How much was mine?
+  ctx: 🍜 a friend, after you paid
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {របស់: (thing) of, ខ្ញុំ: me, អស់: came to, ប៉ុន្មាន: how much}
+  note: If they won't tell you, pay for the coffee next time.
+  scene: Your colleague paid for the whole table at lunch, and now everyone is giving her their part.
+  chunks: "របស់ ខ្ញុំ | អស់ ប៉ុន្មាន?"
+  find: "my share, my part, split the bill, what do i owe you, pay you back"
+  woman: same
+
+- id: is-that-enough-money-q
+  km: គ្រប់ ទេ?
+  en: Is it enough?
+  ctx: 💵 a friend, chipping in
+  cue: 💵 handing over small bills
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {គ្រប់: enough, ទេ: "?"}
+  note: "{គ្រប់} asks if it's all there: money, people, chairs. The amount of ice in your drink is {ល្មម}."
+  reply: គ្រប់ ហើយ | Yes, it's enough
+  reply_by: them
+  scene: "You've emptied your pockets onto the counter: a heap of small bills. The vendor looks at it."
+
+- id: count-it-again
+  km: រាប់ ម្តង ទៀត មើល
+  en: Try counting it again
+  ctx: 🛒 cashier, handing you the pile
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ម្តង: once, ទៀត: more, មើល: (and see)}
+  note: "{មើល} after a verb means \"do it and see\". It sounds much nicer than \"you're wrong\"."
+  scene: The cashier says you're 5,000 riel short. You checked the bills twice before you handed them over.
+
+- id: have-money-q
+  topic: everyone
+  km: មាន លុយ ទេ?
+  en: Do you have any money?
+  ctx: 🙂 a friend
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?"}
+  reply: អស់ លុយ ហើយ | I'm out of money
+
+- id: out-of-money
+  topic: everyone
+  km: អស់ លុយ ហើយ
+  en: I'm out of money
+  ctx: 😩 anyone
+  dir: LS
+  band: 2
+  gloss: {អស់: ran out}
+  scene: Your friend asks to borrow twenty dollars, after you paid for the tickets, the lunch and the ride.
+  also: [no-money]
+  find: "broke, im broke, so broke, im skint"
+
+- id: pay-to-get-in-q
+  km: ចូល ត្រូវ បង់ លុយ ទេ?
+  en: Do we have to pay to get in?
+  ctx: 🌳 a friend, at a waterfall
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: go in, ត្រូវ: have to, ទេ: "?"}
+  scene: There's a booth and a rope across the path to the waterfall, and people ahead of you are reaching for their wallets.
+  chunks: ចូល | ត្រូវ បង់ លុយ ទេ?
+  find: "cover charge, entrance fee, entry fee, admission"
+  topic: everyone
+
+- id: where-change-money-q
+  km: ដូរ លុយ នៅ ណា?
+  en: Where can I change money?
+  ctx: 🧳 you, just arrived
+  dir: LS
+  band: 3
+  gloss: {ណា: where, នៅ: at}
+  find: "exchange, currency exchange, change dollars, dollars to riel"
+
+- id: gold-shop-changes-money
+  km: នៅ ហាង មាស ដូរ លុយ បាន
+  en: You can change money at the gold shop
+  ctx: 🛒 a seller, answering your question
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: at, បាន: can}
+  note: The jewelry stalls in a market often change dollars and riel. Look for the glass case full of bills.
+  find: "jewelry shop, jeweler, jewellery, exchange"
+
+- id: price-4000
+  km: បួន ពាន់
+  en: 4,000 riel
+  ctx: 🥥 vendor, one coconut
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  note: "About one dollar, so you'll hear it every day."
+  find: "one dollar, 1 dollar, a dollar in riel"
+
+- id: how-much-is-a-dollar-today-q
+  km: ថ្ងៃ នេះ មួយ ដុល្លារ ប៉ុន្មាន?
+  en: How much is a dollar today?
+  ctx: 💱 to the money changer
+  dir: S
+  band: 3
+  since: 2026-12
+  note: The answer is in riel, a bit over or under four thousand.
+  scene: You're at the money changer's window with a hundred in cash from home, and you can't read the numbers on her board.
+  chunks: "ថ្ងៃ នេះ | មួយ ដុល្លារ ប៉ុន្មាន?"
+  find: "exchange rate, currency, change money"
+  woman: same
+
+- id: no-change-is-candy-ok-q
+  km: "អត់ មាន លុយ អាប់, យក ស្ករគ្រាប់ បាន ទេ?"
+  en: "I don't have change. Is candy OK?"
+  ctx: "🏪 shopkeeper, looking in the drawer"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  reply: "បាន | OK, sure"
+  gloss: {អាប់: "(for) change", បាន: "OK", ទេ: "?"}
+  find: "sweets instead of change"

@@ -1,0 +1,3788 @@
+- id: wait-a-sec
+  km: ចាំ បន្តិច
+  en: Wait a moment
+  ctx: 👥 friends
+  cue: 🛵 to the driver
+  dir: LS
+  band: 2
+  gloss: {ចាំ: wait}
+  scene: Your friend is revving the moto, and you're still looking for your keys.
+  find: "hang on, hold on, one sec, wait a minute"
+
+- id: lets-go
+  km: តោះ ទៅ
+  en: Let's go!
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  scene: Everyone's paid, your helmet's on, and your friends are still chatting by the bikes.
+
+- id: wanna-go-q
+  km: ចង់ ទៅ អត់?
+  en: Do you want to go?
+  ctx: 👥 friends, making plans
+  dir: LS
+  band: 2
+  reply: តោះ ទៅ | Let's go!
+  gloss: {អត់: "or not?"}
+  scene: There's a concert by the river tonight, and you'd like your friend to come along.
+  also: [lets-go]
+  find: "want to come with us, want to join us"
+
+- id: hurry-up
+  km: ឆាប់ៗ
+  en: Hurry up!
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  scene: The movie starts in five minutes, and your roommate is still choosing a shirt.
+  also: [ready-yet-q]
+  find: "come on, quick"
+
+- id: just-kidding
+  km: និយាយ លេង ទេ
+  en: Just kidding
+  ctx: 😄 teasing
+  dir: LS
+  band: 2
+  gloss: {ទេ: just}
+  scene: Your friend goes pale. You've just told him, with a straight face, that you lost his moto.
+  note: "{និយាយ លេង} = play-talk. {និយាយ មែនទែន} = real talk."
+  find: "joke, joking, only joking, i'm joking, jk"
+
+- id: really
+  km: ពិត មែន?
+  en: Really?!
+  ctx: 😮 reacting
+  dir: L
+  band: 2
+  note: "{មែន ហ្អេ?} keeps the story going; {ពិត មែន?} is real surprise; {អញ្ចឹង ហ៎?} is a calm 'I see'."
+  find: "seriously, for real, no way"
+
+- id: dont-believe
+  km: អត់ ជឿ ទេ
+  en: I don't believe you / it
+  ctx: 😏 teasing
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: Your friend swears she caught a fish as big as a dog.
+  also: [dont-lie]
+  find: "yeah right"
+  woman: same
+
+- id: crazy
+  km: ឆ្កួត!
+  en: Crazy! (of a person)
+  ctx: 😄 joking around
+  dir: LS
+  band: 2
+  scene: Your friend wants to swim across the Mekong at night, in the middle of flood season.
+
+- id: no-money
+  km: អត់ មាន លុយ ទេ
+  en: I have no money
+  ctx: 😅 you, to anyone asking
+  dir: LS
+  band: 2
+  note: Fine among friends. To a vendor, {អត់ ទេ អរគុណ} is kinder.
+  gloss: {ទេ: (not)}
+  scene: Your colleagues are collecting for lunch. Your wallet is empty, and the ATM just ate your card.
+  also: [out-of-money]
+  find: "broke, im skint, no cash, i don't have money, i don't have any money"
+
+- id: you-got-fat
+  km: បង ធាត់ ហើយ!
+  en: You've gotten fat!
+  ctx: 😅 a neighbor, looking you over
+  dir: L
+  band: 2
+  spk: f
+  note: Normal small talk here, not an insult. Laugh it off.
+  reply: ញ៉ាំ ច្រើន ពេក | I eat too much
+  gloss: {បង: you (bong)}
+  find: "gained weight, put on weight, chubby"
+
+- id: so-embarrassing
+  km: ខ្មាស គេ
+  en: So embarrassing! / I'm shy
+  ctx: 😳 reacting
+  dir: LS
+  band: 2
+  note: Literally "shy of people".
+  scene: You slip on the wet floor in front of the whole restaurant.
+  find: "awkward, ashamed"
+
+# ---- hanging out with friends
+
+- id: on-my-way
+  km: កំពុង ទៅ ហើយ
+  en: I'm on my way
+  ctx: 👥 friends, on the phone
+  dir: LS
+  band: 2
+  gloss: {កំពុង: (in the middle of), ទៅ: going (to you)}
+  scene: "Your friend calls: everyone's at the restaurant waiting, and your tuk-tuk has just turned out of your street."
+  note: "{កំពុង} = already moving. {ត្រូវ} = have to. {សិន} = off for now."
+  find: "omw, be there soon"
+
+- id: bro-where-are-you
+  km: នៅ ណា ហើយ ម៉ាក?
+  en: Where are you, bro?
+  ctx: 📱 a friend, calling
+  dir: L
+  band: 2
+  spk: m
+  reply: កំពុង ទៅ ហើយ | I'm on my way
+  gloss: {នៅ: "(you're) at", ហើយ: (by now), ម៉ាក: bro, ណា: where}
+  woman: skip
+
+- id: bro-come-out
+  km: យប់ នេះ ចេញ មក លេង អត់?
+  en: Are you coming out tonight?
+  ctx: 📱 a friend, calling
+  dir: L
+  band: 2
+  spk: m
+  reply: បើ ទំនេរ ខ្ញុំ ទៅ | If I'm free, I'll come
+  gloss: {នេះ: this, ចេញ: go out, លេង: (to hang), អត់: "or not?"}
+
+- id: where-shall-we-meet
+  km: ជួប គ្នា នៅ ណា?
+  en: Where shall we meet?
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  gloss: {នៅ: at, ណា: where}
+  scene: Your friend says yes to dinner tonight, and you're coming from opposite ends of town.
+
+- id: free-today-q
+  km: ថ្ងៃ នេះ ទំនេរ ទេ?
+  en: Are you free today?
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  reply: ទំនេរ | Yes, I'm free
+  gloss: {នេះ: this, ទេ: "?"}
+  chunks: "ថ្ងៃ នេះ | ទំនេរ ទេ?"
+  find: "are you busy, are you available"
+
+- id: if-free-come-over
+  km: បើ ទំនេរ មក លេង ណា
+  en: If you're free, come over
+  ctx: 👥 friends, saying bye
+  dir: LS
+  band: 2
+  gloss: {លេង: visit, ណា: "ok?"}
+  chunks: "បើ ទំនេរ | មក លេង ណា"
+
+- id: im-busy
+  km: ខ្ញុំ រវល់
+  en: I'm busy
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  scene: A neighbor asks you over for a game of cards, and you've got a pile of papers to get through by tonight.
+  find: "no time, i dont have time"
+
+- id: lets-go-hang-out
+  km: តោះ ទៅ ដើរ លេង
+  en: Let's go hang out
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  reply: ខ្ញុំ រវល់ | I'm busy
+  scene: It's a slow Sunday, and your friend is scrolling her phone on your couch.
+  also: [so-bored]
+  find: "chill"
+  woman: same
+
+- id: lets-just-go
+  km: តោះ ទៅ ម៉ង!
+  en: Let's just go already!
+  ctx: 👥 friends, done waiting
+  dir: L
+  band: 2
+  spk: m
+  reply: ចាំ បន្តិច | Wait a moment
+  gloss: {ម៉ង: right now}
+
+- id: lets-go-drinking
+  km: តោះ ទៅ ផឹក ស្រា
+  en: Let's go drinking
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  lv: m
+  reply: តោះ ទៅ | Let's go!
+  scene: It's Friday evening, work's done, and the beer garden down the road just opened.
+  find: "grab a beer, go for a pint, lets get drunk, bar, pub, club"
+  topic: night
+
+- id: lets-go-eat-friends
+  km: តោះ ទៅ ញ៉ាំ បាយ
+  en: Let's go eat
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  reply: ញ៉ាំ ហើយ | I've already eaten
+  scene: It's lunchtime, and your friend's stomach is growling as loud as yours.
+  find: "lunch, dinner, grab a bite"
+
+- id: almost-there-q
+  km: ជិត ដល់ នៅ?
+  en: Are you almost here?
+  ctx: 👥 friends, waiting
+  dir: LS
+  band: 2
+  reply: ជិត ដល់ ហើយ | I'm almost there
+  gloss: {ជិត: nearly, នៅ: "yet?"}
+
+- id: almost-there
+  km: ជិត ដល់ ហើយ
+  en: I'm almost there
+  ctx: 👥 friends, running late
+  dir: LS
+  band: 2
+  after: almost-there-q
+  note: Said by everyone who just left the house.
+  gloss: {ជិត: nearly}
+  scene: Your friend calls asking where you are, and you're one street away.
+
+- id: why-so-late-friends
+  km: ម៉េច មក យឺត ម្ល៉េះ?
+  en: Why are you so late?
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  lv: m
+  reply: ព្រោះ ស្ទះ ឡាន | Because of the traffic
+  gloss: {ម៉េច: why}
+  scene: Your friend finally walks in an hour after the time you agreed on.
+  find: "what took you so long"
+
+- id: ready-yet-q
+  km: រួច នៅ?
+  en: Are you ready yet?
+  ctx: ⏳ a friend, by the front door
+  dir: LS
+  band: 2
+  note: The answer is {ជិត រួច ហើយ}, and another twenty minutes.
+  reply: ជិត រួច ហើយ | I'm almost ready
+  gloss: {រួច: done (ready), នៅ: "yet?"}
+  scene: You've been waiting by the moto for twenty minutes, and your roommate's door is still shut.
+  also: [hurry-up]
+
+- id: sorry-im-late
+  km: សុំ ទោស មក យឺត
+  en: Sorry I'm late
+  ctx: 👥 friends
+  dir: LS
+  band: 2
+  scene: You arrive forty minutes after everyone else, and they all turn to look at you.
+  also: [because-traffic]
+
+- id: ill-be-a-bit-late
+  km: ខ្ញុំ ទៅ យឺត បន្តិច ណា
+  en: I'll be a bit late, OK?
+  ctx: 📱 you, texting your friends
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៅ: go, យឺត: late, បន្តិច: a bit, ណា: "ok?"}
+  scene: Everyone is meeting at six. It's five to six, and you're still in the shower.
+  find: "running late, delayed, going to be late"
+
+- id: so-bored
+  km: ធុញ ណាស់
+  en: I'm so bored
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  scene: You're lying on the floor on the third day of rain, with nothing left to watch on your phone.
+  find: "boring, nothing to do"
+
+- id: so-much-fun
+  km: សប្បាយ ណាស់!
+  en: So much fun!
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  find: "had fun, good time"
+
+- id: come-over
+  km: មក លេង ផ្ទះ ខ្ញុំ
+  en: Come over to my place
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  gloss: {លេង: visit}
+  find: "my house, stop by, drop by"
+
+- id: whos-going-q
+  km: អ្នក ណា ខ្លះ ទៅ?
+  en: Who's going?
+  ctx: 👥 friends, making plans
+  dir: LS
+  band: 3
+  gloss: {អ្នក: person, ណា: which, ខ្លះ: (all)}
+  find: "whos coming"
+
+- id: bring-a-friend-q
+  km: នាំ មិត្តភក្តិ មក បាន ទេ?
+  en: Can I bring a friend?
+  ctx: 👥 a buddy, making plans
+  dir: LS
+  band: 3
+  gloss: {ទេ: "?", បាន: can}
+  chunks: "នាំ មិត្តភក្តិ មក | បាន ទេ?"
+  find: "plus one, invite a mate"
+
+- id: tonight-plans-q
+  km: យប់ នេះ ធ្វើ អី?
+  en: What are you doing tonight?
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  gloss: {នេះ: this}
+  find: "any plans"
+
+- id: come-pick-me-up
+  km: មក ទទួល ខ្ញុំ ផង
+  en: Please come pick me up
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  reply: ចាំ ខ្ញុំ ទៅ ទទួល | I'll come get you
+  gloss: {ផង: please}
+  scene: Your moto has a flat tire on the road out of town, and you call a friend.
+  note: "{ទទួល} and {យក} both work for picking someone up."
+  chunks: "មក ទទួល | ខ្ញុំ ផង"
+  find: "need a ride, give me a ride, give me a lift"
+
+- id: ill-come-get-you
+  km: ចាំ ខ្ញុំ ទៅ ទទួល
+  en: I'll come get you
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  after: come-pick-me-up
+  gloss: {ចាំ: let (wait)}
+  scene: Your friend calls from the bus station. It's his first time in your town, and he has no idea which way to walk.
+  chunks: "ចាំ ខ្ញុំ | ទៅ ទទួល"
+
+- id: lets-go-swimming
+  km: តោះ ទៅ ហែល ទឹក
+  en: Let's go swimming
+  ctx: 👥 friends, hot day
+  dir: LS
+  band: 3
+
+- id: kep-for-crab
+  km: តោះ ទៅ កែប ញ៉ាំ ក្តាម
+  en: Let's go to Kep for crab
+  ctx: 👥 friends, weekend
+  dir: LS
+  band: 3
+  chunks: "តោះ ទៅ កែប | ញ៉ាំ ក្តាម"
+
+- id: sitting-chatting
+  km: អង្គុយ និយាយ លេង
+  en: Just sitting around chatting
+  ctx: 👥 friends, lazy afternoon
+  dir: LS
+  band: 3
+  after: whatcha-doing
+  answers: whatcha-doing
+  gloss: {លេង: idly}
+  chunks: "អង្គុយ | និយាយ លេង"
+
+- id: bro-lend-me
+  km: ម៉ាក, ខ្ចី លុយ មួយ ម៉ឺន សិន
+  en: Bro, can you lend me ten thousand?
+  ctx: 😅 a friend, patting his pockets
+  dir: L
+  band: 3
+  spk: m
+  reply: អត់ មាន លុយ ទេ | I have no money
+  gloss: {ម៉ាក: bro, ខ្ចី: borrow, សិន: (for now)}
+  woman: skip
+
+- id: pay-back-tomorrow
+  km: ស្អែក ខ្ញុំ សង វិញ
+  en: I'll pay you back tomorrow
+  ctx: 💸 borrowing from a friend
+  dir: LS
+  band: 3
+  lv: m
+  after: bro-lend-me
+  scene: Your friend covers your dinner because you left your wallet at home.
+
+- id: if-rain-not-going
+  km: បើ ភ្លៀង, ខ្ញុំ អត់ ទៅ ទេ
+  en: If it rains, I'm not going
+  ctx: 👥 a friend, making plans
+  dir: LS
+  band: 3
+  gloss: {ទេ: (not)}
+  chunks: "បើ ភ្លៀង, | ខ្ញុំ អត់ ទៅ ទេ"
+
+- id: everyone-here
+  km: មក គ្រប់គ្នា ហើយ
+  en: Everyone's here
+  ctx: 👥 friends, at the table
+  dir: LS
+  band: 3
+  note: "Cue the first {ជល់ មួយ!}"
+
+- id: pay-up-you-lost
+  km: ចាញ់ ហើយ, ឲ្យ លុយ មក!
+  en: You lost! Pay up!
+  ctx: ⚽ a friend, after the match
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {មក: (to me)}
+  chunks: "ចាញ់ ហើយ, | ឲ្យ លុយ មក!"
+
+- id: because-traffic
+  km: ព្រោះ ស្ទះ ឡាន
+  en: Because of the traffic
+  ctx: 😅 you, arriving late
+  dir: LS
+  band: 3
+  after: why-so-late-friends
+  note: Works even in a small town where there's no traffic.
+  scene: You reach the restaurant in Phnom Penh forty minutes behind schedule, and your friend asks what took so long.
+
+- id: lets-play-cards
+  km: តោះ លេង បៀ
+  en: Let's play cards
+  ctx: 👥 friends
+  dir: LS
+  band: 4
+  lv: m
+  note: Sounds just like {បៀរ} (beer). Often both at once.
+  gloss: {លេង: play}
+  find: "poker, card game"
+
+- id: watch-football
+  km: តោះ មើល បាល់
+  en: Let's watch soccer
+  ctx: 👥 friends
+  dir: LS
+  band: 4
+  lv: m
+  gloss: {មើល: watch}
+  find: "football, watch the game, world cup"
+
+- id: which-team-q
+  km: ចូលចិត្ត ក្រុម ណា?
+  en: Which team do you support?
+  ctx: 👥 friends, soccer
+  dir: LS
+  band: 4
+  lv: m
+  gloss: {ណា: which}
+  find: "football"
+
+- id: cant-make-it
+  km: ថ្ងៃ នេះ មក អត់ បាន ទេ
+  en: I can't come today
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  gloss: {នេះ: this, ទេ: (not), បាន: can}
+  chunks: "ថ្ងៃ នេះ | មក អត់ បាន ទេ"
+  find: "cancel, cant make it, something came up, not coming"
+
+- id: maybe
+  km: ប្រហែល
+  en: Maybe
+  ctx: 👥 friends, making plans
+  dir: LS
+  band: 2
+  find: "perhaps"
+
+- id: dont-forget-friends
+  km: កុំ ភ្លេច ណា!
+  en: Don't forget, OK?
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  gloss: {ណា: "ok?"}
+
+- id: raining-another-day
+  km: ភ្លៀង ហើយ, ចាំ ថ្ងៃ ក្រោយ
+  en: It's raining, let's do it another day
+  ctx: 📱 a friend, calling
+  dir: LS
+  band: 4
+  gloss: {ចាំ: wait (for), ក្រោយ: another}
+  chunks: "ភ្លៀង ហើយ, | ចាំ ថ្ងៃ ក្រោយ"
+  find: "postpone, reschedule, rain check"
+
+- id: where-should-we-go
+  km: ទៅ ណា ល្អ?
+  en: Where should we go?
+  ctx: 👥 friends
+  dir: LS
+  band: 4
+  reply: ណា ក៏ បាន | Anywhere is fine
+  gloss: {ល្អ: (is) good, ណា: where}
+
+- id: my-treat
+  km: ថ្ងៃ នេះ ខ្ញុំ ប៉ាវ
+  en: I'm paying today
+  ctx: 👥 friends, when the check comes
+  dir: LS
+  band: 2
+  lv: m
+  gloss: {នេះ: this}
+  scene: The check lands on the table. It's your birthday, and here the birthday person pays.
+  find: "on me, im buying, my shout"
+
+- id: next-time-my-treat
+  km: លើក ក្រោយ ខ្ញុំ ប៉ាវ វិញ
+  en: Next time I'll pay
+  ctx: 👥 a friend, at the counter
+  dir: LS
+  band: 3
+  lv: m
+  note: Let friends treat you sometimes and say this. Everyone keeps face.
+  gloss: {លើក: time, ក្រោយ: next, វិញ: back}
+  scene: Your friend grabs the check before you can reach for it.
+  chunks: "លើក ក្រោយ | ខ្ញុំ ប៉ាវ វិញ"
+
+- id: weekend-plans-q
+  km: សៅរ៍ អាទិត្យ នេះ ទៅ ណា លេង?
+  en: Where are you going this weekend?
+  ctx: 👥 friends
+  dir: LS
+  band: 3
+  gloss: {សៅរ៍: Saturday, អាទិត្យ: Sunday, នេះ: this, លេង: for fun, ណា: where}
+  chunks: "សៅរ៍ អាទិត្យ នេះ | ទៅ ណា លេង?"
+
+- id: go-fishing
+  km: តោះ ទៅ ស្ទូច ត្រី
+  en: Let's go fishing
+  ctx: 👥 friends
+  dir: LS
+  band: 5
+  lv: m
+
+- id: wanna-bet-q
+  km: ភ្នាល់ ទេ?
+  en: Do you want to bet?
+  ctx: 👥 friends, watching soccer
+  dir: LS
+  band: 5
+  lv: m
+  gloss: {ទេ: "?"}
+  find: "gamble, casino"
+
+- id: lost-again
+  km: ចាញ់ ទៀត ហើយ!
+  en: Lost again! (the game)
+  ctx: 👥 friends, watching soccer
+  dir: LS
+  band: 5
+  lv: m
+
+- id: lets-go-waterfall
+  km: តោះ ទៅ ទឹកធ្លាក់
+  en: Let's go to the waterfall
+  ctx: 👥 friends, weekend
+  dir: LS
+  band: 5
+
+- id: let-me-know
+  km: ប្រាប់ ខ្ញុំ ផង
+  en: Please let me know
+  ctx: 👥 friends
+  dir: LS
+  band: 5
+  gloss: {ផង: please}
+
+# ---- more
+
+- id: how-much-do-you-need-q
+  km: ត្រូវការ ប៉ុន្មាន?
+  en: How much do you need?
+  ctx: 🛒 a shopkeeper, or a friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: Your friend left her wallet at home and wants to borrow some cash until tonight.
+  woman: same
+
+- id: lets-go-somewhere-else
+  km: តោះ ទៅ កន្លែង ផ្សេង!
+  en: Let's go somewhere else!
+  ctx: 👥 friends, when the place closes
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: តោះ ទៅ | Let's go!
+  scene: The band has packed up and the waiter is stacking chairs around your table, but nobody wants the night to end.
+  also: [where-should-we-go]
+  chunks: តោះ ទៅ | កន្លែង ផ្សេង!
+  find: "another bar"
+
+- id: dont-believe-people-so-fast
+  km: កុំ ឆាប់ ជឿ គេ ពេក!
+  en: Don't be so quick to believe people!
+  ctx: 👥 a good friend, worried
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Take it seriously with land: a foreigner can't own it here, whatever the seller says."
+  gloss: {ឆាប់: quick to, គេ: people, ពេក: too}
+
+- id: better-not-to-go
+  km: ខ្ញុំ ថា កុំ ទៅ ល្អ ជាង
+  en: I think it's better not to go
+  ctx: 👥 a friend, looking at the rain
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ថា: think, កុំ: not (to), ល្អ: better, ជាង: (than going)}
+  scene: The rain is pouring down at ten at night, and your friend wants to ride across town for a bowl of noodles.
+  chunks: ខ្ញុំ ថា | កុំ ទៅ | ល្អ ជាង
+  find: "bad idea, not a good idea"
+
+- id: such-a-coward
+  km: កំសាក មែន!
+  en: You're such a coward!
+  ctx: 👥 a friend, daring you
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Fine between friends. To a stranger, it's an insult.
+  gloss: {មែន: really}
+  scene: Your friend is hiding behind you from the fried tarantula on his plate, after big talk all week.
+
+- id: youre-the-same-comeback
+  km: បង ក៏ ចឹង ដែរ!
+  en: You're the same!
+  ctx: 😏 a friend, throwing it back
+  dir: LS
+  band: 3
+  since: 2026-12
+  cue: 😏 to a friend
+  note: One comeback for any tease. To someone younger, swap {បង} for {ប្អូន}.
+  gloss: {បង: you (bong), ក៏: also, ចឹង: like that, ដែរ: too}
+  scene: Your friend calls you lazy. She hasn't left her hammock since breakfast.
+  find: "so are you, look whos talking"
+  woman: same
+
+- id: the-one-in-the-red-shirt
+  km: អ្នក ពាក់ អាវ ក្រហម ហ្នឹង
+  en: The one in the red shirt
+  ctx: 👥 a friend, pointing someone out
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: the one (who), ពាក់: wearing, អាវ: shirt, ហ្នឹង: there}
+  scene: "A colleague asks which of the people at the gate is your driver. You can see him: he's dressed like a fire truck."
+  chunks: អ្នក | ពាក់ អាវ ក្រហម ហ្នឹង
+
+- id: so-shameless-thick-face
+  km: មុខ ក្រាស់ ម្ល៉េះ!
+  en: You're so shameless!
+  ctx: 😏 friends, laughing
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally "such a thick face". Fine with close friends, an insult to anyone else.
+  gloss: {មុខ: face}
+  scene: Your friend forgot his wallet again, and now he's ordering the biggest fish on the menu.
+
+- id: long-time-no-see
+  km: ខាន ជួប គ្នា យូរ ហើយ!
+  en: Long time no see!
+  ctx: 👋 a friend at the market
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: យូរ ណាស់ | Such a long time
+  gloss: {ខាន: haven't, ហើយ: (by now)}
+  scene: At the market you bump into a friend you last met months ago.
+  also: [where-disappear]
+  chunks: ខាន ជួប គ្នា | យូរ ហើយ!
+  find: "been a while, havent seen you"
+
+- id: end-of-month-broke
+  km: ចុង ខែ អស់ លុយ ហើយ
+  en: It's the end of the month, I'm out of money
+  ctx: 👥 a friend, turning down plans
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: out of}
+  scene: Your friends want to go to the expensive restaurant. Today is the 29th, and you're down to three dollars.
+  also: [out-of-money, no-money]
+  chunks: ចុង ខែ | អស់ លុយ ហើយ
+
+- id: actually-cant-swim
+  km: តាមពិត ខ្ញុំ អត់ ចេះ ហែល ទឹក ទេ
+  en: Actually, I can't swim
+  ctx: 👥 a friend, on the riverbank
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Start with {តាមពិត} when you're about to admit something.
+  gloss: {ទឹក: (in water), ទេ: (not)}
+  scene: Your friends wave at you from a wobbly little fishing boat, and there isn't a single life jacket.
+  chunks: តាមពិត | ខ្ញុំ អត់ ចេះ | ហែល ទឹក ទេ
+  also: [dont-dare-to]
+
+- id: let-me-pay-the-check
+  km: ចាំ ខ្ញុំ ចេញ!
+  en: Let me pay!
+  ctx: 👥 a friend, after dinner
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: let (wait), ចេញ: pay}
+  scene: Dinner's over, the check lands, and three hands reach for it at once.
+  also: [my-treat]
+  find: "ill pay, i got this, ill get this"
+
+- id: if-you-go-ill-go
+  km: បើ បង ទៅ ខ្ញុំ ទៅ ដែរ
+  en: If you go, I'll go too
+  ctx: 👥 a friend, making plans
+  dir: LS
+  band: 3
+  since: 2026-12
+  cue: 👥 to a friend
+  gloss: {បង: you (bong), ខ្ញុំ: I, ដែរ: too}
+  scene: There's a party tonight. Your friend can't decide, and you don't want to turn up alone.
+  chunks: បើ បង ទៅ | ខ្ញុំ ទៅ ដែរ
+
+- id: play-klah-klok-q
+  km: លេង ខ្លាឃ្លោក ទេ?
+  en: Do you want to play klaa-klok? (the picture-dice game)
+  ctx: 🎉 villagers on a mat, New Year
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: "Pick a tiger, a gourd, a rooster and so on, then three dice decide. It comes out at New Year. Play for candy: for money it's against the law."
+  reply: តោះ លេង | Let's play
+  gloss: {លេង: play, ទេ: "?"}
+
+- id: hes-not-all-there
+  km: វា អត់ គ្រប់ ទឹក ទេ
+  en: He's not all there
+  ctx: 😄 a friend, about another friend
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: Literally "he doesn't have enough water". For a friend acting silly, never for someone who is really ill, and never to a stranger's face.
+  gloss: {វា: he, គ្រប់: enough, ទេ: (not)}
+  scene: Your friend puts his helmet on backward and bows to every motorbike that goes by. The others at the table look at you.
+  also: [crazy]
+  chunks: វា អត់ | គ្រប់ ទឹក ទេ
+
+- id: want-to-go-but-no-money
+  km: ចង់ ទៅ តែ អត់ មាន លុយ
+  en: I want to go, but I have no money
+  ctx: 👥 a friend, about a trip
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {តែ: but}
+  scene: Your friends are planning a weekend on the islands. It sounds great, and your wallet is empty.
+  also: [no-money, out-of-money]
+  chunks: ចង់ ទៅ | តែ អត់ មាន លុយ
+
+- id: i-fooled-you
+  km: ចាញ់ បោក ខ្ញុំ ហើយ!
+  en: I fooled you!
+  ctx: 😄 a friend, laughing at you
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ចាញ់ បោក} is also what happens when a scammer gets you."
+  gloss: {ចាញ់: (you) fell for, បោក: trick, ខ្ញុំ: my}
+  scene: Your friend throws off his shirt to get rid of the huge spider you saw on his back. There's no spider.
+  also: [just-kidding]
+  chunks: ចាញ់ បោក | ខ្ញុំ ហើយ!
+
+- id: so-where-are-we-going
+  km: ចឹង យើង ទៅ ណា?
+  en: So where are we going?
+  ctx: 👥 friends, when plans change
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ចឹង} at the start means \"so, in that case\"."
+  reply: ណា ក៏ បាន | Anywhere is fine
+  gloss: {ចឹង: so, យើង: we, ណា: where}
+  scene: The restaurant you'd all picked is closed, and everyone's standing around on the sidewalk.
+  also: [where-should-we-go, lets-go-somewhere-else]
+
+- id: if-id-known-wouldnt-come
+  km: បើ ដឹង ចឹង អត់ មក ទេ!
+  en: If I'd known, I wouldn't have come!
+  ctx: 😤 a friend, at a dull party
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Say it to a friend, not where the host can hear.
+  gloss: {ដឹង: (I'd) known, ចឹង: that, មក: come, ទេ: (not)}
+  scene: You're in hour three of speeches and warm water. Your friend promised a wild party.
+  chunks: បើ ដឹង ចឹង | អត់ មក ទេ!
+
+- id: you-paid-last-time
+  km: អត់ ទេ! លើក មុន បង ចេញ ហើយ!
+  en: No! You paid last time!
+  ctx: 👥 a friend, over the check
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: let-me-pay-the-check
+  cue: 👥 to a friend
+  gloss: {អត់: "no", ទេ: (no), លើក: time, មុន: last, បង: you (bong), ចេញ: paid, ហើយ: (already)}
+  scene: Your friend is already waving cash at the waiter, just like on Tuesday.
+  also: [let-me-pay-the-check, my-treat]
+  chunks: អត់ ទេ! | លើក មុន | បង ចេញ ហើយ!
+
+- id: you-talk-so-much
+  km: និយាយ ច្រើន ណាស់!
+  en: You talk so much!
+  ctx: 😏 friends, teasing
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Fine between friends. Don't say it to anyone older.
+  gloss: {និយាយ: talk, ណាស់: so}
+  scene: Your friend has explained every single scene of the movie, and it's only halfway through.
+  chunks: និយាយ | ច្រើន ណាស់!
+
+- id: have-video-of-you-singing
+  km: ខ្ញុំ មាន វីដេអូ បង ច្រៀង!
+  en: I have a video of you singing!
+  ctx: 😏 a friend, after the party
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: ស្លាប់ ហើយ! | Oh no, I'm dead!
+  gloss: {បង: you (bong), ច្រៀង: singing}
+
+- id: move-over-a-bit
+  km: ខិត ទៅ បន្តិច
+  en: Move over a bit
+  ctx: 🪑 a friend, standing by your bench
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: (away)}
+  note: "To someone a little older, add {បង} at the end."
+  scene: Your friend is sitting right in the middle of the bench, and you'd like to sit too.
+  find: "scoot"
+
+- id: are-you-crazy-buddy
+  km: ឯង ឆ្កួត មែន?
+  en: Are you crazy?!
+  ctx: 😮 a buddy your age
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: crazy
+  note: "{ឯង} is \"you\" between close friends the same age. Don't use it with anyone older."
+  reply: និយាយ លេង ទេ | Just kidding
+
+- id: won-lottery-do-what-first
+  km: បើ ត្រូវ ឆ្នោត, បង ធ្វើ អី មុន គេ?
+  en: If you won the lottery, what would you do first?
+  ctx: 👥 a friend, daydreaming
+  dir: LS
+  band: 4
+  since: 2026-12
+  cue: 👥 to a friend
+  note: "{ត្រូវ ឆ្នោត} = win the lottery, literally \"hit the ticket\"."
+  gloss: {ត្រូវ: win (hit), បង: you (bong), ធ្វើ: do, អី: what, មុន: before, គេ: (everything else)}
+  scene: The ticket seller stops at your table, your friend buys one, and he goes quiet and dreamy.
+  chunks: បើ ត្រូវ ឆ្នោត, | បង ធ្វើ អី | មុន គេ?
+
+- id: who-do-you-think-will-win
+  km: បង ថា អ្នក ណា ឈ្នះ?
+  en: Who do you think will win?
+  ctx: 🥊 a friend, before the fight
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: who-won-the-fight
+  cue: 👥 to a friend
+  reply: អត់ ដឹង ទេ | I don't know
+  gloss: {បង: you (bong), ថា: think, អ្នក: who, ណា: (which)}
+  scene: The two boxers are climbing into the ring, and your friend has bet on every fight this month.
+  chunks: បង ថា | អ្នក ណា ឈ្នះ?
+  find: "at the boxing"
+
+- id: see-you-at-seven-ok
+  km: ម៉ោង ប្រាំពីរ ជួប គ្នា ណា
+  en: See you at seven, OK?
+  ctx: 👥 a friend, before hanging up
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: is-seven-oclock-ok-q
+  gloss: {ម៉ោង: "o'clock", ជួប: meet, ណា: "OK?"}
+  reply: បាន | OK, sure
+  scene: You both get off work at six, and dinner is an hour later. It's all settled, and you're about to hang up.
+  chunks: "ម៉ោង ប្រាំពីរ | ជួប គ្នា ណា"
+  find: "7 pm, meet at seven, then see you"
+
+- id: who-won-the-fight
+  km: អ្នក ណា ឈ្នះ?
+  en: Who won?
+  ctx: 🥊 anyone who missed the end
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: who, ណា: (which), ឈ្នះ: won}
+  scene: Half the room is cheering when you come back from the bathroom. The boxing match is over.
+  find: "at the boxing"
+
+- id: why-smiling-by-yourself
+  km: ម៉េច ញញឹម ម្នាក់ឯង?
+  en: Why are you smiling by yourself?
+  ctx: 😏 a friend, eyeing you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ម៉េច: why, ញញឹម: smiling, ម្នាក់ឯង: by yourself}
+  scene: Your friend is grinning at his phone while his noodles go cold.
+  chunks: ម៉េច ញញឹម | ម្នាក់ឯង?
+
+- id: talk-while-we-eat
+  km: តោះ, ញ៉ាំ បណ្តើរ និយាយ បណ្តើរ
+  en: Let's talk while we eat
+  ctx: 🍚 a host, as the food arrives
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{បណ្តើរ} after each verb means doing both at once."
+  gloss: {និយាយ: talk, បណ្តើរ: [while, (at the same time)]}
+  scene: Your friend is in the middle of a long story when the food arrives, and she puts down her spoon to go on.
+  chunks: តោះ, | ញ៉ាំ បណ្តើរ | និយាយ បណ្តើរ
+  woman: same
+
+- id: heard-story-hundreds-of-times
+  km: រឿង ហ្នឹង ឮ រាប់ រយ ដង ហើយ!
+  en: I've heard this story hundreds of times!
+  ctx: 😄 friends, to the group's talker
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Only for friends. When a grandfather tells his fish story again, you laugh again.
+  gloss: {រឿង: story, ហ្នឹង: this, ឮ: heard, រាប់: (counted in), រយ: hundreds, ហើយ: (already)}
+  scene: Your friend starts telling everyone about the giant fish again.
+  chunks: រឿង ហ្នឹង | ឮ រាប់ រយ ដង ហើយ!
+
+- id: dont-know-rough
+  km: អញ អត់ ដឹង ទេ!
+  en: I don't know! (rough)
+  ctx: 👥 buddies, arguing with each other
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  after: dont-know
+  note: "{អញ} is a rough \"I\". Recognize it, but stick with {ខ្ញុំ}."
+  gloss: {ទេ: (not)}
+
+- id: are-you-mocking-me
+  km: ឌឺ ខ្ញុំ មែន?
+  en: Are you mocking me?
+  ctx: 🤨 a friend, suspicious
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ឌឺ} = needling someone, being a smartass. With a smile it's a joke; without one it's a warning."
+  reply: និយាយ លេង ទេ | Just kidding
+  gloss: {ខ្ញុំ: me}
+  find: "making fun of me, taking the piss"
+
+- id: fat-but-handsome
+  km: ធាត់ តែ សង្ហា!
+  en: Fat, but handsome!
+  ctx: 😄 to the bread vendor, grinning
+  dir: S
+  band: 4
+  since: 2026-12
+  after: you-got-fat
+  note: They'll laugh, and the topic is closed.
+  gloss: {តែ: but}
+  scene: The bread vendor pats your belly and tells the whole street how well you've been eating.
+  woman: skip
+
+- id: lets-go-man-rough
+  km: តោះ ទៅ វើយ!
+  en: Let's go, man!
+  ctx: 🛵 buddies, already on their motos
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: lets-go
+  note: "{វើយ} is rough and only for close friends. Never to anyone older."
+  woman: same
+
+- id: thought-you-werent-coming
+  km: ស្មាន ថា អត់ មក ទេ!
+  en: I thought you weren't coming!
+  ctx: 👥 friends, when you're late
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ស្មាន ថា} is for what you thought and got wrong."
+  reply: សុំ ទោស មក យឺត | Sorry I'm late
+  gloss: {ស្មាន: thought, ថា: that, មក: coming, ទេ: (not)}
+  scene: Your friend walks in an hour late. You'd already given away her chair.
+  also: [why-so-late-friends]
+  chunks: ស្មាន ថា | អត់ មក ទេ!
+  woman: same
+
+- id: are-you-home-q
+  km: នៅ ផ្ទះ ទេ?
+  en: Are you home?
+  ctx: 📱 a friend or neighbor, calling
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Usually it means they're about to drop in.
+  reply: បាទ, នៅ ផ្ទះ | Yes, I'm at home
+  gloss: {នៅ: at, ទេ: "?"}
+  scene: You're at the corner of your friend's street with a bag of mangoes to share. You call her first.
+  woman: same
+
+- id: none-of-your-business
+  km: មិន មែន រឿង ឯង ទេ
+  en: That's none of your business
+  ctx: 😤 a buddy, hiding his phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: are-you-crazy-buddy
+  note: "With {ឯង} it's blunt: a joke between friends, rude to anyone else."
+  gloss: {មែន: is, រឿង: business, ឯង: your (between equals), ទេ: (not)}
+
+- id: going-to-go-pee
+  km: ទៅ នោម សិន
+  en: I'm going to go pee
+  ctx: 🃏 a buddy, getting up
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Guys only. In polite company, just ask where the bathroom is.
+  gloss: {ទៅ: go, សិន: (for now)}
+  scene: You're three iced teas into a long evening of cards. You stand up, and your buddies look up to see if you're leaving.
+  woman: {dir: L, spk: m, scene: null, note: "Only guys among friends say it like this. In polite company, just ask where the bathroom is."}
+
+- id: dream-on-tease
+  km: ដេក យល់សប្តិ ទៅ!
+  en: Dream on!
+  ctx: 😏 friends, teasing
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally "go to sleep and dream". Fine with friends, rude to anyone else.
+  gloss: {ដេក: sleep, ទៅ: (go on)}
+  scene: Your friend announces that she's going to marry a movie star.
+  also: [dont-believe, crazy]
+  chunks: ដេក | យល់សប្តិ ទៅ!
+  find: "in your dreams"
+  woman: same
+
+- id: eaten-yet-rough
+  km: ស៊ី បាយ នៅ?
+  en: Have you eaten yet? (rough)
+  ctx: 👥 buddies, calling you over
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: eaten-yet
+  note: "{ស៊ី} is the rough \"eat\", for close buddies and animals. Your version is {ញ៉ាំ}."
+  reply: ញ៉ាំ ហើយ | I've already eaten
+  gloss: {បាយ: (rice), នៅ: "yet?"}
+
+- id: joke-went-too-far
+  km: លេង ជ្រុល ពេក ហើយ!
+  en: That joke went too far!
+  ctx: 😠 anyone, no longer laughing
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: If you hear this, stop and apologize.
+  reply: សុំ ទោស | Sorry / excuse me
+  gloss: {លេង: joking, ពេក: too much}
+  scene: The teasing at your table has turned to your friend's sick mother, and he's stopped smiling.
+  chunks: លេង | ជ្រុល ពេក ហើយ!
+  find: "not funny"
+
+- id: phone-too-much
+  km: លេង ទូរស័ព្ទ ច្រើន ពេក
+  en: You're on your phone too much
+  ctx: 😒 a friend, at dinner
+  dir: L
+  band: 3
+  spk: f
+  gloss: {លេង: be on (play)}
+  topic: everyone
+
+- id: what-time-coming
+  topic: everyone
+  km: មក ម៉ោង ប៉ុន្មាន?
+  en: What time are you coming?
+  ctx: 📞 a friend
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ប៉ុន្មាន: what (number)}
+  reply: ជិត ដល់ ហើយ | I'm almost there
+  scene: The repairman says he'll stop by today, but not when.
+  find: "when are you coming, when will you be here, eta"
+
+- id: when-meet-q
+  topic: everyone
+  km: ជួប គ្នា ពេល ណា?
+  en: When shall we meet?
+  ctx: 📱 a friend
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ពេល: time, ណា: which}
+  find: "when can i see you"
+  answers: false
+
+- id: where-want-to-go
+  topic: everyone
+  km: ចង់ ទៅ ណា?
+  en: Where do you want to go?
+  ctx: 🛵 a friend
+  dir: LS
+  band: 2
+  reply: ណា ក៏ បាន | Anywhere is fine
+  gloss: {ណា: where}
+  scene: It's Saturday afternoon, a friend has come by with two helmets, and neither of you has a plan.
+
+- id: what-watching-q
+  topic: everyone
+  km: មើល អី ហ្នឹង?
+  en: What are you watching?
+  ctx: 🛋️ anyone
+  dir: LS
+  band: 2
+  gloss: {អី: what, ហ្នឹង: right now, មើល: watch}
+  scene: You stop by a friend's place, and he's glued to a show on TV with the volume way up.
+  find: "tv show, series"
+
+- id: stingy
+  km: បង កំណាញ់!
+  en: You're stingy!
+  ctx: 😏 a younger friend, teasing
+  dir: L
+  band: 3
+  topic: everyone
+  spk: f
+  note: Teasing, but it stings a little. Say you're saving, {សន្សំ លុយ}.
+  gloss: {បង: you (bong)}
+  reply: អត់ កំណាញ់ ទេ, សន្សំ លុយ | I'm not stingy, I'm saving
+  find: "youre a cheapskate"
+
+- id: river-ride
+  km: តោះ ទៅ ជិះ លេង មាត់ ទន្លេ
+  en: Let's go for a ride by the river
+  ctx: 🌇 a friend, at the end of the day
+  dir: LS
+  band: 3
+  topic: everyone
+  note: A sunset ride along the river is the classic evening out in Kampot.
+  gloss: {លេង: for fun, មាត់: edge}
+  reply: តោះ ទៅ | Let's go!
+  scene: The sun is going down, the air is finally cool, and your friend just got a new moto.
+  chunks: "តោះ ទៅ ជិះ លេង | មាត់ ទន្លេ"
+  find: "riverside, go for a drive"
+
+- id: close-your-eyes
+  km: បិទ ភ្នែក សិន
+  en: Close your eyes
+  ctx: 🎁 a friend, hiding something
+  dir: LS
+  band: 3
+  topic: everyone
+  note: You'll also hear it at the eye doctor and when your hair gets washed.
+  gloss: {សិន: (for a sec)}
+  scene: It's your colleague's birthday, he's about to walk into the office, and the cake is on his desk.
+  find: "surprise, dont look"
+
+- id: saving-not-stingy
+  km: អត់ កំណាញ់ ទេ, សន្សំ លុយ
+  en: I'm not stingy, I'm saving
+  ctx: 😅 to a friend, teasing you
+  dir: S
+  band: 3
+  topic: everyone
+  after: stingy
+  gloss: {ទេ: (not)}
+  chunks: "អត់ កំណាញ់ ទេ, | សន្សំ លុយ"
+
+- id: dont-waste-money-babe
+  km: កុំ ចាយ លុយ ច្រើន ពេក ណា
+  en: Don't spend too much, OK?
+  ctx: 🛒 a friend, before the night market
+  dir: L
+  band: 3
+  topic: everyone
+  spk: f
+  note: Friends and neighbors look after your wallet. It's kindly meant.
+  gloss: {ណា: "ok?"}
+
+- id: call-me-bong
+  km: ហៅ បង ទៅ, កុំ ហៅ [ពូ|មីង]!
+  en: "Call me bong, not [uncle|auntie]!"
+  ctx: 😄 to younger friends, teasing you
+  dir: S
+  band: 3
+  topic: everyone
+  note: "A joke for people nearly your own age. To anyone much younger you really are {[ពូ|មីង]}, and it's respect."
+  gloss: {បង: "(big [bro|sis])", ទៅ: go on, ហៅ: call}
+  chunks: "ហៅ បង ទៅ, | កុំ ហៅ [ពូ|មីង]!"
+  scene: "Your friend's little [brother|sister], only five years younger than you, greets you like a much older [man|woman] and grins."
+  find: "im not that old, big brother, big sister, pou, ming"
+
+- id: one-more-episode
+  km: មួយ ភាគ ទៀត សិន ចាំ ដេក
+  en: One more episode, then bed
+  ctx: 🛋️ your roommate, past midnight
+  dir: LS
+  band: 3
+  topic: everyone
+  note: Famous last words with a Korean drama on.
+  gloss: {ចាំ: then}
+  scene: It's past midnight, the show stopped at the worst moment, and your roommate reaches for the light switch.
+  chunks: "មួយ ភាគ ទៀត សិន | ចាំ ដេក"
+
+- id: stay-home-today
+  km: ថ្ងៃ នេះ នៅ ផ្ទះ ទៅ
+  en: Let's just stay home today
+  ctx: 🌧️ a friend, looking out the window
+  dir: LS
+  band: 5
+  topic: everyone
+  gloss: {នេះ: this, នៅ: stay, ទៅ: "let's"}
+  chunks: "ថ្ងៃ នេះ | នៅ ផ្ទះ ទៅ"
+  find: "stay in, night in, lazy day"
+  scene: It's Sunday and it's pouring. The street is a river, and your friend is asking what the plan is.
+
+- id: watch-a-movie
+  km: តោះ មើល កុន
+  en: Let's watch a movie
+  ctx: 🛋️ a friend, bored
+  dir: LS
+  band: 5
+  topic: everyone
+  gloss: {មើល: watch}
+  find: "film, cinema, on netflix"
+  scene: It's a rainy Friday night, and a friend has come over with a big bag of popcorn.
+
+- id: eat-together-after-work-q
+  km: ចេញ ពី ធ្វើ ការ, ទៅ ញ៉ាំ អី ជាមួយ គ្នា ទេ?
+  en: Do you want to get something to eat together after work?
+  ctx: 🕔 a colleague, packing up
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  after: off-work-yet-q
+  gloss: {ចេញ: get out, អី: something, គ្នា: each other, ទេ: "?"}
+  note: "Others may be invited along. That's normal here: the more, the better."
+  scene: It's five to five. Your friend is closing up the phone shop, and both your stomachs are growling.
+  chunks: "ចេញ ពី ធ្វើ ការ | ទៅ ញ៉ាំ អី | ជាមួយ គ្នា ទេ"
+  find: grab a bite, go out for dinner, dinner after work
+
+- id: what-are-you-thinking-about
+  km: គិត អី ហ្នឹង?
+  en: What are you thinking about?
+  ctx: 🤔 a friend, after a silence
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {គិត: think, អី: what, ហ្នឹង: right now}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: You're sitting by the river with a friend who hasn't said a word for five minutes, just staring at the water.
+  find: "whats on your mind, why so quiet"
+
+- id: not-in-the-mood-to-go
+  km: អត់ មាន អារម្មណ៍ ចង់ ទៅ ទេ
+  en: I'm not in the mood to go
+  ctx: 🥱 a friend, when you suggest karaoke
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {អារម្មណ៍: mood, ទេ: (not)}
+  scene: It's eleven at night after an awful day, and your friends want you out for karaoke.
+  also: [cant-make-it]
+  chunks: "អត់ មាន អារម្មណ៍ | ចង់ ទៅ ទេ"
+  find: "dont feel like it, dont feel like going out"
+
+- id: sing-a-song
+  km: ច្រៀង មួយ បទ!
+  en: Sing a song!
+  ctx: 🎤 friends, handing you the mic
+  dir: LS
+  band: 3
+  topic: everyone
+  reply: ខ្ញុំ អត់ ចេះ ច្រៀង ទេ | I can't sing
+  scene: At the staff party, a shy colleague hasn't touched the karaoke mic all night.
+  also: [pick-a-song]
+
+- id: cant-sing
+  km: ខ្ញុំ អត់ ចេះ ច្រៀង ទេ
+  en: I can't sing
+  ctx: 🎤 you, trying to escape
+  dir: LS
+  band: 3
+  topic: everyone
+  note: Doesn't work. Nobody can sing, and everybody sings.
+  gloss: {ទេ: (not)}
+  scene: At karaoke, everyone is chanting your name and pushing the mic at you.
+  chunks: "ខ្ញុំ អត់ ចេះ | ច្រៀង ទេ"
+
+- id: lets-dance
+  km: តោះ រាំ!
+  en: Let's dance!
+  ctx: 🎤 parties, weddings
+  dir: LS
+  band: 3
+  topic: everyone
+  note: At weddings you'll be pulled into the slow circle dance; copy the hands.
+
+- id: whos-paying-q
+  km: អ្នក ណា ចេញ លុយ?
+  en: Who's paying?
+  ctx: 🍽️ friends, after the meal
+  dir: LS
+  band: 2
+  topic: everyone
+  gloss: {អ្នក: person, ណា: which, ចេញ: pay out}
+
+- id: lets-go-karaoke
+  km: តោះ ទៅ ខារ៉ាអូខេ
+  en: Let's go to karaoke
+  ctx: 👥 friends, after dinner
+  dir: LS
+  band: 3
+  topic: everyone
+  reply: តោះ ទៅ | Let's go!
+  scene: Dinner is over, it's only nine, and your friends aren't ready for bed. You feel like singing.
+  chunks: "តោះ ទៅ | ខារ៉ាអូខេ"
+  find: "ktv"
+
+- id: sing-beautifully
+  km: ច្រៀង ពីរោះ ណាស់!
+  en: You sing so beautifully!
+  ctx: 👏 everyone, whatever you sound like
+  dir: LS
+  band: 3
+  topic: everyone
+  find: "good singer, nice voice"
+
+- id: your-turn
+  km: ដល់ វេន បង
+  en: Your turn
+  ctx: 🎲 a friend, in a game
+  cue: 🎲 to an older friend
+  dir: LS
+  band: 3
+  topic: everyone
+  gloss: {ដល់: "(it's) reached", បង: you (bong)}
+
+- id: pick-a-song
+  km: រើស បទ ទៅ
+  en: Go on, pick a song
+  ctx: 🎤 karaoke
+  dir: LS
+  band: 4
+  topic: everyone
+  gloss: {ទៅ: go on}
+
+- id: sing-khmer-song
+  km: ច្រៀង បទ ខ្មែរ មួយ!
+  en: Sing a Khmer song!
+  ctx: 👥 everyone at karaoke, chanting
+  dir: LS
+  band: 4
+  topic: everyone
+
+- id: not-letting-you-go
+  km: អត់ ទាន់ ឲ្យ ទៅ ទេ!
+  en: We're not letting you go yet!
+  ctx: 👥 friends, grabbing your arm
+  dir: LS
+  band: 4
+  topic: everyone
+  spk: m
+  lv: m
+  gloss: {ទាន់: yet, ឲ្យ: let (you), ទេ: (not)}
+  reply: ខ្ញុំ ត្រូវ ទៅ ហើយ | I have to go now
+  chunks: "អត់ ទាន់ | ឲ្យ ទៅ ទេ!"
+
+- id: out-cold
+  km: ដេក លក់ បាត់ ហើយ
+  en: He's fast asleep
+  ctx: 👥 friends, pointing at someone
+  dir: LS
+  band: 4
+  topic: everyone
+  gloss: {លក់: asleep, បាត់: gone}
+  find: "he passed out"
+
+- id: if-i-win-lottery-ill-pay
+  km: បើ ត្រូវ ឆ្នោត, ខ្ញុំ ប៉ាវ!
+  en: If I win the lottery, I'll pay!
+  ctx: 🍽️ a broke friend, check on the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  lv: m
+  gloss: {ត្រូវ: win (hit), ប៉ាវ: pay (treat)}
+  scene: The check arrives, everyone looks at you, and you have five dollars until Friday.
+  chunks: បើ ត្រូវ ឆ្នោត, | ខ្ញុំ ប៉ាវ!
+
+- id: tonight-was-so-much-fun
+  km: យប់ នេះ សប្បាយ ណាស់
+  en: Tonight was so much fun
+  ctx: 👋 a friend, at the door
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: It's midnight, your face hurts from laughing, and everybody is looking for their shoes at the door.
+  also: [so-much-fun]
+  find: "great time, good time, great evening, enjoyed myself, thanks for tonight"
+
+- id: did-you-win-lottery-q
+  km: ត្រូវ ឆ្នោត ហ្អេ?
+  en: Did you win the lottery?
+  ctx: 😏 friends, when you pay
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  lv: m
+  gloss: {ត្រូវ: win (hit), ហ្អេ: "?"}
+  scene: Your friend, who always borrows money by the tenth of the month, is paying for everyone's dinner tonight.
+
+- id: hooray-cheer
+  km: ជយោ!
+  en: Hooray!
+  ctx: ⚽ everyone, watching a match
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  lv: m
+  scene: Cambodia has just scored, and everyone in the coffee shop jumps up.
+
+- id: round-of-applause
+  km: ទះ ដៃ មួយ!
+  en: A round of applause!
+  ctx: 🎤 the host, as a song ends
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: "{ទះ} on its own is also \"slap\", so don't leave out the {ដៃ}."
+  gloss: {ទះ: clap, ដៃ: hands}
+  scene: Your friend finishes a terrible song at karaoke and the room is silent.
+  also: [sing-beautifully]
+
+- id: any-english-songs-q
+  km: មាន បទ អង់គ្លេស ទេ?
+  en: Do you have any English songs?
+  ctx: 🎤 to the karaoke staff
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  reply: អត់ មាន ទេ | We don't have any
+  reply_by: them
+  gloss: {បទ: songs, ទេ: "?"}
+  scene: It's your turn at karaoke, and the whole songbook is in Khmer script.
+  chunks: មាន បទ | អង់គ្លេស ទេ?
+
+- id: come-closer
+  km: មក ជិត បន្តិច
+  en: Come a bit closer
+  ctx: 📷 a friend, lining up a group photo
+  dir: LS
+  band: 2
+  scene: A colleague wants to see the pictures on your phone, but she's sitting at the far end of the bench.
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: once-more
+  km: ម្តង ទៀត ណា
+  en: Once more, OK?
+  ctx: 🧒 a kid on the swing
+  dir: LS
+  band: 2
+  gloss: {ណា: "ok?"}
+  note: "{ម្តង} counts times. {មួយ ទៀត} is one more thing: another coffee, another bag."
+  scene: You look at the group photo you've just taken, and half of them have their eyes closed.
+  adult: false
+  topic: everyone
+
+- id: stop-it-playful
+  km: កុំ លេង!
+  en: Stop it! (playful)
+  ctx: 😂 a friend, as you splash her
+  dir: L
+  band: 3
+  spk: f
+  note: Said laughing, it's play. Said without the laugh, stop.
+  gloss: {លេង: messing around}
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: dont-tickle-me
+  km: កុំ ចាក់ក្រឡេក!
+  en: Don't tickle me!
+  ctx: 😂 a kid, squirming on the mat
+  dir: LS
+  band: 4
+  since: 2026-12
+  adult: false
+  scene: Your friend's six-year-old is creeping toward your ribs with both hands, fingers wiggling.
+  topic: everyone
+
+- id: let-me-rest-first
+  km: សុំ សម្រាក បន្តិច សិន
+  en: Let me rest a bit first
+  ctx: 🥵 a friend, halfway up the hill
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: let me (please)}
+  scene: The others are ready for the next game of volleyball, and you're still catching your breath.
+  chunks: សុំ សម្រាក | បន្តិច សិន
+  find: "take a break, need a break"
+  adult: false
+  topic: everyone
+
+- id: scared-of-ghosts-q
+  km: ខ្លាច ខ្មោច ទេ?
+  en: Are you scared of ghosts?
+  ctx: 🌙 anyone, at night
+  dir: LS
+  band: 4
+  note: Ask it back, and you may get a good ghost story.
+  gloss: {ទេ: "?"}
+
+- id: ghosts-are-scared-of-me
+  km: ខ្មោច ខ្លាច ខ្ញុំ វិញ!
+  en: It's the ghosts that are scared of me!
+  ctx: 🌙 to a friend, chest out
+  dir: S
+  band: 4
+  since: 2026-12
+  after: scared-of-ghosts-q
+  answers: scared-of-ghosts-q
+  note: "{ខ្មោច} is ghost, {ខ្លាច} is scared. Now say it three times fast."
+  gloss: {ខ្ញុំ: me, វិញ: instead}
+  scene: You're walking home past the pagoda in the dark, and a friend asks if you're afraid of spirits. You puff out your chest.
+
+- id: watch-boxing-q
+  km: មើល ប្រដាល់ ទេ?
+  en: Do you watch boxing?
+  ctx: 📺 an older neighbor, Sunday afternoon
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Khmer boxing is on TV every weekend. Watching it with the neighbors counts as conversation.
+  reply: ចូលចិត្ត ណាស់ | I like it a lot
+  gloss: {មើល: watch, ទេ: "?"}
+  scene: The café TV shows two men in gloves and shorts, and the older man at the next table keeps glancing up at it.
+  find: "kickboxing, muay thai, kun khmer"
+  woman: same
+
+- id: come-sit-here
+  km: មក អង្គុយ នេះ
+  en: Come sit here
+  ctx: 🙂 a colleague, at lunch
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {នេះ: here}
+  scene: The lunch room is packed. A new colleague is holding a tray and looking around, and the stool beside you is free.
+  topic: everyone
+  also: [come-sit-with-us]
+
+- id: you-cheated
+  km: បោក ហើយ!
+  en: You cheated!
+  ctx: 🎲 playing games, laughing
+  dir: LS
+  band: 3
+  spk: f
+  find: "not fair, unfair, cheater"
+  topic: everyone
+
+- id: i-won
+  km: ឈ្នះ ហើយ!
+  en: I won!
+  ctx: 🎲 playing games
+  dir: LS
+  band: 3
+  scene: You slap your last card on the table while everyone else is still holding three.
+  find: "i win you lose, winner"
+  topic: everyone
+
+- id: maybe-next-time
+  km: លើក ក្រោយ ណា
+  en: Next time, OK?
+  ctx: 🙂 you, saying no nicely
+  dir: LS
+  band: 3
+  gloss: {លើក: time, ក្រោយ: next, ណា: "ok?"}
+  same: [later-another-time]
+  find: "maybe later"
+  topic: everyone
+  answers: false
+  note: Works on invitations and on people calling you into their shop.
+
+- id: good-at-pool
+  km: លេង ពូកែ ណាស់!
+  en: You play really well!
+  ctx: 🎱 a friend, after your shot
+  dir: LS
+  band: 4
+  spk: f
+  gloss: {លេង: play}
+  find: "what a nice shot, good shot, good game"
+  topic: everyone
+
+- id: too-good-give-up
+  km: ពូកែ ពេក, ចុះចាញ់ ហើយ
+  en: You're too good, I give up
+  ctx: 🎲 a friend, after another loss
+  dir: LS
+  band: 4
+  chunks: "ពូកែ ពេក, | ចុះចាញ់ ហើយ"
+  find: "you win, i quit, surrender"
+  topic: everyone
+
+- id: one-more-game
+  km: មួយ ក្តារ ទៀត!
+  en: One more game!
+  ctx: 🎱 a friend, after losing at pool
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ក្តារ: game, ទៀត: more}
+  scene: You just lost at pool by a single ball, and your friend is already putting his cue away.
+  find: "rematch, lets play again"
+  topic: everyone
+
+- id: so-bad-at-this
+  km: អន់ ម្ល៉េះ!
+  en: You're so bad at this!
+  ctx: 🎱 a friend, after your shot
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: Trash talk for friends only.
+  gloss: {អន់: bad (at it)}
+  scene: Your friend misses the easiest shot on the pool table by a mile.
+  also: [so-weak]
+  find: "you suck"
+  topic: everyone
+
+- id: lets-go-together
+  km: តោះ ទៅ ជាមួយ គ្នា!
+  en: Let's go together!
+  ctx: 👥 a friend heading your way
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: lets-go
+  reply: តោះ ទៅ | Let's go!
+  gloss: {ជាមួយ: with}
+  scene: You're leaving for the night market, and the couple who just moved in next door say they've never been.
+  also: [wanna-go-q]
+  chunks: "តោះ ទៅ | ជាមួយ គ្នា!"
+  find: "come with me, join me, come along"
+
+- id: lets-go-get-coffee
+  km: តោះ ទៅ ញ៉ាំ កាហ្វេ
+  en: Let's go get some coffee
+  ctx: 👥 a neighbor with a free half hour
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "Whoever asks often pays. {ញ៉ាំ} is \"eat\", but it's fine for drinks too."
+  reply: តោះ ទៅ | Let's go!
+  gloss: {ញ៉ាំ: have (drink)}
+  scene: It's eight in the morning, and your neighbors are sitting at their gate with nothing to do and sleepy faces.
+  chunks: "តោះ ទៅ | ញ៉ាំ កាហ្វេ"
+  find: "grab a coffee, coffee shop, cafe"
+
+- id: what-day-are-you-free-q
+  km: ថ្ងៃ ណា ទំនេរ?
+  en: What day are you free?
+  ctx: 👥 a friend, checking the calendar
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: free-today-q
+  reply: ថ្ងៃ សៅរ៍ | Saturday
+  gloss: {ណា: which, ទំនេរ: free}
+  scene: You and an old friend keep saying you should have dinner, and nobody has picked a date yet.
+  find: "when are you free, which day, available"
+
+- id: how-about-sunday-q
+  km: ចុះ ថ្ងៃ អាទិត្យ វិញ?
+  en: How about Sunday?
+  ctx: 👥 a friend, still picking a date
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: what-day-are-you-free-q
+  reply: បាន | OK, sure
+  gloss: {ចុះ: "and…?", អាទិត្យ: Sunday, វិញ: (instead)}
+  scene: Your friend can't do Saturday, but you'd still like to have lunch with him that weekend.
+  chunks: "ចុះ | ថ្ងៃ អាទិត្យ វិញ?"
+  find: "what about sunday, another day"
+
+- id: is-seven-oclock-ok-q
+  km: ម៉ោង ប្រាំពីរ បាន ទេ?
+  en: Is seven o'clock OK?
+  ctx: 👥 a friend, planning dinner with you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Any time fits in front of {បាន ទេ?}"
+  reply: បាន | OK, sure
+  gloss: {ម៉ោង: "o'clock", បាន: OK, ទេ: "?"}
+  scene: Your friend asks when to have dinner tomorrow. You finish at six, and it takes an hour to get there.
+  chunks: "ម៉ោង ប្រាំពីរ | បាន ទេ?"
+  find: "does seven work, 7 pm, what time"
+
+- id: do-i-need-to-bring-anything-q
+  km: ខ្ញុំ ត្រូវ យក អី ទៅ ទេ?
+  en: Do I need to bring anything?
+  ctx: 📱 to whoever invited you
+  dir: S
+  band: 2
+  since: 2026-12
+  note: The answer is nearly always no. Take some fruit anyway.
+  reply: អត់ ចាំបាច់ ទេ | No need, don't bother
+  reply_by: them
+  gloss: {ត្រូវ: have to, អី: anything, ទៅ: (there), ទេ: "?"}
+  scene: A colleague invites you to dinner with the family, and you don't want to show up with empty hands.
+  chunks: "ខ្ញុំ ត្រូវ | យក អី ទៅ ទេ?"
+  find: "should i bring something, gift, dinner invitation"
+
+- id: thanks-for-inviting-me
+  km: អរគុណ ដែល ហៅ ខ្ញុំ មក
+  en: Thanks for inviting me
+  ctx: 🚪 to your host, at the gate
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ហៅ} is just \"call\": with friends, that is the invitation. To an older host, start with {អរគុណ មីង} or {អរគុណ ពូ}."
+  gloss: {ដែល: for, ហៅ: inviting, មក: (here)}
+  scene: Dinner at your colleague's house is over, and the whole family is walking you to the gate.
+  chunks: "អរគុណ | ដែល ហៅ ខ្ញុំ មក"
+  find: "thank you for having me, invitation, invite"
+
+- id: like-to-go-but-i-cant
+  km: ចង់ ទៅ ដែរ តែ ទៅ អត់ បាន ទេ
+  en: I'd like to go, but I can't
+  ctx: 👥 a friend you've asked along
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "The {ចង់ ទៅ ដែរ} comes first, so nobody loses face."
+  gloss: {ដែរ: (soft), តែ: but, បាន: can, ទេ: (not)}
+  scene: Friends have a seat for you on their trip to the coast, but you've promised to help a neighbor move that day.
+  also: [im-busy]
+  chunks: "ចង់ ទៅ ដែរ | តែ ទៅ អត់ បាន ទេ"
+  find: "unfortunately, turn down, decline, cant make it"
+
+- id: ill-tell-you-tomorrow
+  km: ស្អែក ចាំ ខ្ញុំ ប្រាប់
+  en: I'll tell you tomorrow
+  ctx: 👥 a friend, not deciding yet
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: If tomorrow comes and nobody says anything, that was a no.
+  gloss: {ចាំ: (then)}
+  scene: Your friend wants a yes or no about the concert now, but you won't know until the morning.
+  chunks: "ស្អែក | ចាំ ខ្ញុំ ប្រាប់"
+  find: "let you know, ill get back to you, decide later"
+
+- id: oh-i-see
+  km: អូ ចឹង
+  en: Oh, I see
+  ctx: 👂 anyone listening to you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "It shows you're still listening. As a question, {អញ្ចឹង ហ៎?} is \"Oh, is that so?\""
+  gloss: {ចឹង: (it's) like that}
+  scene: You ask why the shop next door is closed, and your neighbor tells you the owner's daughter is getting married.
+  find: "i understand, got it, ah ok, makes sense"
+
+- id: how-should-i-say-it
+  km: និយាយ ម៉េច ទៅ…
+  en: How should I say it…
+  ctx: 🤔 anyone, in the middle of talking
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: how-say-in-khmer
+  note: Better than a long silence. Someone usually jumps in and helps.
+  gloss: {និយាយ: say, ទៅ: (then)}
+  scene: A friend has painted your portrait, it looks nothing like you, and now you're being asked what you think.
+  find: "um, how do i put it, lost for words, filler"
+
+- id: thats-a-good-idea
+  km: គំនិត ល្អ!
+  en: That's a good idea!
+  ctx: 👥 a friend, hearing your plan
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គំនិត: idea}
+  scene: It's too hot to walk, and your friend suggests watching a movie somewhere with air-conditioning.
+  also: [lets-go]
+  find: "great idea, sounds good, good thinking"
+
+- id: whats-it-called-again-q
+  km: គេ ហៅ ថា ម៉េច ទៅ?
+  en: What's it called again?
+  ctx: 🤔 a friend, snapping his fingers
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: whats-this-called
+  note: "The {ទៅ} at the end makes it sound like you're searching your memory."
+  gloss: {គេ: people, ហៅ: call, ថា: (as), ម៉េច: what, ទៅ: (again)}
+  scene: You're making the movement of a plunger at the hardware store. Yesterday you still knew the Khmer word.
+  also: [how-should-i-say-it, cant-think-of-the-word]
+  chunks: "គេ ហៅ ថា | ម៉េច ទៅ?"
+  find: "forgot the word, forgot the name, tip of my tongue, whats the word"
+
+- id: whats-the-event-tonight-q
+  km: យប់ នេះ មាន កម្មវិធី អី?
+  en: What's the event tonight?
+  ctx: 🙂 someone stopping next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{កម្មវិធី} is anything with a plan or a stage: a party, a show, a ceremony, a TV program."
+  gloss: {យប់: "night", នេះ: "this", មាន: "there is", អី: "what"}
+  scene: "They're putting up a stage and big speakers in front of the market."
+  chunks: "យប់ នេះ | មាន កម្មវិធី អី?"
+  find: "program, party, show, what's on, happening"
+
+- id: what-i-mean-is
+  km: ខ្ញុំ ចង់ ថា…
+  en: What I mean is…
+  ctx: 💬 a friend, starting over
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Literally \"I want to say…\""
+  gloss: {ថា: say}
+  scene: Your friend looks completely lost after your last sentence, so you try again with other words.
+  find: "i mean, in other words, let me rephrase"
+
+- id: like-what-q
+  km: ដូចជា អី?
+  en: Like what?
+  ctx: 💬 a friend, wanting to hear more
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ដូចជា: such as, អី: what}
+  scene: Your roommate says there are "lots of fun things" to do in town, and leaves it there.
+  find: "for example, such as, give me an example"
+
+- id: so-hard-to-explain
+  km: ពិបាក ពន្យល់ ណាស់
+  en: It's so hard to explain
+  ctx: 💬 a friend, after your question
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Also a polite way out of a personal question.
+  gloss: {ពិបាក: hard, ណាស់: so}
+  scene: Your neighbor asks how the rules of baseball work.
+  chunks: "ពិបាក | ពន្យល់ ណាស់"
+  find: "difficult, complicated, long story"
+
+- id: it-varies
+  km: អត់ ទៀង ទេ
+  en: It varies
+  ctx: 💬 a vendor, asked about closing time
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "The everyday \"it depends\" for hours and prices. About a person, it means you can't rely on them."
+  gloss: {ទៀង: fixed, ទេ: (not)}
+  scene: A new neighbor asks what time the garbage truck comes. Some days it's six, some days it's noon.
+  find: "it depends, depends, not fixed, irregular, changes, not always the same"
+
+- id: heard-its-delicious
+  km: ឮ គេ ថា ឆ្ងាញ់ ណាស់
+  en: I heard it's delicious
+  ctx: 🏪 a friend, about a new place
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ឮ គេ ថា} is \"I hear people say\". It works for food and for gossip."
+  gloss: {គេ: people, ថា: say}
+  scene: You and a friend pass the new noodle place that everybody keeps talking about.
+  chunks: "ឮ គេ ថា | ឆ្ងាញ់ ណាស់"
+  find: "they say, supposed to be good, recommended, apparently"
+
+- id: good-but-expensive
+  km: ល្អ ដែរ តែ ថ្លៃ
+  en: It's good, but expensive
+  ctx: 💬 a neighbor, about the new gym
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "The {ដែរ} makes it a mild \"good\": fine, but don't get excited."
+  gloss: {ដែរ: (quite), តែ: but, ថ្លៃ: expensive}
+  scene: Your neighbor asks about the new gym. You liked it, until they told you the monthly fee.
+  find: "nice but pricey, not worth it, costs a lot"
+
+- id: can-we-change-the-day-q
+  km: ដូរ ថ្ងៃ បាន ទេ?
+  en: Can we change the day?
+  ctx: 📱 a friend, when something came up
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "To a teacher, put {សុំ} in front: it's more polite."
+  reply: បាន | OK, sure
+  gloss: {ដូរ: change, បាន: can, ទេ: "?"}
+  scene: You and a friend have dinner plans for Thursday, and you've just found out you'll be out of town that night.
+  find: "reschedule, postpone, move it, another day"
+
+- id: let-me-ask-my-family-first
+  km: ចាំ ខ្ញុំ សួរ គេ នៅ ផ្ទះ សិន
+  en: Let me ask my family first
+  ctx: 👥 a friend you've invited along
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "Literally \"ask them at home\". Quite often it's a gentle no."
+  gloss: {ចាំ: let, គេ: them, នៅ: at}
+  scene: Your friends want you at the beach for the whole holiday, but your sister and the kids are staying with you.
+  also: [ill-tell-you-tomorrow]
+  chunks: "ចាំ ខ្ញុំ សួរ គេ | នៅ ផ្ទះ សិន"
+  find: "check with my family, ask at home, not sure yet"
+
+- id: same-place-as-last-time-q
+  km: កន្លែង ដដែល ហ្អេ?
+  en: Is it the same place as before?
+  ctx: ☕ a friend, planning coffee with you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដដែល: the same (as before), ហ្អេ: "?"}
+  scene: You and a friend are having coffee again tomorrow. A week ago you both liked the café with the big tree.
+  find: "same place as last time, same spot, where we met before, the usual place"
+
+- id: go-ahead-ill-follow
+  km: ទៅ មុន ទៅ, ខ្ញុំ ទៅ តាម ក្រោយ
+  en: You go ahead, I'll follow
+  ctx: 🛵 a friend who isn't ready
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: [go, (go on), go], មុន: first (before me), តាម: follow, ក្រោយ: after}
+  scene: Your friends are on their motos with the engines running, and you still have an email to finish.
+  also: [wait-a-sec]
+  chunks: "ទៅ មុន ទៅ, | ខ្ញុំ ទៅ តាម ក្រោយ"
+  find: "go without me, catch up with you, meet you there, dont wait for me"
+
+- id: at-first-it-was-hard
+  km: ដំបូង ពិបាក ណាស់
+  en: At first it was so hard
+  ctx: 💬 a friend, about a new job
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Finish with {ខ្ញុំ ស៊ាំ ហើយ}, \"I'm used to it already\", and everybody nods."
+  gloss: {ដំបូង: at first, ពិបាក: hard, ណាស់: so}
+  scene: Your neighbor asks how you found life here when you had just moved. You've been in the country two years.
+  chunks: "ដំបូង | ពិបាក ណាស់"
+  find: "in the beginning, difficult, tough, early days"
+
+- id: suddenly-it-rained
+  km: ស្រាប់តែ មេឃ ភ្លៀង
+  en: Suddenly it started raining
+  ctx: 💬 a friend, about yesterday's picnic
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "When you hear {ស្រាប់តែ}, the good part of the story is coming."
+  gloss: {ភ្លៀង: rains}
+  scene: A friend asks about yesterday's picnic. Blue sky, food on the mat, and a minute later everybody was running, soaked.
+  chunks: "ស្រាប់តែ | មេឃ ភ្លៀង"
+  find: "all of a sudden, out of nowhere"
+
+- id: wish-you-success
+  km: ជូនពរ ឲ្យ ជោគជ័យ ណា!
+  en: Wishing you success!
+  ctx: 👏 a friend, before your exam
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជូនពរ: "wish", ឲ្យ: "(for you)", ណា: "(warmly)"}
+  note: "People say it before an exam, a new job or an opening."
+  scene: "Your friends have worked on their little café for months. They open tomorrow morning."
+  also: [good-luck]
+  chunks: "ជូនពរ | ឲ្យ ជោគជ័យ ណា!"
+  find: "good luck, all the best, congratulations, opening, exam"
+
+- id: already-closed-when-i-got-there
+  km: ទៅ ដល់ គេ បិទ បាត់ ហើយ
+  en: When I got there, it was already closed
+  ctx: 😩 a friend, back with empty hands
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{បាត់ ហើយ} adds the disappointment: shut, gone, too late."
+  gloss: {គេ: they, បាត់: (gone)}
+  scene: Your roommate asks if you picked up the package. The post office shut its doors five minutes before you came.
+  chunks: "ទៅ ដល់ | គេ បិទ បាត់ ហើយ"
+  find: "too late, arrived, bank, shut"
+
+- id: in-the-end-i-didnt-go
+  km: ចុងក្រោយ អត់ បាន ទៅ ទេ
+  en: In the end, I didn't go
+  ctx: 💬 a friend, about last weekend
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចុងក្រោយ: in the end, បាន: (did), ទេ: (not)}
+  scene: A friend asks how the beach was. You had the bag packed, and then you woke up with a fever.
+  chunks: "ចុងក្រោយ | អត់ បាន ទៅ ទេ"
+  find: "finally, stayed home, plans fell through"
+
+- id: after-that-i-went-home
+  km: រួច ខ្ញុំ ក៏ ទៅ ផ្ទះ វិញ
+  en: After that, I went home
+  ctx: 💬 a friend, about last night
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{រួច} moves a story to its next step."
+  gloss: {រួច: then, ក៏: (so), វិញ: back}
+  scene: You're telling a friend about last night. There was dinner, then one song at karaoke, and that was it for you.
+  chunks: "រួច ខ្ញុំ ក៏ | ទៅ ផ្ទះ វិញ"
+  find: "and then, then i left, early night"
+
+- id: and-what-did-you-answer-q
+  km: ចុះ បង ឆ្លើយ ថា ម៉េច?
+  en: And what did you answer?
+  ctx: 👂 a friend, listening to your story
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចុះ: "and…?", បង: you (bong), ឆ្លើយ: answer, ថា: (that), ម៉េច: what}
+  cue: 👂 to an older colleague, mid-story
+  scene: Your colleague says the boss asked him if he was looking for another job. Then he stops to sip his coffee.
+  chunks: "ចុះ បង | ឆ្លើយ ថា ម៉េច?"
+  find: "what did you say, what did you tell them, then what"
+
+- id: are-you-bored-q
+  km: ធុញ ទេ?
+  en: Are you bored?
+  ctx: 👥 a friend, after a long evening
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: អត់ ធុញ ទេ | I'm not bored
+  gloss: {ទេ: "?"}
+  scene: Your friends are talking fast in English, and your Khmer neighbor is folding a napkin into smaller and smaller squares.
+  find: "is this boring, having fun"
+
+- id: why-walking-wheres-your-moto
+  km: ម៉េច ក៏ ដើរ? ម៉ូតូ ទៅ ណា ហើយ?
+  en: Why are you walking? Where's your moto?
+  ctx: 🏘️ a neighbor, as you pass
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ម៉េច: why, ក៏: (then), ដើរ: walking, ទៅ: gone, ណា: where, ហើយ: (by now)}
+  note: Literally "where has your moto gone?" Walking on purpose takes some explaining here.
+  reply: ខ្ញុំ ចូលចិត្ត ដើរ | I like walking
+  find: "on foot"
+
+- id: i-like-walking
+  km: ខ្ញុំ ចូលចិត្ត ដើរ
+  en: I like walking
+  ctx: 🏘️ to a puzzled neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  after: why-walking-wheres-your-moto
+  gloss: {ដើរ: walking}
+  scene: "Your neighbor can't believe it: you could easily rent a moto, and you still go everywhere on foot."
+  also: [walking-for-exercise, good-for-your-health]
+  find: "on foot"
+
+- id: both-close-and-cheap
+  km: ជិត ផង ថោក ផង!
+  en: It's close and it's cheap!
+  ctx: 🙂 a friend, about a new gym
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ផង} after each one makes \"both this and that\"."
+  gloss: {ផង: "too"}
+  scene: A friend asks why you changed gyms. The new one is around the corner, and you pay half as much.
+  find: "both, near, inexpensive, good deal"
+
+- id: walking-for-exercise
+  km: ខ្ញុំ ដើរ ហាត់ប្រាណ
+  en: I'm walking for exercise
+  ctx: 🌅 to a neighbor, early morning
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដើរ: walking, ហាត់ប្រាណ: (to) exercise}
+  note: "{ហាត់ប្រាណ} is any kind of working out. It ends the \"but where are you going?\" conversation."
+  scene: The woman at the corner shop asks where you're off to in sneakers at six in the morning. It's for your health.
+  also: [just-wandering, going-to-gym]
+  find: "fitness, keep fit"
+  woman: same
+
+- id: walk-every-day-q
+  km: ដើរ រាល់ ថ្ងៃ ហ្អេ?
+  en: You walk every day, right?
+  ctx: 🌅 a shopkeeper on your route
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ហ្អេ: "right?"}
+  reply: បាទ រាល់ ថ្ងៃ | Yes, every day
+  scene: You keep passing the same man, about your age, on the riverside path at sunrise, and today he stops to chat.
+  woman: same
+
+- id: play-any-sports-q
+  km: លេង កីឡា អី ទេ?
+  en: Do you play any sports?
+  ctx: 🙂 a new colleague, at lunch
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លេង: play, អី: any, ទេ: "?"}
+  reply: លេង បាល់ទះ | I play volleyball
+  scene: Your new colleague rushes off at five every day in shorts and sneakers.
+  chunks: លេង កីឡា | អី ទេ?
+  find: "athletic, hobbies"
+
+- id: the-rain-is-getting-heavier
+  km: ភ្លៀង កាន់តែ ខ្លាំង ហើយ
+  en: It's raining harder and harder
+  ctx: 🛵 a friend, looking outside
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ភ្លៀង: "rain", ខ្លាំង: "hard", ហើយ: "now"}
+  scene: "You were going to wait five minutes under the shop's roof. Now you can't even see across the street."
+  chunks: "ភ្លៀង | កាន់តែ ខ្លាំង ហើយ"
+  find: "heavier, heavy rain, storm, pouring, worse"
+
+- id: play-volleyball-q
+  km: លេង បាល់ទះ ទេ?
+  en: Do you want to play volleyball?
+  ctx: 🌇 a neighbor, in the late afternoon
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {លេង: play, ទេ: "?"}
+  note: "{បាល់ទះ} is literally \"slap ball\". Soccer is {បាល់ទាត់}, \"kick ball\"."
+  reply: តោះ ទៅ | Let's go!
+  scene: Your team is warming up at the net in the late afternoon, and a friend has come along just to watch.
+  find: "football"
+
+- id: can-i-play-too
+  km: ខ្ញុំ លេង ដែរ បាន ទេ?
+  en: Can I play too?
+  ctx: 🧒 a kid, watching your game
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លេង: play, ដែរ: too, បាន: can, ទេ: "?"}
+  scene: Some people are kicking a shuttlecock around in a circle by the river, and it looks like fun.
+  chunks: ខ្ញុំ លេង ដែរ | បាន ទេ?
+  find: "join in, join the game"
+
+- id: dont-know-how-to-play
+  km: ខ្ញុំ អត់ ចេះ លេង ទេ
+  en: I don't know how to play
+  ctx: 😅 a shy friend, holding back
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លេង: play, ទេ: (not)}
+  scene: Your neighbors deal you in to a card game you've never seen before.
+  chunks: ខ្ញុំ អត់ ចេះ | លេង ទេ
+  find: "never played, cant play"
+
+- id: tired-lets-rest
+  km: ហត់ ហើយ, សម្រាក សិន
+  en: I'm tired, let's rest for a moment
+  ctx: 🥵 a friend, out of breath
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ហើយ: now, សិន: for now}
+  scene: You're halfway up the temple stairs with a friend, and your legs have had enough for now.
+  also: [let-me-rest-first]
+  chunks: ហត់ ហើយ, | សម្រាក សិន
+  find: "take a break, exhausted, worn out"
+
+- id: good-for-your-health
+  km: ល្អ សម្រាប់ សុខភាព
+  en: It's good for your health
+  ctx: 🥣 a friend, serving you bitter soup
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: Your friend asks why on earth you get up at five to go around the park.
+  also: [walking-for-exercise, i-like-walking]
+  chunks: ល្អ សម្រាប់ | សុខភាព
+  find: "healthy"
+
+- id: one-person-short
+  km: ខ្វះ មនុស្ស ម្នាក់ ទៀត!
+  en: We're one person short!
+  ctx: 🏐 people at the net, waving
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ខ្វះ: short (missing), មនុស្ស: person, ម្នាក់: one, ទៀត: more}
+  note: You've just been picked. How well you play doesn't come into it.
+  reply: តោះ ទៅ | Let's go!
+  find: "need one more player, one more person"
+
+- id: give-me-the-ball
+  km: ឲ្យ បាល់ មក!
+  en: Give me the ball!
+  ctx: 🙌 a teammate, shouting
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បាល់: ball, មក: (to me)}
+  note: Fine in the middle of a game, too blunt anywhere else.
+  scene: You're standing alone in front of the goal, and your teammate hasn't noticed.
+  find: "pass it here, pass the ball"
+
+- id: whats-the-score-q
+  km: ប៉ុន្មាន ទល់ ប៉ុន្មាន ហើយ?
+  en: What's the score?
+  ctx: 📺 a friend, arriving late
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, ហើយ: (by now)}
+  note: Literally "how many against how many?"
+  reply: ពីរ ទល់ មួយ | Two to one
+  scene: You reach the coffee shop late, and everyone is already shouting at the soccer on the TV.
+  chunks: ប៉ុន្មាន | ទល់ ប៉ុន្មាន ហើយ?
+  find: "who's winning, who is winning, points"
+
+- id: whoever-loses-buys-drinks
+  km: អ្នក ណា ចាញ់ ប៉ាវ ទឹក!
+  en: Whoever loses buys the drinks!
+  ctx: 🏐 the other team, before the game
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ណា: which(ever), ចាញ់: loses, ប៉ាវ: treats, ទឹក: drinks}
+  note: "{ទឹក} is water, but here it's anything cold."
+  scene: Both teams are ready, and somebody asks what you're playing for.
+  chunks: អ្នក ណា ចាញ់ | ប៉ាវ ទឹក!
+  find: "losers pay, loser pays, bet"
+
+- id: can-i-swim-here-q
+  km: ហែល ទឹក នៅ នេះ បាន ទេ?
+  en: Can I swim here?
+  ctx: 🎣 to teenagers on the riverbank
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទឹក: (in water), នៅ: at, នេះ: here, បាន: can, ទេ: "?"}
+  note: At a river or waterfall most Khmer people get in wearing a T-shirt and shorts. Do the same and you'll stand out less.
+  scene: The river looks lovely, but nobody is in it. Two teenagers are fishing from the bank.
+  also: [is-the-water-deep-here-q]
+  chunks: ហែល ទឹក | នៅ នេះ | បាន ទេ?
+  find: "swimming allowed, safe to swim"
+
+- id: is-the-water-deep-here-q
+  km: ទឹក ត្រង់ នេះ ជ្រៅ ទេ?
+  en: Is the water deep here?
+  ctx: 🏞️ to kids at the river
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រង់: right at, នេះ: here, ទេ: "?"}
+  reply: ជ្រៅ ណាស់ | It's very deep
+  reply_by: them
+  scene: You're about to get into the brown river, and you can't see the bottom. The village kids play here every day.
+  chunks: ទឹក ត្រង់ នេះ | ជ្រៅ ទេ?
+  find: "how deep"
+
+- id: going-even-if-it-rains
+  km: ភ្លៀង ក៏ ទៅ ដែរ
+  en: I'm going even if it rains
+  ctx: 😤 a friend, helmet already on
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "No extra word for \"even if\": {ក៏} … {ដែរ} does it."
+  gloss: {ក៏: "even so", ដែរ: "(still)"}
+  scene: Your friend asks whether you'll cancel the boat trip. The sky is black, but you've waited for this all week.
+  find: "rain or shine, whatever the weather, anyway"
+
+- id: dont-swim-strong-current
+  km: កុំ ហែល នៅ នេះ, ទឹក ហូរ ខ្លាំង
+  en: Don't swim here, the current is strong
+  ctx: 🏞️ a local, at the river
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: at, នេះ: here, ហូរ: flows, ខ្លាំង: hard}
+  note: "{ហូរ} is what the water does, {ខ្លាំង} is how hard. Take their word for it, above all in the rainy season."
+  find: "dangerous water, drown"
+
+- id: still-using-this-q
+  km: បង នៅ ប្រើ ទៀត ទេ?
+  en: Are you still using this?
+  ctx: 🏋️ someone at the gym
+  cue: 🏋️ to someone about your age
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), នៅ: still, ប្រើ: using, ទៀត: (any more), ទេ: "?"}
+  scene: Someone about your age has been sitting on the machine you need for ten minutes, looking at their phone.
+  chunks: បង នៅ ប្រើ | ទៀត ទេ?
+  find: "are you done, are you finished with this, gym machine"
+
+- id: whats-this-song-called-q
+  km: បទ នេះ ឈ្មោះ អី?
+  en: What's this song called?
+  ctx: 🎧 a friend, liking your playlist
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, អី: what}
+  scene: The café is playing something you've heard all week, and you want to find it on your phone.
+  find: "name of the song, music, title"
+
+- id: like-this-song-a-lot
+  km: ខ្ញុំ ចូលចិត្ត បទ នេះ ណាស់!
+  en: I like this song a lot!
+  ctx: 🚗 a friend, turning up the volume
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ណាស់: a lot}
+  scene: You're in a friend's car when your favorite comes on, and he reaches over to skip it.
+  chunks: ខ្ញុំ ចូលចិត្ត | បទ នេះ ណាស់!
+  find: "i love this song, music"
+  woman: same
+
+- id: what-songs-you-like-q
+  km: ចូលចិត្ត ស្តាប់ បទ អី?
+  en: What songs do you like to listen to?
+  ctx: 🚗 a new friend, on a drive
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ស្តាប់: listen to, អី: what}
+  reply: ខ្ញុំ ចូលចិត្ត បទ ខ្មែរ ចាស់ៗ | I like old Khmer songs
+  scene: You're in charge of the speaker on a road trip, and you don't know your friend's taste at all.
+  chunks: ចូលចិត្ត ស្តាប់ | បទ អី?
+  find: "what kind of music, music taste"
+
+- id: can-you-play-chess-q
+  km: ចេះ លេង អុក ទេ?
+  en: Can you play chess?
+  ctx: ☕ an older man, coffee shop
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  gloss: {លេង: play, ទេ: "?"}
+  note: "{អុក} is one short syllable, not \"okay\". It's Khmer chess: the board looks familiar, but the queen is one of the weakest pieces."
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  scene: There's an old wooden board with all its pieces on the café shelf, and you and your friend have an hour to fill.
+  find: "ouk, board game"
+  woman: same
+
+- id: i-like-old-khmer-songs
+  km: ខ្ញុំ ចូលចិត្ត បទ ខ្មែរ ចាស់ៗ
+  en: I like old Khmer songs
+  ctx: 🎤 to the host's uncle, karaoke night
+  dir: S
+  band: 4
+  since: 2026-12
+  after: what-songs-you-like-q
+  note: People will think of Sinn Sisamouth and the songs of the sixties, and may well hand you the microphone.
+  scene: At karaoke, the host's uncle keeps offering you the latest English hits. You'd much rather hear Sinn Sisamouth.
+  chunks: ខ្ញុំ ចូលចិត្ត | បទ ខ្មែរ ចាស់ៗ
+  find: "music, oldies"
+
+- id: wait-for-me-friends
+  km: ចាំ ខ្ញុំ ផង!
+  en: Wait for me!
+  ctx: 🚶 a friend, falling behind
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: wait for, ខ្ញុំ: me, ផង: (please)}
+  cue: 🚶 to friends walking ahead
+  scene: Your friends are already crossing the street, and you're still tying your shoe.
+  also: [wait-a-sec]
+  find: "slow down, dont leave without me, hold on"
+
+- id: im-coming-to-you-now
+  km: ខ្ញុំ ទៅ ឥឡូវ ហ្នឹង
+  en: I'm coming right now
+  ctx: 📞 a friend you're waiting for
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "You're going to them, so Khmer says {ទៅ} (go), not {មក} (come)."
+  gloss: {ទៅ: go (to you), ហ្នឹង: right (this)}
+  cue: 📞 to a friend who's waiting
+  scene: Everyone is already at the noodle place. They call you, and you grab your keys.
+  also: [on-my-way]
+  chunks: "ខ្ញុំ ទៅ | ឥឡូវ ហ្នឹង"
+  find: "omw, be there soon, ill be right there, leaving now"
+
+- id: have-you-left-yet-q
+  km: ចេញ មក ហើយ នៅ?
+  en: Have you left yet?
+  ctx: 📞 a friend, waiting for you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{មក} is there because they're coming to you."
+  reply: កំពុង ទៅ ហើយ | I'm on my way
+  gloss: {ចេញ: leave, មក: (to come here), ហើយ: already, នៅ: "yet?"}
+  cue: 📞 to a driver you're expecting
+  scene: You're waiting for the driver from the next town and call to check. He's due at eight, and it's a half-hour trip.
+  also: [how-far-have-you-gotten-q]
+  find: "are you on your way, set off, departed"
+
+- id: just-left-the-house
+  km: ខ្ញុំ ទើបតែ ចេញ ពី ផ្ទះ
+  en: I just left the house
+  ctx: 📞 a friend, running late
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: Many people say it with the shower still running.
+  gloss: {ចេញ: leave, ពី: from, ផ្ទះ: house}
+  scene: "Your friend calls to ask how far you've gotten. Honest answer: your own gate is still in the mirror."
+  also: [on-my-way]
+  chunks: "ខ្ញុំ ទើបតែ | ចេញ ពី ផ្ទះ"
+  find: "just set off, leaving home, on the road"
+
+- id: thats-ok-ill-wait
+  km: អត់ អី ទេ, ខ្ញុំ ចាំ
+  en: That's OK, I'll wait
+  ctx: 🛺 the driver, at your gate
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: no-worries
+  gloss: {អី: anything, ទេ: (not), ចាំ: wait}
+  cue: 📞 to someone running late
+  scene: "Your friend calls, very sorry: the traffic is terrible, ten more minutes. You have a chair, a fan and an iced coffee."
+  also: [no-worries, no-rush]
+  chunks: "អត់ អី ទេ, | ខ្ញុំ ចាំ"
+  find: "take your time, no hurry, no rush"
+
+- id: im-not-ready-yet
+  km: ខ្ញុំ អត់ ទាន់ រួច ទេ
+  en: I'm not ready yet
+  ctx: 🚪 a friend, when you come early
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: ready-yet-q
+  reply: អត់ អី ទេ, ខ្ញុំ ចាំ | That's OK, I'll wait
+  gloss: {ទាន់: yet, រួច: ready / done, ទេ: (not)}
+  cue: 🚪 to a friend who's early
+  scene: Your friend is at the gate half an hour early, and your hair is still full of shampoo.
+  also: [wait-a-sec]
+  chunks: "ខ្ញុំ អត់ ទាន់ | រួច ទេ"
+  find: "still getting ready, still getting dressed, need more time"
+
+- id: going-out-with-friends
+  km: ខ្ញុំ ទៅ ដើរ លេង ជាមួយ មិត្តភក្តិ
+  en: I'm going out with my friends
+  ctx: 👟 your roommate, at the door
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: លេង ឲ្យ សប្បាយ ណា | Have fun, OK?
+  gloss: {លេង: for fun, មិត្តភក្តិ: friends}
+  cue: 👟 to your roommate
+  scene: Three people you know are waiting on their motos outside. Your roommate asks where you're off to.
+  chunks: "ខ្ញុំ ទៅ ដើរ លេង | ជាមួយ មិត្តភក្តិ"
+  find: "hanging out, night out, meeting friends"
+
+- id: fat-but-pretty
+  km: ធាត់ តែ ស្អាត!
+  en: Fat, but pretty!
+  ctx: 😄 to the coffee seller, grinning
+  dir: S
+  band: 4
+  since: 2026-12
+  only: woman
+  after: you-got-fat
+  note: They'll laugh, and the topic is closed.
+  gloss: {តែ: but, ស្អាត: pretty}
+  scene: The woman at the coffee stall pats your arm and tells the whole street how well you've been eating.
+  find: "chubby, gained weight, beautiful"
+
+- id: short-of-money-this-month
+  km: ខែ នេះ ខ្ញុំ អត់ សូវ មាន លុយ ទេ
+  en: I don't have much money this month
+  ctx: 🏖️ a friend, about your plan
+  cue: 🏖️ to friends planning a trip
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: no-money
+  note: "{អត់ សូវ} is \"not very much\", so it's softer than {អត់ មាន លុយ ទេ}."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {នេះ: this, សូវ: (not) much, ទេ: (not)}
+  scene: A colleague asks why you bring rice from home every day now. You bought a new laptop on the first.
+  also: [no-money, out-of-money]
+  chunks: "ខែ នេះ | ខ្ញុំ អត់ សូវ | មាន លុយ ទេ"
+  find: "cant afford it, short on cash, money is tight, broke"
+
+- id: theres-a-concert-tonight
+  km: យប់ នេះ មាន ខនសឺត, ទៅ មើល ទេ?
+  en: There's a concert tonight. Do you want to go see it?
+  ctx: 📱 a friend, calling you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {យប់: "night", នេះ: "this", មាន: "there is", មើល: "see", ទេ: "?"}
+  scene: "A singer your friend loves is on stage by the river in two hours, and tickets are free."
+  chunks: "យប់ នេះ មាន ខនសឺត, | ទៅ មើល ទេ?"
+  find: "live music, show, band, singer, gig"
+
+- id: its-my-turn-now
+  km: ដល់ វេន ខ្ញុំ ហើយ
+  en: It's my turn now
+  ctx: 🎤 a friend, reaching for the microphone
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: For games, karaoke and lines. With a smile it also stops someone who is cutting in.
+  gloss: {ដល់: "(it's) reached", ហើយ: now}
+  scene: The chair at the hair salon is free, and someone who just walked in is heading for it. You've been here for an hour.
+  find: "im next, my go, cutting in line, queue"
+
+- id: that-guy-keeps-looking
+  km: ប្រុស ម្នាក់ ហ្នឹង មើល មក យើង រហូត
+  en: That guy keeps looking at us
+  ctx: 🤫 a friend, leaning in
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Often he's just curious. Say it quietly, and if it feels wrong, leave together.
+  gloss: {ប្រុស: guy, ម្នាក់: (one), ហ្នឹង: that, មក: (this way), យើង: us, រហូត: all the time}
+  scene: You're at a café with a friend. A man two tables away hasn't taken his eyes off the two of you.
+  chunks: "ប្រុស ម្នាក់ ហ្នឹង | មើល មក យើង រហូត"
+  find: "staring, stare, watching us"
+  woman: same
+
+- id: can-i-come-with-you-q
+  km: ខ្ញុំ ទៅ ជាមួយ បាន ទេ?
+  en: Can I come with you?
+  ctx: 🛵 a friend, seeing you leave
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Order matters: {ទៅ ជាមួយ ខ្ញុំ បាន ទេ?} is 'Can you come with me?'"
+  gloss: {ជាមួយ: with (you), បាន: can, ទេ: "?"}
+  scene: Everyone is putting on nice shirts and climbing onto the motos. Nobody has told you why, but it looks fun.
+  chunks: "ខ្ញុំ ទៅ ជាមួយ | បាន ទេ?"
+  find: "can i join, tag along, go with you"
+
+- id: probably-not-here-next-year
+  km: ឆ្នាំ ក្រោយ ខ្ញុំ ប្រហែល អត់ នៅ នេះ ទេ
+  en: I probably won't be here next year
+  ctx: 🙂 to a neighbor with a request
+  dir: S
+  band: 4
+  since: 2026-12
+  note: If it's true, it's a reason that hurts nobody.
+  gloss: {ក្រោយ: next, ប្រហែល: probably, នៅ: be (at), នេះ: here, ទេ: (not)}
+  scene: A neighbor would love you to teach her son English until he finishes school. You may be moving away in a few months.
+  chunks: "ឆ្នាំ ក្រោយ | ខ្ញុំ ប្រហែល | អត់ នៅ នេះ ទេ"
+  find: "leaving cambodia, moving away, going back, say no, decline"
+  woman: same
+
+- id: something-to-do-another-day
+  km: ខ្ញុំ មាន ធុរៈ បន្តិច, ចាំ ថ្ងៃ ក្រោយ ណា
+  en: I have something to take care of, let's do it another day, OK?
+  ctx: 📱 a friend, just before dinner
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Most people won't ask what the {ធុរៈ} is. Sometimes it's just a polite no.
+  gloss: {បន្តិច: (a little), ចាំ: wait (for), ក្រោយ: another, ណា: "OK?"}
+  scene: You have to cancel dinner with a friend tonight, and it's too long a story for the phone.
+  also: [cant-make-it, maybe-next-time, can-we-change-the-day-q]
+  chunks: "ខ្ញុំ មាន ធុរៈ បន្តិច, | ចាំ ថ្ងៃ ក្រោយ ណា"
+  find: "something came up, cancel, postpone, reschedule, rain check, not now, no time, maybe later"
+
+- id: can-we-meet-a-little-later-q
+  km: ជួប គ្នា យឺត ជាង ហ្នឹង បន្តិច បាន ទេ?
+  en: Can we meet a little later?
+  ctx: 📱 a friend, half an hour before
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ជាង ហ្នឹង} is \"than that\": later than the time you agreed on. Without it, people understand you too."
+  gloss: {គ្នា: (each other), យឺត: late, ជាង: than, ហ្នឹង: that, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  scene: You call the friend you're having coffee with at three. The man fixing your sink has only just started.
+  also: [ill-be-a-bit-late]
+  chunks: "ជួប គ្នា | យឺត ជាង ហ្នឹង បន្តិច | បាន ទេ?"
+  find: "push it back, delay, postpone, running late"
+  woman: same
+
+- id: change-it-to-five-oclock-q
+  km: ដូរ ទៅ ម៉ោង ប្រាំ វិញ បាន ទេ?
+  en: Can we change it to five o'clock instead?
+  ctx: 📱 a friend, about your plan
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: can-we-change-the-day-q
+  gloss: {ទៅ: to, ម៉ោង: "o'clock", វិញ: instead, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  chunks: "ដូរ ទៅ | ម៉ោង ប្រាំ វិញ | បាន ទេ?"
+  find: "move the time, reschedule, different time, 5 pm"
+
+- id: where-were-we-q
+  km: និយាយ ដល់ ណា ហើយ?
+  en: Where were we? (in a conversation)
+  ctx: ☕ a friend, after a phone call
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: how-far-have-you-gotten-q
+  gloss: {និយាយ: talk, ដល់: up to, ណា: where, ហើយ: by now}
+  note: Literally "how far has the talking gotten?"
+  scene: You hang up after five minutes and turn back to your friend, but the story you were telling is gone.
+  also: [forgot-word]
+  chunks: "និយាយ | ដល់ ណា ហើយ?"
+  find: "what were we talking about, lost my train of thought, what was i saying"
+
+- id: seven-morning-or-night-q
+  km: ម៉ោង ប្រាំពីរ ព្រឹក ឬ យប់?
+  en: Seven o'clock in the morning or at night?
+  ctx: 📱 a friend, making plans
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: is-seven-oclock-ok-q
+  note: People get up early here, so it's worth asking.
+  gloss: {ម៉ោង: "o'clock"}
+  scene: "\"See you at 7,\" your friend says. She likes noodles at sunrise, but she also likes dinner."
+  chunks: "ម៉ោង ប្រាំពីរ | ព្រឹក ឬ យប់?"
+  find: "am or pm, 7 am, 7 pm, evening"
+  woman: same
+
+- id: so-friday-at-two-ok
+  km: ចឹង ថ្ងៃ សុក្រ ម៉ោង ពីរ ណា?
+  en: So, Friday at two, OK?
+  ctx: 📞 a friend, before hanging up
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចឹង: so, ថ្ងៃ: (day), ម៉ោង: "o'clock", ណា: "OK?"}
+  chunks: "ចឹង ថ្ងៃ សុក្រ | ម៉ោង ពីរ ណា?"
+  find: "confirm, appointment, see you friday, 2 pm"
+
+- id: i-thought-it-was-tomorrow
+  km: ខ្ញុំ ស្មាន ថា ស្អែក!
+  en: I thought it was tomorrow!
+  ctx: 📞 a friend you're waiting for
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ស្មាន: thought, ថា: that}
+  scene: Your friend calls from the café and asks where you are. You're on the couch, with the wrong day in your head.
+  chunks: "ខ្ញុំ ស្មាន ថា | ស្អែក!"
+  find: "mixed up the day, got the day wrong, forgot, wrong date"
+
+- id: coming-to-play-soccer-q
+  km: ល្ងាច នេះ មក លេង បាល់ ទេ?
+  en: Are you coming to play soccer this evening?
+  ctx: 📱 a teammate, in the afternoon
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ល្ងាច: evening, នេះ: this, មក: come, លេង: play, បាល់: soccer, ទេ: "?"}
+  note: "{បាល់} on its own is soccer. Volleyball is {បាល់ទះ}."
+  reply: បាទ មក | Yes, I'm coming
+  scene: A teammate is walking past your gate. The match is at six, and you're still one short.
+  also: [come-play-with-us]
+  chunks: ល្ងាច នេះ | មក លេង បាល់ ទេ?
+  find: "football, tonight"
+
+- id: come-play-with-us
+  km: មក លេង ជាមួយ គ្នា!
+  en: Come play with us!
+  ctx: 🏐 neighbors at the net, waving
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {លេង: play, គ្នា: (together)}
+  reply: ខ្ញុំ អត់ ចេះ លេង ទេ | I don't know how to play
+  scene: Your new roommate has been watching your badminton game from the wall for half an hour.
+  chunks: មក លេង | ជាមួយ គ្នា!
+  find: "join us, join in, join the game"
+
+- id: whose-turn-is-it-q
+  km: ដល់ វេន អ្នក ណា?
+  en: Whose turn is it?
+  ctx: 🃏 a player, looking up
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ដល់: "(it's) reached", អ្នក: who, ណា: (which)}
+  reply: ដល់ វេន ខ្ញុំ ហើយ | It's my turn now
+  scene: Everybody was watching the dog, and now nobody around the card table is moving.
+  chunks: ដល់ វេន | អ្នក ណា?
+  find: "whose go, whos next"
+
+- id: lets-play-again-tomorrow
+  km: ស្អែក លេង ទៀត ណា
+  en: Let's play again tomorrow, OK?
+  ctx: 🌙 a player, picking up the net
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {លេង: play, ទៀត: again, ណា: "OK?"}
+  scene: It's too dark to see the ball now. Everyone is looking for their shoes, and it was a great evening.
+  chunks: ស្អែក | លេង ទៀត ណា
+  find: "same time tomorrow, see you at the game"
+
+- id: watching-soccer-suddenly-the-power-went-out
+  km: កំពុង មើល បាល់, ស្រាប់តែ ដាច់ ភ្លើង!
+  en: We were watching soccer, and suddenly the power went out!
+  ctx: 😩 a friend, about last night
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កំពុង: "in the middle of", មើល: "watch", បាល់: "soccer", ដាច់: "cut off", ភ្លើង: "power"}
+  scene: "Your colleague asks who won the big game. You only saw the first half."
+  also: [power-cut]
+  chunks: "កំពុង មើល បាល់, | ស្រាប់តែ | ដាច់ ភ្លើង!"
+  find: "football, match, game, tv, blackout, power cut"
+
+- id: dont-play-very-well
+  km: ខ្ញុំ លេង អត់ សូវ ពូកែ ទេ
+  en: I don't play very well
+  ctx: 😅 a new teammate, before the game
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, លេង: play, សូវ: very, ពូកែ: good (at it), ទេ: (not)}
+  note: Expect to hear this from the best player on the field, too.
+  scene: The neighbors have just waved you onto the court. They look serious, and you'd like to lower expectations.
+  also: [dont-know-how-to-play, havent-played-in-a-long-time]
+  chunks: ខ្ញុំ លេង | អត់ សូវ ពូកែ ទេ
+  find: "im not very good, beginner, im bad at this"
+
+- id: havent-played-in-a-long-time
+  km: ខ្ញុំ ខាន លេង យូរ ហើយ
+  en: I haven't played in a long time
+  ctx: 🏸 a friend, picking up a racket
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ខាន: haven't, លេង: play, ហើយ: (by now)}
+  note: A fine excuse for the first ten minutes.
+  scene: A friend hands you a guitar at a party. Yours has been in its case for three years.
+  also: [dont-play-very-well]
+  chunks: ខ្ញុំ ខាន លេង | យូរ ហើយ
+  find: "out of practice, rusty, for ages, years ago"
+
+- id: which-side-am-i-on-q
+  km: ខ្ញុំ នៅ ខាង ណា?
+  en: Which side am I on?
+  ctx: 🏐 to the players, joining in
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, នៅ: (am) on, ណា: which}
+  reply: នៅ ខាង នេះ | You're on this side
+  reply_by: them
+  scene: They've waved you into the volleyball game, and there are gaps on both halves of the court.
+  chunks: ខ្ញុំ នៅ | ខាង ណា?
+  find: "which team, my team, where do i stand"
+
+- id: how-do-you-play-this-q
+  km: អា នេះ លេង ម៉េច?
+  en: How do you play this?
+  ctx: 🎲 to the neighbors, watching their game
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: (thing), នេះ: this, លេង: play}
+  scene: Your neighbors are slapping down cards faster than you can follow, and one of them moves over to make room for you.
+  also: [dont-know-how-to-play]
+  chunks: អា នេះ | លេង ម៉េច?
+  find: "rules, how does this game work, explain the game, teach me"
+
+- id: who-plays-first-q
+  km: អ្នក ណា លេង មុន?
+  en: Who plays first?
+  ctx: ♟️ a player, setting up the board
+  dir: LS
+  band: 4
+  lv: m
+  since: 2026-12
+  gloss: {អ្នក: who, ណា: (which), លេង: play, មុន: first}
+  scene: The chess pieces are all in their places, and you and your friend are smiling politely at each other.
+  chunks: អ្នក ណា | លេង មុន?
+  find: "who goes first, who starts, who begins"
+
+- id: what-time-do-you-usually-play-q
+  km: ធម្មតា លេង ម៉ោង ប៉ុន្មាន?
+  en: What time do you usually play?
+  ctx: 🌇 someone new, watching your game
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ធម្មតា: usually, លេង: play, ប៉ុន្មាន: what (how many)}
+  scene: The badminton players in the park are packing up, and you'd like to come back with your racket.
+  chunks: ធម្មតា | លេង ម៉ោង ប៉ុន្មាន?
+  find: "when do you play, practice, training"
+
+- id: im-tired-take-my-place
+  km: ខ្ញុំ ហត់ ហើយ, ចូល ជំនួស ខ្ញុំ សិន
+  en: I'm tired, take my place for now
+  ctx: 🥵 a player, coming off the court
+  dir: LS
+  band: 4
+  lv: m
+  since: 2026-12
+  gloss: {ខ្ញុំ: ["I'm", me], ហើយ: now, ចូល: go in, សិន: for now}
+  scene: A friend is standing on the sideline with fresh legs. You've played three games in a row, and your shirt is soaked.
+  also: [tired-lets-rest, let-me-rest-first]
+  chunks: ខ្ញុំ ហត់ ហើយ, | ចូល ជំនួស ខ្ញុំ សិន
+  find: "substitute, sub, swap, replace me, exhausted"
+
+- id: kick-the-ball-back
+  km: ទាត់ បាល់ មក វិញ ផង!
+  en: Please kick the ball back!
+  ctx: 📣 players, shouting across the street
+  dir: LS
+  band: 4
+  lv: m
+  since: 2026-12
+  gloss: {បាល់: ball, មក: (this way), ផង: please}
+  scene: Your shot flew over the goal and stopped at the feet of a man buying coffee.
+  woman: same
+  chunks: ទាត់ បាល់ | មក វិញ ផង!
+  find: "pass, throw it back, football, soccer"
+
+- id: im-ok-keep-playing
+  km: អត់ អី ទេ, លេង ទៀត ទៅ
+  en: I'm OK, keep playing
+  ctx: 😵 a player, getting up
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អី: anything, ទេ: (not), លេង: play, ទៀត: (more), ទៅ: go on}
+  scene: The volleyball hit you square in the face. The whole game has stopped, and ten people are looking at you.
+  also: [no-worries]
+  chunks: អត់ អី ទេ, | លេង ទៀត ទៅ
+  find: "im fine, not hurt, carry on, dont stop"
+
+- id: i-twisted-my-ankle
+  km: ខ្ញុំ គ្រេច ជើង
+  en: I twisted my ankle
+  ctx: 😖 a player, sitting on the ground
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, គ្រេច: twisted, ជើង: foot (ankle)}
+  note: "{ជើង} is the whole leg and the foot, so point."
+  scene: You're sitting on the volleyball court holding your foot, and people are running over.
+  also: [cant-walk, hurts-here, cant-get-up]
+  find: "sprained, sprain, injury, hurt my foot"
+
+- id: put-some-ice-on-it
+  km: យក ទឹកកក ស្អំ ទៅ
+  en: Put some ice on it
+  ctx: 🦶 a teammate, looking at your foot
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ស្អំ: press on (it), ទៅ: (go ahead)}
+  find: "cold pack, swollen, swelling, sprain"
+
+- id: can-i-run-with-you-q
+  km: ខ្ញុំ រត់ ជាមួយ បាន ទេ?
+  en: Can I run with you?
+  ctx: 🌅 a neighbor, in sneakers
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ជាមួយ: with (you), បាន: can, ទេ: "?"}
+  scene: A small group jogs past your gate every morning. Today they've stopped to stretch, and you've got your sneakers on.
+  chunks: ខ្ញុំ រត់ ជាមួយ | បាន ទេ?
+  find: "jogging, jog, join, running group"
+
+- id: slow-down-cant-keep-up
+  km: យឺតៗ បន្តិច, ខ្ញុំ តាម អត់ ទាន់!
+  en: Slow down a little, I can't keep up!
+  ctx: 🚴 a friend, far behind you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, តាម: follow, ទាន់: in time (keep up)}
+  scene: You're out for a bike ride with a friend, who is a small dot far ahead of you by now.
+  also: [wait-a-sec, wait-for-me-friends]
+  chunks: យឺតៗ បន្តិច, | ខ្ញុំ តាម | អត់ ទាន់!
+  find: "too fast, wait for me, cycling, bicycle"
+
+- id: car-coming-from-behind
+  km: ឡាន មក ពី ក្រោយ!
+  en: There's a car coming from behind!
+  ctx: 🚴 a friend, riding beside you
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {មក: (is) coming, ក្រោយ: behind}
+  scene: You're cycling with a friend and hear an engine and a long honk. Your friend is in the middle of the road.
+  also: [careful-shout]
+  chunks: ឡាន មក | ពី ក្រោយ!
+  find: "watch out, look out, traffic, bike, cycling"
+
+- id: or-do-you-not-want-to-go-q
+  km: ឬ មួយ បង អត់ ចង់ ទៅ ទេ?
+  en: Or do you not want to go?
+  ctx: 🤨 a friend, after your third excuse
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "ចង់ ដែរ តែ អត់ មាន ពេល | I want to, but I don't have time"
+  note: "{ឬ មួយ} opens the other possibility: \"or is it that …?\""
+  gloss: {មួយ: "(else)", បង: "you (bong)", ទេ: "(not)"}
+  find: "or else, or maybe"
+
+- id: kick-the-shuttlecock-q
+  km: ទាត់ សី ទេ?
+  en: Do you want to kick the shuttlecock?
+  ctx: 🌇 friends in a circle, by the river
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  note: Everyone keeps it in the air with their feet, ideally from behind the back. {វាយ សី}, hitting it, is badminton.
+  reply: តោះ ទៅ | Let's go!
+  scene: You've just bought that feathered thing people keep in the air with their feet, and a friend has come by.
+  find: "sey, jianzi, foot badminton, hacky sack"
+
+- id: can-you-swim-q
+  km: ចេះ ហែល ទឹក ទេ?
+  en: Can you swim?
+  ctx: 🛶 a friend, beside a small boat
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ចេះ: (know how to), ទឹក: (in water), ទេ: "?"}
+  reply: អត់ ចេះ ទេ | No, I can't
+  scene: You've rented a small boat for the afternoon, and your friend is holding on to the side with both hands.
+  find: "swimming, know how to swim"
+
+- id: did-you-catch-any-fish-q
+  km: បាន ត្រី ទេ?
+  en: Did you catch any fish?
+  ctx: 🎣 to someone with a rod
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {បាន: got, ទេ: "?"}
+  reply: អត់ ទាន់ បាន មួយ ផង | Not a single one yet
+  reply_by: them
+  scene: The man on the riverbank has been sitting there since lunch, with a bucket beside him.
+  woman: same
+  find: "fishing, any luck, are they biting"
+
+- id: can-you-play-guitar-q
+  km: ចេះ លេង ហ្គីតា ទេ?
+  en: Can you play guitar?
+  ctx: 🎶 a friend, looking at the wall
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ចេះ: (know how to), លេង: play, ទេ: "?"}
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  scene: At a friend's house, something with six strings is gathering dust in the corner.
+  chunks: ចេះ លេង | ហ្គីតា ទេ?
+  find: "instrument, music, play the guitar"
+
+- id: gym-how-many-more-sets-q
+  km: នៅ ប៉ុន្មាន ដង ទៀត បង?
+  en: How many more sets do you have left?
+  ctx: 🏋️ someone waiting for your machine
+  cue: 🏋️ to someone about your age
+  dir: LS
+  band: 4
+  lv: m
+  since: 2026-12
+  gloss: {នៅ: still, ប៉ុន្មាន: how many, ដង: times (sets), ទៀត: more, បង: you (bong)}
+  reply: ពីរ ដង ទៀត | Two more sets
+  scene: Someone your age is catching their breath on the only bench in the gym, with the bar still loaded. You're next.
+  also: [still-using-this-q, gym-can-we-take-turns-q]
+  chunks: នៅ ប៉ុន្មាន ដង | ទៀត បង?
+  find: "reps, are you done, almost finished, machine"
+
+- id: gym-can-we-take-turns-q
+  km: ម្តង ម្នាក់ បាន ទេ?
+  en: Can we take turns?
+  ctx: 🏋️ someone standing at your machine
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ម្តង: at a time, ម្នាក់: one person, បាន: can, ទេ: "?"}
+  scene: One machine, two people. The other one rests for three minutes after every set and stays sitting on it.
+  also: [still-using-this-q, gym-how-many-more-sets-q]
+  chunks: ម្តង ម្នាក់ | បាន ទេ?
+  find: "share, work in, alternate, one at a time"
+
+- id: gym-by-month-or-by-day-q
+  km: បង់ ជា ខែ ឬ ជា ថ្ងៃ?
+  en: Are you paying by the month or by the day?
+  ctx: 🏊 the front desk, first visit
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ជា: by the}
+  reply: មួយ ថ្ងៃ សិន | Just one day for now
+  find: "membership, day pass, monthly, gym, pool, fee"
+
+- id: gym-warm-up-first
+  km: កម្តៅ សាច់ដុំ សិន
+  en: Warm up first
+  ctx: 🥊 the trainer, before you start
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {កម្តៅ: warm up, សិន: first}
+  find: "stretch, stretching, exercise"
+
+- id: gym-too-heavy-cant-lift-it
+  km: ធ្ងន់ ពេក, ខ្ញុំ លើក អត់ រួច
+  en: It's too heavy, I can't lift it
+  ctx: 🏋️ someone next to you, red-faced
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ធ្ងន់: heavy, ខ្ញុំ: I, លើក: lift, រួច: can}
+  scene: The trainer has slid two more plates onto your bar. You push with everything you've got, and nothing moves.
+  also: [so-heavy-to-carry]
+  chunks: ធ្ងន់ ពេក, | ខ្ញុំ លើក អត់ រួច
+  find: "weights, less weight, carry, pick up"
+
+- id: gym-two-more-you-can-do-it
+  km: ពីរ ទៀត! ស៊ូៗ!
+  en: Two more! You can do it!
+  ctx: 🏋️ the trainer, counting
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ទៀត: more, ស៊ូៗ: you can do it}
+  note: It's never only two.
+  find: "reps, push, come on, keep going"
+
+- id: gym-keep-your-back-straight
+  km: ខ្នង ឲ្យ ត្រង់!
+  en: Keep your back straight!
+  ctx: 🧘 the teacher, walking past you
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ឲ្យ: (make it)}
+  find: "posture, yoga, sit up straight, stand up straight"
+
+- id: gym-i-want-to-learn-khmer-boxing
+  km: ខ្ញុំ ចង់ រៀន គុន ខ្មែរ
+  en: I want to learn Khmer boxing
+  ctx: 🥊 to the trainer, at the door
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ចង់: want to, រៀន: learn, ខ្មែរ: Khmer}
+  note: Say {គុន ខ្មែរ}, not Muay Thai. People care.
+  scene: You walk into a gym with a ring and sandbags, and the trainer looks up from wrapping someone's hands.
+  chunks: ខ្ញុំ ចង់ រៀន | គុន ខ្មែរ
+  find: "kun khmer, pradal serey, kickboxing, martial arts, muay thai"
+
+- id: thats-enough-for-today
+  km: ថ្ងៃ នេះ ប៉ុណ្ណឹង បាន ហើយ
+  en: That's enough for today
+  ctx: 🥵 the trainer, putting down the pads
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, នេះ: this, ប៉ុណ្ណឹង: this much, បាន: (is) fine, ហើយ: (now)}
+  scene: Your friend is reaching for the music to start the dance once more. You've been practicing for two hours.
+  also: [tired-lets-rest]
+  chunks: ថ្ងៃ នេះ | ប៉ុណ្ណឹង បាន ហើយ
+  find: "stop here, finish, were done, call it a day"
+
+- id: gym-get-your-hands-up
+  km: លើក ដៃ ឡើង!
+  en: Get your hands up!
+  ctx: 🥊 the trainer, in the ring
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {លើក: lift, ដៃ: hands, ឡើង: up}
+  find: "guard, boxing, raise your hands"
+
+- id: forgot-to-tell-you
+  km: ខ្ញុំ ភ្លេច ប្រាប់ បង
+  en: I forgot to tell you
+  ctx: ☕ a friend, putting the cup down
+  cue: ☕ to a slightly older friend
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: forgot-word
+  gloss: {បង: you (bong)}
+  scene: 'It hits you over coffee: you''re leaving for a week on Friday, and your friend has no idea.'
+  chunks: "ខ្ញុំ ភ្លេច | ប្រាប់ បង"
+  find: "by the way, never mentioned it, didnt say"
+
+- id: a-few-days-ago
+  km: ប៉ុន្មាន ថ្ងៃ មុន
+  en: A few days ago
+  ctx: 💬 a friend, starting a story
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ប៉ុន្មាន} usually asks how many. Here it means \"a few\"."
+  gloss: {ប៉ុន្មាន: a few, ថ្ងៃ: days, មុន: ago}
+  find: "the other day, recently, earlier this week"
+
+- id: whats-new-q
+  km: មាន អី ថ្មី ទេ?
+  en: What's new?
+  ctx: ☕ a regular at the coffee stall
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  reply: អត់ មាន អី ថ្មី ទេ, ដូច ធម្មតា | Nothing new, same as usual
+  gloss: {មាន: is there, អី: anything, ទេ: "?"}
+  find: "any news, whats up, whats going on, how are things"
+
+- id: nothing-new-same-as-usual
+  km: អត់ មាន អី ថ្មី ទេ, ដូច ធម្មតា
+  en: Nothing new, same as usual
+  ctx: 🥱 a friend, stirring his coffee
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: whats-new-q
+  gloss: {អី: anything, ទេ: (not), ដូច: same as, ធម្មតា: usual}
+  scene: The neighbor sits down and wants to hear all about your week. It was work, rice, sleep, work.
+  also: [so-so]
+  chunks: "អត់ មាន អី ថ្មី ទេ, | ដូច ធម្មតា"
+  find: "not much, no news, nothing special, same old"
+
+- id: was-your-trip-fun-q
+  km: ទៅ លេង សប្បាយ ទេ?
+  en: Was your trip fun?
+  ctx: 🎒 a neighbor, seeing your backpack
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: សប្បាយ ណាស់! | So much fun!
+  gloss: {លេង: (for fun), សប្បាយ: fun, ទេ: "?"}
+  scene: Your friend is back from three days in Kampot, sunburned, with a bag of pepper for you.
+  chunks: "ទៅ លេង | សប្បាយ ទេ?"
+  find: "how was your vacation, holiday, did you have a good time, enjoy"
+  also: [how-was-it]
+
+- id: who-are-you-talking-about-q
+  km: និយាយ ពី អ្នក ណា?
+  en: Who are you talking about?
+  ctx: 🤨 a friend, lost in the story
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: Khmer stories drop names early, and {គាត់} is both he and she. You will need this one.
+  gloss: {និយាយ: talk, ពី: about, អ្នក: (person), ណា: who (which)}
+  scene: '"He was mad, so he went home, and then he called him." Your friend''s story has three men in it and no names.'
+  woman: same
+  chunks: "និយាយ ពី | អ្នក ណា?"
+  find: "which person, who do you mean, whos he"
+
+- id: and-what-did-you-do-then-q
+  km: ចុះ ពេល ហ្នឹង បង ធ្វើ ម៉េច?
+  en: And what did you do then?
+  ctx: 👂 a friend, leaning in
+  cue: 👂 to an older friend, mid-story
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: and-then
+  reply: រួច ខ្ញុំ ក៏ ទៅ ផ្ទះ វិញ | After that, I went home
+  gloss: {ចុះ: "and…?", ហ្នឹង: that, បង: you (bong), ម៉េច: what (how)}
+  chunks: "ចុះ ពេល ហ្នឹង | បង ធ្វើ ម៉េច?"
+  find: "how did you react, what next"
+
+- id: go-on-im-listening
+  km: និយាយ ទៀត ទៅ, ខ្ញុំ ស្តាប់
+  en: Go on, I'm listening
+  ctx: 📱 a friend, looking up again
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  gloss: {និយាយ: talk, ទៀត: more, ទៅ: go on}
+  scene: Your phone buzzed and you looked down for a second. Your friend has stopped in the middle of the story and is waiting.
+  chunks: "និយាយ ទៀត ទៅ, | ខ្ញុំ ស្តាប់"
+  find: "keep talking, continue, carry on, paying attention"
+
+- id: thats-happened-to-me-too
+  km: ខ្ញុំ ក៏ ធ្លាប់ ចឹង ដែរ
+  en: That's happened to me too
+  ctx: 🙋 a friend, nodding
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: me-too
+  note: "{ខ្ញុំ ក៏ ចឹង ដែរ} is \"me too\". With {ធ្លាប់} in the middle, it's about some time in the past."
+  gloss: {ក៏: also, ធ្លាប់: have before, ដែរ: too}
+  scene: "Your friend is upset: he left his bag on the bus and it was gone. Two years ago you did exactly the same thing."
+  chunks: "ខ្ញុំ ក៏ ធ្លាប់ | ចឹង ដែរ"
+  find: "same here, been through that, i know the feeling"
+
+- id: why-did-he-do-that-q
+  km: ម៉េច ក៏ គាត់ ធ្វើ ចឹង?
+  en: Why did he do that?
+  ctx: 😳 a friend, shaking his head
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: why-q
+  reply: អត់ ដឹង ទេ | I don't know
+  note: "{ម៉េច ក៏} asks why with raised eyebrows."
+  gloss: {ម៉េច: why, ក៏: (then), គាត់: he, ចឹង: like that}
+  scene: A friend tells you his cousin sold his moto and walked all the way home to Takeo. Nobody can make sense of it.
+  also: [why-q]
+  chunks: "ម៉េច ក៏ | គាត់ ធ្វើ ចឹង?"
+  find: "how come, what was he thinking, what for, why did she"
+
+- id: ill-tell-you-later
+  km: ចាំ ខ្ញុំ ប្រាប់ ពេល ក្រោយ
+  en: I'll tell you later
+  ctx: 🤫 a friend, with others around
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: (wait), ពេល: time, ក្រោយ: later}
+  scene: Your friend whispers, "So what did the neighbor say?" The neighbor is standing right behind her.
+  woman: same
+  also: [ill-tell-you-tomorrow]
+  chunks: "ចាំ ខ្ញុំ ប្រាប់ | ពេល ក្រោយ"
+  find: "not now, another time, some other time"
+
+- id: i-overslept
+  km: ខ្ញុំ ដេក ជ្រុល
+  en: I overslept
+  ctx: 😮‍💨 a friend, out of breath
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ជ្រុល} is going past where you should have stopped. With older people, say {គេង ជ្រុល}."
+  gloss: {ដេក: slept, ជ្រុល: too long}
+  scene: Everyone has been waiting for you since seven. Your alarm rang, and you turned it off with your eyes closed.
+  also: [sorry-im-late]
+  find: "woke up late, slept in, slept through my alarm"
+
+- id: luckily-im-ok
+  km: សំណាង ហើយ, ខ្ញុំ អត់ អី ទេ
+  en: Luckily, I'm OK
+  ctx: 🛵 a neighbor, covered in mud
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: no-worries
+  note: Start with {សំណាង ហើយ} and whatever went right can follow.
+  gloss: {ហើយ: (already), អី: anything (wrong), ទេ: (not)}
+  scene: Your neighbor sees the mud and your broken mirror and gasps. You slid on the wet road, but nothing hurts.
+  also: [no-worries]
+  chunks: "សំណាង ហើយ, | ខ្ញុំ អត់ អី ទេ"
+  find: "fortunately, not hurt, im fine, lucky"
+
+- id: he-said-hed-come-but-didnt
+  km: គាត់ ថា មក, តែ អត់ ឃើញ មក ទេ
+  en: He said he'd come, but he didn't
+  ctx: ⏳ a neighbor, looking at the gate
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Literally "but I don't see him coming".
+  gloss: {គាត់: he, ថា: said, តែ: but, ទេ: (not)}
+  scene: Your neighbor looks up at the hole in your roof at noon and then at you. The repairman promised you eight o'clock.
+  woman: same
+  chunks: "គាត់ ថា មក, | តែ អត់ ឃើញ មក ទេ"
+  find: "no show, never showed up, she said shed come, stood me up"
+
+- id: i-pretended-to-understand
+  km: ខ្ញុំ ធ្វើ ពុត ជា យល់
+  en: I pretended to understand
+  ctx: 😅 to a friend, laughing at yourself
+  dir: S
+  band: 2
+  since: 2026-12
+  note: We all have. {ធ្វើ ពុត} is putting on an act.
+  gloss: {ធ្វើ: put on, ពុត: an act, ជា: as if}
+  scene: Your friend asks what the landlord told you. You smiled and nodded for five minutes.
+  woman: same
+  also: [dont-know]
+  chunks: "ខ្ញុំ ធ្វើ ពុត | ជា យល់"
+  find: "faked it, just nodded, acted like i understood"
+
+- id: he-talked-too-fast-couldnt-keep-up
+  km: គាត់ និយាយ លឿន ពេក, ខ្ញុំ ស្តាប់ អត់ ទាន់
+  en: He talked too fast, I couldn't keep up
+  ctx: 📞 to a friend, after a call
+  dir: S
+  band: 2
+  since: 2026-12
+  after: cant-catch-it
+  note: "{អត់ ទាន់} here is \"not in time\": your ears came second."
+  gloss: {គាត់: he, ពេក: too, ទាន់: in time}
+  scene: Your friend asks what the delivery man wanted. He said about forty words in one breath and hung up.
+  woman: same
+  also: [cant-catch-it, dont-know]
+  chunks: "គាត់ និយាយ លឿន ពេក, | ខ្ញុំ ស្តាប់ អត់ ទាន់"
+  find: "speaks too quickly, couldnt follow, didnt catch it, she talked too fast"
+
+- id: have-i-told-you-this-yet-q
+  km: រឿង ហ្នឹង ខ្ញុំ ប្រាប់ បង ហើយ នៅ?
+  en: Have I told you about this yet?
+  ctx: ☕ a friend with a lot to say
+  cue: ☕ to a slightly older friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: អត់ ទាន់ ទេ | Not yet
+  note: If the answer is {ប្រាប់ ហើយ}, you already have. Twice, probably.
+  gloss: {រឿង: story, ហ្នឹង: this, បង: you (bong), នៅ: "yet?"}
+  chunks: "រឿង ហ្នឹង | ខ្ញុំ ប្រាប់ បង | ហើយ នៅ?"
+  find: "did i tell you, did i already say this, have you heard this one"
+
+- id: know-who-i-ran-into-q
+  km: ដឹង ទេ ខ្ញុំ ជួប អ្នក ណា?
+  en: Do you know who I ran into?
+  ctx: 👀 a friend, sitting down fast
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: អ្នក ណា? | Who?
+  gloss: {ទេ: "?", ជួប: met, អ្នក: (person), ណា: who (which)}
+  scene: You sit down across from your friend, full of news. At the market you've just met your friend's old boss, the one who moved away.
+  chunks: "ដឹង ទេ | ខ្ញុំ ជួប អ្នក ណា?"
+  find: "guess who i saw, guess who i met, bumped into"
+
+- id: come-no-matter-what
+  km: ម៉េច ក៏ ដោយ, ត្រូវ តែ មក ណា!
+  en: No matter what, you have to come, OK?
+  ctx: 💌 a friend, about the wedding
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "ខ្ញុំ សន្យា | I promise"
+  gloss: {ម៉េច: "how", ក៏: "(also)", ដោយ: "(be it)", ត្រូវ: "have to", តែ: "(absolutely)", ណា: "OK?"}
+  find: "whatever happens, in any case, invitation, must"
+
+- id: when-did-that-happen-q
+  km: រឿង ហ្នឹង ពី អង្កាល់?
+  en: When did that happen?
+  ctx: 😮 a neighbor, hearing your news
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: ម្សិលមិញ | Yesterday
+  note: "{ពី អង្កាល់} only asks about the past. {ពេល ណា} works for anything."
+  gloss: {រឿង: story, ហ្នឹង: that, ពី: (from)}
+  chunks: "រឿង ហ្នឹង | ពី អង្កាល់?"
+  find: "when was that, how long ago, what day was it"
+
+- id: i-have-good-news
+  km: ខ្ញុំ មាន ដំណឹង ល្អ!
+  en: I have good news!
+  ctx: 😁 a friend, running in
+  dir: LS
+  band: 3
+  since: 2026-12
+  chunks: "ខ្ញុំ មាន | ដំណឹង ល្អ!"
+  find: "great news, guess what, announcement"
+
+- id: why-didnt-you-tell-me-q
+  km: ម៉េច អត់ ប្រាប់ ខ្ញុំ?
+  en: Why didn't you tell me?
+  ctx: 🥺 a friend, a bit hurt
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: ភ្លេច ហើយ | I forgot
+  gloss: {ម៉េច: why}
+  scene: You've got your friend on the phone. The lady who sells bananas says he was in the hospital for three days.
+  woman: same
+  chunks: "ម៉េច | អត់ ប្រាប់ ខ្ញុំ?"
+  find: "you never told me, you should have told me, how come you didnt say"
+
+- id: so-did-you-find-it-q
+  km: ចុះ រក ឃើញ ទេ?
+  en: So did you find it?
+  ctx: 🤞 a friend, hoping for you
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  reply: រក ឃើញ ហើយ! | Found it!
+  gloss: {ចុះ: "so…?", ឃើញ: (see), ទេ: "?"}
+  note: "{រក} is only the looking. {រក ឃើញ} is finding."
+  scene: You meet your neighbor at the gate. Yesterday she turned the whole house upside down looking for her ring.
+  woman: same
+  find: "found, still lost, any luck, turn up"
+
+- id: let-me-finish-talking-first
+  km: ចាំ ខ្ញុំ និយាយ ចប់ សិន
+  en: Let me finish talking first
+  ctx: ✋ a friend, cut off
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  note: Fine with friends. With older people it sounds sharp, so let them talk first.
+  gloss: {ចាំ: wait, និយាយ: talk, ចប់: to the end}
+  scene: You're almost at the funny part, and your friend starts telling everyone how it ends.
+  also: [not-finished-talking]
+  chunks: "ចាំ ខ្ញុំ | និយាយ ចប់ សិន"
+  find: "dont interrupt, im still talking, hold on"
+
+- id: start-again-from-the-beginning
+  km: និយាយ ពី ដើម មក វិញ
+  en: Start again from the beginning
+  ctx: 😵 a friend, completely lost
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{ដើម} is a tree trunk: stories start there too. With older people, add {បាន ទេ} at the end."
+  gloss: {និយាយ: talk, ដើម: the start, មក: (come), វិញ: again}
+  scene: There's a brother, a boss and a cow, and you have no idea who sold what to whom. Your friend asks if you're following.
+  also: [one-more-time]
+  chunks: "និយាយ ពី ដើម | មក វិញ"
+  find: "start over, tell it again, from the top, im confused"
+
+- id: its-a-long-story
+  km: រឿង វា វែង ឆ្ងាយ ណាស់
+  en: It's a long story
+  ctx: 😮‍💨 a friend, with a sigh
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: story, វា: it (is), វែង: long, ឆ្ងាយ: (and far), ណាស់: very}
+  scene: Someone asks how you ended up with three bicycles and no wheels. You have five minutes, and this takes thirty.
+  also: [so-hard-to-explain]
+  find: "complicated, dont ask, too much to tell"
+
+- id: thought-it-was-a-thief
+  km: ខ្ញុំ ស្មាន តែ ចោរ!
+  en: I thought it was a thief!
+  ctx: 🌃 a neighbor, about last night
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: thief-shout
+  note: "Good thing you didn't shout {ចោរ! ចោរ!}: the whole street would have come running."
+  gloss: {ស្មាន: thought, តែ: (only)}
+  scene: You're in the kitchen at two in the morning with a broom over your head. It's only your roommate, making noodles.
+  chunks: "ខ្ញុំ ស្មាន | តែ ចោរ!"
+  find: "burglar, robber, break in, noise at night"
+
+- id: it-was-actually-a-cat
+  km: តាមពិត ឆ្មា សោះ!
+  en: It was actually a cat!
+  ctx: 🔦 a neighbor, ending the story
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: thought-it-was-a-thief
+  answers: false
+  note: "{សោះ} isn't \"at all\" here. It's for when something turns out to be not what you thought."
+  gloss: {សោះ: (it turned out)}
+  scene: The whole street wants to know who was walking on your roof. Your flashlight found two green eyes and a tail.
+  chunks: "តាមពិត | ឆ្មា សោះ!"
+  find: "turned out to be, false alarm, noise on the roof"
+
+- id: everyone-laughed
+  km: គេ សើច ទាំងអស់ គ្នា
+  en: Everyone laughed
+  ctx: ☕ a friend, telling a story
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គេ: they, សើច: laughed, ទាំងអស់: all, គ្នា: together}
+  scene: You meant to say you were hungry, but at dinner another word came out. A friend asks how the table took it.
+  chunks: "គេ សើច | ទាំងអស់ គ្នា"
+  find: "they all laughed, laughing at me, funny, cracked up"
+
+- id: ordered-one-they-brought-three
+  km: ខ្ញុំ ហៅ តែ មួយ, គេ យក មក បី
+  en: I only ordered one, and they brought three
+  ctx: 😅 to a friend walking in
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហៅ: ordered, តែ: only, យក: bring, មក: (here)}
+  scene: Your friend finds you alone at a table, behind an enormous amount of fried rice.
+  chunks: "ខ្ញុំ ហៅ តែ មួយ, | គេ យក មក បី"
+  find: "wrong order, too much food, mix up, misunderstanding"
+
+- id: called-him-uncle-he-got-mad
+  km: ខ្ញុំ ហៅ គាត់ ថា ពូ, គាត់ ខឹង
+  en: I called him uncle, and he got mad
+  ctx: 😬 to a friend, telling a story
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "{ពូ} is for men about your parents' age. If he's closer to your own age, say {បង}."
+  gloss: {ហៅ: called, គាត់: he / him, ថា: (as), ខឹង: mad}
+  woman: same
+  chunks: "ខ្ញុំ ហៅ គាត់ ថា ពូ, | គាត់ ខឹង"
+  find: "angry, offended, felt old, wrong word"
+
+- id: wanted-to-call-but-fell-asleep
+  km: ខ្ញុំ ចង់ តេ ទៅ បង ដែរ, តែ ដេក លក់ បាត់
+  en: I wanted to call you, but I fell asleep
+  ctx: 🥱 a friend, the next morning
+  cue: 🥱 to an older friend, next morning
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  after: sorry-fell-asleep-friend
+  gloss: {តេ: call, ទៅ: (to), បង: you (bong), ដែរ: (did), តែ: but, ដេក: sleep, លក់: asleep, បាត់: (gone)}
+  chunks: "ខ្ញុំ ចង់ តេ ទៅ បង ដែរ, | តែ ដេក លក់ បាត់"
+  find: "was going to phone you, meant to call, dozed off"
+
+- id: rained-as-soon-as-i-left
+  km: ចេញ ពី ផ្ទះ ភ្លាម, ភ្លៀង ភ្លាម
+  en: As soon as I left the house, it rained
+  ctx: 😩 a friend at your door
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: suddenly-it-rained
+  note: "{ភ្លាម} twice: this happens, and right away that happens."
+  gloss: {ចេញ: go out, ផ្ទះ: house}
+  scene: You're at your friend's door with water running out of your shoes. The sky was blue until you closed your gate.
+  chunks: "ចេញ ពី ផ្ទះ ភ្លាម, | ភ្លៀង ភ្លាម"
+  find: "soaked, got wet, the moment i left, bad timing"
+
+- id: saw-a-crash-on-the-way
+  km: តាម ផ្លូវ មក ខ្ញុំ ឃើញ គេ បុក គ្នា
+  en: On the way here, I saw a crash
+  ctx: 😨 a friend, sitting down shaken
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{បុក} is also what you do with chilies in a mortar."
+  gloss: {តាម: along, មក: (here), គេ: people, បុក: crash into}
+  chunks: "តាម ផ្លូវ មក | ខ្ញុំ ឃើញ | គេ បុក គ្នា"
+  find: "accident, collision, traffic accident"
+
+- id: after-dinner-walk-by-the-river
+  km: យប់ មិញ ញ៉ាំ បាយ រួច ទៅ ដើរ លេង មាត់ ទន្លេ
+  en: Last night, after we ate, we went for a walk by the river
+  ctx: ☀️ a friend, the next morning
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: after-that-i-went-home
+  note: "{រួច} between two things puts them in order: first the one, then the other."
+  gloss: {មិញ: last, បាយ: (rice), រួច: then, លេង: (for fun), មាត់: edge}
+  chunks: "យប់ មិញ | ញ៉ាំ បាយ រួច | ទៅ ដើរ លេង | មាត់ ទន្លេ"
+  find: "riverside, stroll, yesterday evening, after dinner"
+
+- id: next-time-lets-go-together
+  km: លើក ក្រោយ ទៅ ជាមួយ គ្នា ណា!
+  en: Next time let's go together, OK?
+  ctx: 🏝️ a friend, putting the photos away
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: lets-go-together
+  gloss: {លើក: time, ក្រោយ: next, ណា: "OK?"}
+  scene: You've been showing your beach photos for ten minutes, and your friend has gone quiet and a little jealous.
+  chunks: "លើក ក្រោយ | ទៅ ជាមួយ គ្នា ណា!"
+  find: "come with me, take you along, join me"
+
+- id: havent-been-home-in-two-years
+  km: ខ្ញុំ អត់ បាន ទៅ ស្រុក ពីរ ឆ្នាំ ហើយ
+  en: I haven't been home in two years
+  ctx: 📱 a friend, after a family call
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: two-years-now
+  note: "{ស្រុក} is where you come from. The house you live in now is {ផ្ទះ}."
+  gloss: {បាន: got to, ស្រុក: hometown, ឆ្នាំ: years}
+  chunks: "ខ្ញុំ អត់ បាន ទៅ ស្រុក | ពីរ ឆ្នាំ ហើយ"
+  find: "homesick, home country, visit my family, parents, long time"
+
+- id: have-to-go-home-for-a-while
+  km: ខ្ញុំ ត្រូវ ទៅ ស្រុក វិញ មួយ រយៈ
+  en: I have to go home for a while (country or province)
+  ctx: 📱 a friend, after a phone call
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{មួយ រយៈ} is a while: weeks or months, and nobody needs the exact number."
+  gloss: {ត្រូវ: have to, ស្រុក: hometown, មួយ: a, រយៈ: while}
+  scene: A neighbor wonders why your suitcase is on the porch. There's bad news from your family, and your flight is tonight.
+  chunks: "ខ្ញុំ ត្រូវ ទៅ ស្រុក វិញ | មួយ រយៈ"
+  find: "home country, family emergency, leaving for a few weeks, visit my parents"
+
+- id: is-this-a-true-story-q
+  km: រឿង នេះ រឿង ពិត ហ្អេ?
+  en: Is this a true story?
+  ctx: 🎬 a friend, halfway through
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: "story", ហ្អេ: "?"}
+  scene: "The movie ends with old photos of people who look just like the actors."
+  chunks: "រឿង នេះ | រឿង ពិត ហ្អេ?"
+  find: "real, really happened, based on"
+
+- id: you-won-a-prize
+  km: ត្រូវ រង្វាន់ ហើយ!
+  en: You won a prize!
+  ctx: 🥫 a friend, opening your can
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Drinks here often have prizes under the tab or the cap, so look before you throw it away."
+  gloss: {ត្រូវ: "win (hit)", ហើយ: "(now)"}
+  scene: "Your friend opens a can of soda, and there's a little picture of a motorbike under the tab."
+  find: "lucky draw, can, tab, cap, reward, winner"
+
+- id: do-you-know-any-khmer-singers-q
+  km: ស្គាល់ តារា ចម្រៀង ខ្មែរ ទេ?
+  en: Do you know any Khmer singers?
+  ctx: 🎧 a friend, sharing an earbud
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "ខ្ញុំ ស្គាល់ តែ ស៊ីន ស៊ីសាមុត | I only know Sinn Sisamouth"
+  note: "Sinn Sisamouth was the great voice of the 1960s. Everyone here knows his songs."
+  gloss: {ខ្មែរ: "Khmer", ទេ: "?"}
+  find: "artist, star, music, famous"

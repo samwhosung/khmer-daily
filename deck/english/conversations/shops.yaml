@@ -1,0 +1,380 @@
+# Shop, massage and beauty conversations. who: អ្នក is the learner.
+
+- id: en-dlg-extra-large
+  title: អាវតូច ឬភ្ញៀវធំ?
+  title_en: Extra large
+  ctx: 👕 ភ្ញៀវសាកអាវ
+  heading: លក់ដូរ
+  band: 2
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: It's too small. Do you have a bigger size?
+      km: តូចពេក មានសាយធំជាងនេះអត់?
+    - who: អ្នក
+      spk: f
+      en: How about this one? It's extra large.
+      km: ចុះមួយនេះម៉េចដែរ? សាយ XL
+    - who: ភ្ញៀវ
+      spk: m
+      en: Extra large? At home I'm a medium! How much is it?
+      km: XL មែន? នៅស្រុកខ្ញុំ ខ្ញុំពាក់តែ M ទេ! ប៉ុន្មានលុយ?
+      gloss: at home = នៅស្រុកខ្ញុំ | is it = វា
+    - who: អ្នក
+      spk: f
+      en: It's $5. It looks good on you.
+      km: ប្រាំដុល្លារ ពាក់សមណាស់
+    - who: ភ្ញៀវ
+      spk: m
+      en: Really? OK, I'll take two!
+      km: មែនអី? អូខេ អញ្ចឹងយកពីរ!
+      gloss: really = មែនអី
+  note: "អាវនៅស្រុកខ្មែរ សាយតូចជាងនៅស្រុកគេ។ បើភ្ញៀវថា {medium} យក {large} ឬ {extra large} ឲ្យគេសាកដែរ"
+
+- id: en-dlg-boat-delivery
+  title: ដឹកទៅណាឲ្យប្រាកដ?
+  title_en: Deliver it where?
+  ctx: 📱 ភ្ញៀវឆាតមក
+  heading: លក់ដូរ
+  band: 3
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Hi, is this still available? Do you deliver?
+      km: សួស្តី នៅមានអត់? មានដឹកអត់?
+      gloss: is this = តើនេះ
+    - who: អ្នក
+      spk: m
+      en: Yes! Please send me your location.
+      km: បាទ/ចាស មាន! ផ្ញើទីតាំងមកខ្ញុំផង
+      gloss: me = មកខ្ញុំ
+    - who: ភ្ញៀវ
+      spk: f
+      en: OK, here's my location. I'm at home now.
+      km: អូខេ នេះទីតាំងខ្ញុំ ឥឡូវខ្ញុំនៅផ្ទះ
+    - who: អ្នក
+      spk: m
+      en: Are you sure? This is in the river!
+      km: ប្រាកដទេ? កន្លែងនេះនៅក្នុងទន្លេ!
+      gloss: sure = ប្រាកដ | is = នៅ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oops! I'm not a fish. Here's the right one.
+      km: អុញ ច្រឡំហើយ! ខ្ញុំមិនមែនជាត្រីទេ អានេះទើបត្រូវ
+  note: ទីតាំងដែលភ្ញៀវផ្ញើ ច្រើនតែខុសបន្តិច។ មើលផែនទីសិន ចាំឲ្យគេដឹកទៅ
+
+- id: en-dlg-good-pain
+  title: ឈឺ ឬស្រួល?
+  title_en: Good pain or bad pain?
+  ctx: 💆 កំពុងម៉ាស្សា
+  heading: ម៉ាស្សា
+  band: 2
+  topic: massage
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Does it hurt?
+      km: ឈឺអត់?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Ow! Yes! My neck is really sore.
+      km: អូយ! ឈឺ! ខ្ញុំរោយកខ្លាំងណាស់
+      gloss: really = ខ្លាំងណាស់
+    - who: អ្នក
+      spk: m
+      en: I'm sorry. Softer?
+      km: សុំទោស យកស្រាលជាងនេះទេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: No, no! Right there. It hurts in a good way.
+      km: អត់ទេៗ! ត្រង់ហ្នឹងហើយ ឈឺតែស្រួល
+  note: "{Right there} គឺត្រូវកន្លែងហើយ សុំធ្វើត្រង់ហ្នឹងទៀត។ {It hurts in a good way} គឺឈឺមែន តែគេចូលចិត្ត"
+
+- id: en-dlg-hair-photo
+  title: រូបក្នុងទូរស័ព្ទ
+  title_en: The photo on his phone
+  ctx: 💇 ភ្ញៀវអង្គុយហើយ
+  heading: សក់ ក្រចក និងកាត់ដេរ
+  band: 2
+  topic: beauty
+  lines:
+    - who: អ្នក
+      spk: f
+      en: How would you like it cut?
+      km: ចង់កាត់បែបណាដែរ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Like this, please. Will I look this good?
+      km: យកម៉ូតនេះ កាត់ហើយ ខ្ញុំសង្ហាដូចគាត់ទេ?
+      gloss: this good = សង្ហាប៉ុណ្ណឹង
+    - who: អ្នក
+      spk: f
+      en: Even better!
+      km: សង្ហាជាងគាត់ទៀត!
+      gloss: even better = សង្ហាជាងទៀត
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK, OK! Not too short, please.
+      km: អូខេៗ! កុំឲ្យខ្លីពេកណា
+
+- id: en-dlg-clear-no
+  title: ភ្ញៀវដៃរពិស
+  title_en: A clear, polite no
+  ctx: 💆 ជាមួយភ្ញៀវម្នាក់
+  heading: ម៉ាស្សា
+  band: 2
+  topic: massage
+  art: dont-touch-me
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Give me your hand. Come sit with me.
+      km: ហុចដៃមក មកអង្គុយជាមួយខ្ញុំ
+    - who: អ្នក
+      spk: f
+      en: Please don't touch me.
+      km: សូមកុំប៉ះខ្ញុំ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, come on! I'm just being friendly.
+      km: យី ម៉េចអញ្ចឹង! ខ្ញុំគ្រាន់តែចង់រាប់អានទេតើ
+      gloss: come on = ម៉េចអញ្ចឹង
+    - who: អ្នក
+      spk: f
+      en: Please stop, or I'll get my manager.
+      km: សូមឈប់ បើអត់ឈប់ទេ ខ្ញុំទៅហៅអ្នកគ្រប់គ្រងហើយ
+      gloss: get = ហៅ
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK, OK. I'm sorry.
+      km: បានៗ ខ្ញុំសុំទោស
+  note: និយាយខ្លី ច្បាស់ៗ អត់បាច់ញញឹម អត់បាច់សុំទោសគេទេ។ បើគេនៅតែអត់ឈប់ ដើរចេញទៅហៅគេជួយភ្លាម
+
+- id: en-dlg-first-time-bargaining
+  title: គាត់ឲ្យថ្លៃប៉ុន្មាន?
+  title_en: What's his offer?
+  ctx: 👜 ភ្ញៀវមើលកាបូប
+  heading: លក់ដូរ
+  band: 2
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: I love this bag! How much is it?
+      km: ខ្ញុំចូលចិត្តកាបូបនេះណាស់! ថ្លៃប៉ុន្មាន?
+      gloss: love = ចូលចិត្ត
+    - who: អ្នក
+      spk: f
+      en: It's $10.
+      km: ដប់ដុល្លារ
+    - who: ភ្ញៀវ
+      spk: m
+      en: That's too expensive! How about $12?
+      km: ថ្លៃពេក! ដប់ពីរដុល្លារ ម៉េចដែរ?
+    - who: អ្នក
+      spk: f
+      en: That's too much! $10, just for you.
+      km: ច្រើនពេកហើយ! ដប់ដុល្លារ តម្លៃហ្នឹងឲ្យតែអ្នកទេណា
+      gloss: just = តែ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh! I'm so bad at this. OK, I'll take it!
+      km: អូយ! ខ្ញុំតថ្លៃអត់ពូកែសោះ អូខេ ខ្ញុំយក!
+      gloss: bad at = អត់ពូកែ | this = រឿងនេះ
+  note: "ភ្ញៀវខ្លះអត់ធ្លាប់តថ្លៃទេ ព្រោះនៅស្រុកគេ ហាងភាគច្រើនលក់តម្លៃដាច់។ {just for you} និយាយទាំងញញឹម ភ្ញៀវចូលចិត្ត"
+  find: bargain, price, discount, bag, តថ្លៃ, ចុះថ្លៃ, កាបូប
+
+- id: en-dlg-tell-grandma
+  title: ស្នាដៃអ្នកណា?
+  title_en: Who made it?
+  ctx: 🧣 ភ្ញៀវកាន់ក្រមា
+  heading: លក់ដូរ
+  band: 2
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: This is beautiful! Did you make this yourself?
+      km: ស្អាតណាស់! នេះអ្នកធ្វើខ្លួនឯងមែនទេ?
+    - who: អ្នក
+      spk: m
+      en: No, my grandma made it. She's eighty.
+      km: អត់ទេ យាយខ្ញុំធ្វើ គាត់អាយុប៉ែតសិបហើយ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Eighty? Please tell her I love it!
+      km: ប៉ែតសិប? ជួយប្រាប់គាត់ផងថា ខ្ញុំចូលចិត្តណាស់!
+      gloss: love = ចូលចិត្ត
+    - who: អ្នក
+      spk: m
+      en: She's right here. You can tell her!
+      km: គាត់នៅនេះហ្នឹង ប្រាប់គាត់ផ្ទាល់ក៏បាន!
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oh! How do you say "beautiful" in Khmer?
+      km: អូ! «Beautiful» ភាសាខ្មែរថាម៉េច?
+  find: handmade, grandmother, scarf, krama, ធ្វើដោយដៃ, យាយ, ក្រមា
+
+- id: en-dlg-helmet-size
+  title: មួកណាទើបល្មម?
+  title_en: Which helmet fits?
+  ctx: 🛵 ភ្ញៀវជួលម៉ូតូ
+  heading: លក់ដូរ
+  band: 3
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: This helmet is too loose.
+      km: មួកនេះរលុងពេក
+    - who: អ្នក
+      spk: f
+      en: Try this one. It's smaller.
+      km: សាកមួយនេះមើល តូចជាងហ្នឹង
+      gloss: smaller = តូចជាង
+    - who: ភ្ញៀវ
+      spk: m
+      en: It fits, but now I can't see anything!
+      km: ល្មមហើយ តែឥឡូវខ្ញុំមើលអីអត់ឃើញសោះ!
+      gloss: anything = អីសោះ
+    - who: អ្នក
+      spk: f
+      en: It's backwards. Let me help you.
+      km: ពាក់បញ្ច្រាសមុខក្រោយហើយ ចាំខ្ញុំជួយ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Thanks! Don't worry, I ride better than this.
+      km: អរគុណ! កុំបារម្ភអី ខ្ញុំជិះម៉ូតូពូកែជាងនេះ
+      gloss: ride = ជិះ | better than = ពូកែជាង
+  find: helmet, motorbike, rent, size, មួកសុវត្ថិភាព, ជួលម៉ូតូ, រលុង
+
+- id: en-dlg-phone-smells-good
+  title: ទូរស័ព្ទក្លិនឈ្ងុយ
+  title_en: Why does the phone smell so good?
+  ctx: 📱 ភ្ញៀវចូលហាងទូរស័ព្ទ
+  heading: ជាងជួសជុល
+  band: 3
+  topic: repair
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: My phone fell in the pool, so I put it in rice.
+      km: ទូរស័ព្ទខ្ញុំធ្លាក់ចូលអាងហែលទឹក ខ្ញុំក៏ដាក់វាក្នុងបាយ
+      gloss: fell in = ធ្លាក់ចូល | so = អញ្ចឹង
+    - who: អ្នក
+      spk: m
+      en: Let me see. Is this fried rice?
+      km: សុំមើលបន្តិច នេះបាយឆាមែនទេ?
+      gloss: let me = សុំឲ្យខ្ញុំ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes. It's all the hotel had!
+      km: មែនហើយ អូតែលមានតែហ្នឹងទេ!
+      gloss: it's all = មានតែហ្នឹង | hotel = អូតែល
+    - who: អ្នក
+      spk: m
+      en: I'll try, but I can't promise.
+      km: ចាំខ្ញុំសាកធ្វើមើល តែអត់ហ៊ានធានាទេណា
+      gloss: try = សាកធ្វើ | can't = អត់ហ៊ាន | promise = ធានា
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thank you. And sorry about the egg!
+      km: អរគុណ ហើយសុំទោសរឿងពងមាន់ផង!
+      gloss: and = ហើយ | about = រឿង
+  note: "អង់គ្លេសហៅអង្ករក៏ {rice} បាយក៏ {rice}។ គេច្រើនប្រាប់គ្នាឲ្យដាក់ទូរស័ព្ទសើមក្នុងអង្ករ តែល្អជាង គឺបិទវា កុំសាកថ្ម ហើយយកទៅហាង"
+  find: wet phone, water, repair, ទូរស័ព្ទត្រូវទឹក, ជួសជុល, បាយឆា
+
+- id: en-dlg-open-fridge
+  title: ភ្ញៀវមុខទូទឹកកក
+  title_en: The man at the fridge
+  ctx: 🛒 ភ្ញៀវឈរយូរហើយ
+  heading: លក់ដូរ
+  band: 2
+  topic: shop
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Can I help you?
+      km: មានអីឲ្យខ្ញុំជួយទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: I'm just looking, thanks.
+      km: មើលសិន អរគុណ
+    - who: អ្នក
+      spk: f
+      en: Could you close the fridge, please?
+      km: ជួយបិទទូទឹកកកផងបានទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: One more minute, please! It's so hot outside!
+      km: សុំមួយនាទីទៀតណា! ខាងក្រៅក្តៅណាស់!
+    - who: អ្នក
+      spk: f
+      en: Sit here, by the fan. It's free!
+      km: មកអង្គុយនេះមក ជិតកង្ហារ អត់គិតលុយទេ!
+      gloss: by = ជិត | free = អត់គិតលុយ
+  find: minimart, hot, fridge, just looking, ម៉ាត, ក្តៅ, កង្ហារ
+
+- id: en-dlg-wife-got-the-dress
+  title: រ៉ូបនៅដៃអ្នកណា?
+  title_en: Who has the dress?
+  ctx: 📱 អ្នកទិញតេមក
+  heading: លក់ដូរ
+  band: 4
+  topic: shop
+  lines:
+    - who: អ្នកទិញ
+      spk: m
+      en: It says delivered, but I don't have it.
+      km: ក្នុងទូរស័ព្ទដាក់ថាដឹកដល់ហើយ តែខ្ញុំអត់ទាន់បានទទួលទេ
+    - who: អ្នក
+      spk: f
+      en: The driver gave it to your wife.
+      km: អ្នកដឹកឲ្យទៅប្រពន្ធអ្នកហើយ
+      gloss: driver = អ្នកដឹក
+    - who: អ្នកទិញ
+      spk: m
+      en: Oh no! That dress was a surprise for her birthday!
+      km: ស្លាប់ហើយ! រ៉ូបហ្នឹង ខ្ញុំចង់ទុកធ្វើឲ្យគាត់ភ្ញាក់ផ្អើលថ្ងៃខួបកំណើត!
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry! Did she open it?
+      km: សុំទោសមែនទែន! គាត់បើកមើលហើយឬនៅ?
+    - who: អ្នកទិញ
+      spk: m
+      en: Yes. She just sent me a video. She's dancing in it!
+      km: បើកហើយ គាត់ទើបផ្ញើវីដេអូមក គាត់ពាក់រ៉ូបហ្នឹងរាំទៀត!
+      gloss: me = មកខ្ញុំ | dancing = កំពុងរាំ | in it = ពាក់រ៉ូបហ្នឹង
+  note: "ឥវ៉ាន់ជាកាដូ សួរអ្នកទិញមុនផ្ញើ៖ {Is it a gift?} ហើយប្រាប់អ្នកដឹកឲ្យប្រគល់ដល់ដៃគាត់ផ្ទាល់"
+  find: delivery, parcel, birthday, gift, ដឹកឥវ៉ាន់, កាដូ, ខួបកំណើត
+
+- id: en-dlg-pharmacy-no-singing
+  title: ថ្នាំឈឺក្បាល ឲ្យអ្នកណា?
+  title_en: A headache in the family
+  ctx: 💊 ភ្ញៀវចូលហាងលក់ថ្នាំ
+  heading: លក់ដូរ
+  band: 3
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: I need something for a headache.
+      km: ទិញថ្នាំឈឺក្បាលបន្តិច
+    - who: អ្នក
+      spk: f
+      en: Is it for you?
+      km: ទិញលេបខ្លួនឯងមែនទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: No, it's for my wife. I sing karaoke at home every night.
+      km: អត់ទេ ទិញឲ្យប្រពន្ធខ្ញុំ។ រាល់យប់ ខ្ញុំច្រៀងខារ៉ាអូខេនៅផ្ទះ
+      gloss: it's for = ទិញឲ្យ
+    - who: អ្នក
+      spk: f
+      en: OK. Take it after meals. And please, no singing tonight!
+      km: អូខេ ញ៉ាំបាយហើយ ចាំលេប ហើយយប់នេះ កុំច្រៀងណា!
+      gloss: take it = លេប | meals = បាយ | and = ហើយ | no singing = កុំច្រៀង
+  note: "បើទិញឲ្យអ្នកផ្សេង ត្រូវសួរពីអ្នកឈឺហ្នឹង៖ {Is she allergic to any medicine?}"
+  find: pharmacy, medicine, headache, karaoke, wife, ហាងថ្នាំ, ឈឺក្បាល, ខារ៉ាអូខេ

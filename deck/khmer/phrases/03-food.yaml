@@ -1,0 +1,3431 @@
+- id: so-delicious
+  km: ឆ្ងាញ់ ណាស់!
+  en: Delicious!
+  ctx: 🍽️ a friend, after one bite
+  dir: LS
+  band: 1
+  note: Say it whenever someone feeds you and they'll love you.
+  scene: You take the first bite of the fish curry a friend made, and everyone at the table is watching your face.
+  find: "yummy, tasty, taste good, taste great"
+
+- id: what-to-eat
+  km: ញ៉ាំ អី បង?
+  en: What would you like to eat?
+  ctx: 🍽️ vendor, when you sit down
+  dir: L
+  band: 1
+  spk: f
+  gloss: {បង: you (bong)}
+  reply: យក បាយ ឆា មួយ | I'll have one fried rice
+
+- id: water-please
+  km: សុំ ទឹក មួយ
+  en: Water, please
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 1
+  gloss: {សុំ: please}
+  scene: You sit down at a stall, parched. The vendor asks what you'd like to drink, and you want nothing sweet.
+  also: [bottle-of-water]
+  find: "glass of water, cold water"
+
+- id: iced-coffee-milk
+  km: កាហ្វេ ទឹកដោះគោ ទឹកកក
+  en: Iced coffee with milk
+  ctx: 🥤 you, ordering
+  dir: LS
+  band: 1
+  note: Comes very sweet. Add {ស្ករ តិច} for less sugar.
+  scene: 'The vendor at the drinks cart looks at you. You want your usual morning brew: cold, sweet and creamy.'
+  chunks: "កាហ្វេ | ទឹកដោះគោ | ទឹកកក"
+  find: "latte, cold coffee, a coffee, one coffee, two coffees"
+
+- id: less-sugar
+  km: ស្ករ តិច
+  en: Less sugar
+  ctx: ☕ you, ordering
+  dir: LS
+  band: 1
+  scene: The coffee vendor reaches for the big can of condensed milk. Yesterday's cup made your teeth ache.
+  also: [not-too-sweet]
+  find: "not too sweet, not sweet, low sugar"
+
+- id: no-chili
+  km: កុំ ដាក់ ម្ទេស
+  en: No chili, please
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 1
+  scene: The cook is about to spoon the chopped red stuff over your fried rice, and your mouth is still burning from lunch.
+  also: [not-spicy]
+  note: "{កុំ ដាក់} is 'don't put in'. Change the last word for anything you don't want: {កុំ ដាក់ ស្ករ} is no sugar."
+  find: "not spicy, no spice, mild, no chillies"
+
+- id: one-more
+  km: មួយ ទៀត
+  en: One more (of these)
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  find: "another one"
+
+- id: take-away-or-here
+  km: ខ្ចប់ ឬ ញ៉ាំ នៅ នេះ?
+  en: To go or for here?
+  ctx: 🍽️ staff, when you order
+  dir: L
+  band: 1
+  spk: f
+  reply: ខ្ចប់ | To go
+  gloss: {នៅ: at}
+
+- id: bill-please
+  km: គិត លុយ
+  en: The check, please
+  ctx: 🍽️ you, done eating
+  dir: LS
+  band: 1
+  note: Literally "count the money".
+  gloss: {គិត: count}
+  scene: Your plates are empty and you're ready to leave. You catch the waitress's eye.
+  also: [how-much-all]
+  find: "bill, pay, can i pay, settle up"
+
+- id: rice-meal
+  km: បាយ
+  en: Rice / a meal
+  ctx: 🍽️ food word
+  dir: LS
+  band: 2
+  note: 'To eat a meal is {ញ៉ាំ បាយ}, "eat rice": no rice, no meal.'
+  find: "white rice, steamed rice, plain rice"
+
+- id: chicken
+  km: សាច់ មាន់
+  en: Chicken
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  gloss: {សាច់: meat}
+
+- id: pork
+  km: សាច់ ជ្រូក
+  en: Pork
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  gloss: {ជ្រូក: pig}
+
+- id: beef
+  km: សាច់ គោ
+  en: Beef
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  gloss: {គោ: cow}
+  find: "steak"
+
+- id: fish
+  km: ត្រី
+  en: Fish
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+
+- id: fried-rice
+  km: បាយ ឆា
+  en: Fried rice
+  ctx: 🍽️ food word
+  dir: LS
+  band: 1
+
+- id: noodle-soup
+  km: គុយទាវ
+  en: Noodle soup (kuy teav)
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  note: The breakfast staple. Sit down at any stall before 9 and point.
+  find: "pho"
+
+- id: fried-noodles
+  km: មី ឆា
+  en: Fried noodles
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+
+- id: pork-and-rice
+  km: បាយ សាច់ ជ្រូក
+  en: Grilled pork and rice
+  ctx: 🍽️ breakfast
+  dir: LS
+  band: 2
+  gloss: {ជ្រូក: pig}
+  find: "breakfast"
+
+- id: what-will-you-have
+  km: យក អី ដែរ បង?
+  en: What can I get you?
+  ctx: 🍽️ staff or vendor
+  dir: L
+  band: 2
+  spk: f
+  gloss: {បង: you (bong)}
+  reply: សុំ គុយទាវ មួយ ចាន | A bowl of noodle soup, please
+
+- id: ill-have-fried-rice
+  km: យក បាយ ឆា មួយ
+  en: I'll have one fried rice
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  note: Swap in any dish.
+
+- id: noodle-soup-please
+  km: សុំ គុយទាវ មួយ ចាន
+  en: A bowl of noodle soup, please
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  gloss: {សុំ: please, ចាន: bowl}
+  chunks: "សុំ គុយទាវ | មួយ ចាន"
+  find: "kuyteav"
+
+- id: got-cold-beer
+  km: មាន ស្រាបៀរ ត្រជាក់ ទេ?
+  en: Do you have cold beer?
+  ctx: 🍽️ you, sitting down
+  dir: LS
+  band: 2
+  note: If it isn't, it comes with a glass of ice. Totally normal.
+  gloss: {ទេ: "?"}
+  scene: Your friends all want an Angkor with dinner, and you can't see a fridge anywhere at this stall.
+  chunks: "មាន ស្រាបៀរ | ត្រជាក់ ទេ?"
+  find: angkor beer
+
+- id: yogurt-without-sugar-q
+  km: មាន យ៉ាអួ អត់ ស្ករ ទេ?
+  en: Do you have yogurt without sugar?
+  ctx: 🏪 to the shop clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អត់: "without", ទេ: "?"}
+  note: Most of it is sold sweet here.
+  scene: You're at the shop's fridge. Every little white cup in there tastes like candy, and you want a plain one.
+  chunks: "មាន យ៉ាអួ | អត់ ស្ករ ទេ?"
+  find: "yoghurt, plain yogurt, unsweetened"
+
+- id: dont-have-it
+  km: អត់ មាន ទេ
+  en: We don't have any
+  ctx: 🍽️ vendor, checking the pots
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ទេ: (not)}
+  reply: មាន អី ខ្លះ? | What do you have?
+
+- id: take-away
+  km: ខ្ចប់
+  en: To go
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 1
+  note: Literally "wrap it". You get a plastic bag of soup with a rubber band.
+  scene: You order a bowl of noodle soup, but you'd rather eat it at home in front of the fan.
+  find: "takeaway, takeout, bag it, doggy bag"
+
+- id: eat-here
+  km: ញ៉ាំ នៅ នេះ
+  en: For here
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  answers: take-away-or-here
+  gloss: {នៅ: at, នេះ: here}
+  scene: The vendor reaches for a plastic bag for your noodles, but you've already pulled up a stool.
+  find: "dine in, eat in"
+
+- id: not-spicy
+  km: អត់ ហឹរ
+  en: Not spicy
+  ctx: 🍽️ you, ordering
+  cue: 🍽️ ordering food
+  dir: LS
+  band: 2
+  scene: The waitress asks how you want your papaya salad. Last time it made you cry through the whole plate.
+  also: [no-chili]
+  find: "mild, i can't eat spicy food"
+
+- id: spicy-q
+  km: ហឹរ ទេ?
+  en: Is it spicy?
+  ctx: 🍽️ you, asking about a dish
+  dir: LS
+  band: 2
+  note: If they say "a little", have water ready.
+  reply: ហឹរ បន្តិច | A little
+  reply_by: them
+  gloss: {ទេ: "?"}
+  scene: The soup that just arrived at your table has a layer of red oil floating on top, and you've been burned before.
+
+- id: no-ice
+  km: អត់ ទឹកកក
+  en: No ice
+  ctx: ☕ you, ordering
+  dir: LS
+  band: 1
+  scene: The vendor is about to scoop crushed cubes into your sugarcane juice, and your stomach is shaky today.
+  find: "without ice, room temperature"
+
+- id: anything-else
+  km: យក អី ទៀត ទេ?
+  en: Anything else?
+  ctx: 🍽️ staff or vendor
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ ទេ អរគុណ | No, thanks
+  gloss: {ទេ: "?"}
+
+- id: thats-all
+  km: ប៉ុណ្ណឹង បាន ហើយ
+  en: That's all
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 1
+  answers: anything-else
+  gloss: {បាន: OK}
+  scene: The waiter still has his pen up, and you've ordered everything you want.
+  find: "nothing else, thats everything"
+
+- id: meal-come-eat
+  km: មក ញ៉ាំ បាយ!
+  en: Come and eat!
+  ctx: 🍚 people eating, as you pass
+  dir: LS
+  band: 2
+  spk: f
+  note: "Literally 'come eat rice'. Often it's just friendly: {ញ៉ាំ ហើយ} and a smile is a fine answer."
+  reply: ញ៉ាំ ហើយ អរគុណ | I've already eaten, thanks
+  scene: Your neighbor slows down as he walks past the mat where you and your friends have grilled fish laid out.
+  also: [come-sit-with-us, eaten-yet]
+  find: "dinner is ready, lunch is ready, time to eat"
+
+- id: want-some-q
+  km: ញ៉ាំ អត់?
+  en: Do you want some?
+  ctx: 🍚 anyone, mid-snack
+  cue: 🍚 offering your snack
+  dir: LS
+  band: 2
+  gloss: {អត់: "or not?"}
+  reply: សុំ ភ្លក់ បន្តិច បាន ទេ? | Can I taste a bit?
+  scene: You've just bought a bag of fried bananas, and your friend keeps glancing at it.
+  also: [food-try-it]
+
+- id: meal-eat-lots
+  km: ញ៉ាំ ឲ្យ ច្រើន ណា
+  en: Eat a lot, OK?
+  ctx: 🍚 host, family
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ឲ្យ: "so it's", ណា: "OK?"}
+
+- id: meal-im-full
+  km: ឆ្អែត ហើយ
+  en: I'm full
+  ctx: 🍚 anyone, at a meal
+  dir: LS
+  band: 1
+  note: The only excuse a Khmer host accepts. Say it early and often.
+  scene: The grandmother is coming at you with the rice pot again, and this was already your third plate.
+  also: [cant-fit-more]
+  find: "stuffed, cant eat more, not hungry, had enough, ate too much"
+
+- id: feel-like-noodles
+  km: ចង់ ញ៉ាំ គុយទាវ
+  en: I feel like noodle soup
+  ctx: 🍽️ deciding where to eat
+  dir: LS
+  band: 2
+  note: Swap in any dish.
+  gloss: {ចង់: want to}
+
+- id: meal-im-hungry
+  km: ឃ្លាន ហើយ
+  en: I'm hungry
+  ctx: 🍚 anyone
+  dir: LS
+  band: 2
+  gloss: {ហើយ: now}
+  scene: Your stomach growls so loudly that your colleague looks up. It's nearly three, and you've had no lunch.
+  find: "starving, i want to eat, i need food, want food"
+
+- id: im-hungry-lets-eat
+  km: ឃ្លាន ហើយ, តោះ ញ៉ាំ បាយ!
+  en: I'm hungry, let's eat!
+  ctx: 🍚 a friend, looking up from her work
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: meal-im-hungry
+  gloss: {ហើយ: now, បាយ: (a meal)}
+  scene: It's past one, something smells wonderful, and you and your friend have had nothing since breakfast.
+  also: [lets-go-eat-friends, meal-im-hungry]
+  chunks: "ឃ្លាន ហើយ, | តោះ ញ៉ាំ បាយ!"
+  find: "i want to eat, time to eat, lets get food, lunch"
+  woman: same
+
+- id: im-not-hungry
+  km: អត់ ឃ្លាន ទេ
+  en: I'm not hungry
+  ctx: 🍚 a colleague, waving off the menu
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: meal-im-hungry
+  gloss: {ទេ: (not)}
+  note: "To someone who's offering you food, {អត់ ទាន់ ឃ្លាន ទេ} (not hungry yet) sounds softer."
+  scene: One of your colleagues hands you the lunch menu. You had a huge late breakfast.
+  also: [meal-im-full]
+  find: "no appetite, dont want to eat, nothing for me, not hungry yet"
+
+- id: taste-sweet
+  km: ផ្អែម
+  en: Sweet (the taste)
+  ctx: 👅 flavors
+  dir: LS
+  band: 2
+
+- id: mango
+  km: ស្វាយ
+  en: Mango
+  ctx: 🧺 fruit
+  dir: LS
+  band: 2
+
+- id: lok-lak
+  km: ឡុកឡាក់
+  en: Lok lak (peppery beef)
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  note: Comes with a dip of lime juice, salt and black pepper.
+
+- id: call-staff
+  km: ប្អូន!
+  en: Excuse me! (calling young staff)
+  ctx: 🍽️ customers, at a busy restaurant
+  dir: LS
+  band: 1
+  note: Only for staff younger than you. Others get {បង!}, which is also the safe choice when you're not sure.
+  scene: You need another iced tea, and the teenage waiter is across the room, looking at his phone.
+  find: "waiter, waitress, server"
+
+- id: egg
+  km: ពងមាន់
+  en: (Chicken) egg
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  note: Say the whole thing. {ពង} alone can also mean testicles.
+  find: "eggs"
+
+- id: fried-egg
+  km: ពងមាន់ ចៀន
+  en: Fried egg
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  find: "omelette"
+
+- id: amok
+  km: អាម៉ុក
+  en: Amok (steamed fish curry)
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+
+- id: shrimp
+  km: បង្គា
+  en: Shrimp / prawns
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  find: "seafood"
+
+- id: squid
+  km: មឹក
+  en: Squid
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  find: "calamari, octopus, seafood"
+
+- id: crab
+  km: ក្តាម
+  en: Crab
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  note: Kep, on the coast, is crab heaven.
+  find: "seafood"
+
+- id: vegetables
+  km: បន្លែ
+  en: Vegetables
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  find: "vegetarian, vegan, veggies, greens"
+
+- id: morning-glory
+  km: ឆា ត្រកួន
+  en: Stir-fried morning glory
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  find: "water spinach"
+
+- id: num-pang
+  km: នំបុ័ង ប៉ាតេ
+  en: Baguette with pâté (num pang)
+  ctx: 🍚 street food
+  dir: LS
+  band: 2
+  find: "sandwich, banh mi"
+
+- id: num-banh-chok
+  km: នំបញ្ចុក
+  en: Rice noodles with green fish curry
+  ctx: 🍚 morning street food
+  dir: LS
+  band: 2
+
+- id: sour-soup
+  km: សម្ល ម្ជូរ
+  en: Sour soup
+  ctx: 🍚 food word
+  dir: LS
+  band: 2
+  gloss: {សម្ល: soup}
+
+- id: do-you-have-samlor-korko-q
+  heading: Ordering
+  km: មាន សម្ល កកូរ ទេ?
+  en: Do you have samlor korko?
+  ctx: 🍽️ a customer, at a rice shop
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: have, សម្ល: soup, ទេ: "?"}
+  note: "A thick soup with lots of vegetables, green fruit, fish paste and toasted rice. Many people call it Cambodia's national dish."
+  scene: All the pots at the food stall have their lids on. You'd love the thick green soup with everything from the garden in it.
+  chunks: "មាន | សម្ល កកូរ ទេ?"
+  find: "samlar kakou, samlor kako, vegetable stew, national dish, soup"
+  woman: same
+
+- id: ill-have-one-prahok-ktis
+  heading: Ordering
+  km: យក ប្រហុក ខ្ទិះ មួយ
+  en: I'll have one prahok ktis
+  ctx: 🍽️ a customer, ordering
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: ill-have-fried-rice
+  gloss: {យក: take, មួយ: one}
+  note: "Pork, fish paste and coconut milk ({ខ្ទិះ}), a rich dip for raw vegetables."
+  scene: You want the warm, creamy dip that comes with a plate of raw cabbage and cucumber. The waiter has his pen ready.
+  chunks: "យក ប្រហុក ខ្ទិះ | មួយ"
+  find: "prahok ktiss, prahok k'tis, coconut milk, pork dip, fish paste"
+  woman: same
+
+- id: rice-porridge
+  km: បបរ
+  en: Rice porridge
+  ctx: 🍽️ food word
+  dir: LS
+  band: 2
+  note: The go-to food when you're sick or hungover.
+  find: "congee, rice soup"
+
+- id: beef-skewers
+  km: សាច់ គោ អាំង
+  en: Grilled beef skewers
+  ctx: 🍚 street food
+  dir: LS
+  band: 2
+  gloss: {គោ: cow}
+  find: "kebab, satay, bbq, barbecue"
+
+- id: grilled
+  km: អាំង
+  en: Grilled
+  ctx: 👨‍🍳 cooking
+  dir: LS
+  band: 2
+  find: "bbq, barbecue, roasted"
+
+- id: fried
+  km: ចៀន
+  en: Fried
+  ctx: 👨‍🍳 cooking
+  dir: LS
+  band: 2
+
+- id: boiled
+  km: ស្ងោរ
+  en: Boiled
+  ctx: 👨‍🍳 cooking
+  dir: LS
+  band: 2
+
+- id: stir-fried
+  km: ឆា
+  en: Stir-fried
+  ctx: 👨‍🍳 cooking
+  dir: LS
+  band: 2
+
+- id: taste-sour
+  km: ជូរ
+  en: Sour
+  ctx: 👅 flavors
+  dir: LS
+  band: 2
+
+- id: salty
+  km: ប្រៃ
+  en: Salty
+  ctx: 👅 flavors
+  dir: LS
+  band: 2
+
+- id: bland
+  km: សាប
+  en: Bland
+  ctx: 👅 flavors
+  dir: LS
+  band: 2
+  find: "tasteless, no flavor, no flavour"
+
+- id: iced-tea
+  km: តែ ទឹកកក
+  en: Iced tea
+  ctx: 🥤 drinks
+  dir: LS
+  band: 2
+  note: Often free at the table in Khmer restaurants.
+  gloss: {តែ: tea}
+  find: "tea"
+
+- id: hot-tea
+  km: តែ ក្តៅ
+  en: Hot tea
+  ctx: 🥤 drinks
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {តែ: tea}
+  find: "tea, green tea, jasmine tea"
+
+- id: black-coffee
+  km: កាហ្វេ ខ្មៅ
+  en: Black coffee
+  ctx: 🥤 you, ordering
+  dir: LS
+  band: 2
+  note: Still comes sweet. Add {អត់ ស្ករ} if you mean it.
+  find: "americano, espresso, no milk, a coffee, one coffee, two coffees"
+
+- id: hot-coffee-milk
+  km: កាហ្វេ ទឹកដោះគោ ក្តៅ
+  en: Hot coffee with milk
+  ctx: 🥤 you, ordering
+  dir: LS
+  band: 2
+  chunks: "កាហ្វេ | ទឹកដោះគោ ក្តៅ"
+  find: "latte, cappuccino, white coffee, a coffee, one coffee, two coffees"
+
+- id: bottle-of-water
+  km: ទឹក សុទ្ធ មួយ ដប
+  en: A bottle of water
+  ctx: 🥤 you, ordering
+  dir: LS
+  band: 2
+  note: Most people don't drink straight from the tap. They boil it, filter it or buy it.
+  find: "drinking water"
+
+- id: durian
+  km: ធូរេន
+  en: Durian
+  ctx: 🥭 fruit
+  dir: LS
+  band: 2
+  note: Kampot is famous for it. There's even a giant durian statue on a roundabout there.
+
+- id: no-sugar
+  km: អត់ ស្ករ
+  en: No sugar
+  ctx: ☕ you, ordering
+  dir: LS
+  band: 2
+  find: "unsweetened, without sugar, sugar free"
+
+- id: how-much-all
+  km: អស់ ប៉ុន្មាន?
+  en: How much altogether?
+  ctx: 🍽️ you, paying
+  dir: LS
+  band: 1
+  gloss: {អស់: comes to}
+  scene: 'You''re ready to settle up: three plates, two beers and a coconut.'
+  also: [bill-please]
+  find: "total, for everything, what do i owe you"
+
+- id: hot-or-iced
+  km: ក្តៅ ឬ ទឹកកក?
+  en: Hot or iced?
+  ctx: ☕ café staff
+  dir: L
+  band: 2
+  spk: f
+  reply: ទឹកកក | Iced
+
+- id: large-or-small
+  km: ធំ ឬ តូច?
+  en: Large or small?
+  ctx: ☕ café staff
+  dir: L
+  band: 2
+  spk: f
+  reply: ធំ | Large
+
+- id: how-much-sugar
+  km: ស្ករ ប៉ុន្មាន?
+  en: How much sugar?
+  ctx: ☕ café or bubble tea staff
+  dir: L
+  band: 1
+  spk: f
+  note: Chain cafés and bubble tea places count sugar in percent.
+  reply: ហាសិប ភាគរយ | 50%
+
+- id: wait-cooking
+  km: ចាំ បន្តិច កំពុង ធ្វើ
+  en: Just a moment, it's cooking
+  ctx: 🍽️ vendor
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ធ្វើ: make, ចាំ: wait}
+
+- id: here-you-go-ready
+  km: បាន ហើយ
+  en: Done, it's ready
+  ctx: 🍽️ vendor, as you wait
+  dir: L
+  band: 2
+  spk: f
+  note: Also "that's enough!" when someone keeps pouring.
+  gloss: {បាន: done}
+
+- id: little-spicy
+  km: ហឹរ តិចៗ
+  en: Just a little spicy
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  find: "mild, medium"
+
+- id: not-too-sweet
+  km: កុំ ផ្អែម ពេក
+  en: Not too sweet
+  ctx: ☕ you, ordering
+  cue: ☕ ordering a drink
+  dir: LS
+  band: 2
+
+- id: see-menu
+  km: សុំ ម៉ឺនុយ មើល
+  en: Can I see the menu?
+  ctx: 🍽️ you, at a restaurant
+  dir: LS
+  band: 2
+  gloss: {សុំ: may I, មើល: (to) look}
+  scene: You sit down in a restaurant and have no idea what they serve. Nothing is written on the walls.
+  also: [what-have-you-got]
+  find: "food list, order"
+
+- id: how-many-people-q
+  km: ប៉ុន្មាន នាក់?
+  en: How many people?
+  ctx: 🍽️ staff, as you walk in
+  dir: L
+  band: 2
+  spk: f
+  reply: ពីរ នាក់ | Two of us
+  find: "table for two, two of us, party of two"
+
+- id: same-for-me
+  km: ខ្ញុំ យក ដូច គ្នា
+  en: I'll have the same
+  ctx: 🍽️ you, ordering after a friend
+  dir: LS
+  band: 2
+  scene: Your friend orders the beef lok lak, and the waitress turns to you. It sounds good.
+  also: [same-as-that]
+
+- id: what-have-you-got
+  km: មាន អី ខ្លះ?
+  en: What do you have?
+  ctx: 🍽️ you, at a stall
+  dir: LS
+  band: 2
+  note: Better than asking for a menu at a stall. Then point.
+  scene: You sit down at a stall with no sign and no menu, just a few covered pots.
+
+- id: how-to-eat
+  km: ញ៉ាំ ម៉េច?
+  en: How do you eat this?
+  ctx: 🍚 you, facing something new
+  dir: LS
+  band: 2
+  note: Expect a demonstration, and an audience.
+  scene: They put a plate of whole crabs and a little wooden hammer in front of you, and you have no idea where to start.
+
+- id: whats-good
+  km: មួយ ណា ឆ្ងាញ់?
+  en: Which one's tasty?
+  ctx: 🍽️ you, at a stall
+  dir: LS
+  band: 2
+  gloss: {ណា: which}
+  scene: The stall has ten pots of curry and soup, you can't decide, and the vendor is waiting.
+  find: "what do you recommend, recommendation, whats good, best dish, specialty"
+
+- id: same-as-that
+  km: យក ដូច ហ្នឹង
+  en: Same as that, please
+  ctx: 🍽️ you, pointing
+  dir: LS
+  band: 2
+  gloss: {ហ្នឹង: that}
+  scene: The plate at the next table looks amazing, and the waiter is asking what you want.
+
+- id: some-ice
+  km: សុំ ទឹកកក មួយ កែវ
+  en: A glass of ice, please
+  ctx: 🥤 you, at the table
+  dir: LS
+  band: 2
+  chunks: "សុំ ទឹកកក | មួយ កែវ"
+
+- id: want-rice
+  km: យក បាយ ទេ?
+  en: Do you want rice with it?
+  ctx: 🍽️ vendor
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ទេ: "?"}
+  reply: យក មួយ | I'll take one
+
+- id: can-scan
+  km: ស្កេន បាន ទេ?
+  en: Can I scan to pay?
+  ctx: 💵 you, paying
+  dir: LS
+  band: 1
+  note: Almost every stall has a QR code taped up somewhere, and besides Cambodian banks' apps, some foreign ones work now too.
+  gloss: {ទេ: "?", បាន: can}
+  scene: You've only got a few riel in your wallet, but there's a QR code taped to the cart.
+  find: "qr, qr code, aba, khqr, bank transfer, pay by phone, card, credit card, debit card"
+
+- id: food-is-it-good
+  km: ឆ្ងាញ់ ទេ?
+  en: Is it tasty?
+  ctx: 🍚 host, watching you eat
+  dir: LS
+  band: 2
+  spk: f
+  reply: ឆ្ងាញ់ ណាស់ | Delicious!
+  gloss: {ទេ: "?"}
+  note: "Ends with the tongue flat, like 'canyon'. {ឆ្ងាយ ទេ?}, with a long 'eye', asks if it's far."
+  find: "is it good, how does it taste, hows the food"
+
+- id: delicious
+  km: ឆ្ងាញ់ ដែរ
+  en: Pretty tasty (not bad)
+  ctx: 🍽️ a colleague, at lunch
+  dir: LS
+  band: 2
+  after: food-is-it-good
+  answers: food-is-it-good
+  note: Faint praise. If someone cooked it for you, upgrade to {ឆ្ងាញ់ ណាស់}.
+  gloss: {ដែរ: quite}
+  find: "yummy"
+
+- id: eat-dont-be-shy
+  km: ញ៉ាំ ទៅ កុំ ខ្មាស
+  en: Eat, eat, don't be shy
+  ctx: 🍚 host, family
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ទៅ: go on}
+  find: "help yourself, dig in"
+
+- id: more-rice
+  km: ថែម បាយ ទៀត
+  en: Have some more rice
+  ctx: 🍽️ host, family
+  dir: LS
+  band: 2
+  spk: f
+  note: Your plate will be refilled until you say {ឆ្អែត ហើយ}.
+  reply: ញ៉ាំ លែង ចូល ហើយ | I can't eat any more
+
+- id: had-enough-q
+  km: ញ៉ាំ ឆ្អែត នៅ?
+  en: Are you full yet?
+  ctx: 🍚 host, eyeing your plate
+  dir: LS
+  band: 2
+  reply: ឆ្អែត ហើយ | I'm full
+  gloss: {នៅ: "yet?"}
+
+- id: cant-fit-more
+  km: ញ៉ាំ លែង ចូល ហើយ
+  en: I can't eat any more
+  ctx: 🍚 you, at a family meal
+  dir: LS
+  band: 2
+  after: more-rice
+  gloss: {ចូល: fit}
+  scene: The aunties keep piling fish onto your plate, and your stomach is about to burst.
+  also: [meal-im-full]
+
+- id: who-cooked
+  km: អ្នក ណា ធ្វើ? ឆ្ងាញ់ ណាស់!
+  en: Who made this? It's delicious!
+  ctx: 🍚 you, at a family meal
+  dir: LS
+  band: 2
+  gloss: {អ្នក: person, ធ្វើ: made, ណា: which}
+  chunks: "អ្នក ណា ធ្វើ? | ឆ្ងាញ់ ណាស់!"
+
+- id: put-rice-on
+  km: ដាំ បាយ ផង
+  en: Cook the rice, please
+  ctx: 🏠 your host mother, late afternoon
+  dir: LS
+  band: 2
+  gloss: {ផង: please}
+  find: "rice cooker, make rice, put the rice on"
+
+- id: sugarcane-juice
+  km: ទឹក អំពៅ
+  en: Sugarcane juice
+  ctx: 🥤 drinks
+  dir: LS
+  band: 3
+
+- id: coconut
+  km: ដូង
+  en: Coconut (to drink)
+  ctx: 🥤 street stall
+  dir: LS
+  band: 3
+
+- id: mango-shake
+  km: ស្វាយ ក្រឡុក
+  en: Mango shake
+  ctx: 🥤 drinks
+  dir: LS
+  band: 3
+  note: Works with any fruit.
+  find: "smoothie, milkshake"
+
+- id: soda
+  km: ទឹក ក្រូច
+  en: Soft drink / soda
+  ctx: 🥤 street stall
+  dir: LS
+  band: 2
+  note: Literally "orange water". Order it and you may well get a Coke.
+  find: "coke, coca cola, pop, fizzy drink, one coke, a coke"
+
+- id: mangosteen
+  km: មង្ឃុត
+  en: Mangosteen
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: rambutan
+  km: សាវម៉ាវ
+  en: Rambutan
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: pineapple
+  km: ម្នាស់
+  en: Pineapple
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: banana
+  km: ចេក
+  en: Banana
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: papaya
+  km: ល្ហុង
+  en: Papaya
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: watermelon
+  km: ឪឡឹក
+  en: Watermelon
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+
+- id: jackfruit
+  km: ខ្នុរ
+  en: Jackfruit
+  ctx: 🥭 fruit
+  dir: LS
+  band: 5
+
+- id: dragon-fruit
+  km: ស្រកានាគ
+  en: Dragon fruit
+  ctx: 🧺 at the market
+  dir: LS
+  band: 5
+  note: Literally "dragon scales".
+
+- id: longan
+  km: មៀន
+  en: Longan
+  ctx: 🥭 fruit
+  dir: LS
+  band: 5
+
+- id: lime
+  km: ក្រូចឆ្មា
+  en: Lime
+  ctx: 🍽️ on the table
+  dir: LS
+  band: 3
+  find: "lemon"
+
+- id: salt
+  km: អំបិល
+  en: Salt
+  ctx: 🍽️ on the table
+  dir: LS
+  band: 3
+  note: Kampot makes its own sea salt, in the fields on the road to Kep.
+
+- id: black-pepper
+  km: ម្រេច
+  en: Pepper (peppercorns)
+  ctx: 🍽️ on the table
+  dir: LS
+  band: 3
+  note: Kampot's pride. Not the same as chili, {ម្ទេស}.
+  find: "black pepper"
+
+- id: fish-sauce
+  km: ទឹក ត្រី
+  en: Fish sauce
+  ctx: 🍽️ on the table
+  dir: LS
+  band: 3
+
+- id: soy-sauce
+  km: ទឹក ស៊ីអ៊ីវ
+  en: Soy sauce
+  ctx: 🍽️ on the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  find: "soya"
+
+- id: not-tasty
+  km: អត់ ឆ្ងាញ់
+  en: Not tasty
+  ctx: 👅 flavors
+  dir: LS
+  band: 3
+  note: Kinder version for the cook's ears, {អត់ សូវ ឆ្ងាញ់ ទេ}.
+  find: "taste bad, disgusting, yuck"
+
+- id: cold-temp
+  km: ត្រជាក់
+  en: Cold (not hot)
+  ctx: 🌡️ food, drinks, weather
+  dir: LS
+  band: 3
+  note: "For drinks, rooms and AC. When you're shivering it's {រងា}; the runny nose is {ផ្តាសាយ}."
+
+- id: grilled-fish
+  km: ត្រី អាំង
+  en: Grilled fish
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+
+- id: papaya-salad
+  km: បុក ល្ហុង
+  en: Green papaya salad
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+  gloss: {បុក: pounded}
+  find: "som tam, som tum"
+
+- id: kep-crab
+  km: ក្តាម ឆា ម្រេច ខ្ចី
+  en: Crab with fresh green pepper
+  ctx: 🌊 a waiter in Kep
+  dir: LS
+  band: 3
+  note: Kep's signature dish. Order it at the crab market.
+  gloss: {ម្រេច: pepper, ខ្ចី: green / fresh}
+
+- id: beef-chicken-q
+  km: សាច់ គោ ឬ សាច់ មាន់?
+  en: Beef or chicken?
+  ctx: 🍽️ vendor
+  dir: L
+  band: 3
+  spk: f
+  reply: សាច់ មាន់ | Chicken
+  gloss: {សាច់: meat}
+
+- id: no-msg
+  km: កុំ ដាក់ ប៊ីចេង
+  en: No MSG, please
+  ctx: 🍽️ you, ordering
+  dir: S
+  band: 3
+  find: "monosodium, seasoning"
+
+- id: no-meat-please
+  km: កុំ ដាក់ សាច់
+  en: No meat, please
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  since: 2026-12
+  scene: You want the fried noodles, just without the pork the cook is already reaching for.
+  also: [dont-eat-meat]
+  find: "without meat, vegetarian, vegan"
+
+- id: dont-eat-meat
+  km: ខ្ញុំ អត់ ញ៉ាំ សាច់ ទេ
+  en: I don't eat meat
+  ctx: 🍚 you, at a friend's table
+  dir: LS
+  band: 2
+  answers: false
+  since: 2026-12
+  note: "{ញ៉ាំ តែ បន្លែ} is 'I only eat vegetables'."
+  gloss: {ទេ: (not)}
+  scene: A colleague's mother puts the best piece of pork on your rice. You've been a vegetarian since you were twelve.
+  find: "vegetarian, vegan"
+
+- id: veg-food-q
+  km: មាន ម្ហូប បួស ទេ?
+  en: Do you have vegetarian food?
+  ctx: 🍽️ you, at a restaurant
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{បួស} is also the word for becoming a monk."
+  gloss: {បួស: vegetarian, ទេ: "?"}
+  scene: You sit down with your sister, who eats nothing that ever had a face. Every picture on the menu is meat.
+  also: [no-meat-please]
+  woman: same
+  find: "veggie, vegan, meat free, no meat"
+
+- id: is-this-pork-q
+  km: នេះ សាច់ ជ្រូក មែន ទេ?
+  en: This is pork, right?
+  ctx: 🍢 you, at a food stall
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {នេះ: this, ជ្រូក: pig, មែន: right, ទេ: "?"}
+  scene: Your friend is Muslim, and the vendor is already handing him a skewer.
+  also: [what-meat-is-this-q]
+  find: "is this pork, does this have pork in it, halal"
+
+- id: no-coriander
+  km: កុំ ដាក់ ជីវ៉ាន់ស៊ុយ
+  en: No cilantro, please
+  ctx: 🍽️ you, ordering
+  dir: S
+  band: 3
+  chunks: "កុំ ដាក់ | ជីវ៉ាន់ស៊ុយ"
+  find: "coriander, without cilantro, herbs"
+
+- id: no-onions-please
+  km: កុំ ដាក់ ខ្ទឹមបារាំង
+  en: No onions, please
+  ctx: 🍽️ you, ordering
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កុំ: don't, ដាក់: put in}
+  scene: The cook is about to throw a handful of sliced white rings into your fried noodles. They never agree with you.
+  chunks: "កុំ ដាក់ | ខ្ទឹមបារាំង"
+  find: "onion, without onions"
+
+- id: whats-in-it
+  km: ដាក់ អី ខ្លះ?
+  en: What's in it?
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 2
+  gloss: {ដាក់: put in}
+  find: "ingredients, whats it made of, does it contain, allergy"
+
+- id: spoon-please
+  km: សុំ ស្លាបព្រា
+  en: A spoon, please
+  ctx: 🍽️ you, at the table
+  dir: LS
+  band: 2
+  find: "silverware, cutlery, utensils"
+
+- id: fork-please
+  km: សុំ សម មួយ
+  en: A fork, please
+  ctx: 🍽️ you, at the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{សុំ} (please) is short. {សម} (fork) is long, with your mouth open wider."
+  gloss: {សុំ: please, សម: fork, មួយ: one}
+  scene: Your rice comes with only a spoon, and the chicken leg keeps sliding away from it.
+  find: "cutlery, silverware, utensils"
+
+- id: knife-q
+  km: មាន កាំបិត ទេ?
+  en: Do you have a knife?
+  ctx: 🏠 you, at the guesthouse
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: You bought a whole watermelon at the market, and all you have in the room is a spoon.
+  find: "something to cut with, cutlery"
+
+- id: like-to-order
+  km: សុំ ហៅ ម្ហូប
+  en: I'd like to order, please
+  ctx: 🍽️ you, to the waiter
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: please, ហៅ: order, ម្ហូប: food}
+  scene: You've read the menu twice and made up your mind, and the waiter is folding napkins by the wall.
+  also: [call-staff]
+  find: "ready to order, can i order, can we order, take my order"
+
+- id: chopsticks
+  km: ចង្កឹះ
+  en: Chopsticks
+  ctx: 🍽️ at the table
+  dir: LS
+  band: 3
+  note: For noodles. Rice is eaten with a spoon and fork, {សម}.
+
+- id: tissues
+  km: សុំ ក្រដាស
+  en: Tissues, please
+  ctx: 🍽️ you, at the table
+  dir: LS
+  band: 2
+  gloss: {ក្រដាស: paper}
+  find: "napkin, serviette, kleenex"
+
+- id: lets-share
+  km: តោះ ចែក គ្នា ញ៉ាំ
+  en: Let's share it
+  ctx: 🍽️ a friend, ordering with you
+  dir: LS
+  band: 3
+
+- id: split-the-bill
+  km: ចែក គ្នា ចេញ
+  en: Let's split the bill
+  ctx: 💵 friends, after dinner
+  dir: LS
+  band: 3
+  lv: m
+  note: Common among students and colleagues. Otherwise one person often treats everybody ({ប៉ាវ}), usually whoever invited.
+  gloss: {ចែក: split, ចេញ: pay}
+  find: "go dutch, separate checks, pay separately"
+
+- id: how-much-per-person
+  km: ម្នាក់ ប៉ុន្មាន?
+  en: How much per person?
+  ctx: 💵 group outing
+  dir: LS
+  band: 3
+  gloss: {ម្នាក់: each person}
+
+- id: friend-paid-already
+  km: ខ្ញុំ គិត លុយ ហើយ
+  en: I've already paid
+  ctx: 👥 friend, back from the 'toilet'
+  dir: L
+  band: 3
+  spk: m
+  note: "The classic move: pay quietly on the way to the toilet. Next time, you do it."
+  gloss: {គិត: settle}
+
+- id: food-try-it
+  km: ភ្លក់ មើល
+  en: Have a taste
+  ctx: 🍚 at someone's table
+  dir: LS
+  band: 3
+  spk: f
+  gloss: {មើល: and see}
+  reply: ឆ្ងាញ់ ណាស់! | Delicious!
+  scene: Your friend has never had durian. You hold out a piece.
+  also: [want-some-q]
+  find: "try it, have a bite"
+
+- id: ever-tried-it
+  km: ធ្លាប់ ញ៉ាំ ទេ?
+  en: Have you had it before?
+  ctx: 🍚 at someone's table
+  cue: 🍚 offering a strange dish
+  dir: LS
+  band: 3
+  spk: f
+  reply: អត់ ដែល ទេ | Never (not once)
+  gloss: {ទេ: "?"}
+
+- id: ever-eaten-balut-q
+  km: ធ្លាប់ ញ៉ាំ ពងទាកូន ទេ?
+  en: Have you ever eaten balut?
+  ctx: 🍚 friends, grinning
+  dir: L
+  band: 3
+  spk: m
+  note: Say no and they'll order you one. Say yes and they'll order you two.
+  gloss: {ទេ: "?"}
+  reply: អត់ ដែល ទេ | Never (not once)
+
+- id: meal-hungry-yet
+  km: ឃ្លាន បាយ នៅ?
+  en: Are you hungry yet?
+  ctx: 🍚 anyone
+  dir: LS
+  band: 3
+  gloss: {នៅ: "yet?"}
+  reply: ឃ្លាន ហើយ | I'm hungry
+
+- id: eat-so-little
+  km: ញ៉ាំ តិច ម្ល៉េះ!
+  en: You eat so little!
+  ctx: 🍚 host, at a family meal
+  dir: LS
+  band: 3
+  spk: f
+  note: Said to everyone who isn't on their third plate.
+  reply: ឆ្អែត ហើយ | I'm full
+
+- id: sit-youre-guest
+  km: អត់ អី ទេ, អង្គុយ ទៅ
+  en: No no, it's fine, sit down
+  ctx: 🍚 host, as you get up
+  dir: L
+  band: 3
+  spk: f
+  note: Offer to help anyway. Offering is the point.
+  gloss: {ទៅ: go on, ទេ: (not)}
+
+- id: take-some-home
+  km: យក ខ្លះ ទៅ ផ្ទះ
+  en: Take some home with you
+  ctx: 🍚 host, as you leave
+  dir: L
+  band: 3
+  spk: f
+
+- id: its-burning
+  km: ឆេះ ហើយ!
+  en: It's burning!
+  ctx: 🍳 anyone, in the kitchen
+  cue: 🍳 at the stove
+  dir: LS
+  band: 3
+  note: "This is about fire and flames. Once the food has gone black, it's {ខ្លោច ហើយ}."
+  gloss: {ឆេះ: burning}
+  find: "burnt, burned the food"
+
+- id: salty-enough-q
+  km: ភ្លក់ មើល ប្រៃ ល្មម អត់?
+  en: Taste it. Is it salty enough?
+  ctx: 🍳 a friend, at the stove
+  dir: LS
+  band: 3
+  reply: ល្មម | Just right
+  gloss: {មើល: and see, ល្មម: just right, អត់: "or not?"}
+  chunks: "ភ្លក់ មើល | ប្រៃ ល្មម អត់?"
+
+- id: cooked-yet-q
+  km: ឆ្អិន នៅ?
+  en: Is it cooked yet?
+  ctx: 🍢 at the grill or hot pot
+  dir: LS
+  band: 3
+  reply: ឆ្អិន ហើយ | It's done
+  gloss: {នៅ: "yet?"}
+  find: "raw, undercooked, is it done"
+
+- id: keep-for-tomorrow
+  km: ទុក ញ៉ាំ ស្អែក
+  en: Save it for tomorrow
+  ctx: 🍳 your roommate, clearing up
+  cue: 🍳 leftovers after dinner
+  dir: LS
+  band: 3
+  find: "leftovers"
+
+- id: order-food-in
+  km: តោះ ហៅ ម្ហូប មក ញ៉ាំ
+  en: Let's order food in
+  ctx: 🛋️ lazy night at home
+  dir: LS
+  band: 3
+  note: The rider will still call to ask where you live.
+  gloss: {ហៅ: order, មក: in}
+  chunks: "តោះ ហៅ ម្ហូប | មក ញ៉ាំ"
+  find: "delivery, takeout, foodpanda"
+
+- id: chop-vegetables
+  km: ជួយ ហាន់ បន្លែ ផង
+  en: Please help me chop the vegetables
+  ctx: 🏠 a friend, in the kitchen
+  dir: LS
+  band: 3
+  gloss: {ផង: please}
+  chunks: "ជួយ ហាន់ | បន្លែ ផង"
+
+- id: orange-fruit
+  km: ក្រូច
+  en: Orange (the fruit)
+  ctx: 🧺 at the market
+  dir: LS
+  band: 3
+
+- id: green-mango
+  km: ស្វាយ ខ្ចី
+  en: Green (unripe) mango
+  ctx: 🕒 afternoon snack
+  dir: LS
+  band: 3
+  note: Eaten sour and crunchy, dipped in chili salt.
+  gloss: {ខ្ចី: unripe}
+
+- id: prahok
+  km: ប្រហុក
+  en: Prahok (fermented fish paste)
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+  note: Smells strong, and it's the heart of Khmer cooking. Eat some (cooked, not raw) and you've won over the whole table.
+
+- id: khmer-curry
+  km: ការី
+  en: Curry
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+
+- id: sticky-rice
+  km: បាយ ដំណើប
+  en: Sticky rice
+  ctx: 🍽️ food word
+  dir: LS
+  band: 3
+
+- id: dessert
+  km: បង្អែម
+  en: Dessert / sweets
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+
+- id: duck
+  km: សាច់ ទា
+  en: Duck
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+  gloss: {សាច់: meat}
+
+- id: balut
+  km: ពងទាកូន
+  en: Balut (duck egg with a duckling inside)
+  ctx: 🍢 street snack
+  dir: LS
+  band: 4
+  note: A favorite evening snack, eaten with lime and pepper. Friends may dare you to try it.
+
+- id: cockles
+  km: លៀស
+  en: Small clams
+  ctx: 🍢 street snack
+  dir: LS
+  band: 4
+  find: "cockles, shellfish, seafood"
+
+- id: snails
+  km: ខ្យង
+  en: Snails
+  ctx: 🍢 street snack
+  dir: LS
+  band: 4
+
+- id: fried-crickets
+  km: ចង្រិត បំពង
+  en: Fried crickets
+  ctx: 🍢 street snack
+  dir: LS
+  band: 4
+  gloss: {បំពង: deep-fried}
+  find: "bugs, insects"
+
+- id: grilled-corn
+  km: ពោត អាំង
+  en: Grilled corn
+  ctx: 🍚 street food
+  dir: LS
+  band: 4
+
+- id: peanuts
+  km: សណ្តែកដី
+  en: Peanuts
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+  find: "nuts"
+
+- id: garlic
+  km: ខ្ទឹមស
+  en: Garlic
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+
+- id: tofu
+  km: តៅហ៊ូ
+  en: Tofu
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+
+- id: little-ice
+  km: ទឹកកក តិច
+  en: Not much ice
+  ctx: ☕ you, ordering
+  dir: LS
+  band: 4
+
+- id: no-straw
+  km: អត់ យក បំពង់
+  en: No straw
+  ctx: ☕ you, ordering
+  dir: S
+  band: 4
+
+- id: can-i-sit-here
+  km: អង្គុយ នៅ នេះ បាន ទេ?
+  en: Can I sit here?
+  ctx: 🍽️ you, at a busy place
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?", បាន: can, នៅ: at}
+  chunks: "អង្គុយ នៅ នេះ | បាន ទេ?"
+  find: "is this seat taken, is anyone sitting here, free table"
+
+- id: what-time-open
+  km: បើក ម៉ោង ប៉ុន្មាន?
+  en: What time do you open?
+  ctx: 🍽️ you, at a shop
+  dir: LS
+  band: 3
+  find: "what are your hours"
+
+- id: what-time-close
+  km: បិទ ម៉ោង ប៉ុន្មាន?
+  en: What time do you close?
+  ctx: 🍽️ you, at a shop
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "With {បើក} in front instead, it asks when they open."
+  scene: You love this soup place and want to bring a colleague here tonight, but you both work until nine.
+  find: "open until, how late are you open, closing time, what are your hours"
+
+- id: closed-already
+  km: បិទ ហើយ
+  en: We're closed
+  ctx: 🍽️ staff, any shop
+  dir: L
+  band: 2
+  spk: f
+  reply: បើក ម៉ោង ប៉ុន្មាន? | What time do you open?
+  find: "shut"
+
+- id: soup-or-dry
+  km: ទឹក ឬ គោក?
+  en: With soup or dry?
+  ctx: 🍜 noodle vendor
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ទឹក: soup}
+
+- id: too-salty
+  km: ប្រៃ ពេក
+  en: Too salty
+  ctx: 👅 flavors
+  dir: LS
+  band: 3
+
+- id: careful-spicy
+  km: ប្រយ័ត្ន ហឹរ ណា!
+  en: Careful, it's spicy!
+  ctx: 🍚 host, passing you a dish
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ណា: "OK?"}
+
+- id: pass-fish-sauce
+  km: ហុច ទឹក ត្រី មក
+  en: Pass me the fish sauce
+  ctx: 🍚 friends, at the table
+  dir: LS
+  band: 4
+  note: Bossy to elders. To an older man, start with {ពូ ជួយ} and end with {ផង}.
+  woman: same
+  gloss: {មក: here}
+
+- id: teach-me-cook
+  km: បង្រៀន ខ្ញុំ ធ្វើ ផង
+  en: Please teach me how to make it
+  ctx: 🍚 you, to the cook
+  dir: LS
+  band: 3
+  gloss: {ធ្វើ: make, ផង: please}
+  chunks: "បង្រៀន ខ្ញុំ | ធ្វើ ផង"
+  find: "recipe, learn to cook, cooking class"
+
+- id: fresh-milk
+  km: ទឹកដោះគោ ស្រស់
+  en: Fresh milk
+  ctx: ☕ you, ordering
+  dir: LS
+  band: 3
+  note: Street coffee uses sweet condensed milk unless you ask for this.
+
+- id: snack-cake
+  km: នំ
+  en: Cake / snack
+  ctx: 🍚 food word
+  dir: LS
+  band: 3
+  find: "cookie, biscuit, pastry"
+
+- id: hot-pot
+  km: យ៉ាវហន
+  en: Hot pot
+  ctx: 🍚 group dinners
+  dir: LS
+  band: 5
+  find: "steamboat"
+
+- id: spring-rolls
+  km: ចាយ៉
+  en: Fried spring rolls
+  ctx: 🍚 food word
+  dir: LS
+  band: 5
+
+- id: fried-tarantula
+  km: អាពីង បំពង
+  en: Fried tarantula
+  ctx: 🍢 street snack
+  dir: LS
+  band: 5
+  gloss: {បំពង: deep-fried}
+  find: "spider, bugs, insects"
+
+- id: bamboo-sticky-rice
+  km: ក្រឡាន
+  en: Sticky rice roasted in bamboo
+  ctx: 🍽️ roadside snack
+  dir: LS
+  band: 5
+
+- id: palm-juice
+  km: ទឹក ត្នោត
+  en: Palm juice
+  ctx: 🥤 drinks
+  dir: LS
+  band: 5
+  note: Sweet in the morning, fermented and boozy by the afternoon.
+  gloss: {ត្នោត: sugar palm}
+
+- id: khmer-sausage
+  km: សាច់ ក្រក
+  en: Khmer sausage
+  ctx: 🍚 food word
+  dir: LS
+  band: 5
+  gloss: {សាច់: meat}
+
+- id: dip-in-this
+  km: ជ្រលក់ ទឹក នេះ
+  en: Dip it in this sauce
+  ctx: 🍚 anyone, showing you
+  dir: LS
+  band: 5
+  spk: f
+  gloss: {ទឹក: sauce}
+
+- id: finish-it-all
+  km: ញ៉ាំ ឲ្យ អស់ ទៅ
+  en: Finish it all!
+  ctx: 🍚 host, family
+  cue: 🍚 at a meal
+  dir: LS
+  band: 5
+  spk: f
+  gloss: {ឲ្យ: until, អស់: all gone, ទៅ: go on}
+  reply: ញ៉ាំ លែង ចូល ហើយ | I can't eat any more
+
+- id: please-eat-elders
+  km: អញ្ជើញ ពិសា
+  en: Please, go ahead and eat
+  ctx: 🍚 host, serving the guests
+  cue: 🍚 to older guests
+  dir: LS
+  band: 3
+  note: '{ពិសា} is the polite "eat" for elders. Let them start first.'
+  find: "bon appetit, enjoy your meal, help yourself"
+
+- id: meal-wash-hands
+  km: លាង ដៃ សិន
+  en: Wash your hands first
+  ctx: 🍚 before eating
+  dir: LS
+  band: 3
+
+- id: beer-which
+  km: ផឹក ស្រាបៀរ អី បង?
+  en: Which beer are you drinking?
+  ctx: 🍽️ waitress, at your table
+  dir: L
+  band: 2
+  spk: f
+  note: In big restaurants each brand has its own staff in uniform. Pick one and they keep your glass full.
+  gloss: {បង: you (bong)}
+
+- id: place-good-q
+  km: ហាង នេះ ឆ្ងាញ់ ទេ?
+  en: Is the food good here?
+  ctx: 🍽️ you, asking a friend
+  dir: LS
+  band: 5
+  gloss: {ហាង: place, ទេ: "?"}
+  find: "good restaurant"
+
+- id: didnt-order-this
+  km: ខ្ញុំ អត់ បាន ហៅ ទេ
+  en: I didn't order this
+  ctx: 🍽️ you, wrong dish
+  dir: LS
+  band: 2
+  gloss: {បាន: did, ហៅ: order, ទេ: (not)}
+  chunks: "ខ្ញុំ អត់ បាន | ហៅ ទេ"
+  find: "wrong dish, wrong food, not what i ordered, mistake"
+
+- id: ordered-ages-ago
+  km: ហៅ យូរ ហើយ
+  en: I ordered a long time ago
+  ctx: 🍽️ you, still waiting
+  dir: LS
+  band: 3
+  note: Usually means they forgot. Smile as you say it.
+  gloss: {ហៅ: ordered}
+  find: "waiting for food, still waiting, taking forever, they forgot my order"
+
+- id: wrap-separately
+  km: ខ្ចប់ ដាច់ ពី គ្នា
+  en: Wrap them separately
+  ctx: 🍽️ you, taking away
+  dir: LS
+  band: 5
+
+- id: deliver-q
+  km: ដឹក មក ផ្ទះ បាន ទេ?
+  en: Can you deliver to my place?
+  ctx: 🍽️ you, on the phone
+  dir: LS
+  band: 3
+  gloss: {មក: to, ទេ: "?", បាន: can}
+  chunks: "ដឹក មក ផ្ទះ | បាន ទេ?"
+  find: "delivery"
+
+- id: with-ice-q
+  km: ដាក់ ទឹកកក ទេ?
+  en: Do you want ice?
+  ctx: 🥤 vendor, cup in hand
+  dir: L
+  band: 2
+  spk: f
+  reply: ទឹកកក តិច | Not much ice
+  gloss: {ទេ: "?"}
+
+- id: more-veg
+  km: ដាក់ បន្លែ ច្រើន
+  en: Extra vegetables, please
+  ctx: 🍜 you, ordering
+  dir: LS
+  band: 3
+
+- id: lort-cha
+  km: លត ឆា
+  en: Lort cha (stir-fried short noodles)
+  ctx: 🍽️ street food
+  dir: LS
+  band: 3
+
+- id: lychee
+  km: គូលែន
+  en: Lychee
+  ctx: 🥭 fruit
+  dir: LS
+  band: 3
+  note: Phnom Kulen, the mountain near Siem Reap, is named after it.
+
+- id: guava-chili-salt
+  km: ត្របែក ជ្រលក់ អំបិល ម្ទេស
+  en: Guava dipped in chili salt
+  ctx: 🥭 street snack
+  dir: LS
+  band: 4
+  chunks: "ត្របែក ជ្រលក់ | អំបិល ម្ទេស"
+
+- id: sapodilla
+  km: ល្មុត
+  en: Sapodilla
+  ctx: 🥭 fruit
+  dir: LS
+  band: 5
+
+# ---- more
+
+- id: want-some-num-ansom
+  km: ចង់ ញ៉ាំ នំអន្សម អត់?
+  en: Do you want some num ansom?
+  ctx: 🏠 your neighbor, at Pchum Ben
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: A long roll of sticky rice, often with pork or banana inside. People say it stands for the man, and the pyramid-shaped {នំគម} for the woman.
+  gloss: {អត់: "or not?"}
+  woman: same
+  scene: It's Pchum Ben. Your landlady gave you a stack of long banana-leaf rolls, and a friend has just stopped by.
+  chunks: ចង់ ញ៉ាំ | នំអន្សម អត់?
+
+- id: lets-have-ice-cream
+  km: តោះ ញ៉ាំ ការ៉េម
+  en: Let's have some ice cream
+  ctx: 🛵 a friend, on an evening ride
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: It's a hot evening, you and a friend are on the moto by the river, and a cart with a little bell rolls past.
+
+- id: chocolate-or-strawberry-q
+  km: យក សូកូឡា ឬ ស្ត្របឺរី បង?
+  en: Do you want chocolate or strawberry?
+  ctx: 🍦 seller, scoop in hand
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {យក: want (take), បង: you (bong)}
+  reply: យក សូកូឡា | I'll have chocolate
+  find: "flavor, ice cream, milkshake, strawberries"
+
+- id: ordered-food-yet-q
+  km: កុម្ម៉ង់ ហើយ នៅ?
+  en: Have you ordered yet?
+  ctx: 🍽️ staff, rushing past your table
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {នៅ: "yet?"}
+  note: "{ហៅ ហើយ នៅ?} asks the same thing."
+  reply: កុម្ម៉ង់ ហើយ | I've already ordered
+
+- id: no-innards-please
+  km: កុំ ដាក់ គ្រឿងក្នុង
+  en: No innards, please
+  ctx: 🍜 to the noodle soup vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Liver, blood and tubes come standard in noodle soup. Say it before the ladle moves.
+  scene: You're next at the noodle soup stall, and the bowl for the customer ahead of you has liver and mystery tubes in it.
+  find: "guts, organ meat, offal, intestines"
+
+- id: another-chair-please
+  km: សុំ កៅអី មួយ ទៀត
+  en: Another chair, please
+  ctx: 🍽️ you, to the waiter
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: Five of you are squeezed around a table for four, and one more friend just walked in.
+  chunks: សុំ កៅអី | មួយ ទៀត
+
+- id: ants-in-this
+  km: មាន ស្រមោច ក្នុង ហ្នឹង!
+  en: There are ants in this!
+  ctx: 🥤 you, to the café staff
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {មាន: there are, ក្នុង: in, ហ្នឹង: this}
+  scene: You look down into your iced coffee. Something tiny is swimming across it, and it brought friends.
+  chunks: មាន ស្រមោច | ក្នុង ហ្នឹង!
+  find: "bugs in my food, bug in my drink, hair in my food, fly in my soup"
+
+- id: chicken-stir-fried-ginger
+  km: សាច់ មាន់ ឆា ខ្ញី
+  en: Chicken stir-fried with ginger
+  ctx: 🍚 you, at the rice shop
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The yellow strips that look like bamboo or potato are the ginger. You'll find out.
+
+- id: my-food-not-here-yet
+  km: ម្ហូប ខ្ញុំ អត់ ទាន់ មក ទេ
+  en: My food hasn't come yet
+  ctx: 🍽️ to the waiter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ម្ហូប: food, ខ្ញុំ: my, ទាន់: yet, ទេ: (not)}
+  scene: Everyone else at the table is halfway through their plates. Yours is an empty spot, and the waiter is walking by.
+  also: [ordered-ages-ago]
+  chunks: ម្ហូប ខ្ញុំ | អត់ ទាន់ | មក ទេ
+  find: "still waiting"
+
+- id: no-fat-on-meat
+  km: អត់ យក ខ្លាញ់ ទេ
+  en: No fat
+  ctx: 🍖 to the grill vendor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ទេ: (not)}
+  scene: You're pointing at the grilled pork, and the piece the vendor picks up is mostly white and wobbly.
+
+- id: cooking-smells-delicious
+  km: ឈ្ងុយ ណាស់!
+  en: It smells delicious!
+  ctx: 🏠 a friend, at your front door
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ឈ្ងុយ} is for food. Flowers and perfume are {ក្រអូប}."
+  scene: You walk into your neighbor's kitchen just as the garlic and lemongrass hit the pan.
+
+- id: so-hungry-could-die
+  km: ឃ្លាន ចង់ ងាប់ ហើយ!
+  en: I'm so hungry I could die!
+  ctx: 😩 a friend, flopped in a chair
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  after: meal-im-hungry
+  gloss: {ចង់: about to, ហើយ: now}
+  note: "{ងាប់} is the rough word for dying. Fine with friends, not with their parents."
+  scene: It's eight, and nobody has lit the grill. Your friends said dinner was at six.
+  also: [meal-im-hungry]
+  find: "starving, famished"
+
+- id: plate-of-french-fries
+  km: ដំឡូងបារាំង បំពង មួយ ចាន
+  en: A plate of french fries
+  ctx: 🍽️ you, to the waiter
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចាន: plate}
+  note: "{ដំឡូងបារាំង} is potato, literally \"French tuber\". Even here the French get the credit."
+  scene: The waiter asks if you want a snack. The next table has a big pile of something golden, salty and cut into sticks.
+  chunks: ដំឡូងបារាំង | បំពង | មួយ ចាន
+  find: "chips"
+
+- id: another-plate-please
+  km: សុំ ចាន មួយ ទៀត
+  en: An extra plate, please
+  ctx: 🍽️ you, to the waiter
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I have, ចាន: plate}
+  note: "{ចាន} is a plate or a bowl. If you want more food, turn it around: {មួយ ចាន ទៀត}."
+  scene: You're sharing one big fried fish with a friend, and there's nothing in front of them to put it on.
+  find: "another plate, one more plate, empty plate, extra bowl, dish"
+
+- id: that-looks-delicious
+  km: មើល ទៅ ឆ្ងាញ់ ណាស់!
+  en: It looks delicious!
+  ctx: 🏘️ you, to your neighbors
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មើល: looks, ទៅ: (seems)}
+  note: Say this near people who are eating and you'll probably be handed a spoon.
+  scene: Your neighbors are sharing a big bowl of something on their front step, and you slow down as you walk past.
+  also: [cooking-smells-delicious]
+  find: "looks good"
+
+- id: watch-out-fish-bones
+  km: ប្រយ័ត្ន ឆ្អឹង
+  en: Watch out for the bones
+  ctx: 🍚 host, as you start eating
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: You're all sharing a grilled river fish, and your friend is about to swallow a huge piece without chewing.
+
+- id: same-as-always-please
+  km: យក ដូច រាល់ ដង
+  en: The same as always, please
+  ctx: ☕ to your usual coffee vendor
+  dir: S
+  band: 3
+  since: 2026-12
+  after: same-as-that
+  note: Works from about the third visit. Being known at one stall is worth more than any discount.
+  scene: Your third week at this coffee stall. The vendor sees you coming and is already reaching for a cup.
+  find: "the usual, my usual"
+
+- id: mouth-is-watering
+  km: ស្រក់ ទឹក មាត់ ហើយ!
+  en: My mouth is watering!
+  ctx: 🦑 a friend, as a cart stops
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: now}
+  note: Literally "dripping spit". People also say it about people, so watch where you're looking.
+  scene: The grilled squid cart stops right next to you, and you skipped lunch.
+  also: [cooking-smells-delicious, that-looks-delicious, meal-im-hungry]
+
+- id: what-meat-is-this-q
+  km: សាច់ អី ហ្នឹង?
+  en: What meat is this?
+  ctx: 🍲 to whoever's serving
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អី: what, ហ្នឹង: this}
+  reply: សាច់ ទា | Duck
+  reply_by: them
+  scene: At a wedding dinner, the auntie next to you drops something dark and shiny on your rice and watches your face.
+
+- id: dont-want-it-anymore
+  km: លែង យក ហើយ
+  en: I don't want it anymore
+  ctx: 🍽️ to the waiter, after an hour
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ហើយ: now}
+  note: Blunt on its own. Start with {សុំ ទោស} and nobody loses face.
+  scene: The waiter says another thirty minutes, and you're already standing up. You ordered an hour ago.
+  find: "cancel"
+
+- id: eat-with-what
+  topic: everyone
+  km: ញ៉ាំ បាយ ជាមួយ អី?
+  en: What did you have with your rice?
+  ctx: 🙂 a friend or colleague
+  dir: LS
+  band: 2
+  note: Rice is a given, so this is just "what did you eat?".
+  chunks: "ញ៉ាំ បាយ | ជាមួយ អី?"
+  find: "what did you eat"
+
+- id: what-to-eat-q
+  topic: everyone
+  km: ចង់ ញ៉ាំ អី?
+  en: What do you want to eat?
+  ctx: 🙂 a friend, or your host
+  dir: LS
+  band: 2
+  reply: អី ក៏ បាន | Anything is fine
+  gloss: {អី: what}
+  scene: You and a friend are starving, standing in the middle of a night market with fifty stalls.
+
+- id: anything-is-fine
+  topic: everyone
+  km: អី ក៏ បាន
+  en: Anything is fine
+  ctx: 🙂 a friend, choosing food
+  dir: LS
+  band: 2
+  after: what-to-eat-q
+  note: Be careful, it often means "you choose, and choose well".
+  gloss: {អី: anything, បាន: OK}
+  find: "i dont mind, either one"
+
+- id: dont-forget-to-eat
+  topic: everyone
+  km: កុំ ភ្លេច ញ៉ាំ បាយ ណា
+  en: Don't forget to eat, OK?
+  ctx: 📱 a friend, texting
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ណា: "ok?"}
+  chunks: "កុំ ភ្លេច | ញ៉ាំ បាយ ណា"
+
+- id: what-cook-tonight-q
+  topic: everyone
+  km: ល្ងាច នេះ ធ្វើ ម្ហូប អី?
+  en: What shall we cook tonight?
+  ctx: 🛵 someone you live with
+  dir: LS
+  band: 2
+  note: "Answering {អី ក៏ បាន} (anything's fine) gets you nowhere."
+  gloss: {ល្ងាច: evening, ធ្វើ: cook}
+  chunks: "ល្ងាច នេះ | ធ្វើ ម្ហូប អី?"
+  find: "whats for dinner, supper"
+
+- id: if-hungry-eat-first
+  km: បើ ឃ្លាន ញ៉ាំ សិន ទៅ
+  en: If you're hungry, eat first
+  ctx: 🛵 a friend, running late
+  dir: LS
+  band: 3
+  answers: false
+  topic: everyone
+  note: They'll probably wait for you anyway.
+  gloss: {សិន: first, ទៅ: go ahead}
+  scene: A friend calls from the restaurant. The food is on the table, and your tuk-tuk is stuck in traffic.
+  chunks: "បើ ឃ្លាន | ញ៉ាំ សិន ទៅ"
+  find: "dont wait for me, eat without me"
+
+- id: cook-together
+  km: តោះ ធ្វើ ម្ហូប ជាមួយ គ្នា
+  en: Let's cook together
+  ctx: 🏠 a friend, back from the market
+  dir: LS
+  band: 3
+  topic: everyone
+  gloss: {ធ្វើ: make, គ្នា: each other}
+  scene: Your friend comes back from the market with a fish and two bags of vegetables, and you're both free tonight.
+  chunks: "តោះ ធ្វើ ម្ហូប | ជាមួយ គ្នា"
+
+- id: what-are-you-eating-q
+  km: ញ៉ាំ អី ហ្នឹង?
+  en: What are you eating?
+  ctx: 👀 a colleague, leaning over your desk
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {អី: what, ហ្នឹង: right now}
+  scene: You video call a friend at noon, and the only answer is a mouth full of something.
+
+- id: more-ice
+  km: ថែម ទឹកកក
+  en: More ice
+  ctx: 🥤 you, holding up your glass
+  dir: LS
+  band: 2
+  topic: everyone
+  scene: It's a scorching afternoon, and the cubes in your lime juice have melted already.
+  also: [some-ice]
+
+- id: pour-me-some
+  km: ចាក់ ឲ្យ ផង
+  en: Please pour me some
+  ctx: 🥤 a friend, holding out a glass
+  dir: LS
+  band: 3
+  topic: everyone
+  note: The youngest at the table usually keeps everyone's glass full.
+  gloss: {ឲ្យ: for (me), ផង: please}
+  find: "refill, top me up"
+
+- id: drinking-what-q
+  km: ផឹក អី?
+  en: What are you drinking?
+  ctx: ☕ the café owner, as you arrive
+  dir: LS
+  band: 2
+  spk: f
+  scene: Your friend grabs a table at the café while you stand at the counter, looking up at the list of coffees and teas.
+  topic: everyone
+
+- id: closing-soon
+  km: ជិត បិទ ហើយ
+  en: We're closing soon
+  ctx: ☕ café staff, stacking the chairs
+  dir: L
+  band: 5
+  spk: f
+  gloss: {ជិត: nearly}
+  reply: គិត លុយ | The check, please
+  find: "its last call, any last orders"
+  topic: everyone
+
+- id: think-check-is-wrong
+  km: ដូច ជា គិត លុយ ខុស ហើយ
+  en: I think the check is wrong
+  ctx: 🍜 to the waiter
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ដូច ជា} (it seems) keeps it polite. Without it, you're telling him he charged you wrong."
+  gloss: {ដូច: seems, ជា: (like), គិត: added up, លុយ: money, ហើយ: (already)}
+  scene: The waiter hands you a total with a whole grilled fish on it. You had two iced coffees.
+  chunks: ដូច ជា | គិត លុយ | ខុស ហើយ
+  find: "wrong bill, overcharged, mistake on the bill"
+  topic: everyone
+
+- id: kampot-pepper
+  km: ម្រេច កំពត
+  en: Kampot pepper
+  ctx: 🛍️ every souvenir shop
+  dir: LS
+  band: 3
+
+- id: kampot-durian-best
+  km: ធូរេន កំពត ឆ្ងាញ់ ជាង គេ!
+  en: Kampot durian is the tastiest!
+  ctx: 🏙️ people from there, with pride
+  dir: LS
+  band: 3
+  note: There's a giant durian statue in the middle of Kampot for a reason.
+  gloss: {គេ: the others}
+  chunks: "ធូរេន កំពត | ឆ្ងាញ់ ជាង គេ!"
+
+- id: cant-eat-shrimp
+  km: ខ្ញុំ ញ៉ាំ បង្គា អត់ បាន ទេ
+  en: I can't eat shrimp
+  ctx: 🍽️ you, ordering
+  dir: LS
+  band: 3
+  note: Swap in any food. If you're allergic, add {អាឡែស៊ី} at the end.
+  gloss: {ទេ: (not), បាន: can}
+  chunks: "ខ្ញុំ ញ៉ាំ បង្គា | អត់ បាន ទេ"
+  find: "allergy, allergic, seafood, shellfish"
+
+- id: cant-eat-peanuts-allergic
+  km: ខ្ញុំ ញ៉ាំ សណ្តែកដី អត់ បាន ទេ, អាឡែស៊ី
+  en: I can't eat peanuts, I'm allergic
+  ctx: 🍜 to a noodle vendor
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ទេ: (not)}
+  note: "Not everybody knows the word {អាឡែស៊ី}, so the first half matters most."
+  scene: The noodle vendor is about to sprinkle something crushed and brown on your bowl, and it could put you in the hospital.
+  chunks: "ខ្ញុំ | ញ៉ាំ សណ្តែកដី | អត់ បាន ទេ, | អាឡែស៊ី"
+  find: "allergy, nuts, food allergy, nut allergy, nut, peanut allergy"
+
+- id: what-are-we-eating-tonight-q
+  km: ល្ងាច នេះ ញ៉ាំ អី?
+  en: What are we eating tonight?
+  ctx: 🏠 a friend, at five o'clock
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ល្ងាច: evening, អី: what}
+  reply: អី ក៏ បាន | Anything is fine
+  scene: It's five in the afternoon, the fridge is empty, and your roommate is lying on the couch.
+  also: [what-cook-tonight-q, what-to-eat-q]
+  find: "dinner, supper, whats for dinner, this evening"
+
+- id: want-chili-in-it-q
+  km: ដាក់ ម្ទេស ទេ?
+  en: Do you want chili in it?
+  ctx: 🍜 stall cook, making your food
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ដាក់: put in, ទេ: "?"}
+  reply: កុំ ដាក់ ម្ទេស | No chili, please
+  find: "spicy, hot, chilli, chile"
+
+- id: lets-eat-together-all-of-us
+  topic: everyone
+  km: តោះ ញ៉ាំ បាយ ជុំ គ្នា
+  en: Let's eat together
+  ctx: 🕛 colleagues, pulling up chairs
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាយ: a meal, ជុំ: gathered, គ្នា: together}
+  note: "{ជុំ គ្នា} means everyone around the same table, or the same mat. Eating alone at your desk worries people."
+  scene: Your colleagues are pulling chairs around the big table. The new guy is standing there alone with his lunch box.
+  also: [meal-come-eat]
+  chunks: "តោះ ញ៉ាំ បាយ | ជុំ គ្នា"
+  find: "join us for lunch, have lunch together, share a meal"
+  woman: same
+
+- id: finished-eating-q
+  km: ញ៉ាំ រួច នៅ បង?
+  en: Have you finished eating?
+  ctx: 🍽️ waiter, one hand on your plate
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: "yet?", បង: (to you)}
+  reply: រួច ហើយ | Done, finished
+  find: "are you done, clear the table, take your plate"
+
+- id: rider-have-you-paid-q
+  km: ឲ្យ លុយ ហើយ នៅ បង?
+  en: Have you paid yet?
+  ctx: 🛵 delivery rider, at your door
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ឲ្យ: give, ហើយ: already, នៅ: "or not yet?", បង: (to you)}
+  reply: ឲ្យ លុយ ហើយ | I've already paid
+  find: "payment, cash on delivery, paid in the app"
+
+- id: not-too-much-oil
+  km: កុំ ដាក់ ប្រេង ច្រើន ពេក ណា
+  en: Not too much oil, OK?
+  ctx: 🍳 to the cook, ordering
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដាក់: put in, ពេក: too, ណា: "OK?"}
+  scene: You're ordering the fried noodles that left a shiny puddle on your plate last time.
+  chunks: "កុំ ដាក់ ប្រេង | ច្រើន ពេក ណា"
+  find: "less oil, dont use too much oil, not too oily, greasy, fat"
+
+- id: sit-anywhere
+  km: អង្គុយ កន្លែង ណា ក៏ បាន បង
+  en: You can sit anywhere
+  ctx: 🍽️ waiter, as you walk in
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ណា: which, ក៏: (ever), បាន: is fine, បង: you}
+  find: "any table, seat, wherever you like"
+
+- id: someones-sitting-here
+  km: មាន គេ អង្គុយ ហើយ
+  en: Someone's sitting here already
+  ctx: 🍜 a stranger, at a busy stall
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មាន: there is, គេ: someone}
+  note: "To a stranger, put {បង} at the end, so it doesn't sound like \"go away\"."
+  scene: Your friend is in the bathroom, and a colleague who just got here is about to take her chair.
+  chunks: "មាន គេ | អង្គុយ ហើយ"
+  find: "seat taken, occupied, this seat is saved"
+  woman: same
+
+- id: eat-it-while-its-hot
+  km: ញ៉ាំ ទាន់ ក្តៅៗ ទៅ
+  en: Eat it while it's hot
+  ctx: 🍲 whoever cooked, setting it down
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទាន់: while, ក្តៅៗ: nice and hot, ទៅ: go on}
+  scene: You've made soup for your friends. The steaming bowls are on the table, and everyone is still on their phones.
+  chunks: "ញ៉ាំ | ទាន់ ក្តៅៗ ទៅ"
+  find: "before it gets cold, dig in"
+
+- id: this-pot-with-rice
+  km: យក មួយ នេះ ជាមួយ បាយ
+  en: This one with rice, please
+  ctx: 🍲 to the vendor, pointing
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {យក: take, នេះ: this, បាយ: rice}
+  scene: You point at the best-smelling of eight pots. It's mostly sauce, and you'll need something to soak it up.
+  also: [take-that-one]
+  chunks: "យក មួយ នេះ | ជាមួយ បាយ"
+  find: "point at food, food stall, curry, lunch"
+
+- id: can-you-make-fried-rice-q
+  km: ធ្វើ បាយ ឆា បាន ទេ?
+  en: Can you make fried rice?
+  ctx: 🍳 to the cook
+  dir: S
+  band: 3
+  since: 2026-12
+  after: fried-rice
+  gloss: {ធ្វើ: make, បាយ: rice, ឆា: fried, បាន: can, ទេ: "?"}
+  note: Put any dish you know in the middle. If there's a wok, the answer is usually yes.
+  scene: There's no menu, and the cook is waiting. On the counter you can see eggs, a wok and a basket of onions.
+  also: [ill-have-fried-rice]
+  chunks: "ធ្វើ បាយ ឆា | បាន ទេ?"
+  find: "off the menu, no menu, cook something"
+
+- id: anything-left-to-eat-q
+  km: នៅ មាន អី ញ៉ាំ ទេ?
+  en: Do you still have anything to eat?
+  ctx: 🌙 to the cook, late at night
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: still, អី: anything, ទេ: "?"}
+  reply: អស់ ហើយ | Sold out / all gone
+  reply_by: them
+  scene: It's nine at night in a small town. One stall has its light on, and the owner is stacking the chairs.
+  chunks: "នៅ មាន | អី ញ៉ាំ ទេ?"
+  find: "any food left, still open, still serving, late dinner"
+
+- id: dont-make-it-too-salty
+  km: កុំ ឲ្យ ប្រៃ ពេក
+  en: Don't make it too salty
+  ctx: 🍜 to the cook, ordering
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: make (it)}
+  scene: You're ordering the soup that had you drinking water until midnight yesterday.
+  find: "less salt, no salt, low salt, not too salty"
+
+- id: same-as-always-q
+  km: ដូច រាល់ ដង ហ្អេ?
+  en: The same as always?
+  ctx: ☕ coffee vendor, as you sit down
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  after: same-as-always-please
+  note: Congratulations, you're a regular.
+  reply: យក ដូច រាល់ ដង | The same as always, please
+  find: "the usual, my usual, regular"
+
+- id: get-me-one-too
+  km: ទិញ ឲ្យ ខ្ញុំ មួយ ផង
+  en: Please buy me one too
+  ctx: 🥤 a colleague, as you go out
+  cue: 🥤 to a colleague, going out
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Hold out the money as you say it, or it can sound like you're asking for a treat.
+  reply: បាន | OK, sure
+  gloss: {ឲ្យ: for, ផង: too}
+  scene: Your colleague is walking to the corner for an iced coffee, and you could use a cup yourself.
+  also: [me-too-count-me-in]
+  chunks: "ទិញ ឲ្យ ខ្ញុំ | មួយ ផង"
+  find: "get me one, grab me one, bring me one"
+
+- id: friend-order-for-me
+  km: ជួយ ហៅ ម្ហូប ឲ្យ ខ្ញុំ ផង
+  en: Can you order for me, please?
+  ctx: 📋 to a friend, holding the menu
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ហៅ: order, ឲ្យ: for, ផង: please}
+  scene: You're at lunch with colleagues. The menu has no pictures and not one word of English.
+  chunks: "ជួយ ហៅ ម្ហូប | ឲ្យ ខ្ញុំ ផង"
+  find: "cant read the menu, choose for me, pick for me"
+
+- id: save-me-some-food
+  km: ទុក ឲ្យ ខ្ញុំ ខ្លះ ផង
+  en: Please save some for me
+  ctx: 🍍 a colleague, called to the phone
+  cue: 🍍 to colleagues or roommates
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  reply: បាន | OK, sure
+  gloss: {ទុក: save, ឲ្យ: for, ផង: please}
+  scene: Someone brought a plate of mango to the office. You have to take a call, and five people are already around the table.
+  chunks: "ទុក ឲ្យ ខ្ញុំ | ខ្លះ ផង"
+  find: "leave me some, dont eat it all"
+
+- id: i-made-it-myself
+  km: ខ្ញុំ ធ្វើ ខ្លួនឯង
+  en: I made it myself
+  ctx: 🍰 a colleague, passing a plate around
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Add {បាន} at the end and it means you don't need help: {ខ្ញុំ ធ្វើ ខ្លួនឯង បាន}."
+  gloss: {ធ្វើ: make, ខ្លួនឯង: myself}
+  scene: A colleague asks which bakery your banana bread is from.
+  find: "homemade, i baked it, i cooked it"
+
+- id: tastier-than-a-restaurant
+  km: ឆ្ងាញ់ ជាង នៅ ហាង ទៅ ទៀត!
+  en: It's even tastier than at a restaurant!
+  ctx: 🍲 a guest, at your table
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "A safe way to praise a cook: nobody else at the table gets compared."
+  reply: អរគុណ | Thank you
+  gloss: {នៅ: at, ហាង: a restaurant, ទៅ: even, ទៀត: more}
+  scene: Your neighbor is waiting to hear about her soup. The famous place in town charges five dollars for a worse one.
+  also: [so-delicious]
+  chunks: "ឆ្ងាញ់ ជាង នៅ ហាង | ទៅ ទៀត!"
+  find: "great cook, love your cooking, better than"
+  woman: same
+
+- id: im-losing-weight
+  km: ខ្ញុំ កំពុង សម្រក គីឡូ
+  en: I'm trying to lose weight
+  ctx: 🍚 a colleague, skipping the rice
+  cue: 🍚 to a host, refilling your plate
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally "bringing down the kilos". It rarely stops the spoon.
+  gloss: {កំពុង: (I'm) in the middle of, សម្រក: bring down, គីឡូ: kilos}
+  scene: Your neighbor is cutting you a second slice of coconut cake. You go running every morning to fit into your pants.
+  chunks: "ខ្ញុំ កំពុង | សម្រក គីឡូ"
+  find: "on a diet, dieting, slim down"
+
+- id: can-i-drink-this-water-q
+  km: ទឹក នេះ ផឹក បាន ទេ?
+  en: Can I drink this water?
+  ctx: 🏠 you, to a host or neighbor
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: A yes can just mean the family drinks it, sometimes straight from the rain jar. Boiled or sealed is the safer choice.
+  gloss: {បាន: can, ទេ: "?"}
+  scene: There's a full jug on the counter at your guesthouse, and you can't tell if somebody filled it from the tap.
+  chunks: "ទឹក នេះ | ផឹក បាន ទេ?"
+  find: "tap water, drinking water, is it safe"
+
+- id: can-you-eat-this-q
+  km: ញ៉ាំ អា នេះ បាន ទេ?
+  en: Can you eat this?
+  ctx: 🙂 a colleague, holding out a bowl
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ឲ្យ ខ្ញុំ សាក មើល | Let me try
+  gloss: {អា: (this) one, នេះ: this, បាន: can, ទេ: "?"}
+
+- id: sorry-i-cant-eat-this
+  km: សុំ ទោស, ខ្ញុំ ញ៉ាំ មួយ នេះ អត់ បាន ទេ
+  en: Sorry, I can't eat this
+  ctx: 🍽️ to whoever cooked it
+  dir: S
+  band: 2
+  since: 2026-12
+  after: can-you-eat-this-q
+  gloss: {សុំ: ask for, មួយ: (one), នេះ: this, បាន: can, ទេ: (not)}
+  scene: Your neighbor puts a cube of cooked blood on your plate, and your stomach says never again.
+  chunks: "សុំ ទោស, | ខ្ញុំ ញ៉ាំ មួយ នេះ | អត់ បាន ទេ"
+
+- id: just-a-little-rice-please
+  km: សុំ បាយ តិច បាន ហើយ
+  en: Just a little rice, please
+  ctx: 🍚 to whoever's filling the plates
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: ask for, បាយ: rice, តិច: a little, បាន: is fine, ហើយ: (already)}
+  scene: A friend's mom gives everyone a small mountain from the big pot, and now the spoon is coming your way.
+  chunks: "សុំ បាយ តិច | បាន ហើយ"
+  find: "not too much, small portion, less rice"
+
+- id: eat-some-more
+  km: ហូប ទៀត ទៅ!
+  en: Eat some more!
+  ctx: 🍚 your friend's dad, at lunch
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "{ហូប} is another everyday word for {ញ៉ាំ}. Say {ពិសា} to older people."
+  reply: ឆ្អែត ហើយ | I'm full
+  gloss: {ហូប: eat, ទៀត: more, ទៅ: go on}
+
+- id: can-you-cook-khmer-food-q
+  km: ចេះ ធ្វើ ម្ហូប ខ្មែរ ទេ?
+  en: Can you cook Khmer food?
+  ctx: 🙂 a neighbor, curious about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ខ្ញុំ ចេះ ចៀន ពងមាន់ តែ ប៉ុណ្ណឹង! | I can only fry eggs!
+  gloss: {ធ្វើ: make, ម្ហូប: food, ទេ: "?"}
+
+- id: i-can-only-fry-eggs
+  km: ខ្ញុំ ចេះ ចៀន ពងមាន់ តែ ប៉ុណ្ណឹង!
+  en: I can only fry eggs!
+  ctx: 😅 to neighbors asking what you cook
+  dir: S
+  band: 3
+  since: 2026-12
+  after: can-you-cook-khmer-food-q
+  gloss: {ចៀន: fry, ពងមាន់: eggs, តែ: only}
+  scene: Three aunties want to know what you can cook. You own one small pan, for breakfast.
+  chunks: "ខ្ញុំ ចេះ | ចៀន ពងមាន់ | តែ ប៉ុណ្ណឹង!"
+
+- id: are-you-open-yet-q
+  km: បើក ហើយ នៅ បង?
+  en: Are you open yet?
+  ctx: ☕ you, at a café door, early
+  cue: ☕ to someone sweeping a café
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហើយ: (already), នៅ: "or not yet?", បង: you (bong)}
+  reply: អត់ ទាន់ បើក ទេ | We're not open yet
+  reply_by: them
+  scene: It's early. The café's shutter is halfway up, and someone is sweeping inside.
+  find: "opening hours, is it open, open now"
+
+- id: not-open-yet-shop
+  km: អត់ ទាន់ បើក ទេ
+  en: We're not open yet
+  ctx: 🍜 a stall owner, setting up
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: are-you-open-yet-q
+  gloss: {ទាន់: yet, ទេ: (not)}
+  note: To a customer, add {បង} at the end.
+  scene: You're helping a friend set up a noodle stall. The pots are still cold, and a customer sits down at a table.
+  find: "closed, opening hours, too early"
+
+- id: not-finished-eating-yet
+  km: ញ៉ាំ អត់ ទាន់ រួច ទេ
+  en: I haven't finished eating yet
+  ctx: 🍽️ a waiter reaches for your plate
+  dir: S
+  band: 2
+  since: 2026-12
+  after: finished-eating-q
+  gloss: {ញ៉ាំ: eating, អត់: not, ទាន់: yet, រួច: finished, ទេ: ""}
+  scene: Half your noodles are still in the bowl, and the waiter's hand is on it.
+  find: "still eating, don't take it, not done"
+
+- id: its-burnt
+  km: ខ្លោច ហើយ
+  en: It's burnt!
+  ctx: 🍳 anyone, lifting the lid
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្លោច: burnt, ហើយ: already}
+  scene: You forgot the rice on the stove. You lift the lid and look inside.
+  find: "burned, overcooked, black, smoke"
+
+- id: pan-is-hot-put-the-oil-in
+  km: ខ្ទះ ក្តៅ ហើយ, ដាក់ ប្រេង ទៅ
+  en: The pan is hot now, put the oil in
+  ctx: 🍳 a friend, cooking next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: now, ដាក់: put in, ទៅ: go ahead}
+  scene: Smoke is rising from the stove, and the friend you're teaching to fry eggs is still holding the bottle.
+  chunks: "ខ្ទះ ក្តៅ ហើយ, | ដាក់ ប្រេង ទៅ"
+  find: "frying pan, wok, skillet"
+
+- id: are-there-peanuts-in-this-q
+  km: អា នេះ មាន សណ្តែកដី ទេ?
+  en: Are there peanuts in this?
+  ctx: 🍜 to the cook
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អា: (this) one, ទេ: "?"}
+  scene: The spring rolls come with a brown sauce with crunchy bits in it, and you're allergic to one kind of nut.
+  also: [whats-in-it, cant-eat-peanuts-allergic]
+  chunks: "អា នេះ | មាន សណ្តែកដី ទេ?"
+  find: "nuts, allergy, contain, satay"
+
+- id: not-cooked-through-yet
+  km: អត់ ទាន់ ឆ្អិន ល្អ ទេ
+  en: It's not cooked through yet
+  ctx: 🍗 a friend, cutting into the chicken
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: yet, ឆ្អិន: cooked, ល្អ: well, ទេ: (not)}
+  scene: You cut into your chicken leg. Next to the bone, the meat is still pink.
+  chunks: "អត់ ទាន់ | ឆ្អិន ល្អ ទេ"
+  find: "raw, undercooked, pink, still raw, half cooked"
+
+- id: if-i-eat-it-i-cant-breathe
+  km: បើ ញ៉ាំ, ខ្ញុំ ដក ដង្ហើម អត់ រួច
+  en: If I eat it, I can't breathe
+  ctx: 🍜 to the cook
+  dir: S
+  band: 3
+  since: 2026-12
+  after: cant-eat-peanuts-allergic
+  gloss: {ដក: take, ដង្ហើម: a breath, រួច: can}
+  note: "For when the word {អាឡែស៊ី} gets you a blank look."
+  scene: Everyone in the kitchen thinks your shrimp allergy is a bit of itching, and the cook reaches for the ladle.
+  chunks: "បើ ញ៉ាំ, | ខ្ញុំ ដក ដង្ហើម | អត់ រួច"
+  find: "allergy, allergic reaction, anaphylaxis, serious"
+
+- id: do-you-have-any-chili-q
+  km: មាន ម្ទេស ទេ?
+  en: Do you have any chili?
+  ctx: 🍚 a guest at your table
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: Your noodles are good but a little boring, and all you can see on the table is sugar and fish sauce.
+  find: "chilli, chili sauce, spicier, hot sauce"
+
+- id: is-there-any-prahok-in-it-q
+  km: មាន ដាក់ ប្រហុក ទេ?
+  en: Is there any prahok in it?
+  ctx: 🍲 to the cook
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: (is there), ដាក់: put in, ទេ: "?"}
+  note: Swap in {ស្ករ} or {ប៊ីចេង} to ask about sugar or MSG.
+  reply: ដាក់ បន្តិច | Just a little
+  reply_by: them
+  chunks: "មាន ដាក់ | ប្រហុក ទេ?"
+  find: "fish paste, fermented fish, contain"
+
+- id: why-dont-you-eat-meat-q
+  km: ម៉េច អត់ ញ៉ាំ សាច់?
+  en: Why don't you eat meat?
+  ctx: 🍚 a colleague, eyeing your plate
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {ម៉េច: how come}
+  note: Some people eat {ម្ហូប បួស}, food without meat, on Buddhist holy days, so they may think it's for religion.
+  reply: ខ្ញុំ អត់ ចូលចិត្ត ញ៉ាំ សាច់ ទេ | I don't like eating meat
+  find: "vegetarian, vegan"
+
+- id: i-dont-eat-meat-or-fish
+  km: ខ្ញុំ អត់ ញ៉ាំ សាច់, អត់ ញ៉ាំ ត្រី ទេ
+  en: I don't eat meat or fish
+  ctx: 🍚 to your host, before they cook
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ទេ: (not)}
+  note: Say both. For many cooks, fish doesn't count as {សាច់}.
+  chunks: "ខ្ញុំ | អត់ ញ៉ាំ សាច់, | អត់ ញ៉ាំ ត្រី ទេ"
+  find: "vegetarian, vegan, veggie, seafood"
+
+- id: just-pick-the-meat-out
+  km: រើស សាច់ ចេញ ទៅ!
+  en: Just pick the meat out!
+  ctx: 🍚 a friend, being helpful
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {រើស: pick, ចេញ: out, ទៅ: (go on)}
+  note: "{រើស} is also what you do with mangoes at the market: pick the good ones."
+  find: "vegetarian, take out, remove"
+
+- id: host-just-a-little-is-fine
+  km: បន្តិច អត់ អី ទេ!
+  en: A little is no problem!
+  ctx: 🍚 your host, holding a spoon
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {អី: (a problem), ទេ: ""}
+  note: Meant kindly. If it's an allergy, stay firm.
+  reply: បន្តិច ក៏ អត់ បាន ដែរ | Not even a little
+  find: "a little won't hurt, a bit is ok"
+
+- id: not-even-a-little
+  km: បន្តិច ក៏ អត់ បាន ដែរ
+  en: Not even a little
+  ctx: 🍚 to a host who insists
+  dir: S
+  band: 3
+  since: 2026-12
+  after: host-just-a-little-is-fine
+  gloss: {បន្តិច: a little, ក៏: even, បាន: can, ដែរ: (either)}
+  scene: You're allergic to shrimp. Your host holds a single one, a very small one, over your plate and smiles.
+  also: [cant-eat-shrimp]
+  chunks: "បន្តិច | ក៏ អត់ បាន ដែរ"
+  find: "allergy, none at all, not even a bit, refuse food"
+
+- id: for-me-thats-already-spicy
+  km: សម្រាប់ ខ្ញុំ, ហឹរ ហើយ!
+  en: For me, that's already spicy!
+  ctx: 😅 to a friend, laughing at you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: me}
+  scene: 'Your eyes are watering, and your friend is laughing: there''s hardly any chili in it.'
+  chunks: "សម្រាប់ ខ្ញុំ, | ហឹរ ហើយ!"
+  find: "too hot, burning, chilli"
+
+- id: so-bitter
+  km: ល្វីង ណាស់!
+  en: So bitter!
+  ctx: 😖 a friend, after one sip
+  dir: LS
+  lv: m
+  band: 4
+  since: 2026-12
+  gloss: {ណាស់: so}
+  scene: You bite into the green, bumpy gourd from the soup, the one everybody says is so healthy.
+  find: "bitter melon, bitter gourd, strong coffee"
+
+- id: what-did-you-eat-this-morning-q
+  km: ព្រឹក មិញ ញ៉ាំ អី?
+  en: What did you eat this morning?
+  ctx: 🙂 a colleague, around ten
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {មិញ: (just past), អី: what}
+  note: "Small talk, like the weather. {ព្រឹក មិញ} is earlier this morning, looking back. {ព្រឹក នេះ} works too."
+  reply: ញ៉ាំ កាហ្វេ តែ ប៉ុណ្ណឹង | Just coffee
+  find: "breakfast, what did you have for breakfast"
+
+- id: i-only-have-coffee-in-the-morning
+  km: ព្រឹកៗ ខ្ញុំ ញ៉ាំ កាហ្វេ តែ ប៉ុណ្ណឹង
+  en: I only have coffee in the morning
+  ctx: ☕ to a colleague
+  dir: S
+  band: 3
+  since: 2026-12
+  after: what-did-you-eat-this-morning-q
+  gloss: {ខ្ញុំ: I, ញ៉ាំ: have, តែ: only, ប៉ុណ្ណឹង: that}
+  note: "{តែ ប៉ុណ្ណឹង} at the end is \"only that\". Before {កាហ្វេ}, {តែ} could be heard as tea."
+  scene: A colleague asks why you never come along for noodles at seven. One cup of something hot and black, and you're fine.
+  chunks: "ព្រឹកៗ | ខ្ញុំ ញ៉ាំ កាហ្វេ | តែ ប៉ុណ្ណឹង"
+  find: "breakfast, skip breakfast, just coffee"
+
+- id: what-do-people-eat-in-the-morning-q
+  km: នៅ ស្រុក បង, ព្រឹកៗ គេ ញ៉ាំ អី?
+  en: What do people eat in the morning in your country?
+  ctx: 🍜 a neighbor, over noodles
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {នៅ: in, ស្រុក: country, បង: your (bong), គេ: people, អី: what}
+  reply: នំបុ័ង ជាមួយ ពងមាន់ | Bread with eggs
+  find: "breakfast, western breakfast, home country"
+
+- id: bread-with-butter-please
+  km: សុំ នំបុ័ង ប៊ឺរ
+  en: Bread and butter, please
+  ctx: 🍽️ to the waiter, in the morning
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: please}
+  scene: The guesthouse waiter lists rice, noodles and porridge. You'd rather have something plain, the way you do at home.
+  find: "toast, breakfast, baguette"
+
+- id: ill-make-you-some-coffee
+  km: ចាំ ខ្ញុំ ឆុង កាហ្វេ ឲ្យ
+  en: I'll make you some coffee
+  ctx: 🏠 a neighbor, when you drop by
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: (let me), ខ្ញុំ: I, ឆុង: make, ឲ្យ: for you}
+  note: "{ចាំ} usually means \"wait\". Here it's \"let me do it\"."
+  reply: អរគុណ | Thank you
+  scene: A neighbor has dropped by one morning and sits down at your kitchen table. The water is already hot.
+  chunks: "ចាំ ខ្ញុំ | ឆុង កាហ្វេ ឲ្យ"
+  find: "brew, guest, offer a drink"
+
+- id: what-will-you-cook-with-it-q
+  km: ទិញ ទៅ ធ្វើ ម្ហូប អី បង?
+  en: What are you going to cook with it?
+  ctx: 🛒 a vegetable seller
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {ទៅ: (to go), ធ្វើ: make, ម្ហូប: dish, អី: what, បង: (bong)}
+  note: Not nosy. Name the dish and you'll hear what else goes in it.
+  reply: សម្ល ម្ជូរ | Sour soup
+  find: "recipe, what are you making, market"
+
+- id: can-you-eat-this-raw-q
+  km: អា នេះ ញ៉ាំ ឆៅ បាន ទេ?
+  en: Can you eat this raw?
+  ctx: 🛒 to the vegetable seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {អា: (this) one, នេះ: this, បាន: can, ទេ: "?"}
+  reply: ញ៉ាំ បាន | Yes, you can
+  reply_by: them
+  scene: You're holding a bunch of leaves you've never seen before. Is it for salad, or does it have to go in a soup?
+  chunks: "អា នេះ | ញ៉ាំ ឆៅ | បាន ទេ?"
+  find: "uncooked, salad, vegetable, leaves"
+
+- id: is-this-enough-for-four-people-q
+  km: ប៉ុណ្ណឹង បួន នាក់ ញ៉ាំ គ្រប់ ទេ?
+  en: Is this enough for four people?
+  ctx: 🛒 to the meat seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ប៉ុណ្ណឹង: this much, នាក់: people, គ្រប់: enough, ទេ: "?"}
+  reply: គ្រប់ ហើយ | Yes, it's enough
+  reply_by: them
+  scene: You and three friends are having dinner tonight. The seller has put some pork on the scale and is waiting.
+  chunks: "ប៉ុណ្ណឹង | បួន នាក់ ញ៉ាំ | គ្រប់ ទេ?"
+  find: "how much do i need, portion, dinner party"
+
+- id: please-grind-it-for-me
+  km: កិន ឲ្យ ផង
+  en: Please grind it for me
+  ctx: 🛒 to the meat seller
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), ផង: please}
+  scene: You're making meatballs tonight. You've picked a nice piece of pork, and there's a machine at the back of the stall.
+  find: "ground meat, ground pork, mince, minced meat"
+
+- id: please-chop-it-into-small-pieces
+  km: កាប់ តូចៗ ឲ្យ ផង
+  en: Please chop it into small pieces
+  ctx: 🛒 to the chicken seller
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កាប់: chop, តូចៗ: small, ឲ្យ: for (me), ផង: please}
+  note: "{កាប់} is for a cleaver and bones, {ហាន់} for a knife and vegetables."
+  scene: You're buying a whole chicken for a curry. There's a cleaver at the stall, and only a butter knife in your kitchen.
+  chunks: "កាប់ តូចៗ | ឲ្យ ផង"
+  find: "cut it up, cut into pieces, butcher, cleaver"
+
+- id: take-2000-riels-worth-of-curry-paste
+  km: យក គ្រឿង ពីរ ពាន់
+  en: I'll take 2,000 riel's worth of curry paste
+  ctx: 🛒 to the curry paste seller
+  dir: S
+  band: 4
+  since: 2026-12
+  after: take-5000-riels-worth
+  gloss: {យក: I'll take, គ្រឿង: curry paste}
+  note: "{គ្រឿង} is lemongrass and friends, already pounded."
+  scene: The stall sells pounded lemongrass and turmeric by the spoonful. You hold out two 1,000-riel bills.
+  chunks: "យក គ្រឿង | ពីរ ពាន់"
+  find: "kroeung, lemongrass, spice paste"
+
+- id: please-peel-the-garlic
+  km: ជួយ បក ខ្ទឹមស ផង
+  en: Please peel the garlic
+  ctx: 🍳 a friend, busy at the stove
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ជួយ: help, បក: peel, ផង: please}
+  note: "{បក} is peeling with your fingers. With a knife, it's {ចិត}."
+  scene: You're busy cutting up a fish. A friend is standing around, and the little white cloves still have their skins on.
+  chunks: "ជួយ បក | ខ្ទឹមស ផង"
+  find: "help in the kitchen, skin, cloves"
+
+- id: not-crying-its-the-onions
+  km: អត់ យំ ទេ, មក ពី ខ្ទឹមបារាំង!
+  en: I'm not crying, it's the onions!
+  ctx: 🔪 to a friend, in the kitchen
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អត់: "not", ទេ: "(not)", មក: comes, ពី: from}
+  note: "{មក ពី} is \"it comes from\": how people say what caused something."
+  scene: You're slicing things for dinner and tears are running down your cheeks. A friend walks in and looks worried.
+  chunks: "អត់ យំ ទេ, | មក ពី ខ្ទឹមបារាំង"
+  find: "onion, tears, cry"
+
+- id: do-i-cut-it-big-or-small-q
+  km: ហាន់ ធំៗ ឬ តូចៗ?
+  en: Do I cut it big or small?
+  ctx: 🔪 to the cook
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ហាន់: cut, ធំៗ: big, តូចៗ: small}
+  reply: តូចៗ បាន ហើយ | Small is fine
+  reply_by: them
+  scene: You've offered to help in a friend's kitchen, and now you have a knife, a board and a pile of carrots.
+  chunks: "ហាន់ ធំៗ | ឬ តូចៗ?"
+  find: "chop, slice, pieces, how should i cut it"
+
+- id: how-much-water-for-the-rice-q
+  km: ដាំ បាយ ដាក់ ទឹក ប៉ុណ្ណា?
+  en: How much water do I put in for the rice?
+  ctx: 🍚 to a friend who cooks
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដាំ: cook, បាយ: rice, ដាក់: put in}
+  note: "The usual answer is a finger: one joint of water above the rice."
+  scene: You're filling the cooker, and a friend looks over your shoulder. Yesterday it came out like porridge.
+  also: [how-much-do-i-put-in-q]
+  chunks: "ដាំ បាយ | ដាក់ ទឹក ប៉ុណ្ណា?"
+  find: "rice cooker, cook rice"
+
+- id: how-long-does-it-take-to-cook-q
+  km: យូរ ប៉ុណ្ណា ទើប ឆ្អិន?
+  en: How long does it take to cook?
+  ctx: 🍳 to a friend, teaching you
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ប៉ុណ្ណា: how, ទើប: (until), ឆ្អិន: cooked}
+  note: Don't expect minutes.
+  reply: ទាល់តែ ទន់ | Until it's soft
+  reply_by: them
+  scene: Your friend has just put the pot on the stove. You want to make this at home, and you're taking notes.
+  chunks: "យូរ ប៉ុណ្ណា | ទើប ឆ្អិន?"
+  find: "cooking time, how many minutes, recipe, boil"
+
+- id: turn-the-heat-down-a-little
+  km: បន្ថយ ភ្លើង បន្តិច
+  en: Turn the heat down a little
+  ctx: 🍳 a friend, at the stove
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {បន្ថយ: turn down, ភ្លើង: fire, បន្តិច: a little}
+  note: "{ភ្លើង} is fire, and also electricity. On a charcoal stove, you pull out a few coals."
+  scene: Your roommate is busy chopping, and the soup on the stove is about to come over the edge of the pot.
+  chunks: "បន្ថយ ភ្លើង | បន្តិច"
+  find: "lower the heat, simmer, boiling over, flame"
+
+- id: keep-pounding-not-fine-enough-yet
+  km: បុក ទៀត ទៅ, អត់ ទាន់ ម៉ដ្ឋ ទេ
+  en: Keep pounding, it's not fine enough yet
+  ctx: 🍳 the cook, checking your work
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {ទៀត: more, ទៅ: (go on), ទាន់: yet, ម៉ដ្ឋ: fine, ទេ: (not)}
+  note: "{ម៉ដ្ឋ} is fine and smooth. Your arm will think it's there long before the cook does."
+  find: "curry paste, mortar, pestle, grind, smooth"
+
+- id: keep-stirring-dont-stop
+  km: កូរ ទៀត ទៅ, កុំ ឈប់
+  en: Keep stirring, don't stop
+  ctx: 🍳 the cook, watching the pot
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ទៀត: more, ទៅ: (go on)}
+  scene: You're making a thick coconut sauce with a friend. The spoon in your friend's hand is getting slower and slower.
+  chunks: "កូរ ទៀត ទៅ, | កុំ ឈប់"
+  find: "stir, mix, burn"
+
+- id: add-a-little-more-salt
+  km: ថែម អំបិល បន្តិច ទៀត
+  en: Add a little more salt
+  ctx: 🥄 a friend, after a taste
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ថែម: add, បន្តិច: a little}
+  note: "Same for water when it gets too dry: {ថែម ទឹក បន្តិច}."
+  scene: You and a friend are cooking soup together. You try a spoonful, and it tastes like warm water.
+  also: [bland]
+  chunks: "ថែម អំបិល | បន្តិច ទៀត"
+  find: "season, seasoning, not salty enough"
+
+- id: taste-it-what-does-it-need-q
+  km: ភ្លក់ មើល, ខ្វះ អី?
+  en: Taste it. What does it need?
+  ctx: 🥄 the cook, holding out a spoon
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មើល: and see, ខ្វះ: (is) missing, អី: what}
+  note: "{ខ្វះ} is what's missing. {ខ្វះ ជូរ បន្តិច}: it could be a bit more sour."
+  reply: ឆ្ងាញ់ ហើយ, អត់ ខ្វះ អី ទេ | It tastes good now, it doesn't need anything
+  scene: Your soup is nearly done, but something isn't right. You hold out the spoon to a friend who knows how it should be.
+  also: [salty-enough-q, food-try-it]
+  find: "season, seasoning, missing, try the soup"
+
+- id: tastes-good-now-doesnt-need-anything
+  km: ឆ្ងាញ់ ហើយ, អត់ ខ្វះ អី ទេ
+  en: It tastes good now, it doesn't need anything
+  ctx: 🥄 a friend, giving back the spoon
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: taste-it-what-does-it-need-q
+  gloss: {ហើយ: (now), ខ្វះ: missing, អី: anything, ទេ: (not)}
+  chunks: "ឆ្ងាញ់ ហើយ, | អត់ ខ្វះ អី ទេ"
+  find: "just right, perfect, seasoning"
+
+- id: heat-it-up-first-then-eat-it
+  km: កម្តៅ សិន, ចាំ ញ៉ាំ
+  en: Heat it up first, then eat it
+  ctx: 🏠 your roommate, by the fridge
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កម្តៅ: heat up, ចាំ: then}
+  scene: Your roommate is standing at the open fridge with a spoon, about to start on last night's cold soup.
+  chunks: "កម្តៅ សិន, | ចាំ ញ៉ាំ"
+  find: "leftovers, reheat, warm up, microwave"
+
+- id: carrots-first-tomatoes-later
+  km: ដាក់ ការ៉ុត សិន, ប៉េងប៉ោះ ចាំ ដាក់ ក្រោយ
+  en: Put the carrots in first, and the tomatoes in later
+  ctx: 🍲 a friend, teaching you a soup
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ដាក់: [put in, put in], ចាំ: then, ក្រោយ: later}
+  find: "carrot, tomato, soup, recipe"
+
+- id: smell-it-can-we-still-eat-it-q
+  km: ហិត មើល, នៅ ញ៉ាំ បាន ទេ?
+  en: Smell it. Can we still eat it?
+  ctx: 🏠 your roommate, holding out a box
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហិត: smell, មើល: and see, នៅ: still, បាន: can, ទេ: "?"}
+  reply: បោះ ចោល ទៅ | Throw it out
+  scene: You found a box of curry at the back of the fridge, and nobody remembers making it. You hold it out to your roommate.
+  chunks: "ហិត មើល, | នៅ ញ៉ាំ | បាន ទេ?"
+  find: "leftovers, spoiled, gone bad, sniff, expired"
+
+- id: dont-eat-it-its-gone-bad
+  km: កុំ ញ៉ាំ, ផ្អូម ហើយ!
+  en: Don't eat it, it's gone bad!
+  ctx: 😖 your roommate, taking your plate
+  cue: 🍚 about yesterday's rice
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ផ្អូម: gone bad, ហើយ: (already)}
+  note: "{ផ្អូម} is only for cooked food. Fruit, milk and motos are {ខូច}."
+  scene: Your roommate has just picked up a spoon. The rice sat on the counter all night and has a sour smell.
+  chunks: "កុំ ញ៉ាំ, | ផ្អូម ហើយ!"
+  find: "spoiled, off, rotten, leftovers"
+
+- id: whats-this-made-of-q
+  km: អា នេះ ធ្វើ ពី អី?
+  en: What's this made of?
+  ctx: 🍽️ a guest, eyeing your cooking
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {អា: (this) one, នេះ: this, ធ្វើ: made, អី: what}
+  scene: A friend's mom hands you a green, wobbly cube on a banana leaf. You can't tell if it was once a plant or an animal.
+  also: [whats-in-it]
+  woman: same
+  chunks: "អា នេះ | ធ្វើ ពី អី?"
+  find: "ingredients, what is this food"
+
+- id: come-eat-at-my-place-on-saturday
+  km: ថ្ងៃ សៅរ៍ មក ញ៉ាំ បាយ ផ្ទះ ខ្ញុំ ណា
+  en: Come eat at my place on Saturday, OK?
+  ctx: 👋 a neighbor, at the gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាយ: (a meal), ផ្ទះ: house, ខ្ញុំ: my, ណា: "OK?"}
+  reply: បាន | OK, sure
+  chunks: "ថ្ងៃ សៅរ៍ | មក ញ៉ាំ បាយ | ផ្ទះ ខ្ញុំ ណា"
+  find: "invite, dinner, dinner party, have you over"
+
+- id: grilling-meat-tonight-come-over
+  km: យប់ នេះ អាំង សាច់ នៅ ផ្ទះ, មក លេង ណា!
+  en: We're grilling meat at home tonight, come over!
+  ctx: 👋 a neighbor, on a Friday
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {យប់: night, នេះ: this, អាំង: grill, លេង: visit, ណា: "OK?"}
+  scene: It's Friday afternoon. You've bought two kilos of beef and a bag of charcoal, and your neighbor is standing at the gate.
+  also: [come-over]
+  chunks: "យប់ នេះ | អាំង សាច់ នៅ ផ្ទះ, | មក លេង ណា!"
+  find: "barbecue, bbq, cookout, invite, party"
+
+- id: and-wheres-the-rice-q
+  km: ចុះ បាយ នៅ ណា?
+  en: And where's the rice?
+  ctx: 🍝 a guest, looking around your table
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ចុះ: "and…?", បាយ: rice, នៅ: (is) at, ណា: where}
+  note: "For many people it isn't a real meal without rice. It doesn't matter how much else is on the table."
+  reply: អត់ មាន បាយ ទេ | There's no rice
+  find: "foreign food, pasta, western food"
+
+- id: its-ok-if-you-dont-finish-it
+  km: ញ៉ាំ អត់ អស់ ក៏ អត់ អី ដែរ
+  en: It's OK if you don't finish it
+  ctx: 🍚 your host, watching you chew
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {អស់: all of it, ក៏: (even so), អី: (a problem), ដែរ: (softener)}
+  scene: Your guest has been chewing the same bite of blue cheese for a minute, and the plate is still full.
+  chunks: "ញ៉ាំ អត់ អស់ | ក៏ អត់ អី ដែរ"
+  find: "leave it, leftovers, don't have to eat it all"
+
+- id: just-made-this-brought-you-some
+  km: យក មក ជូន មីង ភ្លក់
+  en: I brought you some to try, auntie
+  ctx: 🏠 to an older neighbor, next door
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {យក: bring, មក: (here), ជូន: give (to elders), មីង: you (auntie), ភ្លក់: (to) taste}
+  scene: You're at the gate of the older woman next door with a covered bowl, still warm. You cooked far too much curry.
+  also: [little-something]
+  woman: same
+  chunks: "យក មក ជូន | មីង ភ្លក់"
+  find: "share food, neighbor, homemade"
+
+- id: did-the-doctor-tell-you-not-to-eat-it-q
+  km: ពេទ្យ ឲ្យ តម ហ្អេ?
+  en: Did the doctor tell you not to eat it?
+  ctx: 🍚 your host, after your second no
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {ពេទ្យ: doctor, ឲ្យ: tell (to), ហ្អេ: "?"}
+  reply: ខ្ញុំ កើត ទឹក នោម ផ្អែម | I have diabetes
+  find: "diet, doctor's orders, forbidden food, diabetic"
+
+- id: tried-making-it-not-as-good-as-yours
+  km: អត់ ឆ្ងាញ់ ដូច មីង ធ្វើ ទេ
+  en: It's not as good as yours, auntie
+  ctx: 🏠 to the neighbor who taught you
+  dir: S
+  band: 4
+  since: 2026-12
+  after: teach-me-cook
+  gloss: {អត់: not, ដូច: like, មីង: you (auntie), ធ្វើ: make (it), ទេ: (not)}
+  scene: The older neighbor who taught you her soup asks how it turned out. You followed every step. Almost.
+  woman: same
+  chunks: "អត់ ឆ្ងាញ់ | ដូច មីង ធ្វើ ទេ"
+  find: "recipe, compliment, cooking lesson"
+
+- id: give-the-bowl-back-another-day
+  km: ចាន, ចាំ ឲ្យ វិញ ថ្ងៃ ក្រោយ ក៏ បាន
+  en: You can give the bowl back another day
+  ctx: 🏠 a neighbor, handing you food
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  gloss: {ចាន: bowl, ចាំ: (then), ក្រោយ: another, ក៏: (also), បាន: is fine}
+  note: Bring it back with something in it, and the bowls will keep coming.
+  reply: បាទ អរគុណ | Yes, thank you
+  find: "return the bowl, plate, dish, container"
+
+- id: youre-always-bringing-me-food
+  km: មីង ចេះ តែ យក ម្ហូប មក ឲ្យ ខ្ញុំ!
+  en: You're always bringing me food, auntie!
+  ctx: 🏠 to an older neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មីង: you (auntie), ចេះ: (always), តែ: (only), យក: bring, ម្ហូប: food, មក: (here), ឲ្យ: to}
+  note: "{ចេះ តែ} is for something that happens again and again. Say it with a smile, and it's a thank-you."
+  scene: It's the third bowl from the same older neighbor this week. That's so kind, and a little embarrassing.
+  woman: same
+  chunks: "មីង ចេះ តែ | យក ម្ហូប មក | ឲ្យ ខ្ញុំ!"
+  find: "generous, too kind, sharing food"
+
+- id: open-the-pots-and-look-q
+  km: សុំ បើក ឆ្នាំង មើល បាន ទេ?
+  en: Can I open the pots and look?
+  ctx: 🍲 to a cook at a stall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I, មើល: (and) look, បាន: can, ទេ: "?"}
+  note: At a stall with a row of pots, the pots are the menu. Lifting the lids is what everybody does.
+  scene: The cook rattles off everything she has today, and you don't catch a single name. The lids are all still on.
+  also: [what-have-you-got]
+  chunks: "សុំ បើក ឆ្នាំង មើល | បាន ទេ?"
+  find: "lift the lid, see the food, no menu, what is there"
+  woman: same
+
+- id: is-there-meat-in-this-soup-q
+  km: សម្ល នេះ មាន សាច់ ទេ?
+  en: Is there meat in this soup?
+  ctx: 🍲 to a cook at a stall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សម្ល: soup, នេះ: this, មាន: is there, ទេ: "?"}
+  note: "The broth itself is often made with pork bones, so ask about that too: {ឆ្អឹង} is bone."
+  scene: You're a vegetarian, and the cook is about to ladle something green out of a big pot for you.
+  also: [whats-in-it, dont-eat-meat, no-meat-please]
+  chunks: "សម្ល នេះ | មាន សាច់ ទេ?"
+  find: "vegetarian, vegan, pork, does this have meat"
+
+- id: stir-fry-just-vegetables-q
+  km: ឆា តែ បន្លែ បាន ទេ?
+  en: Can you stir-fry just vegetables?
+  ctx: 🥬 to a cook at a stall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ឆា: stir-fry, តែ: only, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  reply_by: them
+  scene: Everything the cook has ready has pork in it. But there's a basket of cabbage and carrots beside her pan.
+  also: [no-meat-please, dont-eat-meat, veg-food-q]
+  chunks: "ឆា តែ បន្លែ | បាន ទេ?"
+  find: "vegetarian, vegan, without meat, veggies"
+  woman: same
+
+- id: put-the-chili-on-the-side
+  km: ម្ទេស ដាក់ ផ្សេង ណា
+  en: Put the chili on the side, OK?
+  ctx: 🌶️ to the cook
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដាក់: put, ផ្សេង: separately, ណា: "OK?"}
+  note: "{ផ្សេង} is other or separate. It works for sauce, ice and sugar as well."
+  scene: The cook reaches for the red stuff. You like it hot, but you want to decide how hot, not cry into your noodles.
+  also: [no-chili, little-spicy]
+  chunks: "ម្ទេស | ដាក់ ផ្សេង ណា"
+  find: "separate, spicy, sauce"
+  woman: same
+
+- id: water-in-this-bottle-q
+  km: សុំ ទឹក ដាក់ ដប នេះ បាន ទេ?
+  en: Can I get some water in this bottle?
+  ctx: 🥤 to the café staff
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: may I have, ដាក់: (to) put in, នេះ: this, បាន: can, ទេ: "?"}
+  note: Many cafés and guesthouses fill it for free or for very little.
+  scene: You're leaving the café, with a long hot ride ahead. You hold up your empty flask and look at the big blue jug.
+  chunks: "សុំ ទឹក | ដាក់ ដប នេះ | បាន ទេ?"
+  find: "refill, fill up my bottle, drinking water"
+
+- id: doctor-told-me-no-sugar
+  km: ពេទ្យ ឲ្យ ខ្ញុំ តម ស្ករ
+  en: The doctor told me not to eat sugar
+  ctx: 🍚 to your host, after dinner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ពេទ្យ: doctor, ឲ្យ: told}
+  note: "{តម} is staying off a food for your health. Hosts usually understand it better than a plain no."
+  scene: Your host has made three desserts for you and can't understand why you're only looking at them.
+  also: [i-have-diabetes]
+  chunks: "ពេទ្យ ឲ្យ ខ្ញុំ | តម ស្ករ"
+  find: "diabetes, diet, sweets, cant eat sweet things"
+
+- id: eat-eggs-but-not-meat
+  km: ខ្ញុំ ញ៉ាំ ពងមាន់ តែ អត់ ញ៉ាំ សាច់ ទេ
+  en: I eat eggs, but I don't eat meat
+  ctx: 🍳 to the cook
+  dir: S
+  band: 4
+  since: 2026-12
+  after: dont-eat-meat
+  gloss: {តែ: but, អត់: not, ទេ: (not)}
+  scene: You've told the cook you're a vegetarian. Now she's holding up a brown egg and looking at you.
+  chunks: "ខ្ញុំ ញ៉ាំ ពងមាន់ | តែ អត់ ញ៉ាំ សាច់ ទេ"
+  find: "vegetarian, diet"
+  woman: same
+
+- id: only-a-little-meat-in-it
+  km: មាន សាច់ តែ បន្តិច ទេ!
+  en: There's only a little meat in it!
+  ctx: 🍜 cook, surprised at you
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  after: dont-eat-meat
+  gloss: {មាន: there is, តែ: only, ទេ: (only that)}
+  note: To the cook, a few bits of pork are just there for the taste.
+  reply: ខ្ញុំ អត់ ញ៉ាំ សាច់ ទេ | I don't eat meat
+  find: "bits of pork, just a bit"

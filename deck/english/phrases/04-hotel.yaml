@@ -1,0 +1,2612 @@
+# Hotel: guesthouse and hotel staff with foreign guests.
+# Greetings and thanks live in 01-basics; prices, paying and change in
+# 02-numbers; the time and "where is…" in 12-time-places.
+
+# --- band 1: check-in
+
+- id: en-hotel-welcome
+  heading: ភ្ញៀវមកដល់
+  en: Welcome!
+  km: សូមស្វាគមន៍!
+  ctx: 🏨 ភ្ញៀវមកដល់
+  dir: S
+  band: 1
+  spk: f
+  note: ពេលភ្ញៀវថា {Thank you} ឆ្លើយថា {You're welcome} មិនមែន {Welcome} ទេ
+  scene: ភ្ញៀវថ្មីអូសវ៉ាលីចូលមកដល់អូតែលអ្នក។ អ្នកទទួលគាត់ដោយស្នាមញញឹម។
+  also: [en-hello, en-good-morning, en-good-afternoon, en-good-evening]
+  find: greeting, arrive, ទទួលភ្ញៀវ, ស្វាគមន៍, អញ្ជើញចូល
+  art: youre-back
+
+- id: en-hotel-room-tonight
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Do you have a room for tonight?
+  km: យប់នេះមានបន្ទប់ទំនេរទេ?
+  ctx: 🏨 ភ្ញៀវដើរចូល
+  dir: L
+  band: 1
+  spk: m
+  note: បើអត់មានបន្ទប់ ប្រាប់ថា {Sorry, we're full tonight}
+  reply: Yes, how many nights? | មាន ស្នាក់ប៉ុន្មានយប់?
+  find: vacancy, available, any rooms, បន្ទប់ទំនេរ, នៅមានបន្ទប់, រកបន្ទប់, book a room
+
+- id: en-hotel-reservation
+  heading: ភ្ញៀវមកដល់
+  en: Do you have a reservation?
+  km: បានកក់បន្ទប់ទុកទេ?
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: សួរថា {Do you have a booking?} ក៏បាន ន័យដូចគ្នា
+  reply: Yes, I booked online | កក់ហើយ តាមអនឡាញ
+  reply_by: them
+  scene: ភ្ញៀវម្នាក់អូសវ៉ាលីមកដល់តុអ្នក។ យប់នេះបន្ទប់ជិតពេញហើយ។
+  also: [en-hotel-your-name]
+  find: booking, booked, reserve, កក់ទុក, កក់បន្ទប់, កក់មុន, book a room
+
+- id: en-hotel-nights
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: How many nights?
+  km: ស្នាក់ប៉ុន្មានយប់?
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: កុំភ្លេចសំឡេង s ចុងពាក្យ {nights}
+  reply: Three nights | បីយប់
+  reply_by: them
+  scene: ភ្ញៀវយកបន្ទប់ តែអត់ប្រាប់ថាទៅវិញថ្ងៃណា។ អ្នកត្រូវគិតលុយសរុប។
+  also: [en-how-long-staying]
+  find: how long, stay, days, ប៉ុន្មានថ្ងៃ, នៅយូរទេ, ស្នាក់នៅ
+
+- id: en-hotel-people
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: How many people?
+  km: ប៉ុន្មាននាក់?
+  gloss: Just = តែ
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: LS
+  band: 1
+  same: [en-food-how-many]
+  spk: m
+  note: អាចឮថា {Two adults and one child} គឺមនុស្សធំពីរនាក់ និងក្មេងម្នាក់
+  reply: Just me | ខ្ញុំម្នាក់ឯង
+  reply_by: them
+  scene: មានគេតេមកសុំបន្ទប់។ អ្នកអត់ដឹងថាត្រូវឲ្យបន្ទប់តូច ឬធំ។
+  also: [en-hotel-one-bed-or-two]
+  find: guests, persons, how many of you, មកប៉ុន្មាននាក់, មានគ្នាប៉ុន្មាន
+
+- id: en-hotel-fan-or-ac
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Fan room or AC room?
+  km: យកបន្ទប់កង្ហារ ឬម៉ាស៊ីនត្រជាក់?
+  ctx: 🏨 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: f
+  note: ភ្ញៀវខ្លះនិយាយថា {air-con}
+  reply: AC, please | ម៉ាស៊ីនត្រជាក់
+  reply_by: them
+  scene: ភ្ញៀវសុំបន្ទប់មួយ។ បន្ទប់ 10 ដុល្លារក្តៅបន្តិច បន្ទប់ 15 ដុល្លារត្រជាក់ល្អ។
+  find: air conditioner, aircon, room type, បន្ទប់ធម្មតា, បន្ទប់ត្រជាក់, មុខបន្ទប់
+
+- id: en-hotel-price-night
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: It's $15 a night
+  km: មួយយប់ដប់ប្រាំដុល្លារ
+  ctx: 🏨 ភ្ញៀវសួរតម្លៃ
+  dir: LS
+  band: 1
+  spk: f
+  note: អូសសំឡេងខាងចុង {fifteen} បន្តិច កុំឲ្យភ្ញៀវច្រឡំជា {fifty} គឺហាសិប
+  find: price, cost, room rate, per night, តម្លៃបន្ទប់, មួយយប់ប៉ុន្មាន
+
+- id: en-hotel-passport
+  heading: ភ្ញៀវមកដល់
+  en: Can I see your passport, please?
+  km: សុំមើលលិខិតឆ្លងដែនបន្តិច
+  ctx: 🏨 ពេលចុះឈ្មោះ
+  dir: LS
+  band: 1
+  spk: m
+  note: ភ្ញៀវខ្លះបារម្ភបាត់។ ប្រាប់គាត់ថា {I'll give it right back} គឺឲ្យវិញភ្លាម
+  scene: ភ្ញៀវថ្មីមកយកបន្ទប់។ មុនឲ្យសោ អ្នកត្រូវថតចម្លងឯកសារគាត់។
+  find: ID, check-in, document, ប៉ាស្ព័រ, លិខិតឆ្លងដែន, ចុះឈ្មោះ, ឯកសារ
+
+- id: en-hotel-here-key
+  heading: នាំទៅបន្ទប់
+  en: Here's your key
+  km: នេះសោបន្ទប់
+  ctx: 🏨 ចុះឈ្មោះរួចហើយ
+  dir: S
+  band: 1
+  spk: f
+  note: និយាយពេលហុចសោឲ្យ។ បើជាកាតបើកទ្វារ ប្រាប់ថា {Here's your key card}
+  scene: ភ្ញៀវចុះឈ្មោះ ហើយបង់លុយរួច។ គាត់ចង់ឡើងទៅសម្រាកហើយ។
+  also: [en-hotel-room-number, en-hotel-this-way]
+  find: key card, room key, check-in, សោបន្ទប់, កាតបើកទ្វារ, ឲ្យសោ
+
+- id: en-hotel-wifi-password
+  heading: ភ្ញៀវត្រូវការអី
+  en: What's the Wi-Fi password?
+  km: លេខសម្ងាត់វ៉ាយហ្វាយអីគេ?
+  gloss: the Wi-Fi = វ៉ាយហ្វាយ
+  ctx: 📱 កាន់ទូរស័ព្ទសួរ
+  topic: everyone
+  dir: LS
+  band: 1
+  find: wifi, internet, code, អ៊ីនធឺណិត, លេខកូដ, ប៉ាសវើត
+  spk: m
+  scene: បុគ្គលិកហាងកាហ្វេសួរថាត្រូវការអីទៀតទេ។ អ្នកចង់ឆាតទៅផ្ទះ តែអ៊ីនធឺណិតទូរស័ព្ទអស់ហើយ។
+  note: អាចឮ {Do you have Wi-Fi?} គឺសួរថានៅនេះមានវ៉ាយហ្វាយទេ
+  reply: The password is on the card | លេខសម្ងាត់នៅលើកាត
+
+# --- band 2: the stay
+
+- id: en-hotel-under-name
+  heading: ភ្ញៀវមកដល់
+  en: Under what name?
+  km: កក់ឈ្មោះអ្នកណា?
+  gloss: under = តាម
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចប្រកបឈ្មោះម្តងមួយតួអក្សរ
+  scene: ភ្ញៀវថាមិត្តគាត់ជាអ្នកកក់បន្ទប់ឲ្យ។ អ្នករកឈ្មោះគាត់ក្នុងបញ្ជីអត់ឃើញទេ។
+  find: booking, reservation, whose name, ឈ្មោះអ្នកកក់, ក្នុងឈ្មោះ, បញ្ជីឈ្មោះ
+
+- id: en-hotel-password-card
+  heading: ភ្ញៀវត្រូវការអី
+  en: The password is on the card
+  km: លេខសម្ងាត់នៅលើកាត
+  gloss: the password = លេខសម្ងាត់ | the card = កាត
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគាត់វាយអត់ត្រូវ ជួយគាត់ថា {Let me type it for you} គឺចាំខ្ញុំវាយឲ្យ
+  topic: everyone
+  find: wifi, internet, code, វ៉ាយហ្វាយ, អ៊ីនធឺណិត, លេខកូដ
+
+- id: en-hotel-room-number
+  heading: នាំទៅបន្ទប់
+  en: Your room is number 12
+  km: បន្ទប់របស់អ្នកលេខ 12
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើចង់ប្រាប់ជាន់ និយាយថា {upstairs} ឬ {downstairs} ងាយជាង។ {first floor} អ្នកខ្លះគិតថាជាន់ផ្ទាល់ដី អ្នកខ្លះគិតថាជាន់ទីមួយ
+  find: which room, floor, key, លេខបន្ទប់, បន្ទប់ណា, ជាន់ទីប៉ុន្មាន
+
+- id: en-hotel-check-out
+  heading: ចេញពីបន្ទប់
+  en: Check-out is at noon
+  km: ត្រូវចេញពីបន្ទប់នៅម៉ោងដប់ពីរថ្ងៃត្រង់
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{noon} គឺដប់ពីរថ្ងៃត្រង់ ចំណែក {midnight} គឺដប់ពីរយប់"
+  find: checkout, leave, twelve, ឆេកអៅ, ម៉ោងចេញ, ប្រគល់បន្ទប់
+
+- id: en-hotel-breakfast
+  heading: បាយព្រឹក
+  en: Breakfast is from 7 to 10
+  km: បាយព្រឹកពីម៉ោងប្រាំពីរដល់ម៉ោងដប់
+  gloss: to = ដល់
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{from} {to} គឺពីម៉ោងណាដល់ម៉ោងណា ដូចជា {The pool is open from 8 to 6} គឺម៉ោងបើកអាងហែលទឹក"
+  find: morning, food, time, អាហារពេលព្រឹក, ញ៉ាំព្រឹក, ម៉ោងបាយ
+
+- id: en-hotel-see-room
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Can I see the room first?
+  km: សុំមើលបន្ទប់សិនបានទេ?
+  gloss: first = សិន | the room = បន្ទប់
+  ctx: 🏨 ភ្ញៀវមិនទាន់សម្រេចចិត្ត
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវសុំមើលមុនបង់លុយ ជារឿងធម្មតា មិនមែនគាត់អត់ទុកចិត្តទេ
+  reply: Sure, follow me | បាន តាមខ្ញុំមក
+  find: look, show me, before, មើលបន្ទប់, មើលមុន, សាកមើល
+
+- id: en-hotel-leave-bag
+  heading: ចេញពីបន្ទប់
+  en: Can I leave my bag here?
+  km: ផ្ញើឥវ៉ាន់នៅនេះបានទេ?
+  ctx: 🏨 ថ្ងៃចុងក្រោយ
+  dir: L
+  band: 2
+  spk: m
+  note: "{leave} ត្រង់នេះគឺទុក មិនមែនចាកចេញទេ"
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: luggage, storage, suitcase, keep, វ៉ាលី, ទុកឥវ៉ាន់, ផ្ញើកាបូប
+
+- id: en-hotel-ac-broken
+  heading: បន្ទប់មានបញ្ហា
+  en: The AC isn't working
+  km: ម៉ាស៊ីនត្រជាក់អត់ដើរទេ
+  gloss: the AC = ម៉ាស៊ីនត្រជាក់
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 2
+  find: air conditioner, aircon, broken, hot, ខូចម៉ាស៊ីន, ម៉ាស៊ីនត្រជាក់ខូច, អត់ត្រជាក់
+  spk: f
+  note: "{isn't working} គឺខូច ប្រើជាមួយរបស់អីក៏បាន ដូចជា {The light isn't working} ភ្លើងអត់ឆេះ"
+  reply: I'm so sorry. I'll send someone now | សុំទោសណាស់ ខ្ញុំឲ្យគេទៅមើលឥឡូវហ្នឹង
+
+- id: en-hotel-fix-it
+  heading: បន្ទប់មានបញ្ហា
+  en: I'll fix it right away
+  km: ខ្ញុំជួសឲ្យឥឡូវហ្នឹង
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: បើអ្នកធ្វើខ្លួនឯងអត់បាន ប្រាប់ថា {I'll send someone} គឺឲ្យគេទៅមើល
+  scene: ភ្ញៀវថាភ្លើងបន្ទប់ទឹកអត់ឆេះ។ អ្នកចេះដូរ ហើយមានអំពូលថ្មីនៅដៃស្រាប់។
+  also: [en-sorry]
+  find: repair, broken, now, ជួសជុល, ខូច, ធ្វើឲ្យភ្លាម
+
+- id: en-hotel-towel
+  heading: ភ្ញៀវត្រូវការអី
+  en: Can I get another towel?
+  km: សុំកន្សែងមួយទៀតបានទេ?
+  gloss: bring = យកទៅឲ្យ
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{Can I get} គឺសុំ។ អាចឮ {Can I get some water?} ឬ {Can I get a blanket?}"
+  reply: Sure, I'll bring one | បាន ចាំខ្ញុំយកទៅឲ្យ
+  find: towels, bath, shower, កន្សែងងូតទឹក, កន្សែងពោះគោ, សុំថែម
+
+- id: en-hotel-one-more-night
+  heading: ចេញពីបន្ទប់
+  en: Can I stay one more night?
+  km: ស្នាក់មួយយប់ទៀតបានទេ?
+  ctx: 🏨 ភ្ញៀវចូលចិត្តកន្លែងនេះ
+  dir: L
+  band: 2
+  spk: f
+  note: មើលបញ្ជីសិន។ បើបន្ទប់ហ្នឹងមានគេកក់ហើយ ប្រាប់ថា {You'll need to change rooms}
+  reply: Sure, same room | បាន បន្ទប់ដដែល
+  find: extend, longer, extra night, ស្នាក់បន្ត, នៅថែម, បន្ថែមមួយយប់
+
+# --- band 3: laundry, housekeeping, problems, house rules
+
+- id: en-hotel-laundry
+  heading: បោកខោអាវ
+  en: Do you need laundry service?
+  km: ត្រូវការបោកខោអាវទេ?
+  ctx: 🏨 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រាប់ថ្ងៃយកវិញផង៖ {It'll be ready tomorrow} គឺស្អែករួច
+  scene: ភ្ញៀវកាន់ថង់ខោអាវប្រឡាក់មួយថង់ធំ ដើររកមើលជុំវិញ។ អូតែលអ្នកមានម៉ាស៊ីនបោក។
+  also: [en-need-help]
+  find: wash, clothes, washing, បោកអ៊ុត, អ៊ុតខោអាវ, ខោអាវប្រឡាក់
+  art: wash-my-clothes
+
+- id: en-hotel-laundry-price
+  heading: បោកខោអាវ
+  en: Laundry is $1 a kilo
+  km: បោកខោអាវមួយគីឡូមួយដុល្លារ
+  ctx: 🏨 ភ្ញៀវសួរតម្លៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគិតតាមចំនួនអាវ ប្តូរខាងចុងជា {$1 a shirt} គឺមួយអាវ មួយដុល្លារ
+  find: wash, clothes, how much, តម្លៃបោកខោអាវ, បោកអ៊ុត, ថ្លឹងគីឡូ
+
+- id: en-hotel-clean-room
+  heading: សម្អាតបន្ទប់
+  en: Should I clean your room?
+  km: ចង់ឲ្យខ្ញុំសម្អាតបន្ទប់ទេ?
+  gloss: Should I = ឲ្យខ្ញុំ
+  ctx: 🏨 គោះទ្វារបន្ទប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: បើមានស្លាក {Do not disturb} នៅមាត់ទ្វារ កុំគោះទ្វារ
+  reply: Not today, thanks | ថ្ងៃនេះអត់ទេ អរគុណ
+  reply_by: them
+  scene: អ្នកជួបភ្ញៀវមុខបន្ទប់គាត់។ គាត់ស្នាក់ពីរយប់ហើយ អត់ទាន់មានអ្នកណាបោសឲ្យទេ។
+  also: [en-hotel-clean-room-now]
+  find: housekeeping, make up the room, tidy, បោសបន្ទប់, រៀបបន្ទប់, សម្អាត
+
+- id: en-hotel-hot-water
+  heading: បន្ទប់មានបញ្ហា
+  en: There's no hot water
+  km: អត់មានទឹកក្តៅទេ
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវខ្លះអត់ដឹងថាត្រូវបើកម៉ាស៊ីនទឹកក្តៅសិន។ បើទើបបើក ប្រាប់ថា {Please wait ten minutes}
+  reply: I'm sorry. Let me check | សុំទោស ចាំខ្ញុំមើលសិន
+  find: shower, cold water, heater, ងូតទឹក, ទឹកត្រជាក់, ម៉ាស៊ីនទឹកក្តៅ
+
+- id: en-hotel-full
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Sorry, we're full tonight
+  km: សុំទោស យប់នេះបន្ទប់ពេញហើយ
+  ctx: 🏨 ភ្ញៀវថ្មីដើរចូល
+  dir: S
+  band: 3
+  spk: m
+  note: បើស្គាល់កន្លែងផ្សេង ប្រាប់ភ្ញៀវផង៖ {There's another hotel near here}
+  scene: ម៉ោងប្រាំបីយប់ ភ្ញៀវថ្មីចូលមកសុំបន្ទប់មួយ។ គ្រប់បន្ទប់សុទ្ធតែមានភ្ញៀវហើយ។
+  also: [en-fully-booked-today]
+  find: "no rooms, no vacancy, fully booked, អស់បន្ទប់, អត់មានបន្ទប់, ពេញអស់, no rooms available, អត់មានបន្ទប់ទំនេរ"
+  art: rooms-are-all-full
+
+- id: en-hotel-no-smoking
+  heading: ច្បាប់ និងពេលយប់
+  en: Please don't smoke in the room
+  km: សុំកុំជក់បារីក្នុងបន្ទប់
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រាប់កន្លែងជក់បានផង៖ {You can smoke outside} គឺជក់នៅខាងក្រៅបាន
+  scene: អ្នកដើរកាត់មុខបន្ទប់ភ្ញៀវ ធុំក្លិនផ្សែងចេញមក។ គាត់បើកទ្វារ ដៃនៅកាន់ដែកកេះ។
+  also: [en-bar-no-smoking]
+  find: no smoking, cigarette, rule, ហាមជក់បារី, បារី, ផ្សែង
+
+- id: en-hotel-quiet
+  heading: ច្បាប់ និងពេលយប់
+  en: Please keep the noise down after 10
+  km: ក្រោយម៉ោងដប់យប់ សុំកុំឲ្យឮខ្លាំងណា
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើភ្ញៀវកំពុងឡូឡា និយាយថា {Could you keep it down, please?} គឺសុំកុំឲ្យឮខ្លាំង
+  scene: ម៉ោងដប់មួយយប់ ភ្ញៀវមួយក្រុមសើចលេងខ្លាំងៗមុខបន្ទប់។ បន្ទប់ក្បែរនោះ គេគេងអត់លក់។
+  find: keep quiet, noise, loud, night, rule, កុំរំខាន, កុំឡូឡា, សំឡេងខ្លាំង, សំឡេងរំខាន
+
+- id: en-hotel-how-much-night
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: How much for one night?
+  km: មួយយប់ថ្លៃប៉ុន្មាន?
+  ctx: 🏨 ភ្ញៀវដើរចូល
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចសួរបន្តថា {Do you have anything cheaper?} គឺចង់បានបន្ទប់ថោកជាងនេះ
+  reply: It's $15 a night | មួយយប់ដប់ប្រាំដុល្លារ
+  find: price, cost, room rate, តម្លៃបន្ទប់, ប៉ុន្មានលុយ
+  since: 2026-12
+
+- id: en-hotel-your-name
+  heading: ភ្ញៀវមកដល់
+  en: Can I have your name, please?
+  km: សុំសួរឈ្មោះបន្តិច
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: គួរសមជាង {What's your name?}។ បើស្តាប់ឈ្មោះអត់ទាន់ សួរថា {How do you spell that?}
+  reply: It's Anna Miller | ខ្ញុំឈ្មោះ Anna Miller
+  reply_by: them
+  scene: ភ្ញៀវមកដល់ ហើយថាកក់បន្ទប់ទុកហើយ។ អ្នកបើកមើលបញ្ជី។
+  also: [en-hotel-under-name, en-whats-your-name]
+  find: what's your name, booking, ឈ្មោះអី, ឈ្មោះអ្នកណា
+  since: 2026-12
+  art: whats-your-name
+
+- id: en-hotel-one-bed-or-two
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: One bed or two?
+  km: យកគ្រែមួយ ឬពីរ?
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: "{double} គឺគ្រែធំមួយ {twin} គឺគ្រែតូចពីរ។ ភ្ញៀវខ្លះច្រឡំពាក្យទាំងពីរនេះ សួរបែបនេះច្បាស់ជាង"
+  reply: Two, please | យកពីរ
+  reply_by: them
+  scene: ភ្ញៀវពីរនាក់សុំបន្ទប់មួយ។ អ្នកមិនដឹងថាគេគេងជាមួយគ្នា ឬដាច់គ្នា។
+  find: double, twin, single, គ្រែធំ, គ្រែពីរ
+  since: 2026-12
+
+- id: en-hotel-this-way
+  heading: នាំទៅបន្ទប់
+  en: This way, please
+  km: អញ្ជើញមកខាងនេះ
+  ctx: 🏨 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: និយាយពេលដើរនាំមុខ។ កុំភ្លេចសំឡេង s ចុងពាក្យ {this}
+  scene: ភ្ញៀវទទួលសោហើយ តែអត់ដឹងបន្ទប់នៅខាងណា។ អ្នកនាំគាត់ទៅ។
+  also: [en-tour-follow-me, en-hotel-show-you-to-room]
+  find: follow me, come with me, តាមខ្ញុំ, ផ្លូវនេះ
+  since: 2026-12
+  art: this-way
+
+- id: en-hotel-help-with-bags
+  heading: នាំទៅបន្ទប់
+  en: Can I help with your bags?
+  km: ឲ្យខ្ញុំជួយយួរឥវ៉ាន់ទេ?
+  ctx: 🏨 ភ្ញៀវទើបមកដល់
+  dir: S
+  band: 2
+  chunks: Can I help | with your bags?
+  spk: m
+  note: សួរសិន ចាំយក ព្រោះភ្ញៀវខ្លះចង់កាន់ខ្លួនឯង។ កុំភ្លេចសំឡេង s ចុងពាក្យ {bags}
+  reply: Yes, please | បាទ/ចាស ជួយផង
+  reply_by: them
+  scene: ភ្ញៀវចុះពីតុកតុក មានវ៉ាលីធំ ហើយបន្ទប់គាត់នៅជាន់ទីបី។
+  also: [en-i-can-help]
+  find: luggage, suitcase, carry, porter, វ៉ាលី, លើកឥវ៉ាន់
+  since: 2026-12
+
+- id: en-hotel-room-not-ready
+  heading: ភ្ញៀវមកដល់
+  en: Your room isn't ready yet
+  km: បន្ទប់អត់ទាន់រួចទេ
+  gloss: yet = នៅឡើយ
+  ctx: 🏨 ភ្ញៀវមកដល់ព្រលឹម
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយ {Sorry} ពីមុខ។ ពេលរួចហើយ ប្រាប់ថា {Your room is ready} កុំភ្លេចពាក្យ {is}
+  scene: ភ្ញៀវមកដល់ម៉ោងប្រាំពីរព្រឹក សុំសោ។ គេកំពុងតែសម្អាតនៅឡើយ។
+  also: [en-wait-a-moment, en-hotel-cleaning-it-now]
+  find: early check-in, wait, cleaning, ចាំបន្ទប់, មិនទាន់រួច
+  since: 2026-12
+
+- id: en-hotel-leave-bags-here
+  heading: ចេញពីបន្ទប់
+  en: You can leave your bags here
+  km: ផ្ញើឥវ៉ាន់នៅនេះបាន
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: "\"ផ្ញើឥវ៉ាន់\" ត្រង់នេះត្រូវប្រើ {leave} កុំប្រើ {send} ព្រោះ {send} គឺផ្ញើទៅកន្លែងផ្សេង"
+  scene: ភ្ញៀវចេញពីបន្ទប់ហើយ កាន់វ៉ាលីធំៗពីរ។ ឡានគាត់ចេញម៉ោងប្រាំល្ងាច។
+  find: luggage, storage, suitcase, វ៉ាលី, ទុកឥវ៉ាន់
+  since: 2026-12
+
+- id: en-hotel-wifi-not-working
+  heading: បន្ទប់មានបញ្ហា
+  en: The Wi-Fi isn't working
+  km: វ៉ាយហ្វាយអត់ដើរទេ
+  gloss: the Wi-Fi = វ៉ាយហ្វាយ
+  ctx: 🏨 ភ្ញៀវកាន់ទូរស័ព្ទ
+  dir: L
+  band: 2
+  spk: m
+  note: ឬគេថា {The Wi-Fi is so slow} គឺវ៉ាយហ្វាយយឺតណាស់
+  reply: I'm sorry. Let me check | សុំទោស ចាំខ្ញុំមើលសិន
+  find: internet, slow, broken, អ៊ីនធឺណិត, ខូច, អ៊ីនធឺណិតយឺត
+  since: 2026-12
+
+- id: en-hotel-send-someone
+  heading: បន្ទប់មានបញ្ហា
+  en: I'll send someone now
+  km: ខ្ញុំឲ្យគេទៅមើលឥឡូវហ្នឹង
+  ctx: 📱 ភ្ញៀវតេពីបន្ទប់
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយ {I'm so sorry} ពីមុខសិន
+  scene: ភ្ញៀវតេមកថាម៉ាស៊ីនត្រជាក់ស្រក់ទឹក។ អ្នកនៅតុម្នាក់ឯង ចេញទៅអត់បាន។
+  also: [en-sorry]
+  find: fix, repair, technician, ជាង, ជួសជុល
+  since: 2026-12
+
+- id: en-hotel-what-time-breakfast
+  heading: បាយព្រឹក
+  en: What time is breakfast?
+  km: បាយព្រឹកម៉ោងប៉ុន្មាន?
+  gloss: to = ដល់
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: From seven to ten | ពីម៉ោងប្រាំពីរដល់ម៉ោងដប់
+  find: morning, food, អាហារពេលព្រឹក, ញ៉ាំពេលព្រឹក
+  since: 2026-12
+
+- id: en-hotel-breakfast-included
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Is breakfast included?
+  km: តម្លៃនេះគិតទាំងបាយព្រឹកទេ?
+  gloss: Is = តើ
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: បើអត់គិតបញ្ចូលទេ ប្រាប់តម្លៃ៖ {No, it's $5 extra}
+  reply: Yes, it's included | បាទ/ចាស គិតបញ្ចូលហើយ
+  find: free breakfast, extra, អាហារពេលព្រឹក, បាយព្រឹកហ្វ្រី
+  since: 2026-12
+
+- id: en-hotel-what-room-number
+  heading: ភ្ញៀវត្រូវការអី
+  en: What's your room number?
+  km: បន្ទប់លេខប៉ុន្មាន?
+  gloss: What's = អី | oh = សូន្យ
+  ctx: 🏨 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: លេខ {304} គេច្រើនអានមួយតួៗថា {three oh four}
+  reply: Three oh four | បីរយបួន
+  reply_by: them
+  scene: ភ្ញៀវចុះមកញ៉ាំអាហារព្រឹក។ អ្នកត្រូវគូសក្នុងបញ្ជី។
+  find: which room, បន្ទប់ណា, លេខបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-more-toilet-paper
+  heading: ភ្ញៀវត្រូវការអី
+  en: Can we get more toilet paper?
+  km: សុំក្រដាសអនាម័យថែមបានទេ?
+  gloss: bring = យកទៅឲ្យ
+  ctx: 🏨 ភ្ញៀវសុំ
+  dir: L
+  band: 2
+  spk: f
+  note: អាចឮពាក្យផ្សេងជំនួស៖ {soap} សាប៊ូ {water} ទឹក {pillows} ខ្នើយ {blankets} ភួយ
+  reply: Sure, I'll bring it now | បាន ខ្ញុំយកទៅឲ្យឥឡូវហ្នឹង
+  find: tissue, soap, toilet roll, ក្រដាសបង្គន់, ក្រដាសជូតមាត់, សាប៊ូ
+  since: 2026-12
+
+- id: en-hotel-bring-it-now
+  heading: ភ្ញៀវត្រូវការអី
+  en: I'll bring it now
+  km: ខ្ញុំយកទៅឲ្យឥឡូវហ្នឹង
+  gloss: bring = យកទៅឲ្យ
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចពាក្យ {I'll} នៅពីមុខ {bring}។ បើយករបស់ច្រើន ប្តូរ {it} ជា {them}
+  scene: ភ្ញៀវតេពីបន្ទប់មក ថាអត់មានសាប៊ូ។ សាប៊ូនៅក្បែរដៃអ្នកស្រាប់។
+  also: [en-hotel-send-someone]
+  find: deliver, right away, យកមកឲ្យ, ភ្លាម
+  since: 2026-12
+
+- id: en-hotel-turn-on-hot-water
+  heading: ភ្ញៀវត្រូវការអី
+  en: How do I turn on the hot water?
+  km: បើកទឹកក្តៅម៉េច?
+  gloss: do I = ខ្ញុំ
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: កុងតាក់ទឹកក្តៅច្រើននៅខាងក្រៅបន្ទប់ទឹក ភ្ញៀវរកអត់ឃើញ។ {turn on} គឺបើក {turn off} គឺបិទ
+  reply: Let me show you | ចាំខ្ញុំបង្ហាញ
+  find: shower, heater, switch, ងូតទឹក, កុងតាក់, ម៉ាស៊ីនទឹកក្តៅ
+  since: 2026-12
+
+- id: en-hotel-turn-on-ac
+  heading: ភ្ញៀវត្រូវការអី
+  en: How do I turn on the AC?
+  km: បើកម៉ាស៊ីនត្រជាក់ម៉េច?
+  gloss: do I = ខ្ញុំ | here = នេះ | use = ចុច
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: "{AC} អានថា អេ-ស៊ី គឺម៉ាស៊ីនត្រជាក់"
+  reply: Here, use this button | នេះ ចុចប៊ូតុងនេះ
+  find: air conditioner, aircon, remote, cold, hot room, តេឡេបញ្ជា, បើកម៉ាស៊ីន, ក្តៅ
+  since: 2026-12
+
+- id: en-hotel-need-anything
+  heading: ភ្ញៀវត្រូវការអី
+  en: Do you need anything?
+  km: ត្រូវការអីទេ?
+  gloss: anything = អី | I'm good = អត់អីទេ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: f
+  note: "{I'm good} នៅទីនេះមានន័យថា អត់ត្រូវការទេ។ នៅអូតែល ឬហាង ប្រើសួរភ្ញៀវបានដែរ"
+  reply: I'm good, thanks | អត់ទេ អរគុណ
+  reply_by: them
+  scene: អ្នករៀបទៅផ្សារ មិត្តបរទេសនៅចាំផ្ទះ។ អ្នកទិញមកឲ្យគាត់ក៏បាន។
+  find: want, help, more, ចង់បានអី, ខ្វះអី
+  since: 2026-12
+  art: off-out-buy-you-anything-q
+
+- id: en-hotel-housekeeping
+  heading: សម្អាតបន្ទប់
+  en: Housekeeping!
+  km: ខ្ញុំមកសម្អាតបន្ទប់!
+  ctx: 🚪 គោះទ្វារបន្ទប់
+  cue: 🚪 គោះទ្វារ ប្រើតែមួយពាក្យ
+  dir: S
+  band: 2
+  spk: f
+  note: គោះ និយាយ ចាំបន្តិច រួចនិយាយម្តងទៀត មុនបើកទ្វារ។ សង្កត់សំឡេងខាងដើម {house}
+  reply: Come in! | ចូលមក!
+  reply_by: them
+  scene: អ្នកមកដល់មុខបន្ទប់ភ្ញៀវ ទ្វារបិទ។ អ្នកមិនដឹងថាមានគេនៅក្នុងឬអត់។
+  also: [en-hotel-clean-room]
+  find: cleaner, knock, room service, គោះទ្វារ, អ្នកសម្អាត, បោសបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-clean-room-now
+  heading: សម្អាតបន្ទប់
+  en: Can I clean your room now?
+  km: ខ្ញុំសម្អាតបន្ទប់ឥឡូវបានទេ?
+  ctx: 🚪 ភ្ញៀវបើកទ្វារ
+  dir: S
+  band: 2
+  spk: f
+  note: ភ្ញៀវអាចឆ្លើយ {Not today, thanks} គឺថ្ងៃនេះមិនបាច់ទេ
+  reply: Yes, come in | បាន ចូលមក
+  reply_by: them
+  scene: ម៉ោងដប់ព្រឹក អ្នករុញរទេះមកដល់បន្ទប់មួយ។ ភ្ញៀវនៅក្នុងបន្ទប់នៅឡើយ។
+  also: [en-hotel-clean-room]
+  find: housekeeping, make up the room, បោសបន្ទប់, រៀបបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-come-back-later
+  heading: សម្អាតបន្ទប់
+  en: Could you come back later, please?
+  km: ចាំបន្តិចទៀតមកវិញបានទេ?
+  ctx: 🚪 ភ្ញៀវបើកទ្វារបន្តិច
+  dir: L
+  band: 2
+  spk: m
+  note: ចង់ដឹងម៉ោង សួរថា {What time?}
+  reply: Sure, I'll come back later | បាន បន្តិចទៀតខ្ញុំមកវិញ
+  find: not now, busy, do not disturb, ពេលក្រោយ, កុំទាន់
+  since: 2026-12
+
+- id: en-hotel-dont-drink-tap-water
+  heading: នាំទៅបន្ទប់
+  topic: everyone
+  en: Don't drink the tap water
+  km: កុំញ៉ាំទឹករ៉ូប៊ីណេណា
+  ctx: 🚰 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  gloss: drink = ញ៉ាំ | tap water = ទឹករ៉ូប៊ីណេ
+  note: បន្ថែមបានថា {Drink the bottled water} ញ៉ាំទឹកដបវិញ
+  scene: មិត្តបរទេសកាន់កែវទទេ រៀបបើកឡាបូ។ គាត់ទើបមកស្រុកខ្មែរថ្ងៃដំបូង។
+  find: safe, water, bottled, faucet, stomach, ទឹកម៉ាស៊ីន, រ៉ូប៊ីណេ, ទឹកដប, ឈឺពោះ
+  since: 2026-12
+
+- id: en-hotel-call-us-a-tuk-tuk
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Could you call us a tuk-tuk?
+  km: ជួយហៅតុកតុកឲ្យពួកយើងបានទេ?
+  gloss: us = ឲ្យយើង
+  ctx: 🏨 ភ្ញៀវចង់ចេញក្រៅ
+  dir: L
+  band: 2
+  spk: f
+  reply: Sure. Where to? | បាន ទៅណា?
+  find: taxi, Grab, PassApp, ride, តាក់ស៊ី, ហៅឡាន
+  since: 2026-12
+
+- id: en-hotel-tuk-tuk-is-here
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Your tuk-tuk is here
+  km: តុកតុកមកដល់ហើយ
+  gloss: is here = មកដល់ហើយ
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរពាក្យ {tuk-tuk} បាន ដូចជា {Your taxi is here} ឬ {Your driver is here}
+  reply: Great, thank you! | ល្អណាស់ អរគុណ!
+  reply_by: them
+  scene: តុកតុកដែលអ្នកហៅឲ្យភ្ញៀវ ឈប់នៅមុខអូតែលហើយ។ ភ្ញៀវអង្គុយចាំខាងក្នុង។
+  find: taxi, driver, arrived, តាក់ស៊ី, អ្នកបើកឡាន, ឡានមកដល់
+  since: 2026-12
+
+- id: en-hotel-what-time-check-out
+  heading: ចេញពីបន្ទប់
+  en: What time is check-out?
+  km: ត្រូវចេញពីបន្ទប់ម៉ោងប៉ុន្មាន?
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: បើគេសួរ {What time can we check in?} គឺម៉ោងចូលបន្ទប់ ឆ្លើយថា {From two o'clock}
+  reply: At noon | ម៉ោងដប់ពីរថ្ងៃត្រង់
+  find: checkout, leave, noon, ឆេកអៅ, ចេញម៉ោងប៉ុន្មាន
+  since: 2026-12
+
+- id: en-hotel-pay-at-check-out
+  heading: ភ្ញៀវមកដល់
+  en: Can I pay when I check out?
+  km: ចាំថ្ងៃចេញ សឹមបង់លុយបានទេ?
+  gloss: when = ថ្ងៃ | check out = ចេញ | that's = អញ្ចឹងក៏ | fine = បាន
+  ctx: 🏨 ភ្ញៀវចុះឈ្មោះចូល
+  dir: L
+  band: 2
+  spk: f
+  note: បើត្រូវបង់មុន ប្រាប់ថា {Please pay now}
+  reply: Yes, that's fine | បាន អត់អីទេ
+  find: payment, later, last day, bill, check in, គិតលុយ, បង់ពេលណា, ថ្ងៃចេញ
+  since: 2026-12
+
+- id: en-hotel-booking-under
+  heading: ភ្ញៀវមកដល់
+  en: We have a booking under Miller
+  km: ពួកយើងកក់បន្ទប់ទុកហើយ ឈ្មោះ Miller
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: L
+  band: 3
+  spk: m
+  note: "{under} នៅទីនេះមិនមែន \"ក្រោម\" ទេ គឺកក់ក្នុងឈ្មោះនោះ។ {booking} និង {reservation} ដូចគ្នា"
+  reply: Let me check | ចាំខ្ញុំមើលសិន
+  find: reservation, reserved, name, កក់ទុក, កក់តាមអនឡាញ
+  since: 2026-12
+
+- id: en-hotel-give-it-right-back
+  heading: ភ្ញៀវមកដល់
+  en: I'll give it right back
+  km: ខ្ញុំឲ្យវិញភ្លាម
+  ctx: 🏨 ពេលសុំលិខិតឆ្លងដែន
+  dir: S
+  band: 3
+  spk: f
+  note: "{right} នៅទីនេះមិនមែន \"ស្តាំ\" ទេ។ {right back} គឺវិញភ្លាមៗ"
+  scene: អ្នកយកលិខិតឆ្លងដែនភ្ញៀវទៅថតចម្លង។ ភ្ញៀវមើលមុខអ្នក ដូចជាបារម្ភ។
+  also: [en-dont-worry, en-hotel-just-make-copy]
+  find: passport, return, copy, ប៉ាស្ព័រ, លិខិតឆ្លងដែន, ថតចម្លង
+  since: 2026-12
+
+- id: en-hotel-front-desk
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Front desk, how can I help?
+  km: ខាងទទួលភ្ញៀវ មានអីឲ្យខ្ញុំជួយទេ?
+  gloss: how can I = មានអីឲ្យខ្ញុំ
+  ctx: 📱 លើកទូរស័ព្ទនៅអូតែល
+  dir: S
+  band: 3
+  spk: f
+  note: ដាក់ឈ្មោះអូតែលជំនួស {Front desk} ក៏បាន។ កុំភ្លេចសំឡេង s និង k ចុងពាក្យ {desk}
+  scene: ទូរស័ព្ទនៅតុទទួលភ្ញៀវរោទ៍។ អ្នកនៅជិតជាងគេ។
+  also: [en-phone-hello]
+  find: reception, phone, answer, hello, រីសេបសិន, លើកទូរស័ព្ទ, កក់បន្ទប់តាមទូរស័ព្ទ, ភ្ញៀវតេមក
+  since: 2026-12
+
+- id: en-hotel-what-time-arrive
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: What time will you arrive?
+  km: មកដល់ម៉ោងប៉ុន្មាន?
+  ctx: 📱 ភ្ញៀវកក់បន្ទប់ទុក
+  dir: S
+  band: 3
+  spk: f
+  note: "{around} គឺប្រហែល ភ្ញៀវអាចមកមុន ឬក្រោយម៉ោងហ្នឹងបន្តិច"
+  reply: Around ten tonight | ប្រហែលម៉ោងដប់យប់នេះ
+  reply_by: them
+  scene: ភ្ញៀវកក់បន្ទប់សម្រាប់យប់នេះ ហើយតេមក។ តុទទួលភ្ញៀវបិទម៉ោងដប់មួយ។
+  find: arrival, get here, late, មកម៉ោងប៉ុន្មាន, ដល់ពេលណា
+  since: 2026-12
+
+- id: en-hotel-pick-us-up-airport
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Can you pick us up at the airport?
+  km: មកទទួលពួកយើងនៅព្រលានយន្តហោះបានទេ?
+  gloss: What's = អី
+  ctx: 📱 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{pick us up} គឺមកទទួល មិនមែនលើកឡើងទេ"
+  reply: Sure. What's your flight number? | បាន ជើងហោះហើរលេខប៉ុន្មាន?
+  find: transfer, pickup, flight, ទៅយក, ជើងហោះហើរ, ដឹកពីព្រលាន
+  since: 2026-12
+
+- id: en-hotel-toilet-wont-flush
+  heading: បន្ទប់មានបញ្ហា
+  en: The toilet won't flush
+  km: បង្គន់ចុចទឹកអត់ចុះទេ
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: "{won't} ជាមួយរបស់របរ គឺវាអត់ដើរ ដូចជា {The door won't open} ទ្វារបើកអត់បាន"
+  reply: I'm so sorry. I'll send someone now | សុំទោសណាស់ ខ្ញុំឲ្យគេទៅមើលឥឡូវហ្នឹង
+  find: bathroom, blocked, clogged, broken, បន្ទប់ទឹក, ស្ទះ, ខូច
+  since: 2026-12
+
+- id: en-hotel-working-now
+  heading: បន្ទប់មានបញ្ហា
+  en: Is it working now?
+  km: ឥឡូវដើរហើយនៅ?
+  gloss: It's = វា
+  ctx: 🔧 ទើបជួសជុលរួច
+  dir: LS
+  band: 3
+  spk: m
+  note: បើភ្ញៀវថា {still} គឺបញ្ហាហ្នឹងនៅដដែល គួរប្រញាប់ជួយ
+  reply: It's still not working | នៅតែអត់ដើរទេ
+  reply_by: them
+  scene: អ្នកទើបបិទបើកវ៉ាយហ្វាយម្តងទៀត។ ភ្ញៀវកំពុងសាកមើលទូរស័ព្ទ។
+  find: fixed, still broken, test, ជួសរួច, ដើរវិញ, ខូច
+  since: 2026-12
+
+- id: en-hotel-too-noisy
+  heading: បន្ទប់មានបញ្ហា
+  en: It's too noisy. I can't sleep
+  km: សំឡេងខ្លាំងពេក ខ្ញុំគេងអត់លក់ទេ
+  gloss: can't sleep = គេងអត់លក់
+  ctx: 🌙 ភ្ញៀវចុះមកយប់ជ្រៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: I'm so sorry. I'll talk to them | សុំទោសណាស់ ចាំខ្ញុំទៅប្រាប់គេ
+  find: loud, noise, music, quiet, អ៊ូអរ, ឡូឡា, គេងមិនលក់, សំឡេងរំខាន, ភ្ញៀវត្អូញត្អែរ, complain
+  since: 2026-12
+
+- id: en-hotel-ants
+  heading: បន្ទប់មានបញ្ហា
+  en: There are ants in my room
+  km: ក្នុងបន្ទប់ខ្ញុំមានស្រមោច
+  gloss: come = ទៅ
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: អាចឮពាក្យផ្សេង៖ {mosquitoes} មូស {cockroaches} កន្លាត {bed bugs} សង្កើច
+  reply: I'm so sorry. I'll come now | សុំទោសណាស់ ខ្ញុំទៅឥឡូវហ្នឹង
+  find: bugs, insects, mosquito, cockroach, មូស, កន្លាត, សត្វល្អិត
+  since: 2026-12
+
+- id: en-hotel-another-room
+  heading: បន្ទប់មានបញ្ហា
+  en: I'll move you to another room
+  km: ចាំខ្ញុំប្តូរបន្ទប់ផ្សេងឲ្យ
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: S
+  band: 3
+  chunks: I'll move you | to another room
+  spk: f
+  note: ថែមឲ្យគេស្រួលចិត្ត៖ {I'll carry your bags} គឺចាំខ្ញុំយួរឥវ៉ាន់ឲ្យ
+  reply: Thank you so much | អរគុណច្រើនណាស់
+  reply_by: them
+  scene: ភ្ញៀវតេមកថាម៉ាស៊ីនត្រជាក់ខូច។ យប់ហើយ ជួសអត់ទាន់ តែអូតែលនៅមានបន្ទប់ទំនេរមួយ។
+  find: change rooms, switch, broken, ដូរបន្ទប់, ផ្លាស់បន្ទប់
+  since: 2026-12
+
+- id: en-hotel-locked-out
+  heading: បន្ទប់មានបញ្ហា
+  en: I'm locked out of my room
+  km: ខ្ញុំចូលបន្ទប់អត់បានទេ
+  gloss: What's = អី
+  ctx: 🌙 នៅតុទទួលភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: ច្រើនតែភ្លេចសោក្នុងបន្ទប់។ បើបាត់សោ គេថា {I lost my key}
+  reply: Don't worry. What's your room number? | អត់អីទេ បន្ទប់លេខប៉ុន្មាន?
+  find: key, forgot, lost key, door, ភ្លេចសោ, បាត់សោ, បើកទ្វារអត់បាន
+  since: 2026-12
+
+- id: en-hotel-fresh-towels
+  heading: សម្អាតបន្ទប់
+  en: Just some fresh towels, please
+  km: សុំតែកន្សែងថ្មីបានហើយ
+  gloss: Just = សុំតែ
+  ctx: 🚪 ភ្ញៀវបើកទ្វារ
+  dir: L
+  band: 3
+  spk: f
+  note: "{fresh} នៅទីនេះគឺទើបបោកស្អាត។ អាចឮ {clean sheets} កម្រាលពូកស្អាត"
+  reply: Sure, here you go | បាន នេះណា
+  find: clean, change, sheets, ជូតខ្លួន, កម្រាលពូក, ប្តូរកន្សែង
+  since: 2026-12
+
+- id: en-hotel-good-place-to-eat
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Where's a good place to eat?
+  km: មានកន្លែងណាញ៉ាំឆ្ងាញ់ទេ?
+  gloss: to eat = សម្រាប់ញ៉ាំ | one = ហាង
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើមានផែនទី ចង្អុលហើយថា {This one is my favorite} គឺហាងនេះខ្ញុំចូលចិត្តជាងគេ
+  reply: There's a good one near here | នៅជិតនេះមានហាងឆ្ងាញ់មួយ
+  find: restaurant, food, recommend, ភោជនីយដ្ឋាន, ហាងបាយ, ណែនាំ
+  since: 2026-12
+
+- id: en-hotel-book-a-bus
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Can you book a bus for us?
+  km: ជួយកក់សំបុត្រឡានក្រុងឲ្យពួកយើងបានទេ?
+  gloss: what day = ថ្ងៃណា
+  ctx: 🏨 ភ្ញៀវចង់ទៅខេត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: បើឡានមកយកដល់មុខអូតែល ប្រាប់ថា {They'll pick you up here}
+  reply: Sure. Where to, and what day? | បាន ទៅណា ហើយថ្ងៃណា?
+  find: ticket, travel, province, ឡានទៅខេត្ត, ធ្វើដំណើរ
+  since: 2026-12
+
+- id: en-hotel-wake-us-up
+  heading: ភ្ញៀវត្រូវការអី
+  en: Could you wake us up at five?
+  km: ម៉ោងប្រាំជួយដាស់ពួកយើងបានទេ?
+  gloss: at = ម៉ោង
+  ctx: 🏨 ភ្ញៀវចេញដំណើរព្រលឹម
+  dir: L
+  band: 3
+  spk: f
+  note: និយាយម៉ោងឡើងវិញ ព្រោះ {five} និង {nine} ងាយស្តាប់ច្រឡំ
+  reply: Sure, five o'clock | បាន ម៉ោងប្រាំ
+  find: wake-up call, alarm, early, នាឡិការោទ៍, ភ្ញាក់, ព្រលឹម
+  since: 2026-12
+
+- id: en-hotel-back-late
+  heading: ច្បាប់ និងពេលយប់
+  en: We'll be back late tonight
+  km: យប់នេះពួកយើងមកវិញយប់ជ្រៅ
+  gloss: late = យប់ជ្រៅ
+  ctx: 🌙 ភ្ញៀវចេញក្រៅ
+  dir: L
+  band: 3
+  spk: m
+  note: បើអូតែលបិទទ្វារ ប្រាប់ម៉ោងមុន៖ {Sorry, the door closes at eleven}
+  reply: No problem. Someone will be here | អត់អីទេ មានគេនៅចាំ
+  find: come home, door, gate, curfew, មកយឺត, បិទទ្វារ
+  since: 2026-12
+
+- id: en-hotel-staying-here
+  heading: ច្បាប់ និងពេលយប់
+  en: Are you staying here?
+  km: ស្នាក់នៅនេះមែនទេ?
+  ctx: 🌙 យាមនៅមាត់ទ្វារ
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយញញឹម ស្តាប់ទៅដូចសួរនាំ មិនដូចសួរចម្លើយ
+  reply: Yes, room 12 | បាទ/ចាស បន្ទប់លេខ 12
+  reply_by: them
+  scene: ម៉ោងមួយយប់ មានមនុស្សម្នាក់មកដល់មុខទ្វារអូតែល។ អ្នកមិនធ្លាប់ឃើញមុខគាត់ទេ។
+  also: [en-good-evening, en-shop-help]
+  find: guest, guard, security, visitor, យាម, សន្តិសុខ, ភ្ញៀវអូតែល
+  since: 2026-12
+
+- id: en-hotel-bathroom-outside
+  heading: នាំទៅបន្ទប់
+  en: The bathroom is outside
+  km: បន្ទប់ទឹកនៅខាងក្រៅ
+  ctx: 🏡 បង្ហាញផ្ទះឲ្យភ្ញៀវ
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: f
+  note: សំឡេង th ក្នុង {bathroom} ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ ហើយផ្លុំខ្យល់
+  scene: ភ្ញៀវស្នាក់ផ្ទះអ្នកកាន់កន្សែង រកកន្លែងងូតទឹកក្នុងផ្ទះអត់ឃើញ។
+  find: toilet, wc, restroom, shower, homestay, បង្គន់, ងូតទឹក, ក្រៅផ្ទះ, ហូមស្តេ
+  since: 2026-12
+
+- id: en-hotel-late-check-out
+  heading: ចេញពីបន្ទប់
+  en: Can we get a late check-out?
+  km: សុំចេញពីបន្ទប់ក្រោយម៉ោងបន្តិចបានទេ?
+  gloss: late = ក្រោយម៉ោង
+  ctx: 🏨 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: បើត្រូវបង់ថែម ប្រាប់ថា {It's $10 more}
+  reply: Yes, until two | បាន ដល់ម៉ោងពីរ
+  find: checkout, leave later, extra hour, ឆេកអៅ, ចេញយឺត
+  since: 2026-12
+
+- id: en-hotel-how-was-your-stay
+  heading: ចេញពីបន្ទប់
+  en: How was your stay?
+  km: ស្នាក់នៅទីនេះ យ៉ាងម៉េចដែរ?
+  gloss: stay = ការស្នាក់នៅ
+  ctx: 🏨 ភ្ញៀវជិតចេញដំណើរ
+  dir: S
+  band: 3
+  spk: f
+  note: បើភ្ញៀវថា {It was OK} ប្រហែលមានអីមិនពេញចិត្ត
+  reply: It was great, thanks! | ល្អណាស់ អរគុណ!
+  reply_by: them
+  scene: ភ្ញៀវឲ្យសោវិញ ហើយចាំឡាន។ គាត់នៅបីយប់ អ្នកចង់ដឹងថាគាត់ពេញចិត្តទេ។
+  find: enjoy, check-out, review, សប្បាយទេ, ពេញចិត្តទេ
+  since: 2026-12
+  art: how-was-it
+
+- id: en-hotel-left-something
+  heading: ចេញពីបន្ទប់
+  en: I think I left something in my room
+  km: ខ្ញុំដូចជាភ្លេចអីមួយក្នុងបន្ទប់
+  gloss: What is it = អីគេដែរ
+  ctx: 🏨 ភ្ញៀវត្រឡប់មកវិញ
+  dir: L
+  band: 3
+  spk: m
+  note: "{left} នៅទីនេះមិនមែន \"ឆ្វេង\" ទេ គឺភ្លេចទុក"
+  reply: What is it? I'll go look | ភ្លេចអី? ចាំខ្ញុំទៅមើលឲ្យ
+  find: forgot, lost, charger, បាត់, ភ្លេចឥវ៉ាន់, ឆ្នាំងសាក
+  since: 2026-12
+
+- id: en-hotel-something-missing
+  heading: បន្ទប់មានបញ្ហា
+  en: Something is missing from my room
+  km: ខ្ញុំបាត់របស់ក្នុងបន្ទប់
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 3
+  spk: f
+  note: កុំប្រកែក ទោះភ្ញៀវខឹងក៏ដោយ
+  reply: I'm so sorry. I'll get my manager | សុំទោសណាស់ ចាំខ្ញុំទៅហៅអ្នកគ្រប់គ្រង
+  find: stolen, theft, lost, ចោរ, លួច, បាត់ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-hotel-dont-eat
+  heading: បាយព្រឹក
+  en: Is there anything you don't eat?
+  km: មានម្ហូបអីដែលអ្នកអត់ញ៉ាំទេ?
+  gloss: anything = អី | don't = អត់
+  ctx: 🏡 មុនធ្វើម្ហូបឲ្យភ្ញៀវ
+  topic: everyone
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរថា {Is there anything you can't eat?} ក៏បាន
+  reply: I don't eat pork | ខ្ញុំអត់ញ៉ាំសាច់ជ្រូកទេ
+  reply_by: them
+  scene: ល្ងាចនេះអ្នកធ្វើម្ហូបឲ្យភ្ញៀវ។ អ្នកមិនដឹងថាគាត់តម ឬចាញ់អី។
+  find: allergy, vegetarian, food, pork, homestay, តម, បួស, ចាញ់ម្ហូប, ហូមស្តេ
+  since: 2026-12
+
+- id: en-hotel-check-in-please
+  heading: ភ្ញៀវមកដល់
+  en: Hi, I'd like to check in
+  km: សួស្តី ខ្ញុំមកចុះឈ្មោះចូលស្នាក់
+  ctx: 🏨 ភ្ញៀវដើរមកដល់តុ
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវខ្លះនិយាយខ្លីៗថា {Checking in}។ បើគាត់កក់ហើយ សួរថា {Under what name?} គឺកក់ឈ្មោះអ្នកណា
+  reply: Welcome! Do you have a reservation? | សូមស្វាគមន៍! បានកក់បន្ទប់ទុកទេ?
+  find: arrive, check-in, new guest, មកដល់, ចូលស្នាក់, ឆែកអ៊ីន
+  since: 2026-12
+
+- id: en-hotel-are-you-checking-in
+  heading: ភ្ញៀវមកដល់
+  en: Are you checking in?
+  km: មកចុះឈ្មោះចូលស្នាក់មែនទេ?
+  ctx: 🏨 នៅមុខតុទទួលភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ពេលព្រឹក បើភ្ញៀវយួរវ៉ាលីចុះមក សួរថា {Are you checking out?}។ ស្តាប់ឲ្យច្បាស់៖ {in} ឬ {out}
+  scene: មនុស្សពីរនាក់អូសវ៉ាលីចូលអូតែល ឈរមិនដឹងត្រូវទៅរកអ្នកណា។
+  also: [en-hotel-reservation, en-hotel-welcome, en-shop-help]
+  find: check-in, arriving, new guest, ឆែកអ៊ីន, ភ្ញៀវថ្មី
+  since: 2026-12
+
+- id: en-hotel-cant-find-booking
+  heading: ភ្ញៀវមកដល់
+  en: I can't find your booking
+  km: ខ្ញុំរកអត់ឃើញការកក់បន្ទប់ទេ
+  ctx: 🏨 កំពុងមើលកុំព្យូទ័រ
+  dir: S
+  band: 2
+  spk: f
+  note: ថា {Sorry} មុន រួចសុំមើលទូរស័ព្ទគាត់៖ {Can you show me your booking?}
+  scene: ភ្ញៀវថាកក់បន្ទប់ទុកហើយ។ អ្នកវាយឈ្មោះគាត់ក្នុងកុំព្យូទ័របីដង អត់មានអីចេញមកសោះ។
+  also: [en-hotel-which-site, en-hotel-under-name]
+  find: reservation, no booking, not in the system, អត់មានឈ្មោះ, បាត់ឈ្មោះ
+  since: 2026-12
+
+- id: en-hotel-which-site
+  heading: ភ្ញៀវមកដល់
+  en: Which site did you book on?
+  km: កក់តាមវេបសាយណាដែរ?
+  ctx: 🏨 រកឈ្មោះភ្ញៀវអត់ឃើញ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{site} គឺនិយាយខ្លីពី {website}។ កុំភ្លេចសំឡេង t ខាងចុង បើអត់ទេ ឮដូច {sigh}"
+  scene: ភ្ញៀវថាកក់បន្ទប់តាមអនឡាញ។ អូតែលអ្នកមានក្នុងកម្មវិធីបួនប្រាំ អត់ដឹងបើកមួយណា។
+  chunks: Which site | did you book on?
+  gloss: on = តាម
+  find: website, app, online, reservation, កម្មវិធី, អនឡាញ
+  since: 2026-12
+
+- id: en-hotel-which-dates
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: For which dates?
+  km: កក់ពីថ្ងៃណាដល់ថ្ងៃណាដែរ?
+  ctx: 📱 ភ្ញៀវសុំកក់បន្ទប់
+  dir: S
+  band: 2
+  spk: f
+  reply: The 10th to the 12th | ពីថ្ងៃទី 10 ដល់ថ្ងៃទី 12
+  reply_by: them
+  scene: ភ្ញៀវឆាតមកសុំបន្ទប់មួយ តែអត់ប្រាប់ថាមកពេលណា ទៅវិញពេលណាទេ។
+  gloss: which = ណា | to = ដល់
+  find: date, when, what day, reservation, book, ថ្ងៃទីប៉ុន្មាន, កក់ទុក, កក់បន្ទប់តាមទូរស័ព្ទ, book a room
+  since: 2026-12
+
+- id: en-hotel-book-room-25th
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: I'd like to book a room for the 25th
+  km: ខ្ញុំចង់កក់បន្ទប់មួយ ថ្ងៃទី 25
+  ctx: 📞 មានគេតេមកអូតែល
+  dir: L
+  band: 2
+  spk: m
+  note: ស្តាប់ចុងលេខឲ្យច្បាស់៖ {the 25th} គឺ {the twenty-fifth} មិនមែន {the twentieth} ទេ
+  reply: Sure. How many nights? | បាទ/ចាស បាន ស្នាក់ប៉ុន្មានយប់?
+  find: reservation, phone booking, date, កក់បន្ទប់តាមទូរស័ព្ទ, តេកក់បន្ទប់, ថ្ងៃទី, កក់ទុក
+  since: 2026-12
+
+- id: en-hotel-two-nights-from-25th
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: So, two nights from the 25th?
+  km: អញ្ចឹងពីរយប់ ចាប់ពីថ្ងៃទី 25 មែនទេ?
+  gloss: so = អញ្ចឹង | from = ចាប់ពី
+  ctx: 📞 កំពុងកត់ការកក់បន្ទប់
+  dir: S
+  band: 3
+  spk: f
+  note: ថាម្តងទៀតមុនកត់ចូលបញ្ជី ក្រែងស្តាប់ច្រឡំថ្ងៃ
+  reply: Yes, that's right | បាទ/ចាស ត្រូវហើយ
+  reply_by: them
+  scene: ភ្ញៀវតេមកថាចូលស្នាក់ថ្ងៃទី 25 ចេញថ្ងៃទី 27។ អ្នកចង់បញ្ជាក់ឲ្យច្បាស់សិន។
+  chunks: So, two nights | from the 25th?
+  find: confirm, check, booking, dates, បញ្ជាក់, ផ្ទៀងផ្ទាត់, កក់បន្ទប់តាមទូរស័ព្ទ, ថ្ងៃទី
+  since: 2026-12
+
+- id: en-hotel-this-month-or-next
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: This month or next month?
+  km: ខែនេះ ឬខែក្រោយ?
+  ctx: 📞 គេប្រាប់តែថ្ងៃទី
+  dir: LS
+  band: 3
+  spk: f
+  reply: Next month | ខែក្រោយ
+  reply_by: them
+  scene: ភ្ញៀវតេមកសុំបន្ទប់ថ្ងៃទី 15 អត់ប្រាប់លើសពីហ្នឹងទេ។ ថ្ងៃនេះថ្ងៃទី 20 ហើយ។
+  find: which month, date, booking, ខែណា, ថ្ងៃទី, កក់បន្ទប់
+  since: 2026-12
+
+- id: en-hotel-rooms-3rd-to-5th
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Do you have rooms from the 3rd to the 5th?
+  km: ពីថ្ងៃទី 3 ដល់ថ្ងៃទី 5 មានបន្ទប់ទំនេរទេ?
+  gloss: to = ដល់ | we do = មាន | right = មែនទេ
+  ctx: 📞 មានគេតេមកអូតែល
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, we do. Two nights, right? | បាទ/ចាស មាន ស្នាក់ពីរយប់មែនទេ?
+  find: vacancy, available, dates, third, fifth, បន្ទប់ទំនេរ, កក់បន្ទប់តាមទូរស័ព្ទ, ថ្ងៃទី
+  since: 2026-12
+
+- id: en-hotel-calling-about-booking
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: I'm calling about my booking
+  km: ខ្ញុំតេមកសួររឿងបន្ទប់ដែលខ្ញុំកក់ទុក
+  gloss: calling = តេមក | about = សួររឿង | booking = បន្ទប់ដែលកក់ទុក | sure = បាទ/ចាស | what = អ្នកណា | under = ក្នុង
+  ctx: 📞 មានគេតេមកអូតែល
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure. What name is it under? | បាទ/ចាស កក់ឈ្មោះអ្នកណាដែរ?
+  find: reservation, phone, change, cancel, ប្តូរថ្ងៃ, លុបចោល, កក់បន្ទប់តាមទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-hotel-photos-of-room
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Can you send me photos of the room?
+  km: ផ្ញើរូបបន្ទប់ឲ្យមើលបន្តិចបានទេ?
+  ctx: 📱 ភ្ញៀវអត់ទាន់សម្រេចចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure, here you go | បាន នេះណា
+  gloss: photos of = រូបថត
+  find: pictures, picture, message, រូបថត, មើលបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-booking-confirmed
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Your booking is confirmed
+  km: កក់បន្ទប់ឲ្យរួចហើយ
+  ctx: 📱 ឆ្លើយសារភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ថា {Your room is booked} ក៏ត្រូវដែរ។ បើភ្ញៀវសួរថា {Is it confirmed?} ឆ្លើយខ្លីៗថា {Yes, it's confirmed}
+  scene: ភ្ញៀវឆាតសួរម្តងទៀត ខ្លាចមកដល់អត់មានកន្លែងគេង។ អ្នកដាក់ឈ្មោះគាត់ក្នុងបញ្ជីរួចហើយ។
+  find: reservation, confirm, booked, បញ្ជាក់, កក់ទុក, book a room
+  since: 2026-12
+
+- id: en-hotel-arrive-midnight
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: We'll get there around midnight. Is that OK?
+  km: ពួកយើងប្រហែលម៉ោងដប់ពីរយប់ទើបទៅដល់ អត់អីទេ?
+  ctx: 📱 ភ្ញៀវផ្ញើសារមក
+  dir: L
+  band: 3
+  spk: m
+  note: "{midnight} គឺម៉ោងដប់ពីរយប់។ ម៉ោងដប់ពីរថ្ងៃត្រង់ គេថា {noon}"
+  reply: That's fine. We're here 24 hours | អត់អីទេ នៅនេះមានគេ 24 ម៉ោង
+  gloss: is that OK = អត់អីទេ | fine = អត់អីទេ | we're = យើង | here = នៅនេះ
+  find: late arrival, arrive late, night, មកយប់, មកដល់យប់ជ្រៅ
+  since: 2026-12
+
+- id: en-hotel-check-in-early
+  heading: ភ្ញៀវមកដល់
+  en: Can we check in early?
+  km: សុំចូលបន្ទប់មុនម៉ោងបានទេ?
+  ctx: 🏨 ភ្ញៀវមកដល់ព្រលឹម
+  dir: L
+  band: 2
+  spk: m
+  reply: Sorry, check-in is at two | សុំទោស ម៉ោងពីររសៀលទើបចូលបន្ទប់បាន
+  gloss: early = មុនម៉ោង | at = ម៉ោង
+  find: early check-in, arrive early, មកដល់មុនម៉ោង, ឆែកអ៊ីន
+  since: 2026-12
+
+- id: en-hotel-already-paid-online
+  heading: ភ្ញៀវមកដល់
+  en: You already paid online
+  km: អ្នកបង់លុយតាមអនឡាញរួចហើយ
+  ctx: 🏨 ពេលចុះឈ្មោះ
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវដកកាបូបលុយមក សួរថាប៉ុន្មាន។ អ្នកមើលកុំព្យូទ័រ ឃើញថាគាត់អត់ជំពាក់អីទៀតទេ។
+  find: prepaid, no need to pay, website, អត់បាច់បង់ទៀត
+  since: 2026-12
+
+- id: en-hotel-just-make-copy
+  heading: ភ្ញៀវមកដល់
+  en: I'll just make a copy
+  km: ខ្ញុំគ្រាន់តែថតចម្លងបន្តិចទេ
+  ctx: 🏨 កាន់លិខិតឆ្លងដែនភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: ពាក្យ {just} ប្រាប់ថាអត់មានអីធំដុំទេ ភ្ញៀវស្តាប់ហើយអស់បារម្ភ
+  scene: ភ្ញៀវឲ្យលិខិតឆ្លងដែនមកអ្នក។ អ្នកកាន់ដើរទៅម៉ាស៊ីននៅខាងក្រោយ ហើយគាត់សួរថាយកទៅធ្វើអី។
+  also: [en-hotel-give-it-right-back]
+  find: photocopy, passport, scan, លិខិតឆ្លងដែន, កូពី
+  since: 2026-12
+
+- id: en-hotel-deposit-20
+  heading: ភ្ញៀវមកដល់
+  en: We need a $20 deposit
+  km: ត្រូវដាក់លុយកក់ 20 ដុល្លារ
+  ctx: 🏨 ពេលចុះឈ្មោះ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{deposit}៖ សង្កត់សំឡេងត្រង់កណ្តាល ហើយបញ្ចេញសំឡេង t តិចៗខាងចុង។ ប្តូរលេខតាមអូតែលអ្នក"
+  find: security deposit, money, ប្រាក់កក់, កក់លុយ
+  since: 2026-12
+
+- id: en-hotel-show-you-to-room
+  heading: នាំទៅបន្ទប់
+  en: I'll show you to your room
+  km: ចាំខ្ញុំជូនទៅបន្ទប់
+  ctx: 🏨 ចុះឈ្មោះរួចហើយ
+  dir: S
+  band: 2
+  spk: f
+  note: "{show you to} ត្រង់នេះគឺនាំទៅដល់កន្លែង។ ថា {I'll take you to your room} ក៏ត្រូវដែរ"
+  scene: ភ្ញៀវកាន់សោហើយ តែមិនដឹងត្រូវដើរទៅខាងណា។ អ្នកទំនេរ។
+  also: [en-hotel-this-way, en-tour-follow-me]
+  chunks: I'll show you | to your room
+  find: take you, follow me, នាំទៅ, នាំផ្លូវ
+  since: 2026-12
+
+- id: en-hotel-third-floor
+  heading: នាំទៅបន្ទប់
+  en: It's on the third floor
+  km: នៅជាន់ទីបី
+  ctx: 🏨 ភ្ញៀវរកបន្ទប់
+  dir: LS
+  band: 2
+  art: the-third-floor
+  spk: m
+  note: ជនជាតិអាមេរិករាប់ជាន់ផ្ទាល់ដីជា {the first floor}។ កុំឲ្យច្រឡំ ប្រាប់លេខត្រូវចុចផង៖ {Press three}
+  gloss: on = នៅ
+  find: 3rd floor, upstairs, level, ជាន់លើ, ជាន់ទី 3
+  since: 2026-12
+
+- id: en-hotel-elevator
+  heading: នាំទៅបន្ទប់
+  en: Is there an elevator?
+  km: មានជណ្តើរយន្តទេ?
+  ctx: 🧳 មានវ៉ាលីធ្ងន់
+  dir: LS
+  band: 3
+  spk: f
+  note: ជនជាតិអង់គ្លេស និងអូស្ត្រាលីហៅថា {lift}
+  reply: Sorry, no. I'll carry your bags | សុំទោស អត់មានទេ ចាំខ្ញុំយួរឥវ៉ាន់ឲ្យ
+  find: lift, stairs, អាសង់ស័រ, ជណ្តើរ
+  since: 2026-12
+
+- id: en-hotel-enjoy-your-stay
+  heading: នាំទៅបន្ទប់
+  en: Enjoy your stay!
+  km: ស្នាក់នៅឲ្យសប្បាយណា!
+  ctx: 🏨 ភ្ញៀវទើបចុះឈ្មោះរួច
+  dir: S
+  band: 2
+  spk: f
+  note: "{stay} គឺពេលស្នាក់នៅទាំងមូល មិនមែនតែគេងយប់នេះទេ។ បើយប់ហើយ គេហៀបទៅគេង ថា {Good night} វិញ"
+  scene: ភ្ញៀវស្នាក់បីយប់បានសោហើយ រៀបឡើងទៅបន្ទប់។ អ្នកជូនពរគាត់មួយម៉ាត់។
+  gloss: stay = ការស្នាក់នៅ
+  find: wish, have a good stay, ជូនពរ, ស្នាក់នៅ
+  since: 2026-12
+
+- id: en-hotel-cleaning-it-now
+  heading: ភ្ញៀវមកដល់
+  en: They're cleaning it now
+  km: គេកំពុងតែសម្អាតបន្ទប់
+  ctx: 🏨 ភ្ញៀវសួររកបន្ទប់
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវសួរថាម៉េចនៅតែចូលអត់ទាន់បាន។ បងស្រីម្នាក់ទើបយកអំបោស និងកម្រាលពូកថ្មីឡើងទៅលើ។
+  also: [en-hotel-room-not-ready]
+  find: room not ready, housekeeping, បោសសម្អាត, អត់ទាន់រួច
+  since: 2026-12
+
+- id: en-hotel-key-card-not-working
+  heading: បន្ទប់មានបញ្ហា
+  en: My key card isn't working
+  km: កាតបើកទ្វារខ្ញុំអត់ដើរទេ
+  ctx: 🏨 ភ្ញៀវចុះមកវិញ
+  dir: L
+  band: 2
+  spk: m
+  reply: I'll make you a new one | ចាំខ្ញុំធ្វើថ្មីឲ្យ
+  find: door, locked out, broken, សោ, ចូលបន្ទប់អត់បាន, កាតខូច
+  since: 2026-12
+
+- id: en-hotel-change-rooms
+  heading: បន្ទប់មានបញ្ហា
+  en: Can we change rooms?
+  km: សុំប្តូរបន្ទប់បានទេ?
+  ctx: 🏨 ភ្ញៀវមិនសប្បាយចិត្ត
+  dir: L
+  band: 2
+  spk: f
+  note: សួរមូលហេតុដោយសុភាពថា {Is something wrong with the room?}
+  reply: Let me check | ចាំខ្ញុំមើលឲ្យសិន
+  find: another room, different room, move, ដូរបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-what-to-do-around
+  heading: ភ្ញៀវចេញដើរលេង
+  en: What is there to do around here?
+  km: ម្តុំនេះមានកន្លែងណាដើរលេងខ្លះ?
+  ctx: 🏨 ភ្ញៀវទំនេរមួយថ្ងៃ
+  dir: L
+  band: 2
+  spk: m
+  reply: There's a night market nearby | មានផ្សាររាត្រីនៅជិតនេះ
+  gloss: is there = មាន | to do = ធ្វើលេង
+  find: things to do, fun, places to go, tourist, កន្លែងកម្សាន្ត, លេងនៅណា
+  since: 2026-12
+
+- id: en-hotel-checking-out-204
+  heading: ចេញពីបន្ទប់
+  en: I'm checking out. Room two oh four
+  km: ខ្ញុំចេញពីបន្ទប់ហើយ បន្ទប់លេខ 204
+  ctx: 🏨 ពេលព្រឹក ភ្ញៀវប្រញាប់
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវខ្លះនិយាយខ្លីៗថា {Checking out, please}។ លេខ 0 ក្នុងលេខបន្ទប់ គេអានថា {oh}
+  reply: Thank you. How was your stay? | អរគុណ ស្នាក់នៅទីនេះ យ៉ាងម៉េចដែរ?
+  gloss: oh = សូន្យ | stay = ការស្នាក់នៅ
+  find: check-out, leaving, leave, ចេញពីបន្ទប់, ឆែកអៅ
+  since: 2026-12
+
+- id: en-hotel-minibar
+  heading: ចេញពីបន្ទប់
+  en: Anything from the minibar?
+  km: មានយកអីក្នុងទូទឹកកកទេ?
+  ctx: 🏨 មុនគិតលុយភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{minibar} គឺទូទឹកកកតូចក្នុងបន្ទប់ ដែលមានភេសជ្ជៈ និងនំលក់"
+  reply: Just two waters | យកតែទឹកសុទ្ធពីរដបទេ
+  reply_by: them
+  scene: ភ្ញៀវឲ្យសោមកវិញ សុំគិតលុយ។ ក្នុងបន្ទប់គាត់មានទូទឹកកកតូច លក់បៀរ និងនំ។
+  gloss: anything = មានអី
+  find: fridge, drinks, snacks, មីនីបារ, ភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-hotel-whats-this-charge
+  heading: ចេញពីបន្ទប់
+  en: What's this charge for?
+  km: លុយត្រង់នេះ គិតថ្លៃអីដែរ?
+  ctx: 🧾 ភ្ញៀវចង្អុលវិក្កយបត្រ
+  dir: L
+  band: 3
+  spk: m
+  note: "{charge} ត្រង់នេះគឺលុយដែលគិតពីភ្ញៀវ មិនមែនសាកថ្មទេ"
+  reply: That's for your laundry | ថ្លៃបោកខោអាវ
+  gloss: charge = លុយដែលគិត
+  find: bill, extra, fee, mistake, គិតលុយខុស, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-hotel-deposit-back
+  heading: ចេញពីបន្ទប់
+  en: Here's your deposit back
+  km: នេះលុយកក់ ខ្ញុំជូនវិញ
+  ctx: 🏨 ភ្ញៀវជិតចេញដំណើរ
+  dir: S
+  band: 3
+  spk: f
+  scene: ភ្ញៀវឲ្យសោវិញ បន្ទប់អត់មានខូចអី។ អ្នកយក 20 ដុល្លារដែលគាត់ទុកពីថ្ងៃដំបូង។
+  gloss: back = វិញ
+  find: return, refund, money back, ប្រាក់កក់, សងលុយ
+  after: en-hotel-deposit-20
+  since: 2026-12
+
+- id: en-hotel-which-bags-yours
+  heading: ចេញពីបន្ទប់
+  en: Which bags are yours?
+  km: ឥវ៉ាន់របស់អ្នកមួយណាខ្លះ?
+  ctx: 🧳 ភ្ញៀវមកយកឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: កុំភ្លេចសំឡេង s ខាងចុង {bags} និង {yours}។ បើមានតែមួយ ថា {Which bag is yours?}
+  reply: The two blue ones | អាខៀវពីរនោះ
+  reply_by: them
+  scene: ល្ងាចហើយ ភ្ញៀវមកយកវ៉ាលីដែលផ្ញើពីព្រឹក។ ក្នុងបន្ទប់ផ្ញើមានវ៉ាលីដប់ ស្រដៀងគ្នាទាំងអស់។
+  find: luggage, suitcase, វ៉ាលី, កាបូប
+  since: 2026-12
+
+- id: en-hotel-room-with-window
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Can I get a room with a window?
+  km: សុំបន្ទប់មានបង្អួចបានទេ?
+  ctx: 🏨 ភ្ញៀវរើសបន្ទប់
+  dir: L
+  band: 4
+  spk: f
+  note: ភ្ញៀវខ្លះសុំ {a room with a balcony} គឺបន្ទប់មានរានហាល
+  reply: Sure, it's $5 more | បាន ថែម 5 ដុល្លារទៀត
+  gloss: with = មាន
+  find: balcony, view, bright, រានហាល, ពន្លឺ
+  since: 2026-12
+
+- id: en-hotel-extra-bed
+  heading: ភ្ញៀវត្រូវការអី
+  en: Can we get an extra bed?
+  km: សុំថែមគ្រែមួយបានទេ?
+  ctx: 👨‍👩‍👧 ភ្ញៀវមកជាមួយកូន
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, it's $10 a night | បាន មួយយប់ 10 ដុល្លារ
+  find: one more bed, child, family, គ្រែបន្ថែម, ពូក
+  since: 2026-12
+
+- id: en-hotel-change-dates
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Can I change the dates?
+  km: សុំប្តូរថ្ងៃស្នាក់បានទេ?
+  ctx: 📱 ភ្ញៀវកក់ទុករួចហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: បើគេលែងមក គេថា {I'd like to cancel my booking}
+  reply: Sure. What are the new dates? | បាន ប្តូរទៅថ្ងៃទីប៉ុន្មានដែរ?
+  gloss: what = អី
+  find: move, reschedule, reservation, booking, cancel, លើកថ្ងៃ, កក់ទុក
+  since: 2026-12
+
+- id: en-hotel-monthly-rate
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Do you have a monthly rate?
+  km: ស្នាក់ជាខែ មានតម្លៃពិសេសទេ?
+  ctx: 🏨 ភ្ញៀវចង់នៅយូរ
+  dir: L
+  band: 4
+  spk: m
+  note: "{rate} គឺតម្លៃបន្ទប់។ បើគិតជាសប្តាហ៍ គេថា {weekly rate}"
+  reply: Yes, it's $350 a month | មាន មួយខែ 350 ដុល្លារ
+  find: long stay, price, per month, តម្លៃខែ, ជួលជាខែ
+  since: 2026-12
+
+- id: en-hotel-non-refundable
+  heading: កក់បន្ទប់ និងតម្លៃ
+  en: Sorry, it's non-refundable
+  km: សុំទោស តម្លៃនេះយកលុយវិញអត់បានទេ
+  ctx: 🏨 ភ្ញៀវមកអត់បាន
+  dir: LS
+  band: 4
+  spk: f
+  note: ថា {Sorry, no refunds} ក៏ត្រូវដែរ។ បើគេបង់លុយឲ្យវេបសាយ មិនមែនឲ្យអូតែលទេ ប្រាប់ថា {Please contact the booking site}
+  scene: ភ្ញៀវបានរើសបន្ទប់ថោកជាងគេតាមអនឡាញ។ ឥឡូវគាត់មកអត់បាន ហើយសួរថាបានប្រាក់មកវិញទេ។
+  also: [en-shop-no-refunds]
+  find: refund, cancel, money back, សងលុយ, លែងមក
+  since: 2026-12
+
+- id: en-hotel-how-was-flight
+  heading: ភ្ញៀវមកដល់
+  en: How was your flight?
+  km: ជិះយន្តហោះមកស្រួលទេ?
+  ctx: 🏨 ភ្ញៀវទើបមកដល់
+  dir: LS
+  band: 4
+  spk: f
+  note: បើគេមកតាមឡាន ឬទូក សួរថា {How was your trip?}
+  reply: Long, but fine | យូរបន្តិច តែអត់អីទេ
+  reply_by: them
+  scene: ភ្ញៀវទើបមកពីព្រលាន ឈរស្ងៀមចាំអ្នកវាយឈ្មោះ។ អ្នកចង់និយាយលេងបន្តិចកុំឲ្យស្ងាត់ពេក។
+  also: [en-where-from, en-first-time-here]
+  gloss: long = យូរ | fine = អត់អីទេ
+  find: plane, trip, small talk, ធ្វើដំណើរ, ព្រលានយន្តហោះ
+  since: 2026-12
+
+- id: en-hotel-why-need-passport
+  heading: ភ្ញៀវមកដល់
+  en: Why do you need my passport?
+  km: ហេតុអីត្រូវការលិខិតឆ្លងដែនខ្ញុំ?
+  ctx: 🏨 ភ្ញៀវមិនចង់ឲ្យ
+  dir: L
+  band: 3
+  spk: m
+  note: ភាគច្រើនគេមិនមែនខឹងទេ គ្រាន់តែខ្លាចបាត់
+  reply: We have to register all guests | ពួកយើងត្រូវចុះឈ្មោះភ្ញៀវទាំងអស់
+  find: ID, register, copy, ប៉ាស្ព័រ, អត្តសញ្ញាណប័ណ្ណ
+  since: 2026-12
+
+- id: en-hotel-deposit-for-what
+  heading: ភ្ញៀវមកដល់
+  en: What's the deposit for?
+  km: លុយកក់នេះសម្រាប់អីដែរ?
+  ctx: 🏨 ពេលចុះឈ្មោះ
+  dir: L
+  band: 4
+  spk: m
+  note: ភ្ញៀវចង់ដឹងថា បានលុយនេះវិញឬអត់។ ប្រាប់គេឲ្យច្បាស់តាំងពីដំបូង
+  reply: It's for any damage. You'll get it back | ទុកក្រែងមានខូចអី ពេលចេញ បានលុយវិញ
+  find: security deposit, why pay, ប្រាក់កក់, ហេតុអី
+  after: en-hotel-deposit-20
+  since: 2026-12
+
+- id: en-hotel-another-card
+  heading: ភ្ញៀវមកដល់
+  en: Do you have another card?
+  km: មានកាតផ្សេងទៀតទេ?
+  ctx: 💳 ពេលភ្ញៀវបង់លុយ
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយតិចៗ កុំឲ្យភ្ញៀវខ្មាសគេ៖ {Sorry, it didn't go through}
+  reply: Yes, try this one | មាន សាកមួយនេះមើល
+  reply_by: them
+  scene: ម៉ាស៊ីនអត់ទទួលពីរដងហើយ។ ភ្ញៀវអត់មានលុយសុទ្ធ ហើយស្កេនក៏អត់បានដែរ។
+  also: [en-payment-didnt-go-through]
+  chunks: Do you have | another card?
+  gloss: another = ផ្សេងទៀត
+  find: declined, failed, credit card, កាតធនាគារ, អត់ចូល
+  since: 2026-12
+
+- id: en-hotel-call-when-ready
+  heading: ភ្ញៀវមកដល់
+  en: We'll call you when it's ready
+  km: បន្ទប់រួចពេលណា ពួកយើងតេប្រាប់
+  ctx: 🏨 ភ្ញៀវចាំចូលបន្ទប់
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវចូលបន្ទប់អត់ទាន់បាន ចង់ទៅផឹកកាហ្វេសិន។ អ្នកមានលេខទូរស័ព្ទគាត់ហើយ។
+  gloss: when it's = ពេលវា
+  find: room not ready, phone, wait, ទូរស័ព្ទ, ចាំបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-card-for-power
+  heading: នាំទៅបន្ទប់
+  en: Put your card here for power
+  km: ដាក់កាតត្រង់នេះ ទើបមានភ្លើង
+  ctx: 🚪 នាំភ្ញៀវចូលបន្ទប់
+  dir: LS
+  band: 3
+  spk: m
+  note: បើភ្ញៀវថ្មីតេមកថា {The lights won't turn on} ភាគច្រើនគឺគេអត់ទាន់ដាក់កាតទេ
+  scene: ភ្ញៀវចូលបន្ទប់ ចុចកុងតាក់ប៉ុន្មានដងក៏នៅតែងងឹត។ អ្នកចង្អុលប្រអប់តូចនៅក្បែរទ្វារ។
+  chunks: Put your card here | for power
+  find: electricity, lights, key card, switch, អគ្គិសនី, បើកភ្លើង
+  since: 2026-12
+
+- id: en-hotel-see-what-i-can-do
+  heading: បន្ទប់មានបញ្ហា
+  en: I'll see what I can do
+  km: ចាំខ្ញុំមើលសិន ថាជួយបានអត់
+  ctx: 🏨 ភ្ញៀវសុំរឿងពិបាក
+  dir: LS
+  band: 3
+  spk: f
+  note: នេះមិនមែនសន្យាទេ ប្រហែលបាន ប្រហែលអត់
+  scene: ភ្ញៀវចង់បានបន្ទប់ដែលឃើញទន្លេ។ ដូចជាអស់ហើយ តែអ្នកមិនចង់ថាអត់ភ្លាមៗ មិនហ៊ានសន្យា។
+  also: [en-let-me-check]
+  chunks: I'll see | what I can do
+  gloss: what = អីដែល
+  find: try, help, maybe, ព្យាយាម, ប្រហែល
+  since: 2026-12
+
+- id: en-hotel-two-beds-not-one
+  heading: បន្ទប់មានបញ្ហា
+  en: We booked two beds, not one
+  km: ពួកយើងកក់គ្រែពីរ មិនមែនមួយទេ
+  ctx: 🏨 ភ្ញៀវចុះមកវិញ
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវខ្លះវិញ សុំឲ្យរុញគ្រែពីរផ្គុំគ្នា៖ {Can you push the beds together?}
+  reply: I'm sorry. I'll change your room | សុំទោស ចាំខ្ញុំប្តូរបន្ទប់ឲ្យ
+  gloss: not = មិនមែន | change = ប្តូរ
+  find: twin, double, wrong room, reservation, ខុសបន្ទប់, គ្រែភ្លោះ
+  since: 2026-12
+
+- id: en-hotel-smells-like-smoke
+  heading: បន្ទប់មានបញ្ហា
+  en: The room smells like smoke
+  km: បន្ទប់ធុំក្លិនបារី
+  ctx: 🏨 ភ្ញៀវចុះមកវិញ
+  dir: L
+  band: 4
+  spk: f
+  note: ត្រង់នេះ {smoke} គឺផ្សែងបារី។ តែបើភ្ញៀវស្រែកថា {I smell smoke!} ប្រហែលមានភ្លើងឆេះ ត្រូវទៅមើលភ្លាម
+  reply: I'll move you to another room | ចាំខ្ញុំប្តូរបន្ទប់ផ្សេងឲ្យ
+  gloss: smells like = មានក្លិន | smoke = ផ្សែងបារី
+  find: cigarette, bad smell, stink, ស្អុយ, ផ្សែង
+  since: 2026-12
+
+- id: en-hotel-not-like-photos
+  heading: បន្ទប់មានបញ្ហា
+  en: It doesn't look like the photos
+  km: អត់ដូចក្នុងរូបសោះ
+  ctx: 🏨 ភ្ញៀវទើបឃើញបន្ទប់
+  dir: L
+  band: 4
+  spk: m
+  reply: I'm sorry. I can show you another room | សុំទោស ខ្ញុំនាំទៅមើលបន្ទប់ផ្សេងបាន
+  gloss: look like = ដូច
+  find: pictures, different, complain, រូបថត, មិនដូច
+  since: 2026-12
+
+- id: en-hotel-called-twice
+  heading: បន្ទប់មានបញ្ហា
+  en: I called twice and nobody came
+  km: ខ្ញុំតេពីរដងហើយ អត់មានអ្នកណាមកសោះ
+  ctx: 🏨 ភ្ញៀវខឹង
+  dir: L
+  band: 4
+  spk: f
+  note: "{twice} គឺពីរដង។ សុំទោសមុនសិន ចាំពន្យល់តាមក្រោយ"
+  reply: I'm so sorry. How can I help? | សុំទោសណាស់ មានអីឲ្យខ្ញុំជួយទេ?
+  gloss: and = ហើយ | how can I = មានអីឲ្យខ្ញុំ
+  find: two times, angry, complain, service, ហៅ, រង់ចាំ, ភ្ញៀវត្អូញត្អែរ
+  since: 2026-12
+
+- id: en-hotel-wrong-key
+  heading: បន្ទប់មានបញ្ហា
+  en: Sorry, I gave you the wrong key
+  km: សុំទោស ខ្ញុំឲ្យសោច្រឡំ
+  ctx: 🏨 ភ្ញៀវរត់ចុះមកវិញ
+  dir: S
+  band: 4
+  spk: f
+  note: ភ្ញៀវប្រហែលស្រែកថា {There's already someone in that room!} គឺក្នុងបន្ទប់ហ្នឹងមានគេហើយ
+  scene: ភ្ញៀវថ្មីបើកទ្វារ ឃើញមានគេគេងក្នុងបន្ទប់។ គាត់ត្រូវនៅ 206 មិនមែន 205 ទេ។
+  find: mistake, wrong room, ច្រឡំសោ, ខុសបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-take-off-bill
+  heading: ចេញពីបន្ទប់
+  en: I'll take it off your bill
+  km: ចាំខ្ញុំដកចេញពីវិក្កយបត្រឲ្យ
+  ctx: 🧾 ភ្ញៀវមើលវិក្កយបត្រ
+  dir: S
+  band: 4
+  spk: f
+  scene: ភ្ញៀវថាគាត់អត់បានផឹកបៀរដែលអ្នកគិតលុយទេ។ អ្នកទៅមើល ឃើញបៀរនៅគ្រប់មែន។
+  gloss: take it off = ដកវាចេញពី | bill = វិក្កយបត្រ
+  find: remove, mistake, delete, ខុសលុយ, លុបចេញ
+  since: 2026-12
+
+- id: en-hotel-invoice-company
+  heading: ចេញពីបន្ទប់
+  en: Can I get an invoice for my company?
+  km: សុំវិក្កយបត្រដាក់ឈ្មោះក្រុមហ៊ុនខ្ញុំបានទេ?
+  ctx: 🧾 ភ្ញៀវមកធ្វើការ
+  dir: L
+  band: 4
+  spk: m
+  note: "{invoice} ត្រូវមានឈ្មោះក្រុមហ៊ុន។ {receipt} គ្រាន់តែបញ្ជាក់ថាបង់លុយហើយ"
+  reply: Sure. What's the company name? | បាន ក្រុមហ៊ុនឈ្មោះអី?
+  find: receipt, tax, business, បង្កាន់ដៃ, វិក័យប័ត្រ
+  since: 2026-12
+
+- id: en-hotel-tuk-tuk-cost
+  heading: ភ្ញៀវចេញដើរលេង
+  en: How much should a tuk-tuk to the riverside cost?
+  km: ជិះតុកតុកទៅមាត់ទន្លេ ធម្មតាអស់ប៉ុន្មាន?
+  gloss: cost = ថ្លៃ
+  ctx: 🛺 ភ្ញៀវចង់ចេញក្រៅ
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវខ្លាចគេយកថ្លៃ។ បើគេអត់ប្រាប់ថាទៅណា សួរសិន៖ {Where are you going?}
+  reply: It should be about $3 | ធម្មតាប្រហែល 3 ដុល្លារ
+  find: price, fare, how much, fair price, ថ្លៃតុកតុក, តម្លៃ, មាត់ទន្លេ
+  since: 2026-12
+
+- id: en-hotel-card-with-address
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Here's a card with our address
+  km: នេះកាតមានអាសយដ្ឋានអូតែល
+  ctx: 🏨 ភ្ញៀវចេញដើរលេង
+  dir: S
+  band: 4
+  spk: f
+  note: ប្រាប់ថែមថា {Show it to the driver} គឺឲ្យបង្ហាញអ្នកបើកតុកតុក
+  scene: ភ្ញៀវចេញទៅលេងម្នាក់ឯង ខ្លាចពេលមកវិញប្រាប់ផ្លូវអ្នកបើកតុកតុកអត់ត្រូវ។
+  gloss: with = មាន
+  find: name card, location, map, lost, នាមប័ណ្ណ, ទីតាំង
+  since: 2026-12
+
+- id: en-hotel-ring-the-bell
+  heading: ច្បាប់ និងពេលយប់
+  en: Ring the bell if it's locked
+  km: បើទ្វារចាក់សោ ចុចកណ្តឹងណា
+  ctx: 🌙 ភ្ញៀវចេញក្រៅពេលយប់
+  dir: S
+  band: 3
+  spk: m
+  note: "{locked}៖ បញ្ចេញសំឡេង k និង t ជាប់គ្នាខាងចុង"
+  scene: ភ្ញៀវថាម៉ោងពីរភ្លឺទើបមកវិញ។ ម៉ោងដប់ពីរគេបិទទ្វារ តែមានប៊ូតុងមួយ ចុចទៅ អ្នកឮភ្លាម។
+  gloss: it's = វា
+  find: door, late, night, closed, មកយប់, បិទទ្វារ
+  since: 2026-12
+
+- id: en-hotel-cant-give-that-out
+  heading: ច្បាប់ និងពេលយប់
+  en: Sorry, I can't give that out
+  km: សុំទោស រឿងហ្នឹងខ្ញុំប្រាប់អត់បានទេ
+  ctx: 🏨 មានគេមកសួររកភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{give out} ត្រង់នេះគឺប្រាប់ព័ត៌មានអ្នកដទៃ ដូចជាលេខបន្ទប់ ឬលេខទូរស័ព្ទភ្ញៀវ។ ថា {Sorry, I can't tell you that} ក៏ត្រូវដែរ"
+  scene: មនុស្សដែលអ្នកមិនស្គាល់មកសួរថា ភ្ញៀវម្នាក់ស្នាក់បន្ទប់លេខប៉ុន្មាន។
+  also: [en-sorry-cant-do-that, en-cant-help-with-that]
+  gloss: give that out = ប្រាប់រឿងហ្នឹង
+  find: private, room number, secret, privacy, លេខបន្ទប់, សម្ងាត់
+  since: 2026-12
+
+- id: en-hotel-friend-come-up
+  heading: ច្បាប់ និងពេលយប់
+  en: Can my friend come up?
+  km: ឲ្យមិត្តខ្ញុំឡើងទៅបន្ទប់បានទេ?
+  ctx: 🏨 ភ្ញៀវមកជាមួយមិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: បើអូតែលអត់ឲ្យទេ ប្រាប់ថា {Sorry, hotel guests only}
+  reply: Sure, but we need to see ID | បាន តែសុំមើលអត្តសញ្ញាណប័ណ្ណសិន
+  gloss: come up = ឡើងទៅលើ
+  find: visitor, guest, bring someone, នាំមិត្ត, ភ្ញៀវមកលេង
+  since: 2026-12
+
+- id: en-hotel-tea-or-coffee
+  heading: បាយព្រឹក
+  en: Tea or coffee?
+  km: យកតែ ឬកាហ្វេ?
+  ctx: ☕ ភ្ញៀវទើបអង្គុយ
+  dir: S
+  band: 2
+  spk: f
+  reply: Coffee, please | យកកាហ្វេ
+  reply_by: them
+  find: drink, breakfast, ភេសជ្ជៈ, តែក្តៅ, កាហ្វេក្តៅ
+  since: 2026-12
+
+- id: en-hotel-how-eggs
+  heading: បាយព្រឹក
+  en: How would you like your eggs?
+  km: ពងមាន់ ចង់ឲ្យធ្វើបែបណា?
+  ctx: 🍳 នៅតុបាយព្រឹក
+  dir: S
+  band: 2
+  spk: f
+  note: ចម្លើយដែលឮញឹកញាប់៖ {Fried} ចៀនទាំងមូល {Scrambled} ចៀនច្របល់ {Boiled} ស្ងោរ {An omelet} វាយឲ្យសព្វ ហើយចៀនជាបន្ទះ
+  reply: Scrambled, please | យកចៀនច្របល់
+  reply_by: them
+  scene: ភ្ញៀវហៅអាហារព្រឹក។ អ្នកកាន់ពងមាន់ អត់ដឹងថាគេចូលចិត្តចៀន ឬស្ងោរ។
+  find: fried egg, omelet, boiled, scrambled, breakfast, ស៊ុត, ពងទា, ពងចៀន, ពងស្ងោរ
+  since: 2026-12
+
+- id: en-hotel-need-more-towels
+  heading: ភ្ញៀវត្រូវការអី
+  en: Do you need more towels?
+  km: ត្រូវការកន្សែងថែមទេ?
+  ctx: 🏨 ជួបភ្ញៀវមុខបន្ទប់
+  dir: S
+  band: 2
+  spk: f
+  reply: Yes, two more, please | បាទ/ចាស សុំពីរទៀត
+  reply_by: them
+  scene: ភ្ញៀវបួននាក់មកពីលេងទឹក សើមជោកទាំងអស់គ្នា។ ក្នុងបន្ទប់គេមានកន្សែងតែពីរ។
+  also: [en-hotel-need-anything]
+  chunks: Do you need | more towels?
+  find: bath, shower, extra towel, កន្សែងងូតទឹក, កន្សែងពោះគោ
+  since: 2026-12
+
+- id: en-hotel-hair-dryer
+  heading: ភ្ញៀវត្រូវការអី
+  en: Do you have a hair dryer?
+  km: មានម៉ាស៊ីនផ្លុំសក់ទេ?
+  ctx: 🏨 ភ្ញៀវសក់សើម
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវក៏ច្រើនសុំ {an iron} ឆ្នាំងអ៊ុត ដែរ
+  reply: Yes, it's in the drawer | មាន នៅក្នុងថត
+  find: wet hair, blow dry, borrow, iron, សម្ងួតសក់, សក់សើម, ខ្ចី
+  since: 2026-12
+
+- id: en-hotel-going-out-clean-now
+  heading: សម្អាតបន្ទប់
+  en: We're going out. You can clean now
+  km: ពួកយើងចេញក្រៅហើយ ចូលសម្អាតបន្ទប់បាន
+  gloss: have = សូមឲ្យមាន | going out = ចេញក្រៅ
+  ctx: 🚪 ជួបភ្ញៀវមុខបន្ទប់
+  dir: L
+  band: 2
+  spk: m
+  reply: Thank you. Have a nice day! | អរគុណ សូមឲ្យមានថ្ងៃល្អ
+  find: housekeeping, make up the room, បោសបន្ទប់, រៀបបន្ទប់
+  since: 2026-12
+
+- id: en-hotel-change-sheets
+  heading: សម្អាតបន្ទប់
+  en: Should I change the sheets?
+  km: ឲ្យខ្ញុំប្តូរកម្រាលពូកទេ?
+  gloss: Should I = ឲ្យខ្ញុំ | change = ប្តូរ
+  ctx: 🏨 ភ្ញៀវស្នាក់យូរថ្ងៃ
+  dir: S
+  band: 2
+  spk: f
+  note: អូសសំឡេង {sheets} ឲ្យវែង។ បើអានខ្លីពេក វាឮដូចពាក្យអសុរោះ
+  reply: Yes, please | បាទ/ចាស ប្តូរឲ្យផង
+  reply_by: them
+  scene: ភ្ញៀវស្នាក់បួនយប់ហើយ បើកទ្វារឲ្យអ្នក។ លើរទេះមានក្រណាត់គ្រែស្អាតៗ។
+  also: [en-hotel-clean-room, en-hotel-clean-room-now]
+  chunks: Should I | change | the sheets?
+  find: bed sheet, linen, housekeeping, ប្តូរកម្រាល, កម្រាលគ្រែ, ភួយ
+  since: 2026-12
+
+- id: en-hotel-is-this-trash
+  heading: សម្អាតបន្ទប់
+  en: Is this trash?
+  km: នេះសំរាមមែនទេ?
+  ctx: 🧹 ពេលសម្អាតបន្ទប់
+  dir: S
+  band: 3
+  spk: f
+  note: សួរបែបនេះក៏បាន៖ {Can I throw this out?} គឺខ្ញុំយកទៅចោលបានទេ
+  reply: No, please leave it there | ទេ សុំទុកនៅហ្នឹង
+  reply_by: them
+  scene: នៅក្បែរគ្រែភ្ញៀវមានដបទទេ និងប្រអប់ក្រដាសច្រើន។ អ្នកកាន់ថង់ខ្មៅ តែខ្លាចគេនៅត្រូវការ។
+  also: [en-house-can-i-throw-out]
+  find: garbage, rubbish, throw away, បោះចោល, ធុងសំរាម
+  since: 2026-12
+
+- id: en-hotel-ten-more-minutes
+  heading: សម្អាតបន្ទប់
+  en: Can you give us ten minutes?
+  km: ចាំពួកយើងដប់នាទីបានទេ?
+  ctx: 🚪 ភ្ញៀវបើកទ្វារបន្តិច
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, take your time | បាន អត់ប្រញាប់ទេ
+  find: wait, later, housekeeping, ចាំបន្តិច, រង់ចាំ
+  since: 2026-12
+
+- id: en-hotel-thought-you-were-out
+  heading: សម្អាតបន្ទប់
+  en: Sorry, I thought you were out
+  km: សុំទោស ខ្ញុំស្មានថាអ្នកចេញក្រៅហើយ
+  gloss: were out = ចេញក្រៅ | that's OK = អត់អីទេ
+  ctx: 🚪 ចូលបន្ទប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយរួច ថយចេញ ហើយបិទទ្វារវិញ។ បន្ថែមបានថា {I'll come back later} គឺចាំខ្ញុំមកម្តងទៀត
+  reply: That's OK | អត់អីទេ
+  reply_by: them
+  scene: អ្នកបើកទ្វារចូល ស្រាប់តែឃើញភ្ញៀវដេកលើគ្រែ។ អ្នកគោះបីដងហើយ ស្ងាត់ឈឹង។
+  also: [en-sorry]
+  find: walk in, mistake, housekeeping, ច្រឡំ, គោះទ្វារ, អត់ដឹង
+  since: 2026-12
+
+- id: en-hotel-come-in-fix
+  heading: បន្ទប់មានបញ្ហា
+  en: Can I come in and fix it?
+  km: ខ្ញុំចូលជួសជុលបានទេ?
+  gloss: and = ហើយ
+  ctx: 🔧 នៅមុខបន្ទប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  reply: Sure, come in | បាន ចូលមក
+  reply_by: them
+  scene: ភ្ញៀវបើកទ្វារ ឃើញអ្នកកាន់ប្រអប់ឧបករណ៍។ អម្បាញ់មិញគាត់ថាកង្ហារអត់ដើរ។
+  also: [en-study-can-i-come-in]
+  chunks: Can I | come in | and fix it?
+  find: repair, maintenance, enter, ជួសជុល, ជាង, សុំចូល
+  since: 2026-12
+
+- id: en-hotel-dont-flush-paper
+  heading: ច្បាប់ និងពេលយប់
+  en: Please don't flush toilet paper
+  km: សុំកុំចោលក្រដាសអនាម័យក្នុងបង្គន់
+  gloss: flush = ចោលក្នុងបង្គន់
+  ctx: 🚽 ប្រាប់ភ្ញៀវថ្មី
+  dir: S
+  band: 2
+  spk: f
+  note: នៅប្រទេសជាច្រើន គេចោលក្នុងបង្គន់ធម្មតា។ ប្រាប់កន្លែងចោលផង៖ {Please use the trash can} គឺសុំចោលក្នុងធុងសំរាម
+  scene: អ្នកបង្ហាញបន្ទប់ទឹកឲ្យភ្ញៀវថ្មី មានធុងតូចនៅក្បែរ។ បង្គន់នេះឧស្សាហ៍ស្ទះណាស់។
+  chunks: Please | don't flush | toilet paper
+  find: toilet, clogged, blocked, បង្គន់ស្ទះ, បន្ទប់ទឹក
+  since: 2026-12
+
+- id: en-hotel-rent-bikes
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Can we rent bikes here?
+  km: នៅនេះមានកង់ជួលទេ?
+  ctx: 🚲 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{bike} ជួនកាលជាកង់ ជួនកាលជាម៉ូតូ។ បើអត់ច្បាស់ សួរថា {A bicycle or a motorbike?}"
+  reply: Yes, $2 a day | មាន មួយថ្ងៃពីរដុល្លារ
+  find: bicycle, rental, hire, ជួលកង់, ជិះកង់, ទោចក្រយាន
+  since: 2026-12
+
+- id: en-hotel-bike-back-before-dark
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Please bring it back before dark
+  km: សុំយកមកវិញមុនពេលងងឹតណា
+  ctx: 🚲 ឲ្យកង់ទៅភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: បើចង់កំណត់ម៉ោង និយាយថា {Please bring it back by six} គឺយ៉ាងយូរត្រឹមម៉ោងប្រាំមួយ
+  scene: ភ្ញៀវជួលកង់មួយថ្ងៃ។ កង់អ្នកអត់មានភ្លើងទេ ហើយពេលយប់ផ្លូវនេះឡានច្រើន។
+  chunks: Please | bring it back | before dark
+  find: return, bicycle, rental, កង់ជួល, សងកង់, ប្រគល់វិញ
+  since: 2026-12
+
+- id: en-hotel-clothes-not-dry
+  heading: បោកខោអាវ
+  en: Your clothes aren't dry yet
+  km: ខោអាវអត់ទាន់ស្ងួតទេ
+  gloss: yet = នៅឡើយ
+  ctx: 🧺 ភ្ញៀវមកយកខោអាវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{clothes} អានតែមួយព្យាង្គទេ កុំអានជាពីរ។ ប្រាប់ពេលផង៖ {They'll be ready tomorrow}"
+  reply: OK, no problem | អូខេ អត់អីទេ
+  reply_by: them
+  scene: ភ្ញៀវមកយកខោអាវដែលផ្ញើបោកពីម្សិលមិញ។ តាំងពីព្រឹកភ្លៀងអត់ឈប់ នៅលើខ្សែនៅសើមទាំងអស់។
+  also: [en-laundry-not-ready-yet]
+  find: laundry, wet, not ready, បោកខោអាវ, សើម, ហាលខោអាវ
+  since: 2026-12
+
+- id: en-hotel-more-coffee
+  heading: បាយព្រឹក
+  en: Would you like more coffee?
+  km: យកកាហ្វេថែមទេ?
+  ctx: ☕ នៅតុបាយព្រឹក
+  dir: S
+  band: 2
+  spk: f
+  note: "{Would you like} គួរសមជាង {Do you want}។ ប្តូរពាក្យខាងចុងបាន ដូចជា {more tea} ឬ {more bread}"
+  reply: Yes, please | បាទ/ចាស យក
+  reply_by: them
+  scene: ពែងកាហ្វេភ្ញៀវអស់រលីងហើយ តែគេនៅអង្គុយលេង។ អ្នកដើរមក ដៃកាន់ប៉ាន់ក្តៅៗ។
+  find: refill, another cup, កាហ្វេមួយទៀត, ចាក់ថែម, ថែមកាហ្វេ
+  since: 2026-12
+
+- id: en-hotel-when-want-breakfast
+  heading: បាយព្រឹក
+  en: What time do you want breakfast?
+  km: ចង់ញ៉ាំបាយព្រឹកម៉ោងប៉ុន្មាន?
+  gloss: at = ម៉ោង
+  ctx: 🌙 រៀបចំសម្រាប់ស្អែក
+  dir: S
+  band: 3
+  spk: f
+  reply: At seven, please | ម៉ោងប្រាំពីរ
+  reply_by: them
+  scene: អ្នករៀបផ្ទះបាយសម្រាប់ព្រឹកស្អែក។ អ្នកអត់ដឹងថាភ្ញៀវចុះមកពេលណា។
+  chunks: What time | do you want breakfast?
+  find: morning, tomorrow, eat, អាហារពេលព្រឹក, ញ៉ាំព្រឹក, ម៉ោងបាយ
+  since: 2026-12
+
+- id: en-hotel-leave-key-with-you
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Can we leave our key with you?
+  km: ពួកយើងផ្ញើសោទុកជាមួយអ្នកបានទេ?
+  ctx: 🔑 ភ្ញៀវហៀបចេញក្រៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, I'll keep it here | បាន ខ្ញុំទុកឲ្យនៅនេះ
+  find: room key, keep, សោបន្ទប់, ទុកសោ
+  since: 2026-12
+
+- id: en-hotel-turn-off-ac
+  heading: ច្បាប់ និងពេលយប់
+  en: Please turn off the AC
+  km: សុំបិទម៉ាស៊ីនត្រជាក់ផងណា
+  ctx: 🏨 ភ្ញៀវហៀបចេញក្រៅ
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយឲ្យពេញ៖ {Please turn off the AC when you go out} គឺពេលចេញក្រៅ សុំបិទផង
+  scene: ភ្ញៀវពាក់មួក ស្ពាយកាបូប ហៀបនឹងចេញលេងពេញមួយថ្ងៃ។ ខ្យល់ត្រជាក់នៅបក់ចេញពីបន្ទប់គេ។
+  chunks: Please | turn off | the AC
+  find: air conditioner, aircon, electricity, អែរ, ភ្លើង, សន្សំភ្លើង
+  since: 2026-12
+
+- id: en-hotel-taxi-not-here-yet
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Our taxi isn't here yet
+  km: តាក់ស៊ីពួកយើងអត់ទាន់មកដល់ទេ
+  gloss: yet = នៅឡើយ | call = តេទៅ
+  ctx: 🧳 ភ្ញៀវឈរមុខទ្វាររបង
+  dir: L
+  band: 3
+  spk: m
+  reply: I'll call the driver | ចាំខ្ញុំតេទៅអ្នកបើក
+  find: late, driver, waiting, ឡានតាក់ស៊ី, ចាំយូរ, មកយឺត
+  since: 2026-12
+
+- id: en-hotel-park-motorbike-inside
+  heading: ច្បាប់ និងពេលយប់
+  en: Can I park my motorbike inside?
+  km: ចតម៉ូតូខាងក្នុងបានទេ?
+  ctx: 🛵 ភ្ញៀវមកវិញពេលយប់
+  dir: L
+  band: 3
+  spk: m
+  note: ជនបរទេសនៅស្រុកខ្មែរក៏និយាយខ្លីថា {moto} ដែរ តែនៅប្រទេសគេ គេនិយាយ {motorbike} ឬ {motorcycle}
+  reply: Sure, park it over here | បាន ចតនៅនេះ
+  find: moto, parking, scooter, កន្លែងចត, ទុកម៉ូតូ
+  since: 2026-12
+
+- id: en-hotel-found-in-your-room
+  heading: ចេញពីបន្ទប់
+  en: I found this in your room
+  km: ខ្ញុំឃើញអានេះនៅក្នុងបន្ទប់អ្នក
+  gloss: found = ឃើញ
+  ctx: 🏃 រត់តាមភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: បើភ្ញៀវទៅឆ្ងាយហើយ ផ្ញើរូបទៅ ហើយសួរថា {Is this yours?} គឺរបស់អ្នកមែនទេ
+  reply: Oh, thank you so much! | អូ អរគុណច្រើនណាស់!
+  reply_by: them
+  scene: អ្នករត់តាមភ្ញៀវទាន់នៅមាត់ទ្វារអូតែល។ អ្នករៀបគ្រែ ឃើញនាឡិកាមួយក្រោមខ្នើយ។
+  also: [en-is-this-yours]
+  chunks: I found this | in your room
+  find: lost, forgot, left behind, ភ្លេចឥវ៉ាន់, រើសបាន, បាត់របស់
+  since: 2026-12
+
+- id: en-hotel-too-late-breakfast
+  heading: បាយព្រឹក
+  en: Are we too late for breakfast?
+  km: ពួកយើងមកញ៉ាំបាយព្រឹក អស់ម៉ោងហើយមែនទេ?
+  gloss: for breakfast = សម្រាប់បាយព្រឹក
+  ctx: 🍳 ភ្ញៀវទើបភ្ញាក់
+  dir: L
+  band: 3
+  spk: m
+  note: បើអស់ហើយ ប្រាប់ថា {Sorry, breakfast is over} គឺសុំទោស បាយព្រឹកអស់ម៉ោងហើយ
+  reply: No, I can still make you eggs | ទាន់តើ ខ្ញុំនៅធ្វើពងមាន់ឲ្យបាន
+  find: over, finished, closed, អស់ម៉ោង, អាហារពេលព្រឹក, មកយឺត
+  since: 2026-12
+
+- id: en-hotel-pack-breakfast
+  heading: បាយព្រឹក
+  en: Can you pack our breakfast to go?
+  km: ជួយខ្ចប់បាយព្រឹកឲ្យពួកយើងយកទៅបានទេ?
+  gloss: to go = យកទៅ | leaving = ចេញដំណើរ
+  ctx: 🎒 ភ្ញៀវចេញពីព្រលឹម
+  dir: L
+  band: 4
+  spk: f
+  note: "{to go} គឺខ្ចប់យកទៅ អត់អង្គុយញ៉ាំនៅទីនេះទេ"
+  reply: Sure. What time are you leaving? | បាន ចេញម៉ោងប៉ុន្មាន?
+  find: take away, takeaway, breakfast box, ប្រអប់បាយ, វេចខ្ចប់
+  since: 2026-12
+
+- id: en-hotel-just-empty-trash
+  heading: សម្អាតបន្ទប់
+  en: Could you just empty the trash?
+  km: ជួយយកសំរាមទៅចោល ប៉ុណ្ណឹងបានហើយ
+  gloss: just = តែ | empty = ចាក់ចោល
+  ctx: 🚪 ភ្ញៀវបើកទ្វារ
+  dir: L
+  band: 4
+  spk: f
+  note: "{just} ត្រង់នេះគឺតែប៉ុណ្ណឹង។ គេអត់ចង់ឲ្យសម្អាតបន្ទប់ទាំងមូលទេ"
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: garbage, rubbish, bin, ធុងសំរាម, ចាក់សំរាម
+  since: 2026-12
+
+- id: en-hotel-leave-door-open
+  heading: សម្អាតបន្ទប់
+  en: Please leave the door open
+  km: សុំទុកទ្វារចំហណា
+  gloss: open = ចំហ
+  ctx: 🚪 ពេលសម្អាតបន្ទប់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{leave} ត្រង់នេះគឺទុកឲ្យនៅដដែល។ បុគ្គលិកសុំបែបនេះជារឿងធម្មតា អត់ឈ្លើយទេ"
+  scene: ភ្ញៀវប្រុសម្នាក់ហៀបបិទទ្វារ ពេលអ្នកបោសបន្ទប់។ អ្នកអត់ស្រួលចិត្ត។
+  chunks: Please | leave | the door open
+  find: close, safe, housekeeping, បើកទ្វារ, កុំបិទទ្វារ, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-hotel-back-when-dressed
+  heading: សម្អាតបន្ទប់
+  en: I'll come back when you're dressed
+  km: ចាំអ្នកស្លៀកពាក់រួច ខ្ញុំមកវិញ
+  ctx: 🚪 ភ្ញៀវបើកទ្វារ
+  dir: S
+  band: 4
+  spk: f
+  note: បើគេនៅតែធ្វើឲ្យអ្នកអត់ស្រួលចិត្ត ដើរចេញ ហើយប្រាប់ថា {I'll get my manager}
+  scene: អ្នកគោះទ្វារ ភ្ញៀវបើកមកមានតែខោក្នុង។ អ្នកងាកមុខចេញ ហើយប្រាប់ថាពេលណាអ្នកចូលម្តងទៀត។
+  also: [en-sorry, en-house-should-i-come-back]
+  find: clothes, uncomfortable, naked, ខោអាវ, អត់ស្រួលចិត្ត, អត់ពាក់អាវ
+  since: 2026-12
+
+- id: en-hotel-water-stopped
+  heading: បន្ទប់មានបញ្ហា
+  en: The water just stopped
+  km: ទឹកស្រាប់តែលែងហូរ
+  gloss: just = ទើបតែ | back = មកវិញ
+  ctx: 🚿 កំពុងងូតទឹក
+  dir: L
+  band: 3
+  art: water-cut
+  spk: f
+  note: "{just} ត្រង់នេះគឺទើបតែអម្បាញ់មិញ។ បើដាច់ភ្លើងវិញ និយាយថា {The power just went out}"
+  reply: It'll be back soon | បន្តិចទៀតមកវិញហើយ
+  find: no water, shower, tap, ដាច់ទឹក, អត់មានទឹក, រ៉ូប៊ីណេ
+  since: 2026-12
+
+- id: en-hotel-door-wont-lock
+  heading: បន្ទប់មានបញ្ហា
+  en: The door won't lock
+  km: ទ្វារចាក់សោអត់បាន
+  ctx: 🔑 នៅមុខបន្ទប់
+  dir: L
+  band: 4
+  spk: m
+  note: "{won't} ត្រង់នេះគឺធ្វើម៉េចក៏អត់បាន ដូចជា {The window won't open} បង្អួចបើកអត់បាន"
+  reply: I'll fix it right away | ខ្ញុំជួសឲ្យឥឡូវហ្នឹង
+  find: key, broken lock, ខូចសោ, មេសោ, បិទទ្វារ
+  since: 2026-12
+
+- id: en-hotel-let-water-run
+  heading: បន្ទប់មានបញ្ហា
+  en: Let it run for a minute
+  km: បើកទឹកឲ្យហូរចោលមួយភ្លែតសិន
+  gloss: Let = ទុកឲ្យ | it = ទឹក | run = ហូរ
+  ctx: 🚿 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: "{run} ត្រង់នេះគឺទឹកហូរ មិនមែនរត់ទេ"
+  scene: ភ្ញៀវថាទឹកងូតត្រជាក់ណាស់។ អ្នកដឹងថាទឹកក្តៅនៅឆ្ងាយ ត្រូវចាំបន្តិចទើបមកដល់ក្បាលផ្កាឈូក។
+  find: hot water, shower, wait, ទឹកក្តៅ, ងូតទឹក, ផ្កាឈូក
+  since: 2026-12
+
+- id: en-hotel-dont-leave-food-out
+  heading: ច្បាប់ និងពេលយប់
+  en: Please don't leave food out
+  km: សុំកុំទុកម្ហូបអាហារចំហណា
+  gloss: food = ម្ហូបអាហារ | out = ចំហ
+  ctx: 🏨 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{leave out} ត្រង់នេះគឺទុកចោលអត់គ្រប។ ប្រាប់មូលហេតុផង៖ {It brings ants} គឺនាំឲ្យមានស្រមោច"
+  scene: ភ្ញៀវមកដល់ ពេលអ្នកកំពុងជូតតុក្នុងបន្ទប់គាត់។ នំនៅសល់លើតុ ស្រមោចរោមពេញ។
+  chunks: Please | don't leave food out
+  find: ants, insects, snacks, ស្រមោច, នំ, អាហារ
+  since: 2026-12
+
+- id: en-hotel-just-a-gecko
+  heading: បន្ទប់មានបញ្ហា
+  en: It's just a gecko
+  km: ជីងចក់ទេតើ
+  ctx: 🦎 ភ្ញៀវភ័យ
+  dir: S
+  band: 3
+  art: gecko
+  spk: m
+  note: បន្ថែមថា {It won't hurt you} គឺវាអត់ធ្វើអីទេ ភ្ញៀវនឹងបាត់ភ័យ
+  reply: Is it dangerous? | វាគ្រោះថ្នាក់ទេ?
+  reply_by: them
+  scene: ភ្ញៀវរត់ចេញពីបន្ទប់ ថាមានសត្វចម្លែកលើជញ្ជាំង។ អ្នកចូលមើល ឃើញសត្វតូចដែលស៊ីមូស។
+  find: lizard, animal, scared, តុកកែ, សត្វ, ខ្លាច
+  since: 2026-12
+
+- id: en-hotel-lamp-doesnt-work
+  heading: បន្ទប់មានបញ្ហា
+  en: The lamp by the bed doesn't work
+  km: អំពូលក្បាលគ្រែអត់ភ្លឺទេ
+  ctx: 💡 ភ្ញៀវមកប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  gloss: by = ក្បែរ | work = ភ្លឺ | bulb = អំពូល | change = ដូរ | right away = ឥឡូវហ្នឹង
+  note: "{lamp} គឺចង្កៀងទាំងមូល {bulb} គឺអំពូលខាងក្នុង"
+  reply: Sorry, I'll change the bulb right away | សុំទោស ចាំខ្ញុំទៅដូរអំពូលឥឡូវហ្នឹង
+  find: light, broken, dark, read, ចង្កៀង, អំពូល, ភ្លើងខូច, ងងឹត
+  since: 2026-12
+
+- id: en-hotel-mattress-too-hard
+  heading: បន្ទប់មានបញ្ហា
+  en: The mattress is too hard
+  km: ពូករឹងពេក
+  ctx: 🛏️ ភ្ញៀវគេងអត់ស្រួល
+  dir: L
+  band: 3
+  spk: f
+  gloss: hard = រឹង | find = រក | softer = ទន់ជាង
+  reply: I'm sorry. I'll find you a softer one | សុំទោសណា ចាំខ្ញុំរកអាទន់ជាងនេះឲ្យ
+  find: bed, back pain, sleep, uncomfortable, ពូក, គ្រែ, រឹង, ឈឺខ្នង
+  since: 2026-12
+
+- id: en-hotel-blanket-too-thin
+  heading: បន្ទប់មានបញ្ហា
+  en: This blanket is too thin
+  km: ភួយនេះស្តើងពេក
+  ctx: 🥶 ភ្ញៀវរងាពេលយប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{thin} ស្តើង {thick} ក្រាស់។ សំឡេង th ដាក់ចុងអណ្តាតរវាងធ្មេញ"
+  reply: I'll bring you a thicker one | ចាំខ្ញុំយកអាក្រាស់ជាងនេះមកឲ្យ
+  find: cold, warm, extra blanket, thick, ភួយ, រងា, ក្រាស់
+  since: 2026-12
+
+- id: en-hotel-hang-wet-clothes
+  heading: បោកខោអាវ
+  en: Where can I hang my wet clothes?
+  km: ហាលខោអាវសើមនៅណាបាន?
+  gloss: line = ខ្សែ (ហាលខោអាវ)
+  ctx: 🏊 ភ្ញៀវមកពីហែលទឹក
+  dir: L
+  band: 4
+  spk: f
+  reply: Over there, on the line | នៅខាងណោះ លើខ្សែហាល
+  find: dry, line, swimsuit, សម្ងួត, ខ្សែហាល, ខោអាវហែលទឹក
+  since: 2026-12
+
+- id: en-hotel-not-my-shirt
+  heading: បោកខោអាវ
+  en: This isn't my shirt
+  km: អាវនេះមិនមែនរបស់ខ្ញុំទេ
+  gloss: isn't = មិនមែន
+  ctx: 🧺 ភ្ញៀវមើលខោអាវបោករួច
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវអាចប្រាប់បន្តថា {Mine is blue} គឺរបស់ខ្ញុំពណ៌ខៀវ
+  reply: Sorry, I'll look for yours | សុំទោស ចាំខ្ញុំទៅរករបស់អ្នកឲ្យ
+  find: laundry, wrong clothes, mix up, ច្រឡំអាវ, បោកខោអាវ, ខុសអាវ
+  since: 2026-12
+
+- id: en-hotel-lower-the-seat
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Can you lower the seat?
+  km: ជួយបន្ទាបកែបបន្តិចបានទេ?
+  gloss: seat = កែប | OK = បាន
+  ctx: 🚲 ភ្ញៀវសាកកង់
+  dir: L
+  band: 4
+  spk: f
+  note: បើចង់ឲ្យខ្ពស់វិញ គេនិយាយថា {Can you raise the seat?}
+  reply: Sure. Is this OK? | បាន ប៉ុណ្ណឹងបានទេ?
+  find: bicycle, bike, too high, កង់, ខ្ពស់ពេក, កែបកង់
+  since: 2026-12
+
+- id: en-hotel-lock-in-basket
+  heading: ភ្ញៀវចេញដើរលេង
+  en: The lock is in the basket
+  km: មេសោនៅក្នុងកន្ត្រក
+  gloss: lock = មេសោ
+  ctx: 🚲 ឲ្យកង់ទៅភ្ញៀវ
+  dir: S
+  band: 4
+  spk: f
+  note: ខ្មែរហៅថាសោទាំងពីរ តែអង់គ្លេសហៅខុសគ្នា៖ {lock} គឺមេសោ {key} គឺកូនសោ
+  scene: ភ្ញៀវជួលកង់សួរថាធ្វើម៉េចកុំឲ្យគេលួច។ អ្នកចង្អុលទៅខាងមុខចង្កូត។
+  find: bicycle, bike, key, thief, កង់, កូនសោ, ចោរលួច
+  since: 2026-12
+
+- id: en-hotel-put-on-our-room
+  heading: ភ្ញៀវត្រូវការអី
+  en: Can you put it on our room?
+  km: គិតបញ្ចូលជាមួយថ្លៃបន្ទប់បានទេ?
+  gloss: put = គិតបញ្ចូល | on = ជាមួយ | What's = អី
+  ctx: 🍺 ភ្ញៀវយកភេសជ្ជៈ
+  dir: L
+  band: 4
+  spk: m
+  note: ភ្ញៀវចង់បង់លុយម្តងទាំងអស់ ពេលចេញពីបន្ទប់។ កុំភ្លេចកត់លេខបន្ទប់
+  reply: Sure. What's your room number? | បាន បន្ទប់លេខប៉ុន្មាន?
+  find: bill, charge, pay later, គិតលុយ, បង់ពេលចេញ, ជំពាក់
+  since: 2026-12
+
+- id: en-hotel-another-pillow
+  heading: ភ្ញៀវត្រូវការអី
+  en: Can I get another pillow?
+  km: សុំខ្នើយមួយទៀតបានទេ?
+  ctx: 🛏️ ភ្ញៀវសុំ
+  dir: L
+  band: 2
+  spk: f
+  note: "{firm} រឹងល្មម ស្តាប់ទៅល្អជាង {hard} ពេលនិយាយពីខ្នើយ ឬពូក"
+  reply: Sure. Soft or firm? | បាន យកទន់ ឬរឹង?
+  find: bed, sleep, extra, blanket, ខ្នើយ, គេង, ថែម
+  since: 2026-12
+
+- id: en-hotel-forgot-my-toothbrush
+  heading: ភ្ញៀវត្រូវការអី
+  en: I forgot my toothbrush
+  km: ខ្ញុំភ្លេចយកច្រាសដុសធ្មេញមក
+  ctx: 🪥 ភ្ញៀវទើបមកដល់
+  dir: L
+  band: 2
+  spk: m
+  gloss: forgot = ភ្លេចយក | one = មួយ
+  note: គាត់ចង់ដឹងថាអ្នកមានឲ្យ ឬគាត់ត្រូវទៅទិញ
+  reply: No problem, here's a new one | អត់អីទេ នេះច្រាសថ្មី
+  find: toothpaste, bathroom, teeth, ច្រាសដុសធ្មេញ, ថ្នាំដុសធ្មេញ, ភ្លេច
+  since: 2026-12
+
+- id: en-hotel-how-deep
+  heading: ច្បាប់ និងពេលយប់
+  en: How deep is it?
+  km: ទឹកជ្រៅប៉ុណ្ណា?
+  ctx: 🏊 នៅមាត់អាងហែលទឹក
+  dir: L
+  band: 4
+  spk: m
+  note: ជនជាតិអាមេរិកគិតជា {feet}។ មួយម៉ែត្រប្រហែល {three feet}
+  reply: About two meters | ប្រហែលពីរម៉ែត្រ
+  find: pool, swim, meters, អាងហែលទឹក, ជម្រៅ, រាក់
+  since: 2026-12
+
+- id: en-hotel-dont-jump
+  heading: ច្បាប់ និងពេលយប់
+  en: Don't jump! It's not deep
+  km: កុំលោត! ទឹករាក់ណា
+  ctx: 🏊 នៅមាត់អាងហែលទឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: ស្រែក {Stop!} ពីមុខ បើគេរត់មកជិតដល់ហើយ
+  scene: ក្មេងបរទេសម្នាក់ឈរមាត់អាងទឹក បត់ជង្គង់ រាប់មួយ ពីរ។ ត្រង់ហ្នឹងទឹកតែកន្លះម៉ែត្រ។
+  also: [en-please-stop, en-be-careful]
+  find: pool, dive, shallow, swim, អាងហែលទឹក, ហែលទឹក, លោតទឹក
+  since: 2026-12
+
+- id: en-hotel-van-or-taxi
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Shared van or private taxi?
+  km: ជិះវ៉ាន់ជាមួយគេ ឬម៉ៅតាក់ស៊ីមួយ?
+  ctx: 🚐 ភ្ញៀវចង់ទៅខេត្តផ្សេង
+  dir: S
+  band: 3
+  spk: f
+  note: "{shared} គឺជិះជាមួយអ្នកដទៃ {private} គឺជិះតែគ្នាឯង"
+  reply: How much is the taxi? | តាក់ស៊ីប៉ុន្មាន?
+  reply_by: them
+  scene: ភ្ញៀវចង់ទៅភ្នំពេញស្អែក។ ឡានមួយថោកតែមានគេច្រើន មួយទៀតថ្លៃតែទៅតែគ្នាគេ។
+  find: minibus, transfer, share, ឡានវ៉ាន់, ទៅភ្នំពេញ, ឡានឈ្នួល
+  since: 2026-12
+
+- id: en-hotel-where-boat-leaves
+  heading: ភ្ញៀវចេញដើរលេង
+  en: Where does the boat leave from?
+  km: ទូកចេញពីកន្លែងណា?
+  gloss: leave = ចេញដំណើរ
+  ctx: ⛵ ភ្ញៀវកក់សំបុត្ររួច
+  dir: L
+  band: 4
+  spk: f
+  note: ប្តូរ {boat} ជា {bus} ឡានក្រុង ឬ {van} ឡានវ៉ាន់ ក៏បាន
+  reply: From the riverside | ចេញពីមាត់ទន្លេ
+  find: ferry, pier, dock, កំពង់ផែ, ជិះទូក, កាណូត
+  since: 2026-12
+
+- id: en-hotel-ask-them-quiet
+  heading: ច្បាប់ និងពេលយប់
+  en: Can you ask them to keep it down?
+  km: ជួយប្រាប់គេឲ្យស្ងាត់បន្តិចបានទេ?
+  gloss: ask them to = ប្រាប់គេឲ្យ
+  ctx: 🌙 ភ្ញៀវគេងអត់លក់
+  dir: L
+  band: 3
+  spk: f
+  note: "{keep it down} គឺបន្ថយសំឡេង មិនមែនដាក់របស់ចុះទេ"
+  reply: Sure, I'll talk to them | បាទ/ចាស ចាំខ្ញុំទៅប្រាប់គេ
+  find: noise, loud, neighbors, ឡូឡា, សំឡេងខ្លាំង, រំខាន, សំឡេងរំខាន, ភ្ញៀវត្អូញត្អែរ
+  since: 2026-12
+
+- id: en-hotel-knock-open-gate
+  heading: ច្បាប់ និងពេលយប់
+  en: Knock and I'll open the gate
+  km: មកដល់ គោះទ្វាររបងទៅ ខ្ញុំបើកឲ្យ
+  gloss: and = ហើយ
+  ctx: 🌙 ភ្ញៀវមកវិញយប់ជ្រៅ
+  dir: S
+  band: 4
+  spk: m
+  note: អក្សរ K ខាងដើមពាក្យ {knock} អត់អានទេ ដូចពាក្យ {know} ដែរ
+  scene: ភ្ញៀវថាយប់នេះមកវិញម៉ោងមួយ។ អ្នកចាក់សោខាងមុខ តែដេកនៅក្បែរនោះ អត់មានកណ្តឹងទេ។
+  find: late, locked, night, ទ្វារបិទ, មកវិញយប់, ចាក់សោ
+  since: 2026-12
+
+- id: en-hotel-someone-here-all-night
+  heading: ច្បាប់ និងពេលយប់
+  en: There's someone here all night
+  km: នៅនេះមានគេនៅចាំពេញមួយយប់
+  gloss: someone = គេ
+  ctx: 🌙 ភ្ញៀវសួរអ្នកយាម
+  dir: S
+  band: 4
+  spk: m
+  reply: That's good to know | ដឹងអញ្ចឹង អស់បារម្ភហើយ
+  reply_by: them
+  scene: ភ្ញៀវមួយគ្រួសារមានកូនតូច។ គេបារម្ភ សួរថាបើម៉ោងពីរភ្លឺមានរឿងអី រកអ្នកណា។
+  chunks: There's someone here | all night
+  find: security, guard, reception, safe, អ្នកយាម, សុវត្ថិភាព, យាមយប់
+  since: 2026-12
+
+- id: en-hotel-check-under-bed
+  heading: ចេញពីបន្ទប់
+  en: Did you check under the bed?
+  km: បានមើលក្រោមគ្រែហើយនៅ?
+  ctx: 🧳 ភ្ញៀវវេចវ៉ាលីរួច
+  dir: S
+  band: 4
+  spk: f
+  note: ប្តូរកន្លែងបាន៖ {Did you check the bathroom?} ឬ {Did you check the safe?} គឺទូដែក
+  reply: Yes, we have everything | មើលហើយ អត់ភ្លេចអីទេ
+  reply_by: them
+  scene: ភ្ញៀវអូសវ៉ាលីចេញពីបន្ទប់។ អ្នកធ្លាប់រើសបានស្រោមជើង និងខ្សែសាកភ្ញៀវ នៅកន្លែងងងឹតខាងក្រោមកន្លែងគេង។
+  also: [en-ride-have-everything]
+  find: forget, left behind, check-out, ភ្លេចឥវ៉ាន់, ពិនិត្យ
+  since: 2026-12
+
+- id: en-hotel-find-an-earring
+  heading: ចេញពីបន្ទប់
+  en: Did you find an earring in the room?
+  km: បានឃើញក្រវិលម្ខាងនៅក្នុងបន្ទប់ទេ?
+  ctx: 🔎 ភ្ញៀវត្រឡប់មកវិញ
+  dir: L
+  band: 4
+  spk: f
+  note: របស់ដែលគេភ្លេចញឹកញាប់៖ {a charger} ខ្សែសាក {a passport} លិខិតឆ្លងដែន {glasses} វ៉ែនតា
+  reply: I'll go look | ចាំខ្ញុំទៅមើល
+  find: lost, jewelry, left behind, បាត់ក្រវិល, គ្រឿងអលង្ការ, ភ្លេចឥវ៉ាន់
+  since: 2026-12
+
+- id: en-hotel-where-leave-key
+  heading: ចេញពីបន្ទប់
+  en: Where should we leave the key?
+  km: ឲ្យពួកយើងទុកសោនៅណា?
+  ctx: 🌙 ភ្ញៀវចេញពីព្រលឹម
+  dir: L
+  band: 3
+  spk: m
+  note: បើពេលគេចេញ អត់មានអ្នកណានៅ ប្រាប់ថា {Just leave it in the room} គឺទុកក្នុងបន្ទប់ទៅបានហើយ
+  reply: You can give it to me | ឲ្យខ្ញុំក៏បាន
+  find: check-out, early, return key, សងសោ, ឲ្យសោវិញ, ចេញពីព្រលឹម
+  since: 2026-12
+
+- id: en-hotel-leave-a-review
+  heading: ចេញពីបន្ទប់
+  en: Could you leave us a review?
+  km: ជួយសរសេរមតិឲ្យយើងផងបានទេ?
+  gloss: leave = សរសេរទុក | us = ឲ្យយើង
+  ctx: ⭐ ភ្ញៀវសរសើរ
+  dir: S
+  band: 3
+  spk: f
+  note: "{review} គឺមតិ និងផ្កាយដែលភ្ញៀវដាក់លើអ៊ីនធឺណិត។ ប្រាប់កន្លែងបាន ដូចជា {on Google Maps}"
+  reply: Of course! | បានតើ!
+  reply_by: them
+  scene: ភ្ញៀវជិតចេញដំណើរ សរសើរថាបន្ទប់ស្អាត។ អ្នកចង់ឲ្យគេសរសេរក្នុងអ៊ីនធឺណិតដែរ។
+  chunks: Could you | leave us | a review?
+  find: rating, stars, Google Maps, comment, ផ្កាយ, ឲ្យពិន្ទុ, ខមមិន
+  since: 2026-12
+
+- id: en-hotel-over-easy
+  heading: បាយព្រឹក
+  en: Over easy, please
+  km: សុំចៀនត្រឡប់សងខាង តែស៊ុតលឿងកុំឲ្យឆ្អិនពេក
+  ctx: 🍳 ភ្ញៀវហៅបាយព្រឹក
+  dir: L
+  band: 4
+  spk: m
+  note: "{over} គឺត្រឡប់ {easy} ត្រង់នេះគឺតិចៗ មិនមែនងាយទេ។ បើគេថា {Sunny side up} គឺចៀនអត់ត្រឡប់"
+  reply: Sure, just a minute | បាទ/ចាស ចាំបន្តិច
+  find: fried egg, breakfast, sunny side up, ពងមាន់ចៀន, ពងចៀន
+  since: 2026-12
+
+- id: en-hotel-toast-butter-jam
+  heading: បាយព្រឹក
+  en: Toast with butter and jam, please
+  km: សុំនំប៉័ងអាំង ជាមួយប៊ឺ និងដំណាប់
+  ctx: 🍞 ភ្ញៀវហៅបាយព្រឹក
+  dir: L
+  band: 2
+  spk: m
+  reply: Sure. Tea or coffee? | បាន យកតែ ឬកាហ្វេ?
+  find: bread, breakfast, order, នំប៉័ង, ប៊ឺ, ដំណាប់ផ្លែឈើ, ព្រឹក
+  since: 2026-12
+
+- id: en-hotel-fruit-and-yogurt
+  heading: បាយព្រឹក
+  en: There's fruit and yogurt over there
+  km: មានផ្លែឈើ និងយ៉ាអួនៅខាងនោះ
+  ctx: 🍌 ពេលបាយព្រឹក
+  dir: S
+  band: 3
+  spk: f
+  chunks: There's | fruit and yogurt | over there
+  note: បន្ថែមបានថា {Help yourself} អញ្ជើញយកខ្លួនឯង
+  scene: ភ្ញៀវសួរថាមានអីញ៉ាំទៀតអត់។ នៅតុជិតបង្អួចមានល្ហុង ចេក និងយ៉ាអួ។
+  find: breakfast, buffet, help yourself, ទឹកដោះគោជូរ, ផ្លែឈើ, ព្រឹក
+  since: 2026-12

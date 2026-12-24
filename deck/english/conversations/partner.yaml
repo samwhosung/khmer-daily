@@ -1,0 +1,164 @@
+# With a foreign partner and their family: the wedding list, dinner, money for home, Grandma's video call, the first visit abroad.
+
+- id: en-dlg-partner-guest-list
+  title: បញ្ជីឈ្មោះភ្ញៀវ
+  title_en: The guest list
+  ctx: 💍 រៀបចំការជាមួយសង្សារ
+  heading: សង្សារ និងគ្រួសារ
+  band: 2
+  topic: partner
+  lines:
+    - who: សង្សារ
+      spk: m
+      en: How many people are coming to our wedding?
+      km: ការយើង មានភ្ញៀវមកប៉ុន្មាននាក់?
+      gloss: how many people = ប៉ុន្មាននាក់ | are coming to = មក | wedding = ការ
+    - who: អ្នក
+      spk: f
+      en: Just family and friends. About three hundred.
+      km: មានតែសាច់ញាតិ និងមិត្តភក្តិទេ ប្រហែលបីរយនាក់
+      gloss: just = មានតែ | family = សាច់ញាតិ
+    - who: សង្សារ
+      spk: m
+      en: Three hundred? I only have eleven!
+      km: បីរយនាក់? ខាងខ្ញុំមានតែដប់មួយនាក់ទេ!
+      gloss: I = ខាងខ្ញុំ | only = តែ
+    - who: អ្នក
+      spk: f
+      en: Don't worry. You can have some of mine!
+      km: កុំបារម្ភអី ចាំខ្ញុំចែកភ្ញៀវខាងខ្ញុំឲ្យខ្លះ!
+      gloss: can have = យកបាន | some = ខ្លះ | mine = ខាងខ្ញុំ
+  note: ការនៅស្រុកគេ ច្រើនមានភ្ញៀវតិចជាងការខ្មែរ។ គេឮថា {three hundred} គេភ្ញាក់ហើយ
+  find: wedding, guests, party, marry, រៀបការ, មង្គលការ, ភ្ញៀវ, សាច់ញាតិ
+
+- id: en-dlg-partner-moms-cooking
+  title: ចុងភៅថ្មី
+  title_en: The new cook
+  ctx: 🍲 មកដល់ផ្ទះពេលល្ងាច
+  heading: សង្សារ និងគ្រួសារ
+  band: 2
+  topic: partner
+  lines:
+    - who: អ្នក
+      spk: f
+      en: What's for dinner?
+      km: ល្ងាចនេះញ៉ាំអី?
+    - who: សង្សារ
+      spk: m
+      en: Chicken curry! Here, try some.
+      km: ការីមាន់! ណេះ ភ្លក់មើល
+      gloss: chicken = មាន់ | here = ណេះ | try = ភ្លក់ | some = បន្តិច
+    - who: អ្នក
+      spk: f
+      en: It's delicious! Just like my mom's!
+      km: ឆ្ងាញ់ណាស់! ដូចម៉ាក់ខ្ញុំធ្វើអញ្ចឹង!
+      gloss: just like = ដូច | my mom's = របស់ម៉ាក់ខ្ញុំ
+    - who: សង្សារ
+      spk: m
+      en: Your mom made it. But I made the rice!
+      km: ម៉ាក់អ្នកធ្វើហ្នឹងហើយ តែបាយ ខ្ញុំជាអ្នកដាំ!
+      gloss: your mom = ម៉ាក់អ្នក | made = ធ្វើ | made = ដាំ
+  note: "សរសើរម្ហូបគេថា {Just like my mom's!} គេសប្បាយចិត្តណាស់។ កុំភ្លេចសំឡេង s ចុងពាក្យ {mom's}"
+  find: cook, dinner, kitchen, food, ធ្វើម្ហូប, ដាំបាយ, ម្តាយ, ម្ហូបខ្មែរ
+
+- id: en-dlg-partner-money-home
+  title: គេខឹងមែនទេ?
+  title_en: Is she mad?
+  ctx: 💵 មើលកុងធនាគាររួមគ្នា
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: សង្សារ
+      spk: f
+      en: Can we talk about money? You sent $100 home again.
+      km: និយាយគ្នារឿងលុយបន្តិចបានទេ? អ្នកផ្ញើលុយមួយរយដុល្លារទៅស្រុកទៀតហើយ
+      gloss: sent = ផ្ញើ | home = ទៅស្រុក | again = ទៀតហើយ
+    - who: អ្នក
+      spk: m
+      en: It's for my brother's school. Are you mad?
+      km: សម្រាប់ថ្លៃសាលាប្អូនប្រុសខ្ញុំ អ្នកខឹងមែនទេ?
+    - who: សង្សារ
+      spk: f
+      en: No! I want to pay half.
+      km: អត់ទេ! ខ្ញុំចង់ចេញពាក់កណ្តាលដែរ
+      gloss: pay = ចេញលុយ
+    - who: អ្នក
+      spk: m
+      en: Really? Why?
+      km: មែនអី? ម៉េចអញ្ចឹង?
+      gloss: really = មែនអី | why = ម៉េចអញ្ចឹង
+    - who: សង្សារ
+      spk: f
+      en: He always fixes my motorbike for free!
+      km: គាត់ធ្វើម៉ូតូឲ្យខ្ញុំរាល់ដង អត់ដែលយកលុយសោះ!
+      gloss: fixes = ធ្វើ | always = រាល់ដង | for free = អត់យកលុយ
+  note: ជនបរទេសច្រើនអត់ដឹងថា កូនខ្មែរជួយគ្រួសារ។ ប្រាប់គេខ្លីៗថាលុយហ្នឹងសម្រាប់អី គេងាយយល់ជាងនៅស្ងៀម
+  find: money, family, brother, school fees, send, ផ្ញើលុយ, ថ្លៃសាលា, ជួយគ្រួសារ, ខឹង
+
+- id: en-dlg-partner-grandma-snow
+  title: បាត់លីលី
+  title_en: Where did Lily go?
+  ctx: 📱 តេវីដេអូជាមួយម្តាយក្មេក
+  heading: សង្សារ និងគ្រួសារ
+  band: 2
+  topic: partner
+  lines:
+    - who: ម្តាយក្មេក
+      spk: f
+      en: Hi! Where's Lily? I can only see you.
+      km: សួស្តី! លីលីនៅឯណា? ម៉ាក់ឃើញតែកូនទេ
+      gloss: I = ម៉ាក់ | only = តែ | see = ឃើញ | you = កូន
+    - who: អ្នក
+      spk: m
+      en: She's under the table. She's a little shy.
+      km: វានៅក្រោមតុ វាអៀនបន្តិច
+      gloss: she's = វានៅ | she's = វា
+    - who: ម្តាយក្មេក
+      spk: f
+      en: Oh no! I wanted to show her the snow!
+      km: ស្តាយណាស់! ម៉ាក់ចង់ឲ្យចៅមើលព្រិល!
+      gloss: oh no = ស្តាយណាស់ | I = ម៉ាក់ | wanted to = ចង់ | show = ឲ្យមើល | her = ចៅ
+    - who: អ្នក
+      spk: m
+      en: Wait! Here she comes!
+      km: ចាំសិន! វាចេញមកហើយ!
+      gloss: wait = ចាំសិន | here = នេះ | she = វា | comes = ចេញមកហើយ
+  note: ក្មេងអៀនអត់អីទេ គេមិនថាទេ។ ចង់ឲ្យកូនជម្រាបសួរយាយ និយាយថា {Say hi to Grandma!}
+  find: grandmother, video call, child, hide, winter, យាយ, ចៅ, កូន, វីដេអូខល, ធ្លាក់ព្រិល
+
+- id: en-dlg-partner-midnight-cake
+  title: អ្នកណានៅផ្ទះបាយ?
+  title_en: Who's in the kitchen?
+  ctx: 🌙 ផ្ទះឪពុកក្មេក នៅបរទេស
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: ឪពុកក្មេក
+      spk: m
+      en: You're still up? It's three in the morning!
+      km: នៅអត់ទាន់គេងទៀត? ម៉ោងបីយប់ហើយ!
+      gloss: in the morning = យប់
+    - who: អ្នក
+      spk: f
+      en: I'm still jet-lagged. Did I wake you up?
+      km: ខ្ញុំអត់ទាន់ស៊ាំម៉ោងខាងនេះទេ ខ្ញុំធ្វើឲ្យប៉ាភ្ញាក់មែនទេ?
+      gloss: did I = ខ្ញុំ | wake you up = ធ្វើឲ្យប៉ាភ្ញាក់
+    - who: ឪពុកក្មេក
+      spk: m
+      en: No, I came for the cake. Want some?
+      km: អត់ទេ ប៉ាមករកនំខេកញ៉ាំទេតើ ញ៉ាំដែរអត់?
+      gloss: I = ប៉ា | for = រក | want = ចង់ញ៉ាំ
+    - who: អ្នក
+      spk: f
+      en: Yes, please!
+      km: បាទ/ចាស ញ៉ាំ!
+      gloss: please = សុំ
+    - who: ឪពុកក្មេក
+      spk: m
+      en: Good. Now you can't tell my wife!
+      km: ល្អ! អញ្ចឹងកូនប្រាប់ម៉ាក់អត់បានទេ!
+      gloss: now = អញ្ចឹង | you = កូន | my = ប៉ា | wife = ប្រពន្ធ
+  note: ទៅស្រុកឆ្ងាយ ពីរបីយប់ដំបូង គេងអត់លក់ ធម្មតាទេ។ គេសួរ ប្រាប់ថា {I'm still jet-lagged} គេយល់ភ្លាម
+  find: jet lag, night, father-in-law, abroad, secret, ឪពុកក្មេក, គេងអត់លក់, ខុសម៉ោង, នំ

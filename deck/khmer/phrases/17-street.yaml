@@ -1,0 +1,1113 @@
+# ---- street friends, neighbors & guesthouse people
+
+- id: off-again-q
+  km: ទៅ ណា ទៀត ហើយ?
+  en: Where are you going this time?
+  ctx: 🏘️ neighbor, teasing
+  dir: LS
+  band: 2
+  spk: f
+  reply: ដើរ លេង | Just wandering around
+  gloss: {ទៀត: again, ណា: where}
+  note: "Literally 'go where again already?'. The {ទៀត ហើយ} is the teasing part."
+  scene: Your friend is loading a bag onto his moto. He only got back from Koh Rong last night.
+  also: [where-going, again-already]
+
+- id: up-so-early
+  km: ក្រោក ព្រឹក ម្ល៉េះ!
+  en: You're up so early!
+  ctx: 🏘️ neighbor, sweeping the yard
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ព្រឹក: early}
+
+- id: come-sit-with-us
+  km: មក អង្គុយ ជាមួយ គ្នា
+  en: Come sit with us!
+  ctx: 🏘️ neighbors, at their table
+  dir: LS
+  band: 2
+  lv: m
+  note: Five minutes on the plastic stool buys a lot of goodwill.
+  gloss: {គ្នា: (us)}
+  chunks: "មក អង្គុយ | ជាមួយ គ្នា"
+  find: "join us"
+
+- id: see-you-tomorrow
+  km: ស្អែក ជួប គ្នា
+  en: See you tomorrow
+  ctx: ☕ the café owner, as you leave
+  dir: LS
+  band: 2
+  scene: You're leaving the café, and the owner knows you'll be back for breakfast.
+  note: "Day first, then 'meet'. The other way round, {ជួប គ្នា ស្អែក}, is fine too."
+
+- id: need-anything-tell-me
+  km: បើ ត្រូវការ អី, ប្រាប់ ខ្ញុំ ណា
+  en: If you need anything, just tell me
+  ctx: 🏘️ neighbor, landlady
+  dir: LS
+  band: 3
+  reply: អរគុណ | Thank you
+  gloss: {ណា: "ok?"}
+  chunks: "បើ ត្រូវការ អី, | ប្រាប់ ខ្ញុំ ណា"
+
+- id: made-too-much
+  km: ញ៉ាំ ខ្លះ ទេ? ធ្វើ ច្រើន ពេក
+  en: Do you want some? I made too much
+  ctx: 🏘️ neighbor, with a bowl
+  dir: L
+  band: 3
+  spk: f
+  reply: អរគុណ | Thank you
+  gloss: {ទេ: "?"}
+  find: "leftovers, cooked too much"
+
+- id: borrow-moto-q
+  km: ខ្ចី ម៉ូតូ បាន ទេ?
+  en: Can I borrow your moto?
+  ctx: 🏘️ a neighbor, a friend
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ខ្ចី: borrow, ទេ: "?", បាន: can}
+  scene: Your bike won't start, and your neighbor's is parked right beside it.
+  chunks: "ខ្ចី ម៉ូតូ | បាន ទេ?"
+  find: "scooter, motorbike, motorcycle, bike"
+
+- id: lock-your-moto
+  km: ចាក់ សោ ម៉ូតូ, មាន ចោរ
+  en: Lock your moto, there are thieves
+  ctx: 🏘️ neighbor, kindly
+  dir: L
+  band: 3
+  gloss: {ចាក់: turn (the key)}
+
+- id: dog-bite-q
+  km: ឆ្កែ ខាំ ទេ?
+  en: Does the dog bite?
+  ctx: 🚪 a visitor, at your gate
+  dir: LS
+  band: 3
+  reply: អត់ ខាំ ទេ | It doesn't bite
+  reply_by: them
+  note: Whatever the answer, let the owner go in ahead of you. Guard dogs here mean business.
+  gloss: {ទេ: "?"}
+  scene: A big dog stands growling at the gate of the house you're visiting.
+
+- id: fierce-dog
+  km: ប្រយ័ត្ន ឆ្កែ កាច
+  en: Watch out, that dog's fierce
+  ctx: 🏘️ a neighbor, at a gate
+  dir: L
+  band: 2
+  find: "aggressive"
+
+- id: cows-in-the-middle-of-the-road
+  km: មាន គោ ដេក កណ្តាល ផ្លូវ!
+  en: There are cows lying in the middle of the road!
+  ctx: 🛵 a friend, riding behind you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដេក: lie, គោ: cow}
+  scene: You're on the back of a friend's moto at night. The headlight picks up five big brown shapes ahead, chewing calmly.
+  chunks: "មាន គោ ដេក | កណ្តាល ផ្លូវ"
+  find: "cow, cattle, middle"
+
+- id: careful-buffaloes-crossing
+  km: ប្រយ័ត្ន ក្របី ឆ្លង ផ្លូវ!
+  en: Careful, there are buffaloes crossing the road!
+  ctx: 🛵 a friend on the back of your moto
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ផ្លូវ: road}
+  scene: Your friend is driving and looking at the sunset. A line of huge gray animals with horns walks out from the left.
+  chunks: "ប្រយ័ត្ន | ក្របី ឆ្លង ផ្លូវ"
+  find: "buffalo, water buffalo, animals"
+
+- id: feed-the-dog
+  km: ឲ្យ បាយ ឆ្កែ ផង
+  en: Please feed the dog
+  ctx: 🏠 your neighbor, heading out
+  dir: LS
+  band: 3
+  gloss: {ឲ្យ: give, បាយ: food, ផង: please}
+
+- id: when-pay-back-q
+  km: ពេល ណា សង ខ្ញុំ?
+  en: When are you paying me back?
+  ctx: 😒 a friend, a week later
+  dir: LS
+  band: 3
+  lv: m
+  reply: ស្អែក ខ្ញុំ សង វិញ | I'll pay you back tomorrow
+  gloss: {ណា: which}
+  scene: Your friend still hasn't said a word about the twenty dollars you lent him three weeks ago.
+  also: [still-owe-me]
+
+- id: still-owe-me
+  km: បង នៅ ជំពាក់ ខ្ញុំ ម្ភៃ ដុល្លារ
+  en: You still owe me twenty dollars
+  ctx: 😏 a friend, grinning
+  cue: 😏 to an older friend
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {បង: you, នៅ: still}
+  chunks: "បង នៅ ជំពាក់ ខ្ញុំ | ម្ភៃ ដុល្លារ"
+
+- id: hasnt-paid-back
+  km: គាត់ អត់ ទាន់ សង ខ្ញុំ ទេ
+  en: He still hasn't paid me back
+  ctx: 😒 you, about a friend
+  dir: LS
+  band: 3
+  woman: same
+  gloss: {ទេ: (not)}
+  chunks: "គាត់ អត់ ទាន់ | សង ខ្ញុំ ទេ"
+  find: "owes me money, debt"
+  note: "{គាត់} is 'he' or 'she', so it works for any friend."
+
+- id: dont-lend-him
+  km: កុំ ឲ្យ វា ខ្ចី, វា អត់ សង ទេ
+  en: Don't lend to him, he won't pay it back
+  ctx: 🤨 a friend, low voice, about someone
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ឲ្យ: let, វា: him, ខ្ចី: borrow, ទេ: (not)}
+
+- id: what-selling-q
+  km: លក់ អី ហ្នឹង?
+  en: What are you selling?
+  ctx: 🛒 you, to a street vendor
+  dir: LS
+  band: 4
+  gloss: {លក់: sell, ហ្នឹង: right now}
+
+- id: slow-as-a-turtle
+  km: យឺត ដូច អណ្តើក!
+  en: You're as slow as a turtle!
+  ctx: 😄 a friend, already on the moto
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {យឺត: slow, ដូច: like}
+  reply: ចាំ បន្តិច | Wait a moment
+  find: "tortoise, teasing"
+
+- id: i-go-to-church-on-sundays
+  km: ថ្ងៃ អាទិត្យ ខ្ញុំ ទៅ ព្រះវិហារ
+  en: I go to church on Sundays
+  ctx: ⛪ to a neighbor, about your week
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {អាទិត្យ: Sunday}
+  note: At a pagoda, {ព្រះវិហារ} is the main hall.
+  scene: A neighbor sees you all dressed up again at eight in the morning, the same as last week, and is curious.
+  chunks: "ថ្ងៃ អាទិត្យ | ខ្ញុំ ទៅ ព្រះវិហារ"
+  find: "mass, christian, religion"
+
+- id: busy-today
+  km: ថ្ងៃ នេះ ភ្ញៀវ ច្រើន ម្ល៉េះ!
+  en: So many customers today!
+  ctx: 🛒 you, to a shop friend
+  dir: LS
+  band: 4
+  chunks: "ថ្ងៃ នេះ | ភ្ញៀវ ច្រើន ម្ល៉េះ!"
+  find: "crowded, its busy"
+
+- id: buy-me-eggs
+  km: ទៅ ផ្សារ ទិញ ពងមាន់ ឲ្យ ផង
+  en: Buy me some eggs at the market, please
+  ctx: 🏠 a neighbor, as you head out
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ឲ្យ: for (me), ផង: please}
+
+- id: read-this-english-q
+  km: ជួយ អាន អា នេះ ឲ្យ ខ្ញុំ បាន ទេ?
+  en: Can you read this for me?
+  ctx: 📄 anyone, holding English paperwork
+  dir: L
+  band: 4
+  gloss: {អា: (this) one, ទេ: "?", បាន: can, ឲ្យ: for}
+  find: "what does this say, what does it say, document"
+
+- id: neighbour
+  km: អ្នក ជិតខាង
+  en: Neighbor
+  ctx: 🏘️ anyone
+  dir: LS
+  band: 3
+
+- id: son-practise-english
+  km: កូន ខ្ញុំ ចង់ រៀន អង់គ្លេស ជាមួយ បង
+  en: My kid wants to learn English with you
+  ctx: 🏘️ neighbor, kid pushed forward
+  find: "private lessons, tutor, teach my child"
+  reply: សុំ ទោស ណា, ខ្ញុំ អត់ មាន ពេល បង្រៀន ទេ | Sorry, I don't have time to teach
+  dir: L
+  band: 5
+  spk: f
+  gloss: {បង: you (bong)}
+
+- id: lend-me-money-q
+  km: ខ្ចី លុយ បន្តិច បាន ទេ?
+  en: Can I borrow a bit of money?
+  ctx: 🙂 a friend, a little embarrassed
+  dir: L
+  band: 5
+  reply: សុំ ទោស, អត់ មាន ទេ | Sorry, I don't have any
+  gloss: {ខ្ចី: borrow, ទេ: "?", បាន: can}
+  find: "loan"
+
+- id: careful-that-guy
+  km: ប្រយ័ត្ន អា ហ្នឹង ណា
+  en: Watch out for that guy, OK?
+  ctx: 🤨 a friend, low voice
+  dir: LS
+  band: 5
+  woman: same
+  lv: m
+  gloss: {ណា: "ok?", ហ្នឹង: that}
+  chunks: "ប្រយ័ត្ន | អា ហ្នឹង ណា"
+  find: "shady, dodgy, sketchy, dont trust him"
+
+# ---- more
+
+- id: watch-my-things
+  km: ជួយ មើល ឥវ៉ាន់ ឲ្យ ផង
+  en: Please watch my things for me
+  ctx: ☕ someone at the next table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មើល: watch, ឲ្យ: for (me), ផង: please}
+  note: To a stranger, start with {បង}.
+  scene: You're alone at the café with your laptop open, and you need the bathroom.
+  chunks: ជួយ មើល | ឥវ៉ាន់ | ឲ្យ ផង
+  find: "please keep an eye on my bag, look after my stuff"
+
+- id: you-dropped-your-money
+  km: ជ្រុះ លុយ ហើយ បង!
+  en: You dropped your money!
+  ctx: 🙋 a stranger, right behind you
+  cue: 🙋 to a stranger
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជ្រុះ: fall off, បង: you (bong)}
+  note: "{ជ្រុះ} is for anything that falls off you. Swap in {ទូរស័ព្ទ} for a phone."
+  scene: Someone ahead of you at the gas station pulls out their keys, and a few bills flutter to the ground behind them.
+
+- id: watch-your-head
+  km: ប្រយ័ត្ន ក្បាល!
+  en: Watch your head!
+  ctx: 🏠 your friend's dad, as you enter
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  note: The doorways in old wooden houses are low.
+  scene: A tall friend is walking straight at the low doorway of your house.
+
+- id: come-in-out-of-the-rain
+  km: ចូល មក ជ្រក ភ្លៀង សិន
+  en: Come in out of the rain for now
+  ctx: 🏪 shopkeeper, waving at you
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: go in, មក: (to me), សិន: for now}
+  note: Strangers mean it. Go in and sit down.
+
+- id: what-did-you-buy-q
+  km: ទិញ អី មក?
+  en: What did you buy?
+  ctx: 🏘️ neighbor, eyeing your bags
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {អី: what, មក: (and bring back)}
+  note: Nosy and friendly at once. Any one item off the list will do.
+  reply: ស្វាយ | Mango
+  scene: Your roommate comes through the gate with two full plastic bags.
+
+- id: youre-back
+  km: មក វិញ ហើយ!
+  en: You're back!
+  ctx: 🏘️ neighbor, as you pull up
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហើយ: now}
+  note: "You can say the same words about yourself: I'm back."
+  reply: បាទ, មក វិញ ហើយ | Yes, I'm back
+  scene: Your colleague is at the next desk again after a week in the provinces.
+  find: "im back, welcome home"
+
+- id: not-going-anywhere-today-q
+  km: ថ្ងៃ នេះ អត់ ទៅ ណា ទេ?
+  en: Aren't you going anywhere today?
+  ctx: 🏘️ neighbor, seeing you at home
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ណា: anywhere, ទេ: "?"}
+  reply: អត់ ទៅ ណា ទេ | I'm not going anywhere
+  scene: It's almost noon, and your neighbor, who is usually off early, is still in his hammock.
+  chunks: ថ្ងៃ នេះ | អត់ ទៅ ណា ទេ?
+
+- id: where-bought-q
+  km: ទិញ នៅ ណា?
+  en: Where did you buy it?
+  ctx: 👀 anyone, eyeing your stuff
+  dir: LS
+  band: 2
+  reply: ទិញ នៅ ផ្សារ | At the market
+  gloss: {ណា: where, នៅ: at}
+  scene: Your friend shows up in a great-looking new shirt.
+  find: "where did you get it, where did you get that"
+
+- id: heres-a-tip
+  km: នេះ, យក ទៅ ទិញ កាហ្វេ ញ៉ាំ
+  en: Here, buy yourself a coffee
+  ctx: 🙂 you, handing it over
+  dir: LS
+  band: 2
+  note: How a tip actually gets handed over.
+  gloss: {យក: take, ទៅ: (and go), ញ៉ាំ: drink}
+  scene: The young guard has pushed your dead moto until it started. You reach for a few thousand riel.
+  chunks: "នេះ, យក ទៅ | ទិញ កាហ្វេ ញ៉ាំ"
+  find: "tip, i want to leave a tip, tipping"
+  topic: everyone
+  answers: false
+
+- id: hand-me-your-hand
+  km: ហុច ដៃ មក
+  en: Give me your hand
+  ctx: ⛵ someone already on the pier
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: This is for helping someone up or across. For holding hands, the word is {កាន់ ដៃ}.
+  gloss: {ហុច: hand (over), មក: (to me)}
+  scene: The boat is rocking at the pier in Kep. You're already off, and your friend is still on board with two bags.
+  also: [careful-youll-fall]
+
+- id: barang
+  km: បារាំង!
+  en: Foreigner! (lit. "French!")
+  ctx: 🧒 kids yelling at you
+  dir: L
+  band: 1
+  spk: f
+  note: Any foreigner who looks Western is "barang". Wave and yell {សួស្តី} back.
+  reply: សួស្តី | Hi / hello
+  find: "barang, white guy, white person, westerner, expat"
+  topic: everyone
+
+- id: careful-youll-fall
+  km: ប្រយ័ត្ន ដួល!
+  en: Careful, you'll fall!
+  ctx: 🧒 anyone, to a kid
+  dir: LS
+  band: 2
+  spk: f
+  scene: A little boy is climbing a wobbly stack of plastic chairs.
+  find: "get down, dont climb"
+  topic: everyone
+
+- id: slowly-bed
+  km: យឺតៗ ណា
+  en: Slowly, OK?
+  ctx: 🪜 a friend, behind you on the stairs
+  dir: LS
+  band: 2
+  gloss: {ណា: "ok?"}
+  scene: Your neighbor's grandmother is holding your arm on the wet steps, and she's in a hurry to get down.
+  adult: false
+  topic: everyone
+  woman: same
+
+- id: going-where-all-alone-q
+  km: ទៅ ណា ម្នាក់ឯង?
+  en: Where are you going all alone?
+  ctx: 🏘️ a shopkeeper, as you pass
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ណា: where}
+  reply: ទៅ ផ្ទះ | I'm going home
+  note: Mostly plain friendliness. Someone on their own can look a little lonely here.
+  scene: It's almost dark, and your neighbor's teenage son is walking down the road without his friends.
+  also: [where-going]
+  find: "by yourself, on your own"
+  woman: same
+
+- id: give-me-a-little-money
+  km: "[ពូ|មីង], សុំ លុយ បន្តិច"
+  en: "[Uncle|Auntie], can I have a little money?"
+  ctx: ☕ a kid at your café table
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {"[ពូ|មីង]": "[uncle|auntie] (you)", សុំ: can I have, បន្តិច: a little}
+  reply: សុំ ទោស | Sorry / excuse me
+  note: Child protection groups here ask people not to give cash to children, because it keeps them on the street.
+  find: "beggar, begging, spare change, donation"
+
+- id: want-me-to-help-q
+  km: ចង់ ឲ្យ ខ្ញុំ ជួយ ទេ?
+  en: Do you want me to help?
+  ctx: 🙂 a stranger, seeing you struggle
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ឲ្យ: (to have), ខ្ញុំ: me, ទេ: "?"}
+  note: "To someone older, add the word for them at the end, like {ពូ} or {មីង}."
+  scene: Your friend is moving into a third-floor room and carrying the boxes up one at a time.
+  also: [anything-i-can-help-q]
+  chunks: "ចង់ ឲ្យ ខ្ញុំ | ជួយ ទេ?"
+  find: "need a hand, can i help you, shall i help"
+
+- id: bring-it-back-tomorrow
+  km: ស្អែក ខ្ញុំ យក មក ឲ្យ វិញ
+  en: I'll bring it back tomorrow
+  ctx: ☔ a neighbor, taking your umbrella
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "For things. For money you'd say {ស្អែក ខ្ញុំ សង វិញ}."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {យក: bring, មក: (here), ឲ្យ: give}
+  scene: It's pouring, and the café owner lends you her own umbrella for the walk home.
+  chunks: "ស្អែក ខ្ញុំ | យក មក ឲ្យ វិញ"
+  find: "return it, give it back, borrow"
+  woman: same
+
+- id: im-the-neighbor
+  km: ខ្ញុំ ជា អ្នក ជិតខាង
+  en: I'm the neighbor
+  ctx: 🏥 to a nurse, bringing someone in
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជា: am}
+  scene: The nurse thinks the old lady is your mother. She lives on the other side of your garden wall.
+  chunks: "ខ្ញុំ ជា | អ្នក ជិតខាង"
+  find: "next door, live nearby, not family"
+  woman: same
+
+- id: watch-my-moto-for-me
+  km: ជួយ មើល ម៉ូតូ ឲ្យ ផង
+  en: Please watch my moto for me
+  ctx: 🏦 to a guard or a seller
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មើល: watch, ឲ្យ: for (me), ផង: please}
+  reply: បាន, ទុក នៅ ហ្នឹង ទៅ | OK, leave it there
+  reply_by: them
+  scene: You have to run into the bank. The only parking is on the sidewalk, next to a guard on a plastic chair.
+  chunks: "ជួយ មើល ម៉ូតូ | ឲ្យ ផង"
+  find: "keep an eye on my motorbike, look after my bike, watch my scooter"
+
+- id: hurry-another-day-ok
+  km: ខ្ញុំ ប្រញាប់, ចាំ ថ្ងៃ ក្រោយ ណា!
+  en: I'm in a hurry. Another day, OK?
+  ctx: 🪑 to the neighbors, still walking
+  dir: S
+  band: 2
+  since: 2026-12
+  after: come-sit-with-us
+  gloss: {ចាំ: wait (for), ក្រោយ: next, ណា: "OK?"}
+  note: "{ថ្ងៃ ក្រោយ} promises nothing exact, and everyone knows it. Say it smiling and keep walking."
+  scene: The neighbors at the corner pull out a chair for you, but you're already late for work.
+  also: [in-a-hurry, maybe-next-time]
+  chunks: "ខ្ញុំ ប្រញាប់, | ចាំ ថ្ងៃ ក្រោយ ណា!"
+  find: "no time, some other time, cant stop, not now, maybe later"
+
+- id: how-come-you-werent-selling-yesterday-q
+  km: ម្សិលមិញ ម៉េច បង អត់ លក់?
+  en: How come you weren't selling yesterday?
+  ctx: ☕ to the coffee lady
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ម៉េច: how come, លក់: sell, បង: you}
+  reply: ខ្ញុំ ទៅ ស្រុក | I went to my hometown
+  reply_by: them
+  scene: The lady with the coffee cart is back this morning. You had to drink instant for a day.
+  chunks: "ម្សិលមិញ | ម៉េច បង អត់ លក់?"
+  find: "why were you closed, not open, not here, day off"
+
+- id: havent-seen-you-two-three-days
+  km: ខាន ឃើញ បង ពីរ បី ថ្ងៃ ហើយ!
+  en: I haven't seen you for two or three days!
+  ctx: ☕ the coffee lady, pouring your usual
+  cue: 🏘️ to a neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  after: two-or-three-days
+  gloss: {ខាន: miss (seeing), បង: you, ហើយ: now}
+  reply: អាទិត្យ នេះ រវល់ ណាស់ | I'm really busy this week
+  scene: Your neighbor is out front again, watering her plants. Her shutters were closed from Tuesday until this morning, Friday.
+  also: [where-disappear]
+  chunks: "ខាន ឃើញ បង | ពីរ បី ថ្ងៃ ហើយ!"
+  find: "where have you been, long time, missing"
+
+- id: i-have-a-moto-today
+  km: ថ្ងៃ នេះ ខ្ញុំ មាន ម៉ូតូ ហើយ
+  en: I have a moto today
+  ctx: 🛵 to the driver at the corner
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  note: A friendlier way to turn down a ride than a plain {អត់ ទេ}.
+  scene: The driver at the corner is already patting his back seat. You're holding a helmet and a key.
+  also: [no-thanks]
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ មាន ម៉ូតូ ហើយ"
+  find: "no thanks, dont need a ride, motorbike"
+
+- id: is-your-leg-any-better-q
+  km: ជើង បង ធូរ ខ្លះ ហើយ នៅ?
+  en: Is your leg any better?
+  ctx: 🛵 to the driver at the corner
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {បង: your, ខ្លះ: a bit, នៅ: "yet?"}
+  reply: ធូរ បន្តិច ហើយ | It's a bit better now
+  reply_by: them
+  scene: The driver at the corner gets up to greet you. He was limping all last week.
+  chunks: "ជើង បង | ធូរ ខ្លះ ហើយ នៅ?"
+  find: "foot, injury, limp, still hurt, recovering"
+
+- id: ill-open-the-gate-for-you
+  km: ចាំ ខ្ញុំ បើក របង ឲ្យ
+  en: I'll open the gate for you
+  ctx: 🏘️ a neighbor, seeing your hands full
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ចាំ: let (me), របង: gate, ឲ្យ: for (you)}
+  scene: Your neighbor stands looking at the latch, a bag of rice on one shoulder and a watermelon under the other arm.
+  also: [offer-let-me-help]
+  chunks: "ចាំ ខ្ញុំ | បើក របង ឲ្យ"
+  find: "hold the gate, get the door"
+
+- id: want-me-to-help-push-q
+  km: ចង់ ឲ្យ ខ្ញុំ ជួយ រុញ ទេ?
+  en: Do you want me to help push?
+  ctx: 🚗 to a stranger behind the wheel
+  dir: S
+  band: 3
+  since: 2026-12
+  after: want-me-to-help-q
+  gloss: {ឲ្យ: (to have), ខ្ញុំ: me, ទេ: "?"}
+  note: When the engine starts, everyone shouts {ឆេះ ហើយ!} Anywhere else, the same words mean something is on fire.
+  scene: A car is stuck in the middle of your street. The driver turns the key again, and it only clicks.
+  also: [want-me-to-help-q]
+  chunks: "ចង់ ឲ្យ ខ្ញុំ | ជួយ រុញ ទេ?"
+  find: "car wont start, broken down, dead battery"
+
+- id: let-me-help-gather-your-things
+  km: ចាំ ខ្ញុំ ជួយ ប្រមូល ឥវ៉ាន់
+  en: Let me help you gather up your things
+  ctx: 🌧️ to the coffee lady
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ចាំ: let (me), ប្រមូល: gather up}
+  scene: The first big drops are falling, and the coffee lady still has six chairs and all her glasses out on the sidewalk.
+  also: [offer-let-me-help]
+  chunks: "ចាំ ខ្ញុំ ជួយ | ប្រមូល ឥវ៉ាន់"
+  find: "pack up, put away, bring in, tidy up"
+
+- id: whats-going-on-over-there-q
+  km: ខាង នោះ មាន រឿង អី?
+  en: What's going on over there?
+  ctx: 👀 to a neighbor
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: matter, អី: what}
+  scene: Thirty people are standing at the end of the street, all looking the same way. Your neighbor is walking back from it.
+  also: [what-happened]
+  chunks: "ខាង នោះ | មាន រឿង អី?"
+  find: "what happened, crowd, accident, noise"
+
+- id: wont-be-home-for-four-days
+  km: ខ្ញុំ អត់ នៅ ផ្ទះ បួន ថ្ងៃ ណា
+  en: I won't be home for four days, OK?
+  ctx: 🧳 to a neighbor or the guard
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: at, ណា: "OK?"}
+  note: "The {ណា} at the end makes it \"just so you know\"."
+  reply: បាន, ចាំ ខ្ញុំ មើល ផ្ទះ ឲ្យ | OK, I'll watch the house for you
+  reply_by: them
+  scene: You're locking the gate, suitcase in hand, and the neighbor looks over. It's Friday, and you're back on Tuesday.
+  also: [watch-my-house-for-me]
+  chunks: "ខ្ញុំ អត់ នៅ ផ្ទះ | បួន ថ្ងៃ ណា"
+  find: "going away, traveling, trip, out of town"
+
+- id: thought-youd-gone-back-to-your-country
+  km: ស្មាន ថា បង ទៅ ស្រុក វិញ ហើយ!
+  en: I thought you'd gone back to your country!
+  ctx: ☕ the coffee lady, after two weeks
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {ស្មាន: thought (wrongly), ថា: that, បង: you, ស្រុក: (home) country}
+  reply: អត់ ទេ, ខ្ញុំ ទៅ លេង កែប | No, I took a trip to Kep
+  find: "went home, left cambodia, moved away"
+
+- id: moved-your-moto-into-the-shade
+  km: ខ្ញុំ យក ម៉ូតូ ដាក់ ក្នុង ម្លប់ ឲ្យ ហើយ
+  en: I moved your moto into the shade for you
+  ctx: 😎 the guard, seeing you look around
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ក្នុង: in, ឲ្យ: for (you)}
+  note: By noon, a seat left in the sun is a frying pan. This earns a big thank-you.
+  woman: same
+  reply: អរគុណ ច្រើន | Thank you very much
+  find: "motorbike, sun, hot seat, parking"
+
+- id: cant-get-my-moto-out
+  km: ខ្ញុំ យក ម៉ូតូ ចេញ អត់ បាន ទេ
+  en: I can't get my moto out
+  ctx: 🛒 to the parking guard
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចេញ: out, បាន: can, ទេ: (not)}
+  reply: ចាំ បន្តិច, ចាំ ខ្ញុំ យក ចេញ ឲ្យ | Wait a moment, I'll get it out for you
+  reply_by: them
+  scene: You come out of the market. Yours is in the back row, with twenty others parked in front of it.
+  chunks: "ខ្ញុំ យក ម៉ូតូ ចេញ | អត់ បាន ទេ"
+  find: "blocked in, stuck, parking, motorbike"
+
+- id: my-moto-is-gray
+  km: ម៉ូតូ ខ្ញុំ ពណ៌ ប្រផេះ
+  en: My moto is gray
+  ctx: 🅿️ to the parking guard
+  dir: S
+  band: 3
+  since: 2026-12
+  scene: A hundred bikes are squeezed together outside the mall. The guard offers to pull yours out and asks what it looks like.
+  find: "grey, silver, colour, bike"
+
+- id: back-up-some-more-stop
+  km: ថយ ទៀត, ថយ ទៀត, ឈប់!
+  en: Back up some more, back up some more, stop!
+  ctx: 🚗 the guard, waving both arms
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ទៀត: more}
+  note: Shouted between blasts on a whistle. The hand waves tell you the rest.
+  scene: Your friend is reversing a big car into a tight spot and can't see a thing. You're standing by the wall behind it.
+  chunks: "ថយ ទៀត, | ថយ ទៀត, | ឈប់!"
+  find: "reverse, go backwards, parking, keep coming"
+
+- id: uncle-wait-i-want-to-buy
+  km: ពូ! ឈប់ សិន, ខ្ញុំ ទិញ!
+  en: Uncle! Stop for a second, I want to buy something!
+  ctx: 🥖 to the old bread man
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ពូ: uncle (you), សិន: for a second}
+  scene: You hear the old bread man's loudspeaker, but by the time you find your flip-flops he is already past your house.
+  also: [stop-a-sec]
+  chunks: "ពូ! ឈប់ សិន, | ខ្ញុំ ទិញ!"
+  find: "stop the cart, street vendor, come back"
+
+- id: ill-come-sit-with-you-this-evening
+  km: ចាំ ល្ងាច នេះ ខ្ញុំ មក អង្គុយ លេង
+  en: I'll come sit with you this evening
+  ctx: 🪑 to two old neighbors
+  dir: S
+  band: 3
+  since: 2026-12
+  after: come-sit-with-us
+  gloss: {ចាំ: wait (until), លេង: for fun}
+  note: Add {លេង} and sitting has no purpose at all, which is the point.
+  scene: Two old neighbors on plastic chairs pat the empty one between them. You have things to do until five.
+  chunks: "ចាំ ល្ងាច នេះ | ខ្ញុំ មក អង្គុយ លេង"
+  find: "hang out later, tonight, join you, visit"
+
+- id: are-you-on-guard-tonight-q
+  km: យប់ នេះ ពូ យាម ហ្អេ?
+  en: Are you on guard tonight, uncle?
+  ctx: 🌙 to the older guard next door
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ពូ: uncle (you), ហ្អេ: "?"}
+  scene: You come home at dusk. An older man in uniform is setting out his chair and his thermos by the entrance.
+  chunks: "យប់ នេះ | ពូ យាម ហ្អេ?"
+  find: "night shift, security, working tonight, on duty"
+
+- id: get-any-sleep-last-night-q
+  km: យប់ មិញ បាន គេង ទេ ពូ?
+  en: Did you get any sleep last night, uncle?
+  ctx: 🌅 to the old guard next door
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {បាន: got to, ទេ: "?", ពូ: uncle (you)}
+  reply: គេង បាន បន្តិច | I slept a little
+  reply_by: them
+  scene: Six in the morning. The old man who guards the building next door is folding up his cot and yawning.
+  also: [slept-well-q]
+  chunks: "យប់ មិញ | បាន គេង ទេ ពូ?"
+  find: "tired, night shift, security"
+
+- id: are-you-still-awake-q
+  km: នៅ អត់ ទាន់ គេង ទៀត ហ្អេ?
+  en: Are you still awake?
+  ctx: 🌙 the night guard, at the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {នៅ: still, ទាន់: yet, ទៀត: (still), ហ្អេ: "?"}
+  reply: ដេក អត់ លក់ | I can't sleep
+  find: "not asleep yet, up late, cant sleep"
+
+- id: any-scrap-to-sell-q
+  km: មាន អេតចាយ លក់ ទេ?
+  en: Do you have any scrap to sell?
+  ctx: 🛒 someone with a cart, outside
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {លក់: sell, ទេ: "?"}
+  note: "{អេតចាយ} is everything she can sell on: cans, bottles, cardboard, the fan that died."
+  reply: អត់ មាន ទេ | We don't have any
+  find: "recycling, bottles, junk, trash collector"
+
+- id: saved-some-cans-for-you
+  km: ខ្ញុំ ទុក កំប៉ុង ឲ្យ បង
+  en: I saved some cans for you
+  ctx: 🛒 to the woman with the cart
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ទុក: save, កំប៉ុង: can (drink), ឲ្យ: for, បង: you}
+  scene: You hear the cart at the gate. There's a big bag of empties in your kitchen for the woman who collects them.
+  chunks: "ខ្ញុំ ទុក កំប៉ុង | ឲ្យ បង"
+  find: "recycling, bottles, kept, collector"
+
+- id: dont-use-it-anymore-want-it-q
+  km: ខ្ញុំ លែង ប្រើ ហើយ, បង យក ទេ?
+  en: I don't use it anymore. Do you want it?
+  ctx: 🎁 to a neighbor, at your gate
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: now, បង: you, យក: take, ទេ: "?"}
+  scene: You're cleaning out the house. A good fan is standing by the gate, and your neighbor is looking at it.
+  chunks: "ខ្ញុំ លែង ប្រើ ហើយ, | បង យក ទេ?"
+  find: "give away, free, old stuff, donate, dont need it"
+
+- id: it-still-works
+  km: នៅ ប្រើ បាន
+  en: It still works
+  ctx: 🔌 a seller, about an old fan
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: still, បាន: can}
+  scene: You're giving away an old fan. Your neighbor turns it over and looks doubtfully at the plug.
+  find: "not broken, second hand, used, can still be used"
+
+- id: if-a-package-comes-take-it-for-me
+  km: បើ គេ យក ឥវ៉ាន់ មក, ជួយ ទទួល ឲ្យ ផង
+  en: If someone brings a package, please take it for me
+  ctx: 📦 to the guard, going out
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គេ: someone, យក: bring, ឥវ៉ាន់: package, មក: (here), ទទួល: accept, ឲ្យ: for (me), ផង: please}
+  scene: You've ordered something online, and you'll be out all day. The guard is at the gate.
+  chunks: "បើ គេ យក ឥវ៉ាន់ មក, | ជួយ ទទួល ឲ្យ ផង"
+  find: "delivery, parcel, receive, sign for it, accept"
+
+- id: ball-went-into-your-yard
+  km: បាល់ ចូល ផ្ទះ [ពូ|មីង] ហើយ!
+  en: The ball went into your yard!
+  ctx: 🧒 kids, hanging on your gate
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ចូល: go into, ផ្ទះ: house / yard, "[ពូ|មីង]": "[uncle's|auntie's] (your)"}
+  note: "{ផ្ទះ} is the whole place, yard included."
+  reply: ចាំ ខ្ញុំ យក ឲ្យ | I'll get it for you
+  find: "soccer ball, football, over the wall, garden"
+
+- id: trash-truck-hasnt-come-three-days
+  km: ឡាន សំរាម អត់ មក បី ថ្ងៃ ហើយ
+  en: The trash truck hasn't come for three days
+  ctx: 🏘️ a neighbor, making a face
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ឡាន: truck, ហើយ: now}
+  scene: Your neighbor is holding her nose. The bags at the corner have been there since Monday, and it's Thursday.
+  chunks: "ឡាន សំរាម អត់ មក | បី ថ្ងៃ ហើយ"
+  find: "garbage, rubbish, bin, smell, collection"
+
+- id: look-nice-going-to-a-wedding-q
+  km: យី! ថ្ងៃ នេះ ស្អាត ម្ល៉េះ! ទៅ ស៊ី ការ ហ្អេ?
+  en: Oh, you look so nice today! Are you going to a wedding?
+  ctx: ☕ the coffee lady, eyeing your clothes
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ស្អាត: look nice, ស៊ី: eat (casual), ការ: wedding, ហ្អេ: "?"}
+  note: Ironed clothes on a normal day are enough to get this question.
+  reply: ទៅ ស៊ី ការ | I'm going to a wedding
+  scene: Your neighbor comes out of her gate all in silk, hair done, with an envelope in her hand.
+  chunks: "យី! ថ្ងៃ នេះ | ស្អាត ម្ល៉េះ! | ទៅ ស៊ី ការ ហ្អេ?"
+  find: "dressed up, pretty, handsome, party"
+
+- id: sleeping-on-your-moto-again
+  km: ដេក លើ ម៉ូតូ ទៀត ហើយ បង!
+  en: You're sleeping on your moto again!
+  ctx: 😄 to the driver you see daily
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {លើ: "on", ទៀត: again, បង: you (bong)}
+  note: Friendly between people who see each other every day. Don't try it on a driver you don't know.
+  reply: អត់ ដេក ទេ, គ្រាន់តែ សម្រាក ភ្នែក | I'm not asleep, just resting my eyes
+  reply_by: them
+  scene: The driver at your corner is stretched out along the seat, cap over his face, feet on the handlebars. Like yesterday.
+  chunks: "ដេក លើ ម៉ូតូ | ទៀត ហើយ បង!"
+  find: "nap, asleep, lazy, motorbike"
+
+- id: only-one-customer-since-this-morning
+  km: តាំងពី ព្រឹក មក បាន ភ្ញៀវ តែ ម្នាក់
+  en: I've only had one customer since this morning
+  ctx: 🛵 the driver at the corner, sighing
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {មក: until now, បាន: got, ភ្ញៀវ: customer, តែ: only}
+  note: "{តាំងពី ព្រឹក មក} is \"since this morning\". Drivers and sellers say it with a sigh."
+  find: "business is slow, quiet day, how is business, passenger"
+
+- id: what-does-your-son-do-now-q
+  km: ឥឡូវ កូន ប្រុស បង ធ្វើ ការ អី?
+  en: What does your son do for work now?
+  ctx: 🏘️ to a neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  after: what-work
+  woman: same
+  gloss: {កូន: child, ប្រុស: (male), បង: your, អី: what}
+  note: "Parents say {វា} about their own kids. From you it would sound rude: use {គាត់}."
+  reply: វា ទើបតែ រក ការងារ បាន | He just found a job
+  reply_by: them
+  scene: Your neighbor's boy finished school last year, and you never see him on the street anymore.
+  chunks: "ឥឡូវ កូន ប្រុស បង | ធ្វើ ការ អី?"
+  find: "job, where is your son, how is your son"
+
+- id: your-dog-got-out
+  km: ឆ្កែ បង រត់ ចេញ ហើយ!
+  en: Your dog got out!
+  ctx: 🏘️ a neighbor, calling over the wall
+  cue: 🏘️ to a neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {បង: your, ចេញ: out}
+  scene: Next door's gate is open, and a familiar tail is disappearing around the corner. You call over the wall.
+  chunks: "ឆ្កែ បង | រត់ ចេញ ហើយ!"
+  find: "loose dog, escaped, ran away, puppy"
+
+- id: dont-go-that-way-waters-deep
+  km: កុំ ទៅ ផ្លូវ ហ្នឹង, ទឹក ជ្រៅ!
+  en: Don't go that way, the water's deep!
+  ctx: 🛵 a driver, holding up a hand
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  woman: same
+  gloss: {ហ្នឹង: that}
+  scene: A woman on a moto is heading for the end of your street, where a car has just stalled up to its doors.
+  chunks: "កុំ ទៅ ផ្លូវ ហ្នឹង, | ទឹក ជ្រៅ!"
+  find: "flooded, flood, turn back, rain, take another road"
+
+- id: does-anyone-know-this-child-q
+  km: មាន អ្នក ណា ស្គាល់ ក្មេង នេះ ទេ?
+  en: Does anyone know this child?
+  ctx: 😟 to the women at a stall
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {មាន: (is there), ណា: any, ក្មេង: child, ទេ: "?"}
+  note: Ask this before you walk a lost child anywhere. Someone on the street usually knows the family.
+  scene: A little girl you've never seen is crying by herself on the sidewalk. You turn to the women at the nearest food stall.
+  chunks: "មាន អ្នក ណា | ស្គាល់ ក្មេង នេះ ទេ?"
+  find: "lost child, lost kid, whose child, parents"
+
+- id: lost-child-wheres-your-house-q
+  km: ផ្ទះ កូន នៅ ឯណា?
+  en: Where's your house, sweetie?
+  ctx: 🧒 to a small child, crying
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {កូន: you (to a child)}
+  note: Any adult can call a small child {កូន}. If you're young yourself, {អូន} is just as good.
+  scene: A lost little boy is crying at the corner. He looks old enough to point you to the right gate.
+  chunks: "ផ្ទះ កូន | នៅ ឯណា?"
+  find: "lost child, where do you live, lost kid"
+
+- id: whole-neighborhood-heard-you-singing
+  km: យប់ មិញ បង ច្រៀង ឮ ពេញ ភូមិ!
+  en: The whole neighborhood heard you singing last night!
+  ctx: 🛵 the driver at the corner, grinning
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {បង: you, ឮ: be heard, ពេញ: all over, ភូមិ: neighborhood}
+  note: "{ឮ ពេញ ភូមិ}: heard all over the village. A city street counts as a village too."
+  find: "karaoke, loud, noise, party"
+
+- id: havent-seen-grandpa-is-he-ok-q
+  km: ខាន ឃើញ តា ច្រើន ថ្ងៃ ហើយ, គាត់ អត់ អី ទេ?
+  en: I haven't seen Grandpa for days. Is he OK?
+  ctx: 🏘️ to the old man's daughter
+  dir: S
+  band: 4
+  since: 2026-12
+  after: havent-seen-you-two-three-days
+  woman: same
+  gloss: {ខាន: miss (seeing), ច្រើន: many, ហើយ: now, គាត់: he, អត់: not, អី: anything, ទេ: "?"}
+  note: Any old neighbor can be {តា} or {យាយ}, whoever's grandparent it is.
+  reply: គាត់ អត់ អី ទេ | He's fine
+  reply_by: them
+  scene: The old man next door hasn't sat outside all week. His chair is empty, and his daughter is sweeping the yard.
+  chunks: "ខាន ឃើញ តា | ច្រើន ថ្ងៃ ហើយ, | គាត់ អត់ អី ទេ?"
+  find: "old man, elderly, worried, sick"
+
+- id: borrow-your-tire-pump
+  km: សុំ ខ្ចី ស្នប់ កង់ បន្តិច
+  en: Can I borrow your tire pump for a bit?
+  ctx: 🏘️ to a neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {សុំ: can I, ខ្ចី: borrow, កង់: tire}
+  reply: យក ទៅ | Go ahead, take it
+  reply_by: them
+  scene: The back wheel of your moto is soft and the repair shop is far. Your neighbor is fixing his bicycle in the yard.
+  chunks: "សុំ ខ្ចី | ស្នប់ កង់ បន្តិច"
+  find: "flat tire, air, inflate, bicycle pump, lend"
+
+- id: borrow-your-hammer
+  km: សុំ ខ្ចី ញញួរ បន្តិច
+  en: Can I borrow your hammer for a bit?
+  ctx: 🔨 to a neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: can I, ខ្ចី: borrow}
+  reply: យក ទៅ | Go ahead, take it
+  reply_by: them
+  scene: You've just tried to put a nail in the wall with the heel of your shoe. The neighbors are home.
+  chunks: "សុំ ខ្ចី | ញញួរ បន្តិច"
+  find: "tools, lend me a hammer, nail"
+
+- id: sorry-no-time-to-teach
+  heading: Help and favors
+  km: សុំ ទោស ណា, ខ្ញុំ អត់ មាន ពេល បង្រៀន ទេ
+  en: Sorry, I don't have time to teach
+  ctx: 🙏 to a neighbor
+  dir: S
+  band: 5
+  since: 2026-12
+  after: son-practise-english
+  gloss: {ណា: (softens it), ទេ: (not)}
+  scene: The mom next door asks again about evening English lessons for her son, but your evenings are full.
+  chunks: "សុំ ទោស ណា, | ខ្ញុំ អត់ មាន ពេល | បង្រៀន ទេ"
+  find: "no private lessons, too busy, tutor, say no"
+  woman: same
+
+- id: its-late-come-back-tomorrow
+  heading: Help and favors
+  km: យប់ ហើយ, ខ្ញុំ ត្រូវ គេង, ស្អែក មក ទៀត ណា
+  en: It's late, I have to sleep. Come back tomorrow, OK?
+  ctx: 🌙 to a neighbor on your couch
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យប់: late, ហើយ: (already), ត្រូវ: have to, មក: come, ណា: "OK?"}
+  scene: The neighbor's stories are good, but she has been here since dinner and is just getting comfortable again.
+  chunks: "យប់ ហើយ, | ខ្ញុំ ត្រូវ គេង, | ស្អែក មក ទៀត ណា"
+  find: "go to bed, visitor, guest, ask someone to leave politely, time to go"
+  woman: same
+
+- id: hes-so-polite
+  heading: Everyday chat
+  km: គាត់ សុភាព ណាស់
+  en: He's so polite
+  ctx: 👵 an older neighbor, about a newcomer
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: he, ណាស់: so}
+  note: "Someone who greets older people first and uses the respectful words gets called {សុភាព}."
+  scene: Your landlady asks what you think of your new roommate. He always holds the gate open and greets her with his palms together.
+  find: "well-mannered, good manners, sopheap, respectful, gentle, well behaved"
+  woman: same

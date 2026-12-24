@@ -1,0 +1,157 @@
+- id: en-dlg-three-kids
+  title: កូនបីនាក់
+  title_en: Three kids
+  ctx: 💆 ភ្ញៀវរើសម៉ាស្សា
+  heading: ម៉ាស្សា
+  band: 2
+  topic: massage
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Which massage is the strongest? I have three kids!
+      km: ម៉ាស្សាមួយណាខ្លាំងជាងគេ? ខ្ញុំមានកូនបីនាក់!
+      gloss: the strongest = ខ្លាំងជាងគេ
+    - who: អ្នក
+      spk: m
+      en: Khmer massage. How old are your kids?
+      km: ម៉ាស្សាខ្មែរ។ កូនៗអាយុប៉ុន្មានហើយ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Five, eight, and forty-two.
+      km: ប្រាំឆ្នាំ ប្រាំបីឆ្នាំ ហើយនិងសែសិបពីរឆ្នាំ
+    - who: អ្នក
+      spk: m
+      en: Forty-two?
+      km: សែសិបពីរឆ្នាំ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: That's my husband.
+      km: ហ្នឹងប្តីខ្ញុំ
+  note: គាត់និយាយលេងថា មើលប្តីក៏ហត់ដូចមើលកូនដែរ
+
+- id: en-dlg-just-a-little-nap
+  title: ដេកលក់តែបន្តិច
+  title_en: Just a little nap
+  ctx: 💆 ម៉ាស្សាមួយម៉ោង ទើបចប់
+  heading: ម៉ាស្សា
+  band: 3
+  topic: massage
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Sorry to wake you.
+      km: សុំទោសណា ខ្ញុំដាស់បន្តិច
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh! Did I fall asleep?
+      km: អូ! មិញខ្ញុំដេកលក់មែន?
+    - who: អ្នក
+      spk: f
+      en: Yes, just a little.
+      km: បាទ/ចាស លក់បន្តិច
+    - who: ភ្ញៀវ
+      spk: m
+      en: How long?
+      km: យូរប៉ុណ្ណាដែរ?
+      gloss: how long = យូរប៉ុណ្ណា
+    - who: អ្នក
+      spk: f
+      en: About fifty minutes.
+      km: ប្រហែលហាសិបនាទី
+
+- id: en-dlg-back-and-arms
+  title: ខ្នង ហើយនិងដៃ
+  title_en: Her back and her arms
+  ctx: 💆 ភ្ញៀវទើបចុះពីយន្តហោះ
+  heading: ម៉ាស្សា
+  band: 3
+  topic: massage
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Where should I focus?
+      km: ចង់ឲ្យធ្វើត្រង់ណាច្រើនជាងគេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: My back, please. Twenty hours on a plane! And my arms.
+      km: សុំធ្វើត្រង់ខ្នង ខ្ញុំជិះយន្តហោះម្ភៃម៉ោង! ហើយនិងដៃផង
+      gloss: on = ជិះ
+    - who: អ្នក
+      spk: m
+      en: Your arms, too?
+      km: ដៃដែរ?
+      gloss: too = ដែរ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes! Tonight I get to hold my granddaughter for the first time!
+      km: ចាស! យប់នេះ ខ្ញុំបានបីចៅស្រីលើកដំបូងហើយ!
+      gloss: get to = បាន | hold = បី | for the first time = លើកដំបូង
+    - who: អ្នក
+      spk: m
+      en: Congratulations, Grandma!
+      km: អបអរសាទរ លោកយាយ!
+
+- id: en-dlg-late-across-street
+  title: ភ្ញៀវជាប់នៅណា?
+  title_en: Where is he stuck?
+  ctx: 📱 ភ្ញៀវដែលកក់ម៉ោងតេមក
+  heading: ម៉ាស្សា
+  band: 3
+  topic: massage
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Hi, it's Tom. I'm running a little late for my massage.
+      km: អាឡូ ខ្ញុំថម ខ្ញុំទៅម៉ាស្សាយឺតបន្តិចណា
+    - who: អ្នក
+      spk: f
+      en: No problem. Where are you?
+      km: អត់បញ្ហាទេ ឥឡូវនៅណា?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Across the street. I can't cross! So many motorbikes!
+      km: នៅផ្លូវម្ខាងទៀត ឆ្លងអត់បានសោះ! ម៉ូតូច្រើនណាស់!
+      gloss: across = ម្ខាងទៀត | so many = ច្រើនណាស់
+    - who: អ្នក
+      spk: f
+      en: Please stay there. I'm coming.
+      km: ចាំនៅហ្នឹងណា ខ្ញុំកំពុងទៅ
+      gloss: coming = កំពុងទៅ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Thank you! I've been standing here for ten minutes!
+      km: អរគុណ! ខ្ញុំឈរនៅនេះដប់នាទីហើយ!
+      gloss: I've been = ខ្ញុំ | for = អស់
+
+- id: en-dlg-pay-double
+  title: បើឲ្យថ្លៃមួយជាពីរ?
+  title_en: For double the price?
+  ctx: 📱 ភ្ញៀវតេមកហាងម៉ាស្សា
+  heading: ម៉ាស្សា
+  band: 3
+  topic: massage
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Can you come to my house? I'm too tired to get up!
+      km: មកធ្វើនៅផ្ទះខ្ញុំបានទេ? ខ្ញុំហត់ពេក ក្រោកអត់រួចទេ!
+      gloss: to get up = ក្រោក
+    - who: អ្នក
+      spk: f
+      en: Sorry, we don't do home visits.
+      km: សុំទោស យើងអត់ទៅធ្វើដល់ផ្ទះទេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: I'll pay double!
+      km: ខ្ញុំឲ្យថ្លៃមួយជាពីរ!
+      gloss: pay = ឲ្យថ្លៃ | double = មួយជាពីរ
+    - who: អ្នក
+      spk: f
+      en: Thank you, but no.
+      km: អរគុណ តែអត់ទេ
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK, fair enough. I'm getting up! Can I come at four?
+      km: អូខេ អញ្ចឹងក៏ត្រូវដែរ ខ្ញុំក្រោកហើយ! ម៉ោងបួន ខ្ញុំទៅបានទេ?
+      gloss: getting up = ក្រោក | come = ទៅ
+  note: គេថែមលុយក៏ដោយ ចម្លើយនៅដដែល។ {Thank you, but no} ខ្លី គួរសម ហើយច្បាស់ អត់បាច់ពន្យល់វែងទេ

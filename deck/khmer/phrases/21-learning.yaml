@@ -1,0 +1,1130 @@
+- id: still-dont-get-it
+  km: នៅ តែ អត់ យល់ ទេ
+  en: I still don't understand
+  ctx: 😵 you, after they explain twice
+  dir: LS
+  band: 2
+  gloss: {នៅ: still, តែ: (even so), ទេ: (not)}
+  chunks: "នៅ តែ | អត់ យល់ ទេ"
+  note: "It's {អត់ យល់ ទេ} (don't understand) with {នៅ តែ} (still) in front."
+  scene: You've played the wrong card again, and your friend has already explained the game three times.
+  also: [dont-understand, one-more-time]
+
+- id: which-part-is-funny-dont-understand
+  heading: When you can't follow
+  km: កំប្លែង ត្រង់ ណា? ខ្ញុំ អត់ យល់ ទេ
+  en: Which part is funny? I don't understand
+  ctx: 😅 a friend, the only one not laughing
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ត្រង់: (at), ណា: which, ទេ: (not)}
+  scene: Somebody at the table says four words, and everyone is wiping their eyes. You knew all four words.
+  also: [dont-understand]
+  chunks: "កំប្លែង ត្រង់ ណា? | ខ្ញុំ អត់ យល់ ទេ"
+  find: "i dont get the joke, i dont get it, explain the joke, whats so funny, what does it mean"
+
+- id: can-you-follow
+  km: ស្តាប់ បាន ទេ?
+  en: Can you understand me?
+  ctx: 💬 anyone, checking on you
+  dir: L
+  band: 2
+  spk: f
+  reply: ស្តាប់ បាន បន្តិច | A little
+  gloss: {ទេ: "?", បាន: can}
+
+- id: you-speak-khmer
+  km: ចេះ និយាយ ខ្មែរ ដែរ!
+  en: Oh, you speak Khmer!
+  ctx: 😮 people, surprised
+  dir: L
+  band: 2
+  spk: f
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  gloss: {ដែរ: too!}
+
+- id: not-really-little
+  km: អត់ ទេ, ចេះ បន្តិច ទេ
+  en: Not really, I just know a little
+  ctx: 😊 you, brushing off praise
+  dir: LS
+  band: 2
+  after: you-speak-khmer
+  answers: you-speak-khmer
+  note: Playing a compliment down is the modest answer. A smile and a thank-you is fine too.
+  gloss: {ទេ: (no / only)}
+  scene: A woman at the market tells you your Khmer is amazing.
+  also: [tiny-bit]
+  chunks: "អត់ ទេ, | ចេះ បន្តិច ទេ"
+  find: "i dont speak khmer, my khmer is bad"
+
+- id: khmer-so-good
+  km: ពូកែ និយាយ ខ្មែរ ណាស់!
+  en: You're so good at Khmer!
+  ctx: 😊 people, complimenting
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ ទេ, ចេះ តែ បន្តិច | No, only a little
+
+- id: what-does-it-mean
+  km: មាន ន័យ ថា ម៉េច?
+  en: What does it mean?
+  ctx: 🗣️ you, learning
+  dir: LS
+  band: 2
+  gloss: {ម៉េច: what}
+  scene: Your friend uses a word you've never heard before.
+  also: [dont-know-that-word]
+
+- id: who-taught-you
+  km: អ្នក ណា បង្រៀន ខ្មែរ ឲ្យ?
+  en: Who taught you Khmer?
+  ctx: 😊 people curious about you
+  dir: L
+  band: 2
+  spk: f
+  gloss: {អ្នក: who, ណា: (which), ឲ្យ: (to you)}
+
+- id: gf-taught-you
+  km: សង្សារ បង្រៀន ហ្អេ?
+  en: "Your [girlfriend|boyfriend] taught you, right?"
+  ctx: 😏 people, teasing
+  dir: L
+  band: 2
+  spk: f
+  note: "Always asked with a grin. {[បាទ|ចាស]} is the honest answer."
+  topic: partner
+
+- id: learning-khmer
+  km: ខ្ញុំ កំពុង រៀន ខ្មែរ
+  en: I'm learning Khmer
+  ctx: 🗣️ you, about yourself
+  dir: LS
+  band: 2
+  chunks: "ខ្ញុំ កំពុង | រៀន ខ្មែរ"
+
+- id: teach-me-khmer
+  km: បង្រៀន ខ្មែរ ឲ្យ ខ្ញុំ ផង
+  en: Please teach me Khmer
+  ctx: 🗣️ you, to anyone
+  dir: LS
+  band: 2
+  gloss: {ឲ្យ: for, ផង: please}
+  chunks: "បង្រៀន ខ្មែរ | ឲ្យ ខ្ញុំ ផង"
+  find: "teacher, tutor, khmer lessons"
+
+- id: what-did-he-say
+  km: គាត់ និយាយ ថា ម៉េច?
+  en: What did he say?
+  ctx: 🗣️ anyone, asking a friend
+  dir: LS
+  band: 2
+  chunks: "គាត់ និយាយ | ថា ម៉េច?"
+  note: "{គាត់} is both he and she."
+  woman: same
+
+- id: what-does-he-want
+  km: គាត់ ចង់ បាន អី?
+  en: What does he want?
+  ctx: 🗣️ anyone, asking a friend
+  dir: LS
+  band: 3
+  gloss: {បាន: get}
+
+- id: can-read-khmer
+  km: ចេះ អាន ខ្មែរ ទេ?
+  en: Can you read Khmer?
+  ctx: 😊 people curious about you
+  dir: L
+  band: 3
+  spk: f
+  reply: អត់ ចេះ អាន ទេ | No, I can't read it
+  gloss: {ទេ: "?"}
+
+- id: cant-read-khmer
+  km: អត់ ចេះ អាន ខ្មែរ ទេ
+  en: I can't read Khmer
+  ctx: 🗣️ you, handed a menu
+  dir: LS
+  band: 3
+  gloss: {ទេ: (not)}
+  chunks: "អត់ ចេះ | អាន ខ្មែរ ទេ"
+
+- id: where-learn
+  km: រៀន នៅ ណា?
+  en: Where did you learn it?
+  ctx: 🗣️ anyone, about Khmer or English
+  dir: LS
+  band: 3
+  spk: f
+  gloss: {ណា: where, នៅ: at}
+
+- id: say-something-khmer
+  km: និយាយ ខ្មែរ មើល
+  en: Say something in Khmer!
+  ctx: 😄 people testing you
+  dir: L
+  band: 2
+  spk: f
+  note: Have a line ready. {ញ៉ាំ បាយ នៅ?} always goes down well.
+  gloss: {មើល: let's see}
+  reply: ញ៉ាំ បាយ នៅ? | Have you eaten yet?
+
+- id: write-it-for-me
+  km: សរសេរ ឲ្យ ខ្ញុំ មើល ផង
+  en: Please write it down for me
+  ctx: 🗣️ you, with your phone out
+  dir: S
+  band: 2
+  gloss: {ឲ្យ: for, មើល: (to see), ផង: please}
+  chunks: "សរសេរ | ឲ្យ ខ្ញុំ មើល ផង"
+  find: "spell, spelling, how do you spell it"
+
+- id: speak-khmer-not-english
+  km: និយាយ ខ្មែរ ទៅ!
+  en: Just speak Khmer!
+  ctx: 🗣️ you, to friends who switch
+  dir: LS
+  band: 2
+  gloss: {ទៅ: go on!}
+  find: "practice, let me practice"
+
+- id: rude-word
+  km: កុំ និយាយ ពាក្យ ហ្នឹង! អត់ ល្អ ទេ
+  en: Don't say that word! It's not nice
+  ctx: 😬 friends, correcting you
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ទេ: (not), ហ្នឹង: that}
+  reply: សុំ ទោស | Sorry / excuse me
+
+- id: whats-the-difference
+  km: ខុស គ្នា ម៉េច?
+  en: What's the difference?
+  ctx: 🗣️ you, learning
+  dir: LS
+  band: 3
+  gloss: {ខុស: differ}
+  find: "different"
+
+- id: khmer-hard-q
+  km: រៀន ខ្មែរ ពិបាក ទេ?
+  en: Is Khmer hard to learn?
+  ctx: 😊 people curious about you
+  dir: L
+  band: 3
+  spk: f
+  reply: ពិបាក, តែ សប្បាយ | Hard, but fun
+  gloss: {ទេ: "?"}
+
+# ---- more
+
+- id: dont-know-how-to-say-in-khmer
+  km: អត់ ដឹង ខ្មែរ ថា ម៉េច ទេ
+  en: I don't know how to say it in Khmer
+  ctx: 🗣️ to friends, mid-story
+  dir: S
+  band: 2
+  since: 2026-12
+  after: how-say-in-khmer
+  gloss: {ដឹង: know, ខ្មែរ: Khmer, ថា: say, ទេ: (not)}
+  scene: You're telling a story and it's going well, until you need one word you've never learned. Everyone is waiting.
+  chunks: "អត់ ដឹង | ខ្មែរ ថា ម៉េច ទេ"
+
+- id: speak-a-little-louder
+  km: និយាយ ខ្លាំង បន្តិច
+  en: Speak a little louder
+  ctx: 👵 an old neighbor, leaning in
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: If you hear this, your Khmer may be fine, just too quiet. Said to anyone older, it sounds like an order.
+  gloss: {និយាយ: speak, ខ្លាំង: loud}
+  scene: The boy next door, about four, is telling you his name, almost in a whisper, while trucks rumble past.
+  also: [cant-hear-you, one-more-time]
+  chunks: "និយាយ | ខ្លាំង បន្តិច"
+
+- id: dont-laugh-ok
+  km: កុំ សើច ណា!
+  en: Don't laugh, OK?
+  ctx: 😅 you, about to try Khmer
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: Your friends want to hear the longest Khmer sentence you know. They're already grinning.
+
+- id: correct-me-if-wrong
+  km: បើ ខ្ញុំ និយាយ ខុស, ជួយ កែ ឲ្យ ផង
+  en: If I say it wrong, please correct me
+  ctx: 🗣️ to a new friend
+  dir: S
+  band: 3
+  since: 2026-12
+  note: People politely ignore your mistakes until you ask.
+  gloss: {និយាយ: say, ឲ្យ: for (me), ផង: please}
+  scene: A new friend nods politely at everything you say in Khmer, even the parts you know came out badly.
+  chunks: បើ ខ្ញុំ | និយាយ ខុស, | ជួយ កែ | ឲ្យ ផង
+
+- id: not-finished-talking
+  km: ខ្ញុំ និយាយ អត់ ទាន់ ចប់ ទេ!
+  en: I'm not finished talking yet!
+  ctx: 😤 a friend, as you jump in
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: For friends. To anyone older, it sounds like a scolding.
+  gloss: {និយាយ: talk, ទាន់: yet, ចប់: finished, ទេ: (not)}
+  scene: You stop for a second to find a word, and your friend is already answering.
+  chunks: ខ្ញុំ និយាយ | អត់ ទាន់ | ចប់ ទេ!
+  also: [let-me-finish-talking-first]
+
+- id: translate-for-me
+  km: បកប្រែ ឲ្យ ផង
+  en: Please translate for me
+  ctx: 😂 a friend, watching an English video
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: for (me), ផង: please}
+  scene: The whole table is laughing at a story you didn't follow, and the friend who brought you is wiping away tears.
+  also: [what-did-he-say]
+  find: "translator, interpreter"
+
+- id: thought-you-had-no-khmer
+  km: ស្មាន ថា បង អត់ ចេះ ខ្មែរ ទេ!
+  en: I thought you couldn't speak Khmer!
+  ctx: 😲 a vendor, hearing you answer
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "{ស្មាន ថា} = I thought so, and I was wrong."
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  gloss: {ស្មាន: thought, ថា: that, បង: you (bong), ទេ: (not)}
+
+- id: learned-a-new-word-today
+  km: ថ្ងៃ នេះ ខ្ញុំ រៀន បាន ពាក្យ ថ្មី មួយ
+  en: I learned a new word today
+  ctx: 🗣️ to a friend, at dinner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {រៀន: learn, បាន: (managed to), មួយ: a (one)}
+  scene: Your host family asks about your day at dinner. The fruit seller taught you "umbrella", and you can't wait to show off.
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ រៀន បាន | ពាក្យ ថ្មី មួយ"
+  find: "vocabulary, learnt, study"
+
+- id: understood-some-of-it
+  km: ស្តាប់ បាន ខ្លះ, អត់ បាន ខ្លះ
+  en: I understood some of it, and some of it I didn't
+  ctx: 👂 to your neighbor, after a story
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can}
+  scene: Your neighbor finishes a long story about the family across the street and asks if you followed. You caught about half.
+  chunks: ស្តាប់ បាន ខ្លះ, | អត់ បាន ខ្លះ
+  find: "i understand a little"
+
+- id: cant-think-of-the-word
+  km: នឹក អត់ ឃើញ
+  en: I can't think of it
+  ctx: 😣 a friend, stuck mid-sentence
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The same {នឹក} as in missing someone. Here it means bringing something to mind.
+  gloss: {នឹក: bring to mind}
+  scene: You're halfway through a sentence and the next word just won't come. Everyone's waiting.
+  also: [dont-remember, whats-it-called-again-q]
+  find: "on the tip of my tongue, my mind went blank"
+
+- id: trying-to-say-what
+  km: ចង់ និយាយ ថា ម៉េច?
+  en: What are you trying to say?
+  ctx: 🙂 a friend, after your long sentence
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Ask it gently: said sharply, it's a challenge. For a word, ask {មាន ន័យ ថា ម៉េច?}"
+  gloss: {និយាយ: say, ថា: that, ម៉េច: what}
+  scene: Your friend starts the same sentence three times and gives up each time.
+  chunks: ចង់ និយាយ | ថា ម៉េច?
+  find: "what do you mean"
+
+- id: saying-it-right-q
+  km: និយាយ ចឹង ត្រូវ ទេ?
+  en: Am I saying it right?
+  ctx: 🗣️ to a fruit vendor
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: ត្រូវ ហើយ | That's right
+  reply_by: them
+  gloss: {និយាយ: say, ចឹង: like that, ត្រូវ: right, ទេ: "?"}
+  scene: You try a brand-new phrase on a fruit vendor, whose face tells you nothing.
+  chunks: និយាយ ចឹង | ត្រូវ ទេ?
+  find: "pronounce, pronunciation, accent"
+
+- id: anyone-speak-english-q
+  km: មាន អ្នក ណា ចេះ អង់គ្លេស ទេ?
+  en: Is there anyone who speaks English?
+  ctx: 🏥 to the staff at a clinic
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: is there, អ្នក: person, ណា: any, ចេះ: know, ទេ: "?"}
+  scene: The nurse at the clinic is asking you something important, and you've run out of Khmer.
+  also: [speak-english-q]
+  chunks: មាន អ្នក ណា | ចេះ អង់គ្លេស ទេ?
+
+- id: drop-by-drop
+  km: តក់ៗ ពេញ បំពង់
+  en: Drop by drop, the tube fills up
+  ctx: 👴 an old neighbor, about your Khmer
+  dir: LS
+  band: 4
+  since: 2026-12
+  lv: m
+  note: "A proverb: little by little, you get there. The tube is the same {បំពង់} as a straw."
+  gloss: {ពេញ: full, បំពង់: tube}
+  chunks: តក់ៗ | ពេញ បំពង់
+
+- id: say-it-easier-q
+  km: និយាយ ឲ្យ ងាយ យល់ បាន ទេ?
+  en: Can you say it so it's easy to understand?
+  ctx: 😵 to a friend, explaining a word
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{ងាយ យល់} is easy to understand, {ពិបាក យល់} is hard to understand."
+  gloss: {និយាយ: say, ឲ្យ: so that, បាន: can, ទេ: "?"}
+  scene: You ask what something means, and the explanation is even harder to follow.
+  also: [still-dont-get-it, speak-slowly]
+  chunks: និយាយ | ឲ្យ ងាយ យល់ | បាន ទេ?
+  find: "simple words, simpler"
+
+- id: that-a-bad-word-q
+  km: ពាក្យ ហ្នឹង អាក្រក់ ហ្អេ?
+  en: That's a bad word, right?
+  ctx: 😏 to your giggling friends
+  dir: S
+  band: 3
+  since: 2026-12
+  note: If they laugh before answering, that's your answer.
+  gloss: {ហ្នឹង: that, ហ្អេ: "right?"}
+  scene: Your friends teach you something new to say, then look at each other and start giggling.
+  also: [laughing-at-q]
+  chunks: ពាក្យ ហ្នឹង | អាក្រក់ ហ្អេ?
+  find: "is that rude, rude word, swear word"
+
+- id: come-again
+  km: ថា ម៉េច?
+  en: What did you say?
+  ctx: 😅 people, after your Khmer
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ថា: say}
+
+- id: careful-i-understand
+  km: ប្រយ័ត្ន ណា, ខ្ញុំ ស្តាប់ បាន!
+  en: Careful, OK? I can understand you!
+  ctx: 😏 to vendors talking about you
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Say it with a grin, or it sounds like a threat.
+  gloss: {ណា: "OK?", បាន: can}
+  scene: Two vendors are discussing "the foreigner" right in front of you, and you're following every word.
+  also: [talking-about-me-q]
+  chunks: ប្រយ័ត្ន ណា, | ខ្ញុំ ស្តាប់ បាន!
+
+- id: bear-bite-tongue-twister
+  km: ខ្ញុំ ខ្លាច ខ្លាឃ្មុំ ខាំ ខ្ញុំ
+  en: I'm scared the bear will bite me (tongue twister)
+  ctx: 😂 to friends, showing off
+  dir: S
+  band: 5
+  since: 2026-12
+  topic: everyone
+  note: Say it five times fast. Khmer speakers trip over it too.
+  gloss: {ខ្ញុំ: [I, me], ខ្លាច: scared}
+  chunks: ខ្ញុំ ខ្លាច | ខ្លាឃ្មុំ | ខាំ ខ្ញុំ
+
+- id: teach-me-a-swear-word
+  km: បង្រៀន ខ្ញុំ ពាក្យ ជេរ មួយ មើល!
+  en: Teach me a swear word!
+  ctx: 😏 to close friends
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: For close friends only, with no elders nearby. Don't try the new word on anyone else until you know how bad it is.
+  gloss: {ខ្ញុំ: me, ជេរ: swear, មើល: "(let's see)"}
+  scene: Your friends have taught you please, thank you and delicious. You're ready for the advanced class.
+  chunks: បង្រៀន ខ្ញុំ | ពាក្យ ជេរ | មួយ មើល!
+
+- id: he-knows-khmer
+  km: គាត់ ចេះ ខ្មែរ, ប្រយ័ត្ន!
+  en: "[He|She] speaks Khmer, careful!"
+  ctx: 🛒 one vendor, warning the others
+  dir: L
+  band: 4
+  spk: f
+  note: Your cue to grin and say {[បាទ|ចាស]}.
+  gloss: {គាត់: "[he|she]"}
+  reply: បាទ | Yes
+  topic: everyone
+
+- id: they-say-you-dont-speak-khmer
+  km: គាត់ អត់ ចេះ ខ្មែរ ទេ
+  en: "[He|She] doesn't speak Khmer"
+  ctx: 🛒 a vendor, talking about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {គាត់: "[he|she]", ទេ: (not)}
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  note: Correcting them in Khmer is one of the small joys of living here.
+  find: "cant speak, doesnt understand"
+
+- id: you-speak-so-clearly
+  km: និយាយ ច្បាស់ ណាស់!
+  en: You speak so clearly!
+  ctx: 😊 a driver, after your first sentence
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: The standard compliment. It often comes after one hello, so enjoy it and keep practicing.
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  gloss: {និយាយ: speak, ច្បាស់: clearly, ណាស់: so}
+
+- id: what-does-it-say-here-q
+  km: នៅ នេះ គេ សរសេរ ថា ម៉េច?
+  en: What does it say here?
+  ctx: 📝 to a neighbor on the stairs
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at, នេះ: here, គេ: they, ថា: (that), ម៉េច: what}
+  scene: There's a handwritten note in Khmer taped to your door. Your neighbor is just coming up the stairs.
+  chunks: "នៅ នេះ | គេ សរសេរ | ថា ម៉េច?"
+  find: "read this for me, sign, what is written"
+
+- id: speak-khmer-with-me-q
+  km: និយាយ ខ្មែរ ជាមួយ ខ្ញុំ បាន ទេ?
+  en: Can you speak Khmer with me?
+  ctx: ☕ to a waiter who keeps switching
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: speak, ខ្មែរ: Khmer, ខ្ញុំ: me, បាន: can, ទេ: "?"}
+  scene: You order, ask what is in the soup and say thanks without a word of English. The waiter answers in English every time.
+  also: [speak-khmer-not-english]
+  chunks: "និយាយ ខ្មែរ | ជាមួយ ខ្ញុំ | បាន ទេ?"
+  find: "stop speaking english, no english please"
+
+- id: these-two-words-are-so-similar
+  km: ពាក្យ ពីរ នេះ ស្រដៀង គ្នា ណាស់
+  en: These two words are so similar
+  ctx: 📖 to your teacher
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: "these", គ្នា: "(to each other)", ណាស់: "so"}
+  scene: "Your teacher says \"near\", then \"heart\", and you hear almost no difference."
+  also: [whats-the-difference]
+  chunks: "ពាក្យ ពីរ នេះ | ស្រដៀង គ្នា ណាស់"
+  find: "alike, sound the same, confusing"
+
+- id: did-i-say-it-wrong-q
+  km: ខ្ញុំ និយាយ ខុស ហ្អេ?
+  en: Did I say it wrong?
+  ctx: 😅 to friends who burst out laughing
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, និយាយ: say, ហ្អេ: "?"}
+  scene: You order in Khmer, and the whole table goes quiet, then bursts out laughing.
+  also: [saying-it-right-q, laughing-at-q]
+  chunks: "ខ្ញុំ និយាយ | ខុស ហ្អេ?"
+  find: "mistake, mispronounce"
+
+- id: dont-know-that-word
+  km: ខ្ញុំ អត់ ស្គាល់ ពាក្យ ហ្នឹង ទេ
+  en: I don't know that word
+  ctx: 🤔 to a neighbor, mid-story
+  dir: S
+  band: 2
+  since: 2026-12
+  note: It tells them exactly where you got lost, so they don't have to start all over.
+  reply: ពាក្យ ណា? | Which word?
+  reply_by: them
+  gloss: {ខ្ញុំ: I, ហ្នឹង: that, ទេ: (not)}
+  scene: You follow your neighbor's whole story, until something comes up that you've never heard before.
+  also: [what-does-it-mean]
+  chunks: "ខ្ញុំ អត់ ស្គាល់ | ពាក្យ ហ្នឹង ទេ"
+  find: "vocabulary, new word"
+
+- id: cant-speak-english
+  km: ខ្ញុំ អត់ ចេះ អង់គ្លេស ទេ
+  en: I can't speak English
+  ctx: 😅 a vendor, as you walk up
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: Often said with a worried laugh. Answer in Khmer and watch the shoulders drop.
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ខ្ញុំ: I, ទេ: (not)}
+
+- id: your-khmer-is-getting-better-and-better
+  km: និយាយ ខ្មែរ កាន់តែ ពូកែ ហើយ!
+  en: Your Khmer is getting better and better!
+  ctx: 😮 the neighbor, after a chat
+  dir: L
+  band: 2
+  since: 2026-12
+  reply: "អត់ ទេ, ចេះ បន្តិច ទេ | Not really, I just know a little"
+  gloss: {និយាយ: "speak", ខ្មែរ: "Khmer", ពូកែ: "good at it", ហើយ: "now"}
+  find: "improving, progress, compliment"
+
+- id: learning-khmer-long-q
+  km: រៀន ខ្មែរ យូរ ហើយ នៅ?
+  en: Have you been learning Khmer long?
+  ctx: 🙂 someone you just met
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: ប្រហែល ប្រាំមួយ ខែ | About six months
+  gloss: {រៀន: learn, ខ្មែរ: Khmer, នៅ: "or not yet?"}
+
+- id: learning-on-my-phone
+  km: ខ្ញុំ រៀន តាម ទូរស័ព្ទ
+  en: I'm learning on my phone
+  ctx: ☕ to a curious coffee seller
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, រៀន: learn, តាម: on (by way of)}
+  scene: The coffee lady asks which school you go to for Khmer. You hold up this app.
+  chunks: "ខ្ញុំ រៀន | តាម ទូរស័ព្ទ"
+  find: "app, online"
+  woman: same
+
+- id: about-six-months
+  km: ប្រហែល ប្រាំមួយ ខែ
+  en: About six months
+  ctx: 🙂 a new colleague, answering you
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: learning-khmer-long-q
+  note: Swap the number for your own. {ខែ} is month.
+  gloss: {ប្រហែល: about}
+  scene: The fruit seller asks if you've been studying long. You started in June, and now it's December.
+  chunks: "ប្រហែល | ប្រាំមួយ ខែ"
+  find: "half a year, how long"
+
+- id: learning-by-myself
+  km: ខ្ញុំ រៀន ខ្លួនឯង
+  en: I'm learning by myself
+  ctx: 🙂 to a neighbor who's curious
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, រៀន: learn, ខ្លួនឯង: by myself}
+  scene: Your neighbor asks who your Khmer teacher is. You don't have one.
+  also: [learning-on-my-phone]
+  find: "self-taught, no teacher, on my own"
+
+- id: whats-the-hardest-thing-about-khmer-q
+  km: រៀន ខ្មែរ, អី ពិបាក ជាង គេ?
+  en: What's the hardest thing about learning Khmer?
+  ctx: 🤔 a friend, curious
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "អាន ពិបាក ជាង គេ | Reading is the hardest"
+  note: "{ជាង គេ} makes \"the most\": literally \"more than the others\"."
+  gloss: {រៀន: "learn", អី: "what", ពិបាក: "hard", ជាង: "(more than)", គេ: "(all the others)"}
+  find: "most difficult, language"
+
+- id: my-friends-taught-me
+  km: មិត្តភក្តិ បង្រៀន ខ្ញុំ
+  en: My friends taught me
+  ctx: 🛺 to a driver who's curious
+  dir: S
+  band: 3
+  since: 2026-12
+  after: who-taught-you
+  answers: who-taught-you
+  gloss: {មិត្តភក្តិ: friends, ខ្ញុំ: me}
+  scene: A driver wants to know which school your Khmer comes from. It comes from dinners with the people you hang out with.
+  chunks: "មិត្តភក្តិ | បង្រៀន ខ្ញុំ"
+
+- id: like-this-q
+  km: អញ្ចេះ ហ្អេ?
+  en: Like this?
+  ctx: 🪢 a friend, copying your knot
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហ្អេ: "?"}
+  scene: A friend shows you how to fold a banana leaf. You copy every move and hold up the result.
+  find: "this way, am i doing it right"
+
+- id: try-saying-it
+  km: សាក និយាយ មើល!
+  en: Try saying it!
+  ctx: 🗣️ a friend, teaching you a word
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {សាក: try, និយាយ: say, មើល: (and see)}
+
+- id: almost-right
+  km: ជិត ត្រូវ ហើយ!
+  en: Almost right!
+  ctx: 🙂 your teacher, after your second try
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "{ជិត} is near: you're nearly there."
+  gloss: {ជិត: nearly, ត្រូវ: right, ហើយ: (now)}
+
+- id: not-like-that-like-this
+  km: មិន មែន ចឹង ទេ, អញ្ចេះ វិញ!
+  en: Not like that, like this!
+  ctx: 🥢 a neighbor, watching your hands
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: like-this-q
+  note: "{ចឹង} is your way, {អញ្ចេះ} is theirs. Watch the hands."
+  gloss: {មែន: (it is), ចឹង: like that, ទេ: (not), វិញ: instead}
+
+- id: little-by-little
+  km: បន្តិច ម្តងៗ
+  en: Little by little
+  ctx: 🙂 your teacher, when you sigh
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បន្តិច: a bit}
+  scene: A neighbor asks how your Khmer is going. It's slow, but you learn a word or two every day.
+  also: [drop-by-drop]
+  find: "bit by bit, step by step, slowly but surely"
+
+- id: this-word-is-really-useful
+  km: ពាក្យ នេះ មាន ប្រយោជន៍ ណាស់
+  en: This word is really useful
+  ctx: 📖 to your teacher
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: "this", មាន: "have", ប្រយោជន៍: "use", ណាស់: "very"}
+  scene: "You learned one little thing this morning, and by lunch you've already said it eleven times."
+  chunks: "ពាក្យ នេះ | មាន ប្រយោជន៍ ណាស់"
+  find: "helpful, handy, practical"
+
+- id: just-speak-dont-be-shy
+  km: កុំ អៀន អី, និយាយ ទៅ!
+  en: Don't be shy, just speak!
+  ctx: 😊 a friend, as you hesitate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {អី: (at all), និយាយ: speak, ទៅ: go ahead}
+
+- id: that-word-is-hard-to-say
+  km: ពាក្យ ហ្នឹង ពិបាក និយាយ ណាស់!
+  en: That word is so hard to say!
+  ctx: 😖 a friend, practicing English
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហ្នឹង: that, ពិបាក: hard, និយាយ: say, ណាស់: so}
+  scene: Your friend repeats it for you for the fifth time, and your tongue still won't do it.
+  chunks: "ពាក្យ ហ្នឹង | ពិបាក និយាយ ណាស់!"
+  find: "difficult, pronounce, pronunciation, tongue twister"
+
+- id: try-making-a-sentence
+  km: សាក តែង ប្រយោគ មួយ មើល
+  en: Try making a sentence
+  ctx: 📖 your teacher, after a new word
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {សាក: "try", មួយ: "a", មើល: "(and see)"}
+  find: "use the word, compose, write"
+
+- id: do-you-mean-tomorrow-q
+  km: ចង់ ថា ស្អែក ហ្អេ?
+  en: Do you mean tomorrow?
+  ctx: 🔧 the repairman, on the phone
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  note: Put anything you think you heard in the middle. It saves a lot of waiting on the wrong day.
+  gloss: {ចង់: want, ថា: to say, ហ្អេ: "?"}
+  scene: You only half catch which day the repairman is coming. It sounded like the very next one, so you check.
+  find: "you mean, did you say"
+
+- id: how-say-in-english-q
+  km: អង់គ្លេស ថា ម៉េច?
+  en: How do you say it in English?
+  ctx: 🗣️ a colleague, stuck on a word
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: how-say-in-khmer
+  note: The mirror image of {ខ្មែរ ថា ម៉េច}.
+  gloss: {ថា: say, ម៉េច: how}
+  scene: You want to tell everyone back home about this fruit, and you only know its Khmer name. Your friend has lived abroad.
+  find: "translate, translation, english word for"
+
+- id: want-to-practice-khmer
+  km: ខ្ញុំ ចង់ ហាត់ និយាយ ខ្មែរ
+  en: I want to practice speaking Khmer
+  ctx: 🛎️ to a receptionist with perfect English
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, និយាយ: speak, ខ្មែរ: Khmer}
+  scene: The receptionist asks in perfect English why you're struggling along like this.
+  also: [learning-khmer]
+  chunks: "ខ្ញុំ ចង់ ហាត់ | និយាយ ខ្មែរ"
+  find: "practise, train"
+
+- id: why-learn-khmer-q
+  km: ហេតុអី បាន ចង់ រៀន ខ្មែរ?
+  en: Why do you want to learn Khmer?
+  ctx: 😊 a guard, curious about you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: People light up at almost any answer.
+  reply: ខ្ញុំ ចង់ និយាយ ជាមួយ មនុស្ស ខ្មែរ | I want to talk with Khmer people
+  gloss: {បាន: (how come), រៀន: learn, ខ្មែរ: Khmer}
+
+- id: want-to-talk-with-khmer-people
+  km: ខ្ញុំ ចង់ និយាយ ជាមួយ មនុស្ស ខ្មែរ
+  en: I want to talk with Khmer people
+  ctx: 😊 to a guard who's curious
+  dir: S
+  band: 2
+  since: 2026-12
+  after: why-learn-khmer-q
+  gloss: {ខ្ញុំ: I, និយាយ: talk, មនុស្ស: people}
+  scene: A guard asks why you bother with lessons. All the kids around here know some English, he says.
+  also: [want-to-practice-khmer]
+  chunks: "ខ្ញុំ ចង់ និយាយ | ជាមួយ មនុស្ស ខ្មែរ"
+
+- id: wait-let-me-look-it-up
+  km: ចាំ ខ្ញុំ រក មើល សិន
+  en: Wait, let me look it up
+  ctx: 📱 a friend, reaching for a phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: wait, ខ្ញុំ: I, រក: look for, មើល: (and see)}
+  scene: Neither of you knows the word for it in the other's language. You reach for your phone.
+  also: [wait-let-me-think]
+  chunks: "ចាំ ខ្ញុំ | រក មើល សិន"
+  find: "google it, dictionary, translate app, search, hang on"
+
+- id: understand-but-cant-get-words-out
+  km: ខ្ញុំ ស្តាប់ បាន, តែ និយាយ អត់ ចេញ
+  en: I understand, but I can't get the words out
+  ctx: 😣 to someone waiting for your answer
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Perfectly normal. Listening always gets there first.
+  gloss: {ខ្ញុំ: I, ស្តាប់: listen, បាន: can, តែ: but, និយាយ: speak, ចេញ: (come) out}
+  scene: Everyone is waiting for your answer. You followed the whole question, but nothing comes.
+  also: [cant-think-of-the-word]
+  chunks: "ខ្ញុំ ស្តាប់ បាន, | តែ និយាយ | អត់ ចេញ"
+  find: "tongue-tied, cant speak, cant answer"
+
+- id: ok-to-say-that-q
+  km: និយាយ ចឹង បាន ទេ?
+  en: Is it OK to say that?
+  ctx: 🤫 to a friend, testing new slang
+  dir: S
+  band: 3
+  since: 2026-12
+  after: saying-it-right-q
+  note: "{និយាយ ចឹង ត្រូវ ទេ?} asks if it's correct. This one asks if you can get away with it."
+  gloss: {និយាយ: say, ចឹង: like that, បាន: OK, ទេ: "?"}
+  scene: You try a new phrase on a friend before you use it on your landlady. You picked it up from the teenagers next door.
+  also: [that-a-bad-word-q]
+  chunks: "និយាយ ចឹង | បាន ទេ?"
+  find: "is it rude, appropriate, allowed to say"
+
+- id: people-dont-say-it-like-that
+  km: គេ អត់ និយាយ ចឹង ទេ
+  en: People don't say it like that
+  ctx: 🙂 a colleague, after your perfect sentence
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Your grammar may be fine. It just isn't what anyone says. Ask {ខ្មែរ ថា ម៉េច} and take theirs.
+  gloss: {គេ: people, និយាយ: say, ចឹង: like that, ទេ: (not)}
+
+- id: dont-hear-very-well
+  km: ខ្ញុំ ស្តាប់ អត់ សូវ ឮ ទេ
+  en: I don't hear very well
+  ctx: 👵 an old neighbor, turning her head
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: f
+  note: "{អត់ សូវ} is 'not very', so this is softer than {ស្តាប់ អត់ ឮ} (can't hear)."
+  gloss: {ខ្ញុំ: I, សូវ: very, ទេ: (not)}
+  scene: The clerk behind the glass has a soft voice, and you've already asked twice. It's your ears, not your Khmer.
+  also: [cant-hear-you, speak-a-little-louder]
+  chunks: "ខ្ញុំ ស្តាប់ | អត់ សូវ ឮ ទេ"
+  find: "hard of hearing, deaf, hearing aid, my ears"
+  woman: same
+
+- id: so-good-at-english
+  km: ពូកែ និយាយ អង់គ្លេស ណាស់!
+  en: You're so good at English!
+  ctx: 📱 to a phone shop clerk
+  dir: S
+  band: 3
+  since: 2026-12
+  note: They'll deny it, just like you do about your Khmer.
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  reply_by: them
+  gloss: {និយាយ: speak, ណាស់: so}
+  scene: The young clerk at the phone shop explains every data plan to you without one word of Khmer.
+  chunks: "ពូកែ និយាយ | អង់គ្លេស ណាស់!"
+  find: "your english is good, great english"
+
+- id: just-like-a-khmer-person
+  km: និយាយ ដូច ខ្មែរ តែម្តង!
+  en: You speak just like a Khmer person!
+  ctx: 😮 a vendor, after your whole sentence
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: you-speak-so-clearly
+  note: Very kind, and rarely true.
+  gloss: {និយាយ: speak, ដូច: like, ខ្មែរ: a Khmer person, តែម្តង: exactly}
+
+- id: clearer-than-before
+  km: និយាយ ច្បាស់ ជាង មុន ហើយ!
+  en: You speak more clearly than before!
+  ctx: 😊 a neighbor, back after a month
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: you-speak-so-clearly
+  note: "Worth more than {និយាយ ច្បាស់ ណាស់}: this one remembers how you used to sound."
+  gloss: {និយាយ: speak, ច្បាស់: clearly, មុន: before, ហើយ: (now)}
+
+- id: you-have-to-speak-a-lot-to-learn
+  km: ត្រូវ និយាយ ច្រើនៗ ទើប ចេះ
+  en: You have to speak a lot to learn it
+  ctx: 💡 a friend, giving advice
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "{ទើប} is \"only then\": first the talking, then you know it."
+  gloss: {ត្រូវ: "have to", និយាយ: "speak", ច្រើនៗ: "a lot", ចេះ: "know how"}
+  find: "practice, tip, how to learn"
+
+- id: please-explain-it-to-me
+  km: ជួយ ពន្យល់ ខ្ញុំ ផង
+  en: Please explain it to me
+  ctx: 📋 a new colleague, holding a form
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ជួយ: help, ខ្ញុំ: me, ផង: please}
+  scene: Everyone at the table knows the card game except you. The first round is over, and you have no idea why you lost.
+  also: [still-dont-get-it, dont-understand]
+  chunks: "ជួយ ពន្យល់ | ខ្ញុំ ផង"
+  find: "explanation, how does it work"
+
+- id: ask-me-i-speak-khmer
+  km: សួរ ខ្ញុំ ក៏ បាន, ខ្ញុំ ចេះ ខ្មែរ
+  en: You can ask me, I speak Khmer
+  ctx: 🍽️ to a waiter asking your friend
+  dir: S
+  band: 3
+  since: 2026-12
+  note: They aren't being rude, they just want to get your order right.
+  gloss: {ខ្ញុំ: [me, I], ក៏: (also), បាន: fine, ខ្មែរ: Khmer}
+  scene: The waiter looks at you, then turns to your friend from Battambang to find out what you're having.
+  chunks: "សួរ ខ្ញុំ | ក៏ បាន, | ខ្ញុំ ចេះ ខ្មែរ"
+  find: "talk to me, ask me directly"
+
+- id: how-say-it-politely-q
+  km: បើ និយាយ ឲ្យ គួរសម ថា ម៉េច?
+  en: How do you say it politely?
+  ctx: 🙏 to a friend, before a meeting
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: speak, ឲ្យ: so it's, ថា: say}
+  scene: You know how your friends would put it. But tomorrow you're talking to the village chief.
+  chunks: "បើ និយាយ | ឲ្យ គួរសម | ថា ម៉េច?"
+  find: "formal, respectful, manners, polite way"
+
+- id: dont-say-that-to-older-people
+  km: កុំ និយាយ ចឹង ជាមួយ មនុស្ស ចាស់
+  en: Don't say that to older people
+  ctx: 😬 a friend, about your new word
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Many everyday words have a politer twin for older people. The word for "eat" has several.
+  gloss: {និយាយ: speak, ចឹង: like that, មនុស្ស: people}
+
+- id: can-you-write-khmer-too-q
+  km: ចេះ សរសេរ ខ្មែរ ដែរ ហ្អេ?
+  en: Can you write Khmer too?
+  ctx: 😮 a colleague, seeing your notebook
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: អត់ ចេះ ទេ | No, I can't
+  gloss: {ខ្មែរ: Khmer, ដែរ: too, ហ្អេ: "?"}
+
+- id: can-read-a-tiny-bit
+  km: ចេះ អាន បន្តិចបន្តួច
+  en: I can read a tiny bit
+  ctx: 😅 to a shop owner, staring
+  dir: S
+  band: 3
+  since: 2026-12
+  after: can-read-khmer
+  scene: You're sounding out the letters on a shop sign, and the owner stares at you in disbelief.
+  chunks: "ចេះ អាន | បន្តិចបន្តួច"
+  find: "khmer script, alphabet"
+
+- id: which-letter-is-this-q
+  heading: Reading and writing
+  km: នេះ អក្សរ អី?
+  en: Which letter is this?
+  ctx: 📖 a teacher, pointing at the page
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, អក្សរ: letter, អី: what}
+  reply: អត់ ដឹង ទេ | I don't know
+  scene: You're sounding out a shop sign with a friend, and the second curly shape is new to you.
+  find: "alphabet, khmer script, character, what letter"
+
+- id: learning-to-read-only-know-the-consonants
+  heading: Reading and writing
+  km: ខ្ញុំ កំពុង រៀន អាន, ចេះ បាន តែ ព្យញ្ជនៈ ទេ
+  en: I'm learning to read. I only know the consonants so far
+  ctx: 📖 to a friend, over a menu
+  dir: S
+  band: 3
+  since: 2026-12
+  after: can-read-khmer
+  gloss: {កំពុង: (right now), ចេះ: know, បាន: (so far), តែ: only, ទេ: (only)}
+  note: "The vowels, {ស្រៈ}, usually come next."
+  scene: A friend hands you a menu in Khmer and waits. You're halfway through the alphabet book, and the vowels start on the next page.
+  also: [can-read-a-tiny-bit]
+  chunks: "ខ្ញុំ កំពុង រៀន អាន, | ចេះ បាន តែ | ព្យញ្ជនៈ ទេ"
+  find: "alphabet, khmer script, letters, vowels, reading lessons"
+
+- id: how-do-you-write-your-name-q
+  km: ឈ្មោះ បង សរសេរ ម៉េច?
+  en: How do you write your name?
+  ctx: 📝 a receptionist, filling in a form
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Easiest answer: take the pen, or type it yourself."
+  gloss: {បង: your (bong)}
+
+- id: does-the-foreigner-understand-q
+  km: គាត់ ស្តាប់ ខ្មែរ បាន ទេ?
+  en: "Does [he|she] understand Khmer?"
+  ctx: 💬 someone asking your friend about you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: ស្តាប់ បាន ខ្លះ | I understand some
+  note: They ask the person beside you, not you. Answer it yourself once and watch their faces.
+  gloss: {គាត់: "[he|she]", ស្តាប់: understand (hear), បាន: can, ទេ: "?"}
+
+- id: an-hour-of-lessons-q
+  km: រៀន មួយ ម៉ោង ប៉ុន្មាន?
+  en: How much is an hour of lessons?
+  ctx: 📖 to a Khmer teacher
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {រៀន: studying, មួយ: one, ម៉ោង: hour, ប៉ុន្មាន: how much}
+  scene: You've found someone to teach you Khmer twice a week. Only the price is still open.
+  chunks: "រៀន មួយ ម៉ោង | ប៉ុន្មាន?"
+  find: "tutor, private lesson, class fee, price of a lesson"
+
+- id: how-say-in-khmer
+  km: ខ្មែរ ថា ម៉េច?
+  en: How do you say it in Khmer?
+  ctx: 🗣️ you, learning
+  dir: LS
+  band: 2
+  note: "Literally 'Khmer says how?'. Say the English word first, then this."
+  gloss: {ថា: say}
+  scene: You point at an umbrella, say the English word, and look at your friend.
+  also: [whats-this-called]
+  find: "translate, translation, whats the word for"
+
+- id: whats-this-called
+  km: នេះ ហៅ ថា អី?
+  en: What's this called?
+  ctx: 🗣️ you, pointing
+  dir: LS
+  band: 2
+  gloss: {ថា: (as), ហៅ: call}
+  note: "Literally 'this, called what?'. {ហៅ} is the same word you use to call a tuk-tuk or order food."
+  scene: An auntie hands you a slice of a wonderful fruit. You want to be able to ask for it yourself next time.
+  also: [whats-that, what-q]
+  find: "name of this, what is this"
+
+- id: class-cant-keep-up
+  km: លឿន ពេក, ខ្ញុំ ស្តាប់ អត់ ទាន់ ទេ!
+  en: It's too fast, I can't keep up!
+  ctx: 😵 you, two friends talking at once
+  cue: 👂 two friends, telling you a story
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ស្តាប់ អត់ ទាន់} is about speed: your ears are running behind. {ស្តាប់ អត់ បាន} works whenever you can't follow, fast or not."
+  gloss: {ពេក: too, ទាន់: in time, ទេ: (not)}
+  scene: Two friends are telling you a story in Khmer, both at once, and you lost them after the first sentence.
+  also: [speak-slowly, cant-catch-it]
+  chunks: លឿន ពេក, | ខ្ញុំ ស្តាប់ | អត់ ទាន់ ទេ!
+  find: "cant follow, slow down, lost"

@@ -1,0 +1,454 @@
+# With a host family in a village: the first evening, the shower at dusk, the kitchen, the neighbors, the field.
+# Where it fits, the other voice is the one the learner doesn't have (spk: f|m). Who's who changes with it.
+- id: dlg-village-one-plate
+  title: Only one plate
+  ctx: 🍚 your first dinner, everyone's watching
+  band: 2
+  topic: village
+  lines:
+    - who: host [mother|father]
+      spk: f|m
+      km: ញ៉ាំ បាយ ទៅ ក្មួយ!
+      en: Go ahead and eat!
+      gloss: {ញ៉ាំ: eat, បាយ: "(a meal)", ទៅ: go on, ក្មួយ: "you ([nephew|niece])"}
+    - who: you
+      spk: m
+      km: ម៉េច [មីង|ពូ] អត់ ពិសា បាយ?
+      en: How come you're not eating, [auntie|uncle]?
+      gloss: {ម៉េច: how come, អត់: not, ពិសា: eat (polite), បាយ: "(a meal)"}
+      cue: Yours is the only plate with food on it. Ask about that.
+    - who: host [mother|father]
+      spk: f|m
+      km: ញ៉ាំ សិន ទៅ, [មីង|ពូ] ញ៉ាំ ក្រោយ
+      en: You eat first, I'll eat later.
+      gloss: {សិន: first, ទៅ: go on, "[មីង|ពូ]": "I ([auntie|uncle])", ក្រោយ: later}
+    - who: you
+      spk: m
+      km: តោះ ញ៉ាំ បាយ ជុំ គ្នា
+      en: Let's eat together.
+      gloss: {បាយ: "(a meal)"}
+      cue: You'd rather not eat alone. Invite them all.
+    - who: little [girl|boy]
+      spk: f|m
+      km: ញ៉ាំ! ខ្ញុំ ឃ្លាន ណាស់ ហើយ!
+      en: Yes! I'm so hungry!
+      gloss: {ញ៉ាំ: "(yes, let's) eat", ខ្ញុំ: I, ណាស់: so, ហើយ: "(by now)"}
+  note: Letting a guest eat first is good manners. Inviting them all to join you is too.
+  find: "first evening, host family dinner, eating alone"
+
+- id: dlg-village-shower
+  title: Clean enough?
+  ctx: 🌇 in the yard, toward evening
+  band: 2
+  topic: village
+  woman: same
+  lines:
+    - who: host grandmother
+      spk: f
+      km: ទៅ ងូតទឹក ទៅ, ជិត ងងឹត ហើយ
+      en: Go take a shower, it's almost dark.
+      gloss: {ទៅ: [go, go on], ជិត: almost, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ងូតទឹក ហើយ យាយ, ព្រឹក មិញ
+      en: I already took a shower, Grandma. This morning.
+      gloss: {ខ្ញុំ: I, ព្រឹក: morning, មិញ: this past}
+      cue: You did that when you got up. Tell her so.
+    - who: host grandmother
+      spk: f
+      km: ព្រឹក មិញ ហ្អេ? ងូតទឹក ម្តង ទៀត ទៅ!
+      en: This morning? Take another one!
+      gloss: {ព្រឹក: morning, មិញ: this past, ហ្អេ: "(is that so?)", ម្តង: one time, ទៀត: more, ទៅ: go on}
+    - who: you
+      spk: m
+      km: ទឹក ត្រជាក់ ណាស់!
+      en: The water is so cold!
+      gloss: {ណាស់: so}
+      cue: She's won. You pour the first scoop over your shoulder.
+    - who: host grandmother
+      spk: f
+      km: ចឹង ឆាប់ៗ ទៅ, ហើយ មក ញ៉ាំ បាយ!
+      en: Then be quick, and come and eat!
+      gloss: {ចឹង: then, ឆាប់ៗ: be quick, ទៅ: go on, ហើយ: and, មក: come, បាយ: "(a meal)"}
+  note: Two showers a day is normal here, and older people say that a cold one after dark makes you sick. She's looking after you.
+  find: "bath, bathing, cold water, host family"
+
+- id: dlg-village-kitchen
+  title: What can you cook?
+  ctx: 🍳 in the kitchen, before dinner
+  band: 3
+  topic: village
+  lines:
+    - who: host [mother|brother]
+      spk: f|m
+      km: ចេះ ធ្វើ ម្ហូប ខ្មែរ ទេ?
+      en: Can you cook Khmer food?
+      gloss: {ចេះ: know how to, ធ្វើ: make, ខ្មែរ: Khmer, ទេ: "?"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ចេះ ចៀន ពងមាន់ តែ ប៉ុណ្ណឹង!
+      en: I can only fry eggs!
+      gloss: {ខ្ញុំ: I, ចេះ: know how to, ចៀន: fry, តែ: only, ប៉ុណ្ណឹង: that much}
+      cue: "Be honest: with eggs you're fine, and that's where it ends."
+    - who: host [mother|brother]
+      spk: f|m
+      km: ចឹង បុក គ្រឿង ឲ្យ [មីង|បង] ផង
+      en: Then please pound the curry paste for me.
+      gloss: {ចឹង: then, គ្រឿង: curry paste, ឲ្យ: for, "[មីង|បង]": "me ([auntie|big brother])", ផង: please}
+    - who: you
+      spk: m
+      km: អូយ, ហត់ ណាស់ [មីង|បង]! រួច នៅ?
+      en: Ugh, I'm so tired! Is it done yet?
+      gloss: {អូយ: ugh, ណាស់: so, "[មីង|បង]": "[auntie|(big) brother]", រួច: done, នៅ: "yet?"}
+      cue: Two minutes later you're worn out. Complain, and ask if it's ready.
+    - who: host [mother|brother]
+      spk: f|m
+      km: ទើបតែ ចាប់ផ្តើម! ស្អែក ចៀន ពងមាន់ ទៅ!
+      en: You only just started! Tomorrow you can fry eggs!
+      gloss: {ទើបតែ: only just, ចាប់ផ្តើម: started, ចៀន: fry, ទៅ: go on}
+  note: "{គ្រឿង} is lemongrass, galangal, turmeric and garlic. It's done when it's a smooth paste, not when you are."
+  find: "helping in the kitchen, cooking with the host family, mortar"
+
+- id: dlg-village-neighbors
+  title: They're talking about you
+  ctx: 🏡 a neighbor comes to look
+  band: 2
+  topic: village
+  lines:
+    - who: old [woman|man] next door
+      spk: f|m
+      km: គាត់ ចេះ និយាយ ខ្មែរ ទេ?
+      en: Can [he|she] speak Khmer?
+      gloss: {គាត់: "[he|she]", ចេះ: know how to, និយាយ: speak, ខ្មែរ: Khmer, ទេ: "?"}
+    - who: host [father|mother]
+      spk: m|f
+      km: គាត់ ទើបតែ មក ដល់
+      en: "[He|She] just got here."
+      gloss: {គាត់: "[he|she]", ទើបតែ: just, មក: come, ដល់: arrive}
+    - who: old [woman|man] next door
+      spk: f|m
+      km: ញ៉ាំ ម្ហូប ខ្មែរ បាន ទេ?
+      en: Can [he|she] eat Khmer food?
+      gloss: {ញ៉ាំ: eat, ខ្មែរ: Khmer, បាន: can, ទេ: "?"}
+    - who: you
+      spk: m
+      km: បាន! ឆ្ងាញ់ ណាស់!
+      en: Yes! It's delicious!
+      gloss: {បាន: "(yes, I) can", ណាស់: very}
+      cue: Nobody asked you, but you understood the question. Answer it, and say how you like the food.
+    - who: old [woman|man] next door
+      spk: f|m
+      km: អូយ, ស្តាប់ បាន ហ្អេ? មក ញ៉ាំ ជាមួយ គ្នា!
+      en: Oh! You understand? Come eat with us!
+      gloss: {អូយ: oh, ស្តាប់: listen, បាន: can (understand), ហ្អេ: "(really?)", មក: come, ញ៉ាំ: eat, គ្នា: "(us)"}
+  note: "Khmer often leaves out he, she and you, so \"Can [he|she] eat Khmer food?\" and \"Can you?\" sound the same. {គាត់} tells you they mean somebody else."
+  find: "the neighbors, meeting the village, new in the village"
+
+- id: dlg-village-field
+  title: The village alarm clock
+  ctx: 🌾 your host father, after dinner
+  band: 3
+  topic: village
+  woman: same
+  lines:
+    - who: host father
+      spk: m
+      km: ស្អែក ទៅ ស្រែ ជាមួយ ពូ ទេ?
+      en: Do you want to come to the rice field with me tomorrow?
+      gloss: {ជាមួយ: with, ពូ: me (uncle), ទេ: "?"}
+    - who: you
+      spk: m
+      km: បាទ, ទៅ! ម៉ោង ប៉ុន្មាន?
+      en: Yes, sure! What time?
+      gloss: {ទៅ: "(yes, I'll) go", ម៉ោង: "(o'clock)", ប៉ុន្មាន: what (number)}
+      cue: Say yes, and find out when.
+    - who: host father
+      spk: m
+      km: ម៉ោង ប្រាំ ព្រឹក
+      en: Five in the morning.
+      gloss: {ម៉ោង: "(o'clock)", ព្រឹក: morning}
+    - who: you
+      spk: m
+      km: ម៉ោង ប្រាំ? ខ្ញុំ ក្រោក អត់ រួច!
+      en: Five? I can't get up that early!
+      gloss: {ម៉ោង: "(o'clock)", ខ្ញុំ: I, អត់: not, រួច: manage to}
+      cue: You know yourself in the mornings. Warn him.
+    - who: host father
+      spk: m
+      km: អត់ អី ទេ, មាន់ ពូ ដាស់ ឲ្យ!
+      en: That's OK, my rooster will wake you up!
+      gloss: {អត់: not, អី: anything (wrong), ទេ: "(not)", មាន់: rooster, ពូ: my (uncle's), ដាស់: wake up, ឲ្យ: "(for you)"}
+  note: Field work starts at first light, before the heat. The rooster starts even earlier.
+  find: "going to the rice field, farm, getting up early"
+
+- id: dlg-village-whose-rooster
+  title: Whose rooster is it?
+  ctx: 🌅 in the yard at five, your host [mother|father] is sweeping
+  band: 3
+  topic: village
+  lines:
+    - who: host [mother|father]
+      spk: f|m
+      km: ក្រោក ព្រឹក ម្ល៉េះ!
+      en: You're up so early!
+      gloss: {ក្រោក: get up, ព្រឹក: early (morning)}
+    - who: you
+      spk: m
+      km: មាន់ រងាវ តាំងពី ម៉ោង បី!
+      en: The rooster's been crowing since three!
+      gloss: {មាន់: rooster, រងាវ: crow, តាំងពី: since, ម៉ោង: o'clock}
+      cue: You didn't choose this. Say what's been going on since three.
+    - who: host [mother|father]
+      spk: f|m
+      km: ហ្នឹង មាន់ អ្នក ជិតខាង!
+      en: That's the neighbors' rooster!
+      gloss: {ហ្នឹង: that, មាន់: rooster, អ្នក: "(people)", ជិតខាង: next door}
+    - who: you
+      spk: m
+      km: ចុះ មាន់ [មីង|ពូ]?
+      en: What about your rooster?
+      gloss: {ចុះ: what about, មាន់: rooster, "[មីង|ពូ]": "your ([auntie's|uncle's])"}
+    - who: host [mother|father]
+      spk: f|m
+      km: យើង ញ៉ាំ អស់ តាំងពី យប់ មិញ ហើយ!
+      en: We already finished it off last night!
+      gloss: {យើង: we, ញ៉ាំ: eat, អស់: all of it, តាំងពី: "(since)", យប់: night, មិញ: last, ហើយ: already}
+  find: "waking up early, noise, chicken dinner"
+
+- id: dlg-village-fish-in-the-jar
+  title: Something in the water
+  ctx: 🏺 at the water jars, soap and towel in hand
+  band: 2
+  topic: village
+  lines:
+    - who: you
+      spk: m
+      km: "[មីង|ពូ]! មាន ត្រី ក្នុង ពាង!"
+      en: "[Auntie|Uncle]! There's a fish in the jar!"
+      gloss: {មាន: there is, ពាង: water jar}
+      cue: You lift the lid to wash, and something swims past. Call your host [mother|father] and say what you see.
+    - who: host [mother|father]
+      spk: f|m
+      km: ហ្នឹង ហើយ! ទុក ញ៉ាំ ល្ងាច នេះ
+      en: That's right! I'm saving it for dinner tonight.
+      gloss: {ហ្នឹង: that's, ហើយ: "(right)", ទុក: save, ញ៉ាំ: eat, ល្ងាច: evening, នេះ: this}
+    - who: you
+      spk: m
+      km: ចឹង ងូតទឹក, យក ទឹក ពាង ណា?
+      en: Then which jar do I wash with?
+      gloss: {ចឹង: then, ងូតទឹក: "wash (take a shower)", យក: take, ពាង: jar, ណា: which}
+      cue: There are three jars, and you still need to get clean. Ask which water is for that.
+    - who: host [mother|father]
+      spk: f|m
+      km: ពាង ធំ! ត្រី អត់ ត្រូវការ សាប៊ូ ទេ!
+      en: The big one! The fish doesn't need soap!
+      gloss: {ពាង: jar, អត់: not, ទេ: "(not)"}
+  note: Every jar has its job. Ask which one is for drinking before you put anything in.
+  find: "taking a shower, bathing, bathroom, water jar"
+
+- id: dlg-village-crooked-row
+  title: Your first row of rice
+  ctx: 🌾 in a wet field, your back already hurts
+  band: 4
+  topic: village
+  lines:
+    - who: host [mother|father]
+      spk: f|m
+      km: ជួរ ក្មួយ វៀច ដូច ពស់!
+      en: Your row is as crooked as a snake!
+      gloss: {ជួរ: row, ក្មួយ: "your ([nephew|niece])", វៀច: crooked, ដូច: like}
+    - who: you
+      spk: m
+      km: ចាំ ខ្ញុំ ស្ទូង ម្តង ទៀត!
+      en: I'll plant it again!
+      gloss: {ចាំ: "(let)", ខ្ញុំ: me, ម្តង: once, ទៀត: more}
+      cue: Look back along the row. True. Offer to start over.
+    - who: host [mother|father]
+      spk: f|m
+      km: អត់ បាច់ ទេ, ទុក ចឹង ទៅ!
+      en: No need, leave it like that!
+      gloss: {អត់: not, ទេ: "(not)", ទុក: leave, ចឹង: like that, ទៅ: "(go on)"}
+    - who: you
+      spk: m
+      km: ម៉េច ចឹង?
+      en: How come?
+      gloss: {ម៉េច: how come, ចឹង: "(like that)"}
+    - who: host [mother|father]
+      spk: f|m
+      km: ពេល ក្មួយ ទៅ វិញ, [មីង|ពូ] ឃើញ ជួរ នេះ, នឹក ក្មួយ!
+      en: When you've gone home, I'll see this row and miss you!
+      gloss: {ពេល: when, ក្មួយ: "you ([nephew|niece])", វិញ: back, "[មីង|ពូ]": "I ([auntie|uncle])", ជួរ: row, នេះ: this, នឹក: miss}
+  find: "planting rice, transplanting, helping in the field, farm"
+
+- id: dlg-village-just-swimming
+  title: News travels fast
+  ctx: 🏡 a neighbor stops at your gate, all smiles
+  band: 3
+  topic: village
+  woman: same
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: ឮ ថា ម្សិលមិញ ក្មួយ ធ្លាក់ ទឹក!
+      en: I heard you fell in the water yesterday!
+      gloss: {ថា: that, ក្មួយ: "you ([nephew|niece])", ធ្លាក់: fall, ទឹក: "(into the) water"}
+    - who: you
+      spk: m
+      km: ម៉េច ដឹង?
+      en: How did you know?
+      gloss: {ម៉េច: how}
+    - who: neighbor
+      spk: f|m
+      km: គេ ដឹង ពេញ ភូមិ ហើយ!
+      en: The whole village knows!
+      gloss: {គេ: people, ពេញ: all over, ហើយ: already}
+    - who: you
+      spk: m
+      km: អត់ ធ្លាក់ ទេ! ខ្ញុំ ហែល ទឹក!
+      en: I didn't fall! I was swimming!
+      gloss: {អត់: not, ធ្លាក់: fall, ទេ: "(not)", ខ្ញុំ: I}
+      cue: Save what you can. It wasn't an accident, you were having a swim.
+    - who: neighbor
+      spk: f|m
+      km: ហែល ទឹក ពាក់ ស្បែកជើង ហ្អេ?
+      en: Swimming with your shoes on?
+      gloss: {ពាក់: wear, ហ្អេ: "(really?)"}
+  find: "gossip, rumors, pond, curious neighbors"
+
+- id: dlg-village-no-sweeping
+  title: A very good excuse
+  ctx: 🧹 after dinner, your host [sister|brother] holds out a broom
+  band: 3
+  topic: village
+  woman: same
+  lines:
+    - who: host [sister|brother]
+      spk: f|m
+      km: បោស ផ្ទះ ផង
+      en: Sweep the floor, please.
+      gloss: {ផ្ទះ: "(house)", ផង: please}
+    - who: you
+      spk: m
+      km: យប់ កុំ បោស ផ្ទះ!
+      en: Don't sweep the house at night!
+      gloss: {យប់: at night, កុំ: don't, ផ្ទះ: house}
+      cue: It's already dark, and in this house nobody sweeps after dark. Tell [her|him] the rule.
+    - who: host [sister|brother]
+      spk: f|m
+      km: អ្នក ណា ប្រាប់?
+      en: Who told you?
+      gloss: {អ្នក: who, ណា: "(which)", ប្រាប់: tell}
+    - who: you
+      spk: m
+      km: យាយ!
+      en: Grandma!
+      cue: She's sitting right there, nodding. Name her.
+    - who: Grandma
+      spk: f
+      km: ត្រូវ ហើយ! ចឹង លាង ចាន វិញ ទៅ!
+      en: That's right! So wash the dishes instead!
+      gloss: {ត្រូវ: right, ហើយ: "(yes)", ចឹង: so, ចាន: dishes, វិញ: instead, ទៅ: "(go on)"}
+  note: Grandma's rules are on your side, as long as there are no dishes.
+  find: "superstition, grandmother's sayings, chores, luck"
+
+- id: dlg-village-ghost-story
+  title: One night, in this house
+  ctx: 🌙 on the mat, everything's dark
+  band: 3
+  topic: village
+  woman: same
+  lines:
+    - who: host father
+      spk: m
+      km: ដាច់ ភ្លើង ពេញ ភូមិ ហើយ
+      en: The power's out in the whole village.
+      gloss: {ដាច់: cut off, ភ្លើង: power, ពេញ: all over, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: យាយ, និទាន រឿង ខ្មោច ផង!
+      en: Grandma, tell us a ghost story!
+      gloss: {រឿង: story, ផង: please}
+      cue: No light, no TV, and Grandma is sitting next to you. It's the perfect night for something scary. Ask her for it.
+    - who: Grandma
+      spk: f
+      km: យប់ មួយ, នៅ ក្នុង ផ្ទះ នេះ…
+      en: One night, in this house…
+      gloss: {យប់: night, មួយ: one, នៅ: "(at)", ផ្ទះ: house, នេះ: this}
+    - who: little [girl|boy]
+      spk: f|m
+      km: ភ្លើង មក វិញ ហើយ!
+      en: The power's back!
+      gloss: {ភ្លើង: power, មក: come, វិញ: back, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: បិទ ភ្លើង! ហើយ ម៉េច ទៀត យាយ?
+      en: Turn off the light! And then what, Grandma?
+      gloss: {បិទ: turn off, ភ្លើង: light, ហើយ: and, ម៉េច: how, ទៀត: "(next)"}
+      cue: Not now! Get rid of the light, and get Grandma to go on.
+  find: "power cut, blackout, telling stories, no electricity"
+
+- id: dlg-village-only-porridge
+  title: Too sick for dinner
+  ctx: 🤒 day three in bed, your host [mother|father] comes in with a plate
+  band: 3
+  topic: village
+  lines:
+    - who: host [mother|father]
+      spk: f|m
+      km: ធូរ ហើយ នៅ?
+      en: Are you feeling better yet?
+      gloss: {ធូរ: better, ហើយ: already, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ញ៉ាំ បាន តែ បបរ ទេ
+      en: I can only eat rice porridge.
+      gloss: {ខ្ញុំ: I, ញ៉ាំ: eat, បាន: can, តែ: only, ទេ: "(no more)"}
+      cue: Being looked after is lovely. Sound weak, and say that rice porridge is all you can get down.
+    - who: host [mother|father]
+      spk: f|m
+      km: ចឹង មាន់ អាំង នេះ, ទុក ឲ្យ [ពូ|មីង] ញ៉ាំ!
+      en: "Then I'll save this grilled chicken for [Uncle|Auntie]!"
+      gloss: {ចឹង: then, មាន់: chicken, នេះ: this, ទុក: save, ឲ្យ: for, "[ពូ|មីង]": "[uncle|auntie]", ញ៉ាំ: "(to eat)"}
+    - who: you
+      spk: m
+      km: ចាំ សិន! ខ្ញុំ ធូរ ហើយ!
+      en: Wait! I'm better now!
+      gloss: {ចាំ: wait, សិន: "(first)", ខ្ញុំ: I, ធូរ: better, ហើយ: now}
+      cue: That chicken smells wonderful, and it's leaving. Get well, fast.
+    - who: host [mother|father]
+      spk: f|m
+      km: ធូរ លឿន ម្ល៉េះ!
+      en: You got better so fast!
+      gloss: {ធូរ: better, ម្ល៉េះ: so}
+  find: "being sick, ill, looked after, get well"
+
+- id: dlg-village-smoke-in-my-eyes
+  title: Something in her eyes
+  ctx: 👋 the last morning, your bag is on the moto
+  band: 3
+  topic: village
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: មីង យំ ហ្អេ?
+      en: Are you crying, auntie?
+      gloss: {មីង: you (auntie), ហ្អេ: "(really?)"}
+      cue: She's wiping her face with the end of her scarf. Ask if she's crying.
+    - who: host mother
+      spk: f
+      km: អត់ ទេ! ផ្សែង ចូល ភ្នែក ហើយ! ចុះ ក្មួយ?
+      en: No! The smoke got in my eyes! What about you?
+      gloss: {អត់: "no", ទេ: "(not)", ចូល: go into, ភ្នែក: "(my) eyes", ហើយ: "(now)", ចុះ: what about, ក្មួយ: "you ([nephew|niece])"}
+    - who: you
+      spk: m
+      km: ផ្សែង ចូល ភ្នែក ខ្ញុំ ដែរ
+      en: The smoke got in my eyes too.
+      gloss: {ចូល: go into, ខ្ញុំ: my, ដែរ: too}
+      cue: Your own face is wet. Borrow her excuse.
+    - who: host father
+      spk: m
+      km: ផ្សែង អី? អត់ ទាន់ បង្កាត់ ភ្លើង ផង!
+      en: What smoke? We haven't even lit the fire yet!
+      gloss: {អី: what, អត់: not, ទាន់: yet, បង្កាត់: light, ភ្លើង: fire, ផង: "(even)"}
+  find: "saying goodbye, leaving the host family, going home, tears"

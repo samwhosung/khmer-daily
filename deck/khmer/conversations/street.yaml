@@ -1,0 +1,120 @@
+- id: dlg-neighbor-eggs
+  title: Get me some eggs
+  ctx: 🏘️ the neighbor's porch, morning
+  band: 3
+  lines:
+    - who: neighbor
+      spk: f
+      km: ទៅ ណា ហ្នឹង?
+      en: Where are you going?
+      gloss: {ណា: where, ហ្នឹង: right now}
+    - who: you
+      spk: m
+      km: ទៅ ផ្សារ មីង
+      en: To the market, auntie.
+    - who: neighbor
+      spk: f
+      km: ទិញ ពងមាន់ ឲ្យ មីង ផង
+      en: Buy me some eggs, please.
+      gloss: {ឲ្យ: for, មីង: me (auntie), ផង: please}
+    - who: you
+      spk: m
+      km: បាន, ប៉ុន្មាន គ្រាប់?
+      en: Sure, how many?
+      gloss: {បាន: OK, ប៉ុន្មាន: how many, គ្រាប់: pieces}
+    - who: neighbor
+      spk: f
+      km: ដប់ គ្រាប់ ណា, នេះ លុយ
+      en: Ten, OK? Here's the money.
+      gloss: {គ្រាប់: pieces, ណា: "OK?", នេះ: here}
+  note: "{គ្រាប់} counts small round things: eggs, chilies, pills."
+
+- id: dlg-kids-candy
+  title: The kids want candy
+  ctx: 🧒 kids by the road
+  band: 3
+  lines:
+    - who: kid
+      spk: f
+      km: បារាំង! បារាំង!
+      en: Foreigner! Foreigner!
+      gloss: {បារាំង: foreigner}
+    - who: you
+      spk: m
+      km: សួស្តី! ឈ្មោះ អី?
+      en: Hi! What's your name?
+      gloss: {អី: what}
+    - who: kid
+      spk: f
+      km: "[ពូ|មីង] ចេះ ខ្មែរ!"
+      en: "[He|She] speaks Khmer!"
+      gloss: {"[ពូ|មីង]": "[he (uncle)|she (auntie)]", ចេះ: knows, ខ្មែរ: Khmer}
+    - who: kid's mom
+      spk: f
+      km: សំពះ [ពូ|មីង] ទៅ!
+      en: Go on, greet [uncle|auntie]!
+      gloss: {សំពះ: greet (palms together), ទៅ: go on}
+    - who: kid
+      spk: f
+      km: "[ពូ|មីង], សុំ ស្ករគ្រាប់!"
+      en: "[Uncle|Auntie], can I have some candy?"
+      gloss: {សុំ: can I have}
+  note: "{បារាំង} means French, but kids shout it at any foreigner who looks Western."
+  find: "asking for sweets"
+
+- id: dlg-neighbor-soup
+  title: The neighbor brings soup
+  ctx: 🍲 the neighbor at your gate
+  band: 2
+  lines:
+    - who: neighbor
+      spk: f
+      km: ញ៉ាំ ខ្លះ ទេ? មីង ធ្វើ ច្រើន ពេក
+      en: Do you want some? I made too much.
+      gloss: {ទេ: "?", មីង: I (auntie), ធ្វើ: made}
+    - who: you
+      spk: m
+      km: អរគុណ មីង! អីគេ ហ្នឹង?
+      en: Thanks, auntie! What's that?
+      gloss: {ហ្នឹង: that}
+    - who: neighbor
+      spk: f
+      km: សម្ល ម្ជូរ, ហឹរ បន្តិច ណា
+      en: Sour soup. It's a bit spicy, OK?
+      gloss: {សម្ល: soup, ណា: "OK?"}
+    - who: you
+      spk: m
+      km: អត់ អី ទេ, ខ្ញុំ ញ៉ាំ ហឹរ បាន
+      en: That's fine, I can eat spicy food.
+      gloss: {អី: anything (wrong), ទេ: "(not)", ខ្ញុំ: I, បាន: can}
+
+- id: dlg-neighbor-new-moto
+  title: How much did you pay?
+  ctx: 🛵 parking outside your place
+  band: 3
+  lines:
+    - who: neighbor
+      spk: m
+      km: ម៉ូតូ ថ្មី ហ្អេ? ឡូយ ណាស់!
+      en: Is that a new moto? So cool!
+      gloss: {ហ្អេ: "huh?", ណាស់: so}
+    - who: you
+      spk: m
+      km: បាទ, ទើបតែ ទិញ
+      en: Yes, I just bought it.
+      gloss: {ទិញ: bought}
+    - who: neighbor
+      spk: m
+      km: ទិញ ប៉ុន្មាន?
+      en: How much did you pay for it?
+      gloss: {ទិញ: bought, ប៉ុន្មាន: how much}
+    - who: you
+      spk: m
+      km: ប្រាំ ពាន់ ដុល្លារ
+      en: Five thousand dollars.
+    - who: neighbor
+      spk: m
+      km: អូយ! ត្រូវ គេ បោក ហើយ!
+      en: Oh no! You got ripped off!
+      gloss: {អូយ: oh no, ត្រូវ: got, គេ: "(by) someone", បោក: cheated}
+  note: Asking what you paid is normal small talk here, not rude.

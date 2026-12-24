@@ -1,0 +1,329 @@
+# Small talk, partner and family conversations.
+
+- id: en-dlg-tourist-first-time
+  title: និយាយលេងជាមួយភ្ញៀវទេសចរ
+  title_en: Small talk with a tourist
+  ctx: 🛺 ជាមួយភ្ញៀវ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Where are you from?
+      km: មកពីប្រទេសណា?
+    - who: ភ្ញៀវ
+      spk: f
+      en: I'm from Canada
+      km: ខ្ញុំមកពីកាណាដា
+    - who: អ្នក
+      spk: m
+      en: Is this your first time in Cambodia?
+      km: មកស្រុកខ្មែរលើកដំបូងមែនទេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes, my first time. I love it here!
+      km: មែនហើយ លើកដំបូង ខ្ញុំចូលចិត្តនៅទីនេះណាស់!
+      gloss: love = ចូលចិត្តខ្លាំង
+    - who: អ្នក
+      spk: m
+      en: Enjoy your trip!
+      km: ដើរលេងឲ្យសប្បាយណា!
+
+- id: en-dlg-what-do-you-do
+  title: សួរពីការងារ
+  title_en: What do you do?
+  ctx: 💬 ជាមួយជនបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: ជនបរទេស
+      spk: f
+      en: What do you do?
+      km: ធ្វើការអីដែរ?
+    - who: អ្នក
+      spk: m
+      en: I work at a hotel. And you?
+      km: ខ្ញុំធ្វើការនៅអូតែល ចុះអ្នកវិញ?
+    - who: ជនបរទេស
+      spk: f
+      en: I'm a teacher. Your English is good!
+      km: ខ្ញុំជាគ្រូបង្រៀន អ្នកនិយាយអង់គ្លេសពូកែណាស់!
+    - who: អ្នក
+      spk: m
+      en: Thank you! I'm learning English
+      km: អរគុណ! ខ្ញុំកំពុងរៀនអង់គ្លេស
+
+- id: en-dlg-meet-mom
+  title: សង្សារជួបម្តាយ
+  title_en: Meeting Mom
+  ctx: 👪 សង្សារមកលេងផ្ទះ
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: អ្នក
+      spk: f
+      en: This is my mom
+      km: នេះម៉ាក់ខ្ញុំ
+    - who: សង្សារ
+      spk: m
+      en: Nice to meet you!
+      km: រីករាយដែលបានស្គាល់!
+    - who: អ្នក
+      spk: f
+      en: My mom made amok. Have some more!
+      km: ម៉ាក់ខ្ញុំធ្វើអាម៉ុក ញ៉ាំថែមទៀតទៅ
+      gloss: have = ញ៉ាំ
+    - who: សង្សារ
+      spk: m
+      en: Thank you. It's delicious!
+      km: អរគុណ ឆ្ងាញ់ណាស់!
+    - who: អ្នក
+      spk: f
+      en: My family likes you
+      km: គ្រួសារខ្ញុំចូលចិត្តអ្នក
+
+- id: en-dlg-making-up
+  title: ត្រូវគ្នាវិញ
+  title_en: Making up
+  ctx: ❤️ ជាមួយសង្សារ
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Are you upset?
+      km: អន់ចិត្តមែនទេ?
+    - who: សង្សារ
+      spk: f
+      en: Yes. You didn't call me last night
+      km: ចា៎ អន់ចិត្ត យប់មិញអ្នកអត់តេមកសោះ
+    - who: អ្នក
+      spk: m
+      en: Sorry, that was my fault
+      km: សុំទោស រឿងហ្នឹងកំហុសខ្ញុំ
+    - who: សង្សារ
+      spk: f
+      en: It's OK. I'm not upset anymore
+      km: អត់អីទេ ឥឡូវអត់អន់ចិត្តទៀតទេ
+      gloss: ok = អត់អីទេ
+    - who: អ្នក
+      spk: m
+      en: Let's go eat!
+      km: តោះទៅញ៉ាំបាយ!
+
+- id: en-dlg-bus-goodbye
+  title: លាគ្នានៅចំណតឡានក្រុង
+  title_en: Goodbye at the bus station
+  ctx: ❤️ នៅចំណតឡានក្រុង
+  heading: សង្សារ និងគ្រួសារ
+  band: 3
+  topic: partner
+  lines:
+    - who: សង្សារ
+      spk: m
+      en: My bus is here. I'll miss you
+      km: ឡានក្រុងមកហើយ ខ្ញុំនឹងនឹកអ្នកណាស់
+    - who: អ្នក
+      spk: f
+      en: Me too. Be careful on the road
+      km: ខ្ញុំក៏នឹកអ្នកដែរ ប្រយ័ត្នតាមផ្លូវណា
+    - who: សង្សារ
+      spk: m
+      en: OK, I'll text you when I get there
+      km: អូខេ ដល់ហើយខ្ញុំផ្ញើសារប្រាប់
+    - who: អ្នក
+      spk: f
+      en: When are you coming back?
+      km: ពេលណាមកវិញ?
+    - who: សង្សារ
+      spk: m
+      en: For Khmer New Year!
+      km: ចូលឆ្នាំខ្មែរ!
+      gloss: for = ពេល
+
+- id: en-dlg-upstairs-singer
+  title: សំឡេងពីជាន់លើ
+  title_en: The voice from upstairs
+  ctx: 🏠 ជួបអ្នកជិតខាងថ្មី
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: អ្នកជិតខាង
+      spk: m
+      en: Hi! I'm Tom. I live upstairs.
+      km: សួស្តី! ខ្ញុំឈ្មោះថម ខ្ញុំនៅជាន់លើ
+    - who: អ្នក
+      spk: f
+      en: Nice to meet you! Do you sing every night?
+      km: រីករាយដែលបានស្គាល់! អ្នកច្រៀងរាល់យប់មែនទេ?
+      gloss: do you = អ្នក | every = រាល់
+    - who: អ្នកជិតខាង
+      spk: m
+      en: Oh no! Can you hear me?
+      km: ស្លាប់ហើយ! ឮខ្ញុំច្រៀងដែរមែនទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes! My baby loves it!
+      km: បាទ/ចាស ឮ! កូនង៉ែតខ្ញុំចូលចិត្តណាស់!
+      gloss: loves = ចូលចិត្តណាស់
+    - who: អ្នកជិតខាង
+      spk: m
+      en: Really? My own kids tell me to stop!
+      km: មែនអី? កូនខ្ញុំផ្ទាល់ ប្រាប់ឲ្យខ្ញុំឈប់!
+      gloss: really = មែនអី | to = ឲ្យ
+
+- id: en-dlg-chair-and-mango
+  title: អ្នកជួយក្នុងផ្ទះបាយ
+  title_en: A helper in the kitchen
+  ctx: 🏡 មិត្តបរទេសមកលេងផ្ទះ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: Can I help your mom cook?
+      km: ខ្ញុំជួយម៉ាក់អ្នកធ្វើម្ហូបបានទេ?
+    - who: អ្នក
+      spk: m
+      en: Of course! Just ask her.
+      km: បានតើ! សួរគាត់ទៅ
+      gloss: of course = បានតើ | her = គាត់
+    - who: មិត្តបរទេស
+      spk: f
+      en: I did! She gave me a chair and a mango.
+      km: សួរហើយ! គាត់ឲ្យកៅអីមួយ ហើយនិងស្វាយមួយមកខ្ញុំ
+      gloss: did = សួរហើយ | she = គាត់
+    - who: អ្នក
+      spk: m
+      en: That means "sit down and eat"!
+      km: ហ្នឹងមានន័យថា «អង្គុយញ៉ាំទៅ»!
+    - who: មិត្តបរទេស
+      spk: f
+      en: OK! Then can I have another mango?
+      km: អូខេ! អញ្ចឹងសុំស្វាយមួយទៀតបានទេ?
+      gloss: then = អញ្ចឹង
+
+- id: en-dlg-maybe-is-no
+  title: ប្រហែលមក ឬប្រហែលអត់?
+  title_en: What does "maybe" mean?
+  ctx: 📱 មិត្តបរទេសតេមក
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: Can you come for dinner on Saturday?
+      km: ថ្ងៃសៅរ៍ មកញ៉ាំបាយល្ងាចផ្ទះខ្ញុំបានទេ?
+    - who: អ្នក
+      spk: f
+      en: Maybe. I'll come if I can.
+      km: ប្រហែលជា បើទៅបាន ខ្ញុំនឹងទៅដែរ
+      gloss: come = ទៅ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Is that a yes or a no?
+      km: ហ្នឹងមានន័យថាមក ឬអត់មក?
+      gloss: yes = មក | no = អត់មក
+    - who: អ្នក
+      spk: f
+      en: Sorry, I can't make it. I have to work.
+      km: សុំទោស ខ្ញុំទៅអត់បានទេ ខ្ញុំត្រូវធ្វើការ
+      gloss: can't make it = ទៅអត់បាន
+    - who: មិត្តបរទេស
+      spk: m
+      en: That's OK! More food for me!
+      km: អត់អីទេ! អញ្ចឹងខ្ញុំនឹងបានញ៉ាំច្រើនជាងមុន!
+      gloss: OK = អត់អីទេ | more = ច្រើនជាង
+  note: "ពេលយើងថា {Maybe} ព្រោះក្រែងចិត្ត ជនបរទេសច្រើនគិតថាយើងអាចនឹងមក។ បើទៅអត់បាន ប្រាប់ត្រង់ៗថា {Sorry, I can't make it} គេអត់ខឹងទេ"
+
+- id: en-dlg-old-shirt
+  title: អាវចាស់
+  title_en: The old shirt
+  ctx: 👋 ជួបមិត្តបរទេស
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: I like your shirt!
+      km: អាវស្អាតណាស់!
+    - who: អ្នក
+      spk: m
+      en: No, no, it's really old.
+      km: អត់ទេៗ អាវនេះចាស់ណាស់ហើយ
+    - who: មិត្តបរទេស
+      spk: f
+      en: You can just say "thank you"!
+      km: ថា «អរគុណ» ទៅ បានហើយ!
+    - who: អ្នក
+      spk: m
+      en: OK, thank you! You look great today.
+      km: អូខេ អរគុណ! ថ្ងៃនេះអ្នកមើលទៅស្រស់ណាស់
+      gloss: great = ស្រស់ណាស់
+    - who: មិត្តបរទេស
+      spk: f
+      en: Me? No, I look so tired! Oh! I mean, thank you!
+      km: ខ្ញុំហ្នឹង? អត់ទេ មើលទៅហត់ណាស់! អូ! ខ្ញុំចង់ថា អរគុណ!
+      gloss: mean = ចង់ថា
+  note: "ជនបរទេសសរសើរ យើងថា {Thank you!} ទៅបានហើយ។ គេអត់គិតថាយើងអួតទេ"
+
+- id: en-dlg-dog-pictures
+  title: ដប់បួនឆ្នាំ
+  title_en: Fourteen years
+  ctx: 🏡 អ្នកជិតខាងឈរមុខផ្ទះ
+  heading: មិត្តភក្តិ និងអ្នកជិតខាង
+  band: 3
+  lines:
+    - who: អ្នកជិតខាង
+      spk: f
+      en: My dog died last night. He was fourteen.
+      km: យប់មិញ ឆ្កែខ្ញុំស្លាប់ហើយ វាអាយុដប់បួនឆ្នាំ
+      gloss: he = វា | was = អាយុ
+    - who: អ្នក
+      spk: m
+      en: I'm sorry to hear that. Do you have a picture?
+      km: ឮអញ្ចឹង ខ្ញុំសោកស្តាយណាស់ មានរូបវាទេ?
+    - who: អ្នកជិតខាង
+      spk: f
+      en: I have a thousand! Do you have time?
+      km: មានមួយពាន់សន្លឹក! ទំនេរមើលទេ?
+    - who: អ្នក
+      spk: m
+      en: Of course. I'll make some tea.
+      km: ទំនេរតើ ចាំខ្ញុំឆុងតែសិន
+      gloss: of course = ទំនេរតើ | make = ឆុង
+  note: "ជនបរទេសច្រើនស្រឡាញ់ឆ្កែដូចកូន។ សុំមើលរូប ឬសួរថា {What was his name?} គេធូរចិត្ត"
+
+- id: en-dlg-sorry-coffee
+  title: ព្រឹកមិញមានរឿង
+  title_en: Something happened this morning
+  ctx: 💼 ប្រធានដើរមករក
+  heading: ការិយាល័យ
+  band: 4
+  lines:
+    - who: ប្រធាន
+      spk: m
+      en: I'm sorry I yelled at you this morning.
+      km: សុំទោសណា ដែលព្រឹកមិញខ្ញុំស្រែកដាក់អ្នក
+      gloss: this morning = ព្រឹកមិញ
+    - who: អ្នក
+      spk: f
+      en: It's OK. Please don't do it again.
+      km: អត់អីទេ លើកក្រោយកុំធ្វើអញ្ចឹងទៀតណា
+      gloss: OK = អត់អីទេ
+    - who: ប្រធាន
+      spk: m
+      en: I won't. How can I make it up to you?
+      km: អត់ធ្វើទៀតទេ ឲ្យខ្ញុំធ្វើម៉េច ទើបបាត់ខឹង?
+    - who: អ្នក
+      spk: f
+      en: Just buy me a coffee!
+      km: ប៉ាវកាហ្វេខ្ញុំមួយកែវបានហើយ!
+    - who: ប្រធាន
+      spk: m
+      en: I already bought one! But I was too scared to bring it.
+      km: ខ្ញុំទិញរួចហើយ! តែខ្លាចពេក អត់ហ៊ានយកមកឲ្យ!
+      gloss: to bring = យកមកឲ្យ

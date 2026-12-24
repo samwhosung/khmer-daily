@@ -1,0 +1,3375 @@
+# Shops and market stalls. How much, prices and paying live in 02-numbers;
+# open/closed hours and where things are in 12-time-places.
+
+- id: en-shop-help
+  heading: ទទួលភ្ញៀវ
+  en: Can I help you?
+  km: មានអីឲ្យខ្ញុំជួយទេ?
+  ctx: 🛍️ ភ្ញៀវចូលហាង
+  dir: S
+  band: 1
+  spk: f
+  note: អ្នកលក់និយាយបែបនេះពេលភ្ញៀវចូលមក ដូចខ្មែរយើងសួរថា «រកអីដែរ?»
+  scene: ភ្ញៀវចូលហាងមក មើលឆ្វេងមើលស្តាំ ដូចរកអីមួយអត់ឃើញ។
+  find: may I help you, looking for something, assist, ជួយ, ត្រូវការអី
+
+- id: en-shop-just-looking
+  heading: ទទួលភ្ញៀវ
+  en: I'm just looking, thanks
+  km: មើលសិន អរគុណ
+  ctx: 🛍️ ភ្ញៀវឆ្លើយ
+  dir: L
+  band: 1
+  spk: m
+  note: ទុកឲ្យភ្ញៀវមើលស្រួលៗទៅ។ ភ្ញៀវខ្លះអត់ចូលចិត្តឲ្យគេដើរតាមទេ
+  reply: Sure, take your time | បាន អត់បាច់ប្រញាប់ទេ
+  find: browse, look around, មើលលេង, គ្រាន់តែមើល
+
+- id: en-shop-what-size
+  heading: សាយ និងពណ៌
+  en: What size?
+  km: ពាក់សាយប៉ុន្មាន?
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: m
+  gloss: what = អី
+  note: សាយអាវគេនិយាយថា {small}, {medium}, {large}
+  scene: ភ្ញៀវរើសអាវបានហើយ។ អ្នកទៅយកក្នុងឃ្លាំង តែអត់ដឹងត្រូវយកធំ ឬតូច។
+  find: small, medium, large, XL, លេខ, ខ្នាត, ទំហំ, សាយ
+
+- id: en-shop-bigger
+  heading: សាយ និងពណ៌
+  en: Do you have a bigger size?
+  km: មានសាយធំជាងនេះអត់?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 1
+  spk: f
+  note: ស្បែកជើង គេប្រាប់ជាលេខ ដូចជា {size 42}
+  reply: Let me check | ចាំខ្ញុំរកមើលសិន
+  find: larger, large, too small, ធំជាង, តូចពេក
+
+- id: en-shop-smaller
+  heading: សាយ និងពណ៌
+  en: Do you have a smaller one?
+  km: មានតូចជាងនេះអត់?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 1
+  spk: m
+  note: សាយតូចបំផុត គេហៅថា {extra small}
+  reply: Sorry, this is the smallest | សុំទោស នេះតូចជាងគេហើយ
+  find: size, small, too big, តូចជាង, ធំពេក
+
+- id: en-shop-this-is-the-biggest
+  heading: សាយ និងពណ៌
+  en: Sorry, this is the biggest one
+  km: សុំទោស នេះធំជាងគេហើយ
+  ctx: 👕 ភ្ញៀវសាកហើយ នៅតឹង
+  dir: S
+  band: 2
+  spk: f
+  answers: en-shop-bigger
+  scene: ភ្ញៀវពាក់អាវ XL ហើយ នៅតែតឹង។ គាត់សួររកសាយ XXL តែហាងអ្នកមានត្រឹមហ្នឹង។
+  also: [en-shop-dont-have-your-size]
+  chunks: Sorry, | this is | the biggest one
+  find: largest, bigger size, too tight, too small, ធំបំផុត, សាយធំ, តឹង
+  since: 2026-12
+
+- id: en-shop-try-on
+  heading: សាយ និងពណ៌
+  en: You can try it on
+  km: អាចសាកពាក់មើលបាន
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: បើស្បែកជើងមួយគូ ថា {You can try them on}
+  scene: ភ្ញៀវលើកអាវមួយមកផ្ទាប់នឹងខ្លួន។ គាត់ចូលចិត្ត តែខ្លាចទិញទៅអត់ត្រូវសាយ។
+  also: [en-shop-fitting-room]
+  find: fitting room, clothes, shoes, លមើល, ខោអាវ
+
+- id: en-shop-too-big
+  heading: សាយ និងពណ៌
+  topic: everyone
+  en: It's too big
+  km: ធំពេក
+  ctx: 👕 កំពុងសាកពាក់
+  dir: L
+  band: 2
+  spk: f
+  gloss: get = យកមកឲ្យ
+  reply: I'll get you a smaller one | ចាំខ្ញុំយកអាតូចជាងនេះមកឲ្យ
+  find: large, loose, size, រលុង, សាយ
+
+- id: en-shop-this-one
+  heading: រើសឥវ៉ាន់
+  en: This one?
+  km: មួយនេះមែនទេ?
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: m
+  note: លើកបង្ហាញ ឬចង្អុលផង។ បើឥវ៉ាន់នៅឆ្ងាយ ថា {That one?}
+  find: which one, that one, point, មួយណា, អាមួយនេះ
+
+- id: en-shop-take-it
+  heading: តថ្លៃ
+  en: OK, I'll take it
+  km: អូខេ ខ្ញុំយក
+  ctx: 🛍️ ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: m
+  note: គាត់ទិញហើយ។ អ្នកអាចសួរបន្តថា {Cash or QR?}
+  find: buy, I want it, ទិញ, យកមួយនេះ
+
+- id: en-shop-fitting-room
+  heading: សាយ និងពណ៌
+  en: The fitting room is over there
+  km: កន្លែងសាកខោអាវនៅខាងនោះ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនជាតិអង់គ្លេសហៅថា {changing room}
+  find: changing room, dressing room, try on, បន្ទប់ប្តូរខោអាវ, សាកអាវ
+
+- id: en-shop-too-small
+  heading: សាយ និងពណ៌
+  topic: everyone
+  en: It's too small
+  km: តូចពេក
+  ctx: 👕 កំពុងសាកពាក់
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរពាក្យចុងបាន៖ {It's too long} វែងពេក, {It's too tight} តឹងពេក
+  scene: អ្នកសាកអាវមួយ តែដាក់ឡេវអត់ជិត។ អ្នកលក់សួរថាម៉េចដែរ។
+  find: tight, size, bigger, តឹង, ចង្អៀត
+  art: too-small
+
+- id: en-shop-colors
+  heading: សាយ និងពណ៌
+  en: Do you have other colors?
+  km: មានពណ៌ផ្សេងអត់?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: បើអត់មាន ឆ្លើយថា {Sorry, only this color}
+  reply: We have red and black | មានក្រហម និងខ្មៅ
+  find: another color, red, black, blue, ក្រហម, ខ្មៅ
+
+- id: en-shop-how-about
+  heading: រើសឥវ៉ាន់
+  en: How about this one?
+  km: ចុះមួយនេះម៉េចដែរ?
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយពេលយកមួយទៀតមកបង្ហាញ។ ថែមបានថា {It's cheaper} គឺថោកជាង
+  scene: ភ្ញៀវគ្រវីក្បាល អត់ចូលចិត្តកាបូបនេះទេ។ អ្នកយកមួយផ្សេងមកឲ្យគាត់មើល។
+  also: [en-shop-this-one]
+  find: what about, another one, suggest, មួយទៀត, ណែនាំ
+
+- id: en-shop-discount
+  heading: តថ្លៃ
+  en: I'll give you a discount
+  km: ខ្ញុំចុះថ្លៃឲ្យបន្តិច
+  ctx: 🛍️ ពេលតថ្លៃ
+  dir: S
+  band: 2
+  spk: m
+  note: ចង់ប្រាប់ថាចុះប៉ុន្មាន ថា {I'll give you $2 off} គឺចុះឲ្យពីរដុល្លារ
+  find: cheaper, sale, bargain, បញ្ចុះតម្លៃ, តថ្លៃ
+  art: bit-cheaper
+
+- id: en-shop-final-price
+  heading: តថ្លៃ
+  en: That's my final price
+  km: ចុះលែងបានហើយ
+  ctx: 🛍️ ពេលតថ្លៃ
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយហើយញញឹមផង ភ្ញៀវអត់អាក់អន់ចិត្តទេ
+  scene: ភ្ញៀវនៅតែសុំចុះថ្លៃទៀត។ បើឲ្យថោកជាងនេះ អ្នកខាត។
+  also: [en-best-price]
+  find: last price, lowest price, bargain, តថ្លៃ, ដាច់
+
+- id: en-shop-think-about-it
+  heading: តថ្លៃ
+  en: I'll think about it
+  km: ខ្ញុំគិតមើលសិន
+  ctx: 🛍️ ពេលតថ្លៃ
+  dir: L
+  band: 2
+  spk: m
+  note: ភាគច្រើនមានន័យថា គាត់អត់ទាន់ចង់ទិញទេ
+  find: maybe later, not sure, decide, សម្រេចចិត្ត, ចាំមើលសិន
+  art: let-me-think
+
+- id: en-shop-bag
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Do you need a bag?
+  km: យកថង់អត់?
+  gloss: bag = ថង់
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: "{bag} អាចជាថង់ ឬកាបូប។ ថង់ប្លាស្ទិក គឺ {plastic bag}"
+  scene: ភ្ញៀវទិញអាវបី មកដៃទទេ អត់មានអីដាក់យកទៅវិញទេ។
+  find: plastic bag, carry, ថង់ប្លាស្ទិក, ស្បោង
+
+- id: en-shop-kilos
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: How many kilos?
+  km: យកប៉ុន្មានគីឡូ?
+  ctx: 🛍️ នៅផ្សារ
+  dir: S
+  band: 2
+  spk: f
+  note: បើភ្ញៀវថា {half a kilo} គឺយកកន្លះគីឡូ
+  scene: ភ្ញៀវចង់ទិញស្វាយ។ អ្នកដាក់លើជញ្ជីង អត់ដឹងថ្លឹងដល់ណា។
+  also: [en-shop-how-many]
+  find: weight, kg, fruit, ថ្លឹង, ជញ្ជីង, ផ្លែឈើ
+
+- id: en-shop-sold-out
+  heading: រើសឥវ៉ាន់
+  en: Sorry, we're out
+  km: សុំទោស អស់ហើយ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: S
+  gloss: out = អស់
+  band: 2
+  spk: m
+  note: និយាយបែបនេះក៏បាន {We don't have any left}
+  scene: ភ្ញៀវបង្ហាញរូបអាវមួយ ចង់ទិញ។ មួយចុងក្រោយ គេទិញបាត់ពីម្សិលមិញ។
+  find: no more, none left, out of stock, អត់មានទៀត, លក់អស់, អស់ស្តុក, អស់ពីស្តុក
+
+- id: en-shop-looks-good
+  heading: សាយ និងពណ៌
+  topic: everyone
+  en: It looks good on you
+  km: ពាក់សមណាស់
+  ctx: 👕 គេកំពុងសាកអាវ
+  dir: S
+  band: 3
+  spk: f
+  chunks: It looks good | on you
+  note: និយាយទៅប្រុសក៏បាន ស្រីក៏បាន មិត្តភក្តិក៏បាន ភ្ញៀវក៏បាន
+  scene: មិត្តភក្តិអ្នកឈរមុខកញ្ចក់ក្នុងអាវថ្មីមួយ។ អ្នកឃើញថាស្អាត ចង់សរសើរគាត់។
+  find: suits you, compliment, beautiful, ស្អាត, សរសើរ
+  art: shop-looks-good-on-you
+
+- id: en-shop-fresh
+  heading: រើសឥវ៉ាន់
+  en: Is it fresh?
+  km: ស្រស់អត់?
+  ctx: 🛍️ នៅផ្សារ
+  dir: L
+  band: 3
+  spk: m
+  note: គេសួរពេលទិញត្រី បន្លែ ឬផ្លែឈើ។ បើទើបមកដល់ព្រឹកនេះ ថា {It came in this morning}
+  reply: Yes, very fresh | បាទ/ចាស ស្រស់ៗ
+  find: fish, fruit, vegetables, ត្រី, បន្លែ, ផ្លែឈើ
+
+- id: en-shop-try-some
+  heading: រើសឥវ៉ាន់
+  en: Would you like to try some?
+  km: ចង់សាកភ្លក់បន្តិចទេ?
+  gloss: try = សាកភ្លក់ | some = បន្តិច
+  ctx: 🥭 ភ្ញៀវឈប់មើលនៅតូប
+  dir: S
+  band: 2
+  spk: f
+  note: "{try} ម្ហូប គឺភ្លក់។ {try on} ខោអាវ គឺសាកពាក់"
+  reply: Yes, please! | បាទ/ចាស អរគុណ!
+  reply_by: them
+  scene: ភ្ញៀវមើលមៀនមួយគំនរ អត់ដែលស្គាល់។ អ្នកបកមួយផ្លែ ហុចទៅឲ្យគាត់។
+  chunks: Would you like | to try some?
+  find: taste, sample, free, fruit, snack, ភ្លក់, ផ្លែឈើ, នំ, អត់គិតលុយ
+  since: 2026-12
+
+- id: en-shop-handmade
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: It's handmade
+  km: ធ្វើដោយដៃ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្ញៀវច្រើនចូលចិត្តរបស់បែបនេះ ហើយហ៊ានទិញថ្លៃជាងបន្តិច
+  scene: ភ្ញៀវកាន់កន្ត្រកមួយ សួរថាចេញពីម៉ាស៊ីនមែនទេ។ កន្ត្រកហ្នឹង អ្នកស្រុកអង្គុយត្បាញម្តងមួយៗ។
+  find: craft, souvenir, by hand, ត្បាញ, វត្ថុអនុស្សាវរីយ៍
+
+- id: en-shop-silk
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: It's real silk
+  km: នេះសូត្រពិតៗ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើជាកប្បាស ថា {It's cotton}
+  find: scarf, fabric, cotton, ក្រណាត់, កន្សែង, ហូល
+
+- id: en-shop-wrap
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Can you wrap it?
+  km: ខ្ចប់ឲ្យផង
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: បើគាត់ថា {It's a gift} គឺចង់ឲ្យខ្ចប់ស្អាតៗ ធ្វើជាកាដូ
+  find: gift, present, package, កាដូ, អំណោយ
+
+- id: en-shop-closed-today
+  heading: ទទួលភ្ញៀវ
+  en: We're closed today
+  km: ថ្ងៃនេះហាងបិទ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ថែមបានថា {We open again tomorrow} គឺស្អែកបើកវិញ
+  scene: ភ្ញៀវផ្ញើសារសួរថាឥឡូវមកទិញឥវ៉ាន់បានទេ។ អ្នកទៅភ្ជុំនៅស្រុកកំណើត។
+  also: [en-sorry-were-closed]
+  find: holiday, day off, not open, ឈប់, អត់បើក
+
+- id: en-whats-the-difference
+  heading: រើសឥវ៉ាន់
+  topic: everyone
+  en: What's the difference?
+  km: ខុសគ្នាម៉េចដែរ?
+  ctx: 🛍️ មើលរបស់ពីរ
+  dir: LS
+  band: 3
+  spk: m
+  note: ឆ្លើយខ្លីៗបានហើយ៖ {This one is bigger} មួយនេះធំជាង
+  reply: This one is newer | មួយនេះថ្មីជាង
+  scene: អ្នកលក់ថាទូរស័ព្ទពីរនេះអត់ដូចគ្នាទេ។ អ្នកមើលទៅដូចគ្នា។
+  find: different, compare, which is better, ប្រៀបធៀប, ផ្សេងគ្នា, មួយណាល្អ
+  since: 2026-12
+  art: whats-the-difference
+
+- id: en-shop-take-a-look
+  heading: ទទួលភ្ញៀវ
+  en: Come take a look!
+  km: អញ្ជើញមើលសិនណា!
+  ctx: 🛍️ មនុស្សដើរកាត់មុខហាង
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយតែម្តង ហើយញញឹម។ កុំដើរតាមហៅ ភ្ញៀវច្រើនអត់ចូលចិត្តទេ
+  scene: ភ្ញៀវពីរនាក់ដើរយឺតៗកាត់មុខតូបអ្នក ហើយងាកមកមើលឥវ៉ាន់។
+  also: [en-shop-help, en-hello]
+  find: have a look, look around, welcome, ចូលមើល, ហៅភ្ញៀវ, ស្វាគមន៍
+  since: 2026-12
+
+- id: en-shop-how-many
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: How many would you like?
+  km: យកប៉ុន្មានដែរ?
+  ctx: 🛍️ អ្នកលក់សួរ
+  dir: LS
+  band: 2
+  spk: f
+  note: "ខ្លីជាងនេះ {How many?} ក៏ត្រូវដែរ តែ {How many would you like?} ស្តាប់ទៅគួរសមជាង"
+  reply: Two, please | យកពីរ
+  reply_by: them
+  scene: ភ្ញៀវចង់ទិញដូង តែអ្នកអត់ដឹងថាគាត់យកមួយ ឬច្រើន។
+  also: [en-food-how-many-portions]
+  same: [en-food-how-many-portions]
+  find: how many do you want, quantity, ចំនួន, ចង់បានប៉ុន្មាន
+  since: 2026-12
+
+- id: en-shop-can-i-try-this-on
+  heading: សាយ និងពណ៌
+  en: Can I try this on?
+  km: សាកពាក់មើលបានទេ?
+  ctx: 👕 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: "{try on} សម្រាប់ខោអាវ ស្បែកជើង និងមួក។ បើចង់ភ្លក់ម្ហូប គេសួរថា {Can I try this?}"
+  reply: Sure, go ahead | បាន សាកទៅ
+  find: fitting room, clothes, shoes, ខោអាវ, ស្បែកជើង, លអាវ, លមើល, អាចលអាវ
+  since: 2026-12
+
+- id: en-shop-in-black
+  heading: សាយ និងពណ៌
+  en: Do you have this in black?
+  km: មួយនេះមានពណ៌ខ្មៅអត់?
+  ctx: 👕 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  gloss: in = ពណ៌ | only = មានតែ
+  note: ភ្ញៀវអាចសួរពណ៌ផ្សេង៖ {white} ស, {red} ក្រហម, {blue} ខៀវ, {green} បៃតង
+  reply: Sorry, only white | សុំទោស មានតែពណ៌ស
+  find: color, white, red, blue, green, ស, ក្រហម, shirt, dress, button-up, អាវ, អាវសឺមី
+  since: 2026-12
+
+- id: en-shop-dont-have-your-size
+  heading: សាយ និងពណ៌
+  en: Sorry, we don't have your size
+  km: សុំទោស អត់មានសាយអ្នកទេ
+  ctx: 💬 អ្នកទិញប្រាប់សាយ
+  dir: S
+  band: 2
+  spk: f
+  gloss: don't = អត់
+  note: ប្រាប់ថានៅសល់សាយអី៖ {We only have M and L}
+  scene: អ្នកទិញឆាតមកថាគាត់ពាក់ XS។ រ៉ូបហ្នឹងនៅសល់តែ M និង L។
+  also: [en-shop-sold-out]
+  chunks: Sorry, | we don't have | your size
+  find: no size, wrong size, only M and L, out of stock, អស់សាយ, សាយនៅសល់, ខ្នាត, ទំហំ
+  since: 2026-12
+
+- id: en-shop-one-like-this
+  heading: រើសឥវ៉ាន់
+  en: Do you have one like this?
+  km: មានដូចនេះអត់?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: គាត់អត់ដឹងឈ្មោះវាទេ អញ្ចឹងគាត់បង្ហាញរូប ប្រអប់ ឬគ្រឿងចាស់
+  reply: Let me check | ចាំខ្ញុំរកមើលសិន
+  find: same, similar, photo, រូប, បែបនេះ
+  since: 2026-12
+
+- id: en-shop-show-me-a-picture
+  heading: រើសឥវ៉ាន់
+  en: Can you show me a picture?
+  km: បង្ហាញរូបឲ្យមើលបន្តិចបានទេ?
+  ctx: 🛍️ អត់ស្គាល់ឈ្មោះឥវ៉ាន់
+  dir: LS
+  band: 2
+  spk: f
+  note: "{picture} និង {photo} មានន័យដូចគ្នា"
+  scene: ភ្ញៀវចង់ទិញអីមួយ តែអ្នកស្តាប់ពាក្យហ្នឹងអត់យល់ទេ។ គាត់កាន់ទូរស័ព្ទនៅដៃ។
+  find: photo, image, រូបថត, រូបភាព
+  since: 2026-12
+
+- id: en-shop-anything-cheaper
+  heading: តថ្លៃ
+  en: Do you have anything cheaper?
+  km: មានអាណាថោកជាងនេះអត់?
+  ctx: 🛍️ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  gloss: anything = អាណាមួយ | cheaper = ថោកជាង
+  note: "{cheaper} គឺថោកជាងហើយ អត់បាច់ថែម {more} ទៀតទេ"
+  reply: This one is cheaper | មួយនេះថោកជាង
+  find: cheap, less expensive, budget, ថ្លៃពេក
+  since: 2026-12
+
+- id: en-shop-no-bag
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: I don't need a bag, thanks
+  km: អត់បាច់ដាក់ថង់ទេ អរគុណ
+  ctx: 🛍️ ភ្ញៀវទិញរួច
+  dir: L
+  band: 2
+  spk: f
+  gloss: bag = ថង់
+  note: ភ្ញៀវខ្លះអត់ចង់ប្រើថង់ប្លាស្ទិកទេ។ គេនិយាយខ្លីៗថា {No bag, thanks} ក៏មាន
+  find: plastic bag, no bag, ថង់ប្លាស្ទិក, ស្បោង
+  since: 2026-12
+
+- id: en-shop-come-back-later
+  heading: ទទួលភ្ញៀវ
+  en: I'll come back later
+  km: ចាំខ្ញុំមកម្តងទៀត
+  ctx: 🛍️ ភ្ញៀវហៀបចេញ
+  dir: L
+  band: 2
+  spk: m
+  note: ភាគច្រើនគាត់ចង់ប្រាប់ដោយគួរសមថា អត់ទិញទេ
+  reply: OK, thank you! | បាទ/ចាស អរគុណ!
+  find: return, maybe later, ត្រឡប់មកវិញ, ពេលក្រោយ
+  since: 2026-12
+
+- id: en-shop-sim-card
+  heading: ទូរស័ព្ទ និងជួសជុល
+  en: I need a SIM card
+  km: ទិញស៊ីមមួយ
+  ctx: 📱 ភ្ញៀវចូលហាងទូរស័ព្ទ
+  dir: L
+  band: 3
+  spk: m
+  note: បើគាត់ថា {eSIM} គឺស៊ីមក្នុងទូរស័ព្ទ អត់មានកាតទេ
+  reply: For how many days? | ប្រើប៉ុន្មានថ្ងៃ?
+  find: eSIM, internet, data, phone number, ស៊ីមកាត, អ៊ីនធឺណិត
+  since: 2026-12
+  art: sim-card
+
+- id: en-shop-can-you-fix-it
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Can you fix it?
+  km: ជួសជុលបានទេ?
+  ctx: 🔧 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ឆ្លើយថា {Let me take a look} ក៏បាន។ គាត់អាចប្រាប់ថាខូចអី ដូចជា {My screen is cracked} គឺបែកអេក្រង់
+  reply: Let me check | ចាំខ្ញុំមើលឲ្យសិន
+  find: repair, broken, cracked screen, ធ្វើ, ខូច, បែកអេក្រង់
+  since: 2026-12
+
+- id: en-shop-come-back-at-five
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Please come back at five
+  km: ម៉ោងប្រាំ ចាំមកវិញណា
+  ctx: 🔧 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: at = ម៉ោង
+  note: ប្តូរពេលបាន ដូចជា {Please come back tomorrow}
+  scene: ភ្ញៀវទុកទូរស័ព្ទឲ្យអ្នកជួសជុល។ អ្នកគិតថារួចនៅម៉ោងប្រាំល្ងាច។
+  find: return, pick up, ត្រឡប់មកវិញ, មកយក
+  since: 2026-12
+
+- id: en-shop-phone-is-ready
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Your phone is ready
+  km: ទូរស័ព្ទធ្វើរួចហើយ
+  ctx: 🔧 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរឈ្មោះឥវ៉ាន់បាន ដូចជា {Your shirt is ready} ឬ {Your order is ready}
+  scene: ទូរស័ព្ទដែលភ្ញៀវទុកឲ្យជួសជុល ដើរវិញហើយ។ អ្នកឆាតប្រាប់គាត់។
+  find: repair, finished, done, pick up, ជួសជុល, មកយក
+  since: 2026-12
+
+- id: en-shop-still-available
+  heading: លក់តាមអនឡាញ
+  en: Hi, is this still available?
+  km: សួស្តី នៅមានអត់?
+  ctx: 💬 សារពីអ្នកទិញ
+  dir: L
+  band: 3
+  spk: m
+  gloss: is this = តើនេះ | is = នៅមាន
+  note: បើលក់ចេញហើយ ឆ្លើយថា {Sorry, it's sold}
+  reply: Yes, it is | បាទ/ចាស នៅមាន
+  find: in stock, sold, online, Facebook, Marketplace, លក់ហើយ, ស្តុក, អស់ស្តុក
+  since: 2026-12
+
+- id: en-shop-do-you-deliver
+  heading: ដឹកឥវ៉ាន់
+  en: Do you deliver?
+  km: មានដឹកអត់?
+  ctx: 💬 អ្នកទិញសួរ
+  dir: L
+  band: 3
+  spk: f
+  gloss: delivery = ថ្លៃដឹក
+  note: បើគាត់សួរថា {How much is delivery?} គឺសួរថ្លៃដឹក
+  reply: Yes, delivery is $1.50 | មាន ថ្លៃដឹកមួយដុល្លារកន្លះ
+  find: delivery, shipping, ដឹកជញ្ជូន, ថ្លៃដឹក
+  since: 2026-12
+
+- id: en-online-how-much-is-delivery
+  heading: ដឹកឥវ៉ាន់
+  en: How much is delivery?
+  km: ថ្លៃដឹកប៉ុន្មាន?
+  gloss: delivery = ថ្លៃដឹក
+  ctx: 💬 អ្នកទិញសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: It's $1.50 in Phnom Penh | នៅភ្នំពេញ មួយដុល្លារកន្លះ
+  find: delivery fee, shipping cost, ដឹកប៉ុន្មាន, សេវាដឹក, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-online-how-long-delivery-take
+  heading: ដឹកឥវ៉ាន់
+  en: How long does delivery take?
+  km: ដឹកប៉ុន្មានថ្ងៃបានដល់?
+  gloss: delivery = ការដឹក | take = ប្រើពេល
+  ctx: 💬 អ្នកទិញសួរ
+  dir: L
+  band: 2
+  spk: m
+  reply: One or two days | មួយពីរថ្ងៃ
+  find: when, arrive, how many days, shipping, យូរប៉ុណ្ណា, ពេលណាដល់, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-online-send-to-siem-reap
+  heading: ដឹកឥវ៉ាន់
+  en: Can you send it to Siem Reap?
+  km: ផ្ញើទៅសៀមរាបបានទេ?
+  ctx: 💬 អ្នកទិញនៅខេត្ត
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, I'll send it by bus | បាន ខ្ញុំផ្ញើតាមឡានឲ្យ
+  find: province, shipping, delivery, bus, ផ្ញើតាមឡាន, ផ្ញើទៅខេត្ត, ដឹកទៅខេត្ត
+  since: 2026-12
+
+- id: en-online-get-it-at-bus-station
+  heading: ដឹកឥវ៉ាន់
+  en: Please pick it up at the station
+  km: ជួយទៅយកនៅចំណតឡានផង
+  gloss: station = ចំណតឡាន
+  ctx: 💬 ឥវ៉ាន់ផ្ញើតាមឡាន
+  dir: S
+  band: 3
+  spk: f
+  scene: អ្នកផ្ញើអាវទៅខេត្តតាមឡានក្រុង។ អ្នកទិញចាំនៅផ្ទះ គិតថាគេយកមកឲ្យដល់មាត់ទ្វារ។
+  note: ប្រាប់ឲ្យច្បាស់ជាងនេះ ថា {the bus station} គឺចំណតឡានក្រុង
+  chunks: Please | pick it up | at the station
+  find: collect, package, province, bus station, ផ្ញើតាមឡាន, មកយកឥវ៉ាន់, ខេត្ត, ចំណត
+  since: 2026-12
+
+- id: en-online-free-delivery-buy-two
+  heading: ដឹកឥវ៉ាន់
+  en: Delivery is free if you buy two
+  km: យកពីរ អត់គិតថ្លៃដឹកទេ
+  gloss: delivery = ថ្លៃដឹក | free = អត់គិតលុយ
+  ctx: 💬 អ្នកទិញកំពុងគិត
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយខ្លីៗថា {Free delivery} ក៏បាន
+  scene: អ្នកទិញចូលចិត្តអាវពីរ តែរើសតែមួយ ខ្លាចថ្លៃដឹក។ អ្នកចង់លក់ដាច់ទាំងពីរ។
+  chunks: Delivery is free | if you buy two
+  find: free shipping, promotion, discount, ដឹកឥតគិតថ្លៃ, ហ្វ្រីដឹក, ប្រូម៉ូសិន
+  since: 2026-12
+
+- id: en-shop-when-will-i-get-it
+  heading: ដឹកឥវ៉ាន់
+  en: When will I get it?
+  km: ពេលណាឥវ៉ាន់ដល់?
+  ctx: 📦 អ្នកទិញសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាប់ម៉ោងបាន កាន់តែល្អ ដូចជា {Around three o'clock} គឺប្រហែលម៉ោងបី
+  reply: Tomorrow afternoon | រសៀលស្អែក
+  find: delivery, arrive, order, ដឹក, ទទួល
+  since: 2026-12
+
+- id: en-shop-driver-will-call
+  heading: ដឹកឥវ៉ាន់
+  en: The driver will call you
+  km: ចាំអ្នកដឹកគេតេទៅ
+  ctx: 📦 ប្រាប់អ្នកទិញ
+  dir: S
+  band: 3
+  spk: f
+  gloss: driver = អ្នកដឹក
+  note: បើខ្លាចគាត់អត់លើកទូរស័ព្ទ ថែមថា {Please answer the phone}
+  scene: អ្នកទិញសួរថា ពេលឥវ៉ាន់មកដល់ គាត់ដឹងតាមណា។ អ្នកដឹកមានលេខទូរស័ព្ទគាត់ហើយ។
+  find: delivery, phone, ទូរស័ព្ទ, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-shop-message-me-telegram
+  heading: លក់តាមអនឡាញ
+  en: You can message me on Telegram
+  km: ឆាតមកតេឡេក្រាមខ្ញុំក៏បាន
+  ctx: 📱 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្តូរបាន ដូចជា {You can message me on WhatsApp}
+  scene: ភ្ញៀវហៀបចេញពីហាង តែប្រហែលមានសំណួរទៀត។ អ្នកលេងតេឡេក្រាមរាល់ថ្ងៃ។
+  find: chat, text me, contact, WhatsApp, Messenger, ផ្ញើសារ, ទាក់ទង, inbox, អ៊ីនបុក
+  since: 2026-12
+
+- id: en-online-where-is-your-shop
+  heading: លក់តាមអនឡាញ
+  en: Where is your shop?
+  km: ហាងនៅណាដែរ?
+  ctx: 💬 អ្នកទិញឆាតសួរ
+  dir: L
+  band: 2
+  spk: m
+  gloss: only = តែ
+  note: បើមានហាង ប្រាប់កន្លែង៖ {It's near the market}
+  reply: We only sell online | លក់តែតាមអនឡាញទេ
+  find: store, location, address, do you have a shop, online only, ទីតាំង, អាសយដ្ឋាន, ទីតាំងហាង, អត់មានហាង
+  since: 2026-12
+
+- id: en-shop-for-a-headache
+  heading: នៅហាងលក់ថ្នាំ
+  en: I need something for a headache
+  km: ទិញថ្នាំឈឺក្បាលបន្តិច
+  ctx: 💊 ភ្ញៀវចូលហាងលក់ថ្នាំ
+  dir: L
+  band: 3
+  spk: m
+  gloss: something = ថ្នាំអីមួយ
+  note: ខាងចុងអាចជា {a cough} ក្អក, {a cold} ផ្តាសាយ ឬ {diarrhea} រាក
+  reply: Do you have a fever? | មានក្តៅខ្លួនទេ?
+  find: medicine, painkiller, cough, cold, diarrhea, ផ្តាសាយ, ក្អក, រាក
+  since: 2026-12
+
+- id: en-shop-is-it-for-you
+  heading: នៅហាងលក់ថ្នាំ
+  en: Is it for you?
+  km: ទិញលេបខ្លួនឯងមែនទេ?
+  ctx: 💊 ភ្ញៀវសុំទិញថ្នាំ
+  dir: S
+  band: 3
+  spk: f
+  note: សួរថា {Who is it for?} ក៏បានដែរ
+  reply: No, it's for my son | អត់ទេ ទិញឲ្យកូនប្រុស
+  reply_by: them
+  scene: ភ្ញៀវសុំទិញថ្នាំផ្តាសាយ តែមើលទៅគាត់អត់ឈឺទេ។ អ្នកចង់ដឹងថាអ្នកណាលេប។
+  find: medicine, who is it for, ថ្នាំ, ឲ្យអ្នកណា
+  since: 2026-12
+
+- id: en-shop-allergic-to-medicine
+  heading: នៅហាងលក់ថ្នាំ
+  en: Are you allergic to any medicine?
+  km: មានទាស់ថ្នាំអីទេ?
+  ctx: 💊 មុនឲ្យថ្នាំ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: allergic to = ទាស់ | not = អត់ទាស់ទេ
+  chunks: Are you | allergic to | any medicine?
+  note: សង្កត់សំឡេងត្រង់កណ្តាលពាក្យ {allergic}
+  reply: No, I'm not | អត់ទេ
+  reply_by: them
+  scene: អ្នកហៀបឲ្យថ្នាំទៅភ្ញៀវ តែខ្លាចគាត់លេបហើយឡើងកន្ទួល។
+  find: allergy, អាឡែស៊ី, ប្រតិកម្មថ្នាំ
+  since: 2026-12
+
+- id: en-shop-one-twice-a-day
+  heading: នៅហាងលក់ថ្នាំ
+  en: Take one, twice a day
+  km: លេបម្តងមួយគ្រាប់ មួយថ្ងៃពីរដង
+  ctx: 💊 ប្រាប់របៀបប្រើ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: take = លេប | one = មួយគ្រាប់ | a = ក្នុងមួយ
+  note: បីដង គឺ {three times a day}។ ភ្ញៀវអាចសួរថា {How often should I take it?}
+  scene: ថ្នាំនេះត្រូវលេបព្រឹកមួយគ្រាប់ ល្ងាចមួយគ្រាប់។ ភ្ញៀវសួរពីរបៀបប្រើ។
+  find: pill, tablet, dose, three times a day, ថ្នាំ, ព្រឹកល្ងាច
+  since: 2026-12
+  art: one-morning-one-evening
+
+- id: en-shop-after-meals
+  heading: នៅហាងលក់ថ្នាំ
+  en: Take it after meals
+  km: ញ៉ាំបាយហើយ ចាំលេប
+  ctx: 💊 ប្រាប់របៀបប្រើ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: take it = លេប | meals = បាយ
+  note: លេបថ្នាំ អង់គ្លេសថា {take medicine} មិនមែន {eat} ឬ {drink} ទេ
+  scene: ថ្នាំនេះ បើលេបពេលពោះទទេ អាចឈឺពោះ។ អ្នកប្រាប់ភ្ញៀវពីរបៀបប្រើ។
+  find: medicine, food, before meals, ថ្នាំ, ក្រោយបាយ, មុនបាយ
+  since: 2026-12
+
+- id: en-shop-only-one-left
+  heading: រើសឥវ៉ាន់
+  en: There's only one left
+  km: នៅសល់តែមួយទេ
+  ctx: 🛍️ ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{left} នៅទីនេះមានន័យថា នៅសល់ មិនមែន ឆ្វេង ទេ"
+  scene: ភ្ញៀវកាន់កាបូបមួយ តែស្ទាក់ស្ទើរ។ ក្នុងឃ្លាំងអត់មានបែបហ្នឹងទៀតទេ។
+  find: last one, almost sold out, ជិតអស់, ចុងក្រោយ
+  since: 2026-12
+
+- id: en-shop-these-just-came-in
+  heading: រើសឥវ៉ាន់
+  en: These just came in
+  km: ទាំងនេះទើបចូលថ្មីណា
+  gloss: these = ទាំងនេះ | just = ទើប | came in = ចូលមក
+  ctx: 🛍️ ភ្ញៀវចាស់មកវិញ
+  dir: S
+  band: 3
+  spk: f
+  note: "{came in} នៅទីនេះ គឺឥវ៉ាន់មកដល់ហាង មិនមែនមនុស្សដើរចូលទេ"
+  scene: ភ្ញៀវថាអាវក្នុងហាងនេះឃើញអស់ហើយ។ ព្រឹកមិញ អ្នកទើបបើកអាវមួយកេស ព្យួរលើរ៉ាវ។
+  find: new, new arrival, latest, fashion, ឥវ៉ាន់ថ្មី, ម៉ូដថ្មី, មកថ្មី
+  since: 2026-12
+
+- id: en-shop-prices-are-fixed
+  heading: តថ្លៃ
+  en: Sorry, the prices are fixed
+  km: សុំទោស នៅនេះអត់តថ្លៃទេ
+  ctx: 🛍️ ហាងមានបិទតម្លៃ
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង t ស្រាលៗខាងចុង {fixed}
+  scene: ឥវ៉ាន់ក្នុងហាងអ្នកបិទតម្លៃទាំងអស់ តែភ្ញៀវនៅតែសុំចុះ។
+  also: [en-best-price, en-shop-final-price]
+  find: fixed price, no bargaining, no discount, ចុះថ្លៃ, តម្លៃ
+  since: 2026-12
+
+- id: en-shop-made-in-cambodia
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: It's made in Cambodia
+  km: ធ្វើនៅស្រុកខ្មែរ
+  ctx: 🧣 និយាយពីឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: ភ្ញៀវអាចសួរថា {Where's it made?} គឺធ្វើនៅប្រទេសណា
+  scene: ភ្ញៀវកាន់ក្រមាមួយ ហើយសួរថាវាមកពីប្រទេសចិនមែនទេ។ ក្រមាហ្នឹង គេត្បាញនៅតាកែវ។
+  find: Khmer, local, where is it made, កម្ពុជា, ផលិត
+  since: 2026-12
+
+- id: en-shop-cut-it
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Should I cut it for you?
+  km: ចិតឲ្យទេ?
+  ctx: 🥭 លក់ផ្លែឈើ
+  dir: S
+  band: 3
+  spk: f
+  gloss: cut = ចិត | for = ឲ្យ
+  note: "{cut} នៅទីនេះ គឺចិត ហើយកាត់ជាចំណិតឲ្យ។ កុំភ្លេចសំឡេង t ខាងចុង"
+  scene: ភ្ញៀវទិញស្វាយមួយ ចង់ញ៉ាំឥឡូវហ្នឹង តែគាត់អត់មានកាំបិតទេ។
+  find: fruit, peel, slice, mango, ផ្លែឈើ, ស្វាយ, កាត់, ចិតសំបក
+  since: 2026-12
+
+- id: en-shop-exchange
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Can I exchange this?
+  km: សុំដូរអានេះបានទេ?
+  ctx: 🛍️ ភ្ញៀវត្រឡប់មកវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: "{exchange} គឺដូរយកឥវ៉ាន់ផ្សេង។ បើគាត់ថា {refund} គឺចង់បានលុយវិញ"
+  reply: Sure, what's wrong with it? | បាន វាម៉េចដែរ?
+  find: refund, return, change it, ប្តូរ, សងលុយ
+  since: 2026-12
+
+- id: en-shop-pay-when-it-arrives
+  heading: លក់តាមអនឡាញ
+  en: Can I pay when it arrives?
+  km: ឥវ៉ាន់ដល់ ចាំបង់លុយបានទេ?
+  ctx: 💬 អ្នកទិញសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ក៏អាចឮ {cash on delivery} មានន័យដូចគ្នា
+  reply: Yes, cash or QR | បាន លុយសុទ្ធ ឬស្កេនក៏បាន
+  find: cash on delivery, COD, ដឹកដល់, បង់លុយពេលទទួល
+  since: 2026-12
+
+- id: en-shop-hasnt-arrived
+  heading: ដឹកឥវ៉ាន់
+  en: It hasn't arrived yet
+  km: ឥវ៉ាន់អត់ទាន់មកដល់ទេ
+  ctx: 📦 សារពីអ្នកទិញ
+  dir: L
+  band: 3
+  spk: m
+  gloss: yet = នៅឡើយទេ | call = តេទៅ | driver = អ្នកដឹក
+  note: បើដឹងម៉ោង ប្រាប់គាត់ភ្លាម ដូចជា {It will be there by five} គឺយ៉ាងយូរ ម៉ោងប្រាំដល់
+  reply: Sorry, I'll call the driver | សុំទោស ចាំខ្ញុំតេសួរអ្នកដឹក
+  find: late, delivery, order, package, យឺត, ដឹក
+  since: 2026-12
+
+- id: en-shop-make-you-sleepy
+  heading: នៅហាងលក់ថ្នាំ
+  en: It can make you sleepy
+  km: លេបហើយ អាចងងុយគេង
+  ctx: 💊 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: អាចថែមថា {Please don't drive} បើគាត់បើកឡាន ឬជិះម៉ូតូ
+  scene: ភ្ញៀវទិញថ្នាំផ្តាសាយ ហើយគាត់ជិះម៉ូតូមក។ ថ្នាំនេះ លេបទៅភ្នែកធ្ងន់ណាស់។
+  find: medicine, drowsy, tired, ថ្នាំ, ងងុយដេក
+  since: 2026-12
+
+- id: en-shop-pregnant-is-this-safe
+  heading: នៅហាងលក់ថ្នាំ
+  en: I'm pregnant. Is this safe?
+  km: ខ្ញុំមានផ្ទៃពោះ ប្រើថ្នាំនេះបានទេ?
+  ctx: 💊 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  gloss: first = សិន
+  note: ទោះគិតថាបាន ក៏កុំឆ្លើយ {Yes}។ ថ្នាំធម្មតាខ្លះ អាចប៉ះពាល់កូនក្នុងពោះ។ ប្រាប់គាត់ឲ្យសួរពេទ្យ
+  reply: Please ask a doctor first | សួរពេទ្យសិនណា
+  find: pregnancy, baby, medicine, doctor, ពោះធំ, គភ៌
+  since: 2026-12
+
+- id: en-shop-what-looking-for
+  heading: ទទួលភ្ញៀវ
+  en: What are you looking for?
+  km: រកអីដែរ?
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{Can I help you?} ស្តាប់ទៅគួរសមជាង បើភ្ញៀវទើបចូលមក"
+  reply: Just a T-shirt | រកអាវយឺតមួយ
+  reply_by: them
+  find: search, need, want to buy, រកទិញ, ចង់បានអី, ត្រូវការអី
+  since: 2026-12
+
+- id: en-shop-feel-free-to-look
+  heading: ទទួលភ្ញៀវ
+  en: Feel free to look around
+  km: អញ្ជើញមើលតាមសប្បាយណា
+  ctx: 🛍️ ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: ជនបរទេសច្រើនខ្លាចគេបង្ខំឲ្យទិញ។ ឮឃ្លានេះ គេហ៊ានឈរមើលយូរជាង
+  scene: ភ្ញៀវម្នាក់ឈរមើលពីចម្ងាយ អត់ហ៊ានចូលជិត។ អ្នកចង់ឲ្យគាត់ស្រួលចិត្ត។
+  also: [en-shop-take-a-look, en-take-your-time]
+  chunks: Feel free to | look around
+  find: browse, welcome, take your time, មើលលេង, ចូលមើល, អត់ទិញក៏បាន
+  since: 2026-12
+
+- id: en-shop-what-sizes
+  heading: សាយ និងពណ៌
+  en: What sizes do you have?
+  km: មានសាយអីខ្លះ?
+  gloss: to = ដល់
+  ctx: 👕 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: អក្សរ S, M, L លើស្លាក អានថា {small}, {medium}, {large}
+  reply: Small to extra large | មានពី S ដល់ XL
+  find: small, medium, large, S M L XL, ខ្នាត, លេខ, ធំតូច, ទំហំ, សាយ
+  since: 2026-12
+
+- id: en-how-does-it-look
+  heading: សាយ និងពណ៌
+  topic: everyone
+  en: How does it look?
+  km: មើលទៅម៉េចដែរ?
+  gloss: great = ស្អាតណាស់
+  ctx: 👕 កំពុងសាកអាវ
+  dir: LS
+  band: 2
+  art: look-good-in-this
+  spk: f
+  reply: It looks great! | ស្អាតណាស់!
+  scene: អ្នកសាកអាវថ្មី ហើយងាកមកបង្ហាញមិត្ត។
+  also: [en-look-ok-on-me]
+  find: look good, clothes, opinion, try on, ស្អាតអត់, សមអត់, ពាក់សម
+  since: 2026-12
+
+- id: en-shop-have-a-mirror
+  heading: សាយ និងពណ៌
+  en: Do you have a mirror?
+  km: មានកញ្ចក់អត់?
+  ctx: 👒 ភ្ញៀវកំពុងសាក
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, right here | បាទ/ចាស មាន នៅនេះ
+  find: look in the mirror, try on, កញ្ចក់ឆ្លុះ, ឆ្លុះមើល, សាកពាក់
+  since: 2026-12
+
+- id: en-it-doesnt-fit
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  topic: everyone
+  en: It doesn't fit
+  km: ពាក់អត់ល្មមទេ
+  gloss: for = ឲ្យ | fit = ល្មម
+  ctx: 👕 ទិញទៅហើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ពាក្យនេះប្រើទាំងពេលធំពេក ទាំងពេលតូចពេក
+  reply: I'll exchange it for you | ចាំខ្ញុំដូរឲ្យ
+  reply_by: them
+  scene: អ្នកសាកអាវដែលទិញតាមអនឡាញ ស្មាតឹង តែដៃវែងពេក។ អ្នកឆាតទៅអ្នកលក់។
+  find: too big, too small, too tight, wrong size, តឹង, រលុង, ខុសសាយ, អត់ត្រូវសាយ
+  since: 2026-12
+
+- id: en-shop-the-one-up-there
+  heading: រើសឥវ៉ាន់
+  en: Can I see the one up there?
+  km: សុំមើលអាខាងលើនោះបានទេ?
+  gloss: the one = អា
+  ctx: 👜 ភ្ញៀវចង្អុល
+  dir: L
+  band: 2
+  spk: m
+  reply: This one? | មួយនេះមែនទេ?
+  find: top shelf, show me, high, ខាងលើ, ធ្នើរ, យកមកមើល
+  since: 2026-12
+
+- id: en-shop-the-one-next-to-it
+  heading: រើសឥវ៉ាន់
+  en: No, the one next to it
+  km: អត់ទេ អាមួយនៅជាប់ហ្នឹង
+  gloss: the one = អាមួយ | it = អាហ្នឹង
+  ctx: 👜 អ្នកយកឥវ៉ាន់ឲ្យមើល
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចប្រាប់ច្បាស់ជាងនេះថា {on the left} (ខាងឆ្វេង) ឬ {on the right} (ខាងស្តាំ)
+  find: beside, left, right, not that one, ក្បែរ, ខាងឆ្វេង, ខាងស្តាំ, អត់មែនអានោះ
+  since: 2026-12
+
+- id: en-shop-how-about-12
+  heading: តថ្លៃ
+  en: How about $12?
+  km: ដប់ពីរដុល្លារ ម៉េចដែរ?
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{Deal!} មានន័យថាព្រមតម្លៃហ្នឹងហើយ លែងតទៀត"
+  reply: OK, deal! | អូខេ បាន!
+  scene: កាបូប 15 ដុល្លារ ភ្ញៀវតថ្លៃមក 10 ដុល្លារ។ អ្នកចុះឲ្យបាន 3 ដុល្លារ។
+  also: [en-shop-discount, en-shop-too-low]
+  find: bargain, offer, price, twelve, តថ្លៃ, ចុះថ្លៃ, តម្លៃ
+  since: 2026-12
+
+- id: en-shop-how-much-for-everything
+  heading: តថ្លៃ
+  en: How much for everything?
+  km: គិតទាំងអស់ប៉ុន្មាន?
+  ctx: 🛍️ ភ្ញៀវរើសបានច្រើនមុខ
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវសួរបែបនេះ ច្រើនតែសង្ឃឹមថាអ្នកចុះថ្លៃឲ្យបន្តិច ព្រោះគេទិញច្រើន
+  reply: $25 for everything | ទាំងអស់ម្ភៃប្រាំដុល្លារ
+  find: total, all together, altogether, សរុប, គិតលុយ, ទាំងអស់គ្នា
+  since: 2026-12
+
+- id: en-shop-three-for-10
+  heading: តថ្លៃ
+  en: They're three for $10
+  km: យកបី ដប់ដុល្លារ
+  gloss: They're = វា | for = តម្លៃ
+  ctx: 👕 ប្រាប់តម្លៃ
+  dir: S
+  band: 2
+  spk: f
+  note: ចំនួនមុន លុយក្រោយ។ យកពីរ ប្រាំដុល្លារ គឺ {two for $5}
+  reply: OK, I'll take three | អូខេ ខ្ញុំយកបី
+  reply_by: them
+  find: deal, special price, discount, promotion, បីដប់ដុល្លារ, តម្លៃពិសេស, បញ្ចុះតម្លៃ
+  since: 2026-12
+
+- id: en-shop-too-low
+  heading: តថ្លៃ
+  en: Sorry, that's too low
+  km: សុំទោស ថោកពេកហើយ
+  gloss: low = ថោក
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: S
+  band: 2
+  spk: f
+  find: bargain, cannot, too cheap, no profit, តថ្លៃ, អត់បាន, ខាត
+  since: 2026-12
+
+- id: en-shop-whats-your-offer
+  heading: តថ្លៃ
+  en: What's your offer?
+  km: ឲ្យប៉ុន្មានដែរ?
+  gloss: What's = អី | offer = តម្លៃដែលឲ្យ
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: S
+  band: 2
+  spk: f
+  note: អ្នកសួរថាភ្ញៀវចង់ទិញតម្លៃប៉ុន្មាន។ កុំច្រឡំនឹង {What's your best price?} ដែលភ្ញៀវសួររកតម្លៃដាច់ពីអ្នក
+  reply: I can pay $10 | ខ្ញុំឲ្យបានដប់ដុល្លារ
+  reply_by: them
+  find: how much will you pay, bargain, name your price, តថ្លៃ, សុំប៉ុន្មាន, ចង់ទិញប៉ុន្មាន
+  since: 2026-12
+
+- id: en-shop-cheaper-over-there
+  heading: តថ្លៃ
+  en: I saw it cheaper over there
+  km: ខ្ញុំឃើញខាងនោះលក់ថោកជាង
+  gloss: cheaper = ថោកជាង | saw = ឃើញ
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវច្រើននិយាយបែបនេះដើម្បីតថ្លៃ។ អត់បាច់ខឹងទេ ប្រាប់គេថារបស់អ្នកល្អត្រង់ណា
+  reply: This one is better quality | មួយនេះគុណភាពល្អជាង
+  find: other shop, compare, bargain, តូបផ្សេង, តថ្លៃ, ថ្លៃជាងគេ
+  since: 2026-12
+
+- id: en-shop-made-of
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: What's it made of?
+  km: ធ្វើពីអីដែរ?
+  ctx: 👜 ភ្ញៀវស្ទាបកាបូប
+  dir: L
+  band: 2
+  spk: f
+  note: ពេលឆ្លើយ ប្តូរតាមរបស់អ្នក៖ {It's silk} (សូត្រ), {It's leather} (ស្បែក), {It's wood} (ឈើ)
+  reply: It's 100% cotton | កប្បាសសុទ្ធ
+  find: material, fabric, cloth, cotton, silk, leather, wood, សាច់ក្រណាត់, ស្បែក, ឈើ
+  since: 2026-12
+
+- id: en-shop-real-silver
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Is it real silver?
+  km: នេះប្រាក់សុទ្ធមែនទេ?
+  gloss: real = សុទ្ធ
+  ctx: 💍 ភ្ញៀវមើលចិញ្ចៀន
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរបែបនេះដែរពី {silk} (សូត្រ) និង {leather} (ស្បែក)។ បើពិតមែន ឆ្លើយថា {Yes, it is}
+  reply: No, it's silver-plated | អត់ទេ គ្រាន់តែជ្រលក់ទឹកប្រាក់
+  find: fake, jewelry, ring, bracelet, genuine, ក្លែងក្លាយ, គ្រឿងអលង្ការ, ចិញ្ចៀន, កងដៃ
+  since: 2026-12
+
+- id: en-shop-elephant-pants
+  heading: រើសឥវ៉ាន់
+  en: Do you have elephant pants?
+  km: មានខោរូបដំរីអត់?
+  ctx: 🐘 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: បើគេរករបស់ផ្សេង គេសួរបែបដដែល ដូចជា {Do you have any magnets?} (មេដែកបិទទូទឹកកក)
+  reply: Yes, what color? | មាន យកពណ៌អី?
+  find: trousers, souvenir, magnet, baggy, ខោដំរី, ខោទេសចរ, មេដែក
+  since: 2026-12
+
+- id: en-shop-one-size-fits-all
+  heading: សាយ និងពណ៌
+  en: One size fits all
+  km: មានតែមួយសាយ អ្នកណាក៏ពាក់បាន
+  gloss: all = គ្រប់គ្នា
+  ctx: 👕 ភ្ញៀវសួររកសាយ
+  dir: S
+  band: 2
+  spk: f
+  note: នៅផ្សារយើងហៅ «ហ្វ្រីសាយ» តែជនបរទេសខ្លះអត់យល់ពាក្យ {free size} ទេ
+  scene: ភ្ញៀវរកមើលអក្សរ S, M, L លើអាវ តែអត់ឃើញ។ អាវហ្នឹងគេធ្វើមកធំប៉ុនគ្នាទាំងអស់។
+  also: [en-shop-try-on]
+  find: free size, only one size, ហ្វ្រីសាយ, សាយតែមួយ, ខ្នាត
+  since: 2026-12
+
+- id: en-shop-usually-a-medium
+  heading: សាយ និងពណ៌
+  en: I'm usually a medium
+  km: ធម្មតាខ្ញុំពាក់សាយ M
+  gloss: large = សាយ L
+  ctx: 👕 ភ្ញៀវរើសអាវ
+  dir: L
+  band: 2
+  spk: m
+  note: សាយនៅអឺរ៉ុប និងអាមេរិកធំជាងនៅស្រុកយើង។ អ្នកពាក់ M នៅស្រុកគេ ច្រើនតែត្រូវយក L ឬ XL នៅនេះ
+  reply: Try a large | សាក L មើល
+  find: my size, M, L, large, សាយខ្ញុំ, ខ្នាត, លេខអាវ
+  since: 2026-12
+
+- id: en-shop-gift-for-my-mom
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: I'm looking for a gift for my mom
+  km: ខ្ញុំរកទិញកាដូឲ្យម៉ាក់ខ្ញុំ
+  gloss: looking for = រកទិញ | for = ឲ្យ
+  ctx: 🎁 ភ្ញៀវប្រាប់
+  dir: L
+  band: 2
+  spk: m
+  reply: How about a scarf? | កន្សែងបង់កម៉េចដែរ?
+  find: present, souvenir, mother, អំណោយ, របស់ផ្ញើ, ទិញផ្ញើ, ម្តាយ
+  since: 2026-12
+
+- id: en-shop-better-quality
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: This one is better quality
+  km: មួយនេះគុណភាពល្អជាង
+  ctx: 👜 ភ្ញៀវប្រៀបធៀបពីរ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: This one is | better quality
+  find: good quality, stronger, lasts longer, ធន់, ល្អជាង, សាច់ល្អ
+  since: 2026-12
+
+- id: en-shop-one-size-up
+  heading: សាយ និងពណ៌
+  en: Try one size up
+  km: សាកធំជាងនេះមួយសាយទៅ
+  ctx: 👕 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ផ្ទុយមកវិញ បើធំពេក និយាយថា {Try one size down}
+  find: bigger, larger, smaller, one size down, ធំជាង, តូចជាង, ប្តូរសាយ
+  since: 2026-12
+
+- id: en-shop-it-stretches
+  heading: សាយ និងពណ៌
+  en: It stretches
+  km: សាច់វាយឺតណា
+  ctx: 👖 ភ្ញៀវខ្លាចតូចពេក
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេងចុង៖ {stretches} មានសំឡេង {is} នៅខាងចុង
+  find: elastic, stretchy, tight, យឺត, កៅស៊ូ, តឹង, ខោយឺត
+  since: 2026-12
+
+- id: en-shop-try-over-your-shirt
+  heading: សាយ និងពណ៌
+  en: Try it on over your shirt
+  km: សាកពាក់ពីលើអាវហ្នឹងទៅ
+  ctx: 👕 អត់មានបន្ទប់សាកទេ
+  dir: S
+  band: 3
+  spk: f
+  chunks: Try it on | over your shirt
+  find: no fitting room, changing room, try on, សាកអាវ, បន្ទប់សាក, ពាក់ពីលើ
+  since: 2026-12
+
+- id: en-shop-cant-try-this-on
+  heading: សាយ និងពណ៌
+  en: Sorry, you can't try this one on
+  km: សុំទោស មួយនេះសាកពាក់អត់បានទេ
+  ctx: 🛍️ ភ្ញៀវកាន់អាវស
+  dir: S
+  band: 3
+  spk: f
+  gloss: try = សាក | on = ពាក់
+  note: ប្រាប់មូលហេតុផង គេអត់អន់ចិត្តទេ៖ {It's white, so it gets dirty easily}
+  scene: ភ្ញៀវកាន់អាវសស្តើងមួយ ដើរទៅបន្ទប់ប្តូរខោអាវ។ អាវហ្នឹងងាយប្រឡាក់ណាស់ ម្ចាស់ហាងហាម។
+  chunks: Sorry, | you can't | try this one on
+  find: no trying on, fitting room, underwear, white shirt, ហាមសាក, អត់ឲ្យសាក, ខោក្នុង, ប្រឡាក់
+  since: 2026-12
+
+- id: en-shop-cheaper-if-buy-more
+  heading: តថ្លៃ
+  en: It's cheaper if you buy more
+  km: ទិញច្រើន បានថោកជាង
+  gloss: cheaper = ថោកជាង | more = ច្រើនជាង
+  ctx: 🛍️ ភ្ញៀវសុំចុះថ្លៃ
+  dir: LS
+  band: 3
+  spk: f
+  find: discount, bulk, wholesale, លក់ដុំ, បោះដុំ, ចុះថ្លៃ
+  since: 2026-12
+
+- id: en-shop-mix-and-match
+  heading: តថ្លៃ
+  en: Can I mix and match?
+  km: រើសលាយគ្នាបានទេ?
+  gloss: any = ណាក៏បាន
+  ctx: 👕 ទិញបីតម្លៃពិសេស
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវចង់យកពណ៌ ឬសាយខុសៗគ្នា តែតម្លៃដដែល
+  reply: Yes, any color you like | បាន ពណ៌ណាក៏បាន
+  find: different colors, different sizes, assorted, ពណ៌ផ្សេងគ្នា, លាយពណ៌, ខុសគ្នា
+  since: 2026-12
+
+- id: en-shop-just-for-you
+  heading: តថ្លៃ
+  en: OK, just for you
+  km: អូខេ តម្លៃហ្នឹងឲ្យតែអ្នកទេណា
+  gloss: just = តែ
+  ctx: 😄 ចុងបញ្ចប់នៃការតថ្លៃ
+  dir: S
+  band: 3
+  spk: f
+  find: special price, deal, bargain, តម្លៃពិសេស, តថ្លៃ, ចុះឲ្យ
+  since: 2026-12
+
+- id: en-shop-what-i-paid
+  heading: តថ្លៃ
+  en: That's what I paid for it
+  km: ហ្នឹងថ្លៃដើមហើយ
+  gloss: what = តម្លៃដែល | for = ទិញ
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: S
+  band: 3
+  spk: f
+  scene: ភ្ញៀវសុំទិញអាវ 6 ដុល្លារ។ អ្នកទិញចូលក៏ 6 ដុល្លារ អត់ចំណេញមួយរៀល។
+  also: [en-shop-too-low, en-shop-final-price, en-best-price]
+  chunks: That's what | I paid for it
+  find: cost, no profit, lose money, ដើម, ចំណេញ, ខាត, ថ្លៃទិញចូល
+  since: 2026-12
+
+- id: en-shop-only-have-10-left
+  heading: តថ្លៃ
+  en: I only have $10 left
+  km: ខ្ញុំនៅសល់តែដប់ដុល្លារទេ
+  gloss: left = នៅសល់ | fine = បាន
+  ctx: 🛍️ កំពុងតថ្លៃ
+  dir: L
+  band: 3
+  spk: m
+  reply: OK, $10 is fine | អូខេ ដប់ដុល្លារក៏បាន
+  find: not enough money, bargain, last money, អស់លុយ, លុយអត់គ្រប់, នៅសល់
+  since: 2026-12
+
+- id: en-shop-throw-in-a-magnet
+  heading: តថ្លៃ
+  en: Can you throw in a magnet?
+  km: ថែមមេដែកបិទទូទឹកកកឲ្យមួយបានទេ?
+  gloss: throw in = ថែមឲ្យ
+  ctx: 🛍️ ភ្ញៀវទិញច្រើន
+  dir: L
+  band: 3
+  spk: m
+  note: ត្រង់នេះ {throw in} មិនមែនបោះចូលទេ គឺថែមឲ្យ អត់គិតលុយ
+  reply: Sure, pick one | បាន រើសយកមួយទៅ
+  find: free, extra, bonus, gift, souvenir, ថែម, ឲ្យទទេ, អត់គិតលុយ
+  since: 2026-12
+
+- id: en-shop-machine-made
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: This one is machine-made
+  km: មួយនេះម៉ាស៊ីនធ្វើ
+  ctx: 🧣 ភ្ញៀវប្រៀបធៀបពីរ
+  dir: S
+  band: 4
+  spk: f
+  note: ផ្ទុយពី {handmade} ដែលធ្វើដោយដៃ
+  scene: ភ្ញៀវសួរថាម៉េចក្រមា 4 ដុល្លារនេះថោកម្ល៉េះ។ ក្រមា 12 ដុល្លារ គេត្បាញដោយដៃ។
+  find: handmade, factory, cheaper, ធ្វើដោយដៃ, រោងចក្រ, ត្បាញ
+  since: 2026-12
+
+- id: en-shop-did-you-make-this
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Did you make this yourself?
+  km: នេះអ្នកធ្វើខ្លួនឯងមែនទេ?
+  gloss: sister did = បងស្រីធ្វើ
+  ctx: 🧵 ភ្ញៀវសរសើរកាបូប
+  dir: L
+  band: 3
+  spk: f
+  note: "{sister} ប្រើបានទាំងបងស្រី ទាំងប្អូនស្រី។ ប្តូរតាមអ្នកធ្វើ៖ {my mom} (ម៉ាក់ខ្ញុំ), {my husband} (ប្តីខ្ញុំ)"
+  reply: No, my sister did | អត់ទេ បងស្រីខ្ញុំធ្វើ
+  find: handmade, homemade, who made it, ធ្វើដោយដៃ, អ្នកណាធ្វើ, ត្បាញ, ដេរ
+  since: 2026-12
+
+- id: en-shop-washing-machine
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Can I put it in the washing machine?
+  km: បោកម៉ាស៊ីនបានទេ?
+  ctx: 🧣 ភ្ញៀវសួរមុនទិញ
+  dir: L
+  band: 3
+  spk: f
+  note: បើអត់បានទេ ប្រាប់គេថា {No, wash it by hand} គឺបោកដៃ
+  reply: Yes, in cold water | បាន តែប្រើទឹកត្រជាក់
+  find: wash, laundry, hand wash, cold water, បោកខោអាវ, បោកដៃ, ទឹកត្រជាក់
+  since: 2026-12
+
+- id: en-shop-will-it-shrink
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Will it shrink?
+  km: បោកហើយ រួញតូចអត់?
+  ctx: 👕 ភ្ញៀវសួរមុនទិញ
+  dir: L
+  band: 3
+  spk: m
+  reply: A little. Take a bigger size | រួញបន្តិច យកសាយធំជាងនេះទៅ
+  find: get smaller, wash, cotton, រួញ, តូចជាងមុន, បោកខោអាវ
+  since: 2026-12
+
+- id: en-shop-man-or-woman
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: For a man or a woman?
+  km: ទិញឲ្យប្រុស ឬស្រី?
+  gloss: For = ឲ្យ
+  ctx: 🎁 ជួយភ្ញៀវរើស
+  dir: S
+  band: 3
+  spk: f
+  reply: For my dad | ឲ្យប៉ាខ្ញុំ
+  reply_by: them
+  scene: ភ្ញៀវឲ្យជួយរើសអាវធ្វើកាដូ តែអត់ប្រាប់ថាជូនអ្នកណា។ អាវអ្នកមានពីរបែប។
+  find: gift, present, who is it for, men, women, មនុស្សប្រុស, មនុស្សស្រី, កាដូ, ជូនអ្នកណា
+  since: 2026-12
+
+- id: en-shop-take-off-price-tag
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Can you take off the price tag?
+  km: ដោះស្លាកតម្លៃចេញឲ្យផងបានទេ?
+  ctx: 🏷️ ភ្ញៀវបង់លុយហើយ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure. Is it a gift? | បាន ទិញជូនគេមែនទេ?
+  find: label, sticker, remove, gift, ស្លាក, កាត់ស្លាក, តម្លៃ, កាដូ
+  since: 2026-12
+
+- id: en-shop-how-do-you-tie-it
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: How do you tie it?
+  km: គេចងម៉េចដែរ?
+  gloss: do you = គេ
+  ctx: 🧣 ភ្ញៀវកាន់ក្រមា
+  dir: L
+  band: 4
+  spk: f
+  note: ត្រង់នេះ {you} មិនមែនសួរតែពីអ្នកទេ គឺសួរថាជាធម្មតាគេធ្វើម៉េច
+  reply: Let me show you | ចាំខ្ញុំបង្ហាញ
+  find: krama, scarf, wear, knot, ក្រមា, បង់ក, របៀបចង, កន្សែង
+  since: 2026-12
+
+- id: en-what-does-it-say
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  topic: everyone
+  en: What does it say?
+  km: វាសរសេរថាម៉េច?
+  gloss: say = សរសេរ | says = សរសេរថា
+  ctx: 👕 លើអាវមានអក្សរខ្មែរ
+  dir: L
+  band: 3
+  spk: m
+  note: ត្រង់នេះ {say} មិនមែននិយាយទេ គឺអក្សរហ្នឹងសរសេរថាម៉េច។ គេសួរបែបនេះពីផ្លាក និងម៉ឺនុយដែរ
+  reply: It says "Cambodia" | វាសរសេរថា «កម្ពុជា»
+  find: read, sign, Khmer letters, written, អាន, អក្សរ, ផ្លាក, ម៉ឺនុយ
+  since: 2026-12
+
+- id: en-shop-no-room-in-suitcase
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: There's no room in my suitcase
+  km: វ៉ាលីខ្ញុំអត់សល់កន្លែងទេ
+  gloss: room = កន្លែងទំនេរ | light = ស្រាល | easy to = ងាយ
+  ctx: 🧳 ភ្ញៀវស្ទាក់ស្ទើរ
+  dir: L
+  band: 4
+  spk: f
+  note: ត្រង់នេះ {room} គឺកន្លែងទំនេរ មិនមែនបន្ទប់ទេ
+  reply: It's light and easy to carry | វាស្រាល ងាយយកទៅ
+  find: luggage, bag, full, heavy, space, ពេញ, កាបូប, ឥវ៉ាន់ច្រើន, អីវ៉ាន់
+  since: 2026-12
+
+- id: en-shop-ship-to-germany
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Can you ship this to Germany?
+  km: ផ្ញើអានេះទៅអាល្លឺម៉ង់បានទេ?
+  ctx: 📦 ភ្ញៀវទិញរបស់ធំ
+  dir: L
+  band: 4
+  spk: m
+  note: ទោះផ្ញើតាមយន្តហោះ ក៏គេប្រើ {ship} ដែរ មិនមែនតែតាមកប៉ាល់ទេ
+  reply: No, but the post office can | អត់បានទេ តែប៉ុស្តិ៍ប្រៃសណីយ៍ផ្ញើបាន
+  find: send, mail, post, abroad, delivery, ផ្ញើឥវ៉ាន់, ក្រៅប្រទេស, អឺរ៉ុប, អាមេរិក
+  since: 2026-12
+
+- id: en-shop-see-that-necklace
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: Can I see that necklace?
+  km: សុំមើលខ្សែកមួយនោះបានទេ?
+  ctx: 📿 ភ្ញៀវចង្អុលក្នុងទូកញ្ចក់
+  dir: L
+  band: 3
+  spk: f
+  gloss: try it on = សាកពាក់
+  note: ដូរពាក្យបាន៖ {ring} ចិញ្ចៀន {bracelet} កងដៃ {earrings} ក្រវិល
+  reply: Sure. Do you want to try it on? | បាន ចង់សាកពាក់ទេ?
+  find: jewelry, silver, gold, ring, bracelet, ខ្សែក, ចិញ្ចៀន, គ្រឿងអលង្ការ
+  since: 2026-12
+
+- id: en-shop-one-piece-of-wood
+  heading: កាដូ និងវត្ថុអនុស្សាវរីយ៍
+  en: It's made from one piece of wood
+  km: ធ្វើពីឈើមួយដុំទាំងមូល
+  ctx: 🐘 ភ្ញៀវមើលរូបចម្លាក់
+  dir: S
+  band: 3
+  spk: m
+  gloss: made from = ធ្វើពី
+  scene: ភ្ញៀវលើករូបដំរីមួយមកមើល ហើយក្រឡាប់រកស្នាមតភ្ជាប់ តែអត់ឃើញសោះ។
+  find: carving, wooden, handmade, statue, ឈើ, ចម្លាក់, ឆ្លាក់, រូបដំរី
+  since: 2026-12
+
+- id: en-shop-hold-it-for-me
+  heading: រើសឥវ៉ាន់
+  en: Can you hold it for me?
+  km: ទុកឲ្យខ្ញុំសិនបានទេ?
+  gloss: hold = ទុក | for = ឲ្យ
+  ctx: 🛍️ ភ្ញៀវអត់ទាន់បង់លុយ
+  dir: L
+  band: 3
+  spk: f
+  note: ត្រង់នេះ {hold} គឺទុក កុំទាន់លក់ឲ្យគេផ្សេង មិនមែនកាន់ទេ
+  reply: Yes, until tomorrow | បាន ទុកដល់ស្អែក
+  find: keep, reserve, save, come back, ទុកសិន, កក់, កុំទាន់លក់
+  since: 2026-12
+
+- id: en-shop-get-one-from-my-friend
+  heading: រើសឥវ៉ាន់
+  en: I'll get one from my friend
+  km: ចាំខ្ញុំទៅយកពីតូបគ្នាខ្ញុំឲ្យ
+  gloss: get = ទៅយក
+  ctx: 🛍️ តូបអ្នកអស់សាយហ្នឹង
+  dir: S
+  band: 3
+  spk: f
+  reply: OK, I'll wait | អូខេ ខ្ញុំចាំ
+  reply_by: them
+  scene: ភ្ញៀវចង់បានអាវសាយ XL តែតូបអ្នកអស់ហើយ។ មិត្តអ្នកលក់អាវដូចគ្នានៅជួរក្រោយ គាត់នៅមាន។
+  also: [en-shop-sold-out, en-wait-a-moment, en-be-right-back]
+  find: out of stock, another stall, wait, តូបផ្សេង, អស់ពីតូប, មិត្ត
+  since: 2026-12
+
+- id: en-shop-in-the-next-row
+  heading: រើសឥវ៉ាន់
+  en: It's in the next row
+  km: នៅជួរបន្ទាប់
+  gloss: It's = វានៅ
+  ctx: 🧭 ប្រាប់ផ្លូវក្នុងផ្សារ
+  dir: LS
+  band: 3
+  spk: m
+  note: ឆ្ងាយជាងនេះមួយជួរ និយាយថា {It's two rows over} គឺជួរទីពីររាប់ពីនេះទៅ
+  find: where, aisle, market, stall, direction, ជួរក្រោយ, តូប, ផ្លូវក្នុងផ្សារ, រកមើល
+  since: 2026-12
+
+- id: en-careful-its-fragile
+  heading: រើសឥវ៉ាន់
+  topic: everyone
+  en: Careful, it's fragile
+  km: ប្រយ័ត្ន វាងាយបែក
+  ctx: 🏺 ក្មេងកាន់ចានដី
+  dir: LS
+  band: 3
+  spk: f
+  note: កេសឥវ៉ាន់ដែលមានរបស់ងាយបែក គេសរសេរពាក្យ {fragile} នៅពីលើដែរ
+  scene: ក្មេងម្នាក់លើកចានដីរបស់អ្នក ដោយដៃម្ខាង ហើយគ្រវីលេង។ ម៉ាក់គាត់កំពុងមើលទូរស័ព្ទ។
+  also: [en-be-careful, en-tour-dont-touch, en-partner-dont-touch]
+  find: break, glass, pottery, ceramic, delicate, បែក, កែវ, ផុយ, របស់ងាយបែក
+  since: 2026-12
+
+- id: en-theres-a-hole-here
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  topic: everyone
+  en: There's a hole here
+  km: ត្រង់នេះធ្លុះ
+  gloss: here = ត្រង់នេះ
+  ctx: 👕 កំពុងមើលអាវ
+  dir: LS
+  band: 3
+  spk: f
+  reply: I'll get you a new one | ចាំខ្ញុំយកថ្មីឲ្យ
+  reply_by: them
+  scene: អ្នកលើកអាវដែលចង់ទិញ ឃើញពន្លឺចេញតាមក្រោមក្លៀក។ អ្នកបង្ហាញអ្នកលក់។
+  find: torn, ripped, damaged, broken, រហែក, ដាច់, ខូច, ប្រហោង
+  since: 2026-12
+
+- id: en-shop-if-it-doesnt-fit
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: If it doesn't fit, bring it back
+  km: បើពាក់អត់ល្មម យកមកវិញណា
+  gloss: fit = ល្មម
+  ctx: 👕 ភ្ញៀវទិញឲ្យគេ
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវអាចយល់ថាអ្នកសងលុយវិញ។ បើអ្នកឲ្យតែដូរ ថែមថា {You can exchange it}
+  find: return, exchange, wrong size, ដូរសាយ, ដូរវិញ, ខុសសាយ
+  since: 2026-12
+
+- id: en-shop-no-refunds
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Sorry, no refunds
+  km: សុំទោស អត់សងលុយវិញទេ
+  gloss: no = អត់
+  ctx: 🛍️ ភ្ញៀវយកឥវ៉ាន់មកវិញ
+  dir: S
+  band: 3
+  spk: f
+  note: បើដូរយករបស់ផ្សេងបាន ថែមថា {But you can exchange it}
+  find: money back, return, exchange, សងលុយ, លុយវិញ, ដូរឥវ៉ាន់
+  since: 2026-12
+
+- id: en-shop-already-bought-one
+  heading: ទទួលភ្ញៀវ
+  en: We already bought one
+  km: យើងទិញមួយហើយ
+  ctx: 🛍️ អ្នកអញ្ជើញភ្ញៀវមើលឥវ៉ាន់
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវចង់ប្រាប់ថាអត់យកទេ។ ញញឹម ហើយឆ្លើយថា {No problem!} ទៅបានហើយ
+  find: no thanks, have one, not buying, មានហើយ, អត់យកទេ, បានទិញ
+  since: 2026-12
+
+- id: en-shop-hows-business
+  heading: ទទួលភ្ញៀវ
+  en: How's business?
+  km: រកស៊ីម៉េចដែរ?
+  gloss: business = រកស៊ី | slow = ស្ងាត់
+  ctx: 🛍️ ជាមួយអ្នកស្គាល់គ្នា
+  dir: LS
+  band: 3
+  art: hows-business-q
+  spk: m
+  note: និយាយពីការលក់ដូរ {slow} មានន័យថាស្ងាត់ មិនមែនយឺតទេ។ បើលក់ដាច់ ឆ្លើយថា {It's good, thanks!}
+  reply: A little slow. It's low season | ស្ងាត់បន្តិច ព្រោះរដូវនេះភ្ញៀវតិច
+  scene: អ្នកជួបជនបរទេសដែលបើកហាងកាហ្វេក្បែរផ្សារ។ អ្នកចង់ដឹងថាហាងគាត់មានភ្ញៀវច្រើនអត់។
+  find: selling, customers, busy, slow, low season, លក់ដាច់, រកស៊ី, ស្ងាត់, ភ្ញៀវ
+  since: 2026-12
+
+- id: en-shop-out-of-the-rain
+  heading: ទទួលភ្ញៀវ
+  en: Come in out of the rain
+  km: ចូលមកជ្រកភ្លៀងសិន
+  ctx: 🌧️ ភ្លៀងធ្លាក់ខ្លាំង
+  dir: S
+  band: 3
+  spk: f
+  reply: Oh, thank you! | អូ អរគុណ!
+  reply_by: them
+  scene: ភ្លៀងមកឈូៗ ភ្ញៀវពីរនាក់ឈរទទឹកជោកនៅមុខតូប។ ក្នុងតូបអ្នកនៅមានកន្លែងស្ងួត។
+  also: [en-come-in]
+  find: raining, wet, shelter, come inside, ជ្រកភ្លៀង, ទទឹក, ចូលក្នុង
+  since: 2026-12
+
+- id: en-shop-with-a-customer
+  heading: ទទួលភ្ញៀវ
+  en: Sorry, I'm with a customer right now
+  km: សុំទោស ឥឡូវខ្ញុំជាប់ភ្ញៀវ
+  gloss: with = ជាប់ | right now = ឥឡូវ
+  ctx: 📱 មានគេតេមក
+  dir: S
+  band: 3
+  spk: f
+  note: ថែមទៀតក៏បាន៖ {Can I call you back?}
+  scene: មិត្តបរទេសតេមក ចង់និយាយរឿងយូរ។ អ្នកកំពុងវាស់អាវឲ្យគេម្នាក់។
+  also: [en-phone-cant-talk-now, en-phone-busy]
+  chunks: Sorry, | I'm with a customer | right now
+  find: busy, call back, serving, wait, រវល់, មានភ្ញៀវ, និយាយអត់បាន
+  since: 2026-12
+
+- id: en-shop-first-customer
+  heading: ទទួលភ្ញៀវ
+  en: You're my first customer today
+  km: ថ្ងៃនេះ អ្នកជាភ្ញៀវបើកឆ្នុកឲ្យខ្ញុំ
+  ctx: 🌅 ព្រឹកព្រលឹម នៅតូប
+  dir: S
+  band: 3
+  spk: f
+  note: ជនបរទេសអត់ដឹងថាអ្នកលក់ដូរយើងប្រកាន់រឿងបើកឆ្នុកទេ។ ថែមថា {It brings me good luck!} ទើបគេយល់
+  scene: ភ្ញៀវម្នាក់មករើសអាវពីព្រលឹម។ អ្នកទើបរៀបតូបរួច អត់ទាន់មានអ្នកណាទិញអីទេ។
+  chunks: You're | my first customer | today
+  find: good luck, lucky, morning, open, ម៉ូយបើកឆ្នុក, ភ្ញៀវដំបូង, សំណាង, បើកហាង
+  since: 2026-12
+
+- id: en-minimart-where-shampoo
+  heading: រើសឥវ៉ាន់
+  en: Where can I find shampoo?
+  km: សាប៊ូកក់សក់នៅត្រង់ណា?
+  ctx: 🛒 ភ្ញៀវរកឥវ៉ាន់
+  dir: L
+  band: 2
+  spk: f
+  note: ប្តូរពាក្យបាន៖ {toothpaste} ថ្នាំដុសធ្មេញ, {diapers} ខោទឹកនោមក្មេង, {batteries} ថ្មពិល
+  reply: On the top shelf | នៅធ្នើលើគេ
+  find: toothpaste, diapers, batteries, soap, shelf, ថ្នាំដុសធ្មេញ, ខោទឹកនោម, ថ្មពិល, រក
+  since: 2026-12
+
+- id: en-shop-pair-of-jeans
+  heading: ខោអាវ និងស្បែកជើង
+  en: I'm looking for a pair of jeans
+  km: ខ្ញុំរកខោខូវប៊យ
+  ctx: 👖 ភ្ញៀវចូលហាង
+  dir: L
+  band: 2
+  spk: m
+  gloss: looking for = រក | wear = ស្លៀក
+  note: "ខោ ស្បែកជើង វ៉ែនតា គេរាប់ជា {pair}៖ {a pair of shoes} ស្បែកជើងមួយគូ"
+  reply: What size do you wear? | ស្លៀកសាយអី?
+  find: pants, trousers, denim, clothes, ខោ, ខូវប៊យ, មួយគូ
+  since: 2026-12
+
+- id: en-rental-rent-a-motorbike
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: I'd like to rent a motorbike
+  km: ខ្ញុំចង់ជួលម៉ូតូមួយ
+  ctx: 🛵 ភ្ញៀវចូលហាង
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវខ្លះថា {scooter} គឺម៉ូតូអត់ដាក់លេខ។ {bike} អាចជាកង់ ឬម៉ូតូ សួរបញ្ជាក់សិន
+  reply: For how many days? | ជួលប៉ុន្មានថ្ងៃ?
+  find: moto, scooter, bike, hire, rental, ម៉ូតូជួល, កង់, ស្គូទ័រ
+  since: 2026-12
+
+- id: en-repair-phone-wont-charge
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: everyone
+  en: My phone won't charge
+  km: ទូរស័ព្ទខ្ញុំសាកថ្មអត់ចូល
+  ctx: 📱 ទូរស័ព្ទមានបញ្ហា
+  dir: LS
+  band: 2
+  art: phone-wont-charge
+  spk: f
+  gloss: here = នេះ
+  note: '{won''t} នៅទីនេះមានន័យថា វាអត់ព្រមដើរ។ ដូចគ្នាដែរ {It won''t open} គឺ បើកអត់ចេញ'
+  reply: Here, try my charger | នេះ យកឆ្នាំងសាកខ្ញុំសាកមើល
+  scene: មិត្តរួមការងារបរទេសសួរថាទូរស័ព្ទអ្នកកើតអី។ អ្នកដោតឆ្នាំងសាកមួយយប់ ថ្មនៅតែសូន្យ។
+  find: charger, battery, dead, not charging, broken phone, ឆ្នាំងសាក, អស់ថ្ម, ខូច
+  since: 2026-12
+
+- id: en-minimart-at-the-back-left
+  heading: រើសឥវ៉ាន់
+  en: At the back, on the left
+  km: នៅខាងក្រោយ ខាងឆ្វេងដៃ
+  ctx: 🛒 ប្រាប់កន្លែងឥវ៉ាន់
+  dir: LS
+  band: 2
+  spk: m
+  note: ផ្ទុយមកវិញ៖ {at the front} នៅខាងមុខ, {on the right} ខាងស្តាំ។ ចង់ប្រាប់ថានៅជាប់អី ថា {next to the drinks} គឺជាប់ភេសជ្ជៈ
+  answers: en-minimart-where-shampoo
+  scene: ភ្ញៀវរកទឹកត្រីអត់ឃើញ។ វានៅជាប់ជញ្ជាំងចុងហាង ម្ខាងដៃឆ្វេង។
+  find: where is it, front, right, aisle, next to, ខាងមុខ, ខាងស្តាំ, នៅត្រង់ណា
+  since: 2026-12
+
+- id: en-rental-how-much-per-day
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: How much is it per day?
+  km: មួយថ្ងៃប៉ុន្មាន?
+  ctx: 🛵 ភ្ញៀវចង្អុលម៉ូតូមួយ
+  dir: L
+  band: 2
+  spk: f
+  note: គេច្រើនសួរតទៅទៀតថា {Is it cheaper for a week?} គឺជួលមួយអាទិត្យ បានថោកជាងទេ
+  reply: It's $8 a day | មួយថ្ងៃប្រាំបីដុល្លារ
+  find: price, a day, daily, weekly, rent, តម្លៃ, ជួល, មួយអាទិត្យ
+  since: 2026-12
+
+- id: en-repair-charger-for-this-phone
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: I need a charger for this phone
+  km: ខ្ញុំចង់ទិញឆ្នាំងសាក សម្រាប់ទូរស័ព្ទនេះ
+  ctx: 📱 ភ្ញៀវចូលហាង
+  dir: L
+  band: 2
+  spk: m
+  gloss: work = ប្រើបាន
+  note: ប្តូរពាក្យបាន៖ {a cable} ខ្សែសាក, {a case} ស្រោមទូរស័ព្ទ, {a screen protector} កញ្ចក់ការពារអេក្រង់
+  reply: This one will work | មួយនេះប្រើបាន
+  find: cable, case, screen protector, USB, plug, ខ្សែសាក, ស្រោមទូរស័ព្ទ, កញ្ចក់
+  since: 2026-12
+
+- id: en-pharmacy-how-often
+  heading: នៅហាងលក់ថ្នាំ
+  en: How often do I take it?
+  km: លេបប៉ុន្មានម៉ោងម្តង?
+  ctx: 💊 ភ្ញៀវកាន់ប្រអប់ថ្នាំ
+  dir: L
+  band: 2
+  spk: f
+  gloss: take it = លេប | says = ដាក់ថា
+  note: អានតែអ្វីដែលមានលើប្រអប់ ហើយប្តូរលេខតាមហ្នឹង៖ {every six hours} ប្រាំមួយម៉ោងម្តង, {once a day} មួយថ្ងៃម្តង
+  reply: The box says every eight hours | លើប្រអប់ដាក់ថា ប្រាំបីម៉ោងម្តង
+  find: medicine, pill, dose, hours, once a day, every eight hours, លេបថ្នាំ, មួយថ្ងៃប៉ុន្មានដង
+  since: 2026-12
+
+- id: en-minimart-any-cold-ones
+  heading: រើសឥវ៉ាន់
+  en: Do you have any cold ones?
+  km: មានអាត្រជាក់ៗទេ?
+  ctx: 🥤 ភ្ញៀវកាន់ដបទឹក
+  dir: L
+  band: 2
+  spk: m
+  note: '{ones} និយាយជំនួសឥវ៉ាន់ដែលគាត់កាន់ អត់បាច់ហៅឈ្មោះម្តងទៀតទេ។ ដូច {big ones} អាធំៗ'
+  reply: Yes, in the fridge | មាន នៅក្នុងទូទឹកកក
+  find: cold drink, water, beer, soda, fridge, ice, ទឹកត្រជាក់, ទូទឹកកក, ភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-rental-when-bring-it-back
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: When will you bring it back?
+  km: ថ្ងៃណាយកមកសងវិញ?
+  ctx: 🛵 ភ្ញៀវចង់ជួល
+  dir: S
+  band: 2
+  spk: f
+  note: ភ្ញៀវអាចសួរមុនថា {What time should I bring it back?}។ ឆ្លើយថា {By six, please} គឺយ៉ាងយូរ ម៉ោងប្រាំមួយ
+  reply: Tomorrow evening | ល្ងាចស្អែក
+  reply_by: them
+  scene: ភ្ញៀវរើសម៉ូតូជួលបានហើយ។ តែថ្ងៃសៅរ៍ មានគេកក់ម៉ូតូហ្នឹងទុកហើយ។
+  find: return, how long, rent, moto, ត្រឡប់, ជួល, ម៉ូតូ, ប៉ុន្មានថ្ងៃ
+  since: 2026-12
+
+- id: en-repair-new-screen
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: How much for a new screen?
+  km: ដូរអេក្រង់ថ្មីប៉ុន្មាន?
+  ctx: 📱 ភ្ញៀវហុចទូរស័ព្ទមក
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចថា {My screen is cracked} គឺអេក្រង់ខ្ញុំប្រេះហើយ។ ប្តូរពាក្យបាន៖ {a new battery} ថ្មថ្មី
+  reply: It's $40. It takes an hour | សែសិបដុល្លារ ធ្វើអស់មួយម៉ោង
+  find: cracked, broken screen, battery, replace, repair, បែកអេក្រង់, ប្រេះ, ប្តូរ, ថ្ម
+  since: 2026-12
+
+- id: en-repair-fell-in-water
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: My phone fell in the water
+  km: ទូរស័ព្ទខ្ញុំធ្លាក់ទឹក
+  gloss: fell in = ធ្លាក់ចូល | turn it on = បើកទូរស័ព្ទ | the water = ទឹក
+  ctx: 📱 ភ្ញៀវចូលហាងទាំងប្រញាប់
+  dir: L
+  band: 2
+  spk: f
+  note: ក៏អាចឮ {It got wet} គឺវាត្រូវទឹក
+  reply: Please don't turn it on | សុំកុំបើកទូរស័ព្ទណា
+  find: wet, pool, sea, toilet, dropped, ត្រូវទឹក, សើម, ធ្លាក់ចូលទឹក
+  since: 2026-12
+
+- id: en-repair-dont-turn-it-on
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Please don't turn it on
+  km: សុំកុំបើកទូរស័ព្ទណា
+  gloss: turn it on = បើកទូរស័ព្ទ
+  ctx: 🔧 ទូរស័ព្ទសើមជោក
+  dir: S
+  band: 3
+  spk: m
+  note: "{turn on} គឺបើក {turn off} គឺបិទ កុំច្រឡំ"
+  scene: ទូរស័ព្ទសើមជោក អេក្រង់ខ្មៅ។ ម្ចាស់វាហៀបនឹងចុចសាកមើល ថានៅដើរឬអត់។
+  find: wet phone, off, button, charge, damage, បិទទុក, ត្រូវទឹក, ឆេះ
+  since: 2026-12
+
+- id: en-repair-ready-in-an-hour
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: It'll be ready in an hour
+  km: មួយម៉ោងទៀតរួច
+  ctx: 🔧 ទទួលឥវ៉ាន់ជួសជុល
+  dir: S
+  band: 2
+  after: en-when-will-it-be-ready
+  spk: f
+  gloss: in an hour = មួយម៉ោងទៀត
+  note: 'ឆ្លើយខ្លីៗ {In an hour} ក៏ត្រូវ។ ប្តូរពេលបាន៖ {in twenty minutes}, {in two days}'
+  answers: en-when-will-it-be-ready
+  scene: ភ្ញៀវដូរថ្មទូរស័ព្ទសួរថាត្រូវចាំយូរទេ។ ឥឡូវម៉ោងពីរ អ្នកធ្វើដល់ម៉ោងបីចប់។
+  find: how long, when, finished, repair, ចាំយូរទេ, ជួសជុល, ពេលណារួច
+  since: 2026-12
+
+- id: en-rental-leave-my-passport
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Do I have to leave my passport?
+  km: ត្រូវទុកលិខិតឆ្លងដែនទេ?
+  ctx: 🛵 ភ្ញៀវចង់ជួលម៉ូតូ
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវច្រើនខ្លាចបាត់លិខិតឆ្លងដែន។ ប្រទេសគេខ្លះក៏ប្រាប់កុំឲ្យទុកដែរ ដូច្នេះយកលុយកក់ល្អជាង
+  reply: No, you can leave a deposit | អត់បាច់ទេ កក់លុយក៏បាន
+  find: deposit, ID, cash, rent, moto, ប៉ាស្ព័រ, ប្រាក់កក់, ម៉ូតូ
+  since: 2026-12
+
+- id: en-repair-how-much-data
+  heading: ទូរស័ព្ទ និងជួសជុល
+  en: How much data do you need?
+  km: ត្រូវការអ៊ីនធឺណិតច្រើនប៉ុណ្ណាដែរ?
+  ctx: 📱 ភ្ញៀវទិញស៊ីម
+  dir: S
+  band: 2
+  spk: m
+  note: ភ្ញៀវច្រើនសួរវិញថា {Is it unlimited?} គឺចង់ដឹងថាប្រើបានអស់ចិត្តមែនទេ
+  reply: Enough for two weeks | ល្មមប្រើពីរអាទិត្យ
+  reply_by: them
+  scene: ភ្ញៀវចង់បានស៊ីមសម្រាប់មើលផែនទី និងវីដេអូ។ អ្នកមានកញ្ចប់តូច កញ្ចប់ធំ។
+  find: SIM, internet, GB, gigabytes, unlimited, plan, 4G, 5G, ស៊ីម, កញ្ចប់, ជីកា
+  since: 2026-12
+
+- id: en-repair-set-it-up
+  heading: ទូរស័ព្ទ និងជួសជុល
+  en: Can you set it up for me?
+  km: ជួយដាក់ឲ្យប្រើបានភ្លាមបានទេ?
+  ctx: 📱 ភ្ញៀវទិញស៊ីមរួច
+  dir: L
+  band: 2
+  spk: f
+  gloss: for = ឲ្យ | a minute = មួយភ្លែត
+  note: '{set up} គឺធ្វើម៉េចឲ្យប្រើបានភ្លាម៖ ដាក់ស៊ីម បើកអ៊ីនធឺណិត ដាក់ភាសា'
+  reply: Sure, give me a minute | បាន ចាំខ្ញុំមួយភ្លែតណា
+  find: SIM, install, activate, settings, new phone, ស៊ីម, ដំឡើង, ដាក់ស៊ីម
+  since: 2026-12
+
+- id: en-pharmacy-this-medicine
+  heading: នៅហាងលក់ថ្នាំ
+  en: Do you have this medicine?
+  km: មានថ្នាំនេះទេ?
+  ctx: 💊 ភ្ញៀវបង្ហាញរូប
+  dir: L
+  band: 2
+  spk: m
+  note: ថ្នាំតែមួយមុខ ប្រទេសនីមួយៗដាក់ម៉ាកផ្សេងគ្នា។ មើលឈ្មោះថ្នាំអក្សរតូចក្រោមម៉ាក និងលេខ mg ឲ្យត្រូវគ្នា
+  reply: Yes, but a different brand | មាន តែម៉ាកផ្សេង
+  find: photo, brand, pill, drug, រូបថ្នាំ, ម៉ាក, ឈ្មោះថ្នាំ
+  since: 2026-12
+
+- id: en-rental-flat-tire
+  heading: ជួល និងជួសជុលម៉ូតូ
+  topic: repair
+  en: Can you fix a flat tire?
+  km: បែកកង់ ប៉ះឲ្យបានទេ?
+  ctx: 🔧 ភ្ញៀវរុញម៉ូតូមក
+  dir: L
+  band: 2
+  spk: m
+  note: '{flat tire} គឺបែកកង់ អស់ខ្យល់។ បើគាត់ថា {Can you check the brakes?} គឺឲ្យមើលហ្វ្រាំង'
+  reply: Sure, ten minutes | បាន ដប់នាទីរួច
+  find: puncture, tyre, wheel, repair, moto, brakes, អស់ខ្យល់, កង់ម៉ូតូ, ប៉ះកង់, ហ្វ្រាំង, ផ្ទុះកង់, បែកកង់
+  since: 2026-12
+
+- id: en-repair-motorbike-wont-start
+  heading: ជួល និងជួសជុលម៉ូតូ
+  topic: repair
+  en: My motorbike won't start
+  km: ម៉ូតូខ្ញុំអត់ឆេះទេ
+  gloss: my = ខ្ញុំ | start = ឆេះ
+  ctx: 🔧 ភ្ញៀវរុញម៉ូតូមក
+  dir: L
+  band: 2
+  spk: f
+  note: "{won't start} គឺបញ្ឆេះអត់ឆេះ។ គេក៏អាចថា {It broke down} គឺខូចតាមផ្លូវ"
+  reply: Let me take a look | ចាំខ្ញុំមើលសិន
+  find: motorcycle, scooter, engine, battery, broke down, moto, បញ្ឆេះអត់ឆេះ, ម៉ូតូខូច, ម៉ូតូរលត់, ជាងម៉ូតូ
+  since: 2026-12
+
+- id: en-repair-check-the-brakes
+  heading: ជួល និងជួសជុលម៉ូតូ
+  topic: repair
+  en: Can you check the brakes?
+  km: ជួយមើលហ្វ្រាំងផងបានទេ?
+  gloss: check = មើល | take a look = មើល | the brakes = ហ្វ្រាំង
+  ctx: 🔧 ភ្ញៀវយកម៉ូតូមក
+  dir: L
+  band: 2
+  spk: m
+  note: បើគេថា {The brakes don't work} គឺហ្វ្រាំងអត់ស៊ី កុំទាន់ឲ្យគេជិះទៅវិញ
+  reply: Sure, let me take a look | បាន ចាំខ្ញុំមើលសិន
+  find: brake, motorcycle, moto, stop, safe, ហ្វ្រាំង, ហ្វ្រាំងអត់ស៊ី, ឆែកហ្វ្រាំង, ជាងម៉ូតូ
+  since: 2026-12
+
+- id: en-repair-change-the-oil
+  heading: ជួល និងជួសជុលម៉ូតូ
+  topic: repair
+  en: Can you change the oil?
+  km: ជួយដូរប្រេងម៉ាស៊ីនផងបានទេ?
+  gloss: change = ដូរ | give me = ចាំ | the oil = ប្រេងម៉ាស៊ីន
+  ctx: 🔧 ភ្ញៀវយកម៉ូតូមក
+  dir: L
+  band: 2
+  spk: f
+  note: "{oil} នៅទីនេះគឺប្រេងម៉ាស៊ីន មិនមែនសាំងទេ។ ជនជាតិអាមេរិកហៅសាំងថា {gas}"
+  reply: Sure. Give me twenty minutes | បាន ចាំម្ភៃនាទីណា
+  find: oil change, engine oil, motorcycle, moto, service, ប្តូរប្រេង, ដូរប្រេងម៉ូតូ, ប្រេងម៉ាស៊ីន, ជាងម៉ូតូ
+  since: 2026-12
+  art: oil-change
+
+- id: en-pharmacy-bandages
+  heading: នៅហាងលក់ថ្នាំ
+  en: Do you have any bandages?
+  km: មានបង់បិទរបួសទេ?
+  ctx: 🩹 ស្បែកជើងកាត់ជើងភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: បង់បិទរបួសតូចៗ ជនជាតិអង់គ្លេសហៅថា {plasters} ជនជាតិអាមេរិក និងអូស្ត្រាលីហៅថា {Band-Aids}
+  reply: Big ones or small ones? | យកធំ ឬតូច?
+  find: Band-Aid, plaster, plasters, cut, blister, wound, ប្លាស្ទ័រ, មុតដៃ, ដាច់ស្បែក
+  since: 2026-12
+
+- id: en-rental-drivers-license
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Do you have a driver's license?
+  km: មានប័ណ្ណបើកបរទេ?
+  ctx: 🛵 មុនឲ្យជួល
+  dir: LS
+  band: 3
+  spk: m
+  gloss: only = តែ
+  reply: Yes, but only for cars | មាន តែបើកបានតែឡានទេ
+  reply_by: them
+  find: driving licence, moto, car, permit, police, ប័ណ្ណ, បើកឡាន, ជិះម៉ូតូ
+  since: 2026-12
+
+- id: en-minimart-have-the-receipt
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Do you have the receipt?
+  km: មានវិក្កយបត្រទេ?
+  ctx: 🛍️ ភ្ញៀវយកឥវ៉ាន់មកវិញ
+  dir: LS
+  band: 3
+  spk: f
+  reply: No, I threw it away | អត់ទេ ខ្ញុំបោះចោលបាត់ហើយ
+  reply_by: them
+  scene: ភ្ញៀវយកអំពូលមកដូរ ថាវាអត់ឆេះ។ មុនដូរឲ្យ អ្នកត្រូវមើលក្រដាសដែលហាងឲ្យគាត់ពេលបង់លុយសិន។
+  find: bill, return, refund, exchange, proof, បង្កាន់ដៃ, ប្តូរ, សងលុយ
+  since: 2026-12
+
+- id: en-minimart-expired
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: This is expired
+  km: អានេះផុតកំណត់ហើយ
+  ctx: 🥛 មើលថ្ងៃលើប្រអប់
+  dir: LS
+  band: 3
+  spk: m
+  note: លើប្រអប់ច្រើនសរសេរខ្លីថា EXP។ ភ្ញៀវអាចសួរមុនទិញថា {When does it expire?} គឺប្រើបានដល់ថ្ងៃណា
+  reply: Sorry, here's a new one | សុំទោស នេះអាថ្មី
+  find: expiry date, old, out of date, EXP, best before, ហួសថ្ងៃ, ខូច, ថ្ងៃខែ
+  since: 2026-12
+
+- id: en-rental-automatic-or-manual
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Automatic or manual?
+  km: យកម៉ូតូអូតូ ឬម៉ូតូលេខ?
+  ctx: 🛵 ភ្ញៀវចង់ជួល
+  dir: S
+  band: 3
+  spk: f
+  note: ម៉ូតូដាក់លេខដោយជើង តែអត់មានអំប្រាយ៉ា គេហៅថា {semi-automatic}
+  reply: Automatic, please | យកអូតូ
+  reply_by: them
+  find: gears, scooter, semi-automatic, clutch, moto, លេខ, អំប្រាយ៉ា, ស្គូទ័រ
+  since: 2026-12
+
+- id: en-rental-helmet-too-loose
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: This helmet is too loose
+  km: មួកនេះរលុងពេក
+  ctx: 🛵 ភ្ញៀវសាកពាក់
+  dir: L
+  band: 3
+  spk: m
+  note: '{loose} រលុង ខាងចុងឮ s ស្រាល។ កុំច្រឡំនឹង {lose} បាត់។ ផ្ទុយមកវិញ គឺ {too tight} តឹងពេក'
+  reply: Try this one | សាកមួយនេះមើល
+  find: tight, size, big, small, safety, មួកសុវត្ថិភាព, តឹង, ធំពេក
+  since: 2026-12
+
+- id: en-repair-how-much-add
+  heading: ទូរស័ព្ទ និងជួសជុល
+  en: How much should I add?
+  km: បញ្ចូលលុយប៉ុន្មានដែរ?
+  ctx: 📱 ភ្ញៀវអស់លុយក្នុងស៊ីម
+  dir: S
+  band: 3
+  spk: f
+  gloss: add = បញ្ចូលលុយ
+  note: ភ្ញៀវមកប្រាប់ថា {I ran out of data} គឺអស់អ៊ីនធឺណិតប្រើហើយ ឬថា {Can you top up my phone?} គឺសុំបញ្ចូលលុយទូរស័ព្ទ
+  reply: Five dollars, please | ប្រាំដុល្លារ
+  reply_by: them
+  find: top up, phone credit, balance, data, SIM, កាតទូរស័ព្ទ, ស៊ីម, អស់លុយ
+  since: 2026-12
+
+- id: en-pharmacy-have-a-prescription
+  heading: នៅហាងលក់ថ្នាំ
+  en: Do you have a prescription?
+  km: មានវេជ្ជបញ្ជាពេទ្យទេ?
+  ctx: 💊 ភ្ញៀវសុំទិញថ្នាំ
+  dir: S
+  band: 3
+  spk: f
+  note: '{prescription} គឺក្រដាសដែលពេទ្យសរសេរឈ្មោះថ្នាំឲ្យទៅទិញ'
+  reply: No. Do I need one? | អត់ទេ ត្រូវមានមែនទេ?
+  reply_by: them
+  find: doctor, note, paper, medicine, ក្រដាសពេទ្យ, សំបុត្រពេទ្យ, ថ្នាំ
+  since: 2026-12
+
+- id: en-pharmacy-need-a-prescription
+  heading: នៅហាងលក់ថ្នាំ
+  en: You need a prescription for this
+  km: ថ្នាំនេះ ទាល់តែមានវេជ្ជបញ្ជាពេទ្យ ទើបទិញបាន
+  ctx: 💊 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: ថែម {Sorry} ខាងមុខ ស្តាប់ទៅទន់ជាង។ បើគាត់នៅតែសុំ ប្រាប់ថា {Please see a doctor first}
+  scene: ភ្ញៀវចង់ទិញថ្នាំផ្សះមួយប្រអប់ តែគាត់អត់បានទៅជួបពេទ្យ ហើយអត់មានក្រដាសអីមកទេ។
+  find: doctor, antibiotics, cannot sell, medicine, ថ្នាំផ្សះ, ក្រដាសពេទ្យ, លក់អត់បាន
+  since: 2026-12
+
+- id: en-pharmacy-box-or-strip
+  heading: នៅហាងលក់ថ្នាំ
+  en: One box or one strip?
+  km: យកមួយប្រអប់ ឬមួយបន្ទះ?
+  ctx: 💊 ភ្ញៀវសុំទិញថ្នាំ
+  dir: S
+  band: 3
+  spk: f
+  note: នៅប្រទេសគេ ច្រើនលក់ទាំងប្រអប់ ភ្ញៀវខ្លះអត់ស្គាល់ពាក្យ {strip} ទេ។ លើកបង្ហាញគាត់ផង
+  reply: Just one strip, please | យកតែមួយបន្ទះបានហើយ
+  reply_by: them
+  find: pills, pack, tablets, how many, blister pack, ថ្នាំ, គ្រាប់, បន្ទះថ្នាំ
+  since: 2026-12
+
+- id: en-rental-photos-of-scratches
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Let's take photos of the scratches
+  km: តោះ ថតស្នាមឆ្កូតទុកសិន
+  ctx: 🛵 មុនប្រគល់ម៉ូតូ
+  dir: S
+  band: 3
+  spk: m
+  note: ថតទាំងពីរនាក់ ពេលសងវិញអត់មានរឿងគ្នាទេ។ {scratches} អានពីរព្យាង្គ កុំបាត់សំឡេងខាងចុង
+  scene: ភ្ញៀវជិតយកម៉ូតូជួលទៅ មានឆ្កូតនៅចំហៀង។ អ្នកខ្លាចថ្ងៃក្រោយប្រកែកគ្នាថាអ្នកណាធ្វើ។
+  find: damage, pictures, moto, rent, រូបថត, ឆ្កូត, ខូច, ម៉ូតូ
+  since: 2026-12
+
+- id: en-rental-bring-it-back-full
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Please bring it back full
+  km: ពេលសងវិញ ចាក់សាំងឲ្យពេញផងណា
+  ctx: 🛵 ពេលប្រគល់សោ
+  dir: S
+  band: 3
+  spk: f
+  chunks: Please | bring it back full
+  note: '{full} នៅទីនេះនិយាយពីសាំង។ ភ្ញៀវអាចសួរថា {What kind of gas does it take?} គឺចាក់សាំងអី។ បើសាំងធម្មតា ឆ្លើយថា {Regular}'
+  find: gas, petrol, fuel, full tank, return, ប្រេង, សាំង, ចាក់ប្រេង
+  since: 2026-12
+
+- id: en-minimart-buy-two-get-one
+  heading: តថ្លៃ
+  en: Buy two, get one free
+  km: ទិញពីរ ថែមមួយ
+  ctx: 🏷️ ឥវ៉ាន់កំពុងបញ្ចុះតម្លៃ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: get = បាន
+  note: ប្តូរលេខបាន៖ {Buy five, get one free}។ {get one free} គឺបានមួយទៀត អត់គិតលុយ
+  scene: ភ្ញៀវយកសាប៊ូពីរដុំមកគិតលុយ។ អាទិត្យនេះ គាត់មានសិទ្ធិយកមួយដុំទៀត តែគាត់អត់ដឹង។
+  chunks: Buy two, | get one free
+  find: promotion, sale, discount, free, offer, ប្រូម៉ូសិន, បញ្ចុះតម្លៃ, ឥតគិតថ្លៃ
+  since: 2026-12
+
+- id: en-shop-how-much-apples
+  heading: តថ្លៃ
+  en: How much are these apples?
+  km: ប៉ោមនេះថ្លៃប៉ុន្មាន?
+  ctx: 🍎 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  gloss: are = គឺ | these = នេះ
+  note: ដូរឈ្មោះផ្លែឈើបាន៖ {oranges} ក្រូច {mangoes} ស្វាយ
+  reply: Two dollars a kilo | មួយគីឡូពីរដុល្លារ
+  find: fruit, price, kilo, market, ប៉ោម, ផ្លែឈើ, តម្លៃ
+  since: 2026-12
+
+- id: en-waste-of-money
+  heading: តថ្លៃ
+  topic: everyone
+  en: It's a waste of money
+  km: ខាតលុយទទេៗ
+  ctx: 💸 គេសួរយោបល់អ្នក
+  dir: LS
+  band: 3
+  spk: f
+  gloss: a waste of = ខាតទទេៗ
+  note: "បើខាតពេល ថា {It's a waste of time}"
+  scene: មិត្តបរទេសចង់ទិញស្រោមទូរស័ព្ទទីប្រាំ ទោះស្រោមចាស់នៅល្អ។ គាត់សួរថាអ្នកគិតម៉េច។
+  find: expensive, don't buy, useless, not worth it, ខាត, ចោលលុយ, កុំទិញ
+  since: 2026-12
+
+- id: en-minimart-are-you-in-line
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  topic: everyone
+  en: Are you in line?
+  km: កំពុងតម្រង់ជួរមែនទេ?
+  ctx: 🛒 នៅកន្លែងបង់លុយ
+  cue: 🛒 មានគេឈរមុនអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  note: ជនជាតិអង់គ្លេសថា {Are you in the queue?} ន័យដូចគ្នា
+  reply: No, go ahead | អត់ទេ អញ្ជើញមុនចុះ
+  scene: ជនបរទេសម្នាក់ឈរជិតកន្លែងបង់លុយ មើលទូរស័ព្ទ។ អ្នកចង់បង់លុយ តែខ្លាចកាត់មុខគាត់។
+  find: queue, waiting, cashier, next, ឈរជួរ, រង់ចាំ, គិតលុយ, កាត់ជួរ
+  since: 2026-12
+
+- id: en-minimart-scanned-twice
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: You scanned this one twice
+  km: អាមួយនេះ ស្កេនពីរដងហើយ
+  ctx: 🧾 ភ្ញៀវមើលវិក្កយបត្រ
+  dir: L
+  band: 4
+  spk: m
+  gloss: fix = កែ
+  note: បើគាត់បង់លុយរួចហើយ គាត់អាចថា {You charged me twice} គឺគិតលុយខ្ញុំពីរដង
+  reply: Sorry, let me fix that | សុំទោស ចាំខ្ញុំកែវិញ
+  find: charged twice, mistake, wrong bill, receipt, cashier, គិតលុយខុស, វិក្កយបត្រ, ច្រឡំ
+  since: 2026-12
+
+- id: en-minimart-break-a-fifty
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  topic: everyone
+  en: Can you break a fifty?
+  km: សុំដូរលុយហាសិប យកលុយរាយបានទេ?
+  ctx: 💵 មានតែក្រដាសធំ
+  dir: LS
+  band: 3
+  art: break-big-note
+  spk: m
+  gloss: break = ដូរយកលុយរាយ | a fifty = ក្រដាសហាសិប
+  note: '{break} មិនមែនបំបែកឲ្យខូចទេ គឺដូរក្រដាសធំយកក្រដាសតូចៗ។ ប្តូរលេខបាន៖ {a twenty}, {a hundred}'
+  reply: Sorry, I only have $30 | សុំទោស ខ្ញុំមានតែសាមសិបដុល្លារ
+  scene: អ្នកត្រូវអាប់លុយឲ្យភ្ញៀវ តែមានតែក្រដាសហាសិប។ អ្នករត់ទៅហាងជនបរទេសជាប់គ្នា។
+  find: change, small bills, smaller notes, exchange money, លុយតូច, អាប់លុយ, ប្តូរលុយ
+  since: 2026-12
+
+- id: en-minimart-hot-water-noodles
+  heading: រើសឥវ៉ាន់
+  en: Can I get hot water for these noodles?
+  km: សុំទឹកក្តៅដាក់មីនេះបានទេ?
+  ctx: 🍜 ភ្ញៀវទិញមីកំប៉ុង
+  dir: L
+  band: 3
+  spk: f
+  gloss: for = ដាក់ | these = នេះ
+  reply: Sure, over there | បាន នៅខាងនោះ
+  find: instant noodles, cup noodles, ramen, boiling water, មីកញ្ចប់, មីកំប៉ុង, ទឹកពុះ
+  since: 2026-12
+
+- id: en-shop-is-watermelon-sweet
+  heading: រើសឥវ៉ាន់
+  en: Is this watermelon sweet?
+  km: ឪឡឹកនេះផ្អែមទេ?
+  ctx: 🍉 ភ្ញៀវទិញផ្លែឈើ
+  dir: L
+  band: 3
+  spk: m
+  gloss: try = ភ្លក់ | some = បន្តិច
+  reply: Yes, very sweet. Try some! | បាទ/ចាស ផ្អែមណាស់ ភ្លក់មើល!
+  find: fruit, melon, ripe, taste, ឪឡឹក, ផ្លែឈើ, ទុំ, ភ្លក់
+  since: 2026-12
+
+- id: en-shop-do-you-sell-toothpaste
+  heading: រើសឥវ៉ាន់
+  en: Do you sell toothpaste?
+  km: មានលក់ថ្នាំដុសធ្មេញទេ?
+  ctx: 🏪 ភ្ញៀវចូលមកសួរ
+  dir: L
+  band: 2
+  spk: m
+  gloss: next to = ជាប់
+  reply: Yes, next to the shampoo | មាន នៅជាប់សាប៊ូកក់សក់
+  find: toothbrush, soap, minimart, bathroom, ច្រាសដុសធ្មេញ, ថ្នាំដុសធ្មេញ
+  since: 2026-12
+
+- id: en-minimart-bought-yesterday
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: I bought this yesterday, but it doesn't work
+  km: ខ្ញុំទិញម្សិលមិញ តែវាអត់ដើរទេ
+  ctx: 🛍️ ភ្ញៀវយកឥវ៉ាន់មកវិញ
+  dir: L
+  band: 3
+  spk: m
+  gloss: doesn't work = អត់ដើរ
+  note: '{it doesn''t work} គឺវាខូច ប្រើអត់កើត មិនមែននិយាយពីធ្វើការទេ'
+  reply: Sorry, let me check it | សុំទោស ចាំខ្ញុំមើលសិន
+  find: broken, faulty, return, refund, exchange, ខូច, ដូរ, សងវិញ
+  since: 2026-12
+
+- id: en-repair-warranty
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Does it come with a warranty?
+  km: មានធានាទេ?
+  ctx: 🔌 ភ្ញៀវហៀបបង់លុយ
+  dir: L
+  band: 3
+  spk: f
+  gloss: for = រយៈពេល
+  note: '{come with} គឺមានភ្ជាប់មកជាមួយស្រាប់។ {Does it come with a charger?} គឺសួរថា មានឆ្នាំងសាកមកជាមួយទេ'
+  reply: Yes, for one month | មាន ធានាមួយខែ
+  find: guarantee, charger, new phone, broken, ការធានា, ធានាប៉ុន្មានខែ, ទូរស័ព្ទថ្មី
+  since: 2026-12
+
+- id: en-repair-back-up-photos
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Please back up your photos first
+  km: បេកអាប់រូបទុកសិនណា
+  ctx: 📱 មុនចាប់ផ្តើមជួសជុល
+  dir: S
+  band: 3
+  spk: m
+  gloss: first = សិន
+  note: ភ្ញៀវច្រើនខ្លាចបាត់រូប ហើយសួរថា {Will I lose my photos?}។ {back up} គឺចម្លងទុកកន្លែងផ្សេង ការពារបាត់
+  scene: អ្នកត្រូវលុបអីៗទាំងអស់ក្នុងទូរស័ព្ទភ្ញៀវ។ ក្នុងហ្នឹងមានរូបកូនគាត់រាប់ពាន់សន្លឹក។
+  chunks: Please | back up your photos | first
+  find: backup, save, copy, pictures, lose, data, ចម្លងទុក, បាត់រូប, រក្សាទុក
+  since: 2026-12
+
+- id: en-repair-off-and-on-again
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: everyone
+  en: Turn it off and on again
+  km: បិទសិន ហើយបើកវិញមើល
+  ctx: 📱 ជួយគេមើលម៉ាស៊ីន
+  dir: LS
+  band: 3
+  spk: f
+  gloss: turn it off = បិទវា | and = ហើយ | on again = បើកវិញ
+  note: ចង់ឲ្យស្តាប់ទៅទន់ជាងនេះ ថែម {Try}៖ {Try turning it off and on again}
+  scene: មិត្តបរទេសសួរថាទូរស័ព្ទគាំងធ្វើម៉េច។ អ្នកប្រាប់វិធីងាយជាងគេ មុនយកទៅហាង។
+  also: [en-it-try-restarting]
+  chunks: Turn it off | and on again
+  find: restart, reboot, frozen, stuck, slow, គាំង, រីស្តាត, ឆេះវិញ
+  since: 2026-12
+
+- id: en-repair-cant-fix-it
+  heading: ទូរស័ព្ទ និងជួសជុល
+  topic: repair
+  en: Sorry, I can't fix it
+  km: សុំទោស ជួសជុលអត់កើតទេ
+  ctx: 🔧 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: បញ្ចេញសំឡេង t ខាងចុង {can't} ឲ្យច្បាស់ បើអត់ឮ ភ្ញៀវស្តាប់ទៅជា {can} គឺបាន
+  answers: en-shop-can-you-fix-it
+  scene: ទូរស័ព្ទភ្ញៀវធ្លាក់ទន្លេ។ អ្នកសាកគ្រប់វិធីពេញមួយព្រឹកហើយ អេក្រង់នៅតែខ្មៅ។
+  find: repair, broken, impossible, water damage, ធ្វើអត់បាន, ខូច, ជាង
+  since: 2026-12
+
+- id: en-repair-adapter-for-plug
+  heading: ទូរស័ព្ទ និងជួសជុល
+  en: Do you have an adapter for this plug?
+  km: មានក្បាលដោតបម្លែងសម្រាប់ខ្សែនេះទេ?
+  ctx: 🔌 ភ្ញៀវកាន់ខ្សែសាក
+  dir: L
+  band: 3
+  spk: m
+  gloss: fits = ដោតចូល
+  note: ប្រទេសខ្លះ ក្បាលដោតរាងមិនដូចនៅស្រុកខ្មែរទេ។ {adapter} គឺក្បាលសម្រាប់ដោតបន្ត
+  reply: Yes, this one fits | មាន មួយនេះដោតចូល
+  find: converter, charger, socket, electricity, travel, ព្រីភ្លើង, ដោតអត់ចូល, អាដាប់ទ័រ
+  since: 2026-12
+
+- id: en-pharmacy-only-for-skin
+  heading: នៅហាងលក់ថ្នាំ
+  en: It's only for your skin
+  km: សម្រាប់តែលាបលើស្បែកទេណា
+  ctx: 🧴 ប្រាប់របៀបប្រើ
+  dir: S
+  band: 3
+  spk: f
+  gloss: only = តែ
+  note: បើខ្លាចគាត់ច្រឡំ ថែមថា {Don't drink it} គឺកុំផឹក
+  scene: ភ្ញៀវទិញទឹកថ្នាំមួយដបសម្រាប់កន្ទួល។ គាត់បើកគម្រប ហើយសួរថាត្រូវផឹកមួយស្លាបព្រាមែនទេ។
+  find: cream, lotion, don't drink, don't swallow, rash, ក្រែម, កុំលេប, កុំផឹក, កន្ទួល
+  since: 2026-12
+
+- id: en-pharmacy-spray-ok-for-children
+  heading: នៅហាងលក់ថ្នាំ
+  en: Is this spray OK for children?
+  km: ថ្នាំបាញ់ការពារមូសនេះ ក្មេងប្រើបានទេ?
+  ctx: 🦟 ភ្ញៀវមកជាមួយកូន
+  dir: L
+  band: 3
+  spk: f
+  gloss: OK = ប្រើបាន | children = ក្មេង
+  note: ថ្នាំការពារមូស គេហៅថា {mosquito spray} ឬ {bug spray}
+  reply: Let's check the label | ចាំមើលស្លាកសិនណា
+  find: mosquito, repellent, bug spray, insect, kids, baby, dengue, មូសខាំ, កូនក្មេង, គ្រុនឈាម
+  since: 2026-12
+
+- id: en-pharmacy-good-for-sunburn
+  heading: នៅហាងលក់ថ្នាំ
+  en: What's good for a sunburn?
+  km: ត្រូវថ្ងៃរលាកស្បែក លាបអីល្អ?
+  ctx: 🏖️ ភ្ញៀវមកពីសមុទ្រ
+  dir: L
+  band: 3
+  spk: f
+  note: '{sunburn} គឺរលាកថ្ងៃរួចហើយ។ ឡេលាបការពារមុនចេញថ្ងៃ គេហៅថា {sunscreen} ពាក្យនេះភ្ញៀវសួររកញឹកញាប់ណាស់'
+  reply: This gel is for sunburn | ជែលនេះសម្រាប់រលាកថ្ងៃ
+  find: sunscreen, aloe, gel, burned, red skin, ឡេ, ក្រែម, ហាលថ្ងៃ, ក្រហមស្បែក
+  since: 2026-12
+
+- id: en-pharmacy-motion-sickness
+  heading: នៅហាងលក់ថ្នាំ
+  en: Do you have anything for motion sickness?
+  km: មានថ្នាំពុលឡាន ពុលរលកទេ?
+  ctx: 💊 ភ្ញៀវហៀបធ្វើដំណើរ
+  dir: L
+  band: 3
+  spk: m
+  gloss: anything = ថ្នាំអីមួយ
+  note: ពុលឡាន គេថា {carsick} ពុលរលក គេថា {seasick}។ {motion sickness} និយាយរួមទាំងអស់
+  reply: Yes, but it can make you sleepy | មាន តែលេបហើយ អាចងងុយគេង
+  find: carsick, seasick, bus, boat, vomit, pill, ក្អួត, វិលមុខ, ជិះទូក, ជិះឡាន
+  since: 2026-12
+
+- id: en-pharmacy-pads-or-tampons
+  heading: នៅហាងលក់ថ្នាំ
+  en: Do you have pads or tampons?
+  km: មានសំឡីអនាម័យ ឬតាំប៉ុងទេ?
+  ctx: 🛍️ ភ្ញៀវស្រីសួរតិចៗ
+  dir: L
+  band: 3
+  spk: f
+  note: '{pads} គឺសំឡីអនាម័យធម្មតា។ {tampons} គឺបែបស៊ក ដែលជនបរទេសច្រើនប្រើ តែហាងខ្លះអត់មានទេ'
+  reply: Yes, over there | មាន នៅខាងនោះ
+  find: period, sanitary, menstruation, women, មករដូវ, កូតិច, អនាម័យ
+  since: 2026-12
+
+- id: en-pharmacy-any-other-medicine
+  heading: នៅហាងលក់ថ្នាំ
+  en: Are you taking any other medicine?
+  km: សព្វថ្ងៃ មានលេបថ្នាំអីផ្សេងទៀតទេ?
+  ctx: 💊 មុនឲ្យថ្នាំ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: taking = លេប | any = អី
+  note: ពេលភ្ញៀវថា {for my blood pressure} ច្រើនចង់និយាយពីថ្នាំលើសឈាម
+  reply: Yes, for my blood pressure | បាទ/ចាស ថ្នាំលើសឈាម
+  reply_by: them
+  scene: ភ្ញៀវចំណាស់ម្នាក់សុំទិញថ្នាំផ្តាសាយ។ ក្នុងកាបូបគាត់មានដបថ្នាំពីរបី អ្នកខ្លាចអត់ត្រូវគ្នា។
+  chunks: Are you taking | any other medicine?
+  find: pills, blood pressure, interaction, drugs, ថ្នាំលើសឈាម, ជំងឺប្រចាំកាយ
+  since: 2026-12
+
+- id: en-pharmacy-dont-wait-see-a-doctor
+  heading: នៅហាងលក់ថ្នាំ
+  en: Don't wait. Please see a doctor
+  km: កុំចាំយូរ ទៅឲ្យពេទ្យមើលទៅណា
+  ctx: 💊 ឃើញគេឈឺខ្លាំង
+  dir: LS
+  band: 3
+  spk: f
+  note: '{see a doctor} គឺទៅឲ្យពេទ្យពិនិត្យ មិនមែនគ្រាន់តែមើលឃើញទេ។ បើប្រញាប់ណាស់ ថែម {today} ឬ {right now}'
+  scene: ភ្ញៀវបរទេសសុំទិញតែថ្នាំបញ្ចុះកម្តៅ។ គាត់ក្តៅខ្លួនខ្លាំងបីថ្ងៃហើយ ដើរស្ទើរតែអត់រួច។
+  also: [en-you-should-see-a-doctor]
+  chunks: Don't wait. | Please see a doctor
+  find: hospital, clinic, serious, fever, urgent, ពេទ្យ, មន្ទីរពេទ្យ, ឈឺខ្លាំង, គ្លីនិក
+  since: 2026-12
+
+- id: en-rental-never-driven-one
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: I've never ridden a motorbike before
+  km: ខ្ញុំអត់ដែលជិះម៉ូតូទេ
+  ctx: 🛵 ភ្ញៀវចង់ជួល
+  dir: L
+  band: 3
+  spk: f
+  gloss: before = ពីមុន
+  note: អត់ឲ្យជួលក៏អត់អីដែរ។ អាចណែនាំកង់ជំនួស៖ {How about a bicycle?}
+  reply: Sorry, it's too dangerous | សុំទោស អញ្ចឹងគ្រោះថ្នាក់ណាស់
+  find: beginner, first time, learn, driven, moto, scooter, dangerous, អត់ចេះជិះ, លើកទីមួយ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-rental-all-rented-out
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Sorry, they're all rented out today
+  km: សុំទោស ថ្ងៃនេះគេជួលអស់ហើយ
+  ctx: 🛵 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  gloss: they're = ម៉ូតូ
+  note: ចង់ឲ្យគាត់មកវិញ ថែមថា {I'll have one tomorrow} គឺស្អែកមានមួយ
+  answers: en-rental-rent-a-motorbike
+  scene: ថ្ងៃសៅរ៍ ភ្ញៀវមកសុំជួលម៉ូតូមួយ។ ម៉ូតូទាំងប្រាំរបស់អ្នកចេញផុតពីហាងតាំងពីព្រឹក។
+  also: [en-shop-sold-out]
+  find: none left, fully booked, no more, moto, available, អត់មានទៀត, អស់ម៉ូតូ, ទំនេរ
+  since: 2026-12
+
+- id: en-rental-what-if-it-breaks-down
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: What if it breaks down?
+  km: ចុះបើខូចតាមផ្លូវ ធ្វើម៉េច?
+  ctx: 🛵 ភ្ញៀវចង់ទៅឆ្ងាយ
+  dir: L
+  band: 3
+  spk: m
+  gloss: come = ទៅរកអ្នក
+  note: '{break down} គឺខូច ដើរទៅមុខលែងរួច។ បើអស់សាំង គេថា {I ran out of gas}'
+  reply: Call me. I'll come | តេមកខ្ញុំ ខ្ញុំទៅ
+  find: problem, repair, stuck, broken moto, help, ម៉ូតូខូច, អត់ឆេះ, រលត់
+  since: 2026-12
+
+- id: en-rental-heres-your-passport
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: Everything looks good. Here's your passport
+  km: អីៗល្អទាំងអស់ នេះលិខិតឆ្លងដែន ខ្ញុំសងវិញ
+  ctx: 🛵 ភ្ញៀវសងម៉ូតូរួច
+  dir: S
+  band: 3
+  spk: f
+  note: បើគាត់កក់លុយ ថា {Here's your deposit back} គឺនេះលុយកក់
+  chunks: Everything looks good. | Here's your passport
+  find: deposit back, return, no problem, finished, ប៉ាស្ព័រ, ប្រាក់កក់, សងម៉ូតូ, អត់មានបញ្ហា
+  since: 2026-12
+
+- id: en-rental-scratch-already-there
+  heading: ជួល និងជួសជុលម៉ូតូ
+  en: That scratch was already there
+  km: ស្នាមឆ្កូតហ្នឹងមានតាំងពីមុនហើយ
+  ctx: 🛵 ភ្ញៀវយកម៉ូតូមកសង
+  dir: L
+  band: 4
+  spk: m
+  gloss: look at = មើល
+  note: '{already there} គឺមានស្រាប់ តាំងពីមុនគាត់ជួល។ បើក្នុងរូបអត់មាន ប្រាប់គាត់តិចៗថា {This scratch is new} គឺស្នាមនេះថ្មី'
+  reply: Let's look at the photos | តោះមើលរូបសិន
+  find: damage, not me, before, photos, ឆ្កូតម៉ូតូ, មិនមែនខ្ញុំ, សំណង
+  since: 2026-12
+
+- id: en-online-more-photos
+  heading: លក់តាមអនឡាញ
+  en: Can I see more photos?
+  km: សុំមើលរូបថែមទៀតបានទេ?
+  ctx: 💬 សួរពីឥវ៉ាន់ក្នុងផេក
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s នៅចុង {photos}។ បើចង់មើលវីដេអូ ថា {Can I see a video?}
+  reply: Sure, I'll send you some | បាន ចាំខ្ញុំផ្ញើឲ្យ
+  scene: អ្នកចង់ទិញកាបូបតាមអនឡាញ។ គេបង្ហោះតែមួយសន្លឹក មើលអត់ឃើញខាងក្នុងសោះ។
+  find: pictures, video, another picture, រូបភាព, វីដេអូ
+  since: 2026-12
+
+- id: en-online-size-usually-wear
+  heading: សាយ និងពណ៌
+  en: What size do you usually wear?
+  km: ធម្មតាពាក់សាយប៉ុន្មាន?
+  ctx: 👗 ភ្ញៀវចង់ទិញរ៉ូប
+  dir: S
+  band: 2
+  spk: f
+  gloss: what = អី
+  note: ជនបរទេសខ្លះអន់ចិត្តពេលគេសួរទម្ងន់។ សួរសាយ ឬសួរថា {How tall are you?} ស្រួលជាង
+  reply: Usually a medium | ធម្មតាសាយ M
+  reply_by: them
+  scene: ភ្ញៀវឆាតថាចូលចិត្តរ៉ូបនេះ អត់ដឹងយក M ឬ L ទេ។ អ្នកអត់ដែលឃើញគាត់ផ្ទាល់ទេ។
+  also: [en-shop-what-size]
+  chunks: What size | do you usually wear?
+  find: what size are you, measurements, weight, height, ខ្នាត, ទម្ងន់, កម្ពស់, ទំហំ, សាយ
+  since: 2026-12
+
+- id: en-online-size-chart
+  heading: សាយ និងពណ៌
+  en: Do you have a size chart?
+  km: មានតារាងសាយអត់?
+  ctx: 💬 អ្នកទិញអត់ដឹងយកសាយណា
+  dir: L
+  band: 3
+  spk: f
+  note: "{size chart} គឺតារាងប្រាប់ថា សាយ S, M, L ធំប៉ុណ្ណា"
+  reply: Yes, I'll send it to you | មាន ចាំខ្ញុំផ្ញើឲ្យ
+  find: measurements, size guide, small, large, ទំហំ, សាយ, ខ្នាត, វាស់
+  since: 2026-12
+
+- id: en-online-your-measurements
+  heading: សាយ និងពណ៌
+  en: What are your measurements?
+  km: ទ្រូងប៉ុន្មាន ចង្កេះប៉ុន្មានដែរ?
+  ctx: 💬 ជួយអ្នកទិញរើសសាយ
+  dir: S
+  band: 3
+  spk: f
+  gloss: what = អី
+  note: "{chest} គឺទ្រូង {waist} គឺចង្កេះ {hips} គឺត្រគាក។ ជនអាមេរិកវាស់ជា {inches}៖ មួយអ៊ីញ ប្រហែលពីរសង់ទីម៉ែត្រកន្លះ"
+  reply: Chest 90, waist 70 | ទ្រូង 90 ចង្កេះ 70
+  reply_by: them
+  scene: រ៉ូបនេះអត់មានសាយ S, M, L ទេ មានតែលេខសង់ទីម៉ែត្រ។ អ្នកទិញសួរថាគាត់ពាក់ត្រូវអត់។
+  also: [en-online-size-usually-wear]
+  find: chest, waist, hips, body, size, ទំហំ, សាយ, វាស់ខ្លួន, ទ្រូង, ចង្កេះ
+  since: 2026-12
+
+- id: en-online-whats-the-total
+  heading: លក់តាមអនឡាញ
+  en: What's the total?
+  km: សរុបប៉ុន្មាន?
+  ctx: 💬 កុម្ម៉ង់ច្រើនមុខ
+  dir: LS
+  band: 2
+  art: how-much-all
+  spk: m
+  gloss: what's = អី | with = ទាំង | delivery = ថ្លៃដឹក | the total = សរុប
+  reply: It's $25 with delivery | 25 ដុល្លារ ទាំងថ្លៃដឹក
+  scene: អ្នកកុម្ម៉ង់ក្រែមពីរ ម្សៅមួយតាមអនឡាញ ហើយមានថ្លៃផ្ញើទៀត។ អ្នកត្រូវវេរលុយឥឡូវ។
+  also: [en-how-much]
+  find: how much altogether, all together, sum, ទាំងអស់ប៉ុន្មាន, គិតលុយ
+  since: 2026-12
+
+- id: en-online-include-delivery
+  heading: ដឹកឥវ៉ាន់
+  en: Does that include delivery?
+  km: ហ្នឹងគិតទាំងថ្លៃដឹកហើយមែនទេ?
+  ctx: 💬 ទើបប្រាប់តម្លៃ
+  dir: LS
+  band: 2
+  spk: f
+  gloss: delivery = ថ្លៃដឹក | delivery = ថ្លៃដឹក | include = គិតទាំង
+  note: បើសួរតែថ្លៃដឹក ថា {How much is delivery?}
+  reply: No, delivery is $2 | អត់ទេ ថ្លៃដឹកពីរដុល្លារ
+  cue: 💬 អ្នកជាអ្នកទិញ
+  find: delivery fee, free delivery, shipping included, រួមថ្លៃដឹក, សេវាដឹក
+  since: 2026-12
+
+- id: en-online-delivery-isnt-included
+  heading: ដឹកឥវ៉ាន់
+  en: Delivery isn't included
+  km: ថ្លៃដឹកគិតផ្សេង
+  ctx: 💬 អ្នកទិញសួរតម្លៃហើយ
+  dir: S
+  band: 3
+  spk: f
+  gloss: delivery = ថ្លៃដឹក
+  note: បន្ទាប់មកប្រាប់ថ្លៃដឹក៖ {Delivery is $2}
+  scene: អ្នកប្រាប់ថារ៉ូបនេះ 15 ដុល្លារ។ អ្នកទិញនៅសៀមរាបហៀបវេរមក 15 ដុល្លារគត់។
+  find: delivery fee, shipping, you pay for delivery, not included, extra, អ្នកទិញចេញថ្លៃដឹក, សេវាដឹក, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-online-send-qr
+  heading: លក់តាមអនឡាញ
+  en: I'll send you the QR code
+  km: ចាំខ្ញុំផ្ញើ QR ឲ្យ
+  ctx: 📱 ភ្ញៀវចង់បង់លុយ
+  dir: S
+  band: 2
+  spk: f
+  note: បើរូបអត់ច្បាស់ គេអាចថា {It won't scan} គឺស្កេនអត់ចូល
+  find: scan, pay, KHQR, ABA, ស្កេន, បង់លុយ
+  since: 2026-12
+
+- id: en-online-got-the-payment
+  heading: លក់តាមអនឡាញ
+  en: I got the payment, thank you
+  km: ខ្ញុំទទួលបានលុយហើយ អរគុណ
+  ctx: 📱 ទើបមើលគណនី
+  dir: LS
+  band: 2
+  spk: m
+  gloss: got = ទទួលបាន
+  note: មើលក្នុងគណនីសិន ចាំឆ្លើយ។ កុំជឿតែរូបថតអេក្រង់
+  chunks: I got the payment, | thank you
+  find: money received, paid, transfer, លុយចូលហើយ, បានលុយហើយ, ABA, ចូល ABA, លុយចូល
+  since: 2026-12
+
+- id: en-online-send-a-screenshot
+  heading: លក់តាមអនឡាញ
+  en: Can you send me a screenshot?
+  km: ថតអេក្រង់ផ្ញើមកខ្ញុំបានទេ?
+  ctx: 📱 កំពុងឆាតគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្ញៀវក៏អាចសុំអ្នកដែរ ពេលអ្នកថាវេរលុយឲ្យគាត់វិញហើយ
+  reply: Sure, here it is | បាន នេះណា
+  scene: ភ្ញៀវសួរថ្លៃរ៉ូបក្រហមក្នុងផេក តែមានរ៉ូបក្រហមដប់។ អ្នកចង់ឃើញដូចគាត់ឃើញក្នុងទូរស័ព្ទ។
+  also: [en-shop-show-me-a-picture]
+  find: screen shot, capture, proof of payment, រូបថតអេក្រង់, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-online-send-your-address
+  heading: ដឹកឥវ៉ាន់
+  en: Please send me your address
+  km: ផ្ញើអាសយដ្ឋានមកខ្ញុំផង
+  ctx: 📦 មុនផ្ញើឥវ៉ាន់
+  dir: LS
+  band: 2
+  spk: f
+  note: បើចង់បានទីតាំងក្នុងផែនទី ថា {Please send me your location}
+  scene: អ្នកខ្ចប់ឥវ៉ាន់រួចហើយ តែអត់ដឹងថាត្រូវឲ្យគេដឹកទៅណា។ អ្នកឆាតទៅភ្ញៀវ។
+  also: [en-phone-send-location]
+  find: where do you live, house number, street, ទីតាំង, លេខផ្ទះ, ផ្លូវ
+  since: 2026-12
+
+- id: en-shop-name-and-number
+  heading: ដឹកឥវ៉ាន់
+  en: Can I get your name and number?
+  km: សុំឈ្មោះ និងលេខទូរស័ព្ទបន្តិច
+  gloss: number = លេខទូរស័ព្ទ
+  ctx: 📝 កត់ទុកសម្រាប់ដឹកឥវ៉ាន់
+  dir: S
+  band: 2
+  spk: f
+  note: "{number} នៅទីនេះ គឺលេខទូរស័ព្ទ អត់បាច់ថា {phone} ក៏គេយល់"
+  reply: Sure, I'll send it now | បាន ចាំខ្ញុំផ្ញើឲ្យឥឡូវហ្នឹង
+  reply_by: them
+  scene: ភ្ញៀវទិញតាមឆាត បង់លុយហើយ។ អ្នកដឹកត្រូវដឹងថាប្រគល់ឲ្យអ្នកណា ហើយតេទៅណា។
+  chunks: Can I get | your name and number?
+  find: phone number, contact, order, delivery, customer, លេខទូរស័ព្ទ, ឈ្មោះអី, កុម្ម៉ង់
+  since: 2026-12
+
+- id: en-online-thanks-for-your-order
+  heading: លក់តាមអនឡាញ
+  en: Thank you for your order
+  km: អរគុណដែលបានកុម្ម៉ង់
+  ctx: 💬 ភ្ញៀវបង់លុយរួច
+  dir: S
+  band: 2
+  spk: f
+  gloss: for = ចំពោះ | order = ការកុម្ម៉ង់
+  note: សរសេរលើកាតតូចមួយ ដាក់ក្នុងកញ្ចប់ក៏ល្អដែរ
+  find: thanks for ordering, thanks for buying, អរគុណដែលទិញ
+  since: 2026-12
+
+- id: en-online-send-it-today
+  heading: ដឹកឥវ៉ាន់
+  en: I'll send it today
+  km: ថ្ងៃនេះខ្ញុំផ្ញើឲ្យ
+  ctx: 📦 ភ្ញៀវបង់លុយរួច
+  dir: LS
+  band: 2
+  spk: m
+  note: បើអត់ទាន់ ប្រាប់ថា {I'll send it tomorrow morning} គឺព្រឹកស្អែក
+  find: ship, mail, post, deliver, ដឹក, វេចខ្ចប់
+  since: 2026-12
+
+- id: en-online-on-the-way
+  heading: ដឹកឥវ៉ាន់
+  en: It's on the way
+  km: ឥវ៉ាន់នៅតាមផ្លូវហើយ
+  ctx: 📦 ភ្ញៀវសួររកឥវ៉ាន់
+  dir: LS
+  band: 2
+  spk: m
+  gloss: it's = វានៅ
+  note: និយាយពីឥវ៉ាន់ ថា {It's on the way}។ និយាយពីខ្លួនឯង ថា {I'm on my way}
+  scene: ភ្ញៀវសួរថាឥវ៉ាន់នៅឯណា។ អ្នកដឹកទើបយកចេញពីផ្ទះអ្នកដប់នាទីមុន។
+  also: [en-office-just-sent-it]
+  find: coming, shipped, left already, delivery, ដឹកចេញហើយ, កំពុងដឹក, ជិតដល់
+  since: 2026-12
+
+- id: en-online-color-same-as-photo
+  heading: សាយ និងពណ៌
+  en: Is the color the same as in the photo?
+  km: ពណ៌ដូចក្នុងរូបអត់?
+  ctx: 👗 អ្នកទិញសួរពីរ៉ូប
+  dir: L
+  band: 3
+  spk: f
+  gloss: is = តើ
+  note: '{in person} គឺមើលផ្ទាល់ភ្នែក។ បើពណ៌ស្រាលជាង ថា {a little lighter}'
+  reply: It's a little darker in person | មើលផ្ទាល់ ចាស់ជាងបន្តិច
+  find: colour, picture, real color, ពណ៌ពិត, រូបភាព
+  since: 2026-12
+
+- id: en-online-color-might-look-different
+  heading: សាយ និងពណ៌
+  en: The color might look different in person
+  km: មើលផ្ទាល់ ពណ៌អាចខុសពីក្នុងរូប
+  ctx: 💬 អ្នកទិញឃើញតែរូបថត
+  dir: S
+  band: 3
+  spk: f
+  gloss: might = អាច | different = ខុស
+  note: និយាយវែងជាងនេះក៏បាន៖ {The color may look a little different from the photo}
+  scene: រ៉ូបនេះពិតៗក្រហមចាស់ តែពេលថតមើលទៅក្រហមភ្លឺ។ អ្នកទិញហៀបនឹងវេរលុយហើយ។
+  chunks: The color | might look different | in person
+  find: colour, picture, photo, a little different, not the same, lighter, darker, ពណ៌ពិត, អត់ដូចក្នុងរូប, រូបភាព
+  since: 2026-12
+
+- id: en-online-run-small
+  heading: សាយ និងពណ៌
+  en: Does it run small?
+  km: សាយវាតូចជាងធម្មតាអត់?
+  ctx: 👗 អ្នកទិញសួរពីរ៉ូប
+  dir: L
+  band: 3
+  spk: f
+  note: '{run} នៅទីនេះមិនមែនរត់ទេ។ គេខ្លាចសាយនៅអាស៊ីតូចជាងនៅស្រុកគេ'
+  reply: Yes, take one size up | បាទ/ចាស យកធំជាងមួយសាយទៅ
+  find: sizing, fit, tight, tight fit, small size, តឹង, រលុង, ខ្នាត
+  since: 2026-12
+
+- id: en-online-authentic
+  heading: លក់តាមអនឡាញ
+  en: Is it authentic?
+  km: ហ្នឹងរបស់សុទ្ធអត់?
+  ctx: 🧴 ភ្ញៀវសួរពីក្រែម
+  dir: L
+  band: 3
+  spk: f
+  gloss: from = មកពី
+  note: គេខ្លាចទិញត្រូវរបស់ក្លែងក្លាយ។ គេអាចសួរថា {Is it original?} ក៏ន័យដូចគ្នា
+  reply: Yes, it's from Korea | បាទ/ចាស មកពីកូរ៉េ
+  find: real, original, genuine, fake, copy, ពិត, ក្លែងក្លាយ, ហ្សីន
+  since: 2026-12
+
+- id: en-online-in-the-fridge
+  heading: លក់តាមអនឡាញ
+  en: Does it need to go in the fridge?
+  km: ត្រូវដាក់ទូទឹកកកទេ?
+  ctx: 🌶️ ភ្ញៀវទិញទឹកម្ទេស
+  dir: L
+  band: 4
+  spk: m
+  gloss: go = ដាក់
+  note: បើទុកក្រៅក៏បាន ឆ្លើយថា {No, just keep it out of the sun} គឺកុំឲ្យត្រូវថ្ងៃ
+  reply: Yes, after you open it | បាទ/ចាស បើកហើយ ត្រូវដាក់ទូទឹកកក
+  find: refrigerator, keep cold, store, រក្សាទុក, ខូច
+  since: 2026-12
+
+- id: en-online-pre-order-only
+  heading: លក់តាមអនឡាញ
+  en: It's pre-order only
+  km: មុខនេះទាល់តែកុម្ម៉ង់ទុកមុន ទើបមាន
+  ctx: 💬 ឥវ៉ាន់មកពីក្រៅប្រទេស
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ពេលផង ដូចជា {It takes about two weeks} គឺប្រហែលពីរអាទិត្យ
+  find: preorder, order in advance, not in stock, កក់ទុក, ព្រីអរឌ័រ
+  since: 2026-12
+
+- id: en-online-when-more
+  heading: លក់តាមអនឡាញ
+  en: When will you have more?
+  km: ពេលណាមានទៀត?
+  ctx: 💬 ឥវ៉ាន់អស់ហើយ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: more = ទៀត | getting = យកមក | more = ទៀត
+  note: បើអត់ទាន់ដឹងច្បាស់ ឆ្លើយថា {I'll let you know} គឺចាំខ្ញុំប្រាប់
+  reply: We're getting more next week | អាទិត្យក្រោយឥវ៉ាន់ចូលទៀត
+  find: restock, back in stock, new stock, sold out, មានស្តុក, ចូលឥវ៉ាន់, អស់ស្តុក
+  since: 2026-12
+
+- id: en-online-sale-ends-tonight
+  heading: លក់តាមអនឡាញ
+  en: The sale ends tonight
+  km: បញ្ចុះតម្លៃតែដល់យប់នេះទេ
+  ctx: 💬 បង្ហោះក្នុងផេក
+  dir: S
+  band: 3
+  spk: f
+  note: '{sale} គឺលក់បញ្ចុះតម្លៃ។ {for sale} វិញ គឺដាក់លក់ធម្មតា'
+  find: discount, promotion, last day, ប្រូម៉ូសិន, ចុះថ្លៃ, ថ្ងៃចុងក្រោយ
+  since: 2026-12
+
+- id: en-online-old-price
+  heading: លក់តាមអនឡាញ
+  en: Sorry, that's the old price
+  km: សុំទោស ហ្នឹងតម្លៃចាស់ហើយ
+  ctx: 💬 ភ្ញៀវផ្ញើរូបមក
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់តម្លៃថ្មីភ្លាម ដូចជា {It's $18 now} គឺឥឡូវ 18 ដុល្លារ
+  scene: ភ្ញៀវថតអេក្រង់ការបង្ហោះពីខែឧសភា ដាក់ 15 ដុល្លារ។ ឥឡូវកាបូបហ្នឹងលក់ 18 ដុល្លារហើយ។
+  find: new price, price went up, ឡើងថ្លៃ, តម្លៃថ្មី
+  since: 2026-12
+
+- id: en-online-hold-until-tonight
+  heading: លក់តាមអនឡាញ
+  en: I can hold it until tonight
+  km: ខ្ញុំទុកឲ្យបានដល់យប់នេះ
+  ctx: 💬 ភ្ញៀវសុំគិតសិន
+  dir: S
+  band: 3
+  spk: f
+  gloss: hold = ទុក
+  note: បើមានគេផ្សេងចង់យកដែរ ប្រាប់ត្រង់ៗថា {Someone else wants it too}
+  scene: ភ្ញៀវចង់បានរ៉ូប តែត្រូវសួរប្តីសិន។ អ្នកចាំគាត់បាន តែស្អែកអ្នកលក់ឲ្យអ្នកផ្សេង។
+  find: keep, reserve, save it for you, កក់, រក្សាទុក
+  since: 2026-12
+
+- id: en-online-still-interested
+  heading: លក់តាមអនឡាញ
+  en: Are you still interested?
+  km: នៅចាប់អារម្មណ៍ទេ?
+  ctx: 💬 អ្នកទិញបាត់មាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរបែបនេះគួរសម ស្តាប់ទៅអត់ដូចបង្ខំគេទេ
+  reply: Yes, I'll take it | បាទ/ចាស ខ្ញុំយក
+  reply_by: them
+  scene: ភ្ញៀវសួរតម្លៃកាបូបមួយ រួចបាត់ពីរថ្ងៃ។ អ្នកឆាតសួរគាត់ស្រួលៗ។
+  find: do you still want it, still want to buy, ចង់ទិញ, នៅចង់យកអត់
+  since: 2026-12
+
+- id: en-online-add-one-more
+  heading: លក់តាមអនឡាញ
+  en: Can I add one more thing?
+  km: ថែមមួយមុខទៀតបានទេ?
+  ctx: 💬 អ្នកហៀបខ្ចប់ឥវ៉ាន់
+  dir: L
+  band: 3
+  spk: f
+  gloss: delivery = ថ្លៃដឹក | the same = ដដែល
+  note: គេចង់ទិញថែម។ សួរគេថា {What would you like?} គឺចង់ថែមអី?
+  reply: Sure, delivery is the same price | បាន ថ្លៃដឹកនៅដដែល
+  find: order more, another item, extra, បន្ថែម, កុម្ម៉ង់ថែម
+  since: 2026-12
+
+- id: en-online-pick-it-up
+  heading: ដឹកឥវ៉ាន់
+  en: Can I pick it up?
+  km: ខ្ញុំទៅយកផ្ទាល់បានទេ?
+  ctx: 💬 អ្នកទិញនៅជិតៗ
+  dir: L
+  band: 3
+  spk: m
+  gloss: only = តែ
+  note: បើឲ្យគេមកយកបាន ឆ្លើយថា {Sure, I'll send you the location}
+  reply: Sorry, we only sell online | សុំទោស យើងលក់តែតាមអនឡាញទេ
+  find: pickup, collect, come and get it, មកយក, ទៅយកខ្លួនឯង, មកយកផ្ទាល់
+  since: 2026-12
+
+- id: en-online-need-it-by-saturday
+  heading: ដឹកឥវ៉ាន់
+  en: I need it by Saturday
+  km: យ៉ាងយូរថ្ងៃសៅរ៍ ខ្ញុំត្រូវតែបាន
+  ctx: 📦 ភ្ញៀវត្រូវទៅជប់លៀង
+  dir: L
+  band: 3
+  spk: f
+  gloss: by = យ៉ាងយូរ | get = ទទួលបាន
+  note: '{by Saturday} គឺយ៉ាងយូរថ្ងៃសៅរ៍ត្រូវដល់។ {on Saturday} គឺចំថ្ងៃសៅរ៍'
+  reply: No problem, you'll get it Friday | បាន ថ្ងៃសុក្រដល់ហើយ
+  find: deadline, urgent, before, in time, ប្រញាប់, ឲ្យទាន់
+  since: 2026-12
+
+- id: en-online-no-cambodian-account
+  heading: លក់តាមអនឡាញ
+  en: I don't have a Cambodian bank account
+  km: ខ្ញុំអត់មានគណនីធនាគារខ្មែរទេ
+  ctx: 💬 ទេសចរចង់ទិញ
+  dir: L
+  band: 3
+  spk: m
+  gloss: pay = បង់លុយឲ្យ | driver = អ្នកដឹក
+  note: សួរគាត់ថា {Do you have cash?} ដើម្បីដឹងថាមានលុយសុទ្ធឬអត់
+  reply: You can pay the driver | បង់ឲ្យអ្នកដឹកក៏បាន
+  find: ABA, transfer, cash on delivery, foreigner, វេរលុយ, កុង
+  since: 2026-12
+
+- id: en-online-after-you-pay
+  heading: ប្រយ័ត្នគេបោក
+  en: I'll send it after you pay
+  km: បង់លុយសិន ចាំខ្ញុំផ្ញើឲ្យ
+  ctx: 💬 អ្នកទិញថ្មី
+  dir: LS
+  band: 3
+  spk: f
+  scene: មនុស្សអត់ស្គាល់ចង់បានកាបូបមុន ថាស្អែកចាំវេរលុយ។ អ្នកអត់ព្រមទេ។
+  find: pay first, payment first, វេរលុយសិន, បង់មុន
+  since: 2026-12
+
+- id: en-online-money-not-in-yet
+  heading: ប្រយ័ត្នគេបោក
+  en: The money hasn't come in yet
+  km: លុយអត់ទាន់ចូលទេ
+  ctx: 📱 មើលក្នុងគណនី
+  dir: S
+  band: 2
+  spk: f
+  gloss: yet = នៅឡើយ
+  note: រូបថតអេក្រង់អាចក្លែងបាន។ ចាំលុយចូលសិន ចាំផ្ញើឥវ៉ាន់
+  scene: ភ្ញៀវថាវេរ 30 ដុល្លាររួចហើយ។ អ្នកមើលគណនីពីរដង អត់ឃើញអីសោះ។
+  also: [en-payment-didnt-go-through, en-havent-received-it]
+  chunks: The money | hasn't come in yet
+  find: not received, no payment, transfer, bank, មិនទាន់ទទួល, វេរ, គណនី
+  since: 2026-12
+
+- id: en-online-driver-cant-find
+  heading: ដឹកឥវ៉ាន់
+  en: The driver can't find your place
+  km: អ្នកដឹករកផ្ទះអត់ឃើញទេ
+  ctx: 📦 អ្នកដឹកទើបតេមក
+  dir: S
+  band: 2
+  spk: f
+  gloss: driver = អ្នកដឹក | place = ផ្ទះ
+  note: បើគាត់នៅខុនដូ សួរថែម {What's the name of your building?}
+  scene: អ្នកឆាតទៅភ្ញៀវដែលចាំឥវ៉ាន់។ អ្នកដឹកវិលបីជុំហើយ ផែនទីនាំទៅដីទំនេរ។
+  find: lost, can't find the house, address, វង្វេង, ទីតាំង, រកមិនឃើញ
+  since: 2026-12
+
+- id: en-online-tracking-number
+  heading: ដឹកឥវ៉ាន់
+  en: Do you have a tracking number?
+  km: មានលេខតាមដានឥវ៉ាន់ទេ?
+  ctx: 📦 ឥវ៉ាន់ផ្ញើពីឆ្ងាយ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: to = ឲ្យ
+  note: វាជាលេខសម្រាប់មើលក្នុងទូរស័ព្ទថា ឥវ៉ាន់ដល់ណាហើយ
+  reply: Yes, I'll send it to you | មាន ចាំខ្ញុំផ្ញើឲ្យ
+  find: track my package, parcel, where is my order, កញ្ចប់, លេខកូដ, តាមឥវ៉ាន់
+  since: 2026-12
+
+- id: en-online-arrive-ok
+  heading: ដឹកឥវ៉ាន់
+  en: Did it arrive OK?
+  km: ឥវ៉ាន់ដល់ហើយនៅ? អត់ខូចអីទេ?
+  ctx: 📦 មួយថ្ងៃក្រោយផ្ញើ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: OK = អត់ខូចអី | fine = ល្អ
+  reply: Yes, everything's fine | បាទ/ចាស ល្អទាំងអស់
+  reply_by: them
+  scene: អ្នកឆាតទៅភ្ញៀវនៅសៀមរាប។ ម្សិលមិញអ្នកផ្ញើទឹកម្ទេសពីរដប ខ្លាចបែកតាមផ្លូវ។
+  find: did you get it, received, not broken, ទទួលបាន, បែក, មកដល់
+  since: 2026-12
+
+- id: en-online-wrong-color
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: You sent the wrong color
+  km: ផ្ញើខុសពណ៌ហើយ
+  ctx: 📦 ទើបបើកកញ្ចប់
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរបាន ដូចជា {You sent the wrong size} គឺខុសសាយ
+  reply: Sorry, I'll send a new one | សុំទោស ចាំខ្ញុំផ្ញើថ្មីឲ្យ
+  scene: អ្នកឆាតទៅរោងចក្រ។ អ្នកទិញរ៉ូបខ្មៅ បើកប្រអប់ ឃើញសុទ្ធតែរ៉ូបផ្កាឈូក។
+  find: colour, mistake, wrong item, wrong size, ច្រឡំ, ខុសសាយ
+  since: 2026-12
+
+- id: en-online-refund-you-today
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: I'll refund you today
+  km: ថ្ងៃនេះខ្ញុំវេរលុយសងវិញឲ្យ
+  ctx: 😟 ភ្ញៀវអត់បានឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: refund = សងលុយវិញ
+  note: '{refund} គឺសងលុយវិញ។ បើសងតែពាក់កណ្តាល ថា {I''ll refund half}'
+  find: money back, give back, return money, លុយវិញ, សងប្រាក់
+  since: 2026-12
+
+- id: en-online-no-returns-makeup
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Sorry, no returns on makeup
+  km: សុំទោស គ្រឿងសម្អាងទិញហើយ យកមកសងវិញអត់បានទេ
+  ctx: 💄 ភ្ញៀវអត់ពេញចិត្ត
+  dir: S
+  band: 3
+  spk: f
+  gloss: on = ចំពោះ
+  note: ប្រាប់មុនពេលលក់ល្អជាង។ កុំភ្លេចសំឡេង s នៅចុង {returns}
+  scene: ភ្ញៀវប្រើក្រែមលាបមាត់ពីរដងហើយ រួចថាអត់ចូលចិត្តពណ៌ ចង់ផ្ញើវាមកអ្នកវិញ។
+  find: cosmetics, lipstick, return, send back, ក្រែម, ដូរ, គ្រឿងសំអាង
+  since: 2026-12
+
+- id: en-online-nicer-than-photo
+  heading: លក់តាមអនឡាញ
+  en: It's even nicer than the photo
+  km: ស្អាតជាងក្នុងរូបទៀត
+  ctx: 😊 ភ្ញៀវទើបបើកកញ្ចប់
+  dir: L
+  band: 3
+  spk: f
+  gloss: even = រឹតតែ
+  reply: I'm glad you like it! | សប្បាយចិត្តណាស់ដែលពេញចិត្ត
+  find: prettier, beautiful, better than the picture, ស្រស់ស្អាត, ពេញចិត្ត
+  since: 2026-12
+
+- id: en-online-leave-a-good-review
+  heading: លក់តាមអនឡាញ
+  en: I'll leave you a good review
+  km: ចាំខ្ញុំសរសេរមតិល្អៗឲ្យ
+  ctx: 😊 ភ្ញៀវពេញចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  gloss: leave = សរសេរទុកឲ្យ | a lot = ច្រើន
+  note: '{leave} នៅទីនេះមិនមែនចាកចេញទេ គឺសរសេរទុកក្នុងផេកឲ្យ'
+  reply: Thank you, that helps a lot! | អរគុណ ជួយខ្ញុំបានច្រើនណាស់
+  find: rating, stars, comment, feedback, ខមមិន, ផ្កាយ, យោបល់
+  since: 2026-12
+
+- id: en-online-orders-only
+  heading: លក់តាមអនឡាញ
+  en: This page is for orders only
+  km: ផេកនេះសម្រាប់តែកុម្ម៉ង់ឥវ៉ាន់ទេ
+  ctx: 🚫 មានគេឆាតរំខាន
+  dir: S
+  band: 4
+  spk: f
+  gloss: page = ផេក | only = តែប៉ុណ្ណោះ | orders = ការកុម្ម៉ង់
+  note: និយាយម្តងបានហើយ។ បើគេនៅតែរំខាន ប្លុកទៅ អត់បាច់ឆ្លើយទៀតទេ
+  scene: យប់ជ្រៅហើយ មានម្នាក់ឆាតចូលផេកលក់រ៉ូប សួររឿងផ្ទាល់ខ្លួនអ្នក។ គាត់អត់សួររកទិញអីទេ។
+  find: stop messaging me, not for chatting, block, ប្លុក, រំខាន, គណនី
+  since: 2026-12
+
+- id: en-online-not-a-scam
+  heading: ប្រយ័ត្នគេបោក
+  en: How do I know this isn't a scam?
+  km: ធ្វើម៉េចខ្ញុំដឹងថាអ្នកអត់បោកខ្ញុំ?
+  ctx: 💬 អ្នកទិញថ្មី
+  dir: L
+  band: 3
+  spk: m
+  gloss: isn't = អត់មែន | look at = មើល | scam = ការបោក
+  note: កុំខឹងណា គាត់ប្រហែលធ្លាប់ត្រូវគេបោកពីមុន
+  reply: You can look at my reviews | មើលមតិភ្ញៀវចាស់ៗបាន
+  find: are you real, trust, cheat, fake shop, ទុកចិត្ត, បោកប្រាស់, ហាងពិត
+  since: 2026-12
+
+- id: en-online-code-i-sent-you
+  heading: ប្រយ័ត្នគេបោក
+  en: What's the code I just sent you?
+  km: លេខកូដខ្ញុំទើបផ្ញើទៅ លេខប៉ុន្មាន?
+  ctx: 🚨 មនុស្សចម្លែកឆាតមក
+  dir: L
+  band: 3
+  spk: m
+  gloss: what's = អី | share = ប្រាប់គេ
+  note: គេចង់លួចគណនីអ្នក។ លេខកូដក្នុងសារ កុំប្រាប់អ្នកណាឲ្យសោះ ទោះគេថាជាអ្នកទិញក៏ដោយ
+  reply: I never share my codes | ខ្ញុំអត់ដែលប្រាប់លេខកូដអ្នកណាទេ
+  find: OTP, verification code, password, hacker, scam, លេខសម្ងាត់, អូធីភី, ហេក, បោក
+  since: 2026-12
+
+- id: en-online-click-this-link
+  heading: ប្រយ័ត្នគេបោក
+  en: Click this link to get your money
+  km: ចុចលីងនេះ ដើម្បីទទួលលុយ
+  ctx: 🚨 មនុស្សចម្លែកឆាតមក
+  dir: L
+  band: 3
+  spk: m
+  gloss: to = ដើម្បី | get = ទទួល
+  note: អ្នកទិញពិតៗ អត់ដែលឲ្យអ្នកលក់ចុចលីងដើម្បីទទួលលុយទេ។ ពួកបោកចង់បានលេខសម្ងាត់ធនាគារអ្នក
+  reply: Sorry, I don't click on links | សុំទោស ខ្ញុំអត់ចុចលីងទេ
+  find: scam, phishing, website, tap, បោកប្រាស់, តំណ, វេបសាយ
+  since: 2026-12
+
+- id: en-online-minimum-order
+  heading: លក់តាមអនឡាញ
+  en: What's the minimum order?
+  km: យ៉ាងតិចត្រូវយកប៉ុន្មាន?
+  ctx: 🏭 ឆាតជាមួយរោងចក្រ
+  dir: S
+  band: 4
+  spk: f
+  gloss: what's = អី | order = ការកុម្ម៉ង់ | pieces = ចំនួន
+  note: '{per color} គឺក្នុងមួយពណ៌។ ចង់យកច្រើនពណ៌លាយគ្នា សួរថា {Can I mix colors?}'
+  reply: 50 pieces per color | មួយពណ៌ 50
+  reply_by: them
+  scene: រោងចក្រថាត្រូវយកច្រើនទើបលក់ តែអត់ប្រាប់ចំនួន។ អ្នកចង់យកកាបូបតែដប់ទៅសាកលក់សិន។
+  find: wholesale, MOQ, supplier, factory, លក់ដុំ, បោះដុំ, អប្បបរមា
+  since: 2026-12
+
+- id: en-online-name-on-account
+  heading: ប្រយ័ត្នគេបោក
+  en: What's the name on the account?
+  km: គណនីឈ្មោះអី?
+  ctx: 📱 មុនវេរលុយ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: on = ក្នុង
+  note: បើឈ្មោះខុសពីហាង សួរគេឲ្យច្បាស់សិន កុំទាន់វេរ
+  find: bank account, account name, whose account, ម្ចាស់គណនី, ធនាគារ
+  since: 2026-12
+
+- id: en-online-half-now-half-later
+  heading: លក់តាមអនឡាញ
+  en: Half now, half when it arrives
+  km: ឥឡូវបង់ពាក់កណ្តាលសិន ឥវ៉ាន់ដល់ ចាំបង់ពាក់កណ្តាលទៀត
+  ctx: 💬 និយាយគ្នាពីលុយ
+  dir: LS
+  band: 4
+  spk: m
+  chunks: Half now, | half when it arrives
+  note: អក្សរ l ក្នុង {half} អានអត់ឮទេ តែសំឡេង f នៅចុងត្រូវឮ
+  scene: អ្នកកុម្ម៉ង់រ៉ូបហាសិបពីរោងចក្រថ្មី។ គេចង់បានលុយទាំងអស់មុន តែអ្នកអត់ហ៊ានទេ។
+  find: deposit, 50%, pay the rest later, កក់លុយ, ប្រាក់កក់, បង់មុន
+  since: 2026-12
+
+- id: en-online-pack-it-well
+  heading: ដឹកឥវ៉ាន់
+  en: Please pack it well
+  km: ខ្ចប់ឲ្យល្អផង
+  ctx: 📦 ឥវ៉ាន់មកពីឆ្ងាយ
+  dir: LS
+  band: 4
+  spk: f
+  note: បើជារបស់ងាយបែក ថែមថា {It's glass} គឺវាជាកែវ
+  find: wrap, bubble wrap, box, fragile, careful, វេច, បែក, ប្រអប់
+  since: 2026-12
+
+- id: en-online-says-delivered
+  heading: ដឹកឥវ៉ាន់
+  en: It says delivered, but I don't have it
+  km: ក្នុងទូរស័ព្ទដាក់ថាដឹកដល់ហើយ តែខ្ញុំអត់ទាន់បានទទួលទេ
+  ctx: 📦 សារពីអ្នកទិញ
+  dir: L
+  band: 4
+  spk: f
+  gloss: says = សរសេរថា | driver = អ្នកដឹក
+  note: '{It says} គឺក្នុងទូរស័ព្ទសរសេរថា។ ជួនកាលអ្នកដឹកទុកឥវ៉ាន់ឲ្យសន្តិសុខ'
+  reply: Let me ask the driver | ចាំខ្ញុំសួរអ្នកដឹកសិន
+  find: lost package, missing parcel, not received, tracking, បាត់ឥវ៉ាន់, កញ្ចប់
+  since: 2026-12
+
+- id: en-online-made-my-skin-itchy
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: It made my skin itchy
+  km: លាបហើយ រមាស់ស្បែក
+  ctx: 🧴 សារពីភ្ញៀវ
+  dir: L
+  band: 4
+  spk: f
+  gloss: made = ធ្វើឲ្យ
+  note: បើចេញកន្ទួល គេថា {I have a rash}
+  reply: I'm sorry. Please stop using it | សុំទោសណា ឈប់ប្រើសិនទៅ
+  find: allergy, allergic, rash, cream, red, ទាស់, កន្ទួល, ក្រែម
+  since: 2026-12
+
+- id: en-shop-peel-the-pineapple
+  heading: ថ្លឹង ខ្ចប់ និងដូរ
+  en: Can you peel the pineapple for me?
+  km: ជួយចិតម្នាស់ឲ្យផងបានទេ?
+  ctx: 🍍 ភ្ញៀវទិញផ្លែឈើ
+  dir: L
+  band: 3
+  spk: f
+  gloss: peel = ចិតសំបក | give me = ចាំ
+  reply: Sure, give me two minutes | បាន ចាំពីរនាទីណា
+  find: fruit, skin, cut, ចិតសំបក, ម្នាស់, ផ្លែឈើ
+  since: 2026-12
+
+- id: en-online-not-my-page
+  heading: ប្រយ័ត្នគេបោក
+  en: That's not my page
+  km: ហ្នឹងអត់មែនផេកខ្ញុំទេ
+  ctx: 😟 ភ្ញៀវត្រូវគេបោក
+  dir: S
+  band: 4
+  spk: f
+  gloss: not = អត់មែន | page = ផេក
+  note: ថែមថា {Someone is using my photos} គឺមានគេលួចយករូបខ្ញុំទៅប្រើ
+  scene: ភ្ញៀវខឹង ថាបង់លុយហើយត្រូវអ្នកប្លុក។ ឈ្មោះហាងដែលគាត់ផ្ញើមក ខុសពីរបស់អ្នកមួយអក្សរ។
+  find: fake page, copied, scam, impersonate, ផេកក្លែងក្លាយ, លួចរូប, បោក
+  since: 2026-12
+
+- id: en-online-sent-too-much
+  heading: ប្រយ័ត្នគេបោក
+  en: I sent too much. Can you send some back?
+  km: ខ្ញុំវេរលើសហើយ វេរលុយលើសមកវិញបានទេ?
+  ctx: 🚨 មនុស្សចម្លែកឆាតមក
+  dir: L
+  band: 4
+  spk: m
+  gloss: back = មកវិញ | check with = សួរ | first = សិន
+  note: មើលក្នុងគណនីសិន។ បើលុយអត់ចូលទេ កុំវេរអីទៅវិញឲ្យសោះ
+  reply: I'll check with my bank first | ចាំខ្ញុំសួរធនាគារសិន
+  find: overpaid, scam, extra money, return, ផ្ញើលើស, បោកប្រាស់, សងវិញ
+  since: 2026-12
+
+- id: en-shop-this-dress-in-a-small
+  heading: ខោអាវ និងស្បែកជើង
+  en: Do you have this dress in a small?
+  km: រ៉ូបនេះមានសាយ S អត់?
+  gloss: small = សាយ S | only = មានតែ | large = សាយ L
+  ctx: 👗 អ្នកទិញសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: Sorry, only medium and large | សុំទោស មានតែសាយ M និង L ទេ
+  find: size, small, clothes, gown, រ៉ូប, សាយ, ទំហំ, តូច
+  since: 2026-12
+
+- id: en-shop-cotton-nice-and-cool
+  heading: ខោអាវ និងស្បែកជើង
+  en: It's cotton, so it's nice and cool
+  km: សាច់កប្បាស ពាក់ត្រជាក់ស្រួល
+  gloss: cotton = សាច់កប្បាស | so = អញ្ចឹង
+  ctx: 👕 ភ្ញៀវស្ទាបអាវ
+  dir: S
+  band: 3
+  spk: f
+  note: "{nice and cool} គឺត្រជាក់ល្មមស្រួល។ បើក្រណាត់លីនេន ថា {It's linen}"
+  scene: ភ្ញៀវស្ទាបអាវមួយ តែខ្លាចពាក់ហើយក្តៅ បែកញើស។ អាវហ្នឹងធ្វើពីកប្បាសសុទ្ធ។
+  chunks: It's cotton, | so it's nice and cool
+  find: fabric, material, cloth, hot, light, ក្រណាត់, សាច់អាវ, កប្បាស, អត់ក្តៅ
+  since: 2026-12
+
+- id: en-shop-skirt-for-temple
+  heading: ខោអាវ និងស្បែកជើង
+  en: This skirt is OK for the temple
+  km: សំពត់នេះស្លៀកទៅប្រាសាទបាន
+  ctx: 🛕 ភ្ញៀវរៀបចំទៅដើរលេង
+  dir: S
+  band: 3
+  spk: f
+  gloss: OK for = ស្លៀកទៅបាន | temple = ប្រាសាទ
+  note: "បើអាវ ថា {This shirt is OK for the temple}"
+  scene: ភ្ញៀវស្រីស្លៀកខោខ្លី ខ្លាចស្អែកគេអត់ឲ្យចូលអង្គរវត្ត។ អ្នកលើកសំពត់វែងមួយបង្ហាញ។
+  find: Angkor, long skirt, cover knees, clothes, សំពត់, អង្គរវត្ត, ស្លៀកពាក់
+  since: 2026-12
+
+- id: en-bring-a-sweater
+  heading: ខោអាវ និងស្បែកជើង
+  topic: everyone
+  en: Bring a sweater. It's cold inside
+  km: យកអាវរងាទៅផង ខាងក្នុងរងាណាស់
+  ctx: 🎬 មុនចេញពីផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: bring = យកទៅ | cold = រងា
+  note: "{sweater} អាវរងាចាក់ {jacket} អាវធំមានខ្សែរូត"
+  scene: មិត្តបរទេសពាក់អាវយឺតស្តើងទៅមើលកុន។ រោងកុនបើកម៉ាស៊ីនត្រជាក់ខ្លាំងណាស់។
+  find: jacket, warm clothes, AC, bus, movie, អាវរងា, ត្រជាក់, រោងកុន
+  since: 2026-12
+
+- id: en-wear-boots-muddy
+  heading: ខោអាវ និងស្បែកជើង
+  topic: everyone
+  en: Wear boots, it's muddy
+  km: ពាក់ស្បែកជើងកវែងទៅ ភក់ណាស់
+  ctx: 🌧️ ក្រោយភ្លៀងខ្លាំង
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសពាក់ស្បែកជើងស ចង់ទៅមើលស្រែជាមួយអ្នក។ ភ្លៀងពីរថ្ងៃហើយ។
+  find: rain, shoes, dirty, farm, rice field, ភក់, ភ្លៀង, ស្បែកជើង, ស្រែ
+  since: 2026-12
+
+- id: en-shop-leather-not-plastic
+  heading: ខោអាវ និងស្បែកជើង
+  en: It's real leather, not plastic
+  km: ស្បែកសុទ្ធ អត់មែនជ័រទេ
+  ctx: 👜 ភ្ញៀវថាថ្លៃពេក
+  dir: S
+  band: 3
+  spk: f
+  gloss: real = សុទ្ធ | not = អត់មែន
+  note: ថាតែពេលវាស្បែកមែន។ បើស្បែកសិប្បនិម្មិត ថា {It's fake leather}
+  scene: ភ្ញៀវថាម៉េចខ្សែក្រវាត់ថ្លៃម្ល៉េះ នៅផ្សារតែបីដុល្លារ។ របស់អ្នកធ្វើពីស្បែកគោ។
+  find: real, fake, bag, belt, shoes, ស្បែកគោ, ជ័រ, ក្លែងក្លាយ, កាបូប
+  since: 2026-12

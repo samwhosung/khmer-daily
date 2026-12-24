@@ -1,0 +1,155 @@
+- id: dlg-tuktuk-price
+  title: Agreeing on a tuk-tuk fare
+  ctx: 🛺 driver on the corner
+  band: 2
+  lines:
+    - who: driver
+      spk: m
+      km: ទៅ ណា បង?
+      en: Where are you going?
+      gloss: {ណា: where, បង: you}
+    - who: you
+      spk: m
+      km: ទៅ ផ្សារ ចាស់ ប៉ុន្មាន?
+      en: How much to the Old Market?
+      gloss: {ប៉ុន្មាន: how much}
+    - who: driver
+      spk: m
+      km: មួយ ម៉ឺន បង
+      en: Ten thousand.
+      gloss: {បង: you}
+    - who: you
+      spk: m
+      km: ប្រាំ ពាន់ បាន អត់? ជិត ណាស់
+      en: Five thousand, OK? It's really close.
+      gloss: {បាន: OK, អត់: "?", ណាស់: so}
+    - who: driver
+      spk: m
+      km: ប្រាំបី ពាន់ បង, ឡើង មក
+      en: Eight thousand. Get on.
+      gloss: {បង: you, ឡើង: get on}
+
+- id: dlg-moto-directions
+  title: Which house?
+  ctx: 🛵 on the back of a moto
+  band: 2
+  lines:
+    - who: driver
+      spk: m
+      km: ឈប់ ត្រង់ ណា បង?
+      en: Where should I stop?
+      gloss: {ត្រង់: at, ណា: where, បង: you}
+    - who: you
+      spk: m
+      km: ទៅ មុខ បន្តិច ទៀត
+      en: A bit further.
+      gloss: {មុខ: ahead, ទៀត: more}
+    - who: driver
+      spk: m
+      km: ផ្ទះ ពណ៌ ស ហ្នឹង ហ្អេ?
+      en: That white house?
+      gloss: {ផ្ទះ: house, ហ្នឹង: that, ហ្អេ: "huh?"}
+    - who: you
+      spk: m
+      km: បាទ, ឈប់ ត្រង់ ហ្នឹង
+      en: Yes, stop right there.
+      gloss: {ត្រង់: right at, ហ្នឹង: there}
+
+- id: dlg-driver-wait
+  title: Wait for me
+  ctx: 🛺 pulling up at the bank
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: ចាំ ខ្ញុំ នៅ នេះ បន្តិច
+      en: Wait for me here a moment.
+      gloss: {ចាំ: wait for, ខ្ញុំ: me, នៅ: at, នេះ: here}
+      cue: Ask him to hang on while you run inside.
+    - who: driver
+      spk: m
+      km: ចាំ យូរ ទេ?
+      en: Will I have to wait long?
+      gloss: {ចាំ: wait, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ យូរ ទេ, ដប់ នាទី
+      en: Not long, ten minutes.
+      gloss: {ទេ: "(not)"}
+    - who: driver
+      spk: m
+      km: បើ ចាំ ថែម លុយ ណា បង
+      en: If I wait, it's extra, OK?
+      gloss: {ចាំ: wait, ថែម: extra, ណា: "OK?", បង: you}
+    - who: you
+      spk: m
+      km: បាន, អត់ អី ទេ
+      en: Sure, that's fine.
+      gloss: {បាន: OK, អី: anything (wrong), ទេ: "(not)"}
+
+- id: dlg-bokor-pitch
+  title: The daily Bokor pitch
+  ctx: 🛺 Kampot, your usual driver, every morning
+  band: 3
+  topic: travel
+  lines:
+    - who: driver
+      spk: m
+      km: ស្អែក ទៅ បូកគោ អត់ បង? ថោក!
+      en: Do you want to go to Bokor tomorrow? It's cheap!
+      gloss: {អត់: "?", បង: you}
+    - who: you
+      spk: m
+      km: អត់ ទេ, ធ្លាប់ ទៅ ហើយ
+      en: No, I've been there.
+      gloss: {អត់: "no", ទេ: "(not)", ធ្លាប់: have before}
+    - who: driver
+      spk: m
+      km: ចុះ កែប? ទៅ ញ៉ាំ ក្តាម
+      en: What about Kep? Go eat some crab.
+      gloss: {ចុះ: what about}
+    - who: you
+      spk: m
+      km: ចាំ មើល សិន
+      en: We'll see.
+      gloss: {ចាំ: wait, មើល: and see}
+    - who: driver
+      spk: m
+      km: ចឹង ស្អែក ខ្ញុំ សួរ ទៀត!
+      en: Then I'll ask again tomorrow!
+      gloss: {ចឹង: then, ខ្ញុំ: I, ទៀត: again}
+  note: "{ចាំ មើល សិន} (we'll see) is the polite way to say no without saying no."
+  find: "bokor tour, day trip"
+
+- id: dlg-north-of-the-pagoda
+  title: North of the pagoda
+  ctx: 🌾 in a village, looking for a friend's house
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: មីង, ផ្ទះ សុខា នៅ ណា?
+      en: Auntie, where's Sokha's house?
+      gloss: {មីង: auntie, ផ្ទះ: house, នៅ: is}
+      cue: Ask for the house of your friend Sokha.
+    - who: auntie
+      spk: f
+      km: នៅ ខាង ជើង វត្ត, ក្បែរ បឹង
+      en: It's north of the pagoda, next to the lake.
+      gloss: {នៅ: it's, ខាង: (side), ជើង: north}
+    - who: you
+      spk: m
+      km: ខាង ជើង នៅ ខាង ណា?
+      en: Which way is north?
+      gloss: {ខាង: ["(side)", side], ជើង: north, នៅ: is, ណា: which}
+    - who: auntie
+      spk: f
+      km: ខាង នោះ! ឃើញ ក្របី ទេ? ផ្ទះ នៅ ហ្នឹង ហើយ!
+      en: That way! Do you see the buffalo? The house is right there!
+      gloss: {ខាង: way, នោះ: that, ទេ: "?", ផ្ទះ: house, នៅ: is, ហ្នឹង: there, ហើយ: "(that's it)"}
+    - who: you
+      spk: m
+      km: ឃើញ ហើយ, អរគុណ មីង!
+      en: I see it, thank you, auntie!
+      gloss: {ឃើញ: see, ហើយ: now, មីង: auntie}
+  note: "Outside the city, people often give directions with north, south, east and west. {ជើង} is also leg."

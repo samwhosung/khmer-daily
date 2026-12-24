@@ -1,0 +1,2248 @@
+- id: en-job-looking-for-a-job
+  heading: រកការងារ
+  en: I'm looking for a job
+  km: ខ្ញុំកំពុងរកការងារធ្វើ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: កំពុងរក ប្រើ {looking for} ព្រោះ {find} មានន័យថា រកឃើញ
+  scene: មិត្តបរទេសសួរថាឥឡូវធ្វើអីដែរ។ អ្នកទើបឈប់ពីកន្លែងចាស់ ចង់ឲ្យគេជួយសួរនាំ។
+  chunks: I'm | looking for a job
+  find: find a job, find work, unemployed, អត់ការងារ, ស្វែងរកការងារ
+  since: 2026-12
+  art: im-looking-for-work
+
+- id: en-job-are-you-hiring
+  heading: រកការងារ
+  en: Are you hiring?
+  km: នៅនេះរើសបុគ្គលិកទេ?
+  ctx: ☕ ចូលសួរនៅហាងមួយ
+  dir: S
+  band: 2
+  spk: f
+  note: ឬសួរថា {Do you have any job openings?}
+  reply: Yes, we need a waiter | បាទ/ចាស ត្រូវការអ្នករត់តុ
+  reply_by: them
+  scene: អ្នកចូលហាងកាហ្វេមួយ ចង់ដឹងថាគេត្រូវការមនុស្សធ្វើការឬអត់។
+  also: [en-job-looking-for-a-job]
+  find: vacancy, job opening, staff, ជ្រើសរើសបុគ្គលិក, សុំធ្វើការ
+  since: 2026-12
+
+- id: en-job-send-cv
+  heading: រកការងារ
+  en: Can you send me your CV?
+  km: ផ្ញើ CV មកខ្ញុំបានទេ?
+  ctx: 💼 ម្ចាស់ការងារឆ្លើយសារ
+  dir: L
+  band: 2
+  spk: f
+  note: CV គឺក្រដាសប្រវត្តិរូប ជនជាតិអាមេរិកច្រើនហៅថា {résumé}
+  reply: Sure, I'll send it tonight | បាន យប់នេះខ្ញុំផ្ញើទៅ
+  gloss: me = ឲ្យខ្ញុំ
+  find: resume, email, apply, ប្រវត្តិរូប, ដាក់ពាក្យ
+  since: 2026-12
+
+- id: en-job-come-in-for-interview
+  heading: រកការងារ
+  en: Can you come in for an interview?
+  km: មកសម្ភាសការងារបានទេ?
+  ctx: 📱 ក្រុមហ៊ុនតេមក
+  dir: L
+  band: 2
+  spk: m
+  note: "{come in} ត្រង់នេះ គឺទៅកន្លែងធ្វើការរបស់គេ"
+  reply: Yes, of course. What time? | បាទ/ចាស បាន ម៉ោងប៉ុន្មាន?
+  gloss: come in = មក | for = ដើម្បី | of course = បាន
+  find: appointment, meeting, ណាត់ជួប, ណាត់សម្ភាស
+  since: 2026-12
+
+- id: en-job-here-for-interview
+  heading: ពេលសម្ភាស
+  en: I'm here for an interview
+  km: ខ្ញុំមកសម្ភាសការងារ
+  ctx: 🏢 ប្រាប់អ្នកយាម
+  dir: S
+  band: 2
+  spk: m
+  note: កុំភ្លេចពាក្យ {an} មុន {interview}
+  scene: អ្នកយាមក្រុមហ៊ុនសួរថាមកធ្វើអី។ អ្នកដាក់ពាក្យសុំការងារ គេណាត់ជួបថ្ងៃនេះ។
+  gloss: here = មកទីនេះ | for = ដើម្បី
+  find: appointment, reception, guard, មានណាត់, សន្តិសុខ, office interview, job interview
+  since: 2026-12
+
+- id: en-job-tell-me-about-yourself
+  heading: ពេលសម្ភាស
+  en: Tell me about yourself
+  km: និយាយពីខ្លួនឯងបន្តិចមើល
+  ctx: 💼 ចាប់ផ្តើមសម្ភាស
+  dir: L
+  band: 2
+  spk: f
+  note: និយាយខ្លីៗបានហើយ៖ ឈ្មោះអី រៀនអី ធ្លាប់ធ្វើអី។ បើនៅរៀន ថា {I study tourism}
+  reply: I'm Sokha. I just graduated | ខ្ញុំឈ្មោះសុខា ទើបតែរៀនចប់
+  gloss: I'm = ខ្ញុំឈ្មោះ
+  find: introduce yourself, introduction, ណែនាំខ្លួន, ប្រវត្តិ
+  since: 2026-12
+  art: work-introduce-yourself
+
+- id: en-job-any-experience
+  heading: ពេលសម្ភាស
+  en: Do you have any experience?
+  km: មានបទពិសោធន៍ពីមុនទេ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 2
+  spk: m
+  note: បើអត់ទាន់មាន ប្រាប់ថា {No, but I learn fast}
+  reply: Yes, I worked at a café | បាទ/ចាស ខ្ញុំធ្លាប់ធ្វើការនៅហាងកាហ្វេ
+  find: worked before, skills, ធ្លាប់ធ្វើ, ជំនាញ
+  since: 2026-12
+
+- id: en-job-worked-at-a-cafe
+  heading: ពេលសម្ភាស
+  en: I worked at a café
+  km: ខ្ញុំធ្លាប់ធ្វើការនៅហាងកាហ្វេ
+  ctx: 💼 និយាយពីការងារមុន
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង t ខាងចុង {worked} ហើយថា {I used to work at a café} ក៏ត្រូវដែរ
+  answers: en-job-any-experience
+  scene: គេសម្ភាសអ្នក ហើយសួរថាមុននេះធ្វើការនៅណា។ កន្លែងចាស់របស់អ្នកលក់កាហ្វេ។
+  find: coffee shop, old job, last job, ការងារចាស់, ការងារមុន
+  since: 2026-12
+
+- id: en-job-did-an-internship
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I did an internship at a bank
+  km: ខ្ញុំធ្លាប់ចុះកម្មសិក្សានៅធនាគារ
+  gloss: did an internship = ធ្លាប់ចុះកម្មសិក្សា
+  ctx: 💼 និយាយពីខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: f
+  answers: en-job-any-experience
+  note: ប្តូរកន្លែងបាន៖ {I did an internship at a hotel}
+  scene: គេសម្ភាសអ្នក សួររកបទពិសោធន៍។ អ្នកទើបរៀនចប់ តែឆ្នាំមុនសាលាឲ្យអ្នកទៅរៀនការងារបីខែ នៅកន្លែងគេដាក់លុយ។
+  chunks: I did an internship | at a bank
+  find: intern, trainee, experience, student, កម្មសិក្សា, ហាត់ការ, បទពិសោធន៍
+  since: 2026-12
+
+- id: en-job-studied-accounting
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I studied accounting
+  km: ខ្ញុំរៀនចប់ខាងគណនេយ្យ
+  gloss: studied = រៀនចប់ខាង
+  ctx: 💼 និយាយពីខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: m
+  note: បើនៅរៀន ថា {I'm studying accounting}
+  scene: គេសម្ភាសសួរថា នៅសាកលវិទ្យាល័យអ្នកយកជំនាញអី។ អ្នកបានសញ្ញាបត្រហើយ ចេះធ្វើបញ្ជីចំណូលចំណាយ។
+  find: major, degree, university, graduate, finance, គណនេយ្យ, ជំនាញ, សញ្ញាបត្រ
+  since: 2026-12
+
+- id: en-job-like-working-in-a-team
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I like working in a team
+  km: ខ្ញុំចូលចិត្តធ្វើការជាក្រុម
+  gloss: working = ធ្វើការ | in a team = ជាក្រុម
+  ctx: 💼 និយាយពីខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: f
+  note: ថែមបាន៖ {but I can work alone, too}
+  scene: គេសម្ភាសសួរថា អ្នកចូលចិត្តធ្វើការម្នាក់ឯង ឬជាមួយគេ។ អ្នកសប្បាយចិត្តពេលមានគ្នាច្រើននាក់ជួយគិត។
+  find: teamwork, team player, together, strength, group, ក្រុម, ធ្វើការជាមួយគ្នា, ចំណុចខ្លាំង
+  since: 2026-12
+
+- id: en-job-working-hours
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: What are the working hours?
+  km: ធ្វើការពីម៉ោងប៉ុន្មាន ដល់ម៉ោងប៉ុន្មាន?
+  ctx: 💼 សួរម្ចាស់ការងារ
+  dir: S
+  band: 2
+  spk: f
+  reply: Eight to five, Monday to Saturday | ម៉ោងប្រាំបីដល់ម៉ោងប្រាំ ពីថ្ងៃច័ន្ទដល់ថ្ងៃសៅរ៍
+  reply_by: them
+  scene: គេសម្ភាសការងារអ្នក សួរថាមានសំណួរអីទេ។ អ្នកចង់ដឹងថាចូល និងចេញពេលណា។
+  gloss: What = អី | to = ដល់ | the working hours = ម៉ោងធ្វើការ
+  find: schedule, work time, ម៉ោងធ្វើការ, ម៉ោងការងារ
+  since: 2026-12
+
+- id: en-job-when-can-you-start
+  heading: ចប់សម្ភាស
+  en: When can you start?
+  km: ចូលធ្វើការបានពីថ្ងៃណា?
+  ctx: 💼 ជិតចប់សម្ភាស
+  dir: L
+  band: 2
+  spk: m
+  note: បើគេសួរអញ្ចឹង ច្រើនតែជាសញ្ញាល្អ
+  reply: I can start next week | អាទិត្យក្រោយខ្ញុំចូលធ្វើការបាន
+  gloss: When = ថ្ងៃណា
+  find: start work, first day, ចាប់ផ្តើម, ថ្ងៃចូលធ្វើការ
+  since: 2026-12
+
+- id: en-job-thank-you-for-your-time
+  heading: ចប់សម្ភាស
+  en: Thank you for your time
+  km: អរគុណដែលបានចំណាយពេលជួបខ្ញុំ
+  ctx: 🤝 មុនលាគ្នា
+  dir: LS
+  band: 2
+  spk: f
+  scene: សម្ភាសការងារចប់ហើយ។ អ្នកក្រោកឈរ ចង់និយាយឲ្យគួរសមមុនចេញទៅ។
+  also: [en-thank-you, en-nice-to-meet-you]
+  note: ពេលចប់ប្រជុំ ឬពេលគេជួយអ្នកយូរ និយាយអញ្ចឹងក៏ត្រូវដែរ
+  find: thanks, goodbye, លាគ្នា, សូមអរគុណ
+  since: 2026-12
+
+- id: en-job-shift-starts-at-seven
+  heading: វេន និងថ្ងៃឈប់
+  en: Your shift starts at seven
+  km: វេនអ្នកចូលម៉ោងប្រាំពីរ
+  ctx: 🕒 មេប្រាប់អ្នក
+  dir: L
+  band: 2
+  spk: m
+  note: "{shift} គឺវេនធ្វើការ ពេលឆ្លើយ ថាម៉ោងឡើងវិញ កុំឲ្យច្រឡំ"
+  reply: Seven in the morning? OK | ប្រាំពីរព្រឹកមែនទេ? បាទ/ចាស
+  gloss: at = ម៉ោង
+  find: schedule, 7, work time, ម៉ោងចូលធ្វើការ, ម៉ោង 7
+  since: 2026-12
+
+- id: en-job-now-you-try
+  heading: ថ្ងៃដំបូងៗ
+  en: Now you try
+  km: ឥឡូវអ្នកសាកធ្វើម្តងមើល
+  ctx: 👀 គេធ្វើឲ្យមើលរួច
+  dir: L
+  band: 3
+  spk: f
+  reply: Like this? | ធ្វើអញ្ចេះមែនទេ?
+  gloss: like this = អញ្ចេះ
+  topic: everyone
+  find: practice, training, your turn, ហាត់ធ្វើ, បង្រៀនការងារ
+  since: 2026-12
+
+- id: en-job-what-should-i-do-next
+  heading: ថ្ងៃដំបូងៗ
+  en: What should I do next?
+  km: ឥឡូវឲ្យខ្ញុំធ្វើអីទៀត?
+  ctx: 💼 ជាមួយមេ
+  dir: S
+  band: 2
+  spk: m
+  note: ត្រង់នេះថា {should I} កុំថា {I should}
+  scene: អ្នកធ្វើការដែលមេប្រាប់រួចហើយ។ អ្នកអត់ចង់ឈរទំនេរ។
+  topic: everyone
+  find: finished, task, រួចហើយ, ការងារបន្ទាប់
+  since: 2026-12
+
+- id: en-job-what-time-start-tomorrow
+  heading: វេន និងថ្ងៃឈប់
+  en: What time do I start tomorrow?
+  km: ស្អែកខ្ញុំចូលធ្វើការម៉ោងប៉ុន្មាន?
+  ctx: 🕒 មុនចេញពីធ្វើការ
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចពាក្យ {do I} ក្រោយ {What time}
+  reply: Eight o'clock | ម៉ោងប្រាំបី
+  reply_by: them
+  scene: ថៅកែលាអ្នក ថាស្អែកជួបគ្នា។ ម៉ោងធ្វើការនៅទីនេះប្តូររាល់ថ្ងៃ។
+  find: shift, schedule, វេន, ម៉ោងចូល
+  since: 2026-12
+  art: what-time-should-i-come-tomorrow-q
+
+- id: en-job-do-you-work-here
+  heading: ថ្ងៃដំបូងៗ
+  en: Do you work here?
+  km: ធ្វើការនៅនេះមែនទេ?
+  gloss: how can I = មានអីឲ្យខ្ញុំ
+  ctx: 🛍️ ភ្ញៀវដើរមករក
+  dir: L
+  band: 3
+  spk: m
+  note: ភ្ញៀវច្រើនតែចង់ឲ្យជួយរកអីមួយ មិនមែនចង់ដឹងពីការងារអ្នកទេ
+  reply: Yes. How can I help you? | បាទ/ចាស មានអីឲ្យជួយទេ?
+  topic: everyone
+  find: staff, employee, បុគ្គលិក, អ្នកលក់
+  since: 2026-12
+
+- id: en-job-interested-in-this-job
+  heading: រកការងារ
+  en: I'm interested in this job
+  km: ខ្ញុំចាប់អារម្មណ៍នឹងការងារនេះ
+  ctx: 💼 ឆាតទៅម្ចាស់ការងារ
+  dir: S
+  band: 3
+  spk: f
+  note: ក្រោយ {interested} ប្រើ {in} រួចសួរបន្តថា {Is the job still open?}
+  scene: អ្នកឃើញហាងមួយបង្ហោះរកបុគ្គលិកក្នុងហ្វេសប៊ុក។ អ្នកឆាតទៅគេជាលើកដំបូង។
+  also: [en-job-looking-for-a-job]
+  chunks: I'm interested | in this job
+  find: apply, application, ដាក់ពាក្យ, សុំធ្វើការ
+  since: 2026-12
+
+- id: en-job-do-i-have-to-pay
+  heading: ប្រយ័ត្នគេបោក
+  en: Do I have to pay anything?
+  km: ខ្ញុំត្រូវបង់លុយអីទេ?
+  ctx: 💼 គេណែនាំការងារឲ្យ
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេសុំលុយមុនបានធ្វើការ ប្រយ័ត្នគេបោក
+  reply: No, it's free | អត់ទេ អត់អស់លុយទេ
+  reply_by: them
+  scene: មានគេឆាតមកថារកការងារឲ្យ។ អ្នកខ្លាចគេយកលុយពីអ្នក។
+  gloss: anything = អី | free = អត់អស់លុយ
+  chunks: Do I have to | pay anything?
+  find: fee, scam, agency, recruiter, ថ្លៃសេវា, បោកប្រាស់, មេខ្យល់
+  since: 2026-12
+
+- id: en-job-full-time-or-part-time
+  heading: រកការងារ
+  en: Is it full-time or part-time?
+  km: ធ្វើពេញម៉ោង ឬក្រៅម៉ោង?
+  ctx: 💼 និយាយពីការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{part-time} គឺធ្វើតែប៉ុន្មានម៉ោង សមនឹងអ្នកកំពុងរៀន"
+  reply: It's part-time | ធ្វើក្រៅម៉ោង
+  reply_by: them
+  scene: ហាងមួយត្រូវការបុគ្គលិក តែអ្នកនៅរៀន។ អ្នកចង់ដឹងថាត្រូវធ្វើពេញមួយថ្ងៃឬអត់។
+  find: fulltime, parttime, student job, ការងារក្រៅម៉ោង, ពេញមួយថ្ងៃ
+  since: 2026-12
+
+- id: en-job-just-graduated
+  heading: រកការងារ
+  en: I just graduated
+  km: ខ្ញុំទើបតែរៀនចប់
+  ctx: 💼 ពេលសម្ភាស
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង d ខាងចុង {graduated} បើចប់ពីវិទ្យាល័យ ថែម {from high school}
+  answers: en-job-tell-me-about-yourself
+  scene: អ្នកសម្ភាសចង់ស្គាល់អ្នកបន្តិច។ អ្នកទើបទទួលសញ្ញាបត្រពីសាកលវិទ្យាល័យ។
+  find: degree, finished school, បញ្ចប់ការសិក្សា, សញ្ញាបត្រ
+  since: 2026-12
+
+- id: en-job-why-work-here
+  heading: ពេលសម្ភាស
+  en: Why do you want to work here?
+  km: ហេតុអីចង់ធ្វើការនៅទីនេះ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: m
+  note: ឬឆ្លើយថា {I want to learn new things} ខ្ញុំចង់រៀនអីថ្មីៗ
+  reply: I like working with people | ខ្ញុំចូលចិត្តការងារដែលជួបមនុស្សច្រើន
+  gloss: working = ធ្វើការ | people = មនុស្ស
+  find: reason, interview question, មូលហេតុ, សម្ភាស
+  since: 2026-12
+
+- id: en-job-hows-your-english
+  heading: ពេលសម្ភាស
+  en: How's your English?
+  km: ភាសាអង់គ្លេសអ្នកម៉េចដែរ?
+  ctx: 💼 គេចង់ដឹងពីអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: កុំឆ្លើយថា {very bad} គេចង់ឃើញថាអ្នកហ៊ាននិយាយ
+  reply: It's OK. I practice every day | ល្មមដែរ ខ្ញុំហាត់រាល់ថ្ងៃ
+  gloss: OK = ល្មម
+  find: speak English, language, អង់គ្លេសបានទេ, ចេះអង់គ្លេស
+  since: 2026-12
+
+- id: en-job-was-told-to-come
+  heading: ពេលសម្ភាស
+  topic: everyone
+  en: I was told to come at nine
+  km: គេប្រាប់ឲ្យខ្ញុំមកម៉ោងប្រាំបួន
+  gloss: was told = គេប្រាប់ | to come = ឲ្យមក | at = ម៉ោង | check = មើល
+  ctx: 🏢 នៅតុទទួលភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: អត់ចាំឈ្មោះអ្នកប្រាប់ ក៏និយាយបែបនេះបាន
+  reply: Have a seat. I'll check | អញ្ជើញអង្គុយសិន ចាំខ្ញុំមើលឲ្យ
+  reply_by: them
+  scene: អ្នកទទួលភ្ញៀវថាអត់មានឈ្មោះអ្នកក្នុងបញ្ជី។ គេណាត់អ្នកម៉ោងប្រាំបួន។
+  chunks: I was told | to come at nine
+  find: appointment, interview, they said, time, ណាត់ជួប, ម៉ោងណាត់, សម្ភាស
+  since: 2026-12
+
+- id: en-job-nights-and-weekends
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can you work nights and weekends?
+  km: ធ្វើការយប់ និងចុងសប្តាហ៍បានទេ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: m
+  note: បើបានតែចុងសប្តាហ៍ ឆ្លើយថា {Weekends are OK, but not nights}
+  reply: Yes, no problem | បាន អត់អីទេ
+  find: night shift, Saturday, Sunday, វេនយប់, ថ្ងៃសៅរ៍, ថ្ងៃអាទិត្យ
+  since: 2026-12
+
+- id: en-job-expected-salary
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: What's your expected salary?
+  km: ចង់បានប្រាក់ខែប៉ុន្មាន?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  note: ខ្លះសួរថា {What are your salary expectations?} គិតលេខរបស់អ្នកទុកមុនទៅ
+  reply: Around $250 a month | ប្រហែលពីររយហាសិបដុល្លារមួយខែ
+  gloss: What's = អី
+  find: pay, wage, money, ប្រាក់បៀវត្ស, លុយខែ
+  since: 2026-12
+
+- id: en-job-ask-about-salary
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: May I ask about the salary?
+  km: សុំសួរពីប្រាក់ខែបន្តិចបានទេ?
+  gloss: the salary = ប្រាក់ខែ
+  ctx: 💼 ជិតចប់សម្ភាស
+  dir: S
+  band: 3
+  spk: m
+  note: "{May I} គួរសមជាង {Can I} ល្អសម្រាប់ពេលសម្ភាស"
+  scene: សម្ភាសជិតចប់ហើយ តែគេអត់ទាន់ប្រាប់ថាឲ្យលុយប៉ុន្មានមួយខែ។
+  chunks: May I ask | about the salary?
+  find: pay, wage, how much, ប្រាក់បៀវត្ស, លុយខែ
+  since: 2026-12
+  art: how-much-do-you-pay-a-month-q
+
+- id: en-job-salary-is-250
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: The salary is $250 a month
+  km: ប្រាក់ខែពីររយហាសិបដុល្លារ
+  ctx: 💼 ម្ចាស់ការងារប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ស្តាប់បន្តផង បើគេថា {plus tips} គឺបានធីបថែមទៀត
+  find: pay, wage, per month, ប្រាក់បៀវត្ស, លុយខែ
+  since: 2026-12
+
+- id: en-job-how-many-days-off
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: How many days off do I get?
+  km: ខ្ញុំឈប់សម្រាកបានប៉ុន្មានថ្ងៃ?
+  ctx: 💼 សួរម្ចាស់ការងារ
+  dir: S
+  band: 3
+  spk: f
+  note: ថ្ងៃឈប់សម្រាក គឺ {day off} បើច្រើនថ្ងៃ {days off} កុំភ្លេចសំឡេង s
+  reply: One day a week | មួយអាទិត្យមួយថ្ងៃ
+  reply_by: them
+  scene: គេប្រាប់ម៉ោងធ្វើការហើយ តែអត់និយាយពីថ្ងៃសម្រាកសោះ។
+  gloss: get = បាន
+  find: holiday, vacation, day off, ថ្ងៃសម្រាក, ច្បាប់
+  since: 2026-12
+
+- id: en-job-what-benefits
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: What benefits do you offer?
+  km: ក្រៅពីប្រាក់ខែ មានអត្ថប្រយោជន៍អីទៀតទេ?
+  ctx: 💼 គេប្រាប់ប្រាក់ខែហើយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{benefits} គឺអ្វីដែលបានបន្ថែមលើប្រាក់ខែ ដូចជាបាយ ធានារ៉ាប់រង ថ្ងៃឈប់មានលុយ"
+  reply: Lunch and health insurance | មានបាយថ្ងៃត្រង់ និងធានារ៉ាប់រងសុខភាព
+  reply_by: them
+  scene: គេឲ្យ 250 ដុល្លារមួយខែ។ អ្នកចង់ដឹងថាមានបាយ បន្ទប់ ឬធានារ៉ាប់រងដែរអត់។
+  find: insurance, lunch, housing, extra, provide, លើកទឹកចិត្ត, ធានារ៉ាប់រង, បាយ
+  since: 2026-12
+
+- id: en-job-any-questions-for-me
+  heading: ចប់សម្ភាស
+  en: Do you have any questions for me?
+  km: មានអីចង់សួរខ្ញុំទេ?
+  ctx: 💼 ជិតចប់សម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  note: កុំឆ្លើយថា {No} សួរគេមួយសិន គេនឹងឃើញថាអ្នកចង់បានការងារនេះមែន
+  reply: Yes. What are the working hours? | មាន ធ្វើការម៉ោងប៉ុន្មានដល់ម៉ោងប៉ុន្មាន?
+  gloss: What = អី
+  find: ask, interview question, សំណួរ, សម្ភាស
+  since: 2026-12
+
+- id: en-job-call-you-by-friday
+  heading: ចប់សម្ភាស
+  en: We'll call you by Friday
+  km: យើងនឹងតេប្រាប់ យ៉ាងយូរត្រឹមថ្ងៃសុក្រ
+  ctx: 💼 សម្ភាសចប់ហើយ
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់ទាន់ថាយកអ្នកទេ ហើយ {by Friday} គឺថ្ងៃសុក្រ ឬមុនហ្នឹង
+  reply: OK, thank you | បាទ/ចាស អរគុណ
+  find: result, phone, wait, លទ្ធផល, ចាំចម្លើយ
+  since: 2026-12
+
+- id: en-job-you-got-the-job
+  heading: ចប់សម្ភាស
+  en: You got the job!
+  km: អ្នកបានការងារនេះហើយ!
+  gloss: the job = ការងារ
+  ctx: 📱 ក្រុមហ៊ុនតេមកវិញ
+  dir: L
+  band: 3
+  spk: f
+  reply: Thank you! When do I start? | អរគុណ! ខ្ញុំចូលធ្វើការថ្ងៃណា?
+  find: hired, job offer, congratulations, ជាប់សម្ភាស, ត្រូវបានជ្រើសរើស
+  since: 2026-12
+
+- id: en-job-thanks-for-the-opportunity
+  heading: ចប់សម្ភាស
+  en: Thank you for the opportunity
+  km: អរគុណដែលឲ្យឱកាសខ្ញុំ
+  gloss: for = ចំពោះ
+  ctx: 🤝 គេទើបប្រាប់ដំណឹងល្អ
+  dir: S
+  band: 3
+  spk: m
+  note: ទោះអត់បានការងារ ក៏និយាយឃ្លានេះបានដែរ ស្តាប់ទៅគួរសម
+  scene: គេប្រាប់ថាអ្នកជាប់ការងារហើយ។ អ្នកអត់សូវមានបទពិសោធន៍ តែគេនៅតែជ្រើសអ្នក។
+  also: [en-job-thank-you-for-your-time]
+  find: chance, interview, polite, new job, ឱកាស, អរគុណ, ជាប់ការងារ
+  since: 2026-12
+
+- id: en-career-son-engineer
+  heading: មុខរបរ
+  topic: everyone
+  en: My son is studying to be an engineer
+  km: កូនប្រុសខ្ញុំកំពុងរៀនធ្វើវិស្វករ
+  gloss: to be = ធ្វើជា | is he = គាត់ | in = រៀន
+  ctx: 👨‍👩‍👦 គេសួរពីកូន
+  dir: LS
+  band: 3
+  spk: m
+  note: ដូរតែពាក្យខាងចុងបាន៖ {a doctor} {a teacher} {a nurse}
+  reply: That's great! What year is he in? | ល្អណាស់! រៀនឆ្នាំទីប៉ុន្មានហើយ?
+  reply_by: them
+  scene: ថៅកែបរទេសសួរពីកូនប្រុសអ្នក។ កូនរៀននៅសាលាតិចណូ ចង់សង់ស្ពាន និងអគារ។
+  chunks: My son is | studying to be | an engineer
+  find: university, job, student, technology, សាកលវិទ្យាល័យ, បច្ចេកវិទ្យា, មុខរបរ
+  since: 2026-12
+
+- id: en-career-police-officer
+  heading: មុខរបរ
+  topic: everyone
+  en: My brother's a police officer
+  km: បងប្រុសខ្ញុំធ្វើប៉ូលិស
+  gloss: brother's = បងប្រុស
+  ctx: 💬 និយាយពីគ្រួសារ
+  dir: LS
+  band: 3
+  spk: f
+  note: ប៉ូលិសម្នាក់ ថា {a police officer}។ {the police} គឺប៉ូលិសទាំងអស់
+  scene: មិត្តបរទេសសួរថាបងប្រុសអ្នកធ្វើការអី។ ក្នុងរូប គាត់ស្លៀកឯកសណ្ឋាន ឈរនៅភ្លើងស្តុប។
+  find: police, policeman, job, uniform, នគរបាល, មុខរបរ, ការងារ
+  since: 2026-12
+
+- id: en-career-works-for-government
+  heading: មុខរបរ
+  topic: everyone
+  en: My sister works for the government
+  km: បងស្រីខ្ញុំធ្វើការរដ្ឋ
+  gloss: sister = បងស្រី | for = ឲ្យ
+  ctx: 💬 និយាយពីគ្រួសារ
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសសួរថាបងស្រីអ្នកធ្វើអី។ គាត់ធ្វើការនៅក្រសួងមួយ។
+  find: ministry, civil servant, job, office, មន្ត្រីរាជការ, ក្រសួង, មុខរបរ
+  since: 2026-12
+
+- id: en-career-when-you-grow-up
+  heading: មុខរបរ
+  topic: everyone
+  en: What do you want to be when you grow up?
+  km: ធំឡើង ចង់ធ្វើអី?
+  ctx: 🧒 លេងជាមួយក្មេង
+  dir: LS
+  band: 3
+  art: grow-up-q
+  spk: f
+  reply: A pilot! | អ្នកបើកយន្តហោះ!
+  reply_by: them
+  scene: ក្មេងបរទេសម្នាក់កាន់យន្តហោះលេង រត់ពេញផ្ទះ។ អ្នកចង់ដឹងថាវាស្រមៃចង់ធ្វើការអី។
+  chunks: What do you want to be | when you grow up?
+  find: child, future, dream, job, ក្តីស្រមៃ, អនាគត, មុខរបរ
+  since: 2026-12
+
+- id: en-career-mother-tailor
+  heading: មុខរបរ
+  topic: everyone
+  en: My mom made it. She's a tailor
+  km: ម៉ាក់ខ្ញុំកាត់ឲ្យ គាត់ជាជាងកាត់ដេរ
+  gloss: made = ធ្វើ | she's = គាត់ជា
+  ctx: 👗 គេសរសើរខោអាវអ្នក
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយពីមុខរបរ ត្រូវមាន {a} ពីមុខ៖ {a tailor} {a teacher} {a driver}
+  reply: Can she make one for me? | គាត់កាត់ឲ្យខ្ញុំមួយដែរបានទេ?
+  reply_by: them
+  scene: មិត្តបរទេសសួរថាទិញអាវស្អាតនេះពីណា។ នៅផ្ទះអ្នក ម៉ាស៊ីនដេររបស់ម៉ាក់ដើររាល់ថ្ងៃ។
+  find: mother, sew, clothes, dress, job, កាត់អាវ, ម៉ាស៊ីនដេរ, ការងារម៉ាក់
+  since: 2026-12
+
+- id: en-career-parents-want-teacher
+  heading: មុខរបរ
+  topic: everyone
+  en: My parents want me to be a teacher
+  km: ប៉ាម៉ាក់ចង់ឲ្យខ្ញុំធ្វើគ្រូបង្រៀន
+  gloss: be = ធ្វើជា | and = ចុះ
+  ctx: 💬 និយាយពីអនាគត
+  dir: LS
+  band: 3
+  spk: f
+  note: "{want to be} គឺខ្លួនឯងចង់។ {want me to be} គឺគេចង់ឲ្យខ្ញុំ"
+  reply: And what do you want? | ចុះអ្នកវិញ ចង់ធ្វើអី?
+  reply_by: them
+  scene: មិត្តបរទេសសួរថារៀនចប់ទៅធ្វើអី។ អ្នកចង់បើកហាងកាហ្វេ តែម៉ាក់ប៉ាចង់ឲ្យឈរមុខក្តារខៀន។
+  chunks: My parents want me | to be a teacher
+  find: family, future, dream, job, អនាគត, ឪពុកម្តាយ, មុខរបរ
+  since: 2026-12
+
+- id: en-job-read-contract-first
+  heading: មុនចូលធ្វើការ
+  en: Can I read the contract first?
+  km: សុំអានកិច្ចសន្យាសិនបានទេ?
+  ctx: 📄 គេឲ្យចុះហត្ថលេខា
+  dir: S
+  band: 3
+  spk: m
+  note: បើចង់យកទៅមើលនៅផ្ទះ សួរថា {Can I take it home?}
+  reply: Of course. Take your time | បាន មើលសិនទៅ អត់ប្រញាប់ទេ
+  reply_by: them
+  scene: គេហុចក្រដាសប៉ុន្មានសន្លឹក ឲ្យចុះហត្ថលេខា។ អ្នកអត់ទាន់ដឹងថាសរសេរអីខ្លះ។
+  gloss: first = សិន | of course = បាន | the contract = កិច្ចសន្យា
+  find: sign, signature, agreement, កុងត្រា, ចុះហត្ថលេខា, ស៊ីញ៉េ
+  since: 2026-12
+
+- id: en-job-give-me-a-hand
+  heading: ថ្ងៃដំបូងៗ
+  en: Could you give me a hand?
+  km: ជួយខ្ញុំបន្តិចបានទេ?
+  ctx: 🙋 គេហៅរកអ្នក
+  dir: L
+  band: 2
+  spk: f
+  note: "{give me a hand} គឺជួយធ្វើអីមួយ មិនមែនឲ្យដៃទេ"
+  reply: Sure. What do you need? | បាន ត្រូវការអី?
+  topic: everyone
+  find: help me, lift, carry, សុំជំនួយ, លើក
+  since: 2026-12
+
+- id: en-job-three-month-probation
+  heading: មុនចូលធ្វើការ
+  en: There's a three-month probation period
+  km: ត្រូវសាកល្បងការងារបីខែសិន
+  ctx: 💼 ម្ចាស់ការងារប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{probation} គឺពេលដែលគេមើលសិនថាអ្នកធ្វើបានឬអត់"
+  reply: OK. Is the salary the same? | បាទ/ចាស ចុះប្រាក់ខែដូចគ្នាទេ?
+  gloss: Is = តើ | the same = ដូចគ្នា
+  find: trial, 3 months, permanent, ពេលសាកល្បង, រយៈពេល
+  since: 2026-12
+
+- id: en-job-keep-my-passport
+  heading: ប្រយ័ត្នគេបោក
+  en: I'd like to keep my passport
+  km: ខ្ញុំសុំកាន់លិខិតឆ្លងដែនខ្លួនឯង
+  ctx: 🛂 ថៅកែសុំឯកសារអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: រួចប្រាប់ថា {I can give you a copy} ខ្ញុំឲ្យច្បាប់ថតចម្លងបាន
+  scene: ថៅកែថ្មីចង់កាន់លិខិតឆ្លងដែនរបស់អ្នករហូត។ អ្នកអត់ចង់ឲ្យគេទេ។
+  gloss: keep = កាន់ទុក
+  find: document, copy, ប៉ាស្ព័រ, ឯកសារ, ច្បាប់ចម្លង
+  since: 2026-12
+
+- id: en-job-switch-shifts
+  heading: វេន និងថ្ងៃឈប់
+  en: Can we switch shifts?
+  km: យើងដូរវេនគ្នាបានទេ?
+  ctx: 🕒 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់ថ្ងៃថែមក៏បាន ដូចជា {Can we switch shifts on Friday?}
+  reply: Sure. Which day? | បាន ថ្ងៃណា?
+  scene: អ្នកទៅរកមិត្តរួមការងារដែលទំនេរថ្ងៃសៅរ៍។ ថ្ងៃហ្នឹងអ្នកជាប់រវល់ តែត្រូវចូលធ្វើការ។
+  find: swap, trade, change shift, ប្តូរវេន, ជំនួស
+  since: 2026-12
+
+- id: en-job-strengths-and-weaknesses
+  heading: ពេលសម្ភាស
+  en: What are your strengths and weaknesses?
+  km: ពូកែខាងអី ខ្សោយខាងអី?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: f
+  note: ចំណុចខ្សោយ ប្រាប់តែរឿងតូចតាច ហើយប្រាប់ថាកំពុងកែ {I'm working on it}
+  reply: I work hard, but I'm a little shy | ខ្ញុំខំធ្វើការ តែអៀនបន្តិច
+  gloss: What = អីខ្លះ
+  find: strong points, weak points, ចំណុចខ្លាំង, ចំណុចខ្សោយ, strength, weakness, office interview, សម្ភាសការិយាល័យ
+  since: 2026-12
+
+- id: en-job-why-should-we-hire-you
+  heading: ពេលសម្ភាស
+  en: Why should we hire you?
+  km: ហេតុអីយើងគួរយកអ្នកចូលធ្វើការ?
+  gloss: and = ហើយ
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: m
+  note: ស្តាប់ទៅដូចឈ្លើយ តែគេសួរអញ្ចឹងធម្មតា ចាំតែប្រាប់ចំណុចល្អរបស់អ្នក
+  reply: I work hard and I learn fast | ខ្ញុំខំធ្វើការ ហើយឆាប់ចេះ
+  find: interview question, reason, មូលហេតុ, សម្ភាស
+  since: 2026-12
+
+- id: en-job-here-about-the-job
+  heading: រកការងារ
+  en: I'm here about the job
+  km: ខ្ញុំមកសួររឿងការងារ
+  ctx: 🏨 ចូលដល់បញ្ជរមុខ
+  dir: S
+  band: 2
+  spk: m
+  scene: បុគ្គលិកអូតែលសួរថាត្រូវការអី។ អ្នកឃើញគេបិទផ្លាករើសបុគ្គលិកនៅខាងមុខ។
+  also: [en-job-are-you-hiring, en-job-interested-in-this-job]
+  chunks: I'm here | about the job
+  gloss: here about = មកសួររឿង
+  find: job ad, vacancy, apply, walk in, សុំធ្វើការ, ដាក់ពាក្យ, ផ្លាករើសបុគ្គលិក
+  since: 2026-12
+
+- id: en-job-leave-my-cv
+  heading: រកការងារ
+  en: Can I leave my CV here?
+  km: ខ្ញុំសុំទុក CV នៅនេះបានទេ?
+  ctx: ☕ អ្នកគ្រប់គ្រងអត់នៅ
+  dir: S
+  band: 2
+  spk: f
+  reply: Sure. I'll give it to the manager | បាន ចាំខ្ញុំឲ្យអ្នកគ្រប់គ្រង
+  reply_by: them
+  scene: អ្នកកាន់ប្រវត្តិរូបទៅសុំការងារនៅហាងកាហ្វេ តែអ្នកគ្រប់គ្រងអត់នៅ។
+  note: អ្នកអាមេរិកច្រើនហៅ CV ថា {résumé}៖ {Can I leave my résumé here?}
+  find: resume, drop off, hand in, ប្រវត្តិរូប, ដាក់ពាក្យ, ដាក់ CV
+  since: 2026-12
+
+- id: en-job-what-position
+  heading: រកការងារ
+  en: What position are you applying for?
+  km: ដាក់ពាក្យធ្វើការផ្នែកណា?
+  ctx: 💼 គេសួរអ្នកដាក់ពាក្យ
+  dir: L
+  band: 2
+  spk: f
+  note: គេខ្លះសួរខ្លីជាងនេះ៖ {Which job is it for?}
+  reply: Receptionist | អ្នកទទួលភ្ញៀវ
+  gloss: What = ណា
+  find: which job, role, apply, តំណែង, មុខតំណែង, receptionist
+  since: 2026-12
+
+- id: en-job-leave-cv-well-call
+  heading: រកការងារ
+  en: Leave your CV and we'll call you
+  km: ទុក CV នៅនេះសិន ចាំយើងតេទៅ
+  ctx: ☕ អ្នកយក CV ទៅហាង
+  dir: L
+  band: 2
+  spk: m
+  reply: OK, thank you. My number is on it | បាទ/ចាស អរគុណ លេខខ្ញុំមានក្នុងហ្នឹងហើយ
+  gloss: and = ចាំ | on it = ក្នុងហ្នឹង
+  find: resume, contact, ប្រវត្តិរូប, ទាក់ទង, ចាំដំណឹង
+  since: 2026-12
+
+- id: en-job-not-hiring-now
+  heading: រកការងារ
+  en: We're not hiring right now
+  km: ឥឡូវយើងអត់ទាន់រើសបុគ្គលិកទេ
+  ctx: ☕ អ្នកចូលសួររកការងារ
+  dir: L
+  band: 2
+  spk: f
+  note: "{right now} មានន័យថាតែឥឡូវទេ។ ខែក្រោយប្រហែលគេត្រូវការ អ្នកសួរម្តងទៀតបាន"
+  reply: OK. Please keep me in mind | បាទ/ចាស បើត្រូវការមនុស្ស កុំភ្លេចខ្ញុំណា
+  find: no vacancy, no jobs, full, អត់រើស, អត់ត្រូវការមនុស្ស
+  since: 2026-12
+
+- id: en-job-still-open
+  heading: រកការងារ
+  en: Is the job still open?
+  km: ការងារនេះនៅរើសបុគ្គលិកទៀតទេ?
+  ctx: 📱 ឆាតទៅម្ចាស់ការងារ
+  dir: S
+  band: 2
+  spk: m
+  note: "{open} ត្រង់នេះ មានន័យថាគេអត់ទាន់បានមនុស្ស។ បើគេថា {filled} គឺបានមនុស្សហើយ"
+  reply: Sorry, it's already been filled | សុំទោស បានមនុស្សហើយ
+  reply_by: them
+  scene: អ្នកឃើញគេបង្ហោះរើសបុគ្គលិកតាំងពីខែមុន។ អ្នកឆាតទៅសួរគេ។
+  also: [en-job-are-you-hiring]
+  gloss: open = រើសមនុស្ស | it's = វា | is = តើ
+  find: available, vacancy, position, filled, job post, នៅទំនេរ, ជ្រើសរើស
+  since: 2026-12
+
+- id: en-job-interview-on-tuesday
+  heading: រកការងារ
+  en: Are you available for an interview on Tuesday?
+  km: ថ្ងៃអង្គារទំនេរមកសម្ភាសទេ?
+  ctx: 📱 ក្រុមហ៊ុនតេមក
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, Tuesday works for me | បាទ/ចាស ថ្ងៃអង្គារខ្ញុំទំនេរ
+  gloss: for an = ដើម្បី | on = នៅ
+  find: free, appointment, schedule, ណាត់, ណាត់ជួប, ថ្ងៃទំនេរ
+  since: 2026-12
+
+- id: en-job-where-is-the-interview
+  heading: រកការងារ
+  en: Where's the interview?
+  km: សម្ភាសនៅកន្លែងណាដែរ?
+  gloss: our = យើង | the interview = សម្ភាស
+  ctx: 📱 ក្រុមហ៊ុនណាត់ម៉ោងហើយ
+  dir: S
+  band: 2
+  spk: m
+  note: បើចង់បានទីតាំងក្នុងផែនទី ថា {Could you send me the location?}
+  reply: At our office in Phnom Penh | នៅការិយាល័យយើងនៅភ្នំពេញ
+  reply_by: them
+  scene: គេតេប្រាប់ថ្ងៃ និងម៉ោងសម្ភាសហើយ។ តែក្រុមហ៊ុននេះមានការិយាល័យបីកន្លែង។
+  find: location, address, place, office, មកណា, ទីតាំង, អាសយដ្ឋាន, កន្លែងសម្ភាស
+  since: 2026-12
+
+- id: en-job-interview-tomorrow
+  heading: រកការងារ
+  en: I have an interview tomorrow
+  km: ស្អែកខ្ញុំត្រូវទៅសម្ភាសការងារ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  reply: Good luck! | សំណាងល្អណា!
+  reply_by: them
+  scene: មិត្តបរទេសបបួលទៅលេងយប់នេះ។ ព្រឹកឡើង ក្រុមហ៊ុនមួយណាត់ជួបអ្នករឿងការងារ។
+  find: job interview, appointment, wish me luck, ណាត់សម្ភាស, សម្ភាសន៍
+  since: 2026-12
+
+- id: en-job-calling-about-application
+  heading: រកការងារ
+  en: I'm calling about your application
+  km: ខ្ញុំតេមករឿងដែលអ្នកដាក់ពាក្យធ្វើការ
+  ctx: 📱 លេខប្លែកតេមក
+  dir: L
+  band: 3
+  spk: f
+  note: "{application} ត្រង់នេះគឺពាក្យសុំធ្វើការ មិនមែនកម្មវិធីក្នុងទូរស័ព្ទទេ"
+  reply: Yes, thank you for calling | បាទ/ចាស អរគុណដែលបានតេមក
+  gloss: calling = តេមក | about = រឿង
+  find: apply, applied, phone call, ពាក្យសុំ, ដាក់ពាក្យ, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-job-good-time-to-talk
+  heading: រកការងារ
+  en: Is this a good time to talk?
+  km: ឥឡូវទំនេរនិយាយបន្តិចទេ?
+  ctx: 📱 ក្រុមហ៊ុនតេមក
+  dir: L
+  band: 3
+  spk: m
+  note: បើកំពុងជិះម៉ូតូ ឬនៅកន្លែងអ៊ូអរ និយាយថា {Can I call you back in ten minutes?}
+  reply: Yes, it's fine | បាទ/ចាស និយាយបាន
+  gloss: good time = ពេលស្រួល | to = ដើម្បី | fine = បាន
+  find: busy, free, call back, រវល់, ជជែក, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-job-who-here-to-see
+  heading: ពេលសម្ភាស
+  en: Who are you here to see?
+  km: មកជួបអ្នកណាដែរ?
+  ctx: 🏢 អ្នកទទួលភ្ញៀវសួរ
+  dir: L
+  band: 3
+  art: who-are-you-looking-for-q
+  spk: f
+  reply: Anna. I have an interview at nine | អាណា ខ្ញុំមានសម្ភាសម៉ោងប្រាំបួន
+  gloss: at = ម៉ោង
+  find: visitor, appointment, reception, មានណាត់, រកអ្នកណា
+  since: 2026-12
+
+- id: en-job-a-little-nervous
+  heading: ពេលសម្ភាស
+  en: I'm a little nervous
+  km: ខ្ញុំភ័យបន្តិច
+  ctx: 💼 ចាប់ផ្តើមសម្ភាស
+  dir: S
+  band: 2
+  spk: f
+  reply: That's OK. Take your time | អត់អីទេ អត់បាច់ប្រញាប់ទេ
+  reply_by: them
+  scene: អ្នកសម្ភាសសួរថាអ្នកកើតអី។ ដៃអ្នកញ័រ ហើយឆ្លើយខុសៗ។
+  gloss: that's OK = អត់អីទេ
+  find: scared, worried, shy, stress, ញ័រ, បារម្ភ, ខ្លាច
+  since: 2026-12
+
+- id: en-job-did-you-find-us
+  heading: ពេលសម្ភាស
+  en: Did you find us OK?
+  km: រកផ្លូវមកស្រួលទេ?
+  ctx: 🏢 ទើបមកដល់ក្រុមហ៊ុន
+  dir: L
+  band: 3
+  spk: m
+  note: គេគ្រាន់តែសួររាក់ទាក់មុនចាប់ផ្តើម អត់ទាន់សម្ភាសទេ។ ឆ្លើយខ្លីៗ ហើយញញឹមទៅបានហើយ
+  reply: Yes, it was easy to find | បាទ/ចាស ស្រួលរក
+  gloss: OK = ស្រួល | easy to find = ស្រួលរក
+  find: directions, easy to find, lost, រកឃើញ, វង្វេង
+  since: 2026-12
+
+- id: en-job-do-this-in-english
+  heading: ពេលសម្ភាស
+  en: Can we do this in English?
+  km: យើងនិយាយអង់គ្លេសវិញបានទេ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, but please speak slowly | បាន តែសុំនិយាយយឺតៗបន្តិច
+  gloss: in = ជា
+  find: speak English, language, interview, ភាសាអង់គ្លេស, សម្ភាស
+  since: 2026-12
+
+- id: en-job-how-did-you-hear
+  heading: ពេលសម្ភាស
+  en: How did you hear about this job?
+  km: ដឹងដំណឹងការងារនេះពីណា?
+  ctx: 💼 ចាប់ផ្តើមសម្ភាស
+  dir: L
+  band: 3
+  spk: m
+  note: បើមានគេប្រាប់ ឆ្លើយថា {A friend told me}
+  reply: I saw your post on Facebook | ខ្ញុំឃើញបង្ហោះក្នុងហ្វេសប៊ុក
+  gloss: How = ពីណា | hear about = ដឹងដំណឹង | on = ក្នុង
+  find: find out, job ad, Facebook, ប្រកាស, ឮពីណា
+  since: 2026-12
+
+- id: en-job-ask-another-way
+  heading: ពេលសម្ភាស
+  en: Could you ask that another way?
+  km: ជួយសួរដោយប្រើពាក្យផ្សេងបានទេ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រើពេលគេសួរម្តងទៀតហើយ តែអ្នកនៅតែអត់យល់។ ប្រសើរជាងងក់ក្បាលទាំងអត់យល់
+  scene: អ្នកសម្ភាសសួរសំណួរវែងមួយ។ អ្នកសុំឲ្យគេនិយាយម្តងទៀត គេនិយាយពាក្យដដែល អ្នកនៅតែអត់យល់។
+  chunks: Could you | ask that | another way?
+  gloss: another way = បែបផ្សេង
+  find: don't understand, rephrase, repeat, say it differently, អត់យល់, សំណួរ, ម្តងទៀត
+  since: 2026-12
+
+- id: en-job-can-i-start-over
+  heading: ពេលសម្ភាស
+  en: Sorry, can I start over?
+  km: សុំទោស ខ្ញុំសុំនិយាយពីដើមឡើងវិញបានទេ?
+  ctx: 🎤 និយាយមុខគេ
+  topic: everyone
+  dir: S
+  band: 3
+  spk: f
+  reply: Of course. Take your time | បាន អត់បាច់ប្រញាប់ទេ
+  reply_by: them
+  scene: កំពុងនិយាយពីខ្លួនឯង ស្រាប់តែអ្នកភ្លេចពាក្យអស់ ហើយនិយាយច្របូកច្របល់។
+  also: [en-job-a-little-nervous]
+  find: start again, forgot, from the beginning, ភ្លេច, ចាប់ផ្តើមឡើងវិញ, ម្តងទៀត
+  since: 2026-12
+
+- id: en-job-what-know-about-us
+  heading: ពេលសម្ភាស
+  en: What do you know about our company?
+  km: ដឹងអីខ្លះពីក្រុមហ៊ុនយើង?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: f
+  note: មុនទៅសម្ភាស មើលវេបសាយគេសិន។ អាចថែមថា {I looked at your website}
+  reply: You have three hotels | ក្រុមហ៊ុនមានអូតែលបី
+  gloss: about = ពី
+  find: website, business, research, គេហទំព័រ, ស្គាល់ក្រុមហ៊ុន
+  since: 2026-12
+
+- id: en-job-did-i-answer
+  heading: ពេលសម្ភាស
+  en: Did I answer your question?
+  km: ខ្ញុំឆ្លើយអញ្ចឹង ចំសំណួរទេ?
+  ctx: 💬 គេទើបសួរអ្នក
+  topic: everyone
+  dir: S
+  band: 4
+  spk: m
+  reply: Yes, thank you | ចំហើយ អរគុណ
+  reply_by: them
+  scene: អ្នកសម្ភាសនៅស្ងៀមមើលមុខអ្នក ក្រោយអ្នកឆ្លើយវែង។ អ្នកអត់ដឹងថាត្រូវចំណុចឬអត់។
+  gloss: answer = ឆ្លើយ
+  find: clear, understand, right answer, ចម្លើយ, ត្រូវទេ
+  since: 2026-12
+
+- id: en-job-not-much-experience
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I don't have much experience yet
+  km: ខ្ញុំអត់ទាន់មានបទពិសោធន៍ច្រើនទេ
+  ctx: 💼 ពេលសម្ភាស
+  dir: S
+  band: 2
+  spk: m
+  note: កុំឈប់ត្រឹមហ្នឹង ថែមទៀតថា {but I learn fast}
+  answers: en-job-any-experience
+  scene: អ្នកសម្ភាសសួរថាធ្លាប់ធ្វើការបែបនេះយូរឬនៅ។ អ្នកទើបធ្វើបានពីរខែ។
+  gloss: yet = នៅឡើយ
+  find: no experience, beginner, new, ធ្លាប់ធ្វើ, ទើបចេះ
+  since: 2026-12
+
+- id: en-job-fast-learner
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I'm a fast learner
+  km: ខ្ញុំរៀនឆាប់ចេះ
+  ctx: 💼 និយាយពីខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{I learn fast} ក៏បាន ន័យដូចគ្នា"
+  scene: អ្នកសម្ភាសស្ទាក់ស្ទើរ ព្រោះអ្នកអត់ដែលប្រើម៉ាស៊ីនកាហ្វេ។ បើគេបង្ហាញម្តងពីរដង អ្នកធ្វើបាន។
+  find: learn fast, quick, smart, strength, រៀនលឿន, ចំណុចខ្លាំង
+  since: 2026-12
+
+- id: en-job-what-did-you-do
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: What did you do in your last job?
+  km: នៅកន្លែងចាស់ ធ្វើការអីខ្លះ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: m
+  reply: I took orders and made coffee | ខ្ញុំទទួលកុម្ម៉ង់ ហើយឆុងកាហ្វេ
+  gloss: in = នៅ | made = ឆុង | and = ហើយ
+  find: duties, experience, before, old job, ការងារមុន, ការងារចាស់, តួនាទី
+  since: 2026-12
+
+- id: en-job-why-leave-last-job
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: Why did you leave your last job?
+  km: ហេតុអីបានឈប់ពីកន្លែងចាស់?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  note: កុំនិយាយអាក្រក់ពីថៅកែចាស់។ ឆ្លើយបែបនេះក៏បាន៖ {I wanted to learn new things}
+  reply: The café closed | ហាងកាហ្វេហ្នឹងឈប់លក់ហើយ
+  gloss: leave = ឈប់ពី | closed = ឈប់លក់
+  find: quit, resign, old job, លាឈប់, ការងារចាស់
+  since: 2026-12
+
+- id: en-job-good-at
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: What are you good at?
+  km: ពូកែខាងអី?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: m
+  reply: I'm good with people | ខ្ញុំពូកែខាងទំនាក់ទំនងជាមួយមនុស្ស
+  find: strengths, skills, talent, ជំនាញ, ចំណុចខ្លាំង
+  since: 2026-12
+
+- id: en-job-good-with-people
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: I'm good with people
+  km: ខ្ញុំពូកែខាងទំនាក់ទំនងជាមួយមនុស្ស
+  ctx: 💼 និយាយពីខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{good with} គឺពូកែខាងអីមួយ។ ដូរពាក្យចុងក្រោយបាន៖ {I'm good with numbers}, {I'm good with kids}"
+  scene: គេសួរថាអ្នកមានចំណុចល្អអី។ អ្នកចូលចិត្តជជែក ហើយភ្ញៀវថ្មីៗឆាប់រាប់អានអ្នកណាស់។
+  gloss: good with = ពូកែខាង | people = មនុស្ស
+  find: friendly, social, strength, customers, រួសរាយ, ចំណុចខ្លាំង, ពូកែ
+  since: 2026-12
+
+- id: en-job-computer-skills
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: How are your computer skills?
+  km: ចេះប្រើកុំព្យូទ័រប៉ុនណាដែរ?
+  ctx: 💻 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  note: "បើចេះតែបន្តិចបន្តួច ឆ្លើយថា {I know the basics}"
+  reply: I can use Word and Excel | ខ្ញុំចេះប្រើ Word និង Excel
+  gloss: How = ម៉េច | can = ចេះ | Word = កម្មវិធី Word
+  find: Word, Excel, typing, laptop, ជំនាញកុំព្យូទ័រ, វាយអក្សរ, computer skills, office interview, កុំព្យូទ័រ
+  since: 2026-12
+
+- id: en-job-walk-me-through-cv
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: Walk me through your CV
+  km: ប្រាប់ខ្ញុំពីប្រវត្តិការងារក្នុង CV នេះមើល
+  ctx: 💼 គេកាន់ CV អ្នក
+  dir: L
+  band: 4
+  spk: m
+  note: "{Walk me through} មិនមែនឲ្យដើរទេ គឺឲ្យប្រាប់មួយៗតាមលំដាប់"
+  reply: Sure. I'll start with my last job | បាន ខ្ញុំចាប់ផ្តើមពីការងារមុន
+  gloss: with = ពី
+  find: resume, experience, explain, ប្រវត្តិរូប, បទពិសោធន៍
+  since: 2026-12
+
+- id: en-job-angry-customer
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: How do you handle an angry customer?
+  km: បើភ្ញៀវខឹង អ្នកដោះស្រាយម៉េច?
+  gloss: and = ហើយ
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: m
+  reply: I listen and stay calm | ខ្ញុំស្តាប់គាត់ ហើយធ្វើចិត្តឲ្យត្រជាក់
+  find: complaint, guest, upset, problem, ត្អូញត្អែរ, អតិថិជន
+  since: 2026-12
+
+- id: en-job-under-pressure
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: Do you work well under pressure?
+  km: ធ្វើការក្រោមសម្ពាធបានល្អទេ?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: f
+  note: "{under pressure} គឺពេលការងារច្រើន ហើយត្រូវធ្វើឲ្យទាន់"
+  reply: Yes, I'm used to it | បាទ/ចាស ខ្ញុំស៊ាំហើយ
+  find: stress, busy, deadline, រវល់, តានតឹង
+  since: 2026-12
+
+- id: en-job-mistake-you-made
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: Tell me about a mistake you made
+  km: និយាយពីរឿងមួយដែលអ្នកធ្លាប់ធ្វើខុសមើល
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: f
+  note: គេចង់ដឹងថាអ្នករៀនបានអីពីហ្នឹង។ បញ្ចប់ដោយ {Now I always double-check}
+  reply: I mixed up two orders, but I fixed it | ខ្ញុំច្រឡំកុម្ម៉ង់ពីរ តែខ្ញុំកែវិញហើយ
+  gloss: about = ពី | fixed = បានកែ
+  find: error, wrong, learn from, កំហុស, ធ្វើខុស
+  since: 2026-12
+
+- id: en-job-in-five-years
+  heading: បទពិសោធន៍ និងជំនាញ
+  en: Where do you see yourself in five years?
+  km: ប្រាំឆ្នាំទៀត គិតថាខ្លួនឯងទៅដល់កម្រិតណា?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: m
+  note: "{Where} ត្រង់នេះ គេអត់សួរថារស់នៅណាទេ គេសួរពីការងារ និងគោលដៅរបស់អ្នក"
+  reply: I'd like to be a manager | ខ្ញុំចង់ធ្វើជាអ្នកគ្រប់គ្រង
+  gloss: Where = ដល់ណា | see yourself = គិតឃើញខ្លួនឯង | in = ទៀត | be = ធ្វើជា
+  find: goal, future, plan, dream, គោលដៅ, អនាគត
+  since: 2026-12
+
+- id: en-job-any-shift
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: I can work any shift
+  km: ខ្ញុំធ្វើវេនណាក៏បាន
+  ctx: 🕒 ពេលសម្ភាស
+  dir: S
+  band: 3
+  spk: m
+  note: "{shift} ត្រូវឲ្យឮសំឡេង f ច្បាស់ បើបាត់ទៅ ស្តាប់ដូចពាក្យអសុរោះ"
+  scene: អូតែលត្រូវការមនុស្សព្រឹកក៏មាន យប់ក៏មាន។ អ្នកទំនេររហូត ហើយចង់បានការងារនេះណាស់។
+  gloss: any = ណាក៏បាន
+  find: night shift, morning, flexible, schedule, វេនយប់, វេនព្រឹក, ម៉ោងធ្វើការ
+  since: 2026-12
+
+- id: en-job-working-on-holidays
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Are you OK working on holidays?
+  km: ថ្ងៃបុណ្យធ្វើការបានទេ?
+  ctx: 🏨 ពេលសម្ភាស
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, except Khmer New Year | បាន លើកលែងតែចូលឆ្នាំខ្មែរ
+  gloss: OK = បាន | working = ធ្វើការ | on = នៅ
+  find: public holiday, Khmer New Year, Pchum Ben, ថ្ងៃឈប់សម្រាក, ភ្ជុំបិណ្ឌ
+  since: 2026-12
+
+- id: en-job-making-before
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: How much were you making before?
+  km: នៅកន្លែងចាស់ បានប្រាក់ខែប៉ុន្មាន?
+  ctx: 💼 ពេលសម្ភាស
+  dir: L
+  band: 4
+  spk: m
+  note: "{making} ត្រង់នេះគឺរកលុយបាន។ បើអត់ចង់ប្រាប់ និយាយថា {I'd rather not say}"
+  reply: About $200 a month | ប្រហែលពីររយដុល្លារមួយខែ
+  gloss: making = រកបាន | before = ពីមុន
+  find: salary, old job, last job, pay, ប្រាក់ខែចាស់, ចំណូល
+  since: 2026-12
+
+- id: en-job-salary-negotiable
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Is the salary negotiable?
+  km: ប្រាក់ខែហ្នឹងចរចាបានទេ?
+  ctx: 💼 គេប្រាប់ប្រាក់ខែរួច
+  dir: S
+  band: 4
+  spk: f
+  note: បើពាក្យនេះពិបាកថា ប្រើ {Could you go a little higher?}
+  reply: A little. How much are you looking for? | បានខ្លះ ចង់បានប៉ុន្មាន?
+  reply_by: them
+  scene: គេចង់យកអ្នក តែឲ្យលុយតិចជាងអ្នកសង្ឃឹម។ អ្នកចង់ដឹងដោយគួរសម ថាឡើងបន្តិចបានឬអត់។
+  gloss: looking for = ចង់បាន | is = តើ
+  find: raise, higher, more money, negotiate, តថ្លៃ, ឡើងប្រាក់ខែ
+  since: 2026-12
+
+- id: en-job-any-training
+  heading: មុនចូលធ្វើការ
+  en: Is there any training?
+  km: មានគេបង្ហាត់ការងារឲ្យទេ?
+  ctx: 💼 សួរម្ចាស់ការងារ
+  dir: S
+  band: 3
+  spk: f
+  reply: Yes, two weeks, and it's paid | មាន ពីរសប្តាហ៍ ហើយបានលុយដែរ
+  reply_by: them
+  scene: អ្នកសម្ភាសសួរថាមានអីចង់សួរ។ អ្នកអត់ដែលធ្វើការអូតែល ចង់ដឹងថាមានគេបង្ហាញមុនឬអត់។
+  gloss: paid = បានលុយ | and = ហើយ
+  find: learn, teach, new job, បណ្តុះបណ្តាល, វគ្គបង្រៀន, បង្រៀន
+  since: 2026-12
+
+- id: en-job-when-hear-from-you
+  heading: ចប់សម្ភាស
+  en: When will I hear from you?
+  km: ខ្ញុំនឹងបានដំណឹងពីក្រុមហ៊ុនថ្ងៃណាដែរ?
+  ctx: 🤝 ជិតចប់សម្ភាស
+  dir: S
+  band: 3
+  spk: f
+  reply: By the end of the week | ក្នុងសប្តាហ៍នេះ
+  reply_by: them
+  scene: សម្ភាសជិតចប់ គេថាចាំប្រាប់លទ្ធផល តែអត់ប្រាប់ថាថ្ងៃណា។ អ្នកអត់ចង់ចាំទាំងអត់ដឹង។
+  also: [en-visa-when-answer]
+  find: result, answer, call me, news, ដំណឹង, ចាំលទ្ធផល
+  since: 2026-12
+
+- id: en-nice-talking-to-you
+  heading: ចប់សម្ភាស
+  topic: everyone
+  en: It was nice talking to you
+  km: រីករាយដែលបាននិយាយគ្នា
+  ctx: 🤝 មុនលាគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: ជួបគ្នាដំបូងប្រើ {Nice to meet you} ជជែករួចហើយប្រើឃ្លានេះ
+  gloss: nice = រីករាយ
+  find: goodbye, chat, pleasure, លាសិន, ជជែក
+  since: 2026-12
+
+- id: en-job-how-did-interview-go
+  heading: ចប់សម្ភាស
+  en: How did the interview go?
+  km: សម្ភាសម៉េចដែរ?
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  reply: I think it went well | ខ្ញុំគិតថាបានល្អដែរ
+  gloss: How did = ម៉េចដែរ | go = កន្លងទៅ | went = កន្លងទៅ
+  find: result, job interview, លទ្ធផល, ម៉េចហើយ
+  since: 2026-12
+
+- id: en-job-trial-day
+  heading: មុនចូលធ្វើការ
+  en: Can you come in for a trial day?
+  km: មកសាកធ្វើការមួយថ្ងៃសិនបានទេ?
+  ctx: ☕ ម្ចាស់ហាងនិយាយ
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure. What time should I come? | បាន ឲ្យខ្ញុំមកម៉ោងប៉ុន្មាន?
+  find: try out, test, café, សាកល្បង, សាកការងារ
+  since: 2026-12
+
+- id: en-job-trial-day-paid
+  heading: មុនចូលធ្វើការ
+  en: Is the trial day paid?
+  km: ថ្ងៃសាកធ្វើការហ្នឹង បានលុយដែរទេ?
+  chunks: Is the trial day | paid?
+  ctx: ☕ សួរម្ចាស់ហាង
+  dir: S
+  band: 3
+  spk: f
+  reply: Yes, $10 for the day | បាន មួយថ្ងៃដប់ដុល្លារ
+  reply_by: them
+  scene: ម្ចាស់ហាងឲ្យអ្នកមកសាកមើលមួយថ្ងៃសិន តែអត់និយាយពីប្រាក់ឈ្នួលសោះ។
+  gloss: paid = បានលុយ | is = តើ
+  find: trial shift, money, free, wage, សាកល្បង, ប្រាក់ឈ្នួល, ឈ្នួល
+  since: 2026-12
+
+- id: en-job-offer-you-the-job
+  heading: ចប់សម្ភាស
+  en: We'd like to offer you the job
+  km: យើងសម្រេចយកអ្នកចូលធ្វើការហើយ
+  ctx: 📱 ក្រុមហ៊ុនតេមកវិញ
+  dir: L
+  band: 4
+  spk: m
+  note: គេសម្រេចយកអ្នកហើយ ចាំតែអ្នកយល់ព្រម។ បើសុំគិតសិន សួរថា {When do you need an answer?}
+  reply: Thank you! Can I think about it? | អរគុណ! ខ្ញុំសុំគិតមើលសិនបានទេ?
+  find: job offer, hired, accepted, ជាប់ការងារ, ទទួលយក
+  since: 2026-12
+
+- id: en-thanks-for-letting-me-know
+  heading: ចប់សម្ភាស
+  topic: everyone
+  en: Thanks for letting me know
+  km: អរគុណដែលបានប្រាប់ខ្ញុំ
+  ctx: 📱 ក្រោយបានដំណឹង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Thanks for telling me} ក៏បាន ន័យដូចគ្នា"
+  scene: ក្រុមហ៊ុនយកអ្នកផ្សេងហើយ តែគេនៅផ្ញើសារមកប្រាប់អ្នក។ អ្នកឆ្លើយទៅវិញដោយគួរសម។
+  gloss: for = ដែលបាន
+  find: thank you for telling me, got it, message, ដំណឹង, ជូនដំណឹង
+  since: 2026-12
+
+- id: en-job-start-immediately
+  heading: ចប់សម្ភាស
+  en: I can start immediately
+  km: ខ្ញុំចូលធ្វើការបានភ្លាមៗ
+  gloss: start = ចូលធ្វើការ
+  ctx: 💼 គេសួរថ្ងៃចូលធ្វើការ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយថា {I can start right away} ក៏ដូចគ្នា ហើយងាយជាង
+  answers: en-job-when-can-you-start
+  scene: ម្ចាស់ហាងសួរថាអ្នកមកធ្វើថ្ងៃណាបាន។ អ្នកទំនេររាល់ថ្ងៃ ស្អែកក៏បាន។
+  find: right away, now, soon, interview, ឥឡូវ, ថ្ងៃណា, ចាប់ផ្តើម
+  since: 2026-12
+
+- id: en-job-didnt-get-it
+  heading: ចប់សម្ភាស
+  en: I didn't get the job
+  km: ខ្ញុំអត់បានការងារហ្នឹងទេ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  reply: I'm sorry. Something better will come along | ស្តាយណាស់ ចាំមើល នឹងមានល្អជាងហ្នឹង
+  reply_by: them
+  scene: មិត្តបរទេសសួរថា ដំណឹងពីអូតែលម៉េចហើយ។ ព្រឹកមិញគេផ្ញើសារមកថាយកអ្នកផ្សេង។
+  gloss: get = ទទួល | I'm sorry = ស្តាយណាស់
+  find: rejected, failed, no job, ធ្លាក់, គេអត់យក, អត់ជាប់
+  since: 2026-12
+
+- id: en-job-need-an-answer
+  heading: ចប់សម្ភាស
+  en: When do you need an answer?
+  km: ឲ្យខ្ញុំឆ្លើយត្រឹមថ្ងៃណា?
+  ctx: 📱 ក្រុមហ៊ុនតេមកវិញ
+  dir: S
+  band: 4
+  spk: m
+  reply: By Monday, please | សុំត្រឹមថ្ងៃច័ន្ទ
+  reply_by: them
+  scene: ក្រុមហ៊ុនមួយចង់យកអ្នក តែអ្នកនៅចាំកន្លែងមួយទៀត។ អ្នកចង់ដឹងថាគេចាំបានដល់ពេលណា។
+  gloss: by = ត្រឹម
+  find: deadline, decide, job offer, សម្រេចចិត្ត, ចម្លើយ, គិតសិន
+  since: 2026-12
+
+- id: en-job-took-another-job
+  heading: ចប់សម្ភាស
+  en: Sorry, I took another job
+  km: សុំទោស ខ្ញុំទទួលយកការងារកន្លែងផ្សេងហើយ
+  ctx: 📱 ម្ចាស់ការងារតេមក
+  dir: S
+  band: 4
+  spk: f
+  note: បើឆ្លើយតាមសារ ថែម {Thank you for the offer} ទៀត កាន់តែគួរសម
+  reply: No problem. Good luck! | អត់អីទេ សំណាងល្អណា!
+  reply_by: them
+  scene: ម្ចាស់ហាងកាហ្វេតេមកថាចង់យកអ្នក។ តែម្សិលមិញ អ្នកទើបចុះកិច្ចសន្យាជាមួយអូតែលមួយ។
+  also: [en-job-found-a-new-job]
+  gloss: took = បានទទួលយក | another = ផ្សេង
+  find: decline, refuse, turn down, job offer, បដិសេធ, អត់យក, ការងារថ្មី
+  since: 2026-12
+
+- id: en-job-go-with-someone-else
+  heading: ចប់សម្ភាស
+  en: Unfortunately, we've decided to go with someone else
+  km: សុំទោស យើងសម្រេចយកអ្នកផ្សេងហើយ
+  ctx: 📱 ក្រុមហ៊ុនឆ្លើយមកវិញ
+  dir: L
+  band: 4
+  spk: f
+  note: ឮ {Unfortunately} ដឹងថាជាដំណឹងអត់ល្អ។ {go with} ត្រង់នេះគឺរើសយក មិនមែនទៅជាមួយទេ
+  reply: Thanks for letting me know | អរគុណដែលបានប្រាប់ខ្ញុំ
+  gloss: go with = យក
+  find: rejected, no, sorry, not selected, អត់ជាប់, អត់បានការងារ, បដិសេធ
+  since: 2026-12
+
+- id: en-job-what-exactly
+  heading: ប្រយ័ត្នគេបោក
+  en: What exactly is the job?
+  km: ការងារហ្នឹង ធ្វើអីឲ្យប្រាកដ?
+  ctx: 📱 មនុស្សប្លែកឆាតមក
+  dir: S
+  band: 3
+  spk: m
+  note: បើគេឆ្លើយតែ {Easy work} អត់ប្រាប់ឲ្យច្បាស់ ត្រូវប្រយ័ត្ន
+  scene: គេឆាតមកថាមានការងារ 1,500 ដុល្លារមួយខែ។ គេអត់ប្រាប់ថាឲ្យធ្វើអីសោះ។
+  find: job description, details, duties, scam, ការងារអី, ព័ត៌មាន, បោក
+  since: 2026-12
+
+- id: en-job-dont-sign-unless
+  heading: ប្រយ័ត្នគេបោក
+  topic: everyone
+  en: Don't sign it unless you understand it
+  km: បើអត់យល់ទេ កុំទាន់ស៊ីញ៉េណា
+  ctx: 📝 គេហុចក្រដាសមក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{unless} គឺលើកលែងតែ៖ កុំស៊ីញ៉េ លើកលែងតែយល់ហើយ"
+  scene: មិត្តបរទេសទទួលកិច្ចសន្យាជួលផ្ទះជាអក្សរខ្មែរ គាត់អានអត់ដាច់ តែកាន់ប៊ិចរួចហើយ។
+  chunks: Don't sign it | unless you understand it
+  find: contract, paper, careful, read first, កិច្ចសន្យា, ចុះហត្ថលេខា, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-job-pay-deposit-first
+  heading: ប្រយ័ត្នគេបោក
+  en: You just need to pay a $50 deposit first
+  km: កក់លុយសិន តែហាសិបដុល្លារទេ
+  ctx: 📱 គេណែនាំការងារឲ្យ
+  dir: L
+  band: 3
+  spk: f
+  note: ឮ {deposit} មុនបានធ្វើការ ត្រូវប្រយ័ត្ន។ ធម្មតា គេឲ្យលុយអ្នកធ្វើការ មិនមែនយកលុយពីអ្នកទេ
+  reply: No, thanks. I won't pay for a job | អត់ទេ អរគុណ ខ្ញុំអត់បង់លុយដើម្បីបានការងារទេ
+  gloss: first = សិន | I won't = ខ្ញុំអត់ព្រម | for = ដើម្បី
+  find: scam, fee, money, agent, បោកប្រាស់, លុយកក់, បង់លុយ
+  since: 2026-12
+
+- id: en-job-wont-pay-for-a-job
+  heading: ប្រយ័ត្នគេបោក
+  en: I won't pay for a job
+  km: ខ្ញុំអត់បង់លុយដើម្បីបានការងារទេ
+  ctx: 📱 ឆ្លើយទៅមនុស្សប្លែក
+  dir: S
+  band: 3
+  spk: m
+  note: កុំឲ្យ {won't} ឮដូច {want}៖ មួយអត់ព្រម មួយទៀតចង់ ន័យបញ្ច្រាសគ្នា
+  answers: en-job-pay-deposit-first
+  scene: គេសន្យាឲ្យចូលធ្វើការថ្ងៃស្អែក តែឲ្យអ្នកផ្ញើ 100 ដុល្លារទៅគេសិន។ អ្នកអត់ព្រមទេ។
+  gloss: I won't = ខ្ញុំអត់ព្រម | for = ដើម្បី
+  find: scam, fee, deposit, refuse, បោក, លុយកក់, អត់ព្រម
+  since: 2026-12
+
+- id: en-sounds-like-a-scam
+  heading: ប្រយ័ត្នគេបោក
+  topic: everyone
+  en: It sounds like a scam
+  km: ស្តាប់ទៅដូចជាគេបោកហើយ
+  chunks: It sounds like | a scam
+  ctx: 💬 មិត្តសួរយោបល់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{scam} គឺការបោកលុយ ដូចជាតាមទូរស័ព្ទ ឬអ៊ីនធឺណិត"
+  scene: មិត្តសួរថាអ្នកគិតម៉េច។ មានគេតេមកឲ្យការងារពីរពាន់ដុល្លារ អត់បាច់សម្ភាស។
+  find: fraud, trick, fake, cheat, careful, បោកប្រាស់, ឆបោក, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-job-first-day
+  heading: ថ្ងៃដំបូងៗ
+  en: It's my first day
+  km: ថ្ងៃនេះខ្ញុំចូលធ្វើការថ្ងៃដំបូង
+  ctx: 🚪 នៅមាត់ទ្វារបុគ្គលិក
+  dir: LS
+  band: 2
+  spk: f
+  reply: Welcome! Come on in | ស្វាគមន៍! ចូលមក
+  reply_by: them
+  scene: បុគ្គលិកម្នាក់សួរថាអ្នកជាអ្នកណា។ អ្នកទើបមកដល់កន្លែងធ្វើការថ្មីព្រឹកនេះ។
+  also: [en-office-im-new-here]
+  gloss: Come on in = ចូលមក
+  find: new job, just started, started today, ចូលធ្វើការថ្មី, បុគ្គលិកថ្មី
+  since: 2026-12
+
+- id: en-job-too-shy-to-ask
+  heading: ថ្ងៃដំបូងៗ
+  topic: everyone
+  en: I was too shy to ask
+  km: ខ្ញុំអៀនពេក អត់ហ៊ានសួរ
+  gloss: to ask = សួរ
+  ctx: 😳 ក្រោយធ្វើខុស
+  dir: LS
+  band: 3
+  spk: f
+  note: មេបរទេសភាគច្រើនចូលចិត្តឲ្យសួរ។ លើកក្រោយ ថា {Can you show me again?}
+  reply: You can ask me anytime! | សួរខ្ញុំពេលណាក៏បាន!
+  reply_by: them
+  scene: ថៅកែបរទេសសួរថាម៉េចអត់ប្រាប់ថាមិនចេះប្រើម៉ាស៊ីន។ អ្នកស្ងៀមរហូត ហើយធ្វើខុស។
+  chunks: I was | too shy to ask
+  find: embarrassed, afraid, question, nervous, ខ្មាសអៀន, សំណួរ, អត់ហ៊ាន
+  since: 2026-12
+
+- id: en-job-know-how-to-use
+  heading: ថ្ងៃដំបូងៗ
+  en: Do you know how to use this?
+  km: ចេះប្រើអានេះទេ?
+  ctx: ☕ ឈរមុខម៉ាស៊ីនមួយ
+  dir: L
+  band: 2
+  spk: m
+  reply: No, I've never used one before | អត់ចេះទេ ខ្ញុំអត់ដែលប្រើពីមុនមកទេ
+  gloss: know how to = ចេះ | used = ប្រើ | one = អាមួយបែបនេះ | before = ពីមុន
+  find: machine, coffee machine, how does it work, ម៉ាស៊ីន, របៀបប្រើ
+  since: 2026-12
+
+- id: en-job-not-sure-just-ask
+  heading: ថ្ងៃដំបូងៗ
+  en: If you're not sure, just ask
+  km: បើអត់ច្បាស់ត្រង់ណា សួរមក
+  ctx: 💼 មេនិយាយជាមួយបុគ្គលិកថ្មី
+  dir: L
+  band: 2
+  spk: f
+  note: មេបរទេសភាគច្រើនចង់ឲ្យសួរ ជាជាងឲ្យធ្វើទាំងអត់យល់។ សួរច្រើនក៏អត់អីដែរ
+  reply: OK, I will. Thank you | បាទ/ចាស ខ្ញុំនឹងសួរ អរគុណ
+  gloss: not sure = អត់ច្បាស់ | just ask = សួរមក | I will = ខ្ញុំនឹងសួរ
+  find: ask me, any questions, don't understand, អត់យល់, សំណួរ
+  since: 2026-12
+
+- id: en-job-write-that-down
+  heading: ថ្ងៃដំបូងៗ
+  en: Let me write that down
+  km: ចាំខ្ញុំកត់ទុកសិន
+  ctx: 💼 គេប្រាប់ការងារច្រើនមុខ
+  dir: LS
+  band: 2
+  spk: m
+  scene: មេប្រាប់ការងារប្រាំមុខម្តង។ អ្នកខ្លាចភ្លេច ហើយមានប៊ិច និងសៀវភៅតូចក្នុងហោប៉ៅ។
+  find: take notes, note, notebook, remember, កត់ត្រា, សរសេរ, ខ្លាចភ្លេច
+  since: 2026-12
+
+- id: en-job-clock-in
+  heading: វេន និងថ្ងៃឈប់
+  en: Did you clock in?
+  km: ស្កេនមេដៃចូលហើយឬនៅ?
+  ctx: 🕒 ទើបមកដល់ពីព្រឹក
+  dir: L
+  band: 2
+  spk: m
+  note: "{clock in} គឺស្កេនមេដៃ ឬកាត ពេលចូលធ្វើការ។ ពេលចេញ ប្រើ {clock out}"
+  reply: Yes, at five to eight | ស្កេនហើយ ម៉ោងប្រាំបីខ្វះប្រាំ
+  gloss: five to eight = ប្រាំបីខ្វះប្រាំ
+  find: clock out, fingerprint, time card, attendance, ស្កេនម្រាមដៃ, វត្តមាន, កាត
+  since: 2026-12
+
+- id: en-job-here-since-seven
+  heading: វេន និងថ្ងៃឈប់
+  topic: everyone
+  en: I've been here since seven
+  km: ខ្ញុំនៅនេះតាំងពីម៉ោងប្រាំពីរមកម្ល៉េះ
+  gloss: been = នៅ | seven = ម៉ោងប្រាំពីរ | get some rest = សម្រាក
+  ctx: 🥱 ជិតចប់ម៉ោងធ្វើការ
+  dir: LS
+  band: 3
+  spk: f
+  note: តាំងពីម៉ោងណា ថា {since seven}។ បានប៉ុន្មានម៉ោង ថា {for ten hours}
+  reply: Go home and get some rest! | ទៅផ្ទះសម្រាកទៅ!
+  reply_by: them
+  scene: មិត្តរួមការងារបរទេសសួរថាអ្នកមកពីម៉ោងប៉ុន្មាន។ ឥឡូវម៉ោងប្រាំល្ងាច អ្នកធ្វើការដប់ម៉ោងហើយ។
+  find: long day, tired, all day, hours, ពេញមួយថ្ងៃ, ហត់, វេន
+  since: 2026-12
+
+- id: en-job-take-my-break
+  heading: វេន និងថ្ងៃឈប់
+  en: Can I take my break now?
+  km: ខ្ញុំសុំទៅសម្រាកឥឡូវបានទេ?
+  ctx: 🕒 ម៉ោងមួយរសៀលហើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ពេលមេប្រាប់ឲ្យទៅសម្រាក គេថា {You can take your break now}
+  reply: Sure. You have thirty minutes | បាន សម្រាកបានសាមសិបនាទី
+  reply_by: them
+  scene: ហាងស្ងាត់ភ្ញៀវហើយ អ្នកអត់ទាន់បានអង្គុយតាំងពីព្រឹក។ អ្នកទៅសួរអ្នកគ្រប់គ្រង។
+  find: lunch break, rest, eat lunch, សម្រាកបាយ, ម៉ោងបាយ, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-job-doing-great
+  heading: ថ្ងៃដំបូងៗ
+  en: You're doing great
+  km: ធ្វើបានល្អណាស់ហើយ
+  ctx: 💼 ចុងសប្តាហ៍ទីមួយ
+  dir: L
+  band: 2
+  spk: f
+  reply: Thank you! I'm trying my best | អរគុណ! ខ្ញុំខំអស់ពីសមត្ថភាពហើយ
+  gloss: doing = ធ្វើបាន
+  find: good job, well done, keep it up, praise, សរសើរ, ពូកែ
+  since: 2026-12
+
+- id: en-job-where-keep-tape
+  heading: ថ្ងៃដំបូងៗ
+  en: Where do we keep the tape?
+  km: ធម្មតា យើងដាក់ស្កុតនៅឯណា?
+  ctx: 📦 ក្នុងបន្ទប់ដាក់ឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: ដូរពាក្យចុងក្រោយបាន៖ {Where do we keep the cups?}, {Where do we keep the bags?}
+  reply: It's in the back, on the top shelf | នៅខាងក្រោយ លើធ្នើរខ្ពស់ជាងគេ
+  reply_by: them
+  chunks: Where do we keep | the tape?
+  gloss: keep = ដាក់ | It's = វានៅ | in the back = ខាងក្រោយ | top = ខ្ពស់ជាងគេ
+  find: where is, storage, supplies, cups, bags, រកអត់ឃើញ, ទុកនៅណា, កាវបិទ
+  since: 2026-12
+
+- id: en-job-pay-for-uniform
+  heading: ថ្ងៃដំបូងៗ
+  en: Do I pay for the uniform?
+  km: ឯកសណ្ឋាននេះ ខ្ញុំត្រូវបង់លុយទេ?
+  ctx: 👕 គេហុចអាវបុគ្គលិកឲ្យ
+  dir: S
+  band: 3
+  spk: f
+  reply: No, it's free. What size do you wear? | អត់ទេ អត់គិតលុយទេ ពាក់លេខប៉ុន្មាន?
+  reply_by: them
+  chunks: Do I pay | for the uniform?
+  gloss: for = ថ្លៃ | What = ណា
+  find: work clothes, shirt, free, size, អាវបុគ្គលិក, ខោអាវធ្វើការ
+  since: 2026-12
+
+- id: en-job-get-used-to-it
+  heading: ថ្ងៃដំបូងៗ
+  topic: everyone
+  en: You'll get used to it
+  km: យូរៗទៅស៊ាំហើយ
+  ctx: 💬 អ្នកប្រាប់គេថាហត់
+  dir: L
+  band: 3
+  spk: m
+  note: "{used to} ត្រង់នេះមានន័យថាស៊ាំ មិនមែនប្រើទេ"
+  reply: I hope so! | សង្ឃឹមថាអញ្ចឹង!
+  gloss: get used to it = ស៊ាំនឹងវា | so = អញ្ចឹង
+  find: tired, hard at first, get easier, ពិបាកដំបូង, ហត់, ទម្លាប់
+  since: 2026-12
+
+- id: en-job-emergency-contact
+  heading: មុនចូលធ្វើការ
+  en: Who's your emergency contact?
+  km: បើមានរឿងបន្ទាន់ តេទៅអ្នកណា?
+  ctx: 📝 បំពេញប្រវត្តិរូបបុគ្គលិក
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់បានឈ្មោះ និងលេខអ្នកផ្ទះ ទុកតេពេលអ្នកឈឺ ឬមានគ្រោះថ្នាក់
+  reply: My mother. Here's her number | ម៉ាក់ខ្ញុំ នេះលេខគាត់
+  gloss: emergency = ពេលបន្ទាន់ | contact = អ្នកត្រូវតេទៅ
+  find: form, family, phone number, accident, អាសន្ន, លេខអ្នកផ្ទះ, គ្រួសារ
+  since: 2026-12
+
+- id: en-job-have-a-copy
+  heading: មុនចូលធ្វើការ
+  en: Can I have a copy?
+  km: ខ្ញុំសុំច្បាប់ចម្លងមួយបានទេ?
+  ctx: 📄 ចុះហត្ថលេខារួច
+  dir: LS
+  band: 3
+  spk: m
+  note: បើគេអត់អាចថតចម្លងឲ្យ សួរថា {Can I take a picture of it?}
+  reply: Of course. I'll make you one | បាន ចាំខ្ញុំថតចម្លងឲ្យមួយ
+  reply_by: them
+  scene: គេប្រមូលកិច្ចសន្យាទាំងអស់ រៀបទុកក្នុងទូ។ អ្នកទើបស៊ីញ៉េ ចង់មានមួយនៅផ្ទះដែរ។
+  gloss: make you = ថតចម្លងឲ្យអ្នក
+  find: contract, photocopy, sign, take a picture, កិច្ចសន្យា, ថតចម្លង, ឯកសារ
+  since: 2026-12
+
+- id: en-job-not-like-that
+  heading: ពេលមានរឿង
+  en: Not like that. Like this.
+  km: កុំធ្វើអញ្ចឹង ធ្វើអញ្ចេះវិញ
+  ctx: 👀 គេមើលអ្នកធ្វើការ
+  dir: L
+  band: 2
+  art: not-like-that-like-this
+  spk: f
+  note: ស្តាប់ទៅដូចខ្លាំង តែភាគច្រើនគេគ្រាន់តែបង្ហាញរបៀបធ្វើ។ គេក៏ថា {Do it this way instead}
+  reply: Like this? | អញ្ចេះមែនទេ?
+  gloss: Not = កុំ | like that = អញ្ចឹង | like this = អញ្ចេះ
+  find: show me, wrong way, this way, instead, របៀបធ្វើ, ធ្វើខុស
+  since: 2026-12
+
+- id: en-job-made-a-mistake
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: I made a mistake
+  km: ខ្ញុំធ្វើខុសហើយ
+  ctx: 💼 ទៅរកមេ
+  dir: LS
+  band: 2
+  spk: f
+  note: ពាក្យ {mistake} ទៅជាមួយ {make} ឬ {made} អត់ប្រើ {do} ទេ។ ថាឲ្យឮសំឡេង k នៅខាងចុង
+  reply: Thanks for telling me. Let's fix it | អរគុណដែលប្រាប់ខ្ញុំ តោះកែវិញ
+  reply_by: them
+  scene: មេសួរថាម៉េចថង់សែសិបបិទផ្លាកច្រឡំ។ អ្នកដឹងថាខ្លួនឯងជាអ្នកបិទ។
+  also: [en-sorry-my-mistake, en-sorry-was-wrong]
+  gloss: made a mistake = បានធ្វើខុស | fix = កែ
+  find: my fault, wrong, error, messed up, កំហុស, ច្រឡំ, សារភាព
+  since: 2026-12
+
+- id: en-job-missed-a-spot
+  heading: ពេលមានរឿង
+  en: You missed a spot
+  km: នៅសល់មួយកន្លែង អត់ទាន់ស្អាតទេ
+  ctx: 🧽 អ្នកទើបជូតតុរួច
+  dir: L
+  band: 3
+  spk: f
+  note: "{missed} ត្រង់នេះមិនមែននឹកទេ គឺរំលងមួយកន្លែង អត់បានជូត"
+  reply: Oh, sorry. I'll do it now | អូ សុំទោស ខ្ញុំធ្វើឥឡូវហ្នឹង
+  gloss: missed = រំលង
+  find: clean, wipe, dirty, still dirty, ជូតអត់ស្អាត, រំលង, ប្រឡាក់
+  since: 2026-12
+
+- id: en-job-did-i-do-wrong
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: Did I do something wrong?
+  km: ខ្ញុំធ្វើអីខុសមែនទេ?
+  ctx: 😟 គេអត់និយាយរកអ្នក
+  dir: LS
+  band: 3
+  art: did-i-do-something-wrong-q
+  spk: m
+  reply: No, I'm just tired today | អត់ទេ ថ្ងៃនេះខ្ញុំគ្រាន់តែហត់
+  reply_by: them
+  gloss: something wrong = អីខុស
+  find: mistake, are you angry, upset with me, ខឹងខ្ញុំ, កំហុស
+  since: 2026-12
+
+- id: en-job-everyone-makes-mistakes
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: Don't worry, everyone makes mistakes
+  km: កុំបារម្ភ អ្នកណាក៏ធ្លាប់ខុសដែរ
+  ctx: 💬 មិត្តលួងអ្នក
+  dir: L
+  band: 3
+  spk: m
+  reply: Thank you. I'll be more careful | អរគុណ ខ្ញុំនឹងប្រយ័ត្នជាងនេះ
+  gloss: everyone = អ្នកណាក៏ | be more careful = ប្រយ័ត្នជាងនេះ
+  find: it's OK, it happens, nobody is perfect, អត់អីទេ, កំហុស, លួងចិត្ត
+  since: 2026-12
+
+- id: en-job-why-late
+  heading: វេន និងថ្ងៃឈប់
+  en: Why are you late?
+  km: ម៉េចបានមកយឺត?
+  ctx: 🕒 ម៉ោងប្រាំបីដប់នាទី
+  dir: L
+  band: 2
+  spk: f
+  note: បើស្ទះផ្លូវ ឆ្លើយថា {I got stuck in traffic}
+  reply: Sorry, my motorbike broke down | សុំទោស ម៉ូតូខ្ញុំខូច
+  gloss: late = មកយឺត
+  find: traffic, stuck in traffic, overslept, on time, ស្ទះផ្លូវ, អត់ទាន់ម៉ោង, គេងជ្រុល
+  since: 2026-12
+
+- id: en-job-what-shift-tomorrow
+  heading: វេន និងថ្ងៃឈប់
+  en: What shift am I on tomorrow?
+  km: ស្អែកខ្ញុំធ្វើវេនណា?
+  ctx: 🕒 មុនចេញពីធ្វើការ
+  dir: LS
+  band: 2
+  spk: f
+  note: ចង់ដឹងថាស្អែកធ្វើការឬអត់ សួរថា {Am I working tomorrow?}
+  reply: The evening shift, two to ten | វេនល្ងាច ពីម៉ោងពីរដល់ម៉ោងដប់
+  reply_by: them
+  scene: អ្នកអត់ដឹងថាស្អែកចូលធ្វើការពេលព្រឹក ឬល្ងាចទេ។ អ្នកទៅសួរអ្នកគ្រប់គ្រង។
+  also: [en-job-what-time-start-tomorrow]
+  chunks: What shift am I on | tomorrow?
+  gloss: What = ណា | on = ធ្វើ | to = ដល់
+  find: schedule, morning shift, evening shift, night shift, តារាងវេន, ម៉ោងធ្វើការ
+  since: 2026-12
+
+- id: en-job-came-in-even-though-sick
+  heading: វេន និងថ្ងៃឈប់
+  topic: everyone
+  en: I came in even though I was sick
+  km: ខ្ញុំឈឺ តែនៅតែមកធ្វើការ
+  gloss: came in = មកធ្វើការ
+  ctx: 🤒 និយាយពីអាទិត្យមុន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{come in} នៅនេះគឺមកធ្វើការ។ ក្នុងសំបុត្រ គេក៏សរសេរ {although} ដែរ ន័យដូចគ្នា"
+  scene: ថៅកែសួរថាម៉េចថ្ងៃពុធធ្វើការយឺតម្ល៉េះ។ ថ្ងៃហ្នឹងអ្នកក្តៅខ្លួន តែអត់បានឈប់ទេ។
+  chunks: I came in | even though I was sick
+  find: ill, fever, although, work hard, គ្រុនក្តៅ, មិនបានឈប់, ទោះបី
+  since: 2026-12
+
+- id: en-job-two-days-off
+  heading: វេន និងថ្ងៃឈប់
+  en: I'd like to take two days off
+  km: ខ្ញុំចង់សុំឈប់ពីរថ្ងៃ
+  ctx: 📅 ជាមួយមេ
+  dir: S
+  band: 2
+  spk: f
+  note: ប្រាប់មូលហេតុខ្លីៗផង គេងាយយល់ព្រម៖ {It's my sister's wedding}
+  reply: OK. Who can cover for you? | បាន អ្នកណាធ្វើជំនួស?
+  reply_by: them
+  scene: ប្អូនស្រីអ្នករៀបការនៅខេត្ត ថ្ងៃសៅរ៍ និងថ្ងៃអាទិត្យ។ អ្នកទៅប្រាប់មេ។
+  chunks: I'd like to | take two days off
+  gloss: take = សុំ
+  find: day off, leave, vacation, wedding, សុំច្បាប់, ថ្ងៃឈប់, សម្រាក
+  since: 2026-12
+
+- id: en-job-stay-until-sokha
+  heading: វេន និងថ្ងៃឈប់
+  en: Can you stay until Sokha gets here?
+  km: ចាំសុខាមកដល់សិន ចាំទៅបានទេ?
+  ctx: 🕒 ដល់ម៉ោងចេញហើយ
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure. What time is Sokha coming? | បាន សុខាមកម៉ោងប៉ុន្មាន?
+  gloss: stay = នៅចាំ | coming = មក
+  find: wait, cover, late, stay longer, នៅចាំ, ជំនួស, ដូរវេន
+  since: 2026-12
+
+- id: en-job-working-on-the-holiday
+  heading: វេន និងថ្ងៃឈប់
+  en: Am I working on the holiday?
+  km: ថ្ងៃបុណ្យ ខ្ញុំត្រូវមកធ្វើការទេ?
+  ctx: 📅 កំពុងមើលតារាងវេន
+  dir: LS
+  band: 3
+  spk: m
+  reply: Yes, but you get double pay | ធ្វើ តែបានលុយទ្វេដង
+  reply_by: them
+  gloss: working = ធ្វើការ | on = នៅ | holiday = ថ្ងៃបុណ្យ | get = បាន | pay = ប្រាក់ឈ្នួល
+  find: Khmer New Year, Pchum Ben, Water Festival, day off, ចូលឆ្នាំ, ភ្ជុំបិណ្ឌ, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-job-boss-wants-me-sunday
+  heading: វេន និងថ្ងៃឈប់
+  topic: everyone
+  en: My boss wants me to work on Sunday
+  km: ថៅកែចង់ឲ្យខ្ញុំធ្វើការថ្ងៃអាទិត្យ
+  gloss: on = នៅ | again = ទៀតហើយ | a break = ពេលសម្រាក
+  ctx: 📅 មិត្តបបួលដើរលេង
+  dir: LS
+  band: 3
+  spk: f
+  reply: Again? You need a break! | ទៀតហើយ? ត្រូវសម្រាកខ្លះផងណា!
+  reply_by: them
+  scene: មិត្តបរទេសបបួលអ្នកទៅហែលទឹកចុងសប្តាហ៍នេះ។ មិញហ្នឹង ប្រធានទើបផ្ញើវេនថ្មីមក។
+  chunks: My boss wants me | to work on Sunday
+  find: weekend, shift, day off, manager, ចុងសប្តាហ៍, វេន, ប្រធាន
+  since: 2026-12
+
+- id: en-job-payday
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: When is payday?
+  km: បើកប្រាក់ខែថ្ងៃណា?
+  ctx: 💵 ខែដំបូងនៅកន្លែងថ្មី
+  dir: LS
+  band: 2
+  art: what-day-do-we-get-paid-q
+  spk: f
+  reply: The last day of the month | ថ្ងៃចុងខែ
+  reply_by: them
+  gloss: last = ចុង | of = នៃ
+  find: salary, get paid, pay day, ថ្ងៃបើកលុយ, លុយខែ, ប្រាក់បៀវត្ស
+  since: 2026-12
+
+- id: en-job-people-earn-on-average
+  heading: ម៉ោង និងប្រាក់ខែ
+  topic: everyone
+  en: How much do people earn here, on average?
+  km: ជាមធ្យម គេនៅនេះរកបានមួយខែប៉ុន្មាន?
+  gloss: do = តើ | people = គេ
+  ctx: 💬 គេចង់ដឹងពីជីវិតទីនេះ
+  dir: L
+  band: 4
+  spk: f
+  note: "{on average} គឺគិតមធ្យម ខ្លះច្រើនជាង ខ្លះតិចជាង។ គេសួរពីមនុស្សទូទៅ មិនមែនសួរពីអ្នកទេ"
+  reply: Around $250 a month, I think | ខ្ញុំថាប្រហែល 250 ដុល្លារមួយខែ
+  find: salary, wage, income, make, ប្រាក់ខែ, ចំណូល, មធ្យម
+  since: 2026-12
+
+- id: en-job-overtime-paid
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Is overtime paid?
+  km: ថែមម៉ោងមានលុយថែមទេ?
+  ctx: 🕒 គេសុំឲ្យនៅយូរ
+  dir: S
+  band: 2
+  spk: m
+  note: "{time and a half} មានន័យថា ថែមមួយម៉ោង បានលុយស្មើមួយម៉ោងកន្លះ"
+  reply: Yes, time and a half | មាន មួយម៉ោងគិតមួយដងកន្លះ
+  reply_by: them
+  gloss: paid = មានលុយ | is = តើ
+  find: extra hours, OT, extra pay, ធ្វើការថែម, លុយថែមម៉ោង
+  since: 2026-12
+
+- id: en-job-pay-short
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: My pay is $20 short
+  km: ប្រាក់ខែខ្ញុំខ្វះម្ភៃដុល្លារ
+  ctx: 💵 ក្រោយពេលរាប់លុយ
+  dir: S
+  band: 3
+  spk: f
+  note: "{short} ត្រង់នេះគឺខ្វះ មិនមែនខ្លីទេ។ ចង់និយាយឲ្យទន់ ថែម {I think} ពីមុខ"
+  reply: You're right. We'll add it next month | ត្រូវហើយ ខែក្រោយយើងថែមឲ្យ
+  reply_by: them
+  scene: ថៅកែឲ្យអ្នករាប់លុយ ហើយសួរថាគ្រប់ទេ។ ធម្មតាប្រាក់ខែអ្នក 250 ដុល្លារ លើកនេះបានតែ 230។
+  also: [en-think-theres-a-mistake]
+  chunks: My pay is | $20 short
+  gloss: pay = ប្រាក់ខែ | short = ខ្វះ | next month = ខែក្រោយ
+  find: salary, missing, wrong pay, not enough, បានអត់គ្រប់, លុយខែខ្វះ, គិតលុយខុស
+  since: 2026-12
+
+- id: en-job-advance
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Could I get an advance?
+  km: ខ្ញុំសុំបើកប្រាក់ខែមុនបន្តិចបានទេ?
+  ctx: 💵 និយាយជាមួយថៅកែ
+  dir: S
+  band: 3
+  spk: m
+  note: "{advance} គឺយកប្រាក់ខែខ្លះមុនថ្ងៃបើក ហើយចុងខែគេកាត់វិញ"
+  scene: អ្នកទៅជួបថៅកែ។ ប៉ាចូលពេទ្យត្រូវការលុយ តែពីរសប្តាហ៍ទៀតទើបដល់ថ្ងៃប្រាក់ខែ។
+  find: borrow, salary, early pay, money, បើកលុយមុន, ខ្ចីលុយ, ប្រាក់ខែ
+  since: 2026-12
+
+- id: en-job-talk-about-pay
+  heading: ម៉ោង និងប្រាក់ខែ
+  en: Can we talk about my pay?
+  km: ខ្ញុំសុំនិយាយរឿងប្រាក់ខែខ្ញុំបន្តិចបានទេ?
+  ctx: 💼 ធ្វើការបានកន្លះឆ្នាំហើយ
+  dir: S
+  band: 3
+  spk: m
+  note: ចាប់ផ្តើមបែបនេះសិន ចាំបន្តថា {I'd like to ask for a raise} គឺសុំឡើងប្រាក់ខែ
+  reply: Sure. Let's sit down tomorrow morning | បាន ព្រឹកស្អែកអង្គុយនិយាយគ្នា
+  reply_by: them
+  gloss: pay = ប្រាក់ខែ
+  find: raise, salary, more money, ឡើងប្រាក់ខែ, ដំឡើងប្រាក់ខែ, លុយខែ
+  since: 2026-12
+
+- id: en-job-like-it-so-far
+  heading: សាកល្បង និងលាឈប់
+  en: How do you like the job so far?
+  km: ធ្វើការនៅនេះម៉េចដែរ ចូលចិត្តទេ?
+  ctx: 💼 សប្តាហ៍ទីពីរនៅកន្លែងថ្មី
+  dir: L
+  band: 3
+  spk: m
+  note: "{so far} គឺគិតពីដើមមកដល់ឥឡូវ។ បើមានអីពិបាក ប្រាប់គេពេលនេះបាន"
+  reply: I really like it. Everyone's so nice | ចូលចិត្តណាស់ គ្រប់គ្នាចិត្តល្អ
+  gloss: nice = ចិត្តល្អ
+  find: new job, happy, how is it going, សប្បាយចិត្តទេ, ការងារថ្មី
+  since: 2026-12
+
+- id: en-job-what-do-better
+  heading: សាកល្បង និងលាឈប់
+  en: What can I do better?
+  km: ខ្ញុំអាចធ្វើអីខ្លះ ឲ្យបានល្អជាងនេះ?
+  ctx: 💼 និយាយគ្នាពីការងារអ្នក
+  dir: S
+  band: 3
+  spk: f
+  reply: Just try to be a little faster | គ្រាន់តែព្យាយាមឲ្យលឿនជាងនេះបន្តិច
+  reply_by: them
+  gloss: better = ឲ្យល្អជាង | try to be = ព្យាយាមឲ្យ
+  find: improve, feedback, advice, review, កែលម្អ, យោបល់, រីកចម្រើន
+  since: 2026-12
+
+- id: en-job-found-a-new-job
+  heading: សាកល្បង និងលាឈប់
+  en: I found a new job
+  km: ខ្ញុំរកបានការងារថ្មីហើយ
+  ctx: 💼 សុំជួបប្រធាន
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់គេឲ្យបានមុន ទើបលាគ្នាល្អ។ ឧទាហរណ៍ បន្តថា {I can stay two more weeks}
+  reply: Oh! When is your last day? | អូ! ធ្វើដល់ថ្ងៃណាទៀត?
+  reply_by: them
+  scene: អ្នកទៅប្រាប់ប្រធានខ្លួនឯង។ ក្រុមហ៊ុនមួយទៀតយកអ្នក ហើយឲ្យប្រាក់ខែច្រើនជាង។
+  gloss: found = រកបាន | last = ចុងក្រោយ
+  find: quit, resign, leave, another job, លាឈប់, ឈប់ធ្វើការ, ប្តូរការងារ
+  since: 2026-12
+
+- id: en-thank-you-for-everything
+  heading: សាកល្បង និងលាឈប់
+  topic: everyone
+  en: Thank you for everything
+  km: អរគុណសម្រាប់គ្រប់យ៉ាង
+  ctx: 👋 មុនលាគ្នា
+  dir: LS
+  band: 3
+  art: work-thank-you-everyone
+  spk: f
+  scene: អ្នកទៅលាថៅកែស្រី ថ្ងៃធ្វើការចុងក្រោយ។ បីឆ្នាំនេះ គាត់បង្រៀនអ្នក ហើយមើលថែពេលអ្នកឈឺ។
+  also: [en-office-great-working-with-you, en-thanks-for-your-help]
+  find: goodbye, last day, thanks for your help, លាគ្នា, ថ្ងៃចុងក្រោយ, ដឹងគុណ
+  since: 2026-12
+
+- id: en-job-reference
+  heading: សាកល្បង និងលាឈប់
+  en: Could you be my reference?
+  km: បើកន្លែងថ្មីតេមកសួរ ជួយបញ្ជាក់ពីការងារខ្ញុំបានទេ?
+  ctx: 📄 កំពុងដាក់ពាក្យកន្លែងថ្មី
+  dir: S
+  band: 4
+  spk: f
+  note: "{reference} គឺអ្នកដែលធ្លាប់ធ្វើការជាមួយយើង ហើយប្រាប់កន្លែងថ្មីថា យើងធ្វើការបានល្អប៉ុនណា"
+  reply: Of course. They can call me anytime | បាន គេតេមកខ្ញុំពេលណាក៏បាន
+  reply_by: them
+  gloss: be = ធ្វើជា | reference = អ្នកបញ្ជាក់ពីការងារ
+  find: recommend, recommendation, referee, new job, បញ្ជាក់, ណែនាំ, លិខិតបញ្ជាក់ការងារ
+  since: 2026-12
+
+- id: en-job-part-of-my-job
+  heading: ពេលមានរឿង
+  en: Is that part of my job?
+  km: ហ្នឹងជាការងារខ្ញុំដែរមែនទេ?
+  chunks: Is that | part of my job?
+  ctx: 💼 គេឲ្យធ្វើការផ្សេង
+  dir: S
+  band: 3
+  spk: f
+  note: សួរដោយសំឡេងធម្មតា កុំឲ្យដូចខឹង។ បើអត់អី ឆ្លើយថា {Sure, I can do that}
+  scene: អ្នកគ្រប់គ្រងប្រាប់អ្នកឲ្យទៅលាងឡានគាត់។ គេយកអ្នកមកលក់ក្នុងហាងទេ។
+  gloss: part of = ផ្នែកមួយនៃ | is = តើ
+  find: not my job, duties, extra work, អត់មែនការងារខ្ញុំ, ភារកិច្ច, តួនាទី
+  since: 2026-12
+
+- id: en-job-already-broken
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: It was already broken
+  km: វាខូចតាំងពីមុនហើយ
+  ctx: 🛠️ គេគិតថាអ្នកធ្វើ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើគេសួរថាអ្នកណាធ្វើ ឆ្លើយបាន៖ {It wasn't me}
+  scene: ប្រធានសួរថាអ្នកធ្វើអីម៉ាស៊ីនគិតលុយ។ ពេលអ្នកចូលធ្វើការ វាអត់ដើរស្រាប់។
+  also: [en-car-not-my-fault]
+  gloss: already = តាំងពីមុន
+  find: it wasn't me, not my fault, damaged, អត់មែនខ្ញុំ, ខូចស្រាប់, បែក
+  since: 2026-12
+
+- id: en-job-not-fair
+  heading: ពេលមានរឿង
+  en: I don't think that's fair
+  km: ខ្ញុំថាធ្វើអញ្ចឹងអត់យុត្តិធម៌ទេ
+  ctx: 💼 និយាយជាមួយអ្នកគ្រប់គ្រង
+  dir: LS
+  band: 3
+  spk: f
+  note: ទន់ជាង {That's not fair!} ហើយបន្តថា {Can we take turns?} ដើម្បីសុំឲ្យប្តូរវេនគ្នាធ្វើ
+  scene: អ្នកទៅប្រាប់អ្នកគ្រប់គ្រងទន់ៗ។ ប្រាំមួយថ្ងៃហើយ គេឲ្យតែអ្នកលាងបង្គន់ អ្នកផ្សេងអត់ដែលត្រូវ។
+  chunks: I don't think | that's fair
+  gloss: that's = ធ្វើអញ្ចឹង
+  find: unfair, take turns, always me, អយុត្តិធម៌, លម្អៀង, រើសអើង
+  since: 2026-12
+
+- id: en-dont-call-me-that
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: Please don't call me that
+  km: កុំហៅខ្ញុំអញ្ចឹងអី
+  ctx: 😕 គេសើចលេងនឹងអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេនិយាយថា {I'm just joking} ឆ្លើយបាន៖ {I don't like it}
+  scene: មិត្តរួមការងារម្នាក់ដាក់ឈ្មោះក្រៅឲ្យអ្នក ហើយសើចគ្រប់គ្នា។ អ្នកអន់ចិត្តណាស់។
+  also: [en-please-stop]
+  chunks: Please don't | call me that
+  gloss: call me = ហៅខ្ញុំ | that = អញ្ចឹង
+  find: nickname, name, joke, bully, ឈ្មោះក្រៅ, សើចចំអក, លេងសើច
+  since: 2026-12
+
+- id: en-keep-between-us
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: Can you keep this between us?
+  km: រឿងនេះ សុំឲ្យដឹងតែពីរនាក់យើងបានទេ?
+  ctx: 💬 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Of course. I won't tell anyone | បាន ខ្ញុំអត់ប្រាប់អ្នកណាទេ
+  reply_by: them
+  gloss: keep this = ទុករឿងនេះ | between us = តែពីរនាក់យើង | I won't = ខ្ញុំអត់
+  find: secret, don't tell anyone, private, សម្ងាត់, កុំប្រាប់គេ, អាថ៌កំបាំង
+  since: 2026-12
+
+- id: en-job-makes-me-uncomfortable
+  heading: ពេលមានរឿង
+  en: He makes me uncomfortable
+  km: គាត់ធ្វើឲ្យខ្ញុំអត់ស្រួលចិត្តទេ
+  ctx: 🚪 ប្រាប់ថៅកែ ពីបុរសម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ឲ្យច្បាស់ថាគេធ្វើអី គេងាយជួយជាង។ ឧទាហរណ៍៖ {He stands too close to me}
+  reply: Thank you for telling me. I'll talk to him | អរគុណដែលប្រាប់ខ្ញុំ ចាំខ្ញុំនិយាយជាមួយគាត់
+  reply_by: them
+  scene: អ្នកទៅប្រាប់ថៅកែពីមិត្តរួមការងារប្រុសម្នាក់។ គេចេះតែសម្លឹងអ្នក អ្នកអត់ចង់នៅជិតគេទេ។
+  gloss: makes = ធ្វើឲ្យ | uncomfortable = អត់ស្រួលចិត្ត
+  find: harass, harassment, too close, touch, complain, បៀតបៀន, រំខាន, ខ្លាច
+  since: 2026-12
+
+- id: en-cant-lend-money
+  heading: ពេលមានរឿង
+  topic: everyone
+  en: Sorry, I can't lend you money
+  km: សុំទោសណា ខ្ញុំឲ្យខ្ចីលុយអត់បានទេ
+  ctx: 💵 មិត្តរួមការងារសុំជួយ
+  dir: S
+  band: 3
+  spk: m
+  note: អត់បាច់ប្រាប់មូលហេតុទេ។ {lend} គឺឲ្យគេខ្ចី ឯ {borrow} គឺខ្ចីពីគេ
+  scene: មិត្តរួមការងារសុំខ្ចីម្ភៃដុល្លារទៀតហើយ។ លើកមុន គាត់អត់ទាន់សងអ្នកផង។
+  also: [en-sorry-cant-do-that]
+  chunks: Sorry, | I can't | lend you money
+  find: borrow, loan, pay back, debt, ខ្ចីលុយ, ជំពាក់, សងលុយ
+  since: 2026-12
+
+- id: en-job-how-much-charge
+  heading: ទទួលការងារក្រៅ
+  en: How much do you charge?
+  km: គិតថ្លៃម៉េចដែរ?
+  ctx: 📱 អតិថិជនថ្មីឆាតមក
+  dir: L
+  band: 3
+  spk: f
+  note: "{charge} ត្រង់នេះគឺគិតថ្លៃ មិនមែនសាកថ្មទេ"
+  reply: It depends. What exactly do you need? | អាស្រ័យលើការងារ ត្រូវការអីខ្លះដែរ?
+  gloss: charge = គិតថ្លៃ
+  find: price, rate, fee, freelance, quote, តម្លៃ, ឈ្នួល, ការងារក្រៅ
+  since: 2026-12
+
+- id: en-job-half-up-front
+  heading: ទទួលការងារក្រៅ
+  en: Could you pay half up front?
+  km: ជួយកក់មុនពាក់កណ្តាលបានទេ?
+  ctx: 💵 មុនចាប់ផ្តើមធ្វើ
+  dir: S
+  band: 3
+  spk: m
+  note: "{up front} គឺបង់មុនចាប់ផ្តើម។ បន្តបាន៖ {and half when it's done}"
+  scene: អតិថិជនថ្មីជួលអ្នកធ្វើឡូហ្គោ។ អ្នកអត់ស្គាល់គាត់ ហើយខ្លាចធ្វើរួចអត់បានលុយ។
+  also: [en-trip-pay-half-now]
+  find: deposit, advance, freelance, pay first, លុយកក់, បង់មុន, ប្រាក់កក់
+  since: 2026-12
+
+- id: en-job-design-looks-professional
+  heading: ទទួលការងារក្រៅ
+  en: Did you design this? It looks so professional!
+  km: អានេះរចនាខ្លួនឯងមែនទេ? មើលទៅដូចអ្នកជំនាញធ្វើអញ្ចឹង!
+  gloss: took = អស់
+  ctx: 🎨 គេមើលគំរូការងារអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: "{professional} គឺធ្វើបានល្អដូចអ្នករកស៊ីខាងហ្នឹង។ គេសរសើរអ្នកហើយ"
+  reply: Thanks! It took me two days | អរគុណ! ខ្ញុំធ្វើអស់ពីរថ្ងៃ
+  find: logo, drawing, compliment, great work, គូររូប, សរសើរ, ឡូហ្គោ
+  since: 2026-12
+
+- id: en-job-free-test
+  heading: ទទួលការងារក្រៅ
+  en: Can you do a free test first?
+  km: សាកធ្វើមួយមើលសិន អត់គិតលុយបានទេ?
+  ctx: 📱 អតិថិជនអត់ទាន់សម្រេចចិត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: "{samples} គឺការងារដែលធ្លាប់ធ្វើពីមុន យកមកបង្ហាញគេ"
+  reply: Sorry, no, but I can send you samples | សុំទោស អត់ទេ តែខ្ញុំផ្ញើគំរូឲ្យមើលបាន
+  gloss: test = ការសាកធ្វើ | first = សិន
+  find: sample, trial, for free, portfolio, freelance, គំរូ, សាកល្បង, ឥតគិតថ្លៃ
+  since: 2026-12
+
+- id: en-job-one-small-change
+  heading: ទទួលការងារក្រៅ
+  en: I love it. Just one small change
+  km: ចូលចិត្តណាស់! សុំកែបន្តិច តែមួយកន្លែងទេ
+  ctx: 🎨 គេមើលការងារអ្នករួច
+  dir: L
+  band: 3
+  spk: f
+  note: ខ្លាចគេសុំកែអត់ចេះចប់ ប្រាប់មុនថា {Two changes are included} គឺតម្លៃនេះកែបានពីរដង
+  reply: Sure. What should I change? | បាន ឲ្យខ្ញុំកែត្រង់ណា?
+  gloss: love = ចូលចិត្តណាស់ | change = កន្លែងត្រូវកែ | change = កែ
+  find: edit, revision, fix, design, logo, កែប្រែ, កែសម្រួល
+  since: 2026-12
+
+- id: en-job-checking-on-payment
+  heading: ទទួលការងារក្រៅ
+  en: Just checking on the payment
+  km: ខ្ញុំសុំសួររឿងលុយបន្តិចណា
+  chunks: Just checking | on the payment
+  ctx: 📱 ផ្ញើសារទៅអតិថិជន
+  dir: S
+  band: 3
+  spk: f
+  note: "{Just checking} ធ្វើឲ្យស្តាប់ទៅទន់ អត់ដូចទារលុយ។ អ្នកណាក៏ប្រើបែបនេះ"
+  reply: Sorry! I'll send it today | សុំទោស! ថ្ងៃនេះខ្ញុំផ្ញើឲ្យ
+  reply_by: them
+  scene: អ្នកឆាតទៅអតិថិជន។ អ្នកធ្វើវីដេអូឲ្យគេរួចពីរសប្តាហ៍ហើយ ក្នុង ABA នៅតែអត់មានអីចូល។
+  also: [en-havent-been-paid-yet]
+  gloss: checking on = សួរពី
+  find: invoice, not paid yet, remind, unpaid, ទារលុយ, លុយអត់ទាន់ចូល, រំលឹក
+  since: 2026-12

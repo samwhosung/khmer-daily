@@ -1,0 +1,40 @@
+import * as K from '../kit.mjs'
+import * as Q from '../poses.mjs'
+const { bean, bubble, cloud, bang, thing, arm, ask, arrow, path, dot, drop, group, txt, spark, stopHand, cal, SIZE, I, Y, P, S, T } = K
+const flip = (x, y, s, inner) => `<g transform="translate(${x} ${y}) scale(${-s} ${s})">${inner}</g>`
+// half-shut, doubting lids over his wide eyes; paint after the bean
+const lids = (b) => { const [x, y] = K.at(b, .06, .7), w = b.w * .18; return [x - w, x + w].map((q) => path(`M${K.r(q - 7)} ${K.r(y - 7)}H${K.r(q + 7)}V${K.r(y - .5)}H${K.r(q - 7)}Z`, { f: Y, s: 'none' })).join('') }
+const wing = path('M4 4C4-8-5-18-18-20C-21-14-19-10-16-8C-18-3-14 1-10 1C-8 5-1 7 4 4Z', { f: P })
+// an open hand reaching out for money, fingers to the right; the arm comes in from the left
+const pay = (x, y, s = .62) => arm(`M${x - 20} ${y + 8}Q${x - 14} ${y + 7} ${x - 9} ${y + 2}`) + `<g transform="translate(${x} ${y}) rotate(80) scale(${-s} ${s})" stroke-width="${K.r(5 / s)}">${path('M-10 18V-10Q-10-20 1-20Q12-20 12-10V0L16-5Q20-9 23-6Q25-3 22 1L13 14V18Z', { f: T })}</g>`
+// closed eyes set wider apart than the kit's, for a narrow face; up = smiling; paint after a bean with eyes: 'none'
+const calm = (b, up) => { const [x, y] = K.at(b, b.gx ?? (b.who === 'you' ? .06 : .04), .7), q = b.w * .22; return [x - q, x + q].map((v) => path(`M${K.r(v - 4)} ${K.r(y)}q4 ${up ? -6 : 5} 8 0`, { s: b.who === 'you' ? P : I, w: 4.5 })).join('') }
+const mango = (x, y, s, a) => group(x, y, s, a, path('M7-14C20-17 29-6 27 7C25 20 12 27-3 27C-13 27-20 25-25 21C-29 18-28 13-23 11C-13 7-15-11 7-14ZM7-14L11-23', { f: S, w: 6 / s }))
+export default {
+  'got-the-money-q': () => { const h = { who: 'you', x: 26, y: 113, w: 44, h: 48, eyes: 'wide', mouth: 'open' }, f = { who: 'friend', x: 84, y: 113, w: 34, h: 44, dir: -1, mouth: 'flat' }
+    return bean(h) + bubble(6, 6, 38, 40, 25, 26, 59, true, 12) + ask(25, 38, 34) + bean(f) + Q.shrug(f) + path('M49 58l3-4M56 47l4-3', { s: Y }) + group(68, 22, .8, -14, wing) + `<g transform="translate(96 22) rotate(14) scale(-.8 .8)">${wing}</g>` + thing('note', 82, 31, .72) },
+  'n100000': () => `<g transform="scale(1 1.4)">${txt('100,000', 60, 28.5, 27)}</g>`
+    + [84, 73].map((y) => `<rect x="8" y="${y}" width="104" height="29" rx="5" fill="${P}" stroke-width="6"/>`).join('') + `<rect x="8" y="52" width="104" height="39" rx="5" fill="${Y}" stroke-width="6"/>` + path('M19 66Q26 65 27 60M101 66Q94 65 93 60M19 77Q26 78 27 83M101 77Q94 78 93 83', { s: P }) + `<circle cx="60" cy="71.500" r="10.500" fill="${P}"/>`,
+  'total-price': () => bean('vendor', 34, 113, { w: 40, h: 44, eyes: 'happy', mouth: 'grin' }) + path('M93 90C86 76 92 62 107 57C114 70 108 80 99 90M97 82L102 70', { f: S }) + path('M72 90V76C64 73 60 66 61 57C68 57 74 60 76 65C79 60 85 57 92 58C92 66 88 72 81 76V90Z', { f: S })
+    + path('M62 84H112Q117 99 113 113H61Q57 99 62 84Z', { f: P }) + path('M99 84Q104 99 101 113', { w: 4.5 }) + bubble(7, 7, 106, 38, 32, 34, 53) + `<g transform="scale(1 1.15)">${txt('20,000', 60, 30.5, 26)}</g>`,
+  'keep-the-change': () => { const coin = (x, y) => `<circle cx="${x}" cy="${y}" r="8.5" fill="${P}"/>` + path(`M${x} ${y - 3}V${y + 3}`, { w: 4.5 })
+    return bean('waiter', 91, 113, { w: 46, h: 42, dir: -1, eyes: 'hearts', mouth: 'smile', ey: .74, md: .2 }) + bean('you', 29, 113, { w: 46, h: 43, eyes: 'happy' }) + thing('note', 36, 23, .95) + coin(80, 24) + coin(104.5, 19) + arrow(26, 51, 94, 51, 0, Y, 8) },
+  'forgot-wallet': () => bean('vendor', 30, 113, { w: 36, h: 36, mouth: 'flat' }) + pay(61, 98, .52) + bean('you', 95.5, 113, { w: 40, h: 38, dir: -1, eyes: 'wide', ey: .72, md: .28, mouth: 'wave' }) + cloud(63, 43, 1.45, true) + dot(94, 70, 3, Y)
+    + group(51, 33, .92, -4, path('M-16 0V-17H12V0', { f: P }) + dot(-2, -9, 3.5) + `<rect x="-22" y="-4" width="42" height="25" rx="6" fill="${S}"/>` + path('M20 4H11V13H20', { f: P, w: 4 }) + path('M-15 6q3 4 6 0M-3 6q3 4 6 0', { w: 4 })) + path('M78 41h9l-9 10h9M87 26h7l-7 8h7', { w: 4.5 }),
+  'three-for-10000': () => thing('shirt', 34, 45, .85, -14, Y) + thing('shirt', 86, 45, .85, 14, Y) + thing('shirt', 60, 41, 1.1, 0, Y) + path('M20 72H105Q113 72 113 79V105Q113 113 105 113H20L7 101V84Z', { f: P }) + dot(17, 92.5, 3.5) + `<g transform="scale(1 1.15)">${txt('10,000', 65, 88.5, 23.5)}</g>`,
+  'kilo-8000': () => mango(37, 27, .56, 8) + mango(84, 27, .56, 8) + mango(61, 24, .64, 0) + path('M12 40H108Q104 52 88 52H32Q16 52 12 40Z', { f: P, w: 6 }) + path('M38 52H82Q90 52 92 60L99 100H21L28 60Q30 52 38 52Z', { f: Y, w: 6 }) + `<circle cx="60" cy="69" r="13" fill="${P}"/>` + txt('1', 60, 77.5, 24) + path('M20 85H106Q113 85 113 92V106Q113 113 106 113H20L7 104V94Z', { f: P }) + dot(17, 99, 3) + txt('8,000', 66, 108.5, 27),
+  'how-much-did-you-pay': () => { const h = { who: 'you', x: 26, y: 113, w: 42, h: 48, lean: 5, eyes: 'wide', look: 2.5, lookY: 1, mouth: 'open' }, f = { who: 'friend', x: 72, y: 113, w: 42, h: 46, dir: 1, eyes: 'none', mouth: 'smirk', gx: -.03 }
+    return bean(h) + bean(f) + calm(f) + group(102, 87, 1, 3, `<rect x="-12" y="-23" width="24" height="46" rx="6" fill="${S}"/>` + path('M-3-14H3', { w: 4.5 })) + arm('M76 100Q88 107 100 97') + spark(96, 31, 17, I) + bubble(6, 6, 64, 46, 29, 30, 61, true) + thing('tag', 38, 28, .7) + ask(42.5, 40, 26) },
+  'paid-already': () => { const h = { who: 'you', x: 94, y: 113, w: 42, h: 48, dir: -1, eyes: 'none', mouth: 'smile' }
+    return bean('vendor', 30, 113, { w: 36, h: 46, mouth: 'flat' }) + pay(59, 96, .52) + bean(h) + calm(h) + bubble(7, 7, 106, 42, 92, 94, 61, true) + thing('note', 37, 28, .8) + thing('checkbox', 86, 28, .55) },
+  'payday-pay-back': () => { const h = { who: 'you', x: 90, y: 113, ...SIZE.Q, dir: -1, eyes: 'wide', look: 2, lookY: 2, mouth: 'flat' }
+    return bean('friend', 30, 113, { ...SIZE.Q, h: 42, eyes: 'happy', mouth: 'grin' }) + bean(h) + lids(h) + bubble(6, 6, 84, 44, 30, 30, 59) + cal('31', 30, 26.5, .33, 54) + `<rect x="54" y="18" width="28" height="20" rx="3" fill="${S}"/>` + dot(68, 28, 4) + arrow(98, 22, 101, 59, 5, I, 6) },
+  'take-it-for-now': () => { const h = { who: 'you', x: 27, y: 113, w: 44, h: 46, eyes: 'happy', mouth: 'smile' }, f = { who: 'friend', x: 98, y: 113, w: 34, h: 42, dir: -1, eyes: 'wide', mouth: 'open' }
+    return bean(h) + bean(f) + group(83, 34, 1, 7, path('M0-20V-26M0 0V58C0 66-10 66-10 58') + path('M-28 5C-28-12-15-22 0-22C15-22 28-12 28 5C23-1 15-1 11 5C7-1-7-1-11 5C-15-1-23-1-28 5Z', { f: S })) + arm('M42 97Q58 97 75 82', true) + bubble(6, 6, 40, 42, 26, 27, 61, true) + `<circle cx="26" cy="27" r="13.5" fill="${P}"/>` + path('M26 20V27.5L31.500 30.500', { w: 4.5 }) + [[56, 58], [61, 77], [8, 68]].map(([x, y]) => drop(x, y, 1)).join('') },
+  'no-need-pay-back': () => { const f = { who: 'friend', x: 25, y: 113, w: 38, h: 62, brow: 'sorry', ey: .7, mouth: 'wave' }, h = { who: 'you', x: 95, y: 113, w: 40, h: 64, dir: -1, eyes: 'none', mouth: 'smile' }
+    return bean(f) + bean(h) + calm(h, 1) + thing('notes', 54, 96, .7) + arm('M82 86Q66 78 62 58', true) + stopHand(61, 41, .85, true) },
+  'too-many': () => bean('you', 26, 113, { w: 42, h: 52, eyes: 'wide', look: 2, lookY: -2.5, mouth: 'wave', md: .24 }) + bubble(6, 7, 38, 38, 25, 26, 57, true) + bang(25, 38, 34)
+    + path('M56 99C52 89 54 80 60 77C57 67 62 59 69 58C71 47 78 43 85 43C94 43 99 49 99 58C106 60 110 68 107 77C113 81 114 90 111 99Z', { f: P }) + thing('drumstick', 85, 33, .74, 34) + path('M76 65l4-2M94 68l3 3M71 80l3 3M86 82l4-2', { w: 4.5 }) + path('M51 97H115Q112 113 96 113H70Q54 113 51 97Z', { f: S }),
+  'half-kilo': () => bean('you', 30, 113, { ...SIZE.Q, mouth: 'open' }) + thing('mango', 86, 37, .85) + thing('scale', 86, 83, 1.05) + bubble(7, 7, 48, 44, 30, 30, 61, true) + txt('½', 31, 43, 40, Y),
+  'torn-note': () => bean('you', 23, 113, { w: 36, h: 46, eyes: 'wide', look: 2, lookY: -2.5, mouth: 'flat' }) + bean('vendor', 89, 113, { w: 36, h: 42, dir: -1, brow: 'mad', ey: .6, md: .22, mouth: 'sad' }) + thing('notetorn', 58, 29, 1.25) + arm('M36 96Q54 84 47 54', true) + flip(61, 95, .72, stopHand(0, 0, 1)),
+}

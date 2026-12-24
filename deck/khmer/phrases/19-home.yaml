@@ -1,0 +1,1737 @@
+# ---- home, guesthouse, moto & errands
+
+- id: where-toilet-q
+  km: បន្ទប់ ទឹក នៅ ណា?
+  en: Where's the bathroom?
+  ctx: 😬 anyone, in a hurry
+  dir: LS
+  band: 1
+  gloss: {នៅ: is at, ណា: where}
+  scene: You're hopping from foot to foot in a new restaurant after three iced coffees.
+  also: [can-i-use-bathroom]
+  chunks: "បន្ទប់ ទឹក | នៅ ណា?"
+  note: "The bathroom is the 'water room'. Name what you're looking for, then {នៅ ណា?}"
+  find: "toilet, restroom, washroom, loo, wc, pee"
+
+- id: can-i-use-bathroom
+  km: សុំ ចូល បន្ទប់ ទឹក បន្តិច
+  en: Can I use the bathroom?
+  ctx: 🏠 you, at someone's house
+  dir: LS
+  band: 2
+  gloss: {សុំ: may I, ចូល: go in}
+  scene: You're having tea at a neighbor's house, and you badly need to pee.
+  also: [where-toilet-q]
+  chunks: "សុំ ចូល | បន្ទប់ ទឹក | បន្តិច"
+  note: "Literally 'may I go in the water room a bit?'. The {បន្តិច} (a bit) just makes it polite."
+  find: "toilet, restroom, washroom, loo, wc, pee"
+
+- id: wifi-password-q
+  km: វ៉ាយហ្វាយ លេខ សម្ងាត់ អី?
+  en: What's the wifi password?
+  ctx: ☕ you, at a café or guesthouse
+  dir: LS
+  band: 2
+  note: "Literally 'wifi secret number what?'. Or just say \"wifi password\" in English. Everyone does."
+  scene: You sit down in a new café, and your phone data has run out.
+  chunks: "វ៉ាយហ្វាយ | លេខ សម្ងាត់ អី?"
+  find: "internet, wi-fi, code"
+
+- id: power-cut
+  km: ដាច់ ភ្លើង ហើយ
+  en: The power's out
+  ctx: 🏠 anyone, groaning
+  dir: LS
+  band: 2
+  gloss: {ដាច់: cut off, ភ្លើង: electricity}
+  scene: The fan stops, the lights go out, and the whole street goes quiet.
+  find: "electricity, blackout, no power, no electricity"
+
+- id: power-back
+  km: ភ្លើង មក វិញ ហើយ!
+  en: The power's back!
+  ctx: 🏠 anyone, cheering
+  dir: LS
+  band: 3
+  after: power-cut
+  gloss: {ភ្លើង: power, វិញ: back}
+
+- id: so-dark-light-on
+  km: ងងឹត ណាស់, បើក ភ្លើង ផង
+  en: It's so dark, please turn the light on
+  ctx: 🏠 a friend, walking in
+  dir: LS
+  band: 3
+  gloss: {បើក: turn on, ផង: please}
+  chunks: "ងងឹត ណាស់, | បើក ភ្លើង ផង"
+
+- id: water-cut
+  km: ដាច់ ទឹក ហើយ
+  en: The water's off
+  ctx: 😩 your roommate, from the bathroom
+  dir: LS
+  band: 2
+  gloss: {ដាច់: cut off}
+  scene: You're covered in soap, and nothing comes out of the shower.
+  find: "no water, theres no water, no running water, no water since this morning"
+
+- id: wash-my-clothes
+  km: បោក ខោ អាវ ឲ្យ ផង
+  en: Can you wash my clothes?
+  ctx: 🛍️ you, handing over a bag
+  dir: LS
+  band: 3
+  note: It's usually priced by the kilo, so ask {មួយ គីឡូ ប៉ុន្មាន?}
+  gloss: {បោក: wash, ឲ្យ: for (me), ផង: please}
+  chunks: "បោក ខោ អាវ | ឲ្យ ផង"
+  find: laundry, dry cleaning
+
+- id: ready-tomorrow
+  km: ស្អែក មក យក បាន
+  en: You can pick it up tomorrow
+  ctx: 👕 laundry, mechanic
+  dir: L
+  band: 3
+  spk: f
+  gloss: {យក: pick up, បាន: can}
+  reply: ម៉ោង ប៉ុន្មាន? | What time?
+
+- id: wheres-the-key-q
+  km: សោ នៅ ណា?
+  en: Where's the key?
+  ctx: 😩 you, patting your pockets
+  dir: LS
+  band: 2
+  gloss: {នៅ: is at, ណា: where}
+  scene: You're late, your shoes are on, and your pockets are empty.
+  also: [help-find-key]
+  find: "keys, i lost my keys"
+
+- id: forgot-anything-q
+  km: ភ្លេច អី អត់?
+  en: Did you forget anything?
+  ctx: 🛵 a friend, heading out
+  dir: LS
+  band: 2
+  gloss: {អី: anything, អត់: "or not?"}
+  scene: You and a friend are about to ride off to Kep for the weekend, and your friend packed in five minutes.
+  find: "got everything, do you have everything"
+
+- id: help-find-key
+  km: ជួយ រក សោ ផង
+  en: Please help me find my key
+  ctx: 😩 you, running late
+  dir: LS
+  band: 2
+  after: wheres-the-key-q
+  gloss: {ផង: please}
+  find: "keys, i lost my keys, i cant find my keys"
+
+- id: where-put-it-q
+  km: ដាក់ នៅ ណា?
+  en: Where did you put it?
+  ctx: 🏠 your roommate, searching the house
+  dir: LS
+  band: 2
+  note: Also "where does this go?" when you're tidying up.
+  gloss: {នៅ: at, ណា: where}
+  reply: ចាំ អត់ បាន ទេ | I can't remember
+  scene: Your sunglasses aren't where you left them, and your roommate tidied up this morning.
+  find: "where is it, cant find it"
+
+- id: whose-is-this-q
+  km: នេះ របស់ អ្នក ណា?
+  en: Whose is this?
+  ctx: 🏠 anyone, holding something up
+  dir: LS
+  band: 2
+  gloss: {របស់: belongs to, ណា: which}
+  chunks: "នេះ | របស់ អ្នក ណា?"
+  find: "is this yours, who owns this"
+
+- id: lock-door-q
+  km: ចាក់ សោ ទ្វារ នៅ?
+  en: Have you locked the door yet?
+  ctx: 🛵 a friend, already on the moto
+  dir: LS
+  band: 2
+  gloss: {ចាក់: turn (lock), សោ: lock, នៅ: "yet?"}
+
+- id: sweep-the-floor
+  km: បោស ផ្ទះ ផង
+  en: Sweep the floor, please
+  ctx: 🏠 your host mother, early morning
+  dir: LS
+  band: 3
+  gloss: {ផង: please}
+  find: "tidy up"
+
+- id: close-the-curtain-please
+  km: បិទ វាំងនន ផង
+  en: Please close the curtains
+  ctx: 🏠 your roommate, in the evening
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: It's dark out, the lights are on, and the whole street can watch you and your roommate folding laundry.
+  find: "blinds, window, drapes"
+
+- id: neighbours-gave-us
+  km: អ្នក ជិតខាង ឲ្យ មក
+  en: The neighbors gave us this
+  ctx: 🍲 your host mother, with a bowl
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ជិតខាង: neighbor, ឲ្យ: gave, មក: (us)}
+
+- id: do-it-myself
+  km: ខ្ញុំ ធ្វើ ខ្លួនឯង បាន
+  en: I can do it myself
+  ctx: 🔧 you, waving off help
+  dir: LS
+  band: 3
+  gloss: {បាន: can, ខ្លួនឯង: myself}
+
+- id: fan-on
+  km: បើក កង្ហារ ផង
+  en: Turn on the fan, please
+  ctx: 🥵 you, sweating
+  dir: LS
+  band: 3
+  gloss: {បើក: turn on, ផង: please}
+  scene: You get to the office drenched in sweat, the room is stuffy and still, and a colleague is sitting by the switch.
+
+- id: towel-please
+  km: សុំ កន្សែង មួយ
+  en: A towel, please
+  ctx: 🏨 you, at a guesthouse
+  dir: LS
+  band: 3
+  scene: Your guesthouse bathroom has soap and a bucket, but nothing to dry off with.
+
+- id: forgot-to-bring-my-toothbrush
+  km: ខ្ញុំ ភ្លេច យក ច្រាស ដុស ធ្មេញ មក
+  en: I forgot to bring my toothbrush
+  ctx: 🛏️ to the friend you're staying with
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {យក: bring, ច្រាស: brush, ដុស: scrub, ធ្មេញ: teeth, មក: "(here)"}
+  scene: You empty your bag onto the bed for the second time. It's bedtime at a friend's house.
+  chunks: "ខ្ញុំ ភ្លេច យក | ច្រាស ដុស ធ្មេញ មក"
+  find: "tooth brush, brush my teeth"
+
+- id: out-of-toothpaste
+  km: អស់ ថ្នាំ ដុស ធ្មេញ ហើយ
+  en: We're out of toothpaste
+  ctx: 🏠 your roommate, in the bathroom
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: all gone, ថ្នាំ: paste (medicine), ដុស: brush, ធ្មេញ: teeth, ហើយ: already}
+  scene: You squeeze and roll the tube, and nothing comes out. Your roommate is on the way to the shop.
+  chunks: "អស់ ថ្នាំ | ដុស ធ្មេញ ហើយ"
+  find: "tooth paste, run out"
+
+- id: wifi-not-working
+  km: វ៉ាយហ្វាយ អត់ ដើរ
+  en: The wifi isn't working
+  ctx: 🏨 you, to the guesthouse
+  dir: LS
+  band: 2
+  gloss: {ដើរ: work (go)}
+  find: "internet, no internet, broken wifi"
+
+- id: gas-ran-out
+  km: អស់ ហ្គាស ហើយ
+  en: The cooking gas has run out
+  ctx: 🍳 a friend, at the stove
+  dir: LS
+  band: 3
+  find: "propane, stove"
+
+- id: take-out-trash
+  km: យក សំរាម ទៅ ចោល ផង
+  en: Take the trash out, please
+  ctx: 🏠 anyone, in the kitchen
+  dir: LS
+  band: 3
+  gloss: {ចោល: throw away, ផង: please}
+  chunks: "យក សំរាម | ទៅ ចោល ផង"
+  find: "garbage, rubbish, bin"
+
+- id: cockroach
+  km: កន្លាត
+  en: Cockroach
+  ctx: 🏠 the kitchen, at night
+  dir: LS
+  band: 5
+  find: "roach, bugs, insects"
+
+- id: rat
+  km: កណ្តុរ
+  en: Rat / mouse
+  ctx: 🏠 home, markets
+  dir: LS
+  band: 5
+  find: "mice"
+
+- id: gecko
+  km: ជីងចក់
+  en: Gecko (the little wall lizard)
+  ctx: 🏠 on the ceiling, every night
+  dir: LS
+  band: 5
+  note: They eat mosquitoes. Friends.
+
+- id: tokay-gecko
+  km: តុកកែ
+  en: Tokay gecko (the loud one)
+  ctx: 🌙 at night, calling its name
+  dir: LS
+  band: 5
+  note: People count its calls and read luck in them.
+
+- id: snake
+  km: ពស់!
+  en: Snake!
+  ctx: 🌿 anyone, jumping back
+  dir: LS
+  band: 5
+
+- id: puppy-so-cute
+  km: កូន ឆ្កែ គួរឲ្យ ស្រលាញ់ ម្ល៉េះ!
+  en: What a cute puppy!
+  ctx: 🏠 anyone, at the neighbors'
+  dir: LS
+  band: 3
+  gloss: {កូន: baby}
+  chunks: "កូន ឆ្កែ | គួរឲ្យ ស្រលាញ់ ម្ល៉េះ!"
+
+- id: dogs-barked-all-night
+  km: ឆ្កែ ព្រុស ពេញ មួយ យប់
+  en: The dogs barked all night
+  ctx: 😩 you, at breakfast
+  dir: LS
+  band: 3
+  note: Then the roosters take the early shift.
+  gloss: {ពេញ: whole, មួយ: (the)}
+  chunks: "ឆ្កែ ព្រុស | ពេញ មួយ យប់"
+
+- id: karaoke-next-door
+  km: ផ្ទះ ជិតខាង ច្រៀង ខារ៉ាអូខេ ទៀត ហើយ
+  en: The neighbors are singing karaoke again
+  ctx: 🔊 anyone, eleven at night
+  dir: LS
+  band: 3
+  gloss: {ផ្ទះ: house, ជិតខាង: next door, ទៀត: again}
+  chunks: "ផ្ទះ ជិតខាង | ច្រៀង ខារ៉ាអូខេ | ទៀត ហើយ"
+  find: "loud music, noise"
+
+# ---- weather, Kampot & places around
+
+- id: so-hot
+  km: ក្តៅ ណាស់!
+  en: It's so hot! (the weather)
+  ctx: 😓 anyone, every day
+  dir: LS
+  band: 1
+  scene: At two in the afternoon, you walk into the shop dripping with sweat.
+  find: "hot, boiling, humid, heat"
+
+- id: its-raining
+  km: ភ្លៀង ហើយ
+  en: It's raining
+  ctx: 👀 anyone, looking outside
+  dir: LS
+  band: 2
+  gloss: {ហើយ: (now)}
+  find: "rainy, weather, storm"
+
+- id: going-to-rain
+  km: មេឃ ចង់ ភ្លៀង
+  en: It's going to rain
+  ctx: 👀 anyone, looking up
+  dir: LS
+  band: 2
+  gloss: {ចង់: about to}
+  find: "cloudy"
+
+- id: nice-and-cool
+  km: ត្រជាក់ ស្រួល
+  en: Nice and cool
+  ctx: 🌤️ anyone, after the rain
+  dir: LS
+  band: 2
+
+- id: wait-for-rain-to-stop
+  km: ចាំ ភ្លៀង រាំង សិន
+  en: Let's wait for the rain to stop
+  ctx: 🏪 anyone, under a shop roof
+  dir: LS
+  band: 2
+  gloss: {ចាំ: wait}
+  scene: A downpour starts just as you and your friend reach the moto, and there's a shop awning nearby.
+
+- id: rain-not-stopped
+  km: ភ្លៀង អត់ ទាន់ រាំង ទេ
+  en: The rain hasn't stopped yet
+  ctx: 👀 anyone, peering out
+  dir: LS
+  band: 3
+  gloss: {ទាន់: yet, ទេ: (not)}
+  chunks: "ភ្លៀង អត់ ទាន់ | រាំង ទេ"
+  find: "still raining"
+
+- id: shut-door-mosquitoes
+  km: បិទ ទ្វារ ផង, មូស ចូល!
+  en: Please shut the door, the mosquitoes are getting in!
+  ctx: 🏠 anyone, at dusk
+  dir: LS
+  band: 2
+  gloss: {ចូល: get in, ផង: please}
+  scene: It's dusk, your friend has left the house wide open, and something keeps biting your ankles.
+  chunks: "បិទ ទ្វារ ផង, | មូស ចូល!"
+
+- id: hang-out-laundry
+  km: ជួយ ហាល ខោ អាវ ផង
+  en: Please help me hang the laundry out
+  ctx: ☀️ your host mother, sunny morning
+  dir: LS
+  band: 3
+  note: "Then the sky turns: {ភ្លៀង ហើយ! ប្រមូល ខោ អាវ ផង}"
+  gloss: {ផង: please}
+  chunks: "ជួយ ហាល | ខោ អាវ ផង"
+
+- id: bring-laundry-in
+  km: ភ្លៀង ហើយ! ប្រមូល ខោ អាវ ផង
+  en: It's raining! Please bring the laundry in
+  ctx: 🏠 a neighbor, calling over the wall
+  dir: LS
+  band: 3
+  gloss: {ផង: please}
+  chunks: "ភ្លៀង ហើយ! | ប្រមូល ខោ អាវ ផង"
+
+- id: so-many-mosquitoes
+  km: មូស ច្រើន ណាស់!
+  en: So many mosquitoes!
+  ctx: 🌙 anyone, at dusk
+  dir: LS
+  band: 2
+  find: "mozzies, bugs, insects"
+
+- id: soaked
+  km: ទទឹក ជោក!
+  en: I'm soaked!
+  ctx: 🚪 you, walking in the door
+  dir: LS
+  band: 2
+  scene: You ride home through a downpour and walk in dripping.
+  find: "drenched"
+
+- id: sun-youll-get-dark
+  km: ថ្ងៃ ក្តៅ ណាស់, ប្រយ័ត្ន ខ្មៅ
+  en: The sun is so hot! Careful, you'll get darker
+  ctx: ☀️ a neighbor, umbrella up
+  dir: L
+  band: 2
+  spk: f
+  note: Many people cover up to stay pale, others just so they don't burn.
+  gloss: {ថ្ងៃ: sun, ខ្មៅ: dark (tanned)}
+  find: "sunburn, tan"
+
+- id: rainy-season
+  km: រដូវ ភ្លៀង
+  en: Rainy season
+  ctx: 📅 May to October
+  dir: LS
+  band: 3
+  find: "monsoon"
+
+- id: rains-every-evening-in-rainy-season
+  km: រដូវ ភ្លៀង, ល្ងាច ណា ក៏ ភ្លៀង
+  en: In the rainy season, it rains every evening
+  ctx: 🏠 a neighbor, looking up
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ភ្លៀង: [rain, it rains], ល្ងាច: evening, ណា: any, ក៏: "(also)"}
+  find: "monsoon, wet season"
+
+- id: its-the-hot-season-now
+  km: ដល់ រដូវ ក្តៅ ហើយ
+  en: It's the hot season now
+  ctx: 🏠 a neighbor, fanning herself
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដល់: reached, ហើយ: now}
+  note: March to May. The cool months are {រដូវ រងា}.
+  scene: Your neighbor groans that January was so much nicer. March is almost over, and the fan can't keep up.
+  find: "summer, dry season, march, april, may"
+  woman: same
+
+- id: angkor-is-better-in-the-cool-season
+  km: ទៅ អង្គរវត្ត រដូវ រងា ល្អ ជាង
+  en: It's better to go to Angkor Wat in the cool season
+  ctx: 🗓️ a colleague, giving you advice
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {រងា: cool, ជាង: "(better)"}
+  note: Roughly November to February.
+  find: "winter, december, january, best time to visit"
+
+- id: nice-weather
+  km: ថ្ងៃ នេះ មេឃ ល្អ
+  en: The weather is nice today
+  ctx: 👋 a neighbor, in the morning
+  dir: LS
+  band: 3
+  gloss: {មេឃ: weather (sky)}
+  find: "its sunny, a beautiful day"
+
+- id: sunset-by-river
+  km: តោះ មើល ថ្ងៃ លិច មាត់ ទន្លេ
+  en: Let's watch the sunset by the river
+  ctx: 🛵 a friend, early evening
+  dir: LS
+  band: 4
+  gloss: {ថ្ងៃ: sun, មាត់: edge, មើល: watch}
+  chunks: "តោះ មើល ថ្ងៃ លិច | មាត់ ទន្លេ"
+
+- id: road-flooded
+  km: ទឹក លិច ផ្លូវ ហើយ
+  en: The road is flooded
+  ctx: 🛵 anyone, after a downpour
+  dir: LS
+  band: 3
+  gloss: {លិច: sink (under)}
+  find: "flooding"
+
+- id: so-windy
+  km: ខ្យល់ ខ្លាំង ណាស់
+  en: It's so windy
+  ctx: 🌳 anyone, before a storm
+  dir: LS
+  band: 4
+
+- id: too-hot-lazy
+  km: ក្តៅ ពេក, ខ្ជិល ធ្វើ អី
+  en: It's too hot, I'm too lazy to do anything
+  ctx: 🛏️ anyone, two in the afternoon
+  dir: LS
+  band: 4
+  gloss: {ខ្ជិល: can't be bothered, អី: anything}
+  chunks: "ក្តៅ ពេក, | ខ្ជិល ធ្វើ អី"
+
+- id: cold-today
+  km: ថ្ងៃ នេះ រងា!
+  en: It's cold today!
+  ctx: 📅 locals, in December
+  dir: LS
+  band: 4
+  note: Anything under about 25°C (77°F) counts. Expect jackets and beanies.
+  find: "its freezing"
+
+- id: raincoat
+  km: អាវ ភ្លៀង
+  en: Raincoat / rain poncho
+  ctx: 🛵 under the seat, just in case
+  dir: LS
+  band: 4
+  note: Every small shop sells thin plastic ones.
+  gloss: {អាវ: coat}
+
+- id: lightning
+  km: រន្ទះ
+  en: Lightning (that strikes)
+  ctx: "😨 anyone, in a storm"
+  dir: LS
+  band: 5
+  note: Lightning kills people here every year. In a storm, get indoors, not under a tree.
+  find: "thunder, thunderstorm"
+
+- id: lets-look-at-stars
+  km: តោះ មើល ផ្កាយ
+  en: Let's look at the stars
+  ctx: 🏠 a friend, on the roof
+  dir: LS
+  band: 5
+  find: "stargazing"
+
+- id: moon-beautiful
+  km: ព្រះចន្ទ ស្អាត ណាស់
+  en: The moon is so beautiful
+  ctx: 🛵 a friend, riding home at night
+  dir: LS
+  band: 5
+  gloss: {ស្អាត: beautiful}
+
+# ---- more
+
+- id: it-got-dirty
+  km: ប្រឡាក់ ហើយ
+  en: It got dirty
+  ctx: 🍽️ anyone, at the table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ប្រឡាក់: stained}
+  note: For something smeared or stained, not for a room that needs cleaning.
+  scene: You reach across for the rice and your sleeve goes through the fish sauce.
+
+- id: out-of-uncooked-rice
+  km: អស់ អង្ករ ហើយ
+  en: We're out of rice
+  ctx: 🍳 your host mother, about to cook
+  cue: 🍳 at home, about to cook
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: used up}
+  note: "{អង្ករ} is rice while it's still in the sack. Once it's cooked, it's {បាយ}."
+
+- id: hotter-than-yesterday
+  km: ថ្ងៃ នេះ ក្តៅ ជាង ម្សិលមិញ
+  en: It's hotter today than yesterday
+  ctx: 👋 a neighbor, on the front step
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this}
+  chunks: "ថ្ងៃ នេះ | ក្តៅ ជាង ម្សិលមិញ"
+
+- id: put-it-in-the-fridge
+  km: ដាក់ ក្នុង ទូទឹកកក
+  en: Put it in the fridge
+  ctx: 🍽️ your host mother, after dinner
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: Dinner's over, the kitchen is boiling hot, and your friend is holding a bowl of leftover curry.
+  chunks: "ដាក់ ក្នុង | ទូទឹកកក"
+
+- id: smell-something-burnt
+  km: ធុំ ក្លិន ខ្លោច
+  en: I smell something burnt
+  ctx: 🛋️ a friend, next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ក្លិន: a smell}
+  scene: You and a friend are on the couch, and nobody has thought about the rice for an hour.
+  also: [its-burning]
+
+- id: light-bulb-burned-out
+  km: អំពូល ខូច ហើយ
+  en: The light bulb burned out
+  ctx: 🏠 your roommate, from the bathroom
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខូច: "burned out (broken)", ហើយ: (already)}
+  note: "{ខូច} is \"broken\" for anything, from a light bulb to a road."
+  scene: The power is on in the whole house. You flick the switch in the bathroom, twice, and it stays dark.
+  also: [it-doesnt-work]
+  find: "lamp, lightbulb, no light, burnt out, change the bulb"
+
+- id: this-is-mine
+  km: នេះ របស់ ខ្ញុំ
+  en: This is mine
+  ctx: 🎒 a friend, sorting out the bags
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, របស់: belongs to, ខ្ញុំ: me}
+  scene: A friend is about to ride off with your helmet on.
+
+- id: this-isnt-mine
+  km: អា នេះ មិន មែន របស់ ខ្ញុំ ទេ
+  en: This isn't mine
+  ctx: 🧺 you, picking up your laundry
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អា: (this) one, នេះ: this, មែន: really, របស់: belongs to, ខ្ញុំ: me, ទេ: (not)}
+  note: "{អា នេះ} is fine for a thing. Never point at a person with it."
+  scene: You open the bag from the laundry, and on top there's a sparkly party dress you've never seen before.
+  chunks: "អា នេះ | មិន មែន | របស់ ខ្ញុំ ទេ"
+  find: "not my clothes, not my laundry, the wrong clothes"
+
+- id: this-cat-is-so-cute
+  km: ឆ្មា នេះ គួរឲ្យ ស្រលាញ់ ណាស់
+  en: This cat is so cute
+  ctx: ☕ anyone, at a café
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, ស្រលាញ់: loving}
+  scene: A kitten has climbed into your lap at the café and fallen asleep.
+  also: [so-cute-baby]
+  chunks: "ឆ្មា នេះ | គួរឲ្យ ស្រលាញ់ ណាស់"
+  find: "kitten"
+
+- id: the-cat-is-under-the-bed
+  km: ឆ្មា នៅ ក្រោម គ្រែ
+  en: The cat is under the bed
+  ctx: 🏠 your roommate, on hands and knees
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: is, ក្រោម: under}
+  scene: Your roommate is calling the kitty all over the house. You see two green eyes in the dark near your slippers.
+  find: "below, hiding, underneath"
+
+- id: look-that-bird-is-so-beautiful
+  km: មើល សត្វ ស្លាប នោះ, ស្អាត ណាស់!
+  en: Look at that bird, it's so beautiful!
+  ctx: 🌳 a friend, in the garden
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {មើល: look at, សត្វ: animal, ស្លាប: wing, នោះ: that, ស្អាត: beautiful}
+  note: "\"Wing animal\": {ស្លាប} is a wing."
+  scene: Something bright blue with a long tail has just landed on the branch above your friend's head.
+  chunks: "មើល សត្វ ស្លាប នោះ, | ស្អាត ណាស់"
+  find: "birds, kingfisher, feathers"
+
+- id: burning-trash-again
+  km: គេ ដុត សំរាម ទៀត ហើយ
+  en: They're burning trash again
+  ctx: 🏠 a neighbor, shutting the windows
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គេ: they, ទៀត: again}
+  scene: Smoke is drifting in from the neighbors' yard, like most evenings, and you're shutting the windows.
+  chunks: "គេ ដុត សំរាម | ទៀត ហើយ"
+
+- id: nobody-is-home
+  km: អត់ មាន អ្នក ណា នៅ ផ្ទះ ទេ
+  en: Nobody's home
+  ctx: 🏡 a neighbor, as you knock
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: "there's", ណា: any, នៅ: at, ទេ: (not)}
+  chunks: "អត់ មាន អ្នក ណា | នៅ ផ្ទះ ទេ"
+  find: "no one home, no one is here"
+
+- id: so-many-ants
+  km: ស្រមោច ច្រើន ម្ល៉េះ!
+  en: So many ants!
+  ctx: 😩 anyone, in the kitchen
+  dir: LS
+  band: 3
+  since: 2026-12
+  scene: The kitchen counter is moving this morning. You left sugar on it overnight.
+  find: "bugs, insects"
+
+- id: careful-electric-shock
+  km: ប្រយ័ត្ន ភ្លើង ឆក់!
+  en: Careful, you'll get a shock!
+  ctx: 🏠 landlady, showing you the shower
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ភ្លើង: electricity, ឆក់: shock}
+  note: "{ឆក់} is also what bag snatchers do. Here it's the electricity that grabs you."
+  scene: Your friend is reaching for the plug with wet hands.
+  find: "electrocuted"
+
+- id: take-an-umbrella
+  km: យក ឆ័ត្រ ទៅ ផង
+  en: Take an umbrella with you
+  ctx: 🚪 the landlady, as you leave
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: (along), ផង: too}
+  scene: The sky is black, and a colleague is walking out the door carrying only a phone.
+
+- id: take-a-warm-jacket-with-you
+  km: យក អាវ រងា ទៅ ផង
+  en: Take a warm jacket with you
+  ctx: 🚌 a neighbor, before your trip to the hills
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {យក: take, អាវ: top, រងា: cold weather, ទៅ: along, ផង: "too"}
+  note: On a night bus you'll want one too.
+  scene: A friend is leaving for Mondulkiri in January with only T-shirts. The nights up there are freezing.
+  chunks: "យក អាវ រងា | ទៅ ផង"
+  find: "coat, sweater, hoodie, jumper, warm clothes"
+
+- id: when-power-back-q
+  km: ពេល ណា ភ្លើង មក វិញ?
+  en: When will the power come back?
+  ctx: 🌙 a neighbor, out on the step
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: power-cut
+  gloss: {ពេល: time, ណា: which, ភ្លើង: power}
+  reply: អត់ ដឹង ទេ | I don't know
+  reply_by: them
+  scene: The fan died an hour ago, and your neighbor is outside fanning himself too.
+  chunks: "ពេល ណា | ភ្លើង មក វិញ?"
+
+- id: gate-isnt-locked-come-in
+  km: របង អត់ ចាក់ សោ ទេ, ចូល មក!
+  en: The gate isn't locked, come in!
+  ctx: 🏘️ a neighbor, calling from upstairs
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {របង: gate, ចាក់: turn (lock), សោ: lock, ទេ: (not), ចូល: enter, មក: (this way)}
+  scene: A friend shouts your name from the street in front of your house. You're upstairs with shampoo in your hair.
+  chunks: "របង | អត់ ចាក់ សោ ទេ, | ចូល មក!"
+  find: "open, unlocked, the gate is open, walk in, come on in"
+
+- id: when-will-it-be-ready-q
+  km: ពេល ណា បាន រួច?
+  en: When will it be ready?
+  ctx: 🧺 at the laundry
+  dir: S
+  band: 2
+  since: 2026-12
+  answers: false
+  gloss: {ពេល: time, ណា: which, បាន: get to, រួច: ready}
+  reply: ស្អែក មក យក បាន | You can pick it up tomorrow
+  reply_by: them
+  scene: At the laundry, your bag has been weighed and is about to disappear into the back.
+  find: "how long will it take, when can i pick it up, is my laundry ready"
+
+- id: room-is-so-messy
+  km: បន្ទប់ រញ៉េរញ៉ៃ ណាស់
+  en: The room is so messy
+  ctx: 😤 a friend, dropping by unannounced
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: The word sounds like what it describes.
+
+- id: its-on-the-table
+  km: នៅ លើ តុ
+  en: It's on the table
+  ctx: 🏠 a friend, from the other room
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: "it's", លើ: "on"}
+  note: Swap the last word for whatever the thing is sitting on.
+  scene: Your friend is looking everywhere for the key, and you can see it next to the fruit bowl.
+
+- id: its-not-ready-yet
+  km: អត់ ទាន់ រួច ទេ
+  en: It's not ready yet
+  ctx: 🧺 laundry staff, as you walk in
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: when-will-it-be-ready-q
+  gloss: {ទាន់: yet, រួច: ready, ទេ: (not)}
+  reply: ពេល ណា បាន រួច? | When will it be ready?
+
+- id: it-doesnt-work
+  km: ប្រើ អត់ បាន ទេ
+  en: "It doesn't work (you can't use it)"
+  ctx: 🔌 you, to the guesthouse
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ទេ: (not)}
+  scene: You've plugged in the charger the guesthouse lent you, and nothing happens. The owner looks over.
+  note: "For a machine or the wifi, {អត់ ដើរ} is just as good."
+  find: "not working, out of order, wont turn on"
+
+- id: light-a-mosquito-coil
+  km: អុជ ធូប មូស ឲ្យ ផង
+  en: Please light a mosquito coil
+  ctx: 🍽️ you, to the restaurant staff
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អុជ: light, ឲ្យ: for (me), ផង: please}
+  note: Literally mosquito incense, minus the prayers.
+  scene: You're having dinner outside at sunset, and your ankles are being eaten alive.
+  also: [so-many-mosquitoes]
+  chunks: "អុជ ធូប មូស | ឲ្យ ផង"
+  find: "mozzies"
+
+- id: one-shirt-missing
+  km: បាត់ អាវ មួយ
+  en: One shirt is missing
+  ctx: 🧺 at the laundry
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាត់: missing}
+  note: Say it lightly. It probably went home in someone else's bag.
+  scene: You open the bag at the laundry. You gave them five and only four came back.
+  find: "lost my shirt"
+
+- id: careful-its-slippery
+  km: ប្រយ័ត្ន រអិល!
+  en: Careful, it's slippery!
+  ctx: 🌧️ a neighbor, after the rain
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រអិល: slippery}
+  scene: The bathroom tiles are wet, and your neighbor's kid is running in with bare feet.
+  also: [careful-youll-fall]
+  find: "watch your step"
+
+- id: left-it-at-home
+  km: ភ្លេច នៅ ផ្ទះ
+  en: I left it at home
+  ctx: 😬 a friend, patting his pockets
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ភ្លេច: forgot, នៅ: at}
+  note: To a policeman, add {បង} at the end. Bare, it sounds careless.
+  scene: A friend asks for the charger you promised to bring back. It's still plugged in next to your bed.
+  find: "didnt bring it, no license"
+
+- id: aircon-too-cold
+  km: ត្រជាក់ ពេក
+  en: It's too cold
+  ctx: ❄️ you, under the AC
+  cue: ❄️ about the AC
+  dir: LS
+  band: 3
+  find: "its freezing"
+  topic: everyone
+
+- id: going-to-shower
+  topic: everyone
+  km: ទៅ ងូតទឹក សិន
+  en: I'm going to shower first
+  ctx: 🏠 someone at home
+  dir: LS
+  band: 2
+  note: Many people here shower at least twice a day, so it's a perfectly normal thing to say.
+  gloss: {សិន: first}
+  scene: You come in from the market hot and dusty, and your host mother is already calling everyone to the table.
+
+- id: showered-yet
+  km: ងូតទឹក នៅ?
+  en: Have you showered yet?
+  ctx: 🌆 your host mother, evening
+  dir: LS
+  band: 2
+  topic: everyone
+  note: "An everyday check-in, like {ញ៉ាំ បាយ នៅ?} Nobody is saying you smell."
+  gloss: {នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+
+- id: your-turn-dishes
+  km: ដល់ វេន បង លាង ចាន
+  en: It's your turn to do the dishes
+  ctx: 🏠 your host sister, after dinner
+  dir: L
+  band: 3
+  topic: everyone
+  spk: f
+  gloss: {ដល់: "(it's) reached", បង: you (bong), លាង: wash, ចាន: dishes}
+  find: "washing up"
+
+- id: turn-it-down
+  km: បន្ថយ សំឡេង បន្តិច
+  en: Turn it down a bit
+  ctx: 🌙 a neighbor, late at night
+  dir: LS
+  band: 5
+  topic: everyone
+  chunks: "បន្ថយ សំឡេង | បន្តិច"
+  find: "too loud, loud music"
+  cue: 🎵 about the music
+
+- id: lights-off
+  km: បិទ ភ្លើង
+  en: Turn off the light
+  ctx: 🛏️ your roommate, already lying down
+  dir: LS
+  band: 2
+  gloss: {បិទ: turn off, ភ្លើង: light}
+  scene: You're sharing a guesthouse room with a friend. You're comfy in bed at last, and the switch is on her side.
+  find: "too bright, lamp"
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: gently
+  km: ថ្នមៗ
+  en: Gently
+  ctx: 📦 a neighbor, helping you move
+  cue: 📦 to someone carrying something fragile
+  dir: LS
+  band: 2
+  note: The same word means "to cherish".
+  find: "softly, too rough, not so rough"
+  adult: false
+  topic: everyone
+
+- id: lock-door-first
+  km: ចាក់ សោ ទ្វារ សិន
+  en: Lock the door first
+  ctx: 🔑 your roommate, heading out with you
+  dir: LS
+  band: 2
+  note: "{ចាក់ សោ} is lock, {បិទ} is only shut."
+  gloss: {ចាក់: turn, សោ: the lock, សិន: first}
+  scene: You and your roommate are leaving for the day, and he's already starting the moto.
+  also: [lock-door-q]
+  adult: false
+  topic: everyone
+
+- id: dont-bite
+  km: កុំ ខាំ
+  en: Don't bite!
+  ctx: 👩 a mom, to her toddler
+  dir: LS
+  band: 4
+  woman: same
+  scene: Your friend's toddler is sitting on your lap, and your finger has just ended up between her teeth.
+  adult: false
+  topic: everyone
+
+- id: dont-turn-off-light
+  km: កុំ បិទ ភ្លើង
+  en: Don't turn off the light
+  ctx: 📖 your roommate, still reading
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: lights-off
+  note: Add {ណា} to make it softer.
+  gloss: {បិទ: turn off, ភ្លើង: light}
+  scene: Your roommate is off to bed and reaching for the switch, but you're still at the table with a book.
+  adult: false
+  topic: everyone
+
+- id: can-you-fix-this
+  km: ជួស នេះ បាន ទេ?
+  en: Can you fix this?
+  ctx: 🔧 anyone, holding something broken
+  dir: LS
+  band: 3
+  lv: m
+  gloss: {ទេ: "?", បាន: can}
+
+- id: seen-my-phone-q
+  km: ឃើញ ទូរស័ព្ទ ខ្ញុំ ទេ?
+  en: Have you seen my phone?
+  ctx: 🛋️ a visitor, patting every pocket
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: នៅ លើ តុ | It's on the table
+  gloss: {ខ្ញុំ: my, ទេ: "?"}
+  scene: You're late, you've patted every pocket twice, and there are three people in the living room.
+  also: [call-my-phone-to-find-it]
+  chunks: "ឃើញ | ទូរស័ព្ទ ខ្ញុំ ទេ?"
+  find: "lost my phone, wheres my phone, cant find my phone"
+
+- id: im-sweating
+  km: បែក ញើស ហើយ
+  en: I'm sweating
+  ctx: 🛵 a friend, parking at noon
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {បែក: break out (in), ហើយ: now}
+  scene: You get off the moto at noon with your shirt stuck to your back.
+  also: [so-hot]
+
+- id: gas-turned-off-yet-q
+  km: បិទ ហ្គាស ហើយ នៅ?
+  en: Have you turned the gas off yet?
+  ctx: 🛵 your roommate, already outside
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: បាទ បិទ ហើយ | Yes, I've turned it off
+  gloss: {បិទ: turn off, នៅ: "or not yet?"}
+  scene: You're both already on the moto when you remember the soup your roommate was heating up a minute ago.
+  find: "stove, cooker, burner"
+
+- id: where-throw-out-the-trash-q
+  km: ចោល សំរាម នៅ ណា?
+  en: Where do I throw out the trash?
+  ctx: 🏘️ to a neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចោល: throw away, នៅ: at, ណា: where}
+  scene: You're outside your new building with two smelly bags in your hands. A neighbor is there too.
+  chunks: "ចោល សំរាម | នៅ ណា?"
+  find: "garbage, rubbish, bin, trash can, dumpster, litter"
+
+- id: can-i-come-in-q
+  km: ចូល បាន ទេ?
+  en: Can I come in?
+  ctx: 🔧 repairman, with his toolbox
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  lv: m
+  gloss: {ចូល: come in, បាន: can, ទេ: "?"}
+  reply: បាទ, ចូល មក | Yes, come in
+  scene: You've come to see your neighbor. The door is wide open, and she's sitting inside folding laundry.
+  find: "may i enter, knock knock, anyone home"
+
+- id: did-your-power-go-out-too-q
+  km: ផ្ទះ បង ដាច់ ភ្លើង ដែរ ហ្អេ?
+  en: Did your power go out too?
+  ctx: 🌙 neighbor, out on the balcony
+  cue: 🌙 to a neighbor around your age
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: power-cut
+  gloss: {ផ្ទះ: house, បង: your (bong), ដាច់: cut off, ភ្លើង: power, ដែរ: too, ហ្អេ: "?"}
+  note: "To an older neighbor, say {មីង} or {ពូ} instead of {បង}."
+  reply: ដាច់ ដែរ | Yes, ours too
+  scene: Your fan stops and the lights die. The woman next door, about your age, is outside with a flashlight.
+  also: [power-cut]
+  woman: same
+  chunks: "ផ្ទះ បង | ដាច់ ភ្លើង | ដែរ ហ្អេ?"
+  find: "electricity, blackout, outage, no power"
+
+- id: dont-come-today-come-tomorrow
+  km: ថ្ងៃ នេះ កុំ ទាន់ មក, ចាំ ស្អែក ណា
+  en: Don't come today, come tomorrow, OK?
+  ctx: 🔧 to the repairman, on the phone
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទាន់: (yet), ចាំ: wait until, ណា: "OK?"}
+  scene: 'The repairman calls: he''s just leaving his shop. You have to go out, and nobody will be home until late.'
+  chunks: "ថ្ងៃ នេះ | កុំ ទាន់ មក, | ចាំ ស្អែក ណា"
+  find: "another day, not today, reschedule, postpone, cleaner, repairman"
+
+- id: power-will-be-out-tomorrow
+  km: ស្អែក ដាច់ ភ្លើង
+  en: The power will be out tomorrow
+  ctx: 🏘️ neighbor, passing on some news
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  after: power-cut
+  gloss: {ដាច់: cut off, ភ្លើង: power}
+  note: Charge everything tonight.
+  find: "electricity, blackout, outage, no electricity"
+
+- id: i-lost-my-key
+  km: ខ្ញុំ បាត់ សោ ហើយ
+  en: I lost my key
+  ctx: 😩 your roommate, on the phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាត់: lose, សោ: key, ហើយ: (already)}
+  scene: You can't get into your room, and your bag is empty after the second search. The guard is watching.
+  also: [have-another-key-q]
+  find: "keys, locked out, lost keys"
+
+- id: have-another-key-q
+  km: មាន សោ មួយ ទៀត ទេ?
+  en: Do you have another key?
+  ctx: 🔑 to the landlady
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សោ: key, ទៀត: more, ទេ: "?"}
+  reply: មាន, ចាំ បន្តិច | Yes, wait a moment
+  reply_by: them
+  scene: Your door clicked shut behind you, with everything still inside. You go and find the landlady.
+  chunks: "មាន សោ | មួយ ទៀត ទេ?"
+  find: "spare key, locked out, extra key"
+
+- id: wash-one-kilo-how-much-q
+  km: បោក មួយ គីឡូ ប៉ុន្មាន?
+  en: How much is it to wash one kilo?
+  ctx: 🧺 to the laundry staff
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បោក: wash, ប៉ុន្មាន: how much}
+  scene: You walk into a small laundry shop for the first time with a full bag, and there is a scale on the counter.
+  also: [how-much-kilo]
+  chunks: "បោក | មួយ គីឡូ ប៉ុន្មាន?"
+  find: "laundry price, clothes, washing"
+
+- id: are-my-clothes-ready-q
+  km: ខោ អាវ ខ្ញុំ រួច នៅ?
+  en: Are my clothes ready yet?
+  ctx: 🧺 to the laundry staff
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, រួច: ready, នៅ: "yet?"}
+  note: "{ខោ អាវ}, pants and shirts, is clothes in general."
+  reply: អត់ ទាន់ រួច ទេ | It's not ready yet
+  reply_by: them
+  scene: You left a bag at the laundry shop yesterday morning, and you're down to your last T-shirt.
+  chunks: "ខោ អាវ ខ្ញុំ | រួច នៅ?"
+  find: "laundry, pick up"
+
+- id: want-them-ironed-too-q
+  km: អ៊ុត ដែរ ទេ បង?
+  en: Do you want them ironed too?
+  ctx: 🧺 laundry staff, weighing your bag
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ដែរ: too, ទេ: "?", បង: you (bong)}
+  reply: អត់ ចាំបាច់ ទេ | No need, don't bother
+  find: "ironing, pressed"
+
+- id: clothes-arent-dry-yet
+  km: អត់ ទាន់ ស្ងួត ទេ បង
+  en: They aren't dry yet
+  ctx: 🧺 laundry staff, as you walk in
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទាន់: yet, ទេ: (not), បង: you (bong)}
+  note: In the rainy season, "ready tomorrow" is up to the sky.
+  find: "wet, laundry, damp"
+
+- id: watch-my-house-for-me
+  km: ជួយ មើល ផ្ទះ ឲ្យ ផង
+  en: Please watch my house for me
+  ctx: 🧳 a neighbor, off on a trip
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មើល: watch, ផ្ទះ: house, ឲ្យ: for (me), ផង: please}
+  note: Tell the neighbors before you leave, and bring them something back.
+  scene: You're off to the coast for four days, and the woman next door is sweeping her steps.
+  chunks: "ជួយ មើល ផ្ទះ | ឲ្យ ផង"
+  find: "keep an eye on, look after, going away"
+  woman: same
+
+- id: grew-them-myself
+  km: ខ្ញុំ ដាំ ខ្លួនឯង
+  en: I grew them myself
+  ctx: 🏘️ a neighbor, handing you mangoes
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ដាំ: plant / grow, ខ្លួនឯង: myself}
+  reply: អរគុណ ច្រើន | Thank you very much
+  note: "{ដាំ} is for plants, and also for cooking rice."
+  find: "garden, homegrown, my own fruit"
+
+- id: anyone-in-there-q
+  km: មាន មនុស្ស ទេ?
+  en: Is anyone in there?
+  ctx: 🚪 someone, trying the handle
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: មាន មនុស្ស! | Someone's in here!
+  gloss: {មាន: is there, មនុស្ស: a person, ទេ: "?"}
+  scene: The café bathroom is shut and the light is on. You've been waiting for five minutes, and you can't hear a thing.
+  find: "anybody in there, occupied, toilet, restroom, knock knock"
+
+- id: someones-in-here
+  km: មាន មនុស្ស!
+  en: Someone's in here!
+  ctx: 🚽 you, behind the shut door
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: anyone-in-there-q
+  note: Literally "there's a person". Works in any bathroom in the country.
+  gloss: {មាន: there is, មនុស្ស: a person}
+  scene: You're pouring water over your head when the door handle starts to move.
+  find: "occupied, busy, taken, toilet"
+
+- id: any-toilet-paper-q
+  km: មាន ក្រដាស បង្គន់ ទេ?
+  en: Is there any toilet paper?
+  ctx: 😬 you, to your host
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Often the answer is no: people use water."
+  gloss: {មាន: is there, ក្រដាស: paper, បង្គន់: toilet, ទេ: "?"}
+  scene: 'You look into the small room behind the house: a hole in the floor, a tank of water, and no paper anywhere.'
+  also: [tissues]
+  chunks: "មាន | ក្រដាស បង្គន់ ទេ?"
+  find: "tp, tissue, tissues"
+
+- id: does-this-door-lock-q
+  km: ទ្វារ នេះ ចាក់ សោ បាន ទេ?
+  en: Does this door lock?
+  ctx: 🔑 to whoever's showing you the room
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាក់: turn (lock), សោ: lock, បាន: can, ទេ: "?"}
+  scene: You're being shown the room you'll sleep in. You push it shut behind you, and it swings slowly open again.
+  chunks: "ទ្វារ នេះ | ចាក់ សោ បាន ទេ?"
+
+- id: where-do-i-put-this-q
+  km: អា នេះ ដាក់ នៅ ណា?
+  en: Where do I put this?
+  ctx: 🧽 to whoever you're helping
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អា: (this) one, នេះ: this, នៅ: at, ណា: where}
+  scene: You're standing in the middle of your friend's kitchen with the biggest pot in your arms, washed and dried.
+  also: [where-put-it-q]
+  chunks: "អា នេះ | ដាក់ នៅ ណា?"
+  find: "where does this go"
+
+- id: careful-its-hot
+  km: ប្រយ័ត្ន ក្តៅ!
+  en: Careful, it's hot!
+  ctx: 🏠 a friend, coming past you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "This is hot like fire. Hot like chili is {ហឹរ}."
+  scene: You're carrying a pot of soup straight off the fire, and a small child runs up to look inside.
+  find: "watch out, burn"
+
+- id: whos-there-q
+  km: អ្នក ណា ហ្នឹង?
+  en: Who's there?
+  ctx: 🌙 a voice behind the door
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  reply: ខ្ញុំ ទេ! | It's me!
+  reply_by: them
+  gloss: {អ្នក: who, ណា: (which), ហ្នឹង: there}
+  note: Fine through a closed door. To someone's face it sounds rude.
+  scene: You're alone in the house after dark, and somebody knocks.
+  find: "who is it, whos at the door, knock"
+
+- id: its-me
+  km: ខ្ញុំ ទេ!
+  en: It's me!
+  ctx: 🚪 a friend, at your gate
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: whos-there-q
+  answers: whos-there-q
+  gloss: {ខ្ញុំ: me, ទេ: (only)}
+  note: "{ទេ} doesn't mean \"not\" here. It's \"relax, it's only me\". Add your name if they don't know your voice."
+  scene: You get back late, and a nervous voice behind the door asks who it is.
+  find: "its only me, just me"
+
+- id: the-music-is-too-loud
+  km: ភ្លេង ឮ ខ្លាំង ពេក
+  en: The music is too loud
+  ctx: 🏘️ your roommate, trying to sleep
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឮ: sounds, ខ្លាំង: loud}
+  note: "Don't say it about a wedding or a funeral: the music can start before dawn, neighbors put up with it, and it's over in a few days."
+  scene: It's eleven at night, your neighbor is still singing karaoke, and you have to be up at five.
+  also: [turn-it-down, so-noisy]
+  find: "noise, noisy, karaoke, speakers, party"
+
+- id: whats-that-noise-q
+  km: សំឡេង អី ហ្នឹង?
+  en: What's that noise?
+  ctx: 🌙 a friend, sitting up in the dark
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សំឡេង: sound, អី: what, ហ្នឹង: that}
+  note: "At night the answer is usually {តុកកែ}, a big gecko that says its own name."
+  scene: Something scratches above the ceiling. You put down your phone and look up.
+  find: "sound, hear that, what was that, scratching"
+
+- id: kitchen
+  km: ផ្ទះបាយ
+  en: Kitchen
+  ctx: 🏠 anyone, showing you around
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Word for word: rice house."
+  find: "cooking area, where do you cook"
+
+- id: wrong-house-sorry
+  km: ខ្ញុំ មក ខុស ផ្ទះ ហើយ
+  en: I've come to the wrong house
+  ctx: 🚪 you, when a stranger opens
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មក: come, ខុស: wrong, ផ្ទះ: house}
+  scene: You knock at your friend's gate with a cake. A woman you've never seen opens.
+  chunks: "ខ្ញុំ មក | ខុស ផ្ទះ ហើយ"
+  find: "wrong address, wrong door, not the right place"
+
+- id: it-doesnt-bite-dont-be-scared
+  km: អត់ ខាំ ទេ, កុំ ខ្លាច
+  en: It doesn't bite, don't be scared
+  ctx: 🐕 the owner, holding the leash
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: dog-bite-q
+  gloss: {ទេ: (not), ខ្លាច: be scared}
+  scene: You're out with your very gentle dog, and a little boy hides behind his mother.
+  chunks: អត់ ខាំ ទេ, | កុំ ខ្លាច
+  find: "friendly dog, dont be afraid"
+  woman: same
+
+- id: can-i-pet-it-q
+  km: អង្អែល វា បាន ទេ?
+  en: Can I pet it?
+  ctx: 🧒 a kid, pointing at your cat
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can, ទេ: "?"}
+  note: "{វា} is \"it\", for animals and things. About a grown-up it's rude."
+  scene: The café's kitten is asleep on the chair next to yours, and the owner is wiping the table.
+  chunks: អង្អែល វា | បាន ទេ?
+  find: "stroke, touch the cat, touch the dog"
+
+- id: whats-the-pets-name-q
+  km: វា ឈ្មោះ អី?
+  en: What's its name?
+  ctx: 🐕 a neighbor, about your puppy
+  cue: 🐾 about someone's pet
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {អី: what}
+  note: "To ask what a child is called, leave out {វា}: {ឈ្មោះ អី?}"
+  scene: Your new neighbor walks by with a fat little puppy on a string.
+  find: "dogs name, cats name"
+
+- id: vet-near-here-q
+  km: ជិត នេះ មាន ពេទ្យ សត្វ ទេ?
+  en: Is there a vet near here?
+  ctx: 🐈 to your neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {នេះ: here, មាន: there is, ពេទ្យ: doctor, សត្វ: animal, ទេ: "?"}
+  note: "{ពេទ្យ សត្វ} is \"animal doctor\"."
+  scene: Your cat hasn't eaten for two days. You ask the neighbor who keeps four of them.
+  chunks: ជិត នេះ | មាន ពេទ្យ សត្វ ទេ?
+  find: "veterinarian, animal clinic, sick dog, sick cat"
+
+- id: plant-can-i-have-a-branch-q
+  km: សុំ មែក មួយ ទៅ ដាំ បាន ទេ?
+  en: Can I have a branch to plant?
+  ctx: 🪴 a neighbor, admiring your garden
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: ask for, មួយ: a, ទៅ: (to go), ដាំ: plant, បាន: can, ទេ: "?"}
+  scene: The bougainvillea next door is the prettiest on the street, and your neighbor is out there with her scissors.
+  woman: same
+  chunks: សុំ មែក មួយ | ទៅ ដាំ បាន ទេ?
+  find: "cutting, cuttings, gardening, flowers"
+
+- id: plant-why-are-the-leaves-yellow-q
+  km: ម៉េច ក៏ ស្លឹក លឿង?
+  en: Why are the leaves yellow?
+  ctx: 🪴 a friend, looking at your balcony
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ម៉េច: why, ក៏: (then), ស្លឹក: leaves}
+  scene: The plant you bought two weeks ago was green then. You've taken it back to show the seller.
+  chunks: ម៉េច ក៏ | ស្លឹក លឿង?
+  find: "dying, sick plant, garden"
+
+- id: plant-can-i-keep-it-inside-q
+  km: ដាក់ ក្នុង ផ្ទះ បាន ទេ?
+  en: Can I keep it inside the house?
+  ctx: 🪴 to the seller, at the ferns
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ដាក់: put, ក្នុង: inside, ផ្ទះ: house, បាន: can, ទេ: "?"}
+  scene: You've fallen for a big fern at the garden shop, but you have no yard and no balcony.
+  chunks: ដាក់ ក្នុង ផ្ទះ | បាន ទេ?
+  find: "indoor plant, indoors, houseplant, shade"
+
+- id: plant-how-often-do-i-water-it-q
+  km: ប៉ុន្មាន ថ្ងៃ ស្រោច ទឹក ម្តង?
+  en: How often do I water it?
+  ctx: 🪴 to the seller, holding a pot
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, ថ្ងៃ: days, ស្រោច: pour, ម្តង: once}
+  note: "Literally \"how many days, water once?\""
+  reply: រាល់ ថ្ងៃ | Every day
+  reply_by: them
+  scene: You've just bought something green for your balcony. The last one died in a week.
+  chunks: ប៉ុន្មាន ថ្ងៃ | ស្រោច ទឹក ម្តង?
+  find: "plant, plants, watering, how many times"
+
+- id: cat-had-kittens-want-one-q
+  km: ឆ្មា កើត កូន ហើយ, យក មួយ ទេ?
+  en: The cat had kittens. Do you want one?
+  ctx: 📦 a neighbor, holding a cardboard box
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {កើត: have (a baby), កូន: babies, ហើយ: (already), យក: take, ទេ: "?"}
+  find: "gave birth, adopt, baby cats"
+
+- id: want-to-take-him-home-and-keep-him
+  km: ខ្ញុំ ចង់ យក វា ទៅ ចិញ្ចឹម
+  en: I want to take him home and keep him
+  ctx: 🐕 to the vendor who feeds him
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ចង់: want to, វា: him (animals), ទៅ: (away), ចិញ្ចឹម: raise / keep}
+  scene: The thin puppy at the market has no owner, and you've already picked out a name.
+  woman: same
+  chunks: ខ្ញុំ ចង់ | យក វា ទៅ ចិញ្ចឹម
+  find: "adopt, adoption, rescue, street dog, stray"
+
+- id: my-pet-hasnt-eaten-all-day
+  km: ថ្ងៃ នេះ វា អត់ ស៊ី អី សោះ
+  en: He hasn't eaten anything at all today
+  ctx: 🩺 to the vet, about your cat
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, នេះ: this, វា: he (animals), អត់: hasn't, ស៊ី: eat (animals), អី: anything}
+  note: "{ស៊ី} is how animals eat. People {ញ៉ាំ}."
+  scene: You've brought your cat to the vet. The bowl has been full since last night.
+  woman: same
+  chunks: ថ្ងៃ នេះ | វា អត់ ស៊ី អី សោះ
+  find: "wont eat, not eating, sick cat, sick dog, no appetite"
+
+- id: brought-my-dog-for-his-shots
+  km: ខ្ញុំ យក ឆ្កែ មក ចាក់ ថ្នាំ
+  en: I brought my dog in for his shots
+  ctx: 🩺 to the vet's front desk
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, យក: bring, មក: (here), ចាក់: inject, ថ្នាំ: medicine}
+  scene: You're at the animal clinic with your puppy under one arm, and the receptionist looks up.
+  woman: same
+  chunks: ខ្ញុំ យក ឆ្កែ | មក ចាក់ ថ្នាំ
+  find: "vaccine, vaccination, rabies, injection, vet"
+
+- id: have-you-seen-my-dog-q
+  km: ឃើញ ឆ្កែ ខ្ញុំ ទេ?
+  en: Have you seen my dog?
+  ctx: 🏘️ a worried neighbor, holding a phone
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ទេ: "?"}
+  scene: The gate was open, the leash is on the ground, and you're walking from house to house with a photo.
+  chunks: ឃើញ | ឆ្កែ ខ្ញុំ ទេ?
+  find: "lost dog, missing, ran away, got out"
+
+- id: left-my-key-in-the-room
+  km: ខ្ញុំ ភ្លេច សោ នៅ ក្នុង បន្ទប់
+  en: I left my key in the room
+  ctx: 😬 to the landlady, in the hall
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ភ្លេច: leave behind, សោ: key, នៅ: at, ក្នុង: in}
+  note: "{ភ្លេច} means forget, and also leave something behind. Swap {សោ} for {ទូរស័ព្ទ}, your phone."
+  scene: The landlady finds you in the hall in pajamas. The wind slammed your door while you were getting your laundry.
+  also: [have-another-key-q]
+  chunks: "ខ្ញុំ ភ្លេច សោ | នៅ ក្នុង បន្ទប់"
+  find: "locked out, forgot my key, keys inside"
+
+- id: theres-a-rat-in-the-kitchen
+  km: មាន កណ្តុរ ក្នុង ផ្ទះបាយ!
+  en: There's a rat in the kitchen!
+  ctx: 😱 your roommate, late at night
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ក្នុង: in}
+  scene: You turn on the light at night, and something furry with a long tail runs behind the rice cooker.
+  chunks: "មាន កណ្តុរ | ក្នុង ផ្ទះបាយ!"
+  find: "mouse, mice, rats, pest"
+
+- id: have-anything-for-ants-q
+  km: មាន ថ្នាំ ស្រមោច ទេ?
+  en: Do you have anything for ants?
+  ctx: 🏪 to the shopkeeper on the corner
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្នាំ: bug killer, ស្រមោច: ants, ទេ: "?"}
+  note: "{ថ្នាំ} is medicine, and also what kills bugs. This kind isn't meant to make them better."
+  scene: A long black line is walking across your kitchen counter to the sugar. You go to the little shop on the corner.
+  chunks: "មាន ថ្នាំ ស្រមោច | ទេ?"
+  find: "ant killer, poison, insecticide, bug spray, pest"
+
+- id: dog-just-wants-to-play
+  km: វា គ្រាន់តែ ចង់ លេង ទេ
+  en: He just wants to play
+  ctx: 🏘️ a neighbor, as something licks you
+  cue: 🐕 about your dog
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {វា: he (animals), គ្រាន់តែ: just, ចង់: wants to, លេង: play, ទេ: (only)}
+  note: Many people here are afraid of dogs, so hold on to him while you say it.
+  scene: Your dog is jumping up at a delivery man, who has climbed onto his moto seat.
+  also: [it-doesnt-bite-dont-be-scared]
+  woman: same
+  chunks: វា គ្រាន់តែ | ចង់ លេង ទេ
+  find: "friendly, harmless, puppy"
+
+- id: is-this-your-dog-q
+  km: ឆ្កែ នេះ របស់ បង មែន ទេ?
+  en: Is this your dog?
+  ctx: 🏘️ a neighbor, at your gate
+  cue: 🏘️ to a neighbor about your age
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: this, របស់: belongs to, បង: you (bong), មែន: right, ទេ: "?"}
+  reply: អត់ មាន ម្ចាស់ ទេ | It doesn't have an owner
+  reply_by: them
+  scene: A brown puppy has followed you all the way home. The neighbor from next door, about your age, is sweeping the yard.
+  chunks: ឆ្កែ នេះ | របស់ បង មែន ទេ?
+  find: "whose dog, puppy, stray, street dog, owner"
+
+- id: geckos-are-good-they-eat-mosquitoes
+  km: "ជីងចក់ ល្អ តើ, វា ស៊ី មូស"
+  en: Geckos are good, they eat mosquitoes
+  ctx: 😄 your neighbor, laughing at you
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ជីងចក់: geckos, វា: they, ស៊ី: eat (animals), មូស: mosquitoes}
+  note: "{ស៊ី} is how animals eat. About a person it sounds rude, so there it's {ញ៉ាំ}."
+  find: "lizard, lizards, wall, bugs"
+
+- id: music-until-what-time-q
+  km: ចាក់ ភ្លេង ដល់ ម៉ោង ប៉ុន្មាន បង?
+  en: How late will you be playing music?
+  ctx: 🏘️ a neighbor, at your gate
+  cue: 🏘️ to the neighbor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចាក់: play, ដល់: until, ម៉ោង: hour, ប៉ុន្មាន: how many, បង: you}
+  note: "Don't ask at a wedding or a funeral: the music often starts before sunrise, and neighbors put up with it."
+  scene: The party next door is shaking your windows, and you'd like to know if you'll get any sleep tonight.
+  also: [turn-it-down, the-music-is-too-loud]
+  chunks: "ចាក់ ភ្លេង | ដល់ ម៉ោង ប៉ុន្មាន បង?"
+  find: "noise, noisy, loud, karaoke, party next door"
+
+- id: neighbor-ceremony-three-days-noisy
+  km: "ផ្ទះ ខ្ញុំ មាន បុណ្យ បី ថ្ងៃ, ឡូឡា បន្តិច ណា"
+  en: We have a ceremony for three days, it'll be a bit noisy
+  ctx: 🏘️ neighbor, as a tent goes up
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ផ្ទះ: house, ខ្ញុំ: my, បុណ្យ: ceremony, ថ្ងៃ: days, ណា: "OK?"}
+  note: "{បុណ្យ} can be a funeral, so don't congratulate anyone before you know. The speakers often start before sunrise."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "funeral, party, loudspeakers, music, noise"
+
+- id: dont-throw-paper-in-the-toilet
+  km: "កុំ ចោល ក្រដាស ក្នុង បង្គន់ ណា"
+  en: "Don't throw paper in the toilet, OK?"
+  ctx: "🏠 your host, showing you around"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "It goes in the basket next to it. The pipes are narrow, and someone in the house has to unblock them."
+  gloss: {ចោល: "throw", ក្រដាស: "paper", ក្នុង: "in", បង្គន់: "toilet", ណា: "OK?"}
+  find: "flush toilet paper, trash can, basket, bathroom"
+
+- id: do-you-have-any-pads-q
+  km: "មាន សំឡី ទេ?"
+  en: "Do you have any pads?"
+  ctx: "🤫 to your roommate, quietly"
+  dir: S
+  band: 3
+  since: 2026-12
+  only: woman
+  note: "{សំឡី} is also cotton. Between two women nobody will bring you cotton balls."
+  reply: "មាន, ចាំ បន្តិច | Yes, wait a moment"
+  reply_by: them
+  gloss: {សំឡី: "pads (cotton)", ទេ: "?"}
+  scene: "Your period is four days early, the shop is closed, and your roommate is folding clothes next to you."
+  find: "period, sanitary napkins, tampons, menstruation"
+
+- id: power-out-only-at-our-house-q
+  km: "ដាច់ ភ្លើង តែ ផ្ទះ យើង ហ្អេ?"
+  en: "Is the power out only at our house?"
+  ctx: "🔦 your host father, at the window"
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: village
+  lv: m
+  after: power-cut
+  reply: "អត់ ទេ, ដាច់ ពេញ ភូមិ | No, it's out in the whole village"
+  reply_by: them
+  gloss: {ដាច់: "cut off", ភ្លើង: "power", តែ: "only", ផ្ទះ: "house", យើង: "our", ហ្អេ: "?"}
+  scene: "Everything goes black in the middle of dinner. Your host father goes to the window to look for other lights."
+  also: [power-cut]
+  chunks: "ដាច់ ភ្លើង | តែ ផ្ទះ យើង ហ្អេ?"
+  find: "electricity, blackout, outage, lights out"
+
+- id: any-candles-q
+  km: មាន ទៀន ទេ?
+  en: Do you have any candles?
+  ctx: 🏘️ a neighbor, at your door
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: The lights went out an hour ago, your phone is at three percent, and the shop across the street is still open.
+  find: "power cut, blackout, power outage"
+
+- id: charge-your-phone-in-case-power-goes-out
+  km: "សាក ថ្ម ទុក ទៅ, ក្រែង ដាច់ ភ្លើង"
+  en: "Charge your phone now, in case the power goes out"
+  ctx: "⛈️ a friend, looking at the sky"
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: power-cut
+  gloss: {សាក: "charge", ថ្ម: "battery", ទុក: "(ahead of time)", ទៅ: "(go on)", ក្រែង: "in case", ដាច់: "cut off", ភ្លើង: "power"}
+  scene: "Black clouds are piling up outside, and your friend's battery is at nine percent."
+  chunks: "សាក ថ្ម ទុក ទៅ, | ក្រែង ដាច់ ភ្លើង"
+  find: "electricity, blackout, storm, battery"

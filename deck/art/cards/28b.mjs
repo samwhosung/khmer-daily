@@ -1,0 +1,35 @@
+import * as K from '../kit.mjs'
+import * as Q from '../poses.mjs'
+const { arm, arrow, ask, bean, bubble, cal, dot, drop, group, path, steam, thing, SIZE, I, P, S, Y } = K
+const orange = (s) => `<g stroke="${Y}">${s}</g>`
+const phone = (x, y, a) => group(x, y, 1, a, `<rect x="-5.500" y="-12" width="11" height="24" rx="3.500" fill="${I}" stroke="${P}" stroke-width="3"/>`)
+// a map pin with its tip on (x, y), k = 1 is 60 tall; the head is free for a "?"
+const pin = (x, y, k) => path(`M${x} ${y}C${x - 7 * k} ${y - 14 * k} ${x - 21 * k} ${y - 24 * k} ${x - 21 * k} ${y - 39 * k}A${21 * k} ${21 * k} 0 0 1 ${x + 21 * k} ${y - 39 * k}C${x + 21 * k} ${y - 24 * k} ${x + 7 * k} ${y - 14 * k} ${x} ${y}Z`, { f: S })
+// a mug with its handle on the right, away from the one who holds it
+const mug = (x, y, k, f) => `<g transform="translate(${2 * x} 0) scale(-1 1)">${thing('mug', x, y, k, 0, f)}</g>`
+// his open hand, held up: stop
+const halt = (x, y) => dot(x, y, 9, Y) + path(`M${x - 6} ${y - 3}L${x - 9} ${y - 17}M${x} ${y - 4}V${y - 22}M${x + 6} ${y - 3}L${x + 9} ${y - 17}`, { s: Y, w: 5.5 }) + path(`M${x + 6} ${y + 3}L${x + 16} ${y - 5}`, { s: Y, w: 6 })
+
+export default {
+  'on-my-way': () => orange(path('M22 62H8M20 78H6M24 94H10')) + arm('M52 66Q24 70 36 50', true) + Q.ride('you', 72, 113, { helmet: true, h: 47, w: 38, gx: 0, ey: .66, md: .17, eyes: 'happy', mouth: 'open' }) + phone(40, 45, 8),
+  'bro-where-are-you': () => { const h = { who: 'you', x: 50, y: 106, w: 45, h: 47, lean: -14, gx: 0, eyes: 'away', mouth: 'wave' }
+    return path('M9 58V113M111 58V113') + bean({ ...h, front: Q.call(h) }) + path('M9 66C18 88 38 97 62 97C86 97 102 88 111 66C111 94 90 109 60 109S9 94 9 66Z', { f: S }) + bubble(6, 5, 108, 51, 78, 73, 64) + bean('friend', 26, 48, { ...SIZE.XS, w: 26, h: 28 }) + thing('mug', 54, 31, .6) + pin(91, 49, .62) + ask(91, 34, 26, I) },
+  'bro-come-out': () => `<rect x="51" y="30" width="61" height="72" rx="3" fill="${S}"/>` + thing('moon', 94, 46, .4, 0, P) + bean('friend', 82, 101, { w: 34, h: 32, dir: -1, mouth: 'grin' }) + `<rect x="48" y="97" width="65" height="10" rx="4" fill="${P}"/>` + bean('you', 24, 113, { w: 38, h: 46, eyes: 'wide', mouth: 'open' }) + bubble(6, 6, 62, 42, 50, 62, 71) + thing('mug', 28, 28, .6) + ask(54, 39, 30, I),
+  'where-shall-we-meet': () => pin(60, 96, 1.42) + ask(60, 58, 56) + bean('you', 23, 95, { w: 34, h: 42, halo: 8, eyes: 'wide', lookY: -2.5, mouth: 'small' }) + bean('friend', 96, 95, { w: 34, h: 42, dir: -1, halo: 8, eyes: 'wide', lookY: -2.5, mouth: 'small' }) + arrow(9, 107, 52, 107) + arrow(111, 107, 68, 107, 0, I),
+  'free-today-q': () => bean('you', 26, 113, { w: 42, h: 46, gx: -.02, mouth: 'grin' }) + bean('friend', 96, 113, { w: 35, h: 40, dir: -1, gx: .1, eyes: 'away', mouth: 'flat' }) + thing('football', 56, 93, .64) + bubble(7, 6, 106, 48, 28, 28, 62, true) + cal('', 38, 29, .37) + path('M31 35l5 5 9-9', { s: P, w: 5 }) + ask(84, 47, 46),
+  'if-free-come-over': () => path('M82 7L114 40H50Z', { f: S }) + path('M58 41V53M108 41V113H58') + bean('you', 88, 113, { w: 36, h: 52, dir: -1, eyes: 'happy', mouth: 'grin' }) + arm('M74 88Q66 82 67 62', 1) + bean('friend', 21, 113, { w: 32, h: 44, eyes: 'happy', mouth: 'grin' }) + cal('', 23.5, 30, .34) + path('M12.500 32h.1M23.500 32h.1M34.500 32h.1M12.500 40h.1M23.500 40h.1M34.500 40h.1', { s: P, w: 6 }) + arrow(42, 98, 65, 98),
+  'im-busy': () => bean('friend', 22, 113, { w: 34, h: 60, brow: 'sorry', ey: .62, mouth: 'sad' }) + thing('mug', 50, 92, .68) + path('M84 84Q62 78 57 50', { s: Y, w: 8 }) + group(55, 44, .85, 0, halt(0, 0)) + bean('you', 94, 113, { w: 41, h: 76, eyes: 'wide', lookY: 2.5, look: 0, ey: .72, md: .15, mouth: 'flat' }) + thing('laptop', 94, 98, .7) + drop(80, 26) + drop(110, 24),
+  'lets-go-hang-out': () => { const h = { who: 'you', x: 34, y: 113, w: 46, h: 55, eyes: 'none', mouth: 'grin' }, f = { who: 'friend', x: 87, y: 113, w: 44, h: 50, eyes: 'none' }
+    return bean(f) + Q.shades(f) + bean(h) + Q.shades({ ...h, w: 40 }) + path('M8 42C30 48 60 44 66 26C70 10 52 4 47 16C41 34 76 48 109 22M94 21L110 21L106 37', { s: Y, w: 6.5 }) },
+  'lets-just-go': () => { const h = { who: 'you', x: 72, y: 112, w: 37, h: 58, lean: -8, gx: -.02, halo: 8, eyes: 'wide', mouth: 'open' }
+    return bean(h) + arm('M28 88Q46 82 57 83M28 101Q46 103 60 100') + bean('friend', 23, 113, { w: 38, h: 56, lean: 5, brow: 'mad', ey: .62, mouth: 'yell' }) + thing('noodles', 97, 88, .62) + arm('M79 99Q88 108 95 102', true) + arrow(22, 24, 98, 24, 0, I, 8) },
+  'lets-go-drinking': () => mug(79, 66, 1.22) + bean('friend', 22, 107, { w: 30, h: 48, lean: -4, eyes: 'happy', mouth: 'grin' }) + bean('you', 53, 113, { w: 36, h: 54, lean: 10, halo: 8, mouth: 'grin' }) + arm('M46 98Q34 106 24 94', true),
+  'lets-go-eat-friends': () => thing('rice', 85, 83, 1.06) + steam(88, 46) + bean('friend', 20, 107, { w: 28, h: 48, lean: -4, gx: -.02, eyes: 'happy', mouth: 'grin' }) + path('M39 54V40') + arm('M42 88Q37 80 39 58', true) + bean('you', 45, 113, { w: 34, h: 50, lean: 10, halo: 8, mouth: 'grin' }) + arm('M40 98Q30 106 21 94', true) + `<ellipse cx="39" cy="26" rx="9" ry="12" fill="${S}"/>`,
+  'almost-there-q': () => { const h = { who: 'you', x: 32, y: 114, w: 46, h: 36, mouth: 'flat', eyes: 'wide', lookY: -2.5, md: .26 }
+    return bean(h) + Q.call(h) + path('M93 99V113') + `<rect x="73" y="95" width="40" height="8" rx="4" fill="${S}"/>` + thing('rice', 93, 84, .6) + bubble(6, 5, 108, 63, 34, 34, 75, true) + path('M51 17H24Q16 17 16 25V51Q16 59 24 59H44') + bean('friend', 40, 60, { w: 25, h: 28 }) + dot(62, 59, 2.5) + pin(74, 60, .62) + dot(74, 36, 4.5) + ask(100, 50, 32) },
+  'almost-there': () => { const h = { who: 'you', x: 38, y: 103, w: 42, h: 48, lean: 4, eyes: 'happy', mouth: 'open' }
+    return path('M12 13H72Q84 13 84 23T72 33H22Q8 33 8 47V96Q8 111 22 111H62', { s: Y, w: 8 }) + dot(76, 111, 4, Y) + bean({ ...h, front: Q.call(h) }) + pin(93, 113, .98) + dot(93, 75, 8) },
+  'why-so-late-friends': () => bean('friend', 24, 113, { w: 38, h: 52, eyes: 'happy', mouth: 'grin' }) + bean('you', 86, 104, { w: 52, h: 52, dir: -1, eyes: 'none', mouth: 'none' }) + [76, 94].map((x) => `<path d="M${x - 7} 66h14a7 7 0 0 1-14 0Z" fill="${P}" stroke="none"/>` + dot(x - 1, 68.5, 2.5)).join('') + path('M67 92C68 101 75 108 87 114C99 108 104 101 105 92', { f: P }) + path('M86 95V102', { w: 4.5 }) + path('M86 78C78 72 64 76 60 97C70 96 82 93 86 84C90 93 102 96 112 97C108 76 94 72 86 78Z', { f: P, w: 4.5 }) + bubble(34, 5, 80, 42, 88, 88, 51, true) + thing('turtle', 61, 27, .62) + ask(98, 40, 34),
+  'ready-yet-q': () => { const h = { who: 'you', x: 32, y: 113, w: 42, h: 48, ey: .58, mouth: 'flat' }
+    return `<rect x="73" y="52" width="40" height="61" rx="2" fill="${S}"/>` + dot(82, 84, 3.5) + bean(h) + K.helmet(h) + `<g transform="translate(64 0) scale(-1 1)">${thing('bird', 32, 27, .66)}</g>` + path('M14 45H50Q47 59 32 59T14 45Z', { f: S }) + path('M8 40L20 50M54 41L44 50M22 50H29M35 53H41', { w: 4.5 }) + bubble(58, 6, 56, 38, 72, 61, 59, true) + path('M66 26l5 5 3-3M79 22l1-1M85 15l1-1', { s: Y, w: 5 }) + ask(101, 38, 34) },
+}

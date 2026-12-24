@@ -1,0 +1,166 @@
+- id: dlg-small-crash
+  title: Is everyone OK?
+  ctx: 🛵 a moto just knocked you over
+  band: 3
+  lines:
+    - who: "[auntie|uncle]"
+      spk: f|m
+      km: សុំ ទោស ណា! ក្រោក រួច ទេ?
+      en: Sorry! Can you get up?
+      gloss: {សុំ: ask for, ណា: "(please)", រួច: able to, ទេ: "?"}
+    - who: you
+      spk: m
+      km: រួច! រលាត់ តែ បន្តិច ទេ
+      en: Yes! It's just a little scrape.
+      gloss: {រួច: "(I'm) able to", តែ: only, ទេ: "(just)"}
+    - who: "[auntie|uncle]"
+      spk: f|m
+      km: ចង់ ឲ្យ [មីង|ពូ] សង ប៉ុន្មាន?
+      en: How much do you want me to pay?
+      gloss: {ឲ្យ: "(to have)", "[មីង|ពូ]": "[me (auntie)|me (uncle)]", សង: pay for it, ប៉ុន្មាន: how much}
+    - who: you
+      spk: m
+      km: អត់ ចាំបាច់ ទេ! [មីង|ពូ] អត់ អី ទេ?
+      en: No need! Are you OK, [auntie|uncle]?
+      gloss: {អត់: "not", ទេ: ["(not)", "?"], អី: anything (wrong), "[មីង|ពូ]": "[you (auntie)|you (uncle)]"}
+      cue: You don't want any money. Ask if the other person is all right.
+    - who: "[auntie|uncle]"
+      spk: f|m
+      km: អត់ អី ទេ, តែ ពងមាន់ បែក អស់ ហើយ!
+      en: I'm fine, but the eggs are all broken!
+      gloss: {អី: anything (wrong), ទេ: "(not)", តែ: but, បែក: broken, អស់: all, ហើយ: "(now)"}
+  note: "{អត់ អី ទេ} is both the question and the answer: are you OK, I'm OK."
+  find: "accident, collision, hit, bump"
+
+- id: dlg-pharmacy-for-a-friend
+  title: It's for a friend
+  ctx: 💊 at the pharmacy counter
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: មិត្តភក្តិ ខ្ញុំ ចុះ រាគ, មាន ថ្នាំ ទេ?
+      en: My friend has diarrhea. Do you have any medicine?
+      gloss: {ខ្ញុំ: my, ចុះ: go down, មាន: do you have, ថ្នាំ: medicine, ទេ: "?"}
+    - who: pharmacist
+      spk: f|m
+      km: ប៉ុន្មាន ថ្ងៃ ហើយ?
+      en: How many days has it been?
+      gloss: {ប៉ុន្មាន: how many, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: តាំងពី ម្សិលមិញ
+      en: Since yesterday.
+    - who: pharmacist
+      spk: f|m
+      km: មិត្តភក្តិ មែន, ឬ បង ហ្នឹង?
+      en: Is it really a friend, or is it you?
+      gloss: {បង: you, ហ្នឹង: "(right here)"}
+    - who: you
+      spk: m
+      km: សុំ ចូល បន្ទប់ ទឹក បន្តិច!
+      en: Can I use the bathroom?
+      gloss: {សុំ: may I, ចូល: go in}
+      cue: You can't wait any longer. Ask for the one thing you need right now.
+  find: "at the pharmacy, upset stomach"
+
+- id: dlg-phone-someone-answers
+  title: Somebody picked up!
+  ctx: 📱 at home, calling your lost phone
+  band: 2
+  lines:
+    - who: driver
+      spk: f|m
+      km: អាឡូ, ម្ចាស់ ទូរស័ព្ទ ហ្អេ បង?
+      en: Hello? Are you the owner of this phone?
+      gloss: {ហ្អេ: "right?", បង: you}
+    - who: you
+      spk: m
+      km: បាទ, ទូរស័ព្ទ ខ្ញុំ!
+      en: Yes, it's my phone!
+      gloss: {ខ្ញុំ: my}
+    - who: driver
+      spk: f|m
+      km: បង ភ្លេច នៅ ក្នុង រ៉ឺម៉ក ខ្ញុំ
+      en: You left it in my tuk-tuk.
+      gloss: {បង: you, ភ្លេច: forgot, នៅ: at, ខ្ញុំ: my}
+    - who: you
+      spk: m
+      km: អរគុណ ច្រើន! ចាំ ខ្ញុំ ទៅ យក
+      en: Thank you very much! I'll come get it.
+      gloss: {ចាំ: wait (I'll), ខ្ញុំ: I, ទៅ: go, យក: get}
+    - who: driver
+      spk: f|m
+      km: អត់ ចាំបាច់ ទេ, ខ្ញុំ នៅ មុខ ផ្ទះ បង!
+      en: No need, I'm in front of your house!
+      gloss: {អត់: "not", ទេ: "(not)", ខ្ញុំ: I, នៅ: at, មុខ: in front of, ផ្ទះ: house, បង: your}
+  note: "Say thank you with a little money: {នេះ, យក ទៅ ទិញ កាហ្វេ ញ៉ាំ}, here, buy yourself a coffee."
+  find: "lost phone, find my phone, left it behind"
+
+- id: dlg-hospital-at-night
+  title: A long night
+  ctx: 🏥 late, bringing in an old lady
+  band: 3
+  woman: same
+  lines:
+    - who: nurse
+      spk: f|m
+      km: គាត់ កើត អី ហ្នឹង?
+      en: What happened to her?
+      gloss: {គាត់: she, កើត: happen, អី: what, ហ្នឹង: "(there)"}
+    - who: you
+      spk: m
+      km: គាត់ ដួល ក្នុង បន្ទប់ ទឹក, ក្រោក អត់ រួច
+      en: She fell in the bathroom, and she can't get up.
+      gloss: {គាត់: she, ដួល: fell, ក្នុង: in, អត់: "not", រួច: can}
+    - who: nurse
+      spk: f|m
+      km: មាន អ្នក កំដរ ទេ?
+      en: Is anyone staying with her?
+      gloss: {មាន: there is, អ្នក: person, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ មាន ទេ, ខ្ញុំ ជា អ្នក ជិតខាង
+      en: No, there isn't anyone. I'm the neighbor.
+      gloss: {អត់: "not", មាន: there is, ទេ: "(not)", ខ្ញុំ: I, ជា: am, អ្នក: person}
+    - who: nurse
+      spk: f|m
+      km: ចឹង យប់ នេះ បង កំដរ គាត់ ណា!
+      en: Then you stay with her tonight, OK?
+      gloss: {ចឹង: then, នេះ: this, បង: you, គាត់: her, ណា: "OK?"}
+  note: Somebody usually sleeps beside the patient to bring food and help with washing, and tonight that can be you.
+  find: "emergency room, caregiver, clinic"
+
+- id: dlg-said-no
+  title: You want a number?
+  ctx: 🍜 at a noodle stall, a stranger sits down
+  band: 2
+  lines:
+    - who: stranger
+      spk: m
+      km: សុំ លេខ បាន ទេ?
+      en: Can I have your number?
+      gloss: {សុំ: ask for, បាន: can, ទេ: "?"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ ឲ្យ លេខ អ្នក ណា ទេ
+      en: I don't give anyone my number.
+      cue: You don't want to, and you never do.
+      gloss: {ខ្ញុំ: I, ណា: any, ទេ: "(not)"}
+    - who: stranger
+      spk: m
+      km: ម៉េច ចឹង? ឲ្យ មក!
+      en: Why not? Give it to me!
+      gloss: {ម៉េច: why, ចឹង: like that, មក: "(to me)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ប្រាប់ ហើយ ថា អត់ ទេ!
+      en: I already told you no!
+      gloss: {ខ្ញុំ: I, ប្រាប់: told (you), ហើយ: already, ថា: that, អត់: "no", ទេ: "(not)"}
+    - who: old noodle seller
+      spk: f
+      km: ចង់ បាន លេខ ហ្អេ? យក លេខ យាយ ទៅ!
+      en: You want a number? Take grandma's number!
+      gloss: {បាន: get, ហ្អេ: "huh?", យក: take, យាយ: "grandma's (my)", ទៅ: go on}
+  note: Say it louder the second time. People turn around, and the older women at the stall are usually on your side.
+  find: "phone number, refuse, leave me alone, harassment"

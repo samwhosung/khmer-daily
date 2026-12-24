@@ -1,0 +1,3060 @@
+# Transport: tuk-tuk, moto and ride-app drivers with foreign customers.
+# Prices beyond the fares here, paying and change live in 02-numbers;
+# "where is…", near/far and the time in 12-time-places.
+
+# --- band 1: the core of every ride
+
+- id: en-need-tuktuk
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Do you need a tuk-tuk?
+  km: ត្រូវការតុកតុកទេ?
+  ctx: 🛺 ឃើញជនបរទេសដើរ
+  dir: S
+  band: 1
+  spk: m
+  note: បើភ្ញៀវថា {No, thanks} ញញឹម ហើយកុំសួរម្តងទៀត
+  scene: ជនបរទេសពីរនាក់ស្ពាយកាបូបធំៗ ឈរមើលឆ្វេងមើលស្តាំ។ អ្នករត់តុកតុក អត់ទាន់មានភ្ញៀវទេ។
+  find: ride, taxi, transport, offer, remork, passenger, ជិះ, រ៉ឺម៉ក, ហៅភ្ញៀវ
+
+- id: en-ride-where-to
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Where do you want to go?
+  km: ចង់ទៅណា?
+  gloss: where = ណា | the riverside = មាត់ទន្លេ
+  ctx: 🛺 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 1
+  spk: m
+  note: ភ្ញៀវខ្លះនិយាយខ្លីៗថា {Where to?}
+  chunks: Where | do you want to go?
+  reply: The riverside, please | ទៅមាត់ទន្លេ
+  reply_by: them
+  scene: ភ្ញៀវឡើងអង្គុយរួចហើយ តែគាត់អត់ទាន់ប្រាប់កន្លែងសោះ។
+  find: destination, where to, where are you going, which place, ទៅកន្លែងណា, គោលដៅ
+
+- id: en-how-much-airport
+  heading: តម្លៃ និងលុយ
+  en: How much to the airport?
+  km: ទៅព្រលានយន្តហោះប៉ុន្មាន?
+  gloss: the airport = ព្រលានយន្តហោះ
+  ctx: 🛺 ភ្ញៀវសួរ
+  dir: L
+  band: 1
+  spk: f
+  note: ប្តូរកន្លែងបាន៖ {How much to the market?}, {How much to the riverside?}
+  reply: It's $15 | ដប់ប្រាំដុល្លារ
+  find: price, fare, cost, flight, plane, ថ្លៃប៉ុន្មាន, តម្លៃ, ជើងហោះហើរ
+
+- id: en-ride-three-dollars
+  heading: តម្លៃ និងលុយ
+  en: It's $3
+  km: បីដុល្លារ
+  ctx: 🛺 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 1
+  spk: m
+  answers: false
+  note: កុំភ្លេចសំឡេង s ខាងចុង {It's} និង {dollars}
+  find: price, fare, three dollars, cost, how much, តម្លៃ, ថ្លៃ
+
+- id: en-get-in
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Hop in!
+  km: អញ្ជើញឡើង!
+  ctx: 🛺 ព្រមតម្លៃហើយ
+  dir: LS
+  band: 1
+  spk: m
+  note: ចង់ឲ្យគួរសមជាងនេះ និយាយ {Get in, please}។ បើជិះម៉ូតូ និយាយថា {Hop on!}
+  scene: ភ្ញៀវព្រមតម្លៃហើយ តែគាត់នៅឈរចាំខាងក្រៅតុកតុក។
+  find: get on, get in, jump in, sit down, tuk-tuk, car, ឡើងជិះ, អង្គុយ
+
+- id: en-turn-left-here
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  topic: everyone
+  en: Turn left here
+  km: បត់ឆ្វេងត្រង់នេះ
+  gloss: here = ត្រង់នេះ
+  ctx: 🧭 គេប្រាប់ផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះថា {Take a left} ឬ {Make a left} ក៏គឺបត់ឆ្វេងដែរ
+  find: direction, take a left, make a left, corner, ខាងឆ្វេង, ផ្លូវ
+  art: turn-left
+
+- id: en-turn-right
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  topic: everyone
+  en: Turn right
+  km: បត់ស្តាំ
+  ctx: 🧭 គេប្រាប់ផ្លូវ
+  dir: L
+  band: 2
+  spk: m
+  note: "{right} មានន័យពីរ៖ ស្តាំ និងត្រូវ។ ឮ {That's right} គឺ ត្រូវហើយ មិនមែនឲ្យបត់ទេ"
+  find: direction, take a right, make a right, corner, ខាងស្តាំ, ផ្លូវ
+  art: turn-right
+
+- id: en-go-straight
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  topic: everyone
+  en: Go straight
+  km: ទៅត្រង់
+  ctx: 🧭 គេប្រាប់ផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះថា {Straight ahead} ក៏ដូចគ្នា
+  find: direction, straight ahead, forward, ត្រង់ទៅមុខ, ផ្លូវ
+  art: go-straight
+
+- id: en-stop-here
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Stop here, please
+  km: សុំឈប់ត្រង់នេះ
+  gloss: here = ត្រង់នេះ
+  ctx: 🛺 ជិតដល់ហើយ
+  dir: L
+  band: 1
+  spk: m
+  note: ខ្លះថា {Pull over here, please} គឺឲ្យចតជិតចិញ្ចើមផ្លូវ
+  find: pull over, park, get off, drop off, ចុះត្រង់នេះ, ចត
+
+- id: en-here-is-fine
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Here is fine
+  km: ត្រង់នេះបានហើយ
+  gloss: here = ត្រង់នេះ | fine = បានហើយ
+  ctx: 🛺 ជិតដល់ផ្ទះភ្ញៀវ
+  dir: L
+  band: 1
+  spk: f
+  note: ភ្ញៀវចង់ចុះត្រង់នេះ អត់បាច់ទៅដល់មុខទ្វារទេ
+  find: stop here, right here, get off, drop off, ឈប់ត្រង់នេះ, ចុះ
+
+- id: en-wait-for-me
+  heading: ពេលភ្ញៀវចុះ
+  en: Can you wait for me?
+  km: ចាំខ្ញុំបានទេ?
+  ctx: 🛺 ភ្ញៀវចុះពីតុកតុក
+  dir: L
+  band: 1
+  spk: m
+  note: បើគិតថ្លៃចាំ ប្រាប់មុនសិន៖ {Waiting is $2 an hour}
+  reply: Sure, I'll wait here | បាន ខ្ញុំចាំនៅនេះ
+  find: stay, come back, don't leave, រង់ចាំ, កុំទាន់ទៅ
+
+- id: en-ride-were-here
+  heading: ពេលភ្ញៀវចុះ
+  en: We're here
+  km: ដល់ហើយ
+  ctx: 🛺 ឈប់រួចហើយ
+  cue: 🛺 ភ្ញៀវអង្គុយក្នុងតុកតុកអ្នក
+  dir: LS
+  band: 1
+  spk: m
+  note: បើដល់ជាមួយភ្ញៀវ និយាយ {We're here}។ ទៅដល់ម្នាក់ឯង និយាយ {I'm here}
+  scene: អ្នកឈប់នៅមុខអូតែលភ្ញៀវ។ គាត់កំពុងមើលទូរស័ព្ទ អត់ដឹងខ្លួនទេ។
+  also: [en-tour-your-stop]
+  find: arrived, arrive, get there, destination, មកដល់, ដល់កន្លែង
+
+# --- band 2: the rest of the ride
+
+- id: en-have-address
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Do you have the address?
+  km: មានអាសយដ្ឋានទេ?
+  gloss: on = ក្នុង
+  ctx: 🛺 មុនចេញដំណើរ
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវច្រើនទុកអាសយដ្ឋានក្នុងទូរស័ព្ទ។ សុំមើលបាន៖ {Can I see it?}
+  reply: Yes, it's on my phone | មាន នៅក្នុងទូរស័ព្ទ
+  reply_by: them
+  find: street, house number, location, where, ទីតាំង, លេខផ្ទះ, លេខផ្លូវ
+
+- id: en-show-on-map
+  heading: ភ្ញៀវចង់ទៅណា
+  topic: everyone
+  en: Please show me on the map
+  km: បង្ហាញលើផែនទីឲ្យខ្ញុំមើលបន្តិច
+  gloss: the map = ផែនទី
+  ctx: 📱 គេសួររកផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ចង់ពង្រីកផែនទីមើលឲ្យច្បាស់ សុំគេសិន៖ {Can I zoom in?}
+  chunks: Please show me | on the map
+  scene: ជនបរទេសសួររកកន្លែងមួយ ថាបីដងហើយ អ្នកនៅតែអត់យល់។ គាត់កាន់ទូរស័ព្ទ។
+  also: [en-write-it-down, en-type-it-here, en-have-address]
+  find: location, phone, Google Maps, directions, where, ទីតាំង, មើលផ្លូវ
+
+- id: en-know-place
+  heading: ភ្ញៀវចង់ទៅណា
+  en: I know the place
+  km: ខ្ញុំស្គាល់កន្លែងហ្នឹង
+  gloss: know = ស្គាល់
+  ctx: 🛺 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង {place}
+  find: been there, know the way, familiar, ធ្លាប់ទៅ, ស្គាល់ផ្លូវ
+
+- id: en-dont-know-place
+  heading: ភ្ញៀវចង់ទៅណា
+  en: I don't know this place
+  km: ខ្ញុំអត់ស្គាល់កន្លែងនេះទេ
+  gloss: know = ស្គាល់
+  ctx: 🛺 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: រួចសុំគេជួយបង្ហាញ៖ {Can you show me on the map?}
+  find: never been, don't know the way, lost, អត់ធ្លាប់ទៅ, អត់ស្គាល់ផ្លូវ
+  art: dont-know-this-place-name
+
+- id: en-about-fifteen-min
+  heading: នៅតាមផ្លូវ
+  en: It's about 15 minutes
+  km: ប្រហែលដប់ប្រាំនាទី
+  ctx: 🛺 ភ្ញៀវសួរ
+  dir: LS
+  band: 2
+  after: en-how-long-does-it-take
+  spk: m
+  answers: en-how-long-does-it-take
+  note: "{fifteen} និង {fifty} ស្តាប់ស្រដៀងគ្នា សង្កត់សំឡេងលើ {teen}"
+  find: how long, fifteen, far, time, ប៉ុន្មាននាទី, ឆ្ងាយទេ, យូរ
+
+- id: en-ill-wait-here
+  heading: ពេលភ្ញៀវចុះ
+  en: I'll wait here
+  km: ខ្ញុំចាំនៅនេះ
+  ctx: 🛺 នៅមុខវត្ត
+  dir: S
+  band: 2
+  spk: m
+  note: បើចាំកន្លែងផ្សេង ប្រាប់ឲ្យច្បាស់៖ {I'll wait by the gate}
+  scene: ភ្ញៀវចុះចូលមើលវត្ត ខ្លាចអ្នកចេញទៅបាត់។ គាត់ចង់ជិះតុកតុកអ្នកទៅវិញ។
+  also: [en-call-when-ready]
+  find: stay, wait for you, parking, រង់ចាំ, នៅចាំ, ចាំនៅមុខប្រាសាទ, in front of the temple, ចាំមុខវត្ត, ចាំនៅមុខអង្គរវត្ត
+  art: thats-ok-ill-wait
+
+- id: en-ride-ill-wait-outside
+  heading: ពេលភ្ញៀវចុះ
+  topic: everyone
+  en: I'll wait outside
+  km: ខ្ញុំចាំនៅខាងក្រៅ
+  ctx: 🚪 គេចូលទៅខាងក្នុង
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រាប់កន្លែងថែមក៏បាន៖ {I'll wait outside the bank}
+  scene: មិត្តបរទេសចូលទិញថ្នាំមួយភ្លែត។ ហាងហ្នឹងចង្អៀតណាស់ ហើយអ្នកអត់ទិញអីទេ។
+  find: out front, in front, stay, រង់ចាំ, នៅចាំ, មុខហាង, ខាងមុខ
+  since: 2026-12
+
+- id: en-dest-airport
+  heading: ភ្ញៀវចង់ទៅណា
+  topic: everyone
+  en: The airport
+  km: ព្រលានយន្តហោះ
+  ctx: 🧭 គេចង់ទៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: ជូនភ្ញៀវទៅ ឈប់នៅ {Departures}។ ទៅទទួលភ្ញៀវ ចាំនៅ {Arrivals}
+  find: flight, plane, fly, departure, arrival, យន្តហោះ, ជើងហោះហើរ
+  art: airport
+
+- id: en-dest-bus-station
+  heading: ភ្ញៀវចង់ទៅណា
+  topic: everyone
+  en: The bus station
+  km: ចំណតឡានក្រុង
+  ctx: 🧭 គេចង់ទៅ
+  dir: LS
+  band: 2
+  spk: m
+  note: ក្រុមហ៊ុនឡាននីមួយៗមានចំណតខុសគ្នា។ សួរភ្ញៀវថា {Which bus company?}
+  find: bus stop, coach, van, ticket, ឡាន, បេនឡាន, កន្លែងឡើងឡាន
+  art: bus-station
+
+- id: en-dest-riverside
+  heading: ភ្ញៀវចង់ទៅណា
+  en: The riverside
+  km: មាត់ទន្លេ
+  ctx: 🛺 ភ្ញៀវចង់ទៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: នៅភ្នំពេញ ភ្ញៀវច្រើនចង់ទៅខាងផ្លូវស៊ីសុវត្ថិ
+  find: river, Sisowath Quay, Mekong, Tonle Sap, ទន្លេ, ស៊ីសុវត្ថិ
+  art: river
+
+- id: en-dest-market
+  heading: ភ្ញៀវចង់ទៅណា
+  topic: everyone
+  en: The market
+  km: ផ្សារ
+  ctx: 🧭 គេចង់ទៅ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើចង់ដឹងថាផ្សារណា សួរថា {Which market?}
+  find: shopping, buy, food, phsar, ទិញឥវ៉ាន់, ទៅផ្សារ
+  art: in-front-of-market
+
+- id: en-book-on-grab
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: I'll just get a Grab
+  km: ខ្ញុំហៅតាម Grab
+  gloss: get = ហៅ
+  ctx: 🛺 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: f
+  note: ជាធម្មតា មានន័យថា អត់ត្រូវការតុកតុកទេ អរគុណ
+  find: PassApp, app, taxi, no thanks, កម្មវិធី, ហៅឡាន
+
+- id: en-drive-slower
+  heading: នៅតាមផ្លូវ
+  en: Can you drive slower, please?
+  km: បើកយឺតៗបន្តិចបានទេ?
+  gloss: drive = បើក
+  ctx: 🛺 នៅលើផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះថា {Could you slow down a bit?} ក៏ដូចគ្នា
+  reply: Sure, no problem | បាន អត់អីទេ
+  find: slow down, too fast, scared, speed, លឿនពេក, ខ្លាច
+
+- id: en-hold-on-tight
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Hold on tight
+  km: កាន់ឲ្យជាប់
+  gloss: tight = ឲ្យជាប់
+  ctx: 🛺 ភ្ញៀវអង្គុយក្រោយ
+  dir: S
+  band: 2
+  spk: m
+  note: តាមទូរស័ព្ទ ឮតែ {Hold on} គឺ ចាំបន្តិច
+  scene: ភ្ញៀវជិះក្រោយម៉ូតូអ្នក តែដាក់ដៃលើភ្លៅ។ ផ្លូវខាងមុខរលាក់ណាស់។
+  find: grab, careful, bumpy, moto, motorbike, ម៉ូតូ, ផ្លូវរលាក់, តោង
+  art: moto-hold-on
+
+# --- band 3: day trips, weather, extras
+
+- id: en-take-us-back
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Can you take us back later?
+  km: បន្តិចទៀតជូនយើងត្រឡប់វិញបានទេ?
+  gloss: later = បន្តិចទៀត
+  ctx: 🛺 ដល់វត្តហើយ
+  dir: L
+  band: 3
+  spk: m
+  note: "{back} គឺត្រឡប់ទៅវិញ មិនមែនខ្នងទេ"
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មាន?
+  find: return, go back, round trip, hotel, ទៅវិញ, មកយក, ទៅមក
+
+- id: en-call-when-ready
+  heading: ពេលភ្ញៀវចុះ
+  en: Call me when you're ready
+  km: រួចហើយតេមកខ្ញុំណា
+  ctx: 🛺 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: ឲ្យលេខទូរស័ព្ទទៅភ្ញៀវផង៖ {Here's my number}
+  scene: ភ្ញៀវចូលញ៉ាំបាយល្ងាច ចង់ឲ្យអ្នកមកយកវិញ។ គាត់អត់ដឹងចប់ម៉ោងប៉ុន្មាន តែមានលេខអ្នក។
+  find: phone, finished, done, pick up, ទូរស័ព្ទ, ចប់ហើយ, មកយក
+
+- id: en-traffic-bad
+  heading: នៅតាមផ្លូវ
+  topic: everyone
+  en: Traffic is bad today
+  km: ថ្ងៃនេះស្ទះឡានណាស់
+  gloss: bad = ស្ទះ
+  ctx: 🚗 នៅលើផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: ខ្លះថា {heavy traffic} ក៏ស្ទះឡានដែរ មិនមែនឡានធ្ងន់ទេ
+  find: traffic jam, busy road, cars, slow, stuck, ចរាចរណ៍, កកស្ទះ, ស្ទះផ្លូវ
+  art: traffic-jam
+
+- id: en-day-trip-price
+  heading: កក់ទុក និងនាំដើរលេង
+  en: $25 for the day
+  km: មួយថ្ងៃម្ភៃប្រាំដុល្លារ
+  ctx: 🛺 ភ្ញៀវសួរតម្លៃដើរលេង
+  dir: LS
+  band: 2
+  spk: m
+  note: ក្រែងភ្ញៀវច្រឡំថាម្ភៃប្រាំដុល្លារម្នាក់ៗ ថែមថា {That's for everyone} គឺគិតទាំងអស់គ្នា
+  find: full day, all day, hire, rent, price, twenty-five dollars, ជួល, ពេញមួយថ្ងៃ, តម្លៃ, whole day, thirty dollars, $30, មួយថ្ងៃពេញ, សាមសិបដុល្លារ
+
+- id: en-want-a-tour
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Do you want a tour?
+  km: ចង់ឲ្យខ្ញុំនាំដើរលេងទេ?
+  ctx: 🛺 នៅសៀមរាប
+  dir: LS
+  band: 3
+  spk: m
+  note: "{tour} គឺនាំដើរមើលច្រើនកន្លែង។ បើជូនទៅតែមួយកន្លែង សួរថា {Do you need a ride?}"
+  reply: How much for the day? | មួយថ្ងៃប៉ុន្មាន?
+  reply_by: them
+  scene: ភ្ញៀវទើបមកដល់សៀមរាប ថាស្អែកអត់ដឹងទៅណាទេ។ អ្នកស្គាល់ប្រាសាទ និងភូមិស្អាតៗច្រើន។
+  find: sightseeing, trip, temples, guide, Angkor Wat, អង្គរវត្ត, ប្រាសាទ, ទេសចរណ៍, small tour, big tour, វង់តូច, វង់ធំ
+
+- id: en-trip-angkor-wat-tomorrow
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Can you take us to Angkor Wat tomorrow?
+  km: ស្អែកជូនពួកខ្ញុំទៅអង្គរវត្តបានទេ?
+  gloss: take = ជូន
+  ctx: 🛺 នៅសៀមរាប
+  dir: L
+  band: 2
+  spk: f
+  reply: Sure. What time should I pick you up? | បាន ឲ្យខ្ញុំទៅទទួលម៉ោងប៉ុន្មាន?
+  find: temple, siem reap, book, អង្គរវត្ត, ប្រាសាទ, កក់ទុក, ជូនទៅ
+  since: 2026-12
+
+- id: en-trip-how-much-small-tour
+  heading: កក់ទុក និងនាំដើរលេង
+  en: How much is the small tour?
+  km: ទៅវង់តូចប៉ុន្មាន?
+  gloss: the small tour = វង់តូច
+  ctx: 🛺 នៅសៀមរាប
+  dir: L
+  band: 2
+  spk: m
+  note: "{small tour} គឺអង្គរវត្ត បាយ័ន និងតាព្រហ្ម។ សំបុត្រចូលប្រាសាទគិតដាច់ដោយឡែក៖ {The ticket is not included}"
+  reply: It's $15 for the day | មួយថ្ងៃដប់ប្រាំដុល្លារ
+  find: price, small circuit, temples, Angkor, តម្លៃ, វង់តូច, ប្រាសាទ, អង្គរវត្ត, បាយ័ន, តាព្រហ្ម
+  since: 2026-12
+
+- id: en-trip-big-tour-is-twenty
+  heading: កក់ទុក និងនាំដើរលេង
+  en: The big tour is $20
+  km: វង់ធំម្ភៃដុល្លារ
+  chunks: false
+  ctx: 🛺 ភ្ញៀវសួរតម្លៃ
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរលេខតាមតម្លៃអ្នក ដូចជា {The big tour is $25}
+  find: price, grand circuit, twenty dollars, temples, តម្លៃ, វង់ធំ, ប្រាសាទ, ម្ភៃដុល្លារ
+  since: 2026-12
+
+- id: en-trip-which-temples
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Which temples will we see?
+  km: យើងទៅមើលប្រាសាទណាខ្លះ?
+  gloss: which = ណាខ្លះ
+  ctx: 🛺 ភ្ញៀវចង់ទៅវង់តូច
+  dir: L
+  band: 2
+  spk: f
+  reply: Angkor Wat, Bayon, and Ta Prohm | អង្គរវត្ត បាយ័ន និងតាព្រហ្ម
+  find: small tour, Angkor, Bayon, Ta Prohm, អង្គរវត្ត, បាយ័ន, តាព្រហ្ម, វង់តូច
+  since: 2026-12
+
+- id: en-trip-want-to-see-sunrise
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Do you want to see the sunrise?
+  km: ចង់ទៅមើលថ្ងៃរះទេ?
+  gloss: leave = ចេញ
+  ctx: 🛺 ភ្ញៀវទៅអង្គរវត្តស្អែក
+  dir: S
+  band: 2
+  spk: m
+  note: ថ្ងៃលិច គឺ {the sunset}
+  reply: Yes! What time do we leave? | ចង់! ចេញម៉ោងប៉ុន្មាន?
+  reply_by: them
+  scene: ភ្ញៀវសួរថាស្អែកទៅអង្គរវត្តម៉ោងប៉ុន្មាន។ ព្រលឹមៗ មេឃនៅក្រោយប្រាសាទស្អាតណាស់។
+  chunks: Do you want to | see the sunrise?
+  find: early morning, sun, Angkor Wat, ព្រះអាទិត្យរះ, ព្រលឹម, ថ្ងៃរះ, អង្គរវត្ត
+  since: 2026-12
+
+- id: en-trip-small-or-big-tour
+  heading: កក់ទុក និងនាំដើរលេង
+  en: How is the big tour different?
+  km: វង់ធំខុសពីវង់តូចម៉េចដែរ?
+  gloss: how = ម៉េច | different = ខុសគ្នា
+  ctx: 🛺 ភ្ញៀវអត់ដឹងរើសមួយណា
+  dir: L
+  band: 3
+  spk: m
+  note: វង់ធំទៅប្រាសាទព្រះខ័ន នាគព័ន្ធ និងប្រែរូប
+  reply: It goes farther | ទៅឆ្ងាយជាង
+  find: difference, small tour, compare, circuit, temples, វង់តូច, វង់ធំ, ផ្សេងគ្នា, ប្រាសាទ
+  since: 2026-12
+
+- id: en-trip-how-long-small-tour
+  heading: កក់ទុក និងនាំដើរលេង
+  en: How long does the small tour take?
+  km: ទៅវង់តូចអស់ប៉ុន្មានម៉ោង?
+  gloss: take = ប្រើពេល
+  ctx: 🛺 ភ្ញៀវមានពេលតិច
+  dir: L
+  band: 3
+  spk: f
+  reply: About seven hours | ប្រហែលប្រាំពីរម៉ោង
+  find: how many hours, time, all day, temples, យូរប៉ុណ្ណា, វង់តូច, ប្រាសាទ
+  since: 2026-12
+
+- id: en-trip-for-sunrise-four-thirty
+  heading: កក់ទុក និងនាំដើរលេង
+  en: For sunrise, I'll come at four thirty
+  km: បើទៅមើលថ្ងៃរះ ម៉ោងបួនកន្លះភ្លឺខ្ញុំទៅទទួល
+  gloss: for = បើទៅមើល | come = ទៅទទួល | at = ម៉ោង | four thirty = បួនកន្លះ
+  ctx: 🛺 ណាត់ភ្ញៀវសម្រាប់ស្អែក
+  dir: S
+  band: 3
+  spk: m
+  note: ក្រែងភ្ញៀវភ្ញាក់អត់ទាន់ ថែមថា {Don't be late!}
+  scene: ភ្ញៀវចង់មើលមេឃភ្លឺនៅអង្គរវត្ត តែសុំចេញម៉ោងប្រាំមួយ។ ត្រូវចេញមុនហ្នឹងមួយម៉ោងកន្លះ។
+  chunks: For sunrise, | I'll come | at four thirty
+  find: early, pick up, Angkor Wat, 4.30, ព្រលឹម, ថ្ងៃរះ, មកទទួល
+  since: 2026-12
+
+- id: en-wear-helmet
+  heading: អញ្ជើញភ្ញៀវជិះ
+  topic: everyone
+  en: Please wear your helmet
+  km: ពាក់មួកសុវត្ថិភាពផង
+  ctx: 🛵 មុនចេញដំណើរ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេអត់ទាន់ពាក់ និយាយ {Put on your helmet, please} ក៏បាន
+  scene: មិត្តបរទេសឡើងជិះក្រោយម៉ូតូអ្នក តែគាត់កាន់មួកនៅនឹងដៃ។ ខាងមុខមានប៉ូលិស។
+  find: safety, moto, motorbike, police, put on, ម៉ូតូ, ប៉ូលិស, មួកម៉ូតូ
+  art: helmet-on
+
+- id: en-ride-raining
+  heading: នៅតាមផ្លូវ
+  topic: everyone
+  en: It's raining
+  km: ភ្លៀងហើយ
+  ctx: 💬 មើលទៅខាងក្រៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: បើភ្លៀងខ្លាំង គេថា {It's pouring}
+  scene: ជនបរទេសម្នាក់រៀបចេញពីអូតែល អត់យកឆ័ត្រទេ។ អ្នកទើបចូលមក អាវទទឹកអស់។
+  find: rain, wet, weather, umbrella, storm, មេឃភ្លៀង, ឆ័ត្រ, ទទឹក
+  art: its-raining
+
+- id: en-how-long-will-you-be
+  heading: ពេលភ្ញៀវចុះ
+  en: How long will you be?
+  km: យូរប៉ុន្មានដែរ?
+  gloss: will you be = អ្នកនឹងនៅ
+  ctx: 🛺 ភ្ញៀវចូលផ្សារ
+  dir: S
+  band: 2
+  spk: m
+  note: "{long} ត្រង់នេះគឺយូរ មិនមែនវែងទេ"
+  reply: About an hour | ប្រហែលមួយម៉ោង
+  reply_by: them
+  scene: ភ្ញៀវសុំឲ្យអ្នកចាំនៅមុខផ្សារ។ អ្នកចង់ដឹងថាទៅញ៉ាំបាយសិនទាន់អត់។
+  find: time, wait, what time, come back, ប៉ុន្មានម៉ោង, ចាំយូរ
+
+- id: en-watch-your-bag
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  topic: everyone
+  en: Watch your bag
+  km: ប្រយ័ត្នកាបូបផង
+  gloss: watch = ប្រយ័ត្ន
+  ctx: 🚶 កន្លែងមនុស្សច្រើន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Watch} ត្រង់នេះគឺប្រយ័ត្ន មិនមែននាឡិកាទេ"
+  scene: មិត្តបរទេសដាក់កាបូបជាប់មាត់ទ្វារតុកតុក។ ម៉ូតូមួយបើកមកកៀកៗ។
+  also: [en-be-careful, en-watch-out]
+  find: be careful, thief, steal, snatch, purse, ចោរ, ឆក់, លួច
+
+- id: en-ride-take-me-here
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Can you take me here?
+  km: ជូនខ្ញុំទៅកន្លែងនេះបានទេ?
+  ctx: 🛺 ភ្ញៀវបង្ហាញទូរស័ព្ទ
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវអាចសួរដែរថា {Do you know the way?}។ បើអត់ស្គាល់ផ្លូវ កុំឆ្លើយ {Yes}
+  reply: Yes, it's $3 | បាន បីដុល្លារ
+  find: go here, address, map, screen, take us, នាំទៅ, អាសយដ្ឋាន, ផែនទី
+  since: 2026-12
+
+- id: en-ride-sorry-where
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Sorry, where?
+  km: សុំទោស ថាទៅណា?
+  gloss: where = ទៅណា
+  ctx: 🛺 ស្តាប់ភ្ញៀវអត់ទាន់
+  dir: LS
+  band: 2
+  spk: m
+  note: លើកសំឡេងនៅខាងចុង។ បើស្តាប់អត់ទាន់ កុំឆ្លើយ {OK} ក្រែងទៅខុសកន្លែង
+  scene: ភ្ញៀវនិយាយលឿនណាស់។ អ្នកស្តាប់អត់ទាន់ឈ្មោះកន្លែងដែលគាត់ចង់ទៅ។
+  also: [en-say-again]
+  find: pardon, which place, repeat, say it again, កន្លែងណា, ម្តងទៀត
+  since: 2026-12
+
+- id: en-ride-can-you-do-four
+  heading: តម្លៃ និងលុយ
+  en: Can you do $4?
+  km: បួនដុល្លារបានទេ?
+  gloss: do = យក
+  ctx: 🛺 មុនភ្ញៀវឡើង
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវតថ្លៃច្រើនតែប្រើ {Can you do} រួចដាក់តម្លៃដែលគេចង់បាន
+  reply: Sorry, $5. It's far | សុំទោស ប្រាំដុល្លារ ព្រោះឆ្ងាយ
+  find: bargain, cheaper, discount, lower price, four dollars, តថ្លៃ, ចុះថ្លៃ
+  since: 2026-12
+
+- id: en-ride-keep-going
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Keep going
+  km: ទៅមុខទៀត
+  ctx: 🛺 អ្នកបន្ថយល្បឿន
+  dir: L
+  band: 2
+  spk: f
+  note: បើជិតដល់ហើយ គេថា {Just a little farther} គឺទៅមុខបន្តិចទៀត
+  find: don't stop, continue, go on, forward, ទៅត្រង់, បន្តទៅ, កុំទាន់ឈប់
+  since: 2026-12
+
+- id: en-ride-where-stop
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Where should I stop?
+  km: ឲ្យខ្ញុំឈប់ត្រង់ណា?
+  gloss: where = ត្រង់ណា
+  ctx: 🛺 ជិតដល់ហើយ
+  dir: S
+  band: 2
+  spk: m
+  note: បើឃើញកន្លែងចតល្អហើយ សួរថា {Is here OK?}
+  reply: At the gate, please | នៅមុខទ្វាររបង
+  reply_by: them
+  scene: ដល់ផ្លូវផ្ទះភ្ញៀវហើយ តែអ្នកអត់ដឹងថាផ្ទះមួយណា។
+  find: drop off, pull over, park, ចុះត្រង់ណា, ចត
+  since: 2026-12
+
+- id: en-ride-up-ahead-right
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: It's up ahead on the right
+  km: នៅខាងមុខនេះ ខាងស្តាំដៃ
+  ctx: 🛺 ជិតដល់ហើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{up ahead} គឺនៅខាងមុខ មិនមែនខាងលើទេ។ ខាងឆ្វេងវិញ {on the left}"
+  chunks: It's up ahead | on the right
+  scene: ភ្ញៀវរកមើលអូតែលអត់ឃើញ។ អ្នកឃើញផ្លាកវានៅមុខបន្តិច ម្ខាងដៃស្តាំ។
+  find: in front, right side, almost there, ផ្លូវ, នៅមុខ
+  since: 2026-12
+  art: on-the-right
+
+- id: en-ride-in-front-of-cafe
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: I'm in front of the café
+  km: ខ្ញុំនៅមុខហាងកាហ្វេ
+  gloss: the café = ហាងកាហ្វេ
+  ctx: 📱 រកគ្នាអត់ឃើញ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរកន្លែងបាន៖ {the hotel}, {the pharmacy}, {the bank}
+  chunks: I'm | in front of | the café
+  scene: ភ្ញៀវតេសួររកអ្នក។ អ្នកចតតុកតុកនៅមាត់ទ្វារហាងកាហ្វេ។
+  also: [en-phone-outside]
+  find: outside, where are you, coffee shop, waiting, នៅខាងមុខ, ហាងកាហ្វេ, កន្លែងចាំ
+  since: 2026-12
+  art: im-in-front-of-cafe
+
+- id: en-ride-cant-find-you
+  heading: រកភ្ញៀវឲ្យឃើញ
+  topic: everyone
+  en: I can't find you
+  km: ខ្ញុំរកអ្នកអត់ឃើញទេ
+  ctx: 📱 ដល់កន្លែងហើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ពេលឃើញគ្នាហើយ និយាយថា {I see you!}
+  scene: អ្នកតេទៅភ្ញៀវ។ អ្នកដល់មុខផ្សារហើយ តែមនុស្សច្រើនណាស់ មើលអត់ឃើញគេសោះ។
+  also: [en-phone-where-are-you, en-phone-im-here]
+  find: where are you, can't see you, lost, looking for you, រកអត់ឃើញ, នៅឯណា
+  since: 2026-12
+
+- id: en-ride-what-near
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: What are you near?
+  km: អ្នកនៅជិតអីដែរ?
+  gloss: are you = អ្នកនៅ
+  ctx: 📱 តេរកភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើសួរពីកន្លែងដែលភ្ញៀវចង់ទៅ និយាយថា {What is it near?}
+  reply: A big pharmacy | ហាងលក់ថ្នាំធំមួយ
+  reply_by: them
+  scene: ភ្ញៀវប្រាប់តែលេខផ្លូវ អ្នករកអត់ឃើញ។ អ្នកចង់ដឹងថាមានផ្សារ ឬហាងធំក្បែរគាត់អត់។
+  also: [en-phone-send-location]
+  find: landmark, next to, location, which street, សម្គាល់, ក្បែរ, ទីតាំង
+  since: 2026-12
+
+- id: en-trip-what-time-pick-you-up
+  heading: កក់ទុក និងនាំដើរលេង
+  en: What time should I pick you up?
+  km: ឲ្យខ្ញុំទៅទទួលម៉ោងប៉ុន្មាន?
+  gloss: eight = ម៉ោងប្រាំបី
+  ctx: 📱 ភ្ញៀវកក់សម្រាប់ស្អែក
+  dir: S
+  band: 2
+  spk: m
+  note: បើសួរកន្លែងវិញ ថា {Where should I pick you up?}
+  reply: Eight in the morning, please | ម៉ោងប្រាំបីព្រឹក
+  reply_by: them
+  scene: ភ្ញៀវជួលអ្នកទៅប្រាសាទស្អែក ហើយប្រាប់ឈ្មោះអូតែលរួច។ អ្នកអត់ទាន់ដឹងម៉ោងទេ។
+  chunks: What time | should I | pick you up?
+  find: when, meet, booking, tomorrow, ម៉ោងណា, មកយក, ទៅយក, ណាត់ម៉ោង
+  since: 2026-12
+
+- id: en-trip-tickets-not-included
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Tickets are not included
+  km: សំបុត្រគិតផ្សេង
+  gloss: not included = អត់គិតបញ្ចូល
+  ctx: 🛺 ប្រាប់តម្លៃទៅប្រាសាទ
+  dir: S
+  band: 2
+  spk: m
+  note: ប្រាប់មុនចេញដំណើរ កុំឲ្យភ្ញៀវអន់ចិត្តពេលទៅដល់កន្លែងលក់សំបុត្រ
+  scene: ភ្ញៀវព្រមតម្លៃតុកតុកមួយថ្ងៃហើយ តែគាត់ស្មានថាលុយហ្នឹងគ្រប់ទាំងអស់ សូម្បីតែថ្លៃចូលប្រាសាទ។
+  find: ticket, entrance fee, Angkor pass, temple, extra, ថ្លៃចូល, សំបុត្រប្រាសាទ, អត់គិតបញ្ចូល
+  since: 2026-12
+
+- id: en-ride-stay-there
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Please stay there. I'm coming.
+  km: ចាំនៅហ្នឹងណា ខ្ញុំកំពុងទៅ
+  gloss: coming = កំពុងទៅ
+  ctx: 📱 ដឹងកន្លែងភ្ញៀវហើយ
+  dir: LS
+  band: 2
+  spk: m
+  note: គេប្រើ {coming} ព្រោះអ្នកទៅរកភ្ញៀវ។ បើថា {I'm going} ភ្ញៀវអាចយល់ថាអ្នកចេញទៅហើយ
+  scene: ភ្ញៀវចេះតែដើរចុះដើរឡើង រកគ្នាអត់ឃើញ។ អ្នកតេទៅគាត់។
+  also: [en-phone-on-my-way]
+  find: don't move, wait there, on my way, coming to you, កុំទៅណា, ខ្ញុំមក, នៅទីនោះ
+  since: 2026-12
+  art: ill-come-get-you
+
+- id: en-ride-slow-down
+  heading: នៅតាមផ្លូវ
+  en: Slow down, please!
+  km: បើកយឺតៗបន្តិច!
+  ctx: 🛺 នៅលើផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: បើឮតែ {Slow down!} ខ្លាំងៗ មានន័យថាភ្ញៀវខ្លាចហើយ
+  find: too fast, scared, speed, careful, លឿនពេក, បន្ថយល្បឿន, ខ្លាច
+  since: 2026-12
+
+- id: en-ride-almost-there
+  heading: នៅតាមផ្លូវ
+  en: We're almost there
+  km: ជិតដល់ហើយ
+  ctx: 🛺 គេមើលម៉ោងចុះឡើង
+  topic: everyone
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តបរទេសប្រញាប់ មើលម៉ោងចុះឡើង។ នៅសល់តែភ្លើងស្តុបមួយទៀតទេ។
+  find: nearly, close, arriving, soon, បន្តិចទៀត, មកដល់
+  since: 2026-12
+  art: almost-there
+
+- id: en-ride-app-says
+  heading: តម្លៃ និងលុយ
+  en: The app says 8,000 riel
+  km: ក្នុងកម្មវិធីដាក់ប្រាំបីពាន់រៀល
+  gloss: says = ដាក់ថា | the app = កម្មវិធី
+  ctx: 🛺 ដល់កន្លែងហើយ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំនិយាយតែ {eight} ក្រែងភ្ញៀវច្រឡំថាប្រាំបីដុល្លារ
+  scene: ភ្ញៀវសួរថាត្រូវបង់ប៉ុន្មាន។ អ្នកមើលទូរស័ព្ទ ឃើញលេខ 8,000។
+  find: fare, price, PassApp, Grab, eight thousand, ថ្លៃ, តម្លៃ, អេប
+  since: 2026-12
+
+- id: en-ride-did-it-go-through
+  heading: តម្លៃ និងលុយ
+  en: Did it go through?
+  km: លុយចូលហើយនៅ?
+  gloss: got it = ទទួលបានហើយ
+  ctx: 📱 ទើបស្កេនរួច
+  dir: LS
+  band: 2
+  spk: m
+  note: បើលុយអត់ទាន់ចូល ឆ្លើយថា {Not yet}
+  reply: Yes, I got it | បាទ/ចាស ចូលហើយ
+  scene: ភ្ញៀវស្កេនបង់លុយរួចហើយ តែទូរស័ព្ទអ្នកនៅស្ងាត់ឈឹង។
+  also: [en-havent-received-it, en-payment-didnt-go-through]
+  find: payment, paid, transfer, qr, aba, received, វេរលុយ, បង់លុយ, ស្កេន
+  since: 2026-12
+
+- id: en-ride-dont-forget-phone
+  heading: ពេលភ្ញៀវចុះ
+  en: Don't forget your phone
+  km: កុំភ្លេចទូរស័ព្ទណា
+  ctx: 🛺 ភ្ញៀវរៀបចុះ
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរឥវ៉ាន់បាន៖ {your bag}, {your hat}, {your keys}
+  scene: ភ្ញៀវកំពុងចុះ។ អ្នកឃើញទូរស័ព្ទគាត់នៅលើកៅអី។
+  find: forgot, left behind, remember, things, seat, ចោល, របស់, ឥវ៉ាន់
+  since: 2026-12
+
+- id: en-ride-russian-market
+  heading: ភ្ញៀវចង់ទៅណា
+  en: The Russian Market, please
+  km: ទៅផ្សារទួលទំពូង
+  ctx: 🛺 នៅភ្នំពេញ
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវភាគច្រើនអត់ស្គាល់ឈ្មោះទួលទំពូងទេ ស្គាល់តែ {the Russian Market}
+  find: toul tom poung, tuol tompoung, phsar, ផ្សាររុស្ស៊ី
+  since: 2026-12
+
+- id: en-ride-how-much-pub-street
+  heading: តម្លៃ និងលុយ
+  en: How much to Pub Street?
+  km: ទៅផាប់ស្ទ្រីតប៉ុន្មាន?
+  ctx: 🛺 ពេលល្ងាចនៅសៀមរាប
+  dir: L
+  band: 2
+  spk: m
+  note: "{Pub Street} គឺផ្លូវមានបារ និងហាងបាយច្រើន នៅជិតផ្សារចាស់"
+  reply: It's $3 | បីដុល្លារ
+  find: bar, night, siem reap, price, ផ្លូវបារ, ផ្សារចាស់, តម្លៃ, ដើរលេងយប់
+  since: 2026-12
+
+- id: en-ride-near-old-market
+  heading: ភ្ញៀវចង់ទៅណា
+  en: We're staying near the Old Market
+  km: ពួកខ្ញុំស្នាក់នៅជិតផ្សារចាស់
+  gloss: which = ណា
+  ctx: 🛺 ភ្ញៀវចង់ទៅអូតែលវិញ
+  dir: L
+  band: 2
+  spk: f
+  note: គេប្រាប់ត្រឹម {near} គឺជិត អត់ទាន់ប្រាប់ឈ្មោះអូតែលទេ។ សួរបន្តទើបច្បាស់
+  reply: OK. Which hotel? | អូខេ អូតែលណាដែរ?
+  find: phsar chas, hotel, siem reap, ផ្សារចាស់, អូតែល, សៀមរាប
+  since: 2026-12
+
+- id: en-ride-im-your-driver
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Hi, I'm your driver
+  km: សួស្តី ខ្ញុំអ្នកបើកតុកតុកដែលមកទទួល
+  ctx: 🛺 ភ្ញៀវហៅតាមកម្មវិធី
+  dir: S
+  band: 2
+  spk: m
+  note: មុនចេញដំណើរ សួរឈ្មោះក្នុងកម្មវិធីសិន៖ {Are you David?}
+  scene: អ្នកទៅដល់មុខអូតែល ឃើញភ្ញៀវដែលហៅឡានតាមកម្មវិធីឈរចាំ។
+  find: introduce, pick up, booking, grab, passapp, តៃកុង, មកទទួល
+  since: 2026-12
+
+- id: en-ride-your-food-is-here
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Your food is here
+  km: ម្ហូបមកដល់ហើយ
+  ctx: 🛵 តេទៅភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: បើដឹកឥវ៉ាន់ និយាយថា {Your package is here}
+  scene: អ្នកយកបាយមកដល់មុខផ្ទះភ្ញៀវ តែអត់ឃើញនរណាចេញមកទេ។ អ្នកតេទៅគាត់។
+  also: [en-phone-outside, en-phone-im-here]
+  find: delivery, order, arrived, foodpanda, ដឹកបាយ, កុម្ម៉ង់, ដឹកជញ្ជូន
+  since: 2026-12
+
+- id: en-ride-can-you-come-down
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Can you come down, please?
+  km: ចុះមកក្រោមបន្តិចបានទេ?
+  gloss: coming = កំពុងចុះទៅ
+  ctx: 📱 នៅក្រោមខុនដូ
+  dir: S
+  band: 2
+  spk: f
+  chunks: Can you | come down, please?
+  reply: OK, I'm coming | អូខេ ខ្ញុំចុះទៅ
+  reply_by: them
+  scene: អ្នកយកម្ហូបមកដល់ តេទៅភ្ញៀវនៅជាន់ទី 12។ អ្នកយាមអត់ឲ្យអ្នកឡើងទៅទេ។
+  also: [en-ride-your-food-is-here, en-phone-outside]
+  find: downstairs, lobby, delivery, condo, pick it up, ជាន់ក្រោម, ចុះមកយក
+  since: 2026-12
+
+- id: en-trip-pick-you-up-at-five
+  heading: កក់ទុក និងនាំដើរលេង
+  topic: everyone
+  en: I'll pick you up at five
+  km: ម៉ោងប្រាំខ្ញុំទៅទទួល
+  gloss: at = ម៉ោង
+  ctx: 📱 កំពុងណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ក្រែងច្រឡំព្រឹកនឹងល្ងាច ថា {five in the morning} ឬ {five in the afternoon}
+  scene: មិត្តបរទេសថាម៉ូតូខូច គាត់ចេញពីធ្វើការម៉ោងប្រាំ។ អ្នកទំនេរ ស្គាល់កន្លែងគាត់។
+  find: come get you, ride, time, five o'clock, មកទទួល, ទៅយក, ណាត់ម៉ោង, ជូនទៅ
+  since: 2026-12
+
+- id: en-ride-leave-at-door
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Can you leave it at the door?
+  km: ទុកនៅមុខទ្វារបានទេ?
+  ctx: 📱 ភ្ញៀវកំពុងរវល់
+  dir: L
+  band: 2
+  spk: f
+  reply: OK, no problem | បាន អត់បញ្ហាទេ
+  find: put it, outside, drop off, delivery, ដាក់មុខផ្ទះ, ផ្ញើទុក
+  since: 2026-12
+  art: leave-it-in-front-of-house
+
+- id: en-ride-stuck-in-traffic
+  heading: រកភ្ញៀវឲ្យឃើញ
+  topic: everyone
+  en: I'm stuck in traffic
+  km: ខ្ញុំជាប់ស្ទះឡាន
+  ctx: 📱 ណាត់គ្នាហើយ
+  cue: 📱 គេកំពុងចាំអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  note: បើដឹងថានៅប៉ុន្មាននាទីទៀត ប្រាប់ផង៖ {I'll be there in ten minutes}
+  scene: គេចាំអ្នកយូរហើយ តែឡាននៅខាងមុខអត់កម្រើកសោះ។ អ្នកតេប្រាប់គេ។
+  also: [en-traffic-bad]
+  find: traffic jam, late, delay, busy road, ស្ទះផ្លូវ, មកយឺត, កកស្ទះ
+  since: 2026-12
+
+- id: en-ride-thanks-for-waiting
+  heading: រកភ្ញៀវឲ្យឃើញ
+  topic: everyone
+  en: Thank you for waiting
+  km: អរគុណដែលបានរង់ចាំ
+  ctx: 💬 មកយឺតបន្តិច
+  dir: LS
+  band: 2
+  spk: m
+  note: បើឲ្យគេចាំយូរ និយាយ {Sorry I'm late} សិន
+  scene: អ្នកទើបមកដល់មុខអូតែល។ ភ្ញៀវឈរចាំអ្នកប្រាំនាទីហើយ។
+  also: [en-sorry-im-late, en-sorry-for-the-wait]
+  find: late, patient, wait, មកយឺត, រង់ចាំ
+  since: 2026-12
+
+- id: en-ride-be-right-down
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: I'll be right down
+  km: ខ្ញុំចុះទៅឥឡូវហ្នឹង
+  ctx: 📱 អ្នកចាំនៅមុខខុនដូ
+  dir: L
+  band: 3
+  spk: f
+  note: "{right} ត្រង់នេះមានន័យថា ភ្លាមៗ មិនមែនខាងស្តាំទេ"
+  find: coming down, one minute, on my way, wait, ចុះមកហើយ, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-ride-did-you-say
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Did you say Central Market?
+  km: អម្បាញ់មិញថាទៅផ្សារធំថ្មីមែនទេ?
+  gloss: say = និយាយថា
+  ctx: 🛺 មុនចេញដំណើរ
+  dir: S
+  band: 3
+  spk: m
+  note: ភ្ញៀវហៅផ្សារធំថ្មីថា {Central Market}។ ប្តូរដាក់ឈ្មោះកន្លែងណាក៏បាន
+  chunks: Did you say | Central Market?
+  reply: Yes, that's right | មែនហើយ
+  reply_by: them
+  scene: អ្នកឮដូចជាផ្សារធំថ្មី តែអត់ប្រាកដ។ អ្នកសួរបញ្ជាក់មុនបើកចេញ។
+  find: phsar thmey, confirm, check, repeat, ផ្សារធំ, បញ្ជាក់, ស្តាប់ច្រឡំ
+  since: 2026-12
+
+- id: en-ride-street-278
+  heading: ភ្ញៀវចង់ទៅណា
+  en: It's on Street 278
+  km: នៅផ្លូវលេខ 278
+  gloss: on = នៅ
+  ctx: 🛺 ភ្ញៀវប្រាប់កន្លែង
+  cue: 🛺 បញ្ជាក់កន្លែងជាមួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: លេខផ្លូវបីខ្ទង់ គេអានចែកជាពីរ៖ {two seventy-eight}
+  find: address, road, street number, bkk, អាសយដ្ឋាន, បឹងកេងកង
+  since: 2026-12
+
+- id: en-ride-right-at-light
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Turn right at the light
+  km: ដល់ភ្លើងស្តុប បត់ស្តាំ
+  ctx: 🛺 ភ្ញៀវប្រាប់ផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: គេប្រើ {take} ក៏បាន៖ {Take the next left} គឺផ្លូវបន្ទាប់ បត់ឆ្វេង
+  find: traffic light, turn, red light, stoplight, ភ្លើងក្រហម, ភ្លើងចរាចរណ៍
+  since: 2026-12
+  art: right-at-traffic-light
+
+- id: en-ride-turn-around
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Can you turn around?
+  km: បកក្រោយវិញបានទេ?
+  ctx: 🛺 ភ្ញៀវមើលផែនទី
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចនិយាយមុនថា {I think we passed it} គឺដូចជាហួសហើយ
+  reply: Sure, no problem | បាន អត់បញ្ហាទេ
+  find: u-turn, go back, too far, missed it, ត្រឡប់ក្រោយ, ហួស
+  since: 2026-12
+  art: turn-around
+
+- id: en-ride-wrong-way
+  heading: នៅតាមផ្លូវ
+  en: I think you're going the wrong way
+  km: ដូចជាខុសផ្លូវហើយ
+  ctx: 🛺 ភ្ញៀវមើលផែនទី
+  dir: L
+  band: 3
+  spk: f
+  note: បើខុសមែន ហើយព្រមតម្លៃគ្នាមុនហើយ ប្រាប់ផងថា {The price is the same}
+  reply: Sorry, let me check the map | សុំទោស ចាំខ្ញុំមើលផែនទីសិន
+  find: lost, wrong road, mistake, not this way, វង្វេង, ច្រឡំផ្លូវ
+  since: 2026-12
+
+- id: en-ride-how-much-longer
+  heading: នៅតាមផ្លូវ
+  en: How much longer?
+  km: យូរប៉ុណ្ណាទៀត?
+  ctx: 🛺 ភ្ញៀវមើលម៉ោង
+  dir: L
+  band: 2
+  spk: m
+  note: ឮ {How much} តែត្រង់នេះគេសួរពេល មិនមែនសួរតម្លៃទេ
+  reply: About ten minutes | ប្រហែលដប់នាទីទៀត
+  find: how long, when, minutes, are we there yet, ប៉ុន្មាននាទី, ជិតដល់នៅ
+  since: 2026-12
+
+- id: en-ride-right-place
+  heading: ពេលភ្ញៀវចុះ
+  en: Is this the right place?
+  km: ត្រូវកន្លែងនេះមែនទេ?
+  ctx: 🛺 ទើបឈប់
+  dir: LS
+  band: 3
+  spk: m
+  chunks: Is this | the right place?
+  reply: Yes, this is it | មែនហើយ កន្លែងហ្នឹងហើយ
+  reply_by: them
+  scene: ផែនទីថាដល់ហើយ តែមើលទៅអត់ដូចអូតែលសោះ។ អ្នកសួរភ្ញៀវមុនគាត់ចុះ។
+  find: correct, is it here, address, hotel, មែនកន្លែងនេះ, ត្រូវអត់
+  since: 2026-12
+
+- id: en-ride-stop-at-atm
+  heading: នៅតាមផ្លូវ
+  en: Can we stop at an ATM?
+  km: ឈប់នៅ ATM បន្តិចបានទេ?
+  ctx: 🛺 នៅតាមផ្លូវ
+  dir: L
+  band: 3
+  spk: m
+  reply: Sure, there's one near here | បាន មានមួយនៅជិតនេះ
+  find: bank, cash, money, withdraw, ដកលុយ, ធនាគារ
+  since: 2026-12
+
+- id: en-ride-enough-gas
+  heading: នៅតាមផ្លូវ
+  topic: everyone
+  en: Do we have enough gas?
+  km: សាំងនៅគ្រប់ទេ?
+  gloss: gas = សាំង | to get there = ទៅដល់
+  ctx: 🚗 ធ្វើដំណើរផ្លូវឆ្ងាយ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Yes, enough to get there | បាទ/ចាស ល្មមទៅដល់ហើយ
+  scene: មិត្តបរទេសបើកឡានទៅខេត្តជាមួយអ្នក។ ខាងមុខមានតែព្រៃ អត់មានហាងលក់សាំងទេ។
+  find: fuel, petrol, gas station, full tank, សាំង, អស់សាំង, ចាក់សាំង
+  since: 2026-12
+
+- id: en-ride-only-have-twenty
+  heading: តម្លៃ និងលុយ
+  en: I only have a twenty
+  km: ខ្ញុំមានតែម្ភៃដុល្លារមួយសន្លឹក
+  gloss: a twenty = លុយ 20 ដុល្លារមួយសន្លឹក
+  ctx: 🛺 ពេលបង់លុយ
+  dir: L
+  band: 3
+  spk: f
+  note: "{a twenty} គឺក្រដាសម្ភៃដុល្លារមួយសន្លឹក។ {a ten}, {a fifty} ក៏ដូចគ្នា"
+  reply: OK, I'll go get change | អូខេ ចាំខ្ញុំទៅដូរលុយរាយ
+  find: change, small bills, big bill, 20 dollars, លុយអាប់, លុយធំ
+  since: 2026-12
+
+- id: en-ride-where-will-you-be
+  heading: ពេលភ្ញៀវចុះ
+  en: Where will you be?
+  km: អ្នកចាំនៅត្រង់ណា?
+  gloss: where = ត្រង់ណា | will you be = អ្នកនឹងនៅ
+  ctx: 🛺 ភ្ញៀវចូលវត្ត
+  dir: L
+  band: 3
+  spk: f
+  reply: Right here | នៅត្រង់នេះ
+  find: wait, meet, find you, parking, រង់ចាំ, ជួបគ្នា
+  since: 2026-12
+
+- id: en-ride-killing-fields
+  heading: តម្លៃ និងលុយ
+  en: How much to the Killing Fields?
+  km: ទៅជើងឯកប៉ុន្មាន?
+  ctx: 🛺 នៅភ្នំពេញ
+  dir: L
+  band: 3
+  spk: m
+  note: ចំណែក {the Genocide Museum} ឬ {S-21} គឺទួលស្លែង
+  reply: It's $15, there and back | ដប់ប្រាំដុល្លារ ទាំងទៅទាំងមក
+  find: choeung ek, round trip, tuol sleng, history, ប្រវត្តិសាស្ត្រ, ទៅមក
+  since: 2026-12
+
+- id: en-ride-heres-my-number
+  heading: ពេលភ្ញៀវចុះ
+  en: Here's my number
+  km: នេះលេខទូរស័ព្ទខ្ញុំ
+  gloss: number = លេខទូរស័ព្ទ
+  ctx: 🛺 មុនលាភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវបរទេសច្រើនប្រើ WhatsApp ហើយអាចសួរថា {Are you on WhatsApp?}
+  scene: ភ្ញៀវចង់ជិះតុកតុកអ្នកទៀតល្ងាចនេះ តែអត់ដឹងទាក់ទងអ្នកម៉េច។
+  also: [en-phone-call-me]
+  find: phone number, call me, contact, telegram, business card, ទាក់ទង, តេមក
+  since: 2026-12
+
+- id: en-ride-free-tomorrow
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Are you free tomorrow?
+  km: ថ្ងៃស្អែកទំនេរទេ?
+  ctx: 🛺 ចប់ដំណើរហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: "ចង់សួរភ្ញៀវវិញ និយាយថា {Do you need a ride tomorrow?} កុំឲ្យគេច្រឡំថាបបួលដើរលេង"
+  reply: Yes, I'm free | បាទ/ចាស ទំនេរ
+  find: available, busy, book, schedule, រវល់, កក់
+  since: 2026-12
+
+- id: en-ride-pick-us-up-at-eight
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Can you pick us up at eight?
+  km: ម៉ោងប្រាំបីមកយកពួកខ្ញុំបានទេ?
+  gloss: at = ម៉ោង
+  ctx: 🛺 ភ្ញៀវកក់ទុកមុន
+  dir: L
+  band: 3
+  spk: m
+  note: "{pick up} មនុស្ស គឺមកទទួល មិនមែនលើកឡើងទេ"
+  reply: Sure, see you at eight | បាន ជួបគ្នាម៉ោងប្រាំបី
+  find: booking, morning, come get us, time, មកទទួល, ព្រឹក, កក់
+  since: 2026-12
+
+- id: en-ride-need-a-ride-tomorrow
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Do you need a ride tomorrow?
+  km: ស្អែកឲ្យខ្ញុំជូនទៅណាទេ?
+  gloss: a ride = ឲ្យខ្ញុំជូន | come = មក
+  ctx: 🛺 ជូនភ្ញៀវដល់ហើយ
+  dir: S
+  band: 2
+  spk: m
+  note: "{a ride} គឺការជូនទៅ ទោះជិះតុកតុក ម៉ូតូ ឬឡានក៏បាន"
+  reply: Yes. Can you come at nine? | បាទ/ចាស ម៉ោងប្រាំបួនមកបានទេ?
+  reply_by: them
+  scene: ភ្ញៀវចុះពីតុកតុក ថាអ្នកបើកស្រួលណាស់។ គាត់នៅលេងបីថ្ងៃទៀត។
+  also: [en-ride-heres-my-number]
+  find: book, pick up, next day, customer, tuk-tuk, ថ្ងៃស្អែក, កក់ទុក, ជូនទៅ
+  since: 2026-12
+
+- id: en-ride-royal-palace-on-left
+  heading: កក់ទុក និងនាំដើរលេង
+  en: On your left is the Royal Palace
+  km: ខាងឆ្វេងដៃ គឺព្រះបរមរាជវាំង
+  gloss: on your left = ខាងឆ្វេងដៃ
+  ctx: 🛺 ជូនភ្ញៀវជុំវិញក្រុង
+  dir: S
+  band: 3
+  spk: m
+  note: ប្តូរខាង និងឈ្មោះកន្លែងបាន ដូចជា {On your right is Wat Phnom}
+  scene: អ្នកជូនភ្ញៀវកាត់មុខវាំង តែគាត់មើលទៅខាងស្តាំ។ វាំងនៅខាងឆ្វេងគាត់។
+  chunks: On your left | is the Royal Palace
+  find: tour, sightseeing, king, right, city, វាំង, ស្តេច, ខាងស្តាំ, ដើរលេងក្រុង
+  since: 2026-12
+
+- id: en-trip-leave-unless-it-rains
+  heading: កក់ទុក និងនាំដើរលេង
+  topic: everyone
+  en: We'll leave at six unless it rains
+  km: បើអត់ភ្លៀងទេ ម៉ោងប្រាំមួយយើងចេញដំណើរ
+  gloss: leave = ចេញដំណើរ | at = ម៉ោង
+  ctx: 🌦️ រៀបចំដើរលេងថ្ងៃស្អែក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{unless} គឺលើកលែងតែ៖ ទៅ លើកលែងតែភ្លៀង ទើបអត់ទៅ"
+  scene: មិត្តបរទេសសួរថាស្អែកចេញទៅលេងម៉ោងប៉ុន្មាន។ អ្នកគិតថាម៉ោងប្រាំមួយ តែមេឃងងឹត។
+  chunks: We'll leave at six | unless it rains
+  find: if, trip, weather, start, បើភ្លៀង, ចេញដំណើរ, លើកលែងតែ
+  since: 2026-12
+
+- id: en-ride-waiting-for-customer
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Sorry, I'm waiting for a customer
+  km: សុំទោស ខ្ញុំកំពុងចាំភ្ញៀវ
+  ctx: 🛺 ចតនៅមុខអូតែល
+  dir: S
+  band: 3
+  spk: m
+  note: បើមានមិត្តទំនេរ ថែមថា {My friend can take you}
+  chunks: Sorry, | I'm waiting | for a customer
+  scene: មានគេកក់អ្នករួចហើយ។ ជនបរទេសម្នាក់ទៀតដើរមកសុំជិះ។
+  find: busy, booked, not available, taken, រវល់, មានគេកក់, អត់ទំនេរ
+  since: 2026-12
+
+- id: en-ride-too-hot-to-walk
+  heading: អញ្ជើញភ្ញៀវជិះ
+  topic: everyone
+  en: It's too hot to walk
+  km: ក្តៅពេក ដើរអត់រួចទេ
+  gloss: to walk = ដើរ
+  ctx: ☀️ ថ្ងៃត្រង់ នៅតាមផ្លូវ
+  dir: LS
+  band: 2
+  spk: f
+  scene: មិត្តបរទេសចង់ដើរទៅផ្សារ។ ម៉ោងដប់ពីរថ្ងៃត្រង់ហើយ ញើសអ្នកហូរជោកអាវ។
+  also: [en-too-far-to-walk]
+  chunks: It's | too hot to walk
+  find: weather, sun, tuk-tuk, on foot, កម្តៅថ្ងៃ, ថ្មើរជើង, ហត់
+  since: 2026-12
+
+- id: en-ride-helmet-for-me
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Do you have a helmet for me?
+  km: មានមួកសុវត្ថិភាពឲ្យខ្ញុំពាក់ទេ?
+  ctx: 🛵 ភ្ញៀវជិះម៉ូតូ
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, here you go | មាន នេះណា
+  find: moto, motorbike, safety, wear, មួកម៉ូតូ, ម៉ូតូ
+  since: 2026-12
+
+- id: en-ride-room-for-bags
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Is there room for our bags?
+  km: មានកន្លែងដាក់ឥវ៉ាន់ទេ?
+  gloss: room = កន្លែងទំនេរ
+  ctx: 🛺 ទៅព្រលានយន្តហោះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{room} ត្រង់នេះគឺកន្លែងទំនេរ មិនមែនបន្ទប់ទេ"
+  reply: Yes, put them here | មាន ដាក់ត្រង់នេះមក
+  find: luggage, suitcase, space, fit, វ៉ាលី, កាបូប
+  since: 2026-12
+
+- id: en-ride-take-me-to-hospital
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Take me to the hospital, please!
+  km: ជូនខ្ញុំទៅពេទ្យផង!
+  gloss: which = ណា
+  ctx: 🚑 ភ្ញៀវមុខស្លេក
+  dir: L
+  band: 3
+  spk: m
+  reply: Which hospital? | ពេទ្យណា?
+  find: emergency, doctor, sick, hurt, clinic, គ្រូពេទ្យ, ឈឺ, បន្ទាន់
+  since: 2026-12
+
+- id: en-ride-change-in-riel
+  heading: តម្លៃ និងលុយ
+  en: Is change in riel OK?
+  km: អាប់លុយរៀលបានទេ?
+  gloss: is = តើ | in = ជា | OK = បាន | fine = បាន
+  ctx: 🛺 ពេលគិតលុយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{change} ត្រង់នេះគឺលុយអាប់ មិនមែនផ្លាស់ប្តូរទេ"
+  chunks: Is | change in riel | OK?
+  reply: Sure, that's fine | បាន អត់អីទេ
+  reply_by: them
+  scene: ភ្ញៀវឲ្យលុយប្រាំដុល្លារ តែអ្នកអត់មានលុយដុល្លាររាយទេ។
+  also: [en-no-change]
+  find: dollars, khmer money, small bills, លុយអាប់, លុយរាយ
+  since: 2026-12
+
+- id: en-ride-bill-is-torn
+  heading: តម្លៃ និងលុយ
+  en: Sorry, this bill is torn
+  km: សុំទោស លុយនេះរហែក
+  ctx: 🛺 ភ្ញៀវឲ្យលុយដុល្លារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{bill} ត្រង់នេះគឺក្រដាសលុយ។ សុំប្តូរ និយាយថា {Do you have another one?}"
+  chunks: Sorry, | this bill | is torn
+  reply: Oh, sorry. Here you go | អូ សុំទោស នេះមួយទៀត
+  reply_by: them
+  scene: ភ្ញៀវបង់ប្រាំដុល្លារ តែសន្លឹកនេះដាច់ជ្រុងម្ខាង។ អ្នកដឹងថាហាងណាក៏អត់យកដែរ។
+  find: ripped, old money, damaged, exchange, លុយចាស់, លុយដាច់, អត់យក
+  since: 2026-12
+
+- id: en-ride-road-closed
+  heading: នៅតាមផ្លូវ
+  en: This road is closed
+  km: ផ្លូវនេះគេបិទ
+  ctx: 🛺 មានរបាំងនៅខាងមុខ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើគ្រាន់តែចង់វាងផ្លូវស្ទះ និយាយថា {This way is faster}
+  scene: ភ្ញៀវសួរថាម៉េចបត់ក្រោយ។ ប៉ូលិសដាក់របាំងកណ្តាលថ្នល់ ទៅមុខអត់រួច។
+  find: blocked, detour, another way, wedding, construction, ផ្លូវវាង, បិទផ្លូវ, រោងការ
+  since: 2026-12
+
+- id: en-ride-bathroom-break
+  heading: នៅតាមផ្លូវ
+  en: Can we stop for a bathroom break?
+  km: ឈប់ចូលបន្ទប់ទឹកបន្តិចបានទេ?
+  gloss: for = ដើម្បី | in = ទៀត
+  ctx: 🚐 ធ្វើដំណើរឆ្ងាយ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, in ten minutes | បាន ដប់នាទីទៀតឈប់
+  find: toilet, wc, restroom, pee, rest stop, បង្គន់, នោម, សម្រាក, បត់ជើងតូច, បត់ជើង
+  since: 2026-12
+
+- id: en-ride-good-place-to-eat
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Do you know a good place to eat?
+  km: ស្គាល់កន្លែងណាញ៉ាំឆ្ងាញ់ទេ?
+  gloss: know = ស្គាល់
+  ctx: 🛺 ជិតថ្ងៃត្រង់
+  dir: L
+  band: 3
+  spk: m
+  note: សួរភ្ញៀវផងថា {Do you like Khmer food?}
+  reply: Yes, I know a good place | បាទ/ចាស ខ្ញុំស្គាល់កន្លែងល្អមួយ
+  find: restaurant, food, lunch, recommend, hungry, ហាងបាយ, ណែនាំ, ឃ្លាន
+  since: 2026-12
+
+- id: en-ride-where-getting-off
+  heading: ពេលភ្ញៀវចុះ
+  en: Where are you getting off?
+  km: អ្នកចុះនៅណាដែរ?
+  gloss: where = ត្រង់ណា | in = នៅ
+  ctx: 🚐 មុនដាក់ឥវ៉ាន់
+  dir: S
+  band: 3
+  spk: m
+  note: ចុះពីឡាន ពីតុកតុក គឺ {get off} ឬ {get out} មិនមែន {go down} ទេ
+  reply: In Kampot | នៅកំពត
+  reply_by: them
+  find: bus stop, van, stop, station, ចុះត្រង់ណា, ឡានក្រុង, ចំណត
+  since: 2026-12
+
+- id: en-ride-left-my-phone
+  heading: ពេលភ្ញៀវចុះ
+  en: I left my phone in your tuk-tuk
+  km: ខ្ញុំភ្លេចទូរស័ព្ទចោលក្នុងតុកតុក
+  gloss: bring = យកទៅ | to = ឲ្យ
+  ctx: 📱 ភ្ញៀវតេមកវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: "{left} ត្រង់នេះគឺភ្លេចទុក មិនមែនខាងឆ្វេងទេ"
+  reply: OK, I'll bring it to you | បាន ខ្ញុំយកទៅឲ្យ
+  find: forgot, lost, find, return, បាត់, រកឃើញ, ភ្លេចរបស់
+  since: 2026-12
+
+- id: en-going-to-throw-up
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: I'm going to throw up
+  km: ខ្ញុំចង់ក្អួតហើយ
+  ctx: 🛺 ភ្ញៀវប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: ខ្លះថា {I'm going to be sick} ក៏ន័យដូចគ្នា
+  reply: OK, I'll stop here | អូខេ ចាំខ្ញុំឈប់ត្រង់នេះ
+  find: vomit, sick, puke, puking, ពុលឡាន
+  since: 2026-12
+
+- id: en-car-whats-wrong-motorcycle
+  heading: ឡានខូច និងបុកគ្នា
+  topic: everyone
+  en: What's wrong with your motorcycle?
+  km: ម៉ូតូខូចអីហ្នឹង?
+  gloss: what's wrong with = ខូចអី | start = ឆេះ
+  ctx: 🏍️ ឈប់នៅចិញ្ចើមផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: ជនជាតិអាមេរិកហៅម៉ូតូថា {motorcycle}។ អ្នកមកពីអង់គ្លេសនិងអូស្ត្រាលីច្រើនថា {motorbike}
+  reply: The engine won't start | បញ្ឆេះម៉ាស៊ីនអត់ឆេះទេ
+  scene: ជនបរទេសម្នាក់អង្គុយច្រហោងក្បែរម៉ូតូគាត់ ដៃប្រឡាក់ខ្មៅ។ អ្នកឈប់សួរគាត់។
+  find: motorbike, engine, start, broke down, repair, ម៉ាស៊ីន, រលត់, ជាងម៉ូតូ, ម៉ូតូខូច
+  since: 2026-12
+
+- id: en-ride-free-right-now
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Are you free right now?
+  km: ឥឡូវទំនេរទេ?
+  ctx: 🛺 អ្នកចតចាំភ្ញៀវ
+  dir: L
+  band: 2
+  spk: f
+  note: "{free} ត្រង់នេះគឺទំនេរ មិនមែនជិះអត់យកលុយទេ"
+  reply: Yes, hop in! | ទំនេរ អញ្ជើញឡើង!
+  find: available, busy, empty, taxi, រវល់, មានភ្ញៀវ, ជិះបានទេ
+  since: 2026-12
+
+- id: en-ride-are-you-my-driver
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Are you my driver?
+  km: អ្នកមកទទួលខ្ញុំមែនទេ?
+  ctx: 🛺 ភ្ញៀវហៅតាមកម្មវិធី
+  dir: L
+  band: 2
+  spk: f
+  note: ភ្ញៀវខ្លះសួរស្លាកលេខទៀត៖ {What's your plate number?}
+  reply: Yes. Are you Anna? | បាទ/ចាស អ្នកឈ្មោះអាណាមែនទេ?
+  find: pick up, plate number, app, PassApp, Grab, អ្នកបើកតុកតុក, ស្លាកលេខ, កម្មវិធី
+  since: 2026-12
+
+- id: en-i-see-you
+  heading: រកភ្ញៀវឲ្យឃើញ
+  topic: everyone
+  en: I see you!
+  km: ឃើញហើយ!
+  gloss: see = ឃើញ | you = អ្នក
+  ctx: 📱 តេរកគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  scene: មានម្នាក់លើកដៃបក់មកអ្នកពីចម្ងាយ គឺមិត្តបរទេសហ្នឹងហើយ។ អ្នកទាំងពីរកំពុងតេរកគ្នា។
+  find: found you, there you are, spotted, រកឃើញ, ជួប, នៅហ្នឹង
+  since: 2026-12
+
+- id: en-ride-this-way-is-faster
+  heading: នៅតាមផ្លូវ
+  en: This way is faster
+  km: ទៅផ្លូវនេះលឿនជាង
+  ctx: 🛺 បត់ចូលផ្លូវតូច
+  dir: LS
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចសួរមុន៖ {Is there a faster way?} គឺ មានផ្លូវណាលឿនជាងនេះទេ
+  scene: ភ្ញៀវឆ្ងល់ថាម៉េចអ្នកបត់ចូលផ្លូវតូច។ អ្នកដឹងថាផ្លូវធំស្ទះណាស់។
+  also: [en-traffic-bad]
+  find: shortcut, quicker, small street, ផ្លូវកាត់, ផ្លូវវាង, ឆាប់ដល់, ផ្លូវជិត
+  since: 2026-12
+
+- id: en-ride-know-a-shortcut
+  heading: នៅតាមផ្លូវ
+  en: I know a shortcut
+  km: ខ្ញុំស្គាល់ផ្លូវកាត់
+  gloss: know = ស្គាល់
+  ctx: 🛺 ផ្លូវធំស្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មុនបត់ចូលផ្លូវតូច ភ្ញៀវបានអត់ភ័យ
+  scene: ភ្ញៀវប្រញាប់ទៅព្រលាន តែផ្លូវធំស្ទះ។ អ្នកស្គាល់ច្រកតូចៗដែលដល់ឆាប់ជាង។
+  also: [en-ride-this-way-is-faster]
+  find: faster, quick way, back road, small street, ផ្លូវជិត, ផ្លូវតូច, ច្រក, ឆាប់ដល់
+  since: 2026-12
+
+- id: en-ride-close-rain-cover
+  heading: នៅតាមផ្លូវ
+  en: Let me close the rain cover
+  km: ចាំខ្ញុំទម្លាក់កៅស៊ូបាំងភ្លៀងឲ្យ
+  gloss: close = ទម្លាក់
+  ctx: 🌧️ កំពុងដឹកភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ភ្ញៀវអាចស្រែកប្រាប់មុន៖ {I'm getting wet back here!} គឺ ខាងក្រោយនេះទទឹកអស់ហើយ
+  scene: ភ្ញៀវអង្គុយក្រោយទទឹកជើងអស់ហើយ។ ភ្លៀងធ្លាក់ខ្លាំង អ្នកឈប់តុកតុក។
+  find: curtain, plastic, wet, raincoat, storm, ទទឹក, តង់, បិទ
+  since: 2026-12
+
+- id: en-ride-cant-stop-here
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: I can't stop here
+  km: ត្រង់នេះឈប់អត់បានទេ
+  gloss: here = ត្រង់នេះ
+  ctx: 🛺 ភ្ញៀវចង់ចុះភ្លាម
+  dir: S
+  band: 2
+  spk: m
+  note: បើសំឡេងចុង {can't} អត់ច្បាស់ គេស្តាប់ច្រឡំជា {can}។ គ្រវីក្បាលផង គេយល់ភ្លាម
+  scene: ភ្ញៀវសុំចុះនៅកណ្តាលផ្លូវបំបែក។ ឡានពីក្រោយស៊ីផ្លេ ប៉ូលិសកំពុងមើលមក។
+  find: no parking, not allowed, pull over, police, ចតអត់បាន, ហាមចត, ចុះ
+  since: 2026-12
+
+- id: en-ride-can-i-drop-you-off-here
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Can I drop you off here?
+  km: ចុះត្រង់នេះបានទេ?
+  gloss: drop you off = ដាក់អ្នកចុះ | here = ត្រង់នេះ | here = ត្រង់នេះ | fine = បានហើយ
+  ctx: 🛺 ផ្លូវបិទ អ្នកសួរភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មូលហេតុផង៖ {The road is closed} គឺ ផ្លូវគេបិទ
+  reply: Sure, here is fine | បាន ត្រង់នេះក៏បាន
+  reply_by: them
+  scene: អ្នកមកដល់មុខរបាំង យប់ឡើងគេអត់ឲ្យតុកតុកចូលទេ។ ភ្ញៀវចង់ទៅខាងក្នុងបន្តិចទៀត។
+  also: [en-ride-road-closed]
+  chunks: Can I | drop you off here?
+  find: get out, get off, Pub Street, blocked, ឈប់, ដាក់ចុះ, ចូលអត់បាន
+  since: 2026-12
+
+- id: en-ride-get-out-this-side
+  heading: ពេលភ្ញៀវចុះ
+  en: Get out on this side, please
+  km: ចុះខាងនេះណា
+  gloss: get out = ចុះ
+  ctx: 🛺 ឈប់ចំហៀងផ្លូវធំ
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយផង ចង្អុលផង។ បើគេរៀបចុះខុសខាង ស្រែកថា {Not that side!}
+  scene: អ្នកឈប់ចំហៀងផ្លូវ។ ភ្ញៀវបម្រុងដាក់ជើងចុះទៅម្ខាងដែលម៉ូតូជិះកាត់ញាប់ៗ។
+  also: [en-be-careful]
+  chunks: Get out | on this side, please
+  find: get off, other side, door, careful, ប្រយ័ត្នម៉ូតូ, ចុះម្ខាង
+  since: 2026-12
+
+- id: en-ride-have-everything
+  heading: ពេលភ្ញៀវចុះ
+  en: Do you have everything?
+  km: យកឥវ៉ាន់អស់ហើយនៅ?
+  gloss: everything = ឥវ៉ាន់ទាំងអស់
+  ctx: 🛺 រៀបចុះ
+  dir: LS
+  band: 2
+  art: forgot-anything-q
+  spk: m
+  reply: Oh, my bag! | អូ កាបូបខ្ញុំ!
+  reply_by: them
+  scene: ភ្ញៀវចុះពីតុកតុក កាន់មួក កាន់ថង់ពេញដៃ។ ខាងក្រោយងងឹត មើលអត់ច្បាស់ថានៅសល់អីទេ។
+  find: forget, leave behind, belongings, bags, stuff, ភ្លេច, កាបូប, គ្រប់
+  since: 2026-12
+
+- id: en-ride-give-me-five-stars
+  heading: ពេលភ្ញៀវចុះ
+  en: Could you give me five stars, please?
+  km: ជួយឲ្យផ្កាយប្រាំខ្ញុំផងបានទេ?
+  gloss: for = ដែល | the ride = ជូនខ្ញុំមក
+  ctx: 📱 ភ្ញៀវហៅតាមកម្មវិធី
+  dir: S
+  band: 3
+  spk: m
+  note: សុំតែម្តងបានហើយ កុំបង្ខំគេ
+  reply: Of course! Thanks for the ride | បានតើ! អរគុណដែលជូនខ្ញុំមក
+  reply_by: them
+  scene: ភ្ញៀវសរសើរថាអ្នកបើកល្អ។ កម្មវិធីក្នុងទូរស័ព្ទគាត់កំពុងសួរថាឲ្យពិន្ទុប៉ុន្មាន។
+  chunks: Could you | give me five stars, please?
+  find: rating, review, score, app, Grab, PassApp, វាយតម្លៃ, ពិន្ទុ, ផ្កាយ 5
+  since: 2026-12
+
+- id: en-ride-dont-have-to-wait
+  heading: ពេលភ្ញៀវចុះ
+  en: You don't have to wait
+  km: អត់បាច់ចាំទេ
+  gloss: have a good day = សូមឲ្យសប្បាយណា
+  ctx: 🛺 ភ្ញៀវចុះពីតុកតុក
+  dir: L
+  band: 2
+  spk: m
+  note: ឮ {wait} កុំទាន់ចាំ។ បើមាន {don't have to} នៅមុខ គឺអ្នកទៅបានហើយ
+  reply: OK, have a good day! | អូខេ សូមឲ្យសប្បាយណា!
+  find: you can go, no need, don't wait, ទៅចុះ, មិនបាច់, រង់ចាំ
+  since: 2026-12
+
+- id: en-ride-bag-between-your-feet
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Put your bag between your feet
+  km: ដាក់កាបូបចន្លោះជើងណា
+  ctx: 🛺 មុនចេញដំណើរ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មូលហេតុផង៖ {Someone could grab it} គឺ ក្រែងគេឆក់
+  scene: ភ្ញៀវដាក់កាបូបលើកៅអីតុកតុកជិតមាត់ទ្វារ។ ផ្លូវនេះចោរឆក់ញឹកញាប់។
+  also: [en-watch-your-bag]
+  find: purse, thief, snatch, steal, floor, ចោរឆក់, កាបូបលុយ, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-ride-fit-five-of-us
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Can you fit five of us?
+  km: យើងប្រាំនាក់ ជិះអស់ទេ?
+  gloss: fit = ដាក់អស់ | only = បានតែ
+  ctx: 🛺 ភ្ញៀវមកមួយក្រុម
+  dir: L
+  band: 3
+  spk: f
+  note: បើជិះអស់ ឆ្លើយថា {Yes, no problem}
+  reply: Sorry, only four people | សុំទោស បានតែបួននាក់ទេ
+  find: how many people, group, room, seats, space, ចំនួនមនុស្ស, ចង្អៀត, កន្លែងអង្គុយ
+  since: 2026-12
+
+- id: en-ride-what-color-is-your-shirt
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: What color is your shirt?
+  km: អ្នកពាក់អាវពណ៌អី?
+  gloss: what color = ពណ៌អី
+  ctx: 📱 តេរកភ្ញៀវអត់ឃើញ
+  dir: S
+  band: 3
+  spk: m
+  reply: Red. I'm waving | ក្រហម ខ្ញុំកំពុងបក់ដៃ
+  reply_by: them
+  scene: មុខផ្សារមានជនបរទេសរាប់សិបនាក់។ ភ្ញៀវតេមកថាគាត់ឈរនៅទីនោះហើយ តែអ្នកអត់ដឹងថាមួយណាជាគាត់។
+  also: [en-ride-cant-find-you]
+  find: wearing, clothes, find you, look like, ខោអាវ, ស្លៀកពាក់, រកភ្ញៀវ
+  since: 2026-12
+
+- id: en-ride-walk-to-the-corner
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Can you walk to the corner?
+  km: ដើរមកត្រង់កាច់ជ្រុងបន្តិចបានទេ?
+  ctx: 📱 តេទៅភ្ញៀវ
+  dir: S
+  band: 3
+  spk: m
+  reply: Sure, which corner? | បាន កាច់ជ្រុងណា?
+  reply_by: them
+  scene: ភ្ញៀវចាំនៅកណ្តាលផ្សារ មនុស្សណែនណាស់។ តុកតុកអ្នកចូលអត់រួច ឈប់បានតែនៅចុងផ្លូវ។
+  find: meet me, end of the street, market, come out, កែងផ្លូវ, ចុងផ្លូវ, ចេញមក
+  since: 2026-12
+
+- id: en-ride-dont-cancel
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Please don't cancel. I'm close.
+  km: កុំអាលលុបចោលណា ខ្ញុំជិតដល់ហើយ
+  gloss: I'm close = ខ្ញុំជិតដល់ហើយ
+  ctx: 📱 ភ្ញៀវចាំយូរហើយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{I'm close} គឺខ្ញុំនៅជិតហើយ មិនមែនបិទទេ។ ខាងចុងត្រូវឲ្យឮសំឡេង s"
+  scene: ភ្ញៀវសរសេរមកថា ចាំដប់នាទីហើយ ចង់ហៅតុកតុកផ្សេង។ អ្នកនៅសល់តែបីរយម៉ែត្រទៀត។
+  also: [en-ride-stay-there]
+  find: cancellation, almost there, nearby, wait, កាន់សល, បោះបង់, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-ride-pin-wrong-place
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: Sorry, I put the pin in the wrong place
+  km: សុំទោស ខ្ញុំដៅទីតាំងខុស
+  gloss: pin = សញ្ញាដៅ
+  ctx: 📱 អ្នកទៅដល់ អត់ឃើញភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: "{pin} គឺសញ្ញាដៅកន្លែងលើផែនទី"
+  reply: No problem. Where are you now? | អត់អីទេ ឥឡូវអ្នកនៅណា?
+  find: location, map, wrong address, pickup point, ផែនទី, ខុសកន្លែង, អាសយដ្ឋាន
+  since: 2026-12
+
+- id: en-ride-drove-past-me
+  heading: រកភ្ញៀវឲ្យឃើញ
+  en: You just drove past me!
+  km: អម្បាញ់មិញបើកហួសខ្ញុំហើយ!
+  gloss: just = អម្បាញ់មិញ
+  ctx: 📱 ភ្ញៀវចាំនៅមាត់ផ្លូវ
+  dir: L
+  band: 3
+  spk: f
+  note: បើនៅជិត ប្រាប់គេថា {Stay there, I'm coming back} គឺ ចាំនៅហ្នឹង ខ្ញុំត្រឡប់ទៅវិញ
+  reply: Sorry, I'll turn around | សុំទោស ខ្ញុំបកក្រោយវិញ
+  find: missed me, went past, too far, come back, រំលង, ហួសកន្លែង, បកក្រោយ
+  since: 2026-12
+
+- id: en-ride-call-your-hotel
+  heading: ភ្ញៀវចង់ទៅណា
+  en: Can I call your hotel?
+  km: ខ្ញុំតេសួរអូតែលអ្នកបានទេ?
+  gloss: call = តេទៅ
+  ctx: 🛺 អាសយដ្ឋានអត់ច្បាស់
+  dir: S
+  band: 3
+  spk: m
+  reply: Sure, here's the number | បាន នេះលេខ
+  reply_by: them
+  scene: អ្នករកកន្លែងស្នាក់នៅរបស់ភ្ញៀវអត់ឃើញសោះ។ អ្នកចង់សួរផ្លូវបុគ្គលិកនៅទីនោះជាខ្មែរ។
+  find: phone number, guesthouse, address, directions, លេខទូរស័ព្ទ, ផ្ទះសំណាក់, សួរផ្លូវ
+  since: 2026-12
+
+- id: en-ride-cant-remember-hotel
+  heading: ភ្ញៀវចង់ទៅណា
+  en: I can't remember the name of my hotel
+  km: ខ្ញុំនឹកឈ្មោះអូតែលអត់ឃើញទេ
+  gloss: is it = វានៅ
+  ctx: 🌙 ភ្ញៀវទើបឡើងជិះ
+  dir: L
+  band: 4
+  spk: m
+  note: សួរមួយទៀតក៏បាន៖ {Do you have a photo of it?}
+  reply: Is it on your room key? | មាននៅលើសោបន្ទប់ទេ?
+  find: forgot, forget, guesthouse, lost, ភ្លេច, ចាំអត់បាន, ផ្ទះសំណាក់
+  since: 2026-12
+
+- id: en-talk-into-my-phone
+  heading: ភ្ញៀវចង់ទៅណា
+  topic: everyone
+  en: Please talk into my phone
+  km: ជួយនិយាយចូលទូរស័ព្ទខ្ញុំបន្តិច
+  gloss: talk = និយាយ
+  ctx: 📱 ប្រើកម្មវិធីបកប្រែ
+  dir: S
+  band: 3
+  spk: m
+  note: កុំគ្រាន់តែហុចទូរស័ព្ទឲ្យ។ និយាយប្រយោគនេះផង ចង្អុលមីក្រូនៅខាងក្រោមទូរស័ព្ទផង
+  scene: ជនបរទេសម្នាក់និយាយភាសាគាត់វែងៗ អ្នកអត់យល់សោះ។ អ្នកបើកកម្មវិធីបកប្រែ ហើយលើកទៅជិតគាត់។
+  find: translate, translator, app, microphone, speak, Google Translate, បកប្រែ, មីក្រូ
+  since: 2026-12
+
+- id: en-ride-total-not-each
+  heading: តម្លៃ និងលុយ
+  en: It's $5 total, not each
+  km: ទាំងអស់គ្នាប្រាំដុល្លារ អត់មែនម្នាក់ប្រាំទេ
+  gloss: not = អត់មែន | each = ម្នាក់ៗ
+  ctx: 🛺 ភ្ញៀវមកមួយក្រុម
+  dir: S
+  band: 3
+  spk: m
+  note: "{each} គឺម្នាក់ៗ។ ប្តូរតម្លៃបាន។ ប្រាប់មុនចេញដំណើរ កុំឲ្យយល់ច្រឡំពេលបង់លុយ"
+  scene: ភ្ញៀវបួននាក់សួរថាម្នាក់ប្រាំដុល្លារមែនទេ។ អ្នកគិតគ្នាទាំងអស់តែប្រាំដុល្លារ។
+  find: per person, altogether, for everyone, price, group, សរុប, តម្លៃ, ម្នាក់ៗ
+  since: 2026-12
+
+- id: en-ride-charge-for-waiting
+  heading: តម្លៃ និងលុយ
+  en: Do you charge for waiting?
+  km: បើចាំ គិតលុយថែមទេ?
+  gloss: charge = គិតលុយ | for waiting = ពេលចាំ
+  ctx: 🛺 ភ្ញៀវចង់ចូលសារមន្ទីរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{charge} ត្រង់នេះគឺគិតលុយ មិនមែនសាកថ្មទេ។ បើគិតលុយ ប្រាប់តាំងពីដំបូង៖ {Yes, $2 an hour}"
+  reply: No, it's free | អត់គិតទេ
+  find: waiting fee, extra, how much, per hour, ថ្លៃចាំ, រង់ចាំ, បន្ថែម
+  since: 2026-12
+
+- id: en-ride-more-than-yesterday
+  heading: តម្លៃ និងលុយ
+  en: Why is it more than yesterday?
+  km: ម៉េចក៏ថ្លៃជាងម្សិលមិញ?
+  gloss: more than = ថ្លៃជាង | so = អញ្ចឹងបាន | costs more = ថ្លៃជាង
+  ctx: 🛺 ភ្ញៀវមើលតម្លៃក្នុងកម្មវិធី
+  dir: L
+  band: 3
+  spk: f
+  note: ចង់ប្រាប់ថាមិនមែនអ្នកជាអ្នកដាក់តម្លៃ៖ {The app sets the price}
+  reply: It's raining, so it costs more | ភ្លៀង អញ្ចឹងបានថ្លៃជាង
+  find: expensive, price went up, surge, higher, ឡើងថ្លៃ, តម្លៃ, កម្មវិធី
+  since: 2026-12
+
+- id: en-ride-why-this-way
+  heading: នៅតាមផ្លូវ
+  en: Why are you going this way?
+  km: ម៉េចក៏ទៅផ្លូវនេះ?
+  ctx: 🛺 ភ្ញៀវមើលផែនទី
+  dir: L
+  band: 3
+  spk: f
+  note: គេបារម្ភ មិនមែនខឹងទេ។ បង្ហាញផែនទីឲ្យគេមើល គេស្រួលចិត្តភ្លាម
+  reply: I'm following the map | ខ្ញុំទៅតាមផែនទី
+  find: wrong way, route, detour, lost, direction, ខុសផ្លូវ, វង្វេង, វាងផ្លូវ
+  since: 2026-12
+
+- id: en-ride-fixing-the-road
+  heading: នៅតាមផ្លូវ
+  en: They're fixing the road
+  km: គេកំពុងធ្វើផ្លូវ
+  ctx: 🛺 ត្រូវវាងឆ្ងាយ
+  dir: LS
+  band: 3
+  art: theyre-fixing-the-road
+  spk: m
+  scene: ភ្ញៀវសួរថាម៉េចត្រូវវាង។ ខាងមុខមានគំនរថ្ម ឡានកិន និងកម្មករពេញហ្នឹង។
+  also: [en-ride-road-closed]
+  find: construction, road work, repair, detour, ជួសជុល, បិទផ្លូវ, ការដ្ឋាន
+  since: 2026-12
+
+- id: en-ride-wedding-on-this-street
+  heading: នៅតាមផ្លូវ
+  en: There's a wedding on this street
+  km: ផ្លូវនេះមានគេរៀបការ
+  gloss: on = នៅលើ
+  ctx: 🛺 តង់បិទផ្លូវជិត
+  dir: LS
+  band: 3
+  spk: m
+  note: បើជាបុណ្យសព និយាយថា {There's a funeral on this street}
+  scene: ភ្ញៀវសួរថាម៉េចត្រូវបកក្រោយ។ តង់ធំមួយបាំងផ្លូវ ភ្លេងឮខ្លាំង មនុស្សស្លៀកពាក់ស្អាតៗ។
+  also: [en-ride-road-closed]
+  find: funeral, party, tent, blocked, closed, មង្គលការ, រោងការ, បុណ្យសព, បិទផ្លូវ
+  since: 2026-12
+
+- id: en-ride-bumpy-here
+  heading: នៅតាមផ្លូវ
+  en: It's a little bumpy here
+  km: ផ្លូវត្រង់នេះរលាក់បន្តិច
+  gloss: here = ត្រង់នេះ
+  ctx: 🛺 ចេញដល់ក្រៅក្រុង
+  dir: LS
+  band: 3
+  art: road-is-bad
+  spk: m
+  note: បើរលាក់ខ្លាំង ថែមថា {Hold on!} គឺ កាន់ឲ្យជាប់
+  scene: ខាងមុខមានក្រហូងច្រើន។ ភ្ញៀវខាងក្រោយកំពុងលើកកាហ្វេផឹក។
+  also: [en-hold-on-tight]
+  find: holes, potholes, rough, bad road, shaking, ក្រហូង, ផ្លូវខូច, គ្រលុក
+  since: 2026-12
+
+- id: en-ride-quick-stop
+  heading: នៅតាមផ្លូវ
+  en: Can we make a quick stop?
+  km: ឈប់មួយភ្លែតបានទេ?
+  gloss: make a quick stop = ឈប់មួយភ្លែត
+  ctx: 🛺 ភ្ញៀវចង់ទិញទឹក
+  dir: L
+  band: 3
+  spk: f
+  note: "{quick} គឺមួយភ្លែត។ គេចុះតែបន្តិច រួចឡើងជិះបន្តទៀត"
+  reply: Sure. Where? | បាន ឈប់នៅណា?
+  find: pull over, store, buy water, a minute, ចុះទិញ, ហាង, បន្តិច
+  since: 2026-12
+
+- id: en-ride-another-atm
+  heading: នៅតាមផ្លូវ
+  en: Is there another ATM?
+  km: មាន ATM ផ្សេងទៀតទេ?
+  gloss: another = មួយផ្សេងទៀត
+  ctx: 🏧 ភ្ញៀវដើរមកវិញ អត់បានលុយ
+  dir: L
+  band: 3
+  spk: m
+  note: ម៉ាស៊ីនខ្លះអស់លុយ ខ្លះគិតថ្លៃសេវាច្រើន
+  reply: Yes, there's one near here | មាន នៅជិតនេះមួយ
+  find: cash machine, bank, withdraw, money, out of cash, ដកលុយ, ធនាគារ, អស់លុយ
+  since: 2026-12
+
+- id: en-ride-just-two-minutes
+  heading: ពេលភ្ញៀវចុះ
+  en: I'll just be two minutes!
+  km: ខ្ញុំទៅតែពីរនាទីទេ!
+  gloss: I'll just be = ខ្ញុំទៅតែ
+  ctx: 🛺 ឈប់មុខឱសថស្ថាន
+  dir: L
+  band: 3
+  spk: f
+  note: "{two minutes} គេចង់ថាមួយភ្លែត មិនមែនពីរនាទីគត់ទេ ជួនកាលដល់ដប់នាទី"
+  reply: OK, take your time | អូខេ អត់បាច់ប្រញាប់ទេ
+  find: wait, quick, be right back, a moment, ចាំបន្តិច, មួយភ្លែត, ឆាប់មកវិញ
+  since: 2026-12
+
+- id: en-ride-go-back-a-little
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: Can you go back a little?
+  km: ថយក្រោយបន្តិចបានទេ?
+  gloss: when to = ពេលណាត្រូវ
+  ctx: 🛺 ភ្ញៀវរកមើលទ្វារផ្ទះ
+  dir: L
+  band: 3
+  spk: f
+  note: "{a little} គឺថយតែប៉ុន្មានម៉ែត្រ។ បើ {Can you turn around?} គឺបកក្រោយទៅវិញ"
+  reply: OK, tell me when to stop | បាន ដល់ហើយប្រាប់ខ្ញុំណា
+  find: reverse, back up, too far, passed it, ហួស, បកក្រោយ
+  since: 2026-12
+
+- id: en-ride-not-my-hotel
+  heading: ពេលភ្ញៀវចុះ
+  en: This isn't my hotel
+  km: នេះអត់មែនអូតែលខ្ញុំទេ
+  gloss: isn't = អត់មែន
+  ctx: 🛺 ទើបឈប់
+  dir: L
+  band: 3
+  spk: m
+  note: ជួនកាលមានពីរកន្លែងឈ្មោះដូចគ្នា។ ប្រាប់គេថា {There are two with that name}
+  reply: Sorry, what's the address? | សុំទោស អាសយដ្ឋាននៅណា?
+  find: wrong hotel, wrong place, wrong address, guesthouse, ខុសកន្លែង, ច្រឡំ, ខុសអូតែល
+  since: 2026-12
+
+- id: en-ride-already-paid-in-app
+  heading: តម្លៃ និងលុយ
+  en: I already paid in the app
+  km: ខ្ញុំបង់តាមកម្មវិធីរួចហើយ
+  gloss: in = តាម | says = ដាក់ថា | here = ត្រង់នេះ
+  ctx: 🛺 ដល់កន្លែងហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: បង្ហាញអេក្រង់ឲ្យភ្ញៀវមើលផង។ បើគេបង់រួចមែន ឆ្លើយថា {Yes, I see it. Thank you!}
+  reply: Sorry, it says cash here | សុំទោស ក្នុងនេះដាក់ថាលុយសុទ្ធ
+  find: online, card, PassApp, Grab, payment, បង់លុយ, កាត, អនឡាញ
+  since: 2026-12
+
+- id: en-ride-just-a-police-check
+  heading: នៅតាមផ្លូវ
+  en: It's just a police check
+  km: ប៉ូលិសគេឆែកធម្មតាទេ
+  gloss: a police check = ប៉ូលិសឆែក
+  ctx: 👮 គេឲ្យឈប់តាមផ្លូវ
+  dir: S
+  band: 3
+  spk: m
+  note: ភ្ញៀវភ័យ អាចសួរថា {Why are we stopping?} គឺ ម៉េចឈប់
+  scene: ភ្ញៀវភ័យ ព្រោះគេបក់ដៃឲ្យតុកតុកចូលចំហៀងផ្លូវ។ គេឈរនៅក្បាលស្ពានហ្នឹងរាល់យប់។
+  find: checkpoint, officer, papers, stop, license, ត្រួតពិនិត្យ, នគរបាល, ឈប់
+  since: 2026-12
+
+- id: en-ride-another-tuk-tuk
+  heading: ឡានខូច និងបុកគ្នា
+  en: I'll get you another tuk-tuk
+  km: ចាំខ្ញុំរកតុកតុកផ្សេងឲ្យ
+  gloss: get you = រកឲ្យអ្នក | another = មួយផ្សេងទៀត
+  ctx: 🛺 តុកតុកខូចតាមផ្លូវ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មុនថាខូច៖ {My tuk-tuk broke down}
+  scene: តុកតុកអ្នករលត់ បញ្ឆេះអត់ឆេះ។ ភ្ញៀវប្រញាប់ទៅព្រលាន ហើយមានគ្នាអ្នកច្រើននៅជិតនេះ។
+  find: broke down, broken, replacement, engine, ខូច, រលត់ម៉ាស៊ីន, ប្តូរ, រ៉ឺម៉កខូច, ឡានខូច, តុកតុកខូច
+  since: 2026-12
+
+- id: en-ride-check-the-back-seat
+  heading: ពេលភ្ញៀវចុះ
+  en: Can you check the back seat?
+  km: ជួយមើលនៅកៅអីខាងក្រោយបន្តិចបានទេ?
+  gloss: hold on = ចាំបន្តិច
+  ctx: 📱 ភ្ញៀវភ្លេចឥវ៉ាន់ តេមកវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: រកហើយអត់ឃើញ ប្រាប់ថា {I looked, but it's not here}
+  reply: Sure, hold on | បាន ចាំបន្តិច
+  find: lost, left, forgot, bag, wallet, ភ្លេច, បាត់, រកមើល
+  since: 2026-12
+
+- id: en-ride-found-under-the-seat
+  heading: ពេលភ្ញៀវចុះ
+  en: I found it under the seat
+  km: ខ្ញុំរកឃើញនៅក្រោមកៅអី
+  gloss: found = រកឃើញ
+  ctx: 📱 តេប្រាប់គ្នាវិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើឃើញនៅលើកម្រាល ប្តូរជា {on the floor}
+  reply: Thank you so much! | អរគុណច្រើនណាស់!
+  reply_by: them
+  scene: ភ្ញៀវសួរថាទូរស័ព្ទគាត់ធ្លាក់នៅឯណា។ អ្នកឃើញវានៅខាងក្រោមកន្លែងគាត់អង្គុយ។
+  find: lost phone, here it is, floor, wallet, បាត់, ភ្លេច, ទូរស័ព្ទ, រើសបាន
+  since: 2026-12
+
+- id: en-ride-keep-your-arms-inside
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Please keep your arms inside
+  km: កុំលូកដៃចេញក្រៅណា
+  ctx: 🛺 មានក្មេងជិះជាមួយ
+  dir: S
+  band: 4
+  spk: m
+  note: បើក្រោកឈរ ប្រាប់ថា {Please stay in your seat}
+  scene: ក្មេងប្រុសម្នាក់លេងខ្យល់ លាតដៃចេញតាមចំហៀងតុកតុក។ ឡានធំមួយជិះមកជិតដល់ហើយ។
+  also: [en-be-careful]
+  find: hands, children, kids, danger, lean out, ក្មេង, គ្រោះថ្នាក់, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-ride-tell-me-if-you-feel-sick
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Tell me if you feel sick
+  km: បើចង់ក្អួត ប្រាប់ខ្ញុំណា
+  gloss: feel sick = ចង់ក្អួត
+  ctx: 🌙 ភ្ញៀវចេញពីបារ
+  dir: S
+  band: 3
+  spk: m
+  note: "{feel sick} ត្រង់នេះគឺចង់ក្អួត មិនមែនឈឺគ្រុនទេ"
+  scene: ភ្ញៀវផឹកច្រើន មុខស្លេក ឡើងជិះទាំងទ្រេតទ្រោត។ អ្នករៀបចេញដំណើរ ហើយអត់ចង់លាងកៅអីយប់នេះទេ។
+  find: vomit, throw up, drunk, nausea, stop, ស្រវឹង, ពុលឡាន, ឈប់
+  since: 2026-12
+
+- id: en-ride-take-him-home
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Can you take him home?
+  km: ជួយជូនគាត់ទៅផ្ទះបានទេ?
+  gloss: take = ជូន | someone = ម្នាក់
+  ctx: 🌙 គេគ្រាមិត្តស្រវឹងមក
+  dir: L
+  band: 4
+  spk: f
+  note: គេច្រើនប្រាប់ថា {My friend is really drunk}។ ភ្ញៀវស្រវឹងខ្លាំង កុំដឹកទៅម្នាក់ឯង។ បើជាស្រី ប្តូរ {him} ជា {her}
+  reply: Someone has to go with him | ត្រូវមានម្នាក់ទៅជាមួយគាត់
+  find: drunk, friend, her, alone, ស្រវឹង, មិត្ត, ដឹក
+  since: 2026-12
+
+- id: en-cant-help-with-that
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  topic: everyone
+  en: I can't help you with that
+  km: រឿងហ្នឹងខ្ញុំជួយអត់បានទេ
+  gloss: with that = រឿងហ្នឹង
+  ctx: 🌙 មានគេខ្សឹបសួរ
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយធម្មតា ញញឹមបន្តិច រួចឈប់ត្រឹមហ្នឹង។ អត់បាច់ពន្យល់ទេ
+  scene: ម៉ោងមួយយប់ ជនបរទេសម្នាក់ខ្សឹបសុំឲ្យអ្នកជួយរកទិញគ្រឿងញៀន។ អ្នកអត់ចង់ពាក់ព័ន្ធសោះ។
+  also: [en-sorry-cant-do-that]
+  chunks: I can't help you | with that
+  find: refuse, drugs, say no, not possible, បដិសេធ, គ្រឿងញៀន, អត់ដឹង
+  since: 2026-12
+
+- id: en-ride-wait-until-im-inside
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Can you wait until I'm inside?
+  km: ចាំខ្ញុំចូលដល់ក្នុងសិនបានទេ?
+  ctx: 🌙 ភ្ញៀវចុះម្នាក់ឯង
+  dir: L
+  band: 3
+  spk: f
+  note: គេនៅម្នាក់ឯង ខ្លាចមានរឿង។ ចាំឃើញគេបិទទ្វាររួច ចាំចេញទៅ
+  reply: Sure, I'll wait | បាន ខ្ញុំចាំ
+  find: alone, safe, night, door, gate, សុវត្ថិភាព, ម្នាក់ឯង, ទ្វារ, រង់ចាំ
+  since: 2026-12
+
+- id: en-ride-let-me-out-here
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Please let me out here
+  km: សុំចុះត្រង់នេះ
+  gloss: let me = ឲ្យខ្ញុំ | out = ចុះ | here = ត្រង់នេះ
+  ctx: 🌙 ភ្ញៀវមុខភ័យៗ
+  dir: L
+  band: 3
+  spk: f
+  note: ឮអញ្ចឹង ឈប់ភ្លាមនៅកន្លែងភ្លឺ កុំសួរច្រើន។ គេប្រហែលជាភ័យ
+  reply: OK, I'm stopping now | បាន ខ្ញុំឈប់ឥឡូវហ្នឹង
+  find: stop, get out, get off, scared, unsafe, ឈប់, ភ័យ, ខ្លាច
+  since: 2026-12
+
+- id: en-wake-up-were-here
+  heading: ពេលភ្ញៀវចុះ
+  topic: everyone
+  en: Wake up, we're here
+  km: ក្រោកឡើង ដល់ហើយ
+  gloss: wake up = ភ្ញាក់
+  ctx: 🚌 មិត្តគេងលក់តាមផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយបែបនេះជាមួយមិត្ត។ ជាមួយភ្ញៀវ ហៅថ្នមៗវិញ៖ {Excuse me, we're here}
+  scene: ឡានក្រុងឈប់នៅចំណតចុងក្រោយ។ មិត្តបរទេសនៅគេងលក់ក្បែរអ្នក។
+  also: [en-ride-were-here]
+  chunks: Wake up, | we're here
+  find: arrived, asleep, sleeping, get up, ភ្ញាក់, គេង, មកដល់
+  since: 2026-12
+
+- id: en-ride-where-do-locals-eat
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Where do the locals eat?
+  km: ធម្មតាអ្នកនៅនេះគេញ៉ាំនៅណា?
+  gloss: where do = នៅណា
+  ctx: 🛺 ភ្ញៀវឃ្លានបាយ
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ញ៉ាំកន្លែងខ្មែរញ៉ាំ។ បើគេថា {It's too touristy} គឺកន្លែងនោះមានតែទេសចរ
+  reply: Try the noodle shop over there | សាកហាងគុយទាវនៅនោះមើល
+  find: restaurant, local food, Khmer food, recommend, cheap, ហាងបាយ, ម្ហូបខ្មែរ, ណែនាំ
+  since: 2026-12
+
+- id: en-ride-what-to-do-tonight
+  heading: កក់ទុក និងនាំដើរលេង
+  en: What should we do tonight?
+  km: យប់នេះទៅលេងណាល្អ?
+  ctx: 🛺 ភ្ញៀវសួរពេលល្ងាច
+  dir: L
+  band: 3
+  spk: f
+  note: គេសុំយោបល់អ្នក ឆ្លើយតែមួយកន្លែងបានហើយ។ {You should see} ប្រើបានជាមួយអីដែលគួរទៅមើល
+  reply: You should see a dance show | គួរទៅមើលរបាំ
+  find: recommend, fun, go out, Apsara, evening, ណែនាំ, ដើរលេង, អប្សរា
+  since: 2026-12
+
+- id: en-can-i-walk-there
+  heading: កក់ទុក និងនាំដើរលេង
+  topic: everyone
+  en: Can I walk there?
+  km: ដើរទៅបានទេ?
+  ctx: 🗺️ គេបង្ហាញកន្លែងលើផែនទី
+  dir: L
+  band: 3
+  spk: f
+  note: បើឆ្ងាយ ឆ្លើយថា {No, it's too far}
+  reply: Yes, it's close | បាន នៅជិតទេ
+  gloss: it's close = នៅជិត
+  find: on foot, far, near, distance, how far, ថ្មើរជើង, ឆ្ងាយ
+  since: 2026-12
+
+- id: en-ride-night-market-still-open
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Is the night market still open?
+  km: ផ្សាររាត្រីនៅបើកទេ?
+  gloss: is = តើ | eleven = ម៉ោងដប់មួយ
+  ctx: 🌙 ភ្ញៀវចង់ទៅលេងទៀត
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរកន្លែងបាន៖ {Is the pharmacy still open?}
+  reply: Yes, until eleven | នៅបើក ដល់ម៉ោងដប់មួយ
+  find: closed, closing time, late, shopping, បិទ, ដល់ម៉ោងប៉ុន្មាន, ទិញឥវ៉ាន់
+  since: 2026-12
+
+- id: en-ride-crowded-after-five
+  heading: កក់ទុក និងនាំដើរលេង
+  en: It gets crowded after five
+  km: ក្រោយម៉ោងប្រាំ មនុស្សច្រើនណាស់
+  gloss: after five = ក្រោយម៉ោងប្រាំ
+  ctx: 🌅 និយាយពីកន្លែងដើរលេង
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្តូរម៉ោងបាន។ {It gets} គឺប្រែទៅជាអញ្ចឹង៖ {It gets hot after ten}
+  scene: ភ្ញៀវចង់ទៅមើលថ្ងៃលិចនៅលើភ្នំ ហើយសួរថាទៅម៉ោងប៉ុន្មានល្អ។ អ្នកដឹងថាល្ងាចៗគេទៅណែនណាស់។
+  find: busy, too many people, sunset, temple, ណែន, កកកុញ, ថ្ងៃលិច, ប្រាសាទ
+  since: 2026-12
+
+- id: en-ride-your-own-tuk-tuk
+  heading: នៅតាមផ្លូវ
+  en: Is this your own tuk-tuk?
+  km: តុកតុកនេះរបស់ខ្លួនឯងមែនទេ?
+  gloss: paying for = បង់រំលស់
+  ctx: 💬 ភ្ញៀវនិយាយលេង
+  dir: L
+  band: 3
+  spk: m
+  note: បើជួលគេ ឆ្លើយថា {No, I rent it}
+  reply: Yes, but I'm still paying for it | បាទ/ចាស តែខ្ញុំបង់រំលស់អត់ទាន់អស់ទេ
+  find: rent, owner, buy, loan, belong, ជួល, ម្ចាស់, ទិញ, កម្ចី
+  since: 2026-12
+
+- id: en-ride-book-you-directly
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Can I book you directly?
+  km: ខ្ញុំតេហៅអ្នកផ្ទាល់បានទេ?
+  ctx: 🛺 ភ្ញៀវពេញចិត្តអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: "{directly} គឺតេមកអ្នកផ្ទាល់ អត់ឆ្លងកាត់កម្មវិធី"
+  reply: Sure, here's my number | បាន នេះលេខខ្ញុំ
+  find: phone number, contact, without the app, reserve, Telegram, លេខទូរស័ព្ទ, កក់ទុក, កម្មវិធី
+  since: 2026-12
+
+- id: en-delivery-downstairs
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I'm downstairs
+  km: ខ្ញុំនៅខាងក្រោមហើយ
+  gloss: downstairs = នៅខាងក្រោម
+  ctx: 🛵 មកដល់មុខខុនដូ
+  dir: LS
+  band: 2
+  spk: m
+  note: កុំភ្លេចសំឡេង s ខាងចុង {downstairs}
+  scene: ភ្ញៀវនៅជាន់លើ តេសួរថាអ្នកនៅណាហើយ។ អ្នកយកម្ហូបមកដល់មុខអគារហើយ។
+  also: [en-phone-outside, en-ride-your-food-is-here, en-ride-can-you-come-down]
+  find: here, arrived, lobby, condo, ជាន់ក្រោម, មកដល់
+  since: 2026-12
+
+- id: en-delivery-bring-it-up
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Could you bring it up?
+  km: យកឡើងមកលើឲ្យបានទេ?
+  gloss: up = ឡើងមកលើ
+  ctx: 📱 ភ្ញៀវចាំម្ហូប
+  dir: L
+  band: 2
+  spk: f
+  reply: Sure. What floor? | បាន ជាន់ទីប៉ុន្មាន?
+  find: upstairs, room, floor, condo, ជាន់លើ, បន្ទប់, ខុនដូ
+  since: 2026-12
+
+- id: en-delivery-what-floor
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: What floor are you on?
+  km: នៅជាន់ទីប៉ុន្មាន?
+  gloss: are you = អ្នកនៅ | on = នៅ
+  ctx: 📱 តេទៅភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: ជាន់ផ្ទាល់ដី ជនជាតិអាមេរិកហៅ {first floor} តែជនជាតិអង់គ្លេសហៅ {ground floor}
+  reply: The ninth floor | ជាន់ទីប្រាំបួន
+  reply_by: them
+  scene: អ្នកយកម្ហូបចូលក្នុងជណ្តើរយន្តហើយ តែអត់ដឹងចុចលេខណា។ អ្នកតេទៅភ្ញៀវ។
+  chunks: What floor | are you on?
+  find: level, upstairs, elevator, room, ជណ្តើរយន្ត, ជាន់លើ
+  since: 2026-12
+
+- id: en-car-open-trunk
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Could you open the trunk, please?
+  km: បើកគូទឡានឲ្យបន្តិចបានទេ?
+  ctx: 🧳 ភ្ញៀវអូសវ៉ាលីមក
+  dir: L
+  band: 2
+  spk: f
+  note: "{trunk} គឺកន្លែងដាក់ឥវ៉ាន់ក្រោយឡាន។ ជនជាតិអង់គ្លេស និងអូស្ត្រាលីហៅ {boot}"
+  reply: Sure, let me help you | បាន ចាំខ្ញុំជួយ
+  find: boot, luggage, suitcase, back of the car, វ៉ាលី, ឥវ៉ាន់, ក្រោយឡាន
+  since: 2026-12
+
+- id: en-car-how-many-bags
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: How many bags do you have?
+  km: មានវ៉ាលីប៉ុន្មាន?
+  gloss: bags = វ៉ាលី
+  ctx: 📱 ភ្ញៀវកក់ឡាន
+  dir: S
+  band: 3
+  spk: f
+  reply: Two big ones | ធំៗពីរ
+  reply_by: them
+  find: luggage, suitcase, baggage, ឥវ៉ាន់, កាបូប
+  since: 2026-12
+
+- id: en-airport-just-landed
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: We just landed
+  km: យន្តហោះយើងទើបតែចុះ
+  gloss: just = ទើបតែ
+  ctx: 📱 ភ្ញៀវផ្ញើសារ
+  dir: L
+  band: 2
+  spk: f
+  note: "{land} គឺយន្តហោះចុះដល់ដី។ គេនៅត្រូវចាំឥវ៉ាន់ទៀត អត់ទាន់ចេញមកភ្លាមទេ"
+  reply: Great, see you soon! | ល្អហើយ បន្តិចទៀតជួបគ្នា!
+  find: plane, arrived, flight, airport, មកដល់, ព្រលាន, ចុះពីយន្តហោះ
+  since: 2026-12
+
+- id: en-airport-by-the-exit
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: I'm waiting by the exit
+  km: ខ្ញុំចាំនៅជិតទ្វារចេញ
+  gloss: by = នៅជិត
+  ctx: ✈️ ភ្ញៀវមកដល់ហើយ
+  dir: S
+  band: 2
+  spk: m
+  scene: ភ្ញៀវផ្ញើសារថាបានឥវ៉ាន់ហើយ អត់ដឹងរកអ្នកនៅត្រង់ណា។ អ្នកឈរក្បែរទ្វារដែលគេដើរចេញ។
+  chunks: I'm waiting | by the exit
+  find: way out, arrivals, meet, outside, ច្រកចេញ, ព្រលាន, រង់ចាំ
+  since: 2026-12
+
+- id: en-airport-holding-sign
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: I'm holding a sign with your name
+  km: ខ្ញុំកាន់ផ្លាកឈ្មោះអ្នក
+  gloss: sign = ផ្លាក | I see you = ខ្ញុំឃើញអ្នក
+  ctx: ✈️ មនុស្សច្រើនណាស់
+  dir: S
+  band: 3
+  spk: m
+  note: "{sign} ត្រង់នេះគឺផ្លាក ឬក្រដាសសរសេរឈ្មោះ មិនមែនស៊ីញ៉េទេ"
+  reply: Oh, I see you! | អូ ខ្ញុំឃើញហើយ!
+  reply_by: them
+  scene: ភ្ញៀវនៅព្រលានឆាតសួរថាធ្វើម៉េចស្គាល់អ្នក។ អ្នកសរសេរឈ្មោះគាត់លើក្រដាសធំ កាន់ឈរចាំ។
+  chunks: I'm holding | a sign | with your name
+  find: name board, arrivals, pick up, paper, ក្រដាស, ទទួលភ្ញៀវ, ព្រលាន
+  since: 2026-12
+
+- id: en-airport-are-you-anna
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Hi, are you Anna?
+  km: សួស្តី ឈ្មោះអាណាមែនទេ?
+  ctx: ✈️ ឃើញគេដើរមករក
+  dir: S
+  band: 2
+  spk: m
+  note: ដាក់ឈ្មោះភ្ញៀវរបស់អ្នកជំនួស {Anna}
+  reply: Yes, that's me! | ចាស ខ្ញុំហ្នឹងហើយ!
+  reply_by: them
+  scene: ស្រីម្នាក់អូសវ៉ាលីមកឈប់មុខអ្នក។ អ្នកមកទទួលភ្ញៀវឈ្មោះអាណា តែអត់ស្គាល់មុខទេ។
+  find: name, meet, pick up, guest, ស្គាល់, ទទួលភ្ញៀវ
+  since: 2026-12
+
+- id: en-airport-which-airline
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Which airline are you flying with?
+  km: ជិះយន្តហោះក្រុមហ៊ុនណា?
+  gloss: which = ណា | are you = អ្នក | sure = ច្បាស់ | check = មើល
+  ctx: ✈️ ជិតដល់ព្រលានយន្តហោះ
+  dir: S
+  band: 3
+  spk: m
+  reply: I'm not sure. Let me check | អត់ច្បាស់ទេ ចាំខ្ញុំមើលសិន
+  reply_by: them
+  scene: អ្នកជូនភ្ញៀវទៅព្រលានយន្តហោះ។ ទ្វារចូលមានច្រើន អ្នកចង់ដាក់គាត់ឲ្យចំកន្លែង។
+  chunks: Which airline | are you flying with?
+  find: flight, plane, terminal, ក្រុមហ៊ុនអាកាសចរណ៍, ជើងហោះហើរ, ទ្វារ
+  since: 2026-12
+
+- id: en-airport-get-the-car
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Please wait here. I'll get the car
+  km: ចាំនៅនេះសិន ខ្ញុំទៅយកឡាន
+  gloss: get = ទៅយក
+  ctx: ✈️ ជួបភ្ញៀវហើយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{get the car} គឺទៅយកឡានមក។ ឡើងជិះ គឺ {get in the car}"
+  scene: អ្នកជួបភ្ញៀវហើយ វ៉ាលីគេធ្ងន់ៗ។ ចំណតនៅឆ្ងាយបន្តិច អ្នកអត់ចង់ឲ្យគេដើរតាមទេ។
+  chunks: Please wait here. | I'll get the car
+  find: parking, bring, stay here, ចំណត, រង់ចាំ
+  since: 2026-12
+
+- id: en-airport-all-your-bags
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Are these all your bags?
+  km: ឥវ៉ាន់អស់ប៉ុណ្ណឹងហើយមែនទេ?
+  gloss: are = តើ | everything = គ្រប់យ៉ាង
+  ctx: 🧳 មុនបិទគូទឡាន
+  dir: S
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង {bags} ព្រោះសួរពីវ៉ាលីច្រើន
+  reply: Yes, that's everything | អស់ប៉ុណ្ណឹងហើយ
+  reply_by: them
+  find: luggage, suitcase, everything, forget, វ៉ាលី, កាបូប, ភ្លេច
+  since: 2026-12
+
+- id: en-car-seat-belt
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Please put on your seat belt
+  km: ពាក់ខ្សែក្រវាត់ផងណា
+  ctx: 🚗 មុនចេញដំណើរ
+  dir: S
+  band: 2
+  art: seatbelt-on
+  spk: m
+  note: "{belt} ធម្មតាគឺខ្សែក្រវាត់ខោ។ ក្នុងឡាន ត្រូវថា {seat belt}"
+  scene: អ្នករៀបចេញឡាន តែភ្ញៀវអង្គុយមុខអត់ទាន់មានអីទប់ខ្លួនទេ។
+  find: seatbelt, buckle up, safety, fasten, សុវត្ថិភាព, ខ្សែក្រវាត់កៅអី
+  since: 2026-12
+
+- id: en-trip-car-to-kampot
+  heading: តម្លៃ និងលុយ
+  en: How much for a car to Kampot?
+  km: ឡានទៅកំពតប៉ុន្មាន?
+  ctx: 📱 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: ប្តូរកន្លែងបាន៖ {How much for a car to Battambang?}
+  reply: It's $60 one way | ទៅមួយជើងហុកសិបដុល្លារ
+  find: price, taxi, hire, rent, Battambang, តម្លៃ, ជួលឡាន, បាត់ដំបង
+  since: 2026-12
+
+- id: en-trip-one-way-round-trip
+  heading: តម្លៃ និងលុយ
+  en: One way or round trip?
+  km: ទៅតែមួយជើង ឬទៅមក?
+  ctx: 📱 មុនប្រាប់តម្លៃ
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនជាតិអង់គ្លេស និងអូស្ត្រាលីហៅ {round trip} ថា {return}
+  reply: Round trip, please | ទៅមក
+  reply_by: them
+  scene: ភ្ញៀវសួរថ្លៃឡានទៅកំពត។ អ្នកអត់ដឹងថាគេត្រឡប់មកវិញជាមួយអ្នកឬអត់។
+  find: return, there and back, ticket, price, ទៅម្ខាង, ទៅវិញទៅមក
+  since: 2026-12
+
+- id: en-trip-gas-included
+  heading: តម្លៃ និងលុយ
+  en: Is gas included?
+  km: គិតទាំងថ្លៃសាំងហើយមែនទេ?
+  gloss: is = តើ | gas = សាំង | gas = សាំង
+  ctx: 📱 ប្រាប់តម្លៃរួច
+  dir: L
+  band: 3
+  spk: m
+  note: "{gas} នៅក្នុងឡានគឺសាំង។ លុយបង់ពេលជិះផ្លូវល្បឿនលឿន គឺ {toll}"
+  reply: Yes, gas and tolls are included | បាទ/ចាស គិតទាំងសាំង ទាំងលុយផ្លូវហើយ
+  find: petrol, fuel, price, toll, expressway, តម្លៃ, ផ្លូវល្បឿនលឿន
+  since: 2026-12
+
+- id: en-trip-where-pick-you-up
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Where should I pick you up?
+  km: ឲ្យខ្ញុំទៅទទួលនៅណា?
+  ctx: 📱 ភ្ញៀវកក់ឡាន
+  dir: S
+  band: 2
+  spk: f
+  note: ឲ្យច្បាស់ សុំទីតាំងផង៖ {Can you send me your location?}
+  reply: At my hotel | នៅអូតែលខ្ញុំ
+  reply_by: them
+  scene: ភ្ញៀវកក់ឡានព្រឹកស្អែកម៉ោងប្រាំពីរ តែអត់ទាន់ប្រាប់កន្លែងទេ។
+  chunks: Where should I | pick you up?
+  find: meet, address, hotel, location, ទៅយក, ទីតាំង, កន្លែងជួប
+  since: 2026-12
+
+- id: en-delivery-which-gate
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Which gate are you at?
+  km: អ្នកនៅទ្វារចូលណា?
+  gloss: gate = ទ្វារចូល | gate = ទ្វារ | two = លេខពីរ
+  ctx: 📱 រកគ្នាអត់ឃើញ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{gate} គឺទ្វារធំចូលបុរី ឬសាលា។ ទ្វារផ្ទះ ឬទ្វារបន្ទប់ គឺ {door}"
+  reply: Gate two | ទ្វារលេខពីរ
+  reply_by: them
+  chunks: Which gate | are you at?
+  find: entrance, borey, main gate, ច្រកចូល, បុរី, ខ្លោងទ្វារ
+  since: 2026-12
+
+- id: en-delivery-couldnt-find-house
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Sorry, I couldn't find your house
+  km: សុំទោស មិញហ្នឹងខ្ញុំរកផ្ទះអត់ឃើញ
+  gloss: your = អ្នក | everyone = អ្នកណាក៏ | gets lost = វង្វេង
+  ctx: 🛵 ទៅដល់ក្រោយម៉ោង
+  dir: S
+  band: 3
+  spk: m
+  note: "{can't} គឺឥឡូវ {couldn't} គឺមិញហ្នឹង ឬម្សិលមិញ"
+  reply: That's OK. Everyone gets lost here | អត់អីទេ មកនេះអ្នកណាក៏វង្វេងដែរ
+  reply_by: them
+  scene: អ្នកជិះវង់បីជុំក្នុងផ្លូវតូចៗ ទើបដល់មាត់ទ្វារគេ។ ម្ហូបយឺតម្ភៃនាទីហើយ។
+  find: can't find, lost, late, address, រកអត់ឃើញ, វង្វេង, មកយឺត
+  since: 2026-12
+
+- id: en-delivery-leave-with-guard
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: You can leave it with the guard
+  km: ផ្ញើទុកនឹងសន្តិសុខក៏បាន
+  gloss: leave = ផ្ញើទុក | with = នឹង
+  ctx: 📱 ភ្ញៀវចុះមកអត់បាន
+  dir: L
+  band: 3
+  spk: f
+  note: ទុករួចហើយ ផ្ញើសារប្រាប់គេថា {I left it with the guard}
+  reply: OK, I'll do that | បាន ចាំខ្ញុំទុកឲ្យ
+  find: security, lobby, reception, drop off, អ្នកយាម, ទុកឲ្យ
+  since: 2026-12
+
+- id: en-car-pull-over
+  heading: នៅតាមផ្លូវ
+  en: Can you pull over for a second?
+  km: ឈប់ក្បែរផ្លូវបន្តិចបានទេ?
+  ctx: 🚗 ភ្ញៀវនិយាយពីក្រោយ
+  dir: L
+  band: 2
+  spk: f
+  note: "{pull over} គឺចូលក្បែរផ្លូវហើយឈប់។ {for a second} គឺតែបន្តិច មិនមែនមួយវិនាទីពិតៗទេ"
+  reply: Sure, just a moment | បាន ចាំបន្តិច
+  find: stop, side of the road, park, ចត, ឈប់, ចិញ្ចើមផ្លូវ
+  since: 2026-12
+
+- id: en-car-stop-for-gas
+  heading: នៅតាមផ្លូវ
+  en: I need to stop for gas
+  km: ខ្ញុំត្រូវឈប់ចាក់សាំងបន្តិច
+  gloss: for gas = ចាក់សាំង
+  ctx: 🚗 ទើបចេញដំណើរ
+  dir: S
+  band: 2
+  spk: m
+  scene: ភ្ញៀវឆ្ងល់ថាម៉េចអ្នកបត់ចេញពីផ្លូវ។ ភ្លើងប្រាប់ថាសាំងជិតអស់ភ្លឺឡើង។
+  chunks: I need to stop | for gas
+  find: petrol, fuel, gas station, fill up, ស្ថានីយសាំង, ប្រេង
+  since: 2026-12
+
+- id: en-delivery-cant-leave-motorbike
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I can't leave my motorbike here
+  km: ខ្ញុំទុកម៉ូតូចោលនៅនេះអត់បានទេ
+  gloss: come down = ចុះទៅ
+  ctx: 📱 ភ្ញៀវចង់ឲ្យឡើងទៅ
+  dir: S
+  band: 2
+  spk: m
+  note: រួចសុំគេចុះមក៖ {Can you come down, please?}
+  reply: OK, I'll come down | អូខេ ខ្ញុំចុះទៅ
+  reply_by: them
+  scene: ភ្ញៀវសុំឲ្យយកម្ហូបដល់ជាន់ទីប្រាំបួន។ មុខអគារអត់មានកន្លែងចត អ្នកខ្លាចបាត់ម៉ូតូ។
+  also: [en-ride-can-you-come-down]
+  chunks: I can't leave | my motorbike here
+  find: moto, park, stolen, come down, ចត, បាត់ម៉ូតូ
+  since: 2026-12
+
+- id: en-airport-bus-gets-in
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Our bus gets in at four
+  km: ឡានក្រុងយើងដល់ម៉ោងបួន
+  gloss: at = ម៉ោង
+  ctx: 📱 ភ្ញៀវផ្ញើសារ
+  dir: L
+  band: 3
+  spk: m
+  note: "{gets in} ត្រង់នេះគឺមកដល់។ ប្រើជាមួយយន្តហោះក៏បាន៖ {Our flight gets in at four}"
+  reply: OK, I'll be there | បាន ខ្ញុំទៅចាំ
+  find: arrive, bus station, pick up, time, មកដល់, ចំណតឡានក្រុង, ទៅទទួល
+  since: 2026-12
+
+- id: en-airport-what-time-flight
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: What time is your flight?
+  km: ជើងហោះហើរម៉ោងប៉ុន្មាន?
+  gloss: is = គឺ | at = ម៉ោង
+  ctx: ✈️ មុនទៅព្រលានយន្តហោះ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង t ខាងចុង {flight}
+  reply: At ten forty | ម៉ោងដប់សែសិបនាទី
+  reply_by: them
+  find: plane, departure, fly, airport, យន្តហោះ, ព្រលាន, ចេញម៉ោង
+  since: 2026-12
+
+- id: en-ride-drop-me-off
+  heading: ប្រាប់ផ្លូវ និងឈប់
+  en: You can drop me off here
+  km: ខ្ញុំចុះត្រង់នេះបានហើយ
+  gloss: here = ត្រង់នេះ
+  ctx: 🛺 នៅលើផ្លូវ
+  dir: L
+  band: 2
+  spk: m
+  note: "{drop me off} គឺឲ្យគេចុះពីឡាន មិនមែនធ្វើធ្លាក់ទេ"
+  find: get out, get off, stop here, let me out, ឈប់ត្រង់នេះ, ចុះពីឡាន
+  since: 2026-12
+
+- id: en-car-sit-in-front
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Can I sit in front?
+  km: ខ្ញុំអង្គុយខាងមុខបានទេ?
+  ctx: 🚗 មុនចេញដំណើរ
+  dir: L
+  band: 3
+  spk: f
+  note: អ្នកខ្លះពុលឡាន អង្គុយមុខស្រួលជាង។ គេប្រាប់ថា {I get carsick}
+  reply: Sure, go ahead | បាន អញ្ជើញ
+  find: front seat, passenger seat, carsick, កៅអីមុខ, ពុលឡាន
+  since: 2026-12
+
+- id: en-car-wont-fit
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: It won't fit
+  km: ដាក់អត់ចូលទេ
+  gloss: fit = ចូលល្មម
+  ctx: 🧳 រៀបឥវ៉ាន់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{fit} គឺល្មម ដាក់ចូល។ កុំភ្លេចសំឡេង t ខាងចុង"
+  scene: ក្រោយឡានពេញណែនហើយ។ ភ្ញៀវនៅអូសវ៉ាលីយក្សមួយទៀតមក។
+  find: too big, no room, full, luggage, ពេញ, អត់មានកន្លែង, ធំពេក
+  since: 2026-12
+
+- id: en-car-child-seat
+  heading: អញ្ជើញភ្ញៀវជិះ
+  en: Do you have a child seat?
+  km: ក្នុងឡានមានកៅអីក្មេងទេ?
+  gloss: I don't = ខ្ញុំអត់មាន
+  ctx: 🚗 ភ្ញៀវមានកូនតូច
+  dir: L
+  band: 4
+  spk: f
+  note: គេថា {car seat} ក៏បាន។ បើអ្នករកបាន៖ {I can bring one tomorrow}
+  reply: Sorry, I don't | សុំទោស អត់មានទេ
+  find: car seat, baby seat, booster, kid, កូនង៉ា, កៅអីទារក
+  since: 2026-12
+
+- id: en-airport-hotel-send-you
+  heading: ទទួលនៅព្រលាន និងចំណត
+  en: Did the hotel send you?
+  km: អូតែលឲ្យអ្នកមកទទួលមែនទេ?
+  gloss: send = ឲ្យមក
+  ctx: ✈️ គេឃើញអ្នកកាន់ផ្លាក
+  dir: L
+  band: 3
+  spk: f
+  note: បើមិនមែនភ្ញៀវអ្នកទេ ប្រាប់ត្រង់ៗ៖ {Sorry, I'm waiting for someone else}
+  reply: Yes, I'm your driver | បាទ/ចាស ខ្ញុំអ្នកបើកដែលមកទទួល
+  find: driver, pick up, from the hotel, សណ្ឋាគារ, អ្នកបើកបរ
+  since: 2026-12
+
+- id: en-delivery-food-not-ready
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Your food isn't ready yet
+  km: ម្ហូបគេធ្វើអត់ទាន់រួចទេ
+  gloss: yet = នៅឡើយ
+  ctx: 📱 អ្នកចាំនៅហាងបាយ
+  dir: S
+  band: 3
+  spk: m
+  note: ថែម {The restaurant is very busy} ភ្ញៀវនឹងដឹងថាមិនមែនអ្នកទេដែលយឺត
+  reply: OK, no problem | អូខេ អត់អីទេ
+  reply_by: them
+  scene: អ្នកឈរចាំនៅហាងបាយដប់នាទីហើយ ចុងភៅនៅកំពុងឆា។ ភ្ញៀវឆាតមកសួរថាម៉េចយូរម្ល៉េះ។
+  find: late, still cooking, wait, restaurant, យូរ, កំពុងធ្វើ, ហាង
+  since: 2026-12
+
+- id: en-delivery-five-more-minutes
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I can wait five more minutes
+  km: ខ្ញុំចាំបានប្រាំនាទីទៀត
+  gloss: more = ទៀត
+  ctx: 📱 ភ្ញៀវអត់ទាន់ចុះមក
+  dir: S
+  band: 3
+  spk: f
+  note: ចង់ប្រាប់ថាចាំយូរជាងនេះអត់បានទេ ថែម {only}៖ {I can only wait five more minutes}
+  scene: ភ្ញៀវសួរថាអ្នកនៅចាំបន្តិចទៀតបានទេ។ ឥឡូវ 12:05 ហើយ 12:10 អ្នកត្រូវទៅកន្លែងផ្សេង។
+  chunks: I can wait | five more minutes
+  find: hurry, waiting, how long, រង់ចាំ, យូរ, ប្រញាប់
+  since: 2026-12
+
+- id: en-delivery-tried-to-call
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I tried to call you
+  km: ខ្ញុំព្យាយាមតេទៅអ្នកដែរ តែអត់មានអ្នកលើក
+  gloss: tried to = ព្យាយាម | call = តេទៅ
+  ctx: 📱 ភ្ញៀវឆាតមកវិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I called you three times} ស្តាប់ទៅដូចស្តីឲ្យគេ។ និយាយបែបនេះសុភាពជាង"
+  chunks: I tried | to call you
+  find: no answer, missed call, phone, ទូរស័ព្ទ, អត់លើក, ខលទៅ
+  since: 2026-12
+
+- id: en-delivery-not-home
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I'm not home right now
+  km: ឥឡូវខ្ញុំអត់នៅផ្ទះទេ
+  gloss: home = នៅផ្ទះ | can i = ខ្ញុំអាច
+  ctx: 📱 អ្នកមកដល់មុខផ្ទះភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  reply: Where can I leave it? | ឲ្យខ្ញុំទុកនៅណា?
+  find: out, away, not here, ចេញក្រៅ, អត់មាននរណានៅ
+  since: 2026-12
+
+- id: en-trip-first-hour-free
+  heading: តម្លៃ និងលុយ
+  en: The first hour is free
+  km: មួយម៉ោងដំបូងអត់គិតលុយទេ
+  gloss: first hour = មួយម៉ោងដំបូង
+  ctx: 🚗 ភ្ញៀវសួរថ្លៃចាំ
+  dir: S
+  band: 4
+  spk: m
+  note: បន្ទាប់មកប្រាប់តម្លៃ៖ {After that, it's $3 an hour}
+  scene: ភ្ញៀវចូលផ្សារម៉ោង 9 ហើយសួរថាអ្នកចាំយកថ្លៃប៉ុន្មាន។ អ្នកចាប់យកថ្លៃតែពីម៉ោង 10 ទៅ។
+  chunks: The first hour | is free
+  find: waiting time, no charge, price, ថ្លៃចាំ, ឥតគិតថ្លៃ
+  since: 2026-12
+
+- id: en-trip-no-extra-charge
+  heading: តម្លៃ និងលុយ
+  en: There's no extra charge
+  km: អត់គិតលុយថែមទេ
+  ctx: 🚗 ភ្ញៀវបារម្ភរឿងថ្លៃ
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវបារម្ភរឿងអី ថែមពីក្រោយបាន៖ {There's no extra charge for bags} គឺ ឥវ៉ាន់អត់គិតលុយថែមទេ
+  chunks: There's no | extra charge
+  find: free, fee, price, more money, ឥតគិតថ្លៃ, បន្ថែម, តម្លៃ
+  since: 2026-12
+
+- id: en-trip-three-hour-drive
+  heading: កក់ទុក និងនាំដើរលេង
+  en: It's about a three-hour drive
+  km: បើកឡានប្រហែលបីម៉ោង
+  gloss: about a = ប្រហែល | drive = បើកឡាន
+  ctx: 🚗 ភ្ញៀវសួរពីផ្លូវ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{three-hour} ត្រង់នេះអត់មានសំឡេង s ខាងចុងទេ។ តែ {It takes about three hours} ត្រូវមាន"
+  chunks: It's about | a three-hour drive
+  find: how long, far, hours, distance, យូរប៉ុណ្ណា, ឆ្ងាយ
+  since: 2026-12
+
+- id: en-trip-wait-or-come-back
+  heading: ពេលភ្ញៀវចុះ
+  en: Should I wait or come back?
+  km: ឲ្យខ្ញុំចាំនៅនេះ ឬមកទទួលវិញ?
+  gloss: in = ទៀត
+  ctx: 🚗 ដល់កន្លែងលេងហើយ
+  dir: S
+  band: 3
+  spk: m
+  reply: Come back in two hours, please | ពីរម៉ោងទៀតមកទទួលវិញណា
+  reply_by: them
+  scene: ភ្ញៀវចង់នៅលេងផ្សារក្តាមពីរម៉ោង។ អ្នកចាំក៏បាន ទៅផ្ទះមិត្តក្បែរនោះក៏បាន។
+  chunks: Should I wait | or come back?
+  find: pick up, later, stay, រង់ចាំ, ត្រឡប់មក, មកយក
+  since: 2026-12
+
+- id: en-car-leave-our-stuff
+  heading: ពេលភ្ញៀវចុះ
+  en: Can we leave our stuff in the car?
+  km: ទុកឥវ៉ាន់ក្នុងឡានបានទេ?
+  ctx: 🚗 ភ្ញៀវចុះទៅលេង
+  dir: L
+  band: 3
+  spk: f
+  note: "{stuff} គឺឥវ៉ាន់ របស់របរ។ បើអ្នកអត់នៅចាំទេ ប្រាប់ថា {Please take your passport and money}"
+  reply: Yes, I'll stay with the car | បាន ខ្ញុំចាំនៅឡាន
+  find: things, bags, luggage, safe, របស់របរ, កាបូប, បាត់
+  since: 2026-12
+
+- id: en-car-going-to-make-it
+  heading: នៅតាមផ្លូវ
+  en: Are we going to make it?
+  km: ទៅទាន់ទេ?
+  gloss: are = តើ | going to = នឹង | make it = ទៅទាន់
+  ctx: 🚗 ភ្ញៀវមើលម៉ោង
+  dir: L
+  band: 3
+  spk: f
+  note: "{make it} ត្រង់នេះគឺទៅទាន់ មិនមែនធ្វើអីទេ។ បើអត់ប្រាកដ ឆ្លើយថា {I think so}"
+  reply: Yes, don't worry | ទាន់ កុំបារម្ភ
+  find: on time, late, flight, hurry, យឺត, ប្រញាប់, ម៉ោង
+  since: 2026-12
+
+- id: en-car-not-safe-faster
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: It's not safe to go faster
+  km: បើកលឿនជាងនេះ អត់មានសុវត្ថិភាពទេ
+  gloss: to go = បើក
+  ctx: 🚗 ភ្ញៀវជំរុញអ្នក
+  dir: S
+  band: 3
+  spk: m
+  scene: ភ្ញៀវខ្លាចទៅព្រលានអត់ទាន់ ប្រាប់អ្នកថា «លឿនឡើង!»។ ភ្លៀងខ្លាំង ផ្លូវរអិលណាស់។
+  chunks: It's not safe | to go faster
+  find: speed, slow, dangerous, hurry, ល្បឿន, ប្រញាប់, ផ្លូវរអិល
+  since: 2026-12
+
+- id: en-delivery-guard-wont-let-me-in
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: The guard won't let me in
+  km: សន្តិសុខអត់ឲ្យខ្ញុំចូលទេ
+  gloss: call = តេទៅ
+  ctx: 📱 នៅមុខបុរី
+  dir: S
+  band: 3
+  spk: m
+  note: "{won't} (អត់ព្រម) និង {want} (ចង់) ស្តាប់ស្រដៀងគ្នា។ និយាយ {won't} ត្រូវធ្វើមាត់មូល"
+  reply: OK, I'll call him | អូខេ ចាំខ្ញុំតេទៅគាត់
+  reply_by: them
+  scene: ភ្ញៀវតេសួរថាម្ហូបដល់ណាហើយ។ អ្នកនៅមុខបុរី អ្នកយាមលើកដៃឲ្យឈប់។
+  chunks: The guard | won't let me in
+  find: security, gate, borey, enter, អ្នកយាម, បុរី, ចូលអត់បាន
+  since: 2026-12
+
+- id: en-delivery-elevator-card
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: I need a card for the elevator
+  km: ខ្ញុំត្រូវមានកាត ទើបជិះជណ្តើរយន្តបាន
+  gloss: need = ត្រូវមាន | come down = ចុះទៅ
+  ctx: 📱 នៅក្នុងខុនដូភ្ញៀវ
+  dir: S
+  band: 4
+  spk: f
+  note: ជនជាតិអង់គ្លេសហៅជណ្តើរយន្តថា {lift}
+  reply: Wait there. I'll come down | ចាំនៅហ្នឹងហើយ ខ្ញុំចុះទៅ
+  reply_by: them
+  chunks: I need a card | for the elevator
+  find: lift, key card, condo, access, ជណ្តើរប្រអប់, ខុនដូ, ឡើងអត់បាន
+  since: 2026-12
+
+- id: en-delivery-out-of-mango-shakes
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: They're out of mango shakes
+  km: ស្វាយក្រឡុកគេអស់ហើយ
+  gloss: then = អញ្ចឹង
+  ctx: 📱 អ្នកចាំនៅហាងបាយ
+  dir: S
+  band: 4
+  spk: f
+  note: "{out of} ត្រង់នេះគឺអស់។ ប្តូរមុខម្ហូបបាន៖ {They're out of chicken}"
+  reply: OK, a banana shake, then | អញ្ចឹងយកចេកក្រឡុកវិញ
+  reply_by: them
+  chunks: They're out of | mango shakes
+  find: sold out, none left, smoothie, change order, ទឹកក្រឡុក, អស់ពីហាង, ប្តូរ
+  since: 2026-12
+
+- id: en-delivery-soup-spilled
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Sorry, the soup spilled a little
+  km: សុំទោស ស៊ុបកំពប់បន្តិច
+  gloss: soup = ស៊ុប | ok = អត់អីទេ
+  ctx: 🛵 នៅមុខទ្វារភ្ញៀវ
+  dir: S
+  band: 4
+  spk: m
+  note: "{spill} សម្រាប់តែរបស់រាវ ឬរបស់ម៉ដ្តដូចអង្ករ។ ធ្វើរបស់ធ្លាក់ គឺ {I dropped it}"
+  reply: That's OK. Thanks for telling me | អត់អីទេ អរគុណដែលប្រាប់
+  reply_by: them
+  scene: ផ្លូវរលាក់ណាស់។ ពេលហុចម្ហូបឲ្យភ្ញៀវ អ្នកឃើញបាតថង់សើម។
+  chunks: Sorry, | the soup spilled | a little
+  find: leak, mess, wet, bag, សម្ល, ហៀរ, លេច
+  since: 2026-12
+
+- id: en-delivery-send-photo
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Send me a photo when it's delivered
+  km: ឲ្យឥវ៉ាន់គេហើយ ផ្ញើរូបមកខ្ញុំផង
+  gloss: when = ពេល | it's = វា
+  ctx: 📦 គេផ្ញើឥវ៉ាន់តាមអ្នក
+  dir: L
+  band: 4
+  spk: f
+  reply: OK, I will | បាន ចាំខ្ញុំផ្ញើ
+  find: picture, proof, parcel, package, រូបថត, កញ្ចប់, ដឹកដល់
+  since: 2026-12
+
+- id: en-delivery-stay-safe
+  heading: ដឹកម្ហូប និងឥវ៉ាន់
+  en: Stay safe out there!
+  km: តាមផ្លូវប្រយ័ត្នខ្លួនផងណា!
+  gloss: out there = តាមផ្លូវ
+  ctx: 🛵 ឲ្យម្ហូបភ្ញៀវរួច
+  dir: L
+  band: 3
+  spk: f
+  note: គេច្រើននិយាយពេលភ្លៀង ឬយប់ជ្រៅ ព្រោះគេបារម្ភពីអ្នក
+  reply: Thanks, you too! | អរគុណ អ្នកក៏ដូចគ្នា!
+  find: be careful, take care, goodbye, ប្រយ័ត្ន, សុវត្ថិភាព, លាគ្នា
+  since: 2026-12
+
+- id: en-trip-pay-half-now
+  heading: តម្លៃ និងលុយ
+  en: Could you pay half now?
+  km: ឥឡូវបង់ពាក់កណ្តាលសិនបានទេ?
+  ctx: 📱 ភ្ញៀវកក់ពីរថ្ងៃ
+  dir: S
+  band: 3
+  spk: f
+  note: លុយកក់មុន គឺ {deposit}។ សុំទន់ៗថា {I need a small deposit} ក៏បាន
+  reply: Sure, and the rest at the end? | បាន សល់ប៉ុន្មានបង់ពេលចប់មែនទេ?
+  reply_by: them
+  scene: ភ្ញៀវកក់ឡាន 120 ដុល្លារ។ អ្នកខ្លាចគាត់បាត់មុខ ចង់បាន 60 ដុល្លារមុន។
+  also: [en-job-half-up-front]
+  chunks: Could you pay | half now?
+  find: deposit, booking, advance, លុយកក់, បង់មុន, ប្រាក់កក់
+  since: 2026-12
+
+- id: en-trip-change-of-plans
+  heading: កក់ទុក និងនាំដើរលេង
+  en: There's been a change of plans
+  km: យើងប្តូរគម្រោងហើយ
+  ctx: 📱 ព្រឹកមុនចេញដំណើរ
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, what's the new plan? | អូខេ អញ្ចឹងយ៉ាងម៉េចវិញ?
+  find: cancel, different, new time, reschedule, ដូរ, លុបចោល, គម្រោងថ្មី
+  since: 2026-12
+
+- id: en-trip-already-booked
+  heading: កក់ទុក និងនាំដើរលេង
+  en: I'm already booked that day
+  km: ថ្ងៃនោះមានគេកក់ខ្ញុំហើយ
+  gloss: booked = មានគេកក់ | that = នោះ
+  ctx: 📱 ភ្ញៀវចង់កក់ឡាន
+  dir: S
+  band: 3
+  spk: m
+  note: កុំឲ្យបាត់ភ្ញៀវ សួរថ្ងៃផ្សេងភ្លាម៖ {How about Friday?}
+  scene: ភ្ញៀវចង់ឲ្យអ្នកជូនទៅកែបថ្ងៃអង្គារ។ អ្នកព្រមដឹកក្រុមមួយទៀតនៅថ្ងៃអង្គាររួចទៅហើយ។
+  chunks: I'm already booked | that day
+  find: busy, not available, not free, full, រវល់, អត់ទំនេរ, ជាប់ភ្ញៀវ
+  since: 2026-12
+
+- id: en-car-getting-sleepy
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  en: Are you getting sleepy?
+  km: ងងុយគេងហើយមែនទេ?
+  gloss: getting = ចាប់ផ្តើម | a quick coffee = កាហ្វេមួយ
+  ctx: 🚗 ធ្វើដំណើរឆ្ងាយ
+  dir: L
+  band: 4
+  art: sleepy-q-massage
+  spk: f
+  reply: A little. I need a quick coffee | បន្តិច ខ្ញុំត្រូវការកាហ្វេមួយសិន
+  find: tired, rest, break, long drive, ហត់, សម្រាក, ងោកងុយ
+  since: 2026-12
+
+- id: en-trip-have-lunch-with-us
+  heading: កក់ទុក និងនាំដើរលេង
+  en: Have lunch with us!
+  km: មកញ៉ាំបាយថ្ងៃត្រង់ជាមួយគ្នាមក!
+  ctx: 🍜 ឈប់សម្រាកតាមផ្លូវ
+  dir: L
+  band: 4
+  spk: f
+  note: គេបបួលមែនទែន។ បើអត់ចង់ ប្រាប់សុភាពៗថា {Thanks, but I already ate}
+  reply: Thank you! That's very kind | អរគុណ! ចិត្តល្អណាស់
+  find: eat together, join us, invite, hungry, បបួល, ហូបបាយ, ថ្ងៃត្រង់
+  since: 2026-12
+
+- id: en-no-thanks-driving
+  heading: ពេលយប់ និងសុវត្ថិភាព
+  topic: everyone
+  en: No, thanks. I'm driving
+  km: អត់ទេ អរគុណ ខ្ញុំត្រូវបើកឡាន
+  ctx: 🍺 គេហុចស្រាបៀរឲ្យ
+  dir: LS
+  band: 3
+  art: came-by-moto-cant-drink
+  spk: m
+  note: "និយាយ {I'm driving} បាន ទោះឥឡូវអត់ទាន់បើកក៏ដោយ"
+  scene: ពេលញ៉ាំបាយល្ងាច គេបើកស្រាបៀរឲ្យអ្នកមួយកំប៉ុង។ បន្តិចទៀតអ្នកត្រូវដឹកគ្រប់គ្នាទៅផ្ទះវិញ។
+  chunks: No, thanks. | I'm driving
+  find: drink, beer, alcohol, party, ស្រា, ផឹក, បៀរ
+  since: 2026-12
+
+- id: en-car-flat-tire
+  heading: ឡានខូច និងបុកគ្នា
+  en: We have a flat tire
+  km: បែកកង់ហើយ
+  ctx: 🚗 ឡានញ័រខុសធម្មតា
+  dir: LS
+  band: 3
+  art: flat-tyre
+  spk: m
+  note: បន្ទាប់មកប្រាប់ថាត្រូវចាំយូរប៉ុណ្ណា៖ {It'll take about 20 minutes to fix}
+  scene: ភ្ញៀវសួរថាម៉េចឡានឈប់។ វាញ័រខ្លាំង អ្នកចុះមើល ឃើញកង់ក្រោយសំប៉ែត។
+  chunks: We have | a flat tire
+  find: puncture, wheel, breakdown, fix, កង់ឡាន, បែកសំបកកង់, ប៉ះកង់, ផ្ទុះកង់, រ៉ឺម៉កខូច, ឡានខូច
+  since: 2026-12
+
+- id: en-car-everyone-ok
+  heading: ឡានខូច និងបុកគ្នា
+  en: Is everyone OK?
+  km: គ្រប់គ្នាអត់អីទេ?
+  gloss: is = តើ | ok = អត់អីទេ | fine = អត់អីទេ
+  ctx: 🚗 ទើបហ្វ្រាំងមួយទំហឹង
+  dir: LS
+  band: 3
+  spk: f
+  reply: Yes, we're fine | យើងអត់អីទេ
+  reply_by: them
+  scene: ឆ្កែមួយរត់កាត់មុខឡាន អ្នកជាន់ហ្វ្រាំងមួយទំហឹង។ ភ្ញៀវនៅក្រោយស្រែកភ្ញាក់ វ៉ាលីធ្លាក់។
+  also: [en-are-you-ok, en-are-you-hurt]
+  find: hurt, all right, accident, crash, របួស, គ្រោះថ្នាក់, បុក
+  since: 2026-12
+
+- id: en-car-not-my-fault
+  heading: ឡានខូច និងបុកគ្នា
+  en: It wasn't my fault
+  km: អត់មែនកំហុសខ្ញុំទេ
+  ctx: 🚗 ក្រោយបុកគ្នា
+  dir: LS
+  band: 3
+  art: crash-not-my-fault
+  spk: m
+  note: កុំភ្លេចសំឡេង t ខាងចុង {wasn't} និង {fault}
+  scene: ភ្ញៀវសួរថារឿងម៉េច។ អ្នកឈប់នៅភ្លើងក្រហម ម៉ូតូមួយមកបុកពីក្រោយ។
+  chunks: It wasn't | my fault
+  find: accident, crash, blame, police, បុក, គ្រោះថ្នាក់, អ្នកខុស
+  since: 2026-12
+
+- id: en-ride-crash-on-the-bridge
+  heading: ឡានខូច និងបុកគ្នា
+  topic: everyone
+  en: There was a crash on the bridge
+  km: មានគេបុកគ្នាលើស្ពាន
+  gloss: there was = មាន
+  ctx: 🚦 ស្ទះវែងអន្លាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{crash} គឺបុកខ្លាំង។ កុំព្យូទ័រគាំងភ្លាមៗ គេក៏ថា {It crashed} ដែរ"
+  scene: ភ្ញៀវសួរថាម៉េចឡានអត់ទៅមុខសោះ។ មិត្តអ្នកទើបតេប្រាប់ថាមានឡានពីរខូចមុខនៅលើស្ពាន។
+  also: [en-theres-been-an-accident]
+  find: accident, traffic jam, hit, គ្រោះថ្នាក់, ស្ទះផ្លូវ, ស្ពាន
+  since: 2026-12
+
+- id: en-car-whos-going-to-pay
+  heading: ឡានខូច និងបុកគ្នា
+  en: Who's going to pay for this?
+  km: អញ្ចឹងអ្នកណាសង?
+  gloss: going to = នឹង | pay = សង | first = សិន
+  ctx: 🚗 ភ្លើងឡានបែក
+  dir: L
+  band: 4
+  spk: m
+  reply: Let's take pictures first | តោះថតរូបទុកសិន
+  find: damage, accident, money, repair, ខូច, បុក, សងលុយ, ជួសជុល
+  since: 2026-12

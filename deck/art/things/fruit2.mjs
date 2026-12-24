@@ -1,0 +1,22 @@
+// Fruit, part 2. Each in a 60 x 60 box centred on 0,0. Rules: KIT.md section 6.
+const TAU = Math.PI * 2
+const n = (v) => String(Math.round(v * 2) / 2)
+const dots = (r, list, c = 'var(--ink)') => list.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="none"/>`).join('')
+// a closed outline of k round bumps along an ellipse, turned by rot degrees
+const bumpy = (cx, cy, rx, ry, k, rot = 0) => {
+  const a = (rot * Math.PI) / 180, p = Array.from({ length: k }, (_, i) => { const t = (i / k) * TAU, x = rx * Math.cos(t), y = ry * Math.sin(t); return [cx + x * Math.cos(a) - y * Math.sin(a), cy + x * Math.sin(a) + y * Math.cos(a)] })
+  return p.map(([x, y], i) => { const [u, v] = p[(i + 1) % k]; const q = n(Math.hypot(u - x, v - y) * .56); return (i ? '' : `M${n(x)} ${n(y)}`) + `A${q} ${q} 0 0 1 ${n(u)} ${n(v)}` }).join('') + 'Z'
+}
+// k curly hairs round a circle, from angle a to b (degrees)
+const hairs = (cx, cy, r, l, k, a, b) => Array.from({ length: k }, (_, i) => { const t = ((a + ((b - a) * i) / (k - 1)) * Math.PI) / 180, at = (q, w) => `${n(cx + q * Math.cos(t + w))} ${n(cy + q * Math.sin(t + w))}`; return `M${at(r, 0)}Q${at(r + l * .8, 0)} ${at(r + l, .22)}` }).join('')
+export default {
+  jackfruit: `<path fill="var(--paper)" d="M-24-28C-22-10-23 14-29 28M-10-28C-13-10-13 14-7 28"/><path d="M-11-20Q7-29 11-15"/><path fill="FILL" d="${bumpy(11, 7, 16, 21, 17, 0)}"/>` + '<path stroke="CONTRAST" sw="4.5" d="M11-5V-4M4 3V4M18 3V4M11 11V12M4 19V20M18 19V20"/>',
+  dragonfruit: '<path fill="FILL" d="M0-20C-3-24-5-27-11-28C-10-24-10-21-12-17C-16-19-20-19-25-17C-21-13-20-10-20-4C-23-4-26-2-28 3C-24 3-22 5-20 9C-22 10-24 12-25 17C-21 16-18 17-16 19C-12 24-6 27 0 27C6 27 12 24 16 19C18 17 21 16 25 17C24 12 22 10 20 9C22 5 24 3 28 3C26-2 23-4 20-4C20-10 21-13 25-17C20-19 16-19 12-17C10-21 10-24 11-28C5-27 3-24 0-20Z"/><ellipse fill="var(--paper)" cx="0" cy="4" rx="13" ry="15.5"/>' + dots(2.2, [[-5, -2], [3, -4], [7, 3], [0, 4], [-7, 6], [4, 11], [-3, 13]]),
+  lime: '<g transform="rotate(-28 -4 -6)"><path fill="FILL" d="M-29-6C-26-7-25-10-22-14C-13-27 5-27 14-14C17-10 18-7 23-6C18-5 17-2 14 2C5 15-13 15-22 2C-25-2-26-5-29-6Z"/></g><g transform="rotate(-14 9 14)"><path fill="var(--paper)" d="M-11 8H29C29 20 20 28 9 28S-11 20-11 8Z"/><path sw="4.5" d="M9 9V20M9 9L0 17M9 9L18 17"/></g>',
+  orange: '<circle fill="FILL" cx="-7" cy="0" r="21"/><path fill="var(--paper)" d="M-7-19C-6-29 7-31 16-26C12-17 2-14-7-19Z"/><circle fill="var(--paper)" cx="11" cy="11" r="17.5"/><circle fill="FILL" stroke="none" cx="11" cy="11" r="12.5"/><path stroke="CONTRAST" sw="4.5" d="M11-2V24M-.3 4.5L22.3 17.5M22.3 4.5L-.3 17.5"/>',
+  rambutan: `<path d="M0-14V-26M${hairs(0, 5, 16, 11, 11, -48, 228).slice(1)}"/><path fill="var(--paper)" d="M0-20C4-30 14-31 22-27C18-19 8-15 0-20Z"/><circle fill="FILL" cx="0" cy="5" r="17"/><path stroke="CONTRAST" sw="4.5" d="M-8-2Q-9 2-6 4M4-3Q3 1 6 3M-2 9Q-3 13 0 15M8 9Q7 12 9 14"/>`,
+  mangosteen: '<path d="M0-18V-27"/><circle fill="FILL" cx="0" cy="5" r="23"/><path fill="var(--ink)" d="M0-17C-6-22-15-24-22-18C-15-13-6-13 0-17C6-13 15-13 22-18C15-24 6-22 0-17Z"/><path fill="var(--paper)" d="M0-5C7-8 13-4 11 3C18 5 18 14 12 16C11 23 4 24 0 20.5C-4 24-11 23-12 16C-18 14-18 5-11 3C-13-4-7-8 0-5Z"/><path sw="4" d="M0 9V-4M0 9L11 4M0 9L7 18M0 9L-7 18M0 9L-11 4"/>',
+  grapes: '<path d="M0-14Q-1-23-7-27"/><path fill="var(--paper)" d="M0-17C2-28 13-30 22-25C20-16 10-12 0-17Z"/>' + [[-18, -5], [18, -5], [0, -5], [-9, 8], [9, 8], [0, 19.5]].map(([x, y]) => `<circle fill="FILL" cx="${x}" cy="${y}" r="9"/>`).join(''),
+  longan: '<path d="M-24-27C-8-25 8-21 20-9M-14-25L-18-8M0-22V-4"/>' + [[19, -4], [-19, -3], [0, -5], [-11, 14]].map(([x, y]) => `<circle fill="FILL" cx="${x}" cy="${y}" r="10"/>`).join('') + '<circle fill="var(--paper)" cx="12" cy="13" r="14"/><path fill="FILL" d="M-2 12C4 19 18 21 26 13C26 21 20 27 12 27S-2 20-2 12Z"/><path sw="4.5" d="M6 8Q8 5 11 5"/>',
+  guava: '<path d="M-7-19L-9-28"/><path fill="FILL" d="M-7-22C1-22 4-16 8-11C17 2 10 18-7 18S-31 2-22-11C-18-16-15-22-7-22Z"/><path fill="var(--paper)" d="M-6-20C-3-29 9-31 18-26C13-18 2-15-6-20Z"/><path fill="var(--paper)" d="M10-13C17-13 21-8 25-2C33 11 26 28 10 28S-13 11-5-2C-1-8 3-13 10-13Z"/><path fill="FILL" stroke="none" d="M10-5C15-5 17-1 19 3C25 13 20 21.5 10 21.5S-5 13 1 3C3-1 5-5 10-5Z"/><path stroke="CONTRAST" sw="4" d="M10 1V2M15 8L14.5 8.5M16 15L15 14.5M10 18V17M4 15L5 14.5M5 8L5.5 8.5"/>',
+}

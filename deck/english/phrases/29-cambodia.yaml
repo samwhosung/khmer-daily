@@ -1,0 +1,741 @@
+- id: en-kh-when-is-new-year
+  heading: បុណ្យទាន និងការ
+  en: When is Khmer New Year?
+  km: ចូលឆ្នាំខ្មែរពេលណា?
+  gloss: is = គឺ
+  ctx: 📅 គេរៀបគម្រោងដើរលេង
+  dir: L
+  band: 3
+  spk: m
+  note: គេអាចសួរពីបុណ្យផ្សេងដែរ៖ {When is Pchum Ben?}
+  reply: In the middle of April | ពាក់កណ្តាលខែមេសា
+  find: holiday, April, festival, ខែមេសា, បុណ្យចូលឆ្នាំ, សង្ក្រាន្ត
+  since: 2026-12
+
+- id: en-kh-happy-khmer-new-year
+  heading: បុណ្យទាន និងការ
+  en: Happy Khmer New Year!
+  km: រីករាយបុណ្យចូលឆ្នាំខ្មែរ!
+  gloss: Happy = រីករាយ
+  ctx: 🎉 ខែមេសា
+  dir: LS
+  band: 2
+  art: khmer-new-year
+  spk: f
+  note: ថ្ងៃ 1 មករា និយាយតែ {Happy New Year!}
+  reply: Thank you! Same to you! | អរគុណ! ជូនពរវិញដែរណា!
+  scene: អ្នកជិតខាងបរទេសដើរមកលេង។ ថ្ងៃនេះ 14 មេសា ផ្ទះអ្នករៀបផ្កា រៀបផ្លែឈើទទួលទេវតា។
+  find: April, greeting, wish, សួស្តីឆ្នាំថ្មី, ជូនពរ, ខែមេសា
+  since: 2026-12
+
+- id: en-kh-how-cross-street
+  heading: ជីវិតនៅទីនេះ
+  en: How do I cross the street?
+  km: ធ្វើម៉េចទើបឆ្លងថ្នល់បាន?
+  gloss: the street = ថ្នល់
+  ctx: 🛵 ម៉ូតូពេញផ្លូវ
+  dir: L
+  band: 2
+  spk: f
+  note: ចង់នាំគេឆ្លង និយាយ {Come with me}
+  reply: Walk slowly and don't stop | ដើរយឺតៗ កុំឈប់
+  find: traffic, road, motorbikes, ឆ្លងផ្លូវ, ចរាចរណ៍, ម៉ូតូ
+  since: 2026-12
+
+- id: en-kh-leave-shoes-here
+  heading: ទំនៀមទម្លាប់
+  en: You can leave your shoes here
+  km: ទុកស្បែកជើងនៅនេះបាន
+  ctx: 🚪 នៅមាត់ទ្វារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{You can} ស្តាប់ទៅគួរសមជាង {Leave your shoes here}"
+  scene: មិត្តបរទេសមកលេងផ្ទះ ដោះស្បែកជើងហើយ តែកាន់ជាប់ដៃ អត់ដឹងដាក់ណា។
+  chunks: You can | leave your shoes here
+  find: take off, door, put, ដោះស្បែកជើង, ដាក់ស្បែកជើង, ចូលផ្ទះ
+  since: 2026-12
+
+- id: en-kh-anything-i-shouldnt-do
+  heading: ទំនៀមទម្លាប់
+  en: Is there anything I shouldn't do here?
+  km: នៅនេះ មានអីខ្លះមិនគួរធ្វើ?
+  gloss: anything = អី | shouldn't = មិនគួរ
+  ctx: 🙏 គេទើបមកដល់
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រាប់ថែមបាន៖ {Don't point your feet at people} គឺកុំតម្រង់ជើងទៅរកគេ
+  reply: Don't touch people's heads | កុំប៉ះក្បាលគេ
+  find: rude, customs, rules, respect, ហាម, ប៉ះក្បាល, ទំនៀមទម្លាប់
+  since: 2026-12
+
+- id: en-kh-four-thousand-riel
+  heading: ជីវិតនៅទីនេះ
+  en: Four thousand riel is about a dollar
+  km: បួនពាន់រៀលប្រហែលមួយដុល្លារ
+  ctx: 💵 គេរាប់លុយអាប់
+  dir: S
+  band: 2
+  spk: m
+  note: "{riel} អត់ថែម s ទេ តែលើសពីមួយដុល្លារ ត្រូវនិយាយ {dollars}"
+  scene: មិត្តបរទេសកាន់លុយខ្មែរមួយដុំ អត់ដឹងថាស្មើប៉ុន្មានទេ។ គេទើបមកដល់ស្រុកខ្មែរ។
+  chunks: Four thousand riel | is about | a dollar
+  find: exchange rate, money, 4000, ប្តូរលុយ, អត្រាប្តូរប្រាក់, លុយខ្មែរ
+  since: 2026-12
+
+- id: en-kh-why-know-my-age
+  heading: ទំនៀមទម្លាប់
+  en: Why do you want to know my age?
+  km: ម៉េចក៏ចង់ដឹងអាយុខ្ញុំ?
+  gloss: So = ដើម្បីឲ្យ | what to = ពាក្យអីត្រូវ
+  ctx: 🤔 អ្នកទើបសួរអាយុគេ
+  dir: L
+  band: 2
+  spk: f
+  note: នៅស្រុកគេ អត់សូវសួរអាយុមនុស្សទើបស្គាល់ទេ។ ពន្យល់បែបនេះ គេយល់ភ្លាម
+  reply: So I know what to call you | ដើម្បីឲ្យដឹងថាត្រូវហៅអ្នកម៉េច
+  find: how old, private, rude, អាយុប៉ុន្មាន, សួរអាយុ, ហៅបង
+  since: 2026-12
+
+- id: en-kh-holidays-coming-up
+  heading: បុណ្យទាន និងការ
+  en: What holidays are coming up?
+  km: ខាងមុខនេះ មានបុណ្យអីខ្លះ?
+  gloss: are = មាន
+  ctx: 📅 គេមើលប្រតិទិន
+  dir: L
+  band: 3
+  spk: m
+  note: "{coming up} គឺជិតមកដល់ មិនមែន «ឡើងមក» ទេ"
+  reply: Pchum Ben, next month | បុណ្យភ្ជុំ ខែក្រោយ
+  find: festival, day off, Pchum Ben, calendar, ថ្ងៃឈប់សម្រាក, បុណ្យភ្ជុំ, ប្រតិទិន
+  since: 2026-12
+
+- id: en-kh-public-holiday
+  heading: បុណ្យទាន និងការ
+  en: It's a holiday today
+  km: ថ្ងៃនេះគេឈប់បុណ្យ
+  ctx: 🏦 នៅមុខធនាគារ
+  dir: LS
+  band: 2
+  art: day-off-holiday
+  spk: f
+  note: "និយាយ {It's a public holiday} ក៏បាន គឺគេឈប់ទាំងប្រទេស។ បើអ្នកឈប់តែម្នាក់ឯង និយាយ {I'm off today}"
+  scene: មិត្តបរទេសឈរមុខធនាគារ ឆ្ងល់ថាម៉េចបិទ។ សាលារៀន និងការិយាល័យរដ្ឋក៏បិទដែរ។
+  find: bank closed, day off, festival, ថ្ងៃបុណ្យ, ធនាគារបិទ, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-kh-you-didnt-know
+  heading: ទំនៀមទម្លាប់
+  en: Don't worry, you didn't know
+  km: កុំបារម្ភអី មកពីអត់ដឹងតើ
+  gloss: didn't = អត់
+  ctx: 😳 គេអៀនមុខឡើងក្រហម
+  dir: LS
+  band: 2
+  spk: m
+  note: "{didn't} និយាយឲ្យឮសំឡេង t ខាងចុង កុំឲ្យគេច្រឡំជា {did}"
+  scene: មិត្តបរទេសសុំទោសអត់ឈប់ ព្រោះស្ទាបក្បាលក្មេងម្នាក់។ គេទើបដឹងថាខ្មែរប្រកាន់។
+  also: [en-dont-worry]
+  find: it's OK, mistake, forgive, អត់ដឹង, កុំបារម្ភ, អត់ប្រកាន់
+  since: 2026-12
+
+- id: en-kh-little-rude-here
+  heading: ទំនៀមទម្លាប់
+  en: That's a little rude here
+  km: នៅនេះ ធ្វើអញ្ចឹងអត់សូវសមទេ
+  ctx: 🤫 ខ្សឹបប្រាប់មិត្តបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: "{a little} និង {here} ធ្វើឲ្យស្តាប់ទៅទន់ភ្លន់។ {That's rude!} ស្តាប់ទៅដូចស្តីឲ្យគេ"
+  scene: មិត្តបរទេសយកជើងចង្អុលរបស់ឲ្យយាយអ្នកមើល។ អ្នកចង់ពន្យល់គេថ្នមៗ។
+  chunks: That's | a little rude here
+  find: impolite, not polite, manners, feet, អត់គួរសម, ឈ្លើយ, ទំនៀមទម្លាប់
+  since: 2026-12
+
+- id: en-kh-its-a-tradition
+  heading: ទំនៀមទម្លាប់
+  en: It's a Khmer tradition
+  km: នេះជាប្រពៃណីខ្មែរយើង
+  ctx: 🙏 គេឃើញអ្វីប្លែក
+  dir: S
+  band: 2
+  spk: m
+  note: "{tradition} សង្កត់សំឡេងនៅកណ្តាលពាក្យ"
+  scene: មិត្តបរទេសសួរថាម៉េចនិមន្តលោកសង្ឃមកឡើងផ្ទះថ្មី។ គ្រួសារខ្មែរធ្វើអញ្ចឹងតាំងពីដើម។
+  find: custom, culture, monks, ទំនៀមទម្លាប់, វប្បធម៌, បុណ្យ
+  since: 2026-12
+
+- id: en-kh-are-you-buddhist
+  heading: ទំនៀមទម្លាប់
+  en: Are you Buddhist?
+  km: កាន់សាសនាព្រះពុទ្ធមែនទេ?
+  gloss: Buddhist = កាន់សាសនាព្រះពុទ្ធ | like = ដូច
+  ctx: 🙏 ជជែកពីសាសនា
+  dir: L
+  band: 3
+  art: religion-q
+  spk: m
+  note: កាន់សាសនាផ្សេង ឆ្លើយ {No, I'm Muslim} ឬ {No, I'm Christian}
+  reply: Yes, like most people here | បាទ/ចាស ដូចអ្នកនៅនេះភាគច្រើនដែរ
+  find: religion, pagoda, Muslim, Christian, ពុទ្ធសាសនា, ឥស្លាម, គ្រិស្ត, វត្ត
+  since: 2026-12
+
+- id: en-kh-angkor-on-our-flag
+  heading: ប្រទេសយើង
+  en: That's Angkor Wat on our flag
+  km: រូបលើទង់ជាតិយើងហ្នឹង គឺអង្គរវត្ត
+  ctx: 🇰🇭 គេសួរពីរូបមួយ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់ថែមបាន៖ {It's on our money, too}
+  scene: មិត្តបរទេសមើលទង់ជាតិខ្មែរ ហើយឆ្ងល់ថាប្រាសាទពណ៌សនោះជាអី។
+  chunks: That's Angkor Wat | on our flag
+  find: country, temple, blue and red, ប្រាសាទ, កម្ពុជា, រូប
+  since: 2026-12
+
+- id: en-kh-very-proud-of-it
+  heading: ប្រទេសយើង
+  en: We're very proud of it
+  km: ខ្មែរយើងមានមោទនភាពនឹងរឿងហ្នឹងណាស់
+  gloss: it = រឿងហ្នឹង
+  ctx: 🇰🇭 គេសរសើររបស់ខ្មែរ
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយពីមនុស្ស ប្តូរ {it} ចេញ៖ {We're very proud of her}
+  scene: មិត្តបរទេសសរសើរថារបាំអប្សរាស្អាតណាស់។ អ្នកក៏អរដែរ ព្រោះជារបស់ខ្មែរ។
+  find: Khmer, culture, pride, អប្សរា, មោទនៈ, វប្បធម៌
+  since: 2026-12
+
+- id: en-kh-how-many-times-angkor
+  heading: ប្រទេសយើង
+  en: How many times have you been to Angkor Wat?
+  km: ទៅអង្គរវត្តប៉ុន្មានដងហើយ?
+  gloss: only = តែ
+  ctx: 🛕 ជជែកពីសៀមរាប
+  dir: L
+  band: 3
+  spk: f
+  note: អត់ធ្លាប់ទៅ ឆ្លើយ {Never, but I want to}។ បើគេសួរថ្លៃសំបុត្រ៖ {It's free for Cambodians}
+  reply: I've only been there once | ធ្លាប់ទៅតែម្តងទេ
+  find: Siem Reap, temple, visit, free, ប្រាសាទ, សៀមរាប, ធ្លាប់ទៅ
+  since: 2026-12
+
+- id: en-kh-safe-to-travel-alone
+  heading: ជីវិតនៅទីនេះ
+  en: Is it safe to travel alone here?
+  km: ដើរលេងម្នាក់ឯងនៅនេះ មានសុវត្ថិភាពទេ?
+  gloss: to travel = ដើរលេង
+  ctx: 🎒 មុនគេចេញដំណើរ
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, just watch your bag | បាទ/ចាស គ្រាន់តែប្រយ័ត្នកាបូប
+  find: danger, woman, solo, careful, គ្រោះថ្នាក់, ស្រីម្នាក់ឯង, ឆក់កាបូប
+  since: 2026-12
+
+- id: en-kh-whats-pchum-ben
+  heading: បុណ្យទាន និងការ
+  en: What's Pchum Ben?
+  km: បុណ្យភ្ជុំហ្នឹង បុណ្យអីដែរ?
+  gloss: for = ជូន
+  ctx: 🙏 គេឃើញក្នុងប្រតិទិន
+  dir: L
+  band: 3
+  spk: f
+  note: ចង់ពន្យល់ថែម៖ {We bring food to the monks}
+  reply: It's for our ancestors | បុណ្យធ្វើជូនដូនតា
+  find: festival, ancestors, pagoda, monks, ភ្ជុំបិណ្ឌ, កាន់បិណ្ឌ, បាយបិណ្ឌ, វត្ត
+  since: 2026-12
+
+- id: en-kh-how-celebrate-new-year
+  heading: បុណ្យទាន និងការ
+  en: How do people celebrate New Year here?
+  km: នៅនេះ គេលេងចូលឆ្នាំម៉េចដែរ?
+  gloss: do = តើ | people = គេ | home = ស្រុក | to = ឯ
+  ctx: 🎉 ជជែកពីខែមេសា
+  dir: L
+  band: 3
+  spk: m
+  reply: We go home to our families | យើងទៅស្រុក ជួបជុំគ្រួសារ
+  find: festival, party, April, សង្ក្រាន្ត, លេងទឹក, ទៅស្រុក
+  since: 2026-12
+
+- id: en-kh-guests-eat-first
+  heading: ទំនៀមទម្លាប់
+  en: Guests eat first
+  km: ភ្ញៀវញ៉ាំមុនគេ
+  gloss: first = មុនគេ
+  ctx: 🍚 ញ៉ាំបាយផ្ទះអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: គេនៅតែអត់ហ៊ាន ប្រាប់ថា {Please, go ahead!}
+  scene: មិត្តបរទេសអត់ហ៊ានកាន់ស្លាបព្រា។ ម្ហូបពេញកន្ទេល យាយអ្នកចាំគេ។
+  find: visitor, meal, start, អញ្ជើញញ៉ាំ, ទទួលភ្ញៀវ, គួរសម
+  since: 2026-12
+
+- id: en-kh-how-much-give-wedding
+  heading: បុណ្យទាន និងការ
+  en: How much should I give at the wedding?
+  km: ទៅញ៉ាំការ គួរចងដៃប៉ុន្មាន?
+  gloss: give = ចងដៃ | is fine = ក៏បានដែរ
+  ctx: 💌 គេកាន់សំបុត្រការ
+  dir: L
+  band: 3
+  spk: f
+  note: នៅស្រុកគេ ច្រើនតែជូនជារបស់។ ប្រាប់គេថែម៖ {Put it in the envelope}
+  reply: Twenty or thirty dollars is fine | ម្ភៃ ឬសាមសិបដុល្លារក៏បាន
+  find: money, envelope, gift, invitation, ចងដៃការ, សំបុត្រការ, ស្រោមសំបុត្រ
+  since: 2026-12
+
+- id: en-kh-weddings-two-days
+  heading: បុណ្យទាន និងការ
+  en: Do weddings really last two days?
+  km: ការខ្មែរធ្វើដល់ពីរថ្ងៃមែនអី?
+  gloss: Do = តើ | do = មាន | really = មែនទែន | last = យូរដល់ | are = គឺ | just = តែ
+  ctx: 💒 ជជែកពីពិធីការ
+  dir: L
+  band: 3
+  spk: m
+  note: "{last} ត្រង់នេះប្រាប់ថាយូរប៉ុណ្ណា មិនមែន «ចុងក្រោយ» ទេ"
+  reply: Some do. Some are just one day | ខ្លះពីរថ្ងៃ ខ្លះតែមួយថ្ងៃទេ
+  find: marriage, ceremony, long, មង្គលការ, រៀបការ, ហែជំនូន
+  since: 2026-12
+
+- id: en-kh-come-dance-with-us
+  heading: បុណ្យទាន និងការ
+  en: Come dance with us!
+  km: មករាំជាមួយពួកយើងមក!
+  ctx: 🎶 យប់ការ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេថាអត់ចេះ ប្រាប់គេ៖ {Just follow me}
+  scene: ភ្លេងលាន់ខ្លាំង គ្រប់គ្នាដើរជុំវិញតុផ្កា។ មិត្តបរទេសអង្គុយញញឹមម្នាក់ឯងនៅតុ។
+  find: party, wedding, music, រាំវង់, មង្គលការ, ជប់លៀង
+  since: 2026-12
+
+- id: en-kh-water-festival
+  heading: បុណ្យទាន និងការ
+  en: Are you going to the Water Festival?
+  km: ទៅលេងបុណ្យអុំទូកទេ?
+  gloss: are you going to = ទៅ | the Water Festival = បុណ្យអុំទូក | the boat races = អុំទូក
+  ctx: 🚣 ខែវិច្ឆិកា
+  dir: LS
+  band: 3
+  art: watch-boat-races-q
+  spk: f
+  reply: Yes, I love the boat races | ទៅ ខ្ញុំចូលចិត្តមើលអុំទូកណាស់
+  scene: អាទិត្យក្រោយ គេប្រណាំងទូកមុខវាំងបីថ្ងៃ។ អ្នកចង់ដឹងថាមិត្តបរទេសទៅមើលអត់។
+  find: boat race, holiday, November, Bon Om Touk, អុំទូក, បុណ្យ, មាត់ទន្លេ
+  since: 2026-12
+
+- id: en-kh-use-both-hands
+  heading: ទំនៀមទម្លាប់
+  en: Use both hands
+  km: ប្រើដៃទាំងពីរណា
+  ctx: 🎁 មុនហុចរបស់ឲ្យចាស់ៗ
+  dir: S
+  band: 3
+  spk: m
+  note: "{both} ចុងពាក្យដាក់អណ្តាតចន្លោះធ្មេញ បើអត់ទេ គេឮជា {boat}"
+  scene: មិត្តបរទេសប្រុងហុចកាដូឲ្យយាយអ្នក តែហុចដៃម្ខាង។ អ្នកខ្សឹបប្រាប់គេ។
+  find: give, polite, respect, two hands, ហុច, គោរព, គួរសម
+  since: 2026-12
+
+- id: en-kh-put-hands-together
+  heading: ទំនៀមទម្លាប់
+  en: Put your hands together like this
+  km: លើកដៃសំពះអញ្ចេះ
+  gloss: together = ផ្គុំគ្នា
+  ctx: 👵 ជួបយាយអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់ថែមបាន៖ {Higher for older people} គឺចាស់ជាង លើកដៃខ្ពស់ជាង
+  scene: មិត្តបរទេសលូកដៃចង់ចាប់ដៃយាយអ្នក។ អ្នកធ្វើឲ្យគេមើល ថាខ្មែរគោរពចាស់ៗម៉េច។
+  chunks: Put your hands together | like this
+  find: sampeah, greet, respect, bow, ជម្រាបសួរ, គោរព, សំពះ
+  since: 2026-12
+
+- id: en-kh-fold-your-legs
+  heading: ទំនៀមទម្លាប់
+  en: Fold your legs like this
+  km: អង្គុយបត់ជើងអញ្ចេះ
+  ctx: 🛕 អង្គុយលើកន្ទេល
+  dir: S
+  band: 3
+  spk: m
+  note: "{legs} គឺជើងទាំងមូល។ {feet} គឺត្រឹមប្រអប់ជើង"
+  scene: នៅវត្ត មិត្តបរទេសអង្គុយសណ្តូកជើងតម្រង់ទៅព្រះ។ អ្នកអង្គុយក្បែរ ហើយធ្វើឲ្យគេមើល។
+  chunks: Fold your legs | like this
+  find: sit, feet, pagoda, floor, អង្គុយ, អង្គុយបត់ជើង, វត្ត
+  since: 2026-12
+
+- id: en-kh-learn-about-khmer-culture
+  heading: ទំនៀមទម្លាប់
+  en: I want to learn about Khmer culture
+  km: ខ្ញុំចង់រៀនពីវប្បធម៌ខ្មែរ
+  gloss: learn about = រៀនពី | come = ទៅ | to a wedding = ស៊ីការ
+  ctx: 💬 គេចាប់អារម្មណ៍ស្រុកយើង
+  dir: L
+  band: 3
+  spk: m
+  reply: Come to a wedding with me! | តោះ ទៅស៊ីការជាមួយខ្ញុំ!
+  find: tradition, custom, dance, wedding, វប្បធម៌, ប្រពៃណី, របាំ
+  since: 2026-12
+
+- id: en-kh-for-good-luck
+  heading: ជំនឿ និងសំណាង
+  en: It's for good luck
+  km: ពាក់ឲ្យបានសំណាងល្អ
+  gloss: for = ឲ្យបាន
+  ctx: 🧵 គេមើលកដៃអ្នក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{for} ប្រាប់ថាពាក់ធ្វើអី។ ផ្ទុយមកវិញគឺ {bad luck}"
+  scene: មិត្តបរទេសឃើញអំបោះក្រហមនៅកដៃអ្នក ដែលលោកតានៅវត្តចងឲ្យ។ គេឆ្ងល់ថាពាក់ធ្វើអី។
+  find: red string, bracelet, blessing, អំបោះ, ចងដៃ, ស្រោចទឹក
+  since: 2026-12
+
+- id: en-whats-little-house-for
+  heading: ជំនឿ និងសំណាង
+  en: What's that little house for?
+  km: ផ្ទះតូចហ្នឹងសម្រាប់ធ្វើអី?
+  ctx: 🏠 នៅមុខផ្ទះ
+  dir: L
+  band: 3
+  spk: m
+  note: គេសួរពីរានទេវតា។ តែក្នុងម៉ឺនុយបារ {spirits} គឺស្រាខ្លាំងៗ
+  reply: It's for the spirits | សម្រាប់ម្ចាស់ទឹកម្ចាស់ដី
+  gloss: the spirits = ម្ចាស់ទឹកម្ចាស់ដី
+  find: spirit house, shrine, offering, រានទេវតា, អ្នកតា, សែន, អុជធូប
+  since: 2026-12
+
+- id: en-string-on-your-wrist
+  heading: ជំនឿ និងសំណាង
+  en: What's that string on your wrist?
+  km: ខ្សែនៅកដៃហ្នឹងខ្សែអី?
+  ctx: 🪷 ទើបមកពីវត្តវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: ចង់ពន្យល់ថែម៖ {It's for good luck}
+  reply: A monk gave it to me | លោកសង្ឃឲ្យខ្ញុំ
+  gloss: on = នៅ | to me = មកខ្ញុំ
+  find: bracelet, red string, blessing, pagoda, luck, ចំណងដៃ, អំបោះក្រហម, វត្ត, សំណាង
+  since: 2026-12
+
+- id: en-believe-in-ghosts
+  heading: ជំនឿ និងសំណាង
+  en: Do you believe in ghosts?
+  km: ជឿរឿងខ្មោចទេ?
+  ctx: 🌙 យប់ដាច់ភ្លើង
+  dir: LS
+  band: 3
+  art: scared-of-ghosts-q
+  spk: m
+  note: ជឿថាមានអ្វីមួយពិត គេថា {believe in}។ {I believe you} គឺខ្ញុំជឿសម្តីអ្នក
+  reply: Not really, but my mom does | អត់សូវជឿទេ តែម៉ាក់ខ្ញុំជឿ
+  gloss: does = ជឿ
+  find: spirit, scary, scared, haunted, ព្រាយ, ខ្លាច, អារក្ស
+  since: 2026-12
+
+- id: en-dont-do-that-bad-luck
+  heading: ជំនឿ និងសំណាង
+  en: Don't do that, it's bad luck
+  km: កុំធ្វើអញ្ចឹង ប្រយ័ត្នស៊យ
+  ctx: 🌙 មិត្តហួចលេងក្នុងផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  note: ហេងវិញគេថា {good luck}។ ចុង {luck} មានសំឡេង k ឲ្យឮ
+  scene: យប់ហើយ មិត្តជនបរទេសហួចលេងក្នុងផ្ទះអ្នក។ ចាស់ៗខ្មែរហាមណាស់ ខ្លាចមានរឿងអាក្រក់។
+  gloss: that = អញ្ចឹង
+  find: unlucky, superstition, good luck, អត់សំណាង, អពមង្គល, ចង្រៃ, ហេង
+  since: 2026-12
+
+- id: en-used-to-be-a-monk
+  heading: ជំនឿ និងសំណាង
+  en: He used to be a monk
+  km: ពីមុនគាត់ធ្លាប់បួស
+  ctx: 📷 មើលរូបចាស់ៗ
+  dir: S
+  band: 3
+  spk: m
+  note: "{used to} គឺពីមុន ឥឡូវអត់ទៀតទេ អានជាប់គ្នាដូចជា យូស-ធូ។ ប្រុសៗនិយាយពីខ្លួនឯង៖ {I used to be a monk}"
+  scene: មិត្តបរទេសឆ្ងល់ពីរូបចាស់របស់បងប្រុសអ្នក។ ក្នុងរូប គាត់កោរសក់ គ្រងស្បង់ចីវរ។
+  gloss: be a = ធ្វើជា
+  find: pagoda, ordained, temple, លោកសង្ឃ, វត្ត, បួសរៀន, នេន
+  since: 2026-12
+
+- id: en-kh-two-kinds-of-money
+  heading: ជីវិតនៅទីនេះ
+  en: Why do you use two kinds of money?
+  km: ម៉េចបានប្រើលុយពីរយ៉ាង?
+  gloss: easier = ស្រួលជាង | small things = របស់តិចតួច
+  ctx: 💵 គេទើបទទួលលុយអាប់
+  dir: L
+  band: 3
+  spk: f
+  reply: Riel is easier for small things | ទិញរបស់តិចតួច ប្រើរៀលស្រួលជាង
+  find: dollar, riel, change, currency, លុយដុល្លារ, លុយខ្មែរ, លុយអាប់
+  since: 2026-12
+
+- id: en-kh-life-in-your-village
+  heading: ជីវិតនៅទីនេះ
+  en: What's life like in your village?
+  km: រស់នៅស្រុកម៉េចដែរ?
+  gloss: What's = តើ | like = ម៉េចដែរ | knows = ស្គាល់
+  ctx: 🏡 ជជែកពីស្រុកកំណើត
+  dir: L
+  band: 3
+  spk: m
+  note: "{What's your boss like?} គឺសួរថាចៅហ្វាយម៉េចដែរ មិនមែនសួរថាគាត់ចូលចិត្តអីទេ"
+  reply: It's quiet. Everybody knows everybody | ស្ងាត់ ហើយស្គាល់គ្នាទាំងអស់
+  find: countryside, hometown, province, farm, ភូមិ, ជនបទ, ស្រែ, ស្រុកកំណើត
+  since: 2026-12
+
+- id: en-kh-school-half-a-day
+  heading: ជីវិតនៅទីនេះ
+  en: School is only half a day
+  km: ក្មេងៗរៀនតែកន្លះថ្ងៃទេ
+  gloss: School = រៀន | only = តែ
+  ctx: 🎒 ក្មេងៗចេញពីសាលា
+  dir: S
+  band: 3
+  spk: f
+  note: "{half} អត់អានសំឡេង l ទេ"
+  scene: មិត្តបរទេសឆ្ងល់ថាម៉េចក្មេងៗអត់នៅក្នុងថ្នាក់។ ម៉ោង 11 ព្រឹក គេស្លៀកឯកសណ្ឋានពេញផ្លូវ។
+  find: kids, morning, afternoon, students, សាលារដ្ឋ, រៀនព្រឹក, រៀនល្ងាច, សិស្ស
+  since: 2026-12
+
+- id: en-kh-see-besides-angkor
+  heading: ប្រទេសយើង
+  en: What should I see besides Angkor Wat?
+  km: ក្រៅពីអង្គរវត្ត គួរទៅមើលអីទៀត?
+  gloss: in = នៅ
+  ctx: 🗺️ គេសុំយោបល់ដើរលេង
+  dir: L
+  band: 3
+  spk: m
+  note: ដាក់កន្លែងដែលអ្នកចូលចិត្តក៏បាន៖ {The beach in Kep}
+  reply: The river dolphins in Kratie | ផ្សោតទន្លេនៅក្រចេះ
+  find: travel, recommend, dolphins, beach, Kep, កន្លែងទេសចរណ៍, កែប, ក្រចេះ
+  since: 2026-12
+
+- id: en-kh-love-most-about
+  heading: ប្រទេសយើង
+  en: What do you love most about Cambodia?
+  km: នៅស្រុកខ្មែរ ចូលចិត្តអីជាងគេ?
+  gloss: love = ចូលចិត្តខ្លាំង | about = អំពី | Cambodia = ស្រុកខ្មែរ | people = មនុស្ស
+  ctx: 🇰🇭 ជជែកគ្នាយូរបន្តិច
+  dir: L
+  band: 3
+  art: why-like-cambodia-q
+  spk: f
+  note: ប្តូរបាន៖ {The food}, {My hometown}
+  reply: The people. We help each other | មនុស្សនៅនេះ។ យើងចេះជួយគ្នា
+  find: favorite, best thing, country, កម្ពុជា, ស្រឡាញ់, មោទនភាព
+  since: 2026-12
+
+- id: en-kh-not-everyone-like-that
+  heading: ជីវិតនៅទីនេះ
+  en: Not everyone here is like that
+  km: អ្នកនៅនេះ អត់មែនសុទ្ធតែអញ្ចឹងទេ
+  gloss: Not = អត់មែន | everyone = គ្រប់គ្នា | like that = អញ្ចឹង
+  ctx: 💬 គេរអ៊ូពីមនុស្សនៅនេះ
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយស្រាលៗ វាជាការតបដ៏គួរសម ពេលគេនិយាយអាក្រក់ពីមនុស្សទាំងអស់គ្នា
+  scene: ជនបរទេសម្នាក់ត្រូវគេបោកលុយ ថាមនុស្សនៅទីនេះបោកទាំងអស់។ អ្នកអត់យល់ស្របទេ។
+  chunks: Not everyone here | is like that
+  find: some people, scam, bad people, honest, មនុស្សល្អ, បោកប្រាស់, មិនមែនទាំងអស់
+  since: 2026-12
+
+- id: en-kh-live-on-the-lake
+  heading: ជីវិតនៅទីនេះ
+  en: Do people really live on the lake?
+  km: មានគេរស់នៅលើបឹងមែនទេ?
+  gloss: really = មែន | people = គេ | do = តើ
+  ctx: 🛶 និយាយពីទន្លេសាប
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, in floating houses | មែន គេនៅផ្ទះបណ្តែតទឹក
+  find: Tonle Sap, floating village, fish, water, បឹង, ទន្លេសាប, ផ្ទះបណ្តែត
+  since: 2026-12
+
+- id: en-kh-better-for-the-environment
+  heading: ជីវិតនៅទីនេះ
+  en: It's better for the environment
+  km: បែបនេះល្អសម្រាប់បរិស្ថានជាង
+  gloss: better = ល្អជាង | for = សម្រាប់
+  ctx: 🛍️ ម៉េចគេអត់យកថង់
+  dir: L
+  band: 3
+  spk: f
+  note: ជនបរទេសខ្លះយកកែវ ឬកាបូបខ្លួនឯងមក។ គេមិនមែនប្រកាន់អ្នកទេ
+  find: plastic, bag, straw, trash, nature, បរិស្ថាន, ថង់ប្លាស្ទិក, សំរាម
+  since: 2026-12
+
+- id: en-kh-ask-about-khmer-rouge
+  heading: ប្រទេសយើង
+  en: Can I ask about the Khmer Rouge?
+  km: សុំសួរបន្តិចពីសម័យប៉ុលពតបានទេ?
+  gloss: Yes = បាន
+  ctx: 🕯️ គេទើបមកពីសារមន្ទីរ
+  dir: L
+  band: 3
+  spk: f
+  note: "{Khmer Rouge} គឺខ្មែរក្រហម។ អ្នកអត់ចាំបាច់ឆ្លើយទេ៖ {I'd rather not talk about it}"
+  reply: Yes. What do you want to know? | បាន។ ចង់ដឹងអីដែរ?
+  find: war, Pol Pot, history, genocide, ខ្មែរក្រហម, សង្គ្រាម, ប្រវត្តិសាស្ត្រ, ទួលស្លែង
+  since: 2026-12
+
+- id: en-kh-grandparents-lived-through
+  heading: ប្រទេសយើង
+  en: My grandparents lived through it
+  km: តាយាយខ្ញុំធ្លាប់ឆ្លងកាត់សម័យហ្នឹង
+  gloss: it = សម័យហ្នឹង
+  ctx: 🕯️ គេសួរពីគ្រួសារអ្នក
+  dir: S
+  band: 3
+  spk: m
+  note: "{lived through} គឺឆ្លងកាត់រឿងពិបាក ហើយនៅរស់។ ប្តូរបាន៖ {My parents}, {My mother}"
+  scene: មិត្តបរទេសទើបមកពីទួលស្លែង។ គេសួរថ្នមៗ ថាពេលនោះគ្រួសារអ្នកម៉េចដែរ។
+  chunks: My grandparents | lived through it
+  find: war, Khmer Rouge, survive, family, ជីតាជីដូន, សង្គ្រាម, រស់រានមានជីវិត, ប៉ុលពត
+  since: 2026-12
+
+- id: en-kh-history-of-this-place
+  heading: ប្រទេសយើង
+  en: Do you know the history of this place?
+  km: ដឹងប្រវត្តិកន្លែងនេះទេ?
+  gloss: told = ប្រាប់ | about = ពី | it = រឿងហ្នឹង | know = ដឹង | the history of = ប្រវត្តិ | a little = ខ្លះ
+  ctx: 🏛️ នៅមុខអគារចាស់
+  dir: L
+  band: 3
+  spk: f
+  reply: A little. My grandpa told me about it | ដឹងខ្លះ តាខ្ញុំធ្លាប់ប្រាប់
+  find: story, old, past, building, ប្រវត្តិសាស្ត្រ, រឿងដើម, បុរាណ
+  since: 2026-12
+
+- id: en-kh-is-that-the-king
+  heading: ប្រទេសយើង
+  en: Is that the king?
+  km: នោះព្រះមហាក្សត្រមែនទេ?
+  gloss: the king = ព្រះមហាក្សត្រ | the Queen Mother = សម្តេចម៉ែ
+  ctx: 🖼️ មើលរូបលើជញ្ជាំង
+  dir: L
+  band: 3
+  spk: f
+  note: "{queen} ម្ចាស់ក្សត្រី {the Queen Mother} ម្តាយរបស់ព្រះមហាក្សត្រ"
+  reply: Yes, with the Queen Mother | បាទ/ចាស ជាមួយសម្តេចម៉ែ
+  find: royal, palace, picture, queen, ស្តេច, វាំង, រូប
+  since: 2026-12
+
+- id: en-kh-which-island
+  heading: ប្រទេសយើង
+  en: Which island should we go to?
+  km: គួរទៅកោះណា?
+  gloss: which = ណា | clear = ថ្លា
+  ctx: 🏝️ គេរៀបចំទៅលេងសមុទ្រ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្តូរតាមចិត្តអ្នក៖ {Koh Rong Sanloem}, {Rabbit Island}
+  reply: Koh Rong. The water is so clear | កោះរ៉ុង ទឹកថ្លាណាស់
+  find: sea, beach, Koh Rong, Sihanoukville, កោះ, សមុទ្រ, កោះរ៉ុង
+  since: 2026-12
+
+- id: en-kh-biggest-temple-in-the-world
+  heading: ប្រទេសយើង
+  en: It's the biggest temple in the world
+  km: ប្រាសាទនេះធំជាងគេក្នុងពិភពលោក
+  gloss: it's = នេះជា
+  ctx: 🛕 និយាយពីអង្គរវត្ត
+  dir: S
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសសួរថាម៉េចអង្គរវត្តល្បីម្ល៉េះ។ គ្មានប្រទេសណាមានធំប៉ុណ្ណឹងទេ។
+  find: Angkor Wat, famous, proud, ពិភពលោក, អង្គរវត្ត, ល្បី
+  since: 2026-12
+
+- id: en-kh-burning-paper-money
+  heading: ជំនឿ និងសំណាង
+  en: Why are they burning paper money?
+  km: ម៉េចក៏គេដុតក្រដាសមាសក្រដាសប្រាក់អញ្ចឹង?
+  gloss: why = ម៉េចក៏ | are they = គេ | burning = ដុត | it's = គឺ | their = របស់គេ
+  ctx: 🧧 បុណ្យចូលឆ្នាំចិន
+  dir: L
+  band: 3
+  spk: f
+  note: "ប្រាប់គេថែមបាន៖ {It's not real money} មិនមែនលុយពិតទេ"
+  reply: It's for their ancestors | គេផ្ញើឲ្យដូនតា
+  find: "Chinese New Year, offering, fire, ancestors, សែន, លុយសែន, ចិន, ឆេងម៉េង, ដូនតា"
+  since: 2026-12
+
+- id: en-kh-give-food-to-monks
+  heading: ជំនឿ និងសំណាង
+  en: Why do people give food to the monks?
+  km: ម៉េចក៏គេដាក់បាត្រលោកសង្ឃ?
+  gloss: why = ម៉េចក៏ | do people = គេ | give food to = ដាក់បាត្រ | do good = ធ្វើបុណ្យ | get = បាន | a blessing = ពរ
+  ctx: 🌅 ពេលព្រឹកនៅមុខហាង
+  dir: L
+  band: 3
+  spk: m
+  note: "លោកឆាន់តែមុនថ្ងៃត្រង់។ ប្រាប់គេបាន៖ {Monks don't eat after noon}"
+  reply: To do good and get a blessing | ដើម្បីធ្វើបុណ្យ ហើយបានពរពីលោក
+  find: "alms, morning, shop, pagoda, Buddhist, ប្រគេន, ចង្ហាន់, បិណ្ឌបាត, ធ្វើបុណ្យ, វត្ត"
+  since: 2026-12
+
+- id: en-kh-food-for-the-spirits
+  heading: ជំនឿ និងសំណាង
+  en: We leave food for the spirits
+  km: យើងដាក់ម្ហូបសែនម្ចាស់ទឹកម្ចាស់ដី
+  gloss: leave = ដាក់ | the spirits = ម្ចាស់ទឹកម្ចាស់ដី
+  ctx: 🏠 នៅមុខរានទេវតា
+  dir: S
+  band: 3
+  spk: f
+  note: "{leave} ត្រង់នេះគឺដាក់ទុក មិនមែនចាកចេញទេ"
+  scene: មិត្តបរទេសឆ្ងល់ថាបាយ ចេក ក្នុងផ្ទះតូចមុខហាង ទុកឲ្យអ្នកណាញ៉ាំ។
+  chunks: We leave food | for the spirits
+  find: "spirit house, offering, shrine, incense, fruit, រានទេវតា, សែនព្រេន, អ្នកតា, អុជធូប"
+  since: 2026-12
+
+- id: en-kh-light-incense-too
+  heading: ជំនឿ និងសំណាង
+  en: Can I light some incense too?
+  km: ខ្ញុំអុជធូបដែរបានទេ?
+  gloss: light = អុជ | some = ខ្លះ | too = ដែរ | sticks = សរសៃ
+  ctx: 🛕 នៅវត្តជាមួយគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: "ជនបរទេសសួរអញ្ចេះ ព្រោះខ្លាចធ្វើខុស។ បង្ហាញគេបាន៖ {Hold it like this}"
+  reply: Of course. Take three sticks | បាន យកបីសរសៃទៅ
+  find: "pray, pagoda, temple, shrine, candle, ធូប, បន់ស្រន់, សំពះ, វត្ត"
+  since: 2026-12
+
+- id: en-kh-monks-chanting
+  heading: ជំនឿ និងសំណាង
+  en: What are the monks chanting?
+  km: លោកសង្ឃសូត្រធម៌ពីអីហ្នឹង?
+  gloss: what = អី | are = កំពុង | chanting = សូត្រធម៌ | they're = លោកកំពុង | giving us = ឲ្យពួកយើង | a blessing = ពរ
+  ctx: 🙏 ក្នុងពិធីបុណ្យ
+  dir: L
+  band: 3
+  spk: m
+  note: "គេសួរនៅពិធីការ ឬឡើងផ្ទះថ្មី។ ប្រាប់គេឲ្យអង្គុយស្ងៀមសិនបាន៖ {Let's listen first}"
+  reply: They're giving us a blessing | លោកកំពុងឲ្យពរពួកយើង
+  find: "pray, prayer, ceremony, wedding, pagoda, សូត្រមន្ត, ធម៌, ឲ្យពរ, ពិធី"
+  since: 2026-12

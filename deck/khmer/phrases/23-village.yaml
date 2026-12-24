@@ -1,0 +1,2660 @@
+- id: meal-let-me-help
+  km: ចាំ ក្មួយ ជួយ
+  en: Let me help
+  ctx: 🍚 to your host mother, before dinner
+  dir: S
+  band: 2
+  topic: village
+  note: To people your parents' age you are {ក្មួយ}, "[nephew|niece]". If you're about as old as they are, say {ខ្ញុំ} instead.
+  gloss: {ក្មួយ: "me ([nephew|niece])", ចាំ: leave it to}
+  scene: Your host mother is carrying heavy pots to the table on her own while you sit there.
+
+- id: ill-wash-dishes
+  km: ក្មួយ លាង ចាន ឲ្យ
+  en: I'll wash the dishes
+  ctx: 🍚 to your host mother, after dinner
+  dir: S
+  band: 2
+  topic: village
+  note: Scores huge points, even if they never let you.
+  gloss: {ក្មួយ: "I ([nephew|niece])", ឲ្យ: for you}
+  scene: The meal is over, and your host mother starts stacking the plates.
+  also: [meal-let-me-help]
+  find: "washing up"
+
+- id: shower-first
+  km: ងូតទឹក សិន
+  en: Shower first
+  ctx: 🏠 your host mother, before dinner
+  dir: L
+  band: 2
+  spk: f
+  note: Many people here shower two or three times a day. It's an offer, not a comment on you.
+  adult: false
+  topic: village
+
+- id: mom-eaten-son-q
+  km: កូន ញ៉ាំ បាយ នៅ?
+  en: Have you eaten yet, dear?
+  ctx: 👩 your host mother, as you walk in
+  dir: L
+  band: 2
+  spk: f
+  note: When your host mother calls you {កូន}, you're family.
+  reply: បាទ, ញ៉ាំ ហើយ មីង | Yes, I have, auntie
+  gloss: {កូន: you (child), នៅ: "yet?"}
+
+- id: her-dad-one-more
+  km: មួយ កែវ ទៀត ក្មួយ!
+  en: One more glass!
+  ctx: 👨 your host father, grinning
+  dir: L
+  band: 3
+  spk: m
+  after: drink-with-uncle
+  note: Clink with your glass a little lower than his.
+  reply: ស្រវឹង ហើយ | I'm drunk already
+  gloss: {ក្មួយ: "(you) [nephew|niece]"}
+
+- id: rice-wine-q
+  km: ក្មួយ ផឹក ស្រាស បាន អត់?
+  en: Can you drink rice wine?
+  ctx: 👨 your host father, opening a bottle
+  dir: L
+  band: 3
+  spk: m
+  note: "It's a friendly test, and a smile and a no passes it too. Be careful with homemade wine: bad batches have killed people here."
+  reply: ផឹក បន្តិច បាន ហើយ | Just a little to drink for me
+  gloss: {ក្មួយ: "you ([nephew|niece])", អត់: "or not?", បាន: can}
+  find: "rice whiskey, whisky, rice moonshine"
+
+- id: help-lift-this
+  km: ក្មួយ, ជួយ លើក អា នេះ បន្តិច
+  en: Help me lift this
+  ctx: 👨 your host father, in the yard
+  dir: L
+  band: 3
+  spk: m
+  reply: ពូ សម្រាក ទៅ, ក្មួយ ធ្វើ ឲ្យ | You rest, uncle, I'll do it
+  gloss: {ក្មួយ: "(you) [nephew|niece]", អា: (this) thing}
+
+- id: rest-uncle-ill-do-it
+  km: ពូ សម្រាក ទៅ, ក្មួយ ធ្វើ ឲ្យ
+  en: You rest, uncle, I'll do it
+  ctx: 🔨 to your host father, as he works
+  dir: S
+  band: 3
+  after: help-lift-this
+  gloss: {ពូ: you (uncle), ទៅ: go on, ក្មួយ: "I ([nephew|niece])", ឲ្យ: for (you)}
+  scene: Your host father is sweating as he hauls sacks of rice in the midday heat.
+  chunks: "ពូ សម្រាក ទៅ, | ក្មួយ ធ្វើ ឲ្យ"
+
+- id: dad-fishing-q
+  km: ស្អែក ទៅ ស្ទូច ត្រី ជាមួយ ពូ ទេ?
+  en: Do you want to come fishing with me tomorrow?
+  ctx: 👨 your host father, after dinner
+  dir: L
+  band: 3
+  spk: m
+  note: Say yes. It's the best invitation of the week.
+  gloss: {ពូ: me (uncle), ទេ: "?"}
+
+- id: sleep-under-net
+  km: ដេក ក្នុង មុង ណា
+  en: Sleep under the mosquito net, OK?
+  ctx: 🏠 your host mother, at bedtime
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ណា: "ok?"}
+
+- id: rice-harvest-help
+  km: ស្អែក ច្រូត ស្រូវ, មក ជួយ ផង
+  en: We're harvesting tomorrow, please come help!
+  ctx: 🏡 host family, Nov–Dec
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ផង: please}
+
+- id: where-do-i-sleep
+  km: ក្មួយ ដេក នៅ ណា?
+  en: Where do I sleep?
+  ctx: 🏠 to your host mother, late
+  dir: S
+  band: 2
+  since: 2026-12
+  note: To a host about your parents' age, you're {ក្មួយ}. To anyone else, {ខ្ញុំ}.
+  gloss: {ក្មួយ: "I ([nephew|niece])", ដេក: sleep, នៅ: at, ណា: where}
+  scene: It's your first night with your host family. The mosquito nets are coming out, and nobody has shown you a room.
+
+- id: go-buy-ice-for-me
+  km: ក្មួយ, ទៅ ទិញ ទឹកកក ឲ្យ មីង ផង
+  en: Please go buy some ice for me
+  ctx: 👩 your host mother, expecting guests
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Good news: they send family on errands, not guests."
+  reply: បាទ មីង | Yes, auntie
+  gloss: {ក្មួយ: "you ([nephew|niece])", ឲ្យ: for, មីង: me (auntie), ផង: please}
+
+- id: ill-come-again-next-week
+  km: អាទិត្យ ក្រោយ ក្មួយ មក ទៀត
+  en: I'll come again next week
+  ctx: 👋 to your host mother, leaving
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ក្រោយ: next, ក្មួយ: "I ([nephew|niece])", ទៀត: again}
+  scene: Your host mother walks you to the gate after Sunday lunch and asks when they'll see you. You're free every Sunday.
+  chunks: "អាទិត្យ ក្រោយ | ក្មួយ មក ទៀត"
+
+- id: what-animals-you-raise-q
+  km: ពូ ចិញ្ចឹម អី ខ្លះ?
+  en: What animals do you raise, uncle?
+  ctx: 🏡 to your host father, outside
+  dir: S
+  band: 4
+  since: 2026-12
+  note: Listen for {មាន់} (chickens), {ទា} (ducks) and {គោ} (cows).
+  gloss: {ពូ: (you) uncle, ចិញ្ចឹម: raise, អី: what}
+  scene: Your host father is proudly walking you around behind the house, past a pen and a coop.
+  chunks: "ពូ ចិញ្ចឹម | អី ខ្លះ?"
+
+- id: host-sleep-in-this-room
+  km: ក្មួយ ដេក បន្ទប់ នេះ ណា
+  en: You sleep in this room, OK?
+  ctx: 🏠 host mother, showing you around
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  note: "{ក្មួយ}, niece or nephew, is what someone your parents' age calls you. A host nearer your own age says {បង}."
+  gloss: {ក្មួយ: "you ([nephew|niece])", ដេក: sleep, ណា: "OK?"}
+
+- id: host-go-take-a-shower
+  km: ទៅ ងូតទឹក ទៅ
+  en: Go take a shower
+  ctx: 🌇 host grandmother, as it gets dark
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  note: It doesn't mean you smell. Probably. People shower two or three times a day.
+  reply: ខ្ញុំ ងូតទឹក ហើយ | I already took a shower
+  gloss: {ទៅ: [go, (go on)], ងូតទឹក: take a shower}
+
+- id: i-already-took-a-shower
+  km: ខ្ញុំ ងូតទឹក ហើយ
+  en: I already took a shower
+  ctx: 🌇 you, to your host mother
+  dir: LS
+  band: 1
+  since: 2026-12
+  after: host-go-take-a-shower
+  gloss: {ងូតទឹក: take a shower}
+  scene: Your host mother holds out a towel and points to the back of the house, but your hair is still wet.
+  find: "showered, bathed, had a bath"
+
+- id: host-wear-a-wrap-to-shower
+  km: "ស្លៀក [ក្រមា|សារុង] ងូតទឹក ណា"
+  en: "Wear a [krama|sarong] when you shower, OK?"
+  ctx: 🏡 host mother, showing you the yard
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  note: At a jar in the yard, adults never shower naked.
+  gloss: {ងូតទឹក: shower, ណា: "OK?"}
+
+- id: host-what-cant-you-eat-q
+  km: ញ៉ាំ អី អត់ បាន ខ្លះ?
+  en: What can't you eat?
+  ctx: 🧺 host mother, off to the market
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  reply: ខ្ញុំ អត់ ញ៉ាំ សាច់ ទេ | I don't eat meat
+  gloss: {អី: what, បាន: can, ខ្លះ: (which things)}
+  find: "allergy, allergic, diet"
+
+- id: auntie-how-come-not-eating-q
+  km: ម៉េច មីង អត់ ពិសា បាយ?
+  en: How come you're not eating, auntie?
+  ctx: 🍚 to your host mother
+  dir: S
+  band: 1
+  since: 2026-12
+  woman: same
+  note: "{ពិសា} is the respectful 'eat'; about yourself, say {ញ៉ាំ}. If she's nearer your age, call her {បង}."
+  reply: ញ៉ាំ សិន ទៅ, មីង ញ៉ាំ ក្រោយ | You eat first, I'll eat later
+  reply_by: them
+  gloss: {ម៉េច: how come, មីង: you (auntie), ពិសា: eat (respectful), បាយ: (a meal)}
+  scene: Your host mother has cooked three dishes, but she only gives you a plate and sits there watching you.
+  chunks: "ម៉េច មីង | អត់ ពិសា បាយ?"
+  find: "why arent you eating"
+
+- id: host-you-eat-first
+  km: ញ៉ាំ សិន ទៅ, មីង ញ៉ាំ ក្រោយ
+  en: You eat first, I'll eat later
+  ctx: 🍚 host mother, with only one plate
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  after: auntie-how-come-not-eating-q
+  note: Guests often eat first. It's a kindness, so go ahead.
+  gloss: {ទៅ: go ahead, មីង: I (auntie), ក្រោយ: later}
+
+- id: dont-come-in-changing-clothes
+  km: កុំ ទាន់ ចូល! កំពុង ប្តូរ ខោ អាវ
+  en: Don't come in yet! I'm changing clothes
+  ctx: 🛏️ to someone outside your room
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ទាន់: yet, ចូល: come in, ប្តូរ: change}
+  scene: You're half dressed, and you see small feet on the other side of the curtain that is your door.
+  chunks: "កុំ ទាន់ ចូល! | កំពុង | ប្តូរ ខោ អាវ"
+  find: "getting dressed, not dressed, naked"
+
+- id: why-sitting-alone-q
+  km: ម៉េច អង្គុយ ម្នាក់ឯង?
+  en: Why are you sitting alone?
+  ctx: 🏡 host father, finding you outside
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  note: Being by yourself looks sad here. They're being kind.
+  reply: ខ្ញុំ អាន សៀវភៅ លេង | I'm just reading
+  gloss: {ម៉េច: why}
+
+- id: im-just-reading
+  km: ខ្ញុំ អាន សៀវភៅ លេង
+  en: I'm just reading
+  ctx: 🏡 you, to your worried host family
+  dir: LS
+  band: 1
+  since: 2026-12
+  after: why-sitting-alone-q
+  gloss: {សៀវភៅ: a book, លេង: (just) for fun}
+  scene: You're on the steps with a novel. Your host grandmother looks worried and asks if you're sad.
+  chunks: "ខ្ញុំ អាន | សៀវភៅ លេង"
+
+- id: host-give-me-your-clothes
+  km: យក ខោ អាវ មក, មីង បោក ឲ្យ
+  en: Give me your clothes, I'll wash them for you
+  ctx: 🌅 host mother, early in the morning
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  reply: អត់ អី ទេ, ខ្ញុំ បោក ខ្លួនឯង បាន | That's OK, I can wash them myself
+  gloss: {យក: bring, មក: (here), មីង: I (auntie), បោក: wash, ឲ្យ: for (you)}
+  find: "laundry"
+
+- id: i-can-wash-them-myself
+  km: អត់ អី ទេ, ខ្ញុំ បោក ខ្លួនឯង បាន
+  en: That's OK, I can wash them myself
+  ctx: 🌅 to your host mother
+  dir: S
+  band: 1
+  since: 2026-12
+  after: host-give-me-your-clothes
+  note: Most people wash their own underwear, and hang it somewhere out of sight.
+  gloss: {អី: anything, ទេ: (not), បោក: wash, ខ្លួនឯង: myself, បាន: can}
+  scene: Your host mother reaches for your bag of dirty clothes, soap in hand. Your underwear is in there.
+  also: [do-it-myself]
+  chunks: "អត់ អី ទេ, | ខ្ញុំ បោក | ខ្លួនឯង បាន"
+  find: "laundry"
+
+- id: host-roll-out-the-mat
+  km: ក្រាល កន្ទេល ឲ្យ ផង
+  en: Please roll out the mat
+  ctx: 🍲 host father, before supper
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ក្រាល: roll out, ឲ្យ: for (us), ផង: please}
+
+- id: host-saved-you-some-food
+  km: មីង ទុក បាយ ឲ្យ ហើយ
+  en: I saved you some food
+  ctx: 🌙 host mother, when you're home late
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "{បាយ} is rice, but also the whole meal."
+  reply: អរគុណ មីង | Thank you, auntie
+  gloss: {មីង: I (auntie), ទុក: saved, បាយ: food (rice), ឲ្យ: for (you)}
+
+- id: the-water-is-so-cold
+  km: ទឹក ត្រជាក់ ណាស់!
+  en: The water is so cold!
+  ctx: 😱 your host brother, out back
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ណាស់: so}
+  scene: It's December, the sun is down, and you've just emptied the first scoop from the jar over your shoulders.
+  chunks: "ទឹក | ត្រជាក់ ណាស់!"
+  find: "freezing, cold shower"
+
+- id: knock-on-the-door-first
+  km: គោះ ទ្វារ សិន ណា
+  en: Knock on the door first, OK?
+  ctx: 🧒 to the kids in the house
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: Your little host brother bursts into your room for the third time today, and you're half dressed.
+  find: "privacy"
+
+- id: why-up-so-late-q
+  km: ម៉េច ក្រោក យឺត ម្ល៉េះ?
+  en: Why did you get up so late?
+  ctx: 🐓 host grandfather, at seven o'clock
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: In a village, seven in the morning counts as late.
+  reply: យប់ មិញ ដេក អត់ សូវ លក់ | I didn't sleep well last night
+  gloss: {ម៉េច: why, យឺត: late, ម្ល៉េះ: so}
+
+- id: village-what-time-get-up-tomorrow-q
+  km: ស្អែក ត្រូវ ក្រោក ម៉ោង ប៉ុន្មាន?
+  en: What time do we have to get up tomorrow?
+  ctx: 🌙 to your host family, before bed
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ក្រោក: get up, ម៉ោង: o'clock, ប៉ុន្មាន: how many}
+  scene: You're setting the alarm on your phone. The whole family is going to the pagoda early in the morning.
+  chunks: "ស្អែក | ត្រូវ ក្រោក | ម៉ោង ប៉ុន្មាន?"
+  find: "wake up, how early, alarm"
+
+- id: host-anything-from-the-market-q
+  km: មីង ទៅ ផ្សារ, ផ្ញើ ទិញ អី ទេ?
+  en: I'm going to the market. Do you want me to buy you anything?
+  ctx: 🌅 host mother, basket in hand
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "{ផ្ញើ ទិញ} is asking someone who's going anyway to buy a thing for you."
+  reply: អត់ ទេ អរគុណ | No, thanks
+  gloss: {មីង: I (auntie), ផ្ញើ: send (an order), អី: anything, ទេ: "?"}
+
+- id: village-market-buy-you-anything-auntie-q
+  km: ខ្ញុំ ទៅ ផ្សារ, មីង ផ្ញើ ទិញ អី ទេ?
+  en: I'm going to the market. Do you want me to buy you anything, auntie?
+  ctx: 🧺 to your host mother, leaving
+  dir: S
+  band: 2
+  since: 2026-12
+  after: host-anything-from-the-market-q
+  gloss: {មីង: you (auntie), ផ្ញើ: send (an order), អី: anything, ទេ: "?"}
+  scene: You're off to get some fruit, and your host mother is looking into an almost empty basket of vegetables.
+  chunks: "ខ្ញុំ ទៅ ផ្សារ, | មីង ផ្ញើ ទិញ អី ទេ?"
+  find: "need anything, get you something, shopping, pick up"
+  woman: same
+
+- id: host-watch-my-child-for-a-bit
+  km: ជួយ មើល កូន បន្តិច ផង
+  en: Please watch my child for a bit
+  ctx: 🏃 host sister, running next door
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: បាន | OK, sure
+  gloss: {មើល: look after, កូន: (my) child, ផង: please}
+  find: "babysit, look after the baby"
+
+- id: heres-the-money-for-this-month
+  km: មីង, នេះ លុយ សម្រាប់ ខែ នេះ
+  en: Auntie, here's the money for this month
+  ctx: 🙏 to your host mother, in private
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  note: Hand it over with both hands.
+  gloss: {នេះ: [here is, this]}
+  scene: It's the first again. You find your host mother in the kitchen and hold out the envelope for room and meals.
+  chunks: "មីង, | នេះ លុយ | សម្រាប់ ខែ នេះ"
+  find: "rent, pay, payment"
+
+- id: host-come-help-me-cook
+  km: មក ជួយ ធ្វើ ម្ហូប មក!
+  en: Come help me cook!
+  ctx: 🏠 host sister, calling from inside
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {មក: [come, (come on)], ធ្វើ: make, ម្ហូប: food}
+
+- id: host-pound-the-curry-paste
+  km: បុក គ្រឿង ឲ្យ មីង ផង
+  en: Please pound the curry paste for me
+  ctx: 🏠 host mother, handing you a job
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  after: host-come-help-me-cook
+  note: "{គ្រឿង} is lemongrass, galangal, turmeric and garlic, pounded until your arm gives up."
+  gloss: {គ្រឿង: curry paste, ឲ្យ: for, មីង: me (auntie), ផង: please}
+
+- id: how-much-do-i-put-in-q
+  km: ដាក់ ប៉ុណ្ណា?
+  en: How much do I put in?
+  ctx: 🍲 you, to whoever's cooking
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដាក់: put in}
+  scene: Your host sister hands you the fish sauce and nods at the pot. There's no spoon and no recipe.
+  find: "how much should i add, recipe"
+
+- id: thank-you-for-letting-me-stay
+  km: អរគុណ មីង ដែល ឲ្យ ខ្ញុំ នៅ ជាមួយ
+  en: Thank you for letting me stay with you, auntie
+  ctx: 🎒 to your host mother, saying goodbye
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ដែល: for, ឲ្យ: let, នៅ: stay, ជាមួយ: with (you)}
+  scene: You're at the gate with your bag after three nights, and your host mother won't take any money.
+  chunks: "អរគុណ មីង | ដែល ឲ្យ ខ្ញុំ | នៅ ជាមួយ"
+  find: "hospitality, thanks for having me"
+
+- id: im-a-volunteer
+  km: ខ្ញុំ ជា អ្នក ស្ម័គ្រចិត្ត
+  en: I'm a volunteer
+  ctx: 🙂 to a farmer, curious about you
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {ជា: am, អ្នក: (person)}
+  scene: A farmer at the coffee stall asks what you do out here. You came to help, and nobody pays you for it.
+  chunks: "ខ្ញុំ ជា | អ្នក ស្ម័គ្រចិត្ត"
+  find: "volunteering, peace corps, unpaid work"
+
+- id: whose-house-staying-at-q
+  km: នៅ ផ្ទះ អ្នក ណា?
+  en: Whose house are you staying at?
+  ctx: 🏘️ villagers, seeing a new face
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  reply: ផ្ទះ យាយ សុខា | At Grandma Sokha's house
+  gloss: {នៅ: stay at, ផ្ទះ: house, អ្នក: who, ណា: (which)}
+  note: "In a village, your host's name is your address. If it's your own place, say {ផ្ទះ ខ្ញុំ} (my house)."
+  find: "host family, homestay"
+
+- id: dont-come-home-too-late
+  km: កុំ មក យប់ ពេក ណា
+  en: Don't come home too late, OK?
+  ctx: 🚲 host mother, as you leave
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  reply: ខ្ញុំ មក វិញ មុន ពេល ងងឹត | I'll be back before dark
+  gloss: {មក: come (home), យប់: late (night), ពេក: too, ណា: "OK?"}
+  note: Village evenings end early. By nine, "late" was an hour ago.
+
+- id: home-before-dark
+  km: ខ្ញុំ មក វិញ មុន ពេល ងងឹត
+  en: I'll be back before dark
+  ctx: 🚲 to your host mother, leaving
+  dir: S
+  band: 1
+  since: 2026-12
+  after: dont-come-home-too-late
+  gloss: {មក: come, មុន: before, ពេល: (the time)}
+  scene: You're getting on your bicycle at four in the afternoon. Your host mother looks at the sun, then at you.
+  chunks: "ខ្ញុំ មក វិញ | មុន ពេល ងងឹត"
+  find: "home by sunset, not late, dont worry"
+
+- id: village-im-back-auntie
+  km: ខ្ញុំ មក វិញ ហើយ មីង!
+  en: I'm back, auntie!
+  ctx: 🏡 to your host mother, arriving
+  dir: S
+  band: 1
+  since: 2026-12
+  gloss: {មក: come, វិញ: back, ហើយ: (now), មីង: auntie}
+  scene: You come in through the gate after work. Your host mother is in the kitchen and hasn't seen you yet.
+  chunks: "ខ្ញុំ មក វិញ ហើយ | មីង!"
+  find: "i'm home, got home, returned"
+  woman: same
+
+- id: which-organization-q
+  km: មក ពី អង្គការ ណា?
+  en: Which organization are you from?
+  ctx: 🏡 village chief, as you arrive
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  reply: ខ្ញុំ មក ពី អង្គការ ជីក អណ្តូង | I'm from an organization that digs wells
+  gloss: {មក: come, ណា: which}
+  find: "ngo, charity, who do you work for"
+  note: Just the name of yours is a good answer too.
+
+- id: from-an-organization-that-digs-wells
+  km: ខ្ញុំ មក ពី អង្គការ ជីក អណ្តូង
+  en: I'm from an organization that digs wells
+  ctx: 🏡 you, to the village chief
+  dir: LS
+  band: 1
+  since: 2026-12
+  after: which-organization-q
+  gloss: {មក: come, អង្គការ: organization, អណ្តូង: wells}
+  note: "Put the name of your own organization in place of {ជីក អណ្តូង}."
+  scene: The village chief looks at the logo on your shirt and asks who sent you. You're here to get his village clean water.
+  also: [work-for-an-ngo]
+  chunks: "ខ្ញុំ មក ពី | អង្គការ ជីក អណ្តូង"
+  find: "ngo, charity, nonprofit, i work for, clean water"
+
+- id: eating-out-this-evening
+  km: ល្ងាច នេះ ខ្ញុំ ញ៉ាំ បាយ ក្រៅ
+  en: I'm eating out this evening
+  ctx: 🍚 to your host mother
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {បាយ: (a meal), ក្រៅ: out}
+  note: Say it before she cooks.
+  scene: Your host mother is measuring the rice for the whole family. Colleagues have invited you to a restaurant.
+  chunks: "ល្ងាច នេះ | ខ្ញុំ ញ៉ាំ បាយ ក្រៅ"
+  find: "dinner, not home for dinner, dont cook for me"
+
+- id: come-up-to-the-house
+  km: ឡើង មក លើ ផ្ទះ សិន
+  en: Come up into the house for a bit
+  ctx: 👋 a neighbor, from the stairs
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: បាទ អរគុណ | Yes, thank you
+  gloss: {ឡើង: go up, មក: (this way), លើ: up in, ផ្ទះ: house, សិន: for a bit}
+  note: Leave your shoes at the bottom of the stairs.
+  find: "come in, stilt house, visit"
+
+- id: two-more-years-here
+  km: ខ្ញុំ នៅ នេះ ពីរ ឆ្នាំ ទៀត
+  en: I'm staying here for two more years
+  ctx: 🏡 to a neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  after: staying-long-q
+  answers: staying-long-q
+  gloss: {នៅ: stay, នេះ: here, ឆ្នាំ: years, ទៀត: more}
+  note: Change the number and it fits any stay.
+  scene: A neighbor thinks you must be a tourist who leaves next week. Your contract says otherwise.
+  also: [want-stay-long]
+  chunks: "ខ្ញុំ នៅ នេះ | ពីរ ឆ្នាំ ទៀត"
+  find: "how long, contract, how much longer"
+
+- id: im-still-young
+  km: ខ្ញុំ នៅ ក្មេង!
+  en: I'm still young!
+  ctx: 😄 to the aunties
+  dir: S
+  band: 2
+  since: 2026-12
+  after: married-yet
+  answers: married-yet
+  gloss: {នៅ: still}
+  note: Works at 22. At 60 it gets a bigger laugh.
+  scene: The aunties want to know why you aren't married yet. Again.
+  find: "not married, too young, no hurry to marry"
+
+- id: i-dont-get-a-salary
+  km: ខ្ញុំ អត់ មាន ប្រាក់ខែ ទេ
+  en: I don't get a salary
+  ctx: 💬 to curious neighbors
+  dir: S
+  band: 2
+  since: 2026-12
+  after: im-a-volunteer
+  gloss: {ទេ: (not)}
+  scene: The whole table is waiting to hear how much you make a month, and the honest answer is zero.
+  chunks: "ខ្ញុំ អត់ មាន | ប្រាក់ខែ ទេ"
+  find: "unpaid, not paid, no pay, wage, income, money"
+
+- id: get-on-ill-take-you
+  km: ឡើង មក, ខ្ញុំ ជូន ទៅ
+  en: Get on, I'll take you
+  ctx: 🛵 a neighbor, slowing down beside you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: អត់ អី ទេ អរគុណ | That's OK, thank you
+  gloss: {ឡើង: get on, មក: (this way), ខ្ញុំ: I, ជូន: take (you), ទៅ: (there)}
+  note: Usually plain kindness, and a smiling no is fine too.
+  find: "lift, give you a ride, hop on"
+
+- id: not-allowed-to-ride-motos
+  km: គេ អត់ ឲ្យ ខ្ញុំ ជិះ ម៉ូតូ ទេ
+  en: I'm not allowed to ride motos
+  ctx: 🙏 to a kind neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  after: get-on-ill-take-you
+  gloss: {គេ: they, ឲ្យ: let, ខ្ញុំ: me, ម៉ូតូ: moto, ទេ: (not)}
+  note: "Literally \"they don't let me\". Blame {គេ}, and nobody is offended."
+  scene: A neighbor pats the seat behind him. Your organization has a strict safety rule.
+  chunks: "គេ អត់ ឲ្យ ខ្ញុំ | ជិះ ម៉ូតូ ទេ"
+  find: "ride a motorbike, forbidden, insurance, against the rules"
+
+- id: take-a-flashlight-snakes
+  km: យក ពិល ទៅ, ប្រយ័ត្ន ពស់
+  en: Take a flashlight, and watch out for snakes
+  ctx: 🌙 host mother, as you step outside
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ទៅ: (with you), ប្រយ័ត្ន: watch out for}
+  find: "torch, light"
+
+- id: going-to-the-rice-field-q
+  km: ទៅ ស្រែ ហ្អេ?
+  en: Are you going to the rice field?
+  ctx: 🌅 one neighbor to another
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: ទៅ ស្រែ | I'm going to the rice field
+  reply_by: them
+  gloss: {ទៅ: going, ហ្អេ: "?"}
+  note: "Asking the obvious is a friendly hello here. Put {ពូ} or {មីង} in front for someone older."
+  scene: Six in the morning, and your neighbor walks past with a hoe on his shoulder.
+  also: [where-going]
+  find: "paddy, farm, farming"
+
+- id: back-on-sunday
+  km: ថ្ងៃ អាទិត្យ ខ្ញុំ មក វិញ
+  en: I'm coming back on Sunday
+  ctx: 🎒 to your host family, bag packed
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ថ្ងៃ: (day), អាទិត្យ: Sunday}
+  scene: Grandma asks how long you'll be gone. It's Friday, and your bag is packed for two nights.
+  chunks: "ថ្ងៃ អាទិត្យ | ខ្ញុំ មក វិញ"
+  find: "return, when will you be back"
+
+- id: village-can-i-borrow-the-bicycle-q
+  km: ខ្ញុំ សុំ ខ្ចី កង់ បាន ទេ?
+  en: Can I borrow the bicycle?
+  ctx: 🏡 to your host mother
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {សុំ: ask to, ខ្ចី: borrow, កង់: bicycle, បាន: can, ទេ: "?"}
+  note: "{កង់} is a bicycle, and also a tire."
+  scene: The school is two kilometers away, and a bike with a basket is leaning against the house. Nobody's using it.
+  chunks: "ខ្ញុំ សុំ ខ្ចី កង់ | បាន ទេ?"
+  find: "bike, cycle, ride"
+  woman: same
+
+- id: close-the-gate-cows
+  km: បិទ របង ផង, គោ ចូល!
+  en: Please close the gate, the cows are getting in!
+  ctx: 😱 host father, across the yard
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ផង: please, គោ: cow, ចូល: get in}
+  note: "{របង} is the fence, and people use it for the gate too."
+  scene: The yard is wide open, and something big and hungry is walking in toward your host family's vegetables.
+  chunks: "បិទ របង ផង, | គោ ចូល!"
+  find: "shut, fence, cattle"
+
+- id: name-of-this-village-q
+  km: ភូមិ នេះ ឈ្មោះ អី?
+  en: What's the name of this village?
+  ctx: 🚲 to a seller by the road
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, អី: what}
+  scene: Someone is selling sugarcane juice by the road. You've cycled for an hour, and there's no sign anywhere.
+  find: "where am i, what village, what is this place called"
+
+- id: village-chief-here-q
+  km: លោក មេភូមិ នៅ ទេ?
+  en: Is the village chief here?
+  ctx: 🏡 at the first house you reach
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: អត់ នៅ ទេ, គាត់ ទៅ ស្រែ | No, he's gone to the rice field
+  reply_by: them
+  gloss: {លោក: Mr., នៅ: is in, ទេ: "?"}
+  note: "{លោក} is for a man. A woman is {អ្នកស្រី មេភូមិ}. Greet the chief first and the rest gets easier."
+  woman: same
+  scene: You've come to work in a new place, and there's one person you should greet before anyone else.
+  find: "head of the village, village leader, mayor"
+
+- id: sleeping-at-a-friends-tonight
+  km: យប់ នេះ ខ្ញុំ ដេក ផ្ទះ មិត្តភក្តិ
+  en: I'm sleeping at a friend's house tonight
+  ctx: 📱 to your host mother, calling
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ដេក: sleep, ផ្ទះ: (at) house}
+  note: She'll worry less if you say whose house it is.
+  scene: You're in town with another volunteer, it's too late to cycle back, and your host mother calls to ask where you are.
+  chunks: "យប់ នេះ ខ្ញុំ ដេក | ផ្ទះ មិត្តភក្តិ"
+  find: "staying over, not coming home, overnight"
+
+- id: what-do-you-grow-q
+  km: ពូ ដាំ អី ខ្លះ?
+  en: What do you grow, uncle?
+  ctx: 🌱 to a farmer, on his land
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ពូ: (you) uncle, ដាំ: grow, អី: what}
+  note: "{ពូ} is for a man a bit younger than your dad. If he's nearer your own age, say {បង}."
+  scene: A farmer is proudly showing you his land, neat green rows all the way to the trees.
+  find: "plant, crops, vegetables, farm"
+
+- id: rice-good-this-year-q
+  km: ស្រូវ ឆ្នាំ នេះ ល្អ ទេ?
+  en: Is the rice good this year?
+  ctx: 🏡 farmers, chatting
+  cue: 🌱 to a farmer, about his field
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ស្រូវ: rice (in the field), នេះ: this, ទេ: "?"}
+  note: "{ស្រូវ} is rice in the field, {អង្ករ} is rice in the bag, {បាយ} is rice on your plate."
+  scene: You're sitting with a farmer, looking out over his field, and the conversation needs a next topic.
+  chunks: "ស្រូវ ឆ្នាំ នេះ | ល្អ ទេ?"
+  find: "harvest, crop, paddy"
+
+- id: cant-promise
+  km: ខ្ញុំ អត់ ហ៊ាន សន្យា ទេ
+  en: I can't promise
+  ctx: 🙏 to a villager with a request
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ហ៊ាន: dare, ទេ: (not)}
+  note: "Literally \"I don't dare promise\": honest, and it doesn't sound cold."
+  scene: A villager asks if your organization will pay for a new well. It isn't your decision.
+  also: [ngo-ill-ask-for-you-but-cant-promise]
+  chunks: "ខ្ញុំ អត់ ហ៊ាន | សន្យា ទេ"
+  find: "no promises, not up to me, maybe"
+
+- id: can-you-help-our-village-q
+  km: ជួយ ភូមិ យើង ផង បាន ទេ?
+  en: Can you help our village?
+  ctx: 🙏 an elder, seeing you off
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  reply: ខ្ញុំ អត់ ហ៊ាន សន្យា ទេ | I can't promise
+  gloss: {យើង: our, ផង: please, បាន: can, ទេ: "?"}
+  find: "ask for help, donate, donation"
+
+- id: thanks-for-looking-after-me-mom
+  km: អរគុណ ម៉ែ ដែល មើល ថែ ខ្ញុំ
+  en: Thank you for looking after me, Mom
+  ctx: 🙏 to your host mother, leaving
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ម៉ែ: mom, ដែល: for, មើល: look after, ថែ: (take care of), ខ្ញុំ: me}
+  note: "Say {ម៉ែ} or {ម៉ាក់}, whichever you call her at home. If she's nearer your own age, that's {បង}."
+  scene: Your last morning. The car is waiting, and your host mother is packing you enough fruit for a month.
+  chunks: "អរគុណ ម៉ែ | ដែល មើល ថែ ខ្ញុំ"
+  find: "thank you for everything, thanks for everything, last day, goodbye, taking care of me, host mom, farewell"
+
+- id: host-mom-dont-forget-me
+  km: កុំ ភ្លេច ម៉ែ ណា
+  en: Don't forget me, OK?
+  ctx: 🥹 host mother, your last day
+  dir: L
+  band: 4
+  since: 2026-12
+  woman: same
+  spk: f
+  reply: ខ្ញុំ អត់ ភ្លេច ទេ | I won't forget
+  gloss: {ម៉ែ: me (mom), ណា: "OK?"}
+  note: "She calls herself {ម៉ែ}, mom, even to you. To someone nearer her own age she'd say {ខ្ញុំ}."
+  find: "goodbye, farewell"
+
+- id: come-have-breakfast
+  km: មក ញ៉ាំ បាយ ព្រឹក!
+  en: Come have breakfast!
+  ctx: 🌅 your host mother, from the kitchen
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ញ៉ាំ: eat, បាយ: rice, ព្រឹក: morning}
+  note: "Breakfast is \"morning rice\", also when it's noodles."
+  scene: The noodles are on the table and your friend is still asleep on the mat.
+  chunks: "មក ញ៉ាំ | បាយ ព្រឹក!"
+  find: "breakfast, morning meal, wake up and eat"
+  cue: 🍳 to a friend, still in bed
+
+- id: if-i-do-something-wrong-tell-me
+  km: "បើ ខ្ញុំ ធ្វើ អី ខុស, ប្រាប់ ខ្ញុំ ផង ណា"
+  en: "If I do something wrong, please tell me, OK?"
+  ctx: "🙏 to your host mother"
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "They won't bring it up by themselves. This gives them permission."
+  gloss: {ធ្វើ: "do", អី: "something", ខ្ញុំ: ["I", "me"], ផង: "please", ណា: "OK?"}
+  scene: Everybody smiles at everything you do in your first week here, and some of those smiles are very polite.
+  chunks: "បើ ខ្ញុំ | ធ្វើ អី ខុស, | ប្រាប់ ខ្ញុំ ផង ណា"
+  find: "offend, rude, manners, mistake"
+
+- id: where-do-i-wash-my-clothes-q
+  km: "ខ្ញុំ បោក ខោ អាវ នៅ ណា?"
+  en: "Where do I wash my clothes?"
+  ctx: "🧺 to your host mother"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", បោក: "wash (clothes)", ខោ: "pants", អាវ: "shirts", នៅ: "at", ណា: "where"}
+  scene: "It's your first week, your bag of dirty shirts is full, and you can't see a machine anywhere."
+  chunks: "ខ្ញុំ បោក ខោ អាវ | នៅ ណា?"
+  find: "laundry, washing machine"
+
+- id: host-go-call-grandma-to-eat
+  km: "ទៅ ហៅ យាយ មក ញ៉ាំ បាយ"
+  en: "Go call Grandma to come and eat"
+  ctx: "🏡 host mother, sending you outside"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "When you call her yourself, say {ពិសា}, not {ញ៉ាំ}: {យាយ មក ពិសា បាយ}."
+  gloss: {ហៅ: "call", បាយ: "(a meal)"}
+  woman: same
+  find: "dinner is ready, get grandma"
+
+- id: host-wait-for-dad-first
+  km: "ចាំ ពុក មក សិន"
+  en: "Let's wait for Dad first"
+  ctx: "🍲 your host brother, on the mat"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "{ពុក} is dad in the village, next to {ម៉ែ}, mom. In town you hear {ប៉ា} and {ម៉ាក់}."
+  gloss: {ចាំ: "wait for", សិន: "first"}
+  find: "start eating, father"
+
+- id: have-you-fed-the-chickens-yet-q
+  km: "ឲ្យ មាន់ ស៊ី ហើយ នៅ?"
+  en: "Have you fed the chickens yet?"
+  ctx: "🌅 your host father, in the yard"
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  note: "{ស៊ី} is how animals eat. Don't use it for Grandma."
+  reply: "ឲ្យ ហើយ | Yes, I have"
+  gloss: {ឲ្យ: "give", មាន់: "chickens", ស៊ី: "eat (animals)", ហើយ: "already", នៅ: "yet?"}
+  scene: "The sun is barely up, and eleven hungry birds are following your host brother around the yard."
+  chunks: "ឲ្យ មាន់ ស៊ី | ហើយ នៅ?"
+  find: "feed the chickens, hens"
+
+- id: host-light-the-fire-for-me
+  km: "បង្កាត់ ភ្លើង ឲ្យ មីង ផង"
+  en: "Please light the fire for me"
+  ctx: "🌇 host mother, late in the afternoon"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: "បាទ មីង | Yes, auntie"
+  gloss: {ភ្លើង: "fire", ឲ្យ: "for", មីង: "me (auntie)", ផង: "please"}
+  find: "make a fire, wood stove, cooking fire"
+
+- id: how-many-cans-of-rice-do-i-cook-q
+  km: "ដាំ បាយ ប៉ុន្មាន កំប៉ុង?"
+  en: "How many cans of rice do I cook?"
+  ctx: "🏠 you, to your host mother"
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Rice is measured with an empty milk can. Every kitchen has one, and it stays in the sack."
+  reply: "បួន កំប៉ុង | Four cans"
+  reply_by: them
+  gloss: {ដាំ: "cook", បាយ: "rice", ប៉ុន្មាន: "how many", កំប៉ុង: "can (measure)"}
+  scene: "The sack is open, and the empty milk can is in your hand. You're making dinner, and two cousins have just arrived."
+  chunks: "ដាំ បាយ | ប៉ុន្មាន កំប៉ុង?"
+  find: "how much rice, measure rice"
+
+- id: going-to-read-in-my-room-for-a-bit
+  km: "ខ្ញុំ ទៅ អាន សៀវភៅ ក្នុង បន្ទប់ បន្តិច សិន"
+  en: "I'm going to read in my room for a bit"
+  ctx: "🏡 to your host mother, after lunch"
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Say it before you close the door. A door that closes without a word means something's wrong."
+  gloss: {ខ្ញុំ: "I", សៀវភៅ: "book", ក្នុង: "in", សិន: "(for now)"}
+  scene: "Lunch is over, and you'd love an hour with your novel. If you just disappear, the whole house will come looking for you."
+  also: [im-going-to-rest-for-a-bit]
+  chunks: "ខ្ញុំ ទៅ អាន សៀវភៅ | ក្នុង បន្ទប់ | បន្តិច សិន"
+  find: "time alone, privacy, be by myself, some quiet"
+
+- id: not-sick-just-a-little-tired
+  km: "អត់ ឈឺ ទេ, គ្រាន់តែ ហត់ បន្តិច"
+  en: "I'm not sick, I'm just a little tired"
+  ctx: "🛏️ to your worried host mother"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឈឺ: "sick", ទេ: "(not)", គ្រាន់តែ: "just"}
+  scene: You lie down after lunch, and five minutes later your host mother is there with a wet towel and a worried face.
+  chunks: "អត់ ឈឺ ទេ, | គ្រាន់តែ | ហត់ បន្តិច"
+  find: "i'm fine, don't worry, lying down"
+
+- id: going-over-to-the-neighbors-for-a-bit
+  km: "ខ្ញុំ ទៅ លេង ផ្ទះ ជិតខាង បន្តិច"
+  en: "I'm going over to the neighbors' for a bit"
+  ctx: "👋 to your host mother"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", លេង: "for a visit", ផ្ទះ: "house", ជិតខាង: "next door"}
+  scene: You slip on your sandals, because there's laughing across the fence. Your host mother looks up from her chopping board.
+  woman: same
+  chunks: "ខ្ញុំ ទៅ លេង | ផ្ទះ ជិតខាង | បន្តិច"
+  find: "next door, visit the neighbors"
+
+- id: did-you-tell-mom-where-youre-going-q
+  km: "ប្រាប់ ម៉ែ ថា ទៅ ណា ហើយ នៅ?"
+  en: "Did you tell Mom where you're going?"
+  ctx: "🚪 your host brother, at the gate"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  note: "It isn't control. If you're late, somebody has to know which way to send the moto."
+  reply: "ប្រាប់ ហើយ | Yes, I told her"
+  gloss: {ថា: "(that)", ណា: "where", ហើយ: "already", នៅ: "yet?"}
+  woman: same
+  find: "let them know, going out"
+
+- id: eat-first-auntie-dont-wait-for-me
+  km: "មីង ពិសា សិន ទៅ, កុំ ចាំ ខ្ញុំ"
+  en: "You eat first, auntie, don't wait for me"
+  ctx: "🛵 to your host mother, leaving"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មីង: "you (auntie)", សិន: "first", ទៅ: "(go ahead)", ចាំ: "wait for", ខ្ញុំ: "me"}
+  scene: 'You call your host mother: you''ll be home after dark. You can already see five hungry people around a mat.'
+  also: [eating-out-this-evening]
+  chunks: "មីង ពិសា សិន ទៅ, | កុំ ចាំ ខ្ញុំ"
+  find: "start without me, home late, dinner"
+
+- id: no-water-in-the-toilet
+  km: "បង្គន់ អត់ មាន ទឹក ទេ"
+  en: "There's no water in the toilet"
+  ctx: "😬 you, to your host sister"
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាន: "have", បង្គន់: "toilet", ទេ: "(not)"}
+  scene: The big tank with the scoop in it is dry. You put your head out of the little hut, and your host sister is just outside.
+  chunks: "បង្គន់ | អត់ មាន ទឹក ទេ"
+  find: "outhouse, bathroom, tank is empty, flush"
+
+- id: grandma-dont-your-parents-miss-you-q
+  km: "ម៉ែ ឪ អត់ នឹក ចៅ ទេ ហ្អេ?"
+  en: "Don't your parents miss you?"
+  ctx: "👵 host grandmother, holding your hand"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "{ម៉ែ ឪ} is mom and dad in the village, and {ចៅ}, grandchild, is you. If you're older, she'll ask about your {កូន ចៅ} instead, your children and grandchildren."
+  reply: "នឹក ណាស់ យាយ | They miss me a lot, grandma"
+  gloss: {ម៉ែ: "mom", ចៅ: "you (grandchild)", ទេ: "(not)", ហ្អេ: "?"}
+  woman: same
+  find: "homesick, mom and dad, family back home"
+
+- id: arent-you-scared-sleeping-alone-q
+  km: "ដេក ម្នាក់ឯង អត់ ខ្លាច ទេ ហ្អេ?"
+  en: "Aren't you scared, sleeping alone?"
+  ctx: "👵 your host grandmother, at bedtime"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "In many village houses everybody sleeps side by side. A room of your own sounds lonely, not lucky."
+  reply: "ខ្ញុំ ដេក ម្នាក់ឯង ស៊ាំ ហើយ | I'm used to sleeping alone"
+  gloss: {ដេក: "sleep", ខ្លាច: "scared", ទេ: "(not)", ហ្អេ: "?"}
+  find: "afraid, by yourself, own room"
+
+- id: im-used-to-sleeping-alone
+  km: "ខ្ញុំ ដេក ម្នាក់ឯង ស៊ាំ ហើយ"
+  en: "I'm used to sleeping alone"
+  ctx: "🙂 to your kind host mother"
+  dir: S
+  band: 3
+  since: 2026-12
+  after: arent-you-scared-sleeping-alone-q
+  gloss: {ខ្ញុំ: "I", ដេក: "sleep"}
+  scene: Your host mother feels sorry for you and offers to put your mat in the big room, side by side with everyone else's.
+  woman: same
+  chunks: "ខ្ញុំ ដេក ម្នាក់ឯង | ស៊ាំ ហើយ"
+  find: "by myself, own room, not scared"
+
+- id: dont-go-in-my-room-when-im-not-here
+  km: "កុំ ចូល បន្ទប់ ខ្ញុំ ពេល ខ្ញុំ អត់ នៅ ណា"
+  en: "Don't go in my room when I'm not here, OK?"
+  ctx: "🧒 to your little host brothers"
+  dir: S
+  band: 3
+  since: 2026-12
+  after: knock-on-the-door-first
+  gloss: {ចូល: "go in", ខ្ញុំ: ["my", "I"], ពេល: "when", នៅ: "here", ណា: "OK?"}
+  scene: Your pens have moved again, and your candy is gone. Two little boys look at the floor.
+  chunks: "កុំ ចូល បន្ទប់ ខ្ញុំ | ពេល ខ្ញុំ អត់ នៅ ណា"
+  find: "privacy, private, stay out, my things"
+
+- id: mosquito-inside-the-net
+  km: "មាន មូស ក្នុង មុង!"
+  en: "There's a mosquito inside the net!"
+  ctx: "🌙 your host sister, after lights-out"
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: sleep-under-net
+  gloss: {មាន: "there's", ក្នុង: "inside"}
+  scene: "The light's off and you're almost asleep. Then something starts humming, right next to your ear."
+  also: [so-many-mosquitoes]
+  chunks: "មាន មូស | ក្នុង មុង!"
+  find: "bug in my net, buzzing, bites"
+
+- id: were-you-cold-last-night-q
+  km: "យប់ មិញ រងា ទេ?"
+  en: "Were you cold last night?"
+  ctx: "🌅 your host mother, at breakfast"
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Say yes and there will be three blankets on your bed tonight."
+  reply: "រងា បន្តិច | A little cold"
+  gloss: {យប់: "night", មិញ: "last", រងា: "cold", ទេ: "?"}
+  scene: Your host brother comes to breakfast sneezing. It's December, and he gave you his blanket.
+  find: "chilly, blanket, sleep well"
+
+- id: dont-go-to-sleep-with-wet-hair
+  km: "កុំ ដេក ទាំង សក់ សើម"
+  en: "Don't go to sleep with wet hair"
+  ctx: "🌙 your host grandfather, at bedtime"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "It gives you a headache, they'll tell you."
+  gloss: {ដេក: "sleep", ទាំង: "with (still)", សើម: "wet"}
+  find: "dry your hair, shower at night"
+
+- id: walk-me-to-the-toilet-so-dark
+  km: "ជូន ខ្ញុំ ទៅ បង្គន់ បាន ទេ? ងងឹត ណាស់"
+  en: "Can you walk me to the toilet? It's so dark"
+  ctx: "🌙 you, to your host [brother|sister]"
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Nobody will laugh. Half the house doesn't like going alone either."
+  reply: "តោះ | Let's go"
+  reply_by: them
+  gloss: {ជូន: "walk (someone)", ខ្ញុំ: "me", បង្គន់: "toilet", បាន: "can", ទេ: "?", ណាស់: "so"}
+  scene: The hut is at the far end of the pitch-black yard, and your battery is dead. Your host [brother|sister] is still awake.
+  chunks: "ជូន ខ្ញុំ | ទៅ បង្គន់ បាន ទេ? | ងងឹត ណាស់"
+  find: "outhouse, bathroom at night, come with me, scared of the dark"
+
+- id: hurry-up-i-cant-hold-it-anymore
+  km: "លឿន ឡើង! ទ្រាំ លែង បាន ហើយ!"
+  en: "Hurry up, I can't hold it anymore!"
+  ctx: "🚪 your host brother, outside the door"
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: "{ទ្រាំ លែង បាន} works for anything you can't stand another minute of."
+  gloss: {ឡើង: "(more)", ទ្រាំ: "hold it (bear it)", លែង: "no longer", បាន: "can", ហើយ: "(now)"}
+  scene: Your little host brother has been in the only toilet for ages, and you're hopping from one foot to the other.
+  chunks: "លឿន ឡើង! | ទ្រាំ លែង បាន ហើយ!"
+  find: "need to pee, bathroom, have to go, occupied"
+
+- id: water-in-the-jar-is-almost-gone
+  km: "ទឹក ក្នុង ពាង ជិត អស់ ហើយ"
+  en: "The water in the jar is almost gone"
+  ctx: "🌅 your host sister, at the scoop"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ក្នុង: "in", ជិត: "almost", អស់: "gone", ហើយ: "(now)"}
+  scene: "You go to wash your face, and the scoop scrapes along the bottom. Everybody else still has to shower."
+  chunks: "ទឹក ក្នុង ពាង | ជិត អស់ ហើយ"
+  find: "running out of water, water tank, empty"
+
+- id: turn-off-the-pump-the-jars-full
+  km: "បិទ ម៉ូទ័រ ទៅ, ពាង ពេញ ហើយ!"
+  en: "Turn off the pump, the jar's full!"
+  ctx: "🏠 your host father, across the yard"
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  after: water-in-the-jar-is-almost-gone
+  gloss: {បិទ: "turn off", ម៉ូទ័រ: "pump", ទៅ: "(go on)", ពេញ: "full"}
+  scene: Water is running over the edge and across the yard. Your host brother is next to the switch, playing on his phone.
+  chunks: "បិទ ម៉ូទ័រ ទៅ, | ពាង ពេញ ហើយ!"
+  find: "overflowing, water pump, motor, switch"
+
+- id: host-put-the-lid-back-on-the-jar
+  km: "គ្រប ពាង វិញ ផង"
+  en: "Please put the lid back on the jar"
+  ctx: "🏠 your host mother, behind you"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: water-in-the-jar-is-almost-gone
+  note: "An open jar is where next week's mosquitoes come from."
+  gloss: {គ្រប: "put the lid on", វិញ: "back", ផង: "please"}
+  find: "cover the water, mosquitoes"
+
+- id: host-go-fetch-some-water
+  km: "ទៅ ដងទឹក ឲ្យ មីង ផង"
+  en: "Please go fetch some water for me"
+  ctx: "🍳 your host mother, busy cooking"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "បាទ មីង | Yes, auntie"
+  gloss: {ឲ្យ: "for", មីង: "me (auntie)", ផង: "please"}
+  find: "get water, bucket, well, pond"
+
+- id: host-hang-underwear-behind-the-house
+  km: "ខោក្នុង ហាល ខាង ក្រោយ ផ្ទះ ណា"
+  en: "Hang your underwear behind the house, OK?"
+  ctx: "🤫 your host mother, very quietly"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Out front is where visitors sit. She's saving everybody some embarrassment, you first."
+  gloss: {ហាល: "hang (to dry)", ខាង: "side", ក្រោយ: "behind", ផ្ទះ: "house", ណា: "OK?"}
+  woman: same
+  find: "laundry, clothesline, panties, dry clothes"
+
+- id: the-smoke-got-in-my-eyes
+  km: "ផ្សែង ចូល ភ្នែក ហើយ!"
+  en: "The smoke got in my eyes!"
+  ctx: "😖 your host sister, in the kitchen"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: "get in", ហើយ: "(now)"}
+  scene: You're standing by the cooking fire with tears running down your face, and everyone thinks you're homesick.
+  chunks: "ផ្សែង | ចូល ភ្នែក ហើយ!"
+  find: "fire, eyes burning, crying"
+
+- id: i-burned-the-rice
+  km: "ខ្ញុំ ដាំ បាយ ខ្លោច ហើយ"
+  en: "I burned the rice"
+  ctx: "😳 you, to your host mother"
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "The crust at the bottom is a snack. Black all the way up is for the chickens."
+  gloss: {ខ្ញុំ: "I", ដាំ: "cook", បាយ: "rice"}
+  scene: You lift the lid, and the bottom of the pot is black. Your host mother is asking about dinner.
+  also: [its-burning]
+  chunks: "ខ្ញុំ ដាំ បាយ | ខ្លោច ហើយ"
+  find: "burnt, ruined dinner, overcooked"
+
+- id: ill-serve-the-rice
+  km: "ចាំ ខ្ញុំ ដួស បាយ ឲ្យ"
+  en: "I'll serve the rice"
+  ctx: "🍲 to your host family"
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "Oldest person first, your own plate last."
+  gloss: {ចាំ: "let", ខ្ញុំ: "me", បាយ: "rice", ឲ្យ: "for you"}
+  scene: "Everyone has sat down around the mat. The pot, the big spoon and a stack of empty plates are right in front of you."
+  also: [meal-let-me-help]
+  chunks: "ចាំ ខ្ញុំ | ដួស បាយ ឲ្យ"
+  find: "scoop, dish up, help at dinner"
+
+- id: village-sorry-auntie-i-broke-a-plate
+  km: សុំ ទោស មីង, ខ្ញុំ ធ្វើ បែក ចាន ហើយ
+  en: Sorry, auntie, I broke a plate
+  ctx: 🍽️ to your host mother, washing up
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មីង: auntie, ធ្វើ: make, បែក: break, ចាន: plate}
+  scene: Something slips out of your soapy hands and crashes on the floor, and your host mother comes running at the noise.
+  chunks: "សុំ ទោស មីង, | ខ្ញុំ ធ្វើ បែក ចាន ហើយ"
+  find: "dropped, dishes, bowl, accident, broken"
+  woman: same
+
+- id: you-have-this-piece-auntie
+  km: "មីង ពិសា ដុំ នេះ ទៅ"
+  en: "You have this piece, auntie"
+  ctx: "🍲 to your host mother"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មីង: "you (auntie)", ដុំ: "piece", នេះ: "this", ទៅ: "(go ahead)"}
+  scene: Your host mother is lifting the last good part of the fish toward your plate, for the third night in a row.
+  chunks: "មីង ពិសា | ដុំ នេះ ទៅ"
+  find: "best piece, share, you take it, fish"
+
+- id: i-dont-eat-much-in-the-morning
+  km: "ព្រឹកៗ ខ្ញុំ អត់ សូវ ញ៉ាំ ច្រើន ទេ"
+  en: "I don't eat much in the morning"
+  ctx: "🌅 to your host mother, at six"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", ទេ: "(not)"}
+  scene: "Six o'clock, your eyes are barely open, and there's a mountain of fried rice in front of you."
+  chunks: "ព្រឹកៗ | ខ្ញុំ អត់ សូវ | ញ៉ាំ ច្រើន ទេ"
+  find: "breakfast, not hungry, small portion"
+
+- id: the-hen-laid-eggs
+  km: "មាន់ ពង ហើយ!"
+  en: "The hen laid eggs!"
+  ctx: "🧺 your host sister, under the house"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន់: "hen", ពង: "lay eggs"}
+  scene: "You reach into the laundry basket under the house and touch something warm and round. Then two more."
+  find: "chicken, found an egg"
+
+- id: rooster-crowing-since-three
+  km: "មាន់ រងាវ តាំងពី ម៉ោង បី!"
+  en: "The rooster's been crowing since three!"
+  ctx: "🥱 you, to your host father"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន់: "rooster", ម៉ោង: "o'clock"}
+  scene: Your host father asks if you slept well. The answer is walking around under the house, very pleased with itself.
+  chunks: "មាន់ រងាវ | តាំងពី ម៉ោង បី!"
+  find: "couldn't sleep, noisy, woke me up, cock"
+
+- id: host-dont-step-over-the-food
+  km: "កុំ ដើរ រំលង ម្ហូប"
+  en: "Don't step over the food"
+  ctx: "👵 host grandmother, as you find a seat"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "Go around behind people, bent down a little. The same goes for stepping over someone's legs."
+  reply: "សុំ ទោស យាយ | Sorry, grandma"
+  gloss: {ម្ហូប: "food"}
+  find: "manners, taboo, rude, mat"
+
+- id: host-dont-sweep-the-house-at-night
+  km: "យប់ កុំ បោស ផ្ទះ"
+  en: "Don't sweep the house at night"
+  ctx: "👵 your host grandmother, after dinner"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "It sweeps the luck out of the door, old people say. Finally a good reason to leave it until tomorrow."
+  gloss: {យប់: "(at) night", ផ្ទះ: "house"}
+  find: "superstition, bad luck, broom, belief"
+
+- id: grandma-pull-out-my-gray-hairs
+  km: "ដក សក់ ស្កូវ ឲ្យ យាយ ផង"
+  en: "Please pull out my gray hairs for me"
+  ctx: "👵 your host grandmother, sitting down"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: "If she hands you the tweezers, you're family."
+  reply: "បាទ យាយ | Yes, grandma"
+  gloss: {ដក: "pull out", ឲ្យ: "for", យាយ: "me (grandma)", ផង: "please"}
+  woman: same
+  find: "tweezers, white hair, pluck"
+
+- id: host-your-forehead-is-so-hot
+  km: "ថ្ងាស ក្តៅ ម្ល៉េះ!"
+  en: "Your forehead is so hot!"
+  ctx: "😟 your host mother, by your bed"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "ខ្ញុំ ឈឺ ក្បាល | I have a headache"
+  gloss: {ក្តៅ: "hot"}
+  find: "fever, temperature"
+
+- id: let-me-sleep-for-a-bit-first
+  km: "ខ្ញុំ សុំ ដេក បន្តិច សិន"
+  en: "Let me sleep for a bit first"
+  ctx: "🤒 to a visitor by your bed"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", សុំ: "ask to", ដេក: "sleep"}
+  scene: The third visitor of the morning comes in to look at you, and she's brought her kids. You've been sick all night.
+  also: [let-me-rest-first, im-going-to-rest-for-a-bit]
+  woman: same
+  chunks: "ខ្ញុំ សុំ ដេក | បន្តិច សិន"
+  find: "rest, leave me alone, need sleep"
+
+- id: i-can-only-eat-rice-porridge
+  km: "ខ្ញុំ ញ៉ាំ បាន តែ បបរ ទេ"
+  en: "I can only eat rice porridge"
+  ctx: "🤒 to your host mother"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", បាន: "can", តែ: "only", ទេ: "(just)"}
+  scene: "Your stomach has just calmed down, and your host mother comes in with fried fish and chili to make you strong again."
+  chunks: "ខ្ញុំ ញ៉ាំ បាន | តែ បបរ ទេ"
+  find: "upset stomach, sick food, congee, bobor"
+
+- id: my-mom-sent-this-for-you-auntie
+  km: "ម៉ាក់ ខ្ញុំ ផ្ញើ អា នេះ មក ជូន មីង"
+  en: "My mom sent this for you, auntie"
+  ctx: "🙏 to your host mother"
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "Use both hands. She may put it aside without opening it, and that's good manners."
+  gloss: {ម៉ាក់: "mom", ខ្ញុំ: "my", អា: "(thing)", នេះ: "this", មក: "(here)", ជូន: "for (politely)", មីង: "you (auntie)"}
+  scene: You find something wrapped in gold paper in your parcel from home. It has your host mother's name on it.
+  woman: same
+  chunks: "ម៉ាក់ ខ្ញុំ | ផ្ញើ អា នេះ មក | ជូន មីង"
+  find: "present, gift, package, parcel"
+
+- id: whats-that-can-you-eat-it-q
+  km: "អីគេ ហ្នឹង? ញ៉ាំ បាន ទេ?"
+  en: "What's that? Can you eat it?"
+  ctx: "👵 host grandmother, holding your present"
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: "ញ៉ាំ អត់ បាន ទេ! | You can't eat it!"
+  gloss: {អីគេ: "what", ហ្នឹង: "that", បាន: "can", ទេ: "?"}
+  scene: Something is moving in the bucket your host sister brings back from the pond, and you've never seen anything like it.
+  also: [whats-that]
+  woman: same
+  chunks: "អីគេ ហ្នឹង? | ញ៉ាំ បាន ទេ?"
+  find: "edible, is it food, strange food"
+
+- id: host-let-me-say-hi-to-your-mom
+  km: "ឲ្យ មីង សួរ សុខទុក្ខ ម៉ាក់ ក្មួយ ផង!"
+  en: "Let me say hi to your mom!"
+  ctx: "📱 your host mother, leaning in"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "បាទ មីង | Yes, auntie"
+  gloss: {ឲ្យ: "let", មីង: "me (auntie)", សួរ: "ask", សុខទុក្ខ: "how (she) is", ក្មួយ: "your", ផង: "please"}
+  find: "video call, greet your mother"
+
+- id: my-mom-says-hello-to-you-auntie
+  km: "ម៉ាក់ ខ្ញុំ ផ្តាំ សួរ សុខទុក្ខ មីង"
+  en: "My mom says hello to you, auntie"
+  ctx: "📱 to your host mother"
+  dir: S
+  band: 3
+  since: 2026-12
+  after: host-let-me-say-hi-to-your-mom
+  gloss: {ម៉ាក់: "mom", ខ្ញុំ: "my", ផ្តាំ: "send a message", សួរ: "ask", សុខទុក្ខ: "how (you) are", មីង: "you (auntie)"}
+  scene: Your mother has just asked about your host mother twice on the phone, and she wants you to pass something on.
+  woman: same
+  chunks: "ម៉ាក់ ខ្ញុំ | ផ្តាំ សួរ សុខទុក្ខ | មីង"
+  find: "greetings, regards, says hi"
+
+- id: dont-lock-the-door-yet-home-late
+  km: "កុំ ទាន់ ចាក់ សោ ណា មីង, ខ្ញុំ មក យប់ បន្តិច"
+  en: "Don't lock the door yet, OK, auntie? I'll be home a little late"
+  ctx: "🌇 to your host mother, leaving"
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Say who you're going with, too. Somebody will stay awake until you're back."
+  gloss: {ទាន់: "yet", ចាក់: "turn (lock)", សោ: "lock", ណា: "OK?", មីង: "auntie", ខ្ញុំ: "I", មក: "come (home)", យប់: "late (at night)", បន្តិច: "a little"}
+  scene: "There's a party in town tonight. Your family goes to bed at nine, and the last one up turns the key."
+  also: [eat-first-auntie-dont-wait-for-me]
+  chunks: "កុំ ទាន់ ចាក់ សោ ណា មីង, | ខ្ញុំ មក យប់ បន្តិច"
+  find: "party, coming back late, key, stay out"
+
+- id: grandma-tell-me-about-when-you-were-young
+  km: "យាយ និយាយ រឿង កាល នៅ ក្មេង ឲ្យ ខ្ញុំ ស្តាប់ ផង"
+  en: "Please tell me about when you were young, Grandma"
+  ctx: "🌙 to your host grandmother"
+  dir: S
+  band: 4
+  since: 2026-12
+  note: "Some of those years were very hard. Let her choose which story."
+  gloss: {យាយ: "you (grandma)", និយាយ: "tell", រឿង: "story", នៅ: "still", ឲ្យ: "for", ខ្ញុំ: "me", ស្តាប់: "to hear", ផង: "please"}
+  scene: "No power, no TV, a sky full of stars. The oldest person in the house is sitting next to you with nothing to do."
+  woman: same
+  chunks: "យាយ និយាយ រឿង | កាល នៅ ក្មេង | ឲ្យ ខ្ញុំ ស្តាប់ ផង"
+  find: "old days, stories, past, childhood"
+
+- id: farmer-back-from-the-rice-field-q
+  km: "មក ពី ស្រែ វិញ ហ្អេ ពូ?"
+  en: "Are you back from the rice field, uncle?"
+  ctx: "👋 to an older neighbor"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {វិញ: "back", ហ្អេ: "right?"}
+  note: "You can see that he is. Saying what you see is the greeting."
+  scene: "Late afternoon. An older neighbor comes down the road, muddy to the knees, his hoe on his shoulder."
+  chunks: "មក ពី ស្រែ | វិញ ហ្អេ ពូ?"
+  find: "greeting, farmer, home from work"
+
+- id: neighbor-come-sit-in-the-shade
+  km: "មក អង្គុយ ក្រោម ម្លប់ សិន"
+  en: "Come sit in the shade for a bit"
+  ctx: "🏡 an older neighbor, as you pass"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ក្រោម: "under", សិន: "for a bit"}
+
+- id: neighbors-ill-stop-by-on-my-way-back
+  km: "ចាំ មក វិញ, ខ្ញុំ ចូល លេង"
+  en: "I'll stop by on my way back"
+  ctx: "🚲 to a family waving you over"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: "later (wait)", មក: "come", ចូល: "come in", លេង: "for a visit"}
+  note: "The friendly way to keep going. Do it once in a while, or they'll remind you."
+  scene: "You're cycling to the market, and a family waves at you to come and sit with them. You have no time right now."
+  also: [in-a-hurry]
+  chunks: "ចាំ មក វិញ, | ខ្ញុំ ចូល លេង"
+  find: "visit, drop in, come by later"
+
+- id: why-no-hat-in-this-sun-q
+  km: "ម៉េច អត់ ពាក់ មួក?"
+  en: "Why aren't you wearing a hat?"
+  ctx: "👵 an older neighbor, pointing up"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ម៉េច: "why", មួក: "hat"}
+  note: "{មួក} is a hat and a helmet too, so check whether you're on a moto."
+  find: "sun, sunburn"
+
+- id: where-walking-so-fast-q
+  km: "ដើរ ទៅ ណា លឿន ម្ល៉េះ?"
+  en: "Where are you walking to so fast?"
+  ctx: "👋 a man in a hammock"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  reply: "ដើរ លេង | Just wandering around"
+  gloss: {ណា: "where", ម្ល៉េះ: "so (much)"}
+  find: "exercise, hurry"
+  woman: same
+
+- id: neighbor-two-or-three-is-enough
+  km: "ច្រើន ពេក! យក ពីរ បី បាន ហើយ"
+  en: "That's too much! Two or three is enough"
+  ctx: "🛍️ to a neighbor filling your bag"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ពេក: "too", បាន: "enough", ហើយ: "(already)"}
+  scene: "You live alone, and your neighbor is filling a second bag with mangoes for you."
+  also: [thats-enough]
+  chunks: "ច្រើន ពេក! | យក ពីរ បី | បាន ហើយ"
+  find: "too many, only a few, a couple"
+
+- id: theyre-waiting-for-me-at-home
+  km: "គេ ចាំ ខ្ញុំ នៅ ផ្ទះ"
+  en: "They're waiting for me at home"
+  ctx: "🙂 to people who won't let go"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គេ: "they", ចាំ: "wait", ខ្ញុំ: "me", នៅ: "at"}
+  scene: You get up to leave the little shop, and three people tell you to sit back down. Your family is holding dinner.
+  also: [have-to-go]
+  chunks: "គេ ចាំ ខ្ញុំ | នៅ ផ្ទះ"
+  find: "have to leave, excuse to leave, expecting me"
+
+- id: neighbor-dont-go-yet-rice-almost-ready
+  km: "កុំ ទាន់ ទៅ, បាយ ជិត ឆ្អិន ហើយ"
+  en: "Don't go yet, the rice is almost ready"
+  ctx: "🏡 your neighbor, as you get up"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទាន់: "yet", បាយ: "rice", ជិត: "almost", ឆ្អិន: "cooked", ហើយ: "(now)"}
+  note: "That's an invitation to stay and eat."
+  find: "stay for dinner, stay for lunch"
+
+- id: cant-stay-long-almost-dark
+  km: "នៅ យូរ អត់ បាន ទេ, ជិត ងងឹត ហើយ"
+  en: "I can't stay long, it's almost dark"
+  ctx: "🚲 to neighbors offering a chair"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: "stay", យូរ: "long", បាន: "can", ទេ: "(not)", ជិត: "almost", ហើយ: "(now)"}
+  scene: "Neighbors pull out a chair for you. The sun is going down, your bike has no light, and home is far."
+  also: [have-to-go, theyre-waiting-for-me-at-home]
+  chunks: "នៅ យូរ | អត់ បាន ទេ, | ជិត ងងឹត ហើយ"
+  find: "have to leave, getting late, night"
+
+- id: i-can-sit-here-thats-fine
+  km: "ខ្ញុំ អង្គុយ នេះ ក៏ បាន"
+  en: "I can sit here, that's fine"
+  ctx: "🪜 to someone fetching a chair"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", នេះ: "here", ក៏: "also", បាន: "fine"}
+  scene: The old grandfather gets up to bring you a chair, but you're quite comfortable on the bottom step.
+  also: [no-worries]
+  chunks: "ខ្ញុំ អង្គុយ នេះ | ក៏ បាន"
+  find: "dont get up, on the floor, dont bother"
+
+- id: neighbor-nothing-to-offer-just-water
+  km: "អត់ មាន អី ទទួល ទេ, មាន តែ ទឹក"
+  en: "We have nothing to offer you, just water"
+  ctx: "🙏 an older neighbor, handing something over"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "អរគុណ | Thank you"
+  gloss: {អី: "anything", ទទួល: "to receive (guests) with", ទេ: "(not)", តែ: "only"}
+  note: "Politeness, not an apology. Take the glass with both hands."
+
+- id: the-whole-village-knows
+  km: "គេ ដឹង ពេញ ភូមិ ហើយ!"
+  en: "The whole village knows!"
+  ctx: "😄 a neighbor, laughing at your question"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  after: how-did-you-know-q
+  gloss: {គេ: "they", ដឹង: "know", ពេញ: "the whole", ហើយ: "already"}
+  note: "News here is faster than your bike."
+  find: "gossip, everyone knows, everybody knows"
+
+- id: bread-cart-wait-ill-buy-some
+  km: "ចាំ សិន! ខ្ញុំ ទិញ!"
+  en: "Wait! I'll buy some!"
+  ctx: "🥖 to the bread cart, driving off"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចាំ: "wait", សិន: "(a moment)", ខ្ញុំ: "I"}
+  scene: The bread cart beeps past your gate, and by the time you're outside it's already three houses away.
+  find: "vendor, seller, stop the cart"
+
+- id: let-the-cows-go-first
+  km: "ឲ្យ គោ ទៅ មុន សិន"
+  en: "Let the cows go first"
+  ctx: "🚲 a friend, on a narrow road"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឲ្យ: "let", គោ: "cow", មុន: "first", សិន: "(for now)"}
+  scene: A dozen big animals with horns come toward you on a narrow road, and your friend keeps pedaling.
+  chunks: "ឲ្យ គោ ទៅ | មុន សិន"
+  find: "herd, cattle, let them pass"
+
+- id: dont-go-that-way-cant-get-through
+  km: "កុំ ទៅ ផ្លូវ ហ្នឹង, ទៅ អត់ រួច ទេ"
+  en: "Don't go that way, you can't get through"
+  ctx: "✋ a farmer, waving at you"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ផ្លូវ: "way", ហ្នឹង: "that", រួច: "able to", ទេ: "(not)"}
+  find: "road closed, blocked, broken bridge"
+
+- id: dog-pretend-to-pick-up-a-rock
+  km: "ធ្វើ ជា រើស ដុំថ្ម ទៅ, វា រត់ ហើយ"
+  en: "Pretend to pick up a rock, it'll run away"
+  ctx: "🐕 an old man, from his porch"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ធ្វើ: "act", ជា: "as if", រើស: "pick up", ទៅ: "(go on)", ហើយ: "(then)"}
+  note: "Village dogs know exactly what that means, even with no rock around."
+  find: "dog, stone, barking"
+  woman: same
+
+- id: kids-go-back-home-moms-looking
+  km: "ទៅ ផ្ទះ វិញ ទៅ, ម៉ែ រក ហើយ"
+  en: "Go back home, your mom's looking for you"
+  ctx: "🧒 to kids following your bike"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទៅ: [go, (go on)], ម៉ែ: "mom", ហើយ: "(now)"}
+  scene: "Five small children have followed your bike for a kilometer, and it's getting late."
+  chunks: "ទៅ ផ្ទះ វិញ ទៅ, | ម៉ែ រក ហើយ"
+  find: "children following, stop following"
+
+- id: kids-no-candy-today
+  km: "ថ្ងៃ នេះ អត់ មាន ស្ករគ្រាប់ ទេ"
+  en: "I don't have any candy today"
+  ctx: "🧒 to kids running up to you"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: "this", ទេ: "(not)"}
+  note: "Leave out {ថ្ងៃ នេះ} if you don't want them to ask again tomorrow."
+  scene: "The kids on your street run up with open hands. You gave them something sweet once, last week."
+  chunks: "ថ្ងៃ នេះ | អត់ មាន | ស្ករគ្រាប់ ទេ"
+  find: "sweets, begging"
+
+- id: mangoes-you-gave-me-so-sweet
+  km: "ស្វាយ មីង ឲ្យ, ផ្អែម ណាស់!"
+  en: "The mangoes you gave me were so sweet, auntie!"
+  ctx: "👋 to your neighbor, the next day"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មីង: "you (auntie)", ឲ្យ: "gave", ណាស់: "so"}
+  note: "The best thank-you there is. It may get you another bag."
+  scene: "You meet the neighbor who filled your bag with yellow fruit yesterday. You've eaten all of it."
+  also: [thanks-a-lot]
+  chunks: "ស្វាយ មីង ឲ្យ, | ផ្អែម ណាស់!"
+  find: "thank you for the fruit"
+
+- id: did-you-grow-these-vegetables-q
+  km: "បន្លែ នេះ មីង ដាំ ខ្លួនឯង ហ្អេ?"
+  en: "Did you grow these vegetables yourself, auntie?"
+  ctx: "🧺 to a seller, at the market"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នេះ: "these", មីង: "you (auntie)", ដាំ: "grow", ខ្លួនឯង: "yourself", ហ្អេ: "right?"}
+  scene: "Morning market. An older seller sits on a mat behind three small bunches of greens with the soil still on them."
+  chunks: "បន្លែ នេះ | មីង ដាំ | ខ្លួនឯង ហ្អេ?"
+  find: "homegrown, garden, plant, from your garden"
+
+- id: fruit-tree-can-i-pick-one-q
+  km: "សុំ បេះ មួយ បាន ទេ?"
+  en: "Can I pick one?"
+  ctx: "🌳 to a neighbor, in the garden"
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: "បេះ តាម ចិត្ត ទៅ! | Pick whatever you want!"
+  reply_by: them
+  gloss: {សុំ: "ask to", បាន: "can", ទេ: "?"}
+  scene: "You're standing under your neighbor's guava tree together, and a ripe fruit hangs right in front of your nose."
+  chunks: "សុំ បេះ មួយ | បាន ទេ?"
+  find: "fruit, off the tree"
+
+- id: dont-eat-it-yet-just-sprayed
+  km: "កុំ ទាន់ ញ៉ាំ! ទើបតែ បាញ់ ថ្នាំ!"
+  en: "Don't eat it yet, it's just been sprayed!"
+  ctx: "✋ a farmer, stopping your hand"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ទាន់: "yet", ទើបតែ: "just (now)", បាញ់: "spray", ថ្នាំ: "pesticide"}
+  note: "{ថ្នាំ} is medicine, and also what kills the bugs. Leave this one alone."
+  find: "pesticide, chemicals, poison"
+
+- id: neighbor-have-a-chicken-to-sell-q
+  km: "មីង មាន មាន់ លក់ ទេ?"
+  en: "Do you have a chicken to sell, auntie?"
+  ctx: "🏡 to a neighbor, over the fence"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {មីង: "you (auntie)", លក់: "to sell", ទេ: "?"}
+  scene: "You want to cook a real Sunday dinner, and a dozen hens are running around in your neighbor's yard."
+  chunks: "មីង មាន មាន់ | លក់ ទេ?"
+  find: "buy a chicken, hen"
+
+- id: sorry-no-money-to-lend-you
+  km: "សុំ ទោស ណា, ខ្ញុំ អត់ មាន លុយ ឲ្យ ខ្ចី ទេ"
+  en: "I'm sorry, I don't have money to lend you"
+  ctx: "🙏 to a neighbor you hardly know"
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {សុំ: "ask for", ណា: "(OK?)", ខ្ញុំ: "I", ឲ្យ: "to let (you)", ខ្ចី: "borrow", ទេ: "(not)"}
+  note: "Asking isn't rude here, and neither is a kind no."
+  scene: "Someone you've met twice asks you for fifty dollars until next month."
+  chunks: "សុំ ទោស ណា, | ខ្ញុំ អត់ មាន លុយ | ឲ្យ ខ្ចី ទេ"
+  find: "loan, borrow, refuse"
+
+- id: when-does-this-project-end-q
+  km: គម្រោង នេះ ចប់ ពេល ណា?
+  en: When does this project end?
+  ctx: 📋 a villager, after the meeting
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: "ចុង ឆ្នាំ នេះ | At the end of this year"
+  gloss: {ចប់: "end"}
+  find: "program, finish, deadline, ngo, funding"
+
+- id: foreigners-have-so-much-money
+  km: "បារាំង មាន លុយ ច្រើន ណាស់!"
+  en: "Foreigners have so much money!"
+  ctx: "😏 a villager, half joking"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "ខ្ញុំ អត់ មែន អ្នក មាន ទេ | I'm not rich"
+  gloss: {បារាំង: "foreigner", ណាស់: "so"}
+  find: "rich, westerners, barang"
+
+- id: im-not-rich
+  km: "ខ្ញុំ អត់ មែន អ្នក មាន ទេ"
+  en: "I'm not rich"
+  ctx: "🙂 to a curious neighbor"
+  dir: S
+  band: 3
+  since: 2026-12
+  after: foreigners-have-so-much-money
+  gloss: {ខ្ញុំ: "I", មែន: "really", អ្នក: "someone", មាន: "who has (money)", ទេ: "(not)"}
+  note: "A rich person is {អ្នក មាន}, someone who \"has\"."
+  scene: "A neighbor is sure that everyone from your country owns three houses."
+  chunks: "ខ្ញុំ អត់ មែន | អ្នក មាន ទេ"
+  find: "wealthy, poor, not a millionaire"
+
+- id: collectors-i-already-gave-yesterday
+  km: "ម្សិលមិញ ខ្ញុំ ឲ្យ ហើយ"
+  en: "I already gave yesterday"
+  ctx: "📢 to people with a tin"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", ឲ្យ: "gave", ហើយ: "already"}
+  scene: "The people with the donation tin wave you down again, one day later."
+  chunks: "ម្សិលមិញ | ខ្ញុំ ឲ្យ ហើយ"
+  find: "donated, donation, collecting money"
+
+- id: want-to-buy-some-land-q
+  km: "ចង់ ទិញ ដី អត់?"
+  en: "Do you want to buy some land?"
+  ctx: "🤝 a villager, after some small talk"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  reply: "ជនបរទេស ទិញ ដី អត់ បាន ទេ | Foreigners can't buy land"
+  gloss: {ដី: "land", អត់: "or not?"}
+  find: "property, plot, field for sale"
+
+- id: foreigners-cant-buy-land
+  km: "ជនបរទេស ទិញ ដី អត់ បាន ទេ"
+  en: "Foreigners can't buy land"
+  ctx: "🙂 to someone with a good offer"
+  dir: S
+  band: 4
+  since: 2026-12
+  after: want-to-buy-some-land-q
+  gloss: {ជនបរទេស: "foreigner", ដី: "land", បាន: "can", ទេ: "(not)"}
+  note: "{បារាំង} is a Westerner. The law means every {ជនបរទេស}, so nobody takes it personally."
+  scene: A friendly farmer points at his field and names a very good price, just for you. But the law here is against you.
+  chunks: "ជនបរទេស ទិញ ដី | អត់ បាន ទេ"
+  find: "property, own land, law, barang"
+
+- id: what-are-they-announcing-q
+  km: "គេ ប្រកាស អី ហ្នឹង?"
+  en: "What are they announcing?"
+  ctx: "👂 to a neighbor"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គេ: "they", អី: "what", ហ្នឹង: "(right now)"}
+  scene: "A truck with a loudspeaker drives slowly through the village, and all you understand is the date."
+  chunks: "គេ ប្រកាស | អី ហ្នឹង?"
+  find: "loudspeaker, announcement, microphone, pagoda"
+
+- id: someone-in-the-village-died
+  km: "មាន អ្នក ស្លាប់ ក្នុង ភូមិ"
+  en: "Someone in the village died"
+  ctx: "🎶 a neighbor, about the music"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {មាន: "there is", អ្នក: "someone", ក្នុង: "in"}
+  note: "People also say {ខូច}, \"broken\". It's the gentler word."
+  find: "funeral, death, dead"
+
+- id: its-a-holy-day-today
+  km: "ថ្ងៃ នេះ ថ្ងៃ សីល"
+  en: "It's a holy day today"
+  ctx: "🌅 a neighbor, dressed in white"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: "this"}
+  note: "It follows the moon, about four times a month."
+  find: "buddhist, pagoda, full moon, sabbath"
+
+- id: whose-wedding-is-it-q
+  km: "ការ អ្នក ណា ហ្នឹង?"
+  en: "Whose wedding is it?"
+  ctx: "👀 a neighbor, looking down the road"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ការ: "wedding", អ្នក: "(person)", ណា: "who", ហ្នឹង: "that"}
+  scene: "A pink and gold tent has gone up across the road, and the loudspeakers are being tested."
+  find: "who is getting married, tent"
+
+- id: playing-music-since-four-am
+  km: "គេ ចាក់ ភ្លេង តាំងពី ម៉ោង បួន ភ្លឺ!"
+  en: "They've been playing music since four in the morning!"
+  ctx: "🥱 your neighbor, holding a coffee"
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: the-music-is-too-loud
+  gloss: {គេ: "they", ចាក់: "play", ម៉ោង: "o'clock", ភ្លឺ: "before dawn"}
+  note: "Fine between tired neighbors, but don't say it to the wedding family: the music is part of it."
+  scene: You and your neighbor meet at the gate at six with small red eyes. The wedding tent has been booming for two hours.
+  also: [the-music-is-too-loud]
+  chunks: "គេ ចាក់ ភ្លេង | តាំងពី | ម៉ោង បួន ភ្លឺ!"
+  find: "loud, noise, 4 am, loudspeakers, cant sleep"
+
+- id: moto-stuck-in-the-mud
+  km: "ម៉ូតូ ខ្ញុំ ផុង ភក់ ហើយ"
+  en: "My moto's stuck in the mud"
+  ctx: "👋 to two farmers nearby"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "my", ផុង: "stuck (sunk in)", ហើយ: "(now)"}
+  scene: "It rained all night. Your back wheel is spinning and sinking, and two farmers look over."
+  also: [can-you-help-me]
+  chunks: "ម៉ូតូ ខ្ញុំ | ផុង ភក់ ហើយ"
+  find: "motorbike, sinking, push me out"
+
+- id: no-money-normal-to-help-each-other
+  km: "អត់ យក លុយ ទេ, ជួយ គ្នា ធម្មតា ទេ"
+  en: "We don't want any money, it's normal to help each other"
+  ctx: "🙂 a farmer, seeing your wallet"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: "អរគុណ | Thank you"
+  gloss: {យក: "take", ទេ: [(not), just], ធម្មតា: "normal"}
+  find: "for free, no charge"
+
+- id: come-help-us-for-a-second
+  km: "មក ជួយ គ្នា បន្តិច មក!"
+  en: "Come help us for a second!"
+  ctx: "🏺 men around a big jar"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {មក: [come, (come on)], គ្នា: "us (each other)"}
+  note: "A second may turn out to be a whole house move."
+  find: "lift, carry, lend a hand"
+
+- id: dont-stand-under-the-tree-lightning
+  km: "កុំ ឈរ ក្រោម ដើមឈើ! ប្រយ័ត្ន រន្ទះ បាញ់!"
+  en: "Don't stand under the tree, you could get struck by lightning!"
+  ctx: "😱 a farmer, shouting across the field"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ក្រោម: "under", បាញ់: "strike"}
+  find: "storm, thunder"
+
+- id: is-your-house-flooded-uncle-q
+  km: "ទឹក លិច ផ្ទះ ពូ ទេ?"
+  en: "Is your house flooded, uncle?"
+  ctx: "🛶 to an older neighbor"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {លិច: "flood", ផ្ទះ: "house", ពូ: "your (uncle)", ទេ: "?"}
+  scene: "The rice fields have turned into one big lake, and an older neighbor from the low end of the village comes by in a boat."
+  chunks: "ទឹក លិច | ផ្ទះ ពូ ទេ?"
+  find: "flood, water in the house"
+
+- id: when-will-the-water-go-down-q
+  km: "ពេល ណា បាន ទឹក ស្រក?"
+  en: "When will the water go down?"
+  ctx: "🏘️ a neighbor, on the steps"
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ពេល: "time", ណា: "which", បាន: "get to"}
+  scene: "The road to town has been a lake for two weeks. You and a neighbor look out at it from the steps."
+  chunks: "ពេល ណា បាន | ទឹក ស្រក?"
+  find: "flood, recede"
+
+- id: quick-bring-in-the-rice
+  km: "ជិត ភ្លៀង ហើយ! ប្រមូល ស្រូវ លឿន ឡើង!"
+  en: "It's about to rain! Quick, bring in the rice!"
+  ctx: "😱 farmers, running past you"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {ស្រូវ: "rice (still in its husk)", ជិត: "about to", ហើយ: "(now)", លឿន: "quick", ឡើង: "(get going)"}
+  note: "Everyone runs, and that includes you. Grab a sack."
+  find: "harvest, drying, clouds"
+
+- id: dont-ride-on-the-rice
+  km: "កុំ ជិះ លើ ស្រូវ!"
+  en: "Don't ride on the rice!"
+  ctx: "✋ a farmer, as you come closer"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {លើ: "on", ស្រូវ: "rice (still in its husk)"}
+  note: "It looks like a free yellow bike lane. It's a family's year."
+  find: "drying on the road, bike, moto"
+
+- id: can-i-help-you-plant-the-rice-q
+  km: "ខ្ញុំ ជួយ ស្ទូង បាន ទេ?"
+  en: "Can I help you plant the rice?"
+  ctx: "🌾 to people in a wet field"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ខ្ញុំ: "I", បាន: "can", ទេ: "?"}
+  note: "{ស្ទូង} is only for rice. Any other plant is {ដាំ}."
+  scene: Twenty people are pushing green shoots into a flooded field in neat lines. You watch from the edge with bare feet.
+  chunks: "ខ្ញុំ ជួយ ស្ទូង | បាន ទេ?"
+  find: "planting, transplanting, rice field"
+
+- id: village-how-do-i-cut-the-rice-q
+  km: ច្រូត ស្រូវ ធ្វើ ម៉េច?
+  en: How do I cut the rice?
+  ctx: 🌾 to your host father, harvest time
+  dir: S
+  band: 4
+  since: 2026-12
+  after: rice-harvest-help
+  gloss: {ច្រូត: "cut (the harvest)", ស្រូវ: rice (in the field), ធ្វើ: do, ម៉េច: how}
+  note: "{ច្រូត} is only for cutting rice and grass in the field. Rice on the plant is {ស្រូវ}, on your plate it's {បាយ}."
+  scene: It's harvest time, and everyone's bending down in a long row. Somebody has just put a sickle in your hand.
+  find: "harvest, sickle, reap, show me how"
+
+- id: my-children-all-work-in-phnom-penh
+  km: "កូន ខ្ញុំ ទៅ ធ្វើ ការ ភ្នំពេញ អស់ ហើយ"
+  en: "My children have all gone to work in Phnom Penh"
+  ctx: "👵 an old neighbor, about the family"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  gloss: {កូន: "children", ខ្ញុំ: "my", អស់: "all", ហើយ: "(already)"}
+  find: "moved to the city, grown children"
+
+- id: ngo-what-have-you-come-here-for-q
+  km: "មក មាន ការ អី ដែរ?"
+  en: "What have you come here for?"
+  ctx: "👵 an older woman, as you arrive"
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: "យើង មក លេង ភូមិ នេះ | We're here to visit this village"
+  gloss: {មាន: "have", ការ: "business", អី: "what", ដែរ: "(softener)"}
+  note: "{មាន ការ អី} is \"what do you need?\" It's curiosity, not a border check."
+  find: "why are you here, purpose"
+
+- id: ngo-were-here-to-visit-this-village
+  km: "យើង មក លេង ភូមិ នេះ"
+  en: "We're here to visit this village"
+  ctx: "🏡 to a curious villager"
+  dir: S
+  band: 2
+  since: 2026-12
+  after: ngo-what-have-you-come-here-for-q
+  gloss: {យើង: "we", លេង: "visit", នេះ: "this"}
+  note: "{មក លេង} is \"come to play\": how Khmer says a friendly visit, at any age."
+  chunks: "យើង មក លេង | ភូមិ នេះ"
+  find: "introduce ourselves, ngo, volunteer"
+
+- id: ngo-are-you-the-village-chief-q
+  km: "លោក ជា មេភូមិ មែន ទេ?"
+  en: "Are you the village chief?"
+  ctx: "🏡 to a man getting up"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {លោក: "you (sir)", ជា: "are", មែន: "right", ទេ: "?"}
+  note: "{លោក} is the respectful word for a man with an office. Once you know it's him, call him {លោក មេភូមិ}."
+  scene: "You've come to introduce yourself. A man in his fifties gets up from his hammock as if he's been expecting you."
+  also: [village-chief-here-q]
+  chunks: "លោក ជា មេភូមិ | មែន ទេ?"
+  find: "village leader, head of the village"
+
+- id: ngo-dara-will-translate-for-me
+  km: "ដារ៉ា គាត់ ជួយ បកប្រែ ឲ្យ ខ្ញុំ"
+  en: "Dara is going to translate for me"
+  ctx: "👥 to the villagers, beside your colleague"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: "he / she", ជួយ: "help", ឲ្យ: "for", ខ្ញុំ: "me"}
+  scene: The village is waiting for your speech, and it's too hard for your Khmer. You point at the colleague next to you.
+  chunks: "ដារ៉ា គាត់ ជួយ | បកប្រែ ឲ្យ ខ្ញុំ"
+  find: "translator, interpreter, interpret"
+
+- id: ngo-what-did-they-ask-q
+  km: "គាត់ សួរ អី?"
+  en: "What did they ask?"
+  ctx: "🗣️ to your translator"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {គាត់: "they", អី: "what"}
+  scene: A villager says something long and fast, and everyone looks at you. Your translator is only smiling.
+  also: [what-did-he-say, translate-for-me]
+  find: "question, interpreter"
+
+- id: ngo-told-the-commune-yet-q
+  km: "ប្រាប់ ខាង ឃុំ ហើយ នៅ?"
+  en: "Have you told the commune yet?"
+  ctx: "🏡 village chief, hearing your plan"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: "ប្រាប់ ហើយ | I've already told them"
+  gloss: {ខាង: "the people at", ហើយ: "already", នៅ: "yet?"}
+  note: "The {ឃុំ} is the commune: several villages with one office. It likes to hear things first."
+  find: "local office, authorities, permission, inform"
+
+- id: ngo-giving-anything-out-today-q
+  km: "ថ្ងៃ នេះ មាន ចែក អី ទេ?"
+  en: "Are you giving anything out today?"
+  ctx: "👀 a villager, looking into your car"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "អត់ មាន ទេ, គ្រាន់តែ មក សួរ សុខទុក្ខ | No, we've just come to see how you're doing"
+  gloss: {នេះ: "this", មាន: "is there", ចែក: "give out", អី: "anything", ទេ: "?"}
+  find: "donation, gifts, hand out, distribute"
+
+- id: ngo-just-came-to-see-how-youre-doing
+  km: "អត់ មាន ទេ, គ្រាន់តែ មក សួរ សុខទុក្ខ"
+  en: "No, we've just come to see how you're doing"
+  ctx: "🙂 to a villager"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  after: ngo-giving-anything-out-today-q
+  gloss: {ទេ: "(not)", សួរ: "ask"}
+  note: "{មក សួរ សុខទុក្ខ} is the warm word for a visit: you came to ask how life is."
+  scene: "A villager has seen the boxes in your car and wants to know what's being handed out. It's only your lunch and some posters."
+  chunks: "អត់ មាន ទេ, | គ្រាន់តែ មក | សួរ សុខទុក្ខ"
+  find: "visit, check on you, no donations"
+
+- id: meeting-tomorrow-morning-please-come
+  km: "ព្រឹក ស្អែក មាន ប្រជុំ, អញ្ជើញ មក ណា"
+  en: "There's a meeting tomorrow morning. Please come, OK?"
+  ctx: "🏡 to villagers, house by house"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {មាន: "there is", ប្រជុំ: "a meeting", អញ្ជើញ: "please", ណា: "OK?"}
+  scene: A woman looks up from her cooking fire. You want the whole village at the pagoda hall at eight the next day.
+  chunks: "ព្រឹក ស្អែក | មាន ប្រជុំ, | អញ្ជើញ មក ណា"
+  find: "invite, invitation, gathering"
+
+- id: meeting-whats-it-about-q
+  km: "ប្រជុំ រឿង អី?"
+  en: "What's the meeting about?"
+  ctx: "🏡 a villager you've just invited"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  reply: "និយាយ រឿង ទឹក ស្អាត | We're going to talk about clean water"
+  gloss: {ប្រជុំ: "meeting", រឿង: "about (matter)", អី: "what"}
+  find: "topic, subject"
+
+- id: meeting-well-talk-about-clean-water
+  km: "និយាយ រឿង ទឹក ស្អាត"
+  en: "We're going to talk about clean water"
+  ctx: "🏡 to a villager you're inviting"
+  dir: S
+  band: 3
+  since: 2026-12
+  after: meeting-whats-it-about-q
+  gloss: {និយាយ: "talk", រឿង: "about", ស្អាត: "clean"}
+  note: "Swap the end for your own topic: {និយាយ រឿង} works for anything from toilets to tomatoes."
+  chunks: "និយាយ រឿង | ទឹក ស្អាត"
+  find: "topic, hygiene"
+
+- id: meeting-please-tell-your-neighbors-too
+  km: "ជួយ ប្រាប់ អ្នក ជិតខាង ផង"
+  en: "Please tell your neighbors too"
+  ctx: "🏡 to a villager who said yes"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ជួយ: "please (help)", ជិតខាង: "nearby", ផង: "too"}
+  scene: "A woman in the village says she'll come to the meeting. There are forty more houses, it's noon, and she knows everybody."
+  chunks: "ជួយ ប្រាប់ | អ្នក ជិតខាង ផង"
+  find: "spread the word, pass it on, invite others"
+
+- id: meeting-cant-go-busy-planting-rice
+  km: "ខ្ញុំ ទៅ អត់ បាន ទេ, ជាប់ ស្ទូង ស្រូវ"
+  en: "I can't go, I'm busy planting rice"
+  ctx: "🏡 a farmer, hearing your invitation"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បាន: "can", ទេ: "(not)", ជាប់: "busy (stuck)"}
+  note: "{ស្ទូង} is setting out the young rice by hand, bent over all day. Rice doesn't wait for meetings."
+  find: "transplanting, rainy season, not free"
+
+- id: meeting-everyones-gone-to-a-wedding
+  km: "គេ ទៅ ស៊ី ការ អស់ ហើយ"
+  en: "Everyone has gone to a wedding"
+  ctx: "😅 village chief, looking at empty mats"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {គេ: "they", ស៊ី: "eat (at)", ការ: "a wedding", អស់: "all", ហើយ: "already"}
+  note: "In Khmer you \"eat\" a wedding: {ស៊ី ការ}. In the dry season, check for wedding tents before you pick a date."
+  find: "nobody came, party"
+
+- id: meeting-lets-sit-in-a-circle
+  km: "តោះ អង្គុយ ជា រង្វង់"
+  en: "Let's sit in a circle"
+  ctx: "👥 to the villagers, before you start"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជា: "in (as)"}
+  scene: "You want people to talk to each other today, but they're in straight rows, each looking at the back of somebody's head."
+  chunks: "តោះ អង្គុយ | ជា រង្វង់"
+  find: "ring, seating, round"
+
+- id: meeting-can-you-hear-me-at-the-back-q
+  km: "ខាង ក្រោយ ឮ ទេ?"
+  en: "Can you hear me at the back?"
+  ctx: "📢 to a crowd under a roof"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខាង: "at the", ក្រោយ: "back", ទេ: "?"}
+  scene: You're speaking to sixty people without a microphone. In the last rows, they lean forward with a hand behind one ear.
+  also: [can-you-hear-q]
+  find: "microphone, loud enough, behind"
+
+- id: meeting-if-you-dont-understand-ask-me
+  km: "បើ អត់ យល់, សួរ ខ្ញុំ ណា"
+  en: "If you don't understand, ask me, OK?"
+  ctx: "👥 to the group, before you explain"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: "me", ណា: "OK?"}
+  chunks: "បើ អត់ យល់, | សួរ ខ្ញុំ ណា"
+  find: "unclear, confused, questions"
+
+- id: meeting-auntie-can-you-show-the-others-q
+  km: "មីង ជួយ ធ្វើ ឲ្យ គេ មើល បាន ទេ?"
+  en: "Auntie, can you show the others how to do it?"
+  ctx: "👏 to an older woman in front"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ជួយ: "help", ធ្វើ: "do", ឲ្យ: "for", គេ: "the others", មើល: "to see", បាន: "can", ទេ: "?"}
+  note: "{ធ្វើ ឲ្យ គេ មើល}: do it for people to see. That's \"show how\"."
+  scene: An older woman in the front row already does it better than you, and everyone else is struggling.
+  chunks: "មីង ជួយ ធ្វើ | ឲ្យ គេ មើល | បាន ទេ?"
+  find: "demonstrate, demonstration"
+
+- id: meeting-anyone-want-to-ask-anything-q
+  km: "មាន អី ចង់ សួរ ទេ?"
+  en: "Is there anything you want to ask?"
+  ctx: "👥 to the group, at the end"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មាន: "is there", អី: "anything", ទេ: "?"}
+  note: "Expect silence. The questions come afterwards, next to the motos."
+  chunks: "មាន អី | ចង់ សួរ ទេ?"
+  find: "any questions, questions"
+
+- id: visit-how-many-live-in-this-house-q
+  km: "ផ្ទះ នេះ មាន គ្នា ប៉ុន្មាន នាក់?"
+  en: "How many people live in this house?"
+  ctx: "📋 to a family, starting your visit"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ផ្ទះ: "house", នេះ: "this", គ្នា: "together", ប៉ុន្មាន: "how many"}
+  note: "{មាន គ្នា ប៉ុន្មាន នាក់} asks how many you are together: a house, a group, a table."
+  chunks: "ផ្ទះ នេះ | មាន គ្នា | ប៉ុន្មាន នាក់?"
+  find: "family size, household, survey"
+
+- id: visit-can-i-write-this-down-q
+  km: "ខ្ញុំ សុំ កត់ ទុក បាន ទេ?"
+  en: "Can I write this down?"
+  ctx: "📋 to a villager you're talking with"
+  dir: S
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ខ្ញុំ: "I", សុំ: "ask to", ទុក: "(to keep)", បាន: "can", ទេ: "?"}
+  scene: "A woman in the village is telling you about her family, and you'd like to remember it properly. Your notebook is still in your bag."
+  chunks: "ខ្ញុំ សុំ | កត់ ទុក បាន ទេ?"
+  find: "take notes, note it down, survey"
+
+- id: visit-what-are-you-writing-it-down-for-q
+  km: "កត់ យក ទៅ ធ្វើ អី?"
+  en: "What are you writing it down for?"
+  ctx: "🤔 a villager, halfway through your questions"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {កត់: "write down", យក: "take", ទៅ: "(away)", ធ្វើ: "do", អី: "what"}
+  note: "{យក ទៅ ធ្វើ អី} is \"take it to do what?\": how people ask what you want something for."
+  find: "why are you taking notes, notebook, survey"
+
+- id: visit-where-do-you-get-drinking-water-q
+  km: "ទឹក ផឹក យក មក ពី ណា?"
+  en: "Where do you get your drinking water?"
+  ctx: "📋 to a family, at their house"
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: "ទឹក ភ្លៀង | Rainwater"
+  reply_by: them
+  gloss: {យក: "get", មក: "(here)", ណា: "where"}
+  note: "The big jars beside the house are for rainwater."
+  chunks: "ទឹក ផឹក | យក មក ពី ណា?"
+  find: "water source, survey"
+
+- id: visit-one-more-question-and-were-done
+  km: "សុំ សួរ មួយ ទៀត, ចប់ ហើយ!"
+  en: "One more question and we're done!"
+  ctx: "😅 to a very patient villager"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {សុំ: "let me", សួរ: "ask", ទៀត: "more", ចប់: "finished", ហើយ: "(then)"}
+  scene: "You've been asking a farmer things for half an hour. Behind her, the rice is boiling over."
+  chunks: "សុំ សួរ | មួយ ទៀត, | ចប់ ហើយ!"
+  find: "last question, almost finished"
+
+- id: visit-you-dont-have-to-answer
+  km: "អត់ អី ទេ, អត់ ឆ្លើយ ក៏ បាន"
+  en: "That's OK, you don't have to answer"
+  ctx: "🙂 to a villager who's gone quiet"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {អី: "anything", ទេ: "(not)", ឆ្លើយ: "answer", ក៏: "also", បាន: "fine"}
+  note: "{អត់ ឆ្លើយ ក៏ បាន}: \"not answering is fine too\". A gentle way out for anyone."
+  scene: "You ask how much money the family makes. She smiles, looks at the floor and says nothing."
+  also: [no-worries]
+  chunks: "អត់ អី ទេ, | អត់ ឆ្លើយ | ក៏ បាន"
+  find: "skip the question, private, no need to say"
+
+- id: visit-i-cant-read-or-write
+  km: "ខ្ញុំ អត់ ចេះ អក្សរ ទេ"
+  en: "I can't read or write"
+  ctx: "🙂 an older villager, handed your list"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  reply: "អត់ អី ទេ, ផ្តិត មេដៃ ក៏ បាន | That's OK, a thumbprint is fine too"
+  gloss: {ចេះ: "know", អក្សរ: "letters", ទេ: "(not)"}
+  note: "Literally \"I don't know letters\". Many older people never got to go to school."
+  find: "illiterate, literacy, sign"
+
+- id: visit-a-thumbprint-is-fine-too
+  km: "អត់ អី ទេ, ផ្តិត មេដៃ ក៏ បាន"
+  en: "That's OK, a thumbprint is fine too"
+  ctx: "🙂 to an older villager"
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  after: visit-i-cant-read-or-write
+  gloss: {អី: "anything", ទេ: "(not)", ក៏: "also", បាន: "fine"}
+  note: "Bring an ink pad. Everybody knows how it works."
+  scene: An old man looks at your pen and quietly says he never learned his letters. You have an ink pad with you.
+  chunks: "អត់ អី ទេ, | ផ្តិត មេដៃ | ក៏ បាន"
+  find: "fingerprint, sign, signature"
+
+- id: visit-thank-you-auntie-bothered-you-long
+  km: "អរគុណ ច្រើន មីង, រំខាន មីង យូរ ហើយ"
+  en: "Thank you very much, auntie. I've bothered you for a long time"
+  ctx: "🙏 to an older woman, leaving"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ច្រើន: "very much", មីង: [auntie, you], រំខាន: "bother", យូរ: "a long time", ហើយ: "already"}
+  note: "Thanking someone for their time sounds translated. Saying you've been a bother sounds Khmer."
+  chunks: "អរគុណ ច្រើន មីង, | រំខាន មីង | យូរ ហើយ"
+  find: "thanks for your time, taken your time"
+
+- id: well-the-pump-is-broken
+  km: "អណ្តូង ស្នប់ ខូច ហើយ"
+  en: "The well pump is broken"
+  ctx: "😟 villagers, as you arrive"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {អណ្តូង: "well", ខូច: "broken", ហើយ: "(now)"}
+  find: "hand pump, borehole, no water, not working"
+
+- id: well-when-will-someone-fix-it-q
+  km: "ពេល ណា បាន គេ មក ជួសជុល?"
+  en: "When will someone come and fix it?"
+  ctx: "🙋 a villager, in front of everyone"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  reply: "ចាំ ខ្ញុំ សួរ ឲ្យ, តែ អត់ ហ៊ាន សន្យា ទេ | I'll ask for you, but I can't promise"
+  gloss: {ណា: "which", បាន: "(finally)", គេ: "someone", ជួសជុល: "fix"}
+  find: "repair, mechanic, pump"
+
+- id: ngo-ill-ask-for-you-but-cant-promise
+  km: "ចាំ ខ្ញុំ សួរ ឲ្យ, តែ អត់ ហ៊ាន សន្យា ទេ"
+  en: "I'll ask for you, but I can't promise"
+  ctx: "🙏 to a villager with a request"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  after: well-when-will-someone-fix-it-q
+  gloss: {ចាំ: "let", ខ្ញុំ: "me", ឲ្យ: "for you", តែ: "but", ទេ: "(not)"}
+  note: "A kind \"yes, yes\" gets remembered as a yes. This one is honest and still friendly."
+  scene: A man at the meeting wants to know when the village will get a new road. It isn't up to you, but you know who decides.
+  also: [cant-promise]
+  chunks: "ចាំ ខ្ញុំ សួរ ឲ្យ, | តែ អត់ ហ៊ាន | សន្យា ទេ"
+  find: "find out, no guarantee, request"
+
+- id: well-dont-drink-the-water-from-this-well
+  km: "កុំ ផឹក ទឹក អណ្តូង ហ្នឹង!"
+  en: "Don't drink the water from this well!"
+  ctx: "😨 a villager, running over"
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {អណ្តូង: "well", ហ្នឹង: "this"}
+  note: "In some provinces a pump painted red means arsenic in the water. The paint fades, so ask before you fill a bottle."
+  scene: A thirsty new colleague holds her bottle under the old hand pump. The test results aren't back yet.
+  chunks: "កុំ ផឹក | ទឹក អណ្តូង ហ្នឹង!"
+  find: "unsafe, arsenic, poison, dirty"
+
+- id: filter-pour-the-water-in-at-the-top
+  km: "ចាក់ ទឹក ពី លើ, ទឹក ស្អាត ចេញ ពី ក្រោម"
+  en: "Pour the water in at the top and clean water comes out at the bottom"
+  ctx: "👉 to a family, showing them something"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ចាក់: "pour", លើ: "the top", ស្អាត: "clean", ចេញ: "come out", ក្រោម: "the bottom"}
+  scene: "You've set up the new filter under the house. The family is looking at it, and nobody dares to touch it."
+  chunks: "ចាក់ ទឹក ពី លើ, | ទឹក ស្អាត | ចេញ ពី ក្រោម"
+  find: "water filter, how it works"
+
+- id: health-center-no-way-to-get-there
+  km: "ខ្ញុំ អត់ មាន អី ជិះ ទៅ ទេ"
+  en: "I have no way to get there"
+  ctx: "🏥 a mother with a sick baby"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {អី: "anything", ទេ: "(not)"}
+  note: "Literally \"I don't have anything to ride there\"."
+  find: "health center, clinic, transport, no moto, need a ride"
+
+- id: lunch-does-everyone-have-rice-yet-q
+  km: "បាន បាយ គ្រប់គ្នា ហើយ នៅ?"
+  en: "Does everyone have rice yet?"
+  ctx: "🍲 the host, holding the big pot"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាន: "got", បាយ: "rice", ហើយ: "already", នៅ: "yet?"}
+  scene: You have the big pot in front of you, and twenty people on the mats. You can't see who's still waiting.
+  chunks: "បាន បាយ គ្រប់គ្នា | ហើយ នៅ?"
+  find: "serve, plates, food for all"
+
+- id: village-kids-wash-hands-after-toilet
+  km: "ចេញ ពី បង្គន់ ហើយ, លាង ដៃ ណា!"
+  en: "Wash your hands after you use the toilet, OK?"
+  ctx: "🧒 to the kids, after your lesson"
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចេញ: "come out", បង្គន់: "toilet", ហើយ: "(once done)", ណា: "OK?"}
+  note: "Literally \"once you're out of the toilet, wash your hands\"."
+  chunks: "ចេញ ពី បង្គន់ ហើយ, | លាង ដៃ ណា!"
+  find: "hygiene, soap, bathroom, handwashing"
+
+- id: village-kids-stay-home-with-little-one
+  km: "ខ្ញុំ ត្រូវ នៅ មើល ប្អូន"
+  en: "I have to stay home and look after my little brother or sister"
+  ctx: "🧒 a girl who isn't at school"
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  woman: same
+  gloss: {ត្រូវ: "have to", នៅ: "stay (home)", មើល: "look after", ប្អូន: "little brother / sister"}
+  note: "Often the parents are away working, and the oldest child is the one at home."
+  find: "babysit, sibling, miss school, not in school"
+
+- id: youth-split-into-two-teams
+  km: "ចែក ជា ពីរ ក្រុម!"
+  en: "Split into two teams!"
+  ctx: "⚽ to a youth group"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចែក: "split", ជា: "into"}
+  scene: "Twenty teenagers, one ball, and everybody is standing in one big bunch."
+  find: "groups, divide, game, sports"
+
+- id: youth-run-when-i-clap
+  km: "ពេល ខ្ញុំ ទះ ដៃ, ចាំ រត់ ណា"
+  en: "Wait until I clap, then run, OK?"
+  ctx: "🧒 to the kids, explaining a game"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ពេល: "when", ខ្ញុំ: "I", ទះ: "clap", ចាំ: "only then", ណា: "OK?"}
+  note: "{ចាំ} here means \"only then\"."
+  scene: "You're explaining a race. Before you've finished, half the kids are already on the other side of the yard."
+  chunks: "ពេល ខ្ញុំ ទះ ដៃ, | ចាំ រត់ ណា"
+  find: "race, start, signal, game"
+
+- id: youth-hold-hands-make-a-circle
+  km: "កាន់ ដៃ គ្នា, ធ្វើ រង្វង់!"
+  en: "Hold hands and make a circle!"
+  ctx: "🧒 to a yard full of kids"
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ធ្វើ: "make"}
+  note: "Easy with small children. Teenage boys and girls are often too shy to hold hands with each other."
+  scene: "Thirty children are standing all over the yard, and the game only works in a ring."
+  chunks: "កាន់ ដៃ គ្នា, | ធ្វើ រង្វង់!"
+  find: "game, ring, join hands"
+
+- id: ngo-well-come-again-next-tuesday
+  km: "ថ្ងៃ អង្គារ ក្រោយ, យើង មក ទៀត"
+  en: "We'll come again next Tuesday"
+  ctx: "👋 to the village chief, leaving"
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ក្រោយ: "next", យើង: "we", ទៀត: "again"}
+  chunks: "ថ្ងៃ អង្គារ ក្រោយ, | យើង មក ទៀត"
+  find: "come back, return, next visit"
+
+- id: said-last-week-how-come-i-didnt-see-you-q
+  km: "ថា មក អាទិត្យ មុន, ម៉េច អត់ ឃើញ មក?"
+  en: "You said you were coming last week. How come I didn't see you?"
+  ctx: "😏 an older woman, hands on hips"
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  reply: "សុំ ទោស, អាទិត្យ មុន ខ្ញុំ មក អត់ បាន ទេ | Sorry, I couldn't come last week"
+  gloss: {ថា: "said", អាទិត្យ: "week", មុន: "last", ម៉េច: "how come"}
+  find: "where were you, broke a promise, waited"
+
+- id: sorry-i-couldnt-come-last-week
+  km: "សុំ ទោស, អាទិត្យ មុន ខ្ញុំ មក អត់ បាន ទេ"
+  en: "Sorry, I couldn't come last week"
+  ctx: "🙏 to people who waited for you"
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {សុំ: "(ask for)", ទោស: "pardon", អាទិត្យ: "week", មុន: "last", ខ្ញុំ: "I", បាន: "could", ទេ: "(not)"}
+  scene: "You're back at the family's door. Seven days ago they rolled out the mats and waited for you, but the road was under water."
+  chunks: "សុំ ទោស, | អាទិត្យ មុន ខ្ញុំ | មក អត់ បាន ទេ"
+  find: "apologize, missed the visit, didnt make it"
+
+- id: they-say-someone-put-a-curse-on-him
+  km: គេ ថា គាត់ ត្រូវ គេ ដាក់ អំពើ
+  en: They say someone put a curse on him
+  ctx: 🤫 a neighbor, about a sick uncle
+  dir: L
+  band: 4
+  since: 2026-12
+  note: "Many people still believe in it. Listen kindly, there's no need to argue."
+  gloss: {គេ: ["they", "someone"], ថា: "say", គាត់: "he", ត្រូវ: "(got)"}
+  find: "magic, spell, witchcraft, superstition, black magic"
+
+- id: wheres-grandma-q
+  heading: Grandma, presents, goodbye
+  km: យាយ នៅ ឯណា?
+  en: Where's Grandma?
+  ctx: 🏡 your host sister, just home
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at}
+  scene: You're home from the market with her favorite cakes, but her hammock is empty.
+  find: "grandmother, have you seen grandma"
+  woman: same
+
+- id: what-time-do-we-eat-tonight-q
+  heading: Meals and cooking
+  km: ល្ងាច នេះ ញ៉ាំ បាយ ម៉ោង ប៉ុន្មាន?
+  en: What time do we eat tonight?
+  ctx: 🏡 to your host mother
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ល្ងាច: evening, នេះ: this, ញ៉ាំ: eat, បាយ: a meal, ប៉ុន្មាន: what (number)}
+  scene: You'd like to go for a walk before the evening meal, and you don't want everyone waiting for you.
+  chunks: "ល្ងាច នេះ | ញ៉ាំ បាយ | ម៉ោង ប៉ុន្មាន?"
+  find: "dinner time, when is dinner, supper"
+  woman: same
+
+- id: cant-give-lessons-but-he-can-come-talk
+  heading: With the village kids
+  km: ខ្ញុំ បង្រៀន អត់ បាន ទេ, តែ ឲ្យ គាត់ មក និយាយ លេង បាន
+  en: I can't give lessons, but he can come and chat
+  ctx: 🙏 to a neighbor, about her son
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង្រៀន: teach, បាន: [can, can], ទេ: (not), តែ: but, ឲ្យ: let, គាត់: he, និយាយ: talk, លេង: for fun}
+  scene: Your neighbor asks again if you'd teach her boy English every evening. You don't have the time, but you like having him around.
+  also: [sorry-no-time-to-teach, sorry-i-only-teach-at-school]
+  chunks: "ខ្ញុំ បង្រៀន អត់ បាន ទេ, | តែ ឲ្យ គាត់ មក | និយាយ លេង បាន"
+  find: "private lessons, tutor, practice english, say no, teach my child"
+  woman: same

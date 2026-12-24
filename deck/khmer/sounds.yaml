@@ -1,0 +1,496 @@
+# Sounds: the pronunciation coach (Khmer Daily only). Spec: STYLE.md "Sounds".
+# One guide per hard sound, most important first; "rhythm" is always last and has no pairs.
+# Khmer goes in {braces} (it shows as tappable romanization); English anchor words are plain text.
+# Pair ids are permanent (snd-<guide id>-<n>): never renumber, only add.
+
+- id: puff-or-no-puff
+  title: No puff on k, j, t, p
+  short: Khmer k, j, t and p have no puff of air; kh and ch do
+  hard: >-
+    English puts a puff of air after k, t and p at the start of a word, and in
+    Khmer that puff changes the word: {តា} (grandpa) and {ថា} (that) are both
+    written taa, and only the puff tells them apart. Aim for no puff and no buzz.
+  steps:
+    - >-
+      Hold the back of your hand in front of your lips and say "top". Feel the
+      puff? That's what you need to remove.
+    - >-
+      Close your lips or tongue as for the English sound, and hold them shut for
+      a moment with no air pushing behind.
+    - >-
+      Open and start the vowel at that exact moment. If your voice hums before
+      you open, you've made d or b, a different Khmer sound.
+    - >-
+      For j, press the middle of your tongue flat on the roof of your mouth, then
+      let go with no puff. For kh and ch, puff freely.
+  trick: >-
+    After s, English t, k and p have no puff: "stop", "skin", "spin". Say "stop"
+    with the s only in your head: that unpuffed t is the t of {តា}.
+  check: >-
+    Hold a tissue in front of your mouth. On {តា}, {ការ} and {ចង់} it barely
+    moves. On {ខំ}, {ខែ} and {ឆា} it flicks.
+  examples: [ចង់, ការ, តា, ខំ, ខែ, ឆា]
+  pairs:
+    - {id: snd-puff-or-no-puff-1, a: កោរ, b: ខោ}
+    - {id: snd-puff-or-no-puff-2, a: ចាប់, b: ឆាប់, gb: soon}
+    - {id: snd-puff-or-no-puff-3, a: ចេះ, b: ឆេះ, gb: burn}
+    - {id: snd-puff-or-no-puff-4, a: តា, b: ថា, rb: thaa,
+       note: "Both are written taa. The th here is t with a puff, not the th of \"the\"."}
+    - {id: snd-puff-or-no-puff-5, a: តែ, b: ថែ, ga: tea, rb: thae,
+       note: "Both are written tae. The th here is t with a puff, not the th of \"the\"."}
+    - {id: snd-puff-or-no-puff-6, a: ពាក្យ, b: ភាគ, rb: pheak,
+       note: "Both are written peak. The ph here is p with a puff, not an f."}
+
+- id: short-a-long-aa
+  title: Short a, long aa
+  short: The same "ah"; only how long you hold it changes the word
+  hard: >-
+    In English a vowel's length rarely changes the word, but {បាត់} (lost) and
+    {បាទ} (yes) differ only in length. Both are the "a" of "father", never the
+    "a" of "cat".
+  steps:
+    - >-
+      Open for the "ah" a doctor asks for: jaw down, tongue flat and low, lips
+      relaxed.
+    - >-
+      Short a: say that "ah" quickly and close straight into the last sound, like
+      a clipped American "hot".
+    - >-
+      Long aa: the same mouth, but hold the "ah" about twice as long before you
+      close.
+    - >-
+      Keep your mouth still the whole time: don't slide toward "ay" or "ow", and
+      don't round your lips.
+  trick: >-
+    It's the vowel of "hot" and "father". Count the beats: one for {ម៉ាក់} (mom),
+    two for {ម៉ាក} (buddy).
+  check: >-
+    Tap the table as you speak: one quick tap for short a, a tap and a hold for
+    long aa. Record {បាត់} and {បាទ} and listen back.
+  examples: [បាទ, បាត់, ម៉ាក់, ម៉ាក, ចាន, ចន្ទ]
+  pairs:
+    - {id: snd-short-a-long-aa-1, a: បាត់, b: បាទ, ga: lost, gb: yes}
+    - {id: snd-short-a-long-aa-2, a: ម៉ាក់, b: ម៉ាក}
+    - {id: snd-short-a-long-aa-3, a: ចន្ទ, b: ចាន, gb: plate}
+    - {id: snd-short-a-long-aa-4, a: កាច់, b: កាច, ga: snap}
+
+- id: clusters-no-uh
+  title: Two consonants, no "uh"
+  short: Two consonants together, no "uh" between them, one beat
+  hard: >-
+    English starts words with only a few pairs like st and sl, so you slip an
+    "uh" into the others and one beat becomes two. Or you drop a consonant, and
+    that can make another word.
+  steps:
+    - >-
+      Get ready for the first consonant: lips closed for p, tongue tip behind the
+      top teeth for t, back of the tongue up for k.
+    - >-
+      Let it go straight into the second consonant with no voice in between. The
+      first one is quiet and quick, but really there.
+    - >-
+      Then go into the vowel. The whole thing is one beat.
+    - >-
+      For {ឆ្ងាញ់}: a light ch, then at once hum the ng of "sing" through your
+      nose, then the rest.
+  trick: >-
+    Find the pair inside an English word: "Atlantic" holds the start of {ថ្លៃ},
+    "apt" the start of {ផ្ទះ}. And {ស្តាប់} is just "stop" with an "ah".
+  check: >-
+    Clap once per beat: {ស្រួល}, {ថ្លៃ}, {ឆ្ងាញ់}, {ផ្ទះ} and {ឈ្មោះ} each get
+    one clap. Two claps means an "uh" slipped in.
+  examples: [ខ្ញុំ, ស្រួល, ថ្លៃ, ផ្ទះ, ក្តៅ, ឆ្ងាញ់]
+  pairs:
+    - {id: snd-clusters-no-uh-1, a: ខ្ញុំ, b: កុំ, ga: I}
+    - {id: snd-clusters-no-uh-2, a: ស្ងោរ, b: សោ, gb: key}
+
+- id: ng-start
+  title: ng at the start
+  short: The ng of "sing", but at the start of a sound
+  hard: >-
+    English only has ng at the end of a syllable, as in "sing", so you turn it
+    into n or slip a vowel in front. Khmer starts sounds with it: {ងងុយ}
+    (sleepy), {ថ្ងៃ} (day).
+  steps:
+    - >-
+      Rest your tongue tip behind your lower front teeth and leave it there.
+    - >-
+      Raise the back of your tongue to the soft back of the roof of your mouth,
+      as at the end of "sing", and hum through your nose.
+    - >-
+      Let the back of your tongue drop gently into the vowel, with no g popping
+      out.
+    - >-
+      After another consonant, go straight into the hum with no "uh" between, as
+      in {ស្ងាត់} and {ឆ្ងាញ់}.
+  trick: >-
+    Say "sing along" slowly, as "si-ngalong". Then whisper the "si" and say only
+    "ngalong" out loud. Think "singer", not "finger".
+  check: >-
+    Hum the ng and look in a mirror: your tongue tip stays down behind your
+    lower teeth. If it's up behind your top teeth, you're saying n.
+  examples: [ថ្ងៃ, ល្ងាច, ឆ្ងាញ់, ងងុយ, ស្ងាត់, ងូតទឹក]
+  pairs:
+    - {id: snd-ng-start-1, a: ថ្ងៃ, b: ថ្លៃ, gb: expensive}
+    - {id: snd-ng-start-2, a: ផ្ងារ, b: ផ្សារ}
+
+- id: final-h
+  title: "The breath at the end: h"
+  short: An h at the end is said, as a short breath after the vowel
+  hard: >-
+    English never ends a word on a heard h, so you drop it, but in Khmer it
+    changes the word: {ណា} is "where" and {ណាស់} is "very". It's a breath, never
+    an s.
+  steps:
+    - >-
+      Say the vowel short and clipped. Don't stretch it.
+    - >-
+      Keep your mouth exactly where it is and switch your voice off, so the vowel
+      ends in a whisper of air, like a short sigh.
+    - >-
+      Stop there, with no extra vowel after it. Your tongue doesn't move toward
+      your teeth: it's not an s.
+  trick: >-
+    Pant like a tired dog, "hah", and listen to the breath trailing out after
+    the vowel. That trailing breath is the whole sound, as in {ណាស់} and {ទោស}.
+  check: >-
+    Hold your palm near your mouth and say {ណា}, then {ណាស់}. Only the second
+    ends in a small puff of air. A hiss means your tongue moved up.
+  examples: [ណាស់, ទោស, អស់, ចុះ, ផ្ទះ, ខ្មាស]
+  pairs:
+    - {id: snd-final-h-1, a: ណា, b: ណាស់, ga: where, gb: very}
+    - {id: snd-final-h-2, a: លើ, b: លើស, gb: extra}
+    - {id: snd-final-h-3, a: ស, b: សោះ}
+    - {id: snd-final-h-4, a: ជា, b: ជះ, ga: be}
+    - {id: snd-final-h-5, a: ក, b: កោះ}
+
+- id: final-stops
+  title: "Final k, t, p, ch: stay closed"
+  short: Close for the last sound and don't open again
+  hard: >-
+    English speakers let a final k, t or p burst out, drop it, or swap in a
+    catch in the throat. In Khmer you close your mouth in the right spot and stay
+    closed, so the end is silent but still there.
+  steps:
+    - >-
+      Close with your mouth, not your throat: lips together for p, tongue tip
+      behind your top teeth for t, back of the tongue up for k.
+    - >-
+      Freeze there. Don't open, and let no air out. The sound just stops.
+    - >-
+      For a final ch, keep your tongue tip down behind your lower teeth, press
+      the middle of your tongue flat on the roof, and freeze.
+  trick: >-
+    For p, say "shipmate": your lips shut for the p and stay shut into the m.
+    Stop before the m. For k, say "bookcase" and stop before the "case".
+  check: >-
+    Hand in front of your mouth: no puff at the end of {មក}, {ស្អាត} or
+    {ស្តាប់}. After {ស្តាប់} your lips should still be shut.
+  examples: [មក, ស្អាត, ស្តាប់, ដាក់, តិច, ឈប់]
+  pairs:
+    - {id: snd-final-stops-1, a: បើ, b: បើក}
+    - {id: snd-final-stops-2, a: ខែ, b: ខេត្ត}
+    - {id: snd-final-stops-3, a: ក្រៅ, b: ក្រោក}
+    - {id: snd-final-stops-4, a: ខ្មៅ, b: ខ្មោច}
+    - {id: snd-final-stops-5, a: ចាក់, b: ចាប់, ga: pour,
+       note: "Same start, different last sound: k or p, both held closed."}
+    - {id: snd-final-stops-6, a: ពេក, b: ពេទ្យ, gb: doctor,
+       note: "Same start, different last sound: k or t, both held closed."}
+
+- id: eu-vowel
+  title: "eu: \"oo\" with flat lips"
+  short: Like "oo", but with your lips flat instead of round
+  hard: >-
+    English has no "oo" with flat lips, so {ទឹក} (water) comes out like "took"
+    and {ឈឺ} (sick) like "chew". Keep your tongue where it is for "oo" and pull
+    your lips flat.
+  steps:
+    - >-
+      Say "oo" as in "food" and feel your lips round and push forward.
+    - >-
+      Keep your tongue and jaw still and pull your lips back flat, like a slight
+      smile. That's the vowel of {ទឹក} and {នឹក}.
+    - >-
+      In {មើល} and {ធ្វើ}, drop your jaw a little from that sound to a long,
+      steady "uh", lips still flat, and hold it with no slide.
+    - >-
+      In {ជឿ}, say the flat-lipped sound, then slide straight into a short "uh".
+  trick: >-
+    Say "food", then say it again with your lips pulled flat: the vowel you get
+    is the one in {ទឹក}.
+  check: >-
+    In a mirror, switch between "oo" and the flat-lipped sound. Only your lips
+    should move. If your tongue slides forward, you're drifting toward "ee".
+  examples: [ទឹក, ឈឺ, នឹក, មើល, ឮ, ជឿ]
+  pairs:
+    - {id: snd-eu-vowel-1, a: ទឹក, b: ទូក}
+    - {id: snd-eu-vowel-2, a: មឹក, b: មុខ, gb: face}
+
+- id: ny-nh
+  title: ny at the start, nh at the end
+  short: One sound, made with the middle of your tongue
+  hard: >-
+    The "ny" in "canyon" is two sounds, n then y, but Khmer's is one, made with
+    the middle of the tongue pressed to the roof of the mouth. At the end of a
+    word you probably say plain n or ng instead.
+  steps:
+    - >-
+      Rest your tongue tip behind your lower front teeth and keep it there.
+    - >-
+      Start the y of "yes" and freeze: the middle of your tongue is against the
+      roof of your mouth. Press it there and hum through your nose.
+    - >-
+      At the start, as in {ញ៉ាំ}, hum like that and drop straight into the vowel.
+      Don't make a separate n first.
+    - >-
+      At the end, as in {ទិញ} and {ស្រលាញ់}, finish on that hum with your tongue
+      still pressed, and add nothing after it.
+  trick: >-
+    Say "yes" but hum through your nose on the y: that's it. For the end of
+    {ស្រលាញ់}, say "line" with the last n made by the middle of your tongue.
+  check: >-
+    Hold the hum and look in a mirror. Your tongue tip should be down behind
+    your lower teeth. If it touches the gum behind your top teeth, that's n.
+  examples: [ញ៉ាំ, ខ្ញុំ, ទិញ, ឆ្ងាញ់, ស្រលាញ់, ញញឹម]
+  pairs:
+    - {id: snd-ny-nh-2, a: ចេញ, b: ចិន, ga: go out}
+    - {id: snd-ny-nh-3, a: ចាញ់, b: ចន្ទ}
+    - {id: snd-ny-nh-4, a: ធុញ, b: ធុង, gb: tank}
+    - {id: snd-ny-nh-5, a: ទិញ, b: ទី, gb: place}
+
+- id: catch
+  title: "The little catch (')"
+  short: A quick stop in the throat, like the middle of "uh-oh"
+  hard: >-
+    English has this stop, as in "uh-oh", but never right after a consonant, so
+    {ស្អាត} comes out as "saat" or "suh-aat". When a consonant follows the mark,
+    as in {ម្ហូប}, it means only a tiny "uh", with no stop.
+  steps:
+    - >-
+      Say "uh-oh" slowly. In the middle your throat shuts for an instant and the
+      air stops dead. That shut is the catch.
+    - >-
+      For {ស្អាត}, hiss a short s, shut your throat at once with no "uh" before
+      it, then open into the vowel.
+    - >-
+      Read the mark by what follows it. A vowel next ({ល្អ}, {ប្អូន}) means the
+      catch. A consonant next ({ម្ហូប}) means a soft "uh", no stop.
+    - >-
+      For p, k and ch before the catch, close as usual and go straight into the
+      stop, with no puff of air.
+  trick: >-
+    Say "uh-oh" with the first "uh" swapped for a hiss: "sss-oh", keeping the
+    stop. That's the shape of {ស្អាត}.
+  check: >-
+    Record yourself saying {ស្អាត}: the hiss cuts off, a tiny silence, then the
+    vowel. Then say {ម្ហូប} and make sure there's no stop in it.
+  examples: [ស្អាត, ប្អូន, ល្អ, ស្អែក, ឆ្អែត, ក្អក]
+  pairs: []
+
+- id: gliding-vowels
+  title: Two-part vowels, one beat
+  short: "uo, ie, ea, oa: one vowel sliding toward \"uh\", in one beat"
+  hard: >-
+    English speakers split these into two syllables or squash them into one
+    plain vowel, so {បួន} (four) comes out "boo-on" or "bun". Each is one beat
+    that starts on a clear vowel and slides to a lazy "uh".
+  steps:
+    - >-
+      uo: start on "oo" with rounded lips, then let your lips and jaw go slack
+      toward "uh", all in one beat: {មួយ}, {បួន}, {ស្រួល}.
+    - >-
+      ie and ia are one sound: start on "ee" with a smile, then relax toward
+      "uh": {ទៀត}, {រៀល}, {មាន}.
+    - >-
+      ea starts on the "e" of "yes" and opens to "ah": {ផ្ទះ}. oa starts on a
+      loose rounded "aw", opens to "ah", and is cut short: {ពាន់}.
+    - >-
+      Put the weight on the first part. The second part is short and lazy, never
+      a new syllable.
+  trick: >-
+    Say "cruel" in one beat: it sounds almost like {ស្រួល}. "Real" in one beat
+    is close to {រៀល}. "Yeah" without the y is the vowel of {ផ្ទះ}.
+  check: >-
+    Clap once per word: {បួន}, {រៀល}, {ផ្ទះ} and {ពាន់} each get one clap. Two
+    claps means you split the vowel.
+  examples: [មួយ, បួន, ទៀត, មាន, ផ្ទះ, ពាន់]
+  pairs:
+    - {id: snd-gliding-vowels-1, a: មក, b: មួក}
+    - {id: snd-gliding-vowels-2, a: ដល់, b: ដួល}
+    - {id: snd-gliding-vowels-3, a: អត់, b: អួត}
+    - {id: snd-gliding-vowels-4, a: យូរ, b: យួរ, ga: long time, gb: carry}
+
+- id: ae-vowel
+  title: "ae: \"ah\" gliding toward \"eh\""
+  short: Like "eye" cut off halfway, with no r at the end
+  hard: >-
+    English has no glide that stops halfway, so {ខ្មែរ} comes out like "my" or
+    "may", or gets the r you see in "Khmer". The glide runs from "ah" toward
+    "eh" and stops there.
+  steps:
+    - >-
+      Open your jaw for "ah", as in "father".
+    - >-
+      Glide toward the "e" of "bed", closing your jaw only a little.
+    - >-
+      Stop there, in one quick beat, not two syllables. Don't let your tongue
+      rise to "ee", and don't curl it for an r.
+    - >-
+      In {ដើរ} and {ប្រើ} the glide goes from "ah" toward "uh" instead of "eh".
+      Still stop short of "ee".
+  trick: >-
+    Say "eye" but cut it off halfway, before the "ee" at its end. That's the
+    vowel of {ខែ} (month) and {ខ្មែរ}.
+  check: >-
+    Finger under your chin: on "eye" your jaw rises a lot. On {ខែ} it rises only
+    half as far, and your tongue tip stays down.
+  examples: [ខ្មែរ, ខែ, តែ, ស្អែក, ដើរ, ដែរ]
+  pairs:
+    - {id: snd-ae-vowel-1, a: ដើរ, b: ដៃ}
+    - {id: snd-ae-vowel-2, a: ប្រើ, b: ប្រៃ}
+    - {id: snd-ae-vowel-3, a: ចែក, b: ចេក, ga: share}
+    - {id: snd-ae-vowel-5, a: តែ, b: តេ, ga: tea}
+
+- id: o-aw
+  title: o and aw are never "oh"
+  short: Hold the vowel still, with no "w" sneaking in at the end
+  hard: >-
+    Every English "oh" ends by tightening the lips into a w, so {កុំ} comes out
+    like "comb" and {អត់} like "oat". In Khmer the mouth holds still, and most of
+    these vowels aren't rounded at all.
+  steps:
+    - >-
+      For {ក} and {ល្អ}: drop your jaw wide, keep your tongue low and back, and
+      leave your lips relaxed. Hold it still.
+    - >-
+      The vowel of {ចង់} and {អត់} is the same open sound, just short, like
+      American "hot". In {បង} it's long, as in {ក}.
+    - >-
+      For {កុំ} and {សុំ}: round your lips into a small loose circle and freeze
+      them. Stop before they tighten into "oo".
+  trick: >-
+    {អត់} is American "hot" without the h, and {បង} has the vowel of American "John",
+    never of "bone". For {កុំ}, think of a Spanish "no".
+  check: >-
+    Mirror: for {បង} and {អត់} your lips stay relaxed. For {កុំ} they round once
+    and stay put. If they tighten at the end, you said English "oh".
+  examples: [បង, អត់, កុំ, មក, ល្អ, ក]
+  pairs:
+    - {id: snd-o-aw-1, a: គោ, b: ក, ga: cow}
+    - {id: snd-o-aw-2, a: ធំ, b: ធុំ}
+    - {id: snd-o-aw-3, a: តោះ, b: ទោស, gb: sorry}
+    - {id: snd-o-aw-4, a: ម៉ង, b: មុង, ga: right now}
+
+- id: ao-ov
+  title: ao (as in "cow") and ov
+  short: ao opens wide like "cow"; ov starts almost closed
+  hard: >-
+    You may read ov as "oave", with a real v, or as "toe". It starts from a flat
+    "uh" and ends with rounded lips, while ao is a wide "ow" as in "cow".
+  steps:
+    - >-
+      ao, as in {ក្តៅ} and {ខ្មៅ}: drop your jaw wide for "ah", then round your
+      lips toward w, as in "cow".
+    - >-
+      ov, as in {ទៅ} and {នៅ}: open only a little, lips flat and relaxed, and say
+      "uh". Then, without stopping, round your lips into w.
+    - >-
+      Your top teeth never touch your lower lip: there's no real v.
+  trick: >-
+    {ទៅ} is "tuh" sliding into "oo" in one beat: not "toe", not "tove". {ក្តៅ}
+    rhymes with "now".
+  check: >-
+    Mirror: on {ទៅ} your jaw barely moves and your lips go from flat to round. On
+    {ក្តៅ} your jaw drops wide first.
+  examples: [ទៅ, នៅ, ត្រូវ, ក្តៅ, ខ្មៅ, ខោ]
+  pairs:
+    - {id: snd-ao-ov-1, a: សោ, b: សូវ, ga: key,
+       note: "The closest pair there is: ao opens wide, ov stays almost closed."}
+    - {id: snd-ao-ov-2, a: សោ, b: ស, ga: key}
+    - {id: snd-ao-ov-3, a: ម៉ោង, b: ម៉ង, ga: hour, gb: right now}
+    - {id: snd-ao-ov-4, a: ចោល, b: ចូល, ga: throw away, gb: go in}
+
+- id: r
+  title: "r: a tap, silent at the end"
+  short: A quick tongue tap at the start, and no r at the end
+  hard: >-
+    English readers curl the tongue for r and say the final r that Khmer leaves
+    out. In Phnom Penh you'll also hear a throaty r, or the r dropped after
+    another consonant.
+  steps:
+    - >-
+      At the end: no r at all. Finish on the vowel and hold it: {ផ្សារ},
+      {ខ្មែរ}, {សង្សារ}.
+    - >-
+      At the start: flick your tongue tip once against the ridge behind your top
+      teeth, like the tt in American "gotta". Don't curl it back.
+    - >-
+      After another consonant, as in {ត្រី} and {ស្រុក}, go straight into the tap
+      with no "uh" between.
+  trick: >-
+    American "gotta": the tt is the Khmer r. If you can't tap, a throaty
+    French-style r is normal in Phnom Penh too.
+  check: >-
+    Your tongue tip touches the ridge for an instant and bounces off, never
+    curling back. {ត្រី} is one beat.
+  examples: [រៀល, រយ, ត្រី, ស្រុក, ផ្សារ, ខ្មែរ]
+  pairs: []
+
+- id: b-d
+  title: "b and d: buzz before you open"
+  short: Start the buzz before your lips or tongue let go
+  hard: >-
+    English b and d at the start of a word barely buzz, so a Khmer ear may hear
+    the plain Khmer p or t. This rarely stops people understanding you, which is
+    why it comes last.
+  steps:
+    - >-
+      Close your lips for b, or press your tongue tip behind your top teeth for
+      d.
+    - >-
+      Start a short buzz in your throat before you open, like a split-second hum.
+    - >-
+      Open into the vowel. If it comes naturally, let your throat drop a little,
+      like a tiny swallow. No click and no puff.
+  trick: >-
+    The b in "a bed" and the d in "a dog" buzz all the way through. Say "a"
+    before {បាន}, then drop the "a" and keep the buzz.
+  check: >-
+    Fingers on your throat: the buzz starts before your lips or tongue open, not
+    with the vowel. Hand in front of your mouth: no puff.
+  examples: [បាន, បី, បាយ, ដេក, ដប់, ដាក់]
+  pairs:
+    - {id: snd-b-d-1, a: ប៉ា, b: បារ}
+    - {id: snd-b-d-2, a: តូច, b: ដូច, gb: like}
+    - {id: snd-b-d-3, a: តឹង, b: ដឹង, ga: tight, gb: know}
+    - {id: snd-b-d-4, a: តែ, b: ដែរ, ga: tea, gb: softener}
+    - {id: snd-b-d-5, a: ពួន, b: បួន}
+
+- id: rhythm
+  title: "Rhythm: weight on the end"
+  short: Light, quick first syllables and a full last one
+  hard: >-
+    Khmer puts the weight on the last syllable of a word. English speakers
+    stress the first and say every syllable in full, which sounds like spelling
+    the word out.
+  steps:
+    - >-
+      In a word like {ស្រលាញ់} or {ប៉ុន្មាន}, make the first part short and
+      mumbled and the last part full.
+    - >-
+      In fast speech the first part shrinks to a quick "muh" or "suh", as in
+      {មនុស្ស}. Don't say every letter of it.
+    - >-
+      In compounds like {សួស្តី} and {អរគុណ}, each part keeps its weight, and the
+      last is strongest.
+    - >-
+      Clusters like {ស្រួល} and {ថ្លៃ} are one beat. In a phrase, the last word
+      of each chunk gets the most weight.
+  trick: >-
+    Whisper the first syllable and say the last one out loud: {ស្រលាញ់},
+    {ប៉ុន្មាន}, {របស់}. Each word fits one tap of your foot.
+  check: >-
+    Record {ស្រលាញ់} and {ប៉ុន្មាន}. The last syllable should be the loudest. If
+    the first one is, you said it the English way.
+  examples: [ស្រលាញ់, ប៉ុន្មាន, របស់, មនុស្ស, សួស្តី, អរគុណ]
+  pairs: []

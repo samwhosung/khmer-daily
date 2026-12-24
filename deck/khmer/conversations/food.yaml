@@ -1,0 +1,154 @@
+- id: dlg-noodle-order
+  title: Ordering noodle soup
+  ctx: 🍜 noodle stall, early morning
+  band: 3
+  lines:
+    - who: vendor
+      spk: f
+      km: ញ៉ាំ អី បង?
+      en: What would you like to eat?
+      gloss: {អី: what, បង: you}
+    - who: you
+      spk: m
+      km: គុយទាវ មួយ ចាន
+      en: A bowl of noodle soup.
+      gloss: {ចាន: bowl}
+    - who: vendor
+      spk: f
+      km: សាច់ ជ្រូក ឬ សាច់ គោ?
+      en: Pork or beef?
+      gloss: {ជ្រូក: pig, គោ: cow}
+    - who: you
+      spk: m
+      km: សាច់ គោ, កុំ ដាក់ ប៊ីចេង
+      en: Beef. No MSG, please.
+      gloss: {គោ: cow}
+    - who: vendor
+      spk: f
+      km: ទឹក ឬ គោក?
+      en: With soup or dry?
+      gloss: {ទឹក: soup}
+  note: "{គោក} (dry) means the broth comes on the side."
+
+- id: dlg-iced-coffee
+  title: Iced coffee, less sugar
+  ctx: ☕ at the coffee cart
+  band: 2
+  lines:
+    - who: vendor
+      spk: f
+      km: យក អី ដែរ បង?
+      en: What can I get you?
+      gloss: {អី: what, ដែរ: "(softer)", បង: you}
+    - who: you
+      spk: m
+      km: កាហ្វេ ទឹកដោះគោ ទឹកកក
+      en: Iced coffee with milk.
+    - who: vendor
+      spk: f
+      km: ស្ករ ច្រើន ឬ តិច?
+      en: Lots of sugar or a little?
+      gloss: {តិច: a little}
+    - who: you
+      spk: m
+      km: ស្ករ តិច
+      en: Less sugar.
+      gloss: {តិច: less}
+    - who: vendor
+      spk: f
+      km: ញ៉ាំ នៅ នេះ ឬ ខ្ចប់?
+      en: For here or to go?
+      gloss: {ញ៉ាំ: drink, នៅ: at, នេះ: here, ខ្ចប់: to go}
+  find: "ordering coffee"
+
+- id: dlg-papaya-salad
+  title: How many chilies?
+  ctx: 🌶️ at the papaya salad cart
+  band: 3
+  lines:
+    - who: vendor
+      spk: f
+      km: ញ៉ាំ ហឹរ បាន ទេ បង?
+      en: Can you eat spicy food?
+      gloss: {បាន: can, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: បាន បន្តិច
+      en: A little.
+      gloss: {បាន: can}
+    - who: vendor
+      spk: f
+      km: ដាក់ ម្ទេស ប៉ុន្មាន គ្រាប់?
+      en: How many chilies?
+      gloss: {ប៉ុន្មាន: how many, គ្រាប់: pieces}
+    - who: you
+      spk: m
+      km: មួយ គ្រាប់ បាន ហើយ
+      en: Just one.
+      gloss: {គ្រាប់: piece, បាន: is fine}
+    - who: vendor
+      spk: f
+      km: ហឹរ ទេ បង? មុខ ក្រហម ហើយ!
+      en: Is it spicy? Your face is all red!
+      gloss: {ទេ: "?", បង: you, មុខ: face}
+
+- id: dlg-wrong-dish
+  title: Not my order
+  ctx: 🍽️ at a rice shop, lunchtime
+  band: 3
+  lines:
+    - who: staff
+      spk: f
+      km: បាយ ឆា សាច់ មាន់ បាន ហើយ បង
+      en: Chicken fried rice, here you go.
+      gloss: {បាយ: rice, បាន: done, បង: you}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ បាន ហៅ ទេ
+      en: I didn't order this.
+      gloss: {ខ្ញុំ: I, បាន: did, ហៅ: order, ទេ: "(not)"}
+      cue: Point out that this plate isn't yours.
+    - who: staff
+      spk: f
+      km: អូយ សុំ ទោស! បង ហៅ អី?
+      en: Oops, sorry! What did you order?
+      gloss: {អូយ: oops, សុំ: ask for, បង: you, ហៅ: ordered, អី: what}
+    - who: you
+      spk: m
+      km: ឡុកឡាក់ មួយ, ហៅ យូរ ហើយ
+      en: One lok lak. I ordered a long time ago.
+      gloss: {ឡុកឡាក់: peppery beef, ហៅ: ordered}
+    - who: staff
+      spk: f
+      km: ចាស, ចាំ បន្តិច ណា បង
+      en: OK, just a minute.
+      gloss: {ចាំ: wait, ណា: "OK?", បង: you}
+
+- id: dlg-the-bill
+  title: Paying the check
+  ctx: 💵 end of the meal
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: ប្អូន! គិត លុយ
+      en: Excuse me! The check, please.
+      gloss: {ប្អូន: you, គិត: count}
+      cue: Call the server over to settle up.
+    - who: staff
+      spk: f
+      km: អស់ ពីរ ម៉ឺន បី ពាន់ បង
+      en: That's twenty-three thousand.
+      gloss: {អស់: comes to, បង: you}
+    - who: you
+      spk: m
+      km: ស្កេន បាន ទេ?
+      en: Can I scan to pay?
+      gloss: {បាន: can, ទេ: "?"}
+      cue: Ask whether they take payment by QR code.
+    - who: staff
+      spk: f
+      km: ចាស, ស្កេន ត្រង់ នេះ បង
+      en: Sure, scan here.
+      gloss: {ត្រង់: right at, នេះ: here, បង: you}
+  note: "{ប្អូន} is for someone younger than you. If the server looks older, call {បង}."

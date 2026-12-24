@@ -1,0 +1,164 @@
+# On the road: finding each other by phone, a delivery (drive), the price of a day
+# at the temples, a group and its meeting time (tours). who: អ្នក is the learner.
+
+- id: en-dlg-two-cafes
+  title: នៅកន្លែងតែមួយ តែរកគ្នាអត់ឃើញ
+  title_en: Same place, but where are you?
+  ctx: 📱 តេទៅភ្ញៀវ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Hi, I'm your driver. Where are you?
+      km: សួស្តី ខ្ញុំអ្នកបើកតុកតុកដែលមកទទួល ឥឡូវនៅណាដែរ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: I'm in front of the café.
+      km: ខ្ញុំនៅមុខហាងកាហ្វេ
+    - who: អ្នក
+      spk: f
+      en: Me too, but I can't find you. What are you near?
+      km: ខ្ញុំក៏នៅមុខហាងកាហ្វេដែរ តែរកអ្នកអត់ឃើញ អ្នកនៅជិតអីដែរ?
+      gloss: are you = អ្នកនៅ
+    - who: ភ្ញៀវ
+      spk: m
+      en: A big pharmacy. Wait, are there two cafés?
+      km: ហាងលក់ថ្នាំធំមួយ ចាំសិន ហាងកាហ្វេនៅនេះមានពីរមែនទេ?
+      gloss: wait = ចាំសិន
+    - who: អ្នក
+      spk: f
+      en: Please stay there. I'm coming.
+      km: ចាំនៅហ្នឹងណា ខ្ញុំកំពុងទៅ
+      gloss: coming = កំពុងទៅ
+  note: "បើរកភ្ញៀវអត់ឃើញ សួរថា {What are you near?} ងាយរកជាងសួរថា {Where are you?}"
+
+- id: en-dlg-delivery-dog
+  title: មាន់នេះរបស់អ្នកណា?
+  title_en: Whose chicken is it?
+  ctx: 📱 យកម្ហូបទៅឲ្យភ្ញៀវ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hi, your food is here. Can you come down, please?
+      km: សួស្តី ម្ហូបមកដល់ហើយ ចុះមកក្រោមបន្តិចបានទេ?
+    - who: ភ្ញៀវ
+      spk: f
+      en: Sorry, I'm in a meeting. Can you leave it at the door?
+      km: សុំទោស ខ្ញុំជាប់ប្រជុំ ទុកនៅមុខទ្វារបានទេ?
+    - who: អ្នក
+      spk: m
+      en: There's a big dog here. It wants your chicken!
+      km: នៅនេះមានឆ្កែធំមួយ វាចង់ស៊ីមាន់របស់អ្នកហើយ!
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oh no! Don't move. I'll be right down!
+      km: ស្លាប់ហើយ! កុំទៅណាអី ខ្ញុំចុះទៅឥឡូវហ្នឹង!
+      gloss: move = ទៅណា
+    - who: អ្នក
+      spk: m
+      en: OK, I'll wait here.
+      km: បាន ខ្ញុំចាំនៅនេះ
+
+- id: en-dlg-old-market
+  title: ទៅផ្សារចាស់
+  title_en: The Old Market, please
+  ctx: 🛺 ជាមួយភ្ញៀវនៅសៀមរាប
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Where do you want to go?
+      km: ចង់ទៅណា?
+    - who: ភ្ញៀវ
+      spk: f
+      en: The Old Market, please.
+      km: ទៅផ្សារចាស់
+    - who: អ្នក
+      spk: m
+      en: This is the Old Market!
+      km: នេះហ្នឹងហើយ ផ្សារចាស់!
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oh! Then the night market, please.
+      km: អូ! អញ្ចឹងទៅផ្សាររាត្រីវិញ
+      gloss: then = អញ្ចឹង | the night market = ផ្សាររាត្រី
+    - who: អ្នក
+      spk: m
+      en: It's very close. You can walk!
+      km: នៅជិតណាស់ ដើរទៅក៏បាន!
+      gloss: it's = វានៅ | close = ជិត
+  note: "នៅសៀមរាប ភ្ញៀវហៅផ្សារចាស់ថា {the Old Market} ហើយហៅផ្សាររាត្រីថា {the night market}"
+
+- id: en-dlg-temple-day
+  title: ម្ភៃប្រាំ ឬមួយរយដុល្លារ?
+  title_en: $25 or $100?
+  ctx: 🛺 ភ្ញៀវសួរតម្លៃ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Hi! How much for a day at the temples?
+      km: សួស្តី! ទៅលេងប្រាសាទមួយថ្ងៃប៉ុន្មាន?
+    - who: អ្នក
+      spk: m
+      en: $25 for the day.
+      km: មួយថ្ងៃម្ភៃប្រាំដុល្លារ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Is that per person? There are four of us!
+      km: តម្លៃហ្នឹងគិតសម្រាប់ម្នាក់មែនទេ? យើងមានគ្នាបួននាក់ណា!
+      gloss: is = តើ | that = តម្លៃហ្នឹង
+    - who: អ្នក
+      spk: m
+      en: No, it's for the tuk-tuk. Tickets are not included.
+      km: អត់ទេ គិតមួយតុកតុកទាំងមូល តែសំបុត្រគិតផ្សេង
+    - who: ភ្ញៀវ
+      spk: f
+      en: Perfect! Can you pick us up at four thirty in the morning?
+      km: ល្អណាស់! ម៉ោងបួនកន្លះភ្លឺ មកយកពួកខ្ញុំបានទេ?
+      gloss: perfect = ល្អណាស់ | at = ម៉ោង | thirty = កន្លះ
+  note: "ភ្ញៀវចង់ទៅឲ្យទាន់មើលថ្ងៃរះ ({sunrise})។ រឿងសំបុត្រ ប្រាប់ឲ្យច្បាស់មុនចេញដំណើរ កុំឲ្យអន់ចិត្តគ្នាពេលក្រោយ"
+
+- id: en-dlg-back-at-1215
+  title: ទៅញ៉ាំបាយទាន់អត់?
+  title_en: Time for lunch?
+  ctx: 🛶 នាំភ្ញៀវមួយក្រុម
+  heading: នាំភ្ញៀវដើរលេង
+  band: 2
+  topic: tours
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Please be back here at twelve fifteen.
+      km: ម៉ោងដប់ពីរដប់ប្រាំ មកជួបគ្នានៅនេះវិញណា
+      gloss: at = ម៉ោង
+    - who: ភ្ញៀវ
+      spk: m
+      en: Twelve fifty? Great, we have time for lunch!
+      km: ដប់ពីរហាសិបមែន? ល្អណាស់ ទៅញ៉ាំបាយថ្ងៃត្រង់ទាន់!
+      gloss: time for = ពេលសម្រាប់
+    - who: អ្នក
+      spk: f
+      en: Sorry, twelve fifteen. One five.
+      km: សុំទោស ម៉ោងដប់ពីរដប់ប្រាំទេ លេខមួយ លេខប្រាំ
+      gloss: one = លេខមួយ | five = លេខប្រាំ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh! OK, just a coffee, then.
+      km: អូ! អូខេ អញ្ចឹងញ៉ាំកាហ្វេបានហើយ
+      gloss: then = អញ្ចឹង
+    - who: អ្នក
+      spk: f
+      en: Good idea. See you at twelve fifteen!
+      km: គំនិតល្អ ម៉ោងដប់ពីរដប់ប្រាំជួបគ្នាណា!
+      gloss: at = ម៉ោង
+  note: "{fifteen} និង {fifty} ស្តាប់ទៅស្រដៀងគ្នាណាស់។ ប្រាប់ម៉ោងរួច ថាលេខម្តងមួយៗទៀត៖ {One five}។ បង្ហាញម៉ោងលើទូរស័ព្ទក៏បាន"

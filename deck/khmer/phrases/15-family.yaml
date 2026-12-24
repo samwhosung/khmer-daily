@@ -1,0 +1,2487 @@
+# ---- her family, elders & friends' families
+
+- id: fam-mom
+  km: ម៉ាក់
+  en: Mom
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  note: In the countryside many say {ម៉ែ}.
+  find: "mother, mama, mommy"
+
+- id: fam-dad
+  km: ប៉ា
+  en: Dad
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  find: "father, papa, daddy"
+
+- id: fam-older-brother
+  km: បង ប្រុស
+  en: Older brother
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  gloss: {បង: older sibling, ប្រុស: male}
+  find: "big brother"
+
+- id: fam-older-sister
+  km: បង ស្រី
+  en: Older sister
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  gloss: {បង: older sibling, ស្រី: female}
+  find: "big sister"
+
+- id: fam-younger-brother
+  km: ប្អូន ប្រុស
+  en: Younger brother
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  gloss: {ប្អូន: younger sibling, ប្រុស: male}
+  find: "little brother"
+
+- id: fam-younger-sister
+  km: ប្អូន ស្រី
+  en: Younger sister
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  note: Also the polite way to call a younger woman who is serving you.
+  gloss: {ប្អូន: younger sibling, ស្រី: female}
+  find: "little sister"
+
+- id: fam-husband
+  km: ប្តី
+  en: Husband
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+
+- id: fam-wife
+  km: ប្រពន្ធ
+  en: Wife
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  woman: same
+
+- id: fam-son
+  km: កូន ប្រុស
+  en: Son
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  gloss: {ប្រុស: male}
+
+- id: fam-daughter
+  km: កូន ស្រី
+  en: Daughter
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  gloss: {ស្រី: female}
+
+- id: fam-family
+  km: គ្រួសារ
+  en: Family
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+
+- id: uncle-eaten-yet
+  km: ពូ ពិសា បាយ នៅ?
+  en: Have you eaten yet, uncle?
+  ctx: 🙏 you, to an older neighbor
+  dir: LS
+  band: 2
+  note: "{ពិសា} is for elders and guests. For yourself it's just {ញ៉ាំ}."
+  gloss: {ពូ: (you) uncle, នៅ: "yet?"}
+  scene: An older neighbor looks up from his hammock as you walk past his porch around noon.
+  also: [hello-elders]
+  chunks: "ពូ | ពិសា បាយ នៅ?"
+
+- id: sit-sit
+  km: អង្គុយៗ
+  en: Sit, sit!
+  ctx: 🏠 host, as you hover politely
+  dir: L
+  band: 2
+  spk: f
+  note: On a mat, fold your legs to one side. Feet never point at elders.
+
+- id: come-in-auntie
+  km: អញ្ជើញ ចូល មីង
+  en: Come in, auntie!
+  ctx: 🏠 to an older neighbor, visiting you
+  dir: S
+  band: 2
+  gloss: {អញ្ជើញ: please, ចូល: come in}
+  scene: The older woman from next door is standing outside your gate with a bag of fruit for you.
+  find: "welcome"
+
+- id: yes-auntie
+  km: បាទ មីង
+  en: Yes, auntie
+  ctx: 🙏 to an older woman
+  dir: S
+  band: 2
+  note: "To an uncle, {[បាទ|ចាស] ពូ}. Adding who you're talking to is what makes it polite."
+  gloss: {មីង: auntie}
+  scene: The older woman next door asks if you'll come to the pagoda with the family on Sunday.
+
+- id: brought-fruit
+  km: យក ផ្លែឈើ មក ជូន មីង
+  en: I brought you some fruit, auntie
+  ctx: 🎁 to an older host, arriving
+  dir: S
+  band: 2
+  note: Never turn up empty-handed. Hand it over with both hands.
+  gloss: {យក: bring, មក: (here), ជូន: give (to elders), មីង: you (auntie)}
+  scene: You arrive at your colleague's family home with a bag of mangoes, and the mother comes out to meet you.
+  also: [little-something]
+  chunks: "យក ផ្លែឈើ | មក ជូន មីង"
+
+- id: why-buy-waste-money
+  km: ទិញ មក ធ្វើ អី? ខាត លុយ!
+  en: Why did you buy this? It's a waste of money!
+  ctx: 👩 host, taking the bag
+  dir: L
+  band: 3
+  spk: f
+  after: brought-fruit
+  note: "Translation: thank you, I'm delighted."
+  reply: ជូន មីង បន្តិចបន្តួច | A little something for you, auntie
+  gloss: {ធ្វើ: (for), អី: what, ខាត: waste (lose), មក: (bring here)}
+
+- id: eat-first-then-go
+  km: ញ៉ាំ បាយ សិន ចាំ ទៅ
+  en: Eat first, then go
+  ctx: 🍚 host, food's on the table
+  dir: LS
+  band: 2
+  note: Not really a suggestion. Sit back down.
+  gloss: {សិន: first, ចាំ: then}
+  chunks: "ញ៉ាំ បាយ សិន | ចាំ ទៅ"
+
+- id: take-leave
+  km: សុំ លា សិន ហើយ
+  en: I'll be going now
+  ctx: 🙏 to older hosts, leaving their house
+  dir: S
+  band: 2
+  also: [goodbye-elders, im-off]
+  note: Sampeah as you say it, oldest first.
+  gloss: {សុំ: may I, សិន: for now, ហើយ: now}
+  scene: It's getting dark, and you stand up after dinner with your colleague's parents.
+  find: "bye, goodbye, leaving, im heading off"
+
+- id: stay-longer
+  km: នៅ សិន, ម៉េច ប្រញាប់ ម្ល៉េះ?
+  en: Stay a bit! What's the rush?
+  ctx: 👩 host, as you get up
+  dir: L
+  band: 3
+  spk: f
+  after: take-leave
+  note: Ritual, not a trap. Say thanks and go anyway.
+  reply: ស្អែក ត្រូវ ក្រោក ពី ព្រឹក | I have to get up early tomorrow
+  gloss: {នៅ: stay, សិន: a bit longer, ម៉េច: why}
+
+- id: drink-with-uncle
+  km: មក ផឹក ជាមួយ ពូ មួយ កែវ
+  en: Come have a glass with me!
+  ctx: 🍚 your friend's uncle, at lunch
+  dir: L
+  band: 3
+  spk: m
+  note: One glass is never one glass.
+  gloss: {ពូ: me (uncle)}
+
+- id: known-each-other-long-q
+  km: ស្គាល់ គ្នា យូរ ហើយ នៅ?
+  en: Have you two known each other long?
+  ctx: 👪 your friend's mother, to both of you
+  dir: L
+  band: 3
+  spk: f
+  reply: មួយ ឆ្នាំ ហើយ | It's been a year now
+  gloss: {នៅ: "or not yet?"}
+  find: "how long have you been together, how long have you been dating"
+
+- id: sleep-here-tonight
+  km: យប់ ហើយ, ដេក នៅ នេះ ទៅ
+  en: It's late, just sleep here
+  ctx: 🏠 your friend's mother, after dinner
+  dir: L
+  band: 3
+  spk: f
+  gloss: {នៅ: at, ទៅ: go on}
+  find: "stay the night, stay over, spend the night"
+
+- id: lovely-house
+  km: ផ្ទះ ស្អាត ណាស់
+  en: Your house is lovely
+  ctx: 🏠 you, visiting
+  dir: LS
+  band: 3
+  gloss: {ផ្ទះ: house}
+
+- id: grandma-how-are-you
+  km: យាយ សុខសប្បាយ ទេ?
+  en: How are you, grandma?
+  ctx: 🙏 you, arriving at a friend's house
+  dir: LS
+  band: 3
+  gloss: {ទេ: "?"}
+  scene: Your friend's grandmother is sitting on the mat as you come in, smiling at you.
+  also: [hello-elders]
+  chunks: "យាយ | សុខសប្បាយ ទេ?"
+
+- id: shoes-off
+  km: ដោះ ស្បែកជើង សិន
+  en: Take your shoes off first
+  ctx: 🏠 at the door of any house
+  dir: LS
+  band: 2
+  cue: 🏠 to a friend, visiting you
+
+- id: fam-relatives
+  km: សាច់ញាតិ
+  en: Relatives
+  ctx: 👪 family word
+  dir: LS
+  band: 3
+
+- id: fam-cousin
+  km: បងប្អូន ជីដូនមួយ
+  en: Cousin
+  ctx: 👪 family word
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បងប្អូន: siblings}
+  note: "It's what a cousin is, not what you call one. To their face it's {បង} or {ប្អូន}, like a brother or sister."
+  find: "cousins, first cousin, my uncles son, my aunts daughter"
+
+- id: mom-says-come-eat
+  km: ម៉ាក់ ហៅ បង មក ញ៉ាំ បាយ នៅ ផ្ទះ
+  en: Mom says come and eat at the house
+  ctx: 🏘️ the neighbors' daughter, at your gate
+  dir: L
+  band: 3
+  spk: f
+  note: Not really a question.
+  gloss: {ហៅ: invites, បង: you (bong), នៅ: at}
+
+- id: parents-jobs-q
+  km: ប៉ា ម៉ាក់ ធ្វើ ការ អី?
+  en: What do your parents do?
+  ctx: 🙂 a colleague, getting to know you
+  dir: LS
+  band: 3
+  gloss: {ប៉ា: (your) dad, ម៉ាក់: (your) mom}
+  chunks: "ប៉ា ម៉ាក់ | ធ្វើ ការ អី?"
+
+- id: mom-sent-prahok
+  km: ម៉ាក់ ផ្ញើ ប្រហុក មក ឲ្យ
+  en: Mom sent us some prahok
+  ctx: 📦 roommate, opening a parcel from home
+  dir: L
+  band: 3
+  spk: f
+  note: Look delighted, whatever you think of it.
+  gloss: {ឲ្យ: (for us)}
+
+- id: fam-nephew-niece
+  km: ក្មួយ
+  en: Nephew or niece
+  ctx: 👪 family word
+  dir: LS
+  band: 2
+  note: "It's also you: people your parents' age call you {ក្មួយ}, and with them you can say it for 'I'."
+
+- id: fam-mae
+  km: ម៉ែ
+  en: Mom (village word)
+  ctx: 👪 families in the countryside
+  dir: L
+  band: 3
+  note: Also an "oh my god!" when something goes wrong.
+
+- id: who-is-the-foreigner
+  km: បារាំង ហ្នឹង អ្នក ណា?
+  en: Who's the foreigner?
+  ctx: 👵 neighbors, not whispering
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ណា: which, ហ្នឹង: that}
+  find: "barang"
+
+- id: who-bong-who-oun-q
+  km: អ្នក ណា បង អ្នក ណា ប្អូន?
+  en: Who's older, who's younger?
+  ctx: 👪 anyone, meeting siblings
+  cue: 👪 meeting a friend's brothers and sisters
+  dir: LS
+  band: 3
+  note: Everyone needs to know, so they know what to call each other.
+  gloss: {ណា: which, បង: older, ប្អូន: younger}
+  chunks: "អ្នក ណា បង | អ្នក ណា ប្អូន?"
+
+- id: fam-mother-in-law
+  km: ម្តាយ ក្មេក
+  en: Mother-in-law
+  ctx: 👪 talking about her, not to her
+  dir: LS
+  band: 4
+  woman: same
+
+- id: fam-father-in-law
+  km: ឪពុក ក្មេក
+  en: Father-in-law
+  ctx: 👪 talking about him, not to him
+  dir: LS
+  band: 4
+
+- id: fam-older-in-law
+  km: បង ថ្លៃ
+  en: Older brother- or sister-in-law
+  ctx: 👪 family word
+  dir: LS
+  band: 4
+  gloss: {បង: older sibling, ថ្លៃ: in-law}
+
+- id: fam-younger-in-law
+  km: ប្អូន ថ្លៃ
+  en: Younger brother- or sister-in-law
+  ctx: 👪 family word
+  dir: LS
+  band: 4
+  gloss: {ប្អូន: younger sibling, ថ្លៃ: in-law}
+
+- id: fam-son-in-law
+  km: កូន ប្រសា
+  en: Son- or daughter-in-law
+  ctx: 👪 a neighbor, at a family party
+  dir: L
+  band: 4
+  spk: f
+  note: To their face, the parents just say {កូន}.
+
+- id: too-thin-eat-more
+  km: ស្គម ពេក ហើយ, ញ៉ាំ ទៀត ទៅ
+  en: You're too thin, eat more!
+  ctx: 👩 your friend's mother, looking you over
+  dir: L
+  band: 2
+  spk: f
+  note: Next visit you'll hear that you got fat. You can't win.
+  reply: ឆ្អែត ហើយ | I'm full
+  gloss: {ទៅ: go on}
+  find: "too skinny"
+
+- id: make-yourself-at-home
+  km: តាម សម្រួល ណា
+  en: Make yourself at home
+  ctx: 🏠 host, to a guest
+  dir: L
+  band: 4
+  spk: f
+  gloss: {តាម: at, សម្រួល: (your) ease, ណា: "OK?"}
+  find: "welcome, get comfortable"
+
+- id: grandma-wants-to-see
+  km: យាយ ចង់ មើល បារាំង
+  en: Grandma wants to see the foreigner
+  ctx: 👪 your friend's sister, dragging you over
+  dir: L
+  band: 3
+  spk: f
+  find: "barang"
+
+- id: pol-pot-time
+  km: ជំនាន់ ប៉ុលពត អត់ មាន អី ញ៉ាំ
+  en: Back in Pol Pot times, there was nothing to eat
+  ctx: 👴 elders, telling stories
+  dir: L
+  band: 5
+  spk: m
+  note: Just listen. It means they trust you.
+  gloss: {អី: anything}
+  find: "khmer rouge, genocide, war"
+
+# ---- ceremonies, holidays & the pagoda
+
+- id: little-something
+  km: ជូន មីង បន្តិចបន្តួច
+  en: A little something for you, auntie
+  ctx: 🧧 to an older neighbor, at New Year
+  dir: S
+  band: 3
+  note: Cash in an envelope or a box of cookies, handed over with both hands.
+  gloss: {ជូន: give (to elders), មីង: you (auntie)}
+  scene: It's New Year, and you're at the gate of the older woman next door, holding out a box of cookies.
+  chunks: "ជូន មីង | បន្តិចបន្តួច"
+  find: "lucky money, red envelope"
+
+- id: come-sit-on-the-mat
+  km: មក អង្គុយ លើ កន្ទេល មក
+  en: Come sit on the mat
+  ctx: 👩 your friend's mother, as you arrive
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: Shoes off before you step on it, and point your feet away from people.
+  reply: បាទ មីង | Yes, auntie
+  gloss: {មក: [come, come on], លើ: "on"}
+
+- id: naughty-when-little
+  km: កាល នៅ តូច, វា រពឹស ណាស់!
+  en: She was so naughty when she was little!
+  ctx: 👩 your friend's mother, telling stories
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: f
+  note: "{រពឹស} is can't-sit-still naughty, for kids. A mother can call her child {វា}, but from you it would sound rude."
+  gloss: {កាល: when, នៅ: still, តូច: little, វា: she, ណាស់: so}
+  woman: same
+
+- id: im-the-youngest-child
+  km: ខ្ញុំ កូន ពៅ
+  en: I'm the youngest child
+  ctx: 👪 anyone, comparing families
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: The oldest is {កូន ច្បង}.
+  gloss: {ខ្ញុំ: I, កូន: child, ពៅ: youngest}
+  scene: Someone asks about your brothers and sisters. You have three, and they all used to boss you around.
+
+- id: anything-i-can-help-q
+  km: មាន អី ឲ្យ ជួយ ទេ?
+  en: Is there anything I can help with?
+  ctx: 🍳 to your host, everyone cooking
+  dir: S
+  band: 2
+  since: 2026-12
+  reply: អត់ អី ទេ, អង្គុយ ទៅ | No no, it's fine, sit down
+  reply_by: them
+  gloss: {មាន: is there, អី: anything, ឲ្យ: for (me), ជួយ: help, ទេ: "?"}
+  scene: The whole family is busy cooking, and you're standing in your friend's kitchen doorway with empty hands.
+  also: [meal-let-me-help, offer-let-me-help]
+  chunks: "មាន អី | ឲ្យ ជួយ ទេ?"
+  find: "do you need help, need a hand"
+
+- id: grandma-still-so-young
+  km: យាយ នៅ ក្មេង ណាស់!
+  en: You're still so young, grandma!
+  ctx: 👵 to your friend's grandmother
+  dir: S
+  band: 3
+  since: 2026-12
+  note: She'll slap your arm and tell the neighbors.
+  gloss: {យាយ: (you) grandma, នៅ: still, ណាស់: so}
+  scene: Your friend's grandmother waves you off and says she's just a useless old woman now.
+  woman: same
+
+- id: bathroom-polite
+  km: ខ្ញុំ ទៅ បត់ ជើង សិន
+  en: I'm going to the bathroom (polite)
+  ctx: 🍚 anyone, during a long lunch
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Literally 'fold my legs'. It's the polite way to say it around elders."
+  gloss: {ខ្ញុំ: I, បត់: fold, ជើង: legs, សិន: for now}
+  scene: Halfway through a long wedding lunch, the third glass of tea catches up with you.
+  also: [can-i-use-bathroom, where-toilet-q]
+  chunks: "ខ្ញុំ ទៅ | បត់ ជើង សិន"
+
+- id: what-should-i-call-him-q
+  km: ត្រូវ ហៅ គាត់ ថា អី?
+  en: What should I call him?
+  ctx: 🤫 to a friend, about a relative
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "For men around your parents' age: younger than your parents is {ពូ}, older is {អ៊ំ}. Your friend will know."
+  reply: ហៅ ពូ ទៅ | Just call him uncle
+  reply_by: them
+  gloss: {ត្រូវ: should, ហៅ: call, គាត់: him, ថា: (as), អី: what}
+  scene: Your friend's gray-haired relative is coming to greet you. Is he an uncle, a grandpa or a big brother?
+  chunks: "ត្រូវ ហៅ គាត់ | ថា អី?"
+
+- id: your-food-tastiest-auntie
+  km: ម្ហូប មីង ឆ្ងាញ់ ជាង គេ
+  en: Your food is the tastiest, auntie
+  ctx: 🍚 to your host, watching you eat
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "Look around first: if someone else cooked too, they've just come in second."
+  gloss: {ម្ហូប: food, មីង: your (auntie's), គេ: the others}
+  scene: Over lunch, everyone is praising a restaurant in town. Your friend's mother, who cooked today, has gone quiet.
+  chunks: "ម្ហូប មីង | ឆ្ងាញ់ ជាង គេ"
+  find: "good cook, great cook"
+
+- id: im-full-auntie-it-was-delicious
+  km: ខ្ញុំ ឆ្អែត ហើយ មីង, ឆ្ងាញ់ ណាស់!
+  en: I'm full, auntie. It was delicious!
+  ctx: 🍚 to an older woman, your host
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ហើយ: (now), មីង: auntie}
+  note: "The praise makes the no a kind one. If the spoon still comes, put your hand over your bowl and smile."
+  scene: Your friend's mother has filled your bowl twice, and the ladle is on its way for a third time.
+  also: [meal-im-full, cant-fit-more]
+  chunks: "ខ្ញុំ ឆ្អែត ហើយ មីង, | ឆ្ងាញ់ ណាស់!"
+  find: "polite im full, no more food, no more thank you, enough, aunt"
+  woman: same
+
+- id: goodbye-elders
+  km: ជម្រាបលា
+  en: Goodbye (respectful)
+  ctx: 🙏 you, leaving a grandmother's house
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "The other half of {ជម្រាបសួរ}: palms together again. To an auntie, add {មីង}."
+  scene: You're at the gate after lunch with your colleague's family, and the grandparents have come out to see you off.
+  also: [take-leave]
+
+- id: go-lie-in-hammock
+  km: ទៅ ដេក អង្រឹង ទៅ
+  en: Go lie in the hammock
+  ctx: 👨 your friend's father, after lunch
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: Best offer of the day. {ដេក} is the plain word for sleep; about older people, {សម្រាក} (rest) is politer.
+  gloss: {ទៅ: [go, go on], ដេក: lie down}
+  find: "nap, take a nap"
+
+- id: thanks-for-coming-over
+  km: អរគុណ ដែល មក លេង
+  en: Thanks for coming over
+  ctx: 🏠 host, at the gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដែល: for, មក: coming, លេង: (to visit)}
+  scene: It's late, dinner at your place is finished, and your friends are putting their shoes back on at the door.
+  also: [come-visit-again, see-you-later]
+  chunks: អរគុណ | ដែល មក លេង
+
+- id: when-coming-again-q
+  km: ពេល ណា មក ទៀត?
+  en: When are you coming again?
+  ctx: 👩 host, seeing you off
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: អាទិត្យ ក្រោយ | Next week
+  gloss: {ពេល: time, ណា: which, ទៀត: again}
+
+- id: anyone-home-q
+  km: មាន អ្នក ណា នៅ ផ្ទះ ទេ?
+  en: Is anyone home?
+  ctx: 📦 a courier, outside your gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {មាន: is there, អ្នក: person, ណា: any, នៅ: at, ទេ: "?"}
+  scene: You've come to see a friend. The gate is open, the porch is empty, and only the dog has noticed you.
+  chunks: មាន អ្នក ណា | នៅ ផ្ទះ ទេ?
+  find: "anybody home, anybody there, knock knock"
+
+- id: parents-rice-farmers
+  km: ប៉ា ម៉ាក់ អូន ធ្វើ ស្រែ
+  en: My parents are rice farmers
+  ctx: 🙂 a younger colleague, answering your question
+  dir: L
+  band: 3
+  since: 2026-12
+  after: parents-jobs-q
+  note: Word for word, they "do rice field".
+  gloss: {អូន: my, ធ្វើ: do}
+
+- id: mom-scolded-me
+  km: ម៉ាក់ ស្តី ឲ្យ អូន
+  en: My mom scolded me
+  ctx: 😔 a younger friend, sulking at lunch
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: ម៉េច ចឹង? | How come?
+  gloss: {ម៉ាក់: (my) mom, ឲ្យ: (at), អូន: me}
+  find: "mom told me off"
+
+- id: have-some-tea
+  km: ញ៉ាំ តែ សិន បង
+  en: Have some tea first
+  ctx: 🏠 a neighbor, as you arrive
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ញ៉ាំ: have, តែ: tea, បង: you (bong)}
+  topic: everyone
+
+- id: cant-drink
+  km: ផឹក អត់ កើត ទេ
+  en: I can't drink (much)
+  ctx: 🍻 you, the standard excuse
+  dir: LS
+  band: 2
+  answers: drink-alcohol-q
+  topic: everyone
+  gloss: {កើត: manage, ទេ: (not)}
+  scene: An uncle you've just met pours you a full glass of rice wine and waits.
+  also: [just-a-little]
+  find: "lightweight, low tolerance, can't drink any more, don't drink much"
+
+- id: just-a-little
+  km: ផឹក បន្តិច បាន ហើយ
+  en: Just a little to drink for me
+  ctx: 🍻 you, softly refusing
+  dir: LS
+  band: 2
+  topic: everyone
+  gloss: {បាន: is fine, ហើយ: (already)}
+  answers: drink-alcohol-q
+  scene: At a wedding, the host is about to fill your glass to the brim, and you want to stay sober.
+  also: [cant-drink]
+  chunks: "ផឹក បន្តិច | បាន ហើយ"
+  find: "half a glass, not too much"
+
+- id: taking-medicine-cant-drink
+  km: ខ្ញុំ កំពុង លេប ថ្នាំ, ផឹក អត់ បាន ទេ
+  en: I'm taking medicine, I can't drink
+  ctx: 🍻 you, to a pushy uncle
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: Hardly anyone argues with this one. {ផឹក អត់ កើត ទេ} only gets you a smaller glass.
+  gloss: {កំពុង: right now, លេប: taking, ថ្នាំ: medicine, បាន: can, ទេ: (not)}
+  scene: At a neighbor's party, the third uncle insists on filling your glass. You have a week of antibiotics left.
+  also: [cant-drink]
+  chunks: ខ្ញុំ កំពុង | លេប ថ្នាំ, | ផឹក អត់ បាន ទេ
+  find: "on medication, on antibiotics"
+
+- id: not-drinking-tonight
+  km: យប់ នេះ ខ្ញុំ អត់ ផឹក ទេ
+  en: I'm not drinking tonight
+  ctx: 🥤 you, sitting down with water
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  gloss: {នេះ: this, ទេ: (not)}
+  scene: You sit down at a friend's party and they're already opening a can for you, but you've decided on water.
+  chunks: យប់ នេះ | ខ្ញុំ អត់ ផឹក ទេ
+  find: "no alcohol"
+
+- id: hot-come-sit-by-the-fan
+  km: ក្តៅ ទេ? មក អង្គុយ ជិត កង្ហារ មក
+  en: Are you hot? Come sit by the fan
+  ctx: 🏠 your host, as you walk in
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  reply: អរគុណ | Thank you
+  gloss: {ទេ: "?", មក: [come, come on], ជិត: near}
+
+- id: dont-go-to-any-trouble
+  km: អត់ បាច់ ពិបាក ទេ
+  en: No need to go to any trouble
+  ctx: 🙏 to a host who keeps fussing
+  dir: S
+  band: 2
+  since: 2026-12
+  note: They will go to the trouble anyway. Saying it is the polite part.
+  gloss: {បាច់: need to, ពិបាក: go to trouble, ទេ: (not)}
+  scene: Your host has already brought you a pillow, a fan and a second plate, and now she's getting up again.
+  also: [no-need]
+  chunks: "អត់ បាច់ | ពិបាក ទេ"
+  find: "dont bother, dont worry about me, please sit down"
+  woman: same
+
+- id: where-do-i-shower-q
+  km: ខ្ញុំ ងូតទឹក នៅ ណា?
+  en: Where do I shower?
+  ctx: 🏠 to your host
+  dir: S
+  band: 2
+  since: 2026-12
+  note: The answer may be a big jar of water, a scoop and a sarong.
+  gloss: {នៅ: at, ណា: where}
+  scene: First evening in the village. You're dusty from the road, holding a towel, and you see no bathroom.
+  chunks: "ខ្ញុំ ងូតទឹក | នៅ ណា?"
+  find: "wash, bathe, take a bath"
+
+- id: why-so-quiet-at-the-table-q
+  km: ម៉េច អត់ និយាយ អី សោះ?
+  en: Why aren't you saying anything?
+  ctx: 🍽️ your host, an hour into dinner
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: "អត់ អី ទេ, គ្រាន់តែ អង្គុយ ស្តាប់ ទេ | It's fine, I'm just sitting and listening"
+  gloss: {ម៉េច: how come, និយាយ: say, អី: anything}
+  scene: The shy friend you brought along to dinner has only smiled at his plate for an hour.
+  chunks: "ម៉េច អត់ និយាយ | អី សោះ?"
+  find: "youre so quiet, why are you quiet, silent"
+
+- id: just-sitting-and-listening
+  km: អត់ អី ទេ, គ្រាន់តែ អង្គុយ ស្តាប់ ទេ
+  en: It's fine, I'm just sitting and listening
+  ctx: 🍽️ to the whole table
+  dir: S
+  band: 3
+  since: 2026-12
+  after: why-so-quiet-at-the-table-q
+  gloss: {អី: anything, ទេ: [(not), (only)], គ្រាន់តែ: just}
+  scene: The woman next to you looks worried that you're so quiet. You follow about a third of the talk, quite happily.
+  chunks: "អត់ អី ទេ, | គ្រាន់តែ អង្គុយ ស្តាប់ ទេ"
+  find: "im ok, dont worry about me, im quiet"
+
+- id: come-sit-here-grandma
+  km: យាយ មក អង្គុយ នេះ
+  en: Come sit here, grandma
+  ctx: 🏥 to an old woman, waiting room
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: here}
+  note: "{យាយ} is for someone really old. A woman in her sixties may like {អ៊ំ} better. An old man is {តា}."
+  scene: The waiting room at the clinic is full, and an old woman walks in, leaning on her granddaughter.
+  chunks: យាយ | មក អង្គុយ នេះ
+  find: "take my seat, have my seat, give up your seat"
+  woman: same
+
+- id: ill-carry-it-for-you
+  km: ចាំ ខ្ញុំ យួរ ឲ្យ
+  en: I'll carry it for you
+  ctx: 🛍️ a young neighbor, seeing your bags
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ចាំ: let (wait), ឲ្យ: for you}
+  note: "{យួរ} is carrying something that hangs from your hand, like a bag. For an old neighbor add {យាយ} or {តា} at the end."
+  scene: Your elderly neighbor is walking home from the market with a heavy bag in each hand, stopping every few steps.
+  find: "let me carry that, help with bags"
+
+- id: this-is-for-you-colleague
+  km: នេះ ឲ្យ បង
+  en: This is for you
+  ctx: 🙂 a colleague, back from a trip
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "To someone younger, end with {ប្អូន}. For an older person use the polite {ជូន}, as in {ខ្ញុំ ទិញ ជូន មីង}, and give it with both hands."
+  reply: អរគុណ | Thank you
+  gloss: {នេះ: this (is), ឲ្យ: for, បង: you (bong)}
+  cue: 🎁 to a colleague, a bit older
+  scene: You stop at a colleague's desk and hold out a bag of dried mango from the coast.
+  find: "gift, present, souvenir, i got you something"
+
+- id: wake-me-up-at-six-host
+  km: ដាស់ ខ្ញុំ ម៉ោង ប្រាំមួយ ផង
+  en: Please wake me up at six
+  ctx: 🌙 to your host, at bedtime
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: បាន | OK, sure
+  reply_by: them
+  gloss: {ដាស់: wake up, ខ្ញុំ: me, ម៉ោង: "o'clock", ផង: please}
+  scene: You're staying with a friend's family, who get up with the chickens. Your bus is at seven, and your phone is dead.
+  chunks: "ដាស់ ខ្ញុំ | ម៉ោង ប្រាំមួយ ផង"
+  find: "alarm, wake up call, early start"
+
+- id: where-do-i-sleep-on-a-trip-q
+  km: ខ្ញុំ ដេក នៅ ណា?
+  en: Where do I sleep?
+  ctx: 🧳 to a friend, on a trip
+  dir: S
+  band: 3
+  since: 2026-12
+  note: On group trips, women usually share a room with women, and men with men.
+  gloss: {ដេក: sleep, នៅ: at, ណា: where}
+  scene: 'You''re standing in the hallway of a rented house with your bag. It''s late: eight friends, three rooms.'
+  find: "which bed, which room, my bed, my room"
+
+- id: offer-let-me-help
+  km: ចាំ ខ្ញុំ ជួយ
+  en: Let me help
+  ctx: 📦 a colleague, seeing your boxes
+  cue: 📦 to a colleague or neighbor
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: "You're not asking, you're already on your feet. {ចាំ} is \"wait\": wait, I'll do it."
+  reply: អរគុណ | Thank you
+  gloss: {ចាំ: let (wait)}
+  scene: Your neighbor is trying to get a mattress through her front door on her own.
+  find: "give you a hand, lend a hand, need a hand"
+  woman: same
+
+- id: is-this-for-me-q
+  km: ឲ្យ ខ្ញុំ ហ្អេ?
+  en: Is this for me?
+  ctx: 👐 a colleague, eyes wide
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "For friends and colleagues. To someone older, ask {ឲ្យ ខ្ញុំ មែន ទេ?}"
+  reply: បាទ | Yes
+  gloss: {ឲ្យ: for, ហ្អេ: "right?"}
+  scene: Your colleague is back from her hometown. She sets a bag of mangoes on your desk without a word.
+  find: "gift, present"
+  woman: same
+
+- id: leave-that-to-me
+  km: ទុក ឲ្យ ខ្ញុំ ធ្វើ
+  en: Leave it, I'll do it
+  ctx: 🧹 a colleague, taking the broom
+  cue: 🧹 to a colleague or roommate
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: អរគុណ | Thank you
+  gloss: {ទុក: leave (it), ឲ្យ: for, ធ្វើ: to do}
+  scene: Your roommate got home exhausted and has just picked up the broom. The mess is yours.
+  also: [offer-let-me-help, you-rest-ill-do-it]
+  find: "let me do it, ill take care of it, ill handle it"
+
+- id: got-you-a-present
+  km: ខ្ញុំ មាន កាដូ ឲ្យ
+  en: I have a present for you
+  ctx: 🎉 a colleague, one hand hidden
+  cue: 🎉 to a colleague, on a birthday
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "From the French \"cadeau\". To someone older, change {ឲ្យ} to the polite {ជូន}."
+  reply: អរគុណ | Thank you
+  gloss: {ឲ្យ: for (you)}
+  scene: Your colleague turns thirty today, and there's something wrapped in your bag.
+  chunks: "ខ្ញុំ មាន | កាដូ ឲ្យ"
+  find: "gift, i got you something, surprise"
+
+- id: buy-fruit-for-the-hosts
+  km: តោះ ទិញ ផ្លែឈើ ទៅ ជូន គាត់
+  en: Let's buy some fruit to bring them
+  ctx: 🛵 a friend, before a visit
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{គាត់} is he, she or they, and shows respect."
+  reply: បាន | OK, sure
+  gloss: {ទៅ: to take over, ជូន: give (to elders), គាត់: them}
+  scene: You and a friend are on your way to lunch at a colleague's, empty-handed. You pass a stall full of mangoes.
+  chunks: "តោះ ទិញ ផ្លែឈើ | ទៅ ជូន គាត់"
+  find: "gift for the hosts, a present for the family, empty handed"
+  woman: same
+
+- id: colleague-tell-your-mom-thanks
+  km: ប្រាប់ ម៉ាក់ បង ផង ថា ខ្ញុំ អរគុណ
+  en: Please tell your mom I said thank you
+  ctx: 🥘 to a colleague who brought food
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "To someone younger, say {ប្អូន} instead of {បង}."
+  gloss: {ម៉ាក់: mom, បង: your (bong), ផង: please, ថា: that}
+  scene: Your colleague is back from her hometown with a box of cakes for you. It was someone at home who made them.
+  chunks: "ប្រាប់ ម៉ាក់ បង ផង | ថា ខ្ញុំ អរគុណ"
+  find: "thank your mother, say thanks to your mom"
+  woman: same
+
+- id: let-me-wash-the-dishes
+  km: ចាំ ខ្ញុំ លាង ចាន ឲ្យ
+  en: I'll wash the dishes
+  ctx: 🍽️ to a friend who cooked
+  dir: S
+  band: 3
+  since: 2026-12
+  after: offer-let-me-help
+  note: At a friend's parents' house they'll say no. Stand up anyway.
+  gloss: {ចាំ: let (wait), ឲ្យ: for (you)}
+  scene: Your friend cooked for six people. Now everyone has gone home, and she's looking at the sink.
+  also: [offer-let-me-help, leave-that-to-me, you-rest-ill-do-it]
+  chunks: "ចាំ ខ្ញុំ | លាង ចាន ឲ្យ"
+  find: "washing up, do the dishes, clean up"
+  woman: same
+
+- id: you-rest-ill-do-it
+  km: បង សម្រាក ទៅ, ចាំ ខ្ញុំ ធ្វើ ឲ្យ
+  en: You rest, I'll do it
+  ctx: 📦 to a tired colleague
+  dir: S
+  band: 3
+  since: 2026-12
+  after: offer-let-me-help
+  note: "With an older person, change {បង} to {ពូ}, {មីង}, {តា} or {យាយ}."
+  gloss: {បង: you (bong), ទៅ: go on, ចាំ: let (wait), ឲ្យ: for (you)}
+  scene: Your colleague is leaning on the wall with one hand on her back, after a morning of carrying boxes upstairs.
+  also: [offer-let-me-help, leave-that-to-me]
+  chunks: "បង សម្រាក ទៅ, | ចាំ ខ្ញុំ ធ្វើ ឲ្យ"
+  find: "take a break, sit down, let me do it"
+  woman: same
+
+- id: how-are-you-two-related-q
+  km: ត្រូវ ជា អី នឹង គ្នា?
+  en: How are you two related?
+  ctx: 👀 a neighbor, looking at you both
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Asked about a man and a woman, it can also mean \"Are you a couple?\" To ask about one person: {គាត់ ត្រូវ ជា អី នឹង បង?}"
+  reply: គាត់ ជា បងប្អូន ជីដូនមួយ ខ្ញុំ | He's my cousin
+  reply_by: you
+  gloss: {ត្រូវ: (are) related, ជា: as, អី: what, នឹង: with}
+  scene: At a wedding, two women at your table have the same laugh, the same nose and the same way of peeling shrimp.
+  chunks: "ត្រូវ ជា អី | នឹង គ្នា?"
+  find: "are you family, relatives, are you a couple, brother and sister"
+  woman: same
+
+- id: this-is-my-cousin
+  km: គាត់ ជា បងប្អូន ជីដូនមួយ ខ្ញុំ
+  en: He's my cousin
+  ctx: 👪 a friend, at a wedding
+  cue: 👪 introducing him to your friends
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: how-are-you-two-related-q
+  note: "{ជីដូនមួយ} is \"one grandmother\": siblings who share a grandma. {គាត់} is he or she, so it works for both."
+  gloss: {គាត់: he, ជា: is, ខ្ញុំ: my}
+  scene: Your uncle's son is visiting you in Cambodia, and your neighbor asks who the tall man is.
+  chunks: "គាត់ ជា បងប្អូន | ជីដូនមួយ ខ្ញុំ"
+  find: "shes my cousin, relative, family"
+  woman: same
+
+- id: roots-whose-child-are-you-q
+  km: "ក្មួយ កូន អ្នក ណា?"
+  en: "Whose child are you?"
+  ctx: 👴 an old neighbor, at the gate
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: "Not a rude question: people know you by your parents. Give a parent's name and wait for the \"Ohhh!\""
+  reply: "ម៉ាក់ ខ្ញុំ ឈ្មោះ សុខា | My mom's name is Sokha"
+  gloss: {ក្មួយ: "you ([nephew|niece])", អ្នក: who, ណា: "(which)"}
+  find: "parents, who are you"
+
+- id: roots-my-moms-name-is
+  km: ម៉ាក់ ខ្ញុំ ឈ្មោះ សុខា
+  en: My mom's name is Sokha
+  ctx: 👴 to an old neighbor
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  after: roots-whose-child-are-you-q
+  note: Say your own mom's name here.
+  scene: An old neighbor stops you at the gate and asks who your parents are.
+  chunks: "ម៉ាក់ ខ្ញុំ | ឈ្មោះ សុខា"
+  find: "mother, called"
+  cue: 🙂 or say her real name
+  woman: same
+
+- id: roots-khmer-or-foreigner-q
+  km: "បង ជា ខ្មែរ ឬ បរទេស?"
+  en: "Are you Khmer or a foreigner?"
+  ctx: 🙂 a guard, looking you over
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: m
+  reply: "ប៉ា ម៉ាក់ ខ្ញុំ ជា ខ្មែរ | My parents are Khmer"
+  gloss: {បង: you, ជា: be, បរទេស: foreigner}
+  find: "cambodian, barang"
+
+- id: roots-my-parents-are-khmer
+  km: ប៉ា ម៉ាក់ ខ្ញុំ ជា ខ្មែរ
+  en: My parents are Khmer
+  ctx: 🛺 to a driver
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  after: roots-khmer-or-foreigner-q
+  gloss: {ជា: be}
+  scene: The driver keeps looking at you in the mirror. You look local, but you don't sound it.
+  chunks: "ប៉ា ម៉ាក់ ខ្ញុំ | ជា ខ្មែរ"
+  find: "cambodian, mother and father, heritage"
+  also: [roots-i-was-born-in-france]
+
+- id: roots-i-was-born-in-france
+  km: ខ្ញុំ កើត នៅ បារាំង
+  en: I was born in France
+  ctx: 🍜 to the noodle seller
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  note: "Swap in your own country: {អាមេរិក}, {អូស្ត្រាលី}."
+  gloss: {កើត: be born, បារាំង: France, នៅ: in}
+  scene: You grew up in Lyon. The noodle seller asks why you talk like a foreigner.
+  chunks: "ខ្ញុំ កើត | នៅ បារាំង"
+  find: "birthplace, grew up"
+  cue: 🌍 or say your own country
+
+- id: roots-which-province-parents-q
+  km: "ប៉ា ម៉ាក់ អ្នក ខេត្ត ណា?"
+  en: "Which province are your parents from?"
+  ctx: 🛺 a driver, on the way
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: "{អ្នក} plus a place means someone from there, wherever they live now."
+  reply: "ម៉ាក់ ខ្ញុំ អ្នក បាត់ដំបង | My mom is from Battambang"
+  gloss: {អ្នក: someone from, ណា: which}
+  find: "hometown, come from"
+
+- id: roots-mom-from-battambang
+  km: ម៉ាក់ ខ្ញុំ អ្នក បាត់ដំបង
+  en: My mom is from Battambang
+  ctx: 🛺 to a driver
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  after: roots-which-province-parents-q
+  note: Say your own mom's province here.
+  gloss: {អ្នក: someone from}
+  chunks: "ម៉ាក់ ខ្ញុំ | អ្នក បាត់ដំបង"
+  find: "mother, province, hometown"
+
+- id: roots-came-to-visit-relatives
+  km: ខ្ញុំ មក លេង សាច់ញាតិ
+  en: I came to visit my relatives
+  ctx: 🏨 to the guesthouse owner
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  gloss: {លេង: visit}
+  scene: The guesthouse owner asks if you are here to see the temples. You are here for your aunts, uncles and cousins.
+  chunks: "ខ្ញុំ មក លេង | សាច់ញាតិ"
+  find: "family, purpose of trip"
+
+- id: roots-look-just-like-your-mom
+  km: មុខ ដូច ម៉ាក់ បេះបិទ!
+  en: You look just like your mom!
+  ctx: 👩 an aunt, holding your hands
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: "{បេះបិទ} is for two things nobody can tell apart."
+  gloss: {មុខ: face, ដូច: like}
+  find: "mother, resemble, identical"
+
+- id: roots-my-niece-from-france
+  km: នេះ ក្មួយ ខ្ញុំ មក ពី បារាំង
+  en: "This is my [nephew|niece], from France"
+  ctx: 🛒 your aunt, to the fish seller
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: "{ក្មួយ} is a niece or a nephew. Smile: she'll tell the whole market."
+  gloss: {បារាំង: France}
+  find: "introduce, nephew, niece"
+
+- id: roots-im-your-moms-older-sister
+  km: អ៊ំ ជា បង ស្រី ម៉ាក់ ក្មួយ
+  en: I'm your mom's older sister
+  ctx: 👩 a woman you've just met
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: "A parent's older sister or brother is {អ៊ំ}. A younger sister is {មីង}, a younger brother {ពូ}."
+  gloss: {អ៊ំ: "I (elder aunt)", បង: older sibling, ស្រី: female, ក្មួយ: "your ([nephew|niece])"}
+  find: "aunt, mother"
+  woman: same
+
+- id: roots-dont-call-me-ming
+  km: កុំ ហៅ មីង, ហៅ អ៊ំ វិញ!
+  en: Don't call me ming, call me om!
+  ctx: 👩 an aunt, correcting you
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: "{មីង} makes her your mom's little sister. She's the older one, and proud of it."
+  gloss: {វិញ: instead, ហៅ: call}
+  find: "aunt, title"
+  woman: same
+
+- id: roots-older-is-om-younger-is-ming
+  topic: roots
+  km: បង ម៉ាក់ ហៅ អ៊ំ, ប្អូន ស្រី ម៉ាក់ ហៅ មីង
+  en: Call Mom's older siblings om, and her younger sisters ming
+  ctx: 👪 a cousin, helping you out
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: "In your own family it goes by who's older or younger than your parents, not by their age. Mom's younger brother is {ពូ}, and Dad's side works the same way."
+  gloss: {បង: older siblings, ហៅ: call, អ៊ំ: om, ប្អូន: younger siblings, ស្រី: female, មីង: ming}
+  find: "aunt, uncle, moms brother, moms sister, dads older sister, dads brother, what to call relatives, family titles"
+  woman: same
+
+- id: roots-moms-older-or-younger-sister-q
+  km: "គាត់ ជា បង ឬ ប្អូន ម៉ាក់ ខ្ញុំ?"
+  en: "Is she my mom's older sister or younger sister?"
+  ctx: 🤫 to a cousin
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  after: roots-im-your-moms-older-sister
+  note: "Works for a brother, too: the Khmer only says older or younger."
+  reply: "ប្អូន ម៉ាក់ | Mom's younger sister"
+  reply_by: them
+  gloss: {គាត់: she / he, បង: older sibling, ប្អូន: younger sibling}
+  scene: Another aunt is walking up to you, and you have to call her the right thing.
+  chunks: "គាត់ ជា បង | ឬ ប្អូន ម៉ាក់ ខ្ញុំ?"
+  find: "aunt, uncle, brother, mother"
+  woman: same
+
+- id: roots-cant-remember-all-the-names
+  km: ខ្ញុំ ចាំ ឈ្មោះ អត់ អស់ ទេ!
+  en: I can't remember all the names!
+  ctx: 😅 to a cousin
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  note: "Nobody minds. You call them {បង}, {មីង}, {ពូ}, {អ៊ំ} or {យាយ} anyway, not by name."
+  gloss: {ចាំ: remember, អស់: all of them, ទេ: "(not)"}
+  scene: You've met twenty relatives since breakfast, and your cousin asks who is who.
+  chunks: "ខ្ញុំ ចាំ ឈ្មោះ | អត់ អស់ ទេ!"
+  find: "forget"
+
+- id: roots-why-didnt-your-mom-come-q
+  km: "ម៉េច ម៉ាក់ អត់ មក ជាមួយ?"
+  en: "Why didn't your mom come with you?"
+  ctx: 👩 an aunt, looking past you
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: f
+  reply: "ម៉ាក់ ចង់ មក តែ គាត់ អត់ ស្រួល ខ្លួន | Mom wanted to come, but she's not feeling well"
+  gloss: {ម៉េច: why}
+  find: "mother"
+  woman: same
+
+- id: roots-mom-wanted-to-come-but
+  km: ម៉ាក់ ចង់ មក តែ គាត់ អត់ ស្រួល ខ្លួន
+  en: Mom wanted to come, but she's not feeling well
+  ctx: 👩 to an aunt
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  after: roots-why-didnt-your-mom-come-q
+  gloss: {តែ: but, គាត់: she, ស្រួល: well}
+  scene: Your aunt looks past you to see who else is getting out of the car. Your mother is at home in bed.
+  chunks: "ម៉ាក់ ចង់ មក | តែ គាត់ អត់ ស្រួល ខ្លួន"
+  find: "mother, sick, ill"
+  woman: same
+
+- id: roots-mom-misses-you-so-much
+  km: ម៉ាក់ នឹក អ៊ំ ណាស់
+  en: Mom misses you so much
+  ctx: 👩 to your mom's older sister
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  note: To her younger sister or brother, say {មីង} or {ពូ} instead.
+  gloss: {អ៊ំ: "you (elder aunt / uncle)", ណាស់: so much}
+  scene: You're sitting on the mat next to your mother's older sister. The two of them haven't met in thirty years.
+  chunks: "ម៉ាក់ នឹក | អ៊ំ ណាស់"
+  find: "mother, aunt, uncle"
+  woman: same
+
+- id: roots-mom-says-hello-to-you
+  topic: roots
+  km: ម៉ាក់ ផ្តាំ សួរ សុខទុក្ខ អ៊ំ
+  en: Mom says hello
+  ctx: 🏠 to your mom's older sister
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ម៉ាក់: mom, ផ្តាំ: send a message, សួរ: ask, សុខទុក្ខ: how (you) are, អ៊ំ: you (aunt)}
+  scene: Your aunt has just sat you down with a glass of water. Before you left, your mother asked you to greet her big sister.
+  chunks: "ម៉ាក់ ផ្តាំ | សួរ សុខទុក្ខ អ៊ំ"
+  find: "greetings, regards, says hi"
+  woman: same
+
+- id: roots-my-parents-are-both-doing-well
+  topic: roots
+  km: ប៉ា ម៉ាក់ ខ្ញុំ សុខសប្បាយ ទាំង ពីរ នាក់
+  en: My parents are both doing well
+  ctx: 🏠 to an uncle, first visit
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ប៉ា: dad, ម៉ាក់: mom, ខ្ញុំ: my, សុខសប្បាយ: well, ទាំង: both, ពីរ: (two), នាក់: (people)}
+  scene: An uncle you've never met holds your hand and wants news of everybody at home. There's nothing bad to tell.
+  chunks: "ប៉ា ម៉ាក់ ខ្ញុំ | សុខសប្បាយ ទាំង ពីរ នាក់"
+  find: "my parents are fine, mom and dad are well, healthy"
+
+- id: roots-mom-sent-this-for-you
+  km: ម៉ាក់ ផ្ញើ អា នេះ មក ជូន អ៊ំ
+  en: Mom sent this for you
+  ctx: 👩 to your mom's older sister
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  note: "Use both hands, and don't wait for her to open it: most people do that later, out of manners."
+  gloss: {អា: "(thing)", នេះ: this, ជូន: "to (polite)", អ៊ំ: "you (elder aunt / uncle)", មក: "(over here)"}
+  scene: There's a box of chocolates in your bag, with your aunt's name on it in your mother's handwriting.
+  chunks: "ម៉ាក់ ផ្ញើ អា នេះ | មក ជូន អ៊ំ"
+  find: "mother, gift, present, aunt, uncle"
+  woman: same
+
+- id: roots-were-family-no-thank-you
+  km: បងប្អូន ខ្លួនឯង, អត់ បាច់ អរគុណ ទេ
+  en: We're family, no need to say thank you
+  ctx: 👩 an aunt, after lunch
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: Thanking close family for every bowl of rice can sound distant. Eating a lot says it better.
+  gloss: {បងប្អូន: family, ខ្លួនឯង: our own, ទេ: "(not)"}
+  find: "you're welcome, thanks"
+
+- id: roots-isnt-my-food-good-q
+  km: "ម្ហូប អ៊ំ អត់ ឆ្ងាញ់ ហ្អេ?"
+  en: "Isn't my food good?"
+  ctx: 🍚 an aunt, eyeing your bowl
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: You said it was good. Now she wants to see it.
+  reply: "ឆ្ងាញ់ ណាស់! | Delicious!"
+  gloss: {អ៊ំ: "my (elder aunt)"}
+  find: "cooking, tasty, delicious"
+  woman: same
+
+- id: roots-as-good-as-my-moms
+  km: ឆ្ងាញ់ ដូច ម៉ាក់ ខ្ញុំ ធ្វើ
+  en: It's as good as my mom's
+  ctx: 🍚 to the aunt who cooked
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  note: Your mother's sister may cry a little. Never tell your mother it was better.
+  gloss: {ឆ្ងាញ់: delicious, ដូច: like, ធ្វើ: makes}
+  scene: You take one spoonful of your aunt's soup, and suddenly you're back in your childhood kitchen.
+  chunks: "ឆ្ងាញ់ ដូច | ម៉ាក់ ខ្ញុំ ធ្វើ"
+  find: "mother, cooking, tasty, food"
+
+- id: roots-how-come-no-khmer-q
+  km: "ម៉េច អត់ ចេះ និយាយ ខ្មែរ?"
+  en: "How come you don't speak Khmer?"
+  ctx: 👨 an uncle, at lunch
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: roots
+  spk: m
+  reply: "ខ្ញុំ កំពុង រៀន ខ្មែរ | I'm learning Khmer"
+  gloss: {ម៉េច: how come}
+  find: "why, language"
+
+- id: roots-speak-like-a-little-kid
+  km: ខ្ញុំ និយាយ ដូច កូន ក្មេង ចឹង
+  en: I speak like a little kid
+  ctx: 😅 to your relatives
+  dir: S
+  band: 2
+  since: 2026-12
+  topic: roots
+  note: Say it before they do, and you've won the table.
+  gloss: {ដូច: like, ក្មេង: little, ចឹង: "(like that)"}
+  scene: Your cousins giggle when you talk. Every word you know is from when you were five.
+  chunks: "ខ្ញុំ និយាយ | ដូច កូន ក្មេង ចឹង"
+  find: "child, accent"
+
+- id: roots-didnt-your-mom-teach-you-q
+  km: "ម៉ាក់ អត់ បង្រៀន ឲ្យ ហ្អេ?"
+  en: "Didn't your mom teach you?"
+  ctx: 👩 an aunt, shaking her head
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: She's scolding your mother, not you.
+  gloss: {ឲ្យ: "(for you)"}
+  find: "mother, language"
+  woman: same
+
+- id: what-number-child-are-you-q
+  km: "ក្មួយ កូន ទី ប៉ុន្មាន?"
+  en: "What number child are you?"
+  ctx: 👴 an older neighbor, over tea
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: how-many-siblings-q
+  reply: "ខ្ញុំ កូន ច្បង | I'm the oldest child"
+  gloss: {ក្មួយ: "you ([nephew|niece])", ទី: number, ប៉ុន្មាន: "which (number)"}
+  find: "birth order, siblings, oldest, youngest"
+
+- id: im-the-oldest-child
+  km: ខ្ញុំ កូន ច្បង
+  en: I'm the oldest child
+  ctx: 👪 to your host, over dinner
+  dir: S
+  band: 3
+  since: 2026-12
+  after: what-number-child-are-you-q
+  note: The oldest is expected to look after everyone. Don't be surprised if they look at you with new respect.
+  scene: Over dinner, your host asks about your brothers and sisters. You have two, and you used to walk them both to school.
+  find: "firstborn, eldest, siblings"
+
+- id: roots-dad-khmer-mom-french
+  km: ប៉ា ខ្ញុំ ខ្មែរ, ម៉ាក់ ខ្ញុំ បារាំង
+  en: My dad is Khmer, my mom is French
+  ctx: 🙂 to a neighbor
+  dir: S
+  band: 4
+  since: 2026-12
+  topic: roots
+  note: People may sum it up as {កូនកាត់}, a mixed child. The word is plain, not an insult.
+  gloss: {បារាំង: French}
+  chunks: "ប៉ា ខ្ញុំ ខ្មែរ, | ម៉ាក់ ខ្ញុំ បារាំង"
+  find: "mixed, half, father, mother"
+
+- id: roots-parents-in-france-long-q
+  km: "ប៉ា ម៉ាក់ ទៅ នៅ បារាំង យូរ ហើយ នៅ?"
+  en: "Have your parents lived in France long?"
+  ctx: 👴 an old neighbor, curious
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: The first {នៅ} means live, the one at the end asks "yet?"
+  reply: "យូរ ហើយ | Yes, a long time"
+  gloss: {នៅ: [live, "yet?"], បារាំង: France, ទៅ: go}
+  find: "emigrate, abroad"
+
+- id: roots-call-your-mom-let-me-talk
+  km: តេ ទៅ ម៉ាក់ ឲ្យ អ៊ំ និយាយ ផង!
+  en: Call your mom, let me talk to her!
+  ctx: 👩 an elder aunt, all excited
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: It may be four in the morning over there. That won't stop anyone.
+  gloss: {ឲ្យ: let, អ៊ំ: "me (elder aunt)", ទៅ: to, ផង: "(urging)"}
+  find: "mother, phone, video call"
+  woman: same
+
+- id: roots-moms-side-or-dads-side-q
+  km: "គាត់ ខាង ម៉ាក់ ឬ ខាង ប៉ា ខ្ញុំ?"
+  en: "Is he from my mom's side or my dad's side?"
+  ctx: 🤫 to a cousin
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  reply: "ខាង ម៉ាក់ | Mom's side"
+  reply_by: them
+  scene: A man you've never seen pats your shoulder and sits down to eat. You ask your cousin where he fits in the family tree.
+  chunks: "គាត់ ខាង ម៉ាក់ | ឬ ខាង ប៉ា ខ្ញុំ?"
+  find: "uncle, aunt, mother, father, related"
+  woman: same
+
+- id: roots-grandmas-younger-sister
+  km: គាត់ ជា ប្អូន ស្រី យាយ, ហៅ យាយ ដែរ
+  en: She's Grandma's younger sister. Call her Grandma, too
+  ctx: 👪 a cousin, making introductions
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: "{យាយ} is all you need for a great-aunt when you talk to her: you simply get another grandma."
+  gloss: {គាត់: she, ប្អូន: younger sibling, ស្រី: female, ដែរ: too}
+  find: "great-aunt"
+  woman: same
+
+- id: roots-younger-but-call-her-bong
+  km: គាត់ ក្មេង ជាង ក្មួយ, តែ ត្រូវ ហៅ បង
+  en: She's younger than you, but you have to call her bong
+  ctx: 👩 an aunt, about your cousin
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: In many families the child of the older brother or sister is always {បង}, whatever their age. Yes, she'll enjoy it.
+  gloss: {គាត់: she, ក្មួយ: "you ([nephew|niece])", តែ: but, ត្រូវ: have to, បង: bong}
+  find: "title, age"
+  woman: same
+
+- id: roots-dont-call-him-by-his-name
+  km: កុំ ហៅ ឈ្មោះ គាត់, ត្រូវ ហៅ តា
+  en: Don't call him by his name, call him Grandpa
+  ctx: 👨 an uncle, correcting you
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: A bare name sounds rough for anyone older, and even more so for the dead. If you need the name, {តា} goes first.
+  gloss: {គាត់: his, ត្រូវ: have to}
+  find: "grandfather, respect"
+  woman: same
+
+- id: roots-can-i-hug-you-grandma-q
+  km: "ខ្ញុំ ឱប យាយ បាន ទេ?"
+  en: "Can I hug you, Grandma?"
+  ctx: 👵 to your grandmother
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  note: Palms together first. Hugging isn't the custom, but few grandmothers say no.
+  gloss: {បាន: can, ទេ: "?"}
+  scene: Your grandmother is wiping her eyes in front of you. You don't know if you're allowed to put your arms around her.
+  chunks: "ខ្ញុំ ឱប យាយ | បាន ទេ?"
+  find: "hold, embrace"
+  woman: same
+
+- id: roots-hello-grandma
+  topic: roots
+  km: ជម្រាបសួរ យាយ
+  en: Hello, Grandma
+  ctx: 🙏 to your grandma, arriving
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជម្រាបសួរ: hello (to elders)}
+  note: "{ជម្រាបសួរ} is the respectful hello, said with your palms together. {សួស្តី} is for friends."
+  scene: You come up the steps, and there she is on the wooden bed, thirty years older than in the photo.
+  also: [hello-elders, grandma-how-are-you]
+  chunks: "ជម្រាបសួរ | យាយ"
+  find: "hi grandma, greet grandma, respectful greeting, grandmother"
+  woman: same
+
+- id: roots-thank-you-grandma
+  topic: roots
+  km: អរគុណ យាយ
+  en: Thank you, Grandma
+  ctx: 🙏 to your grandma
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "For a gift it's sweet; for every bowl of rice you don't need it. Take it with both hands."
+  scene: Your grandmother has peeled a whole mango for you and holds out the plate.
+  find: "thanks grandma, grandmother"
+  woman: same
+
+- id: roots-miss-you-so-much-grandma
+  topic: roots
+  km: ចៅ នឹក យាយ ណាស់
+  en: I miss you so much, Grandma
+  ctx: 📱 to your grandma, on a call
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចៅ: "I (your grandchild)", យាយ: "you (Grandma)", ណាស់: so much}
+  note: "To your own grandparents, {ចៅ} (grandchild) is the warm way to say \"I\". {ខ្ញុំ} is fine too."
+  scene: Your grandmother touches the screen on a video call and says the house has been so quiet without you.
+  chunks: "ចៅ នឹក | យាយ ណាស់"
+  find: "missing you, i love you grandma, grandmother"
+  woman: same
+  cue: 📱 to your grandma, as her grandchild
+
+- id: roots-love-you-so-much-grandma
+  topic: roots
+  km: ចៅ ស្រលាញ់ យាយ ណាស់
+  en: I love you so much, Grandma
+  ctx: ❤️ to your grandma
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-miss-you-so-much-grandma
+  gloss: {ចៅ: "I (your grandchild)", យាយ: "you (Grandma)", ណាស់: so much}
+  note: "Many Khmer families don't say this out loud. {ចៅ នឹក យាយ ណាស់} (I miss you so much) is the more usual way, or you peel her some fruit."
+  scene: Your last evening. You're lying next to your grandmother under the mosquito net, and she's stroking your hair.
+  chunks: "ចៅ ស្រលាញ់ | យាយ ណាស់"
+  find: "i love you grandma, love grandma, grandmother"
+  woman: same
+
+- id: roots-dont-cry-grandma
+  km: យាយ កុំ យំ អី
+  en: Don't cry, Grandma
+  ctx: 👵 to your grandmother
+  dir: S
+  band: 3
+  also: [roots-can-i-hug-you-grandma-q]
+  since: 2026-12
+  topic: roots
+  gloss: {អី: "(softener)"}
+  scene: Your grandmother is holding both your hands, and tears are running down her cheeks.
+  find: "tears, sad"
+  woman: same
+
+- id: roots-learning-to-talk-with-grandma
+  km: ខ្ញុំ រៀន ខ្មែរ ព្រោះ ចង់ និយាយ ជាមួយ យាយ
+  en: I'm learning Khmer because I want to talk with Grandma
+  ctx: 👨 to an uncle
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  gloss: {រៀន: learn}
+  scene: Your uncle asks why you're taking lessons at your age. The reason is sitting in the hammock, eighty-four years old.
+  chunks: "ខ្ញុំ រៀន ខ្មែរ | ព្រោះ ចង់ និយាយ | ជាមួយ យាយ"
+  find: "grandmother, why, language"
+  woman: same
+
+- id: roots-say-pisaa-not-nyam
+  km: ជាមួយ យាយ ត្រូវ ថា ពិសា, កុំ ថា ញ៉ាំ
+  en: With Grandma, say "pi-saa," not "nyam"
+  ctx: 🤫 an aunt, correcting you
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: Both mean eat. {ពិសា} is for people you look up to; for yourself, stay with {ញ៉ាំ}.
+  gloss: {ត្រូវ: have to, ថា: say}
+  find: "eat, polite, respect"
+  woman: same
+
+- id: roots-sister-speaks-more-clearly
+  km: បង ស្រី ក្មួយ និយាយ ច្បាស់ ជាង ក្មួយ!
+  en: Your older sister speaks more clearly than you!
+  ctx: 👩 an aunt, at the table
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  reply: "កុំ ប្រៀបធៀប ខ្ញុំ ជាមួយ គេ អី! | Don't compare me with others!"
+  gloss: {បង: older sibling, ស្រី: female, ច្បាស់: clearly, ក្មួយ: ["your ([nephew|niece])", you]}
+  find: "compare, better"
+  woman: same
+
+- id: roots-dont-compare-me
+  km: កុំ ប្រៀបធៀប ខ្ញុំ ជាមួយ គេ អី!
+  en: Don't compare me with others!
+  ctx: 😂 to an aunt, laughing
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  after: roots-sister-speaks-more-clearly
+  note: Say it with a laugh. Comparing the children is a family sport, and nobody means harm.
+  gloss: {គេ: others, អី: "(softener)"}
+  scene: Your aunt has just told the whole table how much better your cousin does everything.
+  chunks: "កុំ ប្រៀបធៀប ខ្ញុំ | ជាមួយ គេ អី!"
+  find: "comparison, cousin"
+
+- id: roots-who-is-this-in-the-photo-q
+  km: "អ្នក ណា គេ ក្នុង រូប នេះ?"
+  en: "Who is this in the photo?"
+  ctx: 👩 to an aunt
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  note: Sometimes the answer is a long silence. Then just wait.
+  reply: "ម៉ាក់ ក្មួយ ហ្នឹង! | That's your mom!"
+  reply_by: them
+  gloss: {អ្នក: who, ណា: "(which)", គេ: "(person)", ក្នុង: in}
+  scene: Your aunt has opened a cookie tin full of old pictures. A girl on a bicycle looks strangely familiar.
+  chunks: "អ្នក ណា គេ | ក្នុង រូប នេះ?"
+  find: "picture, album"
+  woman: same
+
+- id: roots-what-was-mom-like-little-q
+  km: "កាល ម៉ាក់ ខ្ញុំ នៅ តូច, គាត់ ម៉េច ដែរ?"
+  en: "What was my mom like when she was little?"
+  ctx: 👩 to an aunt
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  reply: "រពឹស ណាស់! | So naughty!"
+  reply_by: them
+  gloss: {តូច: little, គាត់: she, ម៉េច: how}
+  scene: Your aunt grew up in the same bed as your mother. She must know things your mother never told you.
+  chunks: "កាល ម៉ាក់ ខ្ញុំ នៅ តូច, | គាត់ ម៉េច ដែរ?"
+  find: "mother, childhood, young, child"
+  woman: same
+
+- id: roots-see-where-dad-was-born
+  km: ខ្ញុំ ចង់ ទៅ មើល កន្លែង ដែល ប៉ា ខ្ញុំ កើត
+  en: I want to go see where my dad was born
+  ctx: 🛵 to a cousin
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  gloss: {កើត: be born, មើល: see, ដែល: where}
+  scene: Your cousin has a car and a free day, and asks where you'd like to go. You're thinking of your father's village.
+  chunks: "ខ្ញុំ ចង់ ទៅ មើល | កន្លែង ដែល | ប៉ា ខ្ញុំ កើត"
+  find: "father, village, birthplace, hometown"
+  woman: same
+
+- id: roots-mom-never-talks-about-it
+  km: ម៉ាក់ អត់ ដែល និយាយ ពី ជំនាន់ ហ្នឹង ទេ
+  en: Mom never talks about those times
+  ctx: 👪 to relatives, about Pol Pot times
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  gloss: {ពី: about, ជំនាន់: "era, times", ហ្នឹង: that, ទេ: "(not)"}
+  scene: Your uncle is surprised that all his stories from the Pol Pot years are new to you.
+  chunks: "ម៉ាក់ អត់ ដែល | និយាយ ពី | ជំនាន់ ហ្នឹង ទេ"
+  find: "mother, pol pot, khmer rouge, war, past"
+  woman: same
+
+- id: roots-can-i-record-your-voice-q
+  km: "ខ្ញុំ ថត សំឡេង យាយ បាន ទេ?"
+  en: "Can I record your voice, Grandma?"
+  ctx: 👵 to your grandmother
+  dir: S
+  band: 3
+  since: 2026-12
+  topic: roots
+  gloss: {ថត: record, សំឡេង: voice, បាន: can, ទេ: "?"}
+  scene: Your grandmother starts telling a story from her childhood. Your phone is in your hand, and you'd like to keep every word.
+  chunks: "ខ្ញុំ ថត សំឡេង យាយ | បាន ទេ?"
+  find: "recording, story, memories"
+  woman: same
+
+- id: roots-love-you-mom
+  topic: roots
+  km: កូន ស្រលាញ់ ម៉ាក់
+  en: I love you, Mom
+  ctx: ❤️ to your mom
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {កូន: I (your child), ម៉ាក់: "you (Mom)"}
+  note: "To your parents you can say {កូន} (child) for \"I\". Many families show love more than they say it: she'll ask if you've eaten."
+  scene: Your mom is about to hang up after a long call from home, and you want to tell her something you never say.
+  find: "i love you mother, love you dad, love my parents"
+  woman: same
+
+- id: roots-bring-your-mom-next-time
+  km: លើក ក្រោយ នាំ ម៉ាក់ មក ផង ណា
+  en: "Next time, bring your mom too, OK?"
+  ctx: 👋 an aunt, at the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: f
+  reply: "បាទ មីង | Yes, auntie"
+  gloss: {លើក: time, នាំ: bring, ផង: too, ណា: "OK?"}
+  find: "mother, goodbye"
+  woman: same
+
+- id: roots-help-my-son-go-to-america-q
+  km: "ជួយ កូន ប្រុស អ៊ំ ទៅ អាមេរិក បាន ទេ?"
+  en: "Can you help my son go to America?"
+  ctx: 👨 an uncle, taking you aside
+  dir: L
+  band: 3
+  since: 2026-12
+  topic: roots
+  spk: m
+  note: A real hope, not a trick. Say kindly that it's hard rather than promise something.
+  gloss: {ប្រុស: male, អ៊ំ: "my (elder aunt / uncle)", បាន: can, ទេ: "?"}
+  find: "visa, sponsor, immigrate, abroad"
+  woman: same
+
+- id: roots-what-did-grandpa-die-of-q
+  km: "តា ខ្ញុំ គាត់ ស្លាប់ ដោយសារ អី?"
+  en: "What did my grandpa die of?"
+  ctx: 🤫 to an uncle
+  dir: S
+  band: 4
+  since: 2026-12
+  topic: roots
+  note: Ask it softly, when it's just the two of you. The answer may use {ខូច}, a gentler word for died.
+  gloss: {គាត់: he}
+  chunks: "តា ខ្ញុំ គាត់ ស្លាប់ | ដោយសារ អី?"
+  find: "grandfather, death, dead, how, cause"
+  woman: same
+
+- id: roots-taken-away-never-came-back
+  km: គេ យក គាត់ ទៅ បាត់ រហូត
+  en: They took him away, and he never came back
+  ctx: 😔 an aunt, over old photos
+  dir: L
+  band: 4
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: Said quietly, about the Pol Pot years. {បាត់ រហូត} is gone and never seen again. You don't have to say anything.
+  gloss: {គាត់: him, ទៅ: away, រហូត: ever since}
+  find: "pol pot, khmer rouge, disappeared, missing"
+  woman: same
+
+- id: roots-dont-have-to-talk-about-it
+  km: បើ យាយ ពិបាក ចិត្ត, អត់ បាច់ និយាយ រឿង ហ្នឹង ទេ
+  en: If it upsets you, Grandma, you don't have to talk about it
+  ctx: 👵 to your great-aunt
+  dir: S
+  band: 4
+  since: 2026-12
+  topic: roots
+  note: "{ពិបាក ចិត្ត}, a difficult heart, is to be sad or troubled."
+  gloss: {យាយ: "you (Grandma)", ពិបាក: difficult, ចិត្ត: heart, រឿង: story, ហ្នឹង: that, ទេ: "(not)"}
+  scene: Your great-aunt has stopped in the middle of a story from the bad years, and she's staring at the floor.
+  chunks: "បើ យាយ ពិបាក ចិត្ត, | អត់ បាច់ និយាយ | រឿង ហ្នឹង ទេ"
+  find: "painful, sad, pol pot, khmer rouge"
+  woman: same
+
+- id: roots-you-wont-see-me-anymore
+  km: លើក ក្រោយ មក ប្រហែល អត់ ឃើញ យាយ ទៀត ទេ
+  en: Next time you come, maybe you won't see me anymore
+  ctx: 👵 your grandmother, as you leave
+  dir: L
+  band: 4
+  since: 2026-12
+  topic: roots
+  spk: f
+  note: Many grandparents say this at every goodbye, some of them for twenty years.
+  reply: "កុំ និយាយ ចឹង យាយ! ចាំ ខ្ញុំ មក វិញ ណា | Don't say that, Grandma! Wait for me to come back, OK?"
+  gloss: {លើក: time, ប្រហែល: maybe, យាយ: "me (Grandma)", ទៀត: anymore, ទេ: "(not)"}
+  find: "goodbye, die, old"
+  woman: same
+
+- id: roots-dont-say-that-wait-for-me
+  km: កុំ និយាយ ចឹង យាយ! ចាំ ខ្ញុំ មក វិញ ណា
+  en: "Don't say that, Grandma! Wait for me to come back, OK?"
+  ctx: 👵 to your grandmother
+  dir: S
+  band: 4
+  since: 2026-12
+  topic: roots
+  after: roots-you-wont-see-me-anymore
+  gloss: {ចាំ: wait for, ណា: "OK?", មក: come}
+  scene: You're leaving for the airport. Your grandmother says she may be gone by your next visit.
+  chunks: "កុំ និយាយ ចឹង យាយ! | ចាំ ខ្ញុំ មក វិញ ណា"
+  find: "goodbye"
+  woman: same
+
+- id: roots-how-many-days-this-time-q
+  topic: roots
+  km: មក លើក នេះ នៅ ប៉ុន្មាន ថ្ងៃ?
+  en: How many days are you staying this time?
+  ctx: 👨 your uncle, just after you arrive
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  note: "{លើក} is also \"time\", as in this time, next time."
+  reply: បី អាទិត្យ | Three weeks
+  gloss: {មក: come, លើក: time, នៅ: stay, ប៉ុន្មាន: how many}
+  find: "how long are you here, how long will you stay"
+
+- id: roots-grandma-talks-about-you
+  topic: roots
+  km: យាយ គាត់ និយាយ ពី ក្មួយ រហូត
+  en: Your grandma talks about you all the time
+  ctx: 🏘️ a neighbor, on the village road
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: she, និយាយ: talk, ពី: about, ក្មួយ: "you ([nephew|niece])", រហូត: all the time}
+  woman: same
+
+- id: roots-grandma-ill-get-it-myself
+  topic: roots
+  km: កុំ ក្រោក អី យាយ, ខ្ញុំ យក ខ្លួនឯង
+  en: Don't get up, Grandma, I'll get it myself
+  ctx: 🥣 to your grandma, at a meal
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អី: (softens), ខ្ញុំ: I, យក: get (take), ខ្លួនឯង: myself}
+  scene: You reach for a clean bowl, and your grandmother is already halfway to the kitchen.
+  chunks: "កុំ ក្រោក អី យាយ, | ខ្ញុំ យក ខ្លួនឯង"
+  find: "stay seated, sit down, i can do it myself"
+  woman: same
+
+- id: roots-miss-your-cooking-grandma
+  topic: roots
+  km: ខ្ញុំ នឹក ម្ហូប យាយ ធ្វើ ណាស់
+  en: I miss your cooking so much, Grandma
+  ctx: 📱 to your grandma, on a call
+  dir: S
+  band: 2
+  since: 2026-12
+  note: The surest way to find it on the table when you arrive.
+  gloss: {ខ្ញុំ: I, ម្ហូប: food, ធ្វើ: makes, ណាស់: so much}
+  chunks: "ខ្ញុំ នឹក | ម្ហូប យាយ ធ្វើ ណាស់"
+  find: "homemade food, your food, your dishes"
+  woman: same
+
+- id: roots-take-your-cousin-with-you
+  topic: roots
+  km: កុំ ទៅ ម្នាក់ឯង, ហៅ ប្អូន ទៅ ជាមួយ ផង
+  en: Don't go alone, take your cousin with you
+  ctx: 🏠 your grandma, at the gate
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "A younger cousin is simply {ប្អូន}, like a little brother or sister."
+  reply: នៅ ជិត ហ្នឹង ទេ, ខ្ញុំ ទៅ ម្នាក់ឯង បាន | It's just nearby, I can go by myself
+  gloss: {ហៅ: call, ប្អូន: younger cousin, ជាមួយ: with (you), ផង: too}
+  woman: same
+
+- id: roots-nearby-i-can-go-by-myself
+  topic: roots
+  km: នៅ ជិត ហ្នឹង ទេ, ខ្ញុំ ទៅ ម្នាក់ឯង បាន
+  en: It's just nearby, I can go by myself
+  ctx: 🏠 to your grandma, at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-take-your-cousin-with-you
+  note: You can say it. The cousin comes anyway.
+  gloss: {នៅ: (it's) at, ហ្នឹង: (there), ទេ: just, ខ្ញុំ: I, ម្នាក់ឯង: by myself, បាន: can}
+  scene: You're walking to the shop at the corner, and Grandma is calling a cousin to go along.
+  chunks: "នៅ ជិត ហ្នឹង ទេ, | ខ្ញុំ ទៅ | ម្នាក់ឯង បាន"
+  find: "i can go alone, its close, not far"
+  woman: same
+
+- id: roots-going-out-grandma-back-to-eat
+  topic: roots
+  km: ខ្ញុំ ចេញ ក្រៅ បន្តិច ណា យាយ, ល្ងាច នេះ មក ញ៉ាំ បាយ វិញ
+  en: I'm going out for a bit, Grandma. I'll be back for dinner this evening
+  ctx: 🏠 to your grandma, at the door
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចេញ: go out, ក្រៅ: (outside), ណា: "OK?", នេះ: this, មក: come, បាយ: dinner (a meal), វិញ: back}
+  scene: Your cousin's waiting outside on his moto. Your grandmother asks where you're off to, and whether to cook for you.
+  chunks: "ខ្ញុំ ចេញ ក្រៅ បន្តិច ណា យាយ, | ល្ងាច នេះ | មក ញ៉ាំ បាយ វិញ"
+  find: "back to eat, home for dinner, see you tonight, be back later"
+  woman: same
+
+- id: roots-hold-my-arm-grandma
+  topic: roots
+  km: កាន់ ដៃ ខ្ញុំ ណា យាយ
+  en: Hold on to my arm, OK, Grandma?
+  ctx: 👵 to your grandma, helping her walk
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ដៃ} is the hand and the arm."
+  gloss: {ដៃ: arm, ខ្ញុំ: my, ណា: "OK?"}
+  scene: The steps of the house are wet after the rain, and your grandmother is on her way down.
+  chunks: "កាន់ ដៃ ខ្ញុំ | ណា យាយ"
+  find: "hold my hand, careful, dont fall"
+  woman: same
+
+- id: roots-grandma-can-you-see-me-q
+  topic: roots
+  km: យាយ, ខ្ញុំ ហ្នឹង! ឃើញ ខ្ញុំ ទេ?
+  en: Grandma, it's me! Can you see me?
+  ctx: 📱 to your grandma, video call
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: me, ហ្នឹង: (it's), ទេ: "?"}
+  scene: Your grandmother has picked up the video call, and all you see is the ceiling.
+  chunks: "យាយ, ខ្ញុំ ហ្នឹង! | ឃើញ ខ្ញុំ ទេ?"
+  find: "video chat, facetime, do you see me"
+  woman: same
+
+- id: roots-look-at-the-phone-grandma
+  topic: roots
+  km: កុំ ដាក់ ជាប់ ត្រចៀក អី យាយ, មើល ទូរស័ព្ទ វិញ!
+  en: Don't put it to your ear, Grandma, look at the phone!
+  ctx: 📱 to your grandma, video call
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-grandma-can-you-see-me-q
+  gloss: {ជាប់: against, អី: (softens), មើល: look at, វិញ: instead}
+  scene: You're on a video call, and the whole screen is Grandma's earring.
+  chunks: "កុំ ដាក់ | ជាប់ ត្រចៀក អី យាយ, | មើល ទូរស័ព្ទ វិញ!"
+  find: "look at the screen, video chat"
+  woman: same
+
+- id: roots-speak-louder-cant-hear-well
+  topic: roots
+  km: និយាយ ខ្លាំងៗ មក, យាយ ស្តាប់ អត់ សូវ ឮ ទេ
+  en: Speak louder! I can't hear very well
+  ctx: 📱 your grandma, on a call
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ខ្លាំងៗ: loud, មក: (to me), យាយ: I (grandma), សូវ: very (well), ទេ: (not)}
+  woman: same
+
+- id: roots-grandma-misses-you-when-visit-q
+  topic: roots
+  km: យាយ នឹក ចៅ ណាស់, ពេល ណា មក លេង យាយ?
+  en: I miss you so much. When are you coming to visit me?
+  ctx: 📱 your grandma, on a call
+  dir: L
+  band: 2
+  since: 2026-12
+  note: "A grandmother says {យាយ} for \"I\" and {ចៅ}, grandchild, for \"you\"."
+  reply: ឆ្នាំ ក្រោយ | Next year
+  gloss: {យាយ: [I (grandma), me (grandma)], ចៅ: you (grandchild), ណាស់: so much, ពេល: time, ណា: which, លេង: visit}
+  woman: same
+
+- id: roots-ill-call-again-sunday
+  topic: roots
+  km: ថ្ងៃ អាទិត្យ ខ្ញុំ តេ មក ទៀត ណា យាយ
+  en: I'll call again on Sunday, OK, Grandma?
+  ctx: 📱 to your grandma, ending a call
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អាទិត្យ: Sunday, ខ្ញុំ: I, តេ: call, មក: (to you), ទៀត: again, ណា: "OK?"}
+  chunks: "ថ្ងៃ អាទិត្យ | ខ្ញុំ តេ មក ទៀត | ណា យាយ"
+  find: "ill phone you, talk to you on sunday"
+  woman: same
+
+- id: roots-your-turn-whens-the-wedding-q
+  topic: roots
+  km: ដល់ វេន ក្មួយ ហើយ, ពេល ណា ការ?
+  en: It's your turn now. When's the wedding?
+  ctx: 🍽️ your uncle, at a family party
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  note: If you're single, expect this at weddings. A smile and "not yet" is a full answer.
+  reply: ខ្ញុំ អត់ ប្រញាប់ រៀបការ ទេ | I'm not in a hurry to get married
+  gloss: {ដល់: "(it's) reached", ក្មួយ: "you ([nephew|niece])", ហើយ: now, ពេល: time, ណា: which, ការ: get married}
+
+- id: roots-no-hurry-to-get-married
+  topic: roots
+  km: ខ្ញុំ អត់ ប្រញាប់ រៀបការ ទេ
+  en: I'm not in a hurry to get married
+  ctx: 😅 to your aunts and uncles
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-your-turn-whens-the-wedding-q
+  gloss: {ខ្ញុំ: I, ទេ: (not)}
+  scene: Every cousin your age has a husband or a wife, and three aunts are looking at you.
+  also: [not-married-yet]
+  chunks: "ខ្ញុំ អត់ ប្រញាប់ | រៀបការ ទេ"
+  find: "no rush, wedding, still single"
+  woman: same
+
+- id: roots-grandchild-not-a-guest
+  topic: roots
+  km: ខ្ញុំ ចៅ យាយ, អត់ មែន ភ្ញៀវ ទេ!
+  en: I'm your grandchild, not a guest!
+  ctx: 🍽️ to your grandma, helping out
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-grandma-ill-get-it-myself
+  gloss: {ខ្ញុំ: I, ចៅ: grandchild, យាយ: your (grandma), មែន: (am), ភ្ញៀវ: guest, ទេ: (not)}
+  scene: You pick up a dirty plate, and Grandma takes it out of your hands and tells you to go and sit down.
+  also: [offer-let-me-help, leave-that-to-me]
+  chunks: "ខ្ញុំ ចៅ យាយ, | អត់ មែន ភ្ញៀវ ទេ!"
+  find: "im family, im not a visitor, let me help"
+  woman: same
+
+- id: roots-never-measure-just-taste
+  topic: roots
+  km: យាយ អត់ ដែល វាស់ ទេ, ភ្លក់ ទៅ ដឹង ហើយ
+  en: I never measure. Taste it and you'll know
+  ctx: 🍲 your grandma, by the pot
+  dir: L
+  band: 3
+  since: 2026-12
+  note: Every Khmer grandmother's recipe, complete.
+  gloss: {យាយ: I (grandma), ទេ: (not), ទៅ: (go on), ដឹង: know, ហើយ: "(that's it)"}
+  woman: same
+
+- id: roots-how-did-you-meet-grandpa-q
+  topic: roots
+  km: យាយ ជាមួយ តា ស្គាល់ គ្នា ម៉េច ដែរ?
+  en: How did you and Grandpa get to know each other?
+  ctx: 👵 to your grandma, telling old stories
+  dir: S
+  band: 3
+  since: 2026-12
+  note: The answer is often that their parents arranged it. Some older couples were married off in Pol Pot times, so ask gently.
+  gloss: {យាយ: you (grandma), ជាមួយ: and, ស្គាល់: get to know, ម៉េច: how, ដែរ: (soft)}
+  chunks: "យាយ ជាមួយ តា | ស្គាល់ គ្នា ម៉េច ដែរ?"
+  find: "how did you meet, love story, old days"
+  woman: same
+
+- id: roots-mom-never-told-me-that
+  topic: roots
+  km: រឿង ហ្នឹង ម៉ាក់ អត់ ដែល ប្រាប់ ខ្ញុំ ទេ!
+  en: Mom never told me that!
+  ctx: 😮 to your grandma, telling old stories
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: story, ហ្នឹង: that, ខ្ញុំ: me, ទេ: (not)}
+  chunks: "រឿង ហ្នឹង | ម៉ាក់ អត់ ដែល | ប្រាប់ ខ្ញុំ ទេ!"
+  find: "i didnt know that, my mother never said"
+  woman: same
+
+- id: roots-massage-your-legs-grandma
+  topic: roots
+  km: ចាំ ខ្ញុំ ច្របាច់ ជើង ឲ្យ យាយ
+  en: Let me massage your legs, Grandma
+  ctx: 👵 to your grandma, in the evening
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Grandchildren do this in the evening. It's also when the good stories come.
+  gloss: {ចាំ: let (wait), ខ្ញុំ: me, ច្របាច់: massage, ជើង: legs, ឲ្យ: for}
+  scene: It's evening, and your grandmother is on the mat, rubbing both knees and sighing.
+  chunks: "ចាំ ខ្ញុំ ច្របាច់ ជើង | ឲ្យ យាយ"
+  find: "leg rub, foot massage, sore legs"
+  woman: same
+
+- id: roots-sleep-first-dont-wait-for-me
+  topic: roots
+  km: យាយ គេង មុន ទៅ, កុំ ចាំ ខ្ញុំ
+  en: You go ahead and sleep, Grandma, don't wait for me
+  ctx: 🌙 to your grandma, going out
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "To older people say {គេង}, not {ដេក}."
+  gloss: {គេង: sleep, មុន: first (before me), ទៅ: go ahead, ចាំ: wait for, ខ្ញុំ: me}
+  scene: You're leaving for a late dinner in town, and your grandmother is getting comfortable in the chair by the gate.
+  chunks: "យាយ គេង មុន ទៅ, | កុំ ចាំ ខ្ញុំ"
+  find: "dont stay up, dont wait up, home late"
+  woman: same
+
+- id: roots-grandma-lets-see-the-doctor
+  topic: roots
+  km: តោះ យាយ, ទៅ ឲ្យ ពេទ្យ មើល
+  en: Come on, Grandma, let's have the doctor take a look at you
+  ctx: 👵 to your grandma, who feels dizzy
+  dir: S
+  band: 3
+  since: 2026-12
+  reply: យាយ អត់ ឈឺ អី ទេ, មក ពី ចាស់ ហើយ! | I'm not sick, it's just because I'm old!
+  reply_by: them
+  gloss: {តោះ: come on, ឲ្យ: let, ពេទ្យ: doctor, មើល: look}
+  scene: Your grandmother is holding on to the table. She's been dizzy since yesterday and says it's nothing.
+  chunks: "តោះ យាយ, | ទៅ ឲ្យ ពេទ្យ មើល"
+  find: "go to the hospital, clinic, checkup"
+  woman: same
+
+- id: roots-not-sick-just-old
+  topic: roots
+  km: យាយ អត់ ឈឺ អី ទេ, មក ពី ចាស់ ហើយ!
+  en: I'm not sick, it's just because I'm old!
+  ctx: 👵 your grandma, waving you off
+  dir: L
+  band: 3
+  since: 2026-12
+  after: roots-grandma-lets-see-the-doctor
+  note: "{មក ពី}, \"come from\", is also how people say what causes something."
+  gloss: {យាយ: I (grandma), ឈឺ: sick, អី: (at all), ទេ: (not), មក: come, ពី: from, ហើយ: (already)}
+  woman: same
+
+- id: roots-look-after-grandma-for-me
+  topic: roots
+  km: មើល យាយ ឲ្យ ខ្ញុំ ផង ណា
+  en: Please look after Grandma for me, OK?
+  ctx: 🙏 to your aunt, before you leave
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{មើល}, \"look\", is also looking after someone."
+  gloss: {មើល: look after, ឲ្យ: for, ខ្ញុំ: me, ផង: please, ណា: "OK?"}
+  chunks: "មើល យាយ | ឲ្យ ខ្ញុំ ផង ណា"
+  find: "take care of her, care for grandma"
+  woman: same
+
+- id: roots-just-bring-yourself
+  topic: roots
+  km: មក តែ ខ្លួន បាន ហើយ, អត់ ត្រូវការ អី ទេ
+  en: Just bring yourself, I don't need anything
+  ctx: 📱 your grandma, before your trip
+  dir: L
+  band: 3
+  since: 2026-12
+  note: All grandmothers say it. Bring something.
+  gloss: {តែ: only, ខ្លួន: yourself, បាន: is fine, ហើយ: "(that's it)", អី: anything, ទេ: (not)}
+  woman: same
+
+- id: roots-sent-money-for-grandmas-medicine
+  topic: roots
+  km: មីង, ខ្ញុំ ផ្ញើ លុយ ទិញ ថ្នាំ ឲ្យ យាយ ហើយ
+  en: Auntie, I've sent money to buy Grandma's medicine
+  ctx: 📱 to your aunt, from abroad
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ថ្នាំ: medicine, ឲ្យ: for}
+  chunks: "មីង, ខ្ញុំ ផ្ញើ លុយ | ទិញ ថ្នាំ ឲ្យ យាយ ហើយ"
+  find: "transfer, pay for medicine, send money home"
+  woman: same
+
+- id: host-not-much-food-eat-up
+  km: អត់ មាន ម្ហូប អី ទេ, ញ៉ាំ ឲ្យ ឆ្អែត ណា
+  en: There's not much food, but eat until you're full, OK?
+  ctx: 🍚 the host, as you sit down
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Hosts say it over eleven dishes. Don't agree.
+  reply: អរគុណ | Thank you
+  gloss: {អី: any, ទេ: (not), ឲ្យ: until, ណា: "OK?"}
+  find: "modest, help yourself, dig in"
+
+- id: roots-home-now-tell-grandma-not-to-worry
+  topic: roots
+  km: ខ្ញុំ ដល់ ផ្ទះ ហើយ មីង, ប្រាប់ យាយ ផង កុំ ឲ្យ បារម្ភ
+  en: I'm home now, Auntie. Please tell Grandma not to worry
+  ctx: 📱 to your aunt, from abroad
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: I, ដល់: arrive, ហើយ: now, ផង: please, ឲ្យ: let (her)}
+  scene: You've just put down your suitcase after the flight. Your aunt picks up the phone and says your grandmother can't sleep.
+  chunks: "ខ្ញុំ ដល់ ផ្ទះ ហើយ មីង, | ប្រាប់ យាយ ផង | កុំ ឲ្យ បារម្ភ"
+  find: "i got home safely, landed, arrived"
+  woman: same
+
+- id: roots-grandma-keep-this-for-food
+  topic: roots
+  km: យាយ ទុក ទិញ អី ពិសា ណា
+  en: Keep this to buy yourself something to eat, OK, Grandma?
+  ctx: 💵 to your grandma, saying goodbye
+  dir: S
+  band: 3
+  since: 2026-12
+  note: What you say while you put a little money in an older person's hand.
+  gloss: {យាយ: you (grandma), ទុក: keep, អី: something, ពិសា: eat (respectful), ណា: "OK?"}
+  scene: You're about to leave, and you've folded a few bills to slip into Grandma's hand.
+  chunks: "យាយ ទុក | ទិញ អី ពិសា ណា"
+  find: "give money, pocket money, a little something"
+  woman: same
+
+- id: roots-keep-your-money-i-have-some
+  topic: roots
+  km: ចៅ ទុក លុយ ចាយ ទៅ, យាយ មាន ហើយ
+  en: Keep your money to spend, I already have some
+  ctx: 👵 your grandma, closing your hand
+  dir: L
+  band: 3
+  since: 2026-12
+  after: roots-grandma-keep-this-for-food
+  note: Grandma has to say no at least once. Offer again.
+  reply: យាយ យក ទៅ, ខ្ញុំ ជូន យាយ | Take it, Grandma, I'm giving it to you
+  gloss: {ចៅ: you (grandchild), ទុក: keep, ទៅ: (go on), យាយ: I (grandma), ហើយ: already}
+  woman: same
+
+- id: roots-take-it-grandma
+  topic: roots
+  km: យាយ យក ទៅ, ខ្ញុំ ជូន យាយ
+  en: Take it, Grandma, I'm giving it to you
+  ctx: 💵 to your grandma
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-keep-your-money-i-have-some
+  gloss: {ទៅ: go ahead, ខ្ញុំ: I, ជូន: give (respectful)}
+  scene: Your grandmother has pushed the folded bills back into your pocket for the second time.
+  chunks: "យាយ យក ទៅ, | ខ្ញុំ ជូន យាយ"
+  find: "its for you, please accept, keep the money"
+  woman: same
+
+- id: roots-help-pay-cousins-school-fees-q
+  topic: roots
+  km: ក្មួយ ជួយ បង់ ថ្លៃ សាលា ប្អូន បាន ទេ?
+  en: Can you help pay your cousin's school fees?
+  ctx: 😕 your uncle, after a long silence
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  reply: ខ្ញុំ សុំ គិត ពីរ បី ថ្ងៃ សិន ណា | Let me think about it for two or three days first, OK?
+  gloss: {ក្មួយ: "you ([nephew|niece])", ថ្លៃ: cost, ប្អូន: younger cousin, បាន: can, ទេ: "?"}
+
+- id: roots-let-me-think-two-three-days
+  topic: roots
+  km: ខ្ញុំ សុំ គិត ពីរ បី ថ្ងៃ សិន ណា
+  en: Let me think about it for two or three days first, OK?
+  ctx: 🤔 to a relative asking for help
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-help-pay-cousins-school-fees-q
+  note: A soft way to buy time. Many relatives hear a likely no, so do come back with an answer.
+  gloss: {ខ្ញុំ: I, សុំ: ask to, គិត: think, ថ្ងៃ: days, សិន: first, ណា: "OK?"}
+  chunks: "ខ្ញុំ សុំ គិត | ពីរ បី ថ្ងៃ | សិន ណា"
+  find: "ill think about it, not sure yet, need time"
+
+- id: roots-sorry-cant-help-this-time
+  topic: roots
+  km: សុំ ទោស ណា, លើក នេះ ខ្ញុំ ជួយ អត់ បាន ទេ
+  en: I'm sorry, I can't help this time
+  ctx: 🙏 to a relative asking for money
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-help-pay-cousins-school-fees-q
+  note: "{លើក នេះ}, \"this time\", keeps it kind: it's no today, not no forever."
+  gloss: {ណា: "OK?", លើក: time, ខ្ញុំ: I, បាន: can, ទេ: (not)}
+  scene: A relative you've met once asks for a loan. You don't have it, and you want to be kind but clear.
+  chunks: "សុំ ទោស ណា, | លើក នេះ | ខ្ញុំ ជួយ អត់ បាន ទេ"
+  find: "no money, cant lend you money, say no kindly"
+
+- id: roots-let-me-introduce-someone-nice
+  topic: roots
+  km: មីង ស្គាល់ ម្នាក់ ល្អ ណាស់, ចាំ មីង ណែនាំ ឲ្យ ស្គាល់
+  en: I know someone very nice, let me introduce you
+  ctx: 📱 your aunt, opening her photos
+  dir: L
+  band: 3
+  since: 2026-12
+  reply: កុំ រក គូ ឲ្យ ខ្ញុំ អី មីង! | Don't find me a match, Auntie!
+  gloss: {មីង: [I (auntie), me (auntie)], ម្នាក់: someone, ល្អ: nice, ណាស់: very, ចាំ: let (wait), ឲ្យ: so (you)}
+  woman: same
+
+- id: roots-dont-find-me-a-match
+  topic: roots
+  km: កុំ រក គូ ឲ្យ ខ្ញុំ អី មីង!
+  en: Don't find me a match, Auntie!
+  ctx: 😅 to your aunt, laughing
+  dir: S
+  band: 3
+  since: 2026-12
+  after: roots-let-me-introduce-someone-nice
+  note: Say it with a laugh and it's part of the game. Said flat, it scolds your aunt.
+  gloss: {រក: find, គូ: a match, ឲ្យ: for, ខ្ញុំ: me, អី: (softens)}
+  scene: Your aunt is scrolling through photos, looking for the dentist's single [niece|nephew].
+  chunks: "កុំ រក គូ | ឲ្យ ខ្ញុំ អី មីង!"
+  find: "matchmaking, dont set me up, blind date"
+
+- id: roots-grandparent-blessing
+  topic: roots
+  km: សូម ឲ្យ ចៅ បាន សុខសប្បាយ, អាយុ វែង
+  en: May you be well and happy and live a long life
+  ctx: 🙏 your grandpa, hand on your head
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  note: Lower your head, palms together, until the blessing is over.
+  reply: សាធុ | Amen (after a blessing)
+  gloss: {សូម: may, ឲ្យ: (it be that), ចៅ: you (grandchild), បាន: have, សុខសប្បាយ: health and happiness, អាយុ: life, វែង: long}
+  woman: same
+
+- id: roots-dont-all-come-see-me-off
+  topic: roots
+  km: អត់ បាច់ ទៅ ជូន ខ្ញុំ ទាំងអស់ គ្នា ទេ!
+  en: You don't all have to come see me off!
+  ctx: ✈️ to the whole family
+  dir: S
+  band: 3
+  since: 2026-12
+  note: They come anyway, with food for the plane.
+  gloss: {បាច់: need to, ជូន: take, ខ្ញុំ: me, ទាំងអស់: all, គ្នា: (together), ទេ: (not)}
+  scene: You fly home tonight. Eleven relatives and two babies are climbing into the van with your suitcase.
+  chunks: "អត់ បាច់ | ទៅ ជូន ខ្ញុំ | ទាំងអស់ គ្នា ទេ!"
+  find: "take me to the airport, goodbye, departure"
+
+- id: roots-dont-forget-your-khmer
+  topic: roots
+  km: កុំ ភ្លេច ភាសា ខ្មែរ ណា!
+  en: Don't forget your Khmer, OK?
+  ctx: ✈️ your uncle, at the airport
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+
+- id: roots-back-next-year-promise
+  topic: roots
+  km: ឆ្នាំ ក្រោយ ខ្ញុំ មក ទៀត, ខ្ញុំ សន្យា
+  en: I'll come again next year, I promise
+  ctx: ✈️ to your grandma, saying goodbye
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Grandma will count on it, so say it only if you mean it.
+  gloss: {ក្រោយ: next, ខ្ញុំ: I, ទៀត: again}
+  scene: You're saying goodbye at the airport, and Grandma won't let go of your hand.
+  chunks: "ឆ្នាំ ក្រោយ | ខ្ញុំ មក ទៀត, | ខ្ញុំ សន្យា"
+  find: "ill be back, see you next year, come back"
+  woman: same
+
+- id: roots-ill-stay-with-grandma-tonight
+  topic: roots
+  km: យប់ នេះ ខ្ញុំ នៅ កំដរ យាយ, មីង ទៅ ផ្ទះ ទៅ
+  en: I'll stay with Grandma tonight, Auntie, you go home
+  ctx: 🏥 to your aunt, by the bed
+  dir: S
+  band: 4
+  since: 2026-12
+  note: In a Khmer hospital someone from the family usually stays, day and night. {កំដរ} is staying so that a person isn't alone.
+  gloss: {ខ្ញុំ: I, នៅ: stay, មីង: you (auntie), ទៅ: [go, go on]}
+  scene: Your aunt has slept on the hospital floor for two nights, and it's getting dark again.
+  chunks: "យប់ នេះ | ខ្ញុំ នៅ កំដរ យាយ, | មីង ទៅ ផ្ទះ ទៅ"
+  find: "night at the hospital, you rest, keep her company"
+  woman: same
+
+- id: roots-come-bathe-grandma
+  topic: roots
+  km: មក ស្រង់ ទឹក ឲ្យ យាយ មក
+  en: Come bathe Grandma
+  ctx: 🌸 your aunt, at Khmer New Year
+  dir: L
+  band: 4
+  since: 2026-12
+  note: "At Khmer New Year children and grandchildren pour water over their elders to thank them. {ស្រង់ ទឹក} is bathing, said of elders and monks."
+  gloss: {មក: [come, (here)], ឲ្យ: for}
+  woman: same
+
+- id: roots-forgive-me-grandma-new-year
+  topic: roots
+  km: បើ ខ្ញុំ ធ្វើ អី ខុស, សុំ យាយ អត់ ទោស ឲ្យ ខ្ញុំ ផង
+  en: If I've done anything wrong, please forgive me, Grandma
+  ctx: 🌸 to your grandma, Khmer New Year
+  dir: S
+  band: 4
+  since: 2026-12
+  after: roots-come-bathe-grandma
+  note: Said once a year at New Year, palms together, after the water. Nobody asks what you did.
+  gloss: {ខ្ញុំ: [I, me], ធ្វើ: do, អី: anything, សុំ: ask, អត់: let go, ទោស: fault, ឲ្យ: for, ផង: please}
+  chunks: "បើ ខ្ញុំ ធ្វើ អី ខុស, | សុំ យាយ អត់ ទោស | ឲ្យ ខ្ញុំ ផង"
+  find: "forgiveness, apologize, new year ceremony"
+  woman: same
+
+- id: roots-visiting-grandpas-stupa
+  topic: roots
+  km: តា, ខ្ញុំ មក លេង តា ហើយ
+  en: Grandpa, I've come to visit you
+  ctx: 🕯️ to your late grandfather
+  dir: S
+  band: 4
+  since: 2026-12
+  note: At the family's stupa people talk to their dead out loud, as if they were sitting there.
+  gloss: {តា: [grandpa, you (grandpa)], ខ្ញុំ: I, លេង: visit, ហើយ: now}
+  scene: You're at your grandfather's stupa for the first time, incense in hand, and your aunt nods at you to speak.
+  chunks: "តា, | ខ្ញុំ មក លេង តា ហើយ"
+  find: "ancestors, grave, pchum ben, stupa"
+  woman: same
+
+- id: roots-family-be-there-from-morning
+  topic: roots
+  km: បងប្អូន ខ្លួនឯង, ត្រូវ មក តាំងពី ព្រឹក ណា
+  en: We're family, you have to be there from the morning, OK?
+  ctx: 💒 your cousin, inviting you
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  note: Many wedding guests only come to the dinner. Family is there early, to carry the fruit in the morning procession.
+  gloss: {បងប្អូន: family, ខ្លួនឯង: our own, ត្រូវ: have to, តាំងពី: from, ណា: "OK?"}
+
+- id: roots-i-live-in-france
+  topic: roots
+  heading: Meeting your relatives
+  km: ខ្ញុំ នៅ បារាំង
+  en: I live in France
+  ctx: 🙂 to an aunt you've just met
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: live in, បារាំង: France}
+  note: "Swap in yours: {អាមេរិក} (America), {អូស្ត្រាលី} (Australia), {កាណាដា} (Canada)."
+  scene: At the family dinner, an aunt you've never met asks where home is these days.
+  find: "live in america, live in australia, live abroad, where i live"
+
+- id: roots-my-spouse-is-french
+  topic: roots
+  heading: Meeting your relatives
+  km: "[ប្រពន្ធ|ប្តី] ខ្ញុំ ជនជាតិ បារាំង"
+  en: "My [wife|husband] is French"
+  ctx: 🙂 to a great-aunt, at dinner
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, ជនជាតិ: (nationality), បារាំង: French}
+  note: "{បារាំង} alone can mean any Westerner. With {ជនជាតិ} in front, it's someone from France."
+  scene: A great-aunt asks you where the [woman|man] beside you comes from. [She|He] grew up in Lyon.
+  chunks: "[ប្រពន្ធ|ប្តី] ខ្ញុំ | ជនជាតិ បារាំង"
+  find: "spouse, partner, american, australian, foreigner, married to a foreigner"
+
+- id: roots-stay-healthy-grandma
+  topic: roots
+  heading: Meeting your relatives
+  km: សូម ឲ្យ យាយ មាន សុខភាព ល្អ, អាយុ វែង
+  en: I wish you good health and a long life, Grandma
+  ctx: 🙏 to your grandma, saying goodbye
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {សូម: (I wish), ឲ្យ: (that), អាយុ: age, វែង: long}
+  note: Say it with your palms together.
+  scene: Your bag is in the car. Your grandmother has given you her blessing, and now it's your turn.
+  chunks: "សូម ឲ្យ យាយ | មាន សុខភាព ល្អ, | អាយុ វែង"
+  find: "blessing, stay healthy, live long, best wishes, goodbye grandma"
+  woman: same

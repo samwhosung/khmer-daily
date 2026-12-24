@@ -1,0 +1,94 @@
+- id: dlg-pharmacy-fever
+  title: Something for a headache
+  ctx: 💊 at the pharmacy counter
+  band: 3
+  lines:
+    - who: pharmacist
+      spk: m
+      km: ឈឺ អី បង?
+      en: What are you sick with?
+      gloss: {ឈឺ: sick, អី: what, បង: you}
+    - who: you
+      spk: m
+      km: ឈឺ ក្បាល, ក្តៅ ខ្លួន បន្តិច
+      en: Headache, and a bit of a fever.
+      gloss: {ឈឺ: hurt, ខ្លួន: body}
+    - who: pharmacist
+      spk: m
+      km: ឈឺ ប៉ុន្មាន ថ្ងៃ ហើយ?
+      en: How many days have you been sick?
+      gloss: {ឈឺ: sick, ប៉ុន្មាន: how many}
+    - who: you
+      spk: m
+      km: ពីរ ថ្ងៃ ហើយ
+      en: Two days.
+    - who: pharmacist
+      spk: m
+      km: លេប មួយ ថ្ងៃ បី ដង, ក្រោយ ញ៉ាំ បាយ
+      en: Take it three times a day, after meals.
+      gloss: {មួយ: a (one), ក្រោយ: after, បាយ: a meal}
+  find: "at the pharmacy"
+
+- id: dlg-sick-no-ice
+  title: No iced drinks!
+  ctx: 🤒 a friend checks on you
+  band: 3
+  lines:
+    - who: friend
+      spk: f
+      km: ម៉េច មុខ ស្លេក ម្ល៉េះ?
+      en: Why are you so pale?
+      gloss: {ម៉េច: why, មុខ: face}
+    - who: you
+      spk: m
+      km: អត់ សូវ ស្រួល ខ្លួន
+      en: I'm not feeling well.
+      gloss: {សូវ: really, ស្រួល: well, ខ្លួន: "(in) body"}
+    - who: friend
+      spk: f
+      km: ញ៉ាំ បាយ សិន ចាំ លេប ថ្នាំ
+      en: Eat first, then take the medicine.
+      gloss: {បាយ: a meal, ចាំ: then, ថ្នាំ: medicine}
+    - who: you
+      spk: m
+      km: ចង់ ផឹក កាហ្វេ ទឹកកក
+      en: I want an iced coffee.
+      cue: Forget food and pills. You're craving an iced coffee.
+    - who: friend
+      spk: f
+      km: ឈឺ កុំ ផឹក ទឹកកក!
+      en: You're sick, no iced drinks!
+      gloss: {ឈឺ: sick}
+  note: Many people here avoid ice when they're sick. Saying so is how a friend looks after you.
+
+- id: dlg-pharmacy-scrape
+  title: Fell off the moto
+  ctx: 🩹 at the pharmacy, limping
+  band: 3
+  lines:
+    - who: pharmacist
+      spk: f
+      km: កើត អី ហ្នឹង បង?
+      en: What happened to you?
+      gloss: {កើត: happened, អី: what, ហ្នឹង: "?", បង: you}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ដួល ម៉ូតូ
+      en: I fell off my moto.
+      gloss: {ខ្ញុំ: I, ដួល: fell off}
+    - who: pharmacist
+      spk: f
+      km: ស្រវឹង ហ្អេ?
+      en: Were you drunk?
+      gloss: {ហ្អេ: "huh?"}
+    - who: you
+      spk: m
+      km: អត់ ទេ! ផ្លូវ ខូច
+      en: No! The road is bad.
+      gloss: {អត់: "no", ទេ: "(not)", ផ្លូវ: road, ខូច: broken}
+    - who: pharmacist
+      spk: f
+      km: លាង ឲ្យ ស្អាត សិន, ចាំ ដាក់ ថ្នាំ
+      en: Clean it well first, then put the medicine on.
+      gloss: {ឲ្យ: so it's, ស្អាត: clean, ចាំ: then, ថ្នាំ: medicine}
+  find: "at the pharmacy"

@@ -1,0 +1,129 @@
+- id: dlg-massage-booking
+  title: Booking a massage
+  ctx: 💆 front desk of a massage shop
+  band: 2
+  topic: massage
+  lines:
+    - who: staff
+      spk: f
+      km: ម៉ាស្សា ទេ បង?
+      en: Massage?
+      gloss: {ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: មួយ ម៉ោង ប៉ុន្មាន?
+      en: How much for an hour?
+      gloss: {ម៉ោង: hour, ប៉ុន្មាន: how much}
+    - who: staff
+      spk: f
+      km: ជើង ប្រាំ ដុល្លារ, ខ្លួន ប្រាំបី ដុល្លារ
+      en: Feet five dollars, body eight.
+      gloss: {ជើង: feet, ខ្លួន: body}
+    - who: you
+      spk: m
+      km: ម៉ាស្សា ខ្លួន
+      en: Body massage.
+      gloss: {ខ្លួន: body}
+    - who: staff
+      spk: f
+      km: ដាក់ ប្រេង ទេ?
+      en: Do you want oil?
+      gloss: {ដាក់: put on, ទេ: "?"}
+
+- id: dlg-massage-tight
+  title: Tight shoulders
+  ctx: 💆 on the table, face down
+  band: 3
+  topic: massage
+  lines:
+    - who: masseuse
+      spk: f
+      km: ខ្លាំង ពេក ទេ បង?
+      en: Is it too hard?
+      gloss: {ខ្លាំង: hard, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: អត់ ទេ, ខ្លាំង បន្តិច ទៀត
+      en: No, a bit harder.
+      gloss: {អត់: "no", ទេ: "(not)", ខ្លាំង: hard, ទៀត: more}
+    - who: masseuse
+      spk: f
+      km: សរសៃ តឹង ណាស់, ធ្វើ ការ ច្រើន ហ្អេ?
+      en: Your muscles are so tight. Do you work a lot?
+      gloss: {សរសៃ: muscles, តឹង: tight, ណាស់: so, ធ្វើ: do, ហ្អេ: "huh?"}
+    - who: you
+      spk: m
+      km: អត់ ទេ, លេង ទូរស័ព្ទ ច្រើន
+      en: No, I'm on my phone a lot.
+      gloss: {អត់: "no", ទេ: "(not)", លេង: play}
+    - who: masseuse
+      spk: f
+      km: ចឹង ហើយ! ក តឹង ណាស់
+      en: That's why! Your neck is so stiff.
+      gloss: {ចឹង: that's why, ហើយ: "(that's it)", តឹង: tight, ណាស់: so}
+
+- id: dlg-massage-after
+  title: Did you enjoy the massage?
+  ctx: 💆 back at the front, shoes on
+  band: 2
+  topic: massage
+  woman: same
+  lines:
+    - who: masseuse
+      spk: f
+      km: ម៉ាស្សា ស្រួល ទេ បង?
+      en: Did the massage feel good?
+      gloss: {ស្រួល: feels good, ទេ: "?", បង: you}
+    - who: you
+      spk: m
+      km: ស្រួល ណាស់, ជិត ដេក លក់ ហើយ
+      en: It felt so good, I'm almost asleep.
+      gloss: {ស្រួល: feels good, ណាស់: so, ជិត: almost, ដេក: sleep, លក់: asleep}
+    - who: masseuse
+      spk: f
+      km: ញ៉ាំ តែ សិន បង
+      en: Have some tea first.
+      gloss: {ញ៉ាំ: have, តែ: tea, បង: you}
+    - who: you
+      spk: m
+      km: អរគុណ, នេះ ទឹកតែ ឲ្យ ប្អូន
+      en: Thanks. Here's a tip for you.
+      gloss: {នេះ: here, ទឹកតែ: tip, ឲ្យ: for, ប្អូន: you}
+      cue: Thank her and hand her some extra cash.
+    - who: masseuse
+      spk: f
+      km: អរគុណ បង! មក ទៀត ណា
+      en: Thank you! Come again, OK?
+      gloss: {បង: you, ទៀត: again, ណា: "OK?"}
+  note: "{ទឹកតែ} (tea water) is also the word for a tip."
+
+- id: dlg-massage-snoring
+  title: Caught snoring
+  ctx: 💆 halfway through, eyes closed
+  band: 3
+  topic: massage
+  lines:
+    - who: masseuse
+      spk: f
+      km: បង! ត្រឡប់ ខ្លួន
+      en: Hey! Turn over.
+      gloss: {បង: you, ត្រឡប់: turn over, ខ្លួន: body}
+    - who: you
+      spk: m
+      km: ហ៎? បាទ បាទ
+      en: Huh? Yes, yes.
+    - who: masseuse
+      spk: f
+      km: បង ដេក លក់ ហើយ ស្រមុក ទៀត!
+      en: You fell asleep, and you were snoring!
+      gloss: {បង: you, ដេក: sleep, លក់: asleep, ហើយ: and, ទៀត: too}
+    - who: you
+      spk: m
+      km: អត់ បាន ដេក លក់ ទេ!
+      en: I wasn't asleep!
+      gloss: {បាន: did, ដេក: sleep, លក់: asleep, ទេ: "(not)"}
+    - who: masseuse
+      spk: f
+      km: បង កុហក!
+      en: You liar!
+      gloss: {បង: you, កុហក: liar}

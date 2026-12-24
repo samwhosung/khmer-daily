@@ -1,0 +1,726 @@
+- id: en-story-what-did-you-do-yesterday
+  heading: ទៅណា ធ្វើអីមក
+  en: What did you do yesterday?
+  km: ម្សិលមិញធ្វើអីខ្លះ?
+  ctx: ☕ និយាយគ្នាពេលព្រឹក
+  dir: L
+  band: 2
+  spk: f
+  reply: Nothing special. And you? | អត់មានអីពិសេសទេ ចុះអ្នកវិញ?
+  find: last night, weekend, busy, ម្សិលម៉ិញ, យប់មិញ, ទៅណា
+  since: 2026-12
+
+- id: en-story-and-then-what-happened
+  heading: ស្តាប់គេនិទាន
+  en: And then what happened?
+  km: ហើយម៉េចទៀត?
+  ctx: 👂 គេនិទានដល់ពាក់កណ្តាល
+  dir: LS
+  band: 2
+  art: and-then
+  spk: m
+  note: និយាយខ្លីៗថា {And then?} ក៏បាន
+  scene: មិត្តនិទានរឿងចោរចូលផ្ទះគាត់។ កំពុងតែរំភើប គាត់ឈប់និយាយ។
+  also: [en-story-what-did-you-do-then]
+  find: and then, next, go on, continue, បន្ទាប់មក, តទៅទៀត, រឿង
+  since: 2026-12
+
+- id: en-story-guess-what
+  heading: ដំណឹង និងរឿងគេ
+  en: Guess what!
+  km: ដឹងអីអត់?
+  ctx: 😃 មានរឿងថ្មីមួយ
+  dir: LS
+  band: 2
+  spk: f
+  note: គេអត់ឲ្យទាយមែនទេ គេចង់ឲ្យអ្នកសួរ។ ឆ្លើយខ្លីៗថា {What?} ក៏បាន
+  reply: What? Tell me! | អី? ប្រាប់មក!
+  scene: អ្នកទើបដឹងថាប្រឡងជាប់។ អ្នករត់ទៅរកមិត្ត តែមិនប្រាប់ភ្លាមទេ។
+  find: news, surprise, good news, ទាយមើល, ដំណឹងល្អ, រឿងថ្មី
+  since: 2026-12
+
+- id: en-story-really-when-was-that
+  heading: ស្តាប់គេនិទាន
+  en: Really? When was that?
+  km: មែនអី? ពីអង្កាល់ហ្នឹង?
+  gloss: Really = មែនអី | was that = រឿងហ្នឹង
+  ctx: 👂 គេប្រាប់រឿងពីមុន
+  dir: LS
+  band: 2
+  spk: m
+  reply: About two years ago | ប្រហែលពីរឆ្នាំមុន
+  scene: មិត្តបរទេសប្រាប់ថាធ្លាប់រស់នៅបាត់ដំបង។ អ្នកអត់ដែលដឹងសោះ ចង់ដឹងថាប៉ុន្មានឆ្នាំមុន។
+  also: [en-really]
+  find: what year, how long ago, ពេលណា, ឆ្នាំណា, យូរហើយ
+  since: 2026-12
+
+- id: en-story-forgot-to-tell-you
+  heading: ដំណឹង និងរឿងគេ
+  en: Oh, I forgot to tell you!
+  km: អូ ខ្ញុំភ្លេចប្រាប់!
+  gloss: forgot to = ភ្លេច
+  ctx: 💬 កំពុងនិយាយគ្នាលេង
+  dir: LS
+  band: 2
+  spk: f
+  chunks: Oh, | I forgot | to tell you!
+  reply: What is it? | រឿងអី?
+  scene: កំពុងញ៉ាំបាយ អ្នកនឹកឃើញដំណឹងមួយ ដែលមិត្តគួរតែដឹងតាំងពីព្រឹក។
+  find: remember, by the way, news, នឹកឃើញ, អត់ទាន់ប្រាប់, ដំណឹង
+  since: 2026-12
+
+- id: en-story-did-you-have-fun
+  heading: ទៅណា ធ្វើអីមក
+  en: Did you have fun?
+  km: ទៅលេងសប្បាយទេ?
+  gloss: have fun = លេងសប្បាយ
+  ctx: 😄 ក្រោយទៅលេងមកវិញ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Yes. It was tiring but fun | បាទ/ចាស ហត់ តែសប្បាយ
+  scene: មិត្តបរទេសទើបមកពីលេងកោះពីរថ្ងៃ ញញឹមមិនឈប់។
+  find: enjoy, good time, party, trip, សប្បាយ, ដើរលេង, ជប់លៀង
+  since: 2026-12
+
+- id: en-how-was-it
+  heading: ទៅណា ធ្វើអីមក
+  en: How was it?
+  km: ម៉េចដែរ ល្អទេ?
+  gloss: how was = ម៉េចដែរ | it was = វា | great = ល្អណាស់
+  ctx: 🎬 មិត្តទើបមើលកុនមក
+  dir: LS
+  band: 2
+  spk: m
+  note: "សួរបានទាំងពីកុន ម្ហូប ដំណើរ ឬថ្ងៃដំបូងនៅកន្លែងធ្វើការ"
+  reply: It was great! You should go | ល្អណាស់! គួរទៅដែរ
+  scene: មិត្តបរទេសទើបមើលកុនថ្មីមួយរួច។ អ្នកក៏ចង់មើលដែរ តែខ្លាចខាតលុយ។
+  find: "movie, trip, food, party, did you like it, យ៉ាងម៉េចដែរ, សប្បាយទេ, ល្អមើលទេ"
+  since: 2026-12
+
+- id: en-story-did-you-hear-the-news
+  heading: ដំណឹង និងរឿងគេ
+  en: Did you hear the news?
+  km: ដឹងដំណឹងហើយនៅ?
+  ctx: 👀 មិត្តរួមការងារខ្សឹបសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: បើរឿងអ្នកណាម្នាក់ គេសួរថា {Did you hear about Tom?}
+  reply: No, what happened? | អត់ទេ មានរឿងអីហ្នឹង?
+  find: what happened, gossip, rumor, ឮដំណឹង, ព័ត៌មាន, រឿងគេ
+  since: 2026-12
+
+- id: en-is-it-true
+  heading: ដំណឹង និងរឿងគេ
+  en: Is that true?
+  km: រឿងហ្នឹងមែនទេ?
+  gloss: that = រឿងហ្នឹង | true = មែន | check first = ឆែកមើលសិន
+  ctx: 📱 ឃើញដំណឹងមួយក្នុងហ្វេសប៊ុក
+  dir: LS
+  band: 2
+  spk: m
+  reply: I don't know. Let's check first | អត់ដឹងទេ តោះឆែកមើលសិន
+  scene: មិត្តបរទេសថាស្អែកគេបិទផ្លូវទាំងអស់។ អ្នកអត់សូវជឿ។
+  find: real, fake news, really, rumor, ពិត, មែនអត់, ពាក្យចចាមអារ៉ាម
+  since: 2026-12
+
+- id: en-story-went-to-kampot-last-week
+  heading: ទៅណា ធ្វើអីមក
+  en: I went to Kampot last week
+  km: អាទិត្យមុន ខ្ញុំទៅកំពត
+  gloss: went to = ទៅ | How was = ម៉េចដែរ
+  ctx: 💬 គេសួរថាបាត់ទៅណា
+  dir: S
+  band: 2
+  spk: m
+  note: រឿងកន្លងទៅហើយ ថា {went} កុំថា {go}។ ប្តូរ {Kampot} ជាកន្លែងដែលអ្នកទៅ
+  reply: Nice! How was it? | ល្អណាស់! ម៉េចដែរ?
+  reply_by: them
+  scene: មិត្តរួមការងារសួរថាម៉េចបាត់មុខពេញមួយអាទិត្យមុន។ អ្នកទៅលេងភ្នំបូកគោ និងចម្ការម្រេច។
+  find: trip, travel, visit, holiday, ដើរលេង, សប្តាហ៍មុន, ខេត្ត
+  since: 2026-12
+
+- id: en-story-how-did-that-happen
+  heading: ស្តាប់គេនិទាន
+  en: How did that happen?
+  km: ម៉េចបានទៅជាអញ្ចឹង?
+  gloss: did = បាន
+  ctx: 😮 ឃើញទូរស័ព្ទបែកអេក្រង់
+  dir: LS
+  band: 2
+  spk: m
+  reply: I dropped it | ខ្ញុំធ្វើជ្រុះ
+  scene: អ្នកឃើញទូរស័ព្ទមិត្តបែកអេក្រង់ខ្ទេចអស់។ គាត់ទើបទិញអាទិត្យមុន។
+  also: [en-what-happened]
+  find: broken, why, accident, ហេតុអី, ម៉េចក៏អញ្ចឹង, បែក, ខូច
+  since: 2026-12
+
+- id: en-story-saw-it-on-facebook
+  heading: ដំណឹង និងរឿងគេ
+  en: I saw it on Facebook
+  km: ខ្ញុំឃើញក្នុងហ្វេសប៊ុក
+  gloss: saw = ឃើញ
+  ctx: 📱 គេសួរថាដឹងមកពីណា
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {on Facebook} មិនមែន {in} ទេ។ បើឮគេប្រាប់ គេថា {I heard it from Dara}
+  scene: មិត្តរួមការងារសួរថាដឹងមកពីណា ថាស្អែកដាច់ភ្លើង។ អម្បាញ់មិញ អ្នកអូសមើលហ្វេសប៊ុក។
+  find: online, post, internet, អ៊ីនធឺណិត, ហ្វេសប៊ុក, គេផុស, ដឹងពីណា
+  since: 2026-12
+
+- id: en-story-go-on-im-listening
+  heading: ស្តាប់គេនិទាន
+  en: Sorry, go on. I'm listening.
+  km: សុំទោស និយាយទៀតមក ខ្ញុំស្តាប់
+  gloss: go on = និយាយតទៅទៀត | listening = កំពុងស្តាប់
+  ctx: 💬 មិត្តឈប់និទានកណ្តាលរឿង
+  dir: LS
+  band: 2
+  spk: f
+  note: "{Go on} ត្រង់នេះគឺនិយាយតទៅទៀត មិនមែនប្រាប់ឲ្យដើរទៅណាទេ"
+  scene: មិត្តឈប់និទានរឿង ព្រោះអ្នកងាកទៅមើលទូរស័ព្ទ។ អ្នកដាក់ទូរស័ព្ទចុះភ្លាម។
+  also: [en-sorry-go-ahead]
+  find: continue, keep talking, interrupt, និយាយបន្ត, ស្តាប់, រំខាន
+  since: 2026-12
+
+- id: en-story-same-thing-happened-to-me
+  heading: ស្តាប់គេនិទាន
+  en: The same thing happened to me!
+  km: ខ្ញុំក៏ធ្លាប់ជួបរឿងអញ្ចឹងដែរ!
+  gloss: to = លើ
+  ctx: 💬 រឿងគេដូចរឿងយើង
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តនិទានថាភ្លេចសោក្នុងផ្ទះ ចូលអត់បាន។ ខែមុន អ្នកក៏ឈរក្រៅផ្ទះដូចគាត់។
+  also: [en-me-too]
+  chunks: The same thing | happened to me!
+  find: me too, same, ដូចគ្នា, ខ្ញុំដែរ, ធ្លាប់ជួប
+  since: 2026-12
+
+- id: en-thats-interesting
+  heading: ស្តាប់គេនិទាន
+  en: That's interesting!
+  km: គួរឲ្យចាប់អារម្មណ៍ណាស់!
+  ctx: 👂 គេប្រាប់រឿងដែលអ្នកទើបដឹង
+  dir: LS
+  band: 2
+  spk: f
+  note: ចំពោះម្ហូប គេថា {interesting} ជួនកាលមានន័យថា ប្លែក តែអត់សូវឆ្ងាញ់
+  scene: មិត្តបរទេសប្រាប់ថានៅស្រុកគាត់ ម៉ោងដប់យប់ ថ្ងៃនៅអត់ទាន់លិច។ អ្នកទើបដឹង។
+  find: wow, really, tell me more, ចាប់អារម្មណ៍, ប្លែក, អស្ចារ្យ
+  since: 2026-12
+
+- id: en-story-something-funny-at-work
+  heading: និទានឲ្យគេស្តាប់
+  en: Something funny happened at work
+  km: នៅកន្លែងធ្វើការ មានរឿងមួយអស់សំណើចណាស់
+  gloss: Something = រឿងមួយ | work = កន្លែងធ្វើការ | funny = គួរឲ្យអស់សំណើច
+  ctx: 😄 ចាប់ផ្តើមនិទានរឿង
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរ {funny} បាន៖ {Something strange happened} គឺមានរឿងប្លែក
+  reply: Tell me! | ប្រាប់មក!
+  scene: អ្នកញ៉ាំបាយជាមួយមិត្ត ចង់និទានរឿងកំប្លែង។ ថ្ងៃនេះ ថៅកែពាក់ស្បែកជើងខុសគូមកប្រជុំ។
+  find: joke, laugh, strange, office, កំប្លែង, សើច, រឿងប្លែក, រឿងកំប្លែង
+  since: 2026-12
+
+- id: en-story-was-on-my-way-home
+  heading: និទានឲ្យគេស្តាប់
+  en: I was on my way home
+  km: ពេលហ្នឹង ខ្ញុំកំពុងទៅផ្ទះវិញ
+  gloss: I was = ពេលហ្នឹងខ្ញុំ | on my way home = កំពុងទៅផ្ទះវិញ
+  ctx: 💬 គេសួរថាពេលហ្នឹងនៅណា
+  dir: LS
+  band: 2
+  spk: f
+  note: និទានរឿងហើយ ប្រើ {I was}។ បើកំពុងទៅឥឡូវ ទើបថា {I'm on my way home}
+  scene: មិត្តសួរថាម្សិលមិញ ពេលភ្លៀងខ្លាំង អ្នកនៅណា។ អ្នកទើបចេញពីធ្វើការ នៅលើម៉ូតូ។
+  find: going home, road, after work, តាមផ្លូវ, ចេញពីធ្វើការ, ត្រឡប់ទៅផ្ទះ
+  since: 2026-12
+
+- id: en-story-you-wont-believe-this
+  heading: ដំណឹង និងរឿងគេ
+  en: You won't believe this
+  km: ខ្ញុំប្រាប់ទៅ អ្នកច្បាស់ជាអត់ជឿទេ!
+  ctx: 😮 មិត្តចង់ប្រាប់រឿងមួយ
+  dir: L
+  band: 2
+  spk: m
+  reply: What? What happened? | អី? មានរឿងអី?
+  find: surprise, shocking, news, មិនគួរឲ្យជឿ, ភ្ញាក់ផ្អើល, រឿងប្លែក
+  since: 2026-12
+
+- id: en-story-after-that-we-went-home
+  heading: និទានឲ្យគេស្តាប់
+  en: After that, we went home
+  km: រួចហើយ ពួកខ្ញុំក៏ទៅផ្ទះវិញ
+  gloss: After that = ក្រោយហ្នឹង
+  ctx: 💬 និទានដល់ចុងរឿង
+  dir: LS
+  band: 3
+  art: after-that-i-went-home
+  spk: m
+  note: ក្រោយ {went} ថា {home} តែម្តង អត់បាច់មាន {to} ទេ
+  scene: មិត្តសួរថាយប់មិញម៉េចទៀត។ ច្រៀងខារ៉ាអូខេចប់ គ្រប់គ្នាឡើងម៉ូតូរៀងៗខ្លួន។
+  find: then, later, finish, បន្ទាប់ពីហ្នឹង, រួចមក, ត្រឡប់ទៅផ្ទះ
+  since: 2026-12
+
+- id: en-story-poor-thing
+  heading: ស្តាប់គេនិទាន
+  en: Poor thing!
+  km: គួរឲ្យអាណិតណាស់!
+  gloss: OK = អត់អី
+  ctx: 🥺 ឮរឿងកំសត់
+  dir: LS
+  band: 3
+  art: poor-thing
+  spk: f
+  note: "{poor} ត្រង់នេះមិនមែនក្រទេ។ ប្រើពេលនិយាយពីមនុស្ស ឬសត្វដែលគួរឲ្យអាណិត កុំនិយាយដាក់មុខមនុស្សធំ"
+  reply: Yes, but she's OK now | មែនហើយ តែឥឡូវអត់អីហើយ
+  reply_by: them
+  scene: មិត្តប្រាប់ថា កូនឆ្កែគាត់ត្រូវភ្លៀងពេញមួយយប់ ញ័រខ្លួន រកកន្លែងជ្រកអត់បាន។
+  find: pity, sorry, sad, animal, កំសត់, អាណិត, ខ្លោចចិត្ត
+  since: 2026-12
+
+- id: en-story-when-did-you-get-back
+  heading: ទៅណា ធ្វើអីមក
+  en: When did you get back?
+  km: មកវិញពីអង្កាល់?
+  gloss: get back = មកវិញ | Just = ទើបតែ
+  ctx: 👋 ជួបអ្នកជិតខាងវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: "{get back} គឺមកដល់វិញ។ បើគេសួរ {When are you coming back?} គឺអ្នកអត់ទាន់មកទេ"
+  reply: Just yesterday | ទើបតែម្សិលមិញ
+  find: return, come back, trip, ត្រឡប់មក, មកដល់, ពេលណា
+  since: 2026-12
+
+- id: en-story-how-was-the-wedding
+  heading: ទៅណា ធ្វើអីមក
+  en: How was the wedding?
+  km: ទៅស៊ីការម៉េចដែរ សប្បាយទេ?
+  gloss: So much = ណាស់
+  ctx: 💬 ថ្ងៃច័ន្ទ នៅកន្លែងធ្វើការ
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរខាងចុងបាន៖ {How was the trip?} {How was the party?}
+  reply: So much fun! We danced until midnight | សប្បាយណាស់! រាំដល់ម៉ោងដប់ពីរយប់
+  find: party, marriage, dance, មង្គលការ, ការគេ, ចូលរួម, រាំ
+  since: 2026-12
+
+- id: en-story-what-did-you-do-then
+  heading: ស្តាប់គេនិទាន
+  en: So what did you do?
+  km: ចុះពេលហ្នឹង អ្នកធ្វើម៉េច?
+  gloss: So = ចុះ | called = តេទៅ | brother = បងប្រុស
+  ctx: 👂 គេនិទានរឿងពិបាក
+  dir: LS
+  band: 3
+  spk: f
+  reply: I called my brother | ខ្ញុំតេទៅបងប្រុស
+  scene: មិត្តនិទានថាឡានខូចកណ្តាលផ្លូវ ម៉ោងពីរយប់។ អ្នកចង់ដឹងថាគាត់ដោះស្រាយម៉េច។
+  also: [en-story-and-then-what-happened]
+  chunks: So | what did you do?
+  find: problem, then, solve, ដោះស្រាយ, ពេលនោះ, បញ្ហា
+  since: 2026-12
+
+- id: en-story-saw-an-accident
+  heading: គ្រោះថ្នាក់តាមផ្លូវ
+  en: I saw an accident this morning
+  km: ព្រឹកមិញ ខ្ញុំឃើញគេបុកគ្នា
+  gloss: accident = គ្រោះថ្នាក់ | saw = ឃើញ
+  ctx: 😨 ទើបមកដល់កន្លែងធ្វើការ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{accident} គឺគ្រោះថ្នាក់។ តែ {It was an accident} អាចមានន័យថាអចេតនាដែរ"
+  scene: មិត្តសួរថាម៉េចដៃញ័រ។ ព្រឹកនេះ ម៉ូតូមួយជ្រុលទៅបុកឡាន ចំពីមុខអ្នក។
+  find: crash, traffic, motorbike, car, គ្រោះថ្នាក់ចរាចរណ៍, រថយន្ត, ម៉ូតូបុក
+  since: 2026-12
+
+- id: en-story-was-anyone-hurt
+  heading: គ្រោះថ្នាក់តាមផ្លូវ
+  en: Was anyone hurt?
+  km: មានអ្នកណារបួសទេ?
+  gloss: Was = មាន | hurt = របួស
+  ctx: 😨 ឮថាគេបុកគ្នា
+  dir: LS
+  band: 3
+  art: crash-anyone-hurt-q
+  spk: f
+  reply: Luckily, nobody was hurt | សំណាងហើយ អត់មានអ្នកណារបួសទេ
+  scene: មិត្តរួមការងារប្រាប់ថាឡានពីរបុកគ្នាមុខផ្សារ។ អ្នកបារម្ភពីមនុស្សក្នុងឡាន។
+  find: injured, crash, accident, okay, គ្រោះថ្នាក់, មនុស្សស្លាប់, ឈឺ, ធ្ងន់ទេ
+  since: 2026-12
+
+- id: en-story-suddenly-lights-went-out
+  heading: និទានឲ្យគេស្តាប់
+  en: Suddenly, the lights went out
+  km: ស្រាប់តែភ្លើងរលត់អស់
+  gloss: went out = រលត់
+  ctx: 😱 ដល់ត្រង់រំភើប
+  dir: LS
+  band: 3
+  spk: f
+  note: បើដាច់ភ្លើង និយាយ {Suddenly, the power went out} ក៏ត្រូវដែរ
+  scene: អ្នកនិទានពីខួបកំណើតមិត្ត។ គ្រប់គ្នាកំពុងច្រៀង ភ្លាមនោះ ងងឹតឈឹង។
+  find: power cut, blackout, dark, electricity, ងងឹត, រលត់ភ្លើង, ភ្លាមៗ
+  since: 2026-12
+
+- id: en-story-got-lost-on-the-way
+  heading: និទានឲ្យគេស្តាប់
+  en: We got lost on the way
+  km: ពេលមក ពួកខ្ញុំវង្វេងផ្លូវ
+  gloss: got lost = វង្វេង | on the way = តាមផ្លូវ
+  ctx: 🛵 គេសួរថាម៉េចមកយឺត
+  dir: LS
+  band: 3
+  spk: m
+  note: "{lost} ត្រង់នេះគឺវង្វេង។ {I lost my phone} គឺបាត់ទូរស័ព្ទ"
+  scene: គេសួរថាម៉េចយូរម្ល៉េះ។ ផែនទីនាំអ្នកនិងគ្រួសារចូលចម្ការគេ ត្រឡប់ក្រោយបីដង។
+  find: wrong way, map, trip, រកផ្លូវអត់ឃើញ, ច្រឡំផ្លូវ, ផែនទី, មកយឺត
+  since: 2026-12
+
+- id: en-story-he-just-drove-away
+  heading: គ្រោះថ្នាក់តាមផ្លូវ
+  en: He just drove away
+  km: គេបើកឡានរត់បាត់តែម្តង
+  gloss: just = តែម្តង | drove away = បើកឡានទៅបាត់
+  ctx: 🚗 និទានពីអ្នកបើកឡាន
+  dir: S
+  band: 3
+  spk: f
+  note: "{just} ត្រង់នេះចង់ថា ធ្វើព្រងើយ អត់ខ្វល់សោះ"
+  reply: That's terrible! | អាក្រក់ណាស់!
+  reply_by: them
+  scene: មិត្តសួរថាម្ចាស់ឡានដែលបុកម៉ូតូអ្នក សុំទោសអត់។ គាត់បាត់ទៅទាំងឡាន។
+  find: hit and run, driver, car, escape, រត់ចោល, បុកហើយរត់, អ្នកបើកឡាន
+  since: 2026-12
+
+- id: en-story-almost-fell-off-motorbike
+  heading: គ្រោះថ្នាក់តាមផ្លូវ
+  en: I almost fell off my motorbike
+  km: ខ្ញុំស្ទើរតែដួលម៉ូតូ
+  gloss: almost = ស្ទើរតែ | fell off = ធ្លាក់ពី | Oh no = អូយ | OK = អត់អី
+  ctx: 🛵 មកដល់កន្លែងធ្វើការ
+  dir: S
+  band: 3
+  spk: m
+  note: "{almost} គឺជិតកើត តែអត់កើតទេ។ បើភ្លេចពាក្យនេះ គេយល់ថាអ្នកធ្លាក់មែន"
+  reply: Oh no! Are you OK? | អូយ! អត់អីទេ?
+  reply_by: them
+  scene: មិត្តរួមការងារសួរថាម៉េចអ្នកមុខស្លេក។ ឆ្កែរត់កាត់មុខ ម៉ូតូអ្នករេចុះរេឡើង តែនៅតែជិះបាន។
+  find: nearly, crash, slip, ធ្លាក់ម៉ូតូ, រអិល, ស្ទើរតែ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-story-must-have-been-scary
+  heading: គ្រោះថ្នាក់តាមផ្លូវ
+  en: That must have been scary
+  km: ពេលហ្នឹងច្បាស់ជាភ័យណាស់ហើយ!
+  gloss: must have been = ច្បាស់ជា
+  ctx: 💬 គេស្តាប់រឿងអ្នកចប់
+  dir: L
+  band: 3
+  spk: f
+  reply: It was! I'm still shaking | ភ័យមែន! នៅញ័រដល់ឥឡូវ
+  find: afraid, scared, fear, ខ្លាច, រន្ធត់, គួរឲ្យខ្លាច
+  since: 2026-12
+
+- id: en-story-where-did-you-grow-up
+  heading: កាលពីមុន
+  en: Where did you grow up?
+  km: ធំឡើងនៅណាដែរ?
+  gloss: in = នៅ
+  ctx: 💬 ចង់ស្គាល់គ្នាបន្ថែម
+  dir: L
+  band: 3
+  spk: m
+  note: "{grow up} គឺធំឡើងពីក្មេង។ គេសួរកន្លែងដែលអ្នករស់នៅកាលហ្នឹង មិនមែនឥឡូវទេ"
+  reply: In a village in Takeo | នៅភូមិមួយ ខេត្តតាកែវ
+  find: childhood, hometown, born, ស្រុកកំណើត, កើតនៅណា, កាលពីក្មេង
+  since: 2026-12
+
+- id: en-story-used-to-work-in-korea
+  heading: កាលពីមុន
+  en: I used to work in Korea
+  km: ពីមុនខ្ញុំធ្វើការនៅកូរ៉េ
+  gloss: in = នៅ
+  ctx: 💬 គេសួរពីការងារមុនៗ
+  dir: S
+  band: 3
+  spk: m
+  note: "{used to} អានជាប់គ្នា មានន័យថាពីមុនមែន តែឥឡូវលែងហើយ។ ប្តូរខាងចុងបាន៖ {in a factory}"
+  reply: Oh, what did you do there? | អូ ធ្វើអីនៅទីនោះ?
+  reply_by: them
+  scene: មិត្តរួមការងារឆ្ងល់ថា ម៉េចអ្នកចេះភាសាកូរ៉េ។ អ្នកនៅសេអ៊ូលបីឆ្នាំ មុនមករកការងារនេះ។
+  chunks: I used to | work | in Korea
+  find: before, old job, abroad, factory, កាលមុន, ធ្លាប់, ក្រៅប្រទេស, រោងចក្រ
+  since: 2026-12
+
+- id: en-story-how-old-were-you
+  heading: កាលពីមុន
+  en: How old were you?
+  km: កាលហ្នឹងអាយុប៉ុន្មាន?
+  gloss: were = កាលហ្នឹង | I was = ខ្ញុំអាយុ
+  ctx: 👂 ស្តាប់រឿងយូរមកហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: ស្តាប់ពាក្យ {were} ឲ្យច្បាស់។ {How old are you?} ទើបសួរអាយុឥឡូវ
+  reply: I was about ten | ប្រហែលដប់ឆ្នាំ
+  find: age, childhood, back then, អាយុ, ឆ្នាំ, កាលនៅក្មេង, ពេលនោះ
+  since: 2026-12
+
+- id: en-story-in-the-end-it-was-fine
+  heading: និទានឲ្យគេស្តាប់
+  en: In the end, it was fine
+  km: ចុងក្រោយ ក៏អត់អីដែរ
+  gloss: fine = អត់អី
+  ctx: 😌 និទានដល់ចុងរឿង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{In the end} ប្រើពេលប្រាប់ថារឿងចប់ម៉េច ក្រោយពីពិបាកមក"
+  scene: មិត្តសួរថាដំណើរទៅកោះចុងក្រោយម៉េច។ ឡានខូច ភ្លៀងធ្លាក់ តែល្ងាចហ្នឹងលេងទឹកសប្បាយ។
+  find: finally, okay, at last, ទីបំផុត, មិនអីទេ, ចប់ល្អ
+  since: 2026-12
+
+- id: en-story-turned-out-to-be-nothing
+  heading: និទានឲ្យគេស្តាប់
+  en: It turned out to be nothing
+  km: តាមពិតទៅ អត់មានអីសោះ
+  ctx: 😅 និទានពីរឿងបារម្ភ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{It turned out} ប្រើពេលដឹងការពិតនៅចុងរឿង ហើយខុសពីអ្វីដែលគិត"
+  scene: មិត្តសួរថាយប់មិញចោរចូលផ្ទះមែនទេ។ អ្នកកាន់អំបោសចុះទៅមើល ឃើញតែឆ្មា។
+  chunks: It turned out | to be nothing
+  find: false alarm, worry, actually, បារម្ភ, ខ្លាចឥតប្រយោជន៍, ការពិត
+  since: 2026-12
+
+- id: en-story-how-did-it-end
+  heading: ស្តាប់គេនិទាន
+  en: So how did it end?
+  km: ចុះចុងក្រោយម៉េចដែរ?
+  gloss: So = ចុះ | did it = វា | end = ចប់ | found = រកឃើញ
+  ctx: 🔑 អ្នកនិទានរឿងបាត់កូនសោ
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរពីចុងរឿង។ អត់បាច់និទានពីដើមវិញទេ ប្រាប់តែថាចុងក្រោយម៉េចបានហើយ
+  reply: I found it in my bag! | ខ្ញុំរកឃើញក្នុងកាបូបខ្លួនឯង!
+  find: ending, finally, finish, story, ចប់ម៉េច, ចុងបញ្ចប់, លទ្ធផល
+  since: 2026-12
+
+- id: en-story-at-first-didnt-like-it
+  heading: កាលពីមុន
+  en: At first, I didn't like it
+  km: ដំបូង ខ្ញុំអត់ចូលចិត្តទេ
+  ctx: 💬 និទានពីកន្លែងថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយ {At first} គឺឥឡូវប្រែហើយ។ តបន្តិចទៀតថា {but now I love it}
+  scene: គេសួរថារស់នៅភ្នំពេញម៉េចដែរ។ ឥឡូវអ្នកស្រឡាញ់ណាស់ តែកាលទើបមក ចង់តែទៅស្រុកវិញ។
+  find: beginning, before, now I love it, ពីដំបូង, ឥឡូវចូលចិត្ត, ស៊ាំ
+  since: 2026-12
+
+- id: en-story-went-to-school-together
+  heading: កាលពីមុន
+  en: We went to school together
+  km: ពួកខ្ញុំធ្លាប់រៀនសាលាជាមួយគ្នា
+  gloss: went to school = បានទៅរៀន
+  ctx: 👋 គេសួរថាស្គាល់គ្នាម៉េច
+  dir: LS
+  band: 3
+  spk: f
+  chunks: We went to school | together
+  scene: មិត្តបរទេសសួរថាអ្នក និងមិត្តចាស់ស្គាល់គ្នាម៉េច។ កាលហ្នឹងអង្គុយតុជាប់គ្នាប្រាំឆ្នាំ។
+  find: classmate, old friend, know each other, មិត្តរួមថ្នាក់, មិត្តចាស់, ស្គាល់គ្នា
+  since: 2026-12
+
+- id: en-used-to-be-a-lake
+  heading: កាលពីមុន
+  en: There used to be a lake here
+  km: ពីមុន នៅនេះជាបឹង
+  gloss: there used to be = ពីមុនមាន | here = នៅនេះ
+  ctx: 🏙️ ដើរកាត់កន្លែងដែលប្រែអស់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{There used to be} គឺពីមុនមាន ឥឡូវអត់មានទៀតទេ"
+  scene: អ្នកនាំមិត្តបរទេសកាត់តំបន់អគារខ្ពស់ៗ។ កាលអ្នកនៅតូច គេចែវទូកលេងត្រង់ហ្នឹង។
+  find: before, changed, city, water, បឹង, ពីមុន, ប្រែប្រួល, លុបបឹង
+  since: 2026-12
+
+- id: en-story-start-from-the-beginning
+  heading: ស្តាប់គេនិទាន
+  en: Can you start from the beginning?
+  km: និយាយពីដើមមកវិញបានទេ?
+  gloss: So = គឺថា | on = នៅ
+  ctx: 😵 ស្តាប់រឿងអត់ទាន់
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sure. So, on Monday… | បាន គឺថា ថ្ងៃច័ន្ទ…
+  reply_by: them
+  scene: មិត្តរត់មកទាំងហត់ និយាយមួយម៉ាត់ម្តងៗ លោតពីនេះទៅនោះ។ អ្នកចាប់រឿងអត់បានសោះ។
+  also: [en-speak-slowly]
+  find: slow down, again, confused, lost, ចាប់ផ្តើមពីដំបូង, ម្តងទៀត, អត់យល់
+  since: 2026-12
+
+- id: en-story-so-you-missed-the-bus
+  heading: ស្តាប់គេនិទាន
+  en: So you missed the bus?
+  km: អញ្ចឹង ទៅអត់ទាន់ឡានក្រុងទេ មែនទេ?
+  gloss: So = អញ្ចឹង | by = យឺត
+  ctx: 👂 ចង់ដឹងថាស្តាប់យល់
+  dir: LS
+  band: 3
+  spk: m
+  note: ស្តាប់រឿងគេហើយអត់ច្បាស់ និយាយ {So} រួចថាអ្វីដែលអ្នកយល់។ បើខុស គេនឹងប្រាប់
+  reply: Yes, by two minutes! | មែនហើយ យឺតតែពីរនាទី!
+  scene: មិត្តនិទានថារត់ទៅដល់ចំណត ឃើញតែផ្សែងឡាន។ អ្នកចង់ដឹងថាយល់ត្រូវឬអត់។
+  also: [en-story-did-i-get-that-right]
+  chunks: So you | missed the bus?
+  find: late, check, understand, ឡានចេញបាត់, មកយឺត, ខកឡាន
+  since: 2026-12
+
+- id: en-story-did-i-get-that-right
+  heading: ស្តាប់គេនិទាន
+  en: Did I get that right?
+  km: ខ្ញុំយល់ត្រូវទេ?
+  gloss: Did I = តើខ្ញុំ | get = យល់ | exactly = អញ្ចឹងហ្នឹងហើយ
+  ctx: 👂 ក្រោយនិយាយតាមគេ
+  dir: S
+  band: 3
+  spk: f
+  note: "{get} ត្រង់នេះគឺស្តាប់យល់ មិនមែនយកទេ"
+  reply: Yes, exactly | ត្រូវហើយ អញ្ចឹងហ្នឹងហើយ
+  reply_by: them
+  scene: មិត្តបរទេសនិទានរឿងមួយលឿនណាស់។ អ្នកសង្ខេបប្រាប់គាត់វិញ តែនៅមិនទាន់ទុកចិត្តខ្លួនឯង។
+  chunks: Did I | get that right?
+  find: correct, understand, check, ត្រឹមត្រូវ, យល់ត្រូវ, ស្តាប់ត្រូវ
+  since: 2026-12
+
+- id: en-story-have-i-told-you-this
+  heading: ស្តាប់គេនិទាន
+  en: Have I told you this already?
+  km: រឿងនេះ ខ្ញុំប្រាប់ហើយនៅ?
+  gloss: Have I = តើខ្ញុំធ្លាប់
+  ctx: 💬 មិត្តចាប់ផ្តើមនិទាន
+  dir: L
+  band: 3
+  spk: m
+  note: បើឮហើយ កុំថាតែ {Yes} ទទេ គេអាចអន់ចិត្ត។ ថែម {but tell me again} ស្តាប់ទៅគួរសម
+  reply: Yes, but tell me again | ប្រាប់ហើយ តែប្រាប់ម្តងទៀតមក
+  find: same story, again, already said, ធ្លាប់ប្រាប់, និទានហើយ, ឮហើយ
+  since: 2026-12
+
+- id: en-story-now-where-was-i
+  heading: ស្តាប់គេនិទាន
+  en: Now, where was I?
+  km: អឺ ខ្ញុំនិយាយដល់ណាហើយ?
+  gloss: Now = អឺ | where was I = ខ្ញុំនិយាយដល់ណា
+  ctx: 🚌 រឿងទៅអត់ទាន់ឡាន ត្រូវគេរំខាន
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់សួររកកន្លែងទេ គេភ្លេចថានិទានដល់ត្រង់ណា
+  reply: You missed the bus | ដល់ត្រង់អ្នកទៅអត់ទាន់ឡានក្រុង
+  find: forgot, what was I saying, story, ភ្លេចថានិយាយដល់ណា, រំខាន, បន្ត
+  since: 2026-12
+
+- id: en-story-first-we-ate-then-we-sang
+  heading: និទានឲ្យគេស្តាប់
+  en: First we ate, then we sang
+  km: ដំបូងពួកខ្ញុំញ៉ាំបាយ រួចច្រៀងលេង
+  gloss: then = រួច | Sounds like = ស្តាប់ទៅដូចជា
+  ctx: 🎤 និទានរឿងយប់មិញ
+  dir: S
+  band: 3
+  spk: f
+  note: និទានតាមលំដាប់៖ {First} រួច {then} រួច {after that}។ ប៉ុណ្ណឹងគេស្តាប់តាមទាន់ហើយ
+  reply: Sounds like fun! | ស្តាប់ទៅសប្បាយណាស់!
+  reply_by: them
+  find: karaoke, party, last night, dinner, ខារ៉ាអូខេ, ជប់លៀង, យប់មិញ
+  since: 2026-12
+
+- id: en-story-what-was-the-best-part
+  heading: ទៅណា ធ្វើអីមក
+  en: What was the best part?
+  km: សប្បាយជាងគេត្រង់ណា?
+  gloss: best part = កន្លែងសប្បាយជាងគេ
+  ctx: 🏞️ ក្រោយទៅលេងមកវិញ
+  dir: L
+  band: 3
+  spk: m
+  reply: The waterfall | ទឹកជ្រោះ
+  find: favorite, trip, movie, holiday, ចូលចិត្តជាងគេ, ល្អជាងគេ, ដំណើរ
+  since: 2026-12
+
+- id: en-story-you-should-have-come
+  heading: ទៅណា ធ្វើអីមក
+  en: You should have come!
+  km: ស្តាយណាស់ អ្នកអត់បានមក!
+  gloss: should have = គួរតែបាន
+  ctx: 🎉 មិត្តបង្ហាញរូបជប់លៀង
+  dir: L
+  band: 3
+  spk: f
+  note: គេអត់ស្តីឲ្យទេ គេចង់ថាសប្បាយណាស់ ហើយនឹកដល់អ្នក
+  reply: Next time, for sure! | លើកក្រោយទៅដាច់ខាត!
+  find: missed, party, trip, next time, គួរតែមក, ខកខាន, ជប់លៀង
+  since: 2026-12
+
+- id: en-story-dont-tell-anyone
+  heading: ដំណឹង និងរឿងគេ
+  en: Don't tell anyone, OK?
+  km: កុំប្រាប់គេណា!
+  gloss: I won't = ខ្ញុំអត់ប្រាប់ទេ
+  ctx: 🤫 និយាយគ្នាតិចៗ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចម្លើយ {I won't} អានមាត់មូល កុំឲ្យច្រឡំនឹង {I want}
+  reply: Don't worry, I won't | កុំបារម្ភ ខ្ញុំអត់ប្រាប់គេទេ
+  scene: អ្នកប្រាប់មិត្តជិតស្និទ្ធថាខែក្រោយអ្នកឈប់ពីការងារ។ អ្នកខ្លាចរឿងនេះលេចឮ។
+  find: secret, private, gossip, សម្ងាត់, រឿងសម្ងាត់, ស្ងាត់ៗ
+  since: 2026-12
+
+- id: en-story-who-told-you-that
+  heading: ដំណឹង និងរឿងគេ
+  en: Who told you that?
+  km: អ្នកណាប្រាប់ហ្នឹង?
+  gloss: My = ខ្ញុំ | did = គាត់ប្រាប់ | that = រឿងហ្នឹង
+  ctx: 🤨 ឮរឿងប្លែកមួយ
+  dir: LS
+  band: 3
+  art: who-told-you-q
+  spk: m
+  note: និយាយស្រាលៗ កុំឲ្យស្តាប់ទៅដូចខឹង។ ទន់ជាងនេះ៖ {Where did you hear that?}
+  reply: My neighbor did | អ្នកជិតខាងខ្ញុំប្រាប់
+  scene: មិត្តម្នាក់និយាយថា ហាងអ្នកជិតបិទហើយ។ អ្នកអត់ដែលឮសោះ ឆ្ងល់ថារឿងនេះចេញពីមាត់អ្នកណា។
+  find: where did you hear, rumor, gossip, ឮពីណា, ពាក្យចចាមអារ៉ាម, អ្នកណាថា
+  since: 2026-12
+
+- id: en-story-scared-of-dogs-when-little
+  heading: កាលពីមុន
+  en: When I was little, I was scared of dogs
+  km: កាលនៅតូច ខ្ញុំខ្លាចឆ្កែ
+  gloss: When I was little = កាលខ្ញុំនៅតូច | was scared of = ខ្លាច
+  ctx: 💬 និទានរឿងកាលពីក្មេង
+  dir: L
+  band: 4
+  spk: f
+  note: "{When I was little} និង {When I was a kid} ដូចគ្នា។ រឿងខ្លួនឯងក៏ចាប់ផ្តើមអញ្ចឹងបាន"
+  reply: Me too! | ខ្ញុំក៏អញ្ចឹងដែរ!
+  find: childhood, kid, afraid, young, កាលពីក្មេង, សត្វឆ្កែ, ភ័យ
+  since: 2026-12

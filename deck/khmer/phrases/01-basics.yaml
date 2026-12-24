@@ -1,0 +1,1654 @@
+- id: hello
+  km: សួស្តី
+  en: Hi / hello
+  ctx: 👋 anyone
+  dir: LS
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  band: 1
+  note: Friends rarely say it; they ask "have you eaten yet?" instead. With elders, say {ជម្រាបសួរ} with your palms together.
+  scene: You walk into a small phone shop, and the young woman behind the counter looks up.
+  find: "hey, good afternoon, good evening"
+
+- id: how-are-you
+  km: សុខសប្បាយ ទេ?
+  en: How are you?
+  ctx: 👋 anyone
+  dir: LS
+  band: 1
+  reply: សុខសប្បាយ | Good!
+  gloss: {ទេ: "?"}
+  scene: You run into a colleague at the market. You haven't seen each other for a couple of weeks.
+  also: [hows-it-going, where-disappear]
+  find: "how are you doing, whats up, how is it going"
+
+- id: eaten-yet
+  km: ញ៉ាំ បាយ នៅ?
+  en: Have you eaten yet?
+  ctx: 👋 a neighbor, saying hello
+  dir: LS
+  band: 1
+  spk: f
+  note: "Basically 'how's it going?'. {ញ៉ាំ ហើយ} is the easy answer, even if you haven't. To older people, say {ពិសា បាយ នៅ?}"
+  reply: ញ៉ាំ ហើយ | I've already eaten
+  gloss: {នៅ: "yet?"}
+  scene: It's just after noon, and you pass a woman you see every day, sitting on her front step.
+  also: [hello]
+  find: "did you eat, had lunch, had dinner"
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  woman: same
+
+- id: ate-already
+  km: ញ៉ាំ ហើយ
+  en: I've already eaten
+  ctx: 👋 a neighbor, as you walk by
+  dir: LS
+  band: 1
+  after: eaten-yet
+  find: "already ate, i ate already"
+
+- id: not-yet
+  km: នៅ ទេ
+  en: Not yet
+  ctx: 🙂 someone you just asked
+  dir: LS
+  band: 1
+  after: eaten-yet
+  gloss: {នៅ: still, ទេ: not}
+  note: "{នៅ} is 'still', so 'still no'. It answers any question that ends in {នៅ?}, like {ញ៉ាំ បាយ នៅ?}"
+  scene: Your neighbor calls over the fence to ask if you've had lunch. Your rice is still cooking.
+  also: [its-not-ready-yet]
+
+- id: where-going
+  km: ទៅ ណា ហ្នឹង?
+  en: Where are you going?
+  ctx: 👋 anyone, in passing
+  dir: LS
+  band: 1
+  spk: f
+  note: Not nosy, it's just a greeting. A vague answer is perfect.
+  reply: ដើរ លេង | Just wandering around
+  gloss: {ណា: where, ហ្នឹង: right now}
+  scene: A friend rides by slowly on his moto with a fishing rod strapped to the back.
+
+- id: just-wandering
+  km: ដើរ លេង
+  en: Just wandering around
+  ctx: 👋 a neighbor, as you pass
+  dir: LS
+  band: 2
+  after: where-going
+
+- id: yes-male
+  km: បាទ
+  en: Yes (your yes, men say it)
+  ctx: 💬 you
+  dir: LS
+  band: 1
+  answers: false
+  lv: m
+  note: Also your "uh-huh, I'm listening" and "hm? pardon?".
+  find: "yes"
+  woman: {dir: L, spk: m, lv: null, en: "Yes (men say it)", ctx: 💬 any man, note: "You'll hear it constantly. Also \"uh-huh\", and \"yes?\" when someone calls him."}
+
+- id: yes-female
+  km: ចាស
+  en: Yes (women say it)
+  ctx: 💬 any woman
+  dir: L
+  band: 1
+  spk: f
+  note: You'll hear it constantly. Also "uh-huh", and "yes?" when someone calls her.
+  woman: {dir: LS, spk: f, lv: f, en: "Yes (your yes, women say it)", ctx: 💬 you, answers: false, find: "yes", note: "Also your \"uh-huh, I'm listening\" and \"hm? pardon?\"."}
+
+- id: no-nope
+  km: អត់ ទេ
+  en: "No"
+  ctx: 💬 anyone
+  dir: LS
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  band: 1
+  gloss: {ទេ: (not)}
+  note: "A \"not\" usually comes wrapped: {អត់} … {ទេ}, as in {ខ្ញុំ អត់ យល់ ទេ}."
+
+- id: thanks
+  km: អរគុណ
+  en: Thank you
+  ctx: 💬 anyone
+  dir: LS
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  band: 1
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: The woman at the coffee cart hands you your iced coffee and your change.
+  find: "appreciate it, cheers mate, or kun"
+
+- id: no-worries
+  km: អត់ អី ទេ
+  en: That's OK / it's nothing
+  ctx: 💬 after a thank-you or a sorry
+  dir: LS
+  band: 1
+  note: Literally "it isn't anything". The same words answer a thank-you and an apology.
+  gloss: {អី: anything, ទេ: (not)}
+  scene: A kid on a bike bumps into your leg, and his mom rushes over to apologize.
+  find: "youre welcome, your welcome, no worries, no problem, never mind, its ok"
+
+- id: no-problem
+  km: អត់ បញ្ហា ទេ
+  en: No problem
+  ctx: 👍 driver, staff, hearing your request
+  dir: L
+  band: 2
+  spk: m
+  gloss: {ទេ: (not)}
+  note: "Listen for {បញ្ហា} (problem), two beats. The short one, {អត់ បាន ទេ}, is the opposite: it can't be done."
+
+- id: no-need
+  km: អត់ ចាំបាច់ ទេ
+  en: No need, don't bother
+  ctx: 🛍️ offered a bag, a ride, help
+  dir: LS
+  band: 2
+  note: "Often just {អត់ បាច់ ទេ}, so listen for {បាច់}. With {បញ្ហា} it's 'no problem'; with {បាន} it's 'not possible'."
+  gloss: {ទេ: (not)}
+  scene: The shopkeeper starts putting your one bottle of water into a plastic bag.
+  also: [no-bag]
+  find: "im good"
+
+- id: sorry
+  km: សុំ ទោស
+  en: Sorry / excuse me
+  ctx: 💬 anyone
+  dir: LS
+  answers: false   # a phrase for everywhere: no one question on its front (decisions/0010)
+  band: 1
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: You step back in the crowded market and land on someone's foot.
+  find: "my bad, apologize, pardon"
+
+- id: sorry-to-bother
+  km: សុំ ទោស រំខាន
+  en: Sorry to bother you
+  ctx: 🙏 you, at a neighbor's door
+  dir: LS
+  band: 2
+  note: The polite opener with elders and neighbors, before any question.
+  gloss: {រំខាន: bother}
+  scene: "Your neighbor is eating dinner with his family, but his truck is blocking your gate. You want to start politely."
+  also: [sorry]
+
+- id: dont-understand
+  km: ខ្ញុំ អត់ យល់ ទេ
+  en: I don't understand
+  ctx: 😵 you, lost
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: The woman at the counter asks you something long, and you have no idea what it means.
+  also: [cant-catch-it, one-more-time, speak-slowly]
+  find: "confused, didnt catch that, i dont get it"
+
+- id: cant-catch-it
+  km: ស្តាប់ អត់ បាន ទេ
+  en: I can't understand what you're saying
+  ctx: 😵 you, when they talk fast
+  dir: LS
+  band: 2
+  note: Literally "listen, can't". You hear the words but can't follow them. Softer than {ខ្ញុំ អត់ យល់ ទេ}.
+  gloss: {ទេ: (not), បាន: can}
+  scene: The driver is talking at full speed over the engine noise, and the words blur together.
+  also: [speak-slowly, one-more-time]
+  cue: 😵 they talk too fast
+
+- id: speak-slowly
+  km: និយាយ យឺតៗ បាន ទេ?
+  en: Can you speak slowly?
+  ctx: 😵 you, when they talk fast
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?", បាន: can}
+  scene: The pharmacist rattles off the instructions so quickly that you only pick out one word.
+  also: [cant-catch-it, one-more-time]
+  chunks: "និយាយ យឺតៗ | បាន ទេ?"
+  find: "slower, talk slower, too fast"
+
+- id: one-more-time
+  km: និយាយ ម្តង ទៀត បាន ទេ?
+  en: Can you say that again?
+  ctx: 😵 you, missed what they said
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?", បាន: can}
+  scene: A truck roars past just as the vendor tells you the price.
+  also: [cant-catch-it, cant-hear-you, how-much]
+  note: "{ម្តង ទៀត} = one more time. {មួយ ទៀត} = one more thing, like a coffee."
+  chunks: "និយាយ ម្តង ទៀត | បាន ទេ?"
+  find: "again, repeat, pardon, come again"
+
+- id: speak-khmer-q
+  km: ចេះ និយាយ ខ្មែរ ទេ?
+  en: Can you speak Khmer?
+  ctx: 🙂 people surprised you tried
+  dir: L
+  band: 1
+  spk: f
+  reply: ចេះ បន្តិចបន្តួច | Just a tiny bit
+  gloss: {ទេ: "?"}
+
+- id: tiny-bit
+  km: ចេះ បន្តិចបន្តួច
+  en: Just a tiny bit
+  ctx: 🙂 someone you just asked
+  dir: LS
+  band: 1
+  after: speak-khmer-q
+  chunks: "ចេះ | បន្តិចបន្តួច"
+  find: "a little, a little bit, just a little, i speak a little khmer"
+
+- id: speak-english-q
+  km: ចេះ និយាយ អង់គ្លេស ទេ?
+  en: Can you speak English?
+  ctx: 💬 you, asking anyone
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?"}
+  chunks: "ចេះ និយាយ | អង់គ្លេស ទេ?"
+  find: "english speaker, anyone speak english"
+
+- id: whats-that
+  km: អីគេ ហ្នឹង?
+  en: What's that?
+  ctx: 👉 you, pointing at a stall
+  dir: LS
+  band: 2
+  gloss: {ហ្នឹង: that}
+  scene: At the night market, a stall is grilling something on sticks you've never seen before.
+  note: "{អីគេ?} alone is just 'what?'. Add {ហ្នឹង} and you're pointing at something."
+  also: [what-q, whats-this-called, what-meat-is-this-q]
+
+- id: not-sure
+  km: អត់ ច្បាស់ ទេ
+  en: I'm not sure
+  ctx: 🤷 anyone, asked a question
+  dir: LS
+  band: 2
+  note: "Literally 'not clear': you have an idea, but you're not certain. {អត់ ដឹង ទេ} is not knowing at all."
+  scene: "A friend asks if the noodle place is open on Sundays. You think so, but you wouldn't bet a dollar on it."
+  also: [maybe]
+  gloss: {ទេ: (not)}
+
+- id: what-q
+  km: អីគេ?
+  en: What? / What is it?
+  ctx: 💬 someone, when you call them
+  cue: 💬 someone calls your name
+  dir: LS
+  band: 2
+
+- id: who-q
+  km: អ្នក ណា?
+  en: Who?
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ណា: which}
+
+- id: which-one
+  km: មួយ ណា?
+  en: Which one?
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ណា: which}
+  scene: The vendor tells you to take the sweet one, but all the mangoes look the same.
+
+- id: what-happened
+  km: មាន រឿង អី?
+  en: What's the matter?
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  answers: false
+  scene: Your roommate comes home with red eyes and drops her bag on the floor.
+  note: "Asks about trouble. {កើត អី?} asks about a person: what's wrong with you?"
+  find: "whats the problem"
+  woman: same
+
+- id: how-come
+  km: ម៉េច ចឹង?
+  en: How come?
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ម៉េច: why}
+  note: "{ហេតុអី?} asks for the reason; {ម៉េច ចឹង?} reacts to what you just heard. In front of a sentence, {ម៉េច} is 'how come'."
+  cue: 😮 reacting to surprising news
+
+# ---- greetings, politeness & everyday basics
+
+- id: hello-elders
+  km: ជម្រាបសួរ
+  en: Hello (respectful)
+  ctx: 🙏 you, at a grandmother's door
+  find: "hello to elders, formal hello, polite hello"
+  dir: LS
+  band: 1
+  note: "With elders, put your palms together; the older they are, the higher your hands go. Hotels and banks greet customers with it too."
+
+- id: ok-can-do
+  km: បាន
+  en: OK, sure
+  ctx: 💬 anyone
+  dir: LS
+  band: 1
+  note: The answer to any question ending in {បាន ទេ?}.
+  gloss: {បាន: OK}
+
+- id: cant-no-way
+  km: អត់ បាន ទេ
+  en: That's not possible
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not), បាន: can}
+  note: "Two beats and it's a no: {អត់ បាន}. Longer, with {បញ្ហា} in the middle, it's 'no problem'."
+  find: "impossible, not allowed, no way, cant do it, i cant do it"
+
+- id: im-off
+  km: ទៅ សិន ហើយ
+  en: I'm going now
+  ctx: 🙂 a friend, standing up
+  dir: LS
+  band: 2
+  note: "{សិន} is 'first': you go first, they stay. It's the normal way to leave, and \"bye-bye\" works too."
+  gloss: {សិន: for now, ហើយ: now}
+  scene: You finish your coffee, stand up and wave to the café owner.
+  also: [see-you-later]
+  find: bye, goodbye, leaving, gotta go, heading off
+
+- id: have-to-go
+  km: ខ្ញុំ ត្រូវ ទៅ ហើយ
+  en: I have to go now
+  ctx: ⌚ a friend, checking the time
+  dir: LS
+  band: 2
+  note: Firmer than {ទៅ សិន ហើយ}. Use it when they keep bringing food.
+  gloss: {ត្រូវ: have to, ហើយ: now}
+  scene: Your ride is honking outside, and your host is cutting up another mango for you.
+  also: [im-off]
+  find: "need to go, i should go, have to leave"
+
+- id: in-a-hurry
+  km: សុំ ទោស ខ្ញុំ ប្រញាប់
+  en: Sorry, I'm in a hurry
+  ctx: 🙂 a stranger you stopped
+  dir: LS
+  band: 2
+  scene: A tout follows you down the street with a tour brochure, and your bus leaves in five minutes.
+  also: [no-thanks]
+  chunks: "សុំ ទោស | ខ្ញុំ ប្រញាប់"
+  find: "in a rush, no time, i dont have time"
+
+- id: no-rush
+  km: អត់ ប្រញាប់ ទេ
+  en: No rush
+  ctx: 🙂 a friend, while you get ready
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  find: "take your time"
+
+- id: please-go-ahead
+  km: អញ្ជើញ
+  en: Please, go ahead
+  ctx: 🏠 a host, food on the table
+  cue: 🙏 to a guest
+  dir: LS
+  band: 2
+  note: Also "come in" and "help yourself"; you'll hear it at every stall.
+  reply: អរគុណ | Thank you
+  scene: The food is on the table at your place, and your guests are waiting for someone to start.
+  find: "after you"
+
+- id: sit-a-while
+  km: អង្គុយ សិន
+  en: Have a seat
+  ctx: 🏠 host, to a visitor
+  dir: LS
+  band: 2
+  gloss: {សិន: for a bit}
+  find: "sit down"
+
+- id: come-here
+  km: មក នេះ
+  en: Come here
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  note: Kids and friends only, never elders. Beckon palm-down.
+
+- id: addr-bong
+  km: បង
+  en: Big brother or sister (anyone a bit older)
+  ctx: 👥 address word
+  dir: LS
+  band: 1
+  note: "Most vendors and drivers will call you this, and it's your safest guess for someone around your age. If your hair is gray, you may hear [{ពូ}, {អ៊ំ} or {តា}|{មីង}, {អ៊ំ} or {យាយ}] instead."
+
+- id: addr-oun
+  km: អូន
+  en: Little brother or sister (anyone younger)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  note: Couples use it too, so with a waiter or a young colleague {ប្អូន} is the safer word.
+
+- id: addr-pou
+  km: ពូ
+  en: Uncle (a man about your parents' age)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  note: "[Kids may call you this too. Say it|Say it] to a driver or a guard about your parents' age."
+  find: "uncle, moms younger brother, dads younger brother, moms brother, dads brother"
+
+- id: addr-ming
+  km: មីង
+  en: Auntie (a woman about your parents' age)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  note: "[|Kids may call you this too. ]When unsure, guess younger: hardly anyone minds {បង}."
+  find: "aunt, aunty, moms younger sister, dads younger sister, moms sister, dads sister"
+
+- id: addr-om
+  km: អ៊ំ
+  en: Elder aunt or uncle (older than your parents)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  note: "In your own family it goes by your parents, not by age: their older brothers and sisters are {អ៊ំ}, the younger ones {ពូ} (men) and {មីង} (women)."
+  find: "aunt, uncle, moms brother, moms older sister, dads older sister, dads older brother, moms older brother"
+
+- id: addr-yeay
+  km: យាយ
+  en: Grandma (any old woman)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  note: "Grandpa is {តា}.[| Once your hair is gray, kids will call you {យាយ} too.]"
+  find: grandmother, old lady, great-aunt
+
+- id: addr-taa
+  km: តា
+  en: Grandpa (any old man)
+  ctx: 👥 address word
+  dir: LS
+  band: 2
+  find: grandfather, grandad, great-uncle
+  woman: same
+  note: "Grandma is {យាយ}.[ Once your hair is gray, kids will call you {តា} too.|]"
+
+- id: addr-lok
+  km: លោក
+  en: Sir
+  ctx: 👔 officials, polite strangers
+  dir: L
+  band: 5
+  note: Too stiff between friends.
+  find: "mister, mr"
+  woman: skip
+
+- id: see-you-later
+  km: ជួប គ្នា ថ្ងៃ ក្រោយ ណា
+  en: See you next time!
+  ctx: 👋 leaving
+  dir: LS
+  band: 2
+  gloss: {ណា: "ok?"}
+  chunks: "ជួប គ្នា | ថ្ងៃ ក្រោយ ណា"
+  find: "bye, goodbye, good bye, see ya, see you later, see you soon"
+
+- id: where-you-been
+  km: មក ពី ណា ហ្នឹង?
+  en: Where are you coming from?
+  ctx: 👋 anyone, in passing
+  dir: LS
+  band: 2
+  spk: f
+  reply: មក ពី ផ្សារ | From the market
+  gloss: {ណា: where, ហ្នឹង: right now}
+
+- id: hows-it-going
+  km: ម៉េច ហើយ?
+  en: How's it going?
+  ctx: 👋 friends
+  dir: LS
+  band: 2
+  note: Also "what's wrong?" if you look upset.
+  gloss: {ហើយ: now}
+  reply: ធម្មតា | So-so
+  find: "whats new, whats up"
+
+- id: where-disappear
+  km: បាត់ ទៅ ណា យូរ ម្ល៉េះ?
+  en: Where have you been all this time?
+  ctx: 👋 anyone, after a while away
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {បាត់: vanish, ណា: where}
+  chunks: "បាត់ ទៅ ណា | យូរ ម្ល៉េះ?"
+
+- id: good-morning
+  km: អរុណសួស្តី
+  en: Good morning
+  ctx: 🙂 a neighbor, passing by
+  dir: LS
+  band: 2
+  note: Used, but {ញ៉ាំ បាយ នៅ?} is far more common.
+
+- id: good-night
+  km: រាត្រីសួស្តី
+  en: Good night
+  ctx: 📱 a friend, texting
+  dir: LS
+  band: 2
+
+- id: come-visit-again
+  km: មក លេង ទៀត ណា
+  en: Come visit again, OK?
+  ctx: 🏠 the host, as you leave
+  dir: LS
+  band: 3
+  spk: f
+  gloss: {លេង: visit, ណា: "ok?"}
+
+- id: can-i-ask
+  km: សុំ សួរ បន្តិច
+  en: Can I ask you something?
+  ctx: 💬 you, to a stranger
+  dir: LS
+  band: 2
+  find: "question, i have a question"
+
+- id: thanks-for-help
+  km: អរគុណ ដែល ជួយ
+  en: Thanks for your help
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  gloss: {ដែល: for}
+
+- id: can-you-help-me
+  km: ជួយ ខ្ញុំ បន្តិច បាន ទេ?
+  en: Can you help me?
+  ctx: 💬 you, to anyone
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?", បាន: can}
+  chunks: "ជួយ ខ្ញុំ បន្តិច | បាន ទេ?"
+  find: need help, i need help, favor, favour
+
+- id: can-i-use-q
+  km: ប្រើ នេះ បាន ទេ?
+  en: Can I use this?
+  ctx: 🔌 a charger, the bathroom, a bike
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?", បាន: can}
+  scene: Your phone is at two percent, and there's a charger plugged in by the café counter.
+  also: [can-i-charge-q]
+  find: "i want to borrow this"
+
+- id: nice-to-meet-you
+  km: រីករាយ ដែល បាន ស្គាល់
+  en: Nice to meet you
+  ctx: 🙂 a stranger, shaking your hand
+  dir: LS
+  band: 2
+  note: Khmer say it much less than English speakers do; a smile does the job.
+  gloss: {ដែល: that, ស្គាល់: know, បាន: got to}
+  chunks: "រីករាយ | ដែល បាន ស្គាល់"
+  find: "pleased to meet you"
+
+- id: good-luck
+  km: សំណាង ល្អ ណា!
+  en: Good luck!
+  ctx: 💬 anyone
+  dir: LS
+  band: 4
+  gloss: {ណា: "ok?", សំណាង: luck}
+
+- id: congratulations
+  km: អបអរសាទរ!
+  en: Congratulations!
+  ctx: 🙂 a friend, hearing your news
+  dir: LS
+  band: 3
+  find: "congrats"
+
+- id: coming-through
+  km: សុំ ផ្លូវ បន្តិច
+  en: Excuse me, coming through
+  ctx: 🛒 someone behind you, in a crowd
+  dir: LS
+  band: 3
+  gloss: {សុំ: may I}
+  find: "get past, out of the way"
+
+- id: yeah-casual
+  km: អើ
+  en: Yeah (casual)
+  ctx: 💬 friends, younger people
+  dir: LS
+  band: 2
+  note: Fine with friends and kids, rude to anyone older.
+  find: "yep"
+
+# ---- understanding, learning & comments about your Khmer
+
+- id: understand-q
+  km: យល់ ទេ?
+  en: Do you understand?
+  ctx: 💬 anyone, checking
+  dir: LS
+  band: 2
+  reply: យល់ ហើយ | I understand
+  gloss: {ទេ: "?"}
+
+- id: got-it
+  km: យល់ ហើយ
+  en: I understand
+  ctx: 💬 someone, after you explain
+  dir: LS
+  band: 2
+  after: understand-q
+  scene: The auntie shows you a second time how to roll the spring roll, and now it makes sense.
+  note: "The same {យល់} as in {ខ្ញុំ អត់ យល់ ទេ} (I don't understand). The {ហើយ} says that now you do."
+  find: "got it, i got it, i see, i get it"
+
+- id: dont-know
+  km: អត់ ដឹង ទេ
+  en: I don't know
+  ctx: 🤷 anyone
+  dir: LS
+  band: 2
+  gloss: {ទេ: (not)}
+  scene: At the market, a stranger with a parcel asks you where the post office is, and you have no idea.
+  also: [dont-know-the-way]
+  find: "dunno, idk, no clue, i have no idea"
+
+- id: remember-me-q
+  km: ចាំ ខ្ញុំ ទេ?
+  en: Do you remember me?
+  ctx: 👋 someone you met once
+  dir: LS
+  band: 2
+  reply: ចាំ ហើយ | Yes, I remember
+  gloss: {ចាំ: remember, ទេ: "?"}
+  scene: You spot the tuk-tuk driver who took you to Kep last month, and he gives you a blank look.
+  find: "recognize me"
+
+- id: dont-remember
+  km: ចាំ អត់ បាន ទេ
+  en: I can't remember
+  ctx: 🤔 you, blanking on a name
+  dir: LS
+  band: 2
+  after: remember-me-q
+  note: "{ចាំ} is both 'wait' and 'remember'. The rest of the sentence tells you which."
+  gloss: {ចាំ: remember, ទេ: (not), បាន: can}
+  scene: A woman at the market says she knows you from a wedding, but her face means nothing to you.
+  same: [cant-think-of-the-word]
+  woman: same
+
+- id: how-do-you-do-it
+  km: ធ្វើ ម៉េច?
+  en: How do you do it?
+  ctx: 🤔 you, watching someone tie a krama
+  dir: LS
+  band: 2
+  note: Also "what do I do now?". Any verb works, {ញ៉ាំ ម៉េច?} = how do you eat it?
+  find: "show me how"
+
+- id: is-that-right
+  km: ត្រូវ ទេ?
+  en: Is that right?
+  ctx: 🗣️ you, checking your Khmer
+  dir: LS
+  band: 2
+  reply: ត្រូវ ហើយ | That's right
+  gloss: {ត្រូវ: right, ទេ: "?"}
+  reply_by: them
+
+- id: thats-right
+  km: ត្រូវ ហើយ
+  en: That's right
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  after: is-that-right
+  gloss: {ត្រូវ: right}
+  find: "correct, youre right"
+
+- id: thats-wrong
+  km: ខុស ហើយ
+  en: That's wrong
+  ctx: 💬 a friend, hearing your Khmer
+  dir: LS
+  band: 2
+  find: "incorrect, youre wrong, not right"
+
+- id: still-remember-q
+  km: នៅ ចាំ ទេ?
+  en: Do you still remember?
+  ctx: 💬 anyone, bringing up old times
+  dir: LS
+  band: 2
+  reply: នៅ ចាំ | I still remember
+  gloss: {នៅ: still, ចាំ: remember, ទេ: "?"}
+
+- id: forgot-word
+  km: ភ្លេច ហើយ
+  en: I forgot
+  ctx: 😅 you, mid-sentence
+  dir: LS
+  band: 2
+  find: slipped my mind
+
+- id: not-today-tomorrow
+  km: មិន មែន ថ្ងៃ នេះ ទេ, ស្អែក!
+  en: Not today, tomorrow!
+  ctx: 🛺 you, to the driver
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "This fixes any slip: {មិន មែន}, the wrong word, {ទេ}, then the right word."
+  gloss: {មែន: (is), នេះ: this, ទេ: (not)}
+  scene: The driver is starting the tuk-tuk and waving you in. Your ride to Kep is a day away.
+  chunks: មិន មែន | ថ្ងៃ នេះ ទេ, | ស្អែក!
+  find: "not now"
+
+- id: wait-let-me-think
+  km: ចាំ ខ្ញុំ គិត សិន
+  en: Wait, let me think
+  ctx: 🤔 a friend, at the phone shop
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចាំ: wait, គិត: think}
+  scene: The clerk at the phone shop shows you two SIM cards and wants you to pick one.
+  also: [dont-know-yet]
+
+- id: thanks-a-lot
+  km: អរគុណ ច្រើន
+  en: Thank you very much
+  ctx: 💬 anyone
+  dir: LS
+  band: 1
+  since: 2026-12
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: Your moto dies, and a stranger pushes you all the way to the garage.
+  also: [thanks, thanks-for-help]
+
+- id: back-in-a-little-while
+  km: បន្តិច ទៀត មក វិញ
+  en: I'll be back in a little while
+  ctx: ☕ a friend, getting up
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៀត: more, វិញ: back}
+  scene: You leave your coffee half full on the table to run to the ATM, and the café owner looks up.
+  also: [shop-come-back-later]
+  chunks: បន្តិច ទៀត | មក វិញ
+  find: "be right back, brb"
+
+- id: no-worries-min
+  km: មិន អី ទេ
+  en: That's OK / it's nothing
+  ctx: 💬 after a thank-you or a sorry
+  dir: L
+  band: 2
+  since: 2026-12
+  after: no-worries
+  note: The same as {អត់ អី ទេ}, a little more careful. You'll hear both.
+  gloss: {អី: anything, ទេ: (not)}
+
+- id: sleep-well
+  topic: everyone
+  km: ដេក លក់ ស្រួល ណា
+  en: Sleep well, OK?
+  ctx: 🌙 anyone
+  dir: LS
+  band: 2
+  gloss: {លក់: asleep, ស្រួល: well, ណា: "ok?"}
+  reply: យល់សប្តិ ល្អ ណា | Sweet dreams
+  scene: It's midnight. Your roommate yawns, says she's exhausted, and turns out the light.
+  also: [sweet-dreams, good-night]
+  note: "{ទៅ ដេក} is only going to bed. {ដេក លក់} is really being asleep, and {ស្រួល} is 'comfortably'."
+  find: "goodnight, sleep tight"
+  woman: same
+
+- id: going-to-bed-now
+  topic: everyone
+  km: ទៅ ដេក ហើយ ណា
+  en: I'm going to bed now, OK?
+  ctx: 🌙 a friend, late at night
+  dir: LS
+  band: 2
+  gloss: {ហើយ: now, ណា: "ok?"}
+  reply: ដេក លក់ ស្រួល ណា | Sleep well, OK?
+  scene: It's late, the neighbors are still chatting on the porch, and your eyes keep closing. You get up from the mat.
+  also: [so-sleepy, sleep-well, sweet-dreams, good-night]
+  note: "With {ហើយ ណា} at the end, you're the one going. {ទៅ ដេក ទៅ} sends the other person to bed."
+
+- id: come-back-soon
+  topic: everyone
+  km: មក វិញ ឆាប់ៗ ណា
+  en: Come back soon, OK?
+  ctx: 👋 a friend or neighbor, saying bye
+  dir: LS
+  band: 2
+  spk: f
+  gloss: {ឆាប់ៗ: soon, ណា: "ok?"}
+  scene: Your neighbor is leaving for her village for a whole week, and you're carrying her bag to the bus.
+  chunks: "មក វិញ | ឆាប់ៗ ណា"
+  woman: same
+
+- id: sweet-dreams
+  topic: everyone
+  km: យល់សប្តិ ល្អ ណា
+  en: Sweet dreams
+  ctx: 🌙 a friend, goodnight text
+  dir: LS
+  band: 3
+  gloss: {ណា: "ok?"}
+
+- id: take-care
+  km: ថែ ខ្លួន ផង
+  en: Take care of yourself
+  ctx: 👋 anyone, saying bye
+  dir: LS
+  band: 2
+  topic: everyone
+  gloss: {ខ្លួន: yourself, ផង: please}
+  scene: A friend who has been sick all week is heading home with a bag of medicine.
+  also: [get-well-soon]
+  find: "please stay safe, be safe"
+
+- id: have-fun-ok
+  km: លេង ឲ្យ សប្បាយ ណា
+  en: Have fun, OK?
+  ctx: 👋 a friend, seeing you off
+  dir: LS
+  band: 2
+  answers: false
+  since: 2026-12
+  topic: everyone
+  gloss: {លេង: play, ឲ្យ: (so it's), សប្បាយ: fun, ណា: "ok?"}
+  scene: Your neighbor is at the gate, dressed up, and a tuk-tuk full of friends is honking outside.
+  also: [come-back-soon, take-care]
+  chunks: "លេង ឲ្យ | សប្បាយ ណា"
+  find: "enjoy yourself, have a good time"
+
+- id: come-back-tomorrow
+  km: ស្អែក មក ទៀត ណា
+  en: Come back tomorrow, OK?
+  ctx: 🍜 the noodle seller, as you leave
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ទៀត: again, ណា: "ok?"}
+  reply: ស្អែក ជួប គ្នា | See you tomorrow
+  topic: everyone
+
+- id: is-that-ok-q
+  km: បាន ទេ?
+  en: Is that OK?
+  ctx: 💬 anyone, checking with you
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {បាន: OK, ទេ: "?"}
+  reply: បាន | OK, sure
+  note: It also goes on the end of almost any request.
+  scene: You're about to set your wet helmet down on the café counter, and you look at the owner.
+  find: "may i, can i, all right, allowed"
+
+- id: come-in
+  km: ចូល មក!
+  en: Come in!
+  ctx: 🏪 shopkeeper or host, at the door
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចូល: enter, មក: (this way)}
+  note: "To an older visitor, {អញ្ជើញ ចូល} is more polite."
+  scene: A friend has come to see your new room and is standing in the doorway, one shoe already off.
+  find: "enter, welcome, come inside"
+
+- id: have-you-eaten-houp-q
+  km: ហូប បាយ នៅ?
+  en: Have you eaten yet?
+  ctx: 👋 an older neighbor, in passing
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  after: eaten-yet
+  gloss: {នៅ: "yet?"}
+  reply: ញ៉ាំ ហើយ | I've already eaten
+  note: "The same greeting with the other everyday word for eat: {ហូប} instead of {ញ៉ាំ}. You'll hear it a lot from older people and in the countryside."
+  find: "did you eat, had lunch, had dinner"
+
+- id: bye-bye
+  km: បាយបាយ!
+  en: Bye-bye!
+  ctx: 👋 anyone, waving from a moto
+  dir: LS
+  band: 1
+  since: 2026-12
+  spk: f
+  note: "The English word, and it sounds just like {បាយ} (rice) twice."
+  scene: The little kid from next door is waving at you from the back of a moto as it pulls away.
+  find: "goodbye, bye, see you, see ya"
+
+- id: where-have-you-been-q
+  km: ទៅ ណា មក?
+  en: Where have you been?
+  ctx: 👋 a neighbor, as you come back
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: f
+  after: where-going
+  same: [where-you-been]
+  gloss: {ទៅ: go, ណា: where, មក: (and back)}
+  reply: ដើរ លេង | Just wandering around
+  note: "A greeting, not an investigation. To someone older, add {ពូ} or {មីង} at the end."
+  scene: Your roommate walks back in after two hours with wet hair and a big smile.
+  also: [where-you-been]
+  find: "where did you go, where were you"
+
+- id: going-to-work-q
+  km: ទៅ ធ្វើ ការ ហ្អេ?
+  en: Are you going to work?
+  ctx: 👋 the guard, early in the day
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ធ្វើ: do, ហ្អេ: "?"}
+  reply: បាទ | Yes
+  note: "They can see the answer. It means good morning, so {[បាទ|ចាស]} is enough."
+  scene: It's seven in the morning, and your neighbor, in a bank uniform, is wheeling out the moto.
+  also: [where-going]
+  find: "off to work, heading to work, good morning"
+
+- id: going-to-eat
+  km: ទៅ ញ៉ាំ បាយ
+  en: I'm going to eat
+  ctx: 👋 a neighbor, telling you their plans
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: f
+  after: where-going
+  answers: where-going
+  gloss: {បាយ: (a meal)}
+  note: "{បាយ} is rice, but this covers any meal, noodles too."
+  scene: It's noon, and the guard calls out to ask where you're off to.
+  find: "lunch, dinner, breakfast, get some food"
+
+- id: yes-we-have-it
+  km: មាន
+  en: Yes, we have it
+  ctx: 🏪 shopkeeper, answering you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: "People often answer by repeating the verb instead of saying yes: {មាន} (have), {បាន} (can). The no is {អត់ មាន ទេ}."
+  find: "in stock, there is, available"
+
+- id: yes-already
+  km: ហើយ ហើយ
+  en: Yes, already
+  ctx: 💬 a colleague, answering you
+  cue: 💬 to a question with "yet"
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: m
+  after: not-yet
+  gloss: {ហើយ: [done, already]}
+  note: "The short answer to a question that ends in {ហើយ នៅ?}: done, already. If you haven't, say {នៅ ទេ}."
+  scene: The receptionist asks if you've signed the form. You have, a minute ago.
+  also: [done-finished]
+  find: "i did, i have, its done"
+
+- id: called-child-by-elders
+  km: កូន
+  en: Child (older people call you this)
+  ctx: 👥 market vendor your parents' age
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {កូន: child}
+  note: "At fifty you can still be {កូន} to somebody's grandmother. It's warm, not rude."
+  find: "kid, son, daughter, dear"
+
+- id: have-some-water-first
+  km: ញ៉ាំ ទឹក សិន
+  en: Have some water first
+  ctx: 🏠 host, as you sit down
+  dir: LS
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {ញ៉ាំ: have}
+  reply: អរគុណ | Thank you
+  note: "In casual Khmer you can {ញ៉ាំ} a drink too. To an older guest, say {ពិសា} instead."
+  scene: A friend has crossed town in the midday heat and drops into your chair.
+  find: "drink, thirsty, glass of water"
+
+- id: called-grandkid-by-elders
+  km: ចៅ
+  en: Grandkid (old people call you this)
+  ctx: 👥 a neighbor of eighty
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: called-child-by-elders
+  note: "Whoever calls you {ចៅ} is {យាយ} or {តា} to you. If you're past sixty, you'll be the one saying it."
+  find: "grandchild, grandson, granddaughter"
+
+- id: here-to-see-my-friend
+  km: ខ្ញុំ មក រក មិត្តភក្តិ
+  en: I'm here to see my friend
+  ctx: 🚪 to a guard, at the gate
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{រក} is look for, and people use it for visiting too, even when they know exactly where the friend is."
+  scene: The guard at an apartment building stops you. Someone you know from yoga class is expecting you for dinner upstairs.
+  chunks: "ខ្ញុំ មក រក | មិត្តភក្តិ"
+  find: "visit, visiting, looking for someone"
+
+- id: im-staying-here
+  km: ខ្ញុំ ស្នាក់នៅ ទីនេះ
+  en: I'm staying here
+  ctx: 🌙 to a new night guard
+  dir: S
+  band: 3
+  since: 2026-12
+  after: where-staying
+  note: Your floor or room number right after it helps.
+  scene: A new night guard stops you at the gate of the building where you're renting a room.
+  chunks: "ខ្ញុំ ស្នាក់នៅ | ទីនេះ"
+  find: "i live here, my building, resident, tenant"
+
+- id: write-your-name-down-first
+  km: ចុះ ឈ្មោះ សិន បង
+  en: Write your name down first
+  ctx: 🚪 guard, at an office entrance
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ចុះ: write down, បង: (to you)}
+  reply: បាន | OK, sure
+  find: "sign in, register, visitor, signature"
+
+- id: the-third-floor
+  km: ជាន់ ទី បី
+  en: The third floor
+  ctx: 🏢 receptionist, pointing at the elevator
+  dir: LS
+  band: 3
+  answers: false
+  since: 2026-12
+  spk: f
+  gloss: {ជាន់: floor, ទី: (number)}
+  note: Many buildings don't count the ground floor, so be ready for one more set of stairs.
+  scene: The guard holds the elevator for you, one finger over the buttons. Your friend lives in 3B.
+  find: "3rd floor, level, story, upstairs"
+
+- id: come-back-this-afternoon
+  km: រសៀល នេះ មក ម្តង ទៀត ណា បង
+  en: Come back this afternoon, OK?
+  ctx: 🗂️ clerk, locking the counter
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {នេះ: this, ម្តង: once, ទៀត: more, ណា: "OK?", បង: (to you)}
+  reply: បាន | OK, sure
+  note: Many offices close for a long lunch, often until two.
+  find: "closed, office hours, later today"
+
+- id: im-going-to-work
+  km: ទៅ ធ្វើ ការ
+  en: I'm going to work
+  ctx: 👋 a neighbor, early in the morning
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: where-going
+  answers: where-going
+  gloss: {ទៅ: going}
+  scene: Seven in the morning, bag on your shoulder. The lady sweeping next door asks where you're off to.
+  find: "off to work, office, commute"
+  woman: same
+
+- id: im-going-to-the-market
+  km: ទៅ ផ្សារ
+  en: I'm going to the market
+  ctx: 👋 a neighbor, with an empty basket
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: where-going
+  answers: where-going
+  gloss: {ទៅ: going}
+  scene: You're heading out with an empty basket, and the guard asks where you're off to.
+  find: "shopping, groceries"
+
+- id: come-come
+  km: មកៗ!
+  en: Come, come!
+  ctx: 🙂 a neighbor, with food to share
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  note: Often with the hand waving palm down. It looks like "go away" and means the opposite.
+  find: "come here, come over, come on over"
+
+- id: here-take-it
+  km: ណេះ យក ទៅ
+  en: Here, take it
+  ctx: 🙂 a friend, holding something out
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៅ: (go ahead)}
+  note: "{ណេះ} alone does the job. To someone older, add the word for them, like {ណេះ មីង}, and use both hands."
+  scene: You bought two iced coffees, and your friend is eyeing the second one.
+  find: "here you go, here you are, its for you"
+
+- id: careful-shout
+  km: ប្រយ័ត្ន!
+  en: Careful!
+  ctx: 😱 a stranger, shouting
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  scene: Your friend steps off the curb looking at her phone, and a moto is coming the wrong way.
+  find: "watch out, look out, danger"
+  woman: same
+
+- id: thats-true
+  km: មែន ហើយ
+  en: That's true
+  ctx: 🙂 a colleague, nodding along
+  dir: LS
+  band: 2
+  since: 2026-12
+  same: [thats-right]
+  gloss: {មែន: "true", ហើយ: (it is)}
+  note: Nod and say it now and then, and people will keep talking.
+  scene: The taxi driver says Phnom Penh has too many cars. You've been stuck at the same light for ten minutes.
+  also: [thats-right, exactly]
+  find: "i agree, exactly, youre right"
+
+- id: going-home-already-q
+  km: ទៅ ផ្ទះ ហើយ ហ្អេ?
+  en: Are you going home already?
+  ctx: 👋 the guard, as you leave
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ទៅ: going, ហ្អេ: "?"}
+  reply: ទៅ សិន ហើយ | I'm going now
+  note: It's a friendly goodbye, not a complaint about your hours.
+  scene: Your colleague has shut her laptop and is putting on her helmet.
+  find: "leaving already, heading home"
+  woman: same
+
+- id: who-going-with-q
+  km: ទៅ ជាមួយ អ្នក ណា?
+  en: Who are you going with?
+  ctx: 🙂 a neighbor, hearing your plans
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: where-going
+  gloss: {ទៅ: going, អ្នក: who, ណា: (which)}
+  reply: ទៅ ជាមួយ មិត្តភក្តិ | I'm going with friends
+  note: "Question two, right after {ទៅ ណា?}. Ask friends, not people you've just met: it can sound like prying."
+  scene: Your friend says she's off to the beach for the weekend, and you know she'd never travel alone.
+  chunks: "ទៅ ជាមួយ | អ្នក ណា?"
+  find: "going alone, travel companion"
+  woman: same
+
+- id: coming-from-work
+  km: មក ពី ធ្វើ ការ
+  en: I'm coming from work
+  ctx: 👋 a neighbor, on the way home
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: where-you-been
+  answers: where-you-been
+  gloss: {មក: coming}
+  scene: Six in the evening, your office shirt is wrinkled, and the coffee lady asks where you've been.
+  find: "back from work, was at work, back from the office"
+  woman: same
+
+- id: i-almost-forgot
+  km: ស្ទើរតែ ភ្លេច ទៅ ហើយ!
+  en: I almost forgot!
+  ctx: 🚪 a friend, halfway out
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: forgot-word
+  note: "{ស្ទើរតែ} goes in front of anything that nearly happened: {ស្ទើរតែ ដួល}, I almost fell."
+  gloss: {ទៅ: (go), ហើយ: (already)}
+  scene: You're putting your helmet on to leave when you notice your friend's umbrella, still in your bag.
+  also: [forgot-word]
+  chunks: "ស្ទើរតែ | ភ្លេច ទៅ ហើយ!"
+  find: "nearly, oh wait, just remembered"
+
+- id: somewhere-near-here
+  km: ទៅ ជិតៗ នេះ ទេ
+  en: Just somewhere near here
+  ctx: 👋 a neighbor, not stopping
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: where-going
+  answers: where-going
+  gloss: {ទៅ: go, នេះ: here, ទេ: just}
+  note: "{ជិត} is near. Doubled, it's \"somewhere around here\"."
+  scene: You're only walking to the corner for eggs, and the neighbor calls out to ask where you're off to.
+  also: [just-wandering, just-going-over-here]
+  chunks: "ទៅ | ជិតៗ នេះ ទេ"
+  find: "not far, close by, around the corner"
+
+- id: just-a-moment-busy
+  km: ចាំ តិច
+  en: Just a moment
+  ctx: 💵 a clerk, digging for change
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ចាំ: wait, តិច: a bit}
+  note: "The short version of {ចាំ បន្តិច}. You'll hear both all day."
+  find: "hang on, hold on, one second"
+
+- id: going-to-bed-now-q
+  km: ទៅ គេង ហើយ ហ្អេ?
+  en: Are you going to bed now?
+  ctx: 🌙 host mother, as you stand up
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ទៅ: going, ហើយ: now, ហ្អេ: "?"}
+  reply: ងងុយ ដេក ហើយ | I'm sleepy
+  note: "{គេង} is the gentler word for sleep, {ដេក} the plain one. You'll hear both."
+  find: "off to bed, sleeping already"
+
+- id: who-are-you-looking-for-q
+  km: រក អ្នក ណា បង?
+  en: Who are you looking for?
+  ctx: 🚪 a guard, at a gate
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {អ្នក: who, ណា: (which), បង: you}
+  reply: ខ្ញុំ មក រក មិត្តភក្តិ | I'm here to see my friend
+  find: "can i help you, who are you here to see"
+
+- id: whats-the-room-number-q
+  km: បន្ទប់ លេខ ប៉ុន្មាន បង?
+  en: What's the room number?
+  ctx: 🏢 receptionist, reaching for the phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  gloss: {ប៉ុន្មាន: what, បង: you}
+  find: "which room, apartment number, hotel"
+
+- id: how-did-you-get-here-q
+  km: ជិះ អី មក?
+  en: How did you get here? (car, moto, bus)
+  ctx: 🏠 host, as you arrive
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អី: what}
+  reply: ជិះ ម៉ូតូ មក | I came by moto
+  note: "Word for word: \"ride what come?\""
+  scene: A friend turns up soaking wet at your door, and the street outside is empty.
+  find: "did you drive, transport, how did you come"
+
+- id: what-should-i-call-you-q
+  km: ចង់ ឲ្យ ខ្ញុំ ហៅ ថា ម៉េច?
+  en: What do you want me to call you?
+  ctx: 🤝 a new neighbor, about your age
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Khmer people call each other brother, aunt or grandpa by age, so this is a real question, not small talk.
+  reply: ខ្ញុំ ឈ្មោះ [ចន|សារ៉ា] | My name is [John|Sarah]
+  reply_by: you
+  gloss: {ឲ្យ: (have), ខ្ញុំ: me, ហៅ: call, ថា: (as), ម៉េច: what}
+  scene: Your new neighbor could be older than you or younger, and you don't want to guess wrong out loud.
+  chunks: "ចង់ ឲ្យ ខ្ញុំ | ហៅ ថា ម៉េច?"
+  find: "how should i call you, how do i address you"
+
+- id: i-dont-know-either
+  km: ខ្ញុំ ក៏ អត់ ដឹង ដែរ
+  en: I don't know either
+  ctx: 😕 a friend, after your question
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: dont-know
+  gloss: {ក៏: also, ដែរ: either}
+  scene: The coffee stall is closed on a Tuesday. Another regular asks you what happened, and nobody has told you anything.
+  also: [dont-know]
+  chunks: "ខ្ញុំ ក៏ | អត់ ដឹង ដែរ"
+  find: "no idea, me neither, beats me"
+
+- id: just-call-me-bong
+  km: ហៅ ខ្ញុំ ថា បង បាន ហើយ
+  en: You can just call me bong
+  ctx: 🙂 to a waiter a bit younger
+  dir: S
+  band: 3
+  since: 2026-12
+  after: addr-bong
+  note: "For people a bit younger than you. If they could be your children, stay with {[ពូ|មីង]}: it's respect, and asking for {បង} can sound like flirting."
+  gloss: {ហៅ: call, ខ្ញុំ: me, ថា: (as), បង: (bong), បាន: fine, ហើយ: (that's enough)}
+  scene: The new waiter is only a few years younger than you, and he talks to you as if you were his parents' age.
+  chunks: "ហៅ ខ្ញុំ ថា បង | បាន ហើយ"
+
+- id: addr-neak-srei
+  km: អ្នកស្រី
+  en: Ma'am
+  ctx: "🏦 a guard, [to the customer ahead|opening the door]"
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: "[The polite word for a woman, as {លោក} is for a man.|Guards and office staff may call you this.] At the market or with friends it's too stiff: say {បង} there."
+  scene: At the bank, a well-dressed woman you've never met walks off without her phone.
+  also: [addr-bong]
+  find: "madam, mrs, miss, lady"
+
+- id: whats-his-name-again-q
+  km: គាត់ ឈ្មោះ អី វិញ?
+  en: What's his name again?
+  ctx: 🤫 to a friend, whispering
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{វិញ} at the end is the \"again\": you knew it once."
+  gloss: {គាត់: he, អី: what, វិញ: again}
+  scene: A man you've met three times is crossing the yard with open arms. You lean over to your friend.
+  find: "forgot his name, forgot her name, whats her name again, who is that"
+  woman: same
+
+- id: have-a-safe-trip
+  km: ធ្វើ ដំណើរ ដោយ សុវត្ថិភាព ណា
+  en: Have a safe trip!
+  ctx: 🎒 a neighbor, seeing you off
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: make, ដោយ: with, ណា: "OK?"}
+  note: "For a real trip. When someone is just riding home, it's {ជិះ យឺតៗ ណា}."
+  scene: Your neighbor's bags are on the bus to Battambang, six hours away, and she's waving from the step.
+  also: [come-back-soon, see-you-later]
+  chunks: "ធ្វើ ដំណើរ | ដោយ សុវត្ថិភាព ណា"
+  find: "bon voyage, safe travels, travel safely, safe journey"
+  woman: same
+
+- id: tell-me-when-you-get-there
+  km: ទៅ ដល់ ហើយ ប្រាប់ ខ្ញុំ ផង
+  en: Please tell me when you get there
+  ctx: 👋 a friend, as you set off
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ទៅ ដល់} is getting there. For the ride home, say {ដល់ ផ្ទះ ប្រាប់ ខ្ញុំ ផង ណា}."
+  reply: បាន | OK, sure
+  gloss: {ទៅ: go, ដល់: arrive, ហើយ: (once), ខ្ញុំ: me, ផង: please}
+  cue: 👋 to a friend, before a trip
+  scene: Your friend is riding to the coast tonight, three hours in the dark, and is putting the helmet on.
+  also: [ride-carefully]
+  chunks: "ទៅ ដល់ ហើយ | ប្រាប់ ខ្ញុំ ផង"
+  find: "text me when you arrive, let me know, safe trip"
+
+- id: coming-again-next-week
+  km: អាទិត្យ ក្រោយ ខ្ញុំ មក ទៀត
+  en: I'll come again next week
+  ctx: 👋 to your teacher, after class
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ក្រោយ: next, ទៀត: again}
+  scene: Your first Khmer lesson is over, and the teacher asks if there'll be a second one. You're free every Tuesday.
+  chunks: "អាទិត្យ ក្រោយ | ខ្ញុំ មក ទៀត"
+  find: "see you next week, ill be back"
+
+- id: such-a-good-heart
+  km: ចិត្ត ល្អ ណាស់!
+  en: You're so kind
+  ctx: 🏘️ an older neighbor, after your help
+  cue: 🙏 to a stranger who helped
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Literally \"such a good heart\". Put {បង}, {មីង} or {ពូ} in front to say who you mean."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ចិត្ត: heart}
+  scene: The owner of the noodle stall is at your door, all the way from across town, with the phone you left there.
+  also: [thanks-a-lot]
+  find: "youre so nice, how thoughtful, kindhearted"
+
+- id: thanks-for-looking-after-me
+  km: អរគុណ ដែល មើល ថែ ខ្ញុំ
+  en: Thanks for looking after me
+  ctx: 🤒 to a nurse, going home
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដែល: for}
+  scene: You're finally leaving the clinic. The nurse who checked on you three nights in a row is at the door.
+  also: [thanks-a-lot, thanks-for-help]
+  chunks: "អរគុណ ដែល | មើល ថែ ខ្ញុំ"
+  find: "thank you for everything, thanks for everything, thanks for taking care of me, caring for me"
+
+- id: its-my-fault
+  km: កំហុស ខ្ញុំ
+  en: It's my fault
+  ctx: 🏢 a colleague, after a mix-up
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: sorry
+  gloss: {កំហុស: fault, ខ្ញុំ: my}
+  note: "Its opposite is {ខ្ញុំ អត់ ខុស ទេ}: \"It's not my fault.\""
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: The waiter is being scolded for the wrong order, but you're the one who pointed at the wrong picture on the menu.
+  also: [sorry]
+  find: "my mistake, my bad, i was wrong, i messed up, blame me"
+
+- id: please-forgive-me
+  km: អត់ ទោស ឲ្យ ខ្ញុំ ផង
+  en: Please forgive me
+  ctx: 😔 a friend, two days later
+  cue: 🙏 to a friend you let down
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: sorry
+  gloss: {អត់: let go, ទោស: fault, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  note: "Save it for something serious. For a bumped elbow, {សុំ ទោស} is plenty."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: You're at your best friend's door. You missed the wedding, and a quick "sorry" isn't going to cover it.
+  chunks: "អត់ ទោស | ឲ្យ ខ្ញុំ ផង"
+  find: "forgiveness, apologize, a second chance"
+
+- id: wont-do-that-again
+  km: ខ្ញុំ អត់ ធ្វើ ចឹង ទៀត ទេ
+  en: I won't do that again
+  ctx: 🏠 your neighbor, after your complaint
+  cue: 🙏 to your landlady, after an apology
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: sorry
+  gloss: {ធ្វើ: do, ចឹង: like that, ទៀត: again, ទេ: (not)}
+  note: "Say {សុំ ទោស} first. On its own, this can sound like a scolded kid."
+  scene: You've moved your moto away from the landlady's gate and apologized, and she's still standing there.
+  chunks: "ខ្ញុំ អត់ ធ្វើ ចឹង | ទៀត ទេ"
+  find: "it wont happen again, never again"
+  woman: same
+
+- id: just-going-over-here
+  km: ទៅ នេះ បន្តិច
+  en: I'm just going over here
+  ctx: 👋 a neighbor, as you pass
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: where-going
+  answers: where-going
+  gloss: {ទៅ: going, នេះ: here}
+  note: "The polite non-answer to {ទៅ ណា ហ្នឹង?} Nobody expects an address."
+  scene: You're only walking to the end of the lane, and the third neighbor in a row calls out to ask where you're headed.
+  also: [just-wandering, somewhere-near-here]
+  find: "nowhere special, not far, nearby, just around the corner"
+
+- id: where-did-everyone-go-q
+  km: គេ ទៅ ណា អស់ ហើយ?
+  en: Where did everyone go?
+  ctx: 🪑 a friend, back from the restroom
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{អស់} makes it all of them, down to the last one."
+  gloss: {គេ: they, ណា: where, អស់: all}
+  scene: You went to buy iced coffees for five friends. Back at the table, every chair is empty, and only the waiter is around.
+  chunks: "គេ ទៅ ណា | អស់ ហើយ?"
+  find: "where is everybody, nobody here"
+
+- id: leaving-before-you
+  km: ខ្ញុំ ទៅ មុន ហើយ ណា
+  en: I'm leaving first, OK?
+  ctx: 🍵 a friend, standing up at dinner
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally, I'm going ahead of you. It's friendlier than slipping out.
+  gloss: {មុន: first (ahead), ហើយ: now, ណា: "ok?"}
+  scene: Dinner is over, but your friends have just ordered more tea. You have to be up at five.
+  also: [im-off, have-to-go]
+  chunks: "ខ្ញុំ ទៅ មុន | ហើយ ណា"
+  find: "heading home, going ahead, leave early, goodbye"
+
+- id: why-q
+  km: ហេតុអី?
+  en: Why?
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  note: "This asks for the reason. {ម៉េច ចឹង?} (how come?) is more of a reaction to what you just heard."
+  scene: "Your friend tells you never to park your moto under that tree, then walks on without another word."
+  also: [how-come]
+
+- id: because-raining
+  km: ព្រោះ ភ្លៀង
+  en: Because it was raining
+  ctx: 💬 a friend, explaining himself
+  dir: LS
+  band: 2
+  after: why-q
+  answers: why-q
+  note: Late because of rain? You can also say {ជាប់ ភ្លៀង}, "stuck because of the rain".
+  scene: You show up soaked and half an hour late, and your friend asks what happened.
+
+- id: and-then
+  km: ហើយ ម៉េច ទៀត?
+  en: And then what?
+  ctx: 💬 listening to a story
+  dir: LS
+  band: 2
+  gloss: {ហើយ: and, ទៀត: next}
+  scene: Your friend stops his story right at the good part to sip his coffee.
+  also: [tell-me]
+
+- id: what-you-need
+  km: មាន ការ អី?
+  en: What do you need?
+  ctx: 💬 answering when someone calls
+  dir: LS
+  band: 2
+  gloss: {ការ: business}
+
+- id: how-was-it
+  km: ម៉េច ដែរ?
+  en: How was it?
+  ctx: 💬 after a meal, trip, party
+  dir: LS
+  band: 2
+  reply: សប្បាយ ណាស់! | So much fun!
+  gloss: {ដែរ: (soft)}
+  scene: Your friend just got back from his first trip to Siem Reap.
+  find: how did it go, how was your trip
+  also: [was-your-trip-fun-q, having-fun-q]
+
+- id: is-there-a-problem-q
+  km: មាន បញ្ហា អី ទេ?
+  en: Is there a problem?
+  ctx: 🏘️ a neighbor, in a low voice
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Said quietly, it's kind. Said loudly to a stranger, it can start a fight.
+  gloss: {មាន: is there, អី: any, ទេ: "?"}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: The guard at your building looks at your moto, then at you, then at your moto again, and says nothing.
+  also: [what-happened]
+  chunks: "មាន បញ្ហា | អី ទេ?"
+  find: "is something wrong, whats wrong, trouble"
+
+- id: please-have-a-seat
+  heading: Thanks, sorry, please
+  km: សូម អញ្ជើញ អង្គុយ
+  en: Please have a seat
+  ctx: 🪑 a host, to an older guest
+  cue: 🙏 to an older guest
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {សូម: please, អញ្ជើញ: (inviting), អង្គុយ: sit}
+  note: "Four kinds of \"please\": {សូម} is polite and a bit formal, {សុំ} asks for something, {អញ្ជើញ} invites, and {ផង} at the end asks a favor."
+  scene: Your neighbor's father is standing in your doorway with his hat in his hands. It's his first visit.
+  find: "sit down, take a seat, offer a seat, please sit"

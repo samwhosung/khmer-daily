@@ -1,0 +1,32 @@
+# Card ids retired on purpose, one per line: <id>  <date>  <reason>.
+# Their review history stays on devices and the server; they just leave the queues.
+en-phone-who-is-this:say  2026-12-23  only heard from now on: said to a caller it sounds rude (the note has the polite way)
+en-hotel-here-key:listen  2026-12-23  only staff say it, so it's a line to say, not one to recognize
+en-food-menu:listen  2026-12-23  only staff say "Here's the menu": it's a line to say, not to listen for
+en-food-enjoy:listen  2026-12-23  only staff say "Enjoy your meal": it's a line to say, not to listen for
+en-one:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-two:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-three:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-four:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-five:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-six:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-seven:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-eight:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-nine:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-ten:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-twenty:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-fifty:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-a-hundred:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-a-thousand:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-zero:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-eleven:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-twelve:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-fifteen:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-thirty:say  2026-12-23  single numbers are only heard: prices and times are said in whole phrases
+en-are-you-married:say  2026-12-23  only heard from now on: many foreigners find the question private
+en-calm-down:say  2026-12-23  only heard from now on: said to an angry guest it makes things worse (the note has the better line)
+en-massage-how-long:listen  2026-12-23  only staff ask it, so it's a line to say, not one to recognize
+en-massage-price:listen  2026-12-23  only staff say it, so it's a line to say, not one to recognize
+en-office-open-account:reply  2026-12-23  now everyone says it as the customer, so the answer is the bank's
+en-not-what-i-ordered:listen  2026-12-23  a double of en-food-didnt-order, whose note has this sentence
+en-not-what-i-ordered:reply  2026-12-23  a double of en-food-didnt-order, whose note has this sentence

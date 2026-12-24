@@ -1,0 +1,2 @@
+# What the build needs. `npm run deck` installs it into deck/.venv. Sounds need requirements-sound.txt too.
+PyYAML==6.0.3

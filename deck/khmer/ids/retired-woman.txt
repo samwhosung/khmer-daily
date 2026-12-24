@@ -1,0 +1,2 @@
+# The same as retired.txt, for the woman's deck: card ids retired there on purpose, one per line: <id>  <date>  <reason>.
+what-number-q:say  2026-12-24  A man picks a woman by her number. Taken out.

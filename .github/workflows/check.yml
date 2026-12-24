@@ -1,0 +1,37 @@
+# On every pull request, and on main after a merge. Reads the code and nothing else: no secrets, no deploying, no outside service.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check: # the lists of card ids, the documents, the phrases, types and unit tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with: { fetch-depth: 2 } # the change and what it's made to
+      - name: Nobody touches the lists of card ids
+        if: github.event_name == 'pull_request'
+        run: |
+          touched=$(git diff --name-only HEAD^1 -- 'deck/*/ids/*')
+          [ -z "$touched" ] || {
+            echo "$touched"
+            echo "::error::People's progress hangs on these files; only a release changes them. Please take that change out."
+            exit 1
+          }
+      - uses: actions/setup-node@v7.2.0
+        with: { node-version-file: .nvmrc, cache: npm }
+      - uses: actions/setup-python@v7.1.0
+        with: { python-version: '3.13' }
+      - run: npm ci
+      - run: npm run check

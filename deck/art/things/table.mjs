@@ -1,0 +1,15 @@
+export default {
+  spoon: '<path d="M-27-27V-11M-17-27V-11M-7-27V-11"/><path fill="FILL" d="M-27-12H-7C-7-4-11 0-17 0S-27-4-27-12Z"/><path fill="var(--ink)" d="M-18 0H-16L-15.5 27H-18.5ZM15 2H17L17.5 27H14.5Z"/><path fill="FILL" d="M16-27.5C23-27.5 27-20 27-12C27-4 22 1 16 1S5-4 5-12C5-20 9-27.5 16-27.5Z"/>',
+  chopsticks: '<path d="M-17-17C-24-2-10 13-17 27M-5-19C-12-3 2 13-5 27M7-21C0-4 14 13 7 27"/><path fill="FILL" d="M27.5-28L28-22L-27-14L-27.5-15.5Z"/><path fill="FILL" d="M28-6L27 0L-27.5-4L-27-5.5Z"/>',
+  knife: '<g transform="rotate(-45)"><path fill="FILL" d="M-6-9H22C32-9 37-5 39 0C30 8 14 10-6 10Z"/><path fill="var(--ink)" d="M-6-7V3H-32Q-37 3-37-2T-32-7Z"/></g>',
+  pot: '<path d="M-20 0H-24Q-28 0-28 4T-24 8H-20M20 0H24Q28 0 28 4T24 8H20"/><path fill="FILL" d="M-20-5H20V18Q20 27 11 27H-11Q-20 27-20 18Z"/><path d="M-4-26H4M0-26V-20"/><path fill="var(--paper)" d="M-23-5C-21-24 21-24 23-5Z"/>',
+  pan: '<path fill="var(--ink)" d="M10 11L27 1L29 5L10 17Z"/><path fill="FILL" d="M-28 8H14L10 18Q8 23 3 23H-17Q-22 23-24 18Z"/><path d="M-13-3Q-18-9-13-15T-13-27M1-3Q-4-9 1-15T1-27"/>',
+  stove: '<path d="M-26 8V-16H-21M26 8V-16H21"/><path fill="FILL" d="M-12 3C-18 -1 -17 -6 -12 -12C-7 -6 -6 -1 -12 3ZM0 3C-7 -1 -6 -20 0 -26C6 -20 7 -1 0 3ZM12 3C6 -1 7 -6 12 -12C17 -6 18 -1 12 3Z"/><rect fill="FILL" x="-28" y="8" width="56" height="19" rx="5"/><circle fill="var(--paper)" cx="0" cy="17.5" r="4.5"/>',
+  menu: '<path fill="FILL" d="M0-21L-24-27Q-28-28-28-24V17Q-28 20-25 21L0 27Z"/><path fill="var(--paper)" d="M0-21L24-27Q28-28 28-24V17Q28 20 25 21L0 27Z"/><path fill="CONTRAST" stroke="CONTRAST" sw="4.5" d="M-20 0C-20-10-8-7-8 3Z"/><path stroke="CONTRAST" sw="4.5" d="M-22 6L-6 10M-14-13V-8"/><path sw="4.5" d="M9-10L19-12.5M9 0L19-2.5M9 10L19 7.5"/>',
+  bill: '<path fill="FILL" d="M-21-27H21V26L14 19L7 26L0 19L-7 26L-14 19L-21 26Z"/><path stroke="CONTRAST" d="M-11-16H1M11-16V-16M-11-6H1M11-6V-6M-11 6H11"/>',
+  tissues: '<path fill="FILL" d="M-28 5L-18-9H18L28 5V22Q28 27 23 27H-23Q-28 27-28 22Z"/><path stroke="CONTRAST" d="M-23 6H23"/><path fill="var(--paper)" d="M-11-3C-9-12-20-18-15-27C-10-22-5-25-1-28C2-23 10-24 15-26C18-16 9-12 11-3Z"/>',
+  straw: '<path fill="FILL" d="M-6 27L1-17L19-28L23-22L8-13L1 27Z"/><path d="M-22 0H18L15 22Q14 27 10 27H-14Q-18 27-19 22Z"/>',
+  bag: '<path fill="var(--paper)" d="M-9 4C-13-8-9-16 0-14S13-8 9 4Z"/><path d="M0-14Q0-20 5-22"/><path fill="FILL" d="M-24-24Q-24-28-20-28T-15-24V-10Q-13 0 0 0T15-10V-24Q15-28 20-28T24-24V-6L28 21Q28 27 22 27H-22Q-28 27-28 21L-24-6Z"/>',
+  takeaway: '<path d="M-10-15C-10-32 10-32 10-15"/><path fill="FILL" d="M-24-15H24L27 23Q27 27 23 27H-23Q-27 27-27 23Z"/><path stroke="CONTRAST" d="M-16-6V1Q-16 5-11 5T-6 1V-6M-11-6V18M11 6V18"/><path fill="CONTRAST" stroke="CONTRAST" d="M11-6C14-6 15-3 15 0S13 5 11 5S7 3 7 0S8-6 11-6Z"/>',
+  table: '<path fill="var(--ink)" d="M-2-17H2V24H7V27H-7V24H-2Z"/><rect fill="FILL" x="-28" y="-27" width="56" height="10" rx="4"/><path d="M-25 11L-27 27M-14 11L-12 27M25 11L27 27M14 11L12 27"/><rect fill="FILL" x="-28" y="3" width="17" height="8" rx="3"/><rect fill="FILL" x="11" y="3" width="17" height="8" rx="3"/>',
+}

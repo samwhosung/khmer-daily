@@ -1,0 +1,181 @@
+# Service scenes: café, restaurant, massage, bar, market.
+
+- id: en-dlg-iced-coffee
+  title: ហៅកាហ្វេទឹកកក
+  title_en: Ordering iced coffee
+  ctx: ☕ នៅហាងកាហ្វេ
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 1
+  topic: food
+  art: iced-coffee-milk
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Hi! What would you like?
+      km: សួស្តី! ចង់យកអីដែរ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Can I get an iced coffee with milk?
+      km: សុំកាហ្វេទឹកដោះគោទឹកកកមួយ
+    - who: អ្នក
+      spk: f
+      en: Sure. For here or to go?
+      km: បាទ/ចាស ញ៉ាំនៅនេះ ឬខ្ចប់?
+    - who: ភ្ញៀវ
+      spk: m
+      en: To go, please. Less sugar.
+      km: ខ្ចប់ ដាក់ស្ករតិច
+    - who: អ្នក
+      spk: f
+      en: OK. It takes about five minutes.
+      km: អូខេ ចាំប្រហែលប្រាំនាទី
+
+- id: en-dlg-check
+  title: សុំគិតលុយ
+  title_en: Asking for the check
+  ctx: 🍜 ភ្ញៀវញ៉ាំរួច
+  heading: ហាងបាយ និងកាហ្វេ
+  band: 1
+  topic: food
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Excuse me! Can I get the check?
+      km: សុំទោស! សុំគិតលុយផង
+    - who: អ្នក
+      spk: m
+      en: Sure. Was everything OK?
+      km: បាទ/ចាស អីៗស្រួលទេ?
+      gloss: was = តើ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes, it was delicious!
+      km: ចាស ឆ្ងាញ់ណាស់!
+    - who: អ្នក
+      spk: m
+      en: Thank you! That's $9.
+      km: អរគុណ! ទាំងអស់ប្រាំបួនដុល្លារ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Here you go. Keep the change.
+      km: នេះ អត់បាច់អាប់ទេ
+  note: "{Keep the change} គឺភ្ញៀវទុកលុយអាប់ឲ្យជាធីប"
+
+- id: en-dlg-massage-pressure
+  title: ខ្លាំង ឬស្រាល?
+  title_en: Massage pressure
+  ctx: 💆 ពេលម៉ាស្សា
+  heading: ម៉ាស្សា
+  band: 2
+  topic: massage
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Is the pressure OK?
+      km: ខ្លាំងប៉ុណ្ណឹងបានអត់?
+    - who: ភ្ញៀវ
+      spk: m
+      en: A little harder, please.
+      km: ខ្លាំងជាងនេះបន្តិច
+    - who: អ្នក
+      spk: f
+      en: Like this?
+      km: បែបនេះបានអត់?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Ouch! That's too hard.
+      km: អូយ! ខ្លាំងពេក
+    - who: អ្នក
+      spk: f
+      en: Sorry! Tell me if it hurts.
+      km: សុំទោស! បើឈឺ ប្រាប់ខ្ញុំណា
+
+- id: en-dlg-bar-pay
+  title: ហៅបៀរ ហើយគិតលុយ
+  title_en: Two beers and paying
+  ctx: 🍺 នៅបារ
+  heading: បារ
+  band: 2
+  topic: bar
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hi! What can I get you?
+      km: សួស្តី! យកអីដែរ?
+      gloss: can I = តើខ្ញុំអាច | get = យកមកឲ្យ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Two beers, please.
+      km: សុំបៀរពីរ
+    - who: អ្នក
+      spk: m
+      en: Glasses with ice?
+      km: យកកែវទឹកកកអត់?
+    - who: ភ្ញៀវ
+      spk: f
+      en: No ice, thanks. How much do I owe you?
+      km: អត់ទឹកកកទេ អរគុណ អស់ប៉ុន្មានហើយ?
+      gloss: no = អត់
+    - who: អ្នក
+      spk: m
+      en: That's $3, please.
+      km: ទាំងអស់បីដុល្លារ
+
+- id: en-dlg-bargain
+  title: តថ្លៃនៅផ្សារ
+  title_en: Bargaining at a stall
+  ctx: 🛍️ នៅផ្សារ
+  heading: លក់ដូរ
+  band: 2
+  topic: shop
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: How much is this silk scarf?
+      km: កន្សែងសូត្រនេះប៉ុន្មាន?
+    - who: អ្នក
+      spk: f
+      en: It's $12. It's real silk.
+      km: ដប់ពីរដុល្លារ សូត្រពិតៗ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Can you do $8?
+      km: ប្រាំបីដុល្លារបានអត់?
+      gloss: do = ឲ្យ
+    - who: អ្នក
+      spk: f
+      en: Sorry, $10. That's my final price.
+      km: សុំទោស ដប់ដុល្លារ ចុះលែងបានហើយ
+    - who: ភ្ញៀវ
+      spk: m
+      en: OK, I'll take it.
+      km: អូខេ ខ្ញុំយក
+
+- id: en-dlg-borrow-my-charger
+  title: ភ្ញៀវចាំយូរពេក
+  title_en: The angry customer
+  ctx: 😠 ភ្ញៀវចាំយូរហើយ
+  heading: លក់ដូរ
+  band: 3
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: I've been waiting for 30 minutes! And my phone died!
+      km: ខ្ញុំចាំកន្លះម៉ោងហើយ! ទូរស័ព្ទក៏អស់ថ្មទៀត!
+      gloss: I've been = ខ្ញុំ | waiting for = ចាំអស់ | and = ហើយ | died = អស់ថ្ម
+    - who: អ្នក
+      spk: f
+      en: I'm so sorry! Five more minutes. Here, use my charger.
+      km: សុំទោសណា! ប្រាំនាទីទៀត។ នេះ យកឆ្នាំងសាកខ្ញុំប្រើសិនទៅ
+      gloss: Here = នេះ
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, thank you! Take your time. My phone needs an hour!
+      km: អូ អរគុណ! អត់បាច់ប្រញាប់ទេ ទូរស័ព្ទខ្ញុំត្រូវសាកមួយម៉ោងឯណោះ!
+      gloss: needs = ត្រូវសាក
+    - who: អ្នក
+      spk: f
+      en: OK! Please, have a seat.
+      km: អូខេ! អញ្ជើញអង្គុយសិន
+  note: ភ្ញៀវខឹង កុំប្រកែក។ សុំទោសសិន ប្រាប់ថានៅប៉ុន្មាននាទីទៀត រួចជួយរឿងតូចមួយដែលជួយបានភ្លាម
+  find: complaint, waiting, sorry, angry, charger, battery, ខឹង, ចាំយូរ, សាកថ្ម, សុំទោស

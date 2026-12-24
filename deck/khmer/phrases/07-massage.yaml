@@ -1,0 +1,439 @@
+- id: massage-good
+  km: ម៉ាស្សា ស្រួល ទេ បង?
+  en: Did the massage feel good?
+  ctx: 🙂 your masseuse, at the end
+  dir: L
+  band: 2
+  spk: f
+  note: Literally "comfortable?". It means "was it good?".
+  reply: ស្រួល ណាស់ | It feels so good
+  gloss: {ទេ: "?", បង: you (bong)}
+
+- id: so-comfy
+  km: ស្រួល ណាស់
+  en: It feels so good
+  ctx: 💆 you, on the table
+  dir: LS
+  band: 1
+  scene: Halfway through the massage, the knots in your back are finally melting, and you're asked how it is.
+  also: [just-right]
+  find: "so relaxing"
+
+- id: too-hard-q
+  km: ខ្លាំង ពេក ទេ?
+  en: Is it too hard?
+  ctx: 💆 masseuse, leaning in
+  dir: L
+  band: 1
+  spk: f
+  reply: ល្មម | Just right
+  gloss: {ទេ: "?"}
+  note: "The same {ពេក} as in {ថ្លៃ ពេក} (too expensive). If it is too hard, say it back without the {ទេ}: {ខ្លាំង ពេក}."
+
+- id: harder
+  km: ខ្លាំង បន្តិច ទៀត
+  en: A bit harder
+  ctx: 💆 you, about the pressure
+  cue: 💆 to the masseuse
+  dir: LS
+  band: 1
+  note: "{ខ្លាំង បន្តិច} is fine too; {ទៀត} adds 'more'. Don't mix up {ខ្លាំង} (strong) with {ខ្លាច} (scared)."
+  scene: The masseuse is barely touching you, and your back is full of knots.
+  find: "more pressure, stronger, firmer, deep tissue"
+
+- id: softer
+  km: ស្រាល បន្តិច
+  en: A bit softer
+  ctx: 💆 you, about the pressure
+  cue: 💆 to the masseuse
+  dir: LS
+  band: 1
+  scene: The masseuse's thumbs are digging into your shoulder so deep you're wincing.
+  also: [really-hurts]
+  find: "less pressure, too strong, gentler, lighter pressure, not so hard"
+
+- id: massage-q-door
+  km: ម៉ាស្សា ទេ បង?
+  en: Massage?
+  ctx: 🚪 staff at a shop door
+  dir: L
+  band: 1
+  spk: f
+  reply: មួយ ម៉ោង ប៉ុន្មាន? | How much for an hour?
+  gloss: {ទេ: "?", បង: you (bong)}
+  note: "Not today? {អត់ ទេ អរគុណ}."
+
+- id: foot-massage
+  km: ម៉ាស្សា ជើង
+  en: Foot massage
+  ctx: 🛎️ you, at the front desk
+  dir: LS
+  band: 1
+  note: "{ជើង} is foot and leg, so it goes up to the knee."
+  scene: The front desk at the spa asks which kind you want. Your legs ache from a long day at the market.
+  find: "reflexology"
+
+- id: body-massage
+  km: ម៉ាស្សា ខ្លួន
+  en: Body massage
+  ctx: 🛎️ you, at the front desk
+  answers: body-or-foot-q
+  dir: LS
+  band: 2
+  scene: The front desk at the spa asks which kind you want. Your back and shoulders are stiff from the long bus ride.
+  gloss: {ខ្លួន: body}
+
+- id: body-or-foot-q
+  km: ម៉ាស្សា ខ្លួន ឬ ជើង?
+  en: Body or foot massage?
+  ctx: 🛎️ staff at the front
+  dir: L
+  band: 2
+  spk: f
+  reply: ម៉ាស្សា ជើង | Foot massage
+  gloss: {ខ្លួន: body}
+
+- id: how-many-hours-q
+  km: ប៉ុន្មាន ម៉ោង បង?
+  en: How many hours?
+  ctx: 💆 staff at the front
+  dir: L
+  band: 2
+  spk: f
+  reply: មួយ ម៉ោង | One hour
+  gloss: {ម៉ោង: hours, បង: you (bong)}
+
+- id: price-per-hour-q
+  km: មួយ ម៉ោង ប៉ុន្មាន?
+  en: How much for an hour?
+  ctx: 💆 you, before sitting down
+  dir: LS
+  band: 1
+  reply: មួយ ម៉ោង ប្រាំ ដុល្លារ | Five dollars an hour
+  reply_by: them
+  gloss: {ម៉ោង: hour}
+  scene: You stop outside a massage shop. There's no price board, and you've got about sixty minutes free.
+  note: "{មួយ} in front turns the clock into a price: one hour, how much?"
+  find: "how much is a massage, massage price, price per hour"
+
+- id: strong-or-soft-q
+  km: ខ្លាំង ឬ ស្រាល?
+  en: Strong or soft?
+  ctx: 💆 masseuse, starting
+  dir: L
+  band: 2
+  spk: f
+  reply: ខ្លាំង បន្តិច | Fairly strong
+
+- id: if-hurts-tell-me
+  km: បើ ឈឺ, ប្រាប់ អូន ណា
+  en: If it hurts, tell me, OK?
+  ctx: 💆 masseuse, starting
+  dir: L
+  band: 2
+  spk: f
+  gloss: {បើ: if, អូន: me (oun), ណា: "ok?"}
+
+- id: lie-face-down
+  km: ដេក ផ្កាប់ សិន
+  en: Lie on your stomach first
+  ctx: 💆 masseuse, starting
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ដេក: lie}
+
+- id: turn-over
+  km: ត្រឡប់ ខ្លួន
+  en: Turn over
+  ctx: 💆 masseuse, halfway through
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ត្រឡប់: turn over, ខ្លួន: body}
+
+- id: lie-on-back
+  km: ដេក ផ្ងារ
+  en: Lie on your back
+  ctx: 💆 masseuse
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ដេក: lie}
+
+- id: change-clothes
+  km: ប្តូរ ខោ អាវ សិន
+  en: Change your clothes first
+  ctx: 💆 staff, as you arrive
+  dir: L
+  band: 2
+  spk: f
+  note: For a dry Khmer massage they hand you loose pajamas.
+
+- id: shirt-off
+  km: ដោះ អាវ សិន បង
+  en: Take your shirt off first
+  ctx: 💆 masseuse, oil massage
+  dir: L
+  band: 2
+  spk: f
+  gloss: {បង: you (bong)}
+  find: "undress"
+  note: For an oil massage. For a dry one you keep the loose pajamas on.
+
+- id: oil-q
+  km: ដាក់ ប្រេង ទេ?
+  en: Do you want oil?
+  ctx: 💆 staff, booking
+  dir: L
+  band: 2
+  spk: f
+  reply: អត់ ដាក់ ប្រេង | No oil
+  gloss: {ទេ: "?"}
+
+- id: oil-massage
+  km: ម៉ាស្សា ប្រេង
+  en: Oil massage
+  ctx: 🛎️ you, at the front desk
+  dir: LS
+  band: 2
+
+- id: massage-here-too
+  km: ម៉ាស្សា ត្រង់ នេះ ផង
+  en: Massage here too, please
+  ctx: 👉 you, on the table
+  dir: LS
+  band: 2
+  gloss: {ត្រង់: at (exactly)}
+  scene: Your back is done, but there's a knot in your arm that hasn't been touched.
+  chunks: "ម៉ាស្សា | ត្រង់ នេះ ផង"
+  find: "the other side"
+
+- id: right-there
+  km: ត្រង់ ហ្នឹង ហើយ!
+  en: Right there!
+  ctx: 💆 you, on the table
+  dir: LS
+  band: 2
+  gloss: {ត្រង់: at (exactly), ហើយ: "that's it", ហ្នឹង: that}
+  scene: The masseuse has been hunting for the sore spot for a while, and a thumb finally lands on it.
+  find: "thats the spot"
+
+- id: skip-the-head
+  km: កុំ ម៉ាស្សា ក្បាល
+  en: Don't massage my head
+  ctx: 🛏️ you, on the table
+  dir: LS
+  band: 2
+  scene: The masseuse is reaching for your hair, which you just had styled for a wedding.
+
+- id: so-tight
+  km: សរសៃ តឹង ណាស់
+  en: Your muscles are so tight
+  ctx: 💆 masseuse, digging in
+  dir: L
+  band: 2
+  spk: f
+  find: "knots"
+
+- id: times-up
+  km: អស់ ម៉ោង ហើយ
+  en: Time's up
+  ctx: 💆 masseuse
+  dir: L
+  band: 2
+  spk: f
+  gloss: {ម៉ោង: time}
+
+- id: add-time-q
+  km: ថែម ម៉ោង ទេ បង?
+  en: Do you want more time?
+  ctx: 💆 masseuse, near the end
+  dir: L
+  band: 2
+  spk: f
+  reply: ថែម កន្លះ ម៉ោង | Half an hour more
+  gloss: {ថែម: add, ទេ: "?", បង: you (bong), ម៉ោង: time}
+  find: "another hour, one more hour, some extra time, a bit longer, can i extend the massage"
+
+- id: tip-for-me
+  km: ឲ្យ ធីប អូន ផង បង
+  en: Give me a tip, please
+  ctx: 💆 masseuse, at the end
+  dir: L
+  band: 2
+  spk: f
+  note: A dollar or two is normal. The Khmer word is {ទឹកតែ}, "tea water".
+  gloss: {អូន: me (oun), បង: you (bong), ផង: please}
+  reply: នេះ, យក ទៅ ទិញ កាហ្វេ ញ៉ាំ | Here, buy yourself a coffee
+
+- id: you-fell-asleep
+  km: បង ដេក លក់ ហើយ!
+  en: You fell asleep!
+  ctx: 💆 masseuse, laughing
+  dir: L
+  band: 2
+  spk: f
+  note: Snoring on the table is the best review a masseuse can get.
+  gloss: {បង: you (bong), លក់: asleep}
+  reply: អត់ បាន ដេក លក់ ទេ! | I wasn't asleep!
+
+- id: sit-up
+  km: ក្រោក អង្គុយ
+  en: Sit up
+  ctx: 💆 masseuse, near the end
+  dir: L
+  band: 3
+  spk: f
+
+- id: lie-on-side
+  km: ដេក ចំហៀង
+  en: Lie on your side
+  ctx: 💆 masseuse
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ដេក: lie}
+
+- id: body-thigh
+  km: ភ្លៅ
+  en: Thigh
+  ctx: 💆 body part
+  dir: L
+  band: 3
+
+- id: body-calf
+  km: កំភួនជើង
+  en: Calf
+  ctx: 💆 body part
+  dir: L
+  band: 3
+  find: "calves"
+
+- id: body-sole
+  km: បាតជើង
+  en: Sole of the foot
+  ctx: 💆 body part
+  dir: L
+  band: 3
+
+- id: body-hip
+  km: ត្រគាក
+  en: Hip
+  ctx: 💆 body part
+  dir: L
+  band: 3
+
+- id: wasnt-asleep
+  km: អត់ បាន ដេក លក់ ទេ!
+  en: I wasn't asleep!
+  ctx: 😅 you, caught snoring
+  dir: LS
+  band: 2
+  after: you-fell-asleep
+  gloss: {បាន: did, លក់: asleep, ទេ: (not)}
+  scene: You wake with a snort, and the masseuse is laughing at you.
+  chunks: "អត់ បាន | ដេក លក់ ទេ!"
+
+- id: too-big-im-tired
+  km: ខ្លួន បង ធំ ពេក, អូន ហត់ ហើយ!
+  en: You're too big, I'm tired!
+  ctx: 💆 masseuse, laughing
+  dir: L
+  band: 3
+  spk: f
+  gloss: {ខ្លួន: body, បង: your (bong), អូន: I (oun)}
+
+- id: lift-your-leg
+  km: លើក ជើង បន្តិច
+  en: Lift your leg a bit
+  ctx: 💆 masseuse
+  dir: L
+  band: 4
+  spk: f
+
+- id: wash-feet-first
+  km: លាង ជើង សិន
+  en: Let's wash your feet first
+  ctx: 💆 staff, before starting
+  dir: L
+  band: 4
+  spk: f
+
+- id: special-massage-q
+  km: ម៉ាស្សា ពិសេស ទេ បង?
+  en: Special massage?
+  ctx: 🤫 staff, in a low voice
+  dir: L
+  band: 4
+  spk: f
+  note: It means sex for money. The reply turns it down politely.
+  reply: អត់ ទេ, ម៉ាស្សា ធម្មតា | No, just a normal one
+  gloss: {ទេ: "?", បង: you (bong)}
+  adult: true
+  woman: skip
+
+# ---- more
+
+- id: massage-bit-lower
+  km: ចុះ ក្រោម បន្តិច
+  en: A bit lower
+  ctx: 💆 you, guiding the hands
+  cue: 💆 to the masseuse
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Point to the spot too, so there's no misunderstanding.
+  gloss: {ចុះ: go down, ក្រោម: below}
+  scene: The masseuse is working hard on your shoulder blades, but the knot is down by your waist.
+
+- id: bit-higher-back
+  km: ឡើង លើ បន្តិច ទៀត
+  en: A bit higher
+  ctx: 💆 you, guiding the hands
+  cue: 💆 to the masseuse
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Fine for your back or shoulders. For your legs, point to the spot instead.
+  gloss: {ឡើង: go up, លើ: up, ទៀត: more}
+  scene: The masseuse keeps working on the small of your back, but the knot is up by your neck.
+  chunks: ឡើង លើ | បន្តិច ទៀត
+
+- id: so-ticklish
+  km: ខ្ញុំ រសើប ណាស់!
+  en: I'm so ticklish!
+  ctx: 💆 to the masseuse
+  dir: S
+  band: 2
+  since: 2026-12
+  note: Point at your feet when you say it, because {រសើប} can also sound suggestive.
+  gloss: {ណាស់: so}
+  scene: The masseuse starts on the soles of your feet, and you nearly kick over the oil.
+  find: "tickle"
+
+- id: dont-crack-my-neck
+  km: កុំ កាច់ ក ណា
+  en: Don't crack my neck, OK?
+  ctx: 💆 to the masseuse
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {កាច់: crack, ណា: "OK?"}
+  note: Neck cracking is a normal finish here, at some barbers too. Say it early.
+  scene: The massage is nearly over. She sits behind you, takes your chin in one hand and the back of your head in the other.
+  find: "twist, snap, chiropractor, barber"
+  woman: same
+
+- id: female-masseuse-please
+  km: សុំ អ្នក ម៉ាស្សា ស្រី
+  en: A female masseuse, please
+  ctx: 🛎️ to the front desk
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អ្នក: person, ស្រី: female}
+  scene: A friendly masseur waits to lead you to the room for your oil massage. You wouldn't be comfortable with that.
+  chunks: សុំ | អ្នក ម៉ាស្សា ស្រី
+  find: "woman, lady, therapist, spa"
+  only: woman

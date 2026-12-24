@@ -1,0 +1,2269 @@
+# ---- reactions, exclamations, slang & teasing
+
+- id: oh-really
+  km: មែន ហ្អេ?
+  en: Oh really?
+  ctx: 😮 reacting to news
+  dir: LS
+  band: 2
+  note: "{មែន} is 'really', {ហ្អេ?} is 'huh?'. It just keeps a story going; {ពិត មែន?} is real surprise."
+  scene: Your friend tells you his sister is moving to Korea next week.
+  also: [no-idea]
+
+- id: seriously-true
+  km: និយាយ មែនទែន
+  en: I'm serious
+  ctx: 😐 a friend, when you laugh
+  dir: LS
+  band: 2
+  note: "Literally 'talking for real'. Swap in {លេង} (play) and you're kidding: {និយាយ លេង ទេ}."
+  scene: You tell your friends you're going to ride a bicycle all the way to Angkor Wat, and they laugh like it's a joke.
+  find: "not joking, not kidding, honestly"
+
+- id: exactly
+  km: ហ្នឹង ហើយ
+  en: That's it! Exactly!
+  ctx: 💬 a friend finally gets your point
+  dir: LS
+  band: 2
+  note: "Usually said twice, nodding. {ហ្នឹង} is 'that': that's the one! {ចឹង ហើយ} is 'that's why', {ត្រូវ ហើយ} is 'that's right'."
+  gloss: {ហ្នឹង: that, ហើយ: (it is)}
+  scene: Your friend finally gets what you mean, after your fifth try in broken Khmer.
+  same: [thats-right]
+  also: [thats-right]
+
+- id: is-that-so
+  km: អញ្ចឹង ហ៎?
+  en: Oh, is that so?
+  ctx: 😮 reacting to news
+  dir: L
+  band: 3
+  find: "i see, interesting"
+
+- id: up-to-you
+  km: តាម ចិត្ត
+  en: Up to you
+  ctx: 🙂 a friend, choosing dinner
+  dir: LS
+  band: 2
+  gloss: {តាម: as you, ចិត្ត: wish}
+  scene: Your friend asks whether you'd rather eat noodles or rice, and you really don't mind.
+  also: [anything-is-fine]
+  note: "Word for word 'follow your heart': you hand the choice back. {អី ក៏ បាន} says any of them is fine."
+  find: "you choose, your call, you should decide, thats your choice, i dont mind"
+
+- id: so-cute-baby
+  km: គួរឲ្យ ស្រលាញ់ ម្ល៉េះ!
+  en: So cute!
+  ctx: 🙂 a neighbor, holding a baby
+  cue: 👶 a neighbor's baby
+  dir: LS
+  band: 2
+  scene: Your neighbor holds up a chubby baby in a tiny knitted hat.
+  find: "adorable"
+
+- id: so-clever
+  km: ពូកែ ម្ល៉េះ!
+  en: Wow, you're good!
+  ctx: 🙂 a friend, watching you
+  dir: LS
+  band: 2
+  scene: Your friend's eight-year-old fixes the bike chain you've been fighting with for ten minutes.
+  find: "good job, well done, impressive, talented"
+
+- id: oh-my-god
+  km: អូយ ម៉ែ អើយ!
+  en: Oh my god!
+  ctx: 🛵 a friend, a near miss
+  dir: LS
+  band: 2
+  note: Literally "oh, mother!". Grannies and teenagers alike.
+  gloss: {ម៉ែ: mother}
+  scene: A truck misses your moto by a hand's width at the intersection.
+  also: [scary]
+  find: "omg, holy shit, wow"
+
+- id: ouch
+  km: អូយ!
+  en: Ouch!
+  ctx: 😖 anyone
+  dir: LS
+  band: 2
+
+- id: so-lazy
+  km: ខ្ជិល ម្ល៉េះ!
+  en: So lazy!
+  ctx: 😏 teasing
+  dir: LS
+  band: 2
+  scene: It's noon, and your friend is still in his hammock asking you to bring him a coffee.
+
+- id: dont
+  km: កុំ!
+  en: Don't!
+  ctx: ✋ anyone
+  dir: LS
+  band: 2
+
+- id: dont-want-to
+  km: អត់ ចង់ ទេ
+  en: I don't want to
+  ctx: 👥 a friend, when you invite him
+  dir: LS
+  band: 2
+  note: Turning down food? {ឆ្អែត ហើយ} is kinder.
+  gloss: {ទេ: (not)}
+  scene: Your friends want to go to karaoke for the third night in a row, and you're not up for it.
+  also: [cant-be-bothered]
+
+- id: so-so
+  km: ធម្មតា
+  en: So-so
+  ctx: 🤷 anyone
+  dir: LS
+  band: 2
+  note: Also the modest answer to {សុខសប្បាយ ទេ?}.
+  find: "its not bad, average, meh"
+
+- id: cant-be-bothered
+  km: ខ្ជិល ទៅ ណាស់
+  en: I feel too lazy to go
+  ctx: 📱 a friend, skipping plans
+  dir: LS
+  band: 2
+  find: "cant be bothered, cant be arsed"
+
+- id: eww
+  km: គួរឲ្យ ឆ្អើម!
+  en: Eww, gross!
+  ctx: 🍱 a friend, opening an old lunchbox
+  dir: LS
+  band: 2
+  scene: Your friend pulls something green and furry out of the back of the fridge.
+  find: "disgusting, yuck, nasty"
+  note: Save it for things nobody is cooking or selling.
+
+- id: no-way
+  km: មិន មែន ទេ!
+  en: No, that's not it!
+  ctx: 🙂 someone, after your guess
+  dir: LS
+  band: 2
+  note: Try it on kids yelling {បារាំង!} at you. Literally it's "French!", but people say it to any Westerner.
+  gloss: {ទេ: (not)}
+  scene: The kids outside the shop keep shouting that you're French, and you're not.
+
+- id: same-same
+  km: ដូច គ្នា
+  en: Same / you too
+  ctx: 💬 anyone
+  dir: LS
+  band: 2
+  note: Also the reply to good wishes like {សួស្តី ឆ្នាំ ថ្មី!}.
+  scene: A stranger at the market wishes you a happy Khmer New Year.
+
+- id: so-cool
+  km: ឡូយ ណាស់!
+  en: So cool! (awesome)
+  ctx: 🛵 a friend, eyeing your bike
+  dir: LS
+  band: 2
+  note: Older people also use {ឡូយ} for "show-off".
+  scene: Your friend pulls up on a brand-new Honda with chrome wheels.
+
+- id: stop-it
+  km: ឈប់ ទៅ!
+  en: Stop it!
+  ctx: ✋ anyone
+  dir: LS
+  band: 2
+  gloss: {ទៅ: (now!)}
+  scene: Your friend keeps poking you in the ribs while you're trying to eat.
+  also: [dont, dont-bother-me]
+
+- id: so-funny
+  km: កំប្លែង ណាស់
+  en: So funny!
+  ctx: 👥 friends, around the table
+  dir: LS
+  band: 2
+  scene: Your friend does an impression of his drunk uncle, and the whole table is crying with laughter.
+  also: [hilarious]
+  find: "hilarious"
+
+- id: dont-make-fun
+  km: កុំ ចំអក ឲ្យ ខ្ញុំ
+  en: Don't make fun of me
+  ctx: 😤 a friend, red in the face
+  dir: LS
+  band: 2
+  gloss: {ឲ្យ: at}
+  scene: Your friends are copying your Khmer accent again, and you've had enough.
+  find: "dont tease me, stop teasing, dont laugh at me"
+
+- id: what-a-shame
+  km: ស្តាយ ណាស់
+  en: What a shame
+  ctx: 💬 a friend, hearing your story
+  dir: LS
+  band: 2
+  scene: You reach the waterfall just as the guard locks the gate for the day.
+  find: "too bad, unfortunate, bummer, sorry to hear that"
+
+- id: poor-thing
+  km: អាណិត ណាស់
+  en: Aww, poor thing
+  ctx: 👵 an auntie, hearing your story
+  dir: LS
+  band: 2
+  find: "sorry to hear that, thats sad"
+
+- id: lucky
+  km: ហេង ណាស់!
+  en: So lucky!
+  ctx: 🙂 a friend, when you win
+  dir: LS
+  band: 2
+  note: Chinese-Khmer slang, like its opposite {ស៊យ}.
+  scene: Your friend wins fifty dollars on a lottery ticket.
+  find: "lucky you"
+
+- id: bad-luck
+  km: ស៊យ ហើយ!
+  en: What bad luck!
+  ctx: 🛵 a friend, seeing your flat tire
+  dir: LS
+  band: 2
+  note: Slang. Perfect for a flat tire.
+  scene: You get a flat tire in the rain, ten kilometers from town.
+
+- id: stubborn
+  km: រឹងក្បាល!
+  en: Stubborn!
+  ctx: 😤 anyone, kids most of all
+  dir: LS
+  band: 3
+
+- id: so-dumb
+  km: ល្ងង់ ម្ល៉េះ!
+  en: You're so dumb!
+  ctx: 😜 friends only, teasing
+  dir: LS
+  band: 3
+  lv: m
+  find: "silly"
+
+- id: great
+  km: ល្អ ណាស់
+  en: Great!
+  ctx: 👍 anyone
+  dir: LS
+  band: 2
+  find: "amazing, perfect, excellent"
+
+- id: is-it-good
+  km: ល្អ ទេ?
+  en: Is it good? (the quality)
+  ctx: 🙂 a friend, asking your opinion
+  dir: LS
+  band: 2
+  reply: ល្អ ណាស់ | Great!
+  gloss: {ទេ: "?"}
+  scene: You show your friend the secondhand phone you just bought, and want his honest opinion.
+  note: "{ល្អ} for things, {ឆ្ងាញ់} for food, {ស្រួល} for your body, {សប្បាយ} for a good time."
+
+- id: thats-enough
+  km: ល្មម ហើយ!
+  en: That's enough! (the amount)
+  ctx: ✋ anyone
+  dir: LS
+  band: 2
+  answers: false
+  gloss: {ល្មម: enough}
+  scene: Your friend is pouring you more iced tea, and it's about to spill over the glass.
+  cue: 🍚 someone filling your plate
+  find: "no more, stop pouring"
+
+- id: dont-care
+  km: អត់ ខ្វល់ ទេ
+  en: I don't care
+  ctx: 🤷 anyone
+  dir: LS
+  band: 3
+  gloss: {ទេ: (not)}
+  find: "whatever, who cares, not my problem"
+
+- id: dare-q
+  km: ហ៊ាន ទេ?
+  en: Do you dare?
+  ctx: 😈 friends, egging you on
+  dir: LS
+  band: 3
+  lv: m
+  reply: ហ៊ាន! | Yes, I dare!
+  gloss: {ទេ: "?"}
+
+- id: scary
+  km: គួរឲ្យ ខ្លាច!
+  en: Scary!
+  ctx: 😨 anyone
+  dir: LS
+  band: 3
+  find: "so creepy, terrifying, frightening"
+
+- id: so-stinky
+  km: ស្អុយ ណាស់!
+  en: So smelly!
+  ctx: 🤢 anyone
+  dir: LS
+  band: 3
+  scene: Your friend pulls off his boots after a long day in the rain.
+  also: [eww]
+  find: "smells bad"
+
+- id: so-noisy
+  km: ឡូឡា ណាស់!
+  en: So noisy!
+  ctx: 🏘️ a neighbor, karaoke next door
+  dir: LS
+  band: 3
+  scene: The wedding next door has had the speakers on full blast since five in the morning.
+  find: "loud, too loud, noise"
+
+- id: of-course
+  km: ច្បាស់ ហើយ!
+  en: Of course!
+  ctx: 👍 anyone
+  dir: LS
+  band: 2
+  find: "definitely, absolutely, obviously, yes for sure"
+
+- id: sure-q
+  km: ច្បាស់ អត់?
+  en: Are you sure?
+  ctx: 🤨 the driver swears it's close
+  dir: LS
+  band: 2
+  gloss: {អត់: "or not?"}
+  scene: The tuk-tuk driver swears the beach is five minutes away. He said that twenty minutes ago.
+  note: "{អត់} at the end is 'or not?'. Move it to the front and it's a no: {អត់ ច្បាស់ ទេ}."
+
+- id: done-finished
+  km: រួច ហើយ
+  en: Done, finished
+  ctx: 🔧 the mechanic, fixing your moto
+  dir: LS
+  band: 2
+
+- id: quiet-down
+  km: ស្ងៀម បន្តិច មើល!
+  en: Quiet down a bit!
+  ctx: 🤫 anyone
+  dir: LS
+  band: 2
+  gloss: {មើល: (come on)}
+  find: "can you keep it down, shh, silence"
+
+- id: in-trouble-now
+  km: យ៉ាប់ ហើយ!
+  en: Uh-oh, this is bad!
+  ctx: 😬 when it goes wrong
+  dir: LS
+  band: 2
+  note: "For trouble that's already here: a missed bus, a lost passport, the wrong airport."
+  scene: Your phone slides out of your back pocket and straight into the toilet.
+  also: [oh-no-dead]
+  find: "oops, yikes, oh shit, screwed"
+
+- id: oh-no-dead
+  km: ស្លាប់ ហើយ!
+  en: Oh no, I'm dead!
+  ctx: 😱 forgot something big
+  dir: LS
+  band: 3
+  gloss: {ស្លាប់: dead}
+
+- id: let-me-see
+  km: ឲ្យ មើល ផង
+  en: Let me see!
+  ctx: 📱 a friend, as you scroll photos
+  dir: LS
+  band: 2
+  answers: false
+  gloss: {ឲ្យ: let (me), ផង: please}
+  scene: Your friend is laughing at something on her phone and won't tell you what.
+  find: "show me"
+  woman: same
+
+- id: look-at-that
+  km: មើល ណុះ!
+  en: Look at that!
+  ctx: 🙂 a friend, beside you
+  dir: LS
+  note: "{មើល ហ្នឹង!} is for something right here."
+  band: 2
+  gloss: {ណុះ: (over) there}
+  scene: A monkey has just grabbed a tourist's sunglasses, and your friend is looking the other way.
+
+- id: let-me-try
+  km: ឲ្យ ខ្ញុំ សាក មើល
+  en: Let me try
+  ctx: 🙂 a kid, eyeing your kite
+  dir: LS
+  band: 2
+  gloss: {ឲ្យ: let, មើល: (and see), សាក: try}
+  scene: Your neighbor's kite is dancing high over the rice fields, and your hands are itching to hold the string.
+  note: "{មើល} after a verb means 'and see': {សាក មើល} try and see, {ភ្លក់ មើល} taste and see, {ទាយ មើល} guess and see."
+  find: "can i try, my turn"
+
+- id: found-it
+  km: រក ឃើញ ហើយ!
+  en: Found it!
+  ctx: 🔑 keys, phone, the right turn
+  dir: LS
+  band: 2
+  gloss: {ឃើញ: found}
+  scene: After ten minutes digging through your bag, your fingers finally close on the moto key.
+
+- id: dont-bother-me
+  km: កុំ រំខាន!
+  en: Don't bother me!
+  ctx: 😤 a friend, busy working
+  dir: LS
+  band: 4
+  gloss: {រំខាន: bother}
+  note: "Sharp: only for a friend who's teasing you, or someone who won't stop. To an older neighbor, say {សុំ ទោស, ខ្ញុំ រវល់ បន្តិច}, sorry, I'm a little busy."
+  find: "just leave me alone, dont disturb"
+
+- id: stop-showing-off
+  km: កុំ អួត!
+  en: Stop bragging!
+  ctx: 😏 teasing
+  dir: LS
+  band: 4
+  find: "boasting"
+
+- id: scared-q
+  km: ខ្លាច ទេ?
+  en: Are you scared?
+  ctx: 😈 teasing
+  dir: LS
+  band: 4
+  gloss: {ទេ: "?"}
+  find: "afraid, frightened"
+
+- id: im-scared
+  km: ខ្ញុំ ខ្លាច
+  en: I'm scared
+  ctx: 😶 you, on a friend's moto
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: កុំ ខ្លាច ណា | Don't be scared, OK?
+  reply_by: them
+  scene: Your friends put on a ghost movie, and you're watching it through your fingers. One of them asks what's wrong.
+  also: [scary]
+  find: "afraid, frightened, terrified"
+
+- id: damn
+  km: ចង្រៃ!
+  en: Damn!
+  ctx: 😠 mild curse, recognize it
+  dir: L
+  band: 4
+  spk: m
+  note: Literally "accursed". Never around elders.
+  find: "shit, dammit"
+
+- id: shut-up
+  km: បិទ មាត់!
+  en: Shut up!
+  ctx: 😠 rude, recognize it
+  dir: L
+  band: 4
+  spk: m
+  gloss: {បិទ: shut}
+
+- id: go-away
+  km: ទៅ ឲ្យ ឆ្ងាយ!
+  en: Go away!
+  ctx: 😠 someone who has had enough
+  note: "Rude, and it can start a fight. {កុំ តាម ខ្ញុំ} is the calmer one."
+  scene: A drunk stranger has grabbed at your bag twice, and being calm hasn't helped.
+  also: [dont-follow-me]
+  dir: LS
+  band: 4
+  gloss: {ឲ្យ: (make it)}
+  find: "just get out, fuck off, piss off"
+
+- id: no-gossip
+  km: កុំ និយាយ ដើម គេ
+  en: Don't gossip about people
+  ctx: 🤨 an auntie, frowning
+  dir: LS
+  band: 4
+  gloss: {ដើម: behind (back)}
+  find: "rumors, rumours"
+
+- id: husband-has-mistress
+  km: ប្តី គាត់ មាន ប្រពន្ធចុង
+  en: Her husband has a mistress
+  ctx: 🗣️ aunties, at the market
+  dir: L
+  band: 4
+  spk: f
+  note: Literally a "junior wife". You'll hear it when voices drop.
+  gloss: {គាត់: her}
+  find: "affair"
+  woman: same
+
+- id: dont-tell-anyone
+  km: កុំ ប្រាប់ គេ ណា
+  en: Don't tell anyone, OK?
+  ctx: 🙂 a friend, voice down
+  dir: LS
+  band: 3
+  note: Said right before telling everyone.
+  gloss: {គេ: anyone, ណា: "ok?"}
+  reply: ខ្ញុំ អត់ ប្រាប់ អ្នក ណា ទេ | I won't tell anyone
+  scene: Your brother is going to propose at dinner tomorrow, and you've just let it slip to a friend.
+
+- id: they-say-pregnant
+  km: គេ ថា គាត់ ពពោះ ហើយ
+  en: They say she's pregnant
+  ctx: 🗣️ aunties, gossiping
+  dir: L
+  band: 3
+  note: "{គេ ថា} ('people say') opens every bit of gossip."
+  gloss: {គេ: people, គាត់: she}
+  woman: same
+
+- id: they-broke-up
+  km: គេ បែក គ្នា ហើយ
+  en: They broke up
+  ctx: 🗣️ a friend, with the latest
+  dir: LS
+  band: 3
+  gloss: {គេ: they}
+  reply: ម៉េច ក៏ បែក គ្នា? | How come they broke up?
+  note: "{បែក} = come apart: couples, tires, glasses. The baek for doors, fans and driving is another word, {បើក}."
+
+- id: who-told-you-q
+  km: អ្នក ណា ប្រាប់?
+  en: Who told you?
+  ctx: 🤨 someone knows your secret
+  dir: LS
+  band: 3
+  gloss: {អ្នក: who, ណា: (which)}
+  find: "how do you know, how did you find out"
+
+- id: heard-about-it-q
+  km: ឮ រឿង ហ្នឹង ទេ?
+  en: Did you hear about that?
+  ctx: 🗣️ a friend, leaning in close
+  dir: LS
+  band: 3
+  gloss: {រឿង: story, ហ្នឹង: that, ទេ: "?"}
+  find: "have you heard, heard the news"
+
+- id: since-when-q
+  km: តាំងពី ពេល ណា?
+  en: Since when?
+  ctx: 😮 hearing juicy news
+  dir: LS
+  band: 3
+  gloss: {ពេល: time, ណា: which}
+
+- id: why-broke-up-q
+  km: ម៉េច ក៏ បែក គ្នា?
+  en: How come they broke up?
+  ctx: 🗣️ friends, catching up on news
+  dir: LS
+  band: 3
+  after: they-broke-up
+  gloss: {ម៉េច: how come, ក៏: (so)}
+
+- id: guy-had-another-girl
+  km: ព្រោះ ខាង ប្រុស មាន ស្រី ផ្សេង
+  en: Because the guy had another girl
+  ctx: 🗣️ a friend, lowering her voice
+  dir: L
+  band: 3
+  spk: f
+  after: why-broke-up-q
+  note: "{ខាង ប្រុស}, {ខាង ស្រី}: the guy's side, the girl's side. Every story has both."
+  gloss: {ខាង: (his) side, ប្រុស: the guy}
+  find: "he cheated on her"
+  woman: same
+
+- id: wont-tell-anyone
+  km: ខ្ញុំ អត់ ប្រាប់ អ្នក ណា ទេ
+  en: I won't tell anyone
+  ctx: 🙂 a friend, after your secret
+  dir: LS
+  band: 3
+  after: dont-tell-anyone
+  gloss: {អ្នក: person, ណា: any, ទេ: (not)}
+  chunks: "ខ្ញុំ អត់ ប្រាប់ | អ្នក ណា ទេ"
+
+- id: just-found-out
+  km: ទើបតែ ដឹង
+  en: I only just found out
+  ctx: 😮 catching up on news
+  dir: LS
+  band: 3
+  gloss: {ដឹង: found out}
+
+- id: knew-it
+  km: ដឹង ហើយ!
+  en: I already know!
+  ctx: 😒 a friend, cutting you off
+  dir: LS
+  band: 4
+  note: "{ដឹង} = know. {ចឹង ហើយ} is 'that's why', {ហ្នឹង ហើយ} is 'exactly'."
+
+- id: no-idea
+  km: អត់ ដឹង សោះ
+  en: I had no idea!
+  ctx: 😮 hearing big news
+  dir: LS
+  band: 2
+  find: "i didnt know that, didnt know"
+
+- id: hilarious
+  km: អស់ សំណើច
+  en: That's hilarious!
+  ctx: 🙂 a friend, after your joke
+  dir: LS
+  band: 4
+  gloss: {អស់: out of}
+
+- id: lost-it
+  km: ឡប់ ហើយ!
+  en: You've gone crazy!
+  ctx: 😜 friends only
+  dir: LS
+  band: 4
+  lv: m
+
+- id: so-what
+  km: ហើយ ម៉េច?
+  en: So what?
+  ctx: 🤷 anyone
+  dir: LS
+  band: 5
+  note: "Sounds rude to elders. Keep it for friends."
+  gloss: {ហើយ: and}
+
+- id: rich-guy
+  km: សេដ្ឋី!
+  en: Millionaire!
+  ctx: 🤑 teasing the foreigner
+  dir: L
+  band: 3
+  note: Say {អត់ មាន លុយ ទេ} with a sad face.
+  reply: អត់ មាន លុយ ទេ | I have no money
+  gloss: {សេដ្ឋី: millionaire}
+  find: "rich guy, rich man, rich, tycoon"
+
+- id: you-dog
+  km: អា ឆ្កែ!
+  en: You dog! (bastard)
+  ctx: 🤬 fights, recognize only
+  dir: L
+  band: 5
+  spk: m
+  note: A real insult. Never say it, even joking.
+  adult: true
+
+- id: no-breeding
+  km: អត់ ពូជ!
+  en: Bastard!
+  ctx: 🤬 fights, recognize only
+  dir: L
+  band: 5
+  spk: m
+  note: Literally "no breeding". Never say it.
+  gloss: {ពូជ: breeding}
+  adult: true
+
+- id: motherf-word
+  km: ចុយ ម្រាយ!
+  en: Motherfucker!
+  ctx: 🤬 swearing, recognize only
+  dir: L
+  band: 5
+  spk: m
+  note: The classic Khmer curse, far stronger than it sounds. Never say it.
+  adult: true
+
+- id: anywhere-fine
+  km: ណា ក៏ បាន
+  en: Anywhere is fine
+  ctx: 🙂 a friend, making plans
+  dir: LS
+  band: 2
+  note: For "whenever's fine", start with {ពេល ណា}.
+  gloss: {ណា: anywhere, ក៏: (still), បាន: OK}
+
+- id: me-too-count-me-in
+  km: ខ្ញុំ ផង!
+  en: One for me too!
+  ctx: 🙂 a friend, as you hand out drinks
+  dir: LS
+  band: 2
+  gloss: {ផង: too}
+  scene: Your friend is handing out cold cans from the cooler and skips you.
+  find: "count me in"
+
+- id: go-on-then
+  km: ទៅ ចុះ
+  en: Go on, then (you can go)
+  ctx: 🙂 someone, when you ask
+  dir: LS
+  band: 3
+  gloss: {ចុះ: (go ahead)}
+
+- id: its-a-secret
+  km: សម្ងាត់!
+  en: It's a secret!
+  ctx: 😏 a friend, dodging your question
+  dir: LS
+  band: 3
+  find: "thats private"
+
+- id: take-it-easy
+  km: មួយៗ
+  en: Slow down, one thing at a time
+  ctx: 🙂 a friend, when you're rushing
+  dir: LS
+  band: 3
+  find: "take it easy, be patient"
+
+# ---- looks: comments about you (and compliments you give)
+
+- id: eat-too-much
+  km: ញ៉ាំ ច្រើន ពេក
+  en: I eat too much
+  ctx: 😅 you, patting your belly
+  dir: LS
+  band: 2
+  after: you-got-fat
+
+- id: got-dark
+  km: ខ្មៅ ហើយ!
+  en: You've gotten darker!
+  ctx: ☀️ anyone, after a beach trip
+  dir: L
+  band: 2
+  spk: f
+  note: Means you got a tan. It's no compliment here, so don't say it back.
+  gloss: {ខ្មៅ: dark}
+  find: "tan, tanned, suntan"
+
+- id: lost-weight
+  km: ស្គម ហើយ
+  en: You've lost weight
+  ctx: 🙂 anyone who hasn't seen you
+  dir: LS
+  band: 2
+  spk: f
+  note: Can also mean "you look unwell".
+  find: "slimmer, got skinny"
+
+- id: so-fair
+  km: ស ណាស់!
+  en: You're so fair!
+  ctx: 🙂 vendors, neighbors, kids
+  dir: L
+  band: 2
+  spk: f
+  note: A compliment; pale skin is prized here.
+  find: such light skin, white skin
+
+- id: so-tall
+  km: ខ្ពស់ ណាស់!
+  en: You're so tall!
+  ctx: 🙂 anyone, looking up
+  dir: L
+  band: 2
+  spk: f
+
+- id: high-nose
+  km: ច្រមុះ ស្រួច ណាស់!
+  en: Your nose is so pointed!
+  ctx: 🙂 aunties, hairdressers
+  dir: L
+  band: 2
+  spk: f
+  note: The classic compliment to foreigners.
+
+- id: look-young
+  km: ក្មេង ជាង អាយុ
+  en: You look younger than you are
+  ctx: 🙂 anyone, after "how old?"
+  dir: LS
+  band: 3
+  after: how-old
+  note: Flattery that always works. Give it back.
+
+- id: movie-star
+  km: ដូច តារា កុន
+  en: You look like a movie star
+  ctx: 😏 flattery
+  dir: LS
+  band: 3
+
+- id: old-now
+  km: ចាស់ ហើយ!
+  en: You're getting old!
+  ctx: 😜 friends, teasing
+  dir: LS
+  band: 2
+
+- id: big-belly
+  km: ពោះ ធំ ហើយ!
+  en: Your belly's getting big!
+  ctx: 😜 friends, teasing
+  dir: LS
+  band: 2
+  lv: m
+  note: "[About a woman, it means she's pregnant.|About a woman, it usually means she's pregnant, so they may really be asking.]"
+  reply: ញ៉ាំ ច្រើន ពេក | I eat too much
+  scene: Your friend's shirt buttons won't close anymore, and he blames the washing machine.
+  find: "a beer belly"
+  woman: same
+
+- id: look-tired
+  km: មើល ទៅ ហត់ ណាស់
+  en: You look really tired
+  ctx: 🙂 anyone
+  dir: LS
+  band: 3
+  reply: ព្រោះ ដេក យប់ ជ្រៅ | Because I went to bed late
+  gloss: {ទៅ: (seems)}
+
+- id: hairy-arms
+  km: រោម ដៃ ច្រើន ណាស់!
+  en: Your arms are so hairy!
+  ctx: 🙂 kids, curious
+  dir: L
+  band: 4
+  spk: f
+  note: "No insult meant: kids just say what they see."
+  gloss: {ដៃ: arm}
+
+- id: nice-shirt
+  km: អាវ ស្អាត ម្ល៉េះ!
+  en: What a nice shirt!
+  ctx: 🙂 anyone
+  dir: LS
+  band: 4
+  gloss: {ស្អាត: nice}
+
+- id: should-shave
+  km: កោរ ពុកមាត់ ទៅ
+  en: Go and shave
+  ctx: 🙂 an auntie, before a wedding
+  dir: L
+  band: 4
+  spk: f
+  gloss: {ទៅ: go on}
+  woman: skip
+
+- id: bald
+  km: ទំពែក!
+  en: Baldy!
+  ctx: 😜 friends, teasing
+  dir: L
+  band: 5
+  spk: m
+  woman: skip
+
+- id: look-khmer-now
+  km: មើល ទៅ ដូច ខ្មែរ ហើយ!
+  en: You look Khmer now!
+  ctx: 😄 when you wear a krama
+  dir: L
+  band: 5
+  spk: f
+  gloss: {ទៅ: (seems)}
+
+- id: got-haircut-q
+  km: កាត់ សក់ ហ្អេ?
+  en: Did you get a haircut?
+  ctx: 🙂 anyone who notices
+  dir: LS
+  band: 4
+
+# ---- feelings & states
+
+- id: thirsty
+  km: ស្រេក ទឹក ហើយ
+  en: I'm thirsty
+  ctx: 🥤 you
+  dir: LS
+  band: 2
+  scene: Your throat is dry after an hour in the midday sun, and your friend asks if you're all right.
+  find: "need a drink, dehydrated"
+
+- id: having-fun-q
+  km: សប្បាយ ទេ?
+  en: Are you having fun?
+  ctx: 🎉 at a party, a trip
+  dir: LS
+  band: 2
+  reply: សប្បាយ ណាស់! | So much fun!
+  gloss: {ទេ: "?"}
+  note: "{សុខសប្បាយ ទេ?} asks how you are; cut the first beat and you're asking about fun."
+
+- id: whats-wrong-q
+  km: ពិបាក ចិត្ត រឿង អី?
+  en: What are you upset about?
+  ctx: 🥺 anyone looking sad
+  dir: LS
+  band: 2
+  gloss: {ពិបាក: troubled}
+  scene: Your friend has been staring into his coffee for half an hour without saying a word.
+  also: [what-happened]
+  chunks: "ពិបាក ចិត្ត | រឿង អី?"
+  find: "why are you sad"
+
+- id: whats-going-on-q
+  km: កើត អី ហ្នឹង?
+  en: What's wrong? / What happened?
+  ctx: 😟 a friend, seeing your face
+  dir: L
+  band: 2
+  gloss: {កើត: happen, ហ្នឹង: right now}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "whats going on"
+
+- id: feeling-down
+  km: ពិបាក ចិត្ត ណាស់
+  en: I'm really upset (sad)
+  ctx: 😞 you
+  dir: LS
+  band: 2
+  gloss: {ពិបាក: troubled}
+  find: "depressed, unhappy"
+
+- id: dont-worry
+  km: កុំ បារម្ភ
+  en: Don't worry
+  ctx: 🙂 anyone
+  dir: LS
+  band: 2
+  find: "relax, it will be ok, it will be fine"
+
+- id: so-lonely
+  km: ឯកា ណាស់
+  en: I'm so lonely
+  ctx: 😔 a friend, far from home
+  dir: LS
+  band: 2
+
+- id: better-yet-q
+  km: ធូរ ហើយ នៅ?
+  en: Are you feeling better yet?
+  ctx: 🤒 a friend, after you were sick
+  dir: LS
+  band: 3
+  reply: ធូរ ហើយ | I'm better now
+  gloss: {នៅ: "yet?"}
+  scene: Your friend is back at the café today, a little pale. She was in bed with a fever yesterday.
+  woman: same
+
+- id: exhausted
+  km: អស់ កម្លាំង ហើយ
+  en: I'm exhausted
+  ctx: 😩 after work, a long ride
+  dir: LS
+  band: 3
+  gloss: {អស់: out of}
+  find: "worn out, no energy, knackered, drained"
+
+- id: so-stressed
+  km: ស្ត្រេស ណាស់
+  en: I'm so stressed
+  ctx: 😫 anyone
+  dir: LS
+  band: 3
+  find: "overwhelmed"
+
+- id: so-disappointed
+  km: ខកចិត្ត ណាស់
+  en: I'm so disappointed
+  ctx: 😞 plans fell through
+  dir: LS
+  band: 4
+  find: "disappointing, gutted"
+
+- id: so-envious
+  km: ច្រណែន ណាស់!
+  en: I'm so jealous! (envious)
+  ctx: 😒 your friend's new phone
+  dir: LS
+  band: 4
+  note: Envy over things; romantic jealousy is {ប្រច័ណ្ឌ}.
+
+- id: hot-tempered
+  km: គាត់ ចិត្ត ក្តៅ
+  en: He's hot-tempered
+  ctx: 🤨 a friend, about his boss
+  dir: LS
+  band: 4
+  gloss: {គាត់: he}
+  find: "he has a short temper, a bad temper"
+
+- id: offended-q
+  km: អន់ចិត្ត ហ្អេ?
+  en: Are you offended?
+  ctx: 😬 after a joke falls flat
+  dir: LS
+  band: 5
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "did i upset you, hurt your feelings"
+
+- id: dont-be-offended
+  km: កុំ អន់ចិត្ត ណា
+  en: Don't be offended, OK?
+  ctx: 🙏 you, turning down an invite
+  dir: LS
+  band: 2
+  note: Add it to any no, and nobody loses face.
+  gloss: {ណា: "ok?"}
+  scene: Your friend invites you to her village for the weekend, but you already have plans.
+  also: [im-busy, later-another-time]
+  find: "no offense, dont take it personally, dont get me wrong, no hard feelings"
+  woman: same
+
+- id: so-nervous
+  km: ភ័យ ណាស់
+  en: I'm so nervous
+  ctx: 🙂 a friend, before a big day
+  dir: LS
+  band: 5
+  find: "anxious, anxiety"
+
+- id: heartbroken
+  km: ខូច ចិត្ត ណាស់
+  en: I'm heartbroken
+  ctx: 💔 anyone
+  dir: LS
+  band: 5
+  gloss: {ខូច: broken}
+
+- id: mixed-up
+  km: ច្រឡំ ហើយ
+  en: I got it mixed up
+  ctx: 😅 you, wrong word or place
+  dir: LS
+  band: 5
+  find: "my mistake, got it wrong"
+
+- id: happy-with-it-q
+  km: ពេញ ចិត្ត ទេ?
+  en: Are you happy with it?
+  ctx: 🙂 after a haircut, a deal
+  dir: LS
+  band: 5
+  gloss: {ទេ: "?"}
+
+# ---- more
+
+- id: again-already
+  km: ទៀត ហើយ?!
+  en: Again?!
+  ctx: 🙄 anyone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទៀត: again}
+  scene: The power has just gone out for the third time today.
+  also: [power-cut]
+
+- id: cant-take-it-anymore
+  km: ទ្រាំ លែង បាន ហើយ
+  en: I can't take it anymore
+  ctx: 😫 anyone
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: Good for heat, a toothache or the karaoke next door.
+  gloss: {បាន: can}
+  scene: The wedding speakers next door have been going since five in the morning, and it's day three.
+  also: [wedding-next-door]
+  find: "had enough, cant stand it"
+
+- id: im-just-asking
+  km: គ្រាន់តែ សួរ ទេ
+  en: I'm just asking
+  ctx: 😅 anyone
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គ្រាន់តែ: just, ទេ: (only)}
+  scene: Your friend puts down his spoon and wants to know who told you about his debts. You were only curious.
+  find: "just curious, just wondering, no reason"
+
+- id: so-incredibly-cool
+  km: ឡូយ កប់!
+  en: So incredibly cool!
+  ctx: 🛵 a young friend, eyeing your bike
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: so-cool
+  lv: m
+  note: "{កប់} is young people's \"to the max\". For friends, not for grandma."
+  scene: "Your friend rolls up on his old moto, now painted matte black with gold wheels."
+  also: [so-cool]
+
+- id: dont-overthink-it
+  km: កុំ គិត ច្រើន
+  en: Don't overthink it
+  ctx: 🙂 a friend, when you look worried
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គិត: think}
+  note: "Word for word \"don't think a lot\". Comes with every kind of trouble, free of charge."
+  scene: "Your friend's boss answered her long message with just \"OK\", and she's been reading it over and over all afternoon."
+  also: [dont-worry]
+  find: "youre thinking too much"
+  woman: same
+
+- id: dont-follow-me
+  km: កុំ តាម ខ្ញុំ
+  en: Don't follow me
+  ctx: ✋ a woman, to a pushy tout
+  lv: f
+  cue: ✋ to a tout who keeps coming
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Firm. Say it calmly and keep walking. If he still follows, go into a shop. {ទៅ ឲ្យ ឆ្ងាយ!} is rude and can start a fight.
+  scene: The tout you've already turned down three times is still right behind you.
+  also: [dont-bother-me]
+  find: "just leave me alone, back off, stop following me"
+
+- id: dont-flatter-me
+  km: កុំ បញ្ជោរ ខ្ញុំ!
+  en: Don't flatter me!
+  ctx: 😄 a friend, after your compliment
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Say it smiling. It's the modest answer to praise you were hoping for."
+  scene: "You manage two words of Khmer, and the vendor announces that you speak it perfectly."
+  also: [not-really-little, tiny-bit]
+
+- id: dont-touch
+  km: កុំ ប៉ះ!
+  en: Don't touch!
+  ctx: 🏠 a parent, to a kid
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Add {ខ្ញុំ} at the end for \"don't touch me\"."
+  scene: "Your neighbor's little boy is reaching for the grill, and the coals are still red."
+  also: [dont]
+
+- id: dont-say-a-word
+  km: កុំ មាត់!
+  en: Don't say a word!
+  ctx: 👥 a friend, hiding beside you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាត់: mouth (talk)}
+  note: "Fine with friends and kids, and softer than {បិទ មាត់}. To anyone older, it's rude."
+  scene: "You're all hiding in the dark for a surprise party. The door opens, and your friend starts to whisper something."
+  also: [quiet-down]
+  find: "shh, hush"
+
+- id: thats-true-too
+  km: ក៏ ត្រូវ ដែរ
+  en: That's true too
+  ctx: 💬 a friend, after your argument
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ក៏: also, ត្រូវ: right, ដែរ: too}
+  note: "For giving in halfway: they have a point, and so do you."
+  find: "good point, fair enough, youre right"
+
+- id: thats-fine-too
+  km: ចឹង ក៏ បាន
+  en: That's fine too
+  ctx: 📅 a friend, when plans change
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ចឹង: like that, ក៏: also, បាន: is fine}
+  scene: Your friend asks if you could make it eight instead of seven. You have nothing else on tonight.
+  also: [anything-is-fine, ok-can-do]
+  find: "sounds good, that works for me"
+
+- id: so-hot-i-could-die
+  km: ក្តៅ ចង់ ងាប់!
+  en: It's so hot I could die!
+  ctx: 🏠 a friend, on your porch
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចង់: about to}
+  note: "{ងាប់} is the rough word for \"die\", so keep it for friends. With elders, {ក្តៅ ណាស់} does the job."
+  scene: "The power is out at noon in April, and you and your friend are melting on the porch."
+  also: [so-hot]
+  find: "its boiling"
+
+- id: i-knew-it-all-along
+  km: ខ្ញុំ ថា ហើយ!
+  en: I knew it!
+  ctx: 😏 a friend, hearing your news
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ថា: said}
+  note: "Word for word \"I said so already\", even if you never said a thing. {ដឹង ហើយ!} is \"I already know!\""
+  scene: "Your two friends who are \"just friends\" walk in holding hands."
+  cue: 😏 your guess was right
+
+- id: i-changed-my-mind
+  km: ខ្ញុំ ប្តូរ ចិត្ត ហើយ
+  en: I changed my mind
+  ctx: 👥 a friend, just before ordering
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចិត្ត: mind, ហើយ: (now)}
+  note: "Fine for noodles and plans. Between a couple, {ប្តូរ ចិត្ត} means your heart has moved on."
+  scene: Your friends are surprised to see you at the barbecue. You'd told them you were staying home.
+
+- id: something-to-tell-you
+  km: ខ្ញុំ មាន រឿង ចង់ ប្រាប់
+  en: There's something I want to tell you
+  ctx: 🪑 a friend, pulling up a chair
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មាន: have, រឿង: something}
+  note: "With friends, it opens the gossip. Between a couple, it sounds like bad news, just as in English."
+  reply: ប្រាប់ មក មើល | Go on, tell me
+  chunks: "ខ្ញុំ មាន រឿង | ចង់ ប្រាប់"
+  find: "need to talk, can we talk, guess what"
+
+- id: dont-like-that-behavior
+  km: ខ្ញុំ អត់ ចូលចិត្ត ចឹង ទេ
+  en: I don't like that
+  ctx: 😠 a friend, not laughing anymore
+  dir: LS
+  band: 3
+  since: 2026-12
+  cue: 😠 a joke goes too far
+  gloss: {ទេ: (not)}
+  note: "About what someone is doing, not about food: {ចឹង} is \"like that\"."
+  scene: "Someone at your table keeps flicking your ear, and it stopped being funny a while ago."
+  also: [stop-it, dont-bother-me]
+  chunks: "ខ្ញុំ អត់ ចូលចិត្ត | ចឹង ទេ"
+  find: "not ok"
+
+- id: didnt-mean-to
+  km: ខ្ញុំ អត់ មាន ចេតនា ទេ
+  en: I didn't mean to
+  ctx: 🥤 a stranger, at the next table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: have, ទេ: (not)}
+  note: "Put {សុំ ទោស} in front, especially if it's his shirt and your drink."
+  scene: "Your elbow sends a stranger's drink flying across the table, and he's staring at you."
+  also: [sorry]
+  chunks: "ខ្ញុំ អត់ មាន | ចេតនា ទេ"
+  find: "by accident, not on purpose"
+
+- id: see-i-told-you
+  km: ឃើញ ទេ? ខ្ញុំ ប្រាប់ ហើយ!
+  en: See? I told you!
+  ctx: 🌧️ a friend, as you drip
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  note: "Being right is no reason to say it often."
+  scene: Your friends are dripping in your doorway. You said it would rain, and they left without raincoats.
+  also: [i-knew-it-all-along]
+  chunks: "ឃើញ ទេ? | ខ្ញុំ ប្រាប់ ហើយ!"
+  find: "i warned you, i was right"
+
+- id: old-but-still-strong
+  km: ចាស់ មែន តែ នៅ ខ្លាំង!
+  en: I may be old, but I'm still strong!
+  ctx: 😄 to friends teasing you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មែន: "true", តែ: but, នៅ: still}
+  note: "The comeback to every joke about your age. Some will hear a second meaning in it, so keep it for friends."
+  scene: Your younger friends call you [grandpa|grandma], just because you want a chair with a back.
+  chunks: "ចាស់ មែន | តែ នៅ ខ្លាំង!"
+
+- id: im-so-excited
+  km: ខ្ញុំ រំភើប ណាស់!
+  en: I'm so excited!
+  ctx: ✈️ a friend, before a trip
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ណាស់: "so"}
+  scene: "Tomorrow your best friend lands in Phnom Penh. You haven't seen each other in three years."
+  find: "can't wait, looking forward, thrilled, exciting"
+
+- id: so-annoying
+  km: រំខាន ណាស់!
+  en: So annoying!
+  ctx: 🎤 a friend, hearing the neighbors
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រំខាន: annoying}
+  note: "The same {រំខាន} as in {សុំ ទោស រំខាន}, \"sorry to bother you\". Grumble it to a friend: said to someone's face, it hurts."
+  scene: "It's eleven at night, and the karaoke next door starts the same song for the fourth time."
+  also: [so-noisy]
+  find: "annoyed, irritating"
+
+- id: suspicious-teasing
+  km: គួរឲ្យ សង្ស័យ!
+  en: Suspicious!
+  ctx: 🤨 a friend, looking you over
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សង្ស័យ: suspect}
+  note: "Say it with a grin. With a straight face, it's an accusation."
+  scene: "Your friend, who lives in the same old soccer shirt, walks in ironed, combed and in a cloud of cologne."
+
+- id: they-made-up
+  km: គេ ត្រូវ គ្នា វិញ ហើយ
+  en: They've made up
+  ctx: 👥 a friend, gossiping
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: they-broke-up
+  gloss: {ត្រូវ: get along, វិញ: again, ហើយ: (now)}
+  scene: "The couple who screamed at each other all of yesterday are sharing one coconut with two straws."
+  chunks: "គេ ត្រូវ គ្នា | វិញ ហើយ"
+  find: "back together"
+
+- id: oh-no-dead-rough
+  km: ងាប់ ហើយ!
+  en: Oh no, I'm dead! (rough)
+  ctx: 📱 a friend, checking his phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  after: oh-no-dead
+  note: "The rough twin of {ស្លាប់ ហើយ!}. Normal among young men, awful near anyone who is sick or grieving."
+
+- id: laughing-belly-hurts
+  km: សើច ចុក ពោះ!
+  en: I'm laughing so hard my belly hurts!
+  ctx: 📱 a friend, watching your video
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ចុក} is a cramp. Here it's the good kind."
+  scene: "Your friend is replaying the video of you singing last night, and you can hardly breathe."
+  also: [so-funny, hilarious]
+
+- id: thats-amazing
+  km: អស្ចារ្យ ណាស់!
+  en: That's amazing!
+  ctx: 🤩 a friend, hearing your news
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណាស់: "so"}
+  scene: "A kid at the night market solves a Rubik's Cube in nine seconds, with his eyes closed."
+  also: [so-cool, great]
+  find: "wonderful, incredible, fantastic, awesome"
+
+- id: its-not-like-that
+  km: មិន មែន ចឹង ទេ!
+  en: It's not like that!
+  ctx: 😳 a friend, when you tease him
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {មែន: "true", ទេ: (not)}
+  note: "For when they've got the wrong idea. {មិន មែន ទេ!} only says the guess is wrong."
+  scene: Your neighbor finds you on the road with her missing dog under your arm, and she looks furious.
+  also: [no-way, youve-misunderstood]
+  find: "not what it looks like, not what you think, i can explain"
+  woman: same
+
+- id: youve-misunderstood
+  km: យល់ ច្រឡំ ហើយ
+  en: You've misunderstood
+  ctx: 😟 a neighbor, at your gate
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: (now)}
+  note: "With a neighbor, you can start with {បង}. Start with {ខ្ញុំ} and the mistake is yours, which calms things down faster."
+  scene: "Your neighbor is furious about something you never said. You said a different word, badly."
+  also: [its-not-like-that]
+  find: "misunderstanding, not what i meant, wrong idea"
+
+- id: so-smart-praise
+  km: ឆ្លាត ណាស់!
+  en: You're so smart!
+  ctx: 👵 an auntie, watching you
+  dir: LS
+  band: 2
+  since: 2026-12
+  cue: 👦 to a kid
+  note: "Great for kids. To someone older, it sounds like a pat on the head, so say {ពូកែ ម្ល៉េះ!} instead."
+  scene: "Your landlady's little grandson just got your frozen phone working again in ten seconds."
+  also: [so-clever]
+  find: "clever, intelligent, genius"
+
+- id: that-could-be
+  km: អាច ដែរ
+  en: That could be
+  ctx: 🤔 a friend, hearing your guess
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាច: might, ដែរ: (too)}
+  note: "For a guess you half believe. It's not a promise."
+  scene: "The noodle shop is closed. Your friend guesses there's a wedding, and it makes some sense."
+  also: [maybe]
+
+- id: who-says-so
+  km: អ្នក ណា ថា?
+  en: Who says so?
+  ctx: 😏 a friend, when you tease him
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {អ្នក: who, ណា: (which), ថា: says}
+  scene: "A friend informs you that you were dancing on a table at the wedding last night."
+  also: [who-told-you-q]
+
+- id: who-farted
+  km: អ្នក ណា ផោម?
+  en: Who farted?
+  ctx: 🚗 a friend, in the car
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  note: "The one who asks is the first suspect, in Khmer too. Not one for a formal dinner."
+  scene: "Four of you are in a closed car, and suddenly everyone reaches for the window."
+  gloss: {អ្នក: who, ណា: (which)}
+
+- id: thats-so-strange
+  km: ប្លែក ណាស់
+  en: That's so strange
+  ctx: 🔧 a neighbor, hearing your moto
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "For stories, noises and engines. About someone's cooking or new haircut, it can hurt."
+  scene: "The moto starts perfectly at home and dies every time you pass the same temple."
+  find: "weird, bizarre"
+
+- id: its-so-bad
+  km: អន់ ណាស់
+  en: It's so bad
+  ctx: 🎬 a friend, after the movie
+  dir: LS
+  band: 3
+  since: 2026-12
+  cue: 🎬 about a movie
+  note: "For a movie, a phone or your own singing. To the person who made it or did it, it's an insult."
+  scene: "Your friend asks about the new action movie. You slept through the second half and missed nothing."
+  find: "terrible, awful, horrible, sucks, its not good"
+
+- id: so-hardworking
+  km: ឧស្សាហ៍ ណាស់!
+  en: You're so hardworking!
+  ctx: 🧹 an auntie, watching you sweep
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "High praise, especially from older people. The opposite is {ខ្ជិល}."
+  scene: "It's six in the morning, and your neighbor has already swept the yard, washed the clothes and fed the chickens."
+
+- id: thought-it-was-true
+  km: ស្មាន តែ មែន!
+  en: I thought it was true!
+  ctx: 😅 a friend, after your prank
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ស្មាន: assumed, តែ: (that), មែន: "true"}
+  note: "{ស្មាន} is for what you assumed, usually wrongly."
+  scene: "Your friend says he's moving to France. You're almost in tears when he starts to laugh."
+
+- id: didnt-say-anything
+  km: អត់ បាន និយាយ អី ទេ!
+  en: I didn't say anything!
+  ctx: 👥 a friend, when you say "What?"
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាន: did, អី: anything, ទេ: (not)}
+  scene: "You mutter something in English about the price, and the vendor slowly turns around."
+  also: [no-worries]
+  chunks: "អត់ បាន | និយាយ អី ទេ!"
+
+- id: thats-more-like-it
+  km: ចឹង ទើប ល្អ!
+  en: That's more like it!
+  ctx: 👏 a friend, watching you try again
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Word for word: \"like that, only then it's good\"."
+  gloss: {ចឹង: "like that", ទើប: "only then", ល្អ: "good"}
+  scene: Your roommate's second coffee is perfect. The first one was cold and bitter.
+  find: "much better, now its good, finally"
+
+- id: its-not-important
+  km: មិន សំខាន់ ទេ
+  en: It's not important
+  ctx: 🙂 a friend, when you ask details
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទេ: (not)}
+  note: "For small details. About someone's problem, it sounds cold, and the answer to \"sorry\" is {អត់ អី ទេ}."
+  scene: "Your friend stops his story to work out if it happened on a Tuesday or a Wednesday. Nobody cares which."
+  find: "doesnt matter, no big deal"
+
+- id: dont-dare-to
+  km: អត់ ហ៊ាន ទេ
+  en: I don't dare
+  ctx: 😬 a friend, backing away
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: (not)}
+  note: "The honest answer to {ហ៊ាន ទេ?}."
+  scene: "Your friends are all in the river, yelling at you to jump from the bridge. It's a long way down."
+  also: [dont-want-to, im-scared]
+  find: "im afraid, too scared"
+
+- id: talking-nonsense
+  km: និយាយ ផ្តេសផ្តាស!
+  en: You're talking nonsense!
+  ctx: 😤 a friend, after your story
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: talk}
+  note: "Playful with friends, rude to elders."
+  scene: "Your friend tells the whole table that you snore like a truck."
+  also: [dont-believe, not-true-teasing]
+  find: "bullshit, bs, load of rubbish"
+
+- id: joking-or-serious-q
+  km: និយាយ លេង ឬ និយាយ មែន?
+  en: Are you joking, or are you serious?
+  ctx: 😮 a friend, hearing your news
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {លេង: for fun, មែន: for real}
+  reply: និយាយ លេង ទេ | Just kidding
+  scene: "Your friend says, with a straight face, that she has signed you up for tomorrow's boat race."
+  also: [oh-really]
+  chunks: "និយាយ លេង | ឬ និយាយ មែន?"
+  find: "are you kidding me, is this a joke"
+  woman: same
+
+- id: told-you-didnt-listen
+  km: ប្រាប់ ហើយ អត់ ស្តាប់!
+  en: I told you, but you didn't listen!
+  ctx: 🌶️ a friend, watching you suffer
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {អត់: "didn't"}
+
+- id: you-idiot-rude
+  km: អា ភ្លើ!
+  en: You idiot! (rude)
+  ctx: 😠 one driver, shouting at another
+  dir: L
+  band: 4
+  since: 2026-12
+  spk: m
+  gloss: {អា: (you)}
+  note: "Between very close friends it's nearly affection. To anyone else it's a fight, so just recognize it."
+  adult: true
+  find: "asshole, moron"
+
+- id: not-true-teasing
+  km: មែន ឯណា!
+  en: That's not true!
+  ctx: 😄 a friend, being teased
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មែន: "true", ឯណា: "where?"}
+  same: [no-way]
+  note: "Word for word \"true where?\". Livelier than {មិន មែន ទេ!}, and too cheeky for elders."
+  scene: "Your friend tells everyone at the table that you cried all the way through a cartoon."
+  also: [no-way, dont-believe, talking-nonsense]
+
+- id: so-ugly-shirt
+  km: អាក្រក់ ម្ល៉េះ!
+  en: So ugly!
+  ctx: 👕 a friend, at the clothes stall
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាក្រក់: ugly}
+  note: "For shirts and your own photos, not for people. About a person, {អាក្រក់} can also mean \"bad\"."
+  scene: "Your friend holds up a lime-green shirt with a purple tiger on it and asks what you think."
+
+- id: i-shouldnt-have-eaten-that-much
+  km: ខ្ញុំ មិន គួរ ញ៉ាំ ច្រើន ចឹង សោះ
+  en: I shouldn't have eaten that much
+  ctx: 🥴 a friend, after the buffet
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  note: "{មិន គួរ} … {សោះ} is for something you already did and regret."
+  gloss: {ចឹង: "like that", សោះ: "(at all)"}
+  scene: "Three plates at the wedding. Now you can't bend down to put your shoes back on."
+  also: [eat-too-much]
+  chunks: "ខ្ញុំ មិន គួរ | ញ៉ាំ ច្រើន ចឹង សោះ"
+  find: "too full, regret, ate too much"
+
+- id: oh-surprised-auntie
+  km: យី!
+  en: Oh! (surprised)
+  ctx: 👵 an auntie, lifting a pot lid
+  dir: L
+  band: 3
+  since: 2026-12
+  note: "Mostly women and aunties. It can be surprise, disgust or mild annoyance, and the tone tells you which."
+
+- id: you-can-do-it
+  km: ស៊ូៗ!
+  en: You can do it!
+  ctx: 🚲 a friend, watching you climb
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "From the word for enduring: \"hang in there\" and \"go, go!\" in one."
+  scene: "Your friend is on her bicycle, halfway up the hill, bright red and about to get off."
+  find: "dont give up, you got this, go for it"
+  woman: same
+
+- id: whats-that-blunt
+  km: ស្អី ហ្នឹង?
+  en: What's that?
+  ctx: 👋 a neighbor, eyeing your bag
+  dir: L
+  band: 2
+  since: 2026-12
+  after: whats-that
+  gloss: {ហ្នឹង: that}
+  note: "A rougher {អីគេ ហ្នឹង?}. Normal among friends and family, but don't try it on elders."
+
+- id: unbelievable-fed-up
+  km: ហួសចិត្ត!
+  en: Unbelievable! (fed up)
+  ctx: 🛵 a friend, after your third call
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Speechless in the bad way, never admiring."
+  scene: "Your friend has run out of gas again, for the third time this week, and she wants you to come and push."
+  find: "ridiculous, frustrated, frustrating, im pissed off, wtf, what the hell"
+  woman: same
+
+- id: getting-shy-teasing
+  km: អៀន ហើយ!
+  en: You're getting shy!
+  ctx: 😏 a friend, grinning at you
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហើយ: now}
+  note: "Blushing only feeds it. About yourself, the same words mean \"now I'm shy\"."
+  scene: "An auntie at the market calls your friend handsome, and he's suddenly very interested in his shoes."
+  woman: same
+
+- id: just-right
+  km: ល្មម
+  en: Just right
+  ctx: 👌 you, happy with it
+  dir: LS
+  band: 2
+  scene: The tailor pins your new sleeves at the wrist and asks how they are. You wouldn't change a thing.
+  find: "the pressure is perfect, good pressure, perfect amount"
+  topic: everyone
+  answers: false
+  note: For sugar, sleeves, the volume of the music, or how hard a massage is.
+
+- id: tired-q
+  topic: everyone
+  km: ហត់ ទេ?
+  en: Are you tired?
+  ctx: 🙂 anyone
+  find: "are you tired grandma, exhausted"
+  dir: LS
+  band: 2
+  reply: ហត់ ណាស់ | I'm so tired
+  gloss: {ទេ: "?"}
+  note: "To an older person, put {យាយ}, {មីង} or {ពូ} first. {ហត់} starts with a clear h: without it, {អត់ ទេ} is 'no'."
+  scene: You're halfway up a long flight of steps to a hilltop temple, and your friend has stopped to hold the railing.
+  also: [look-tired]
+
+- id: so-sleepy
+  topic: everyone
+  km: ងងុយ ដេក ហើយ
+  en: I'm sleepy
+  ctx: 🌙 anyone
+  dir: LS
+  band: 2
+  gloss: {ហើយ: now}
+
+- id: promise-q
+  km: សន្យា ទេ?
+  en: Do you promise?
+  ctx: 🤫 a friend, before telling you something
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  reply: ច្បាស់ ហើយ! | Of course!
+  gloss: {ទេ: "?"}
+  scene: The mechanic says your moto will be ready by Friday. You've heard that twice before.
+  also: [sure-q]
+
+- id: dont-be-upset
+  km: កុំ ពិបាក ចិត្ត ណា
+  en: Don't be upset, OK?
+  ctx: 🫂 a friend, sitting down beside you
+  dir: LS
+  band: 3
+  answers: false
+  topic: everyone
+  gloss: {ពិបាក: hard, ណា: "ok?"}
+  scene: Your colleague failed the driving test again and is staring at the floor.
+  find: "dont be sad, cheer up"
+
+- id: still-mad-q
+  km: នៅ ខឹង ទៀត?
+  en: Are you still mad?
+  ctx: 😬 a friend, after an argument
+  dir: LS
+  band: 4
+  topic: everyone
+  woman: same
+  reply: លែង ខឹង ហើយ | I'm not mad anymore
+  gloss: {នៅ: still, ទៀត: (still)}
+  scene: Your neighbor walks past this morning without saying hello. Yesterday you two argued about parking.
+  find: "are we ok, are we good"
+
+- id: not-mad-anymore
+  km: លែង ខឹង ហើយ
+  en: I'm not mad anymore
+  ctx: 🙂 a friend, after an argument
+  dir: LS
+  band: 4
+  topic: everyone
+  spk: f
+  after: still-mad-q
+  note: "{លែង} + anything = not anymore."
+
+- id: dont-do-it-again
+  km: កុំ ធ្វើ ទៀត ណា!
+  en: Don't do it again!
+  ctx: 😤 a neighbor, to the kids
+  dir: LS
+  band: 5
+  topic: everyone
+  spk: f
+  gloss: {ទៀត: again, ណា: "ok?"}
+  scene: The kids next door are at your door, heads down. It's the third ball through your window this week.
+
+- id: calm-down-first
+  km: ត្រជាក់ ចិត្ត សិន
+  en: Calm down first
+  ctx: 😌 a neighbor, stepping in
+  dir: LS
+  band: 5
+  topic: everyone
+  gloss: {ត្រជាក់: cool}
+  find: "relax, chill out"
+  scene: Someone has scratched your friend's new moto. Your friend is shouting and already looking for a stick.
+
+- id: you-creep
+  km: រោគចិត្ត!
+  en: You creep!
+  ctx: 😝 a friend, after your bad joke
+  dir: L
+  band: 4
+  since: 2026-12
+  topic: everyone
+  spk: f
+  note: Literally "sick in the mind". If your friend is laughing, you're fine. If a stranger says it, apologize.
+  find: "you pervert, weirdo"
+  woman:
+    dir: LS
+    scene: A man at the next table has been staring at your legs all evening, and now he's blowing kisses.
+    note: Literally "sick in the mind". Between friends it's a joke. Said to a man who's bothering you, it isn't.
+
+- id: dont-worry-about-other-people
+  km: កុំ ខ្វល់ ពី គេ
+  en: Never mind them
+  ctx: 🫂 a friend, on your side
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ខ្វល់: care, ពី: about, គេ: them}
+  note: "{គេ} is \"they\": the neighbors, the aunties, Facebook."
+  scene: Your colleague comes back from lunch upset. People at the next table were whispering about that new tattoo again.
+  also: [dont-be-upset]
+
+- id: stop-pretending
+  km: កុំ ធ្វើ ពុត!
+  en: Stop pretending!
+  ctx: 😏 a friend, who knows you well
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ធ្វើ: do}
+  note: "Smile when you say it: said flat, it's an accusation. Never say it to anyone older."
+  scene: There's a pile of dishes to do after the party, and your friend is suddenly fast asleep in a chair. One eye opens.
+
+- id: why-are-you-crying-q
+  km: ម៉េច ក៏ យំ?
+  en: Why are you crying?
+  ctx: 🥺 a friend, worried
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  gloss: {ម៉េច: why, ក៏: (then)}
+  note: If the answer is {អត់ អី ទេ}, stay where you are.
+  scene: The neighbors' little boy is sitting alone on the stairs. His eyes are red, and he turns away when you say hello.
+
+- id: youre-so-difficult
+  km: រឿង ច្រើន ណាស់!
+  en: You're so difficult!
+  ctx: 🙄 a friend, teasing
+  cue: 🙄 teasing someone hard to please
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: "Literally \"so many issues\". Say it with a grin: flat, in the middle of a real argument, it stings. Never to anyone older."
+  gloss: {រឿង: issues, ច្រើន: many, ណាស់: so}
+  scene: Your friend has just turned down the third restaurant in a row.
+  find: "youre so picky, fussy, high maintenance, such a drama queen"
+
+- id: dont-be-shy
+  km: កុំ អៀន ណា
+  en: Don't be shy
+  ctx: 🎤 friends, handing you the microphone
+  dir: LS
+  band: 2
+  gloss: {ណា: "ok?"}
+  answers: false
+  scene: Your neighbor's little boy is hiding behind his mom's legs, holding a picture he drew for you.
+  also: [dont-be-scared]
+  adult: false
+  topic: everyone
+
+- id: feel-good-q
+  km: ស្រួល ទេ?
+  en: Does it feel good?
+  ctx: 🙂 a friend, fanning you in the heat
+  dir: LS
+  band: 2
+  note: Also how you ask if a chair, a bed or new shoes are comfortable.
+  reply: ស្រួល ណាស់ | It feels so good
+  gloss: {ទេ: "?"}
+  scene: The power is out. You're fanning your friend's grandmother, and she leans back with her eyes closed and a big smile.
+  find: "is it comfortable, are you comfortable, comfy"
+  adult: false
+  topic: everyone
+  woman: same
+
+- id: did-you-like-it
+  km: ចូលចិត្ត ទេ?
+  en: Do you like it?
+  ctx: 🎁 a friend, watching you open it
+  dir: LS
+  band: 2
+  gloss: {ទេ: "?"}
+  reply: ចូលចិត្ត ណាស់ | I like it a lot
+  find: "did you like it, was it good, did you enjoy it"
+  scene: Your colleague is holding up the scarf you brought her from home, and she hasn't said a word yet.
+  woman: same
+  adult: false
+  topic: everyone
+
+- id: smell-so-good
+  km: ក្រអូប ណាស់
+  en: It smells so good
+  ctx: 🌸 a friend, at the flower stall
+  dir: LS
+  band: 3
+  cue: 🌸 about a flower, perfume, soap
+  note: "For flowers, perfume, soap and people. Food that smells good is {ឈ្ងុយ}."
+  find: "you smell so good, you smell nice, fragrant"
+  adult: false
+  topic: everyone
+
+- id: done-already-q
+  km: រួច ហើយ ហ្អេ?
+  en: Are you done already?
+  ctx: 😮 a colleague, checking on your work
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: f
+  note: Surprised that you were so quick, so it's often a compliment.
+  gloss: {ហ្អេ: "huh?"}
+  reply: រួច ហើយ | Done, finished
+  adult: false
+  topic: everyone
+
+- id: dont-lie
+  km: កុំ កុហក
+  en: Don't lie!
+  ctx: 😄 a friend, hearing your story
+  dir: LS
+  band: 3
+  answers: false
+  spk: f
+  scene: Your friend swears the fish that got away was as long as the boat.
+  also: [dont-believe]
+  find: "just tell me the truth, be honest, youre lying"
+  topic: everyone
+
+- id: youre-sweating-so-much
+  km: បែក ញើស ច្រើន ម្ល៉េះ!
+  en: You're sweating so much!
+  ctx: 🙂 a vendor, as you walk up
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {បែក: break out (in)}
+  note: Not an insult, just the news. A tissue or a fan usually follows.
+  find: "sweaty, hot, soaked"
+
+- id: did-i-do-something-wrong-q
+  km: ខ្ញុំ ធ្វើ អី ខុស មែន ទេ?
+  en: Did I do something wrong?
+  ctx: 😟 to a colleague or your host
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អី: something, មែន: right, ទេ: "?"}
+  note: People rarely tell a foreigner. If you ask, they often will.
+  scene: You sit down in the pagoda hall, and an old woman gives your feet a long look. The people around you go quiet.
+  also: [sorry]
+  chunks: "ខ្ញុំ ធ្វើ អី ខុស | មែន ទេ?"
+  find: "make a mistake, offend, did i mess up"
+  woman: same
+
+- id: dont-be-mad-at-me
+  km: កុំ ខឹង ខ្ញុំ ណា
+  en: Don't be mad at me, OK?
+  ctx: 😬 your roommate, holding your broken mug
+  cue: 🙂 to a friend, before bad news
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ខឹង: be mad at, ខ្ញុំ: me, ណា: "OK?"}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: A friend asks for the umbrella you borrowed. You left it on a bus.
+  also: [sorry]
+  find: "dont be angry, upset with me"
+
+- id: im-worried-about-you
+  km: ខ្ញុំ បារម្ភ ពី បង
+  en: I'm worried about you
+  ctx: 🙂 a younger friend, seeing your face
+  cue: 🙂 to a friend, a bit older
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ពី: about, បង: you (bong)}
+  note: "Swap {បង} for whoever it is: {មីង}, {ពូ}, or a younger friend's name."
+  reply: កុំ បារម្ភ | Don't worry
+  scene: Your friend, a few years older than you, has been coughing for two weeks and still goes to work every day.
+  also: [should-see-doctor, get-some-rest]
+  chunks: "ខ្ញុំ បារម្ភ | ពី បង"
+  find: "concerned, care about you"
+
+- id: youre-mad-at-me-q
+  km: ខឹង ខ្ញុំ មែន ទេ?
+  en: You're mad at me, aren't you?
+  ctx: 😬 your roommate, after a quiet dinner
+  cue: 😬 to a roommate
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: dont-be-mad-at-me
+  gloss: {ខឹង: mad at, ខ្ញុំ: me, មែន: "true", ទេ: "?"}
+  note: "The usual answer is {អត់ ខឹង ទេ}, true or not. Watch the face, not the words."
+  reply: អត់ ខឹង ទេ | I'm not mad
+  scene: Your roommate closes a door a little harder than doors need, after a morning of single-word answers.
+  also: [did-i-do-something-wrong-q]
+  chunks: "ខឹង ខ្ញុំ | មែន ទេ?"
+  find: "are you mad at me, are you angry, upset with me"
+
+- id: its-all-because-of-you
+  km: ដោយសារ តែ បង ហ្នឹង!
+  en: It's all because of you!
+  ctx: 😆 a friend, pointing at you
+  dir: LS
+  band: 3
+  since: 2026-12
+  cue: 😄 to a friend, a bit older
+  note: "It can be blame or thanks. The face tells you which."
+  gloss: {តែ: "only", បង: "you (bong)", ហ្នឹង: "(right there)"}
+  chunks: "ដោយសារ តែ | បង ហ្នឹង!"
+  find: "your fault, blame, thanks to you"
+
+- id: i-promise-friend
+  km: ខ្ញុំ សន្យា
+  en: I promise
+  ctx: 🙂 a friend, suddenly serious
+  cue: 🤝 to a friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: promise-q
+  answers: promise-q
+  note: "For when a plain yes isn't enough: {បាទ} and {ចាស} can also just mean \"I'm listening\"."
+  scene: You're leaving for a few months, and a friend wants to know if you'll really be back in time for the wedding. You will.
+  find: "i swear, you have my word"
+
+- id: trust-me-friend
+  km: ទុកចិត្ត ខ្ញុំ ចុះ
+  en: Trust me
+  ctx: 😌 a friend, turning down an alley
+  cue: 😌 to a friend with doubts
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: me, ចុះ: go on}
+  note: When a friend says it about a shortcut, bring water.
+  scene: A friend is letting you cut his hair. The scissors are already in your hand, and he suddenly wants to see a mirror.
+  find: "count on me, rely on me, leave it to me"
+
+- id: i-didnt-do-anything
+  km: ខ្ញុំ អត់ បាន ធ្វើ អី ទេ!
+  en: I didn't do anything!
+  ctx: 🏢 a colleague, with both hands up
+  cue: 😳 everyone is looking at you
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {បាន: (did), អី: anything, ទេ: (not)}
+  scene: The printer at the copy shop makes a terrible noise and dies, and the whole shop stares at you.
+  also: [crash-not-my-fault]
+  chunks: "ខ្ញុំ អត់ បាន | ធ្វើ អី ទេ!"
+  find: "it wasnt me, innocent, i did nothing"
+
+- id: listen-to-me-first
+  km: ស្តាប់ ខ្ញុំ និយាយ សិន
+  en: Listen to me first
+  ctx: 😟 a friend, as you argue
+  cue: ✋ to a friend who keeps interrupting
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: me, និយាយ: talk, សិន: first}
+  note: "{សិន} makes it \"me now, you after\". With someone older, put {បង}, {ពូ} or {មីង} in front."
+  scene: A friend is upset about half a story, and every time you open your mouth to explain, he starts again.
+  also: [not-finished-talking]
+  chunks: "ស្តាប់ ខ្ញុំ | និយាយ សិន"
+  find: "let me explain, let me finish, hear me out, let me talk"
+
+- id: this-couple-is-such-a-good-match
+  km: គូ នេះ សម គ្នា ណាស់!
+  en: These two are such a good match!
+  ctx: 💒 a guest next to you
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{គូ} also counts pairs: {ស្បែកជើង មួយ គូ} is a pair of shoes."
+  gloss: {គូ: "couple", សម: "fit", គ្នា: "each other", ណាស់: "so"}
+  scene: "The bride and groom come to your table. They haven't stopped smiling at each other all evening."
+  find: "couple, perfect together, wedding, suit each other, pair"
+
+- id: dont-yell-at-me-friend
+  km: កុំ ស្រែក ដាក់ ខ្ញុំ!
+  en: Don't yell at me!
+  ctx: 😠 a friend, arms crossed
+  cue: ✋ to an angry friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ដាក់: at, ខ្ញុំ: me}
+  note: "Say it quietly: whoever gets loud first loses face. With an angry stranger, walk away instead."
+  scene: A friend is sure you lost his helmet. It's under his chair, but the whole café has already turned around to look.
+  also: [quiet-down]
+  find: "dont shout, shouting, raise your voice"
+
+- id: its-ok-im-here-friend
+  km: អត់ អី ទេ, មាន ខ្ញុំ នៅ នេះ ហើយ
+  en: It's OK, I'm here
+  ctx: 🫂 a friend, sitting down beside you
+  cue: 🫂 to a scared friend
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អី: anything (wrong), ទេ: (not), មាន: there is, ខ្ញុំ: me, នៅ: at, នេះ: here, ហើយ: now}
+  note: "To a child, use {បង}, {ពូ} or {មីង} for \"I\" instead of {ខ្ញុំ}."
+  scene: The power goes out in a thunderstorm. Your friend hates storms and hasn't moved since the first bang.
+  also: [dont-worry]
+  chunks: "អត់ អី ទេ, | មាន ខ្ញុំ | នៅ នេះ ហើយ"
+  find: "comfort, youre safe, youre not alone, im with you"
+
+- id: what-a-relief
+  km: ធូរ ទ្រូង ហើយ!
+  en: What a relief!
+  ctx: 😌 a friend, hearing how it ended
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Literally "the chest feels lighter".
+  gloss: {ធូរ: lighter, ហើយ: now}
+  scene: 'The shop across the road calls: your neighbor''s missing little boy is asleep under their table.'
+  woman: same
+  find: "thank goodness, thank god, phew, relieved"
+
+- id: not-in-a-good-mood-today
+  km: ថ្ងៃ នេះ ខ្ញុំ អារម្មណ៍ អត់ ល្អ ទេ
+  en: I'm not in a good mood today
+  ctx: 😕 a friend, staring into a coffee
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {អារម្មណ៍: mood, ទេ: (not)}
+  scene: A friend asks what's going on with you. You snapped at him over nothing, and everything has gone wrong since you got up.
+  also: [sorry]
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ អារម្មណ៍ | អត់ ល្អ ទេ"
+  find: "bad mood, feeling down, grumpy, bad day"
+
+- id: want-to-be-alone-for-a-bit
+  km: ខ្ញុំ ចង់ នៅ ម្នាក់ឯង បន្តិច សិន
+  en: I want to be alone for a bit
+  ctx: 😔 to your host family
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: be, បន្តិច: a bit, សិន: for now}
+  note: "In a Khmer house this can sound like something is badly wrong. If you're only tired, say {ខ្ញុំ ទៅ សម្រាក បន្តិច សិន}."
+  scene: The whole house has come to sit with you, and what you need is an empty room. You've just had bad news from home.
+  chunks: "ខ្ញុំ ចង់ នៅ ម្នាក់ឯង | បន្តិច សិន"
+  find: "need space, by myself, leave me alone, time to myself, i need privacy, please leave"
+
+- id: nobody-told-me
+  km: អត់ មាន អ្នក ណា ប្រាប់ ខ្ញុំ ទេ
+  en: Nobody told me
+  ctx: 😅 a friend, the last to know
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {មាន: there is, អ្នក: person, ណា: any, ប្រាប់: told, ខ្ញុំ: me, ទេ: (not)}
+  scene: A friend asks why you're the only one at the party without any food.
+  also: [no-idea]
+  chunks: អត់ មាន អ្នក ណា | ប្រាប់ ខ្ញុំ ទេ
+  find: "no one told me, i wasnt told, didnt know"
+
+- id: how-did-you-know-q
+  km: "ម៉េច ដឹង?"
+  en: "How did you know?"
+  ctx: "😳 a friend, very surprised"
+  dir: LS
+  band: 3
+  since: 2026-12
+  reply: "មាន គេ ប្រាប់ ខ្ញុំ | Someone told me"
+  reply_by: them
+  gloss: {ដឹង: "know"}
+  scene: "You haven't told anyone about your fall, and the shopkeeper asks if your knee still hurts."
+  find: "who told you, how do you know, found out"
+
+- id: its-over-dont-think-about-it
+  km: រឿង ហួស ហើយ, កុំ គិត អី
+  en: It's over now, don't think about it
+  ctx: 🍵 a neighbor, pouring you tea
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: dont-overthink-it
+  note: Good for a lost phone or a bad day. When someone has died, it's too quick.
+  gloss: {រឿង: matter, ហួស: past, ហើយ: (already), គិត: think, អី: (anything)}
+  scene: Your friend brings up that phone again, like at every meal. It fell in the river a week ago.
+  also: [dont-overthink-it]
+  chunks: "រឿង ហួស ហើយ, | កុំ គិត អី"
+  find: "let it go, move on, forget about it, in the past, comfort"
+
+- id: if-it-were-me-id-be-mad-too
+  km: បើ ជា ខ្ញុំ, ក៏ ខឹង ដែរ
+  en: If it were me, I'd be mad too
+  ctx: 🤝 a friend, on your side
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{បើ ជា ខ្ញុំ} is a friendly way to take a side, or to slip in some advice."
+  gloss: {ជា: were, ក៏: also, ខឹង: mad, ដែរ: too}
+  scene: Your friend waited two hours in the sun for someone who then sent a smiley. The story is told very loudly.
+  chunks: "បើ ជា ខ្ញុំ, | ក៏ ខឹង ដែរ"
+  find: "angry, i dont blame you, in your place, if i were you"
+
+- id: that-was-really-hard-wasnt-it-q
+  km: ពិបាក ណាស់ មែន ទេ?
+  en: That was really hard, wasn't it?
+  ctx: 🫂 a friend, listening quietly
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ពិបាក: hard, ណាស់: really, មែន: right, ទេ: "?"}
+  scene: Your friend tells you about the year the shop closed and there was no money for rice. Then it's quiet for a moment.
+  chunks: "ពិបាក ណាស់ | មែន ទេ?"
+  find: "tough time, difficult, must have been hard, sympathy"
+
+- id: i-told-him-and-he-still-does-it
+  km: ប្រាប់ ហើយ ប្រាប់ ទៀត, នៅ តែ ធ្វើ!
+  en: I've told him again and again, and he still does it!
+  ctx: 😤 a neighbor, annoyed
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ប្រាប់: "tell", ហើយ: "(and)", ទៀត: "again", នៅ: "still", តែ: "(even so)", ធ្វើ: "do"}
+  scene: "The guy next door has parked in front of your gate. You've already talked to him about it three times."
+  chunks: "ប្រាប់ ហើយ ប្រាប់ ទៀត, | នៅ តែ ធ្វើ!"
+  find: "keeps doing, many times, wont listen, wont stop"
+  woman: same

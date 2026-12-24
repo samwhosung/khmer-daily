@@ -1,0 +1,2307 @@
+- id: en-tour-follow-me
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: Please follow me
+  km: អញ្ជើញមកតាមខ្ញុំ
+  gloss: please = អញ្ជើញ
+  ctx: 🚶 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: "{This way, please} ក៏បាន ទាំងពេលដើរនាំមុខ ទាំងពេលគ្រាន់តែចង្អុលផ្លូវ"
+  scene: ភ្ញៀវរបស់អ្នកទើបចុះពីឡាន អត់ដឹងត្រូវដើរទៅខាងណា។
+  also: [en-hotel-this-way]
+  find: come with me, guide, group, តាមក្រោយ, មកជាមួយ
+  since: 2026-12
+  art: follow-me-this-way
+
+- id: en-tour-watch-step
+  heading: សុវត្ថិភាព
+  en: Watch your step
+  km: ប្រយ័ត្នជំពប់ជើងណា
+  ctx: 🛕 ផ្លូវអត់រាបស្មើ
+  dir: LS
+  band: 2
+  spk: m
+  note: កន្លែងទ្វារឬដំបូលទាប និយាយថា {Watch your head}។ កន្លែងរអិល៖ {It's slippery}
+  scene: ភ្ញៀវដើរមើលតែចម្លាក់ អត់មើលផ្លូវទេ។ នៅខាងមុខមានថ្មខ្ពស់ទាប។
+  also: [en-be-careful, en-watch-out]
+  find: careful, trip, fall, stairs, slippery, ជណ្តើរ, ដួល, រអិល
+  since: 2026-12
+
+- id: en-tour-im-your-guide
+  heading: នាំភ្ញៀវដើរ
+  en: I'm your guide today
+  km: ថ្ងៃនេះ ខ្ញុំជាអ្នកនាំផ្លូវណា
+  gloss: guide = អ្នកនាំផ្លូវ
+  ctx: 👋 ជួបភ្ញៀវដំបូង
+  dir: S
+  band: 2
+  spk: f
+  note: "{guide} គឺមគ្គុទ្ទេសក៍។ កុំភ្លេចសំឡេង d ខាងចុង។ អ្នកបើកឡាន ឬតុកតុក ប្តូរទៅជា {driver}"
+  scene: ភ្ញៀវបីនាក់ចាំនៅមុខអូតែល ឆ្ងល់ថាអ្នកជាអ្នកណា។ ថ្ងៃនេះអ្នកនាំគេដើរលេង។
+  find: tour guide, driver, introduce, មគ្គុទ្ទេសក៍, ណែនាំខ្លួន
+  since: 2026-12
+
+- id: en-tour-plan-today
+  heading: គម្រោង និងតម្លៃ
+  en: What's the plan for today?
+  km: ថ្ងៃនេះមានកម្មវិធីអីខ្លះ?
+  gloss: the plan = កម្មវិធី
+  ctx: 🛺 ភ្ញៀវសួរពេលព្រឹក
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រាប់តាមលំដាប់៖ {First} គឺមុនដំបូង {then} គឺបន្ទាប់មក
+  reply: First the temple, then lunch | ទៅប្រាសាទសិន រួចទៅញ៉ាំបាយថ្ងៃត្រង់
+  find: schedule, program, itinerary, គម្រោង, កាលវិភាគ
+  since: 2026-12
+
+- id: en-tour-what-time-leave
+  heading: គម្រោង និងតម្លៃ
+  topic: everyone
+  en: What time do we leave?
+  km: យើងចេញម៉ោងប៉ុន្មាន?
+  gloss: leave = ចេញ | at = ម៉ោង
+  ctx: 🕒 មុនចេញដំណើរ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើសួរម៉ោងត្រឡប់មកវិញ៖ {What time do we get back?}
+  reply: At eight | ម៉ោងប្រាំបី
+  scene: មិត្តបរទេសជួលឡានទៅលេងខេត្តជាមួយអ្នកស្អែក។ គេអត់ទាន់ប្រាប់ម៉ោងទេ។
+  find: depart, go, start, schedule, ចេញដំណើរ, ចេញទៅ
+  since: 2026-12
+  art: what-time-leave-q
+
+- id: en-tour-one-hour-here
+  heading: នាំភ្ញៀវដើរ
+  en: We have one hour here
+  km: យើងនៅនេះមួយម៉ោងណា
+  ctx: 🛕 ទើបដល់កន្លែងមួយ
+  dir: S
+  band: 2
+  spk: m
+  note: អក្សរ h ក្នុង {hour} អត់អានទេ។ ឈប់សម្រាកខ្លី ប្តូរទៅជា {twenty minutes}
+  scene: ភ្ញៀវសួរថាមើលប្រាសាទបាយ័នបានយូរប៉ុណ្ណា។ ឥឡូវម៉ោងប្រាំបួន ម៉ោងដប់ឡានចេញ។
+  also: [en-tour-meet-back-here]
+  find: how long, minutes, stop, ឈប់, រយៈពេល, នាទី
+  since: 2026-12
+
+- id: en-tour-everyone-here
+  heading: នាំភ្ញៀវដើរ
+  en: Is everyone here?
+  km: មកគ្រប់គ្នាហើយឬនៅ?
+  gloss: is = តើ | here = មកហើយ
+  ctx: 🚐 មុនចេញដំណើរ
+  dir: S
+  band: 2
+  spk: f
+  note: ពេលមានមនុស្សច្រើន ប្រាប់ក្រុមកុំឲ្យបែកគ្នា៖ {Please stay together}
+  scene: ឡានជិតចេញហើយ។ អ្នកមើលភ្ញៀវក្នុងឡាន ក្រែងនៅខ្វះអ្នកណា។
+  find: all, group, count, ready, គ្រប់ចំនួន, រាប់ភ្ញៀវ, ក្រុម
+  since: 2026-12
+
+- id: en-tour-ticket-included
+  heading: គម្រោង និងតម្លៃ
+  en: Is the ticket included?
+  km: តម្លៃហ្នឹងគិតទាំងសំបុត្រហើយមែនទេ?
+  gloss: is = តើ | it's = វា | the ticket = សំបុត្រ
+  ctx: 💵 ភ្ញៀវសួរតម្លៃដើរលេង
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវក៏សួរ {Is lunch included?} ដែរ។ បើអត់គិតបញ្ចូលទេ ប្រាប់មុនព្រមតម្លៃ កុំឲ្យភ្ញៀវខឹងពេលក្រោយ
+  reply: No, it's not included | អត់ទេ អត់គិតបញ្ចូលទេ
+  find: price, entrance fee, lunch, extra, រួមបញ្ចូល, ថ្លៃចូល
+  since: 2026-12
+
+- id: en-tour-per-person
+  heading: គម្រោង និងតម្លៃ
+  en: Is that per person?
+  km: តម្លៃហ្នឹងគិតសម្រាប់ម្នាក់មែនទេ?
+  gloss: is = តើ | that = តម្លៃហ្នឹង | it's = វា
+  ctx: 🛶 ក្រោយប្រាប់តម្លៃទូក
+  dir: L
+  band: 2
+  spk: f
+  note: បើគិតម្នាក់ៗមែន ឆ្លើយថា {Yes, per person}
+  reply: No, it's for the whole boat | អត់ទេ គិតមួយទូកទាំងមូល
+  find: each, price, group, whole boat, ម្នាក់ៗ, ម៉ៅ
+  since: 2026-12
+
+- id: en-tour-where-buy-tickets
+  heading: សំណួរនៅប្រាសាទ
+  en: Where do we buy tickets?
+  km: ទិញសំបុត្រនៅណា?
+  ctx: 🎫 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: កន្លែងដែលលក់សំបុត្រនៅមាត់ច្រក ឆ្លើយថា {Over there, by the gate}
+  reply: At the ticket office, or online | នៅកន្លែងលក់សំបុត្រ ឬតាមអនឡាញ
+  find: ticket office, pass, entrance, កន្លែងលក់សំបុត្រ, សំបុត្រចូល
+  since: 2026-12
+
+- id: en-tour-go-inside
+  heading: សំណួរនៅប្រាសាទ
+  en: Can we go inside?
+  km: ចូលខាងក្នុងបានទេ?
+  ctx: 🛕 ភ្ញៀវឈរមុខប្រាសាទ
+  dir: L
+  band: 2
+  spk: f
+  note: បើគេបិទ ប្រាប់ថា {Sorry, it's closed today}។ ចង់ឡើងទៅលើ ភ្ញៀវសួរ {Can we go up there?}
+  reply: Yes, this way | បាន អញ្ជើញមកខាងនេះ
+  find: enter, open, closed, temple, ចូលមើល, ខាងលើ
+  since: 2026-12
+
+- id: en-tour-how-old-temple
+  heading: សំណួរនៅប្រាសាទ
+  en: How old is this temple?
+  km: ប្រាសាទនេះអាយុប៉ុន្មានឆ្នាំហើយ?
+  gloss: is this = នេះ
+  ctx: 🛕 ភ្ញៀវសួរនៅអង្គរវត្ត
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រាសាទបាយ័នវិញ ឆ្លើយថា {About eight hundred years old}។ កុំភ្លេចសំឡេង s ខាងចុង {years}
+  reply: About nine hundred years old | ប្រហែលប្រាំបួនរយឆ្នាំហើយ
+  find: age, history, angkor wat, bayon, century, អង្គរវត្ត, ប្រវត្តិ
+  since: 2026-12
+
+- id: en-tour-take-off-shoes
+  heading: ធ្វើបាន ឬអត់
+  topic: everyone
+  en: Should I take off my shoes?
+  km: ត្រូវដោះស្បែកជើងទេ?
+  gloss: should I = ខ្ញុំត្រូវ
+  ctx: 🏠 ភ្ញៀវឈរមុខទ្វារ
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់បាច់ដោះទេ ប្រាប់ថា {No, it's OK}
+  reply: Yes, please | បាទ/ចាស សុំដោះផង
+  find: remove, sandals, barefoot, pagoda, វត្ត, ចូលផ្ទះ
+  since: 2026-12
+
+- id: en-tour-dont-touch
+  heading: ធ្វើបាន ឬអត់
+  en: Please don't touch
+  km: សុំកុំប៉ះណា
+  ctx: 🛕 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: ចង់ប្រាប់ថាកុំប៉ះអី ថែមពីក្រោយ ដូចជាចម្លាក់៖ {Please don't touch the carvings}
+  scene: ភ្ញៀវម្នាក់លូកដៃទៅជិតចម្លាក់អប្សរា។
+  find: hands off, carving, statue, ចម្លាក់, រូបចម្លាក់, ហាម
+  since: 2026-12
+
+- id: en-tour-one-two-three-smile
+  heading: រូបថត
+  topic: everyone
+  en: One, two, three, smile!
+  km: មួយ ពីរ បី ញញឹម!
+  ctx: 📷 ជួយថតរូបឲ្យគេ
+  dir: LS
+  band: 2
+  spk: f
+  note: ថតរួច បង្ហាញរូបឲ្យគេមើល ហើយសួរ {Is this OK?}
+  scene: ភ្ញៀវហុចទូរស័ព្ទឲ្យអ្នកថត ហើយឈរត្រៀមខ្លួនជាមួយគ្នា។
+  find: photo, picture, cheese, camera, ថតរូប, កាមេរ៉ា
+  since: 2026-12
+
+- id: en-tour-life-jacket
+  heading: ទូក និងឡានក្រុង
+  en: Please put on your life jacket
+  km: សុំពាក់អាវពោងផង
+  ctx: 🛶 មុនទូកចេញ
+  dir: S
+  band: 2
+  spk: m
+  note: "{put on} គឺឲ្យពាក់ឥឡូវ។ {Please wear your life jacket} ក៏ត្រូវដែរ។ បើគេពាក់អត់ចេះ និយាយថា {Let me help you}"
+  scene: ទូកជិតចេញហើយ តែភ្ញៀវម្នាក់យកអាវពោងមកទ្រាប់អង្គុយ។
+  chunks: Please put on | your life jacket
+  find: life vest, boat, safety, wear, អាវសង្គ្រោះ, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-tour-can-you-swim
+  heading: ចុះលេងទឹក
+  topic: everyone
+  en: Can you swim?
+  km: ចេះហែលទឹកទេ?
+  gloss: can you = អ្នកចេះ | can't = អត់ចេះ
+  ctx: 🌊 មុនចុះទឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{can} និង {can't} ស្តាប់ទៅស្រដៀងគ្នា។ បើអត់ច្បាស់ សួរម្តងទៀត {Yes or no?}"
+  reply: No, I can't swim | អត់ចេះហែលទេ
+  reply_by: them
+  scene: ទូកឈប់កណ្តាលសមុទ្រ។ មិត្តបរទេសម្នាក់ត្រៀមលោតចុះ តែមើលទៅមុខគេខ្លាចៗ។
+  find: swimming, water, sea, snorkel, សមុទ្រ, ចុះទឹក
+  since: 2026-12
+
+- id: en-tour-see-your-ticket
+  heading: ទូក និងឡានក្រុង
+  en: Can I see your ticket, please?
+  km: សុំមើលសំបុត្របន្តិច
+  ctx: 🎫 មុនភ្ញៀវឡើងទូក
+  dir: S
+  band: 2
+  spk: f
+  note: សំបុត្រចូលអង្គរ ភ្ញៀវហៅថា {pass}៖ {Can I see your pass, please?}
+  scene: ភ្ញៀវម្នាក់ដើរមកចង់ឡើងទូក។ អ្នកត្រូវឆែកក្រដាសដែលគាត់ទិញសិន។
+  find: check, pass, show me, ពិនិត្យ, ឆែកសំបុត្រ
+  since: 2026-12
+
+- id: en-tour-boat-to-koh-rong
+  heading: ទូក និងឡានក្រុង
+  en: Is this the boat to Koh Rong?
+  km: ទូកនេះទៅកោះរ៉ុងមែនទេ?
+  gloss: is this = នេះ
+  ctx: ⛴️ ភ្ញៀវសួរនៅកំពង់ផែ
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រយ័ត្នច្រឡំកោះរ៉ុងសន្លឹម សួរបញ្ជាក់៖ {Which island are you going to?}។ ឡានក្រុង៖ {the bus to Phnom Penh}
+  reply: Yes, please get on | បាទ/ចាស អញ្ជើញឡើង
+  find: ferry, island, pier, speedboat, right boat, កាណូត, កំពង់ផែ
+  since: 2026-12
+
+- id: en-tour-boat-ride
+  heading: គម្រោង និងតម្លៃ
+  en: Would you like a boat ride?
+  km: ចង់ជិះទូកលេងទេ?
+  gloss: would you like = អ្នកចង់
+  ctx: 🛶 ឃើញភ្ញៀវនៅមាត់ទឹក
+  dir: S
+  band: 2
+  spk: m
+  note: "{Would you like…?} គួរសមជាង {Do you want…?}។ អ្នកនាំភ្ញៀវអាចនិយាយ {Would you like a guide?}"
+  reply: How long does it take? | ជិះយូរប៉ុណ្ណា?
+  reply_by: them
+  scene: អ្នកមានទូកទំនេរមួយ។ ភ្ញៀវពីរនាក់កំពុងឈរមើលទឹក។
+  chunks: Would you like | a boat ride?
+  find: boat trip, river, lake, kayak, ទូកទេសចរណ៍, ទន្លេ, បឹង
+  since: 2026-12
+
+- id: en-tour-thanks-for-coming
+  heading: លាភ្ញៀវ
+  en: Thank you for joining us today
+  km: អរគុណដែលបានមកដើរលេងជាមួយយើងថ្ងៃនេះ
+  ctx: 👋 ជូនភ្ញៀវដល់អូតែលវិញ
+  dir: S
+  band: 2
+  spk: m
+  note: បើភ្ញៀវស្នាក់នៅផ្ទះអ្នក និយាយថា {Thank you for staying with us}
+  scene: ឡានមកដល់មុខអូតែលវិញ ភ្ញៀវរៀបចុះ។ ដើរលេងមួយថ្ងៃចប់ហើយ។
+  also: [en-thank-you]
+  find: end of tour, thanks, coming, អរគុណភ្ញៀវ, ចប់ដំណើរ
+  since: 2026-12
+  art: thank-you-all-for-coming
+
+- id: en-tour-great-time
+  heading: លាភ្ញៀវ
+  en: We had a great time!
+  km: ថ្ងៃនេះ ពួកយើងសប្បាយណាស់!
+  ctx: 👋 ចប់ដំណើរកម្សាន្ត
+  dir: L
+  band: 2
+  spk: f
+  note: ចង់ដឹងថាភ្ញៀវសប្បាយឬអត់ សួរថា {Did you have a good time?}
+  reply: I'm so glad! | ឮអញ្ចឹង ខ្ញុំសប្បាយចិត្តណាស់!
+  find: fun, enjoyed, amazing, wonderful, រីករាយ, ពេញចិត្ត
+  since: 2026-12
+
+- id: en-tour-time-to-go
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: It's time to go
+  km: ដល់ម៉ោងត្រូវទៅហើយ
+  gloss: to go = ត្រូវទៅ
+  ctx: 🕒 ទៅលេងជាមួយគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ស្តាប់ទៅទន់ជាង {Go, go!}។ បើប្រញាប់មែនទែន និយាយថា {Sorry, we have to go now}
+  scene: ឡានចាំនៅខាងក្រៅ ហើយគ្រប់មួយម៉ោងហើយ។ មិត្តៗនៅថតរូបមិនទាន់ឈប់។
+  find: leave, hurry, let's go, late, តោះទៅ, ប្រញាប់
+  since: 2026-12
+
+- id: en-tour-take-a-break
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: Can we take a break?
+  km: សម្រាកបន្តិចបានទេ?
+  ctx: 🥵 ដើរយូរហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: "{break} នៅទីនេះមានន័យថាសម្រាក មិនមែនធ្វើឲ្យបាក់ឬបែកទេ"
+  reply: Sure. Let's sit in the shade | បាន តោះអង្គុយក្នុងម្លប់
+  find: rest, tired, stop, sit down, ហត់, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-tour-best-photo-place
+  heading: រូបថត
+  en: Where's the best place for photos?
+  km: ថតរូបនៅត្រង់ណាស្អាតជាងគេ?
+  ctx: 📷 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្ញៀវក៏សួរ {Where should we take photos?} ដែរ
+  reply: Over there. I'll show you | នៅខាងនោះ ចាំខ្ញុំបង្ហាញ
+  find: picture, view, selfie, camera, ទេសភាព, កន្លែងស្អាត
+  since: 2026-12
+
+- id: en-tour-take-your-picture
+  heading: រូបថត
+  en: Want me to take your picture?
+  km: ចង់ឲ្យខ្ញុំថតរូបឲ្យទេ?
+  gloss: here's = នេះ
+  ctx: 📷 ភ្ញៀវថតខ្លួនឯង
+  dir: S
+  band: 2
+  spk: f
+  note: ពេញឃ្លា គឺ {Do you want me to take your picture?} តែពេលនិយាយ គេច្រើនកាត់ពាក្យខាងដើម
+  reply: Yes, please! Here's my phone | បាទ/ចាស អរគុណ! នេះទូរស័ព្ទខ្ញុំ
+  reply_by: them
+  scene: ភ្ញៀវពីរនាក់ឈរមុខប្រាសាទ ថតខ្លួនឯង តែឃើញតែមុខ អត់ឃើញប្រាសាទ។
+  chunks: Want me to | take your picture?
+  find: photo, selfie, camera, couple, រូបថត, ជួយថត, ថតឲ្យ
+  since: 2026-12
+
+- id: en-tour-no-photos
+  heading: រូបថត
+  en: Sorry, no photos here
+  km: សុំទោស នៅទីនេះអត់ឲ្យថតរូបទេ
+  gloss: no photos = អត់ឲ្យថតរូប
+  ctx: 🏛️ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង {photos}។ បើថតបាន ប្រាប់ថា {Photos are OK here}
+  scene: ក្នុងសារមន្ទីរ ភ្ញៀវលើកទូរស័ព្ទឡើងតម្រង់ទៅរូបចម្លាក់ តែគេហាម។
+  find: picture, camera, not allowed, museum, ហាមថត, សារមន្ទីរ
+  since: 2026-12
+
+- id: en-tour-sunset-time
+  heading: គម្រោង និងតម្លៃ
+  en: What time is sunset?
+  km: ថ្ងៃលិចម៉ោងប៉ុន្មាន?
+  ctx: 🌅 ភ្ញៀវចង់ថតរូប
+  dir: L
+  band: 2
+  spk: m
+  note: ថ្ងៃរះគឺ {sunrise}។ ម៉ោងប្តូរតាមខែ មើលក្នុងទូរស័ព្ទសិន
+  reply: Around six | ប្រហែលម៉ោងប្រាំមួយ
+  find: sunrise, evening, sun goes down, ថ្ងៃរះ, ល្ងាច
+  since: 2026-12
+
+- id: en-tour-whats-this-for
+  heading: សំណួរនៅប្រាសាទ
+  en: What's this for?
+  km: នេះសម្រាប់ធ្វើអីដែរ?
+  gloss: it's = វា
+  ctx: 🙏 ភ្ញៀវចង្អុលខ្សែដៃក្រហម
+  dir: L
+  band: 3
+  spk: m
+  note: "{What is this?} សួរថាជាអី តែមាន {for} គឺសួរថាសម្រាប់ធ្វើអី"
+  reply: It's for good luck | សម្រាប់ឲ្យមានសំណាងល្អ
+  find: red string, bracelet, offering, use, ខ្សែដៃ, ប្រើធ្វើអី
+  since: 2026-12
+
+- id: en-tour-give-hand
+  heading: ទូក និងឡានក្រុង
+  en: Give me your hand
+  km: ហុចដៃមកណា
+  gloss: give = ហុច | me = មកខ្ញុំ
+  ctx: 🛶 ជួយភ្ញៀវ
+  dir: LS
+  band: 3
+  spk: m
+  note: ពេលជួយគេ កុំនិយាយ {Hold my hand}៖ ស្តាប់ទៅដូចសង្សារ ឬដូចនិយាយជាមួយក្មេង
+  scene: ទូកយោលណាស់។ ភ្ញៀវចាស់ម្នាក់ខ្លាច អត់ហ៊ានឈានឡើង។
+  find: help, hold, get on, boat, ចាប់ដៃ, កាន់ដៃ
+  since: 2026-12
+  art: hand-me-your-hand
+
+- id: en-tour-safe-to-swim
+  heading: ចុះលេងទឹក
+  en: Is it safe to swim here?
+  km: ហែលទឹកនៅនេះមានសុវត្ថិភាពទេ?
+  ctx: 🌊 ភ្ញៀវសួរនៅលើទូក
+  dir: L
+  band: 3
+  spk: f
+  note: បើអត់ច្បាស់ ឬទឹកហូរខ្លាំង កុំឆ្លើយថា {Yes}។ ប្រាប់ថា {No, it's not safe}
+  reply: Yes, but stay near the boat | បាន តែនៅឲ្យជិតទូកណា
+  find: dangerous, deep, water, sea, គ្រោះថ្នាក់, ជ្រៅ
+  since: 2026-12
+
+- id: en-tour-stay-on-path
+  heading: សុវត្ថិភាព
+  en: Please stay on the path
+  km: សុំដើរតាមផ្លូវនេះណា កុំចេញក្រៅផ្លូវ
+  gloss: stay on = ដើរតាម
+  ctx: 🌿 ដើរក្នុងព្រៃ
+  dir: S
+  band: 3
+  spk: m
+  note: មូលហេតុសំខាន់៖ {There may be old landmines} (អាចមានមីនចាស់ៗ)
+  scene: ភ្ញៀវចង់ដើរកាត់ព្រៃទៅថតរូប តែតំបន់នោះធ្លាប់មានមីន។
+  chunks: Please stay | on the path
+  find: trail, landmine, forest, jungle, មីន, ព្រៃ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-tour-lightning
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: There's lightning. Let's go inside.
+  km: មានផ្លេកបន្ទោរហើយ តោះចូលខាងក្នុង
+  ctx: ☁️ មេឃងងឹតមកហើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់គេផងថាកុំឈរក្រោមដើមឈើ៖ {Don't stand under the trees}
+  scene: ពន្លឺភ្លែតៗលើមេឃ ផ្គរលាន់ខ្លាំង។ អ្នក និងមិត្តបរទេសអង្គុយនៅក្រៅផ្ទះ។
+  find: thunder, storm, rain, ផ្គរ, រន្ទះ, ភ្លៀង
+  since: 2026-12
+
+- id: en-tour-your-stop
+  heading: ទូក និងឡានក្រុង
+  en: This is your stop
+  km: ដល់កន្លែងចុះហើយ
+  gloss: this = នេះ | stop = កន្លែងចុះ
+  ctx: 🚌 ប្រាប់ភ្ញៀវលើឡាន
+  dir: S
+  band: 3
+  spk: m
+  note: បើភ្ញៀវក្រោកចុះមុនពេល ប្រាប់ថា {No, it's the next stop}
+  scene: ឡានឈប់នៅកំពត។ ភ្ញៀវដែលទៅកំពតនៅអង្គុយមើលទូរស័ព្ទ។
+  also: [en-ride-were-here]
+  find: get off, bus stop, arrived, ចុះឡាន, ចំណត
+  since: 2026-12
+
+- id: en-tour-no-boats-today
+  heading: ទូក និងឡានក្រុង
+  en: Sorry, no boats today
+  km: សុំទោស ថ្ងៃនេះអត់មានទូកទេ
+  ctx: ⛴️ ខ្យល់ខ្លាំង
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់មូលហេតុផង៖ {The waves are too big} (រលកធំពេក)
+  scene: ភ្ញៀវអូសវ៉ាលីមកដល់កំពង់ផែ ចង់ទៅកោះ តែខ្យល់ខ្លាំងណាស់ គេអត់ឲ្យចេញទេ។
+  also: [en-tour-too-windy]
+  find: cancelled, ferry, wind, waves, storm, រលក, ខ្យល់ខ្លាំង
+  since: 2026-12
+
+- id: en-tour-make-yourself-home
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  topic: everyone
+  en: Make yourself at home
+  km: កុំក្រែងចិត្តអី ធ្វើដូចផ្ទះខ្លួនឯងទៅ
+  ctx: 🏠 ភ្ញៀវទើបមកដល់
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយឲ្យភ្ញៀវកុំអៀន។ អានភ្ជាប់គ្នា {at home} ដូចជាពាក្យតែមួយ
+  scene: ភ្ញៀវទើបដាក់កាបូបចុះ ហើយឈរអៀនៗកណ្តាលផ្ទះអ្នក។
+  also: [en-sit-down]
+  find: relax, comfortable, welcome, guest, homestay, ស្រួលខ្លួន, ស្វាគមន៍
+  since: 2026-12
+
+- id: en-tour-want-to-try
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  topic: everyone
+  en: Do you want to try?
+  km: ចង់សាកមើលទេ?
+  gloss: how = របៀបធ្វើ
+  ctx: 👀 គេឈរមើលអ្នកធ្វើ
+  dir: LS
+  band: 3
+  spk: f
+  note: មុនឲ្យភ្ញៀវធ្វើ បង្ហាញគាត់សិន៖ {Watch me first} (មើលខ្ញុំធ្វើសិន)
+  reply: Yes, show me how! | ចង់ បង្ហាញខ្ញុំផង!
+  reply_by: them
+  scene: អ្នកកំពុងខ្ចប់នំអន្សម។ មិត្តបរទេសឈរមើលយូរហើយ មើលទៅគេចង់ធ្វើដែរ។
+  find: have a go, taste, rice planting, weaving, សាកល្បង, ភ្លក់, ស្ទូង
+  since: 2026-12
+
+- id: en-tour-what-cooking
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  topic: everyone
+  en: What are you cooking?
+  km: កំពុងធ្វើម្ហូបអីហ្នឹង?
+  ctx: 🍲 នៅផ្ទះបាយ
+  dir: L
+  band: 3
+  spk: m
+  note: ថែម {It smells good!} ពីក្រោយ គឺគេសរសើរថាក្រអូបឆ្ងាញ់
+  reply: Fish soup. Do you want to help? | សម្លត្រី ចង់ជួយធ្វើទេ?
+  find: food, dinner, kitchen, make, ចម្អិន, បាយល្ងាច, ចង្ក្រាន
+  since: 2026-12
+
+- id: en-tour-safe-trip-home
+  heading: លាភ្ញៀវ
+  topic: everyone
+  en: Have a safe trip home!
+  km: ទៅវិញដោយសុវត្ថិភាពណា!
+  gloss: home = ទៅផ្ទះវិញ
+  ctx: 👋 ភ្ញៀវចេញទៅស្រុកវិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគេនៅដើរលេងបន្តទៀត និយាយថា {Enjoy your trip!}
+  scene: មិត្តបរទេសយកវ៉ាលីឡើងឡានទៅព្រលាន។ គេមកលេងផ្ទះអ្នកបួនថ្ងៃហើយ។
+  also: [en-goodbye]
+  chunks: Have | a safe trip | home!
+  find: goodbye, flight, travel safely, bon voyage, លាហើយ, ធ្វើដំណើរ
+  since: 2026-12
+
+- id: en-tour-give-kids-money
+  heading: ធ្វើបាន ឬអត់
+  en: Can I give the kids money?
+  km: ឲ្យលុយក្មេងៗបានទេ?
+  ctx: 🛕 ក្មេងៗមករកភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: បើភ្ញៀវចង់ជួយមែន ប្រាប់គេបាន៖ {You can help their school} (ជួយសាលាវិញ)
+  reply: Please don't. They'll miss school | សុំកុំឲ្យអី គេនឹងខានទៅរៀន
+  find: children, begging, beggar, donate, candy, សុំទាន, កុមារ
+  since: 2026-12
+
+- id: en-tour-speak-quietly
+  heading: ធ្វើបាន ឬអត់
+  en: Please speak quietly here
+  km: នៅនេះ សុំនិយាយតិចៗណា
+  ctx: 🙏 ក្នុងវិហារ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់មូលហេតុផង ស្តាប់ទៅមិនដូចស្តីឲ្យទេ៖ {This is a holy place} (កន្លែងសក្ការៈ)
+  scene: លោកសង្ឃកំពុងសូត្រមន្ត តែភ្ញៀវសើចលេងខ្លាំងៗ។
+  find: quiet, noise, loud, shh, ស្ងាត់, ឮខ្លាំង
+  since: 2026-12
+  art: quiet-down
+
+- id: en-tour-who-built
+  heading: សំណួរនៅប្រាសាទ
+  en: Who built it?
+  km: ប្រាសាទនេះ អ្នកណាសង់?
+  ctx: 🛕 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើនៅអង្គរវត្ត ថែមឈ្មោះស្តេចបាន៖ {King Suryavarman the Second}
+  reply: A Khmer king | ស្តេចខ្មែរ
+  find: king, history, made, suryavarman, ស្តេច, សាងសង់, ប្រវត្តិ
+  since: 2026-12
+
+- id: en-tour-favorite-temple
+  heading: សំណួរនៅប្រាសាទ
+  en: What's your favorite temple?
+  km: ចូលចិត្តប្រាសាទណាជាងគេ?
+  gloss: what's = ណា | love = ចូលចិត្តណាស់
+  ctx: 🛕 ភ្ញៀវសួរលេងៗ
+  dir: L
+  band: 3
+  spk: f
+  note: "{Favorite} គឺចូលចិត្តជាងគេ។ សួររឿងផ្សេងក៏បាន៖ {What's your favorite food?}"
+  reply: Bayon. I love the big faces | ប្រាសាទបាយ័ន ខ្ញុំចូលចិត្តមុខធំៗនោះណាស់
+  find: best, like most, bayon, angkor, បាយ័ន, អង្គរ
+  since: 2026-12
+
+- id: en-tour-how-many-live-here
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  topic: everyone
+  en: How many people live here?
+  km: នៅផ្ទះនេះមានគ្នាប៉ុន្មាននាក់?
+  gloss: people = មនុស្ស
+  ctx: 🏠 ភ្ញៀវមកលេងផ្ទះ
+  dir: L
+  band: 3
+  spk: m
+  note: "ពាក្យ live នៅទីនេះមានន័យថារស់នៅ។ បើសួរពីភូមិ ភ្ញៀវថា {How many people live in this village?}"
+  reply: There are six of us | យើងមានគ្នាប្រាំមួយនាក់
+  find: family, house, village, គ្រួសារ, ភូមិ
+  since: 2026-12
+  art: how-many-people-will-live-here-q
+
+- id: en-can-i-post-this-picture
+  heading: រូបថត
+  topic: everyone
+  en: Can I post this picture?
+  km: ខ្ញុំសុំបង្ហោះរូបនេះបានទេ?
+  ctx: 📸 ថតរូបរួចហើយ
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរមុនដាក់ហ្វេសប៊ុក ឬតេឡេក្រាម ជាពិសេសរូបដែលឃើញមុខ ឬមានកូនគេ
+  reply: Sure, but don't show my face | បាន តែកុំឲ្យឃើញមុខ
+  reply_by: them
+  scene: អ្នកចង់ដាក់រូបអ្នកជាមួយមិត្តបរទេសលើហ្វេសប៊ុក។ អ្នកអត់ដឹងថាគាត់ចូលចិត្តអត់។
+  find: share, upload, Facebook, photo, ហ្វេសប៊ុក, ដាក់រូប, អនុញ្ញាត
+  since: 2026-12
+
+- id: en-please-dont-show-my-face
+  heading: រូបថត
+  topic: everyone
+  en: Please don't show my face
+  km: សុំថតកុំឲ្យឃើញមុខខ្ញុំណា
+  ctx: 📸 មុនគេថត
+  dir: LS
+  band: 3
+  spk: f
+  scene: ជនបរទេសម្នាក់ចង់ថតវីដេអូពេលអ្នកធ្វើការ។ អ្នកឲ្យថតបាន តែអត់ចង់ឲ្យគេស្គាល់អ្នក។
+  find: video, film, photo, post, privacy, ថតវីដេអូ, បាំងមុខ, បង្ហោះ
+  since: 2026-12
+
+- id: en-tour-are-you-our-guide
+  heading: នាំភ្ញៀវដើរ
+  en: Are you our guide?
+  km: អ្នកនាំផ្លូវរបស់ពួកយើងមែនទេ?
+  gloss: are you = តើអ្នកជា
+  ctx: 🏨 ព្រឹកព្រលឹម នៅមុខអូតែល
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, that's me! | បាទ/ចាស ខ្ញុំហ្នឹងហើយ!
+  find: tour guide, meet, lobby, pick up, មគ្គុទ្ទេសក៍, ជួបភ្ញៀវ
+  since: 2026-12
+
+- id: en-tour-meet-back-here
+  heading: នាំភ្ញៀវដើរ
+  en: Let's meet back here at ten
+  km: ម៉ោងដប់ ជួបគ្នានៅទីនេះវិញណា
+  gloss: back = វិញ | at = ម៉ោង
+  ctx: 🛕 មុនបែកគ្នាដើរ
+  dir: LS
+  band: 2
+  spk: m
+  note: ដូរម៉ោងបាន៖ {Let's meet back here at three}
+  scene: ភ្ញៀវសួរថាដើរលេងរួច ត្រូវចាំអ្នកនៅណា ម៉ោងប៉ុន្មាន។ អ្នកឲ្យគេមួយម៉ោង ឥឡូវម៉ោងប្រាំបួន។
+  chunks: Let's meet | back here | at ten
+  find: meeting point, time, group, come back, ណាត់ជួប, កន្លែងជួប, ម៉ោងជួប
+  since: 2026-12
+
+- id: en-tour-long-walk
+  heading: គម្រោង និងតម្លៃ
+  en: Is it a long walk?
+  km: ត្រូវដើរឆ្ងាយទេ?
+  gloss: is it = តើ
+  ctx: 🚐 ទើបចុះពីឡាន
+  dir: L
+  band: 2
+  spk: f
+  reply: About ten minutes | ប្រហែលដប់នាទី
+  find: far, distance, minutes, on foot, ដើរ, ឆ្ងាយ
+  since: 2026-12
+
+- id: en-tour-steps-very-steep
+  heading: សុវត្ថិភាព
+  en: The steps are very steep
+  km: ជណ្តើរនេះចោតណាស់
+  gloss: the steps = កាំជណ្តើរ
+  ctx: 🛕 នៅក្រោមជណ្តើរប្រាសាទ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{steep} (ចោត) អូសសំឡេងវែង ឯ {step} (កាំជណ្តើរ) ខ្លី"
+  scene: ភ្ញៀវចាស់ម្នាក់ប្រុងឡើងទៅលើប្រាសាទ។ កាំតូចៗ ហើយឡើងត្រង់ដូចជញ្ជាំង។
+  also: [en-tour-watch-step, en-be-careful]
+  chunks: The steps are | very steep
+  find: stairs, climb, careful, high, កាំជណ្តើរ, ឡើងជណ្តើរ, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-tour-stand-in-shade
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: Let's stand in the shade
+  km: តោះ ចូលឈរក្នុងម្លប់សិន
+  ctx: ☀️ ថ្ងៃក្តៅខ្លាំង
+  dir: LS
+  band: 3
+  spk: f
+  note: អង្គុយវិញ៖ {Let's sit in the shade}
+  scene: ជនបរទេសដែលជជែកជាមួយអ្នកបែកញើសជោក។ នៅជិតនោះមានដើមឈើធំមួយ។
+  find: hot, sun, tree, sit, ក្តៅ, ក្រោមដើមឈើ, ជ្រកថ្ងៃ
+  since: 2026-12
+
+- id: en-tour-cover-shoulders-knees
+  heading: ធ្វើបាន ឬអត់
+  en: Please cover your shoulders and knees
+  km: សុំស្លៀកពាក់ឲ្យបិទស្មា បិទជង្គង់ណា
+  ctx: 🛕 មុនចូលវត្ត ឬប្រាសាទ
+  dir: S
+  band: 2
+  spk: m
+  note: អក្សរ k នៅខាងមុខ {knees} អត់អានទេ
+  scene: ភ្ញៀវសួរថាស្អែកទៅវត្ត ត្រូវស្លៀកពាក់បែបណា។
+  chunks: Please cover | your shoulders | and knees
+  find: dress code, clothes, sleeves, skirt, pagoda, សម្លៀកពាក់, អាវដៃវែង, វត្ត
+  since: 2026-12
+
+- id: en-tour-ok-take-photos
+  heading: រូបថត
+  topic: everyone
+  en: Is it OK to take photos here?
+  km: នៅទីនេះ ថតរូបបានទេ?
+  gloss: is it = តើ | ok = បានទេ | to take photos = ថតរូប | no flash = កុំបើកហ្វ្លាស់
+  ctx: 📷 មុនចូលសារមន្ទីរ
+  dir: LS
+  band: 2
+  art: photos-allowed-here-q
+  spk: f
+  reply: Yes, but no flash | បាន តែកុំបើកភ្លើងហ្វ្លាស់
+  scene: អ្នកយកទូរស័ព្ទចេញមកក្នុងសារមន្ទីរក្រៅប្រទេស តែខ្លាចគេហាម។ អ្នកសួរសន្តិសុខ។
+  chunks: Is it OK | to take photos here?
+  find: picture, allowed, camera, museum, flash, អនុញ្ញាត, សារមន្ទីរ
+  since: 2026-12
+
+- id: en-tour-watch-your-head
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: Watch your head
+  km: ប្រយ័ត្នទង្គិចក្បាលណា
+  ctx: 🚪 មុនដើរចូលទ្វារ
+  dir: LS
+  band: 2
+  art: watch-your-head
+  spk: m
+  note: នៅលើផ្លាក ជួនកាលគេសរសេរថា {Mind your head} ក៏ន័យដូចគ្នា
+  scene: ជនបរទេសខ្ពស់ម្នាក់ហៀបនឹងដើរចូលទ្វារទាប។ គាត់កំពុងមើលទូរស័ព្ទ។
+  also: [en-be-careful, en-watch-out]
+  find: low door, ceiling, careful, duck, bump, ទ្វារទាប, ប៉ះក្បាល, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-tour-how-long-to-build
+  heading: សំណួរនៅប្រាសាទ
+  en: How long did it take to build?
+  km: គេសង់អស់ប៉ុន្មានឆ្នាំ?
+  gloss: did it take = ត្រូវការពេល | to build = ដើម្បីសង់
+  ctx: 🛕 នៅមុខអង្គរវត្ត
+  dir: L
+  band: 3
+  spk: m
+  note: សង្កត់សំឡេងខាងដើម {thirty} (30) កុំឲ្យគេច្រឡំនឹង {thirteen} (13)
+  reply: About thirty years | ប្រហែលសាមសិបឆ្នាំ
+  find: years, history, angkor wat, construction, អង្គរវត្ត, សាងសង់, ប្រវត្តិ
+  since: 2026-12
+
+- id: en-tour-what-carving-show
+  heading: សំណួរនៅប្រាសាទ
+  en: What does this carving show?
+  km: ចម្លាក់នេះនិយាយពីរឿងអី?
+  gloss: does = តើ | this = នេះ
+  ctx: 🛕 នៅមុខជញ្ជាំងប្រាសាទ
+  dir: L
+  band: 2
+  spk: f
+  note: ចម្លើយផ្សេងដែលប្រើញឹកញាប់៖ {Daily life} ជីវិតប្រចាំថ្ងៃ · {A story about the gods} រឿងទេវតា
+  reply: A big battle | ចម្បាំងធំមួយ
+  find: wall, story, bas-relief, sculpture, រូបចម្លាក់, រឿងរ៉ាវ, ជញ្ជាំង
+  since: 2026-12
+
+- id: en-tour-hindu-or-buddhist
+  heading: សំណួរនៅប្រាសាទ
+  en: Is it Hindu or Buddhist?
+  km: ប្រាសាទនេះខាងព្រាហ្មណ៍ ឬខាងពុទ្ធ?
+  gloss: is it = តើវាជា | then = ក្រោយមក
+  ctx: 🛕 នៅក្នុងប្រាសាទ
+  dir: L
+  band: 2
+  spk: m
+  note: សាសនាដែលខ្មែរហៅថាព្រាហ្មណ៍ ជនបរទេសហៅថា {Hindu}
+  reply: First Hindu, then Buddhist | ដំបូងព្រាហ្មណ៍ ក្រោយមកពុទ្ធ
+  find: religion, god, vishnu, buddha, សាសនា, ព្រះពុទ្ធ, ហិណ្ឌូ
+  since: 2026-12
+
+- id: en-tour-when-stop-for-lunch
+  heading: គម្រោង និងតម្លៃ
+  en: When do we stop for lunch?
+  km: ម៉ោងប៉ុន្មានបានឈប់ញ៉ាំបាយថ្ងៃត្រង់?
+  gloss: for = ដើម្បីញ៉ាំ
+  ctx: 🛕 ជិតថ្ងៃត្រង់ហើយ
+  dir: L
+  band: 2
+  spk: m
+  reply: Around noon | ប្រហែលម៉ោងដប់ពីរ
+  find: eat, food, hungry, restaurant, ឃ្លាន, បាយ, អាហារថ្ងៃត្រង់
+  since: 2026-12
+
+- id: en-tour-need-sit-down
+  heading: សុវត្ថិភាព
+  en: I need to sit down for a minute
+  km: ខ្ញុំសុំអង្គុយសម្រាកបន្តិចសិន
+  gloss: for a minute = មួយភ្លែត | of course = បានតើ
+  ctx: 🥵 ភ្ញៀវបែកញើសជោក
+  dir: L
+  band: 2
+  spk: f
+  reply: Of course. Sit here in the shade | បាន អង្គុយក្នុងម្លប់នេះ
+  find: rest, tired, dizzy, break, heat, សម្រាក, ហត់, វិលមុខ
+  since: 2026-12
+
+- id: en-tour-keep-your-ticket
+  heading: នាំភ្ញៀវដើរ
+  en: Please keep your ticket with you
+  km: សុំទុកសំបុត្រឲ្យជាប់ខ្លួនណា
+  gloss: with you = ជាប់ខ្លួន
+  ctx: 🎫 ទើបទិញសំបុត្ររួច
+  dir: S
+  band: 2
+  spk: f
+  scene: ភ្ញៀវម្នាក់ប្រុងទុកសំបុត្រក្នុងឡាន។ មុខប្រាសាទនីមួយៗ មានគេឈរពិនិត្យ។
+  chunks: Please keep | your ticket | with you
+  find: pass, check, lose, angkor pass, កាន់សំបុត្រ, ពិនិត្យសំបុត្រ, បាត់សំបុត្រ
+  since: 2026-12
+
+- id: en-tour-anyone-need-bathroom
+  heading: នាំភ្ញៀវដើរ
+  en: Does anyone need the bathroom?
+  km: មានអ្នកណាចង់ទៅបន្ទប់ទឹកទេ?
+  gloss: the bathroom = បន្ទប់ទឹក
+  ctx: 🚐 មុនដើរផ្លូវឆ្ងាយ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើខាងមុខអត់មានទៀត ប្រាប់ថា {This is the last one for a while}
+  scene: អ្នកនិងភ្ញៀវហៀបចូលប្រាសាទពីរម៉ោង។ ខាងក្នុងអត់មានបង្គន់ទេ។
+  chunks: Does anyone | need the bathroom?
+  find: toilet, restroom, wc, pee, បង្គន់, បត់ជើង, បត់ជើងតូច
+  since: 2026-12
+
+- id: en-tour-lost-call-me
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: If you get lost, call me
+  km: បើវង្វេង តេមកខ្ញុំណា
+  ctx: 📱 មុនចេញដើរលេង
+  dir: LS
+  band: 2
+  spk: f
+  scene: មិត្តបរទេសរៀបចេញដើរលេងម្នាក់ឯង។ គាត់មានលេខអ្នក តែអត់សូវស្គាល់ផ្លូវទេ។
+  also: [en-house-call-if-problem]
+  chunks: If you get lost, | call me
+  find: phone, number, find, វង្វេងផ្លូវ, លេខទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-tour-are-shorts-ok
+  heading: ធ្វើបាន ឬអត់
+  en: Are my shorts OK?
+  km: ស្លៀកខោខ្លីនេះបានទេ?
+  gloss: are = តើ | ok = បានទេ | they = វា
+  ctx: 🏨 ភ្ញៀវសួរមុនចេញដំណើរ
+  dir: L
+  band: 2
+  spk: m
+  reply: Sorry, they need to cover your knees | សុំទោស ត្រូវវែងបិទជង្គង់
+  find: dress code, clothes, short pants, temple, pagoda, ខោខ្លី, សម្លៀកពាក់, វត្ត
+  since: 2026-12
+
+- id: en-tour-why-head-missing
+  heading: សំណួរនៅប្រាសាទ
+  en: Why is the head missing?
+  km: ម៉េចបានរូបនេះអត់មានក្បាល?
+  gloss: is = គឺ | took = យក
+  ctx: 🗿 នៅមុខរូបចម្លាក់ចាស់
+  dir: L
+  band: 3
+  spk: f
+  note: "{missing} គឺបាត់ ឬខ្វះ"
+  reply: Thieves took it a long time ago | ចោរយកបាត់យូរហើយ
+  find: statue, broken, stolen, buddha, រូបសំណាក, បាក់ក្បាល, លួច
+  since: 2026-12
+
+- id: en-tour-move-to-the-left
+  heading: រូបថត
+  topic: everyone
+  en: Move a little to the left
+  km: ខិតទៅឆ្វេងបន្តិច
+  gloss: move = ខិត
+  ctx: 📷 កំពុងថតរូបឲ្យគេ
+  dir: LS
+  band: 2
+  spk: f
+  note: គិតតាមដៃរបស់គេ មិនមែនដៃអ្នកទេ។ ច្បាស់ជាងនេះ៖ {Move a little to your left}។ ទៅស្តាំវិញ៖ {Move a little to your right}
+  scene: អ្នកថតរូបឲ្យមិត្តបរទេស តែគាត់ឈរបាំងផ្លាក។ ខាងដៃឆ្វេងគាត់នៅទំនេរ។
+  chunks: Move a little | to the left
+  find: photo, picture, right, stand, pose, ថតរូប, ខាងឆ្វេង, ខាងស្តាំ
+  since: 2026-12
+
+- id: en-tour-see-the-sunrise
+  heading: គម្រោង និងតម្លៃ
+  en: Can we see the sunrise?
+  km: ទៅមើលថ្ងៃរះបានទេ?
+  gloss: leave = ចេញ | at = ម៉ោង | the sunrise = ថ្ងៃរះ
+  ctx: 🛕 ភ្ញៀវសួរពីថ្ងៃស្អែក
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, but we leave at five | បាន តែយើងចេញពីម៉ោងប្រាំ
+  find: early, morning, angkor wat, dawn, ព្រលឹម, ព្រឹក, ព្រះអាទិត្យរះ
+  since: 2026-12
+
+- id: en-tour-what-like-most
+  heading: លាភ្ញៀវ
+  en: What did you like most?
+  km: ថ្ងៃនេះ ចូលចិត្តអីជាងគេ?
+  gloss: did you = តើអ្នក
+  ctx: 🚐 តាមផ្លូវទៅអូតែលវិញ
+  dir: S
+  band: 2
+  spk: m
+  reply: The faces at Bayon | មុខនៅប្រាសាទបាយ័ន
+  reply_by: them
+  scene: ភ្ញៀវអង្គុយមើលរូបក្រោយដើរលេងមួយថ្ងៃ។ អ្នកចង់ដឹងថាកន្លែងណាត្រូវចិត្តគេជាងគេ។
+  chunks: false
+  find: favorite, best, enjoy, ពេញចិត្ត, ចាំជាងគេ
+  since: 2026-12
+
+- id: en-tour-great-guide
+  heading: លាភ្ញៀវ
+  en: You're a great guide!
+  km: អ្នកនាំផ្លូវពូកែណាស់!
+  gloss: great = ពូកែ | had fun = សប្បាយ | too = ដែរ
+  ctx: 👋 ចុងបញ្ចប់នៃដំណើរ
+  dir: L
+  band: 2
+  spk: f
+  reply: Thank you! I had fun, too | អរគុណ! ខ្ញុំក៏សប្បាយដែរ
+  find: compliment, good job, thank you, tip, សរសើរ, មគ្គុទ្ទេសក៍, ពូកែ
+  since: 2026-12
+
+- id: en-tour-ticket-good-for
+  heading: គម្រោង និងតម្លៃ
+  en: How long is the ticket good for?
+  km: សំបុត្រនេះប្រើបានប៉ុន្មានថ្ងៃ?
+  gloss: is = តើ | good for = ប្រើបាន
+  ctx: 🎫 នៅកន្លែងលក់សំបុត្រ
+  dir: L
+  band: 3
+  spk: m
+  note: "{good for} នៅទីនេះមិនមែនថា «ល្អ» ទេ គឺ «ប្រើបាន»"
+  reply: Three days | បីថ្ងៃ
+  find: valid, pass, one day, three days, expire, សុពលភាព, សំបុត្រអង្គរ
+  since: 2026-12
+
+- id: en-tour-need-passports
+  heading: គម្រោង និងតម្លៃ
+  en: Do we need our passports?
+  km: ត្រូវយកលិខិតឆ្លងដែនទៅទេ?
+  gloss: do we need = តើយើងត្រូវការ | only = តែ
+  ctx: 🎫 មុនទៅទិញសំបុត្រ
+  dir: L
+  band: 3
+  spk: m
+  note: ក្មេងក្រោមដប់ពីរឆ្នាំអត់បាច់ទិញសំបុត្រអង្គរទេ តែគេសុំមើលអាយុក្នុងលិខិតឆ្លងដែន
+  reply: Only for the kids | យកតែរបស់ក្មេងៗបានហើយ
+  find: id, ticket office, kids, age, documents, ប៉ាស្ព័រ, ឯកសារ, អាយុ
+  since: 2026-12
+
+- id: en-tour-any-snakes
+  heading: សុវត្ថិភាព
+  en: Are there any snakes here?
+  km: នៅទីនេះមានពស់ទេ?
+  gloss: any = ខ្លះ | stay on = ដើរតាម
+  ctx: 🌿 ដើរកាត់ស្មៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sometimes. Stay on the path | ជួនកាលមាន។ ដើរតាមផ្លូវនេះណា
+  find: animals, dangerous, grass, jungle, សត្វ, ព្រៃ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-tour-mom-cant-walk-far
+  heading: គម្រោង និងតម្លៃ
+  en: My mom can't walk very far
+  km: ម៉ាក់ខ្ញុំដើរឆ្ងាយអត់សូវបានទេ
+  gloss: my mom = ម៉ាក់ខ្ញុំ | very = សូវ | take = ដើរ
+  ctx: 🛕 ភ្ញៀវមកជាមួយម្តាយ
+  dir: L
+  band: 3
+  spk: f
+  reply: No problem. We'll take the shorter way | អត់អីទេ យើងដើរផ្លូវខ្លីជាង
+  find: old, elderly, mother, legs, wheelchair, ម្តាយ, ចាស់, ឈឺជើង
+  since: 2026-12
+
+- id: en-tour-find-out-for-you
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: I'll find out for you
+  km: ចាំខ្ញុំសួរឲ្យដឹងសិន
+  gloss: for you = ឲ្យអ្នក
+  ctx: 💬 គេសួរអ្នករឿងមួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើអ្នកអត់ដឹង និយាយ {I'm not sure, but I'll find out for you} ស្តាប់ទៅល្អជាង {I don't know}
+  scene: ជនបរទេសសួរថាសារមន្ទីរបិទម៉ោងប៉ុន្មាន។ អ្នកមិនច្បាស់ តែអាចតេសួរឲ្យគាត់បាន។
+  also: [en-let-me-check, en-office-let-me-ask-them]
+  chunks: I'll find out | for you
+  find: don't know, ask, not sure, check, អត់ដឹង, មិនច្បាស់, សួរ
+  since: 2026-12
+
+- id: en-tour-dont-climb-stones
+  heading: ធ្វើបាន ឬអត់
+  en: Please don't climb on the stones
+  km: សុំកុំឡើងលើថ្មណា
+  ctx: 🛕 ក្នុងប្រាសាទ
+  dir: S
+  band: 3
+  spk: m
+  note: អក្សរ b ខាងចុង {climb} អត់អានទេ
+  scene: បុរសម្នាក់តោងជញ្ជាំងប្រាសាទចាស់ ចង់ឲ្យសង្សារគាត់ថតរូប។
+  also: [en-tour-dont-touch, en-be-careful]
+  chunks: Please don't climb | on the stones
+  find: wall, rock, old, not allowed, get down, ហាម, តោង, ជញ្ជាំង
+  since: 2026-12
+
+- id: en-tour-stay-together
+  heading: នាំភ្ញៀវដើរ
+  en: Please stay together
+  km: កុំដើរបែកគ្នាណា
+  gloss: stay = នៅ
+  ctx: 🛕 កន្លែងមនុស្សច្រើន
+  dir: S
+  band: 2
+  spk: f
+  scene: ភ្ញៀវពីរនាក់ឈប់ថតរូប ម្នាក់ទៀតដើរទៅមុខបាត់។ ថ្ងៃនេះមនុស្សណែនណាស់។
+  find: group, crowd, lost, close, ក្រុម, បែកគ្នា, វង្វេង
+  since: 2026-12
+
+- id: en-tour-borrow-this-scarf
+  heading: ធ្វើបាន ឬអត់
+  en: You can borrow this scarf
+  km: ខ្ចីកន្សែងបង់កនេះសិនក៏បាន
+  gloss: scarf = កន្សែង
+  ctx: 🛕 នៅមាត់ទ្វារវត្ត
+  dir: S
+  band: 3
+  spk: f
+  note: "{borrow} គឺខ្ចីពីគេ ឯ {lend} គឺឲ្យគេខ្ចី៖ {I can lend you a scarf}"
+  scene: គេអត់ឲ្យភ្ញៀវស្រីចូលវត្ត ព្រោះពាក់អាវអត់ដៃ។ ក្នុងកាបូបអ្នកមានអីមួយដណ្តប់ស្មាបាន។
+  chunks: You can borrow | this scarf
+  find: cover, shoulders, krama, lend, ក្រមា, បិទស្មា, ឲ្យខ្ចី
+  since: 2026-12
+
+- id: en-tour-photo-with-monk
+  heading: ធ្វើបាន ឬអត់
+  en: Can I take a photo with a monk?
+  km: ថតរូបជាមួយលោកសង្ឃបានទេ?
+  gloss: him = លោក | first = សិន
+  ctx: 🙏 លោកសង្ឃដើរកាត់
+  dir: L
+  band: 3
+  spk: f
+  reply: Please ask him first | សុំសួរលោកសិន
+  find: picture, pagoda, ask, លោកគ្រូ, ព្រះសង្ឃ, វត្ត
+  since: 2026-12
+
+- id: en-tour-women-monks
+  heading: ធ្វើបាន ឬអត់
+  en: Women shouldn't touch monks
+  km: ស្រីៗប៉ះលោកសង្ឃអត់បានទេ
+  gloss: shouldn't = មិនត្រូវ
+  ctx: 🙏 ពេលជួបលោកសង្ឃ
+  dir: S
+  band: 3
+  art: women-cant-touch-monks
+  spk: f
+  note: ប្រាប់ថ្នមៗថែមទៀត៖ {It's our custom} គឺជាទំនៀមទម្លាប់យើង
+  scene: ភ្ញៀវស្រីម្នាក់លើកដៃប្រុងឱបស្មាលោកសង្ឃថតរូប។ គាត់អត់ដឹងទំនៀមទម្លាប់ខ្មែរទេ។
+  also: [en-tour-dont-touch]
+  chunks: Women | shouldn't touch monks
+  find: rule, custom, respect, pagoda, ព្រះសង្ឃ, ទំនៀមទម្លាប់, គោរព, វត្ត
+  since: 2026-12
+
+- id: en-tour-sit-on-the-grass
+  heading: ធ្វើបាន ឬអត់
+  topic: everyone
+  en: Can we sit on the grass?
+  km: អង្គុយលើស្មៅបានទេ?
+  gloss: can we = យើងអាច | watch out for = ប្រយ័ត្ន
+  ctx: 🌳 នៅក្នុងសួន
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, but watch out for ants | បាន តែប្រយ័ត្នស្រមោច
+  find: park, picnic, garden, ant, ស្មៅ, សួន, ស្រមោច
+  since: 2026-12
+
+- id: en-tour-who-are-these-women
+  heading: សំណួរនៅប្រាសាទ
+  en: Who are these women?
+  km: រូបស្រីៗនេះជាអ្នកណា?
+  gloss: are = គឺ | they're = ពួកគេជា
+  ctx: 🛕 នៅមុខចម្លាក់កំពុងរាំ
+  dir: L
+  band: 3
+  spk: m
+  note: រូបកំពុងរាំ ហៅថា {apsaras} ឯរូបស្រីឈរស្ងៀម គេហៅថា {devatas}
+  reply: They're apsaras, dancers from heaven | អប្សរា អ្នករាំនៅឋានសួគ៌
+  find: carving, dancer, apsara, statue, ចម្លាក់, រាំ, ទេវតា
+  since: 2026-12
+
+- id: en-tour-whose-faces
+  heading: សំណួរនៅប្រាសាទ
+  en: Whose faces are these?
+  km: មុខទាំងនេះជាមុខអ្នកណា?
+  ctx: 🛕 នៅប្រាសាទបាយ័ន
+  dir: L
+  band: 3
+  spk: f
+  note: បើប្រាប់ឈ្មោះស្តេច និយាយយឺតៗមួយម៉ាត់ម្តង ព្រោះឈ្មោះខ្មែរវែងសម្រាប់គេ
+  reply: Maybe the king's | ប្រហែលជាមុខស្តេច
+  find: bayon, stone, king, carving, បាយ័ន, ស្តេច, ចម្លាក់មុខ
+  since: 2026-12
+
+- id: en-tour-husband-not-back
+  heading: នាំភ្ញៀវដើរ
+  en: My husband isn't back yet
+  km: ប្តីខ្ញុំអត់ទាន់មកវិញទេ
+  gloss: isn't = អត់ទាន់ | back = មកវិញ | yet = នៅឡើយ | find = រក
+  ctx: ⏰ ដល់ម៉ោងជួបគ្នាហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: សួរបន្តថា {What's he wearing?} គាត់ស្លៀកពាក់ម៉េច?
+  reply: Don't worry. I'll go find him | កុំបារម្ភ ខ្ញុំទៅរកគាត់
+  find: missing, lost, wife, late, wait, វង្វេង, បាត់, ប្រពន្ធ
+  since: 2026-12
+
+- id: en-tour-what-see-around
+  heading: នាំភ្ញៀវដើរ
+  en: What can you see around you?
+  km: នៅជុំវិញហ្នឹងឃើញមានអីខ្លះ?
+  gloss: can you = តើអ្នកអាច | see = មើលឃើញ
+  ctx: 📱 ភ្ញៀវវង្វេងតេមក
+  dir: S
+  band: 4
+  spk: m
+  reply: A big tree on top of a wall | ដើមឈើធំមួយនៅលើជញ្ជាំង
+  reply_by: them
+  scene: ភ្ញៀវតេមកប្រាប់ថាវង្វេង។ គាត់អត់ដឹងថាខ្លួនឈរនៅត្រង់ណាទេ។
+  chunks: What can you see | around you?
+  find: lost, where are you, describe, phone, វង្វេង, នៅឯណា, ជុំវិញ
+  since: 2026-12
+
+- id: en-tour-dont-leave-on-bus
+  heading: នាំភ្ញៀវដើរ
+  en: Don't leave anything on the bus
+  km: កុំភ្លេចអីនៅលើឡានណា
+  gloss: leave = ភ្លេចទុក | anything = អី
+  ctx: 🚌 មុនចុះពីឡាន
+  dir: LS
+  band: 3
+  spk: f
+  scene: ភ្ញៀវកំពុងក្រោកចុះ តែឥវ៉ាន់គេនៅរាយលើកៅអី។ ឡាននេះនឹងត្រឡប់ទៅវិញភ្លាម។
+  chunks: Don't leave anything | on the bus
+  find: forget, bag, phone, van, seat, ភ្លេចឥវ៉ាន់, កាបូប, រថយន្តក្រុង
+  since: 2026-12
+
+- id: en-tour-come-closer-hear
+  heading: នាំភ្ញៀវដើរ
+  en: Come closer so you can hear
+  km: ចូលមកជិតបន្តិច ទើបស្តាប់ឮ
+  gloss: so = ដើម្បីឲ្យ
+  ctx: 🗣️ មុនចាប់ផ្តើមពន្យល់
+  dir: S
+  band: 3
+  spk: m
+  scene: ភ្ញៀវពីរបីនាក់ឈរឆ្ងាយនៅខាងក្រោយ។ អ្នកចង់ពន្យល់ តែជុំវិញអ៊ូអរណាស់។
+  chunks: Come closer | so you can hear
+  find: listen, loud, near, group, noise, ស្តាប់, ឮ, ជិត
+  since: 2026-12
+
+- id: en-tour-anyone-have-a-question
+  heading: នាំភ្ញៀវដើរ
+  en: Does anyone have any questions?
+  km: មានអ្នកណាចង់សួរអីទេ?
+  gloss: any questions = អីចង់សួរ
+  ctx: 🛕 ពន្យល់ភ្ញៀវចប់
+  dir: S
+  band: 3
+  art: any-questions-q
+  spk: f
+  note: ខ្លីជាងនេះ ថា {Any questions?}
+  reply: Yes. How old is it? | មាន ប្រាសាទនេះអាយុប៉ុន្មានឆ្នាំហើយ?
+  reply_by: them
+  scene: អ្នករៀបរាប់ពីប្រាសាទចប់ហើយ។ ភ្ញៀវប្រាំបីនាក់នៅស្ងៀម ម្នាក់ហៀបលើកដៃ តែអៀន។
+  also: [en-office-any-questions]
+  find: ask, explain, group, guide, សំណួរ, ឆ្ងល់, ពន្យល់
+  since: 2026-12
+
+- id: en-tour-used-to-be-school
+  heading: សម័យប៉ុលពត
+  en: This used to be a school
+  km: ពីមុន កន្លែងនេះជាសាលារៀន
+  ctx: 🕯️ នៅទួលស្លែង
+  dir: S
+  band: 3
+  spk: m
+  note: "{used to be} គឺពីមុនមែន តែឥឡូវអត់ហើយ"
+  scene: ភ្ញៀវឆ្ងល់ថាម៉េចអគារមានបន្ទប់ជាជួរៗ និងក្តារខៀន។ អ្នកកំពុងនាំគេដើរមើលទួលស្លែង។
+  chunks: This used to be | a school
+  find: tuol sleng, museum, history, s21, prison, ទួលស្លែង, គុក, ប្រវត្តិ
+  since: 2026-12
+
+- id: en-tour-who-was-pol-pot
+  heading: សម័យប៉ុលពត
+  en: Who was Pol Pot?
+  km: ប៉ុលពតជាអ្នកណា?
+  gloss: was = គឺជា
+  ctx: 🕯️ ភ្ញៀវសួរនៅសារមន្ទីរ
+  dir: L
+  band: 3
+  spk: m
+  reply: The leader of the Khmer Rouge | មេដឹកនាំខ្មែរក្រហម
+  find: khmer rouge, history, genocide, leader, ខ្មែរក្រហម, ប្រវត្តិ, ប្រល័យពូជសាសន៍
+  since: 2026-12
+
+- id: en-tour-how-many-died
+  heading: សម័យប៉ុលពត
+  en: How many people died?
+  km: មានមនុស្សស្លាប់ប៉ុន្មាននាក់?
+  gloss: people = មនុស្ស
+  ctx: 🕯️ នៅជើងឯក
+  dir: L
+  band: 3
+  spk: f
+  note: បើគេសួរតែពីជើងឯក ប្រាប់ថា {Thousands of people were killed here}
+  reply: Nearly two million in the whole country | ជិតពីរលាននាក់ ទូទាំងប្រទេស
+  find: killed, khmer rouge, genocide, choeung ek, killing fields, ជើងឯក, ខ្មែរក្រហម, ប្រល័យពូជសាសន៍
+  since: 2026-12
+
+- id: en-tour-step-outside-anytime
+  heading: សម័យប៉ុលពត
+  en: You can step outside anytime
+  km: ចង់ចេញទៅក្រៅពេលណាក៏បាន
+  ctx: 🕯️ នៅក្នុងសារមន្ទីរទួលស្លែង
+  dir: S
+  band: 3
+  spk: f
+  note: "{step outside} គឺចេញទៅក្រៅមួយភ្លែត ហើយចូលវិញបាន"
+  scene: បន្ទប់បន្ទាប់មានរូបដែលពិបាកមើល។ ភ្ញៀវម្នាក់មុខស្លេក តែអត់ហ៊ានសុំឈប់។
+  chunks: You can step outside | anytime
+  find: leave, go out, rest, air, sad, tuol sleng, ចេញក្រៅ, សម្រាក, ទួលស្លែង
+  since: 2026-12
+
+- id: en-tour-whole-temple-in-photo
+  heading: រូបថត
+  en: Can you get the whole temple in?
+  km: ថតឲ្យឃើញប្រាសាទទាំងមូលបានទេ?
+  gloss: get = ថតឲ្យបាន | in = ចូលក្នុងរូប
+  ctx: 📷 ភ្ញៀវហុចទូរស័ព្ទឲ្យ
+  dir: L
+  band: 3
+  spk: m
+  note: "{get the whole temple in} គឺថតកុំឲ្យដាច់ប្រាសាទ។ មិនមែនយកចូលទេ"
+  reply: Yes. I'll move back a little | បាន ចាំខ្ញុំថយក្រោយបន្តិច
+  find: picture, photo, camera, back, រូបថត, ថតរូប, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-tour-twelfth-century
+  heading: សំណួរនៅប្រាសាទ
+  en: It's from the twelfth century
+  km: នេះមានតាំងពីសតវត្សទីដប់ពីរ
+  gloss: it's from = វាមានតាំងពី
+  ctx: 🏛️ ប្រាប់ពីរបស់បុរាណ
+  dir: S
+  band: 4
+  spk: m
+  note: ពិបាកថាមែនទេ? និយាយបែបនេះក៏បាន៖ {It's about nine hundred years old}
+  scene: ភ្ញៀវសួរថារូបចម្លាក់នេះចាស់ប៉ុនណា។ ផ្លាកសរសេរថា ឆ្នាំ 1100 ដល់ 1200។
+  chunks: It's from | the twelfth century
+  find: how old, years, age, history, 1100, បុរាណ, អាយុ, ប្រវត្តិ
+  since: 2026-12
+
+- id: en-tour-real-or-copy
+  heading: សំណួរនៅប្រាសាទ
+  en: Is this real or a copy?
+  km: នេះរបស់ដើម ឬរបស់ចម្លង?
+  gloss: real = របស់ដើម | real one's = របស់ដើមនៅ | copy = របស់ចម្លង
+  ctx: 🗿 នៅមុខរូបចម្លាក់
+  dir: L
+  band: 4
+  spk: m
+  reply: A copy. The real one's in the museum | របស់ចម្លង។ របស់ដើមនៅសារមន្ទីរ
+  find: original, fake, statue, museum, ក្លែងក្លាយ, រូបសំណាក, ពិត
+  since: 2026-12
+
+- id: en-tour-temple-from-movie
+  heading: សំណួរនៅប្រាសាទ
+  en: Is this the temple from the movie?
+  km: នេះប្រាសាទដែលមានក្នុងកុនមែនទេ?
+  gloss: is this = នេះជា | from = នៅក្នុង | filmed = ថតកុន
+  ctx: 🌳 នៅប្រាសាទតាព្រហ្ម
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, they filmed it here | មែនហើយ គេថតនៅទីនេះ
+  find: tomb raider, ta prohm, film, tree, តាព្រហ្ម, ខ្សែភាពយន្ត, រឿង
+  since: 2026-12
+
+- id: en-tour-why-five-towers
+  heading: សំណួរនៅប្រាសាទ
+  en: Why does it have five towers?
+  km: ម៉េចបានប្រាសាទនេះមានប្រាង្គប្រាំ?
+  gloss: they = ប្រាង្គទាំងនេះ | does = តើ | it = ប្រាសាទនេះ | towers = ប្រាង្គ | stand for = តំណាងឲ្យ
+  ctx: 🛕 នៅមុខអង្គរវត្ត
+  dir: L
+  band: 3
+  spk: f
+  note: ភ្នំនោះគឺភ្នំព្រះសុមេរុ អង់គ្លេសហៅ {Mount Meru}
+  reply: They stand for a holy mountain | តំណាងឲ្យភ្នំពិសិដ្ឋមួយ
+  find: Angkor Wat, meaning, top, Mount Meru, ប្រាង្គ, កំពូល, ភ្នំព្រះសុមេរុ
+  since: 2026-12
+
+- id: en-tour-original-statue
+  heading: សំណួរនៅប្រាសាទ
+  en: The original statue is in the museum
+  km: រូបចម្លាក់ដើមនៅសារមន្ទីរ
+  gloss: original = ដើម | is in = នៅ
+  ctx: 🛕 រូបមួយមើលទៅថ្មី
+  dir: S
+  band: 3
+  spk: m
+  scene: ភ្ញៀវឆ្ងល់ថាម៉េចរូបនៅប្រាសាទនេះថ្មីម្ល៉េះ។ របស់ចាស់ គេយកទៅទុកនៅភ្នំពេញកុំឲ្យបាត់។
+  find: copy, real, sculpture, old, រូបចម្លាក់, របស់ដើម, ចម្លង, សារមន្ទីរ
+  since: 2026-12
+
+- id: en-tour-does-it-face-east
+  heading: សំណួរនៅប្រាសាទ
+  en: Does Angkor Wat face east?
+  km: អង្គរវត្តបែរមុខទៅខាងកើតមែនទេ?
+  gloss: does = តើ | face = បែរមុខទៅ | faces = បែរមុខទៅ
+  ctx: 🧭 មើលផែនទីជាមួយភ្ញៀវ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាសាទភាគច្រើនបែរទៅ {east} ដូច្នេះភ្ញៀវឆ្ងល់
+  reply: No, it faces west | អត់ទេ បែរទៅខាងលិច
+  find: direction, sunrise, west, front, ខាងកើត, ខាងលិច, ទិស, ថ្ងៃរះ
+  since: 2026-12
+
+- id: en-tour-where-stone-from
+  heading: សំណួរនៅប្រាសាទ
+  en: Where did the stone come from?
+  km: ថ្មហ្នឹងយកមកពីណា?
+  gloss: where = ពីណា | come from = យកមកពី
+  ctx: 🛕 មើលជញ្ជាំងប្រាសាទ
+  dir: L
+  band: 3
+  spk: f
+  reply: From Kulen Mountain | ពីភ្នំគូលែន
+  find: rock, build, mountain, Phnom Kulen, ថ្ម, ភ្នំគូលែន, សាងសង់
+  since: 2026-12
+
+- id: en-tour-wild-elephants
+  heading: សំណួរនៅប្រាសាទ
+  en: Are there still wild elephants here?
+  km: ស្រុកខ្មែរនៅមានដំរីព្រៃទេ?
+  gloss: the forests of = ព្រៃ | are there = មាន | still = នៅ | here = ស្រុកខ្មែរ
+  ctx: 🐘 និយាយពីសត្វ
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes, in the forests of Mondulkiri | មាន នៅព្រៃមណ្ឌលគិរី
+  find: animal, forest, jungle, Mondulkiri, ដំរី, សត្វព្រៃ, ព្រៃ
+  since: 2026-12
+
+- id: en-tour-do-they-bite
+  heading: សុវត្ថិភាព
+  en: Do they bite?
+  km: វាខាំទេ?
+  gloss: do they = តើវា | get too close = ចូលជិតពេក | bite = ខាំ
+  ctx: 🐒 ភ្ញៀវឃើញស្វា
+  dir: L
+  band: 3
+  spk: f
+  note: ឃើញភ្ញៀវហុចចេកឲ្យស្វា ប្រាប់ថា {Please don't feed them}
+  reply: Sometimes. Don't get too close | ជួនកាលខាំ។ កុំចូលជិតពេក
+  find: monkey, dog, animal, feed, dangerous, ស្វា, ឆ្កែ, សត្វ
+  since: 2026-12
+
+- id: en-tour-twisted-ankle
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: I twisted my ankle
+  km: ខ្ញុំគ្រេចកជើងហើយ
+  gloss: get help = ហៅគេជួយ
+  ctx: 🦶 ទើបដើរជំពប់
+  dir: LS
+  band: 3
+  spk: m
+  reply: Don't get up. I'll get help | កុំអាលក្រោក ខ្ញុំទៅហៅគេជួយ
+  scene: មិត្តបរទេសរត់មកសួរថាកើតអី។ អ្នកជាន់ថ្មរអិល កជើងហើម ឈរអត់ចង់រួច។
+  find: sprain, foot, hurt, fall, pain, ឈឺជើង, ដួល, ហើមជើង
+  since: 2026-12
+
+- id: en-tour-afraid-of-heights
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: I'm afraid of heights
+  km: ខ្ញុំខ្លាចកម្ពស់
+  ctx: 😨 មុនឡើងទៅលើ
+  dir: LS
+  band: 3
+  spk: f
+  reply: You can wait for us here | ចាំពួកយើងនៅនេះក៏បាន
+  scene: មិត្តៗបបួលអ្នកឡើងទៅលើដំបូលអគារសាមសិបជាន់។ ឈរមើលចុះក្រោម អ្នកញ័រជើង។
+  find: scared, high, climb, fear, dizzy, ភ័យ, ខ្ពស់, ញ័រជើង
+  since: 2026-12
+
+- id: en-tour-dont-have-to-buy
+  heading: នាំភ្ញៀវដើរ
+  en: You don't have to buy anything
+  km: អត់ទិញអីក៏បានដែរ
+  gloss: anything = អី
+  ctx: 🛍️ ឈប់មើលកន្លែងតម្បាញ
+  dir: S
+  band: 3
+  spk: f
+  scene: ឡានឈប់នៅកន្លែងតម្បាញសូត្រ។ ភ្ញៀវអត់ហ៊ានចុះ ព្រោះខ្លាចគេបង្ខំឲ្យចំណាយលុយ។
+  chunks: You don't have to | buy anything
+  find: shop, no pressure, just looking, souvenir, ហាង, មើលលេង, បង្ខំ
+  since: 2026-12
+
+- id: en-tour-take-group-friday
+  heading: គម្រោង និងតម្លៃ
+  en: Can you take a group on Friday?
+  km: ថ្ងៃសុក្រ នាំភ្ញៀវមួយក្រុមបានទេ?
+  gloss: take = នាំ | on = នៅ
+  ctx: 📱 ក្រុមហ៊ុនទេសចរណ៍តេមក
+  dir: L
+  band: 3
+  spk: m
+  reply: Yes. How many people? | បាន ប៉ុន្មាននាក់?
+  find: booking, tour, available, agency, កក់, ក្រុមហ៊ុន, ទំនេរ
+  since: 2026-12
+
+- id: en-tour-buddhist-holy-day
+  heading: ធ្វើបាន ឬអត់
+  en: It's a Buddhist holy day
+  km: ថ្ងៃនេះថ្ងៃសីល
+  gloss: it's = ថ្ងៃនេះជា
+  ctx: 🙏 មនុស្សកាន់ផ្កាទៅវត្ត
+  dir: S
+  band: 4
+  spk: m
+  note: "{holy day} គឺថ្ងៃសីល ឯ {holiday} គឺថ្ងៃឈប់សម្រាក"
+  scene: ភ្ញៀវឆ្ងល់ថាម៉េចមនុស្សកាន់ផ្កា កាន់ធូបទៅវត្តច្រើនម្ល៉េះ។
+  chunks: It's | a Buddhist holy day
+  find: pagoda, closed, religion, monks, វត្ត, បុណ្យ, សីលប្រាំបី
+  since: 2026-12
+
+- id: en-tour-family-live-through
+  heading: សម័យប៉ុលពត
+  en: Did your family live through that time?
+  km: គ្រួសារអ្នកធ្លាប់ឆ្លងកាត់សម័យនោះទេ?
+  gloss: did = តើ | live through = ឆ្លងកាត់ | that time = សម័យនោះ | did = ធ្លាប់
+  ctx: 🕯️ ភ្ញៀវសួរតិចៗ
+  dir: L
+  band: 4
+  spk: f
+  note: បើបាត់បង់សាច់ញាតិ ប្រាប់ថា {We lost my grandfather}។ បើអត់ចង់និយាយ ប្រាប់ថា {I'd rather not talk about it}
+  reply: Yes, my parents did | បាទ/ចាស ឪពុកម្តាយខ្ញុំធ្លាប់ឆ្លងកាត់
+  find: khmer rouge, pol pot, survive, history, ខ្មែរក្រហម, ប៉ុលពត, សាច់ញាតិ
+  since: 2026-12
+
+- id: en-tour-come-to-remember
+  heading: សម័យប៉ុលពត
+  en: We come here to remember
+  km: យើងមកទីនេះ ដើម្បីកុំឲ្យភ្លេច
+  gloss: here = ទីនេះ | to remember = ដើម្បីចងចាំ
+  ctx: 🕯️ នៅជើងឯក
+  dir: S
+  band: 4
+  spk: f
+  note: និយាយបែបនេះក៏បាន៖ {We come here so we don't forget}
+  scene: ភ្ញៀវសួរតិចៗថា ហេតុអីបានជាខ្មែរនៅតែមកជើងឯករាល់ឆ្នាំ ទោះវាឈឺចាប់ក៏ដោយ។
+  chunks: We come here | to remember
+  find: memorial, killing fields, respect, history, រំលឹក, ចងចាំ, គោរពវិញ្ញាណក្ខន្ធ
+  since: 2026-12
+
+- id: en-tour-find-the-elephant
+  heading: នាំភ្ញៀវដើរ
+  en: Who can find the elephant first?
+  km: អ្នកណាអាចរកឃើញដំរីមុនគេ?
+  gloss: can = អាច | first = មុនគេ
+  ctx: 🐘 ក្មេងៗធុញហើយ
+  dir: S
+  band: 4
+  spk: f
+  note: ដូរសត្វបាន៖ {monkey} ស្វា · {bird} បក្សី · {fish} ត្រី
+  scene: ក្មេងពីរនាក់ធុញស្តាប់ពន្យល់។ លើជញ្ជាំងមានឆ្លាក់រូបសត្វច្រើន អ្នកចង់លេងល្បែងជាមួយគេ។
+  chunks: Who can find | the elephant first?
+  find: kids, game, carving, animal, children, ល្បែង, ក្មេង, ចម្លាក់សត្វ
+  since: 2026-12
+
+- id: en-tour-done-this-before
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: Have you done this before?
+  km: ធ្លាប់ធ្វើអានេះពីមុនទេ?
+  gloss: have you = តើអ្នកធ្លាប់ | done = ធ្វើ | before = ពីមុន
+  ctx: 🛶 មុនចាប់ផ្តើម
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រើបានគ្រប់កិច្ចការ៖ ជិះកាយ៉ាក់ ធ្វើម្ហូប ឬធ្វើការថ្មី។ បើធ្លាប់ ឆ្លើយថា {Yes, a few times}។ សួរថា {Is this your first time?} ក៏បាន
+  reply: No, it's my first time | អត់ទេ លើកទីមួយហើយ
+  scene: មិត្តបរទេសឡើងអង្គុយលើកាយ៉ាក់ហើយ។ អ្នកអត់ដឹងថាត្រូវបង្រៀនគេពីដំបូងឬអត់។
+  chunks: Have you | done this before?
+  find: experience, first time, try, new, ធ្លាប់, បទពិសោធន៍, លើកដំបូង
+  since: 2026-12
+
+- id: en-tour-hold-it-like-this
+  heading: ធ្វើម្ហូប និងភ្លក់
+  topic: everyone
+  en: Hold it like this
+  km: កាន់អញ្ចេះ
+  ctx: 🔪 កំពុងបង្រៀនគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ធ្វើដៃឲ្យគេមើលផង។ បើគេធ្វើត្រូវហើយ សរសើរថា {That's it!} គឺ ហ្នឹងហើយ!
+  scene: មិត្តបរទេសហាន់បន្លែ ចាប់កាំបិតខុស ជិតមុតដៃ។ អ្នកយកកាំបិតមួយទៀតធ្វើឲ្យគេមើល។
+  also: [en-let-me-show-you]
+  find: show, teach, how to, knife, paddle, កាន់បែបនេះ, បង្រៀន, របៀប
+  since: 2026-12
+
+- id: en-tour-ok-if-cant-swim
+  heading: ចុះលេងទឹក
+  en: Is it OK if I can't swim?
+  km: ខ្ញុំអត់ចេះហែលទឹក ទៅបានទេ?
+  gloss: ok = បានទេ | can't = អត់ចេះ | keep your life jacket on = កុំដោះអាវពោង
+  ctx: 🛶 ភ្ញៀវសួរមុនកក់
+  dir: L
+  band: 2
+  spk: f
+  note: អ្នកខ្លះអៀន ថាតែ {I'm not a strong swimmer}។ ឮអញ្ចឹង គិតថាគេហែលអត់សូវចេះ ហើយមើលគេឲ្យជិត
+  reply: Yes, but keep your life jacket on | បាន តែកុំដោះអាវពោងណា
+  find: swimming, safe, boat, kayak, scared, ហែលទឹក, អាវពោង, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-tour-toilet-on-boat
+  heading: ទូក និងឡានក្រុង
+  en: Is there a toilet on the boat?
+  km: លើទូកមានបង្គន់ទេ?
+  gloss: leave = ចេញ
+  ctx: 🛶 ភ្ញៀវសួរមុនចេញ
+  dir: L
+  band: 3
+  spk: f
+  reply: No, please go before we leave | អត់មានទេ សុំទៅមុនទូកចេញណា
+  find: restroom, bathroom, wc, pee, បន្ទប់ទឹក, បត់ជើង
+  since: 2026-12
+
+- id: en-tour-sit-on-this-side
+  heading: ទូក និងឡានក្រុង
+  en: Please sit on this side
+  km: អញ្ជើញអង្គុយខាងនេះណា
+  gloss: on this side = នៅខាងនេះ
+  ctx: 🛶 មុនទូកចេញ
+  dir: S
+  band: 3
+  spk: m
+  scene: ភ្ញៀវប្រាំនាក់អង្គុយខាងឆ្វេងទាំងអស់។ ទូកផ្អៀង ហើយខាងស្តាំនៅទំនេរ។
+  chunks: Please sit | on this side
+  find: seat, balance, left, right, boat, អង្គុយ, កន្លែង, ខាងឆ្វេង, ខាងស្តាំ
+  since: 2026-12
+
+- id: en-tour-pass-me-your-bag
+  heading: ទូក និងឡានក្រុង
+  en: Pass me your bag first
+  km: ហុចកាបូបមកសិន
+  gloss: first = សិន
+  ctx: 🛶 ភ្ញៀវកំពុងឡើងទូក
+  dir: S
+  band: 3
+  spk: m
+  note: កុំភ្លេចសំឡេង g នៅចុង {bag}។ បើអត់ឮ គេអាចច្រឡំជា {back}
+  scene: ភ្ញៀវម្នាក់ស្ពាយកាបូបធ្ងន់ ចង់ឈានឡើងទូក។ ទូកយោល ហើយគាត់អត់មានដៃទំនេរតោងទេ។
+  also: [en-tour-give-hand]
+  chunks: Pass me | your bag first
+  find: luggage, backpack, hand me, give, កាបូប, ឥវ៉ាន់, អីវ៉ាន់, ឡើងទូក
+  since: 2026-12
+
+- id: en-tour-dont-stand-up-yet
+  heading: ទូក និងឡានក្រុង
+  en: Don't stand up yet
+  km: កុំទាន់ក្រោកណា
+  gloss: yet = ទាន់
+  ctx: 🛶 ទូកជិតចូលដល់កំពង់ផែ
+  dir: S
+  band: 3
+  spk: m
+  note: "{yet} នៅចុង មានន័យថា «កុំទាន់» គឺបន្តិចទៀតបាន។ បើអត់មាន {yet} គេយល់ថាហាមតែម្តង"
+  scene: ទូកជិតដល់កំពង់ផែ តែអ្នកអត់ទាន់ចងខ្សែទេ។ ភ្ញៀវប្រញាប់ចង់ចុះ ហើយចាប់ផ្តើមលើកកាបូប។
+  chunks: Don't | stand up yet
+  find: sit down, wait, boat, stay seated, អង្គុយ, ក្រោកឈរ, ចាំសិន
+  since: 2026-12
+
+- id: en-tour-sit-down-hold-on
+  heading: ទូក និងឡានក្រុង
+  en: Sit down and hold on!
+  km: អង្គុយចុះ តោងឲ្យជាប់!
+  gloss: sit down = អង្គុយចុះ | hold on = តោងឲ្យជាប់
+  ctx: 🌊 ទឹករលកខ្លាំង
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយឮៗ។ តាមទូរស័ព្ទ {Hold on} គឺចាំបន្តិច តែលើទូក គឺតោងឲ្យជាប់
+  scene: រលកធំមួយកំពុងមក ទូកយោលឆ្វេងយោលស្តាំ។ ភ្ញៀវម្នាក់នៅឈរថតរូប ដៃម្ខាងកាន់ទូរស័ព្ទ។
+  chunks: Sit down | and hold on!
+  find: wave, storm, boat, careful, safety, រលក, ខ្យល់ខ្លាំង, កាន់ឲ្យជាប់, សុវត្ថិភាព
+  since: 2026-12
+
+- id: en-tour-smaller-life-jacket
+  heading: ទូក និងឡានក្រុង
+  en: Do you have a smaller life jacket?
+  km: មានអាវពោងតូចជាងនេះទេ?
+  gloss: kids = ក្មេងៗ
+  ctx: 🛶 ម៉ាក់ម្នាក់មកជាមួយកូន
+  dir: L
+  band: 3
+  spk: f
+  reply: Yes, this one's for kids | មាន មួយនេះសម្រាប់ក្មេង
+  find: size, kids, children, vest, safety, អាវពោង, ក្មេង, ទំហំ
+  since: 2026-12
+
+- id: en-tour-tighten-it-for-you
+  heading: ទូក និងឡានក្រុង
+  en: Let me tighten it for you
+  km: ចាំខ្ញុំរឹតខ្សែឲ្យ
+  gloss: for you = ឲ្យអ្នក
+  ctx: 🛶 មុនទូកចេញ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់អញ្ចេះមុន ចាំប៉ះអាវភ្ញៀវ។ រឹតរួច សួរថា {Is that too tight?} គឺ តឹងពេកទេ?
+  scene: ភ្ញៀវពាក់អាវពោងហើយ តែខ្សែធូររលុង។ គាត់ទាញខ្សែខ្លួនឯង ទាញយ៉ាងម៉េចក៏អត់កើត។
+  chunks: Let me | tighten it | for you
+  find: life jacket, strap, helmet, loose, tight, រឹត, ខ្សែ, រលុង, អាវពោង
+  since: 2026-12
+
+- id: en-tour-put-on-sunscreen
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: Put on some sunscreen
+  km: លាបឡេការពារកម្តៅថ្ងៃសិនណា
+  gloss: put on = លាប
+  ctx: ☀️ មុនចេញទៅហាលថ្ងៃ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{put on} ប្រើបានទាំងពាក់ និងលាប។ ចង់ឲ្យទន់ជាងនេះ ថា {You should put on some sunscreen}"
+  scene: អ្នកទៅលេងសមុទ្រជាមួយមិត្តបរទេស។ ថ្ងៃក្តៅខ្លាំង ហើយស្បែកគេសណាស់ ឆាប់រលាក។
+  chunks: Put on | some sunscreen
+  find: sun cream, lotion, burn, skin, beach, ឡេ, កម្តៅថ្ងៃ, រលាកស្បែក, សមុទ្រ
+  since: 2026-12
+
+- id: en-tour-stay-close-to-boat
+  heading: ចុះលេងទឹក
+  en: Stay close to the boat
+  km: នៅជិតៗទូកណា
+  ctx: 🌊 មុនភ្ញៀវចុះទឹក
+  dir: S
+  band: 3
+  spk: m
+  note: "{Stay near the boat} ក៏ត្រូវដែរ។ {close to me} គឺជិតខ្ញុំ ចុងពាក្យ close មានសំឡេង s ខ្សឹបៗ។ {close the door} គឺបិទទ្វារ ចុងវិញញ័រដូចឃ្មុំ"
+  scene: ភ្ញៀវពាក់វ៉ែនតាមុជទឹក ត្រៀមចុះពីទូក។ នៅមុខបន្តិច ទឹកហូរខ្លាំង។
+  chunks: Stay close | to the boat
+  find: near, swim, far, safety, snorkel, ហែលទឹក, ជិត, ទូក
+  since: 2026-12
+
+- id: en-tour-breathe-through-mouth
+  heading: ចុះលេងទឹក
+  en: Breathe through your mouth
+  km: ដកដង្ហើមតាមមាត់ណា
+  gloss: through = តាម
+  ctx: 🤿 បង្រៀនភ្ញៀវមុជទឹក
+  dir: S
+  band: 3
+  spk: m
+  note: សំឡេង th នៅចុង {Breathe} និង {mouth}៖ ដាក់ចុងអណ្តាតប៉ះធ្មេញលើ ហើយបញ្ចេញខ្យល់
+  scene: ភ្ញៀវពាក់វ៉ែនតាមុជទឹកជាលើកដំបូង។ វាបិទច្រមុះជិត គាត់ភ័យ ដកវាចេញវិញ។
+  chunks: Breathe | through your mouth
+  find: snorkel, nose, mask, diving, air, មុជទឹក, ច្រមុះ, ដង្ហើម
+  since: 2026-12
+
+- id: en-tour-phone-in-here
+  heading: ចុះលេងទឹក
+  en: Put your phone in here
+  km: ដាក់ទូរស័ព្ទក្នុងនេះមក
+  gloss: in here = ក្នុងនេះ
+  ctx: 📱 មុនចេញទៅលេងទឹក
+  dir: S
+  band: 3
+  spk: f
+  note: បើគេស្ទាក់ស្ទើរ ប្រាប់ថា {It'll stay dry} គឺ អត់ទទឹកទេ
+  scene: ភ្ញៀវជិតឡើងកាយ៉ាក់ តែនៅកាន់ទូរស័ព្ទថតរូបមិនឈប់។ អ្នកបើកថង់ការពារទឹកឲ្យគាត់មើល។
+  chunks: Put your phone | in here
+  find: dry bag, waterproof, wet, water, ថង់, ទទឹក, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-tour-how-far-riding
+  heading: គម្រោង និងតម្លៃ
+  en: How far are we riding today?
+  km: ថ្ងៃនេះ យើងជិះឆ្ងាយប៉ុណ្ណា?
+  ctx: 🚲 មុនចេញដំណើរ
+  dir: L
+  band: 3
+  spk: f
+  note: បើភ្ញៀវបារម្ភ ប្រាប់ថែមថា {It's all flat} គឺផ្លូវរាបស្មើទាំងអស់
+  reply: About twenty kilometers | ប្រហែលម្ភៃគីឡូ
+  find: bicycle, bike, cycling, distance, kilometers, កង់, ចម្ងាយ, គីឡូ
+  since: 2026-12
+
+- id: en-tour-stay-behind-me
+  heading: នាំភ្ញៀវដើរ
+  en: Stay behind me, please
+  km: ជួយនៅពីក្រោយខ្ញុំផងណា
+  gloss: stay = នៅ
+  ctx: 🚲 ជិតដល់ផ្លូវធំ
+  dir: S
+  band: 3
+  spk: m
+  scene: អ្នកនាំភ្ញៀវជិះកង់។ បន្តិចទៀតចូលផ្លូវជាតិ ឡានច្រើន តែភ្ញៀវម្នាក់ចេះតែជិះវ៉ាទៅមុខ។
+  also: [en-tour-follow-me]
+  find: follow, bike, road, cycling, traffic, តាមក្រោយ, កង់, ជិះវ៉ា
+  since: 2026-12
+
+- id: en-tour-head-back-now
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: We should head back now
+  km: ល្មមត្រឡប់ទៅវិញហើយ
+  ctx: ☁️ ពេលទៅលេងជាមួយគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{We should} ស្តាប់ទៅទន់ជាង {We have to}។ {head back} គឺត្រឡប់ទៅវិញ អត់ពាក់ព័ន្ធនឹងក្បាលទេ"
+  scene: មិត្តបរទេសនៅចង់ដើរទៅមុខទៀត។ មេឃខ្មៅ ខ្យល់ខ្លាំង ហើយផ្ទះនៅឆ្ងាយ។
+  also: [en-tour-time-to-go]
+  chunks: We should | head back now
+  find: return, go home, late, rain, leave, ទៅវិញ, ត្រឡប់, យប់, ភ្លៀង
+  since: 2026-12
+
+- id: en-tour-top-of-that-hill
+  heading: នាំភ្ញៀវដើរ
+  topic: everyone
+  en: What's on top of that hill?
+  km: លើភ្នំនោះមានអី?
+  gloss: what's = មានអី | on top of = នៅលើ | go up = ឡើង
+  ctx: 👀 គេចង្អុលទៅឆ្ងាយ
+  dir: L
+  band: 3
+  spk: m
+  note: "{hill} តូច {mountain} ធំ"
+  reply: An old temple. Let's go up! | ប្រាសាទចាស់មួយ តោះឡើង!
+  find: mountain, climb, temple, view, ភ្នំ, ឡើងភ្នំ, កំពូលភ្នំ
+  since: 2026-12
+
+- id: en-tour-last-boat-back
+  heading: ទូក និងឡានក្រុង
+  en: When's the last boat back?
+  km: ទូកចុងក្រោយត្រឡប់ទៅវិញ ម៉ោងប៉ុន្មាន?
+  gloss: back = ទៅវិញ | at = ម៉ោង
+  ctx: ⛴️ ភ្ញៀវសួរនៅលើកោះ
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រាប់ម៉ោងឲ្យច្បាស់ ហើយបង្ហាញលេខលើទូរស័ព្ទផង។ បើខកជើងចុងក្រោយ ភ្ញៀវត្រូវដេកលើកោះ
+  reply: At four. Don't be late! | ម៉ោងបួន កុំមកយឺតណា!
+  find: ferry, time, schedule, return, island, ម៉ោងទូក, កោះ, ត្រឡប់
+  since: 2026-12
+
+- id: en-tour-what-making-today
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: What are we making today?
+  km: ថ្ងៃនេះ យើងធ្វើម្ហូបអី?
+  gloss: making = ធ្វើម្ហូប
+  ctx: 👩‍🍳 ភ្ញៀវមករៀន
+  dir: L
+  band: 3
+  spk: f
+  note: "{making} នៅទីនេះគឺធ្វើម្ហូប ដូច {cooking} ដែរ"
+  reply: Fish amok and mango salad | អាម៉ុកត្រី និងញាំស្វាយ
+  find: cooking class, menu, dish, food, រៀនធ្វើម្ហូប, មុខម្ហូប
+  since: 2026-12
+
+- id: en-tour-where-wash-hands
+  heading: ធ្វើម្ហូប និងភ្លក់
+  topic: everyone
+  en: Where can I wash my hands?
+  km: លាងដៃនៅណា?
+  ctx: 🍽️ ជនបរទេសសួរមុនញ៉ាំ
+  dir: L
+  band: 2
+  spk: f
+  note: ពេលខ្លះគេចង់រកបន្ទប់ទឹក តែសួរឲ្យគួរសម។ បង្ហាញកន្លែងណាដែលមានទាំងពីរ គឺល្អបំផុត
+  reply: Right over there | នៅត្រង់នោះ
+  find: sink, soap, bathroom, clean, សាប៊ូ, ឡាបូ, បន្ទប់ទឹក
+  since: 2026-12
+
+- id: en-tour-how-much-put-in
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: How much do I put in?
+  km: ដាក់ប៉ុណ្ណា?
+  gloss: how much = ប៉ុណ្ណា | put in = ដាក់ចូល
+  ctx: 👩‍🍳 ភ្ញៀវកាន់ដបទឹកត្រី
+  dir: L
+  band: 3
+  spk: m
+  note: បើចង់ប្រាប់ចំនួន៖ {Two spoons} ពីរស្លាបព្រា។ កុំភ្លេចសំឡេង s នៅចុង
+  reply: Add a little at a time | ដាក់ម្តងបន្តិចៗ
+  find: cooking, spoon, amount, fish sauce, salt, ទឹកត្រី, អំបិល, ស្លាបព្រា, ធ្វើម្ហូប
+  since: 2026-12
+
+- id: en-tour-keep-stirring
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: Keep stirring
+  km: កូររហូតណា កុំឈប់
+  gloss: keep = កុំឈប់
+  ctx: 🍲 ម្ហូបនៅលើភ្លើង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Keep} នៅទីនេះគឺធ្វើតទៅទៀតកុំឈប់។ ដូចគ្នាដែរ៖ {Keep going} ទៅមុខទៀត"
+  scene: ខ្ទិះដូងនៅលើភ្លើង។ ភ្ញៀវដាក់វែកចុះ ចង់ថតរូប តែបើទុកអញ្ចឹង វាខ្លោចបាត។
+  find: cook, pot, burn, don't stop, stir, កូរ, ឆ្នាំង, ខ្លោច, ធ្វើម្ហូប
+  since: 2026-12
+
+- id: en-tour-where-do-we-sleep
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  en: Where do we sleep?
+  km: ពួកយើងគេងនៅណា?
+  gloss: under = ក្នុង
+  ctx: 🏠 ភ្ញៀវទើបដាក់កាបូប
+  dir: L
+  band: 3
+  spk: m
+  reply: Upstairs, under the mosquito nets | ខាងលើ ក្នុងមុង
+  find: bed, room, homestay, night, mosquito net, គេង, បន្ទប់, មុង
+  since: 2026-12
+
+- id: en-tour-mosquito-spray
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  en: Do you have any mosquito spray?
+  km: មានថ្នាំការពារមូសទេ?
+  ctx: 🏠 ព្រលប់នៅភូមិ
+  dir: L
+  band: 2
+  spk: f
+  note: គេចង់បានថ្នាំបាញ់លើស្បែក មិនមែនថ្នាំសម្លាប់មូសក្នុងបន្ទប់ទេ។ ជនជាតិអាមេរិកច្រើនហៅថា {bug spray}
+  reply: Yes, here you go | មាន នេះណា
+  find: repellent, bug spray, insects, bite, មូសខាំ, ថ្នាំលាប, ថ្នាំមូស
+  since: 2026-12
+
+- id: en-tour-feel-seasick
+  heading: ទូក និងឡានក្រុង
+  en: I feel seasick
+  km: ខ្ញុំពុលរលក
+  ctx: 🌊 ភ្ញៀវមុខស្លេកស្លាំង
+  dir: L
+  band: 3
+  spk: f
+  note: ពុលឡាន គេថា {carsick}។ {horizon} គឺជើងមេឃ កន្លែងដែលមេឃប៉ះទឹក
+  reply: Look out at the horizon | មើលទៅជើងមេឃឆ្ងាយៗទៅ
+  find: vomit, boat, sick, waves, dizzy, throw up, ពុលទូក, ក្អួត, ចង់ក្អួត
+  since: 2026-12
+
+- id: en-tour-back-on-boat
+  heading: ទូក និងឡានក្រុង
+  en: Everyone back on the boat!
+  km: ឡើងទូកវិញទាំងអស់គ្នា!
+  gloss: back on = ឡើងវិញ
+  ctx: 🤿 លេងទឹកមួយម៉ោងហើយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ស្រែកដូចបញ្ជា តែធម្មតាទេ ព្រោះត្រូវឲ្យឮទាំងអស់គ្នា។ និយាយជិតៗ ថែម {please} នៅចុង
+  scene: ភ្ញៀវដប់នាក់នៅលេងទឹកជុំវិញទូក។ ដល់ម៉ោងចេញទៅកោះបន្ទាប់ហើយ។
+  also: [en-tour-time-to-go]
+  chunks: Everyone back | on the boat!
+  find: group, leave, come back, time to go, ឡើងទូក, ចេញដំណើរ, ហៅភ្ញៀវ
+  since: 2026-12
+
+- id: en-tour-too-windy
+  heading: ទូក និងឡានក្រុង
+  en: It's too windy to go out
+  km: ខ្យល់ខ្លាំងពេក ចេញទូកអត់បានទេ
+  gloss: to go out = ចេញទូក
+  ctx: 🌬️ ភ្ញៀវចាំនៅកំពង់ផែ
+  dir: S
+  band: 3
+  spk: m
+  note: បើស្អែកទៅបាន ថែមថា {We can go tomorrow instead}។ ភ្ញៀវនឹងអត់សូវខូចចិត្ត
+  scene: ភ្ញៀវសួរថាម៉េចទូកនៅចតស្ងៀម។ រលកធំៗ ដើមដូងយោលខ្លាំង។
+  also: [en-tour-no-boats-today]
+  chunks: It's too windy | to go out
+  find: wind, weather, waves, cancel, storm, ខ្យល់, រលក, អាកាសធាតុ, ផ្អាក
+  since: 2026-12
+
+- id: en-tour-wave-if-need-help
+  heading: ចុះលេងទឹក
+  en: Wave if you need help
+  km: បើត្រូវការឲ្យជួយ បក់ដៃហៅខ្ញុំណា
+  ctx: 🌊 ប្រាប់មុនចុះទឹក
+  dir: S
+  band: 3
+  spk: m
+  note: "{wave} គឺបក់ដៃ តែក៏មានន័យថារលកដែរ។ និយាយហើយ ធ្វើដៃឲ្យគេមើលផង"
+  chunks: Wave | if you need help
+  find: signal, hand, swim, danger, សញ្ញា, លើកដៃ, គ្រោះថ្នាក់, ជួយ
+  since: 2026-12
+
+- id: en-tour-out-of-the-water
+  heading: ចុះលេងទឹក
+  en: Everyone out of the water!
+  km: ឡើងពីទឹកមក ទាំងអស់គ្នា!
+  gloss: out of = ចេញពី
+  ctx: ⛈️ នៅឆ្នេរ
+  dir: LS
+  band: 3
+  spk: m
+  note: ពេលអាសន្ន និយាយខ្លីៗ ស្រែកឲ្យខ្លាំង អត់បាច់ថែម {please} ទេ
+  scene: មេឃងងឹត ផ្លេកបន្ទោរបាញ់មកកាន់តែជិត។ អ្នកឈរលើឆ្នេរ គេនៅហែលលេងច្រើននាក់។
+  chunks: Everyone | out of the water!
+  find: storm, lightning, danger, swim, get out, ផ្លេកបន្ទោរ, ផ្គរ, គ្រោះថ្នាក់, ឡើងពីទឹក
+  since: 2026-12
+
+- id: en-tour-too-far-come-back
+  heading: ចុះលេងទឹក
+  topic: everyone
+  en: That's too far! Come back!
+  km: ឆ្ងាយពេកហើយ! មកវិញ!
+  ctx: 🌊 ស្រែកហៅពីឆ្នេរ
+  dir: LS
+  band: 3
+  spk: f
+  scene: កូនមិត្តបរទេសហែលទឹកលេង។ អ្នកមើលពីលើឆ្នេរ ឃើញក្បាលវាកាន់តែតូចទៅៗ។
+  chunks: That's too far! | Come back!
+  find: swim, sea, danger, kids, call, ហែលទឹក, សមុទ្រ, គ្រោះថ្នាក់, ក្មេង
+  since: 2026-12
+
+- id: en-tour-grab-this
+  heading: ចុះលេងទឹក
+  en: Grab this!
+  km: តោងនេះ!
+  gloss: grab = ចាប់តោង
+  ctx: 🛟 មានគេធ្លាក់ទឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{grab} គឺចាប់ឲ្យបានភ្លាមៗ។ នៅទីនេះ អត់ពាក់ព័ន្ធនឹងកម្មវិធីហៅឡាន Grab ទេ"
+  scene: ភ្ញៀវម្នាក់ធ្លាក់ពីលើទូក ហើយហត់ខ្លាំង។ អ្នកបោះខ្សែទៅក្បែរគាត់។
+  find: rope, catch, rescue, drowning, hold, ខ្សែ, លង់ទឹក, សង្គ្រោះ, ចាប់
+  since: 2026-12
+
+- id: en-tour-what-if-fall-in
+  heading: ចុះលេងទឹក
+  en: What if I fall in?
+  km: ចុះបើខ្ញុំធ្លាក់ទឹក ធ្វើម៉េច?
+  gloss: fall in = ធ្លាក់ទឹក
+  ctx: 🛶 ភ្ញៀវខ្លាចបន្តិច
+  dir: L
+  band: 3
+  spk: f
+  note: "{What if} គឺ «ចុះបើ»។ ភ្ញៀវខ្លាចសួរអញ្ចឹងញឹកញាប់៖ {What if it rains?} ចុះបើភ្លៀង?"
+  reply: Just hold on to the kayak | តោងកាយ៉ាក់ឲ្យជាប់បានហើយ
+  find: kayak, flip, water, scared, tip over, ក្រឡាប់, ទូក, ធ្លាក់ទឹក, ខ្លាច
+  since: 2026-12
+
+- id: en-tour-water-in-mask
+  heading: ចុះលេងទឹក
+  en: There's water in my mask
+  km: ទឹកចូលវ៉ែនតាខ្ញុំ
+  gloss: mask = វ៉ែនតាមុជទឹក
+  ctx: 🤿 ភ្ញៀវងើបពីទឹក
+  dir: L
+  band: 4
+  spk: f
+  note: "{mask} ប្រើបានទាំងវ៉ែនតាមុជទឹក និងម៉ាស់ពាក់មុខ។ ពេលខ្លះទឹកចូលព្រោះជាប់សក់"
+  reply: Let me tighten it | ចាំខ្ញុំរឹតឲ្យ
+  find: snorkel, goggles, leak, diving, មុជទឹក, វ៉ែនតាទឹក, លេចទឹក
+  since: 2026-12
+
+- id: en-tour-hows-the-water
+  heading: ចុះលេងទឹក
+  topic: everyone
+  en: How's the water?
+  km: ទឹកម៉េចដែរ?
+  gloss: nice and = ស្រួល
+  ctx: 🌊 ម្នាក់ចុះទឹកមុន
+  dir: LS
+  band: 3
+  spk: m
+  note: គេចង់ដឹងថាទឹកត្រជាក់ឬអត់។ បើត្រជាក់ ឆ្លើយថា {A little cold}
+  reply: It's nice and warm! | ក្តៅឧណ្ហៗ ស្រួលណាស់!
+  scene: មិត្តបរទេសលោតចុះសមុទ្រមុនគេ។ អ្នកនៅឈរលើឆ្នេរ ខ្លាចរងា មិនទាន់ហ៊ានចុះ។
+  find: cold, warm, sea, swim, pool, ត្រជាក់, ក្តៅ, សមុទ្រ, អាងហែលទឹក
+  since: 2026-12
+
+- id: en-tour-dont-stand-on-coral
+  heading: ចុះលេងទឹក
+  en: Don't step on the coral
+  km: កុំជាន់ផ្កាថ្មណា
+  ctx: 🤿 លេងទឹកនៅកោះ
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់ឲ្យគួរសមជាងនេះ ថែម {Please} នៅមុខ។ មូលហេតុខ្លីៗ៖ {It breaks easily} គឺ វាងាយបាក់
+  scene: ភ្ញៀវហត់ ចង់សម្រាក ក៏ដាក់ជើងចុះលើអាពណ៌ស្អាតៗនៅបាតសមុទ្រ។ វាងាយបាក់ ហើយមុតជើងទៀត។
+  chunks: Don't | step on the coral
+  find: reef, stand, snorkel, feet, sea, បាតសមុទ្រ, ជើង, មុជទឹក, ឈរ
+  since: 2026-12
+
+- id: en-tour-black-things-in-sea
+  heading: ចុះលេងទឹក
+  en: What are those black things?
+  km: អាខ្មៅៗហ្នឹងស្អី?
+  gloss: what = ស្អី | them = វា
+  ctx: 🌊 ភ្ញៀវមើលទៅបាតសមុទ្រ
+  dir: L
+  band: 4
+  spk: f
+  note: "{sea urchins} គឺសត្វមូលៗ មានបន្លាខ្មៅស្រួចៗ។ ជាន់លើ បន្លាបាក់ជាប់ក្នុងជើង"
+  reply: Sea urchins. Don't step on them! | សត្វមានបន្លា កុំជាន់ណា!
+  find: sea urchin, spines, reef, step, បន្លា, បាតសមុទ្រ
+  since: 2026-12
+
+- id: en-tour-something-stung-me
+  heading: ចុះលេងទឹក
+  en: Something stung me!
+  km: មានអីទិចខ្ញុំ!
+  gloss: come out of = ឡើងពី
+  ctx: 🌊 ភ្ញៀវស្រែកពីក្នុងទឹក
+  dir: L
+  band: 3
+  spk: f
+  note: "{stung} សម្រាប់ឃ្មុំ ឬ {jellyfish} គឺសត្វថ្លាៗទន់ៗ អណ្តែតក្នុងសមុទ្រ។ បើស្រមោច មូស ឬពស់ខាំ គេថា {Something bit me}"
+  reply: Come out of the water. Let me see | ឡើងពីទឹកមក ឲ្យខ្ញុំមើល
+  find: jellyfish, bee, sting, hurt, bite, ឃ្មុំ, ឈឺ, ក្រហាយ
+  since: 2026-12
+
+- id: en-tour-sand-is-so-hot
+  heading: ចុះលេងទឹក
+  topic: everyone
+  en: The sand is so hot!
+  km: ខ្សាច់ក្តៅណាស់!
+  gloss: put your shoes back on = ពាក់ស្បែកជើងវិញទៅ | so = ណាស់
+  ctx: 🏖️ ថ្ងៃត្រង់ នៅមាត់សមុទ្រ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Put your shoes back on! | ពាក់ស្បែកជើងវិញទៅ!
+  scene: ថ្ងៃត្រង់នៅឆ្នេរ អ្នកដោះស្បែកជើង ដើរបានពីរជំហាន ក៏លោតឡើង។ មិត្តបរទេសសួរថាមានរឿងអី។
+  find: beach, feet, burn, sea, ខ្សាច់, សមុទ្រ, រលាកជើង
+  since: 2026-12
+
+- id: en-tour-saw-a-sea-turtle
+  heading: ចុះលេងទឹក
+  en: We saw a sea turtle!
+  km: ពួកខ្ញុំឃើញអណ្តើកសមុទ្រ!
+  gloss: saw = ឃើញ | you're = អ្នក | so = ណាស់
+  ctx: 🤿 គេទើបឡើងពីទឹក
+  dir: L
+  band: 3
+  spk: f
+  reply: You're so lucky! | សំណាងណាស់!
+  find: animal, dive, snorkel, fish, អណ្តើក, មុជទឹក, សត្វសមុទ្រ
+  since: 2026-12
+
+- id: en-tour-see-any-dolphins
+  heading: ទូក និងឡានក្រុង
+  en: Will we see any dolphins?
+  km: យើងនឹងបានឃើញផ្សោតទេ?
+  gloss: see = ឃើញ
+  ctx: 🐬 ភ្ញៀវសម្លឹងមើលទឹក
+  dir: L
+  band: 4
+  spk: f
+  note: កុំសន្យាថាឃើញប្រាកដ។ {If we're lucky} ប្រើបានទាំងសួរពីថ្ងៃលិចស្អាត ផ្កាយ ឬសត្វផ្សេង
+  reply: If we're lucky | បើយើងសំណាងណា
+  find: kratie, animals, river, irrawaddy, ក្រចេះ, សត្វ, ទន្លេ
+  since: 2026-12
+
+- id: en-tour-glowing-plankton
+  heading: ចុះលេងទឹក
+  en: Can we see the glowing plankton tonight?
+  km: យប់នេះ ទៅមើលប្លង់តុងភ្លឺៗបានទេ?
+  gloss: when = ពេល
+  ctx: 🌌 ភ្ញៀវនៅកោះរ៉ុង
+  dir: L
+  band: 4
+  spk: f
+  note: "{plankton} គឺអាតូចៗក្នុងសមុទ្រ បញ្ចេញពន្លឺពេលយើងកូរទឹក។ យប់ខែភ្លឺ ប្រាប់ថា {The moon is too bright}"
+  reply: Yes, when it's really dark | បាន ពេលងងឹតខ្លាំង
+  find: koh rong, night, light, bioluminescence, swim, កោះរ៉ុង, ពន្លឺ, សមុទ្រពេលយប់
+  since: 2026-12
+
+- id: en-tour-is-it-poisonous
+  heading: សុវត្ថិភាព
+  topic: everyone
+  en: Is it poisonous?
+  km: អាហ្នឹងមានពិសទេ?
+  gloss: not sure = អត់ច្បាស់
+  ctx: 🐍 គេចង្អុលក្នុងគុម្ពស្មៅ
+  dir: L
+  band: 3
+  spk: m
+  note: បើដឹងថាមានពិស ប្រាប់ខ្លីៗ៖ {Yes. Stay back!} គឺ មានពិស កុំចូលជិត!
+  reply: I'm not sure. Don't touch it | ខ្ញុំអត់ច្បាស់ទេ កុំប៉ះវាណា
+  find: snake, spider, plant, dangerous, venom, ពស់, ពីងពាង, ពុល, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-tour-change-of-clothes
+  heading: គម្រោង និងតម្លៃ
+  en: Bring a change of clothes
+  km: យកខោអាវផ្លាស់មកផងណា
+  ctx: 📱 ប្រាប់មុនថ្ងៃទៅលេង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{a change of clothes} គឺខោអាវមួយឈុតទៀតសម្រាប់ផ្លាស់។ {clothes} អានតែមួយព្យាង្គទេ"
+  scene: ភ្ញៀវសួរថាស្អែកទៅលេងទឹក ត្រូវរៀបចំអីខ្លះ។ គេខ្លាចទទឹកពេលមកវិញ។
+  chunks: Bring | a change of clothes
+  find: wet, pack, bag, extra, shirt, សម្លៀកបំពាក់, ទទឹក, រៀបចំឥវ៉ាន់
+  since: 2026-12
+
+- id: en-tour-change-buses
+  heading: ទូក និងឡានក្រុង
+  en: Do I have to change buses?
+  km: ត្រូវដូរឡានតាមផ្លូវទេ?
+  gloss: straight there = ដល់ទីនោះតែម្តង
+  ctx: 🚌 ភ្ញៀវសួរមុនធ្វើដំណើរ
+  dir: L
+  band: 4
+  spk: m
+  note: "{change} នៅទីនេះគឺដូរឡាន មិនមែនលុយអាប់ទេ។ បើត្រូវដូរ ប្រាប់កន្លែង៖ {Yes, in Phnom Penh}"
+  reply: No, it goes straight there | អត់ទេ ឡាននេះទៅដល់តែម្តង
+  find: transfer, direct, bus, connection, ឡានក្រុង, ប្តូរឡាន, បន្តដំណើរ
+  since: 2026-12
+
+- id: en-tour-small-enough
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: Is this small enough?
+  km: តូចប៉ុណ្ណេះ បានហើយឬនៅ?
+  gloss: enough = ល្មមហើយ
+  ctx: 🔪 ភ្ញៀវកំពុងហាន់
+  dir: L
+  band: 4
+  spk: m
+  note: បើល្មមហើយ ប្រាប់ថា {That's perfect}។ បើក្រាស់ពេក ថា {A little thinner} ស្តើងជាងនេះបន្តិច
+  reply: A little smaller, please | តូចជាងនេះបន្តិច
+  find: cut, chop, knife, size, cooking, ហាន់, កាត់, ធ្វើម្ហូប, ទំហំ
+  since: 2026-12
+
+- id: en-tour-what-does-it-need
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: What else does it need?
+  km: ខ្វះអីទៀត?
+  gloss: what else = អីទៀត
+  ctx: 🥄 ភ្លក់ជាមួយគ្នា
+  dir: S
+  band: 3
+  spk: f
+  note: ភ្ញៀវអាចឆ្លើយ៖ {salt} អំបិល, {sugar} ស្ករ, {lime} ក្រូចឆ្មា, {chili} ម្ទេស។ សួរថា {What's missing?} ក៏បាន
+  reply: A little more lime | ថែមក្រូចឆ្មាបន្តិច
+  reply_by: them
+  scene: សម្លជិតឆ្អិន។ អ្នកហុចស្លាបព្រាឲ្យភ្ញៀវម្នាក់មួយៗ ចង់ឲ្យគេគិតខ្លួនឯងថាត្រូវថែមអី។
+  find: taste, salt, sugar, sour, cooking, ភ្លក់, រសជាតិ, អំបិល, ស្ករ, ជូរ
+  since: 2026-12
+
+- id: en-tour-upset-my-stomach
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: Will this upset my stomach?
+  km: ញ៉ាំអានេះ ឈឺពោះទេ?
+  gloss: first = សិន
+  ctx: 🍢 ភ្ញៀវមើលម្ហូបតាមផ្លូវ
+  dir: L
+  band: 3
+  spk: m
+  note: "{upset} ធម្មតាគឺអន់ចិត្ត តែនិយាយពីពោះ {stomach} គឺធ្វើឲ្យអត់ស្រួលពោះ"
+  reply: It's well cooked, but try a little first | ឆ្អិនល្អហើយ តែសាកតិចៗសិន
+  find: street food, sick, clean, spicy, diarrhea, រាក, ចុកពោះ, ម្ហូបតាមផ្លូវ, អនាម័យ
+  since: 2026-12
+
+- id: en-tour-how-strong
+  heading: ធ្វើម្ហូប និងភ្លក់
+  en: How strong is this?
+  km: ស្រានេះខ្លាំងប៉ុណ្ណា?
+  ctx: 🥃 ភ្ញៀវកាន់កែវស្រាស
+  dir: L
+  band: 4
+  spk: m
+  note: "{strong} ប្រើជាមួយស្រា កាហ្វេ និងមនុស្សមានកម្លាំងដែរ។ {a sip} គឺមួយក្រេប"
+  reply: Very strong. Just take a sip | ខ្លាំងណាស់ ក្រេបតិចបានហើយ
+  find: alcohol, rice wine, drink, drunk, ស្រាអង្ករ, ស្រវឹង, ផឹក
+  since: 2026-12
+
+- id: en-tour-take-a-shower
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  en: How do I shower here?
+  km: ងូតទឹកនៅនេះ ធ្វើម៉េច?
+  gloss: shower = ងូតទឹក | here = នៅនេះ | bowl = ផ្តិល | to = ដើម្បី | pour = ស្រោច
+  ctx: 🏠 ភ្ញៀវកាន់កន្សែង
+  dir: L
+  band: 3
+  spk: f
+  note: គេធ្លាប់តែបើកទឹកផ្កាឈូក។ ធ្វើឲ្យគេមើល ហើយឲ្យក្រមាគេមួយ ងាយយល់ជាងពន្យល់
+  reply: Use this bowl to pour water | យកផ្តិលនេះដួសទឹកស្រោច
+  find: bath, wash, water jar, bathroom, ងូតទឹក, ពាង, ផ្តិល, បន្ទប់ទឹក
+  since: 2026-12
+
+- id: en-tour-flush-the-toilet
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  en: How do I flush the toilet?
+  km: ចាក់ទឹកបង្គន់ ធ្វើម៉េច?
+  gloss: in = ចូល
+  ctx: 🏠 ភ្ញៀវចេញពីបន្ទប់ទឹក
+  dir: L
+  band: 4
+  spk: m
+  note: "{flush} គឺធ្វើឲ្យទឹកហូរលាងបង្គន់។ ភ្ញៀវធ្លាប់តែចុចប៊ូតុង"
+  reply: Pour water in with this | យកផ្តិលនេះដួសទឹកចាក់ចូល
+  find: restroom, wc, button, bathroom, បង្គន់, បន្ទប់ទឹក, ផ្តិល
+  since: 2026-12
+
+- id: en-tour-cant-sit-on-floor
+  heading: ភ្ញៀវស្នាក់នៅផ្ទះ
+  topic: everyone
+  en: I can't sit on the floor for long
+  km: ខ្ញុំអង្គុយក្រោមយូរអត់បានទេ
+  ctx: 🏠 ពេលបាយលើកន្ទេល
+  dir: L
+  band: 3
+  spk: m
+  note: គេមិនមែនប្រកាន់ទេ ភាគច្រើនមកពីឈឺជង្គង់ ឬចង្កេះ
+  reply: I'll get you a chair | ចាំខ្ញុំយកកៅអីឲ្យ
+  find: knee, chair, back pain, mat, កន្ទេល, ឈឺជង្គង់, កៅអី, ចង្កេះ
+  since: 2026-12
+
+- id: en-tour-best-time-to-visit
+  heading: គម្រោង និងតម្លៃ
+  topic: everyone
+  en: When's the best time to visit?
+  km: មកលេងខែណាល្អជាងគេ?
+  gloss: to = ដើម្បី | to = ដល់ | visit = មកលេង
+  ctx: 💬 គេចង់មកលេងស្រុកយើង
+  dir: L
+  band: 3
+  spk: f
+  note: ឆ្លើយហើយ ប្រាប់មូលហេតុខ្លីៗ៖ {It's cooler then} គឺពេលនោះត្រជាក់ជាង
+  reply: November to February | ពីខែវិច្ឆិកា ដល់ខែកុម្ភៈ
+  find: season, weather, travel, រដូវ, ធ្វើដំណើរ, ខែ
+  since: 2026-12

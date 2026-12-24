@@ -1,0 +1,1755 @@
+# The headings inside the long themes, in the order the phrasebook shows them: theme -> label + notes (STYLE.md "Headings").
+# Every phrase of a theme listed here sits under exactly one label; the build checks it.
+
+basics:
+  - label: Saying hello
+    notes: >
+      hello eaten-yet ate-already how-are-you hello-elders sit-a-while hows-it-going where-disappear remember-me-q
+      good-morning nice-to-meet-you come-in have-you-eaten-houp-q have-some-water-first
+  - label: Yes and no
+    notes: >
+      yes-male no-nope not-yet yes-female ok-can-do no-problem no-need not-today-tomorrow cant-no-way yeah-casual
+      thats-right thats-wrong is-that-right is-that-ok-q yes-we-have-it yes-already thats-true
+  - label: Thanks, sorry, please
+    notes: >
+      thanks sorry no-worries can-you-help-me thanks-a-lot sorry-to-bother in-a-hurry please-go-ahead can-i-ask
+      can-i-use-q no-worries-min thanks-for-help coming-through good-luck congratulations such-a-good-heart
+      thanks-for-looking-after-me its-my-fault please-forgive-me wont-do-that-again
+  - label: "When you don't understand"
+    notes: >
+      dont-understand cant-catch-it speak-slowly one-more-time understand-q got-it speak-khmer-q tiny-bit
+      speak-english-q
+  - label: Who, what, why
+    notes: >
+      whats-that how-do-you-do-it why-q because-raining what-q who-q how-come which-one what-happened and-then
+      what-you-need how-was-it is-there-a-problem-q where-did-everyone-go-q
+  - label: "Where are you going?"
+    notes: >
+      where-going just-wandering where-you-been where-have-you-been-q going-to-work-q going-to-eat im-going-to-work
+      im-going-to-the-market going-home-already-q who-going-with-q coming-from-work somewhere-near-here
+      how-did-you-get-here-q just-going-over-here
+  - label: Saying goodbye
+    notes: >
+      im-off have-to-go see-you-later back-in-a-little-while good-night come-visit-again sleep-well going-to-bed-now
+      come-back-soon sweet-dreams take-care have-fun-ok come-back-tomorrow bye-bye have-a-safe-trip
+      tell-me-when-you-get-there coming-again-next-week leaving-before-you going-to-bed-now-q
+  - label: What to call people
+    notes: >
+      addr-bong addr-oun addr-pou addr-ming addr-om addr-yeay addr-taa addr-lok called-child-by-elders
+      called-grandkid-by-elders what-should-i-call-you-q just-call-me-bong addr-neak-srei whats-his-name-again-q
+  - label: "Don't know, can't remember"
+    notes: >
+      dont-know wait-let-me-think not-sure dont-remember still-remember-q forgot-word i-almost-forgot
+      i-dont-know-either
+  - label: Handy little words
+    notes: >
+      come-come here-take-it careful-shout just-a-moment-busy no-rush come-here
+  - label: Guards and front desks
+    notes: >
+      here-to-see-my-friend im-staying-here write-your-name-down-first the-third-floor come-back-this-afternoon
+      who-are-you-looking-for-q whats-the-room-number-q
+
+numbers:
+  - label: Zero to ten
+    notes: >
+      n1 n2 n3 n4 n5 n6 n7 n8 n9 n10 n0 half
+  - label: Eleven to a million
+    notes: >
+      n20 n30 n40 n50 n12 n11 n15 n25 n35 n60 n70 n80 n90 n100 n100000 n18-casual million
+  - label: "Prices you'll hear"
+    notes: >
+      price-1000 price-1500 price-10000 price-15000 price-1-dollar-2000 price-500 price-2000 price-5000 price-6000
+      price-20000 price-1-dollar price-1-50 total-price three-for-10000 kilo-8000 price-4000
+  - label: "How much?"
+    notes: >
+      how-much-each how-much-kilo how-much-did-you-pay too-many half-kilo free-no-charge ripped-off pay-to-get-in-q
+  - label: Change and small bills
+    notes: >
+      you-gave-wrong-change two-thousand-short change-money small-notes-q no-change keep-the-change
+      i-just-gave-you-twenty count-it-again torn-note only-big-note break-big-note where-change-money-q
+      how-much-is-a-dollar-today-q no-change-is-candy-ok-q gold-shop-changes-money
+  - label: Paying and lending
+    notes: >
+      riel is-that-enough-money-q forgot-wallet paid-already payday-pay-back take-it-for-now no-need-pay-back
+      dollars-or-riel have-money-q out-of-money how-much-was-mine-q can-i-have-your-aba-number-q
+
+love:
+  - label: I love you, I miss you
+    notes: >
+      miss-you love-you she-misses-you she-loves-you love-you-too miss-you-too do-you-miss-me miss-so-much
+      she-asks-love love-you-so-much miss-me-q want-to-see-you want-to-see-your-face only-love-you love-me-q
+      how-much-love-me more-than-anything happy-with-you happy-with-me-q because-love-you dont-leave-me
+      wont-leave-you thinking-only-of-you what-do-you-love-about-me lucky-to-have-you together-forever
+      love-me-when-old even-when-old first-time-we-met love-at-first-sight
+  - label: Texts, calls, coming home
+    notes: >
+      where-are-you im-at-home she-is-home where-are-you-oun coming-right-now wait-for-me she-wait-for-me
+      text-when-there she-text-when-there video-call-me sorry-was-busy sorry-i-fell-asleep come-get-me
+      ill-pick-you-up why-so-slow-reply what-time-picking-me-up in-a-meeting-now call-before-sleep
+      was-about-to-call-you makeup-first come-home-early why-home-so-late going-out-with-my-friends
+      family-coming-tomorrow mom-just-called late-dont-go-out-alone bring-me-anything-back-q
+      ill-stay-watch-the-house sleeping-at-guesthouse-tonight what-time-will-you-be-home-q
+  - label: Compliments and presents
+    notes: >
+      so-beautiful handsome am-i-fat just-right-babe so-cute your-cooking-is-the-best how-come-so-pretty
+      smile-is-beautiful this-is-for-you am-i-pretty getting-prettier-every-day what-want-for-birthday-q
+      prettier-than-star pretty-without-makeup buy-me-one-too friends-say-handsome so-good-to-me so-kind
+      so-pretty-in-this-dress bought-you-flowers got-a-present youre-the-best eyes-beautiful buy-gold-necklace
+      hair-smells-nice cute-laugh smile-for-me take-a-picture-of-me post-our-photo anniversary
+  - label: Flirting and first dates
+    notes: >
+      liar sweet-mouth so-naughty whats-your-name-oun coffee-with-me-q i-like-you she-likes-you-too she-likes-you
+      hate-you-playful didnt-you-say-you-loved-me only-naughty-with-you want-to-know-you see-you-again-q
+      what-kind-of-girls-q flirting-with-me-q yes-flirting-with-you someone-like-you say-that-to-every-girl only-you
+      dream-about-a-snake-q be-my-girlfriend-q let-me-think girl-crazy-q find-me-one-too girl-checking-you-out
+      dont-flirt-shes-taken go-ask-for-her-number someone-has-crush
+  - label: Hugs, sleep, bad days
+    notes: >
+      not-asleep-yet-q worried-about-you good-morning-darling dream-of-me she-dream-of-me scratch-my-back
+      its-ok-im-here ill-take-you-to-doctor you-snored-so-loudly let-me-care-for-you thanks-for-caring
+      massage-me-tired let-me-massage cant-sleep-miss-you cant-sleep-without-you period-cramps darling baby my-soul
+      pov she-hug-me kiss-please whisper-it-to-me heart-beating-fast kiss-me-first-then-ill-tell hold-my-hand
+      hold-hand-q youre-so-heavy buy-me-some-pads wake-me-up-at-six
+  - label: Meals, work and home
+    notes: >
+      babe-eaten-yet she-asks-eaten and-you-babe just-off-work leave-it-ill-do-it waiting-to-eat still-at-work
+      trying-to-lose-weight watching-k-drama shh-im-watching she-cooks he-cooks save-some-for-me my-boss-scolded-me
+      overtime-today work-on-sunday feed-me-a-bite hungry-ill-buy order-for-me going-to-work-now-ok
+      off-out-buy-you-anything-q home-late-tonight-probably i-dont-sing-well-but-i-like-singing i-got-the-job
+      my-boss-said-yes something-so-funny-at-work-today test-tomorrow-have-to-study-tonight i-fixed-it-myself
+      how-was-work-today-q lets-eat-out-tonight
+  - label: Talking about your partner
+    notes: >
+      introduce-my-spouse my-spouse-is-khmer my-spouse-is-at-home how-many-years-married-q has-a-foreign-spouse
+      spouse-does-what-work-q were-a-couple what-language-together-q are-you-two-friends-q im-gay this-is-my-gf
+      already-taken-have-owner buying-for-gf-q khmer-gf-right dont-talk-let-me-bargain ask-my-spouse-first
+      gf-jealous-q gf-wont-let-you-q gf-calling uncle-no-gf-q your-gf-so-fierce gf-said-dont-drink-a-lot
+      by-the-way-wheres-your-gf gf-waiting-home gf-will-be-mad gf-finds-out-im-dead mixed-kids-beautiful
+      you-two-look-good-together
+  - label: "Your partner's family"
+    notes: >
+      parents-eaten-q fruit-for-her-mom boyfriend-mom-intro mom-likes-you call-me-mom dont-make-her-cry
+      dont-hold-my-hand-mom bring-my-daughter-home how-is-he-related-q hes-my-cousin tell-your-mom-thanks
+      brother-in-law-buy-beer greet-grandma-first what-does-your-mom-like-q lets-visit-mom-and-dad
+      visiting-mom-this-weekend do-your-parents-like-me-q parents-want-meet-you family-like-me-q mom-asked-about-you
+      how-is-your-mom scared-of-my-dad-q mom-doesnt-know-about-us parents-know-about-us-q dont-tell-mom-ok
+      tell-mom-were-friends mom-wont-let-me-go love-my-daughter-q take-care-of-her nephew-promise
+  - label: Jealousy and trust
+    notes: >
+      jealous dont-drink-too-much dont-be-jealous not-lying drinking-again believe-me dont-cheat-on-me
+      who-is-that-girl is-that-your-ex-q trust-me-on-this do-you-trust-me-q can-i-go-drinking-with-buddies
+      smell-of-booze i-promise she-was-hitting-on-you didnt-do-anything hiding-something-from-me
+      how-many-girlfriends-had-q ever-had-khmer-gf-q dont-look-other-girls only-look-at-you go-find-another-girl
+      went-to-bar-q fb-like block-that-girl are-you-flirting-with-her go-but-back-before-ten girl-sitting-with-you-q
+      no-only-guys
+  - label: Fights
+    notes: >
+      im-in-a-bad-mood want-to-be-alone-for-now drinking-every-night you-lied-to-me drunk-go-sleep-outside
+      she-mad-at-you she-sulking mad-about-what you-forgot-didnt-you sulky-ke dont-yell-at-me not-talking-to-you
+      whatever-you-want you-dont-love-me you-never-listen-to-me she-hurt youre-tired-of-me
+      dont-understand-how-i-feel forgot-me never-forget-you even-forgot-my-birthday lets-break-up youve-changed
+      dont-want-break-up heart-still-same going-to-moms
+  - label: Making up
+    notes: >
+      dont-be-mad dont-sulk im-sorry-babe mad-at-me-q what-did-i-do-wrong i-was-wrong coax-me listen-first
+      bubble-tea-peace-deal what-can-i-do-so-not-mad thought-you-were-mad you-did-nothing-wrong
+      shouldnt-have-said-that lets-make-up forgive-me wont-do-it-again lets-not-fight forgive-this-once
+      talk-when-we-get-home somethings-the-matter-tell-me
+  - label: Marriage, money, future
+    notes: >
+      mom-wants-to-stay-with-us send-me-money when-are-we-marrying when-wedding-q not-much-money-this-month
+      want-to-marry-you youre-my-wife-now want-kids-q have-to-send-mom-money want-two-kids sent-the-money
+      lets-save-money bride-price build-house-parents take-me-to-your-country ask-my-parents
+      people-say-i-love-your-money our-future lets-live-together open-a-shop parents-want-grandkids
+      whats-the-money-for-q little-brother-borrow-money we-cant-give-that-much pay-the-bank-tomorrow when-baby-q
+      im-saving-up-to-open-a-shop i-want-to-learn-to-drive i-think-this-place-is-better
+      i-dont-think-so-listen-to-me-first
+
+market:
+  - label: Asking the price
+    notes: >
+      how-much how-much-this which-cheaper-q how-selling how-much-each-fast price-went-up red-pepper-kilo-q
+      how-much-do-they-usually-sell-it-for-q
+  - label: Bargaining
+    notes: >
+      too-expensive that-expensive counter-offer dont-charge-too-much bit-cheaper cant-go-any-lower
+      was-cheaper-last-time cost-price ok-take-it final-price take-two-how-much take-two-discount khmer-price
+      handsome-discount anything-cheaper how-much-will-you-pay lose-money throw-one-in let-me-bargain-for-you
+      pretty-discount vendor-says-that-to-everyone didnt-we-talk-about-this-q only-two-dollars-before
+  - label: Browsing and saying no
+    notes: >
+      what-buying just-looking no-thanks shop-dont-want-it dont-need-it what-for-q shop-come-back-later first-sale
+      cheap-cheap help-me-buy come-in-and-look do-you-want-it-q what-are-you-looking-for-q already-have-one-of-those
+      dont-need-it-yet-thank-you
+  - label: Choosing what to buy
+    notes: >
+      take-one sold-out this-one-better this-or-that-q have-one-like-this-q take-that-one ill-take-both
+      not-that-one-this-one how-many-are-left-q call-into-empty-shop real-thing-q which-one-like-better-q
+      can-i-see-that-one-q is-this-made-in-cambodia-q i-dont-want-the-whitening-kind ten-eggs-please
+      is-this-fish-fresh-q just-came-in-this-morning this-is-real-silk-right-q is-this-ring-real-silver-q
+  - label: Fruit and vegetables
+    notes: >
+      how-many-want a-kilo-mangoes take-5000-riels-worth pick-good-ones-for-me peel-fruit-for-me is-it-fresh taste-q
+      pomelo-sweet-q weigh-it hand-of-bananas custard-apple-ripe its-so-sweet-fruit ripe-q
+      are-you-eating-it-today-or-tomorrow-q durian-isnt-in-season-yet half-a-kilo-of-tomatoes
+  - label: Paying and bags
+    notes: >
+      help-me-carry want-a-bag no-bag owe-you-for-now-q wrap-it not-enough-money-on-me so-heavy-to-carry
+      vendor-is-that-all-q thank-you-come-again member-card-q wait-ill-get-the-money please-wrap-it-in-newspaper
+  - label: Paying by phone
+    notes: >
+      scan-here money-in no-scan money-not-in cash-or-scan-q show-me-your-phone-vendor ive-transferred-the-money
+      is-this-the-right-name-q it-wont-scan got-the-money-q what-name-comes-up-q
+  - label: Problems and returns
+    notes: >
+      exchange-this-item-q can-i-have-a-receipt refund-my-money-q has-warranty-q is-the-owner-here-q
+      bought-yesterday-doesnt-work
+  - label: Everyday things
+    notes: >
+      soap shampoo cigarettes lighter mosquito-spray sunscreen charging-cable looking-for-a-light-bulb
+      do-you-sell-hammers-q
+  - label: Colors
+    notes: >
+      other-colours colour-red colour-blue colour-black colour-white colour-green colour-yellow
+      ill-take-the-brown-one only-have-it-in-pink dark-blue-or-light-blue-q
+
+food:
+  - label: Ordering
+    notes: >
+      what-to-eat one-more take-away-or-here what-will-you-have noodle-soup-please dont-have-it take-away eat-here
+      ill-have-fried-rice anything-else thats-all ordered-food-yet-q wait-cooking here-you-go-ready same-for-me
+      what-have-you-got whats-good same-as-that same-as-always-please order-food-in deliver-q like-to-order
+      wrap-separately this-pot-with-rice can-you-make-fried-rice-q anything-left-to-eat-q friend-order-for-me
+      get-me-one-too rider-have-you-paid-q bread-with-butter-please
+  - label: Coffee and drinks
+    notes: >
+      water-please iced-coffee-milk less-sugar no-ice got-cold-beer iced-tea hot-tea black-coffee hot-coffee-milk
+      no-sugar hot-or-iced bottle-of-water large-or-small how-much-sugar not-too-sweet some-ice beer-which
+      with-ice-q sugarcane-juice coconut mango-shake soda little-ice no-straw fresh-milk palm-juice more-ice
+      same-as-always-q can-i-drink-this-water-q water-in-this-bottle-q
+  - label: "What's in it, how you want it"
+    notes: >
+      open-the-pots-and-look-q no-chili not-spicy spicy-q grilled fried boiled stir-fried little-spicy want-rice
+      whats-in-it what-meat-is-this-q no-innards-please no-fat-on-meat beef-chicken-q no-msg no-coriander more-veg
+      soup-or-dry want-chili-in-it-q dont-make-it-too-salty do-you-have-any-chili-q is-there-any-prahok-in-it-q
+      put-the-chili-on-the-side whats-this-made-of-q ants-in-this not-too-much-oil yogurt-without-sugar-q
+      no-onions-please
+  - label: "What you can't eat"
+    notes: >
+      if-i-eat-it-i-cant-breathe why-dont-you-eat-meat-q i-dont-eat-meat-or-fish just-pick-the-meat-out
+      host-just-a-little-is-fine not-even-a-little did-the-doctor-tell-you-not-to-eat-it-q
+      is-there-meat-in-this-soup-q stir-fry-just-vegetables-q eat-eggs-but-not-meat only-a-little-meat-in-it
+      doctor-told-me-no-sugar no-meat-please dont-eat-meat veg-food-q is-this-pork-q cant-eat-shrimp
+      cant-eat-peanuts-allergic can-you-eat-this-q sorry-i-cant-eat-this are-there-peanuts-in-this-q
+  - label: Tables, hours, the check
+    notes: >
+      bill-please how-much-all can-scan didnt-order-this my-food-not-here-yet split-the-bill how-much-per-person
+      friend-paid-already ordered-ages-ago dont-want-it-anymore think-check-is-wrong call-staff how-many-people-q
+      can-i-sit-here sit-anywhere someones-sitting-here another-chair-please see-menu spoon-please fork-please
+      knife-q chopsticks tissues are-you-open-yet-q not-open-yet-shop closed-already closing-soon what-time-open
+      what-time-close another-plate-please
+  - label: Hungry, full, what you ate
+    notes: >
+      drinking-what-q finished-eating-q not-finished-eating-yet meal-im-hungry meal-hungry-yet so-hungry-could-die
+      feel-like-noodles what-to-eat-q anything-is-fine meal-come-eat want-some-q dont-forget-to-eat
+      if-hungry-eat-first meal-im-full had-enough-q cant-fit-more im-losing-weight eat-with-what
+      what-are-you-eating-q what-did-you-eat-this-morning-q i-only-have-coffee-in-the-morning
+      what-do-people-eat-in-the-morning-q what-are-we-eating-tonight-q im-hungry-lets-eat im-not-hungry
+  - label: Eating together, guests
+    notes: >
+      meal-eat-lots how-to-eat eat-dont-be-shy more-rice lets-share eat-so-little sit-youre-guest take-some-home
+      watch-out-fish-bones please-eat-elders want-some-num-ansom pass-fish-sauce dip-in-this finish-it-all
+      meal-wash-hands pour-me-some eat-it-while-its-hot save-me-some-food just-a-little-rice-please eat-some-more
+      lets-eat-together-all-of-us ill-make-you-some-coffee come-eat-at-my-place-on-saturday
+      grilling-meat-tonight-come-over and-wheres-the-rice-q its-ok-if-you-dont-finish-it
+      just-made-this-brought-you-some give-the-bowl-back-another-day youre-always-bringing-me-food
+  - label: Trying it, how it tastes
+    notes: >
+      tried-making-it-not-as-good-as-yours place-good-q who-cooked food-try-it ever-tried-it ever-eaten-balut-q
+      so-delicious taste-sweet taste-sour salty bland cooking-smells-delicious food-is-it-good delicious not-tasty
+      cold-temp that-looks-delicious mouth-is-watering too-salty careful-spicy tastier-than-a-restaurant
+      for-me-thats-already-spicy so-bitter
+  - label: Dishes and street snacks
+    notes: >
+      rice-meal fried-rice noodle-soup fried-noodles pork-and-rice lok-lak fried-egg amok morning-glory
+      num-banh-chok num-pang rice-porridge beef-skewers sour-soup chicken-stir-fried-ginger grilled-fish
+      papaya-salad kep-crab plate-of-french-fries lort-cha khmer-curry sticky-rice balut fried-crickets grilled-corn
+      hot-pot spring-rolls fried-tarantula bamboo-sticky-rice khmer-sausage
+  - label: Meat, fish, ingredients
+    notes: >
+      chicken pork beef fish egg shrimp squid crab vegetables salt black-pepper fish-sauce soy-sauce prahok duck
+      cockles snails peanuts garlic tofu kampot-pepper what-will-you-cook-with-it-q can-you-eat-this-raw-q
+      is-this-enough-for-four-people-q please-grind-it-for-me please-chop-it-into-small-pieces
+      take-2000-riels-worth-of-curry-paste
+  - label: Fruit and sweets
+    notes: >
+      lets-have-ice-cream mango durian mangosteen rambutan pineapple banana papaya watermelon lime lychee
+      orange-fruit green-mango dessert guava-chili-salt jackfruit dragon-fruit longan snack-cake sapodilla
+      kampot-durian-best chocolate-or-strawberry-q
+  - label: Cooking
+    notes: >
+      what-cook-tonight-q cook-together put-rice-on chop-vegetables cooked-yet-q salty-enough-q its-burning
+      keep-for-tomorrow teach-me-cook i-made-it-myself can-you-cook-khmer-food-q i-can-only-fry-eggs its-burnt
+      please-peel-the-garlic do-i-cut-it-big-or-small-q how-much-water-for-the-rice-q
+      how-long-does-it-take-to-cook-q turn-the-heat-down-a-little keep-pounding-not-fine-enough-yet
+      keep-stirring-dont-stop add-a-little-more-salt taste-it-what-does-it-need-q
+      tastes-good-now-doesnt-need-anything heat-it-up-first-then-eat-it smell-it-can-we-still-eat-it-q
+      dont-eat-it-its-gone-bad not-cooked-through-yet pan-is-hot-put-the-oil-in not-crying-its-the-onions
+      carrots-first-tomatoes-later
+
+transport:
+  - label: Getting a ride
+    notes: >
+      where-to-driver moto-q go-old-market remork hop-on ride-going-home driver-out-front driver-arrived
+      im-in-front-of-cafe driver-my-number what-color-shirt-q street-number driver-remember-me car taxi
+      ill-take-you-home call-tuktuk-for-him brother-ride-q tuk-tuk-you-ordered-right-q tuk-tuk-q
+      call-a-tuk-tuk-for-me what-time-van-picking-me-up-q same-time-tomorrow driver-word to-the-airport
+      to-the-riverside to-the-bus-station im-wearing-an-orange-shirt
+  - label: The fare
+    notes: >
+      how-much-to-market five-dollars-ok round-trip driver-add-a-bit you-said-five-dollars driver-pay-what-you-like
+      waiting-extra driver-price-for-a-day-q how-much-to-the-airport-q
+  - label: Telling the driver
+    notes: >
+      go-straight stop-here turn-left turn-right drive-slower wrong-way-tuk-tuk stop-where right-here bit-further
+      turn-around wait-long-q driver-wait-here market-first-then-home youve-gone-past-it turn-next-street look-map
+      stop-hes-going-to-throw-up faster-im-late wait-outside right-at-traffic-light stop-a-sec too-fast
+      driver-right-here-q left-or-right-q turn-the-radio-down-q
+  - label: Finding your way
+    notes: >
+      where-is-market over-there place-far place-close place-far-q this-way which-way-q know-the-way
+      dont-know-the-way on-the-left on-the-right in-front-of-market opposite-market next-to-market behind-pagoda
+      roundabout been-here-before take-long-q about-twenty-minutes upstairs downstairs got-lost are-we-there-yet-q
+      are-you-lost-q my-house-is-north-of-the-market go-a-bit-further-south which-way-is-south-q
+      wheres-the-elevator-q
+  - label: Moto, roads and parking
+    notes: >
+      helmet-on where-park-q park-here dont-lock-handlebars cant-park-here road-so-slippery moto-hold-on
+      so-dusty-behind-truck brakes-dont-work help-me-push-moto traffic-jam road-is-bad crash-up-ahead
+      no-space-its-full ride-carefully leave-moto-overnight-q moto-parking-how-much-q your-parking-ticket
+      move-your-moto-a-little-q seatbelt-on
+  - label: Renting a moto, gas
+    notes: >
+      moto-rent-per-day-q rent-how-many-days-q fill-the-tank out-of-petrol ten-thousand-riel-of-gas
+      gas-pump-how-much-q open-the-moto-seat leave-passport-at-moto-shop leave-money-instead-q
+      do-you-have-a-helmet-q one-bottle-of-gas rental-bring-it-back-what-time-q bicycle-rent-per-day-q
+  - label: At the repair shop
+    notes: >
+      flat-tyre moto-broken moto-wont-start where-mechanic-q fix-how-much-q fixed-in-an-hour needs-new-part
+      oil-change pump-up-tires order-from-phnom-penh its-broken-again whats-broken-q patch-tire-how-much-q
+      patch-or-new-inner-tube-q just-patch-the-tire engine-strange-noise check-the-brakes wash-a-moto-how-much-q
+      tire-theres-a-nail-in-it can-you-finish-fixing-it-today-q call-me-when-its-ready leave-it-here-for-now-q
+      if-expensive-call-me-first two-keys-like-this
+  - label: Police and fines
+    notes: >
+      police-ahead police-let-it-go-once licence-q no-helmet-fine how-much-fine-q have-you-been-drinking-q
+      registration-card-q im-renting-this-moto didnt-see-the-traffic-sign no-mirrors-fine
+  - label: At the bank
+    notes: >
+      type-in-your-pin i-forgot-my-pin lost-my-bank-card open-a-bank-account transferred-to-wrong-account
+      atm-money-didnt-come-out have-to-get-cash bank get-cash bank-near-q where-can-i-get-cash-q
+      transfer-and-get-cash-q atm-swallowed-my-card
+  - label: Offices, forms, copies
+    notes: >
+      one-copy-please print-from-a-phone-q color-or-black-and-white-q copy-both-sides photo-for-a-visa
+      what-papers-do-i-need-q did-you-bring-your-passport-q which-window-do-i-go-to-q office-what-else-do-i-do-now-q
+      still-missing-one-document what-day-can-i-come-back-q they-told-me-to-come-today open-on-saturday-q
+      my-name-is-spelled-wrong thank-you-for-explaining copy-isnt-ok-need-original person-who-signs-isnt-here
+      sign-here what-do-i-write-here-q when-passport-back-q cant-read-it-dont-dare-sign fill-this-form-in-for-me-q
+      be-a-witness-for-me-q what-number-do-you-have-q wait-until-they-call-your-number what-number-are-they-on-q
+      lunch-break-come-back-at-two the-system-is-down i-was-here-before-you one-month-visa
+  - label: Places in town
+    notes: >
+      doctor-hospital pharmacy cafe rice-shop pagoda bridge river beach sea petrol-station airport rice-field
+      night-market
+
+smalltalk:
+  - label: Name, age, country
+    notes: >
+      how-old guess from-where im-from-america whats-your-name my-name-is im-forty she-is-twenty-five
+      how-tall-are-you hometown-q zodiac-year-q religion-q no-religion whats-your-name-bong what-nationality-q
+      this-is-my-friend im-from-england were-the-same-age im-from-australia have-khmer-name-q
+      how-much-do-you-weigh-q my-name-is-sarah which-province-are-you-from-q feel-like-seen-you-before
+      i-look-khmer-but-im-not
+  - label: Your time in Cambodia
+    notes: >
+      been-here-long two-years-now what-brought-you-to-cambodia-q holiday-or-work-q just-travelling first-time-q
+      my-first-time-here i-just-got-here how-many-months-here-q one-month-now been-here-before-q staying-long-q
+      want-stay-long stay-in-cambodia-for-good-q when-go-home-q came-alone-q here-alone-q not-scared-coming-alone-q
+      i-came-with-friends who-did-you-come-with-q extend-visa visa-about-to-run-out how-many-days-in-cambodia-q
+      im-staying-three-weeks
+      i-came-with-my-family staying-one-more-year how-come-you-came-to-live-in-cambodia-q because-i-like-it-here
+  - label: Work
+    notes: >
+      what-work im-a-teacher work-online teach-english-q working-today have-to-work-tomorrow where-work-q
+      worked-here-long-q kicking-the-wind work-until-when-q off-work-yet-q work-tiring-q the-boss im-still-in-school
+      im-looking-for-work ive-stopped-working what-work-before-q used-to-be-a-teacher im-at-work just-finished-work
+      havent-finished-work-yet stuck-in-a-meeting have-to-work-on-sunday working-overtime-today
+      do-you-like-the-job-q i-sit-at-a-computer-all-day make-money-typing-on-a-computer-q
+      which-company-do-you-work-for-q what-did-you-major-in-q know-a-good-lawyer-q
+  - label: Where you live, money
+    notes: >
+      where-live live-in-kampot where-staying live-near-q used-to-live-pp live-alone-q i-live-alone
+      lonely-living-alone-q who-cooks-for-you-q i-cook-for-myself who-takes-care-when-old-q house-rented-or-bought-q
+      rent-q not-expensive-like-phnom-penh kampot-land-expensive salary-q enough-to-live selling-well-q im-so-poor
+      hows-business-q everything-getting-more-expensive gas-went-up-again business-is-so-slow-now
+      how-much-do-you-spend-a-month-q theyre-building-a-house-day-and-night
+  - label: Partner and marriage
+    notes: >
+      married-yet have-gf have-khmer-gf not-married-yet married-already gf-khmer-q where-did-your-gf-go
+      her-province-q how-meet-q she-went-to-work no-gf-yet im-single find-you-a-gf still-a-bachelor-q
+      like-khmer-girls-q met-on-facebook marry-khmer-q why-not-married-q havent-found-one just-friends
+      are-you-still-single-q married-family-yet-q have-a-spouse-yet-q already-have-a-spouse wheres-your-spouse-q
+      single-is-more-fun im-divorced my-spouse-passed-away already-have-a-partner lets-be-like-brother-and-sister
+  - label: Kids and family
+    notes: >
+      have-kids-q how-many-siblings-q parents-still-around-q parents-both-alive how-many-kids-q boy-or-girl-q
+      belly-due-in-two-months hows-family-q im-a-farmers-kid dont-want-kids-yet wheres-your-family-q i-have-two-kids
+      i-dont-have-kids how-come-no-kids-yet-q where-are-your-kids-q my-kids-are-back-home my-kids-are-grown-up
+      my-dad-passed-away how-many-grandkids-q i-have-two-grandkids hows-your-mom-now-q
+      doesnt-your-family-worry-about-you-q they-worry-but-theyre-used-to-it who-looks-after-your-mom-q
+      my-older-sister-looks-after-her raising-kids-isnt-easy i-have-one-older-brother my-dad-is-an-engineer
+      my-grandpa-used-to-be-a-soldier my-daughter-just-finished-university
+  - label: Cambodia, then and now
+    notes: >
+      like-cambodia why-like-cambodia-q khmer-people-kind place-so-beautiful been-angkor-q been-there never-been
+      which-provinces-been-q traveling-around-the-provinces prefer-kampot which-province-do-you-like-best-q
+      how-long-to-get-used-to-it-q youll-get-used-to-it-with-time not-used-to-this-heat-yet
+      at-first-scared-to-cross-the-street used-to-living-here-q im-used-to-it used-to-be-all-rice-fields
+      so-different-from-before kids-only-play-on-their-phones not-as-strong-as-i-used-to-be
+      was-it-harder-before-auntie-q ten-years-ago-nothing-here when-i-was-little-in-the-countryside
+      where-did-you-live-when-little-q how-old-were-you-then-q known-each-other-since-little
+      when-i-first-came-couldnt-say-anything phnom-penh-is-so-modern-now
+  - label: Your country
+    notes: >
+      have-this-in-your-country-q snow-in-your-country-q flight-hours-to-your-country-q about-twenty-hours
+      plane-ticket-how-much-q time-in-your-country-now-q already-night-in-my-country my-country-everything-expensive
+      have-family-in-america cold-in-your-country-q not-in-my-country different-in-my-country miss-home-q
+      i-miss-home here-or-home-better-q eat-rice-there-q what-do-you-miss-most-q miss-my-moms-cooking
+      everybody-rich-in-your-country-q poor-people-in-my-country-too earthquakes-in-your-country-q
+  - label: Food, likes, sleep
+    notes: >
+      like-it-a-lot can-eat-spicy dont-really-like-it can-eat-khmer-food drink-alcohol-q good-and-cheap smoke-q
+      dont-smoke can-eat-prahok-q like-to-do-q i-like-coffee dont-like-prahok never-tried-it times-a-week-q
+      tattoo-hurt-q best-khmer-food-q i-like-all-of-it ride-moto-q just-got-up didnt-sleep-well went-to-bed-late
+      and-then-fell-asleep sleepy-q-massage asleep-yet up-yet im-going-to-rest-for-a-bit slept-well-q go-to-sleep
+      wake-up-many-times-at-night i-like-khmer-history
+  - label: Your day and plans
+    notes: >
+      cooking-what-q want-go-home what-did-you-do-yesterday tired-today nothing-today out-drinking-last-night
+      pp-tomorrow if-free-ill-go heard-you-went-to-kep kep-yesterday go-home-first want-go-siem-reap going-to-gym
+      busy-this-week cooked-at-home where-go-today-q what-do-every-day-q happy-today waiting-for-friend
+      whatcha-doing just-sitting-around good-day-q lets-go-home didnt-see-you-yesterday-q im-eating-right-now
+      twice-a-week what-did-you-do-over-the-weekend-q going-to-kampot-next-week
+  - label: Quick replies
+    notes: >
+      me-too not-yet-toan dont-know-yet and-you-bong tell-me probably-not thats-why talk-about-something-else
+      me-neither just-a-friend well-see and-you-auntie-q im-not-telling why-do-you-ask-q talking-about-q
+      talking-about-me-q laughing-at-q its-ok-if-you-cant dont-know-much-about-that want-to-but-no-time
+      i-hope-so-too
+  - label: Opinions, advice, worries
+    notes: >
+      depends-on-the-person why-do-you-think-so-q to-be-honest every-place-has-good-and-bad
+      see-it-a-little-differently everybody-thinks-differently do-good-get-good tell-me-honestly-i-wont-be-mad
+      what-do-you-think think-so-too i-think-too-far dont-think-so dont-like-to-talk-about-politics
+      havent-decided-yet if-you-were-me-what-would-you-do-q think-it-over-carefully-first
+      if-i-were-you-id-talk-to-him what-are-you-worried-about-q a-lot-on-my-mind-these-days
+      my-mom-is-in-the-hospital-back-home dont-blame-yourself what-should-i-do-q he-has-his-reasons
+
+friends:
+  - label: "Let's do something"
+    notes: >
+      wanna-go-q lets-go-together lets-go-hang-out lets-go-get-coffee lets-go-eat-friends lets-go-drinking
+      lets-go-somewhere-else if-free-come-over if-you-go-ill-go bro-come-out can-i-come-with-you-q come-over
+      eat-together-after-work-q river-ride lets-go-swimming kep-for-crab go-fishing lets-go-waterfall watch-a-movie
+      stay-home-today next-time-lets-go-together thats-a-good-idea lets-go-karaoke theres-a-concert-tonight
+      come-no-matter-what
+  - label: When and where
+    notes: >
+      where-shall-we-meet free-today-q so-where-are-we-going maybe are-you-home-q whos-going-q bring-a-friend-q
+      tonight-plans-q dont-forget-friends where-should-we-go weekend-plans-q let-me-know what-time-coming
+      when-meet-q where-want-to-go what-day-are-you-free-q how-about-sunday-q is-seven-oclock-ok-q
+      do-i-need-to-bring-anything-q can-we-change-the-day-q can-we-meet-a-little-later-q change-it-to-five-oclock-q
+      seven-morning-or-night-q so-friday-at-two-ok same-place-as-last-time-q see-you-at-seven-ok
+      whats-the-event-tonight-q
+  - label: Saying no to plans
+    notes: >
+      im-busy want-to-go-but-no-money better-not-to-go end-of-month-broke actually-cant-swim if-rain-not-going
+      cant-make-it raining-another-day not-in-the-mood-to-go maybe-next-time like-to-go-but-i-cant
+      ill-tell-you-tomorrow let-me-ask-my-family-first short-of-money-this-month something-to-do-another-day
+      probably-not-here-next-year or-do-you-not-want-to-go-q
+  - label: Heading out, running late
+    notes: >
+      wait-a-sec lets-go hurry-up bro-where-are-you on-my-way lets-just-go almost-there-q almost-there
+      why-so-late-friends ready-yet-q thought-you-werent-coming sorry-im-late ill-be-a-bit-late come-pick-me-up
+      ill-come-get-you lets-go-man-rough because-traffic go-ahead-ill-follow wait-for-me-friends
+      im-coming-to-you-now have-you-left-yet-q just-left-the-house thats-ok-ill-wait im-not-ready-yet
+      going-out-with-friends i-thought-it-was-tomorrow i-overslept tonight-was-so-much-fun going-even-if-it-rains
+      the-rain-is-getting-heavier
+  - label: Hanging out and chatting
+    notes: >
+      long-time-no-see so-bored dont-believe-people-so-fast so-much-fun the-one-in-the-red-shirt
+      if-id-known-wouldnt-come sitting-chatting talk-while-we-eat everyone-here going-to-go-pee eaten-yet-rough
+      won-lottery-do-what-first dont-know-rough what-watching-q close-your-eyes one-more-episode
+      what-are-you-thinking-about not-letting-you-go out-cold come-closer once-more scared-of-ghosts-q
+      ghosts-are-scared-of-me come-sit-here thanks-for-inviting-me are-you-bored-q that-guy-keeps-looking
+      was-your-trip-fun-q move-over-a-bit do-you-know-any-khmer-singers-q
+  - label: News, what happened
+    notes: >
+      whats-new-q nothing-new-same-as-usual i-have-good-news havent-been-home-in-two-years
+      have-to-go-home-for-a-while luckily-im-ok he-said-hed-come-but-didnt i-pretended-to-understand
+      he-talked-too-fast-couldnt-keep-up thought-it-was-a-thief it-was-actually-a-cat everyone-laughed
+      ordered-one-they-brought-three called-him-uncle-he-got-mad wanted-to-call-but-fell-asleep
+      rained-as-soon-as-i-left saw-a-crash-on-the-way suddenly-it-rained already-closed-when-i-got-there
+      in-the-end-i-didnt-go after-that-i-went-home after-dinner-walk-by-the-river
+      watching-soccer-suddenly-the-power-went-out wish-you-success
+  - label: Telling and hearing stories
+    notes: >
+      how-should-i-say-it whats-it-called-again-q what-i-mean-is so-hard-to-explain it-varies heard-its-delicious
+      good-but-expensive at-first-it-was-hard forgot-to-tell-you a-few-days-ago ill-tell-you-later
+      have-i-told-you-this-yet-q know-who-i-ran-into-q let-me-finish-talking-first its-a-long-story where-were-we-q
+      who-are-you-talking-about-q and-what-did-you-do-then-q go-on-im-listening thats-happened-to-me-too
+      why-did-he-do-that-q when-did-that-happen-q why-didnt-you-tell-me-q so-did-you-find-it-q
+      start-again-from-the-beginning really oh-i-see like-what-q and-what-did-you-answer-q is-this-a-true-story-q
+  - label: Teasing and joking
+    notes: >
+      crazy you-got-fat just-kidding dont-believe youre-the-same-comeback so-embarrassing fat-but-handsome
+      such-a-coward so-shameless-thick-face i-fooled-you you-talk-so-much are-you-crazy-buddy
+      why-smiling-by-yourself heard-story-hundreds-of-times are-you-mocking-me none-of-your-business dream-on-tease
+      joke-went-too-far hes-not-all-there phone-too-much stingy saving-not-stingy call-me-bong
+      have-video-of-you-singing stop-it-playful dont-tickle-me fat-but-pretty
+  - label: Paying and borrowing
+    notes: >
+      no-money let-me-pay-the-check my-treat how-much-do-you-need-q you-paid-last-time bro-lend-me pay-back-tomorrow
+      next-time-my-treat dont-waste-money-babe whos-paying-q if-i-win-lottery-ill-pay did-you-win-lottery-q
+      pay-up-you-lost whoever-loses-buys-drinks
+  - label: Games, karaoke, dancing
+    notes: >
+      lets-play-cards can-you-play-chess-q play-klah-klok-q your-turn its-my-turn-now one-more-game wanna-bet-q
+      who-do-you-think-will-win i-won lost-again you-cheated good-at-pool too-good-give-up so-bad-at-this
+      whose-turn-is-it-q who-plays-first-q sing-a-song cant-sing lets-dance sing-beautifully pick-a-song
+      sing-khmer-song round-of-applause any-english-songs-q whats-this-song-called-q like-this-song-a-lot
+      what-songs-you-like-q i-like-old-khmer-songs can-you-play-guitar-q you-won-a-prize
+  - label: Playing and watching sports
+    notes: >
+      play-any-sports-q who-won-the-fight watch-football which-team-q hooray-cheer let-me-rest-first watch-boxing-q
+      tired-lets-rest give-me-the-ball whats-the-score-q kick-the-ball-back im-ok-keep-playing i-twisted-my-ankle
+      put-some-ice-on-it kick-the-shuttlecock-q coming-to-play-soccer-q come-play-with-us lets-play-again-tomorrow
+      dont-play-very-well havent-played-in-a-long-time which-side-am-i-on-q how-do-you-play-this-q
+      what-time-do-you-usually-play-q im-tired-take-my-place play-volleyball-q can-i-play-too dont-know-how-to-play
+      one-person-short
+  - label: Walking, swimming, the gym
+    notes: >
+      can-i-swim-here-q is-the-water-deep-here-q dont-swim-strong-current why-walking-wheres-your-moto
+      i-like-walking walking-for-exercise walk-every-day-q good-for-your-health can-i-run-with-you-q
+      slow-down-cant-keep-up car-coming-from-behind can-you-swim-q did-you-catch-any-fish-q thats-enough-for-today
+      gym-how-many-more-sets-q gym-can-we-take-turns-q gym-by-month-or-by-day-q gym-warm-up-first
+      gym-too-heavy-cant-lift-it gym-two-more-you-can-do-it gym-keep-your-back-straight
+      gym-i-want-to-learn-khmer-boxing gym-get-your-hands-up still-using-this-q both-close-and-cheap
+
+home:
+  - label: Bathroom and shower
+    notes: >
+      where-toilet-q can-i-use-bathroom anyone-in-there-q someones-in-here any-toilet-paper-q going-to-shower
+      showered-yet towel-please water-cut dont-throw-paper-in-the-toilet do-you-have-any-pads-q
+      forgot-to-bring-my-toothbrush out-of-toothpaste
+  - label: Power, wifi, AC
+    notes: >
+      wifi-password-q wifi-not-working power-cut when-power-back-q power-back so-dark-light-on fan-on
+      careful-electric-shock aircon-too-cold lights-off dont-turn-off-light did-your-power-go-out-too-q
+      power-will-be-out-tomorrow power-out-only-at-our-house-q charge-your-phone-in-case-power-goes-out
+      any-candles-q
+  - label: Keys and lost things
+    notes: >
+      wheres-the-key-q help-find-key lock-door-q forgot-anything-q where-put-it-q its-on-the-table whose-is-this-q
+      this-is-mine left-it-at-home lock-door-first seen-my-phone-q i-lost-my-key have-another-key-q
+      does-this-door-lock-q left-my-key-in-the-room
+  - label: Kitchen, chores, fixing
+    notes: >
+      out-of-uncooked-rice gas-ran-out put-it-in-the-fridge smell-something-burnt it-got-dirty sweep-the-floor
+      take-out-trash room-is-so-messy your-turn-dishes gas-turned-off-yet-q where-throw-out-the-trash-q
+      careful-its-hot kitchen do-it-myself it-doesnt-work gently can-you-fix-this where-do-i-put-this-q
+      light-bulb-burned-out dont-come-today-come-tomorrow close-the-curtain-please
+  - label: Laundry
+    notes: >
+      wash-my-clothes when-will-it-be-ready-q its-not-ready-yet ready-tomorrow one-shirt-missing this-isnt-mine
+      hang-out-laundry bring-laundry-in wash-one-kilo-how-much-q are-my-clothes-ready-q want-them-ironed-too-q
+      clothes-arent-dry-yet
+  - label: At the door, neighbors
+    notes: >
+      whos-there-q its-me can-i-come-in-q nobody-is-home watch-my-house-for-me neighbours-gave-us wrong-house-sorry
+      grew-them-myself turn-it-down the-music-is-too-loud karaoke-next-door burning-trash-again
+      neighbor-ceremony-three-days-noisy music-until-what-time-q gate-isnt-locked-come-in
+  - label: Weather and sky
+    notes: >
+      so-hot too-hot-lazy hotter-than-yesterday sun-youll-get-dark nice-weather nice-and-cool cold-today so-windy
+      going-to-rain its-raining take-an-umbrella raincoat soaked wait-for-rain-to-stop rain-not-stopped
+      careful-its-slippery road-flooded lightning rainy-season sunset-by-river lets-look-at-stars moon-beautiful
+      im-sweating rains-every-evening-in-rainy-season its-the-hot-season-now angkor-is-better-in-the-cool-season
+      take-a-warm-jacket-with-you
+  - label: Bugs, rats, geckos
+    notes: >
+      so-many-mosquitoes shut-door-mosquitoes light-a-mosquito-coil so-many-ants cockroach rat gecko tokay-gecko
+      snake whats-that-noise-q theres-a-rat-in-the-kitchen have-anything-for-ants-q
+      geckos-are-good-they-eat-mosquitoes
+  - label: Dogs, cats, plants
+    notes: >
+      this-cat-is-so-cute puppy-so-cute dogs-barked-all-night dont-bite it-doesnt-bite-dont-be-scared can-i-pet-it-q
+      whats-the-pets-name-q vet-near-here-q is-this-your-dog-q dog-just-wants-to-play have-you-seen-my-dog-q
+      brought-my-dog-for-his-shots my-pet-hasnt-eaten-all-day want-to-take-him-home-and-keep-him
+      cat-had-kittens-want-one-q plant-how-often-do-i-water-it-q plant-can-i-keep-it-inside-q
+      plant-why-are-the-leaves-yellow-q plant-can-i-have-a-branch-q the-cat-is-under-the-bed
+      look-that-bird-is-so-beautiful
+  - label: Cleaner and cook
+    notes: >
+      come-once-a-week-q money-for-the-market mop-the-floor-please dont-throw-this-away change-the-sheets-please
+      cleaner-what-first-today-q just-clean-the-kitchen-today the-house-is-so-clean-thank-you
+      wash-the-white-ones-separately how-many-people-eating-tonight-q were-out-of-dish-soap
+bedroom:
+  - label: Kissing and cuddling
+    notes: >
+      kiss-me come-hug kiss-cheek kiss-me-first-dont-rush lets-cuddle just-cuddle-tonight kiss-lips sit-on-my-lap
+      kiss-me-here hold-me-tight cold-hold-me head-on-my-arm stole-a-kiss
+  - label: Bedtime and showers
+    notes: >
+      lets-go-to-bed come-to-bed shower-then-kiss dont-go-stay shower-together stay-in-bed
+  - label: In the mood
+    notes: >
+      she-is-shy i-want-you she-wants-you want-to-wink-q what-want-me-to-do early-night-wink sleep-over-tonight
+      take-top-off make-a-baby wet-already
+  - label: In bed
+    notes: >
+      where-are-my-pants feels-better-like-this harder-bed do-that-again-bed where-do-you-like-it dont-stop you-ok-q
+      about-to-come-bed deeper-bed turn-around-bed come-yet-q hold-still-ill-do-it faster-bed want-more
+  - label: Stop, wait, not tonight
+    notes: >
+      want-to-stop-tell-me not-tonight wait-until-tonight its-ok-ill-wait-for-you shes-not-ready-yet
+  - label: Condoms, pill and period
+    notes: >
+      on-my-period wear-a-condom have-a-condom-q forgot-my-pill period-hasnt-come
+  - label: Compliments and teasing
+    notes: >
+      so-sexy soft-skin nice-figure breasts-so-beautiful cheat-ill-cut-it-off so-big-giggle dirty-mind
+  - label: Not getting caught
+    notes: >
+      not-here nobody-looking shh-theyll-hear they-heard-everything theyre-all-asleep hurry-moms-here
+
+drinking:
+  - label: Cheers, drink up
+    notes: >
+      cheers bottoms-up drink-more come-drink-waiting finish-it so-weak glass-not-empty-yet
+      late-penalty-three-glasses good-drinker bottoms-up-lift what-kind-of-man drink-dont-be-shy
+  - label: Beer, ice and snacks
+    notes: >
+      one-more-beer another-can-q drinking-snacks one-case-of-beer beer-spilled rice-wine-strong
+  - label: Slowing down, going home
+    notes: >
+      have-to-ride-moto-home done-drinking eat-first-then-drink drink-slowly came-by-moto-cant-drink drink-it-for-me
+      last-one-really one-more-then-home drunk-dont-ride give-me-the-keys if-wife-calls-say-with-you
+  - label: Drunk or sober
+    notes: >
+      drunk-already think-im-drunk drunk-yet-q not-drunk-yet who-said-im-drunk how-many-cans-q red-face sober-yet-q
+      never-mind-him only-drank-one-can
+  - label: Fun at the table
+    notes: >
+      good-at-khmer-when-drunk from-today-were-brothers party-all-night scared-of-wife yes-terrified
+      last-to-finish-pays ill-buy-you-a-beer
+  - label: The morning after
+    notes: >
+      what-did-i-do-last-night who-brought-me-home porridge-to-sober-up drank-too-much serves-you-right
+      never-drinking-again still-drunk
+
+massage:
+  - label: Booking
+    notes: >
+      massage-q-door foot-massage price-per-hour-q body-massage body-or-foot-q how-many-hours-q oil-q oil-massage
+      special-massage-q female-masseuse-please
+  - label: Harder or softer
+    notes: >
+      too-hard-q softer so-comfy harder strong-or-soft-q if-hurts-tell-me so-ticklish so-tight dont-crack-my-neck
+  - label: Lie down, turn over
+    notes: >
+      lie-face-down turn-over lie-on-back change-clothes shirt-off sit-up lie-on-side lift-your-leg wash-feet-first
+  - label: Showing where
+    notes: >
+      massage-here-too right-there skip-the-head massage-bit-lower bit-higher-back body-thigh body-calf body-sole
+      body-hip
+  - label: "Time's up, tips, teasing"
+    notes: >
+      massage-good times-up add-time-q tip-for-me you-fell-asleep wasnt-asleep too-big-im-tired
+
+bar:
+  - label: Meeting people
+    notes: >
+      come-in-handsome which-province-q from-battambang divorced-with-one-kid wife-back-home-q
+      how-many-girlfriends-q
+  - label: Drinks and bets
+    notes: >
+      buy-me-a-drink-q one-for-you hostess-glass-how-much-q just-one-drink-ok another-one-for-me let-me-pour
+      cheers-with-me bet-a-drink-q you-lose-drink
+  - label: Pool, dice, karaoke
+    notes: >
+      play-pool-q play-dice-q let-you-win sing-together just-came-to-sing
+  - label: Flirting and leaving
+    notes: >
+      came-to-hit-on-me-q good-at-hitting-on-girls say-that-to-every-customer two-hearts men-all-same
+      miss-you-already take-me-tonight call-me dont-forget-me
+  - label: Money and trouble
+    notes: >
+      tip-for-the-girls mom-sick-needs-money your-friend-is-drunk stranger-looking-at-what-q dont-want-any-trouble
+      theyre-fighting
+
+reactions:
+  - label: Yes, no, whatever
+    notes: >
+      exactly up-to-you thats-fine-too dont-want-to no-way same-same of-course sure-q done-finished let-me-see
+      let-me-try anywhere-fine me-too-count-me-in dont-care thats-true-too i-changed-my-mind that-could-be
+      go-on-then its-not-important knew-it so-what done-already-q
+  - label: Good, bad, funny
+    notes: >
+      great is-it-good so-so its-so-bad so-cool so-incredibly-cool lucky found-it so-funny hilarious
+      laughing-belly-hurts happy-with-it-q eww so-stinky who-farted just-right did-you-like-it smell-so-good
+      thats-amazing thats-more-like-it
+  - label: Surprise and bad news
+    notes: >
+      oh-really is-that-so no-idea i-knew-it-all-along joking-or-serious-q oh-my-god oh-surprised-auntie
+      thats-so-strange look-at-that whats-that-blunt what-a-shame poor-thing bad-luck in-trouble-now oh-no-dead
+      oh-no-dead-rough
+  - label: How you feel
+    notes: >
+      exhausted cant-be-bothered thirsty so-hot-i-could-die eat-too-much ouch so-stressed cant-take-it-anymore
+      feeling-down so-lonely heartbroken so-disappointed so-envious so-nervous scary scared-q im-scared dont-dare-to
+      having-fun-q tired-q so-sleepy dont-be-shy feel-good-q not-in-a-good-mood-today want-to-be-alone-for-a-bit
+      what-a-relief im-so-excited i-shouldnt-have-eaten-that-much
+  - label: Comforting someone
+    notes: >
+      dont-be-upset calm-down-first dont-worry-about-other-people why-are-you-crying-q im-worried-about-you
+      its-ok-im-here-friend dont-worry dont-overthink-it take-it-easy better-yet-q whats-wrong-q whats-going-on-q
+      look-tired that-was-really-hard-wasnt-it-q if-it-were-me-id-be-mad-too its-over-dont-think-about-it
+      you-can-do-it
+  - label: Misunderstandings, making up
+    notes: >
+      its-not-like-that didnt-mean-to im-just-asking didnt-say-anything i-didnt-do-anything youve-misunderstood
+      mixed-up thought-it-was-true seriously-true who-says-so see-i-told-you told-you-didnt-listen
+      did-i-do-something-wrong-q youre-mad-at-me-q still-mad-q not-mad-anymore dont-be-mad-at-me listen-to-me-first
+      offended-q dont-be-offended nobody-told-me its-all-because-of-you
+  - label: Stop it, so annoying
+    notes: >
+      stop-it dont dont-touch thats-enough dont-like-that-behavior dont-bother-me dont-follow-me quiet-down
+      dont-say-a-word stop-showing-off so-noisy so-annoying again-already unbelievable-fed-up dont-do-it-again
+      dont-yell-at-me-friend i-told-him-and-he-still-does-it
+  - label: Teasing
+    notes: >
+      so-lazy so-dumb lost-it stubborn getting-shy-teasing suspicious-teasing rich-guy dare-q dont-make-fun
+      old-but-still-strong not-true-teasing talking-nonsense stop-pretending youre-so-difficult dont-lie
+  - label: Compliments and looks
+    notes: >
+      so-cute-baby so-clever so-smart-praise so-hardworking dont-flatter-me nice-shirt so-ugly-shirt look-young
+      movie-star so-fair so-tall high-nose got-dark lost-weight big-belly old-now got-haircut-q should-shave bald
+      hairy-arms look-khmer-now youre-sweating-so-much this-couple-is-such-a-good-match
+  - label: Gossip and secrets
+    notes: >
+      something-to-tell-you heard-about-it-q just-found-out since-when-q they-say-pregnant they-broke-up
+      why-broke-up-q guy-had-another-girl they-made-up husband-has-mistress hot-tempered its-a-secret
+      dont-tell-anyone wont-tell-anyone who-told-you-q no-gossip promise-q i-promise-friend trust-me-friend
+      how-did-you-know-q
+  - label: Rude words and swearing
+    notes: >
+      damn shut-up go-away you-idiot-rude you-dog no-breeding motherf-word you-creep
+
+kids:
+  - label: People and your child
+    notes: >
+      how-old-is-your-child-q child-two-years-old come-let-auntie-hold-you is-this-your-first-child-q
+      maybe-hes-hungry its-nothing-hes-sleepy is-this-child-mixed-q do-you-want-another-child-q
+      let-me-hold-him-you-eat can-your-child-speak-khmer-q hes-cold-put-some-socks-on-him my-little-one-is-shy
+      let-me-hold-him-again please-dont-pinch-his-cheeks hes-little-he-cant-have-that-yet the-doctor-wont-allow-it
+      are-they-both-your-kids-q turn-off-the-fan-hell-catch-a-cold is-this-your-own-child-q
+      he-understands-but-answers-in-english love-him-like-my-own-child can-i-hold-the-baby-q
+      please-dont-kiss-my-baby hes-still-so-little which-one-is-your-child-q blow-out-the-candles lets-cut-the-cake
+  - label: Looking after them
+    notes: >
+      kid-dont-cry dont-run-into-road stop-being-naughty uncle-blow-on-it hold-my-hand-tight do-you-need-to-pee-q
+      mommy-will-be-back-soon come-to-daddy-arms-open tell-me-when-you-need-to-pee whats-in-your-mouth-spit-it-out
+      gently-youll-hurt-the-baby kid-buy-me-this-one im-going-to-count-to-three put-your-toys-away not-in-your-mouth
+      dont-go-far-ok come-down-youll-fall
+  - label: Feeding them
+    notes: >
+      can-kids-eat-this-q no-chili-its-for-a-child one-more-bite open-your-mouth my-child-cant-eat-peanuts
+      he-wont-eat careful-he-could-choke warm-this-up-for-me chair-for-kids-q no-salt-in-his-porridge
+      if-he-wont-eat-dont-force-him
+  - label: With the nanny
+    notes: >
+      watch-my-child-for-me if-anything-happens-call-me dont-leave-my-child-alone
+      dont-let-him-look-at-the-phone-too-long say-bye-bye-to-daddy dont-worry-ill-watch-him
+      if-you-take-him-anywhere-tell-me not-angry-tell-me-right-away give-my-child-a-bath
+      put-the-kids-to-bed-at-eight pick-up-my-child-at-three dont-let-him-ride-on-a-moto ill-be-back-at-six
+      thank-you-nanny-you-can-go-home nanny-can-i-have-tomorrow-off-q nanny-child-sick-cant-come-today
+      can-you-stay-until-eight-tonight-q no-need-to-come-tomorrow nanny-ill-be-late-one-more-hour-q
+      nanny-cant-today-picking-up-my-child nanny-who-looks-after-your-kids-q nanny-sees-her-kids-once-a-month
+      what-did-my-child-eat-q how-many-hours-did-he-sleep-q he-fell-but-hes-ok was-he-naughty-today-q
+      nanny-how-was-he-today-q he-was-good-didnt-cry-at-all he-hasnt-eaten-anything-yet
+      he-stopped-crying-when-you-left
+  - label: Milk, diapers, bedtime
+    notes: >
+      kids-its-bedtime kid-tell-me-a-story-first kid-i-dont-dare-go-by-myself there-are-no-ghosts
+      kid-can-i-sleep-next-to-you-q brushed-teeth-yet-q make-formula-for-my-child change-the-babys-diaper
+      has-he-pooped-yet-q the-baby-is-asleep breast-milk-or-formula-q is-there-a-place-to-feed-the-baby-q
+      is-the-little-one-asleep-yet-q what-time-did-he-have-his-milk-q almost-out-of-diapers
+      he-woke-up-three-times-last-night he-wont-stop-crying hes-teething he-wants-to-be-carried-all-the-time
+      burp-him-first soak-it-in-hot-water-dont-boil-it
+  - label: Sick, hurt or lost
+    notes: >
+      my-child-has-a-high-fever child-fell-and-hit-his-head my-child-is-choking i-cant-find-my-child
+      childrens-hospital-hurry how-many-kilos-does-he-weigh-q one-teaspoon-twice-a-day it-wont-hurt-like-an-ant-bite
+      where-did-my-child-go-q before-any-medicine-ask-me-first is-there-a-childrens-doctor-now-q
+      his-bottom-has-turned-red brought-my-child-for-his-shots he-might-have-a-fever-tonight
+      your-child-has-a-fever-come-get-him hes-had-a-fever-since-this-evening his-temperature-is-thirty-nine
+  - label: Playing, phones, going out
+    notes: >
+      want-ice-cream-q what-playing-q lets-play catch hide-and-seek five-more-minutes-then-home
+      can-i-bring-my-kids-q childs-birthday-tomorrow-come-over my-child-cant-swim-yet put-the-phone-down-come-eat
+      kid-let-me-play-on-your-phone thats-enough-turn-it-off kid-can-i-go-to-my-friends-house-q
+      kid-all-my-friends-have-a-phone when-youre-older you-can-go-but-home-at-five if-i-call-pick-up-ok
+      dont-ride-with-anyone-drunk put-your-shoes-on-were-leaving can-your-child-come-over-to-play-q
+  - label: School and growing up
+    notes: >
+      what-grade-q go-to-school-q study-hard not-at-school-q grow-up-q here-to-pick-up-my-child
+      homework-first-then-play are-the-kids-out-of-school-yet-q extra-class-today-q what-rank-this-month-q
+      my-child-read-it-to-me kid-you-said-it-wrong kid-they-make-fun-of-me kid-let-me-sleep-a-bit-more
+      eat-quickly-late-for-school kid-money-for-snacks-q ill-come-get-you-at-eleven
+  - label: Fights, praise, saying sorry
+    notes: >
+      i-love-you-to-your-child youre-so-good-at-helping-me its-ok-try-harder-next-time sorry-i-yelled-at-you
+      kid-give-it-back-to-me who-did-this-q dont-be-mean-to-the-little-one youre-older-let-the-little-one-have-it
+      say-sorry-to-each-other kid-i-wont-dare-do-it-again dont-hit-other-kids dont-fight-over-it
+      youre-so-clever-to-your-child
+  - label: Grandma and your kids
+    notes: >
+      grandma-said-i-could hes-still-little-let-him-have-his-way grandma-you-spoil-your-grandkids
+      speak-khmer-with-grandma say-hello-to-grandma grandma-no-more-candy leave-him-here-grandma-will-watch
+  - label: "The neighbors' kids"
+    notes: >
+      whose-kid-q so-big-now give-me-candy sampeah-uncle say-thanks-uncle play-with-me kid-english-q nose-so-big
+      where-is-your-mom go-home-its-late dont-be-scared scared-of-foreigner uncle-pick-me-up go-ask-your-mom
+      does-your-mom-know-q
+  - label: Pregnancy and babies
+    notes: >
+      i-am-pregnant how-many-months-pregnant-q looks-just-like-dad baby-how-many-months-q want-to-hold-q
+      can-he-walk-yet-q what-month-are-you-due-q im-here-for-a-pregnancy-checkup can-he-crawl-yet-q he-can-walk-now
+      can-he-talk-yet-q like-his-dad-or-his-mom-q pregnant my-wife-is-pregnant my-girlfriend-is-pregnant
+
+time:
+  - label: Now, soon, later
+    notes: >
+      in-a-bit time-now a-moment-ago time-soon before-back-then later-another-time its-almost-over its-over-ended
+  - label: Today, tomorrow, yesterday
+    notes: >
+      time-tomorrow time-today time-yesterday day-after-tomorrow day-before-yesterday in-two-days
+  - label: Telling the time
+    notes: >
+      what-time what-time-now seven-oclock seven-thirty ten-pm two-pm five-am seven-fifteen a-quarter-to-eight
+  - label: Morning to night
+    notes: >
+      time-tonight morning afternoon evening night midday this-evening this-afternoon last-night this-morning
+  - label: Making plans
+    notes: >
+      time-when any-time-is-fine day-off-tomorrow what-time-start-q have-a-date talk-tomorrow tomorrow-morning
+      what-about-tomorrow-q walk-in-front-of-the-palace-q lets-go-eat-by-the-lake
+  - label: How long, how often
+    notes: >
+      ten-minutes half-an-hour time-how-long two-or-three-days time-so-long every-day five-more-minutes two-hours
+      time-sometimes time-always time-never hour-and-a-half
+  - label: Late and early
+    notes: >
+      get-up-early-tomorrow late-again time-late-already time-night-already time-here-early light-out-already
+      get-up-its-late only-ten-oclock
+  - label: Leaving and coming back
+    notes: >
+      what-time-leave-q leave-at-seven coffee-first-then-go going-for-how-many-days-q just-got-home time-when-back
+  - label: Days, weeks, months
+    notes: >
+      this-week next-week weekend saturday sunday whats-the-date-q month-ten birthday-month-q last-week next-month
+      what-day-today monday tuesday wednesday thursday friday last-year next-year khmer-new-year-is-in-april
+      going-back-home-in-december
+
+family:
+  - label: Family words
+    notes: >
+      fam-mom fam-dad fam-mae fam-older-brother fam-older-sister fam-younger-brother fam-younger-sister fam-husband
+      fam-wife fam-son fam-daughter fam-family fam-nephew-niece fam-relatives fam-mother-in-law fam-father-in-law
+      fam-older-in-law fam-younger-in-law fam-son-in-law fam-cousin
+  - label: Who is who
+    notes: >
+      roots-my-niece-from-france roots-im-your-moms-older-sister roots-dont-call-me-ming
+      roots-moms-older-or-younger-sister-q roots-cant-remember-all-the-names roots-moms-side-or-dads-side-q
+      roots-grandmas-younger-sister roots-younger-but-call-her-bong roots-dont-call-him-by-his-name
+      roots-older-is-om-younger-is-ming
+  - label: Arriving and gifts
+    notes: >
+      yes-auntie anyone-home-q come-in-auntie shoes-off come-sit-on-the-mat sit-sit make-yourself-at-home
+      who-is-the-foreigner grandma-wants-to-see grandma-how-are-you grandma-still-so-young lovely-house
+      brought-fruit why-buy-waste-money little-something mom-sent-prahok hot-come-sit-by-the-fan
+      dont-go-to-any-trouble this-is-for-you-colleague is-this-for-me-q got-you-a-present buy-fruit-for-the-hosts
+      colleague-tell-your-mom-thanks
+  - label: Eating and drinking
+    notes: >
+      uncle-eaten-yet mom-says-come-eat eat-first-then-go too-thin-eat-more your-food-tastiest-auntie
+      bathroom-polite drink-with-uncle have-some-tea cant-drink just-a-little taking-medicine-cant-drink
+      not-drinking-tonight why-so-quiet-at-the-table-q just-sitting-and-listening roots-isnt-my-food-good-q
+      roots-as-good-as-my-moms roots-miss-your-cooking-grandma roots-never-measure-just-taste
+      host-not-much-food-eat-up im-full-auntie-it-was-delicious
+  - label: Helping and hanging out
+    notes: >
+      anything-i-can-help-q go-lie-in-hammock ill-carry-it-for-you offer-let-me-help leave-that-to-me
+      let-me-wash-the-dishes you-rest-ill-do-it roots-grandma-ill-get-it-myself roots-take-your-cousin-with-you
+      roots-nearby-i-can-go-by-myself roots-grandchild-not-a-guest come-sit-here-grandma
+      roots-going-out-grandma-back-to-eat
+  - label: Leaving or staying over
+    notes: >
+      take-leave goodbye-elders stay-longer when-coming-again-q thanks-for-coming-over sleep-here-tonight
+      where-do-i-shower-q wake-me-up-at-six-host where-do-i-sleep-on-a-trip-q roots-bring-your-mom-next-time
+      roots-you-wont-see-me-anymore roots-dont-say-that-wait-for-me roots-dont-all-come-see-me-off
+      roots-dont-forget-your-khmer roots-back-next-year-promise
+  - label: Talking about family
+    notes: >
+      how-are-you-two-related-q this-is-my-cousin what-should-i-call-him-q who-bong-who-oun-q im-the-youngest-child
+      parents-jobs-q parents-rice-farmers known-each-other-long-q mom-scolded-me naughty-when-little pol-pot-time
+      what-number-child-are-you-q im-the-oldest-child
+  - label: Meeting your relatives
+    notes: >
+      roots-whose-child-are-you-q roots-my-moms-name-is roots-khmer-or-foreigner-q roots-my-parents-are-khmer
+      roots-i-was-born-in-france roots-which-province-parents-q roots-mom-from-battambang
+      roots-came-to-visit-relatives roots-dad-khmer-mom-french roots-parents-in-france-long-q
+      roots-look-just-like-your-mom roots-why-didnt-your-mom-come-q roots-mom-wanted-to-come-but
+      roots-mom-misses-you-so-much roots-were-family-no-thank-you roots-call-your-mom-let-me-talk
+      roots-can-i-hug-you-grandma-q roots-dont-cry-grandma roots-mom-sent-this-for-you
+      roots-how-many-days-this-time-q roots-grandma-talks-about-you roots-mom-says-hello-to-you
+      roots-my-parents-are-both-doing-well roots-hello-grandma roots-thank-you-grandma
+  - label: Your Khmer, getting married
+    notes: >
+      roots-how-come-no-khmer-q roots-speak-like-a-little-kid roots-didnt-your-mom-teach-you-q
+      roots-learning-to-talk-with-grandma roots-say-pisaa-not-nyam roots-sister-speaks-more-clearly
+      roots-dont-compare-me roots-your-turn-whens-the-wedding-q roots-no-hurry-to-get-married
+      roots-let-me-introduce-someone-nice roots-dont-find-me-a-match
+  - label: Grandma and family calls
+    notes: >
+      roots-hold-my-arm-grandma roots-massage-your-legs-grandma roots-sleep-first-dont-wait-for-me
+      roots-grandma-lets-see-the-doctor roots-not-sick-just-old roots-look-after-grandma-for-me
+      roots-ill-stay-with-grandma-tonight roots-grandma-can-you-see-me-q roots-look-at-the-phone-grandma
+      roots-speak-louder-cant-hear-well roots-grandma-misses-you-when-visit-q roots-ill-call-again-sunday
+      roots-just-bring-yourself roots-home-now-tell-grandma-not-to-worry roots-miss-you-so-much-grandma
+      roots-love-you-so-much-grandma roots-love-you-mom
+  - label: Family and money
+    notes: >
+      roots-grandma-keep-this-for-food roots-keep-your-money-i-have-some roots-take-it-grandma
+      roots-help-pay-cousins-school-fees-q roots-let-me-think-two-three-days roots-sorry-cant-help-this-time
+      roots-help-my-son-go-to-america-q roots-sent-money-for-grandmas-medicine
+  - label: Old stories, ceremonies
+    notes: >
+      roots-who-is-this-in-the-photo-q roots-what-was-mom-like-little-q roots-see-where-dad-was-born
+      roots-mom-never-talks-about-it roots-can-i-record-your-voice-q roots-what-did-grandpa-die-of-q
+      roots-taken-away-never-came-back roots-dont-have-to-talk-about-it roots-how-did-you-meet-grandpa-q
+      roots-mom-never-told-me-that roots-grandparent-blessing roots-come-bathe-grandma
+      roots-forgive-me-grandma-new-year roots-visiting-grandpas-stupa roots-family-be-there-from-morning
+
+street:
+  - label: Everyday chat
+    notes: >
+      off-again-q up-so-early what-did-you-buy-q come-sit-with-us youre-back not-going-anywhere-today-q
+      made-too-much come-in-out-of-the-rain see-you-tomorrow what-selling-q busy-today neighbour where-bought-q
+      barang going-where-all-alone-q hurry-another-day-ok havent-seen-you-two-three-days is-your-leg-any-better-q
+      whats-going-on-over-there-q thought-youd-gone-back-to-your-country ill-come-sit-with-you-this-evening
+      trash-truck-hasnt-come-three-days look-nice-going-to-a-wedding-q what-does-your-son-do-now-q
+      whole-neighborhood-heard-you-singing havent-seen-grandpa-is-he-ok-q slow-as-a-turtle i-go-to-church-on-sundays
+  - label: Help and favors
+    notes: >
+      need-anything-tell-me watch-my-things read-this-english-q buy-me-eggs son-practise-english heres-a-tip
+      hand-me-your-hand you-dropped-your-money give-me-a-little-money want-me-to-help-q im-the-neighbor
+      ill-open-the-gate-for-you want-me-to-help-push-q wont-be-home-for-four-days saved-some-cans-for-you
+      dont-use-it-anymore-want-it-q it-still-works if-a-package-comes-take-it-for-me ball-went-into-your-yard
+      does-anyone-know-this-child-q lost-child-wheres-your-house-q
+  - label: Lending and borrowing
+    notes: >
+      borrow-moto-q lend-me-money-q when-pay-back-q still-owe-me hasnt-paid-back dont-lend-him
+      bring-it-back-tomorrow borrow-your-tire-pump borrow-your-hammer
+  - label: Sellers and drivers
+    notes: >
+      how-come-you-werent-selling-yesterday-q i-have-a-moto-today let-me-help-gather-your-things
+      uncle-wait-i-want-to-buy any-scrap-to-sell-q sleeping-on-your-moto-again only-one-customer-since-this-morning
+  - label: Guards and parking
+    notes: >
+      watch-my-moto-for-me moved-your-moto-into-the-shade cant-get-my-moto-out back-up-some-more-stop
+      are-you-on-guard-tonight-q get-any-sleep-last-night-q are-you-still-awake-q my-moto-is-gray
+  - label: Dogs and warnings
+    notes: >
+      dog-bite-q fierce-dog feed-the-dog watch-your-head lock-your-moto careful-that-guy careful-youll-fall
+      slowly-bed your-dog-got-out dont-go-that-way-waters-deep cows-in-the-middle-of-the-road
+      careful-buffaloes-crossing
+
+talk:
+  - label: Small talk and neighbors
+    notes: >
+      dlg-guard-eaten-yet dlg-neighbor-ladder dlg-old-man-question dlg-neighbor-three-questions
+      dlg-laundry-ten-years dlg-guess-my-age dlg-khmer-teacher dlg-daily-walking dlg-neighbor-soup dlg-neighbor-eggs
+      dlg-neighbor-new-moto dlg-bread-lady dlg-daily-power-cut dlg-feast-hard-word dlg-said-no
+      dlg-phone-someone-answers dlg-free-new-year-car dlg-free-what-she-always-asked dlg-talk-said-yes-to-uncle
+      dlg-talk-noise-last-night dlg-talk-news-from-home dlg-talk-kids-these-days dlg-neighbor-what-guard-said
+  - label: Food, shopping, town
+    notes: >
+      dlg-the-bill dlg-iced-coffee dlg-half-kilo dlg-mango-haggle dlg-papaya-salad dlg-shirt-haggle dlg-wrong-dish
+      dlg-first-sale dlg-noodle-order dlg-small-banana dlg-coffee-no-sugar dlg-daily-haircut dlg-daily-delivery
+      dlg-daily-no-scan dlg-wallet-noodle-shop dlg-guard-moto-in-the-shade dlg-repair-call-me-first
+      dlg-optician-big-letters dlg-parcel-pajamas dlg-rain-borrowed-umbrella
+  - label: Rides and trips
+    notes: >
+      dlg-tuktuk-price dlg-driver-wait dlg-moto-directions dlg-north-of-the-pagoda dlg-bokor-pitch dlg-phone-passapp
+      dlg-other-left dlg-small-crash dlg-gh-room dlg-trip-van-waiting dlg-trip-waterfall dlg-trip-upstairs
+      dlg-trip-no-boat dlg-trip-roadside dlg-trip-one-more-in-the-van dlg-trip-same-guard-twice
+      dlg-trip-last-boat-back dlg-trip-one-room-left dlg-trip-road-in-the-phone dlg-trip-flat-tire-lunch
+      dlg-trip-night-bus-nap
+  - label: Friends, family, nights out
+    notes: >
+      dlg-family-eat-more dlg-family-arrive dlg-family-rice-wine dlg-family-stay-over dlg-not-uncle
+      dlg-gf-dinner-plan dlg-gf-laundry-rain dlg-gf-k-drama dlg-sick-no-ice dlg-feast-last-chair dlg-feast-phone-dry
+      dlg-feast-almost-over dlg-feast-one-player-short dlg-free-tell-you-when dlg-free-run-with-you
+      dlg-free-wait-for-the-fruit dlg-free-bring-what dlg-free-soccer-at-six dlg-talk-sunday-invitation
+      dlg-talk-big-news dlg-talk-quit-or-stay dlg-talk-earthquake-tomorrow dlg-bar-dice dlg-bar-leaving
+      dlg-bar-secret dlg-drink-fifty dlg-drink-one-more dlg-phone-come-drink dlg-drink-karaoke
+      dlg-drink-morning-after
+  - label: Pharmacy, hospital, massage
+    notes: >
+      dlg-pharmacy-fever dlg-pharmacy-scrape dlg-pharmacy-for-a-friend dlg-hospital-at-night dlg-massage-booking
+      dlg-massage-after dlg-massage-tight dlg-massage-snoring dlg-strong-scared
+  - label: Your home and landlord
+    notes: >
+      dlg-gh-aircon dlg-gh-rent dlg-rent-water-included dlg-rent-move-the-bed dlg-rent-first-day
+      dlg-rent-eighty-dollars dlg-rent-does-it-catch-rats dlg-rent-friends-tonight dlg-rent-turn-off-the-water
+      dlg-rent-electrician-almost-there dlg-rent-guard-waits-up dlg-rent-the-broken-door
+  - label: At work
+    notes: >
+      dlg-work-busy-lunch dlg-work-almost-finished dlg-work-day-off dlg-work-like-this dlg-work-payday
+      dlg-work-unhappy-customer dlg-work-first-foreign-customer dlg-work-count-your-pay dlg-work-first-one-here
+      dlg-work-too-angry dlg-work-three-days-off dlg-work-too-salty dlg-work-drawer-short dlg-work-what-we-decided
+  - label: With kids
+    notes: >
+      dlg-kids-candy dlg-kids-nanny-nap dlg-kids-hold-baby dlg-kids-playground dlg-kids-medicine
+      dlg-kids-no-baby-today dlg-kids-cake-isnt-candy dlg-kids-nanny-calls dlg-kids-first-steps dlg-kids-red-car
+      dlg-kids-little-interpreter dlg-kids-party-pickup dlg-kids-red-string
+  - label: At school
+    notes: >
+      dlg-school-somebody-knows dlg-school-homework dlg-school-pen dlg-school-parent dlg-school-day-off
+      dlg-school-same-chair dlg-school-finished-already dlg-school-who-is-at-the-gate dlg-school-scared-of-mistakes
+      dlg-school-quiet-first dlg-school-staff-mangoes dlg-school-last-day dlg-school-latecomer-sings
+  - label: With your host family
+    notes: >
+      dlg-village-one-plate dlg-village-shower dlg-village-kitchen dlg-village-neighbors dlg-village-field
+      dlg-village-whose-rooster dlg-village-fish-in-the-jar dlg-village-crooked-row dlg-village-just-swimming
+      dlg-village-no-sweeping dlg-village-ghost-story dlg-village-only-porridge dlg-village-smoke-in-my-eyes
+  - label: With your Khmer relatives
+    notes: >
+      dlg-roots-whose-child dlg-roots-call-her-bong dlg-roots-two-am-call dlg-roots-only-moms-words
+      dlg-roots-guess-which-is-mom dlg-roots-seven-names dlg-roots-your-turn-grandma dlg-roots-bag-is-full
+  - label: With your partner
+    notes: >
+      dlg-phone-missed-calls dlg-am-i-fat dlg-gf-sulking dlg-gf-how-much dlg-gf-who-likes dlg-gf-long-day
+      dlg-dress-for-her dlg-family-wedding-q dlg-drink-scared-gf dlg-couple-parents dlg-couple-dinner
+      dlg-couple-brother dlg-couple-table dlg-couple-suitcase
+
+health:
+  - label: Feeling sick, stomach trouble
+    notes: >
+      im-sick sick-with-what-q fever cough a-cold dizzy dengue seriously-ill-q so-pale caught-a-wind need-to-pee
+      stomachache diarrhoea feel-like-vomiting need-to-poop food-poisoning throwing-up
+  - label: Aches and itches
+    notes: >
+      headache hurts-here hurts-a-little whole-body-hurts my-butt-hurts my-knees-hurt itchy mosquito-bites
+      sore-throat earache does-it-hurt really-hurts where-hurts-q back-hurts neck-shoulders-hurt cramp leg-gone-numb
+      head-about-to-burst does-it-still-hurt-q dont-scratch cant-sit-with-legs-folded-for-long my-joints-hurt
+  - label: At the pharmacy
+    notes: >
+      headache-medicine-q how-many-pills-each-time-q do-you-have-this-medicine-q my-medicine-ran-out
+      how-do-i-take-this-medicine-q one-morning-one-evening how-many-days-of-pills-q mosquito-repellent-lotion-q
+      can-i-take-this-medicine-q take-it-before-meals do-you-have-condoms-q one-pill-three-times after-meals
+      antibiotics bandage what-is-this-medicine-for-q how-many-times-a-day-put-on-q
+      will-this-medicine-make-me-sleepy-q write-down-medicine-name face-masks-q pharmacy-near-here-q
+      do-you-have-stomach-medicine-q i-need-blood-pressure-medicine
+  - label: Seeing a doctor
+    notes: >
+      want-to-see-doctor should-see-doctor if-not-better-doctor let-me-take-you-to-the-doctor hold-still-ok
+      dont-get-it-wet dont-want-a-shot what-did-the-doctor-say-q is-the-doctor-in-q how-much-is-the-examination-q
+      take-a-deep-breath its-nothing-serious come-back-in-three-days if-it-hurts-tell-me-clinic scared-of-needles
+      sit-and-wait-ill-call-your-name is-it-my-turn-yet-q clinic-appointment-for-tomorrow-q is-it-contagious-q
+      can-i-go-in-with-him-q do-i-have-to-come-back-again-q
+  - label: Telling the doctor
+    notes: >
+      hurts-more-than-before throw-up-everything-i-eat does-it-hurt-a-lot-q allergic-to-this-medicine
+      i-have-high-blood-pressure i-have-diabetes it-hurts-when-i-walk it-hurts-when-i-pee how-many-days-sick-q
+      since-yesterday hurt-when-i-press-q what-medicines-these-days-q allergic-to-any-medicine-q which-side-hurts-q
+      when-did-it-start-hurting-q when-does-it-hurt-the-most-q sometimes-it-hurts-sometimes-not
+      knees-hurt-going-up-stairs i-have-a-rash small-lump-here i-have-high-cholesterol i-get-heartburn-after-i-eat
+      i-get-up-to-pee-many-times-at-night i-have-a-prostate-problem its-getting-more-and-more-swollen
+  - label: Tests and results
+    notes: >
+      your-blood-pressure-is-a-bit-high eaten-anything-this-morning-q going-to-draw-a-little-blood
+      are-the-results-out-yet-q everythings-normal-nothing-wrong go-get-an-x-ray-first blood-test
+      check-your-blood-pressure-first its-negative-dont-worry
+  - label: In the hospital
+    notes: >
+      have-to-pay-first i-have-insurance you-have-to-stay-in-the-hospital when-can-i-go-home-q
+      came-to-see-how-hes-doing im-the-patients-spouse is-anyone-staying-with-you-q the-drip-is-empty
+      hes-in-the-hospital iv-drip pay-at-front what-is-this-charge-for-q
+  - label: Teeth and eyes
+    notes: >
+      id-like-my-teeth-cleaned i-forgot-my-glasses i-cant-see-clearly which-tooth-hurts-q toothache sore-eyes
+      open-your-mouth-wide filled-or-pulled-out-q teeth-sensitive-to-cold cant-see-small-letters numb-it-first
+  - label: Rest and getting better
+    notes: >
+      im-fine-now take-medicine eat-then-medicine doesnt-hurt-anymore help-buy-medicine get-some-rest get-well-soon
+      rub-medicated-oil-on-me drink-lots-of-water better-after-some-sleep no-ice-when-sick no-shower-with-fever
+      green-oil coining lie-down took-pill-q forgot-to-take-my-medicine eat-porridge-get-better-soon
+      do-you-want-coining-q bit-better-than-yesterday cant-get-any-food-down still-not-better-at-all
+      tried-khmer-medicine-yet-q hope-your-mom-gets-better-soon you-should-get-some-rest
+  - label: Looking after someone
+    notes: >
+      dont-get-up-just-rest try-to-eat-a-little-for-strength was-she-able-to-eat-today-q
+      speak-loudly-she-doesnt-hear-well she-forgets-a-lot-now he-had-a-stroke
+  - label: "Women's health"
+    notes: >
+      do-you-have-sanitary-pads-q i-have-my-period is-there-a-woman-doctor-q i-have-period-cramps-any-medicine-q
+      do-you-have-birth-control-pills-q are-you-pregnant-q when-was-your-last-period-q do-you-have-pregnancy-tests-q
+      do-you-have-the-morning-after-pill-q have-period-cramps
+  - label: Body parts
+    notes: >
+      body-neck body-shoulder body-back body-leg-foot body-lower-back body-arm-hand body-head body-belly body-face
+
+phone:
+  - label: Calls and numbers
+    notes: >
+      hello-phone whats-your-number-q call-me-te hes-not-here-right-now call-you-back talk-to-him-for-me
+      raining-over-there-q riding-cant-talk ask-telegram ask-number are-you-busy-q can-i-call-you-q
+      about-to-call-you-friend thats-all-for-now-phone please-tell-him-to-call-me-back anything-to-tell-him-q
+      he-just-went-out what-are-you-calling-about-q just-calling-to-see-how-you-are i-cant-talk-for-long
+      give-it-to-me-ill-talk-for-you
+  - label: Bad line, missed calls
+    notes: >
+      can-you-hear-q cant-hear-you call-my-phone-to-find-it why-no-pickup sorry-didnt-hear-my-phone
+      sound-keeps-cutting-out pressed-it-by-mistake did-you-call-me-q sorry-busy-a-moment-ago
+      dont-understand-well-on-the-phone i-cant-get-through-to-him cut-off-a-moment-ago signal-weak-send-voice
+      my-phone-was-on-silent
+  - label: "Where are you?"
+    notes: >
+      where-are-you-on-the-phone-q im-at-home-on-the-phone im-not-at-home home-yet-q send-location
+      how-far-have-you-gotten-q made-it dont-know-this-place-name what-are-you-near-q come-right-now
+      tell-the-driver-the-way i-already-sent-you-my-location who-are-you-with with-my-buddies call-when-you-get-here
+  - label: Messages and photos
+    notes: >
+      dont-post-it add-me-facebook ill-text-you see-my-message-q read-no-reply delete-that-photo blocked-you
+      send-a-photo photo-together who-chatting-with-q dont-take-photos look-here-smile sorry-for-the-late-reply
+      sorry-fell-asleep-friend send-it-to-me did-you-get-it-yet-q saw-it-but-forgot-to-answer add-me-to-the-group
+      photograph-where-its-broken ill-send-you-a-photo-of-it the-photo-isnt-clear all-i-see-is-your-forehead
+      just-text-me please-send-me-that-video he-still-hasnt-answered
+  - label: "When you can't read it"
+    notes: >
+      i-can-speak-but-cant-read ill-send-it-as-voice listen-to-this-recording-for-me read-it-out-loud-for-me
+      what-are-they-saying-in-the-group-q send-it-as-voice
+  - label: Deliveries
+    notes: >
+      come-out-and-get-it your-package-is-here wait-im-coming-out cant-find-the-house here-to-pick-up-package
+      how-much-delivery-q leave-it-in-front-of-house which-house-is-it-rider-q where-do-you-want-it-delivered-q
+      have-you-transferred-to-the-shop-q transfer-then-send-a-picture i-didnt-order-anything
+      send-package-to-siem-reap recipients-phone-number-please last-three-digits-q my-package-hasnt-arrived
+      sender-or-recipient-paying-q home-after-five
+  - label: Battery, wifi and SIM
+    notes: >
+      wifi-so-slow my-phone-froze press-right-here phone-wont-charge phone-about-to-die no-signal can-i-charge-q
+      how-to-use-q is-there-an-outlet-q top-up sim-card phone-died give-me-your-phone where-fix-phone-q
+      top-up-how-much-q can-i-photograph-passport-q how-about-now-q im-out-of-data register-the-sim-first
+      phone-screen-is-cracked battery-runs-out-so-fast does-anyone-have-a-charger-q you-have-to-download-it-first
+      it-turns-off-by-itself
+  - label: Strangers and scams
+    notes: >
+      sorry-who-is-this-q nobody-here-by-that-name where-did-you-get-my-number-q dont-answer-its-a-scam
+      dont-tap-that-link wrong-number is-that-news-true-q dont-believe-it-its-fake-news
+
+learning:
+  - label: "When you can't follow"
+    notes: >
+      still-dont-get-it can-you-follow what-did-he-say what-does-he-want speak-a-little-louder translate-for-me
+      understood-some-of-it trying-to-say-what anyone-speak-english-q say-it-easier-q do-you-mean-tomorrow-q
+      dont-hear-very-well please-explain-it-to-me class-cant-keep-up
+  - label: "Khmer or English?"
+    notes: >
+      speak-khmer-with-me-q cant-speak-english want-to-practice-khmer so-good-at-english speak-khmer-not-english
+  - label: Asking about words
+    notes: >
+      what-does-it-mean whats-the-difference dont-know-that-word how-say-in-english-q ok-to-say-that-q
+      people-dont-say-it-like-that how-say-it-politely-q dont-say-that-to-older-people how-say-in-khmer
+      whats-this-called these-two-words-are-so-similar this-word-is-really-useful
+  - label: Stuck for words
+    notes: >
+      dont-know-how-to-say-in-khmer not-finished-talking cant-think-of-the-word wait-let-me-look-it-up
+      understand-but-cant-get-words-out
+  - label: Practicing
+    notes: >
+      learning-khmer teach-me-khmer dont-laugh-ok correct-me-if-wrong saying-it-right-q did-i-say-it-wrong-q
+      like-this-q try-saying-it almost-right not-like-that-like-this little-by-little just-speak-dont-be-shy
+      that-word-is-hard-to-say an-hour-of-lessons-q learned-a-new-word-today try-making-a-sentence
+      you-have-to-speak-a-lot-to-learn
+  - label: Questions about your Khmer
+    notes: >
+      who-taught-you gf-taught-you where-learn say-something-khmer khmer-hard-q come-again learning-khmer-long-q
+      learning-on-my-phone about-six-months learning-by-myself my-friends-taught-me why-learn-khmer-q
+      want-to-talk-with-khmer-people whats-the-hardest-thing-about-khmer-q
+  - label: Praise for your Khmer
+    notes: >
+      you-speak-khmer not-really-little khmer-so-good thought-you-had-no-khmer you-speak-so-clearly
+      just-like-a-khmer-person clearer-than-before your-khmer-is-getting-better-and-better
+  - label: When they talk about you
+    notes: >
+      careful-i-understand he-knows-khmer they-say-you-dont-speak-khmer ask-me-i-speak-khmer
+      does-the-foreigner-understand-q
+  - label: Reading and writing
+    notes: >
+      can-read-khmer cant-read-khmer write-it-for-me what-does-it-say-here-q can-you-write-khmer-too-q
+      can-read-a-tiny-bit how-do-you-write-your-name-q
+  - label: Fun with words
+    notes: >
+      rude-word drop-by-drop that-a-bad-word-q bear-bite-tongue-twister teach-me-a-swear-word
+
+emergency:
+  - label: Calling for help
+    notes: >
+      help come-quickly call-a-doctor take-me-to-hospital call-an-ambulance please-call-this-number
+      wheres-the-emergency-room-q come-with-me-q borrow-your-phone-q nearest-hospital call-the-police
+      its-really-urgent
+  - label: Hurt or sick
+    notes: >
+      cant-breathe my-chest-hurts cant-get-up please-help-me-up cant-walk is-he-still-breathing-q hes-not-breathing
+      dont-lift-him can-you-get-up-q cant-wake-him-up burned-my-leg she-fainted bleeding cut-my-hand its-swollen
+      bone-broken-q take-him-to-the-hospital i-have-to-eat-something-sweet-right-now my-medicine-is-in-my-bag
+      is-he-bleeding-q
+  - label: Crashes and falls
+    notes: >
+      crash-not-my-fault crash-how-much-to-pay-q a-car-hit-me crash-anyone-hurt-q are-you-ok-fall fell-off-moto
+      what-happened-to-your-leg-q are-you-ok-anyone-q he-was-in-a-traffic-accident just-a-little-scrape
+      theres-been-an-accident my-friend-is-badly-hurt
+  - label: Leave me alone, fights
+    notes: >
+      dont-touch-me let-go-of-me here-with-my-spouse dont-give-anyone-my-number calling-the-police-now
+      dont-call-me-again that-person-keeps-following-me i-dont-know-him already-told-you-no
+      dont-be-angry-lets-talk-first dont-hit-him looking-down-on-me-q
+  - label: Thieves and lost things
+    notes: >
+      lost-my-phone left-bag-in-tuk-tuk snatch-thieves wallet-got-stolen my-moto-is-gone where-did-you-lose-it-q
+      lost-my-passport thumbprint-here did-anyone-find-my-phone-q whats-missing-q police-station-where-q
+      someone-snatched-my-bag thief-shout careful-with-your-bag put-your-bag-in-front thief-got-into-my-house
+  - label: Fire, water, storms
+    notes: >
+      fire-shout is-it-dangerous-q off-the-path-landmines call-a-fire-truck i-smell-gas turn-off-the-gas
+      how-deep-is-the-water-q water-coming-into-the-house someone-fell-in-the-water storm-is-coming
+      dont-go-out-so-windy can-i-get-through-q
+  - label: Dogs, snakes and stings
+    notes: >
+      snake-bit-me dont-run-from-the-dog dog-is-chasing-me bee-stung-me has-this-dog-had-its-shots-q
+      please-call-your-dog dog-bit-me rabies-shot-yet-q snake-in-the-house i-need-a-rabies-shot
+  - label: Getting home safe
+    notes: >
+      take-the-main-road dont-leave-yet-driver wait-here-for-a-bit-q dont-use-your-phone-driver
+      tell-me-when-youre-home no-moto-at-night youre-drunk-not-riding dont-go-by-yourself-dangerous
+
+village:
+  - label: Meals and cooking
+    notes: >
+      mom-eaten-son-q her-dad-one-more rice-wine-q host-what-cant-you-eat-q auntie-how-come-not-eating-q
+      host-you-eat-first host-roll-out-the-mat host-saved-you-some-food come-have-breakfast
+      host-go-call-grandma-to-eat host-wait-for-dad-first eat-first-auntie-dont-wait-for-me ill-serve-the-rice
+      you-have-this-piece-auntie i-dont-eat-much-in-the-morning lunch-does-everyone-have-rice-yet-q
+      host-light-the-fire-for-me how-many-cans-of-rice-do-i-cook-q the-smoke-got-in-my-eyes i-burned-the-rice
+      host-come-help-me-cook host-pound-the-curry-paste how-much-do-i-put-in-q village-sorry-auntie-i-broke-a-plate
+  - label: Showers, sleep, feeling sick
+    notes: >
+      shower-first sleep-under-net where-do-i-sleep host-go-take-a-shower i-already-took-a-shower
+      host-wear-a-wrap-to-shower the-water-is-so-cold mosquito-inside-the-net were-you-cold-last-night-q
+      dont-go-to-sleep-with-wet-hair not-sick-just-a-little-tired host-your-forehead-is-so-hot
+      let-me-sleep-for-a-bit-first i-can-only-eat-rice-porridge no-water-in-the-toilet walk-me-to-the-toilet-so-dark
+      hurry-up-i-cant-hold-it-anymore village-what-time-get-up-tomorrow-q
+  - label: Your room, house rules
+    notes: >
+      host-sleep-in-this-room dont-come-in-changing-clothes why-sitting-alone-q im-just-reading
+      knock-on-the-door-first why-up-so-late-q going-to-read-in-my-room-for-a-bit arent-you-scared-sleeping-alone-q
+      im-used-to-sleeping-alone dont-go-in-my-room-when-im-not-here if-i-do-something-wrong-tell-me
+      host-dont-step-over-the-food host-dont-sweep-the-house-at-night
+  - label: Helping, water, laundry
+    notes: >
+      meal-let-me-help ill-wash-dishes help-lift-this rest-uncle-ill-do-it go-buy-ice-for-me
+      host-anything-from-the-market-q host-watch-my-child-for-a-bit come-help-us-for-a-second
+      where-do-i-wash-my-clothes-q water-in-the-jar-is-almost-gone turn-off-the-pump-the-jars-full
+      host-put-the-lid-back-on-the-jar host-go-fetch-some-water host-hang-underwear-behind-the-house
+      host-give-me-your-clothes i-can-wash-them-myself village-market-buy-you-anything-auntie-q
+  - label: Coming, going, out walking
+    notes: >
+      dont-come-home-too-late home-before-dark eating-out-this-evening take-a-flashlight-snakes back-on-sunday
+      sleeping-at-a-friends-tonight get-on-ill-take-you not-allowed-to-ride-motos
+      going-over-to-the-neighbors-for-a-bit did-you-tell-mom-where-youre-going-q dont-lock-the-door-yet-home-late
+      why-no-hat-in-this-sun-q where-walking-so-fast-q bread-cart-wait-ill-buy-some let-the-cows-go-first
+      dont-go-that-way-cant-get-through dog-pretend-to-pick-up-a-rock village-im-back-auntie
+      village-can-i-borrow-the-bicycle-q
+  - label: Neighbors and village news
+    notes: >
+      neighbor-two-or-three-is-enough mangoes-you-gave-me-so-sweet what-are-they-announcing-q
+      someone-in-the-village-died its-a-holy-day-today whose-wedding-is-it-q playing-music-since-four-am
+      whose-house-staying-at-q come-up-to-the-house farmer-back-from-the-rice-field-q neighbor-come-sit-in-the-shade
+      neighbors-ill-stop-by-on-my-way-back theyre-waiting-for-me-at-home neighbor-dont-go-yet-rice-almost-ready
+      cant-stay-long-almost-dark i-can-sit-here-thats-fine neighbor-nothing-to-offer-just-water
+      the-whole-village-knows my-children-all-work-in-phnom-penh they-say-someone-put-a-curse-on-him
+  - label: Fields, animals, weather
+    notes: >
+      dad-fishing-q rice-harvest-help what-animals-you-raise-q going-to-the-rice-field-q close-the-gate-cows
+      what-do-you-grow-q rice-good-this-year-q have-you-fed-the-chickens-yet-q the-hen-laid-eggs
+      rooster-crowing-since-three quick-bring-in-the-rice dont-ride-on-the-rice can-i-help-you-plant-the-rice-q
+      did-you-grow-these-vegetables-q fruit-tree-can-i-pick-one-q dont-eat-it-yet-just-sprayed
+      neighbor-have-a-chicken-to-sell-q moto-stuck-in-the-mud no-money-normal-to-help-each-other
+      dont-stand-under-the-tree-lightning is-your-house-flooded-uncle-q when-will-the-water-go-down-q
+      village-how-do-i-cut-the-rice-q
+  - label: Money and land
+    notes: >
+      sorry-no-money-to-lend-you foreigners-have-so-much-money im-not-rich collectors-i-already-gave-yesterday
+      want-to-buy-some-land-q foreigners-cant-buy-land heres-the-money-for-this-month
+  - label: Grandma, presents, goodbye
+    notes: >
+      grandma-dont-your-parents-miss-you-q grandma-pull-out-my-gray-hairs grandma-tell-me-about-when-you-were-young
+      my-mom-sent-this-for-you-auntie whats-that-can-you-eat-it-q host-let-me-say-hi-to-your-mom
+      my-mom-says-hello-to-you-auntie ill-come-again-next-week thank-you-for-letting-me-stay
+      thanks-for-looking-after-me-mom host-mom-dont-forget-me
+  - label: With the village kids
+    notes: >
+      kids-go-back-home-moms-looking kids-no-candy-today village-kids-wash-hands-after-toilet
+      village-kids-stay-home-with-little-one youth-split-into-two-teams youth-run-when-i-clap
+      youth-hold-hands-make-a-circle
+  - label: Volunteers and NGOs
+    notes: >
+      im-a-volunteer two-more-years-here im-still-young i-dont-get-a-salary which-organization-q
+      from-an-organization-that-digs-wells
+      name-of-this-village-q village-chief-here-q cant-promise can-you-help-our-village-q
+      ngo-what-have-you-come-here-for-q ngo-were-here-to-visit-this-village ngo-are-you-the-village-chief-q
+      ngo-dara-will-translate-for-me ngo-what-did-they-ask-q ngo-told-the-commune-yet-q
+      ngo-giving-anything-out-today-q ngo-just-came-to-see-how-youre-doing ngo-ill-ask-for-you-but-cant-promise
+      ngo-well-come-again-next-tuesday said-last-week-how-come-i-didnt-see-you-q sorry-i-couldnt-come-last-week
+      well-the-pump-is-broken well-when-will-someone-fix-it-q well-dont-drink-the-water-from-this-well
+      filter-pour-the-water-in-at-the-top when-does-this-project-end-q
+  - label: Meetings and home visits
+    notes: >
+      meeting-tomorrow-morning-please-come meeting-whats-it-about-q meeting-well-talk-about-clean-water
+      meeting-please-tell-your-neighbors-too meeting-cant-go-busy-planting-rice meeting-everyones-gone-to-a-wedding
+      meeting-lets-sit-in-a-circle meeting-can-you-hear-me-at-the-back-q meeting-if-you-dont-understand-ask-me
+      meeting-auntie-can-you-show-the-others-q meeting-anyone-want-to-ask-anything-q
+      visit-how-many-live-in-this-house-q visit-can-i-write-this-down-q visit-what-are-you-writing-it-down-for-q
+      visit-where-do-you-get-drinking-water-q visit-one-more-question-and-were-done visit-you-dont-have-to-answer
+      visit-i-cant-read-or-write visit-a-thumbprint-is-fine-too visit-thank-you-auntie-bothered-you-long
+      health-center-no-way-to-get-there
+
+looks:
+  - label: Trying things on
+    notes: >
+      bigger-one smaller-one try-on too-big too-small what-size no-size-for-you pants-too-long go-ahead-try-it-on
+      what-color-do-you-want-q does-it-fit-q cant-try-it-on do-you-have-a-mirror-q
+  - label: Clothes and what to wear
+    notes: >
+      shirt trousers shoes flip-flops hat krama sunglasses ok-to-dress-like-this-q clothes-too-short skirt
+      what-are-you-wearing-to-the-wedding-q bra
+  - label: Tailor and sizes
+    notes: >
+      sew-one-like-this-q let-me-measure-you shorten-these-pants too-tight-here below-the-knee
+      didnt-you-say-ready-today-q make-it-smaller-here torn-can-you-sew-it-q
+  - label: Haircuts
+    notes: >
+      haircut-how-much-q not-too-short hair-wash-q how-want-it-cut-q just-take-a-little-off
+      haircut-same-as-last-time like-in-this-photo is-this-short-enough-q haircut-a-little-shorter
+      just-trim-the-ends cut-the-sides-short barber-shave-too-q barber-went-to-eat-back-soon
+      one-more-person-then-your-turn
+  - label: Salon and nails
+    notes: >
+      just-a-hair-wash how-much-for-nails-q hands-or-feet-q want-to-color-my-hair straight-or-curly-q
+      where-hair-done-q
+  - label: Compliments and teasing
+    notes: >
+      seller-youre-so-beautiful youre-beautiful-too your-hair-looks-so-nice dont-call-me-fat dark-is-beautiful-too
+      natural-hair-color-q shop-looks-good-on-you look-good-in-this purple-looks-so-good-on-you
+
+travel:
+  - label: Tickets and times
+    notes: >
+      one-ticket-to-siem-reap where-do-i-get-on-the-bus-q has-the-bus-come-yet-q i-already-have-a-ticket
+      any-seats-left-q van-picks-you-up-at-seven bus-leaves-what-time-q last-bus-leaves-what-time-q
+      boat-leaves-what-time-q
+      no-boat-today-big-waves bus-station bus-to-pp-time where-buy-bus-ticket-q train-to-pp-time bus boat
+      which-bus-goes-to-battambang-q come-half-an-hour-early window-seat-please nine-is-full-another-at-eleven
+      is-there-a-night-bus-q where-does-the-bus-let-people-off-q i-missed-the-bus change-my-ticket-to-tomorrow-q
+      how-much-is-a-ticket-q how-many-hours-is-the-bus-ride-q which-pier-does-the-boat-leave-from-q
+      what-time-does-the-museum-open-q
+  - label: On the bus or boat
+    notes: >
+      put-your-bags-in-the-back van-waiting-for-more-passengers let-me-see-your-ticket van-to-kampot-right-q
+      im-carsick life-jacket-q this-is-my-seat whats-your-seat-number-q is-anyone-sitting-here-q
+      can-i-sit-up-front-q van-no-more-room move-over-one-more-person ill-hold-this-bag-myself
+      phone-will-make-you-carsick need-a-bag-going-to-throw-up take-a-moto-across-how-much-q
+      driver-sleepy-get-coffee-first
+  - label: Stops and getting off
+    notes: >
+      tell-me-when-almost-there bus-stopping-how-many-minutes-q bus-twenty-minute-break hurry-the-bus-is-leaving
+      this-is-the-wrong-place change-vans-here van-where-getting-off-q van-let-me-off-here van-bathroom-break
+      what-time-get-there-q bus-about-to-leave why-did-we-stop-q are-we-stopping-to-eat-q wake-me-when-we-get-there
+      my-bag-is-on-the-bus wait-my-friend-isnt-here-yet will-it-take-long-to-fix-q do-we-have-to-get-off-the-bus-q
+      will-the-bus-wait-for-us-q get-your-passport-stamped-first
+  - label: Getting a room
+    notes: >
+      guesthouse-around-here-q one-bed-or-two-q take-this-room pay-for-the-room-first-q park-my-moto-inside-q
+      guesthouse room-free-q room-per-night-q how-many-nights-q book-a-room ac-or-fan-room-q see-the-room-first-q
+      your-passport-please room-has-hot-water-q only-fan-rooms-left i-already-booked-online
+      does-that-room-come-with-breakfast-q
+  - label: Staying at the guesthouse
+    notes: >
+      we-close-the-door-at-ten when-to-leave-the-room-q leaving-at-dawn-tomorrow leave-my-things-here-q
+      stay-one-more-night clean-room-q another-blanket another-pillow is-this-house-haunted-q mattress-too-hard
+      anywhere-fun-around-here-q leaving-today-or-staying-longer-q can-i-check-out-late-q you-can-pay-when-you-leave
+      how-do-you-turn-on-the-hot-water-q do-you-have-a-mosquito-net-q can-i-change-rooms-q room-above-is-so-noisy
+  - label: Asking the way, roads
+    notes: >
+      can-i-walk-there-q this-road-to-the-waterfall-q how-many-more-kilometers-q go-further-youll-see-it
+      follow-me-this-way is-the-road-good-q theyre-fixing-the-road can-a-moto-get-through-q you-cant-get-through
+      is-there-another-road-q at-the-fork-turn-left when-you-get-there-ask-again is-it-paved-all-the-way-q
+      if-it-rains-you-cant-get-through the-water-is-up-to-your-knees almost-dark-dont-go-any-further
+      wheres-the-border-q
+  - label: People, photos, saying no
+    notes: >
+      photos-allowed-here-q take-your-photo-auntie-q want-to-see-the-photo-q no-photos-in-here photo-with-you-q
+      take-our-photo no-ride-just-wandering someone-is-picking-me-up already-booked-a-room
+      where-are-you-going-next-q what-is-this-place-famous-for-q my-child-has-never-seen-a-foreigner
+      my-kid-wants-a-photo-with-you something-on-my-face-q im-going-home-tomorrow take-this-to-eat-on-the-way
+  - label: Long moto trips
+    notes: >
+      do-you-sell-gas-q where-did-you-ride-from-q can-i-shelter-from-the-rain-q can-i-lie-in-the-hammock-q
+      how-many-cc-is-this-moto-q no-gas-up-ahead does-anyone-know-how-to-fix-a-moto-q leave-your-moto-ill-watch-it
+      can-i-sleep-here-for-one-night-q moto-on-my-leg-help-lift-it rest-first-dont-ride-yet
+  - label: Temples, hikes, caves
+    notes: >
+      how-old-is-this-temple-q which-way-is-out-q do-i-need-a-guide-q how-many-hours-there-and-back-q
+      is-it-still-far-to-the-top-q you-go-up-ill-wait-below monkeys-will-snatch-your-things lets-go-see-the-cave
+      dont-you-have-school-today-q go-in-east-come-out-west lets-climb-the-hill-for-sunset
+      see-the-elephants-not-ride-them
+  - label: Kampot, Kep, the beach
+    notes: >
+      old-bridge durian-roundabout bokor crab-market rabbit-island bokor-cold-foggy salt-fields pepper-farm
+      fireflies rub-some-on-my-back sihanoukville driver-bokor-q
+
+work:
+  - label: First days, showing how
+    notes: >
+      work-im-new-here work-are-you-new-here-q work-for-an-ngo work-for-a-company work-which-department-q
+      work-in-the-education-department work-introduce-yourself
+      work-do-it-like-this watch-me-do-it-first now-you-try-doing-it staff-what-else-to-do-q tell-me-when-youre-done
+      ask-me-first-ok write-it-down-dont-forget cant-understand-customer-call-me dont-have-to-ask-me-every-time
+      if-anything-happens-tell-me
+  - label: Tasks and meetings
+    notes: >
+      work-what-time-is-the-meeting-q work-ask-the-boss-first work-when-do-you-need-it-q work-can-you-finish-today-q
+      work-almost-finished-it work-do-this-one-first work-can-you-do-it-q work-correct-my-english-q
+      work-let-me-ask-first work-who-should-i-ask-q lets-start any-questions-q thank-you-all-for-coming
+      work-do-you-have-a-minute-q work-ill-do-it-right-away work-i-havent-finished-it-yet
+      work-please-call-and-ask-them-for-me work-meet-now-or-in-a-little-while-q work-who-are-we-still-waiting-for-q
+      work-so-what-did-we-decide-q work-the-meeting-moved-to-thursday work-can-i-have-one-more-day-q
+      work-which-part-is-hard-q work-if-you-cant-finish-in-time-tell-me work-the-boss-hasnt-signed-it-yet
+      work-thank-you-everyone work-have-you-told-him-yet-q work-when-is-the-next-meeting-q
+      do-you-have-any-suggestions-q
+  - label: "Who's in today"
+    notes: >
+      work-is-he-here-yet-q work-here-to-see-sokha work-hes-in-a-meeting work-hes-sick-today
+      work-he-went-to-the-provinces work-im-going-out-for-a-bit work-im-stuck-in-traffic
+      work-hell-be-back-this-afternoon work-waiting-for-the-rain-ill-be-late i-called-hes-not-picking-up
+      moto-broke-down-on-the-way work-im-working-from-home-today
+  - label: Hours and days off
+    notes: >
+      what-time-should-i-come-tomorrow-q can-i-leave-early-today-q can-you-come-to-work-on-sunday-q
+      can-you-work-overtime-tonight-q work-time-to-go-home work-not-gone-home-yet-q work-dont-work-too-hard
+      work-see-you-on-monday work-you-go-ahead-im-staying-longer work-leave-it-and-do-the-rest-tomorrow
+      whose-shift-tomorrow-morning-q staff-can-go-home-now can-i-have-tomorrow-off-q he-asked-for-today-off
+      how-many-days-off-do-you-want-q ceremony-at-my-house-tomorrow sick-cant-come-to-work isnt-sokha-coming-today-q
+      something-to-take-care-of-at-home moms-sick-have-to-go-to-hometown if-you-cant-come-tell-me-ahead
+      work-going-to-pick-up-my-child work-my-child-had-a-fever-all-night work-is-your-child-feeling-better-q
+      who-can-come-instead-q
+  - label: Praise and mistakes
+    notes: >
+      work-great-job better-now-than-before sorry-i-broke-it everyone-has-made-mistakes be-careful-next-time
+      not-on-your-phone-at-work work-small-problem work-sorry-my-mistake work-next-time-tell-me-first
+      work-small-mistake-here work-well-fix-it-together work-thats-not-what-i-meant
+      work-maybe-i-didnt-explain-it-clearly work-you-helped-me-so-much work-sorry-i-got-too-angry you-learn-so-fast
+      he-yelled-at-me-before-customers dont-argue-with-the-customers
+  - label: Lunch, weddings, goodbyes
+    notes: >
+      ordering-coffee-want-one-too-q did-you-bring-lunch-today-q going-for-food-buy-you-anything-q
+      eating-together-tonight-coming-too-q say-a-few-words so-happy-i-could-come sure-ill-miss-you-all
+      dont-forget-us-ok work-what-are-we-having-for-lunch-q work-the-foods-here work-ill-sit-with-you
+      work-its-better-to-ask-him-directly work-dont-forget-to-call-me-sometimes no-talking-about-work-tonight
+      brought-snacks-back-for-everyone work-go-anywhere-over-the-weekend-q work-colleague-getting-married-next-month
+      work-how-much-is-each-person-putting-in-q work-gift-money-to-the-wedding-for-me
+  - label: Files, receipts, field trips
+    notes: >
+      work-seen-the-message-in-the-group-q work-the-printer-is-out-of-paper work-turn-it-off-and-on-again
+      work-i-cant-open-the-file work-i-havent-listened-to-it-yet work-do-you-have-a-receipt-q
+      work-that-shop-doesnt-give-receipts work-you-forgot-to-sign-here work-how-many-days-until-money-back-q
+      keep-the-receipt-for-me work-the-car-is-already-waiting work-where-are-we-stopping-to-eat-q
+      work-lets-stop-and-rest-a-bit work-stop-and-buy-something-for-the-others out-to-the-villages-tomorrow
+  - label: Pay, hiring, quitting
+    notes: >
+      what-day-do-we-get-paid-q heres-your-pay-count-it-first can-i-get-my-pay-early-q how-much-do-you-pay-a-month-q
+      payday-today any-work-for-me-q have-you-done-this-before-q what-day-can-you-start-work-q
+      lets-try-it-for-a-week-first id-like-to-quit-my-job you-get-one-day-off-a-week give-you-half-for-now
+      wont-take-today-out-of-your-pay work-until-the-end-of-the-month-q how-many-employees-do-you-have-q
+  - label: Serving customers
+    notes: >
+      customers-here-shout please-come-inside-shop take-this-to-table-three what-did-customers-order-q
+      table-three-wants-the-check sorry-to-keep-you-waiting please-come-again-customers
+      customers-waiting-a-long-time which-table-is-this-for-q table-two-hasnt-ordered-yet
+      clear-the-plates-from-table-four almost-ready-wait-a-little out-of-this-dish-today
+      here-to-pick-up-a-food-order drinks-first-then-the-food customer-says-its-too-salty make-them-a-new-one
+      kitchen-closed-only-drinks table-five-left-without-paying so-quiet-no-customers-at-all
+  - label: Guests, rooms, officials
+    notes: >
+      are-you-the-shop-owner-q im-the-shop-owner someone-here-to-see-you see-your-business-tax-certificate-q
+      how-many-foreign-guests-q registered-your-guests-yet-q leave-your-bags-here-for-now
+      guests-in-room-two-checked-out guest-left-something-in-the-room check-the-room-before-they-leave
+      room-five-wants-another-towel have-to-check-out-before-twelve clean-room-three-please is-the-room-ready-yet-q
+      rooms-are-all-full work-have-you-booked-a-room-yet-q
+  - label: Cleaning, opening, closing
+    notes: >
+      wipe-the-tables-please clean-the-bathroom-please water-the-flowers-please please-watch-the-shop
+      dont-forget-ac-off lets-close-the-shop turned-everything-off-yet-q bring-the-chairs-inside
+      open-the-shop-tomorrow-morning-q still-dirty-wipe-it-again sweep-in-front-of-the-shop
+      work-go-eat-ill-watch-the-shop
+  - label: Stock and cash drawer
+    notes: >
+      the-ice-is-here how-many-bags-q almost-out-of-ice what-do-we-need-to-buy-q what-time-will-you-deliver-q
+      this-one-has-gone-bad tell-me-when-its-almost-gone its-one-case-short buy-every-week-lower-the-price-q
+      how-much-did-we-sell-today-q how-much-money-did-they-give-q check-if-the-money-came-in
+      drawer-is-twenty-dollars-short im-not-accusing-anyone if-anyone-knows-tell-me-quietly
+
+festivals:
+  - label: Khmer New Year
+    notes: >
+      happy-new-year khmer-new-year new-year-blessing new-year-going-home-q theyll-splash-you water-blessing
+      new-year-where-going-q new-year-my-hometown dont-splash-me-phone put-powder-on-you-q dont-put-powder-on-me
+      new-year-starts-what-time-q
+  - label: Holidays and traditions
+    notes: >
+      pchum-ben throw-rice-balls water-festival day-off-holiday fortune-teller-says everyone-gone-to-hometown
+      chinese-new-year ancestor-offerings-today so-many-people-here shop-open-again-what-day-q watch-boat-races-q
+      road-is-closed-you-have-to-walk lose-each-other-wait-here how-many-pagodas-so-far-q
+      christmas-in-your-country-q why-is-everything-closed-today-q
+  - label: Being invited
+    notes: >
+      invitation-brought-for-you invite-you-have-to-come invite-yes-ill-come-dont-worry invite-please-read-it-to-me
+      wedding-house-or-restaurant-q card-says-five-come-at-six go-to-another-wedding-that-day
+      ill-come-but-cant-stay-long come-to-my-wedding ceremony-at-my-house work-sorry-i-cant-come-to-your-wedding
+  - label: Weddings and parties
+    notes: >
+      get-engaged who-getting-married-q wedding envelope-how-much-q circle-dance going-to-a-wedding bride-so-pretty
+      can-circle-dance-q dress-up-nicely wedding-next-door groom-drunk-already groom-or-bride-side-q
+      write-name-on-envelope where-give-wedding-money-q table-still-has-room im-the-brides-friend
+      you-look-cool-today i-cant-dance not-white-or-black waiting-for-full-table where-do-i-sit-q
+      clink-glasses-with-the-couple dont-just-sit-go-and-dance follow-the-person-in-front
+      can-we-leave-the-party-yet-q how-come-you-missed-my-wedding-q be-in-my-wedding-party-q
+  - label: Birthdays, babies, new homes
+    notes: >
+      baby-has-a-name-yet-q have-a-cold-dont-dare-hold-the-baby grandchild-one-month-come-and-eat happy-birthday
+      housewarming today-is-my-birthday congrats-on-new-house housewarming-sunday-come-and-eat
+      no-present-needed-just-come whose-birthday-pays what-to-give-for-a-housewarming-q
+  - label: Gifts and good wishes
+    notes: >
+      use-both-hands bought-this-for-you-auntie bring-me-something-back this-is-from-all-of-us say-hi-to-your-family
+      so-happy-for-you wish-happy-marriage bless-your-business love-each-other-until-old
+  - label: At a ceremony
+    notes: >
+      have-the-monks-come-by-yet-q grandma-ties-string what-do-i-do-now-q just-do-what-i-do what-ceremony-q
+      is-it-ok-like-this-q is-there-a-chair-q when-are-we-going-home-q how-we-khmer-do-it when-do-the-monks-come-q
+      monks-eat-first-then-us do-i-have-to-chant-along-q
+  - label: At the pagoda
+    notes: >
+      pagoda-look-inside-q pagoda-cant-go-in do-i-take-my-shoes-off-q hat-off-first no-shorts-inside
+      shirt-with-sleeves pagoda-tomorrow-morning light-incense sampeah-the-monk monk food-for-monks
+      donate-how-much-q sit-legs-folded amen-blessing women-cant-touch-monks pagoda-donate-q bow-three-times
+      id-like-to-donate which-pagoda-q borrow-a-sarong-q can-i-photograph-the-monks-q the-monks-are-eating-wait
+      wear-white-shirt what-should-i-wear
+  - label: Funerals
+    notes: >
+      funeral whose-funeral-q grandpa-passed-away sorry-for-your-loss light-incense-for-him-q rest-in-peace-wish
+      funeral-just-heard-the-news funeral-can-i-wear-a-black-shirt-q funeral-have-some-porridge-first
+      funeral-she-was-a-very-good-person
+
+renting:
+  - label: Finding a place
+    notes: >
+      rent-room-q how-many-people-will-live-here-q renting-house-still-available-q renting-looking-for-a-house
+      renting-when-do-you-want-to-see-it-q renting-someone-already-rented-it renting-how-many-bedrooms-q
+      renting-what-price-are-you-looking-for-q renting-no-more-than-three-hundred renting-which-area-q
+      renting-come-with-a-bed-q renting-noisy-around-here-at-night-q renting-keep-a-cat-here-q
+      renting-nice-but-a-bit-small renting-afternoon-sun-in-this-room-q renting-city-water-or-well-q
+      does-it-flood-here-q renting-look-at-other-places-first renting-not-like-the-photo
+  - label: Price and deposit
+    notes: >
+      how-much-deposit-q how-much-a-month-q electricity-per-kilowatt-hour-q does-that-include-water-q
+      pay-one-month-up-front deposit-is-one-month renting-for-how-many-months-q renting-at-least-six-months
+      renting-lower-the-price-for-a-year-q renting-pay-month-by-month-q renting-leave-early-lose-deposit
+      renting-leave-fifty-ill-hold-it renting-but-i-already-paid-a-deposit
+  - label: Moving in and out
+    notes: >
+      moving-how-much-for-one-trip-q moving-a-lot-of-things-q moving-careful-this-one-breaks
+      moving-wont-go-in-door-too-small moving-gate-key-and-door-key renting-this-key-wont-open-it
+      when-can-i-move-in-q register-me-with-immigration have-you-registered-me-yet-q moving-out-next-month
+      can-i-have-my-deposit-back-q how-many-months-notice-q its-been-like-that-from-the-start
+      moving-here-are-the-keys-back
+  - label: Rent and bills
+    notes: >
+      rent-is-due electricity-how-much-q landlord heres-this-months-rent can-i-see-the-bill-q
+      why-so-expensive-this-month-q rent-is-going-up renting-what-day-do-i-pay-q can-i-pay-the-rent-tomorrow-q
+      here-to-read-the-electricity-meter didnt-use-that-much-electricity keep-it-at-the-old-price-q
+      theyll-cut-off-the-power
+  - label: Repairs, water, power
+    notes: >
+      aircon-broken no-hot-water toilet-blocked pay-when-its-done come-take-a-look-q its-leaking-here
+      the-ac-isnt-cold the-water-is-so-weak the-sink-is-clogged the-roof-is-leaking call-the-repairman
+      can-you-come-today-q when-can-you-come-q how-much-to-clean-the-ac-q have-to-go-buy-a-part-first
+      try-turning-it-on its-working-again water-is-dripping-from-the-ac ac-gas-ran-out-refill-it
+      who-pays-for-the-repair-q waiting-since-this-morning repairman-clean-up-when-done
+      only-leaks-when-it-rains-hard you-pay-first-take-it-off-the-rent water-back-this-evening
+      store-water-off-tomorrow wheres-the-breaker-q the-breaker-tripped-again where-do-you-turn-off-the-water-q
+  - label: Deliveries
+    notes: >
+      water-jug where-should-i-put-it-q just-put-it-here bring-two-jugs-of-water have-the-empty-jugs-q
+      exchange-a-tank-of-gas whats-your-house-number-q what-floor-are-you-on-q bring-it-upstairs-please
+      rider-can-you-see-me-waving-q go-into-the-small-street-next-to-the-pagoda how-many-jugs-today-q
+      please-check-the-gas-isnt-leaking still-owe-anything-from-last-time-q rider-just-leave-it-with-the-guard
+  - label: Guard, trash, neighbors
+    notes: >
+      open-the-gate-please the-trash-truck-is-here what-days-does-the-trash-truck-come-q i-rent-a-house-here
+      hang-the-bag-up-dogs coming-home-late-call-me did-anyone-come-looking-for-me-q guard-someone-left-this-for-you
+      if-my-friend-comes-let-them-in guard-no-need-to-wait-i-have-a-key dont-park-under-the-coconut-tree
+      did-you-just-move-in-q neighbor-why-didnt-you-ask-me if-its-too-noisy-tell-me incense-for-the-land-spirits-q
+      friends-coming-to-my-house-tonight too-noisy-at-my-house-last-night-sorry tie-up-your-dog-at-night
+      car-blocking-the-front-of-my-house my-friend-is-staying-a-few-days renting-call-before-you-come
+      build-take-it-dont-need-it-anymore
+  - label: Things for the house
+    notes: >
+      place-that-sells-mattresses-q softer-than-this-q plug-it-in-and-try-q new-or-used-q
+      uses-a-lot-of-electricity-q when-will-you-put-in-my-wifi-q said-that-yesterday-too
+      can-you-measure-the-window-q
+  - label: Builders at work
+    notes: >
+      build-is-it-straight-yet-q build-a-bit-crooked build-too-high build-beautiful-job
+      build-how-high-do-you-want-it-q build-this-high-is-fine build-move-it-left-a-little
+      build-measure-first-then-cut build-cut-a-little-more build-ten-centimeters-short
+      build-where-did-the-tape-measure-go-q build-can-you-redo-this-part-q build-bring-the-tools-inside
+      build-when-will-the-house-be-finished-q build-what-day-is-the-electricity-coming-q
+      build-are-you-building-a-house-q build-how-much-is-this-house-costing-q build-dont-step-on-a-nail
+      build-hold-the-ladder build-cut-the-power-first build-rain-cover-the-cement build-dont-step-there-wet-cement
+  - label: "Workers' pay, materials"
+    notes: >
+      build-how-many-coming-tomorrow-q build-break-for-lunch build-cold-water-help-yourselves
+      build-raining-cant-work-today build-how-much-per-person-per-day-q build-can-you-start-at-seven-q
+      build-how-many-days-did-you-work-q build-money-to-buy-wood-q build-how-come-nobody-came-today-q
+      build-half-now-half-when-done build-how-much-is-a-bag-of-cement-q build-how-many-bags-do-we-need-q
+      build-longer-one-q build-thick-or-thin-roof-tin-q build-tiles-or-plain-cement-q build-truck-cant-get-in
+      build-where-should-i-dump-the-sand-q build-dump-it-by-the-fence
+  - label: Garden and land
+    notes: >
+      garden-watered-the-trees-yet-q garden-what-tree-is-this-q garden-dig-a-hole-here garden-cows-ate-all-my-plants
+      garden-how-much-to-cut-all-this-grass-q garden-how-far-does-this-land-go-q
+
+school:
+  - label: Being the teacher
+    notes: >
+      call-teacher-woman call-teacher-man off-to-teach i-teach-english which-school-teach-q what-grade-teach-q
+      teaching-right-now off-to-teach-q teacher-were-you-a-good-student-q teacher-used-to-be-lazy-too
+      going-home-teacher-q lesson-change-the-time-q lesson-did-you-forget-q lesson-pay-at-the-end-of-the-month
+      lesson-not-paid-yet lesson-how-many-months-to-speak-q teaching-price-per-hour-q
+      i-teach-at-an-international-school what-subject-do-you-teach-q i-teach-science
+  - label: Running the class
+    notes: >
+      class-everyone-listen class-look-here class-stop-talking class-raise-your-hand class-one-at-a-time
+      class-no-phones class-put-your-phone-away class-what-are-you-laughing-at-q class-go-back-and-sit-down
+      class-line-up class-go-out-and-play class-back-to-class class-dont-push-each-other class-stand-up
+      class-thats-all-for-today class-teacher-times-up class-come-on-time-next-time class-whoever-is-late-sings
+      class-get-into-pairs class-one-asks-one-answers class-now-switch class-who-has-no-partner-q
+      class-four-people-to-a-group class-speak-english-not-khmer class-its-your-turn-now
+      class-come-write-it-on-the-board class-who-isnt-here-today-q class-right-or-wrong-q
+  - label: Books, homework, tests
+    notes: >
+      class-open-your-books class-say-it-after-me class-write-your-name-here class-read-this-part class-who-knows-q
+      class-write-it-down class-finished-writing-q class-homework-done-q class-close-your-books
+      class-everyone-say-it class-forgot-my-book class-look-at-it-together class-bring-me-your-homework
+      class-no-time-to-do-it class-look-at-your-own-paper class-is-this-on-the-test-q class-minutes-left-q
+      class-he-copied-me class-did-i-pass-q class-dont-copy class-test-tomorrow class-what-score-q
+      class-take-out-a-pen-and-paper class-for-homework-do-page-ten class-times-up-give-me-your-papers
+      class-one-sheet-each class-finish-it-then-you-can-play
+  - label: Trying and praise
+    notes: >
+      class-try-again class-its-so-hard class-its-ok-if-its-wrong class-clap-for-him class-dont-know-how
+      class-you-can-do-it-by-yourself-now class-which-part-dont-you-understand-q class-scared-of-saying-it-wrong
+      class-dont-laugh-at-him class-let-him-think-first class-much-better-than-before class-nothing-goes-in-today
+      class-i-make-mistakes-in-khmer-too
+  - label: What students say
+    notes: >
+      class-hello-teacher class-can-i-go-to-the-bathroom class-dont-have-a-pen class-what-page-q
+      class-how-do-you-write-it-q class-im-finished class-teacher-looks-great class-can-i-go-play-now-q
+      class-what-do-we-do-q class-explain-in-khmer-q class-do-we-write-it-down-q class-looking-up-a-word
+      class-why-call-on-me-q class-not-how-you-say-it-in-khmer class-lets-play-a-game class-can-i-come-in-q
+      class-he-cant-come-today class-boss-wouldnt-let-me-leave
+  - label: Little ones, stories, crafts
+    notes: >
+      class-want-my-mom class-put-your-shoes-on class-share-the-toys class-pack-up-your-things
+      class-shoes-on-the-shelf class-come-here-ill-help-you class-who-wants-to-help class-lets-tidy-up-together
+      class-i-havent-gotten-any-yet class-tie-my-shoes class-ill-wipe-your-nose class-youll-grow-a-new-tooth-soon
+      class-you-drew-it-so-beautifully class-look-at-the-picture-i-drew class-hold-your-pencil-like-this
+      class-my-pencil-broke class-dont-run-with-the-scissors class-lets-all-sing class-do-what-i-do
+      class-read-you-a-story class-teacher-i-cant-see class-move-back-a-little class-i-want-to-sit-next-to-you
+      class-read-it-again class-sing-loudly class-sit-with-your-arms-folded
+  - label: Snack time and naps
+    notes: >
+      class-open-this-for-me class-sit-down-and-eat class-throw-it-in-the-trash-can class-i-need-to-pee-cant-hold-it
+      class-im-not-sleepy class-wake-up-time-to-get-up class-im-done-pooping class-dont-forget-to-flush
+      class-clothes-to-change-into-q class-lets-go-change-your-pants class-nap-time class-he-peed-his-pants
+  - label: Fights, tears, getting hurt
+    notes: >
+      dont-hit-each-other teacher-he-hit-me it-wasnt-me he-took-my-pen give-it-back-to-him say-sorry-to-him
+      they-wont-play-with-me careful-ill-tell-your-mom class-point-and-show-me class-he-wont-share-with-me
+      class-wait-until-hes-done-playing class-hes-sitting-in-my-spot class-he-cursed-at-me
+      class-im-telling-the-teacher class-he-fell-down class-dont-touch-it-it-bites class-ill-bandage-your-cut
+      class-the-door-pinched-my-hand class-his-nose-is-bleeding
+  - label: Parents and pick-up
+    notes: >
+      your-mom-is-here whos-picking-you-up-q wait-for-your-mom-here how-is-my-child-doing-q
+      doing-very-well-in-school if-hes-naughty-tell-me my-child-is-sick-no-school go-ahead-and-hit-him
+      i-dont-hit-children class-mommy-will-come-back-for-you class-my-mom-isnt-here-yet class-ill-wait-with-you
+      class-do-you-know-him-q school-is-this-daras-mom-q school-hes-ok-dont-worry school-ill-pick-up-my-child-late
+      school-his-moms-number-q school-doing-better-than-before school-does-he-listen-to-you-q
+      school-he-has-a-fever-come-get-him-q school-his-grandma-will-get-him school-explain-it-to-his-mom
+      school-shy-but-understands-everything school-is-someone-picking-on-him-q school-ill-keep-an-eye-on-him
+  - label: Staff, office, guard
+    notes: >
+      is-there-school-tomorrow-q meeting-today please-call-his-mom open-the-classroom-please print-this-for-me
+      school-do-you-have-class-now-q school-key-to-room-three school-thirty-copies-please
+      school-teach-in-his-place-q school-someone-teach-in-my-place-q school-principal-wants-to-see-you
+      school-what-did-the-principal-say-q school-send-me-the-new-schedule school-has-your-salary-come-in-q
+      school-salary-is-twenty-short school-teach-here-another-year-q school-take-it-home-and-read-it-q
+      class-no-class-today school-locking-up-now school-dont-let-the-kids-out school-someones-here-for-a-child
+      school-bathroom-is-out-of-soap school-dont-erase-the-board-yet school-come-before-recess
+      school-a-kid-ran-out-the-gate
+  - label: Kids who stopped coming
+    notes: >
+      school-dara-hasnt-come-for-two-weeks school-his-parents-went-far-to-work school-visit-his-house-with-me-q
+      school-he-stays-home-with-the-little-one school-no-money-for-his-school school-let-him-come-back
+  - label: Big days and goodbyes
+    notes: >
+      school-khmer-outfits-tomorrow school-come-hit-the-pot school-happy-teachers-day school-keep-going-almost-there
+      school-back-on-the-bus school-the-monks-are-coming school-dont-sit-higher-than-monks
+      school-coming-back-next-year-q school-thank-you-for-teaching-my-child school-so-happy-i-got-to-teach-you

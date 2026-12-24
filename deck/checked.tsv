@@ -1,0 +1,3 @@
+# Texts a Khmer speaker has confirmed: they tapped "Right" on exactly these words. No names here.
+# Written by app/deploy/checks.sh --save and tools/checked.py (what the columns mean stands there).
+# id	hash of the exact words	who	month

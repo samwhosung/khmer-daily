@@ -1,0 +1,1304 @@
+- id: en-whats-wrong
+  heading: សួរអ្នកឈឺ
+  en: What's wrong?
+  km: កើតអីហ្នឹង?
+  ctx: 😟 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: "{wrong} នៅទីនេះមិនមែនថាអ្នកធ្វើខុសទេ គេសួរព្រោះបារម្ភ"
+  reply: I'm OK, just tired | អត់អីទេ គ្រាន់តែហត់
+  cue: 😟 គេមើលទៅមិនស្រួល
+  scene: មិត្តបរទេសអង្គុយស្ងៀម ភ្នែកក្រហម។ ធម្មតាគាត់សប្បាយណាស់។
+  also: [en-are-you-ok, en-what-happened]
+  find: "what happened, what's the matter, are you okay, sad, crying, មានរឿងអី, ឈឺ, យំ"
+  gloss: wrong = មិនស្រួល | OK = អត់អីទេ
+  since: 2026-12
+  art: what-happened
+
+- id: en-have-a-fever
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a fever
+  km: ខ្ញុំក្តៅខ្លួន
+  ctx: 🤒 ប្រាប់គេ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{I'm hot} គេយល់ថាអាកាសក្តៅ មិនមែនក្តៅខ្លួនទេ"
+  scene: អ្នកលក់ថ្នាំនៅក្រៅប្រទេសសួរថាកើតអី។ ព្រឹកនេះអ្នកញាក់ ក្បាលក្តៅ។
+  find: "temperature, sick, ill, គ្រុនក្តៅ, គ្រុន, ឈឺ"
+  since: 2026-12
+  art: fever
+
+- id: en-have-a-cold
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a cold
+  km: ខ្ញុំផ្តាសាយ
+  ctx: 🤧 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រយ័ត្នច្រឡំ {I'm cold} គឺ «ខ្ញុំរងា»
+  answers: en-whats-wrong
+  find: "flu, runny nose, cough, sneeze, sick, ហៀរសំបោរ, ក្អក, កណ្តាស់, ឈឺ"
+  scene: មិត្តបរទេសសួរថាម៉េចសំឡេងប្លែក។ អ្នកកណ្តាស់ ហៀរសំបោរពីរថ្ងៃហើយ។
+  since: 2026-12
+  art: a-cold
+
+- id: en-how-are-you-feeling
+  heading: សួរអ្នកឈឺ
+  en: How are you feeling?
+  km: បានធូរខ្លះហើយឬនៅ?
+  ctx: 🤒 គេដឹងថាអ្នកឈឺ
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ដឹងពីជំងឺមែនទែន អត់ដូច {How are you?} ដែលសួរតាមធម្មតាទេ
+  reply: Much better, thanks | ធូរច្រើនហើយ អរគុណ
+  find: "better, get well, sick, ill, ជាសះស្បើយ, ជាហើយនៅ, ឈឺ"
+  gloss: How = ម៉េចហើយ | are you = អ្នក | feeling = ក្នុងខ្លួន
+  since: 2026-12
+
+- id: en-have-a-headache
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a headache
+  km: ខ្ញុំឈឺក្បាល
+  ctx: 🤒 ពេលអត់ស្រួលខ្លួន
+  dir: LS
+  band: 2
+  spk: m
+  note: ក្អក ថា {I have a cough}។ ឈឺធ្មេញ ថា {I have a toothache}
+  find: pain, cough, toothache, stomachache, ឈឺធ្មេញ, ឈឺពោះ, ក្អក
+  scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកចុកថ្ងាស ចង់បិទភ្លើងគេង។
+  since: 2026-12
+  art: headache
+
+- id: en-i-have-a-sore-throat
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a sore throat
+  km: ខ្ញុំឈឺបំពង់ក
+  gloss: something warm = អីក្តៅឧណ្ហៗ
+  ctx: 😷 សំឡេងស្អក
+  dir: LS
+  band: 2
+  art: sore-throat
+  spk: f
+  note: "{throat} ដាក់អណ្តាតចន្លោះធ្មេញ ហើយមានសំឡេង t នៅចុង"
+  reply: Drink something warm | ផឹកអីក្តៅឧណ្ហៗទៅ
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉េចសំឡេងប្លែក។ អ្នកលេបទឹកមាត់ក៏ឈឺ។
+  chunks: I have | a sore throat
+  find: "cold, cough, voice, swallow, ឈឺក, រមាស់ក, ផ្តាសាយ, ស្អក"
+  since: 2026-12
+
+- id: en-need-a-doctor
+  heading: ទៅពេទ្យ
+  en: I need to see a doctor
+  km: ខ្ញុំត្រូវទៅឲ្យពេទ្យមើល
+  ctx: 🤒 ពេលឈឺខ្លាំង
+  dir: LS
+  band: 2
+  spk: f
+  note: ទៅគ្លីនិក ឬមន្ទីរពេទ្យ ក៏ថា {see a doctor} ដែរ
+  scene: មិត្តបរទេសសួរថាចង់ឲ្យគេជូនទៅណា។ អ្នកក្តៅខ្លួនបីថ្ងៃហើយ លេបថ្នាំនៅតែអត់បាត់។
+  find: hospital, clinic, sick, គ្រូពេទ្យ, មន្ទីរពេទ្យ, គ្លីនិក
+  chunks: I need | to see a doctor
+  since: 2026-12
+  art: want-to-see-doctor
+
+- id: en-how-long-sick
+  heading: សួរអ្នកឈឺ
+  en: How long have you been sick?
+  km: ឈឺប៉ុន្មានថ្ងៃហើយ?
+  ctx: 🏥 នៅពេទ្យ ឬឱសថស្ថាន
+  dir: L
+  band: 3
+  spk: f
+  note: បើចង់ប្រាប់ថ្ងៃ ថា {Since Monday} គឺតាំងពីថ្ងៃច័ន្ទ
+  reply: For two days | ពីរថ្ងៃហើយ
+  find: doctor, pharmacy, how many days, គ្រូពេទ្យ, ឱសថស្ថាន, តាំងពីពេលណា
+  gloss: For = បាន
+  since: 2026-12
+
+- id: en-feel-better-soon
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: Feel better soon!
+  km: ឆាប់ជាណា!
+  ctx: 💬 ជាមួយមនុស្សឈឺ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Get well soon!} ក៏ដូចគ្នា"
+  reply: Thank you | អរគុណ
+  scene: មិត្តបរទេសឆាតប្រាប់ថា គាត់ផ្តាសាយ ដេកនៅផ្ទះ។
+  also: [en-take-care]
+  find: get well soon, sick, ជាសះស្បើយ
+  gloss: soon = ឆាប់ៗ
+  since: 2026-12
+  art: get-well-soon
+
+- id: en-feel-much-better
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: I feel much better, thanks
+  km: ខ្ញុំធូរច្រើនហើយ អរគុណ
+  ctx: 💬 ក្រោយពេលឈឺ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{better} គឺ «ជាងមុន» ហើយ កុំថែម {more} ពីមុខ"
+  scene: ថៅកែសួរថាម៉េចហើយ។ អ្នកឈឺពីរថ្ងៃ ថ្ងៃនេះមកធ្វើការវិញបាន។
+  also: [en-im-fine]
+  find: recovered, not sick anymore, ជាហើយ, បាត់ឈឺ
+  chunks: I feel | much better, thanks
+  since: 2026-12
+
+- id: en-my-stomach-hurts
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: My stomach hurts
+  km: ខ្ញុំឈឺពោះ
+  ctx: 🤒 ពេលអត់ស្រួលខ្លួន
+  dir: LS
+  band: 2
+  spk: f
+  note: "{I have a stomachache} ក៏ដូចគ្នា។ ឈឺខ្នង ថា {My back hurts}"
+  reply: Do you need a doctor? | ត្រូវការគ្រូពេទ្យទេ?
+  find: stomachache, belly, tummy, food poisoning, ចុកពោះ
+  scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកញ៉ាំអីមិនត្រូវ រត់ចូលបន្ទប់ទឹកបួនដងហើយ។
+  since: 2026-12
+  art: stomachache
+
+- id: en-my-back-hurts
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: My back hurts
+  km: ខ្ញុំឈឺខ្នង
+  ctx: 📦 លើករបស់ធ្ងន់ពេញមួយថ្ងៃ
+  dir: LS
+  band: 2
+  art: back-hurts
+  spk: m
+  note: "{hurts} មានសំឡេង ts នៅចុង។ ប្តូរបាន៖ {My leg hurts}, {My neck hurts}"
+  reply: Sit down and rest | អង្គុយសម្រាកសិនទៅ
+  scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកលើកបាវអង្ករពេញមួយថ្ងៃ ឥឡូវឱនអត់រួច។
+  find: "backache, back pain, sore, massage, ចុកខ្នង, ឈឺចង្កេះ, រោយខ្នង"
+  since: 2026-12
+
+- id: en-you-should-see-a-doctor
+  heading: ទៅពេទ្យ
+  en: You should see a doctor
+  km: គួរទៅឲ្យពេទ្យមើលណា
+  ctx: 🤒 ជាមួយមនុស្សឈឺ
+  dir: LS
+  band: 3
+  spk: f
+  note: អក្សរ l ក្នុង {should} អត់អានទេ
+  scene: មិត្តបរទេសក្អកមួយអាទិត្យហើយ នៅតែអត់ធូរ។ អ្នកបារម្ភពីគេ។
+  find: sick, clinic, hospital, ជួបគ្រូពេទ្យ, ឈឺ, មន្ទីរពេទ្យ
+  since: 2026-12
+  art: should-see-doctor
+
+- id: en-health-feel-dizzy
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I feel dizzy
+  km: ខ្ញុំវិលមុខ
+  ctx: 🥵 ក្តៅខ្លាំង
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sit here. Drink some water | អង្គុយត្រង់នេះសិន ផឹកទឹកបន្តិចទៅ
+  scene: មិត្តរួមការងារបរទេសសួរថាកើតអី។ អ្នកឈរលែងនឹង ត្រូវតោងជញ្ជាំង។
+  find: faint, lightheaded, heat, sick, ខ្យល់គ, ចង់ដួល, ឈឺក្បាល
+  note: បើចង់ក្អួត គេថា {I feel sick}
+  gloss: here = ត្រង់នេះ | some = បន្តិច
+  since: 2026-12
+  art: dizzy
+
+- id: en-health-hurts-right-here
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: It hurts right here
+  km: ឈឺត្រង់នេះ
+  gloss: it hurts = ឈឺ | right here = ត្រង់នេះ
+  ctx: 🏥 ជាមួយគ្រូពេទ្យ
+  dir: LS
+  band: 2
+  art: hurts-here
+  after: en-where-does-it-hurt
+  spk: f
+  answers: en-where-does-it-hurt
+  note: អត់ចាំឈ្មោះអវយវៈក៏អត់អីដែរ ចង្អុលផង និយាយផង។ កុំភ្លេចសំឡេង s ខាងចុង {hurts}
+  scene: ពេទ្យនៅក្រៅប្រទេសចង់ដឹងកន្លែងឲ្យច្បាស់។ អ្នកអត់ចេះហៅឈ្មោះវាជាអង់គ្លេស តែចង្អុលបាន។
+  find: pain, here, point, body, ចង្អុល, កន្លែងឈឺ
+  since: 2026-12
+
+- id: en-i-can-go-with-you
+  heading: ទៅពេទ្យ
+  en: I can go with you
+  km: ខ្ញុំទៅជាមួយបាន
+  gloss: with you = ជាមួយអ្នក | really = មែនអី
+  ctx: 🤝 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: m
+  reply: Really? Thank you so much! | មែនអី? អរគុណច្រើន!
+  reply_by: them
+  scene: អ្នកជិតខាងបរទេសត្រូវទៅពេទ្យ តែខ្លាចទៅម្នាក់ឯង។ ថ្ងៃនេះអ្នកទំនេរ។
+  also: [en-take-you-to-hospital]
+  find: come along, together, accompany, take you, នាំទៅ, ទៅជាមួយគ្នា, ជូនទៅ
+  since: 2026-12
+
+- id: en-dont-get-too-close-im-sick
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: Don't get too close, I'm sick
+  km: កុំមកជិតពេក ខ្ញុំឈឺ
+  ctx: 🤧 គេចង់ឱបអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  scene: មិត្តបរទេសលាដៃរត់មករកអ្នក។ អ្នកកំពុងកណ្តាស់ ហៀរសំបោរ។
+  also: [en-have-a-cold]
+  find: stay away, hug, cold, flu, ឆ្លង, ឱប, ផ្តាសាយ, នៅឲ្យឆ្ងាយ
+  since: 2026-12
+
+- id: en-how-many-pills
+  heading: លេបថ្នាំ
+  en: How many pills do I take?
+  km: លេបម្តងប៉ុន្មានគ្រាប់?
+  ctx: 💊 កាន់ថង់ថ្នាំ
+  dir: LS
+  band: 2
+  art: how-many-pills-each-time-q
+  spk: f
+  gloss: take = លេប | a = មួយ
+  note: "{pill} គឺថ្នាំគ្រាប់។ ថ្នាំទឹក វាល់នឹងពែង ឬស្លាបព្រាដែលមកជាមួយថ្នាំ កុំប្រើស្លាបព្រាបាយ"
+  reply: One pill, twice a day | មួយគ្រាប់ មួយថ្ងៃពីរដង
+  reply_by: them
+  scene: អ្នកលក់ថ្នាំនៅក្រៅប្រទេសហុចថ្នាំមួយកញ្ចប់មក។ លើកញ្ចប់អត់មានសរសេរចំនួនទេ។
+  find: tablet, medicine, dose, pharmacy, ថ្នាំគ្រាប់, លេបថ្នាំ, ចំនួន
+  since: 2026-12
+
+- id: en-you-look-tired
+  heading: ហត់ និងស្ត្រេស
+  en: You look tired
+  km: មើលទៅដូចហត់ៗ
+  ctx: ☕ ពេលព្រឹកនៅកន្លែងធ្វើការ
+  dir: L
+  band: 2
+  spk: m
+  note: គេនិយាយព្រោះបារម្ភពីអ្នក។ តែអ្នកខ្លះអត់ចូលចិត្តឮទេ បើអ្នកចង់សួរគេវិញ ប្រើ {Are you OK?} ល្អជាង។ {hardly} គឺស្ទើរតែអត់
+  reply: I hardly slept last night | យប់មិញខ្ញុំស្ទើរតែអត់បានគេង
+  find: sleepy, exhausted, no sleep, អស់កម្លាំង, ងងុយ
+  since: 2026-12
+
+- id: en-health-runny-nose
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a runny nose
+  km: ខ្ញុំហៀរសំបោរ
+  ctx: 🤒 អត់ស្រួលខ្លួន
+  dir: LS
+  band: 3
+  spk: m
+  note: បើតឹងច្រមុះវិញ និយាយថា {My nose is stuffy}
+  scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកជូតច្រមុះអស់ក្រដាសមួយដុំហើយ។
+  also: [en-have-a-cold]
+  chunks: I have | a runny nose
+  find: snot, sneeze, cold, stuffy nose, តឹងច្រមុះ, ផ្តាសាយ, កណ្តាស់, សំបោរ
+  since: 2026-12
+
+- id: en-go-home-and-rest
+  heading: ហត់ និងស្ត្រេស
+  en: Go home and rest
+  km: ទៅផ្ទះសម្រាកទៅ
+  ctx: 🤒 ជាមួយមនុស្សអត់ស្រួលខ្លួន
+  dir: LS
+  band: 2
+  spk: f
+  note: "{rest} កុំភ្លេចសំឡេង st ខាងចុង។ ប្រាប់ថៅកែ គួរទន់ជាងនេះ៖ {You should go home and rest}"
+  scene: មិត្តរួមការងារបរទេសក្តៅខ្លួន តែនៅអង្គុយធ្វើការទៀត។
+  also: [en-you-should-take-a-day-off, en-you-should-see-a-doctor]
+  find: relax, sick, day off, សម្រាកនៅផ្ទះ, ឈឺ, អស់កម្លាំង
+  since: 2026-12
+
+- id: en-i-need-a-break
+  heading: ហត់ និងស្ត្រេស
+  en: I need a break
+  km: សុំសម្រាកបន្តិចសិន
+  gloss: a break = សម្រាកបន្តិច
+  ctx: 😮‍💨 ធ្វើយូរហើយ
+  dir: LS
+  band: 2
+  art: let-me-rest-first
+  spk: m
+  note: "{a break} គឺសម្រាកខ្លី 5 ឬ 10 នាទី។ ឈប់មួយថ្ងៃ ហៅថា {a day off}"
+  scene: អ្នកវាយសីជាមួយមិត្តបរទេសមួយម៉ោង ដកដង្ហើមអត់ទាន់។ គេនៅចង់លេងទៀត។
+  find: rest, pause, tired, out of breath, ហត់, ឈប់សិន, សម្រាកខ្លី
+  since: 2026-12
+
+- id: en-do-more-exercise
+  heading: ថែរក្សាសុខភាព
+  en: I should exercise more
+  km: ខ្ញុំគួរហាត់ប្រាណថែមទៀតហើយ
+  ctx: 🚶 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  gloss: more = ថែមទៀត | go for a walk = ទៅដើរ
+  reply: Let's go for a walk together | តោះទៅដើរជាមួយគ្នា
+  scene: អ្នកឡើងជណ្តើរតែពីរជាន់ ហត់ដកដង្ហើមស្ទើរអត់ទាន់។ មិត្តបរទេសសើច។
+  find: workout, sport, walk, healthy, fit, ហាត់ប្រាណ, កីឡា, ដើរ, សុខភាព
+  since: 2026-12
+
+- id: en-medicine-how-do-i-take-this
+  heading: លេបថ្នាំ
+  en: How do I take this?
+  km: ថ្នាំនេះលេបម៉េចដែរ?
+  gloss: How = ម៉េច | take = លេប
+  ctx: 💊 គេបង្ហាញថង់ថ្នាំ
+  dir: L
+  band: 2
+  spk: f
+  note: អានតាមអីដែលគេសរសេរលើថង់។ បើអត់ច្បាស់ ឆ្លើយថា {I'll ask the pharmacist} គឺចាំខ្ញុំសួរអ្នកលក់ថ្នាំ
+  reply: Twice a day, after meals | មួយថ្ងៃពីរដង ក្រោយញ៉ាំបាយ
+  find: pills, dose, pharmacy, how many, លេបប៉ុន្មាន, ថ្នាំគ្រាប់, ឱសថស្ថាន, របៀបលេប
+  since: 2026-12
+
+- id: en-medicine-twice-a-day
+  heading: លេបថ្នាំ
+  en: Twice a day, after meals
+  km: មួយថ្ងៃពីរដង ក្រោយញ៉ាំបាយ
+  ctx: 💊 អានអក្សរលើថង់ថ្នាំ
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរតាមអក្សរលើថង់៖ {once a day}, {three times a day}, {before meals}
+  answers: en-medicine-how-do-i-take-this
+  scene: អ្នកជិតខាងបរទេសសុំឲ្យអ្នកអានថង់ថ្នាំ។ គេសរសេរជាខ្មែរថា ព្រឹក 1 ល្ងាច 1 ញ៉ាំបាយរួច។
+  find: dose, pills, how often, once a day, three times a day, លេបប៉ុន្មានដង, កម្រិតថ្នាំ, មុនបាយ
+  since: 2026-12
+
+- id: en-when-did-the-pain-start
+  heading: សួរអ្នកឈឺ
+  en: When did the pain start?
+  km: ឈឺតាំងពីពេលណា?
+  gloss: When = ពីពេលណា | the pain = ឈឺ | this morning = ព្រឹកមិញ
+  ctx: 🏥 សួរអ្នកឈឺពោះ
+  dir: LS
+  band: 2
+  spk: m
+  note: ចម្លើយផ្សេងទៀត៖ {Last night}, {Two days ago}
+  reply: This morning | ពីព្រឹកមិញ
+  scene: ជនបរទេសម្នាក់កាន់ពោះ ដើរអត់ចង់រួច។ ពេទ្យក្នុងទូរស័ព្ទចង់ដឹងថាប៉ុន្មានម៉ោងហើយ។
+  chunks: false
+  find: since when, how long, hurt, តាំងពីថ្ងៃណា, ចាប់ផ្តើមឈឺ, យូរប៉ុណ្ណា
+  since: 2026-12
+
+- id: en-i-can-translate-for-you
+  heading: ទៅពេទ្យ
+  en: I can translate for you
+  km: ខ្ញុំបកប្រែឲ្យបាន
+  gloss: for you = ឲ្យអ្នក
+  ctx: 🗣️ ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  scene: បុគ្គលិកគ្លីនិកចេះតែខ្មែរ ជនបរទេសចេះតែអង់គ្លេស។ អ្នកឈរក្បែរ ចេះទាំងពីរ។
+  also: [en-i-can-help]
+  find: interpreter, translator, help, language, អ្នកបកប្រែ, បកប្រែភាសា, ជួយនិយាយ
+  since: 2026-12
+
+- id: en-what-did-the-doctor-say
+  heading: ទៅពេទ្យ
+  en: What did the doctor say?
+  km: ពេទ្យថាម៉េច?
+  gloss: what = ម៉េច | say = ថា
+  ctx: 💬 ក្រោយទៅពេទ្យ
+  dir: LS
+  band: 2
+  art: what-did-the-doctor-say-q
+  spk: m
+  reply: I just need to rest | គ្រាន់តែត្រូវសម្រាក
+  chunks: false
+  find: clinic, result, check-up, គ្រូពេទ្យប្រាប់ម៉េច, លទ្ធផល, ពិនិត្យ
+  since: 2026-12
+
+- id: en-he-says-its-not-serious
+  heading: ទៅពេទ្យ
+  en: He says it's not serious
+  km: គាត់ថាអត់មានអីធ្ងន់ធ្ងរទេ
+  gloss: says = ថា
+  ctx: 🏥 បកប្រែពាក្យគ្រូពេទ្យប្រុស
+  dir: S
+  band: 3
+  spk: f
+  note: ពេទ្យស្រី ប្រើ {She says}។ ប្រាប់តែពាក្យដែលពេទ្យនិយាយមែន កុំទាយខ្លួនឯង
+  scene: មិត្តបរទេសសួរថាពេទ្យថាម៉េច។ ពេទ្យប្រុសញញឹម ថាពីរបីថ្ងៃទៀតជាហើយ។
+  find: don't worry, minor, doctor said, it's OK, គ្រូពេទ្យ, កុំបារម្ភ, ឈឺស្រាល
+  since: 2026-12
+
+- id: en-its-getting-worse
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: It's getting worse
+  km: ឈឺកាន់តែខ្លាំងហើយ
+  ctx: 🤒 ឈឺយូរថ្ងៃហើយ
+  dir: LS
+  band: 3
+  art: hurts-more-than-before
+  spk: f
+  note: ផ្ទុយមកវិញគឺ {It's getting better}
+  scene: មិត្តបរទេសសួរថាឈឺធ្មេញធូរហើយឬនៅ។ យប់មិញ អ្នកគេងអត់បានសោះ។
+  find: more pain, not better, bad, ធ្ងន់ជាងមុន, អត់ធូរ, ឈឺខ្លាំង
+  since: 2026-12
+
+- id: en-have-you-eaten-anything-today
+  heading: សួរអ្នកឈឺ
+  en: Have you eaten anything today?
+  km: ថ្ងៃនេះញ៉ាំអីខ្លះហើយឬនៅ?
+  gloss: anything = អីខ្លះ
+  ctx: 🍲 ជាមួយអ្នកឈឺ
+  dir: LS
+  band: 2
+  spk: f
+  reply: Just some rice porridge | បានតែបបរបន្តិច
+  scene: អ្នកជិតខាងបរទេសឈឺដេកតាំងពីព្រឹក។ អ្នកទៅមើលគាត់ ឃើញចង្ក្រានស្ងាត់ ចានស្អាតទាំងអស់។
+  also: [en-can-i-bring-you-anything]
+  chunks: Have you eaten | anything today?
+  find: food, hungry, lunch, sick, ញ៉ាំបាយ, ឃ្លាន, បបរ
+  since: 2026-12
+
+- id: en-im-so-stressed-out
+  heading: ហត់ និងស្ត្រេស
+  en: I'm so stressed out
+  km: ខ្ញុំស្ត្រេសណាស់
+  ctx: 😩 ការងារច្រើនពេក
+  dir: LS
+  band: 2
+  art: so-stressed
+  spk: m
+  scene: មិត្តបរទេសសួរថាម៉េចមុខអត់ស្រស់។ អ្នកមានការងារបីមុខ ហើយស្អែកប្រឡងទៀត។
+  also: [en-i-need-a-break]
+  find: stress, pressure, worried, busy, too much work, តានតឹង, ធុញ, ឈឺក្បាល, ការងារច្រើន
+  since: 2026-12
+
+- id: en-im-so-tired
+  heading: ហត់ និងស្ត្រេស
+  en: I'm so tired
+  km: ខ្ញុំហត់ណាស់
+  ctx: 🛋️ ទើបចេញពីធ្វើការ
+  dir: LS
+  band: 2
+  spk: f
+  note: "ងងុយគេង ប្រើ {sleepy} វិញ៖ {I'm so sleepy}"
+  scene: មិត្តរួមបន្ទប់បរទេសសួរថាម៉េចដែរ។ អ្នកឈរធ្វើការដប់ម៉ោង ទម្លាក់ខ្លួនលើកៅអី។
+  also: [en-i-need-a-break]
+  find: "exhausted, sleepy, long day, worn out, អស់កម្លាំង, ងងុយគេង, នឿយ"
+  since: 2026-12
+
+- id: en-i-hurt-my-knee
+  heading: របួស និងរោយខ្លួន
+  en: I hurt my knee
+  km: ខ្ញុំរបួសជង្គង់
+  gloss: hurt = ធ្វើឲ្យរបួស
+  ctx: 🏸 ពេលលេងកីឡា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{knee} អក្សរ k អានអត់ឮទេ។ ប្តូរកន្លែងបាន៖ {my foot}, {my hand}, {my back}"
+  reply: Can you stand up? | ក្រោកឈរបានទេ?
+  scene: អ្នកលោតវាយសី ធ្លាក់មកវិញខុសជើង អង្គុយឱបក្បាលជង្គង់។ មិត្តបរទេសរត់មករក។
+  also: [en-health-hurts-right-here]
+  find: leg, injury, fall, sport, ឈឺជង្គង់, ដួល, ជើង, កីឡា
+  since: 2026-12
+
+- id: en-im-all-better-now
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: I'm all better now
+  km: ខ្ញុំជាហើយ
+  ctx: 💬 ក្រោយពេលឈឺ
+  dir: LS
+  band: 2
+  art: im-fine-now
+  spk: f
+  note: "{all better} គឺជាដាច់ហើយ។ បើទើបធូរបន្តិច និយាយថា {I feel a little better}"
+  scene: មិត្តបរទេសសួរថាធូរហើយឬនៅ។ អ្នកមានកម្លាំង ញ៉ាំបានដូចធម្មតាវិញហើយ។
+  also: [en-feel-much-better, en-it-doesnt-hurt-anymore]
+  find: recovered, healthy, not sick, well again, ជាសះស្បើយ, បាត់ឈឺ, ជាដាច់
+  since: 2026-12
+
+- id: en-i-brought-you-some-fruit
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: I brought you some fruit
+  km: ខ្ញុំយកផ្លែឈើមកឲ្យ
+  gloss: brought you = យកមកឲ្យអ្នក | for coming = ដែលមក | to see = លេង
+  ctx: 🍊 មកលេងគេ
+  dir: S
+  band: 3
+  art: brought-fruit
+  spk: m
+  note: "{fruit} អត់ថែម s ទេ ទោះច្រើនក៏ដោយ។ ទៅលេងផ្ទះគេធម្មតា ក៏ប្រើបាន"
+  reply: Thanks for coming to see me! | អរគុណដែលមកលេងខ្ញុំ!
+  reply_by: them
+  scene: មិត្តការងារបរទេសដេកពេទ្យ។ អ្នកចូលដល់បន្ទប់គាត់ ក្នុងដៃមានក្រូច និងចេក។
+  find: gift, visit, present, oranges, bananas, កាដូ, ចំណី, លេងពេទ្យ, ក្រូច
+  since: 2026-12
+
+- id: en-i-threw-up-twice-last-night
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I threw up twice last night
+  km: យប់មិញខ្ញុំក្អួតពីរដង
+  ctx: 🤒 ប្រាប់អាការៈ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{threw up} ជាពាក្យនិយាយធម្មតា។ បើទើបតែចង់ក្អួត និយាយថា {I feel like throwing up}"
+  find: vomit, puke, throw up, stomach, nausea, ចង់ក្អួត, ឈឺពោះ, ចង្អោរ
+  since: 2026-12
+
+- id: en-i-think-i-have-food-poisoning
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I think I have food poisoning
+  km: ខ្ញុំដូចជាពុលអាហារហើយ
+  ctx: 🤒 អត់ស្រួលខ្លួនតាំងពីយប់មិញ
+  dir: LS
+  band: 3
+  art: food-poisoning
+  spk: f
+  note: ជនបរទេសទើបមកដល់ស្រុកខ្មែរ ច្រើនជួបរឿងនេះ។ គេខ្លះនិយាយថា {I ate something bad}
+  reply: Do you want to see a doctor? | ចង់ទៅឲ្យពេទ្យមើលទេ?
+  find: ate something bad, stomach, diarrhea, vomit, រាគ, ឈឺពោះ, ពុលម្ហូប, ក្អួត
+  since: 2026-12
+
+- id: en-i-have-a-toothache
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have a toothache
+  km: ខ្ញុំឈឺធ្មេញ
+  ctx: 🤒 អត់ស្រួលខ្លួន
+  dir: LS
+  band: 3
+  art: toothache
+  spk: m
+  note: គ្រូពេទ្យធ្មេញ ហៅថា {dentist}។ គេអាចសួរថា {Which tooth is it?}
+  scene: មិត្តការងារបរទេសសួរថាម៉េចអត់ញ៉ាំទឹកកកឈូស។ អ្នកខ្ទប់ថ្ពាល់ គ្រវីក្បាល។
+  find: tooth, teeth, dentist, pain, ពេទ្យធ្មេញ, ចុកធ្មេញ, ដង្កូវស៊ីធ្មេញ
+  since: 2026-12
+
+- id: en-the-doctor-speaks-english
+  heading: ទៅពេទ្យ
+  en: The doctor speaks English
+  km: គ្រូពេទ្យចេះអង់គ្លេស
+  ctx: 🏥 ប្រាប់ជនបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: កុំភ្លេចសំឡេង s ខាងចុង {speaks}
+  scene: មិត្តបរទេសឈឺ តែអត់ហ៊ានទៅគ្លីនិក ខ្លាចនិយាយគ្នាអត់យល់។ អ្នកធ្លាប់ទៅ ដឹងថាអត់អីទេ។
+  find: clinic, hospital, language, គ្លីនិក, ភាសាអង់គ្លេស, និយាយអង់គ្លេសបាន
+  since: 2026-12
+
+- id: en-do-you-know-a-good-doctor
+  heading: ទៅពេទ្យ
+  en: Do you know a good doctor?
+  km: ស្គាល់គ្រូពេទ្យណាល្អទេ?
+  gloss: know = ស្គាល់
+  ctx: 🤒 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: រកពេទ្យធ្មេញ គេសួរថា {Do you know a good dentist?}
+  reply: Yes. I'll send you the address | ស្គាល់ ចាំខ្ញុំផ្ញើអាសយដ្ឋានឲ្យ
+  find: recommend, clinic, dentist, hospital, គ្លីនិក, ណែនាំពេទ្យ, ពេទ្យធ្មេញ
+  since: 2026-12
+
+- id: en-i-cant-stop-coughing
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I can't stop coughing
+  km: ខ្ញុំក្អកអត់ឈប់សោះ
+  gloss: can't stop = អត់ឈប់សោះ
+  ctx: 😷 អត់ស្រួលខ្លួន
+  dir: LS
+  band: 3
+  art: cough
+  spk: f
+  note: "{cough} អក្សរ gh ខាងចុង អានដូចសំឡេង f"
+  scene: ពេទ្យបរទេសសួរថាម៉េចដែរ។ បំពង់ករមាស់បីថ្ងៃហើយ និយាយពីរបីម៉ាត់ ត្រូវខ្ទប់មាត់ទៀត។
+  find: cough, throat, cold, ឈឺបំពង់ក, រមាស់ក, ផ្តាសាយ
+  since: 2026-12
+
+- id: en-did-the-medicine-help
+  heading: លេបថ្នាំ
+  en: Did the medicine help?
+  km: លេបថ្នាំហើយ ធូរទេ?
+  gloss: help = ធ្វើឲ្យធូរ
+  ctx: 💬 ថ្ងៃបន្ទាប់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{help} ត្រង់នេះ គឺថ្នាំស័ក្តិសិទ្ធិ ធ្វើឲ្យធូរ"
+  reply: Yes, a little | ធូរបន្តិច
+  find: pills, better, work, feel, ត្រូវថ្នាំ, បាត់ឈឺ, លេបថ្នាំ
+  since: 2026-12
+
+- id: en-have-your-medicine-with-you
+  heading: លេបថ្នាំ
+  en: Do you have your medicine with you?
+  km: មានថ្នាំជាប់ខ្លួនទេ?
+  gloss: do you have = មាន | with you = ជាប់ខ្លួន | it's = វា | in = នៅក្នុង
+  ctx: 💊 មានគេឈឺតាមផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Yes, it's in my bag | មាន នៅក្នុងកាបូប
+  scene: មិត្តបរទេសស្រាប់តែឈឺក្បាល សុំអង្គុយ។ គាត់មានជំងឺលើសឈាម។
+  chunks: Do you have your medicine | with you?
+  find: "pills, tablets, bring, carry, asthma, ថ្នាំពេទ្យ, យកថ្នាំមក, លេបថ្នាំ"
+  since: 2026-12
+
+- id: en-you-have-to-pay-first
+  heading: ទៅពេទ្យ
+  en: You have to pay first
+  km: ត្រូវបង់លុយសិន
+  gloss: first = សិន
+  ctx: 🏥 នៅបញ្ជរ
+  dir: S
+  band: 3
+  spk: m
+  scene: ជនបរទេសម្នាក់ដើរសំដៅបន្ទប់ពេទ្យភ្លាម។ បុគ្គលិកឃាត់គាត់ ចង្អុលទៅបញ្ជរគិតលុយ គាត់អត់យល់។
+  chunks: You have to | pay first
+  find: cashier, payment, before, hospital, បង់ប្រាក់, បេឡា, គិតលុយ, មុនសិន
+  since: 2026-12
+
+- id: en-they-want-to-see-your-passport
+  heading: ទៅពេទ្យ
+  en: They want to see your passport
+  km: គេសុំមើលលិខិតឆ្លងដែន
+  gloss: They = គេ
+  ctx: 🏥 នៅបញ្ជរចុះឈ្មោះ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរពាក្យចុងក្រោយបាន៖ {They want to see your insurance card}
+  find: ID, document, registration, insurance card, ប៉ាស្ព័រ, អត្តសញ្ញាណប័ណ្ណ, ឯកសារ
+  since: 2026-12
+
+- id: en-you-need-a-blood-test
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: You need a blood test
+  km: ត្រូវពិនិត្យឈាម
+  gloss: need = ត្រូវ
+  ctx: 🏥 បកប្រែឲ្យជនបរទេស
+  dir: LS
+  band: 3
+  art: blood-test
+  spk: m
+  note: គ្រូពេទ្យអាចនិយាយវែងជាងនេះ៖ {We need to do a blood test}
+  scene: មិត្តបរទេសមើលមុខអ្នក ចាំស្តាប់។ ពេទ្យប្រាប់អ្នកជាខ្មែរថា ត្រូវចាក់ម្ជុលបូមពីដៃគាត់បន្តិច។
+  find: lab, draw blood, needle, check, បូមឈាម, ធ្វើតេស្តឈាម, មន្ទីរពិសោធន៍
+  since: 2026-12
+
+- id: en-the-doctor-says-you-should-rest
+  heading: ទៅពេទ្យ
+  en: The doctor says you should rest
+  km: ពេទ្យប្រាប់ឲ្យសម្រាក
+  gloss: says = ថា | you should = គួរ
+  ctx: 🏥 បកប្រែឲ្យជនបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: ដាក់អីដែលពេទ្យប្រាប់ពីក្រោយ {you should}៖ {The doctor says you should drink a lot of water}
+  find: sleep, relax, advice, គ្រូពេទ្យ, គេងឲ្យបានច្រើន, សម្រាកនៅផ្ទះ
+  since: 2026-12
+
+- id: en-can-i-bring-you-anything
+  heading: សួរអ្នកឈឺ
+  en: Can I bring you anything?
+  km: ចង់ឲ្យខ្ញុំយកអីទៅឲ្យទេ?
+  gloss: bring you = យកទៅឲ្យអ្នក | anything = អី
+  ctx: 📱 ឆាតទៅអ្នកឈឺ
+  dir: LS
+  band: 3
+  spk: m
+  reply: Some water, please | សុំទឹកខ្លះ
+  find: need, food, water, sick, help, ត្រូវការអី, ទិញឲ្យ, យកទៅជូន
+  since: 2026-12
+
+- id: en-which-tooth-hurts
+  heading: សួរអ្នកឈឺ
+  en: Which tooth hurts?
+  km: ឈឺធ្មេញមួយណា?
+  ctx: 🦷 ពេទ្យធ្មេញសួរ
+  dir: L
+  band: 3
+  art: which-tooth-hurts-q
+  spk: m
+  gloss: back = ខាងក្នុងគេ
+  note: "មួយ គេថា {tooth} ច្រើន គេថា {teeth}"
+  reply: This one, in the back | មួយនេះ នៅខាងក្នុងគេ
+  find: dentist, toothache, teeth, pain, ធ្មេញ, ថ្គាម, ឈឺធ្មេញ
+  since: 2026-12
+
+- id: en-did-he-vomit
+  heading: សួរអ្នកឈឺ
+  en: Did he vomit?
+  km: គាត់មានក្អួតទេ?
+  ctx: 👩‍⚕️ គ្រូពេទ្យសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: គ្រូពេទ្យនិយាយ {vomit} មនុស្សធម្មតាច្រើនថា {throw up}
+  reply: Yes, twice | បាទ/ចាស ពីរដង
+  find: throw up, sick, stomach, food poisoning, ក្អួត, ចង្អោរ, ឈឺពោះ
+  since: 2026-12
+
+- id: en-somethings-in-my-eye
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: Something's in my eye
+  km: មានអីចូលភ្នែកខ្ញុំ
+  ctx: 🚶 នៅតាមផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើត្រូវការគេជួយ និយាយបន្ថែមថា {Can you take a look?}
+  scene: មិត្តបរទេសឃើញអ្នកឈប់ដើរ ប្រិចភ្នែកម្ខាងអត់ឈប់។ ឡានទើបបើកកាត់ ហុយដីពេញ។
+  find: dust, eyes, sand, red eye, ធូលី, ចូលដី, ឈឺភ្នែក, ភ្នែកក្រហម
+  since: 2026-12
+
+- id: en-mosquito-bites-so-itchy
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: These mosquito bites are so itchy
+  km: មូសខាំ រមាស់ណាស់
+  ctx: 🌆 អង្គុយលេងពេលល្ងាច
+  dir: LS
+  band: 3
+  art: mosquito-bites
+  spk: m
+  note: ចង់សួរគេថារមាស់ទេ និយាយថា {Does it itch?}
+  find: mosquitoes, scratch, insect, skin, អេះ, សត្វខាំ, កន្ទួល, ស្បែក
+  since: 2026-12
+
+- id: en-could-it-be-dengue
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: Could it be dengue?
+  km: គ្រុនឈាមទេដឹង?
+  gloss: it = វា
+  ctx: 🤒 មិត្តឈឺច្រើនថ្ងៃហើយ
+  dir: LS
+  band: 3
+  art: dengue
+  spk: m
+  note: "{Could it be…?} ប្រើពេលសង្ស័យ តែអត់ទាន់ច្បាស់"
+  reply: I don't know. Let's ask the doctor | ខ្ញុំអត់ដឹងទេ តោះទៅសួរពេទ្យ
+  scene: មិត្តបរទេសក្តៅខ្លួនខ្លាំងបីថ្ងៃហើយ អត់ធូរសោះ។ រដូវនេះមូសច្រើន អ្នកបារម្ភពីគេ។
+  also: [en-you-should-see-a-doctor]
+  find: fever, mosquito, sick, គ្រុនក្តៅ, មូស, ជំងឺគ្រុន
+  since: 2026-12
+
+- id: en-the-pain-comes-and-goes
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: It comes and goes
+  km: ឈឺៗ បាត់ៗ
+  gloss: comes and goes = ឈឺៗ បាត់ៗ
+  ctx: 🏥 ប្រាប់អាការៈ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើឈឺរហូត អត់មានពេលបាត់ទេ និយាយថា {It hurts all the time}
+  scene: ពេទ្យបរទេសសួរថាឈឺពោះរហូតឬម៉េច។ ពេលខ្លះអ្នកធម្មតា កន្លះម៉ោងក្រោយ ត្រូវកាន់ពោះទៀត។
+  find: sometimes, on and off, ម្តងម្កាល, ឈឺម្តងៗ, យូរៗម្តង
+  since: 2026-12
+
+- id: en-when-will-i-get-the-results
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: When will I get the results?
+  km: ពេលណាបានលទ្ធផល?
+  ctx: 🏥 ពិនិត្យរួច
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រឡងរួច ចង់ដឹងពិន្ទុ ក៏សួរអញ្ចឹងដែរ។ {results} កុំភ្លេចសំឡេង s ខាងចុង
+  reply: Tomorrow afternoon | ស្អែករសៀល
+  reply_by: them
+  scene: ពេទ្យបរទេសបូមឈាមអ្នករួច ប្រាប់ថាទៅផ្ទះបាន។ តែអ្នកអត់ដឹងថាត្រូវចាំប៉ុន្មានថ្ងៃទេ។
+  find: test, exam, lab, how long, តេស្ត, ប្រឡង, លទ្ធផលឈាម, ថ្ងៃណាដឹង
+  since: 2026-12
+
+- id: en-let-me-check-your-blood-pressure
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: Let me check your blood pressure
+  km: ចាំខ្ញុំវាស់ឈាមឲ្យសិន
+  gloss: check = វាស់
+  ctx: 🩺 ពេទ្យនិយាយមកអ្នក
+  dir: L
+  band: 3
+  art: check-your-blood-pressure-first
+  spk: f
+  note: បន្ទាប់មកគេថា {Please roll up your sleeve} គឺមូរដៃអាវឡើង។ វាស់រួច ចង់ដឹងថាលើសអត់ សួរថា {Is it high?}
+  reply: Sure, go ahead | បាទ/ចាស អញ្ជើញ
+  find: nurse, clinic, high blood pressure, លើសឈាម, សម្ពាធឈាម, គិលានុបដ្ឋាក
+  since: 2026-12
+
+- id: en-everything-looks-normal
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: Everything looks normal
+  km: ធម្មតាទាំងអស់ អត់អីទេ
+  ctx: 🩺 ពេទ្យមើលក្រដាសលទ្ធផល
+  dir: L
+  band: 3
+  spk: m
+  note: មុនហ្នឹង គ្លីនិកអាចតេមកថា {Your results are back} គឺលទ្ធផលចេញហើយ
+  reply: That's good. Thank you! | ល្អហើយ អរគុណ!
+  find: results, fine, healthy, OK, លទ្ធផល, អត់មានបញ្ហា, សុខភាពល្អ
+  since: 2026-12
+
+- id: en-come-back-if-not-better
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: Come back if it doesn't get better
+  km: បើអត់ធូរ មកវិញណា
+  ctx: 🩺 មុនចេញពីពេទ្យ
+  dir: L
+  band: 3
+  spk: f
+  note: ចង់ដឹងថាត្រូវមកទៀតអត់ សួរថា {Do I have to come back?}
+  reply: OK, thank you | បាទ/ចាស អរគុណ
+  find: return, again, doctor, follow-up, ត្រឡប់មកវិញ, ពិនិត្យម្តងទៀត, អត់បាត់
+  since: 2026-12
+
+- id: en-stick-out-your-tongue
+  heading: ពិនិត្យ និងលទ្ធផល
+  en: Stick out your tongue, please
+  km: លៀនអណ្តាតមកមើល
+  ctx: 👩‍⚕️ គ្រូពេទ្យពិនិត្យអ្នក
+  dir: L
+  band: 3
+  spk: f
+  note: មុននោះ គ្រូពេទ្យច្រើនថា {Open your mouth} ហាមាត់
+  find: open your mouth, throat, checkup, អណ្តាត, ហាមាត់, បំពង់ក, ពិនិត្យ
+  since: 2026-12
+
+- id: en-i-ran-out-of-my-medicine
+  heading: លេបថ្នាំ
+  en: I ran out of my medicine
+  km: ថ្នាំខ្ញុំអស់ហើយ
+  gloss: still = នៅ
+  ctx: 💊 ជនបរទេសប្រាប់
+  dir: L
+  band: 3
+  spk: m
+  note: "{ran out of} គឺប្រើអស់រលីង។ គេច្រើនសួរទៀតថា {Can I get this here?}"
+  reply: Do you still have the box? | នៅមានប្រអប់វាទេ?
+  find: pills, finished, refill, no more, pharmacy, អស់ថ្នាំ, ទិញថ្នាំ, ឱសថស្ថាន
+  since: 2026-12
+
+- id: en-cant-drink-on-medication
+  heading: លេបថ្នាំ
+  en: I can't drink, I'm on medication
+  km: ខ្ញុំផឹកអត់បានទេ កំពុងលេបថ្នាំ
+  ctx: 🍺 គេបបួលជល់កែវ
+  dir: LS
+  band: 3
+  art: taking-medicine-cant-drink
+  spk: m
+  note: "{drink} តែមួយម៉ាត់អញ្ចឹង គេយល់ថាជាស្រា ឬស្រាបៀរ"
+  scene: មិត្តបរទេសចាក់ស្រាបៀរមួយកែវឲ្យ។ អ្នកទើបទៅពេទ្យ នៅសល់ថ្នាំបីថ្ងៃទៀត។
+  chunks: I can't drink, | I'm on medication
+  find: beer, alcohol, pills, no thanks, ស្រាបៀរ, ស្រា, ថ្នាំផ្សះ, អត់ផឹក
+  since: 2026-12
+
+- id: en-i-have-high-blood-pressure
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have high blood pressure
+  km: ខ្ញុំមានជំងឺលើសឈាម
+  ctx: 🩺 គេសួរពីសុខភាព
+  dir: LS
+  band: 3
+  art: i-have-high-blood-pressure
+  spk: m
+  note: និយាយពីម៉ាក់ ឬប៉ា ប្រើ {has} វិញ៖ {My mom has high blood pressure}
+  find: hypertension, salt, pressure, ឈាមឡើង, សម្ពាធឈាម, ជំងឺប្រចាំកាយ
+  since: 2026-12
+
+- id: en-i-have-diabetes
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: I have diabetes
+  km: ខ្ញុំកើតទឹកនោមផ្អែម
+  ctx: 🩺 គេសួរពីសុខភាព
+  dir: LS
+  band: 3
+  art: i-have-diabetes
+  spk: f
+  note: បើគេឲ្យអីផ្អែម ហើយអ្នកអត់ចង់និយាយវែង ថា {No sugar for me, thanks} ក៏បាន
+  find: sugar, sweet, blood sugar, insulin, ជំងឺទឹកនោមផ្អែម, ស្ករ, ផ្អែម
+  since: 2026-12
+
+- id: en-you-should-take-a-day-off
+  heading: ហត់ និងស្ត្រេស
+  en: You should take a day off
+  km: គួរឈប់សម្រាកមួយថ្ងៃទៅ
+  gloss: should = គួរ
+  ctx: 💬 ជាមួយមិត្តការងារ
+  dir: LS
+  band: 3
+  spk: m
+  reply: I can't. I'm too busy | អត់បានទេ ខ្ញុំរវល់ពេក
+  find: leave, holiday, rest, tired, work, ច្បាប់, ឈប់មួយថ្ងៃ, សុំច្បាប់
+  since: 2026-12
+
+- id: en-want-to-talk-about-it
+  heading: ហត់ និងស្ត្រេស
+  en: Want to talk about it?
+  km: ចង់និយាយពីរឿងហ្នឹងទេ?
+  gloss: it = រឿងហ្នឹង | Not = អត់ទាន់
+  ctx: 😔 មិត្តមានរឿងក្នុងចិត្ត
+  dir: LS
+  band: 3
+  art: somethings-the-matter-tell-me
+  spk: f
+  note: "{Want to…?} គឺ {Do you want to…?} និយាយខ្លី ប្រើជាមួយមិត្តភក្តិ"
+  reply: Not now, but thank you | ឥឡូវអត់ទាន់ទេ តែអរគុណ
+  scene: មិត្តបរទេសប្រាប់ថាមានរឿងច្រើន រួចស្ងាត់មាត់។ អ្នកមានពេល ចង់ឲ្យគាត់ធូរចិត្ត។
+  also: [en-whats-wrong]
+  chunks: Want to talk | about it?
+  find: sad, listen, problem, friend, រឿងក្នុងចិត្ត, ពិបាកចិត្ត, កើតទុក្ខ, ស្តាប់
+  since: 2026-12
+
+- id: en-ill-get-you-some-ice
+  heading: របួស និងរោយខ្លួន
+  en: I'll get you some ice
+  km: ចាំខ្ញុំទៅយកទឹកកកឲ្យ
+  gloss: really = ខ្លាំងណាស់
+  ctx: ⚽ មិត្តឈឺជើង
+  dir: LS
+  band: 3
+  spk: m
+  reply: Thanks. It really hurts | អរគុណ ឈឺខ្លាំងណាស់
+  reply_by: them
+  scene: មិត្តបរទេសលេងបាល់ គ្រេចកជើង ចាប់ផ្តើមហើម។ ក្បែរនោះមានហាងលក់ភេសជ្ជៈ។
+  find: injury, cold, swollen, help, ស្អំទឹកកក, របួស, ហើម, ជួយ
+  since: 2026-12
+
+- id: en-its-really-swollen
+  heading: របួស និងរោយខ្លួន
+  en: It's really swollen
+  km: ហើមខ្លាំងណាស់
+  gloss: really = ខ្លាំង
+  ctx: 🦶 មើលកន្លែងឈឺ
+  dir: LS
+  band: 3
+  art: its-swollen
+  spk: f
+  note: បើហើមបន្តិចទេ និយាយថា {It's a little swollen}
+  scene: មិត្តបរទេសសួរថាជើងម៉េចហើយ។ វាឡើងធំប៉ុនផ្លែស្វាយ ពាក់ស្បែកជើងអត់ចូល។
+  find: sprain, ankle, big, foot, injury, គ្រេច, ប៉ោង, កជើង, របួស
+  since: 2026-12
+
+- id: en-im-sore-from-yesterday
+  heading: របួស និងរោយខ្លួន
+  en: I'm still sore from yesterday
+  km: ខ្ញុំនៅរោយខ្លួនតាំងពីម្សិលមិញ
+  gloss: still = នៅ
+  ctx: 💪 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: "{sore} គឺរោយសាច់ដុំក្រោយប្រើកម្លាំង។ ឈឺបំពង់ក គេប្រើពាក្យនេះដែរ៖ {a sore throat}"
+  scene: មិត្តបរទេសសើច ឃើញអ្នកចុះជណ្តើរម្តងមួយកាំៗ។ ល្ងាចមិញ អ្នកជួយគេលើកតុទូរើផ្ទះ។
+  find: muscle, ache, gym, exercise, ឈឺសាច់ដុំ, ចុករោយ, ហាត់ប្រាណ, អស់កម្លាំង
+  since: 2026-12
+
+- id: en-i-cant-lift-anything-heavy
+  heading: របួស និងរោយខ្លួន
+  en: I can't lift anything heavy
+  km: ខ្ញុំលើករបស់ធ្ងន់អត់បានទេ
+  gloss: anything = អី
+  ctx: 📦 មិត្តការងារហៅជួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើឲ្យគេជួយ និយាយបន្ថែមថា {Can you help me with this?}
+  scene: មិត្តការងារបរទេសហៅអ្នកទៅជួយសែងតុ។ អ្នកទើបវះកាត់ពោះខែមុន។
+  find: carry, back, operation, injury, លីសែង, វះកាត់, ឈឺចង្កេះ, ធ្ងន់
+  since: 2026-12
+
+- id: en-my-back-is-killing-me
+  heading: របួស និងរោយខ្លួន
+  en: My back is killing me
+  km: ខ្ញុំឈឺខ្នងចង់ងាប់ហើយ
+  gloss: is killing me = ឈឺចង់ងាប់
+  ctx: 🪑 មិត្តការងារបរទេសរអ៊ូ
+  dir: L
+  band: 3
+  spk: m
+  note: គេនិយាយបំផ្លើសទេ មិនមែនជិតស្លាប់ទេ។ គេប្រើជាមួយជើងដែរ៖ {My feet are killing me}
+  reply: Take a break | សម្រាកបន្តិចសិនទៅ
+  find: backache, back pain, hurts, sitting, ឈឺចង្កេះ, ចុកខ្នង, រោយខ្នង
+  since: 2026-12
+
+- id: en-i-pulled-a-muscle
+  heading: របួស និងរោយខ្លួន
+  en: I pulled a muscle in my back
+  km: ខ្ញុំគ្រេចចង្កេះ
+  ctx: 🏋️ ក្រោយលើករបស់ធ្ងន់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: pulled = គ្រេច | back = ចង្កេះ | put = ស្អំ | some = បន្តិច | it = វា
+  note: "{pull a muscle} គឺសាច់ដុំត្រង់ណាមួយឈឺ ព្រោះលើក ឬរត់ខ្លាំងពេក"
+  reply: Put some ice on it | ស្អំទឹកកកទៅ
+  scene: មេបរទេសសួរថាកើតអី។ ម្សិលមិញអ្នកលើកតុធំម្នាក់ឯង ថ្ងៃនេះឱនអត់រួច ងាកអត់រួច។
+  find: hurt, back, sport, strain, សាច់ដុំ, គ្រេច, ឈឺខ្នង, លើករបស់
+  since: 2026-12
+
+- id: en-dont-get-the-wound-wet
+  heading: របួស និងរោយខ្លួន
+  en: Don't get the wound wet
+  km: កុំឲ្យរបួសត្រូវទឹក
+  ctx: 🩹 គ្រូពេទ្យផ្តាំអ្នក
+  dir: L
+  band: 3
+  art: dont-get-it-wet
+  spk: f
+  gloss: get = ឲ្យត្រូវ | wet = ទឹក | How long = ប៉ុន្មានថ្ងៃ | for = រយៈពេល
+  reply: For how long? | ប៉ុន្មានថ្ងៃ?
+  find: cut, bandage, shower, clean, dry, របួស, បង់រុំ, ងូតទឹក, មុត
+  since: 2026-12
+
+- id: en-hospital-what-room-is-she-in
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: What room is she in?
+  km: គាត់នៅបន្ទប់ណា? (ស្រី)
+  gloss: what room = បន្ទប់ណា | in = នៅ
+  ctx: 🏥 មកលេងអ្នកជំងឺ
+  dir: LS
+  band: 3
+  spk: f
+  note: អត់ទាន់ដឹងពេទ្យណាផង សួរថា {Which hospital is she in?}។ មនុស្សប្រុស ប្រើ {he}
+  reply: Room 204 | បន្ទប់ 204
+  reply_by: them
+  scene: អ្នកមកលេងមិត្តស្រីម្នាក់នៅមន្ទីរពេទ្យ។ ទ្វារច្រើន អ្នកអត់ដឹងទៅខាងណាទេ។
+  chunks: false
+  find: visit, patient, where, number, លេខបន្ទប់, អ្នកជំងឺ, លេងពេទ្យ, ជាន់
+  since: 2026-12
+
+- id: en-is-your-mom-out-of-the-hospital
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: Is your mom out of the hospital?
+  km: ម៉ាក់អ្នកចេញពីពេទ្យហើយឬនៅ?
+  gloss: doing = អាការៈ | is = តើ
+  ctx: 💬 មិត្តការងារបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់ទាន់ចេញទេ ឆ្លើយថា {She's still in the hospital} ឬ {She's coming home tomorrow}
+  reply: Yes, she's doing much better | ចេញហើយ គាត់ធូរច្រើនហើយ
+  find: mother, home, discharged, better, ម្តាយ, អ្នកម៉ាក់, មន្ទីរពេទ្យ, ចេញពេទ្យ
+  since: 2026-12
+
+- id: en-it-doesnt-hurt-anymore
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: It doesn't hurt anymore
+  km: លែងឈឺហើយ
+  ctx: 😌 គេសួរពីកន្លែងឈឺ
+  dir: LS
+  band: 3
+  art: doesnt-hurt-anymore
+  spk: m
+  note: "{anymore} ដាក់ខាងចុង ជាមួយ {doesn't} ឬ {don't} គឺ «លែង»"
+  scene: មិត្តបរទេសសួរថាជើងម៉េចហើយ។ អាទិត្យមុនអ្នកដើរខ្ចើច ថ្ងៃនេះរត់ឡើងជណ្តើរបាន។
+  also: [en-im-all-better-now, en-feel-much-better]
+  find: pain gone, better, healed, បាត់ឈឺ, ជាហើយ, អត់ឈឺទៀត
+  since: 2026-12
+
+- id: en-i-still-feel-weak
+  heading: សួរសុខទុក្ខ និងជាវិញ
+  en: I still feel weak
+  km: ខ្ញុំនៅអត់ទាន់មានកម្លាំងទេ
+  ctx: 📱 ឈឺបីថ្ងៃហើយ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: weak = អត់មានកម្លាំង | take = ឈប់ | another day = មួយថ្ងៃទៀត | off = សម្រាក
+  reply: Take another day off | ឈប់មួយថ្ងៃទៀតទៅ
+  scene: មេបរទេសសួរថាស្អែកមកធ្វើការបានទេ។ អ្នកបាត់ក្តៅខ្លួនហើយ តែឡើងជណ្តើរបន្តិច ជើងទន់ខ្សោះ។
+  find: tired, sick, no energy, recover, ខ្សោយ, អស់កម្លាំង, ទើបជា
+  since: 2026-12
+
+- id: en-having-trouble-sleeping
+  heading: ហត់ និងស្ត្រេស
+  en: I've been having trouble sleeping
+  km: ប៉ុន្មានថ្ងៃនេះ ខ្ញុំគេងអត់សូវលក់
+  gloss: I've been = ប៉ុន្មានថ្ងៃនេះខ្ញុំ | having trouble = ពិបាក | sleeping = គេង | oh no = អូ | for how long = យូរប៉ុណ្ណាហើយ
+  ctx: ☕ ជាមួយមិត្តបរទេស
+  dir: L
+  band: 4
+  spk: f
+  note: "{I've been having trouble…} គឺពិបាកច្រើនថ្ងៃមកហើយ មិនមែនតែមួយយប់ទេ"
+  reply: Oh no. For how long? | អូ យូរប៉ុណ្ណាហើយ?
+  find: insomnia, can't sleep, awake, tired, គេងអត់លក់, ងងុយ, ស្ត្រេស
+  since: 2026-12
+
+- id: en-brain-isnt-working
+  heading: ហត់ និងស្ត្រេស
+  en: My brain isn't working today
+  km: ថ្ងៃនេះខួរក្បាលខ្ញុំអត់ដើរសោះ
+  ctx: 🥱 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  gloss: isn't working = អត់ដើរ | go get = ទៅរក
+  note: ពាក្យលេងសើច ពេលហត់ ភ្លេចនេះភ្លេចនោះ
+  reply: Go get some coffee | ទៅរកកាហ្វេញ៉ាំសិនទៅ
+  scene: មិត្តរួមការងារសួរថាម៉េចផ្ញើអ៊ីមែលខុសមនុស្ស។ អ្នកគេងអត់គ្រប់ ភ្លេចលេខសម្ងាត់ពីរដងទៀត។
+  find: tired, can't think, forget, sleepy, ខួរក្បាល, គិតអត់ចេញ, ភ្លេច
+  since: 2026-12
+
+- id: en-will-my-insurance-cover-this
+  heading: ទៅពេទ្យ
+  en: Will my insurance cover this?
+  km: ធានារ៉ាប់រងខ្ញុំ គេចេញថ្លៃនេះឲ្យទេ?
+  gloss: cover = ចេញថ្លៃឲ្យ | I'm not sure = ខ្ញុំអត់ច្បាស់ទេ | first = សិន
+  ctx: 🏥 ពេលឃើញតម្លៃ
+  dir: L
+  band: 4
+  spk: m
+  note: "{cover} ត្រង់នេះគឺចេញថ្លៃឲ្យ មិនមែនគ្របទេ។ គេច្រើនសុំទៀតថា {I need a receipt for my insurance}"
+  reply: I'm not sure. Please call them first | ខ្ញុំអត់ច្បាស់ទេ តេសួរគេសិនទៅ
+  find: pay, claim, receipt, hospital bill, វិក្កយបត្រ, ថ្លៃពេទ្យ, បង្កាន់ដៃ, សំណង
+  since: 2026-12
+
+- id: en-need-to-see-a-dentist
+  heading: ទៅពេទ្យ
+  en: I need to see a dentist
+  km: ខ្ញុំត្រូវទៅពេទ្យធ្មេញ
+  ctx: 🦷 នៅក្រៅប្រទេស
+  dir: LS
+  band: 3
+  spk: f
+  gloss: see = ជួប | know = ស្គាល់
+  reply: I know a good one | ខ្ញុំស្គាល់កន្លែងល្អមួយ
+  scene: មិត្តរួមការងារបរទេសសួរថាកើតអី។ ពីរយប់ហើយ អ្នកឈឺធ្មេញគេងអត់លក់។
+  find: tooth, toothache, teeth, clinic, ពេទ្យធ្មេញ, ឈឺធ្មេញ, ដកធ្មេញ
+  since: 2026-12
+
+- id: en-theres-something-going-around
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: There's something going around
+  km: ប៉ុន្មានថ្ងៃនេះ គេឈឺឆ្លងគ្នាច្រើនណាស់
+  gloss: something = ជំងឺអីមួយ | going around = កំពុងឆ្លងគ្នា
+  ctx: ☕ និយាយគ្នានៅកន្លែងធ្វើការ
+  dir: L
+  band: 4
+  spk: f
+  note: គេចង់និយាយពីផ្តាសាយ ឬឈឺពោះ ដែលឆ្លងពីម្នាក់ទៅម្នាក់ មិនមែនមានអីដើរជុំវិញទេ
+  reply: Yes, everyone at home is sick | បាទ/ចាស នៅផ្ទះខ្ញុំឈឺទាំងអស់គ្នា
+  find: flu, virus, cold, contagious, sick, ឆ្លង, ផ្តាសាយ, មេរោគ, រាតត្បាត
+  since: 2026-12
+
+- id: en-heart-beating-so-fast
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: My heart is beating so fast
+  km: បេះដូងខ្ញុំលោតញាប់ណាស់
+  ctx: 💓 ប្រាប់គេ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: so = ណាស់ | fast = ញាប់
+  note: និយាយខ្លីជាងនេះបានថា {My heart is racing}
+  reply: Sit down and breathe slowly | អង្គុយសិន ដកដង្ហើមយឺតៗ
+  scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកញ៉ាំកាហ្វេខ្មៅបីកែវ ឥឡូវដៃញ័រ ទ្រូងលោតឌុកៗ។
+  find: nervous, coffee, chest, scared, បេះដូង, ញ័រ, ទ្រូង, ភ័យ
+  since: 2026-12
+
+- id: en-dad-has-heart-disease
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: My dad has heart disease
+  km: ប៉ាខ្ញុំមានជំងឺបេះដូង
+  ctx: 👨‍👩‍👧 និយាយពីគ្រួសារ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{disease} ប្រើជាមួយជំងឺធ្ងន់។ ឈឺធម្មតា ថា {He's sick}"
+  reply: I'm sorry. How is he doing? | អាណិតណាស់ ឥឡូវគាត់យ៉ាងម៉េចហើយ?
+  gloss: I'm sorry = អាណិតណាស់ | How = យ៉ាងម៉េច | is he doing = គាត់
+  scene: មេបរទេសសួរថាឪពុកអ្នកកើតអី។ អ្នកជូនគាត់ទៅពេទ្យរាល់ខែ ព្រោះគាត់ឈឺទ្រូង ឆាប់ហត់។
+  find: heart problem, father, illness, hospital, ជំងឺ, បេះដូង, ឪពុក, ឈឺធ្ងន់
+  since: 2026-12
+
+- id: en-my-lips-are-so-dry
+  heading: ប្រាប់ថាឈឺម៉េច
+  en: My lips are so dry
+  km: បបូរមាត់ខ្ញុំស្ងួតណាស់
+  ctx: 👄 ក្នុងបន្ទប់ត្រជាក់
+  dir: LS
+  band: 3
+  spk: f
+  gloss: so = ណាស់ | here = ណេះ | use = លាប | this = អានេះ
+  reply: Here, use this | ណេះ លាបអានេះទៅ
+  scene: មិត្តបរទេសសួរថាម៉េចអ្នកអត់ញញឹម។ ជិះយន្តហោះប្រាំម៉ោងហើយ មាត់អ្នកចាប់ផ្តើមបែក។
+  find: lip balm, cracked, mouth, skin, បបូរមាត់, បែកមាត់, ស្ងួត, ក្រែមលាបមាត់
+  since: 2026-12
+
+- id: en-gym-near-here
+  heading: ថែរក្សាសុខភាព
+  en: Is there a gym near here?
+  km: ជិតនេះមានកន្លែងហាត់ប្រាណទេ?
+  ctx: 🏋️ ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  reply: Yes, there's one behind the market | មាន នៅក្រោយផ្សារ
+  scene: អ្នកជួបអ្នកជិតខាងនៅក្រុងថ្មីក្រៅប្រទេស។ អ្នកចង់លើកដម្បែងដូចនៅផ្ទះ។
+  find: fitness, workout, exercise, weights, ក្លឹបហាត់ប្រាណ, លើកដម្បែង, កីឡា
+  since: 2026-12
+
+- id: en-im-on-a-diet
+  heading: ថែរក្សាសុខភាព
+  en: I'm on a diet
+  km: ខ្ញុំកំពុងតមអាហារ
+  ctx: 🍰 គេឲ្យនំញ៉ាំ
+  dir: LS
+  band: 3
+  spk: f
+  gloss: won't hurt = អត់អីទេ
+  reply: A little won't hurt! | បន្តិចអត់អីទេ!
+  scene: មិត្តរួមការងារបរទេសដាក់នំខេកមួយដុំធំមុខអ្នក។ អ្នកចង់ស្គមមុនការប្អូនស្រី។
+  find: lose weight, thin, no sugar, eat less, សម្រក, ស្រកទម្ងន់, ស្គម, តម
+  since: 2026-12
+
+- id: en-trying-to-eat-healthy
+  heading: ថែរក្សាសុខភាព
+  en: I'm trying to eat healthy
+  km: ខ្ញុំខំញ៉ាំតែអីល្អៗសម្រាប់សុខភាព
+  ctx: 🥗 ពេលអាហារថ្ងៃត្រង់
+  dir: LS
+  band: 3
+  spk: m
+  gloss: trying to = ខំ | healthy = អីល្អៗសម្រាប់សុខភាព
+  note: "{healthy} ពីមនុស្ស គឺសុខភាពល្អ៖ {He's healthy}"
+  scene: មិត្តបរទេសឃើញក្នុងប្រអប់បាយអ្នកមានតែបន្លែ និងត្រីស្ងោរ។ គាត់សួរថាម៉េចក៏អត់យកមាន់បំពង។
+  find: diet, vegetables, good food, health, សុខភាព, បន្លែ, អាហារល្អ
+  since: 2026-12
+
+- id: en-smoking-bad-for-health
+  heading: ថែរក្សាសុខភាព
+  en: You should quit smoking
+  km: គួរផ្តាច់បារីទៅ
+  ctx: 🚬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  gloss: trying to = ខំ | quit = ផ្តាច់
+  note: បន្ថែមបានថា {It's bad for your health} ខូចសុខភាពណាស់
+  reply: I know. I'm trying to quit | ដឹងហើយ ខ្ញុំកំពុងខំផ្តាច់
+  scene: មិត្តបរទេសក្អកពេញមួយព្រឹក តែនៅដកបារីទីបីមកអុជទៀត។ អ្នកបារម្ភពីគាត់។
+  find: cigarette, quit, cough, lungs, បារី, ផ្តាច់បារី, សុខភាព, សួត
+  since: 2026-12
+
+- id: en-im-sweating-so-much
+  heading: ថែរក្សាសុខភាព
+  en: I'm sweating so much
+  km: ខ្ញុំបែកញើសជោកហើយ
+  ctx: 💦 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  art: im-sweating
+  spk: m
+  gloss: so much = ជោក | is on = បើកហើយ
+  reply: Come inside, the AC is on | ចូលមក ខាងក្នុងបើកម៉ាស៊ីនត្រជាក់ហើយ
+  scene: អ្នកជិះកង់មកជួបមិត្តបរទេសម៉ោងមួយរសៀល។ អាវអ្នកសើមពេញខ្នង។
+  find: hot, wet, weather, shower, ញើស, ក្តៅ, សើម, ជោក
+  since: 2026-12

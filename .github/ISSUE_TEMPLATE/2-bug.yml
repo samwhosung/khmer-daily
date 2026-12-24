@@ -1,0 +1,29 @@
+name: The app does something wrong
+description: On a phone or a computer
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Lost progress?** Don't clear your browser's data and don't remove the app. Write first."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: You can drop a screenshot in here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I see it too?
+      description: Step by step.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Which phone or computer, and which browser?
+      description: And did you open it from the Home Screen, or from inside Facebook?
+      placeholder: Samsung A15, Chrome, from the Home Screen
+    validations:
+      required: true

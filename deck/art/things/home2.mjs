@@ -1,0 +1,15 @@
+export default {
+  tv: '<path d="M-14-28L-2-16L10-28"/><rect fill="FILL" x="-29" y="-16" width="58" height="41" rx="8"/><rect fill="var(--paper)" x="-21" y="-8" width="33" height="25" rx="5"/><path stroke="CONTRAST" d="M20.5-1H20.6M20.5 10H20.6"/><path d="M-16 25V29M16 25V29"/>',
+  remote: '<g transform="rotate(38)"><path d="M-6-23Q0-26 6-23M-11-31Q0-36 11-31"/><rect fill="FILL" x="-13" y="-14" width="26" height="47" rx="7"/><path stroke="CONTRAST" sw="8" d="M0-3H.1"/><path stroke="CONTRAST" d="M-5 10H-4.9M5 10H5.1M-5 21H-4.9M5 21H5.1"/></g>',
+  fridge: '<path d="M-12 25V30M12 25V30"/><rect fill="FILL" x="-20" y="-29" width="40" height="55" rx="7"/><path d="M-20-8H20"/><path stroke="CONTRAST" d="M-10-20V-17M-10 2V12"/>',
+  washer: '<rect fill="FILL" x="-26" y="-29" width="52" height="58" rx="7"/><path stroke="CONTRAST" d="M-16-19H-4M15-19H15.1"/><circle fill="var(--paper)" cx="0" cy="7" r="15"/><path sw="4.5" d="M-14 8Q-7 2 0 8T14 8"/>',
+  clothesline: '<path d="M-28-29V29M28-29V29M-28-23Q0-16 28-23"/><path fill="FILL" d="M-7-15L-20-8L-16 4L-11 2V22H11V2L16 4L20-8L7-15Q0-8-7-15Z"/><path d="M-9-25V-13M9-25V-13"/>',
+  broom: '<g transform="rotate(45)"><path d="M0-40V-4"/><path fill="FILL" d="M-6-5H6L16 27Q0 33-16 27Z"/><path d="M-9 5H9"/><path stroke="CONTRAST" sw="4.5" d="M-4 14L-6 23M4 14L6 23"/></g>',
+  trash: '<path d="M-8-22C-8-31 8-31 8-22"/><path fill="FILL" d="M-20-17H20L16 25Q15.5 29 11 29H-11Q-15.5 29-16 25Z"/><path d="M-27-19H27"/><path stroke="CONTRAST" d="M-6-6L-5 17M6-6L5 17"/>',
+  key: '<g transform="rotate(-45)"><path fill="FILL" d="M-4-5H31V13H22V5H15V12H7V5H-4A17 17 0 1 1-4-5Z"/><circle fill="var(--paper)" cx="-21" cy="0" r="5"/></g>',
+  lock: '<path sw="8" d="M-14 0V-10C-14-31 14-31 14-10V0"/><rect fill="FILL" x="-24" y="-5" width="48" height="35" rx="7"/><circle fill="CONTRAST" stroke="none" cx="0" cy="9" r="5"/><path stroke="CONTRAST" d="M0 10V19"/>',
+  shower: '<path sw="8" d="M26 28V-13C26-32-2-32-2-15V-10"/><path fill="FILL" d="M-22 3C-22-15 18-15 18 3Z"/><path d="M-15 12L-18 18M-2 12V18M11 12L14 18M-21 25L-23 29M-2 25V29M17 25L19 29"/>',
+  toilet: '<path fill="FILL" d="M-22 3H28C28 14 20 20 11 21L14 29H-14L-12 20C-18 17-22 12-22 3Z"/><path d="M-13 3H29"/><rect fill="FILL" x="-28" y="-28" width="17" height="31" rx="4"/><path stroke="CONTRAST" d="M-19.5-19V-15"/>',
+  tap: '<path d="M-3-14V-25M-15-27H9"/><path fill="FILL" d="M-24-16H4C19-16 26-7 26 6H11C11 1 9 0 4 0H-24Z"/><path d="M-26-22V6"/><path fill="var(--paper)" d="M18.5 13C21 18 24.5 20 24.5 24A6 6 0 0 1 12.5 24C12.5 20 16 18 18.5 13Z"/>',
+  jar: '<path fill="var(--paper)" d="M-15-29H7V-25Q7-18 0-18H-8Q-15-18-15-25Z"/><path d="M7-27H29"/><path fill="FILL" d="M-13-9V-5C-31 0-27 17-12 29H12C27 17 31 0 13-5V-9Z"/><path d="M-19-9H19"/><path fill="var(--paper)" d="M0 1C3 7 7.5 10 7.5 15.5A7.5 7.5 0 0 1-7.5 15.5C-7.5 10-3 7 0 1Z"/>',
+}

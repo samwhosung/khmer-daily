@@ -1,0 +1,3064 @@
+- id: payday-today
+  km: ថ្ងៃ នេះ បើក លុយ ខែ!
+  en: Today is payday!
+  ctx: 😃 a colleague, grinning
+  dir: LS
+  band: 3
+  topic: work
+  note: Also the day friends swear they'll pay you back.
+  gloss: {បើក: get paid, ខែ: monthly}
+  scene: It's the last Friday of the month, the line at the ATM is long, and everyone in the office is in a great mood.
+  chunks: "ថ្ងៃ នេះ | បើក លុយ ខែ!"
+  find: "i got paid, paycheck"
+
+- id: work-im-new-here
+  km: ខ្ញុំ ទើបតែ មក ថ្មី
+  en: I'm new here
+  ctx: 🏢 you, to the guard downstairs
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ទើបតែ: just}
+  scene: It's your third day at the office. The coffee seller downstairs studies your face and can't place you.
+  chunks: "ខ្ញុំ ទើបតែ | មក ថ្មី"
+  find: "first day, first week, just started, just joined"
+
+- id: work-are-you-new-here-q
+  km: បង ទើបតែ មក ថ្មី ហ្អេ?
+  en: Are you new here?
+  ctx: 🚪 guard, as you walk in
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {បង: you, ទើបតែ: just, ហ្អេ: "right?"}
+  reply: ខ្ញុំ ទើបតែ មក ថ្មី | I'm new here
+  find: "just started, first day"
+
+- id: work-for-an-ngo
+  km: ខ្ញុំ ធ្វើ ការ នៅ អង្គការ
+  en: I work for an NGO
+  ctx: 🛺 you, to a tuk-tuk driver
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "{អង្គការ} is any organization, but people take it to mean an NGO."
+  gloss: {នៅ: at, អង្គការ: NGO}
+  scene: A tuk-tuk driver asks what your job is. Your charity digs wells in the provinces.
+  also: [from-an-organization-that-digs-wells]
+  chunks: "ខ្ញុំ ធ្វើ ការ | នៅ អង្គការ"
+  find: "nonprofit, charity, my job, volunteer"
+
+- id: work-which-organization-do-you-work-for-q
+  heading: First days, showing how
+  topic: work
+  km: បង ធ្វើ ការ នៅ អង្គការ ណា?
+  en: Which organization do you work for?
+  ctx: 🤝 someone next to you at a workshop
+  cue: 🤝 to someone a little older
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បង: you, ធ្វើ: do, នៅ: at, ណា: which}
+  scene: It's the coffee break at a big workshop. The badge of the woman beside you shows only her name.
+  chunks: "បង ធ្វើ ការ | នៅ អង្គការ ណា?"
+  find: "ngo, partner, partner organization, employer, who are you with"
+  woman: same
+
+- id: work-for-a-company
+  km: ខ្ញុំ ធ្វើ ការ ក្រុមហ៊ុន
+  en: I work for a company
+  ctx: 🙂 you, to a neighbor
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ធ្វើ: do, ការ: work, ក្រុមហ៊ុន: (for a) company}
+  note: "It means an ordinary company job. If people would know the name, say it right after {ក្រុមហ៊ុន}."
+  scene: Your neighbor wonders where you go every morning in a clean shirt. You're in sales, at a firm with two hundred people.
+  chunks: "ខ្ញុំ ធ្វើ ការ | ក្រុមហ៊ុន"
+  find: "business, firm, corporation, employer, my job, private sector"
+
+- id: work-is-he-here-yet-q
+  km: គាត់ មក ដល់ ហើយ នៅ?
+  en: Is he here yet?
+  ctx: 🚪 a colleague, to the guard
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "{គាត់} is both he and she."
+  gloss: {គាត់: he, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  scene: You're waiting at the gate for the office driver, who's ten minutes late. The guard might know more.
+  chunks: "គាត់ មក ដល់ | ហើយ នៅ?"
+  woman: same
+  find: "has he arrived, is she in, is she here"
+
+- id: work-here-to-see-sokha
+  km: ខ្ញុំ មក ជួប បង សុខា
+  en: I'm here to see Sokha
+  ctx: 🚪 a visitor, to the guard
+  cue: 🚪 to a guard; Sokha is older
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "Sokha can be a man or a woman. Put {បង} before the name; for a director, {លោក} if it's a man, {លោក ស្រី} if it's a woman."
+  gloss: {បង: (older person)}
+  scene: The guard at another office steps in front of you. You have an appointment upstairs, and he wants a name.
+  chunks: "ខ្ញុំ មក ជួប | បង សុខា"
+  woman: same
+  find: "appointment, reception, front desk, visitor"
+
+- id: work-what-time-is-the-meeting-q
+  km: ប្រជុំ ម៉ោង ប៉ុន្មាន?
+  en: What time is the meeting?
+  ctx: 🏢 a colleague, in the hallway
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ប្រជុំ: meeting, ម៉ោង: hour, ប៉ុន្មាន: what (number)}
+  scene: The message says Tuesday, third floor, whole team, and nothing else. A colleague walks by.
+  also: [what-time, what-time-start-q]
+  chunks: "ប្រជុំ | ម៉ោង ប៉ុន្មាន?"
+  find: "when do we meet, when does it start"
+
+- id: work-can-you-do-it-q
+  km: ធ្វើ បាន ទេ?
+  en: Can you do it?
+  ctx: 📁 your boss, holding out a folder
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ធ្វើ: do, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  find: "are you able to, is it possible"
+
+- id: work-do-it-like-this
+  km: ធ្វើ អញ្ចេះ
+  en: Do it like this
+  ctx: 🛠️ a colleague, standing next to you
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: "{អញ្ចេះ} is like this, {ចឹង} is like that. Your hands do the rest."
+  gloss: {ធ្វើ: do}
+  find: "this way, show how"
+
+- id: work-small-problem
+  km: មាន បញ្ហា បន្តិច
+  en: There's a small problem
+  ctx: 🏢 a colleague, coming to your desk
+  dir: LS
+  band: 1
+  since: 2026-12
+  note: A gentle way to begin. Ask, even if it sounds small.
+  gloss: {មាន: there is, បន្តិច: a little}
+  reply: មាន រឿង អី? | What's the matter?
+  chunks: "មាន បញ្ហា | បន្តិច"
+  find: "something went wrong, an issue, bad news"
+
+- id: work-great-job
+  km: ធ្វើ បាន ល្អ ណាស់!
+  en: Great job!
+  ctx: 🎤 a colleague, after your talk
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ធ្វើ: do, បាន: (managed to), ល្អ: well, ណាស់: very}
+  reply: អរគុណ | Thank you
+  scene: Your colleague comes off the stage, still shaking. Forty people are clapping.
+  also: [great, so-clever]
+  find: "well done, good work, nice work, congratulations"
+
+- id: work-thank-you-everyone
+  km: អរគុណ ទាំងអស់ គ្នា
+  en: Thank you, everyone
+  ctx: 🎤 whoever ran the workshop
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {អរគុណ: thank you, ទាំងអស់: all, គ្នា: together}
+  scene: The workshop is over. Twenty people are stacking chairs, and now they all look at you.
+  also: [thank-you-all-for-coming]
+  chunks: "អរគុណ | ទាំងអស់ គ្នា"
+  find: "thanks all, end of a meeting"
+
+- id: work-time-to-go-home
+  km: ដល់ ម៉ោង ទៅ ផ្ទះ ហើយ
+  en: It's time to go home
+  ctx: 🏢 a colleague, closing a laptop
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ដល់: reach, ម៉ោង: the hour}
+  scene: The clock on the wall says five, and your colleague is still deep in a spreadsheet.
+  chunks: "ដល់ ម៉ោង | ទៅ ផ្ទះ ហើយ"
+  find: "end of the day, five oclock, off work"
+
+- id: work-which-department-q
+  km: បង នៅ ផ្នែក ណា?
+  en: Which department are you in?
+  ctx: 🏢 someone sharing your elevator
+  cue: 🏢 to a slightly older colleague
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {បង: you, នៅ: be in, ផ្នែក: department, ណា: which}
+  scene: Someone in the elevator has the same staff badge as you, but you've never seen them on your floor.
+  reply: ខ្ញុំ នៅ ផ្នែក អប់រំ | I'm in the education department
+  find: "which team, section, unit"
+  note: The English name of yours is fine.
+
+- id: work-in-the-education-department
+  km: ខ្ញុំ នៅ ផ្នែក អប់រំ
+  en: I'm in the education department
+  ctx: 🏢 you, to a colleague in the elevator
+  dir: LS
+  band: 1
+  since: 2026-12
+  after: work-which-department-q
+  gloss: {នៅ: am in, ផ្នែក: department}
+  note: "Put the name of your own department in place of {អប់រំ}."
+  scene: At the staff lunch, a colleague looks at your badge and asks which team you're on. Yours trains teachers.
+  chunks: "ខ្ញុំ នៅ | ផ្នែក អប់រំ"
+  find: "which team, my team, section, unit, finance, accounting, hr"
+
+- id: work-introduce-yourself
+  km: សូម បង ណែនាំ ខ្លួន បន្តិច
+  en: Please introduce yourself
+  ctx: 🪑 the person running the meeting
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: f
+  note: Your name, your country and how long you've been here are plenty.
+  gloss: {សូម: please, បង: you, ខ្លួន: yourself}
+  find: "tell us about yourself, who are you"
+
+- id: work-hes-in-a-meeting
+  km: គាត់ ជាប់ ប្រជុំ
+  en: He's in a meeting
+  ctx: 📞 the front desk, to a caller
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ជាប់} is stuck: he can't come out right now. {គាត់ កំពុង ប្រជុំ} is fine too."
+  gloss: {គាត់: he, ជាប់: stuck in, ប្រជុំ: meeting}
+  scene: Someone calls for your colleague, who has been behind a closed door with the donors since nine.
+  find: "shes in a meeting, busy, not available"
+
+- id: work-hes-sick-today
+  km: គាត់ ឈឺ, ថ្ងៃ នេះ អត់ មក ទេ
+  en: He's sick. He's not coming in today
+  ctx: 🪑 a colleague, beside an empty desk
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គាត់: he, ឈឺ: sick, នេះ: this, ទេ: (not)}
+  chunks: "គាត់ ឈឺ, | ថ្ងៃ នេះ | អត់ មក ទេ"
+  find: "shes sick, sick day, absent, off sick"
+
+- id: work-he-went-to-the-provinces
+  km: ថ្ងៃ នេះ គាត់ ទៅ ខេត្ត
+  en: He went to the provinces today
+  ctx: 🏢 a colleague, when you ask around
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "A field visit has its own word in NGO life: {ចុះ មូលដ្ឋាន}."
+  gloss: {នេះ: this, គាត់: he, ខេត្ត: the provinces}
+  chunks: "ថ្ងៃ នេះ | គាត់ ទៅ ខេត្ត"
+  find: "field trip, field visit, countryside, out of the office"
+
+- id: work-im-working-from-home-today
+  km: ថ្ងៃ នេះ ខ្ញុំ ធ្វើ ការ នៅ ផ្ទះ
+  en: I'm working from home today
+  ctx: 📱 a colleague, in the morning
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, នៅ: at, ផ្ទះ: home}
+  scene: A colleague calls you from your empty desk. You're at your kitchen table with your laptop.
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ ធ្វើ ការ នៅ ផ្ទះ"
+  find: "remote, home office, not coming in, wfh"
+
+- id: work-my-child-is-sick
+  km: កូន ខ្ញុំ ឈឺ
+  en: My child is sick
+  ctx: 🏥 a dad, at the clinic desk
+  dir: LS
+  topic: kids
+  move: kids
+  heading: Sick, hurt or lost
+  scene: You're at the clinic desk with your son asleep on your shoulder, and the clerk asks why you've come.
+  band: 2
+  since: 2026-12
+  lv: m
+  note: Before work it also means "I'm not coming in". People may leave that part to you.
+  gloss: {កូន: child, ខ្ញុំ: my, ឈឺ: sick}
+  reply: ឆាប់ ជា ណា | Get well soon
+  find: "my kid is ill, my son, my daughter, day off, at the clinic"
+
+- id: work-correct-my-english-q
+  km: ជួយ កែ អង់គ្លេស ឲ្យ ខ្ញុំ ផង
+  en: Can you correct the English for me?
+  ctx: 💻 a colleague, holding out a laptop
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {កែ: correct, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  reply: បាន | OK, sure
+  find: "check my english, proofread, fix my email"
+
+- id: work-let-me-ask-first
+  km: ចាំ ខ្ញុំ សួរ សិន
+  en: Let me ask first
+  ctx: 🤝 a colleague, to a visitor
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Sometimes it means just that. Sometimes it's a soft no.
+  gloss: {ចាំ: (let me), ខ្ញុំ: I}
+  scene: A village chief wants your organization to pay for a new bridge too. You can't promise that on your own.
+  also: [work-ask-the-boss-first]
+  find: "ill check, i have to check with someone"
+
+- id: work-ask-the-boss-first
+  km: ត្រូវ សួរ ប្រធាន សិន
+  en: We have to ask the boss first
+  ctx: 🤝 a colleague, to another organization
+  cue: 🏢 the head of your office
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{ប្រធាន} runs an office or a team. {ថៅកែ} owns the business."
+  gloss: {ត្រូវ: have to, ប្រធាន: boss}
+  chunks: "ត្រូវ សួរ | ប្រធាន សិន"
+  find: "director, manager, head of office, approval, permission"
+
+- id: work-who-should-i-ask-q
+  km: រឿង នេះ ត្រូវ សួរ អ្នក ណា?
+  en: Who should I ask about this?
+  ctx: 📄 a new colleague, holding a form
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {រឿង: matter, នេះ: this, ត្រូវ: have to, អ្នក: person, ណា: which}
+  scene: Your work permit runs out next week, and nobody in the office seems to know whose job that is.
+  chunks: "រឿង នេះ | ត្រូវ សួរ | អ្នក ណា?"
+  find: "who is responsible, who is in charge, who do i talk to"
+
+- id: work-when-do-you-need-it-q
+  km: ត្រូវការ ពេល ណា?
+  en: When do you need it?
+  ctx: 📁 a colleague, picking up the folder
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ពេល: time, ណា: which}
+  reply: ថ្ងៃ សុក្រ | Friday
+  scene: A colleague drops a thick report on your desk for you to read, says thanks and turns to go.
+  find: "deadline, due, by when"
+
+- id: work-can-you-finish-today-q
+  km: ថ្ងៃ នេះ ធ្វើ រួច ទេ?
+  en: Can you finish it today?
+  ctx: 📁 your boss, at your desk
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ធ្វើ: do, រួច: (can) finish, ទេ: "?"}
+  reply: ប្រហែល ស្អែក | Maybe tomorrow
+  chunks: "ថ្ងៃ នេះ | ធ្វើ រួច ទេ?"
+  find: "get it done, deadline, urgent"
+
+- id: work-almost-finished-it
+  km: ខ្ញុំ ធ្វើ ជិត រួច ហើយ
+  en: I've almost finished it
+  ctx: 💻 a colleague, still typing
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ធ្វើ: do, ជិត: almost}
+  scene: Your boss stops at your desk about the report. You have half a page left to write.
+  chunks: "ខ្ញុំ ធ្វើ | ជិត រួច ហើយ"
+  find: "nearly done, almost done"
+
+- id: work-do-this-one-first
+  km: ធ្វើ អា នេះ មុន ណា
+  en: Do this one first, OK?
+  ctx: 📁 your boss, pointing at a pile
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{អា} is for things here. Said about a person, it can be rude."
+  gloss: {ធ្វើ: do, អា: (this) one, នេះ: this, មុន: first, ណា: "OK?"}
+  chunks: "ធ្វើ អា នេះ | មុន ណា"
+  find: "urgent, priority, before the others"
+
+- id: work-sorry-my-mistake
+  km: សុំ ទោស, ខ្ញុំ ខុស
+  en: Sorry, my mistake
+  ctx: 🏢 a colleague, looking at the floor
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "For a simple mix-up, the wrong file or the wrong day, {ច្រឡំ ហើយ} is enough."
+  gloss: {ខុស: (am) wrong}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: A colleague shows you the report you sent to all the donors. It's the old version.
+  also: [sorry, mixed-up]
+  find: "my fault, i was wrong, apologize"
+
+- id: work-not-gone-home-yet-q
+  km: ម៉េច អត់ ទាន់ ទៅ ផ្ទះ?
+  en: How come you haven't gone home yet?
+  ctx: 🧹 the cleaner, switching off the lights
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ម៉េច: how come, ទាន់: yet}
+  reply: ខ្ញុំ ធ្វើ ជិត រួច ហើយ | I've almost finished it
+  chunks: "ម៉េច | អត់ ទាន់ ទៅ ផ្ទះ?"
+  find: "still here, still at work, working late, overtime"
+
+- id: work-dont-work-too-hard
+  km: កុំ ខំ ធ្វើ ការ ពេក ណា
+  en: Don't work too hard, OK?
+  ctx: 🌆 a colleague, on the way out
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ធ្វើ: do, ពេក: too much, ណា: "OK?"}
+  scene: It's six in the evening and you're heading out. One colleague is still typing, with dinner in a plastic bag.
+  also: [work-not-gone-home-yet-q, work-leave-it-and-do-the-rest-tomorrow]
+  chunks: "កុំ ខំ ធ្វើ ការ | ពេក ណា"
+  find: "take it easy, take care, get some rest"
+
+- id: work-see-you-on-monday
+  km: ជួប គ្នា ថ្ងៃ ចន្ទ
+  en: See you on Monday
+  ctx: 🛵 a colleague, by the parked motos
+  dir: LS
+  band: 2
+  since: 2026-12
+  scene: It's Friday at five, and a colleague waves from the parking lot.
+  also: [see-you-later]
+  find: "have a good weekend, bye, goodbye"
+
+- id: work-next-time-tell-me-first
+  km: លើក ក្រោយ ប្រាប់ ខ្ញុំ មុន ណា
+  en: Next time, tell me first, OK?
+  ctx: 🏢 your boss, just you two
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{មុន} is \"before\": before you do it, not after."
+  gloss: {លើក: time, ក្រោយ: next, ខ្ញុំ: me, មុន: first, ណា: "OK?"}
+  scene: You're alone with the colleague who moved the workshop. You found out in an empty room.
+  chunks: "លើក ក្រោយ | ប្រាប់ ខ្ញុំ | មុន ណា"
+  find: "let me know, warn me, ask me before"
+
+- id: ordering-coffee-want-one-too-q
+  km: ខ្ញុំ កុម្ម៉ង់ កាហ្វេ, យក ដែរ ទេ?
+  en: I'm ordering coffee. Do you want one too?
+  ctx: 📱 a colleague, collecting everyone's order
+  dir: L
+  band: 1
+  since: 2026-12
+  spk: m
+  gloss: {ខ្ញុំ: "I", កុម្ម៉ង់: order, យក: take (one), ដែរ: too, ទេ: "?"}
+  reply: យក មួយ | I'll take one
+
+- id: can-i-have-tomorrow-off-q
+  km: ស្អែក សុំ ច្បាប់ បាន ទេ?
+  en: Can I have tomorrow off?
+  ctx: 🙏 a colleague, standing at your desk
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {សុំ: ask for, ច្បាប់: time off, បាន: can, ទេ: "?"}
+  note: "{សុំ ច្បាប់} is asking to be excused, from work or from school. {ច្បាប់} by itself is also \"law\"."
+  reply: បាន | OK, sure
+  scene: Your best friend's plane lands in the morning, and it's a workday. Your boss is at her desk.
+  chunks: "ស្អែក | សុំ ច្បាប់ | បាន ទេ?"
+  find: "take leave, day of leave, vacation day, take a day off"
+  woman: same
+
+- id: what-time-should-i-come-tomorrow-q
+  topic: business
+  km: ស្អែក ឲ្យ ខ្ញុំ មក ម៉ោង ប៉ុន្មាន?
+  en: What time do you want me to come tomorrow?
+  ctx: 👋 your new cook, heading home
+  dir: LS
+  band: 1
+  since: 2026-12
+  lv: m
+  gloss: {ឲ្យ: have, ខ្ញុំ: me, ម៉ោង: hour, ប៉ុន្មាន: what (number)}
+  reply: ម៉ោង ប្រាំពីរ | Seven o'clock
+  scene: You're saying goodbye to the café owner after your first day of helping out. Nobody has mentioned a schedule.
+  chunks: "ស្អែក | ឲ្យ ខ្ញុំ មក | ម៉ោង ប៉ុន្មាន?"
+  find: "when should i be here, when do i start, my shift"
+
+- id: can-i-leave-early-today-q
+  km: ថ្ងៃ នេះ សុំ ចេញ មុន បាន ទេ?
+  en: Can I leave early today?
+  ctx: 🙏 a colleague, bag already packed
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {នេះ: this, សុំ: ask to, ចេញ: go out, មុន: before (the others), បាន: can, ទេ: "?"}
+  note: "{ចេញ មុន} is \"go out before\": before the others, before the end."
+  reply: បាន | OK, sure
+  scene: Your landlady is coming at four to look at the leak, but you're supposed to be at work until five.
+  chunks: "ថ្ងៃ នេះ | សុំ ចេញ មុន | បាន ទេ?"
+  find: "go home early, get off early, finish early"
+  woman: same
+
+- id: sick-cant-come-to-work
+  km: ខ្ញុំ ឈឺ, ថ្ងៃ នេះ ទៅ ធ្វើ ការ អត់ បាន ទេ
+  en: I'm sick, I can't come to work today
+  ctx: 📱 a colleague, early in the morning
+  dir: LS
+  band: 1
+  since: 2026-12
+  gloss: {ឈឺ: sick, នេះ: this, ធ្វើ: do, បាន: can, ទេ: (not)}
+  note: "You'll hear {ទៅ}, \"go\", and also {មក}, \"come\". To a boss, add {សុំ ច្បាប់ មួយ ថ្ងៃ}: you're asking for the day off."
+  reply: សម្រាក ច្រើនៗ ណា | Get plenty of rest, OK?
+  scene: Your shift at the café starts in an hour, and you're still throwing up. You call your colleague.
+  also: [cant-make-it]
+  chunks: "ខ្ញុំ ឈឺ, | ថ្ងៃ នេះ | ទៅ ធ្វើ ការ | អត់ បាន ទេ"
+  find: "call in sick, sick day, sick leave, too sick to work"
+
+- id: what-day-do-we-get-paid-q
+  km: ថ្ងៃ ណា បើក លុយ ខែ?
+  en: What day do we get paid?
+  ctx: 🙂 a new colleague, whispering
+  dir: LS
+  band: 1
+  since: 2026-12
+  lv: m
+  gloss: {ណា: which, បើក: get paid, ខែ: monthly}
+  note: "{បើក} is \"open\": you open your month's money."
+  scene: It's the end of your first month at the new job, and you're down to five dollars. You ask a colleague.
+  chunks: "ថ្ងៃ ណា | បើក លុយ ខែ?"
+  find: "payday, salary, wages, when do we get paid"
+
+- id: did-you-bring-lunch-today-q
+  km: ថ្ងៃ នេះ ខ្ចប់ បាយ មក ទេ?
+  en: Did you bring lunch today?
+  ctx: 🙂 a colleague, late in the morning
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ខ្ចប់: pack, បាយ: a meal, មក: (along), ទេ: "?"}
+  note: "{ខ្ចប់} is to pack or wrap up food, at home or at a food stall."
+  scene: You're ordering noodles for the whole office. One colleague usually has rice from home, so you check first.
+  chunks: "ថ្ងៃ នេះ | ខ្ចប់ បាយ មក ទេ?"
+  find: "lunch box, packed lunch, food from home"
+
+- id: going-for-food-buy-you-anything-q
+  km: ខ្ញុំ ទៅ ទិញ បាយ, ផ្ញើ ទិញ អី ទេ?
+  en: I'm going to buy food. Do you want me to buy you anything?
+  ctx: 🕛 a colleague, on the way out
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាយ: a meal, ផ្ញើ: send (an order), អី: anything, ទេ: "?"}
+  note: "{ផ្ញើ} is also \"send\": here you send your order along with whoever is going."
+  scene: You're heading out to the rice place at noon, and your colleague is stuck at her desk with a deadline.
+  chunks: "ខ្ញុំ ទៅ ទិញ បាយ, | ផ្ញើ ទិញ អី ទេ?"
+  find: "get you something, pick something up for you, need anything"
+  woman: same
+
+- id: isnt-sokha-coming-today-q
+  km: ថ្ងៃ នេះ សុខា អត់ មក ហ្អេ?
+  en: Isn't Sokha coming today?
+  ctx: 🪑 a colleague, by an empty chair
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, សុខា: Sokha, ហ្អេ: "right?"}
+  note: "{អត់ មក ហ្អេ?} sounds surprised: you thought Sokha would be here."
+  reply: ថ្ងៃ នេះ គាត់ សុំ ច្បាប់ | He asked for today off
+  reply_by: them
+  scene: It's nine o'clock, and Sokha's chair is still empty. His colleagues are all here.
+  chunks: "ថ្ងៃ នេះ | សុខា អត់ មក ហ្អេ?"
+  find: "where is he, absent, not here today, missing"
+  woman: same
+
+- id: he-asked-for-today-off
+  km: ថ្ងៃ នេះ គាត់ សុំ ច្បាប់
+  en: He asked for today off
+  ctx: 💼 a colleague, about someone else
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: isnt-sokha-coming-today-q
+  gloss: {នេះ: this, គាត់: he, សុំ: ask for, ច្បាប់: time off}
+  note: "A polite way to say it: nobody has to hear why."
+  scene: A visitor is asking for your colleague. His chair is empty, and he cleared it with the boss yesterday.
+  chunks: "ថ្ងៃ នេះ | គាត់ សុំ ច្បាប់"
+  find: "on leave, absent, off today, she asked for the day off"
+  woman: same
+
+- id: how-many-days-off-do-you-want-q
+  km: សុំ ច្បាប់ ប៉ុន្មាន ថ្ងៃ?
+  en: How many days off do you want?
+  ctx: 🗓️ your boss, opening the calendar
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: can-i-have-tomorrow-off-q
+  gloss: {សុំ: ask for, ច្បាប់: time off, ប៉ុន្មាន: how many}
+  note: "Put {បង} in front if you're asking someone older than you."
+  reply: ពីរ បី ថ្ងៃ | Two or three days
+  scene: Your cook says he has to go back to his village for his brother's wedding.
+  chunks: "សុំ ច្បាប់ | ប៉ុន្មាន ថ្ងៃ?"
+  find: "how long do you need, length of leave"
+  woman: same
+
+- id: ceremony-at-my-house-tomorrow
+  km: ស្អែក ផ្ទះ ខ្ញុំ មាន បុណ្យ
+  en: There's a ceremony at my house tomorrow
+  ctx: 🙏 a colleague, asking for time off
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ផ្ទះ: house, ខ្ញុំ: my, មាន: there is, បុណ្យ: ceremony}
+  note: "Often it's for a relative who died: on the seventh day, the hundredth day, or after a year. The whole family is expected. With {មក ណា} at the end, it's an invitation."
+
+- id: can-you-come-to-work-on-sunday-q
+  km: ថ្ងៃ អាទិត្យ មក ធ្វើ ការ បាន ទេ?
+  en: Can you come to work on Sunday?
+  ctx: 🗓️ your boss, planning the week
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: Sunday, ធ្វើ: do, បាន: can, ទេ: "?"}
+  note: Sunday is often the only day off people get. By law, working on the weekly day off pays double.
+  scene: A group of thirty has just booked your restaurant for the weekend, on your waiter's only day off.
+  chunks: "ថ្ងៃ អាទិត្យ | មក ធ្វើ ការ | បាន ទេ?"
+  find: "extra shift, weekend shift, work the weekend"
+
+- id: can-you-work-overtime-tonight-q
+  km: យប់ នេះ ធ្វើ ថែម ម៉ោង បាន ទេ?
+  en: Can you work overtime tonight?
+  ctx: 🕔 your boss, as you pack up
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {នេះ: this, ធ្វើ: do, ថែម: extra, ម៉ោង: hours, បាន: can, ទេ: "?"}
+  note: "{ថែម ម៉ោង} is \"add hours\". Say what you'll pay for them in the same breath."
+  scene: It's five, the restaurant is full, and your waitress is reaching for her bag.
+  chunks: "យប់ នេះ | ធ្វើ ថែម ម៉ោង | បាន ទេ?"
+  find: "stay late, extra hours, stay longer"
+  woman: same
+
+- id: something-to-take-care-of-at-home
+  km: ខ្ញុំ មាន ធុរៈ នៅ ផ្ទះ
+  en: I have something to take care of at home
+  ctx: 🙂 a colleague, leaving before lunch
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នៅ: at}
+  note: A polite reason that explains nothing. Most people won't ask for more.
+  scene: A colleague asks why you're leaving before lunch. It's a family matter, and you'd rather not explain.
+  chunks: "ខ្ញុំ មាន ធុរៈ | នៅ ផ្ទះ"
+  find: "errand, personal matter, something came up, busy"
+
+- id: moms-sick-have-to-go-to-hometown
+  topic: business
+  km: ម៉ាក់ ខ្ញុំ ឈឺ, ត្រូវ ទៅ ស្រុក
+  en: My mom's sick, I have to go back to my hometown
+  ctx: 📱 your cook, early in the morning
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ខ្ញុំ: my, ឈឺ: sick, ត្រូវ: have to, ស្រុក: hometown}
+  note: "When a parent is sick, the children go home if they can. People from the countryside often say {ម៉ែ} for \"mom\"."
+
+- id: if-you-cant-come-tell-me-ahead
+  km: បើ មក អត់ បាន, ប្រាប់ ខ្ញុំ មុន ណា
+  en: If you can't come, tell me ahead of time, OK?
+  ctx: 💼 your boss, taking you aside
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ខ្ញុំ: me, មុន: beforehand, ណា: "OK?"}
+  note: "What you hope to get is a message like {ថ្ងៃ នេះ មក អត់ បាន ទេ}, \"I can't come today\"."
+  scene: You're hiring a new waiter. The last one sometimes just didn't show up, and you were alone with a full restaurant.
+  also: [work-next-time-tell-me-first]
+  chunks: "បើ មក អត់ បាន, | ប្រាប់ ខ្ញុំ មុន ណា"
+  find: "let me know, call me first, in advance, no show"
+  woman: same
+
+- id: heres-your-pay-count-it-first
+  topic: business
+  km: នេះ លុយ ខែ, រាប់ មើល សិន
+  en: Here's your pay. Count it first
+  ctx: ✉️ your boss, holding an envelope
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {នេះ: this is, ខែ: monthly, មើល: (and see)}
+  note: Counting it in front of you isn't rude. It saves everyone an awkward talk tomorrow.
+  scene: It's the last day of the month, and you're handing your cook an envelope with cash in it.
+  chunks: "នេះ លុយ ខែ, | រាប់ មើល សិន"
+  find: "salary, wages, paycheck, payday"
+
+- id: can-i-get-my-pay-early-q
+  topic: business
+  km: សុំ បើក លុយ មុន បាន ទេ?
+  en: Can I get my pay early?
+  ctx: 🙏 your guard, in private
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {សុំ: ask to, បើក: get paid, មុន: early, បាន: can, ទេ: "?"}
+  note: It's a common question, usually about a hospital bill, a wedding or a loan.
+  find: "advance, salary advance, loan"
+
+- id: any-work-for-me-q
+  topic: business
+  km: បង មាន ការងារ ឲ្យ ខ្ញុំ ធ្វើ ទេ?
+  en: Do you have any work for me?
+  ctx: 🚪 a stranger asking for the owner
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ការងារ: work, ឲ្យ: for, ខ្ញុំ: me, ធ្វើ: to do, ទេ: "?"}
+  note: "If you're a lot older than they are, you'll hear {ពូ} or {មីង} instead of {បង}."
+  find: "looking for a job, are you hiring, need a job"
+
+- id: how-much-do-you-pay-a-month-q
+  topic: business
+  km: បង ឲ្យ មួយ ខែ ប៉ុន្មាន?
+  en: How much do you pay a month?
+  ctx: 🤝 someone you want to hire
+  cue: ☕ to the owner, about a job
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ឲ្យ: give, មួយ: one, ប៉ុន្មាន: how much}
+  note: In Cambodia this is a normal first question.
+  scene: The café owner wants you to start on Monday. She has told you about the hours, but not about the money.
+  chunks: "បង ឲ្យ | មួយ ខែ ប៉ុន្មាន?"
+  find: "salary, wages, monthly pay, what does the job pay"
+  woman: same
+
+- id: have-you-done-this-before-q
+  topic: business
+  km: ធ្លាប់ ធ្វើ ពី មុន ទេ?
+  en: Have you done this before?
+  ctx: 🙂 your new boss, first day
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ធ្វើ: do, មុន: before, ទេ: "?"}
+  scene: A young man wants to work at your coffee bar. You point at the espresso machine.
+  chunks: "ធ្លាប់ ធ្វើ | ពី មុន ទេ?"
+  find: "experience, do you have experience"
+  woman: same
+
+- id: what-day-can-you-start-work-q
+  topic: business
+  km: ចាប់ផ្តើម ធ្វើ ការ ថ្ងៃ ណា បាន?
+  en: What day can you start work?
+  ctx: 🤝 your new boss, shaking hands
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ធ្វើ: do, ណា: which, បាន: can}
+  scene: The woman you're hiring likes the place, and you've agreed on the pay. One thing is still open.
+  chunks: "ចាប់ផ្តើម ធ្វើ ការ | ថ្ងៃ ណា បាន?"
+  find: "when can you start, start date, first day"
+  woman: same
+
+- id: eating-together-tonight-coming-too-q
+  km: យប់ នេះ ញ៉ាំ ជុំ គ្នា, ទៅ ដែរ ទេ?
+  en: We're eating together tonight. Are you coming too?
+  ctx: 🕓 a colleague, going desk to desk
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: lets-eat-together-all-of-us
+  gloss: {នេះ: this, ជុំ: gathered, គ្នា: together, ដែរ: too, ទេ: "?"}
+  scene: Your whole team is going out for barbecue after work, and nobody has told the new driver.
+  chunks: "យប់ នេះ | ញ៉ាំ ជុំ គ្នា, | ទៅ ដែរ ទេ?"
+  find: "team dinner, staff dinner, office party, join us"
+
+- id: brought-snacks-back-for-everyone
+  km: ខ្ញុំ ទិញ នំ មក ផ្ញើ គ្រប់គ្នា
+  en: I brought some snacks back for everyone
+  ctx: 🧳 a colleague, holding a big box
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {នំ: snacks, ផ្ញើ: bring as a gift}
+  note: "{ផ្ញើ} is also \"send\". {នំ} covers cakes, cookies and most things to nibble on."
+  scene: You walk into the office after a week at the beach, with a big box under your arm.
+  chunks: "ខ្ញុំ ទិញ នំ មក | ផ្ញើ គ្រប់គ្នា"
+  find: "souvenir, gift from a trip, treats for the office"
+
+- id: who-can-come-instead-q
+  topic: business
+  km: អ្នក ណា មក ជំនួស បាន?
+  en: Who can come instead?
+  ctx: 💼 to your staff
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អ្នក: person, ណា: which, បាន: can}
+  scene: Your cook just called in sick, and lunch starts in an hour. The rest of the staff is looking at you.
+  chunks: "អ្នក ណា | មក ជំនួស បាន?"
+  find: "cover a shift, replace, substitute, fill in"
+
+- id: lets-try-it-for-a-week-first
+  topic: business
+  km: សាក ធ្វើ មួយ អាទិត្យ សិន
+  en: Let's try it for a week first
+  ctx: 🙂 the owner, giving you a chance
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សាក: try, ធ្វើ: doing, អាទិត្យ: week}
+  note: "{សាក ធ្វើ} is \"try doing\". Agree on that week's pay before it starts."
+  scene: The new cook seems nice, but neither of you is sure yet, and he's asking if he has the job.
+  chunks: "សាក ធ្វើ | មួយ អាទិត្យ សិន"
+  find: "trial week, trial period, probation"
+  woman: same
+
+- id: id-like-to-quit-my-job
+  topic: business
+  km: ខ្ញុំ សុំ ឈប់ ធ្វើ ការ
+  en: I'd like to quit my job
+  ctx: 🚪 your waiter, after closing time
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {សុំ: ask to, ធ្វើ: do}
+  note: "{ឈប់} is \"stop\", and {សុំ} makes it polite. {សុំ ឈប់ មួយ ថ្ងៃ} is only asking for a day off."
+  scene: You ask your boss for two minutes and close the door. A bigger restaurant wants you.
+  chunks: "ខ្ញុំ សុំ ឈប់ | ធ្វើ ការ"
+  find: "resign, leave my job, give notice, stop working"
+
+- id: say-a-few-words
+  km: និយាយ ពីរ បី ម៉ាត់ ទៅ!
+  en: Say a few words!
+  ctx: 🎤 colleagues, passing you the microphone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {និយាយ: say, ម៉ាត់: words, ទៅ: (go on)}
+  note: "{ពីរ បី ម៉ាត់} is \"two or three words\". Two or three sentences are plenty, and everyone will clap."
+  reply: ខ្ញុំ សប្បាយ ចិត្ត ណាស់ ដែល បាន មក | I'm so happy I could come
+  find: "speech, make a speech, give a toast"
+
+- id: so-happy-i-could-come
+  km: ខ្ញុំ សប្បាយ ចិត្ត ណាស់ ដែល បាន មក
+  en: I'm so happy I could come
+  ctx: 🎤 to everyone at the party
+  dir: S
+  band: 3
+  since: 2026-12
+  after: say-a-few-words
+  gloss: {សប្បាយ: happy, ចិត្ត: heart, ណាស់: so, ដែល: that, បាន: could}
+  scene: At the staff party someone hands you the microphone. The room goes quiet, and you have to begin somehow.
+  chunks: "ខ្ញុំ សប្បាយ ចិត្ត ណាស់ | ដែល បាន មក"
+  find: "speech, glad to be here, thank you for inviting me, nice to be here"
+
+- id: sure-ill-miss-you-all
+  km: ខ្ញុំ ច្បាស់ ជា នឹក គ្រប់គ្នា
+  en: I'm sure I'll miss you all
+  ctx: 👋 a colleague who is leaving
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {ច្បាស់: sure, ជា: (to), គ្រប់គ្នា: everyone}
+  note: "Say it to the whole group. To one person, {នឹក} can sound like more than friends."
+  scene: Your farewell lunch is over. The whole team is standing around you, and your taxi is waiting.
+  chunks: "ខ្ញុំ ច្បាស់ ជា | នឹក គ្រប់គ្នា"
+  find: "goodbye, farewell, last day at work, leaving"
+
+- id: dont-forget-us-ok
+  km: កុំ ភ្លេច ពួក ខ្ញុំ ណា
+  en: Don't forget us, OK?
+  ctx: 👋 colleagues, at your farewell lunch
+  dir: L
+  band: 4
+  since: 2026-12
+  gloss: {ពួក: (group), ខ្ញុំ: us, ណា: "OK?"}
+  note: "{ពួក ខ្ញុំ} is \"us\" without you in it: the ones who stay."
+  reply: ខ្ញុំ អត់ ភ្លេច ទេ | I won't forget
+
+- id: customers-here-shout
+  topic: business
+  km: ភ្ញៀវ មក ហើយ!
+  en: A customer's here!
+  ctx: 🍳 staff, calling into the kitchen
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ភ្ញៀវ: customer}
+  note: "{ភ្ញៀវ} is a customer in a shop, and also a guest at home or in a hotel."
+  scene: Your staff are busy in the kitchen, and someone has just sat down out front.
+  find: "guest, someone is here, visitor, guests have arrived"
+
+- id: watch-me-do-it-first
+  topic: business
+  km: មើល ខ្ញុំ ធ្វើ សិន
+  en: Watch me do it first
+  ctx: 🙋 to a new waiter
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មើល: watch}
+  scene: Your new waiter started this morning, and he's staring at the coffee machine.
+  find: "let me show you, show how, training, demonstrate"
+  also: [work-do-it-like-this]
+
+- id: now-you-try-doing-it
+  topic: business
+  km: ឥឡូវ សាក ធ្វើ មើល
+  en: Now try doing it
+  ctx: 🙋 to a new housekeeper
+  dir: S
+  band: 2
+  since: 2026-12
+  after: watch-me-do-it-first
+  gloss: {សាក: try, មើល: and see}
+  scene: You've just folded a towel the way you like it, and you hand the next one to the new housekeeper.
+  chunks: "ឥឡូវ | សាក ធ្វើ មើល"
+  find: "your turn, have a go, give it a try, training"
+
+- id: please-come-inside-shop
+  topic: business
+  km: អញ្ជើញ ចូល ខាង ក្នុង
+  en: Please come inside
+  ctx: 🪧 to people outside your café
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {អញ្ជើញ: please, ចូល: go in, ខាង: (side)}
+  scene: A couple has been reading the menu on your sidewalk for a while.
+  also: [please-go-ahead]
+  chunks: "អញ្ជើញ ចូល | ខាង ក្នុង"
+  find: "welcome, come in, enter"
+
+- id: take-this-to-table-three
+  topic: business
+  km: យក នេះ ទៅ តុ លេខ បី
+  en: Take this to table three
+  ctx: 🍽️ to your waiter
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ទៅ: to}
+  scene: Two iced coffees for number 3 are on the counter, and the ice is melting. Your waiter has his hands free.
+  chunks: "យក នេះ ទៅ | តុ លេខ បី"
+  find: "serve, bring, table number"
+
+- id: wipe-the-tables-please
+  topic: business
+  km: ជូត តុ ផង
+  en: Please wipe the tables
+  ctx: 🧽 to your staff, after breakfast
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជូត: wipe, ផង: please}
+  scene: The breakfast crowd has left, and there are sugar and coffee rings wherever a cup stood.
+  find: "clean the table, cloth, cleaning"
+
+- id: sweep-in-front-of-the-shop
+  topic: business
+  km: បោស មុខ ហាង ផង
+  en: Please sweep in front of the shop
+  ctx: 🏪 to your staff, in the morning
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មុខ: in front of, ផង: please}
+  scene: The wind has covered the sidewalk by your café with leaves, and your helper is looking for something to do.
+  chunks: "បោស មុខ ហាង | ផង"
+  find: "broom, sidewalk, leaves, clean outside"
+
+- id: staff-what-else-to-do-q
+  topic: business
+  km: ធ្វើ អី ទៀត បង?
+  en: What else should I do?
+  ctx: 🙋 staff, coming back to you
+  dir: L
+  band: 1
+  spk: m
+  since: 2026-12
+  gloss: {អី: what, ទៀត: else, បង: you (bong)}
+  find: "what next, what now, finished, next task"
+
+- id: tell-me-when-youre-done
+  topic: business
+  km: ធ្វើ រួច ប្រាប់ ខ្ញុំ ណា
+  en: Tell me when you're done, OK?
+  ctx: 🍳 to the new cook
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: The new cook starts on a big pile of onions, and you have to go up to the front.
+  chunks: "ធ្វើ រួច | ប្រាប់ ខ្ញុំ ណា"
+  find: "finished, let me know, when you finish"
+
+- id: the-ice-is-here
+  topic: business
+  km: ទឹកកក មក ហើយ
+  en: The ice is here
+  ctx: 🛺 staff, early in the morning
+  dir: L
+  band: 1
+  spk: m
+  since: 2026-12
+  find: "delivery, ice man, ice delivery, arrived"
+
+- id: how-many-bags-q
+  topic: business
+  km: យក ប៉ុន្មាន បាវ?
+  en: How many bags do you want?
+  ctx: 🛺 the rice seller, at your door
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {បាវ: sacks}
+  note: "{បាវ} is a big sack. The small plastic bag is {ថង់}."
+  reply: យក មួយ | I'll take one
+  find: "sacks, rice, charcoal, ice"
+
+- id: almost-out-of-ice
+  topic: business
+  km: ទឹកកក ជិត អស់ ហើយ
+  en: We're almost out of ice
+  ctx: 🥤 staff, in the middle of lunch
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ជិត: almost, ហើយ: now}
+  note: "Swap in anything: milk, gas, change. {ជិត អស់ ហើយ} on its own works too, if you point."
+  scene: You reach into the big cooler on a hot afternoon, and only a few cubes are left under the cans.
+  chunks: "ទឹកកក | ជិត អស់ ហើយ"
+  find: "running out, run out, running low, nearly gone, stock"
+
+- id: what-do-we-need-to-buy-q
+  topic: business
+  km: ត្រូវ ទិញ អី ខ្លះ?
+  en: What do we need to buy?
+  ctx: 🧺 to your cook, before the market
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ត្រូវ: need to, អី: what, ខ្លះ: (all)}
+  scene: It's five in the morning. You're on the moto, and your cook is looking into the fridge.
+  find: "shopping list, groceries, supplies"
+
+- id: clean-the-bathroom-please
+  topic: business
+  km: លាង បន្ទប់ ទឹក ផង
+  en: Please clean the bathroom
+  ctx: 🧹 to your staff
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ផង: please}
+  scene: A customer comes back from the toilet with a face that says enough.
+  chunks: "លាង | បន្ទប់ ទឹក ផង"
+  find: "toilet, restroom"
+
+- id: clean-room-three-please
+  topic: business
+  km: សម្អាត បន្ទប់ លេខ បី ផង
+  en: Please clean room three
+  ctx: 🧹 to your housekeeper
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ផង: please}
+  scene: The guests in number 3 have just checked out, and new ones come at two.
+  chunks: "សម្អាត | បន្ទប់ លេខ បី ផង"
+  find: "housekeeping, make up the room, room number"
+
+- id: is-the-room-ready-yet-q
+  topic: business
+  km: បន្ទប់ រួច ហើយ នៅ?
+  en: Is the room ready yet?
+  ctx: 🧳 a guest, at your desk
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {រួច: ready, ហើយ: (already), នៅ: "or not yet?"}
+  reply: អត់ ទាន់ រួច ទេ | It's not ready yet
+  reply_by: them
+  scene: New guests are sitting in your lobby with their bags, and the housekeeper walks by.
+  chunks: "បន្ទប់ | រួច ហើយ នៅ?"
+  find: "check in, housekeeping, room done"
+
+- id: staff-can-go-home-now
+  topic: business
+  km: ទៅ ផ្ទះ បាន ហើយ
+  en: You can go home now
+  ctx: 🌙 to your staff, everything done
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បាន: can, ហើយ: now}
+  note: Many staff wait for the boss to say this. Put {បង} or {ប្អូន} in front, by age, so it doesn't sound like you're sending them away.
+  scene: Everything is clean and locked, and your staff are standing around looking at you.
+  also: [work-time-to-go-home, work-thank-you-everyone]
+  find: "finish work, off work, you can leave, dismiss"
+
+- id: ask-me-first-ok
+  topic: business
+  km: សួរ ខ្ញុំ សិន ណា
+  en: Ask me first, OK?
+  ctx: 🙋 to your manager
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ណា: "OK?"}
+  scene: Your new manager does the shopping from today. Rice and eggs are up to him. Twenty new chairs are not.
+  find: "check with me, permission, before you buy"
+
+- id: what-did-customers-order-q
+  topic: business
+  km: ភ្ញៀវ កុម្ម៉ង់ អី ខ្លះ?
+  en: What did the customers order?
+  ctx: 🍳 your cook, as you walk in
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ភ្ញៀវ: customers, កុម្ម៉ង់: order, អី: what, ខ្លះ: (all)}
+  scene: You're at the stove, and your waiter comes back from a table of six.
+  chunks: "ភ្ញៀវ | កុម្ម៉ង់ អី ខ្លះ?"
+  find: "orders, table order"
+
+- id: table-three-wants-the-check
+  topic: business
+  km: តុ លេខ បី គិត លុយ
+  en: Table three wants the check
+  ctx: 💁 your waiter, at the counter
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {គិត: count}
+  note: No word for "wants" in it. The table number and {គិត លុយ} are enough.
+  find: "bill, pay, table number"
+
+- id: sorry-to-keep-you-waiting
+  topic: business
+  km: សុំ ទោស ដែល ឲ្យ ចាំ យូរ
+  en: Sorry to keep you waiting so long
+  ctx: 🍜 to your customers
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ដែល: for, ឲ្យ: "making (you)", ចាំ: wait}
+  scene: You finally bring the noodles to a table that has been sitting there for forty minutes.
+  also: [sorry]
+  chunks: "សុំ ទោស | ដែល ឲ្យ ចាំ យូរ"
+  find: "slow, late food, apologize, delay, long wait"
+
+- id: please-come-again-customers
+  topic: business
+  km: ថ្ងៃ ក្រោយ អញ្ជើញ មក ទៀត ណា
+  en: Please come again, OK?
+  ctx: 👋 to customers, at the door
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ក្រោយ: later, អញ្ជើញ: please, ទៀត: again, ណា: "OK?"}
+  scene: A family has paid, and they're putting on their helmets at your door.
+  also: [thanks, see-you-later]
+  chunks: "ថ្ងៃ ក្រោយ | អញ្ជើញ មក ទៀត ណា"
+  find: "come back, see you again, goodbye, visit again"
+
+- id: rooms-are-all-full
+  topic: business
+  km: បន្ទប់ ពេញ អស់ ហើយ
+  en: The rooms are all full
+  ctx: 🏨 guesthouse owner, on a holiday weekend
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: all, ហើយ: (already)}
+  note: To someone standing there with a suitcase, start with {សុំ ទោស បង}.
+  scene: It's a holiday weekend. Someone with a big suitcase walks up to your guesthouse desk.
+  chunks: "បន្ទប់ | ពេញ អស់ ហើយ"
+  find: "no vacancy, fully booked, no rooms, sold out"
+
+- id: better-now-than-before
+  topic: business
+  km: ល្អ ជាង មុន ហើយ
+  en: It's better now than before
+  ctx: ☕ to your new barista
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ជាង: better than, មុន: before, ហើយ: now}
+  scene: Your new barista pours a latte with a real heart on it. Last week his hearts looked like potatoes.
+  also: [great]
+  find: "improved, improvement, getting better, praise, progress"
+
+- id: if-anything-happens-tell-me
+  topic: business
+  km: បើ មាន រឿង អី ប្រាប់ ខ្ញុំ ភ្លាម ណា
+  en: If anything happens, tell me right away, OK?
+  ctx: 🔑 to your new manager
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, រឿង: trouble, អី: any, ណា: "OK?"}
+  note: Nobody likes bringing the boss bad news, so say this early, before something breaks.
+  scene: Your new manager is alone at the front desk for the first time. You'll be out back all day, fixing the fence.
+  also: [need-anything-tell-me]
+  chunks: "បើ មាន រឿង អី | ប្រាប់ ខ្ញុំ ភ្លាម ណា"
+  find: "problem, let me know, emergency, immediately"
+
+- id: what-time-will-you-deliver-q
+  topic: business
+  km: ដឹក មក ម៉ោង ប៉ុន្មាន?
+  en: What time will you deliver it?
+  ctx: 📞 to a supplier, on the phone
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មក: here}
+  scene: You've ordered ten cases of water by phone, and you don't want to sit at home all day.
+  chunks: "ដឹក មក | ម៉ោង ប៉ុន្មាន?"
+  find: "delivery time, when will it arrive"
+
+- id: this-one-has-gone-bad
+  topic: business
+  km: អា នេះ ខូច ហើយ
+  en: This one has gone bad
+  ctx: 🍳 your cook, unpacking the delivery
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {អា: (this) one, នេះ: this, ខូច: gone bad}
+  note: "Rice or soup that has turned sour is {ផ្អូម}."
+  scene: You're unpacking the mangoes the supplier brought. One is black and soft underneath.
+  find: "rotten, spoiled, moldy, went off"
+
+- id: keep-the-receipt-for-me
+  topic: business
+  km: ទុក បង្កាន់ដៃ ឲ្យ ខ្ញុំ ណា
+  en: Keep the receipt for me, OK?
+  ctx: 💵 to your cook, going shopping
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: keep, ឲ្យ: for, ណា: "OK?"}
+  note: Market sellers rarely have one. A photo of a handwritten list is usually the best you get.
+  scene: You give your cook fifty dollars for the supermarket. You do the accounts tonight.
+  chunks: "ទុក បង្កាន់ដៃ | ឲ្យ ខ្ញុំ ណា"
+  find: "bill, invoice, accounts, bookkeeping"
+
+- id: please-watch-the-shop
+  topic: business
+  km: ជួយ មើល ហាង ផង
+  en: Please watch the shop
+  ctx: 🏘️ the seller next door, leaving
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មើល: watch, ផង: please}
+  scene: You have to run to the bank, and only your newest waiter is at the counter.
+  find: "look after, keep an eye on, mind the store"
+
+- id: work-go-eat-ill-watch-the-shop
+  topic: business
+  km: ទៅ ញ៉ាំ បាយ សិន ទៅ, ចាំ ខ្ញុំ មើល ហាង ឲ្យ
+  en: Go eat first, I'll watch the shop
+  ctx: 🏪 a colleague, at noon
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទៅ: [go, (go on)], បាយ: (a meal), ចាំ: "(let me)", មើល: watch, ឲ្យ: for you}
+  reply: អរគុណ | Thank you
+  scene: It's half past twelve, there are no customers, and your cashier's stomach is growling.
+  chunks: "ទៅ ញ៉ាំ បាយ សិន ទៅ, | ចាំ ខ្ញុំ | មើល ហាង ឲ្យ"
+  find: "lunch break, take a break, look after the store, cover for you"
+
+- id: dont-forget-ac-off
+  topic: business
+  km: កុំ ភ្លេច បិទ ម៉ាស៊ីន ត្រជាក់ ណា
+  en: Don't forget to turn off the AC, OK?
+  ctx: 🧹 to your housekeeper
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បិទ: turn off, ណា: "OK?"}
+  note: "For the lights, swap in {ភ្លើង}: {កុំ ភ្លេច បិទ ភ្លើង ណា}."
+  scene: The housekeeper is about to leave an empty room, and you think of last month's huge electricity bill.
+  chunks: "កុំ ភ្លេច | បិទ ម៉ាស៊ីន ត្រជាក់ ណា"
+  find: "air conditioning, air conditioner, aircon, electricity, switch off"
+
+- id: lets-close-the-shop
+  topic: business
+  km: តោះ បិទ ហាង
+  en: Let's close the shop
+  ctx: 🌧️ staff, on a slow evening
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  scene: It's nine at night, it's pouring, and nobody has come in for an hour.
+  find: "close up, shut, closing time, lock up"
+
+- id: are-you-the-shop-owner-q
+  topic: business
+  km: បង ជា ម្ចាស់ ហាង ហ្អេ?
+  en: Are you the owner of the shop?
+  ctx: 💼 a salesperson, at your counter
+  dir: L
+  band: 2
+  spk: f
+  since: 2026-12
+  gloss: {បង: you (bong), ជា: are, ហ្អេ: "?"}
+  reply: ខ្ញុំ ជា ម្ចាស់ ហាង | I'm the owner of the shop
+  find: "boss, manager, is this your shop"
+
+- id: im-the-shop-owner
+  topic: business
+  km: ខ្ញុំ ជា ម្ចាស់ ហាង
+  en: I'm the owner of the shop
+  ctx: 💼 to a salesman
+  dir: S
+  band: 2
+  since: 2026-12
+  after: are-you-the-shop-owner-q
+  gloss: {ជា: am}
+  note: At a guesthouse or a farm, leave out {ហាង}. Staff may just call you {ថៅកែ}, the boss.
+  scene: A salesman is explaining everything to your waiter and thinks you're a customer.
+  find: "boss, manager, this is my shop, business owner"
+
+- id: someone-here-to-see-you
+  topic: business
+  km: មាន គេ មក រក បង
+  en: Someone is here to see you
+  ctx: 🙋 staff, finding you in back
+  dir: L
+  band: 2
+  spk: f
+  since: 2026-12
+  gloss: {មាន: there is, គេ: someone, មក: come, បង: you (bong)}
+  note: "{រក} is \"look for\": somebody came looking for you. It can be a friend, a salesperson or the tax office."
+  find: "visitor, looking for you, guest"
+
+- id: sorry-i-broke-it
+  topic: business
+  km: សុំ ទោស បង ខ្ញុំ ធ្វើ បែក ហើយ
+  en: Sorry, I broke it
+  ctx: 😟 staff, coming out of the kitchen
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {បង: you (bong), បែក: broken}
+  note: "{បែក} is for things that shatter, like glasses and plates. A machine that stops working is {ខូច}."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  find: "smashed, shattered, glass, plate, accident"
+
+- id: everyone-has-made-mistakes
+  topic: business
+  km: អ្នក ណា ក៏ ធ្លាប់ ធ្វើ ខុស ដែរ
+  en: Everyone has made mistakes
+  ctx: 💛 to your new cashier
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ណា: any, ក៏: also, ធ្លាប់: have before, ធ្វើ: do, ដែរ: too}
+  scene: Your new cashier charged someone twice, apologized ten times, and is close to tears.
+  also: [no-worries]
+  chunks: "អ្នក ណា ក៏ ធ្លាប់ | ធ្វើ ខុស ដែរ"
+  find: "nobody is perfect, its ok, dont worry, error"
+
+- id: be-careful-next-time
+  topic: business
+  km: លើក ក្រោយ ប្រយ័ត្ន ផង ណា
+  en: Please be careful next time, OK?
+  ctx: 🤫 to one of your staff, privately
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {លើក: time, ក្រោយ: next, ផង: please, ណា: "OK?"}
+  note: Say it with nobody else around. Being corrected in front of the others hurts more than the words.
+  scene: It's the third plate this week. You wait until the others have left the kitchen.
+  chunks: "លើក ក្រោយ | ប្រយ័ត្ន ផង ណា"
+  find: "watch out, warning, carefully"
+
+- id: not-on-your-phone-at-work
+  topic: business
+  km: កុំ លេង ទូរស័ព្ទ ពេល ធ្វើ ការ ណា
+  en: Don't be on your phone while you're working, OK?
+  ctx: 💁 to your waiter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {លេង: play (on), ពេល: when, ធ្វើ: do, ណា: "OK?"}
+  scene: Two tables are waiting, and your waiter is watching videos behind the counter.
+  chunks: "កុំ លេង ទូរស័ព្ទ | ពេល ធ្វើ ការ ណា"
+  find: "scrolling, put your phone away, facebook, tiktok"
+
+- id: water-the-flowers-please
+  topic: business
+  km: ស្រោច ទឹក ផ្កា ផង
+  en: Please water the flowers
+  ctx: 🧹 to your staff, dry season
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ស្រោច: pour, ផង: please}
+  scene: It hasn't rained in weeks, and the pots by your entrance look sad.
+  find: "plants, garden, gardener, watering"
+
+- id: see-your-business-tax-certificate-q
+  topic: business
+  km: សុំ មើល ប៉ាតង់ បន្តិច
+  en: Can I see your business tax certificate?
+  ctx: 💼 an official, at your counter
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {សុំ: ask to, មើល: see}
+  note: "{ប៉ាតង់} comes from French \"patente\": the yearly business tax certificate that hangs on the wall."
+  find: "patent, license, permit, inspection, tax office"
+
+- id: how-many-foreign-guests-q
+  topic: business
+  km: មាន ភ្ញៀវ បរទេស ប៉ុន្មាន នាក់?
+  en: How many foreign guests do you have?
+  ctx: 👮 local police, at your guesthouse
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ភ្ញៀវ: guests, ប៉ុន្មាន: how many}
+  note: "A routine question: guesthouses have to report their foreign guests to the police."
+  find: "foreigners, tourists, registration, passports"
+
+- id: out-to-the-villages-tomorrow
+  topic: work
+  km: ស្អែក យើង ចុះ ភូមិ
+  en: We're going out to the villages tomorrow
+  ctx: 💼 a colleague, planning the week
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {យើង: we, ចុះ: go down to}
+  note: "{ចុះ} means go down. From the office, it's always down to the village."
+  find: "field trip, field visit, fieldwork"
+
+- id: work-training-in-the-provinces-next-week
+  heading: Files, receipts, field trips
+  topic: work
+  km: អាទិត្យ ក្រោយ មាន វគ្គ បណ្តុះបណ្តាល នៅ ខេត្ត
+  en: There's a training in the provinces next week
+  ctx: 🗓️ a colleague, looking at the calendar
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ក្រោយ: next, មាន: there is, វគ្គ: session, នៅ: in, ខេត្ត: the provinces}
+  scene: A colleague wants to have lunch with you on Tuesday. You'll be in Battambang then, showing forty teachers a new method.
+  chunks: "អាទិត្យ ក្រោយ | មាន វគ្គ បណ្តុះបណ្តាល | នៅ ខេត្ត"
+  find: "workshop, course, trainer, field trip"
+
+- id: work-the-donor-is-coming-next-week
+  heading: Files, receipts, field trips
+  topic: work
+  km: អាទិត្យ ក្រោយ ម្ចាស់ជំនួយ មក
+  en: The donor is coming next week
+  ctx: 🏢 a colleague, tidying the office
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ក្រោយ: next}
+  note: "{ម្ចាស់ជំនួយ} is \"owner of the help\": whoever pays for the project."
+  scene: The new assistant asks why everyone is suddenly cleaning. The foundation that pays for your wells lands on Monday.
+  chunks: "អាទិត្យ ក្រោយ | ម្ចាស់ជំនួយ មក"
+  find: "funder, sponsor, visit, who pays for the project"
+
+- id: work-we-have-to-ask-the-donor-first
+  heading: Files, receipts, field trips
+  topic: work
+  km: ត្រូវ សួរ ម្ចាស់ជំនួយ សិន
+  en: We have to ask the donor first
+  ctx: 🏢 a colleague, about a change of plan
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-the-donor-is-coming-next-week
+  gloss: {ត្រូវ: have to, សិន: first}
+  scene: The village would rather have a road than the wells. It's a good idea, but the money was given for wells.
+  also: [work-ask-the-boss-first]
+  chunks: "ត្រូវ សួរ | ម្ចាស់ជំនួយ សិន"
+  find: "funder, sponsor, permission, approval"
+
+- id: work-doing-this-project-with-another-organization
+  heading: Files, receipts, field trips
+  topic: work
+  km: យើង ធ្វើ គម្រោង នេះ ជាមួយ អង្គការ ផ្សេង
+  en: We're doing this project with another organization
+  ctx: 🤝 a colleague, to a visitor
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {យើង: we, ធ្វើ: do, នេះ: this, អង្គការ: organization, ផ្សេង: other}
+  scene: A visitor sees two different logos on the wall of your new library and asks why there are two.
+  chunks: "យើង ធ្វើ គម្រោង នេះ | ជាមួយ អង្គការ ផ្សេង"
+  find: "partner, partner organization, partnership, joint project, ngo, together"
+
+- id: work-have-to-renew-my-work-permit
+  heading: Files, receipts, field trips
+  topic: work
+  km: ខ្ញុំ ត្រូវ បន្ត ប័ណ្ណ ការងារ
+  en: I have to renew my work permit
+  ctx: 📄 to a colleague in the office
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, បន្ត: renew, ប័ណ្ណ: card, ការងារ: work}
+  scene: A colleague asks what all those forms are for. The card that lets you have a job here is only good until March.
+  chunks: "ខ្ញុំ ត្រូវ បន្ត | ប័ណ្ណ ការងារ"
+  find: "extend work permit, work card, labor ministry, foreign worker, papers, expired"
+
+- id: work-do-we-get-a-per-diem-q
+  heading: Files, receipts, field trips
+  topic: work
+  km: មាន ប្រាក់ ឧបត្ថម្ភ ទេ?
+  en: Do we get a per diem?
+  ctx: 🧳 a colleague, before the trip
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ប្រាក់: money, ឧបត្ថម្ភ: support, ទេ: "?"}
+  note: "{ប្រាក់ ឧបត្ថម្ភ} is any money that helps you with your costs, so it can also be an allowance."
+  scene: You're going to Ratanakiri with the team for three days, and you wonder who pays for your meals.
+  chunks: "មាន ប្រាក់ | ឧបត្ថម្ភ ទេ?"
+  find: "allowance, daily allowance, food money, travel money, perdiem"
+
+- id: lets-start
+  topic: work
+  km: តោះ ចាប់ផ្តើម
+  en: Let's start
+  ctx: 💼 a colleague, once everyone is seated
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{តោះ} is relaxed. With elders or officials in the room, say {យើង ចាប់ផ្តើម}."
+  scene: Everyone has finally sat down for your training, ten minutes late, and they're all looking at you.
+  find: "begin, lets begin, workshop, training"
+
+- id: any-questions-q
+  topic: work
+  km: មាន សំណួរ អី ទេ?
+  en: Do you have any questions?
+  ctx: 💬 to the whole group
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {អី: any, ទេ: "?"}
+  note: Silence doesn't mean everything was clear. People often ask afterwards, one by one.
+  scene: You've finished explaining, and thirty people are looking at you in silence.
+  chunks: "មាន សំណួរ | អី ទេ?"
+  find: "q&a, meeting, workshop, training"
+
+- id: thank-you-all-for-coming
+  topic: work
+  km: អរគុណ ទាំងអស់ គ្នា ដែល មក
+  en: Thank you all for coming
+  ctx: 🙏 to the whole group
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទាំងអស់: all, គ្នា: (together), ដែល: for, មក: coming}
+  note: "To villagers, {អរគុណ បងប្អូន ទាំងអស់ គ្នា} is warmer: \"thank you, brothers and sisters\"."
+  scene: Your training is over, and thirty farmers who gave up their morning are looking at you.
+  also: [work-thank-you-everyone]
+  chunks: "អរគុណ ទាំងអស់ គ្នា | ដែល មក"
+  find: "thanks everyone, meeting, workshop"
+
+- id: work-go-anywhere-over-the-weekend-q
+  km: សៅរ៍ អាទិត្យ បាន ទៅ ណា ទេ?
+  en: Did you go anywhere over the weekend?
+  ctx: ☕ a colleague, early on Monday
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  note: The Monday question here. Even "I stayed home and slept" is a perfectly good answer.
+  gloss: {អាទិត្យ: Sunday, បាន: did, ណា: anywhere, ទេ: "?"}
+  scene: It's Monday morning, and you and a colleague are both waiting for the coffee to drip.
+  chunks: "សៅរ៍ អាទិត្យ | បាន ទៅ ណា ទេ?"
+  find: "saturday, sunday, how was your weekend, small talk"
+
+- id: work-im-going-out-for-a-bit
+  km: ខ្ញុំ ចេញ ក្រៅ បន្តិច
+  en: I'm going out for a bit
+  ctx: 🚪 a colleague, standing up
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ចេញ: go out}
+  scene: You need some fresh air and a coffee, and someone may come looking for you at your desk.
+  also: [back-in-a-little-while]
+  chunks: "ខ្ញុំ ចេញ ក្រៅ | បន្តិច"
+  find: "stepping out, leaving my desk, back soon, break, errand"
+
+- id: work-do-you-have-a-minute-q
+  km: ទំនេរ បន្តិច ទេ?
+  en: Do you have a minute?
+  ctx: 🏢 a colleague, leaning over
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "To someone older, start with {បង}: {បង ទំនេរ បន្តិច ទេ}?"
+  gloss: {ទំនេរ: free, ទេ: "?"}
+  reply: ចាំ បន្តិច | Wait a moment
+  scene: The colleague next to you has just put down her phone, and you're stuck on a letter in Khmer.
+  also: [can-you-help-me]
+  woman: same
+  find: "are you free, quick question, have a moment, got time"
+
+- id: work-ill-do-it-right-away
+  km: ចាំ ខ្ញុំ ធ្វើ ភ្លាម
+  en: I'll do it right away
+  ctx: 📄 a colleague, taking the paper
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ចាំ: let, ខ្ញុំ: me, ធ្វើ: do}
+  scene: Your boss hands you a letter that has to go out before lunch.
+  chunks: "ចាំ ខ្ញុំ | ធ្វើ ភ្លាម"
+  find: "immediately, now, asap, on it, leave it to me"
+
+- id: work-i-havent-finished-it-yet
+  km: ខ្ញុំ ធ្វើ អត់ ទាន់ រួច ទេ
+  en: I haven't finished it yet
+  ctx: 💻 a colleague, about the report
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: work-can-you-finish-today-q
+  gloss: {ធ្វើ: do, ទាន់: yet, ទេ: (not)}
+  scene: A colleague comes to pick up the budget spreadsheet. Half of the boxes on your screen are still empty.
+  also: [work-can-i-have-one-more-day-q]
+  chunks: "ខ្ញុំ ធ្វើ | អត់ ទាន់ រួច ទេ"
+  find: "not done, not ready, still working on it, incomplete"
+
+- id: work-have-to-finish-the-report-today
+  heading: Tasks and meetings
+  topic: work
+  km: ថ្ងៃ នេះ ខ្ញុំ ត្រូវ ធ្វើ របាយការណ៍ ឲ្យ រួច
+  en: I have to finish the report today
+  ctx: 💻 a colleague, skipping lunch
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {នេះ: this, ត្រូវ: have to, ធ្វើ: do, ឲ្យ: (until), រួច: finished}
+  scene: Your colleagues are going out for a beer. You still owe the head office twelve pages before midnight.
+  chunks: "ថ្ងៃ នេះ | ខ្ញុំ ត្រូវ ធ្វើ | របាយការណ៍ ឲ្យ រួច"
+  find: "deadline, write a report, monthly report, due today"
+
+- id: work-ive-already-sent-the-report
+  heading: Tasks and meetings
+  topic: work
+  km: ខ្ញុំ ផ្ញើ របាយការណ៍ ទៅ ហើយ
+  en: I've already sent the report
+  ctx: 💻 a colleague, to the boss
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-have-to-finish-the-report-today
+  gloss: {ទៅ: (off), ហើយ: already}
+  scene: Your boss stops at your desk and asks about those twelve pages. They've been in her inbox since last night.
+  chunks: "ខ្ញុំ ផ្ញើ | របាយការណ៍ ទៅ ហើយ"
+  find: "emailed, submitted, monthly report, handed in"
+  woman: same
+
+- id: work-when-do-we-send-the-proposal-q
+  heading: Tasks and meetings
+  topic: work
+  km: ត្រូវ ផ្ញើ សំណើ គម្រោង ពេល ណា?
+  en: When do we have to send the project proposal?
+  ctx: 🏢 a colleague, facing an empty page
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, សំណើ: proposal, ពេល: time, ណា: which}
+  reply: ថ្ងៃ សុក្រ | Friday
+  scene: The application for the library money is only half written, and nobody has told you the deadline. You turn to a colleague.
+  chunks: "ត្រូវ ផ្ញើ | សំណើ គម្រោង | ពេល ណា?"
+  find: "submit, deadline, grant, application, funding"
+
+- id: work-the-budget-hasnt-been-approved-yet
+  heading: Tasks and meetings
+  topic: work
+  km: គេ អត់ ទាន់ អនុម័ត ថវិកា ទេ
+  en: The budget hasn't been approved yet
+  ctx: 📊 a colleague, about a new project
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គេ: they, ទាន់: yet, ទេ: (not)}
+  note: "Word for word, \"they haven't approved the budget yet\"."
+  scene: A colleague wants to order the new computers today. Headquarters is still going over the numbers.
+  also: [work-the-boss-hasnt-signed-it-yet]
+  chunks: "គេ អត់ ទាន់ | អនុម័ត ថវិកា ទេ"
+  find: "funding, approval, money for the project, finance"
+
+- id: work-theres-no-budget-for-that
+  heading: Tasks and meetings
+  topic: work
+  km: រឿង ហ្នឹង អត់ មាន ថវិកា ទេ
+  en: There's no budget for that
+  ctx: 📊 a colleague, about your idea
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {រឿង: matter, ហ្នឹង: that, មាន: have, ទេ: (not)}
+  scene: The team would love to end the project with a weekend at the beach. You know what's left in the account.
+  chunks: "រឿង ហ្នឹង | អត់ មាន ថវិកា ទេ"
+  find: "no money for it, cant afford, funding, finance"
+
+- id: work-please-call-and-ask-them-for-me
+  km: ជួយ តេ សួរ ឲ្យ ខ្ញុំ ផង
+  en: Please call and ask them for me
+  ctx: 📞 to the colleague beside you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  scene: You need a price from a shop that only speaks Khmer. A colleague is sitting right beside you.
+  also: [can-you-help-me]
+  chunks: "ជួយ តេ សួរ | ឲ្យ ខ្ញុំ ផង"
+  find: "phone, favor, can you call"
+
+- id: work-seen-the-message-in-the-group-q
+  km: ឃើញ សារ ក្នុង គ្រុប ហើយ នៅ?
+  en: Have you seen the message in the group yet?
+  ctx: 📱 a colleague, holding up her phone
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "{គ្រុប} is the English word \"group\". Half the office's news is in there, mostly as voice messages."
+  gloss: {ក្នុង: in, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  scene: The colleague beside you hangs up after an hour on the phone. The boss has written to the whole office.
+  chunks: "ឃើញ សារ | ក្នុង គ្រុប | ហើយ នៅ?"
+  woman: same
+  find: "telegram, group chat, messenger, did you read"
+
+- id: work-have-you-told-him-yet-q
+  km: ប្រាប់ គាត់ ហើយ នៅ?
+  en: Have you told him yet?
+  ctx: 🏢 a colleague, quietly
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គាត់: him / her, ហើយ: already, នៅ: "yet?"}
+  reply: នៅ ទេ | Not yet
+  scene: Sokha is getting ready for the old plan. Your colleague promised this morning to let him know about the new one.
+  chunks: "ប្រាប់ គាត់ | ហើយ នៅ?"
+  find: "does he know, did you tell her, inform"
+  woman: same
+
+- id: work-what-are-we-having-for-lunch-q
+  km: ថ្ងៃ ត្រង់ នេះ ញ៉ាំ អី?
+  en: What are we having for lunch today?
+  ctx: 🕦 a colleague, looking up
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ត្រង់: noon, នេះ: this, អី: what}
+  scene: It's half past eleven, and people are starting to look up from their screens.
+  chunks: "ថ្ងៃ ត្រង់ នេះ | ញ៉ាំ អី?"
+  find: "noon, eat, hungry, order"
+
+- id: work-the-foods-here
+  km: បាយ មក ដល់ ហើយ!
+  en: The food's here!
+  ctx: 📣 a colleague, calling out
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បាយ: food}
+  scene: It's noon. A delivery driver walks in with six bags, and your colleagues are still staring at their screens.
+  find: "lunch arrived, delivery, order came"
+
+- id: work-im-stuck-in-traffic
+  km: ខ្ញុំ ស្ទះ ឡាន
+  en: I'm stuck in traffic
+  ctx: 📞 a colleague, not in yet
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ឡាន: cars}
+  scene: The meeting starts in five minutes. You call the office from the back of a tuk-tuk that hasn't moved for ten.
+  also: [ill-be-a-bit-late]
+  find: "traffic jam, late, on my way, delayed"
+
+- id: work-do-you-have-a-receipt-q
+  km: មាន បង្កាន់ដៃ ទេ?
+  en: Do you have a receipt?
+  ctx: 🧮 the accountant, at her desk
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទេ: "?"}
+  scene: A colleague wants his money back for the workshop lunches, and you keep the accounts.
+  chunks: "មាន | បង្កាន់ដៃ ទេ?"
+  woman: same
+  find: "invoice, proof of payment, expenses, reimbursement"
+
+- id: work-you-go-ahead-im-staying-longer
+  km: ទៅ មុន ទៅ, ខ្ញុំ នៅ បន្តិច ទៀត
+  en: You go ahead, I'm staying a bit longer
+  ctx: 🌆 a colleague, still at his desk
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  after: work-time-to-go-home
+  gloss: {ទៅ: [go, (go on)], មុន: before me, នៅ: stay, ទៀត: more}
+  scene: Your colleague is at the door with her helmet on, looking at you. You have at least another half hour of work.
+  also: [go-ahead-ill-follow]
+  chunks: "ទៅ មុន ទៅ, | ខ្ញុំ នៅ | បន្តិច ទៀត"
+  woman: same
+  find: "leave without me, dont wait, working late"
+
+- id: work-hell-be-back-this-afternoon
+  km: រសៀល នេះ គាត់ មក វិញ
+  en: He'll be back this afternoon
+  ctx: 🪑 a colleague, beside an empty desk
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-is-he-here-yet-q
+  gloss: {នេះ: this, គាត់: he}
+  scene: A visitor wants to see Dara. He's at the bank, and he said to expect him around three.
+  chunks: "រសៀល នេះ | គាត់ មក វិញ"
+  woman: same
+  find: "she will return, later today, not in now"
+
+- id: work-the-printer-is-out-of-paper
+  km: ម៉ាស៊ីន ព្រីន អស់ ក្រដាស ហើយ
+  en: The printer is out of paper
+  ctx: 🏢 a colleague, down the hallway
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ព្រីន: print, អស់: used up, ក្រដាស: paper}
+  scene: You press the button for the third time. An orange light blinks, and the tray is empty.
+  chunks: "ម៉ាស៊ីន ព្រីន | អស់ ក្រដាស ហើយ"
+  find: "copier, empty, refill, print, no more paper"
+
+- id: work-turn-it-off-and-on-again
+  km: បិទ ហើយ បើក វិញ មើល
+  en: Try turning it off and on again
+  ctx: 💻 the IT guy, on the phone
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {បិទ: turn off, ហើយ: and then, បើក: turn on, វិញ: again, មើល: (and see)}
+  scene: A colleague's screen is frozen, and she looks at you as if you knew about computers.
+  chunks: "បិទ ហើយ | បើក វិញ មើល"
+  woman: same
+  find: "restart, reboot, reset, router, wifi, internet not working"
+
+- id: work-i-cant-open-the-file
+  km: ខ្ញុំ បើក ឯកសារ អត់ បាន ទេ
+  en: I can't open the file
+  ctx: 💻 a colleague, frowning at her screen
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can, ទេ: (not)}
+  scene: A colleague emailed you a report. You click on it, and all you get is an error message.
+  chunks: "ខ្ញុំ បើក ឯកសារ | អត់ បាន ទេ"
+  woman: same
+  find: "document, attachment, pdf, word, excel, broken, wont open"
+
+- id: work-i-havent-listened-to-it-yet
+  km: ខ្ញុំ អត់ ទាន់ បាន ស្តាប់ ទេ
+  en: I haven't listened to it yet
+  ctx: 🎧 a colleague, about your voice message
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: work-seen-the-message-in-the-group-q
+  gloss: {ទាន់: yet, បាន: got to, ទេ: (not)}
+  scene: A colleague asks what you think of her voice message. It's three minutes long, and you've only just seen it.
+  chunks: "ខ្ញុំ អត់ ទាន់ | បាន ស្តាប់ ទេ"
+  woman: same
+  find: "voice note, audio, hear, telegram"
+
+- id: work-meet-now-or-in-a-little-while-q
+  km: ប្រជុំ ឥឡូវ, ឬ ចាំ បន្តិច ទៀត?
+  en: Shall we meet now, or in a little while?
+  ctx: 📓 a colleague, notebook in hand
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-what-time-is-the-meeting-q
+  gloss: {ប្រជុំ: have a meeting, ចាំ: wait, ទៀត: more}
+  reply: ពេល ណា ក៏ បាន | Any time is fine
+  scene: You walk up to your colleague's desk to go over the budget, and she's just poured herself a coffee.
+  chunks: "ប្រជុំ ឥឡូវ, | ឬ ចាំ | បន្តិច ទៀត?"
+  woman: same
+  find: "start the meeting, later, when shall we meet"
+
+- id: work-who-are-we-still-waiting-for-q
+  km: នៅ ចាំ អ្នក ណា ទៀត?
+  en: Who are we still waiting for?
+  ctx: 🪑 a colleague, in the conference room
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {នៅ: still, ចាំ: wait for, ណា: which, ទៀត: else}
+  scene: It's ten past nine. Six people are sitting around the table, and two chairs are empty.
+  chunks: "នៅ ចាំ | អ្នក ណា ទៀត?"
+  find: "whos missing, is everyone here, can we start"
+
+- id: work-so-what-did-we-decide-q
+  km: ចឹង, សម្រេច ថា ម៉េច?
+  en: So what did we decide?
+  ctx: 🤫 to the colleague beside you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចឹង: so, ថា: that, ម៉េច: what}
+  scene: Everyone's closing their notebooks, and the last ten minutes went too fast for you. You turn to a colleague.
+  chunks: "ចឹង, | សម្រេច ថា ម៉េច?"
+  find: "decision, outcome, result of the meeting, conclusion, agreed"
+
+- id: do-you-have-any-suggestions-q
+  km: មាន យោបល់ អី ទេ?
+  en: Do you have any suggestions?
+  ctx: 📋 your boss, after the plan
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អី: "any", ទេ: "?"}
+  scene: "You've shown your team the new plan. Nobody says a word, but two of them are making faces."
+  find: "opinion, idea, comment, feedback, thoughts"
+
+- id: work-when-is-the-next-meeting-q
+  km: ប្រជុំ លើក ក្រោយ ពេល ណា?
+  en: When is the next meeting?
+  ctx: 🏢 a colleague, calendar open
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-what-time-is-the-meeting-q
+  gloss: {ប្រជុំ: meeting, លើក: time, ក្រោយ: next, ពេល: time, ណា: which}
+  scene: Everyone's packing up their laptops. You have your calendar open, and nobody has mentioned a date.
+  chunks: "ប្រជុំ លើក ក្រោយ | ពេល ណា?"
+  find: "meet again, next time, schedule"
+
+- id: work-the-meeting-moved-to-thursday
+  km: ប្រជុំ លើក ទៅ ថ្ងៃ ព្រហស្បតិ៍ ហើយ
+  en: The meeting has been moved to Thursday
+  ctx: 🪑 a colleague, finding you alone
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-what-time-is-the-meeting-q
+  gloss: {ប្រជុំ: meeting, លើក: move, ទៅ: to}
+  chunks: "ប្រជុំ លើក ទៅ | ថ្ងៃ ព្រហស្បតិ៍ ហើយ"
+  find: "postponed, rescheduled, delayed, put off, changed"
+
+- id: work-can-i-have-one-more-day-q
+  km: សុំ មួយ ថ្ងៃ ទៀត បាន ទេ?
+  en: Can I have one more day?
+  ctx: 😅 a colleague, about the report
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: work-i-havent-finished-it-yet
+  gloss: {សុំ: ask for, ទៀត: more, បាន: can, ទេ: "?"}
+  reply: បាន | OK, sure
+  scene: The report is due tonight, and what you've written so far isn't good enough.
+  also: [work-i-havent-finished-it-yet]
+  chunks: "សុំ មួយ ថ្ងៃ ទៀត | បាន ទេ?"
+  find: "deadline, extension, more time, extra day"
+
+- id: work-which-part-is-hard-q
+  km: ពិបាក ត្រង់ ណា?
+  en: Which part is hard?
+  ctx: 💻 a colleague, looking at your screen
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Ask it softly. In a sharp voice it sounds like "What's so hard about it?"
+  gloss: {ត្រង់: at, ណា: where}
+  scene: The new assistant has been staring at the same page for an hour.
+  find: "difficult, stuck, problem, need help, whats difficult"
+
+- id: work-if-you-cant-finish-in-time-tell-me
+  km: បើ ធ្វើ អត់ ទាន់, ប្រាប់ ខ្ញុំ ណា
+  en: If you can't get it done in time, tell me, OK?
+  ctx: 📁 to a colleague taking the folder
+  dir: S
+  band: 3
+  since: 2026-12
+  after: work-can-you-finish-today-q
+  note: Some people will say yes just to be polite. This makes it easy to say no.
+  gloss: {ធ្វើ: do, ទាន់: in time, ណា: "OK?"}
+  scene: You give a new colleague a big job with a short deadline. He nods and smiles, but you're not so sure.
+  chunks: "បើ ធ្វើ អត់ ទាន់, | ប្រាប់ ខ្ញុំ ណា"
+  woman: same
+  find: "deadline, too much work, let me know, finish"
+
+- id: work-the-boss-hasnt-signed-it-yet
+  km: ប្រធាន អត់ ទាន់ ស៊ីញ៉េ ទេ
+  en: The boss hasn't signed it yet
+  ctx: 📄 a colleague, about your letter
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-ask-the-boss-first
+  gloss: {ប្រធាន: boss, ទាន់: yet, ទេ: (not)}
+  scene: Someone calls again about the contract. It's still on your director's desk, and the line at the bottom is empty.
+  chunks: "ប្រធាន អត់ ទាន់ | ស៊ីញ៉េ ទេ"
+  find: "signature, approval, director, approved"
+
+- id: work-small-mistake-here
+  km: ត្រង់ នេះ ដូច ខុស បន្តិច
+  en: There seems to be a small mistake here
+  ctx: 🤫 a colleague, pointing at one line
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: work-small-problem
+  note: "{ដូច} (seems) and {បន្តិច} (a bit) make it gentle. Without them you sound like a teacher with a red pen."
+  gloss: {ត្រង់: at, នេះ: here, ដូច: seems}
+  reply: សុំ ទោស, ខ្ញុំ ខុស | Sorry, my mistake
+  scene: You're checking a colleague's list, and one of the dates can't be right. He's sitting next to you.
+  also: [work-small-problem]
+  chunks: "ត្រង់ នេះ | ដូច ខុស បន្តិច"
+  woman: same
+  find: "error, wrong, typo, incorrect"
+
+- id: work-well-fix-it-together
+  km: អត់ អី ទេ, យើង ជួយ គ្នា កែ
+  en: It's OK, we'll fix it together
+  ctx: 💛 a colleague, pulling up a chair
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: work-sorry-my-mistake
+  gloss: {អត់: "no", អី: anything, ទេ: (not), យើង: we, កែ: fix}
+  scene: A colleague comes to your desk, pale. She sent everyone a letter with the wrong date.
+  also: [no-worries]
+  chunks: "អត់ អី ទេ, | យើង ជួយ គ្នា កែ"
+  woman: same
+  find: "dont worry, correct, help each other, mistake, no problem"
+
+- id: work-thats-not-what-i-meant
+  km: ខ្ញុំ មិន មែន ចង់ និយាយ ចឹង ទេ
+  en: That's not what I meant
+  ctx: 😳 a colleague, seeing your face
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មិន: not, មែន: (it is), ចង់: want, និយាយ: say, ចឹង: like that, ទេ: (not)}
+  scene: You say one sentence in Khmer, and your colleague suddenly looks hurt.
+  chunks: "ខ្ញុំ មិន មែន | ចង់ និយាយ ចឹង ទេ"
+  find: "misunderstanding, misunderstood, wrong word, didnt mean it"
+
+- id: work-maybe-i-didnt-explain-it-clearly
+  km: ប្រហែល មក ពី ខ្ញុំ ពន្យល់ អត់ ច្បាស់
+  en: Maybe it's because I didn't explain it clearly
+  ctx: 💛 to your new assistant
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Blaming your own words first lets the other person save face.
+  gloss: {ប្រហែល: maybe, មក: (come), ពី: from, ច្បាស់: clearly}
+  scene: The new assistant sees on your face that this isn't what you asked for, and she looks crushed.
+  chunks: "ប្រហែល មក ពី | ខ្ញុំ ពន្យល់ | អត់ ច្បាស់"
+  woman: same
+  find: "my fault, misunderstanding, unclear, instructions"
+
+- id: work-you-helped-me-so-much
+  km: បង ជួយ ខ្ញុំ ច្រើន ណាស់
+  en: You helped me so much
+  ctx: 🙏 to a colleague, a bit older
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បង: you (bong), ណាស់: so}
+  scene: Your colleague spent her whole afternoon on your problem, and now it's solved.
+  also: [thanks-a-lot]
+  chunks: "បង ជួយ ខ្ញុំ | ច្រើន ណាស់"
+  woman: same
+  find: "thank you, grateful, thanks for your help, a lot"
+
+- id: work-waiting-for-the-rain-ill-be-late
+  km: ខ្ញុំ ចាំ ភ្លៀង រាំង សិន, ទៅ យឺត បន្តិច
+  en: I'm waiting for the rain to stop. I'll be a bit late
+  ctx: 📞 a colleague, early in the morning
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  note: In the rainy season, that's a full explanation.
+  gloss: {ចាំ: wait for, ទៅ: go (there), យឺត: late}
+  reply: ជិះ យឺតៗ ណា | Ride slowly, OK?
+  find: "raining, delayed, wet, storm, rainy season"
+
+- id: work-going-to-pick-up-my-child
+  km: ខ្ញុំ ទៅ យក កូន, បន្តិច ទៀត មក វិញ
+  en: I'm going to pick up my child. I'll be back in a little while
+  ctx: 🛵 a colleague, grabbing her helmet
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {យក: pick up, កូន: child, ទៀត: more}
+  woman: same
+  find: "school run, kids, daughter, son, stepping out"
+
+- id: work-my-child-had-a-fever-all-night
+  km: កូន ខ្ញុំ ក្តៅ ខ្លួន ពេញ មួយ យប់
+  en: My child had a fever all night
+  ctx: 🥱 a colleague, coming in late
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {កូន: child, ខ្ញុំ: my, ខ្លួន: body, ពេញ: whole}
+  reply: អាណិត ណាស់ | Aww, poor thing
+  find: "sick kid, temperature, didnt sleep, baby, son, daughter"
+
+- id: work-is-your-child-feeling-better-q
+  km: កូន ធូរ ហើយ នៅ?
+  en: Is your child feeling better yet?
+  ctx: 💛 a friend, the next day
+  topic: everyone
+  cue: 💛 to a colleague, back at work
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {កូន: child, ធូរ: better, នៅ: "yet?"}
+  reply: ធូរ ហើយ | He's better now
+  scene: A colleague is back at her desk after two days at home with her sick little boy.
+  woman: same
+  find: "kid, son, daughter, recovered, fever, hows your family"
+
+- id: work-ill-sit-with-you
+  km: ខ្ញុំ ញ៉ាំ ហើយ, តែ ចាំ ខ្ញុំ អង្គុយ លេង ជាមួយ
+  en: I've already eaten, but I'll sit with you
+  ctx: 🍱 to colleagues, waving you over
+  dir: S
+  band: 3
+  since: 2026-12
+  note: Nobody minds if you don't eat. Sitting down with them is what counts.
+  gloss: {តែ: but, ចាំ: let, លេង: for fun}
+  scene: Your colleagues spread out their lunch and wave you over. You're full from a big bowl of noodles.
+  chunks: "ខ្ញុំ ញ៉ាំ ហើយ, | តែ ចាំ ខ្ញុំ | អង្គុយ លេង ជាមួយ"
+  find: "not hungry, full, join you, keep you company, lunch"
+
+- id: work-leave-it-and-do-the-rest-tomorrow
+  km: ទុក ស្អែក ចាំ ធ្វើ ទៀត
+  en: Leave it and do the rest tomorrow
+  ctx: 🌙 a colleague, switching off his computer
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  after: work-not-gone-home-yet-q
+  gloss: {ទុក: leave it, ចាំ: then, ធ្វើ: do, ទៀត: more}
+  scene: It's past six, and your assistant is still typing.
+  also: [work-time-to-go-home, work-dont-work-too-hard, work-not-gone-home-yet-q, staff-can-go-home-now]
+  chunks: "ទុក ស្អែក | ចាំ ធ្វើ ទៀត"
+  woman: same
+  find: "stop working, enough for today, go home, continue"
+
+- id: work-colleague-getting-married-next-month
+  km: ខែ ក្រោយ ខ្ញុំ រៀបការ
+  en: I'm getting married next month
+  ctx: ✉️ a colleague, holding an envelope
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  gloss: {ក្រោយ: next}
+  reply: អបអរសាទរ! | Congratulations!
+  find: "wedding, invitation, invited, bride, groom"
+
+- id: work-how-much-is-each-person-putting-in-q
+  km: ចូល លុយ គ្នា ម្នាក់ ប៉ុន្មាន?
+  en: How much is each person putting in?
+  ctx: 🎁 a colleague, collecting for a present
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: chip in, គ្នា: together, ម្នាក់: each person, ប៉ុន្មាន: how much}
+  scene: Someone's going from desk to desk with an envelope. It's for a birthday present.
+  also: [how-much-per-person]
+  chunks: "ចូល លុយ គ្នា | ម្នាក់ ប៉ុន្មាន?"
+  find: "chip in, contribute, gift, birthday, collection, share"
+
+- id: work-the-car-is-already-waiting
+  km: ឡាន ចាំ នៅ ខាង មុខ ហើយ
+  en: The car is already waiting out front
+  ctx: 📞 the driver, early in the morning
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: out-to-the-villages-tomorrow
+  gloss: {ចាំ: wait, នៅ: at, ខាង: (side), មុខ: front}
+  reply: ខ្ញុំ ទៅ ឥឡូវ ហ្នឹង | I'm coming right now
+  find: "driver, outside, van, ready to go, pick up"
+
+- id: work-where-are-we-stopping-to-eat-q
+  km: ឈប់ ញ៉ាំ បាយ នៅ ណា?
+  en: Where are we stopping to eat?
+  ctx: 🚐 a colleague, to the driver
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Drivers know every good rice shop on the road.
+  gloss: {នៅ: at, ណា: where}
+  scene: It's almost noon on a field trip, and everyone in the car is naming their favorite rice shops along the road.
+  chunks: "ឈប់ ញ៉ាំ បាយ | នៅ ណា?"
+  find: "lunch, restaurant, hungry, road trip, break"
+
+- id: work-lets-stop-and-rest-a-bit
+  km: ឈប់ សម្រាក បន្តិច សិន
+  en: Let's stop and rest a bit first
+  ctx: 🚐 the driver, to everyone
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  scene: The driver has been on the road for three hours, and he's just yawned again.
+  chunks: "ឈប់ សម្រាក | បន្តិច សិន"
+  woman: same
+  find: "break, tired, pull over, sleepy, stretch"
+
+- id: work-that-shop-doesnt-give-receipts
+  km: ហាង ហ្នឹង អត់ មាន បង្កាន់ដៃ ឲ្យ ទេ
+  en: That shop doesn't give receipts
+  ctx: 🧮 to the accountant
+  dir: S
+  band: 3
+  since: 2026-12
+  after: work-do-you-have-a-receipt-q
+  gloss: {ហ្នឹង: that, ឲ្យ: to give, ទេ: (not)}
+  scene: The accountant holds out her hand for the paper. You bought the drinking water at a little family store.
+  chunks: "ហាង ហ្នឹង | អត់ មាន បង្កាន់ដៃ | ឲ្យ ទេ"
+  woman: same
+  find: "invoice, no receipt, expenses, reimbursement"
+
+- id: how-many-employees-do-you-have-q
+  topic: business
+  km: មាន បុគ្គលិក ប៉ុន្មាន នាក់?
+  en: How many employees do you have?
+  ctx: ☕ a customer, curious
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: "have", ប៉ុន្មាន: "how many", នាក់: "people"}
+  scene: "Your friend's restaurant is full, and somebody new comes out of the kitchen every minute."
+  chunks: "មាន បុគ្គលិក | ប៉ុន្មាន នាក់?"
+  find: "staff, workers, team"
+
+- id: work-you-forgot-to-sign-here
+  km: បង ភ្លេច ស៊ីញ៉េ ត្រង់ នេះ
+  en: You forgot to sign here
+  ctx: 🧮 the accountant, bringing your form back
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  gloss: {បង: you (bong), ត្រង់: at, នេះ: here}
+  reply: សុំ ទោស, ខ្ញុំ ខុស | Sorry, my mistake
+  find: "signature, form, expense report, missing"
+
+- id: work-how-many-days-until-money-back-q
+  km: ប៉ុន្មាន ថ្ងៃ ទៀត បាន លុយ វិញ បង?
+  en: How many more days until I get the money back?
+  ctx: 🧮 to the accountant, a bit older
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ប៉ុន្មាន: how many, ទៀត: more, បាន: get, បង: (bong)}
+  scene: You paid for everyone's hotel rooms on the trip yourself, and now you're handing in the papers.
+  chunks: "ប៉ុន្មាន ថ្ងៃ ទៀត | បាន លុយ វិញ បង?"
+  find: "reimbursement, refund, expenses, when will i be paid back"
+
+- id: work-gift-money-to-the-wedding-for-me
+  km: ខ្ញុំ ផ្ញើ ចង ដៃ ផង
+  en: Please take my gift money to the wedding for me
+  ctx: ✉️ a colleague who can't go
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: work-sorry-i-cant-come-to-your-wedding
+  note: "{ចង ដៃ}, \"tie the hands\", means giving wedding money. If you can't go, a colleague takes your envelope along, with your name on it."
+  gloss: {ផ្ញើ: send (with you), ផង: please}
+  scene: You hold out an envelope to the colleague at the next desk, who's going to the party on Saturday. You can't make it.
+  chunks: "ខ្ញុំ ផ្ញើ | ចង ដៃ ផង"
+  find: "envelope, wedding money, present, give it for me"
+
+- id: work-stop-and-buy-something-for-the-others
+  km: ឈប់ ឡាន ទិញ អី ទៅ ផ្ញើ គេ សិន
+  en: Let's stop and buy something for the others first
+  ctx: 🚐 a colleague, on the way back
+  dir: LS
+  band: 4
+  since: 2026-12
+  after: work-lets-stop-and-rest-a-bit
+  note: Nobody comes back from the provinces empty-handed.
+  gloss: {ឈប់: stop, ឡាន: the car, អី: something, ទៅ: to take, ផ្ញើ: as a gift for, គេ: the others}
+  scene: You're driving home from a field trip, past a long row of cake stalls. The rest of the team was in the office all week.
+  chunks: "ឈប់ ឡាន ទិញ អី | ទៅ ផ្ញើ គេ សិន"
+  find: "souvenirs, snacks, gifts, presents, treats"
+
+- id: work-sorry-i-got-too-angry
+  km: សុំ ទោស, អម្បាញ់មិញ ខ្ញុំ ខឹង ពេក
+  en: Sorry, I got too angry a moment ago
+  ctx: 🙏 to a colleague, just you two
+  dir: S
+  band: 4
+  since: 2026-12
+  note: Getting loud at work is remembered here. A quiet apology, just the two of you, goes a long way.
+  gloss: {ពេក: too much}
+  scene: It's just you and the colleague you snapped at in the meeting, and he isn't looking at you.
+  chunks: "សុំ ទោស, | អម្បាញ់មិញ | ខ្ញុំ ខឹង ពេក"
+  woman: same
+  find: "apologize, lost my temper, mad, yelled, shouted"
+
+- id: work-its-better-to-ask-him-directly
+  km: សួរ គាត់ ផ្ទាល់ ល្អ ជាង
+  en: It's better to ask him directly
+  ctx: 🙂 to colleagues, lowering their voices
+  dir: S
+  band: 4
+  since: 2026-12
+  note: With a smile, a kind way out of office gossip. Without one, it can sound like a scolding.
+  gloss: {គាត់: him, ល្អ: good, ជាង: more}
+  scene: Two colleagues want to hear from you why Dara looks so sad. He's sitting right there in the next room.
+  also: [dont-know]
+  chunks: "សួរ គាត់ ផ្ទាល់ | ល្អ ជាង"
+  woman: same
+  find: "gossip, rumor, ask her yourself, none of my business"
+
+- id: work-dont-forget-to-call-me-sometimes
+  km: កុំ ភ្លេច តេ មក ខ្ញុំ ខ្លះ ណា
+  en: Don't forget to call me sometimes, OK?
+  ctx: 👋 a colleague, on your last day
+  dir: LS
+  band: 4
+  since: 2026-12
+  gloss: {មក: to, ខ្លះ: sometimes, ណា: "OK?"}
+  scene: A colleague you like is leaving for another job. Her desk is already in a cardboard box.
+  chunks: "កុំ ភ្លេច តេ មក ខ្ញុំ | ខ្លះ ណា"
+  woman: same
+  find: "keep in touch, stay in touch, farewell, goodbye, last day"
+
+- id: customers-waiting-a-long-time
+  topic: business
+  km: ភ្ញៀវ ចាំ យូរ ហើយ
+  en: The customers have been waiting a long time
+  ctx: 😬 your waiter, hurrying past you
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  after: customers-here-shout
+  gloss: {ភ្ញៀវ: customers, ចាំ: wait, យូរ: a long time}
+  scene: Three people are at the counter with their wallets out, and your waiters are deep in a story about a wedding.
+  chunks: "ភ្ញៀវ | ចាំ យូរ ហើយ"
+  find: "line, queue, hurry up, impatient, serve them"
+
+- id: which-table-is-this-for-q
+  topic: business
+  km: អា នេះ តុ លេខ ប៉ុន្មាន?
+  en: Which table is this for?
+  ctx: 🍜 a waiter, holding a full plate
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  after: take-this-to-table-three
+  gloss: {អា: (this) one, នេះ: this, ប៉ុន្មាន: what (number)}
+  reply: តុ លេខ បី | Table three
+  scene: The cook pushes a bowl of noodles into your hands and turns back to the stove. The café is full.
+  chunks: "អា នេះ | តុ លេខ ប៉ុន្មាន?"
+  find: "table number, whose food is this, where does this go"
+
+- id: table-two-hasnt-ordered-yet
+  topic: business
+  km: តុ លេខ ពីរ អត់ ទាន់ កុម្ម៉ង់ ទេ
+  en: Table two hasn't ordered yet
+  ctx: 💁 one waiter to another
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ទាន់: yet, កុម្ម៉ង់: order, ទេ: (not)}
+  scene: The couple at number 2 closed their menus ten minutes ago. A waiter walks past you with an empty tray.
+  chunks: "តុ លេខ ពីរ | អត់ ទាន់ កុម្ម៉ង់ ទេ"
+  find: "take their order, nobody served them"
+
+- id: clear-the-plates-from-table-four
+  topic: business
+  km: ប្រមូល ចាន តុ លេខ បួន ផង
+  en: Please clear the plates from table four
+  ctx: 🍽️ to your waiter
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ប្រមូល: collect, ចាន: plates, ផង: please}
+  scene: A couple is looking for a place to sit. Number 4 is free, but it's still full of dirty dishes.
+  also: [wipe-the-tables-please]
+  chunks: "ប្រមូល ចាន | តុ លេខ បួន ផង"
+  find: "clear the table, dirty dishes, bus the table, clean up"
+
+- id: almost-ready-wait-a-little
+  topic: business
+  km: ជិត បាន ហើយ, ចាំ បន្តិច ណា
+  en: It's almost ready. Wait a moment, OK?
+  ctx: 🍳 a waiter, to a hungry table
+  cue: 🍳 to a hungry customer
+  dir: LS
+  band: 2
+  lv: m
+  since: 2026-12
+  gloss: {ជិត: nearly, បាន: (ready), ចាំ: wait, បន្តិច: a little, ណា: "OK?"}
+  scene: A customer is looking toward the kitchen again. His noodles are in the pan and need one more minute.
+  also: [wait-a-sec, sorry-to-keep-you-waiting]
+  chunks: "ជិត បាន ហើយ, | ចាំ បន្តិច ណា"
+  find: "food is coming, nearly done, soon, one more minute"
+
+- id: out-of-this-dish-today
+  topic: business
+  km: ថ្ងៃ នេះ មុខ នេះ អស់ ហើយ
+  en: We're out of this one today
+  ctx: 📋 a waitress, looking at your menu
+  cue: 📋 about a dish on the menu
+  dir: LS
+  band: 2
+  since: 2026-12
+  woman: same
+  gloss: {ថ្ងៃ: day, នេះ: this, មុខ: dish / item, អស់: sold out}
+  note: "{មុខ} is also \"face\", but on a menu it means a dish."
+  scene: A customer puts her finger on the fish soup, and the pot is empty.
+  chunks: "ថ្ងៃ នេះ | មុខ នេះ | អស់ ហើយ"
+  find: "sold out, dont have it, not available, none left, run out"
+
+- id: here-to-pick-up-a-food-order
+  topic: business
+  km: ខ្ញុំ មក យក ម្ហូប ដែល គេ កុម្ម៉ង់
+  en: I'm here to pick up a food order
+  ctx: 🛵 a rider, helmet on, phone up
+  dir: L
+  band: 2
+  spk: m
+  since: 2026-12
+  gloss: {យក: get, ម្ហូប: food, ដែល: that, គេ: someone, កុម្ម៉ង់: order}
+  note: Literally "I came to get the food someone ordered".
+  reply: ចាំ តិច | Just a moment
+  find: "delivery, foodpanda, grab, takeaway, takeout, to go"
+
+- id: leave-your-bags-here-for-now
+  topic: business
+  km: ទុក ឥវ៉ាន់ នៅ នេះ សិន ក៏ បាន
+  en: You can leave your bags here for now
+  ctx: 🧳 to guests who came too early
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: leave, ឥវ៉ាន់: bags, នៅ: at, នេះ: here, សិន: for now, ក៏: (also), បាន: is fine}
+  scene: Two guests are at your desk with big suitcases. Their room won't be free until two, and they'd like to see the town.
+  chunks: "ទុក ឥវ៉ាន់ | នៅ នេះ សិន | ក៏ បាន"
+  find: "luggage, suitcase, store, early check-in, drop off"
+
+- id: guests-in-room-two-checked-out
+  topic: business
+  km: ភ្ញៀវ បន្ទប់ លេខ ពីរ ចេញ ហើយ
+  en: The guests in room two have checked out
+  ctx: 🔑 your housekeeper, hanging up a key
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ភ្ញៀវ: guests, ចេញ: leave}
+  note: "{ចេញ ហើយ} can also be \"on their way out\" or \"gone out for a while\"."
+  find: "checkout, left, room is free, gone"
+
+- id: work-have-you-booked-a-room-yet-q
+  topic: business
+  km: បង បាន កក់ បន្ទប់ ទុក ទេ?
+  en: Did you book a room?
+  ctx: 🛎️ to a guest, at reception
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {បង: you (bong), បាន: did, កក់: book, ទុក: (ahead), ទេ: "?"}
+  reply: ខ្ញុំ កក់ បន្ទប់ ហើយ | I already booked a room
+  reply_by: them
+  scene: Two people with suitcases walk into your guesthouse. You have the list of tonight's names in front of you.
+  chunks: "បង បាន កក់ | បន្ទប់ ទុក ទេ?"
+  find: "do you have a reservation, have you booked, booking, check in, reserved, reception"
+
+- id: moto-broke-down-on-the-way
+  km: ម៉ូតូ ខ្ញុំ ខូច តាម ផ្លូវ
+  en: My moto broke down on the way
+  ctx: 🔧 a colleague, coming in late
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ម៉ូតូ: moto, ខ្ញុំ: my, ខូច: break down, តាម: along, ផ្លូវ: the way}
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  scene: You're forty minutes late for work, with grease on your hands. Your boss looks at the clock and then at you.
+  chunks: "ម៉ូតូ ខ្ញុំ | ខូច តាម ផ្លូវ"
+  find: "motorbike, late for work, excuse, flat tire, engine"
+
+- id: you-learn-so-fast
+  km: រៀន ឆាប់ ចេះ ណាស់!
+  en: You learn so fast!
+  ctx: 😃 your colleagues, impressed
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {រៀន: learn, ឆាប់: quickly, ចេះ: know how, ណាស់: so}
+  note: You'll hear it about your Khmer, too.
+  reply: អរគុណ | Thank you
+  scene: Your new barista has just served thirty coffees by himself, on his third day.
+  also: [work-great-job, great]
+  chunks: "រៀន ឆាប់ ចេះ | ណាស់!"
+  find: "quick learner, clever, smart, praise, well done"
+
+- id: turned-everything-off-yet-q
+  topic: business
+  km: បិទ អស់ ហើយ នៅ?
+  en: Have you turned everything off yet?
+  ctx: 🌙 the owner, holding the padlock
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {បិទ: turn off, អស់: all, ហើយ: (already), នៅ: "yet?"}
+  note: "{បិទ} is for doors as well as lights, so this one question covers the whole shop."
+  scene: The last of your staff comes out, helmet on. You remember the lights and the fan that ran all of last night.
+  chunks: "បិទ អស់ | ហើយ នៅ?"
+  find: "lights, fan, ac, gas, switch off, lock up, closed"
+
+- id: bring-the-chairs-inside
+  topic: business
+  km: យក កៅអី ចូល ក្នុង ផង
+  en: Please bring the chairs inside
+  ctx: 🌧️ to your staff, out front
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: enter, ក្នុង: inside, ផង: please}
+  scene: The first fat drops of rain are falling on your terrace. All the customers have already run in.
+  chunks: "យក កៅអី | ចូល ក្នុង ផង"
+  find: "furniture, rain, closing up, seats, put away"
+
+- id: how-much-did-we-sell-today-q
+  topic: business
+  km: ថ្ងៃ នេះ លក់ បាន ប៉ុន្មាន?
+  en: How much did we sell today?
+  ctx: 🌙 the owner, after closing
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, នេះ: this, លក់: sell, បាន: managed to, ប៉ុន្មាន: how much}
+  scene: The last customer has gone, and your manager has just finished counting the money. It felt like a good day.
+  chunks: "ថ្ងៃ នេះ | លក់ បាន ប៉ុន្មាន?"
+  find: "sales, revenue, takings, how much did we make, income"
+
+- id: drinks-first-then-the-food
+  topic: business
+  km: យក ទឹក ទៅ មុន, ម្ហូប តាម ក្រោយ
+  en: Take the drinks first, then the food
+  ctx: 🙋 to a new waiter
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ទឹក: drinks, ទៅ: (there), មុន: first, ម្ហូប: food, ក្រោយ: after}
+  note: "{ទឹក} is water, but in a café it covers everything you drink."
+  chunks: "យក ទឹក ទៅ មុន, | ម្ហូប តាម ក្រោយ"
+  find: "order of serving, bring, before, beverages"
+
+- id: customer-says-its-too-salty
+  topic: business
+  km: ភ្ញៀវ ថា ប្រៃ ពេក
+  en: The customer says it's too salty
+  ctx: 😕 a waitress, bringing a plate back
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ភ្ញៀវ: customer, ថា: say}
+  note: "{ភ្ញៀវ ថា} works in front of any complaint."
+  find: "complaint, complain, sent back, taste, salt"
+
+- id: make-them-a-new-one
+  topic: business
+  km: ធ្វើ ថ្មី ឲ្យ គេ ផង
+  en: Please make them a new one
+  ctx: 🍳 to your cook or barista
+  dir: S
+  band: 3
+  since: 2026-12
+  after: customer-says-its-too-salty
+  gloss: {ធ្វើ: make, ឲ្យ: for, គេ: them, ផង: please}
+  scene: Your barista is looking at you with a hot latte in his hand. The customer wanted an iced one.
+  chunks: "ធ្វើ ថ្មី | ឲ្យ គេ ផង"
+  find: "redo, remake, replace, wrong order, again"
+
+- id: kitchen-closed-only-drinks
+  topic: business
+  km: ផ្ទះបាយ បិទ ហើយ, មាន តែ ភេសជ្ជៈ ទេ
+  en: The kitchen is closed. We only have drinks
+  ctx: 🌙 to customers coming in late
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បិទ: closed, តែ: only, ទេ: (only)}
+  note: "{តែ} … {ទេ} around a word means \"only\" that."
+  scene: Four hungry people walk in at half past nine at night. Your cook has gone home, but the bar is still going.
+  chunks: "ផ្ទះបាយ បិទ ហើយ, | មាន តែ | ភេសជ្ជៈ ទេ"
+  find: "no food, too late, beverages, last order, beer"
+
+- id: table-five-left-without-paying
+  topic: business
+  km: តុ លេខ ប្រាំ ទៅ បាត់ ហើយ, អត់ ទាន់ គិត លុយ ផង!
+  en: Table five has left, and they haven't even paid yet!
+  ctx: 😱 a waiter, running up to you
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {បាត់: gone, ទាន់: yet, គិត: settle, លុយ: the bill, ផង: even}
+  note: Look in the bathroom before you start running.
+  find: "ran off, didnt pay, dine and dash, bill, check"
+
+- id: so-quiet-no-customers-at-all
+  topic: business
+  km: ថ្ងៃ នេះ ស្ងាត់ ណាស់, អត់ មាន ភ្ញៀវ សោះ
+  en: It's so quiet today, there are no customers at all
+  ctx: 🌧️ staff, leaning on the counter
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ថ្ងៃ: day, នេះ: this, ណាស់: so, មាន: there are, ភ្ញៀវ: customers}
+  scene: The shop owner next door calls over to ask how business is. Twenty clean tables are looking at you.
+  chunks: "ថ្ងៃ នេះ | ស្ងាត់ ណាស់, | អត់ មាន ភ្ញៀវ សោះ"
+  find: "slow day, empty, low season, bad business, nobody"
+
+- id: write-it-down-dont-forget
+  km: កត់ ទុក, កុំ ឲ្យ ភ្លេច
+  en: Write it down so you don't forget
+  ctx: 📝 a colleague, teaching you the job
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ទុក: keep, ឲ្យ: let}
+  scene: Your new waiter walks to the kitchen with six different orders in his head. Halfway there he stops and turns around.
+  chunks: "កត់ ទុក, | កុំ ឲ្យ ភ្លេច"
+  find: "take notes, note it, remember, memory"
+
+- id: cant-understand-customer-call-me
+  topic: business
+  km: បើ ស្តាប់ ភ្ញៀវ អត់ យល់, ហៅ ខ្ញុំ ណា
+  en: If you can't understand the customer, call me, OK?
+  ctx: 🙋 to a nervous new waitress
+  dir: S
+  band: 4
+  since: 2026-12
+  woman: same
+  gloss: {ភ្ញៀវ: customer, ហៅ: call over, ខ្ញុំ: me, ណា: "OK?"}
+  note: "{ហៅ} means calling someone over, not phoning."
+  scene: Your new waitress speaks a little English, and a table of loud tourists has just sat down. She looks at you in panic.
+  chunks: "បើ ស្តាប់ ភ្ញៀវ | អត់ យល់, | ហៅ ខ្ញុំ ណា"
+  find: "english, foreigners, get me, help, language"
+
+- id: dont-have-to-ask-me-every-time
+  topic: business
+  km: អត់ បាច់ សួរ ខ្ញុំ រាល់ ដង ទេ
+  en: You don't have to ask me every time
+  ctx: 😊 to your manager, on the phone
+  dir: S
+  band: 3
+  since: 2026-12
+  after: ask-me-first-ok
+  gloss: {ខ្ញុំ: me, ដង: time, ទេ: (not)}
+  note: Said with a smile, this is a promotion.
+  scene: It's your manager's fourth call today, and now it's about which napkins to put out.
+  chunks: "អត់ បាច់ | សួរ ខ្ញុំ | រាល់ ដង ទេ"
+  find: "decide yourself, trust, up to you, no need"
+
+- id: open-the-shop-tomorrow-morning-q
+  topic: business
+  km: ព្រឹក ស្អែក មក បើក ហាង បាន ទេ?
+  en: Can you come and open the shop tomorrow morning?
+  ctx: 🗝️ to your barista, before closing
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាន: can, ទេ: "?"}
+  scene: You always unlock the café at six. But you're leaving for Phnom Penh at five, so you turn to your barista.
+  chunks: "ព្រឹក ស្អែក | មក បើក ហាង | បាន ទេ?"
+  find: "open up, early shift, unlock, keys, cafe"
+
+- id: still-dirty-wipe-it-again
+  topic: business
+  km: ត្រង់ នេះ នៅ ប្រឡាក់, ជូត ម្តង ទៀត ផង
+  en: It's still dirty here. Please wipe it again
+  ctx: 🧽 to your waiter, pointing
+  dir: S
+  band: 3
+  since: 2026-12
+  after: wipe-the-tables-please
+  gloss: {ត្រង់: right (here), នេះ: here, នៅ: still, ប្រឡាក់: dirty, ជូត: wipe, ម្តង: once, ទៀត: more, ផង: please}
+  scene: Your waiter has just finished with the counter, but your sleeve sticks to one corner of it.
+  chunks: "ត្រង់ នេះ | នៅ ប្រឡាក់, | ជូត ម្តង ទៀត ផង"
+  find: "clean it again, not clean, stain, sticky, spot"
+
+- id: whose-shift-tomorrow-morning-q
+  topic: business
+  km: ព្រឹក ស្អែក វេន អ្នក ណា?
+  en: Whose shift is it tomorrow morning?
+  ctx: 🌙 a colleague, putting on a helmet
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {វេន: shift, អ្នក: person, ណា: which}
+  reply: វេន ខ្ញុំ | My shift
+  scene: Everybody's putting on helmets to go home, and nobody has said who's coming in at six.
+  chunks: "ព្រឹក ស្អែក | វេន អ្នក ណា?"
+  find: "schedule, roster, whose turn, who is working"
+
+- id: i-called-hes-not-picking-up
+  km: ខ្ញុំ តេ ហើយ, តែ គាត់ អត់ លើក
+  en: I called, but he's not picking up
+  ctx: 📱 your manager, by an empty chair
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {តែ: but, គាត់: he, លើក: pick up}
+  scene: The boss wants to know where your colleague is. You've tried his number three times.
+  chunks: "ខ្ញុំ តេ ហើយ, | តែ គាត់ អត់ លើក"
+  find: "no answer, not answering, phone"
+
+- id: guest-left-something-in-the-room
+  topic: business
+  km: ភ្ញៀវ ភ្លេច ឥវ៉ាន់ នៅ ក្នុង បន្ទប់
+  en: A guest left something in the room
+  ctx: 🔌 your housekeeper, holding up a charger
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ភ្ញៀវ: guest, ឥវ៉ាន់: things, នៅ: at, ក្នុង: in}
+  note: It's nearly always the charger.
+  scene: Number 6 checked out an hour ago. You find a pair of glasses under the pillow and go down to the front desk.
+  chunks: "ភ្ញៀវ ភ្លេច ឥវ៉ាន់ | នៅ ក្នុង បន្ទប់"
+  find: "forgot, lost and found, left behind, belongings"
+
+- id: check-the-room-before-they-leave
+  topic: business
+  km: ឆែក បន្ទប់ មុន ភ្ញៀវ ចេញ ណា
+  en: Check the room before the guests leave, OK?
+  ctx: 🧹 to your housekeeper
+  dir: S
+  band: 3
+  since: 2026-12
+  after: guest-left-something-in-the-room
+  gloss: {មុន: before, ភ្ញៀវ: guests, ចេញ: leave, ណា: "OK?"}
+  note: "{ឆែក} is the English \"check\", at home in every guesthouse."
+  scene: The family in number 5 is packing. Last week you had to mail someone's passport to Bangkok.
+  chunks: "ឆែក បន្ទប់ | មុន ភ្ញៀវ ចេញ ណា"
+  find: "inspect, checkout, look over"
+
+- id: room-five-wants-another-towel
+  topic: business
+  km: បន្ទប់ លេខ ប្រាំ សុំ កន្សែង មួយ ទៀត
+  en: Room five wants another towel
+  ctx: 📞 the front desk, hanging up
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {សុំ: ask for, ទៀត: more}
+  scene: 'The guests in number 5 call the front desk: only one of them is dry. The housekeeper walks by.'
+  chunks: "បន្ទប់ លេខ ប្រាំ | សុំ កន្សែង | មួយ ទៀត"
+  find: "extra towel, housekeeping, request, one more"
+
+- id: have-to-check-out-before-twelve
+  topic: business
+  km: ត្រូវ ចេញ មុន ម៉ោង ដប់ពីរ ណា
+  en: You have to check out before twelve, OK?
+  ctx: 🏨 to a guest, at your desk
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: have to, ចេញ: leave, មុន: before, ម៉ោង: "o'clock", ណា: "OK?"}
+  scene: A guest leaves tomorrow and asks if he can sleep late. New people are coming for his room in the early afternoon.
+  chunks: "ត្រូវ ចេញ | មុន ម៉ោង ដប់ពីរ ណា"
+  find: "checkout time, noon, late checkout, midday"
+
+- id: tell-me-when-its-almost-gone
+  topic: business
+  km: ជិត អស់ ប្រាប់ ខ្ញុំ ណា
+  en: Tell me when it's almost gone, OK?
+  ctx: 🥛 to your barista
+  dir: S
+  band: 3
+  since: 2026-12
+  after: tell-me-when-youre-done
+  gloss: {ជិត: nearly, អស់: used up, ខ្ញុំ: me, ណា: "OK?"}
+  scene: A customer has just ordered a latte, and only now does your barista mention that yesterday's milk was the last.
+  chunks: "ជិត អស់ | ប្រាប់ ខ្ញុំ ណា"
+  find: "running low, run out, running out, stock, let me know"
+
+- id: its-one-case-short
+  topic: business
+  km: ខ្វះ មួយ កេស
+  en: It's one case short
+  ctx: 📋 your manager, checking a delivery
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  woman: same
+  gloss: {ខ្វះ: short, កេស: case}
+  scene: The beer man says ten. You count the stack by your back door twice, and you get nine.
+  find: "missing, one box missing, crate, not enough"
+
+- id: buy-every-week-lower-the-price-q
+  topic: business
+  km: បើ ខ្ញុំ ទិញ រាល់ អាទិត្យ, ចុះ ថ្លៃ បាន ទេ?
+  en: If I buy every week, can you lower the price?
+  ctx: 🥚 to a new supplier
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {អាទិត្យ: week, ចុះ: lower, ថ្លៃ: price, បាន: can, ទេ: "?"}
+  scene: The egg seller wants a bit too much for a tray. Your café goes through ten between one Monday and the next.
+  also: [bit-cheaper]
+  chunks: "បើ ខ្ញុំ ទិញ | រាល់ អាទិត្យ, | ចុះ ថ្លៃ បាន ទេ?"
+  find: "discount, regular customer, wholesale, bulk, bargain, cheaper"
+
+- id: how-much-money-did-they-give-q
+  topic: business
+  km: គេ ឲ្យ លុយ មក ប៉ុន្មាន?
+  en: How much money did they give you?
+  ctx: 💵 to your cashier, softly
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {គេ: they, មក: (to you), ប៉ុន្មាន: how much}
+  note: "{គេ} is anyone you don't name. Here it's the customer."
+  scene: A customer says he paid with a twenty and got change for a ten. Your cashier has gone pale.
+  chunks: "គេ ឲ្យ លុយ មក | ប៉ុន្មាន?"
+  find: "wrong change, short changed, paid with, bill"
+
+- id: check-if-the-money-came-in
+  topic: business
+  km: ឆែក មើល សិន, លុយ ចូល ហើយ នៅ
+  en: Check first if the money has come in
+  ctx: 📱 to your new cashier
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ចូល: come in, ហើយ: (already), នៅ: "yet?"}
+  note: "When it has arrived, the cashier says {ចូល ហើយ}."
+  scene: A customer tells your new cashier he's scanned the code and turns to go. Your shop's phone hasn't made a sound.
+  chunks: "ឆែក មើល សិន, | លុយ ចូល | ហើយ នៅ"
+  find: "payment, qr, khqr, aba, transfer, received, arrived"
+
+- id: he-yelled-at-me-before-customers
+  topic: business
+  km: គាត់ ស្រែក ដាក់ ខ្ញុំ នៅ មុខ ភ្ញៀវ
+  en: He yelled at me in front of the customers
+  ctx: 😢 your waitress, about the cook
+  dir: L
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {គាត់: he, ស្រែក: yell, ដាក់: at, ខ្ញុំ: me, នៅ: (at), មុខ: in front of, ភ្ញៀវ: customers}
+  note: The yelling is bad. The audience is worse.
+  find: "shout, shouted, scolded, angry, kitchen, lose face"
+
+- id: dont-argue-with-the-customers
+  topic: business
+  km: កុំ ឈ្លោះ ជាមួយ ភ្ញៀវ ណា
+  en: Don't argue with the customers, OK?
+  ctx: 🤫 to your waiter, afterward
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {ឈ្លោះ: argue, ភ្ញៀវ: customers, ណា: "OK?"}
+  scene: A man has just stormed out over the price of a beer. Your waiter was right, but the whole street heard it.
+  chunks: "កុំ ឈ្លោះ | ជាមួយ ភ្ញៀវ ណា"
+  find: "fight, quarrel, stay calm, polite"
+
+- id: you-get-one-day-off-a-week
+  topic: business
+  km: មួយ អាទិត្យ ឈប់ បាន មួយ ថ្ងៃ
+  en: You get one day off a week
+  ctx: 🤝 a café owner, offering you work
+  dir: LS
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {អាទិត្យ: week, ឈប់: take off, បាន: can}
+  scene: The young man you'd like to hire has heard about the hours and the pay. Now he asks when he can see his family.
+  chunks: "មួយ អាទិត្យ | ឈប់ បាន មួយ ថ្ងៃ"
+  find: "days off, holiday, rest day, schedule, free day"
+
+- id: give-you-half-for-now
+  topic: business
+  km: ខ្ញុំ ឲ្យ ពាក់កណ្តាល សិន
+  en: I'll give you half for now
+  ctx: 💵 to your cook, in private
+  dir: S
+  band: 3
+  since: 2026-12
+  after: can-i-get-my-pay-early-q
+  gloss: {សិន: for now}
+  note: "{សិន}, \"first\", tells him the rest is coming."
+  scene: Your cook needs his whole month's pay today, and it's only the tenth. You want to help, but not with all of it.
+  chunks: "ខ្ញុំ ឲ្យ | ពាក់កណ្តាល សិន"
+  find: "advance, early pay, loan, salary, partial"
+
+- id: wont-take-today-out-of-your-pay
+  topic: business
+  km: ខ្ញុំ អត់ កាត់ លុយ ថ្ងៃ នេះ ទេ
+  en: I won't take today out of your pay
+  ctx: 🤒 to your waitress, going home
+  dir: S
+  band: 3
+  since: 2026-12
+  woman: same
+  gloss: {លុយ: pay, ថ្ងៃ: day, នេះ: this, ទេ: (not)}
+  scene: Your waitress has a fever, but she refuses to go home. You can guess what she's worried about, with payday on Friday.
+  chunks: "ខ្ញុំ អត់ កាត់ លុយ | ថ្ងៃ នេះ ទេ"
+  find: "sick pay, paid leave, deduct, dock, salary, still get paid"
+
+- id: work-until-the-end-of-the-month-q
+  topic: business
+  km: ធ្វើ ដល់ ចុង ខែ សិន បាន ទេ?
+  en: Can you work until the end of the month?
+  ctx: 🙏 to a waiter who's quitting
+  dir: S
+  band: 3
+  since: 2026-12
+  after: id-like-to-quit-my-job
+  gloss: {ធ្វើ: work, ដល់: until, សិន: (for now), បាន: can, ទេ: "?"}
+  scene: Your best waiter has found another job and wants to stop on Friday. You'll need at least two weeks to find somebody.
+  chunks: "ធ្វើ ដល់ ចុង ខែ | សិន បាន ទេ?"
+  find: "stay longer, notice, resign, leaving, replacement"
+
+- id: registered-your-guests-yet-q
+  topic: business
+  km: ចុះ ឈ្មោះ ភ្ញៀវ ហើយ នៅ?
+  en: Have you registered your guests yet?
+  ctx: 👮 local police, notebook in hand
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: how-many-foreign-guests-q
+  gloss: {ចុះ: put down, ភ្ញៀវ: guests, ហើយ: (already), នៅ: "yet?"}
+  note: Many guesthouses do this on the phone now, in an app.
+  reply: បាទ ចុះ ហើយ | Yes, I have
+  find: "registration, passports, tourists, report, inspection"
+
+- id: no-talking-about-work-tonight
+  km: យប់ នេះ ហាម និយាយ រឿង ការងារ!
+  en: No talking about work tonight!
+  ctx: 🍻 a colleague at dinner, laughing
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {នេះ: this, ហាម: forbidden, និយាយ: talk, រឿង: matters}
+  scene: At the staff party your manager leans over, beer in hand, and starts on next week's schedule.
+  chunks: "យប់ នេះ | ហាម និយាយ | រឿង ការងារ!"
+  find: "staff party, dont talk shop, relax, ban"
+
+- id: drawer-is-twenty-dollars-short
+  topic: business
+  km: លុយ ក្នុង ថត ខ្វះ ម្ភៃ ដុល្លារ
+  en: The money in the drawer is twenty dollars short
+  ctx: 🧮 to your whole team, calmly
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ក្នុង: in, ថត: drawer, ខ្វះ: short}
+  note: "{ខ្វះ} only says the count is short. {បាត់}, \"gone\", sounds more like somebody took it."
+  scene: You've counted last night's cash three times, and it doesn't match the receipts. Your team has just come in.
+  chunks: "លុយ ក្នុង ថត | ខ្វះ ម្ភៃ ដុល្លារ"
+  find: "missing money, cash register, till, stolen, theft"
+
+- id: im-not-accusing-anyone
+  topic: business
+  km: ខ្ញុំ អត់ ចោទ អ្នក ណា ទេ
+  en: I'm not accusing anyone
+  ctx: 🤲 to your whole team
+  dir: S
+  band: 4
+  since: 2026-12
+  after: drawer-is-twenty-dollars-short
+  gloss: {អ្នក: person, ណា: any, ទេ: (not)}
+  note: Say it calmly, and don't look at anyone in particular.
+  scene: You've just told your team about the missing money. Everyone is staring at the floor, and the new waitress looks scared.
+  chunks: "ខ្ញុំ អត់ ចោទ | អ្នក ណា ទេ"
+  find: "accuse, blame, suspect, theft, stolen, steal"
+
+- id: if-anyone-knows-tell-me-quietly
+  topic: business
+  km: បើ អ្នក ណា ដឹង អី, មក ប្រាប់ ខ្ញុំ ស្ងាត់ៗ ណា
+  en: If anyone knows something, come tell me quietly, OK?
+  ctx: 🤫 to your whole team
+  dir: S
+  band: 4
+  since: 2026-12
+  after: im-not-accusing-anyone
+  gloss: {អ្នក: person, ណា: [any, "OK?"], ដឹង: know, អី: anything, ខ្ញុំ: me}
+  note: Most people won't speak up in front of the others. It could cost someone face.
+  chunks: "បើ អ្នក ណា ដឹង អី, | មក ប្រាប់ ខ្ញុំ | ស្ងាត់ៗ ណា"
+  find: "secret, in private, theft, witness, missing money"

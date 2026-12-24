@@ -1,0 +1,868 @@
+# Bar staff. Professional (STYLE "Boundaries"). Prices, change and paying by
+# cash or QR live in 02-numbers; the time and open/closed in 12-time-places.
+
+- id: en-bar-what-get
+  heading: ហៅភេសជ្ជៈ
+  en: What can I get you?
+  km: យកអីដែរ?
+  chunks: What | can I get you?
+  gloss: can I = តើខ្ញុំអាច | get = យកមកឲ្យ
+  ctx: 🍺 ភ្ញៀវទើបមកដល់
+  dir: S
+  band: 1
+  same: [en-food-what-like]
+  spk: m
+  note: "{get you} នៅទីនេះ គឺយកមកឲ្យភ្ញៀវ។ ក៏ថា {What would you like?} បានដែរ"
+  find: order, drinks, want, ហៅអី, កុម្ម៉ង់, ភេសជ្ជៈ
+
+- id: en-bar-beer
+  heading: ហៅភេសជ្ជៈ
+  en: A beer, please
+  km: សុំបៀរមួយ
+  ctx: 🍺 ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: f
+  note: សួរបន្តថា {Bottle or can?}
+  find: order, lager, ស្រាបៀរ, ហៅបៀរ
+
+- id: en-bar-another
+  heading: ហៅភេសជ្ជៈ
+  en: Another one?
+  km: យកមួយទៀតអត់?
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: បើភ្ញៀវថា {I'm good} គឺអត់យកទៀតទេ
+  scene: បៀរក្នុងកែវភ្ញៀវអស់ហើយ តែគាត់នៅអង្គុយលេង អត់ទាន់ទៅណា។
+  also: [en-bar-what-get, en-food-anything-else]
+  find: one more, more beer, again, ថែម, បៀរមួយទៀត
+  art: another-can-q
+
+- id: en-bar-same-again
+  heading: ហៅភេសជ្ជៈ
+  en: Same thing again, please
+  km: យកដូចមុនមួយទៀត
+  ctx: 🍺 ភ្ញៀវប្រាប់
+  dir: L
+  band: 1
+  spk: m
+  note: ភ្ញៀវអង់គ្លេស និងអូស្ត្រាលី ច្រើនថា {Same again}
+  gloss: same thing = ដូចមុន | again = មួយទៀត
+  find: same again, another, one more, the same, ដដែល, ដូចអម្បាញ់មិញ
+
+- id: en-bar-cheers
+  heading: អង្គុយផឹកលេង
+  en: Cheers!
+  km: ជល់មួយ!
+  ctx: 🍺 ផឹកជាមួយគ្នា
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: ភ្ញៀវអង់គ្លេស និងអូស្ត្រាលី ក៏ប្រើ {Cheers} ជំនួស {Thanks} ដែរ
+  scene: មិត្តរួមការងារលើកកែវឡើងទាំងអស់គ្នា ហើយមើលមុខអ្នក។
+  find: toast, drink, bottoms up, ជល់កែវ, លើកកែវ, ផឹក
+  art: cheers
+
+- id: en-bar-pay-now-later
+  heading: គិតលុយ
+  en: Pay now or later?
+  km: គិតលុយឥឡូវ ឬចាំពេលចេញ?
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: S
+  band: 1
+  spk: f
+  note: បើភ្ញៀវថា {later} កុំភ្លេចកត់ទុកថាគាត់ហៅអីខ្លះ
+  scene: ភ្ញៀវហៅបៀរមួយ។ ភ្ញៀវខ្លះឲ្យលុយភ្លាម ខ្លះឲ្យពេលទៅវិញ។
+  find: pay first, tab, bill, បង់លុយ, បង់មុន, បង់ក្រោយ
+
+- id: en-bar-owe
+  heading: គិតលុយ
+  en: How much do I owe you?
+  km: អស់ប៉ុន្មានហើយ?
+  gloss: owe = ត្រូវឲ្យលុយ
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 1
+  spk: m
+  note: "{owe} នៅទីនេះ គឺភ្ញៀវចង់ដឹងថាត្រូវឲ្យលុយប៉ុន្មាន។ {That's $12} ក៏បាន"
+  reply: It's $5 | ប្រាំដុល្លារ
+  find: how much, bill, total, pay, គិតលុយ, សរុប
+
+- id: en-bar-glass-ice
+  heading: ហៅភេសជ្ជៈ
+  en: A glass with ice?
+  km: យកកែវទឹកកកអត់?
+  gloss: with = ដាក់
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ភ្ញៀវខ្លះផឹកបៀរអត់ដាក់ទឹកកក ត្រូវសួរសិន
+  find: cup, cold, beer, កែវ, ត្រជាក់, បៀរទឹកកក
+
+- id: en-bar-happy-hour
+  heading: ហៅភេសជ្ជៈ
+  en: Happy hour is 5 to 7
+  km: ម៉ោងចុះថ្លៃ ពីម៉ោងប្រាំល្ងាចដល់ម៉ោងប្រាំពីរយប់
+  gloss: to = ដល់
+  ctx: 🍺 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{happy hour} មិនមែនមានន័យថាម៉ោងសប្បាយទេ គឺម៉ោងដែលបារលក់ថោកជាងធម្មតា"
+  find: discount, promotion, cheap drinks, បញ្ចុះតម្លៃ, ប្រូម៉ូសិន, ថោក
+
+- id: en-bar-two-for-one
+  heading: ហៅភេសជ្ជៈ
+  en: It's two for one
+  km: ទិញមួយថែមមួយ
+  ctx: 🍺 ប្រាប់ភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ក៏អាចឮ {buy one, get one free}
+  scene: ភ្ញៀវថាហៅស្រាតែមួយកែវទេ តែអ្នកយកមកពីរ។ យប់នេះហាងមានប្រូម៉ូសិន។
+  find: buy one get one free, promotion, discount, ប្រូម៉ូសិន, ថែម
+
+- id: en-bar-tab
+  heading: គិតលុយ
+  en: Can I start a tab?
+  km: ចាំគិតលុយម្តងពេលចេញបានអត់?
+  gloss: start = បើក
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: "{tab} គឺបញ្ជីកត់អ្វីៗដែលភ្ញៀវហៅ ហើយគេបង់ម្តងពេលចេញ។ កុំភ្លេចសួរឈ្មោះ"
+  reply: Sure, what's your name? | បាទ/ចាស ឈ្មោះអីដែរ?
+  find: pay later, open a tab, bill, កត់ទុក, បង់ក្រោយ, ជំពាក់
+
+- id: en-bar-last-call
+  heading: ពេលបិទ និងការងារ
+  en: Last call!
+  km: ជិតបិទហើយ ចង់ហៅអីទៀត ហៅឥឡូវណា!
+  ctx: 🍺 ជិតបិទហាង
+  dir: S
+  band: 2
+  spk: m
+  note: នៅអង់គ្លេស គេថា {Last orders!} មានន័យដូចគ្នា
+  scene: ដប់ប្រាំនាទីទៀត បារឈប់លក់។ អ្នកចង់ឲ្យភ្ញៀវទាំងអស់ដឹង ក្រែងគេចង់បានមួយកែវទៀត។
+  find: closing, last order, closing time, បិទហាង, ជិតបិទ
+
+- id: en-bar-close-midnight
+  heading: ពេលបិទ និងការងារ
+  en: We close at midnight
+  km: យើងបិទម៉ោងដប់ពីរយប់
+  ctx: 🍺 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: "{midnight} គឺម៉ោង 12 យប់។ ម៉ោង 12 ថ្ងៃត្រង់ ថា {noon}"
+  scene: ភ្ញៀវសួរថាហាងបើកដល់ម៉ោងប៉ុន្មាន។ ហាងអ្នកលក់ដល់ម៉ោង 12 យប់។
+  find: closing time, what time, 12 o'clock, បិទហាង, ម៉ោង 12 យប់, អធ្រាត្រ
+
+- id: en-bar-no-smoking
+  heading: អង្គុយផឹកលេង
+  en: Please don't smoke inside
+  km: សុំកុំជក់បារីនៅខាងក្នុង
+  ctx: 🍺 ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: រួចប្រាប់កន្លែងដែលជក់បាន៖ {You can smoke outside}
+  scene: ភ្ញៀវម្នាក់ដុតបារីក្នុងបារដែលមានម៉ាស៊ីនត្រជាក់។
+  find: no smoking, cigarette, vape, ហាមជក់បារី, បារី
+
+- id: en-bar-music-down
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Can you turn the music down?
+  km: បន្ថយសំឡេងភ្លេងបន្តិចបានអត់?
+  gloss: turn = បន្ថយ | down = ឲ្យតិចជាងមុន
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: "{turn it up} គឺបើកឲ្យខ្លាំងជាងមុន"
+  find: too loud, volume, noise, quiet, ឮពេក, ខ្លាំងពេក
+
+- id: en-bar-draft
+  heading: ហៅភេសជ្ជៈ
+  en: Do you have draft beer?
+  km: មានបៀរស្រស់អត់?
+  gloss: we do = មាន
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ក៏អាចឮ {What's on tap?} គឺសួរថាមានបៀរស្រស់អីខ្លះ
+  reply: Yes, we do | បាទ/ចាស មាន
+  find: on tap, tap beer, draught, បៀរកែវ, ស្រាបៀរ
+
+- id: en-bar-pool
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Is the pool table free?
+  km: តុប៊ីយ៉ាទំនេរអត់?
+  gloss: is = តើ | free = ទំនេរ
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: L
+  band: 3
+  spk: f
+  note: "{pool} នៅទីនេះគឺប៊ីយ៉ា មិនមែនអាងហែលទឹកទេ"
+  reply: Yes, go ahead | ទំនេរ អញ្ជើញ
+  find: billiards, play pool, snooker, លេងប៊ីយ៉ា, ស្នូកឃ័រ
+
+- id: en-bar-your-turn
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Your turn
+  km: ដល់វេនអ្នកហើយ
+  ctx: 🎱 ពេលលេងជាមួយគ្នា
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: m
+  note: បើដល់វេនខ្ញុំ ថា {My turn}
+  scene: មិត្តបរទេសនៅឈរមើលទូរស័ព្ទ។ អ្នកវាយប៊ីយ៉ារួចហើយ គាត់ត្រូវវាយម្តង។
+  find: go, next, play, game, វេន, លេងហ្គេម
+  art: your-turn
+
+- id: en-bar-good-shot
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Good shot!
+  km: វាយបានល្អណាស់!
+  ctx: 🎱 ពេលលេងប៊ីយ៉ា
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Nice shot!} ក៏ដូចគ្នា"
+  find: nice shot, well done, pool, ពូកែ, វាយត្រូវ
+  art: good-at-pool
+
+- id: en-bar-had-enough
+  heading: ភ្ញៀវស្រវឹង
+  en: Sorry, no more drinks tonight
+  km: សុំទោស យប់នេះអត់លក់ស្រាឲ្យទៀតទេ
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: S
+  gloss: no = អត់ | more = ទៀត | drinks = ស្រា
+  band: 3
+  spk: m
+  note: និយាយទន់ៗ ហើយយកទឹកសុទ្ធឲ្យភ្ញៀវ។ កុំប្រាប់គាត់ថាស្រវឹង គាត់ងាយខឹង
+  scene: ភ្ញៀវផឹកច្រើនហើយ ដើរទ្រេតទ្រោត តែសុំបៀរមួយទៀត។ អ្នកអត់ចង់លក់ឲ្យគាត់ទៀតទេ។
+  also: [en-how-about-some-water]
+  find: drunk, too much, stop drinking, ស្រវឹង, ផឹកច្រើន, ឈប់ផឹក
+
+- id: en-bar-tuk-tuk
+  heading: ភ្ញៀវស្រវឹង
+  en: Let me call you a tuk-tuk
+  km: ចាំខ្ញុំហៅតុកតុកឲ្យណា
+  gloss: you = ឲ្យអ្នក
+  ctx: 🍺 ភ្ញៀវជិតចេញទៅ
+  dir: S
+  band: 3
+  spk: f
+  note: "{Let me…} គឺស្នើជួយគេ ស្តាប់ទៅគួរសម"
+  scene: ភ្ញៀវផឹកស្រាច្រើន ហើយដើរទៅរកម៉ូតូ ចង់បើកទៅផ្ទះវិញខ្លួនឯង។
+  also: [en-need-tuktuk]
+  find: taxi, ride home, Grab, PassApp, ហៅឡាន, ទៅផ្ទះវិញ
+
+- id: en-bar-another-song
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Can you play another song?
+  km: ចាក់បទផ្សេងបានអត់?
+  gloss: another = ផ្សេង
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ក៏អាចឮ {Can you change the song?} មានន័យដូចគ្នា
+  find: music, change the song, next song, ចម្រៀង, ដូរបទ, ភ្លេង
+
+- id: en-bar-what-beers
+  heading: ហៅភេសជ្ជៈ
+  en: What beers do you have?
+  km: មានបៀរអីខ្លះ?
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: ឆ្លើយដោយប្រាប់ឈ្មោះបៀរតែម្តង។ បៀរខ្មែរ អាចថាបន្ថែម {This one is Cambodian}
+  find: beer list, which beer, brands, ស្រាបៀរ, បៀរម៉ាកអី
+  since: 2026-12
+  art: beer-which
+
+- id: en-bar-bottle-can-draft
+  heading: ហៅភេសជ្ជៈ
+  en: Bottle, can, or draft?
+  km: យកដប កំប៉ុង ឬបៀរស្រស់?
+  gloss: can = កំប៉ុង
+  ctx: 🍺 ជាមួយភ្ញៀវ
+  dir: S
+  band: 2
+  spk: f
+  note: "{can} នៅទីនេះគឺកំប៉ុង មិនមែន \"អាច\" ទេ"
+  scene: ភ្ញៀវហៅបៀរមួយ។ បៀរហ្នឹង ហាងអ្នកមានបីបែប។
+  find: beer, tap, glass, ស្រាបៀរ, បៀរកែវ
+  since: 2026-12
+
+- id: en-bar-two-more
+  heading: ហៅភេសជ្ជៈ
+  en: Two more, please
+  km: សុំពីរទៀត
+  ctx: 🍺 ភ្ញៀវលើកកែវទទេ
+  dir: L
+  gloss: more = ទៀត
+  band: 2
+  spk: m
+  note: គឺយកដូចដែលកំពុងផឹក ថែមពីរទៀត
+  find: another, again, more beer, ថែម, បៀរពីរទៀត
+  since: 2026-12
+
+- id: en-bar-smoke-here
+  heading: អង្គុយផឹកលេង
+  en: Can I smoke here?
+  km: ជក់បារីនៅនេះបានអត់?
+  gloss: only = បានតែ
+  ctx: 🍺 ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: Sorry, only outside | សុំទោស បានតែខាងក្រៅ
+  find: cigarette, smoking, vape, ashtray, បារីអគ្គិសនី, ចានគោះបារី
+  since: 2026-12
+
+- id: en-bar-buy-drink
+  heading: បដិសេធឲ្យច្បាស់
+  en: Can I buy you a drink?
+  km: ខ្ញុំប៉ាវអ្នកមួយកែវបានអត់?
+  ctx: 🍺 ភ្ញៀវនិយាយមកអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់ចង់ បដិសេធបាន មិនឈ្លើយទេ។ បើអ្នកអត់ផឹកសោះ ថា {I don't drink}
+  reply: No, thanks. I'm working | អត់ទេ អរគុណ ខ្ញុំជាប់ធ្វើការ
+  gloss: working = កំពុងធ្វើការ
+  find: treat, my treat, no thanks, ប៉ាវស្រា, បដិសេធ
+  since: 2026-12
+
+- id: en-bar-seat-taken
+  heading: អង្គុយផឹកលេង
+  en: Is this seat taken?
+  km: កន្លែងនេះមានអ្នកអង្គុយហើយឬនៅ?
+  ctx: 🪑 មនុស្សពេញហាង
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: "{taken} គឺមានគេយកហើយ។ ដូច្នេះបើទំនេរ ត្រូវឆ្លើយ {No}"
+  reply: No, go ahead | អត់មានទេ អញ្ជើញ
+  scene: មនុស្សពេញហាង។ ក្បែរជនបរទេសម្នាក់ នៅសល់កៅអីមួយ អ្នកចង់អង្គុយ។
+  find: free, chair, sit here, កៅអីទំនេរ, អង្គុយបានទេ
+  since: 2026-12
+  art: can-i-sit-here
+
+- id: en-how-about-some-water
+  heading: ភ្ញៀវស្រវឹង
+  en: How about some water?
+  km: ផឹកទឹកបន្តិចអត់?
+  gloss: some = បន្តិច
+  ctx: 🍺 ភ្ញៀវស្រវឹង
+  dir: S
+  band: 3
+  spk: f
+  note: បើឈប់លក់ស្រាឲ្យគាត់ និយាយថា {Sorry, no more drinks tonight}
+  scene: ភ្ញៀវផឹកស្រាច្រើន ឥឡូវអង្គុយឱនមុខ ថាវិលក្បាល។ នៅលើតុមានតែកែវស្រា។
+  also: [en-are-you-ok]
+  find: drunk, ស្រវឹង, ទឹកសុទ្ធ
+  since: 2026-12
+  art: have-some-water-first
+
+- id: en-bar-gin-and-tonic
+  heading: ហៅភេសជ្ជៈ
+  en: Can I get a gin and tonic?
+  km: សុំជីនតូនិកមួយ
+  gloss: coming = យកមកជូន | right up = ភ្លាមៗ
+  ctx: 🍸 ភ្ញៀវឈរមុខបារ
+  dir: L
+  band: 2
+  spk: m
+  note: "{gin and tonic} គឺស្រាជីនលាយទឹកតូនិក គេនិយាយលឿន ឮជាប់គ្នាដូចពាក្យតែមួយ។ ហៅស្រាលាយផ្សេងក៏និយាយអញ្ចឹងដែរ៖ {a vodka soda}, {a rum and pineapple}"
+  reply: Coming right up | ធ្វើជូនឥឡូវហ្នឹង
+  find: cocktail, mixed drink, vodka, spirits, ស្រាក្រឡុក, ស្រាលាយ, ហៅស្រា
+  since: 2026-12
+
+- id: en-bar-coming-right-up
+  heading: ហៅភេសជ្ជៈ
+  en: Coming right up
+  km: ធ្វើជូនឥឡូវហ្នឹង
+  ctx: 🍹 ភ្ញៀវទើបហៅរួច
+  dir: S
+  band: 2
+  spk: f
+  note: "{right} នៅទីនេះគឺភ្លាមៗ មិនមែនខាងស្តាំទេ។ ប្រើពេលភ្ញៀវហៅម្ហូបក៏បាន"
+  scene: ភ្ញៀវសុំស្រាក្រឡុកពីរកែវ ហើយនៅមើលមុខអ្នក។ អ្នកកំពុងលូកយកកែវហើយ។
+  also: [en-wait-a-moment]
+  gloss: coming = យកមកជូន | right up = ភ្លាមៗ
+  find: right away, on its way, one moment, order, ភ្លាមៗ, បន្តិចទៀតបាន, ហៅស្រា
+  since: 2026-12
+
+- id: en-bar-whats-in-this-one
+  heading: ហៅភេសជ្ជៈ
+  en: What's in this one?
+  km: មួយនេះដាក់អីខ្លះ?
+  ctx: 🍹 ភ្ញៀវចង្អុលម៉ឺនុយ
+  dir: L
+  band: 2
+  spk: f
+  note: គេចង់ដឹងថាស្រាក្រឡុកហ្នឹងលាយពីអី។ រាប់តែឈ្មោះគ្រឿងឲ្យគេ ក៏គ្រប់គ្រាន់ដែរ
+  reply: It has rum, lime, and mint | មានស្រារ៉ុម ក្រូចឆ្មា និងជីរអង្កាម
+  gloss: what's = មានអី | lime = ក្រូចឆ្មា | mint = ជីរអង្កាម
+  find: ingredients, cocktail, menu, គ្រឿង, លាយអី, ស្រាក្រឡុក
+  since: 2026-12
+
+- id: en-bar-happy-hour-still-on
+  heading: ហៅភេសជ្ជៈ
+  en: Is happy hour still on?
+  km: ម៉ោងចុះថ្លៃនៅមានទៀតអត់?
+  ctx: 🍹 ភ្ញៀវទើបចូលមក
+  dir: L
+  band: 3
+  spk: m
+  note: "{still on} គឺនៅមាន អត់ទាន់ចប់។ បើនៅមាន ឆ្លើយថា {Yes, until seven}"
+  reply: Sorry, it just ended | សុំទោស ទើបអស់ម៉ោងអម្បាញ់មិញ
+  gloss: is = តើ | still = នៅ | on = មាន | just = ទើបតែ
+  find: discount, cheap drinks, promotion, បញ្ចុះតម្លៃ, ប្រូម៉ូសិន
+  since: 2026-12
+
+- id: en-bar-loud-in-here
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Sorry, it's loud in here
+  km: សុំទោស នៅនេះឮខ្លាំងណាស់
+  ctx: 🎸 ក្រុមភ្លេងកំពុងលេង
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយបន្តបានថា {Can you say that again?} ឬហុចម៉ឺនុយឲ្យគេចង្អុល
+  scene: ភ្ញៀវនិយាយមកអ្នក តែអ្នកឃើញតែមាត់គាត់កម្រើក។ ក្រុមភ្លេងកំពុងលេងនៅក្បែរ។
+  also: [en-say-again, en-phone-cant-hear]
+  find: noisy, can't hear, music, ស្តាប់អត់ឮ, ថ្លង់, ភ្លេងខ្លាំង
+  since: 2026-12
+
+- id: en-bar-put-it-on-my-tab
+  heading: គិតលុយ
+  en: Put it on my tab
+  km: កត់ទុកសិន ចាំគិតលុយម្តងពេលចេញ
+  ctx: 🍺 ភ្ញៀវយកកែវរួច
+  dir: L
+  band: 2
+  spk: m
+  note: ភ្ញៀវបើក {tab} រួចហើយ ឥឡូវចង់ឲ្យកត់ថែម។ គេបង់ពេលចេញ មិនមែនជំពាក់ទុកថ្ងៃក្រោយទេ
+  reply: OK. What's the name? | អូខេ ឈ្មោះអី?
+  gloss: put = កត់ | on = ក្នុង
+  find: pay later, bill, open a tab, កត់លុយ, បង់ក្រោយ, បញ្ជី
+  since: 2026-12
+
+- id: en-bar-name-on-the-tab
+  heading: គិតលុយ
+  en: What's the name on the tab?
+  km: កត់ទុកឈ្មោះអីដែរ?
+  ctx: 🧾 ភ្ញៀវចង់បង់លុយ
+  dir: S
+  band: 2
+  spk: f
+  note: បើមានឈ្មោះដូចគ្នាពីរនាក់ សួរថែមថា {And your last name?} គឺត្រកូលអី
+  reply: It's under Dave | ឈ្មោះដេវ
+  reply_by: them
+  scene: ភ្ញៀវសុំគិតលុយ តែអ្នកអត់ស្គាល់គាត់ទេ។ យប់នេះអ្នកកត់ទុកឲ្យភ្ញៀវប្រាំបួននាក់។
+  also: [en-whats-your-name]
+  gloss: on = ក្នុង | under = ដាក់ឈ្មោះ | the name = ឈ្មោះ | the tab = បញ្ជីកត់លុយ
+  find: bill, pay, close the tab, គិតលុយ, បញ្ជី, ឈ្មោះភ្ញៀវ
+  since: 2026-12
+
+- id: en-bar-close-my-tab
+  heading: គិតលុយ
+  en: Can I close my tab?
+  km: សុំគិតលុយទាំងអស់ម្តង
+  ctx: 🍺 ភ្ញៀវជិតទៅ
+  dir: L
+  band: 2
+  spk: f
+  note: "{close my tab} គឺឈប់ហៅទៀត ហើយចង់បង់លុយទាំងអស់។ មិនមែននិយាយពីបិទហាងទេ"
+  reply: Sure. Cash or card? | បាន លុយសុទ្ធ ឬកាត?
+  find: check, bill, pay, បង់លុយ, បញ្ជី, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-bar-dont-drink-at-work
+  heading: បដិសេធឲ្យច្បាស់
+  en: Sorry, I don't drink at work
+  km: សុំទោស ពេលធ្វើការ ខ្ញុំអត់ផឹកទេ
+  ctx: 🥃 ភ្ញៀវហុចកែវមកអ្នក
+  dir: S
+  band: 2
+  spk: f
+  note: បើគេថា {Come on, just one!} គឺតែមួយទេ ញញឹម ហើយនិយាយដដែលម្តងទៀត។ អ្នកអត់បាច់រកលេសផ្សេងទេ
+  scene: ភ្ញៀវហៅស្រាមកឲ្យអ្នកមួយកែវដែរ។ អ្នកនៅត្រូវឈរលក់ដល់ម៉ោងមួយយប់។
+  also: [en-sorry-im-working]
+  find: no thanks, refuse, alcohol, shot, បដិសេធ, ស្រា, បំបៀរ
+  since: 2026-12
+
+- id: en-bar-live-music-tonight
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Is there live music tonight?
+  km: យប់នេះមានក្រុមភ្លេងលេងអត់?
+  ctx: 📱 ភ្ញៀវតេមក
+  dir: L
+  band: 3
+  spk: f
+  note: "{live music} គឺមានអ្នកលេងភ្លេង និងច្រៀងផ្ទាល់ មិនមែនចាក់ពីទូរស័ព្ទទេ"
+  reply: Yes, the band starts at nine | មាន ក្រុមភ្លេងចាប់ផ្តើមម៉ោងប្រាំបួន
+  gloss: at = ម៉ោង
+  find: band, singer, concert, តន្ត្រី, អ្នកចម្រៀង, ច្រៀងផ្ទាល់
+  since: 2026-12
+
+- id: en-bar-how-much-is-a-game
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: How much is a game?
+  km: មួយហ្គេមប៉ុន្មាន?
+  ctx: 🎱 ភ្ញៀវឈរក្បែរតុប៊ីយ៉ា
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់គិតលុយ ឆ្លើយថា {It's free}។ ពេលខ្លះគេលេងភ្នាល់គ្នាថា {Loser buys the drinks!} គឺអ្នកចាញ់ប៉ាវស្រា
+  reply: A dollar a game | មួយហ្គេមមួយដុល្លារ
+  find: pool, billiards, price, play, ប៊ីយ៉ា, តម្លៃ, លេង
+  since: 2026-12
+
+- id: en-bar-cover-the-bar
+  heading: ពេលបិទ និងការងារ
+  en: Can you cover the bar?
+  km: ជួយមើលបារជំនួសខ្ញុំបន្តិចបានទេ?
+  ctx: 🍺 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{cover} នៅទីនេះគឺធ្វើការជំនួសគេមួយភ្លែត មិនមែនគ្របទេ។ ប្តូរបាន៖ {the door}, {the front desk}។ និយាយថា {Can you watch the bar for me?} ក៏ត្រូវដែរ"
+  reply: Sure, go ahead | បាន ទៅចុះ
+  scene: ភ្ញៀវឈរមុខបារ តែអ្នកត្រូវទៅយកធុងបៀរក្រោយហាង។ មិត្តរួមការងារបរទេសទំនេរ។
+  chunks: Can you | cover the bar?
+  gloss: cover = មើលជំនួស | go ahead = ទៅចុះ
+  find: watch, take over, replace, break, ជំនួស, ឈរជំនួស, មើលហាង
+  since: 2026-12
+
+- id: en-bar-finish-your-drinks
+  heading: ពេលបិទ និងការងារ
+  en: Finish your drinks, please
+  km: សូមផឹកឲ្យអស់ទៅណា
+  ctx: 🕛 ហួសម៉ោងបិទហើយ
+  dir: S
+  band: 2
+  art: finish-it
+  spk: m
+  note: ប្រាប់ហេតុផលពីមុខ ស្តាប់ទៅទន់ជាង៖ {We're closing now}។ {drinks} មានសំឡេង s នៅចុង
+  scene: ហាងត្រូវបិទដប់នាទីមុន។ ភ្ញៀវពីរតុនៅអង្គុយនិយាយគ្នា ហើយកែវគេនៅសល់ពាក់កណ្តាល។
+  also: [en-sorry-were-closed]
+  gloss: finish = ផឹកឲ្យអស់
+  find: closing time, drink up, last call, បិទហាង, ជិតបិទ, អស់កែវ
+  since: 2026-12
+
+- id: en-bar-without-alcohol
+  heading: ហៅភេសជ្ជៈ
+  en: Something without alcohol, please
+  km: សុំអីដែលអត់មានជាតិស្រា
+  ctx: 🍹 ភ្ញៀវទើបអង្គុយ
+  dir: L
+  band: 3
+  spk: f
+  note: អត់បាច់សួរថាហេតុអីអត់ផឹកទេ។ គេអាចត្រូវបើកឡាន លេបថ្នាំ ឬមានផ្ទៃពោះ។ ស្រាក្រឡុកដែលអត់មានជាតិស្រា គេហៅថា {mocktail}
+  reply: How about a lime soda? | យកសូដាក្រូចឆ្មាអត់?
+  gloss: without = អត់មាន | lime = ក្រូចឆ្មា
+  find: mocktail, soft drink, non-alcoholic, juice, ទឹកផ្លែឈើ, អត់ផឹកស្រា, ភេសជ្ជៈ
+  since: 2026-12
+
+- id: en-bar-rum-lime-mint
+  heading: ហៅភេសជ្ជៈ
+  en: It has rum, lime, and mint
+  km: មានស្រារ៉ុម ក្រូចឆ្មា និងជីរអង្កាម
+  gloss: lime = ក្រូចឆ្មា | mint = ជីរអង្កាម
+  ctx: 🍹 ភ្ញៀវសួរអំពីស្រាក្រឡុក
+  dir: S
+  band: 4
+  spk: f
+  note: ប្តូរតាមស្រាក្រឡុករបស់ហាងអ្នក៖ {gin}, {vodka}, {ginger}, {pineapple}, {coconut}
+  scene: ភ្ញៀវម្នាក់អត់ដែលផឹកម៉ូហ៊ីតូទេ។ គាត់ចង់ដឹងថាគេលាយវាពីអីខ្លះ។
+  find: ingredients, mojito, cocktail, គ្រឿង, លាយ, ម៉ូហ៊ីតូ
+  since: 2026-12
+
+- id: en-bar-bucket-of-beers
+  heading: ហៅភេសជ្ជៈ
+  en: A bucket of beers, please
+  km: សុំបៀរត្រាំទឹកកកមួយធុង
+  ctx: 🍻 ភ្ញៀវមួយក្រុម
+  dir: L
+  band: 3
+  spk: m
+  note: "{bucket} នៅបារ គឺធុងតូចដាក់ទឹកកក មានបៀរប្រាំ ឬប្រាំមួយដប ច្រើនតែថោកជាងទិញម្តងមួយ"
+  reply: Sure. How many glasses? | បាន យកកែវប៉ុន្មាន?
+  find: five beers, ice, group, promotion, ស្រាបៀរ, បៀរមួយធុង, ធុងទឹកកក
+  since: 2026-12
+
+- id: en-bar-beer-is-warm
+  heading: ហៅភេសជ្ជៈ
+  en: This beer is warm
+  km: បៀរនេះអត់ត្រជាក់ទេ
+  ctx: 🍺 ភ្ញៀវផឹកបានមួយក្អឹក
+  dir: L
+  band: 3
+  spk: m
+  note: ជនបរទេសច្រើនអត់ដាក់ទឹកកកក្នុងបៀរទេ។ ដូរដបថ្មីឲ្យ ល្អជាងថែមទឹកកក
+  reply: Sorry. I'll get you a cold one | សុំទោស ចាំខ្ញុំយកដបត្រជាក់មកឲ្យ
+  gloss: warm = អត់ត្រជាក់
+  find: not cold, hot, ice, complain, ក្តៅ, ទឹកកក, ត្អូញត្អែរ
+  since: 2026-12
+
+- id: en-bar-get-you-a-cold-one
+  heading: ហៅភេសជ្ជៈ
+  en: I'll get you a cold one
+  km: ចាំខ្ញុំយកដបត្រជាក់មកឲ្យ
+  ctx: 🍺 ភ្ញៀវអត់ពេញចិត្ត
+  dir: S
+  band: 3
+  spk: m
+  note: "{a cold one} នៅទីនេះគឺបៀរត្រជាក់មួយ។ កុំច្រឡំនឹង {a cold} គឺផ្តាសាយ"
+  answers: en-bar-beer-is-warm
+  scene: ភ្ញៀវផឹកបៀរបានមួយក្អឹក ហើយធ្វើមុខជូរ។ អ្នកប៉ះដប ដឹងភ្លាមថាវាទើបដាក់ចូលទូ។
+  also: [en-food-new-one]
+  find: change, another beer, fridge, ដូរ, បៀរត្រជាក់, ទូទឹកកក
+  since: 2026-12
+
+- id: en-bar-whiskey-on-the-rocks
+  heading: ហៅភេសជ្ជៈ
+  en: Whiskey on the rocks, please
+  km: សុំវីស្គីដាក់ទឹកកក
+  ctx: 🥃 ភ្ញៀវហៅ
+  dir: L
+  band: 4
+  spk: m
+  note: "{rocks} គឺដុំថ្ម តែនៅបារ {on the rocks} គឺដាក់តែទឹកកក អត់លាយអីទេ។ បើគេអត់យកទឹកកក គេថា {neat}"
+  find: with ice, neat, scotch, spirits, ស្រា, វីស្គី, អត់លាយ
+  since: 2026-12
+
+- id: en-bar-rounds-on-me
+  heading: អង្គុយផឹកលេង
+  topic: everyone
+  en: This round's on me
+  km: ជុំនេះខ្ញុំប៉ាវ
+  ctx: 🍻 ផឹកជាមួយមិត្តភក្តិ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{round} គឺស្រាមួយជុំ ម្នាក់មួយកែវ។ ជនបរទេសច្រើនប្តូរវេនគ្នាប៉ាវ ដូច្នេះជុំក្រោយ គេអាចរង់ចាំអ្នក"
+  scene: កែវអស់ហើយ។ មិត្តបរទេសពីរនាក់ចេញលុយម្នាក់ម្តងហើយ អ្នកចង់ចេញម្តងនេះ។
+  also: [en-my-treat]
+  gloss: round's = ជុំ | on me = ខ្ញុំប៉ាវ
+  find: my treat, I'll pay, buy drinks, ខ្ញុំចេញលុយ, បង់ឲ្យ, ប៉ាវស្រា
+  since: 2026-12
+
+- id: en-bar-only-had-four-beers
+  heading: គិតលុយ
+  en: We only had four beers
+  km: ពួកខ្ញុំផឹកបៀរតែបួនទេ
+  ctx: 🧾 ភ្ញៀវមើលវិក្កយបត្រ
+  dir: L
+  band: 3
+  spk: m
+  note: "{had} នៅទីនេះគឺផឹក មិនមែនមានទេ។ គេចង់ប្រាប់ថាវិក្កយបត្រគិតលើស"
+  reply: Let's count them together | តោះ រាប់មើលជាមួយគ្នា
+  gloss: only = តែ | had = បានផឹក | them = វា
+  find: wrong bill, too much, mistake, check, គិតលើស, គិតខុស, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-bar-count-them-together
+  heading: គិតលុយ
+  en: Let's count them together
+  km: តោះ រាប់មើលជាមួយគ្នា
+  ctx: 🧾 ភ្ញៀវថាគិតលុយខុស
+  dir: S
+  band: 3
+  spk: f
+  note: និយាយអញ្ចឹង ភ្ញៀវអត់អន់ចិត្តទេ ព្រោះអ្នកអត់បានថាគេខុស។ កុំភ្លេចសំឡេង s នៅចុង {Let's}
+  scene: ភ្ញៀវថាវិក្កយបត្រលើសបៀរមួយ។ ដបទទេនៅលើតុទាំងអស់ ហើយអ្នកអត់ចង់ប្រកែកជាមួយគាត់ទេ។
+  gloss: them = វា
+  find: bill, check, mistake, bottles, ដប, វិក្កយបត្រ, គិតខុស
+  since: 2026-12
+
+- id: en-bar-what-time-do-you-finish
+  heading: បដិសេធឲ្យច្បាស់
+  en: What time do you finish?
+  km: ចេញពីធ្វើការម៉ោងប៉ុន្មាន?
+  ctx: 🍺 ភ្ញៀវអង្គុយមុខបារ
+  dir: L
+  band: 3
+  spk: m
+  note: ពេលខ្លះគេសួរលេង ពេលខ្លះគេចង់បបួលទៅក្រៅ។ អ្នកអត់បាច់ប្រាប់ម៉ោងពិតទេ
+  reply: Late. Then I go straight home | យប់ជ្រៅ ហើយខ្ញុំទៅផ្ទះភ្លាម
+  gloss: finish = ចេញពីធ្វើការ | late = យប់ជ្រៅ | then = រួច | straight = ភ្លាម
+  find: get off work, shift, after work, ចេញម៉ោង, ឈប់ធ្វើការ, វេន
+  since: 2026-12
+
+- id: en-bar-dont-date-customers
+  heading: បដិសេធឲ្យច្បាស់
+  en: I don't date customers
+  km: ខ្ញុំអត់ណាត់ដើរលេងជាមួយភ្ញៀវទេ
+  ctx: 🍺 ភ្ញៀវបបួលទៅក្រៅ
+  dir: S
+  band: 3
+  spk: f
+  note: "{date} នៅទីនេះគឺណាត់ដើរលេងបែបសង្សារ មិនមែនថ្ងៃខែទេ។ និយាយថា {I don't go out with customers} ក៏ត្រូវដែរ"
+  scene: ភ្ញៀវបារម្នាក់ចង់នាំអ្នកទៅញ៉ាំបាយពីរនាក់។ អ្នកចង់ឲ្យគាត់ដឹងច្បាស់ កុំឲ្យសួរទៀត។
+  gloss: date = ណាត់ដើរលេង
+  find: go out, refuse, no thanks, dinner, ណាត់, បដិសេធ, សង្សារ
+  since: 2026-12
+
+- id: en-bar-take-requests
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Do you take requests?
+  km: សុំបទមួយបានអត់?
+  ctx: 🎸 ភ្ញៀវសួរ
+  dir: L
+  band: 4
+  spk: f
+  note: "{request} នៅទីនេះគឺបទដែលភ្ញៀវចង់ឲ្យក្រុមភ្លេងលេង។ ឲ្យគេសរសេរ ងាយជាងស្តាប់ឈ្មោះបទពេលភ្លេងខ្លាំង"
+  reply: Sure. Write the title here | បាន សរសេរឈ្មោះបទនៅនេះ
+  gloss: take = ទទួល | requests = បទដែលគេសុំ | title = ឈ្មោះបទ
+  find: song, play, band, ចម្រៀង, សុំចម្រៀង, ក្រុមភ្លេង
+  since: 2026-12
+
+- id: en-bar-showing-the-game
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: Are you showing the game tonight?
+  km: យប់នេះមានបើកបាល់ឲ្យមើលអត់?
+  ctx: 📺 ភ្ញៀវសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{the game} ច្រើនគឺបាល់ទាត់ តែអាចជាកីឡាផ្សេង។ បើអត់ច្បាស់ សួរថា {Which game?}"
+  reply: Yes, on the big screen | មាន លើអេក្រង់ធំ
+  gloss: showing = បើកឲ្យមើល | game = ការប្រកួត
+  find: football, soccer, sports, match, TV, បាល់ទាត់, ទូរទស្សន៍, ផ្សាយផ្ទាល់
+  since: 2026-12
+
+- id: en-bar-had-a-lot-tonight
+  heading: ភ្ញៀវស្រវឹង
+  en: You've had a lot tonight
+  km: យប់នេះផឹកច្រើនហើយណា
+  ctx: 🍺 ភ្ញៀវសុំមួយកែវទៀត
+  dir: S
+  band: 3
+  spk: f
+  note: គឺផឹកច្រើនហើយ ស្តាប់ទៅទន់ជាង {You're drunk}។ និយាយរួច ហុចទឹកមួយកែវឲ្យគេ
+  reply: I'm not drunk! | ខ្ញុំអត់ស្រវឹងទេ!
+  reply_by: them
+  scene: ភ្ញៀវប្រចាំម្នាក់លើកកែវទទេសុំទៀត។ គាត់និយាយលែងសូវច្បាស់ អ្នកអត់ចង់ចាក់ឲ្យទៀតទេ។
+  also: [en-bar-had-enough, en-how-about-some-water]
+  gloss: had = ផឹក | a lot = ច្រើន
+  find: drunk, too much, enough, stop drinking, ស្រវឹង, ឈប់ផឹក
+  since: 2026-12
+
+- id: en-bar-are-you-driving
+  heading: ភ្ញៀវស្រវឹង
+  en: Are you driving tonight?
+  km: យប់នេះបើកឡានទៅវិញខ្លួនឯងមែន?
+  ctx: 🔑 សោនៅលើតុ
+  dir: S
+  band: 3
+  spk: f
+  note: ជិះម៉ូតូ សួរថា {Are you riding tonight?}។ បើគេផឹកច្រើន ប្រាប់ថា {Leave your motorbike here tonight} គឺយប់នេះទុកម៉ូតូនៅនេះសិន
+  reply: No, I'll take a tuk-tuk | អត់ទេ ខ្ញុំជិះតុកតុក
+  reply_by: them
+  scene: ភ្ញៀវផឹកបៀរដល់ដបទីបីហើយ។ អ្នកឃើញសោឡានគាត់នៅក្បែរកែវ ហើយអ្នកបារម្ភ។
+  also: [en-bar-tuk-tuk]
+  gloss: take = ជិះ
+  find: drunk driving, keys, motorbike, car, ស្រវឹង, សោឡាន, ម៉ូតូ
+  since: 2026-12
+
+- id: en-bar-tell-the-driver
+  heading: ភ្ញៀវស្រវឹង
+  en: Can you tell the driver where I'm staying?
+  km: ជួយប្រាប់អ្នកបើកតុកតុកបានទេ ថាខ្ញុំស្នាក់នៅណា?
+  ctx: 🛺 ភ្ញៀវជិតទៅវិញ
+  dir: L
+  band: 3
+  spk: f
+  note: បើគេភ្លេចឈ្មោះអូតែល សួរថា {Do you have your key card?} ព្រោះកាតបើកទ្វារច្រើនមានឈ្មោះអូតែល
+  reply: Sure. Which hotel? | បាន អូតែលណា?
+  gloss: where = កន្លែងណា | which = ណា
+  find: taxi, address, hotel, tuk-tuk, អាសយដ្ឋាន, សណ្ឋាគារ, ហៅតុកតុក
+  since: 2026-12
+
+- id: en-bar-you-need-to-leave
+  heading: បដិសេធឲ្យច្បាស់
+  en: You need to leave now
+  km: បងត្រូវចេញពីនេះឥឡូវហ្នឹង
+  ctx: 😠 ភ្ញៀវរករឿងគេ
+  dir: S
+  band: 3
+  spk: m
+  note: "{You need to} គឺត្រូវតែ មិនមែនសុំទេ។ កុំនិយាយតែម្នាក់ឯង ហៅអ្នកយាម ឬអ្នកគ្រប់គ្រងមកឈរជាមួយ"
+  scene: ភ្ញៀវម្នាក់ជេរអ្នករត់តុ រុញភ្ញៀវផ្សេង។ អ្នកប្រាប់ម្តងហើយ គាត់អត់ស្តាប់។
+  gloss: leave = ចេញទៅ
+  find: get out, kick out, security, trouble, ដេញ, រករឿង, អ្នកយាម
+  since: 2026-12
+
+- id: en-bar-stock-the-fridge
+  heading: ពេលបិទ និងការងារ
+  en: Can you stock the fridge?
+  km: ជួយថែមបៀរថែមទឹកក្នុងទូទឹកកកឲ្យពេញបានទេ?
+  ctx: 🧊 មុនបើកហាង
+  dir: L
+  band: 3
+  spk: m
+  note: "{stock} គឺដាក់ឥវ៉ាន់បំពេញកន្លែងដែលអស់។ ប្តូរបាន៖ {the shelves} គឺធ្នើរ"
+  reply: Sure. Which beers? | បាន យកបៀរណាខ្លះ?
+  gloss: stock = ដាក់ឥវ៉ាន់បំពេញ | which = ណា
+  find: fill, refill, beers, shelves, បំពេញ, ដាក់បៀរ, ទូទឹកកក
+  since: 2026-12
+
+- id: en-bar-any-problems-tonight
+  heading: ពេលបិទ និងការងារ
+  en: Any problems tonight?
+  km: យប់នេះមានបញ្ហាអីអត់?
+  ctx: 🌙 មុនទៅផ្ទះវិញ
+  dir: L
+  band: 3
+  spk: m
+  note: បើមានរឿង ប្រាប់ខ្លីៗ៖ {One table left without paying} គឺភ្ញៀវមួយតុទៅបាត់ អត់បង់លុយ
+  reply: No, everything was fine | អត់ទេ ធម្មតាទាំងអស់
+  gloss: any = មាន | was = សុទ្ធតែ | fine = ធម្មតា
+  find: trouble, shift, report, រឿង, រាយការណ៍, បិទហាង
+  since: 2026-12
+
+- id: en-bar-how-much-did-we-make
+  heading: ពេលបិទ និងការងារ
+  en: How much did we make tonight?
+  km: យប់នេះលក់បានប៉ុន្មាន?
+  ctx: 💵 ក្រោយបិទហាង
+  dir: L
+  band: 4
+  spk: m
+  note: "{make} នៅទីនេះគឺរកលុយបាន មិនមែនធ្វើទេ។ បើសួរថា {How much do you make?} គឺសួរប្រាក់ខែអ្នក"
+  reply: $640, with tips | 640 ដុល្លារ ទាំងលុយធីប
+  gloss: did = តើ | make = រកលុយបាន | with = ទាំង
+  find: sales, cash, total, count the money, រាប់លុយ, ចំណូល, សរុប
+  since: 2026-12
+
+- id: en-bar-people-on-a-team
+  heading: ភ្លេង និងប៊ីយ៉ា
+  en: How many people can be on a team?
+  km: មួយក្រុមបានប៉ុន្មាននាក់?
+  ctx: ❓ យប់ប្រកួតឆ្លើយសំណួរ
+  dir: L
+  band: 4
+  spk: f
+  note: "{quiz night} គឺយប់ដែលភ្ញៀវចែកជាក្រុម ប្រកួតគ្នាឆ្លើយសំណួរ។ {Up to six} គឺតិចជាងប្រាំមួយក៏បាន តែកុំឲ្យលើស"
+  reply: Up to six | ច្រើនបំផុតប្រាំមួយនាក់
+  gloss: can be = អាចមាន | on = ក្នុង | up to = ច្រើនបំផុត
+  find: quiz night, trivia, group, players, ហ្គេម, សំណួរ, ចូលរួម
+  since: 2026-12

@@ -1,0 +1,49 @@
+name: A phrase is wrong or missing
+description: In Khmer Daily or English Daily
+labels: [phrase]
+body:
+  - type: markdown
+    attributes:
+      value: "Quicker, and without an account: open the phrase in the app and tap the flag. Missing one? Search for it there and tap “I need this phrase”."
+  - type: input
+    id: phrase
+    attributes:
+      label: Which phrase?
+      description: Its link from the app, or what it means in English. If it's missing, what you'd like to say or understand.
+      placeholder: https://tabard.gg/phrases/how-much
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What's the matter with it?
+      multiple: true
+      options:
+        - It's wrong
+        - It sounds odd or too formal
+        - The spelling is wrong
+        - The drawing or the sound is wrong
+        - It's missing
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: How would you say it?
+      description: You may write in Khmer.
+  - type: textarea
+    id: moment
+    attributes:
+      label: Who says it to whom, and when?
+      description: For a missing phrase this matters most. Where you're from helps too, because people say things differently in different places.
+  - type: dropdown
+    id: speaker
+    attributes:
+      label: How well do you know the language?
+      options:
+        - I grew up with it
+        - I speak it well
+        - I'm learning it
+        - I asked someone who speaks it
+    validations:
+      required: true

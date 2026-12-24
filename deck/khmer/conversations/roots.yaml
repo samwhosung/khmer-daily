@@ -1,0 +1,279 @@
+- id: dlg-roots-whose-child
+  title: Questions at the gate
+  ctx: 👴 your mom's old street, an old neighbor stops you
+  band: 2
+  topic: roots
+  woman: same
+  lines:
+    - who: old neighbor
+      spk: m
+      km: ក្មួយ កូន អ្នក ណា?
+      en: Whose child are you?
+      gloss: {ក្មួយ: "you ([nephew|niece])", អ្នក: who, ណា: "(which)"}
+    - who: you
+      spk: m
+      km: ម៉ាក់ ខ្ញុំ ឈ្មោះ សុខា
+      en: My mom's name is Sokha.
+      gloss: {ខ្ញុំ: my}
+      cue: Your mom is Sokha. Tell him her name.
+    - who: old neighbor
+      spk: m
+      km: សុខា ណា? នៅ នេះ មាន សុខា បី នាក់!
+      en: Which Sokha? There are three Sokhas here!
+      gloss: {ណា: which, នៅ: "(at)", នេះ: here, មាន: there are}
+    - who: you
+      spk: m
+      km: សុខា ដែល ទៅ នៅ បារាំង
+      en: The Sokha who went to live in France.
+      gloss: {ដែល: who, នៅ: live, បារាំង: France}
+    - who: old neighbor
+      spk: m
+      km: សុខា ដែល លួច ស្វាយ អ៊ំ! មុខ ដូច ម៉ាក់ បេះបិទ!
+      en: The Sokha who stole my mangoes! You look just like your mom!
+      gloss: {ដែល: who, លួច: steal, អ៊ំ: "my (elder uncle)", មុខ: face, ដូច: like, ម៉ាក់: your mom}
+  find: "relatives, home village, meeting the family"
+
+- id: dlg-roots-call-her-bong
+  title: Meet your cousin
+  ctx: 🏠 first visit to your mom's family, a small girl steps up
+  band: 2
+  topic: roots
+  woman: same
+  lines:
+    - who: uncle
+      spk: m
+      km: នេះ កូន អ៊ំ, ត្រូវ ហៅ បង ណា
+      en: This is my daughter. You have to call her bong, OK?
+      gloss: {កូន: child, អ៊ំ: "my (elder uncle)", ត្រូវ: have to, ហៅ: call, បង: "bong (older)", ណា: "OK?"}
+    - who: you
+      spk: m
+      km: បង? អាយុ ប៉ុន្មាន ហើយ?
+      en: Bong? How old are you?
+      gloss: {បង: "bong (older)", ប៉ុន្មាន: how many, ហើយ: "(by now)"}
+      cue: She barely comes up to your elbow. Ask her age.
+    - who: little girl
+      spk: f
+      km: ប្រាំបួន ឆ្នាំ!
+      en: Nine!
+      gloss: {ឆ្នាំ: years}
+    - who: uncle
+      spk: m
+      km: អ៊ំ ជា បង ម៉ាក់ ក្មួយ, វា ក៏ ជា បង ដែរ
+      en: I'm your mom's older brother, so she's bong too.
+      gloss: {អ៊ំ: "I (elder uncle)", ជា: be, បង: [older sibling, "bong (older)"], ក្មួយ: "your ([nephew|niece])", វា: "she (a child)", ក៏: "(also)", ដែរ: too}
+    - who: little girl
+      spk: f
+      km: ប្អូន! ទិញ ការ៉េម ឲ្យ បង ផង!
+      en: "Little [brother|sister]! Buy me an ice cream!"
+      gloss: {ប្អូន: "you (little [brother|sister])", ឲ្យ: for, បង: "me (bong)", ផង: please}
+  note: What counts is whose parent is older, not how old you are.
+  find: "cousins, family words"
+
+- id: dlg-roots-two-am-call
+  title: Grandma's question
+  ctx: 📱 you're asleep abroad, Grandma calls
+  band: 2
+  topic: roots
+  woman: same
+  lines:
+    - who: Grandma
+      spk: f
+      km: អាឡូ ចៅ! ញ៉ាំ បាយ នៅ?
+      en: Hello, dear! Have you eaten yet?
+      gloss: {ចៅ: you (grandchild), បាយ: a meal, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: យាយ, នៅ នេះ ម៉ោង ពីរ យប់!
+      en: Grandma, it's two in the morning here!
+      gloss: {នៅ: "(at)", នេះ: here, ម៉ោង: o'clock, យប់: at night}
+      cue: It's 2 a.m. where you are. Tell her.
+    - who: Grandma
+      spk: f
+      km: ម៉ោង ពីរ យប់ ហើយ, នៅ អត់ ទាន់ ញ៉ាំ បាយ ទៀត?
+      en: Two in the morning, and you still haven't eaten?
+      gloss: {ម៉ោង: o'clock, យប់: at night, ហើយ: already, នៅ: still, បាយ: a meal, ទៀត: "(still)"}
+    - who: you
+      spk: m
+      km: ញ៉ាំ ហើយ យាយ!
+      en: I've eaten, Grandma!
+      gloss: {ហើយ: already}
+    - who: Grandma
+      spk: f
+      km: ចឹង ម៉េច ក៏ អត់ ទាន់ គេង?
+      en: Then how come you're not asleep yet?
+      gloss: {ចឹង: then, ម៉េច: how come, ក៏: "(then)", គេង: sleep}
+  find: "calling family, video call"
+
+- id: dlg-roots-only-moms-words
+  title: Didn't your mom teach you?
+  ctx: 🍚 lunch at your uncle's, he turns to you
+  band: 3
+  topic: roots
+  woman: same
+  lines:
+    - who: uncle
+      spk: m
+      km: ម៉េច អត់ ចេះ និយាយ ខ្មែរ?
+      en: How come you don't speak Khmer?
+      gloss: {ម៉េច: how come, ចេះ: know how to}
+    - who: you
+      spk: m
+      km: ចេះ តែ ពាក្យ ម៉ាក់ និយាយ រាល់ ថ្ងៃ
+      en: I only know the words Mom said every day.
+      gloss: {ចេះ: know, តែ: only, និយាយ: say}
+    - who: uncle
+      spk: m
+      km: ពាក្យ អី ខ្លះ?
+      en: What words?
+      gloss: {អី: what, ខ្លះ: "(some)"}
+    - who: you
+      spk: m
+      km: ញ៉ាំ បាយ! ងូតទឹក! ទៅ គេង!
+      en: Eat! Take a shower! Go to bed!
+      gloss: {បាយ: a meal, គេង: sleep}
+      cue: "Give him three of Mom's orders: food, shower, bed."
+    - who: uncle
+      spk: m
+      km: គ្រប់ ហើយ! ផ្ទះ នេះ ក៏ និយាយ តែ ប៉ុណ្ណឹង ដែរ!
+      en: That's all you need! That's all we say in this house, too!
+      gloss: {គ្រប់: enough, ហើយ: already, ផ្ទះ: house, នេះ: this, ក៏: "(also)", និយាយ: say, តែ: only, ដែរ: too}
+  find: "heritage speaker, didnt learn khmer"
+
+- id: dlg-roots-guess-which-is-mom
+  title: The girl in the photo
+  ctx: 📷 your aunt opens a tin of old photos
+  band: 3
+  topic: roots
+  woman: same
+  lines:
+    - who: aunt
+      spk: f
+      km: ទាយ មើល, ម៉ាក់ ក្មួយ ម្នាក់ ណា?
+      en: Guess! Which one is your mom?
+      gloss: {ទាយ: guess, មើល: "(and see)", ម្នាក់: one, ណា: which, ក្មួយ: "your ([nephew|niece])"}
+    - who: you
+      spk: m
+      km: ម្នាក់ ស្អាត នេះ ហ្អេ?
+      en: This pretty one?
+      gloss: {ម្នាក់: one, នេះ: this, ហ្អេ: "right?"}
+    - who: aunt
+      spk: f
+      km: អត់ ទេ, ហ្នឹង អ៊ំ! ម៉ាក់ ក្មួយ ម្នាក់ កំពុង យំ ហ្នឹង!
+      en: No, that's me! Your mom's the one crying there!
+      gloss: {អត់: "no", ទេ: "(not)", ហ្នឹង: [that, there], អ៊ំ: "me (elder aunt)", ក្មួយ: "your ([nephew|niece])", ម្នាក់: the one, កំពុង: "(is …ing)"}
+    - who: you
+      spk: m
+      km: ម៉េច ក៏ គាត់ យំ?
+      en: Why is she crying?
+      gloss: {ម៉េច: why, ក៏: "(then)", គាត់: she}
+    - who: aunt
+      spk: f
+      km: មក ពី អ៊ំ ពាក់ អាវ ថ្មី គាត់!
+      en: Because I was wearing her new blouse!
+      gloss: {មក: "(comes)", ពី: "because (from)", អ៊ំ: "I (elder aunt)", អាវ: blouse, គាត់: her}
+  find: "family album, old pictures"
+
+- id: dlg-roots-seven-names
+  title: Eight children
+  ctx: 🌙 on the mat with Grandma, everyone else is asleep
+  band: 4
+  topic: roots
+  woman: same
+  lines:
+    - who: Grandma
+      spk: f
+      km: បងប្អូន យាយ ប្រាំបី នាក់, ឥឡូវ នៅ សល់ តែ យាយ ម្នាក់
+      en: There were eight of us children. Now I'm the only one left.
+      gloss: {យាយ: ["my (Grandma)", "me (Grandma)"], នៅ: still, សល់: left, តែ: only, ម្នាក់: "(alone)"}
+    - who: you
+      spk: m
+      km: អត់ បាច់ និយាយ រឿង ហ្នឹង ទេ យាយ
+      en: You don't have to talk about it, Grandma.
+      gloss: {និយាយ: talk about, រឿង: "(matter)", ហ្នឹង: that, ទេ: "(not)"}
+      cue: This is hard for her. Tell her she can stop here.
+    - who: Grandma
+      spk: f
+      km: យាយ ចង់ ឲ្យ ចៅ ចាំ ឈ្មោះ បងប្អូន យាយ
+      en: I want you to remember my brothers' and sisters' names.
+      gloss: {យាយ: [I (Grandma), my (Grandma)], ឲ្យ: "(have)", ចៅ: you (grandchild), ចាំ: remember, បងប្អូន: brothers and sisters}
+    - who: you
+      spk: m
+      km: ខ្ញុំ សរសេរ ទុក ណា យាយ
+      en: I'll write them down, OK, Grandma?
+      gloss: {ខ្ញុំ: I, ទុក: "(to keep)", ណា: "OK?"}
+    - who: Grandma
+      spk: f
+      km: បង ប្រុស ច្បង ឈ្មោះ ដារ៉ា. គាត់ ច្រៀង ពីរោះ ណាស់
+      en: My oldest brother was named Dara. He sang so beautifully.
+      gloss: {បង: older sibling, ប្រុស: "(male)", ច្បង: oldest, គាត់: he, ពីរោះ: beautifully, ណាស់: so}
+  find: "family history, the past, siblings"
+
+- id: dlg-roots-your-turn-grandma
+  title: Who's in a hurry?
+  ctx: 💒 at your cousin's wedding, the whole table looks at you
+  band: 3
+  topic: roots
+  woman: same
+  lines:
+    - who: uncle
+      spk: m
+      km: ដល់ វេន ក្មួយ ហើយ, ពេល ណា ការ?
+      en: It's your turn now. When's the wedding?
+      gloss: {ដល់: "(it's) reached", ក្មួយ: "your ([nephew|niece])", ហើយ: now, ពេល: time, ណា: which, ការ: get married}
+    - who: you
+      spk: m
+      km: ខ្ញុំ អត់ ប្រញាប់ រៀបការ ទេ
+      en: I'm not in a hurry to get married.
+      gloss: {ទេ: "(not)"}
+      cue: There's no rush. Tell them so.
+    - who: Grandma
+      spk: f
+      km: តែ យាយ ប្រញាប់! អាយុ ប៉ែតសិប ហើយ!
+      en: But I am! I'm eighty already!
+      gloss: {តែ: but, យាយ: I (Grandma), ហើយ: already}
+    - who: you
+      spk: m
+      km: ចឹង យាយ រៀបការ មុន ទៅ!
+      en: Then you get married first, Grandma!
+      gloss: {ចឹង: then, យាយ: you (Grandma), មុន: first, ទៅ: go on}
+      cue: If she's in such a hurry… Tease her back.
+    - who: Grandma
+      spk: f
+      km: បាន! រក តា សង្ហា ម្នាក់ ឲ្យ យាយ ផង!
+      en: OK! Find me a handsome old man!
+      gloss: {បាន: OK, រក: find, តា: old man (grandpa), ម្នាក់: one, ឲ្យ: for, យាយ: me (Grandma), ផង: please}
+  find: "when are you getting married, matchmaking"
+
+- id: dlg-roots-bag-is-full
+  title: The bag won't close
+  ctx: 🧳 the morning you leave, Grandma comes out with her arms full
+  band: 3
+  topic: roots
+  woman: same
+  lines:
+    - who: Grandma
+      spk: f
+      km: យក ចេក ទៅ ផង, យក ស្វាយ ទៅ ផង!
+      en: Take some bananas, and take some mangoes too!
+      gloss: {ទៅ: "(with you)", ផង: too}
+    - who: you
+      spk: m
+      km: កាបូប ពេញ ហើយ យាយ!
+      en: My bag's full, Grandma!
+      gloss: {កាបូប: bag, ពេញ: full, ហើយ: already}
+    - who: Grandma
+      spk: f
+      km: ចឹង យក ខោ អាវ ចេញ ទៅ!
+      en: Then take the clothes out!
+      gloss: {ចឹង: then, អាវ: shirt, ចេញ: out, ទៅ: go on}
+    - who: you
+      spk: m
+      km: ចុះ ខោ អាវ ខ្ញុំ?
+      en: What about my clothes?
+      gloss: {ចុះ: what about, អាវ: shirt, ខ្ញុំ: my}
+    - who: Grandma
+      spk: f
+      km: ទុក នៅ នេះ. ឆ្នាំ ក្រោយ មក យក វិញ
+      en: Leave them here. Come back and get them next year.
+      gloss: {ទុក: leave, នៅ: "(at)", នេះ: here, ក្រោយ: next, មក: come, យក: get, វិញ: back}
+  find: "packing, leaving, saying goodbye, suitcase"

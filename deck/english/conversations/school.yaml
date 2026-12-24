@@ -1,0 +1,205 @@
+- id: en-dlg-forgot-the-s
+  title: អក្សរ S បាត់ទៅណា?
+  title_en: Where's the S?
+  ctx: 📝 ឲ្យគ្រូមើលប្រយោគមួយ
+  heading: សាលា និងការសិក្សា
+  band: 2
+  topic: school
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Is this sentence correct?
+      km: ប្រយោគនេះត្រូវទេ?
+    - who: គ្រូ
+      spk: f
+      en: '"I like my English teacher." Almost. You forgot the S on "teachers."'
+      km: «ខ្ញុំចូលចិត្តគ្រូអង់គ្លេសខ្ញុំ» ជិតត្រូវហើយ តែភ្លេចអក្សរ S នៅពាក្យ «teachers»
+      gloss: English = អង់គ្លេស | teacher = គ្រូ | on = នៅ
+    - who: អ្នក
+      spk: m
+      en: But I only have one teacher. You!
+      km: តែខ្ញុំមានគ្រូតែម្នាក់គត់ គឺអ្នកគ្រូហ្នឹងហើយ!
+      gloss: one = ម្នាក់ | teacher = គ្រូ | you = អ្នកគ្រូ
+    - who: គ្រូ
+      spk: f
+      en: Oh! Then it's perfect. Thank you!
+      km: អូ! អញ្ចឹងត្រូវអស់ហើយ អរគុណណា!
+      gloss: then = អញ្ចឹង | perfect = ត្រូវអស់ហើយ
+  note: "{teacher} គឺម្នាក់ {teachers} គឺច្រើននាក់។ ថាអក្សរ s ចុងពាក្យឲ្យឮច្បាស់"
+
+- id: en-dlg-class-has-a-question
+  title: សិស្សចង់ដឹងអី?
+  title_en: What do the students want to know?
+  ctx: 🏫 អ្នកជួយគ្រូបរទេសក្នុងថ្នាក់
+  heading: សាលា និងការសិក្សា
+  band: 3
+  topic: school
+  lines:
+    - who: គ្រូបរទេស
+      spk: m
+      en: Do they understand me?
+      km: គេស្តាប់ខ្ញុំយល់ទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes, but they're shy. They have a question.
+      km: យល់ តែគេអៀន គេមានសំណួរមួយ
+      gloss: yes = យល់
+    - who: គ្រូបរទេស
+      spk: m
+      en: Great! Is it about grammar?
+      km: ល្អណាស់! សួរពីវេយ្យាករណ៍មែនទេ?
+      gloss: about = ពី
+    - who: អ្នក
+      spk: f
+      en: No. They're asking if you're married.
+      km: អត់ទេ គេសួរថាគ្រូរៀបការហើយនៅ
+      gloss: asking = សួរ | if = ថា | you're = គ្រូ
+    - who: គ្រូបរទេស
+      spk: m
+      en: Sorry, that's not on the test!
+      km: សុំទោស រឿងហ្នឹងប្រឡងអត់ចេញទេ!
+      gloss: that's = រឿងហ្នឹង | on = ក្នុង
+
+- id: en-dlg-homework-in-the-soup
+  title: ទឹកមកពីណា?
+  title_en: Where did the water come from?
+  ctx: 🏫 អ្នកជាគ្រូ សិស្សបរទេសដើរមក
+  heading: សាលា និងការសិក្សា
+  band: 3
+  topic: school
+  lines:
+    - who: សិស្ស
+      spk: m
+      en: Sorry, my homework got wet.
+      km: សុំទោស កិច្ចការផ្ទះខ្ញុំទទឹកអស់ហើយ
+      gloss: got wet = ទទឹកអស់ហើយ
+    - who: អ្នក
+      spk: f
+      en: But it's not raining!
+      km: តែមេឃអត់ភ្លៀងផង!
+      gloss: raining = ភ្លៀង
+    - who: សិស្ស
+      spk: m
+      en: It fell in my soup. Can I turn it in tomorrow?
+      km: វាធ្លាក់ចូលក្នុងស៊ុបខ្ញុំ ចាំស្អែកប្រគល់បានទេ?
+      gloss: fell = ធ្លាក់ | soup = ស៊ុប
+    - who: អ្នក
+      spk: f
+      en: OK. But next time, eat first!
+      km: បាន តែលើកក្រោយ ញ៉ាំឲ្យហើយសិនណា!
+      gloss: first = សិន
+
+- id: en-dlg-one-more-in-the-group
+  title: ក្រុមនេះខ្វះម្នាក់
+  title_en: This group needs one more
+  ctx: 👥 គ្រូឲ្យធ្វើបទបង្ហាញជាក្រុម
+  heading: សាលា និងការសិក្សា
+  band: 3
+  topic: school
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Can I join your group?
+      km: សុំចូលក្រុមជាមួយបានទេ?
+    - who: មិត្តរួមថ្នាក់
+      spk: f
+      en: Perfect! We need one more.
+      km: ល្អណាស់! ពួកយើងនៅខ្វះម្នាក់ទៀត
+      gloss: perfect = ល្អណាស់ | need = ខ្វះ | one more = ម្នាក់ទៀត
+    - who: អ្នក
+      spk: m
+      en: Who's doing what?
+      km: អ្នកណាធ្វើផ្នែកណា?
+    - who: មិត្តរួមថ្នាក់
+      spk: f
+      en: We're all doing the slides. You're doing the talking!
+      km: ពួកយើងធ្វើស្លាយទាំងអស់គ្នា ចំណែកអ្នក ឡើងនិយាយ!
+      gloss: we're = ពួកយើង | all = ទាំងអស់គ្នា | doing = ធ្វើ | doing = ធ្វើ
+
+- id: en-dlg-the-new-uniform
+  title: ឯកសណ្ឋានថ្មី
+  title_en: The new uniform
+  ctx: 🎓 និស្សិតបរទេសដើរមករក
+  heading: សាលា និងការសិក្សា
+  band: 3
+  topic: school
+  lines:
+    - who: និស្សិតបរទេស
+      spk: m
+      en: Look, I bought a uniform! How do I look?
+      km: មើល! ខ្ញុំទិញឯកសណ្ឋានហើយ! សមទេ?
+      gloss: look = មើល | how do I look = សមទេ
+    - who: អ្នក
+      spk: f
+      en: Great! Do you have to wear it?
+      km: សមណាស់! អ្នកត្រូវស្លៀកពាក់ដែរមែនទេ?
+      gloss: great = សមណាស់ | wear = ស្លៀកពាក់
+    - who: និស្សិតបរទេស
+      spk: m
+      en: No, I'm only here for three months. But everyone has one!
+      km: អត់ទេ ខ្ញុំនៅនេះតែបីខែប៉ុណ្ណោះ តែគេមានគ្រប់គ្នា!
+      gloss: only = តែ | here = នៅនេះ | for = រយៈពេល | everyone = គ្រប់គ្នា
+    - who: អ្នក
+      spk: f
+      en: Now you're one of us!
+      km: ឥឡូវអ្នកជាគ្នាយើងហើយ!
+      gloss: one of us = គ្នាយើង
+
+- id: en-dlg-after-good-morning
+  title: ស្តាប់អត់ទាន់ត្រង់ណា?
+  title_en: Which part did you miss?
+  ctx: 📚 គ្រូកំពុងពន្យល់មេរៀន
+  heading: សាលា និងការសិក្សា
+  band: 2
+  topic: school
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Could you speak more slowly, please?
+      km: និយាយយឺតៗជាងនេះបន្តិចបានទេ?
+    - who: គ្រូ
+      spk: f
+      en: Oh, sorry! What did you miss?
+      km: អូ សុំទោស! ស្តាប់អត់ទាន់ត្រង់ណាខ្លះ?
+      gloss: what = ត្រង់ណា | miss = ស្តាប់អត់ទាន់
+    - who: អ្នក
+      spk: m
+      en: Everything after "Good morning"!
+      km: ទាំងអស់ ចាប់ពីក្រោយពាក្យ «អរុណសួស្តី» មក!
+      gloss: everything = ទាំងអស់
+    - who: គ្រូ
+      spk: f
+      en: OK, let's start again. Good morning!
+      km: អូខេ តោះ ចាប់ផ្តើមម្តងទៀត អរុណសួស្តី!
+
+- id: en-dlg-one-teacher-village
+  title: ហេតុអីចង់ត្រឡប់មកវិញ?
+  title_en: Why come back?
+  ctx: 🎓 ពេលសម្ភាសអាហារូបករណ៍
+  heading: សាលា និងការសិក្សា
+  band: 4
+  topic: school
+  lines:
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: What will you do when you come back?
+      km: ពេលត្រឡប់មកស្រុកវិញ គិតធ្វើអី?
+    - who: អ្នក
+      spk: f
+      en: I want to teach in my village.
+      km: ខ្ញុំចង់បង្រៀននៅភូមិខ្ញុំ
+      gloss: in = នៅ
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: That's great. Do they need teachers there?
+      km: ល្អណាស់ នៅទីនោះគេត្រូវការគ្រូមែនទេ?
+    - who: អ្នក
+      spk: f
+      en: Yes. There's only one. My mom!
+      km: ត្រូវការ មានតែម្នាក់គត់ គឺម៉ាក់ខ្ញុំ!
+      gloss: only = តែ | one = ម្នាក់
+    - who: អ្នកសម្ភាស
+      spk: m
+      en: Well, I think your mom will have help soon.
+      km: អញ្ចឹង ខ្ញុំគិតថា មិនយូរទេ ម៉ាក់អ្នកនឹងមានគេជួយហើយ
+      gloss: well = អញ្ចឹង | help = គេជួយ | soon = មិនយូរទេ

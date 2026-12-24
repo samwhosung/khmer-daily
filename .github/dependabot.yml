@@ -1,0 +1,23 @@
+# Small updates once a month, in one pull request for npm and one for GitHub's actions. Big ones (a new first number)
+# are done by hand, once or twice a year.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      small-updates: { patterns: ['*'], update-types: [minor, patch] }
+    ignore:
+      # Works out when a phrase comes back, from everybody's old answers. A new version can move every due date while
+      # all tests stay green, so it never comes along by itself.
+      - dependency-name: ts-fsrs
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      small-updates: { patterns: ['*'], update-types: [minor, patch] }
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']

@@ -1,0 +1,1364 @@
+# "Mix it up": frames the learner knows, filled with words they know (STYLE.md "Sentence patterns").
+# Order here is the order in the app: the most useful frames first.
+
+- id: want-to
+  frame: ខ្ញុំ ចង់ _
+  en: I want to _
+  like: want-go-home
+  tip: "What you want to do goes right after {ចង់}."
+  gloss: {នៅ: stay}
+  fill:
+    - ដេក | sleep
+    - សម្រាក បន្តិច | rest a bit
+    - ទៅ ផ្សារ | go to the market
+    - ផឹក កាហ្វេ | drink coffee
+    - ញ៉ាំ ការ៉េម | eat ice cream
+    - ទិញ ផ្លែឈើ | buy some fruit
+    - ថត រូប | take a photo
+    - ទៅ ដើរ លេង | go hang out
+    - ទៅ ហែល ទឹក | go swimming
+    - ជួល ម៉ូតូ មួយ | rent a moto
+    - ជួល ផ្ទះ មួយ | rent a house
+    - ប្តូរ បន្ទប់ | change rooms
+    - ទៅ អង្គរវត្ត | go to Angkor Wat
+    - នៅ នេះ មួយ ខែ ទៀត | stay here one more month
+    - រៀន និយាយ ខ្មែរ | learn to speak Khmer
+    - រៀន ធ្វើ ម្ហូប ខ្មែរ | learn to cook Khmer food
+    - ស្តាប់ បទ ខ្មែរ | listen to Khmer songs
+    - ទៅ លេង កោះ | visit the islands
+
+- id: do-you-have
+  frame: មាន _ ទេ?
+  en: Do you have _?
+  like: got-cold-beer
+  tip: "{មាន} also means \"there is\", so this asks \"Is there …?\" too."
+  gloss: {ឲ្យ: for, ជាង: "-er (than)", ថ្នាំ: spray, ទេ: "?"}
+  fill:
+    - ទឹកកក | ice
+    - ទឹក ត្រជាក់ | cold water
+    - វ៉ាយហ្វាយ | Wi-Fi
+    - ម្ហូប ខ្មែរ | Khmer food
+    - អី ញ៉ាំ | anything to eat
+    - ម៉ឺនុយ អង់គ្លេស | an English menu
+    - ល្អ ជាង នេះ | a better one
+    - ថ្មី ជាង នេះ | a newer one
+    - សាយ ធំ ជាង នេះ | a bigger size
+    - ថ្នាំ បាញ់ មូស | a spray that kills mosquitoes
+    - បងប្អូន | brothers or sisters
+    - តេឡេក្រាម | Telegram
+    - លេខ គាត់ | her number
+    - ឆ័ត្រ | an umbrella
+    - ម៉ូតូ ឲ្យ ជួល | motos for rent
+    - ផ្ទះ ឲ្យ ជួល | a house for rent
+    - ឡានក្រុង ទៅ កំពត | a bus to Kampot
+
+- id: can-i
+  frame: _ បាន ទេ?
+  en: Can I _?
+  like: can-scan
+  tip: "Say the action, then {បាន ទេ}. After {ជាមួយ} (with), you can leave out \"you\"."
+  gloss: {នៅ: at, បង: you, ក្រោយ: later, ខ្ចី: borrow, ចាំ: wait, បើក: turn on, បិទ: turn off, បាន: can, ទេ: "?", ទៅ: go / to, ភ្លើង: light, សាក: try}
+  fill:
+    - ថត រូប | take a photo
+    - ចាំ ខ្ញុំ នៅ នេះ | wait for me here = Can you wait for me here?
+    - ដាក់ នៅ នេះ | put it here
+    - យក ទៅ ផ្ទះ | take it home
+    - បើក ភ្លើង | turn on the light
+    - បិទ ភ្លើង | turn off the light
+    - បើក កង្ហារ | turn on the fan
+    - ប្រើ វ៉ាយហ្វាយ | use the Wi-Fi
+    - ប្តូរ បន្ទប់ | change rooms
+    - សាក ពាក់ អាវ នេះ | try this shirt on
+    - ទៅ ជាមួយ | go with you
+    - អង្គុយ ជាមួយ | sit with you
+    - ស្អែក ខ្ញុំ តេ ទៅ បង | call you tomorrow
+    - បង់ ក្រោយ | pay later
+    - ចត ម៉ូតូ នៅ នេះ | park my moto here
+    - ខ្ចី ប៊ិច | borrow a pen
+
+- id: lets
+  frame: តោះ _
+  en: Let's _
+  like: lets-go
+  tip: "{តោះ} comes first, then what you want to do together."
+  gloss: {នៅ: at, មើល: watch, ថ្ងៃ: sun, សាក: try}
+  fill:
+    - ទៅ ផ្ទះ វិញ | go back home
+    - ទៅ ផ្សារ | go to the market
+    - ទៅ ផឹក កាហ្វេ | go drink some coffee
+    - ទៅ ញ៉ាំ ការ៉េម | go eat ice cream
+    - ទៅ លេង ភ្នំពេញ | go visit Phnom Penh
+    - ញ៉ាំ គុយទាវ | eat noodle soup
+    - ញ៉ាំ នៅ ផ្ទះ | eat at home
+    - ធ្វើ ម្ហូប ខ្មែរ | cook Khmer food
+    - ទៅ មើល ថ្ងៃ លិច | go watch the sunset
+    - ជិះ ម៉ូតូ លេង | ride the moto just for fun
+    - លេង បាល់ទះ | play volleyball
+    - សម្រាក បន្តិច | rest a bit
+    - សាក ម្តង ទៀត | try one more time
+    - សួរ គាត់ | ask him
+    - រៀន ខ្មែរ | study Khmer
+    - ច្រៀង មួយ បទ | sing a song
+    - ទៅ ម៉ាស្សា | go get a massage
+
+- id: please-get-me
+  frame: សុំ _
+  en: _, please
+  like: water-please
+  tip: "Say the thing first, then how many: {ទឹក សុទ្ធ ពីរ ដប}."
+  fill:
+    - ទឹក សុទ្ធ ពីរ ដប | Two bottles of water
+    - ទឹក សុទ្ធ មួយ ដប ទៀត | Another bottle of water
+    - ទឹក ក្តៅ មួយ កែវ | A glass of hot water
+    - កាហ្វេ ទឹកដោះគោ ទឹកកក មួយ | One iced coffee with milk
+    - នំបុ័ង ប៉ាតេ មួយ | One baguette with pâté
+    - បាយ មួយ ចាន ទៀត | Another plate of rice
+    - បបរ មួយ ចាន | A bowl of rice porridge
+    - ម្ទេស បន្តិច | A little chili
+    - ស្ករ បន្តិច | A little sugar
+    - ទឹកកក បន្តិច ទៀត | A little more ice
+    - ស្លាបព្រា ពីរ | Two spoons
+    - ចង្កឹះ | Chopsticks
+    - កែវ មួយ ទៀត | Another glass (an empty one)
+    - កៅអី ពីរ | Two chairs
+    - ថង់ មួយ | A bag
+    - សោ បន្ទប់ | The room key
+    - ក្រដាស បន្តិច | Some tissues
+    - លេខ សម្ងាត់ វ៉ាយហ្វាយ | The Wi-Fi password
+
+- id: how-much-is
+  frame: _ ប៉ុន្មាន?
+  en: How much is _?
+  like: how-much-to-market
+  tip: "Say the thing, then how much of it, then {ប៉ុន្មាន}."
+  gloss: {អាទិត្យ: week, ម៉ោង: hour, ថ្នាំ: medicine}
+  fill:
+    - កាហ្វេ មួយ | a coffee
+    - ការ៉េម មួយ | an ice cream
+    - គុយទាវ មួយ ចាន | a bowl of noodle soup
+    - បាយ ឆា មួយ ចាន | a plate of fried rice
+    - ទឹក សុទ្ធ មួយ ដប | a bottle of water
+    - ស្វាយ មួយ គីឡូ | a kilo of mangoes
+    - ធូរេន មួយ គីឡូ | a kilo of durian
+    - ត្រី មួយ គីឡូ | a kilo of fish
+    - អាវ នេះ | this shirt
+    - ថ្នាំ នេះ | this medicine
+    - ស៊ីមកាត មួយ | a SIM card
+    - បន្ទប់ នេះ | this room
+    - ទៅ កំពត | the ride to Kampot = How much to Kampot?
+    - ជួស ម៉ូតូ | fixing the moto = How much is it to fix the moto?
+    - ជួល មួយ អាទិត្យ | renting it for a week = How much is it to rent it for a week?
+    - ម៉ាស្សា មួយ ម៉ោង | a one-hour massage
+
+- id: wheres
+  frame: _ នៅ ណា?
+  en: Where's _?
+  like: where-toilet-q
+  tip: "Name it first, then {នៅ ណា}. For \"my\", put {ខ្ញុំ} after the thing; for \"your\", {បង}."
+  gloss: {នៅ: at, ណា: where, បង: your, លក់: sell, ខ្ញុំ: my, ផ្ទះ: house, កៅអី: seat, កាបូប: bag, មួក: helmet, សោ: key, ពេទ្យ: hospital}
+  fill:
+    - គាត់ | he = Where is he?
+    - ផ្ទះ បង | your house
+    - ម៉ូតូ បង | your moto
+    - បន្ទប់ ខ្ញុំ | my room
+    - កៅអី ខ្ញុំ | my seat
+    - ទូរស័ព្ទ ខ្ញុំ | my phone
+    - កាបូប ខ្ញុំ | my bag
+    - មួក ខ្ញុំ | my helmet
+    - ឥវ៉ាន់ ខ្ញុំ | my things = Where are my things?
+    - ស្បែកជើង ខ្ញុំ | my shoes = Where are my shoes?
+    - សោ ម៉ូតូ | the moto key
+    - ធនាគារ | the bank
+    - ពេទ្យ | the hospital
+    - ប៉ុម សាំង | the gas station
+    - កន្លែង ចត ម៉ូតូ | the place to park motos
+    - កន្លែង លក់ ការ៉េម | the place that sells ice cream
+    - សាលា | the school
+    - ផ្ទះ មេភូមិ | the village chief's house
+
+- id: i-like
+  frame: ខ្ញុំ ចូលចិត្ត _
+  en: I like _
+  like: like-it-a-lot
+  tip: "{ចូលចិត្ត} works with a thing or with something you do."
+  gloss: {នៅ: live in, ជាង: more, មាត់: edge}
+  fill:
+    - ស្រុក ខ្មែរ | Cambodia
+    - កន្លែង នេះ | this place
+    - មួយ នេះ ជាង | this one better
+    - ម្ហូប ខ្មែរ | Khmer food
+    - កាហ្វេ ខ្មែរ | Khmer coffee
+    - ញ៉ាំ ហឹរ | eating spicy food
+    - ញ៉ាំ ស្វាយ | eating mangoes
+    - ធ្វើ ម្ហូប | cooking
+    - ថត រូប | taking photos
+    - ជិះ ម៉ូតូ | riding a moto
+    - ដើរ លេង ពេល ព្រឹក | going for a walk in the morning
+    - អង្គុយ លេង មាត់ ទន្លេ | sitting around by the river
+    - ដេក អង្រឹង | lying in a hammock
+    - មនុស្ស កំប្លែង | funny people
+    - និយាយ ខ្មែរ | speaking Khmer
+    - បង្រៀន | teaching
+    - អាន សៀវភៅ | reading books
+    - នៅ ភូមិ | living in the village
+
+- id: dont-want-to
+  frame: អត់ ចង់ _ ទេ
+  en: I don't want to _
+  like: dont-want-to
+  tip: "What you don't want to do goes between {ចង់} and {ទេ}."
+  gloss: {បង: you, ហ្នឹង: that, ណា: anywhere, ចាំ: wait, ឲ្យ: (have), រំខាន: bother, ទេ: (not), ពេទ្យ: hospital, គាត់: him / her, រឿង: matter}
+  fill:
+    - ក្រោក | get up
+    - ដឹង | know
+    - ទៅ ផ្ទះ | go home
+    - ទៅ ណា | go anywhere
+    - ទៅ ម្នាក់ឯង | go alone
+    - ទៅ ពេទ្យ | go to the hospital
+    - ធ្វើ អី | do anything
+    - ធ្វើ ការ | work
+    - ចាំ យូរ | wait long
+    - ញ៉ាំ សាច់ | eat meat
+    - ផឹក ទៀត | drink any more
+    - និយាយ អង់គ្លេស | speak English
+    - និយាយ រឿង ហ្នឹង | talk about that
+    - ចាយ លុយ ច្រើន | spend a lot of money
+    - រំខាន បង | bother you
+    - កុហក បង | lie to you
+    - ឲ្យ គាត់ បារម្ភ | have him worry = I don't want him to worry
+    - រើ ផ្ទះ | move to another house
+
+- id: dont-have
+  frame: អត់ មាន _ ទេ
+  en: I don't have _
+  like: no-money
+  tip: "What's missing goes between {មាន} and {ទេ}. It also means \"there isn't any\"."
+  gloss: {ណា: any, ទេ: (not), គាត់: his / her, ថ្នាំ: medicine, មួក: helmet, សោ: key, រឿង: matter}
+  fill:
+    - កូន | kids
+    - បងប្អូន | brothers or sisters
+    - ម៉ូតូ | a moto
+    - សោ | the key
+    - មួក | a helmet
+    - ឆ័ត្រ | an umbrella
+    - ពេល | time
+    - លុយ ដុល្លារ | any dollars
+    - លុយ រាយ | any small bills
+    - ថ្នាំ ឈឺ ក្បាល | any headache medicine
+    - តេឡេក្រាម | Telegram
+    - លេខ គាត់ | his number
+    - ធានារ៉ាប់រង | insurance
+    - អី ញ៉ាំ | anything to eat = There's nothing to eat
+    - អី ធ្វើ | anything to do
+    - អី និយាយ | anything to say
+    - អ្នក ណា ផ្សេង | anyone else = There's nobody else
+    - រឿង អី | anything wrong = Nothing's the matter
+
+- id: do-you-want-to
+  frame: ចង់ _ អត់?
+  en: Do you want to _?
+  like: wanna-go-q
+  tip: "{អត់} at the end turns it into a question. \"With me\" is {ជាមួយ ខ្ញុំ}."
+  gloss: {អត់: "or not?", សាក: try, មើល: see}
+  fill:
+    - ដឹង | know
+    - ស្តាប់ | listen
+    - មើល រូប | see the photos
+    - សាក មើល | try it
+    - សម្រាក សិន | rest first
+    - ញ៉ាំ ការ៉េម | eat ice cream
+    - ញ៉ាំ អី ទៀត | eat anything else
+    - ទៅ ផឹក កាហ្វេ | go drink coffee
+    - ទៅ ដើរ ផ្សារ | go walk around the market
+    - ទៅ ជាមួយ ខ្ញុំ | go with me
+    - ទៅ អង្គរវត្ត ជាមួយ គ្នា | go to Angkor Wat together
+    - មក លេង ផ្ទះ ខ្ញុំ | come over to my place
+    - ថត រូប ជាមួយ ខ្ញុំ | take a photo with me
+    - រៀន អង់គ្លេស | learn English
+    - លេង ម្តង ទៀត | play again
+    - លេង បាល់ទះ | play volleyball
+    - ទៅ លេង កោះ | visit the islands
+
+- id: not-yet
+  frame: អត់ ទាន់ _ ទេ
+  en: I haven't _ yet
+  like: not-married-yet
+  tip: "{អត់ ទាន់} in front, {ទេ} at the end. It also works with a feeling: not tired yet."
+  gloss: {ទាន់: yet, ទេ: (not), ចេញ: leave, ថ្លៃ: cost, ថ្នាំ: medicine}
+  fill:
+    - ញ៉ាំ បាយ | eaten
+    - ងូតទឹក | taken a shower
+    - ទិញ | bought it
+    - កុម្ម៉ង់ | ordered
+    - ឲ្យ លុយ គាត់ | given him the money
+    - ប្រាប់ គាត់ | told her
+    - ជួប គាត់ | met him
+    - លេប ថ្នាំ | taken my medicine
+    - លាង ចាន | washed the dishes
+    - បង់ ថ្លៃ ផ្ទះ | paid the rent
+    - ចេញ ពី ផ្ទះ | left the house
+    - ដល់ ផ្ទះ | gotten home
+    - ឆ្អែត | gotten full = I'm not full yet
+    - ឃ្លាន | gotten hungry = I'm not hungry yet
+    - ហត់ | gotten tired = I'm not tired yet
+    - យល់ | understood = I don't understand yet
+    - ចង់ ទៅ ផ្ទះ | wanted to go home = I don't want to go home yet
+    - ចង់ ដេក | wanted to sleep = I don't want to sleep yet
+
+- id: yet-q
+  frame: _ នៅ?
+  en: Have you _ yet?
+  like: eaten-yet
+  tip: "Say the thing, then {នៅ?} You'll hear {ហើយ} (already) or {អត់ ទាន់ ទេ} (not yet)."
+  gloss: {រៀប: pack, បិទ: turn off, នៅ: "yet?", ឲ្យ: give, ទៅ: to, ចេញ: leave, ថ្លៃ: cost, ផ្ទះ: house, ភ្លើង: light, ឃើញ: find, សោ: key}
+  fill:
+    - ផឹក កាហ្វេ | drunk your coffee
+    - រៀប ឥវ៉ាន់ | packed your things
+    - លាង ដៃ | washed your hands
+    - ដាំ បាយ | cooked the rice
+    - សួរ គាត់ | asked him
+    - ប្រាប់ គាត់ | told her
+    - តេ ទៅ គាត់ | called him
+    - ជួប គាត់ | met her
+    - ឲ្យ លុយ គាត់ | given him the money
+    - ចេញ ពី ផ្ទះ | left the house
+    - ដល់ ផ្សារ | gotten to the market
+    - ទិញ ទឹកកក | bought the ice
+    - ទិញ សំបុត្រ | bought the ticket
+    - បិទ ភ្លើង | turned off the light
+    - រក ឃើញ សោ | found your key
+    - បង់ ថ្លៃ ផ្ទះ | paid the rent
+
+- id: did-already
+  frame: _ ហើយ
+  en: I already _
+  like: ate-already
+  tip: "Say what you did, then {ហើយ}. No word for the past needed."
+  gloss: {ចាក់: lock, បិទ: turn off, ទៅ: to, ភ្លើង: light, ថ្នាំ: medicine}
+  fill:
+    - ងូតទឹក | took a shower
+    - ផឹក កាហ្វេ | drank my coffee
+    - ទិញ | bought it
+    - កុម្ម៉ង់ | ordered
+    - ដាំ បាយ | cooked the rice
+    - ប្រាប់ គាត់ | told him
+    - សួរ គាត់ | asked her
+    - តេ ទៅ គាត់ | called him
+    - សុំ ទោស | said sorry
+    - ដាក់ ស្ករ | put sugar in
+    - បិទ ភ្លើង | turned off the light
+    - ចាក់ សោ | locked it
+    - ថត រូប | took a picture
+    - ប្តូរ អាវ | changed my shirt
+    - លេប ថ្នាំ | took my medicine
+    - លាង ដៃ | washed my hands
+    - លាង ចាន | washed the dishes
+
+- id: have-to
+  frame: ខ្ញុំ ត្រូវ _
+  en: I have to _
+  like: have-to-go
+  tip: "{ត្រូវ} goes right before what you have to do."
+  gloss: {ត្រូវ: have to, ចាំ: wait, ថ្លៃ: cost, ផ្ទះ: house, សោ: key, ថ្នាំ: medicine}
+  fill:
+    - ធ្វើ ការ | work
+    - ទៅ ធ្វើ ការ | go to work
+    - ទៅ ផ្សារ | go to the market
+    - ទៅ ពេទ្យ | go to the doctor
+    - ទៅ ធនាគារ | go to the bank
+    - ទិញ ទឹក | buy water
+    - ញ៉ាំ បាយ សិន | eat first
+    - ងូតទឹក សិន | take a shower first
+    - ក្រោក ពី ព្រឹក | get up early
+    - លេប ថ្នាំ | take my medicine
+    - ប្រាប់ គាត់ | tell him
+    - ចាំ គាត់ | wait for her
+    - សុំ ទោស គាត់ | say sorry to him
+    - រក សោ | look for my key
+    - បង់ ថ្លៃ ផ្ទះ | pay the rent
+    - រៀន ខ្មែរ | study Khmer
+    - ទៅ សាលា | go to the school
+    - ទិញ ខោទឹកនោម | buy diapers
+
+- id: you-should
+  frame: បង គួរ _
+  en: You should _
+  like: what-should-i-do-q
+  tip: "{គួរ} is friendly advice. {មិន គួរ} is \"shouldn't\"."
+  gloss: {បង: you, តេ: call, សិន: first, លេង: visit, ពេទ្យ: doctor, មួក: helmet, គាត់: him / her, សាក: try}
+  fill:
+    - ទៅ ពេទ្យ | see a doctor
+    - ពាក់ មួក | wear a helmet
+    - ញ៉ាំ អី សិន | eat something first
+    - ដេក បន្តិច | sleep a little
+    - ផឹក ទឹក ច្រើនៗ | drink lots of water
+    - តេ ទៅ គាត់ | call her
+    - ប្រាប់ គាត់ | tell him
+    - សុំ ទោស គាត់ | say sorry to her
+    - និយាយ ជាមួយ គាត់ | talk to him
+    - សាក មើល | try it
+    - សួរ តម្លៃ សិន | ask the price first
+    - ទៅ លេង កំពត | visit Kampot
+    - រៀន ខ្មែរ | learn Khmer
+
+- id: cant-do
+  frame: ខ្ញុំ _ អត់ បាន ទេ
+  en: I can't _
+  like: cant-catch-it
+  tip: "The verb comes first, then {អត់ បាន ទេ}. Not for skills you never learned: that's {អត់ ចេះ}."
+  gloss: {នៅ: stay, ចាំ: wait, ចូល: get in, បាន: can, ទេ: (not)}
+  fill:
+    - ទៅ | go
+    - ទៅ ជាមួយ | go with you
+    - នៅ យូរ | stay long
+    - ចាំ យូរ | wait long
+    - ដើរ ឆ្ងាយ | walk far
+    - ចូល | get in
+    - ឈប់ | stop
+    - ជួយ | help
+    - ប្រាប់ | tell you
+    - បើក ទ្វារ | open the door
+    - និយាយ ទូរស័ព្ទ | talk on the phone
+    - ញ៉ាំ ហឹរ | eat spicy food
+    - ញ៉ាំ សាច់ គោ | eat beef
+    - ញ៉ាំ ប្រហុក | eat prahok
+    - ផឹក ស្រា | drink alcohol
+    - ទ្រាំ | stand it
+
+- id: so-very
+  frame: _ ណាស់!
+  en: So _!
+  like: so-delicious
+  tip: "{ណាស់} comes last, after the describing word. No word for \"is\"."
+  gloss: {នៅ: at, បង: you / your}
+  fill:
+    - ឃ្លាន | hungry = I'm so hungry!
+    - រវល់ | busy = I'm so busy!
+    - ងងុយ | sleepy = I'm so sleepy!
+    - ម្ហូប នេះ ហឹរ | this food, spicy = This food is so spicy!
+    - ផ្លែឈើ នៅ នេះ ថោក | fruit here, cheap = Fruit is so cheap here!
+    - ផ្ទះ បង ឆ្ងាយ | your house, far = Your house is so far!
+    - ឆ្កែ បង កាច | your dog, fierce = Your dog is so fierce!
+    - ម៉ាក់ បង ចិត្ត ល្អ | your mom, kind = Your mom is so kind!
+    - កូន មីង គួរឲ្យ ស្រលាញ់ | your kid, cute = Your kid is so cute, auntie!
+    - បន្ទប់ នេះ ក្តៅ | this room, hot = This room is so hot!
+    - កន្លែង នេះ ឡូយ | this place, cool = This place is so cool (awesome)!
+    - រឿង នេះ កំប្លែង | this story, funny = This story is so funny!
+    - ថ្ងៃ នេះ សប្បាយ | today, fun = Today was so much fun!
+    - ផ្សារ នេះ ធំ | this market, big = This market is so big!
+    - ភ្លៀង ខ្លាំង | raining hard = It's raining so hard!
+    - និយាយ ខ្មែរ ពិបាក | speaking Khmer, hard = Speaking Khmer is so hard!
+    - ភូមិ នេះ ស្អាត | this village, beautiful = This village is so beautiful!
+
+- id: too-much
+  frame: _ ពេក
+  en: It's too _
+  like: too-expensive
+  tip: "{ពេក} comes last, like {ណាស់}: {ហឹរ} {ណាស់} is very spicy, {ហឹរ} {ពេក} is too spicy."
+  gloss: {បង: you, ខ្លាំង: loud}
+  fill:
+    - ហឹរ | spicy
+    - ផ្អែម | sweet
+    - ក្តៅ | hot
+    - ឆ្ងាយ | far
+    - ធ្ងន់ | heavy
+    - ជូរ | sour
+    - សាប | bland
+    - យឺត | slow
+    - កាហ្វេ នេះ ផ្អែម | this coffee, sweet = This coffee is too sweet
+    - អាវ នេះ តូច | this shirt, small = This shirt is too small
+    - ខោ នេះ ធំ | these pants, big = These pants are too big
+    - បន្ទប់ នេះ តូច | this room, small = This room is too small
+    - សំឡេង ខ្លាំង | the sound, loud = The sound is too loud
+    - បង ធ្វើ ការ ច្រើន | you work a lot = You work too much
+    - បង ញ៉ាំ តិច | you eat little = You eat too little
+    - បង និយាយ លឿន | you speak fast = You speak too fast
+
+- id: not-very
+  frame: អត់ សូវ _ ទេ
+  en: It's not very _
+  like: dont-really-like-it
+  tip: "{អត់} {សូវ} … {ទេ} wraps around the word: \"not very\" or \"not really\"."
+  gloss: {ថ្លៃ: expensive, ទេ: (not)}
+  fill:
+    - ហឹរ | spicy
+    - ឆ្ងាញ់ | tasty
+    - ថ្លៃ | expensive
+    - ឆ្ងាយ | far
+    - ល្អ | good
+    - ឃ្លាន | hungry = I'm not very hungry
+    - យល់ | understand = I don't really understand
+    - ឮ | hear = I can't really hear
+    - ជឿ | believe = I don't really believe it
+    - ចង់ ទៅ | want to go = I don't really want to go
+    - ចេះ និយាយ ខ្មែរ | know how to speak Khmer = I can't really speak Khmer
+    - មាន ពេល | have time = I don't really have time
+    - ចូលចិត្ត ត្រី | like fish = I don't really like fish
+    - ញ៉ាំ ហឹរ | eat spicy food = I don't really eat spicy food
+    - ផឹក ស្រា | drink alcohol = I don't really drink alcohol
+    - ស្គាល់ គាត់ | know him = I don't really know him
+    - ពូកែ ច្រៀង | good at singing = I'm not very good at singing
+
+- id: dont
+  frame: កុំ _
+  en: Don't _
+  like: dont-overthink-it
+  tip: "{កុំ} goes right before what they shouldn't do. Add {ណា} at the end to make it softer."
+  gloss: {ដាក់: at, ចាំ: wait, ឲ្យ: (make it), ចឹង: like that}
+  fill:
+    - ប្រាប់ គាត់ | tell her
+    - ជឿ គាត់ | believe him
+    - និយាយ ចឹង | talk like that
+    - ធ្វើ ចឹង | do that
+    - ទៅ ម្នាក់ឯង | go alone
+    - ចាំ ខ្ញុំ | wait for me
+    - ដាស់ ខ្ញុំ | wake me up
+    - សើច ដាក់ ខ្ញុំ | laugh at me
+    - ធ្វើ ឲ្យ ខ្ញុំ សើច | make me laugh
+    - ភ្លេច លុយ | forget your money
+    - ភ្លេច មួក | forget your helmet
+    - បិទ ទ្វារ | close the door
+    - ផឹក ទឹក នេះ | drink this water
+    - ជិះ លឿន ពេក | ride too fast
+    - មក យឺត | come late
+    - ប៉ះ ម៉ូតូ ខ្ញុំ | touch my moto
+    - លេង ទូរស័ព្ទ | play on your phone
+
+- id: a-bit-more
+  frame: _ បន្តិច
+  en: _ a bit more
+  like: drive-slower
+  tip: "{បន្តិច} at the end makes it \"a bit more …\" and keeps the request soft."
+  gloss: {ខ្ពស់: high, ឲ្យ: "so it's", បើក: drive}
+  fill:
+    - និយាយ យឺតៗ | speak slowly = Speak a bit slower
+    - និយាយ ឲ្យ ច្បាស់ | speak clearly = Speak a bit more clearly
+    - ដើរ យឺតៗ | walk slowly = Walk a bit slower
+    - ដើរ លឿន | walk fast = Walk a bit faster
+    - បើក លឿន | drive fast = Drive a bit faster
+    - ញ៉ាំ យឺតៗ | eat slowly = Eat a bit slower
+    - ដាក់ ទឹកកក ច្រើន | put in a lot of ice = Put in a bit more ice
+    - ដាក់ ម្ទេស ច្រើន | put in a lot of chili = Put in a bit more chili
+    - អង្គុយ ជិត | sit close = Sit a bit closer
+    - មក ឲ្យ ឆាប់ | come early = Come a bit earlier
+    - កាត់ ឲ្យ ខ្លី | cut it short = Cut it a bit shorter
+    - សរសេរ ឲ្យ ធំ | write it big = Write it a bit bigger
+    - លើក ឲ្យ ខ្ពស់ | lift it high = Lift it a bit higher
+    - ម៉ាស្សា ជើង ខ្លាំង | massage my legs hard = Massage my legs a bit harder
+
+- id: help-me
+  frame: ជួយ _ ផង
+  en: Please help me _
+  like: help-find-key
+  tip: "{ជួយ} … {ផង} is a friendly way to ask: help me do it. With {ឲ្យ} before {ផង}: do it for me."
+  gloss: {ផង: please, ឲ្យ: for (me), បើក: open, មើល: watch}
+  fill:
+    - រក ទូរស័ព្ទ ខ្ញុំ | find my phone
+    - រក ផ្ទះ ជួល | find a house to rent
+    - ធ្វើ ម្ហូប | cook
+    - ញ៉ាំ មួយ នេះ | eat this one
+    - លាង ចាន | wash the dishes
+    - លើក តុ នេះ | lift this table
+    - បង្រៀន ខ្ញុំ និយាយ ខ្មែរ | teach me to speak Khmer = Please teach me to speak Khmer
+    - ហៅ រ៉ឺម៉ក ឲ្យ | call a tuk-tuk = Please call a tuk-tuk for me
+    - បើក ទ្វារ ឲ្យ | open the door = Please open the door for me
+    - ជួស ម៉ូតូ ឲ្យ | fix the moto = Please fix my moto for me
+    - ប្រាប់ គាត់ ឲ្យ | tell him = Please tell him for me
+    - សួរ គាត់ ឲ្យ | ask her = Please ask her for me
+    - បកប្រែ ឲ្យ | translate = Please translate for me
+    - សរសេរ ឲ្យ | write it = Please write it for me
+    - រើស អាវ មួយ ឲ្យ | pick a shirt = Please pick a shirt for me
+
+- id: ill-tomorrow
+  frame: ស្អែក ខ្ញុំ _
+  en: I'll _ tomorrow
+  like: day-off-tomorrow
+  tip: "{ស្អែក} comes first. That's enough to make it the future."
+  gloss: {នៅ: stay at, ទៅ: go / to}
+  fill:
+    - ទៅ ផ្សារ | go to the market
+    - ទៅ ធ្វើ ការ | go to work
+    - ទៅ ពេទ្យ | go to the doctor
+    - ទៅ សៀមរាប | go to Siem Reap
+    - នៅ ផ្ទះ | stay home
+    - ក្រោក ពី ព្រឹក | get up early
+    - មក ម្តង ទៀត | come again
+    - មក យក ម៉ូតូ | come get the moto
+    - យក មក ឲ្យ | bring it to you
+    - ឲ្យ លុយ | give you the money
+    - ប្រាប់ គាត់ | tell him
+    - សួរ គាត់ | ask her
+    - តេ ទៅ គាត់ | call him
+    - និយាយ ជាមួយ គាត់ | talk to her
+    - ធ្វើ ម្ហូប ខ្មែរ | cook Khmer food
+    - សម្អាត ផ្ទះ | clean the house
+    - ទិញ ទូរស័ព្ទ ថ្មី | buy a new phone
+
+- id: off-to
+  frame: ខ្ញុំ ទៅ _ សិន
+  en: I'm going to go _ now
+  like: im-off
+  tip: "{សិន} at the end makes it easygoing: just this first, see you in a bit."
+  fill:
+    - ដេក | sleep = I'm going to bed now
+    - ញ៉ាំ បាយ | eat
+    - ផឹក កាហ្វេ | drink coffee
+    - ធ្វើ ការ | to work = I'm going to work now
+    - រៀន | to class = I'm going to class now
+    - បង្រៀន | teach
+    - ផ្សារ | to the market = I'm going to the market now
+    - បន្ទប់ ទឹក | to the bathroom = I'm going to the bathroom now
+    - ទិញ ទឹកកក | buy ice
+    - ទិញ បន្លែ | buy vegetables
+    - យក ម៉ូតូ | get the moto
+    - ចាក់ សាំង | get gas
+    - មើល | take a look
+    - រក គាត់ | look for him
+    - សួរ គាត់ | ask her
+    - ប្រាប់ គាត់ | tell him
+    - ជួប មិត្តភក្តិ | meet my friends
+    - លាង ដៃ | wash my hands
+
+- id: doing-now
+  frame: ខ្ញុំ កំពុង _
+  en: I'm _ right now
+  like: on-my-way
+  tip: "{កំពុង} goes right before the verb: you're in the middle of it."
+  gloss: {រៀប: pack, ចាំ: wait, មើល: watch}
+  fill:
+    - ធ្វើ ការ | working
+    - ធ្វើ ម្ហូប | cooking
+    - ជួស ម៉ូតូ | fixing the moto
+    - ផឹក កាហ្វេ | drinking coffee
+    - ងូតទឹក | taking a shower
+    - និយាយ ទូរស័ព្ទ | talking on the phone
+    - មើល វីដេអូ | watching a video
+    - ចាំ រ៉ឺម៉ក | waiting for my tuk-tuk
+    - ចាំ មិត្តភក្តិ | waiting for a friend
+    - ចាំ ម្ហូប | waiting for my food
+    - រក សោ | looking for my key
+    - បោស ផ្ទះ | sweeping the house
+    - លាង ចាន | washing the dishes
+    - រៀប ឥវ៉ាន់ | packing my things
+    - បង្រៀន អង់គ្លេស | teaching English
+    - ប្រជុំ | in a meeting
+
+- id: just-did
+  frame: ខ្ញុំ ទើបតែ _
+  en: I just _
+  like: i-just-got-here
+  tip: "{ទើបតែ} goes right before the verb: it happened a moment ago, or not long ago."
+  gloss: {ថ្នាំ: medicine, ទៅ: to}
+  fill:
+    - ញ៉ាំ រួច | finished eating
+    - ងូតទឹក រួច | finished showering
+    - ទិញ | bought it
+    - ទិញ ម៉ូតូ មួយ | bought a moto
+    - បង់ លុយ | paid
+    - កុម្ម៉ង់ ម្ហូប | ordered food
+    - លេប ថ្នាំ | took my medicine
+    - ជួប គាត់ | met her
+    - ប្រាប់ គាត់ | told him
+    - តេ ទៅ គាត់ | called her
+    - មក ដល់ ភ្នំពេញ | got to Phnom Penh
+    - មក ពី ផ្សារ | came from the market
+    - ត្រឡប់ មក វិញ | got back
+    - ចាប់ផ្តើម រៀន ខ្មែរ | started learning Khmer
+    - រើ ផ្ទះ | moved to a new house
+
+- id: know-how
+  frame: ខ្ញុំ ចេះ _
+  en: I know how to _
+  like: speak-english-q
+  tip: "{ចេះ} is for things you learned: languages, cooking, riding."
+  gloss: {បើក: drive, ចៀន: fry, ឆា: stir-fry, កង់: bicycle}
+  fill:
+    - ជិះ ម៉ូតូ | ride a moto
+    - ជិះ កង់ | ride a bicycle
+    - បើក ឡាន | drive a car
+    - ហែល ទឹក | swim
+    - ធ្វើ ម្ហូប ខ្មែរ | cook Khmer food
+    - ធ្វើ អាម៉ុក | make amok
+    - ធ្វើ បាយ ឆា | make fried rice
+    - ឆា ត្រកួន | stir-fry morning glory
+    - ចៀន ពងមាន់ | fry an egg
+    - ប្រើ ចង្កឹះ | use chopsticks
+    - ច្រៀង បទ ខ្មែរ មួយ | sing one Khmer song
+    - និយាយ អង់គ្លេស | speak English = I can speak English
+    - និយាយ បារាំង | speak French = I can speak French
+    - និយាយ ខ្មែរ បន្តិច | speak a little Khmer = I can speak a little Khmer
+    - រាំ | dance
+    - លេង បៀ | play cards
+
+- id: ever-q
+  frame: ធ្លាប់ _ ទេ?
+  en: Have you ever _?
+  like: which-provinces-been-q
+  tip: "{ធ្លាប់} goes right before the verb: ever done it, at any time in your life."
+  gloss: {ធ្លាប់: have ever, ទេ: "?", បារាំង: France, នៅ: at / in}
+  fill:
+    - ទៅ អាមេរិក | been to America
+    - ទៅ ស្រុក បារាំង | been to France
+    - ជិះ យន្តហោះ | been on a plane
+    - ឃើញ ព្រិល | seen snow
+    - ឃើញ ខ្មោច | seen a ghost
+    - ទៅ កំពត | been to Kampot
+    - ញ៉ាំ ម្ហូប អាមេរិក | eaten American food
+    - ញ៉ាំ ចង្រិត | eaten crickets
+    - ជួប គាត់ | met him
+    - រៀន អង់គ្លេស | studied English
+    - រៀន ធ្វើ ម្ហូប | learned to cook
+    - ធ្វើ ការ នៅ ភ្នំពេញ | worked in Phnom Penh
+    - ដួល ម៉ូតូ | fallen off a moto
+    - ឈឺ ដូច នេះ | been sick like this
+    - ទៅ លេង កោះ | visited the islands
+    - ម៉ាស្សា ជើង | had a foot massage
+
+- id: done-before
+  frame: ខ្ញុំ ធ្លាប់ _ ហើយ
+  en: I've _ before
+  like: been-there
+  tip: "{ធ្លាប់} before the verb, {ហើយ} at the end: it's not new to you."
+  gloss: {នៅ: at, ធ្លាប់: have before, សាក: try}
+  fill:
+    - ទៅ អង្គរវត្ត | been to Angkor Wat
+    - ទៅ ផ្ទះ គាត់ | been to her house
+    - ញ៉ាំ អាម៉ុក | eaten amok
+    - ញ៉ាំ ធូរេន | eaten durian
+    - ញ៉ាំ នៅ នេះ | eaten here
+    - ជួប គាត់ | met him
+    - ជួល ម៉ូតូ នៅ នេះ | rented a moto here
+    - ធ្វើ ការ នៅ នេះ | worked here
+    - បង្រៀន អង់គ្លេស | taught English
+    - រៀន ខ្មែរ | studied Khmer
+    - ឮ រឿង នេះ | heard this story
+    - សាក | tried it
+    - ដួល ម៉ូតូ | fallen off a moto
+    - ឈឺ ដូច នេះ | been sick like this
+    - ទៅ បាត់ដំបង | been to Battambang
+    - ម៉ាស្សា នៅ នេះ | had a massage here
+
+- id: this-one-is-more
+  frame: មួយ នេះ _ ជាង
+  en: This one is _
+  like: this-one-better
+  tip: "{ជាង} after the describing word makes it \"more\": {ថោក} cheap, {ថោក} {ជាង} cheaper."
+  gloss: {ជាង: more, ថ្លៃ: expensive}
+  fill:
+    - ថោក | cheaper
+    - ថ្លៃ | more expensive
+    - ស្អាត | prettier
+    - ឆ្ងាញ់ | tastier
+    - ផ្អែម | sweeter
+    - ហឹរ | spicier
+    - ត្រជាក់ | colder
+    - ស្រួល | more comfortable
+    - ធ្ងន់ | heavier
+    - ជូរ | more sour
+    - ឡូយ | cooler = This one is cooler (more awesome)
+    - ធំ | bigger
+    - តូច | smaller
+    - វែង | longer
+    - ថ្មី | newer
+    - ស្រស់ | fresher
+
+- id: which-is-the-most
+  frame: មួយ ណា _ ជាង គេ?
+  en: Which one is _?
+  like: your-food-tastiest-auntie
+  tip: "{ជាង} is \"more\", {ជាង គេ} is \"the most\": {ល្អ ជាង} is better, {ល្អ ជាង គេ} is the best."
+  gloss: {ណា: which, ជាង: more than, គេ: the others, ថ្លៃ: expensive, ស្រួល: comfortable, ស្រាល: light (to carry)}
+  fill:
+    - ល្អ | the best
+    - ថោក | the cheapest
+    - ថ្លៃ | the most expensive
+    - ឆ្ងាញ់ | the tastiest
+    - ស្រស់ | the freshest
+    - ផ្អែម | the sweetest
+    - ហឹរ | the spiciest
+    - ធំ | the biggest
+    - តូច | the smallest
+    - ថ្មី | the newest
+    - ស្អាត | the prettiest
+    - ស្រាល | the lightest
+    - ជិត | the closest
+    - លឿន | the fastest
+    - ស្រួល | the most comfortable
+
+- id: dont-put-in
+  frame: កុំ ដាក់ _
+  en: No _, please
+  like: no-chili
+  tip: "{កុំ ដាក់} is \"don't put in\": say it when you order."
+  fill:
+    - ស្ករ | sugar
+    - ទឹកកក | ice
+    - ទឹកដោះគោ | milk
+    - សាច់ ជ្រូក | pork
+    - ពងមាន់ | egg
+    - បង្គា | shrimp
+    - មឹក | squid
+    - បន្លែ | vegetables
+    - សណ្តែកដី | peanuts
+    - ប្រហុក | prahok
+    - អំបិល | salt
+    - ខ្ទឹមស | garlic
+    - ស្ករ ច្រើន ពេក | too much sugar = Not too much sugar, please
+    - ទឹកកក ច្រើន ពេក | too much ice = Not too much ice, please
+    - ម្ទេស ច្រើន ពេក | too much chili = Not too much chili, please
+    - ប្រេង ច្រើន ពេក | too much oil = Not too much oil, please
+
+- id: if-tell-me
+  frame: បើ _, ប្រាប់ ខ្ញុំ ណា
+  en: If _, tell me, OK?
+  like: need-anything-tell-me
+  tip: "{បើ} plus what might happen. You can skip \"you\", everyone gets it."
+  gloss: {ណា: "OK?", ដែរ: too}
+  fill:
+    - ឃ្លាន | you're hungry
+    - ហត់ | you're tired
+    - ងងុយ | you're sleepy
+    - ធុញ | you're bored
+    - អត់ ស្រួល ខ្លួន | you don't feel well
+    - អត់ យល់ | you don't understand
+    - អត់ ចូលចិត្ត | you don't like it
+    - មាន បញ្ហា | there's a problem
+    - ហឹរ ពេក | it's too spicy
+    - ចង់ ញ៉ាំ អី | you want to eat something
+    - ចង់ ទៅ ផ្ទះ | you want to go home
+    - ចង់ ទៅ ដែរ | you want to go too
+    - ខ្ញុំ និយាយ ខុស | I say it wrong
+    - គាត់ មក | he comes
+    - ទំនេរ | you're free
+    - រក អត់ ឃើញ | you can't find it
+    - អស់ ទឹក | we run out of water
+    - ចង់ សម្រាក | you want to rest
+
+- id: good-at
+  frame: ពូកែ _ ណាស់!
+  en: You're so good at _!
+  like: so-clever
+  tip: "{ពូកែ} is a real compliment, and with friends a good tease: {ពូកែ កុហក ណាស់}! (You're so good at lying!)"
+  gloss: {លក់: sell}
+  fill:
+    - ធ្វើ ម្ហូប | cooking
+    - ញ៉ាំ ហឹរ | eating spicy food
+    - ថត រូប | taking photos
+    - ច្រៀង | singing
+    - រាំ | dancing
+    - ហែល ទឹក | swimming
+    - លេង បាល់ទះ | volleyball
+    - លក់ | selling
+    - តថ្លៃ | bargaining
+    - បង្រៀន | teaching
+    - ជិះ ម៉ូតូ | riding a moto
+    - ជួស ម៉ូតូ | fixing motos
+    - និយាយ លេង | joking around
+    - ទាយ | guessing
+    - កុហក | lying
+
+- id: i-think
+  frame: ខ្ញុំ ថា _
+  en: I think _
+  like: i-think-too-far
+  tip: "{ខ្ញុំ} {ថា}, literally \"I say\", is the everyday way to give your opinion."
+  gloss: {ថា: say / think, ជាង: more, ថ្លៃ: expensive, ខូច: broken, ជិត: almost, ទេ: (not)}
+  fill:
+    - ថ្លៃ ពេក | it's too expensive
+    - មួយ នេះ ល្អ ជាង | this one's better
+    - ទៅ ស្អែក ល្អ ជាង | it's better to go tomorrow
+    - បន្ទប់ នេះ តូច ពេក | this room's too small
+    - ខុស ផ្លូវ ហើយ | we're going the wrong way
+    - យើង យឺត ហើយ | we're late
+    - អស់ ថ្ម ហើយ | the battery's dead
+    - វ៉ាយហ្វាយ ខូច ហើយ | the Wi-Fi's broken
+    - ជិត ភ្លៀង ហើយ | it's about to rain
+    - គាត់ និយាយ ត្រូវ | what she's saying is right
+    - គាត់ ដឹង ហើយ | he already knows
+    - គាត់ ភ្លេច ហើយ | he forgot
+    - គាត់ អត់ មក ទេ | she's not coming
+    - គាត់ កុហក | he's lying
+    - គាត់ ឈឺ | she's sick
+    - ត្រូវ ទៅ ពេទ្យ | you have to go to the doctor
+
+# For couples and nights out. Nobody meets these by accident: a frame waits for its `like:` phrase, and
+# these belong to the topics partner and night, which come last for whoever didn't pick them.
+- id: couple-want-to
+  frame: "[បង|អូន] ចង់ _ [អូន|បង]"
+  en: I want to _ you
+  like: "[want-to-see-you|want-to-see-your-face]"
+  tip: "With your partner you're {[បង|អូន]}, not {ខ្ញុំ}, and [she's|he's] {[អូន|បង]}."
+  gloss: {បង: "[me|you]", អូន: "[you|me]", នៅ: stay, សំឡេង: voice}
+  fill:
+    - ឱប | hug
+    - ថើប | kiss
+    - ជួយ | help
+    - ទៅ ជាមួយ | go with
+    - នៅ ជាមួយ | stay with
+    - និយាយ ជាមួយ | talk to
+    - ញ៉ាំ បាយ ជាមួយ | eat with
+    - ថត រូប ជាមួយ | take a photo with
+    - ឮ សំឡេង | hear your voice = I want to hear your voice
+    - កាន់ ដៃ | hold your hand = I want to hold your hand
+    - ជួប ម៉ាក់ | meet your mom = I want to meet your mom
+    - ទៅ លេង ផ្ទះ | visit your house = I want to visit your house
+
+- id: couple-dont
+  frame: "កុំ _ ណា [អូន|បង]"
+  en: Don't _, OK, babe?
+  like: dont-be-jealous
+  tip: "{ណា} makes it soft, and {[អូន|បង]} at the end makes it sweet."
+  gloss: {បង: "[me|babe]", អូន: "[babe|me]", ណា: "OK?", ដាក់: at, គិត: think}
+  fill:
+    - យំ | cry
+    - បារម្ភ | worry
+    - ភ្លេច | forget
+    - គិត ច្រើន | think too much
+    - និយាយ ចឹង | talk like that
+    - មក យឺត | come late
+    - ជិះ លឿន ពេក | ride too fast
+    - ធ្វើ ការ ច្រើន ពេក | work too much
+    - ទៅ ម្នាក់ឯង | go alone
+    - សើច ដាក់ [បង|អូន] | laugh at me
+    - កុហក [បង|អូន] | lie to me
+
+- id: couple-so
+  frame: "[អូន|បង] _ ណាស់!"
+  en: You're so _!
+  like: "[so-beautiful|handsome]"
+  tip: "Start with {[អូន|បង]}, then the describing word, then {ណាស់}."
+  gloss: {បង: you, អូន: you, ពូកែ: good at}
+  fill:
+    - ឆ្លាត | smart
+    - កំប្លែង | funny
+    - ឡូយ | cool = You're so cool (awesome)!
+    - ឧស្សាហ៍ | hardworking
+    - រឹងក្បាល | stubborn
+    - ក្រអូប | smell good = You smell so good!
+    - រវល់ | busy
+    - ញ៉ាំ តិច | eat little = You eat so little!
+    - ច្រៀង ពីរោះ | sing beautifully = You sing so beautifully!
+    - ពូកែ និយាយ | good at talking
+
+- id: one-more-round
+  frame: សុំ _ ទៀត
+  en: One more _, please
+  like: one-more-beer
+  tip: "{ទៀត} at the end makes it one more. Say the thing, then {មួយ}, then can, glass or plate."
+  gloss: {ធុង: bucket, មី: noodles}
+  fill:
+    - ស្រាបៀរ មួយ កំប៉ុង | can of beer
+    - ស្រាបៀរ មួយ ដប | bottle of beer
+    - ស្រាបៀរ មួយ កេស | case of beer
+    - ស្រាបៀរ មួយ កែវ | glass of beer
+    - ទឹកកក មួយ ធុង | bucket of ice
+    - សណ្តែកដី មួយ ចាន | plate of peanuts
+    - មី ឆា មួយ ចាន | plate of fried noodles
+    - សាច់ គោ អាំង មួយ ចាន | plate of grilled beef
+    - លេង មួយ ក្តារ | game = Let me play one more game
+    - ច្រៀង មួយ បទ | song = Let me sing one more song
+
+- id: let-me
+  frame: ចាំ ខ្ញុំ _
+  en: Let me _
+  like: let-me-pay-the-check
+  tip: "Don't ask if they want help, offer it: {ចាំ ខ្ញុំ} plus what you'll do. {ឲ្យ} at the end is \"for you\"."
+  gloss: {ចាំ: let (wait), ឲ្យ: for you, បើក: open, ជូន: take (someone), ទៅ: to, សាក: try, មើល: look / see}
+  fill:
+    - ធ្វើ ឲ្យ | do it for you
+    - ទិញ ឲ្យ | buy it for you
+    - កាន់ ឲ្យ | hold it for you
+    - លើក ឲ្យ | lift it for you
+    - សរសេរ ឲ្យ | write it down for you
+    - បកប្រែ ឲ្យ | translate for you
+    - បើក ទ្វារ ឲ្យ | open the door for you
+    - ជូន ទៅ ផ្ទះ | take you home
+    - សួរ គាត់ | ask him
+    - ប្រាប់ គាត់ | tell him
+    - តេ ទៅ គាត់ | call him
+    - មើល សិន | take a look first
+    - សាក មើល | try it
+    - ពន្យល់ | explain
+
+- id: what-time-does
+  frame: _ ម៉ោង ប៉ុន្មាន?
+  en: What time _?
+  like: what-time-start-q
+  tip: "The question goes last: say what happens, then {ម៉ោង ប៉ុន្មាន}."
+  gloss: {ប៉ុន្មាន: what (number), បើក: open, បិទ: close, ចេញ: leave, ថ្ងៃ: sun, លិច: go down}
+  fill:
+    - ផ្សារ បើក | does the market open
+    - ធនាគារ បើក | does the bank open
+    - ហាង បិទ | does the shop close
+    - គ្រូពេទ្យ មក | does the doctor come
+    - គាត់ មក | is he coming
+    - យើង ទៅ | are we going
+    - ជួប គ្នា | are we meeting
+    - ញ៉ាំ បាយ ល្ងាច | are we having dinner
+    - ត្រឡប់ មក វិញ | are you coming back
+    - ក្រោក ពី ដេក | do you get up
+    - ទៅ ដេក | do you go to bed
+    - ទៅ ធ្វើ ការ | do you go to work
+    - កុន ចាប់ផ្តើម | does the movie start
+    - យន្តហោះ ចេញ | does the plane leave
+    - ថ្ងៃ លិច | does the sun set
+
+- id: do-i-have-to
+  frame: ត្រូវ _ ទេ?
+  en: Do I have to _?
+  like: do-i-take-my-shoes-off-q
+  tip: "{ត្រូវ} in front, {ទេ} at the end. If you don't have to, you'll hear {អត់ បាច់ ទេ}."
+  gloss: {ត្រូវ: have to, ទេ: "?", ចាំ: wait, មុន: first, ថែម: add, ឲ្យ: until it's, ដែរ: too, ពាក់: wear, ថ្នាំ: medicine}
+  fill:
+    - ចាំ យូរ | wait long
+    - ស៊ីញ៉េ | sign it
+    - ទៅ ពេទ្យ | go to the hospital
+    - បង់ លុយ ឥឡូវ | pay now
+    - ថែម លុយ | pay extra
+    - ញ៉ាំ បាយ មុន | eat first
+    - លេប ថ្នាំ នេះ រាល់ ថ្ងៃ | take this medicine every day
+    - ញ៉ាំ ឲ្យ អស់ | finish it = Do I have to eat it all?
+    - ពាក់ មួក | wear a helmet
+    - ពាក់ អាវ ស | wear a white shirt
+    - យក កាដូ ទៅ | bring a present
+    - សួរ គាត់ មុន | ask him first
+    - ក្រោក ពី ព្រឹក | get up early
+    - រាំ ដែរ | dance too
+
+- id: thanks-for
+  frame: អរគុណ ដែល _
+  en: Thanks for _
+  like: thanks-for-inviting-me
+  tip: "{អរគុណ} alone is fine. {ដែល} plus what they did says exactly what for."
+  gloss: {ដែល: for, ចាំ: wait for, ឲ្យ: for / let, ខ្ចី: borrow, ជូន: take (someone), ទទួល: pick up}
+  fill:
+    - មក | coming
+    - ចាំ ខ្ញុំ | waiting for me
+    - ជួយ ខ្ញុំ | helping me
+    - ប្រាប់ ខ្ញុំ | telling me
+    - ជឿ ខ្ញុំ | believing me
+    - តេ មក | calling
+    - បង្រៀន ខ្ញុំ | teaching me
+    - ដាស់ ខ្ញុំ | waking me up
+    - មក ជាមួយ ខ្ញុំ | coming with me
+    - មក ទទួល ខ្ញុំ | coming to pick me up
+    - ជូន ខ្ញុំ មក ផ្ទះ | taking me home
+    - ធ្វើ ម្ហូប ឲ្យ ខ្ញុំ | cooking for me
+    - ទិញ ឲ្យ ខ្ញុំ | buying it for me
+    - ឲ្យ ខ្ញុំ ខ្ចី | letting me borrow it
+    - អត់ ខឹង ខ្ញុំ | not being mad at me
+
+- id: where-to-buy
+  frame: ទិញ _ នៅ ណា?
+  en: Where can I buy _?
+  like: where-bought-q
+  tip: "No word for \"can I\" needed. The same words also ask \"Where did you buy it?\""
+  gloss: {ណា: where, នៅ: at, មួក: hat}
+  fill:
+    - ថ្នាំ | medicine
+    - ថ្នាំ បាញ់ មូស | a spray that kills mosquitoes
+    - ទឹក សុទ្ធ | drinking water
+    - ស៊ីមកាត | a SIM card
+    - សំបុត្រ | a ticket
+    - ឆ័ត្រ | an umbrella
+    - មួក | a hat
+    - ស្បែកជើង | shoes
+    - កង្ហារ | a fan
+    - កន្ទេល | a mat
+    - អង្រឹង | a hammock
+    - ក្រមា | a krama scarf
+    - កាដូ | a present
+    - នំបុ័ង | bread
+    - បន្លែ ស្រស់ | fresh vegetables
+    - ត្រី ស្រស់ | fresh fish
+
+- id: im-a
+  frame: ខ្ញុំ ជា _
+  en: I'm _
+  like: im-the-brides-friend
+  tip: "{ជា} is only for who you are: your job, where you're from. \"I'm tired\" has no \"am\": {ខ្ញុំ ហត់}."
+  gloss: {ជា: am, អ្នក: person (who), ជួល: rent}
+  fill:
+    - គ្រូ បង្រៀន អង់គ្លេស | an English teacher
+    - គ្រូពេទ្យ | a doctor
+    - អ្នក បកប្រែ | a translator
+    - អ្នក ថត រូប | a photographer
+    - ជនជាតិ អាមេរិក | American
+    - ជនជាតិ អង់គ្លេស | British
+    - ជនជាតិ បារាំង | French
+    - ជនជាតិ អូស្ត្រាលី | Australian
+    - មិត្តភក្តិ គាត់ | his friend
+    - ភ្ញៀវ | a guest
+    - គ្រូ ថ្មី | the new teacher
+    - អ្នក ជិតខាង ថ្មី | the new neighbor
+    - អ្នក ជួល ផ្ទះ នេះ | the one renting this house
+    - អ្នក ធ្វើ ម្ហូប នេះ | the one who made this food
+    - មនុស្ស ខ្ជិល | a lazy person
+
+- id: whats-called
+  frame: _ នេះ ហៅ ថា អី?
+  en: What's this _ called?
+  like: whats-this-called
+  tip: "Point and ask, it's the cheapest Khmer lesson there is. For the name of a person or a song, it's {ឈ្មោះ អី}."
+  gloss: {ហៅ: call, ថា: (as), អី: what, នេះ: this, ថ្នាំ: medicine}
+  fill:
+    - ផ្លែឈើ | fruit
+    - បន្លែ | vegetable
+    - ត្រី | fish
+    - សាច់ | meat
+    - ម្ហូប | dish
+    - សម្ល | soup
+    - នំ | cake
+    - ថ្នាំ | medicine
+    - ជំងឺ | illness
+    - ផ្កា | flower
+    - សត្វ | animal
+    - បុណ្យ | festival
+    - បង្អែម | dessert
+    - កន្លែង | place
+
+- id: my-hurts
+  frame: ខ្ញុំ ឈឺ _
+  en: My _ hurts
+  like: stomachache
+  tip: "Khmer says \"I hurt back\": {ឈឺ} first, then the body part. No \"my\" needed."
+  gloss: {ឈឺ: hurt, ខាង: side, ដៃ: arm / hand, ជើង: leg / foot, ពេល: when}
+  fill:
+    - ជើង | leg
+    - ដៃ | arm
+    - ស្មា | shoulder
+    - ចង្កេះ | lower back
+    - មេដៃ | thumb
+    - ជង្គង់ ខាង ឆ្វេង | left knee
+    - ជើង ខាង ស្តាំ | right leg
+    - ភ្នែក ខាង ឆ្វេង | left eye
+    - ត្រចៀក ខាង ស្តាំ | right ear
+    - ខ្នង ខ្លាំង ណាស់ | back really = My back really hurts
+    - ខ្នង ពេល អង្គុយ យូរ | back when I sit for long = My back hurts when I sit for a long time
+    - ក្បាល បន្តិច | head a bit = I have a bit of a headache
+    - ពោះ បន្តិច | stomach a bit = My stomach hurts a bit
+    - ក្បាល តាំងពី ព្រឹក | head since this morning = I've had a headache since this morning
+    - ពោះ តាំងពី ម្សិលមិញ | stomach since yesterday = My stomach has been hurting since yesterday
+
+- id: out-of
+  frame: អស់ _ ហើយ
+  en: We're out of _
+  like: out-of-money
+  tip: "Put {ជិត} in front when it's almost gone: {ជិត អស់ ទឹកកក ហើយ}."
+  gloss: {អស់: ran out, រាយ: small (bills), ថ្នាំ: medicine}
+  fill:
+    - ទឹក សុទ្ធ | drinking water
+    - ទឹកកក | ice
+    - កាហ្វេ | coffee
+    - ទឹកដោះគោ | milk
+    - ស្ករ | sugar
+    - អំបិល | salt
+    - ម្ទេស | chili
+    - ប្រេង | oil
+    - ពងមាន់ | eggs
+    - បន្លែ | vegetables
+    - បាយ | rice = We're out of cooked rice
+    - ស្រាបៀរ | beer
+    - ក្រដាស បង្គន់ | toilet paper
+    - សាប៊ូ | soap
+    - ថ្នាំ | medicine
+    - លុយ រាយ | small bills = I'm out of small bills
+    - ពេល | time
+
+- id: is-broken
+  frame: _ ខូច ហើយ
+  en: _ is broken
+  like: moto-broken
+  tip: "{ខូច} is for what stops working. A broken glass is {បែក}, a broken bone is {បាក់}."
+  gloss: {ខូច: broken, ភ្លើង: light, កង់: bicycle, ខ្ញុំ: my}
+  fill:
+    - ទូរស័ព្ទ ខ្ញុំ | my phone
+    - កង្ហារ | the fan
+    - ម៉ាស៊ីន ត្រជាក់ | the AC
+    - ទូទឹកកក | the fridge
+    - ភ្លើង | the light
+    - ព្រីភ្លើង | the outlet
+    - បង្គន់ | the toilet
+    - សោ | the lock
+    - ទ្វារ | the door
+    - កៅអី នេះ | this chair
+    - កង់ ខ្ញុំ | my bicycle
+    - ឡាន | the car
+    - ហ្វ្រាំង | the brakes = The brakes are broken
+    - ឆ័ត្រ ខ្ញុំ | my umbrella
+
+- id: dont-yet
+  frame: កុំ ទាន់ _
+  en: Don't _ yet
+  like: dont-leave-yet-driver
+  tip: "{កុំ} is \"don't\", {កុំ ទាន់} is \"not yet, wait\". Add {ណា} at the end to make it softer."
+  gloss: {ចោល: throw out, ទាន់: yet, បើក: open, បិទ: turn off, ផុស: post, ទៅ: go / to, ភ្លើង: light}
+  fill:
+    - ទៅ ផ្ទះ | go home
+    - ញ៉ាំ | eat
+    - ដេក | go to sleep
+    - ទិញ | buy it
+    - បង់ លុយ | pay
+    - បើក | open it
+    - មើល | look
+    - ប៉ះ | touch it
+    - ចោល | throw it out
+    - ចាប់ផ្តើម | start
+    - ប្រាប់ គាត់ | tell him
+    - តេ ទៅ គាត់ | call him
+    - បិទ ភ្លើង | turn off the light
+    - ផុស | post it
+    - ខឹង | get mad
+
+- id: used-to
+  frame: ពី មុន ខ្ញុំ _
+  en: I used to _
+  like: used-to-be-a-teacher
+  tip: "{ពី មុន} at the front does the whole job. The verb stays exactly as it is."
+  gloss: {ពី: (from), មុន: before, នៅ: live / at, បារាំង: France, ធ្វើ: do / work as, កង់: bicycle, បាល់: soccer}
+  fill:
+    - នៅ ម្នាក់ឯង | live alone
+    - នៅ ស្រុក បារាំង | live in France
+    - ធ្វើ គ្រូពេទ្យ | be a doctor
+    - ធ្វើ ការ នៅ ធនាគារ | work at a bank
+    - មាន ហាង កាហ្វេ | have a coffee shop
+    - មាន ឆ្កែ មួយ | have a dog
+    - ជិះ កង់ ទៅ ធ្វើ ការ | ride a bicycle to work
+    - លេង បាល់ | play soccer
+    - រត់ រាល់ ព្រឹក | run every morning
+    - ជក់ បារី | smoke
+    - ផឹក ស្រា ច្រើន | drink a lot
+    - ខ្លាច ឆ្កែ | be scared of dogs
+    - អៀន ណាស់ | be very shy
+    - ធាត់ | be fat
+
+- id: when-i-was-little
+  frame: កាល នៅ តូច, ខ្ញុំ _
+  en: When I was little, I _
+  like: when-i-was-little-in-the-countryside
+  tip: "{កាល} is only for a time that's over. It already tells people you mean the past, so the verb stays as it is."
+  gloss: {កាល: when, នៅ: be / live, តូច: little, ទេ: (not), ធ្វើ: be, មាន: have, កង់: bicycle, បាល់: soccer}
+  fill:
+    - នៅ ជាមួយ យាយ | lived with my grandma
+    - នៅ ជិត សមុទ្រ | lived near the ocean
+    - ចង់ ធ្វើ គ្រូពេទ្យ | wanted to be a doctor
+    - ជិះ កង់ ទៅ រៀន | rode a bicycle to school
+    - ដើរ ទៅ រៀន | walked to school
+    - លេង បាល់ រាល់ ថ្ងៃ | played soccer every day
+    - អត់ ចូលចិត្ត បន្លែ ទេ | didn't like vegetables
+    - អត់ ចេះ ហែល ទឹក ទេ | couldn't swim
+    - មាន ឆ្មា ពីរ | had two cats
+    - ខ្លាច ខ្មោច ណាស់ | was really scared of ghosts
+    - ខ្លាច ងងឹត | was scared of the dark
+    - រពឹស ណាស់ | was very naughty
+    - អៀន ណាស់ | was very shy
+    - អត់ ចូលចិត្ត ទៅ រៀន ទេ | didn't like going to school
+
+- id: does-anyone
+  frame: មាន អ្នក ណា _ ទេ?
+  en: Does anyone _?
+  like: did-anyone-find-my-phone-q
+  tip: "{មាន} has to come first: without it, {អ្នក ណា} means \"who\". The same words also ask \"Did anyone …?\""
+  gloss: {មាន: there is / have, ណា: any, ទេ: "?", ខ្ញុំ: my / me, ដែរ: too, បារាំង: French, ចេះ: know (how), មក: "(to)", អា: thing, បាន: can / get}
+  fill:
+    - ចង់ ទៅ ដែរ | want to go too
+    - ចង់ ញ៉ាំ ទៀត | want more to eat
+    - មាន ឆ័ត្រ | have an umbrella
+    - ចង់ បាន កាហ្វេ | want some coffee
+    - មាន លេខ គាត់ | have his number
+    - ស្គាល់ ផ្លូវ | know the way
+    - ចេះ បារាំង | speak French
+    - ចេះ ប្រើ អា នេះ | know how to use this
+    - អត់ ញ៉ាំ សាច់ | not eat meat = Is there anyone who doesn't eat meat?
+    - ជួយ ខ្ញុំ បាន | help me = Can anyone help me?
+    - ទៅ ផ្សារ | go to the market = Is anyone going to the market?
+    - តេ មក ខ្ញុំ | call me = Did anyone call me?
+    - ឃើញ វ៉ែនតា ខ្ញុំ | see my glasses = Did anyone see my glasses?
+    - ឃើញ ឆ្មា ខ្ញុំ | see my cat = Did anyone see my cat?
+
+- id: dont-forget-to
+  frame: កុំ ភ្លេច _ ណា
+  en: Don't forget to _, OK?
+  like: dont-forget-to-eat
+  tip: "To tell someone \"don't\", it's {កុំ}, never {អត់}. {ណា} at the end makes it a friendly reminder and not an order."
+  gloss: {ណា: "ok?", ចាក់: lock, សោ: lock / key, ភ្លើង: light, មួក: helmet, ថ្នាំ: medicine, សាក: charge, ថ្ម: battery, ទៅ: "(along)", មក: "(to)"}
+  fill:
+    - ចាក់ សោ | lock up
+    - បិទ ទ្វារ | close the door
+    - បិទ ភ្លើង | turn off the light
+    - ពាក់ មួក | wear your helmet
+    - យក ឆ័ត្រ ទៅ | take an umbrella
+    - យក សោ ទៅ | take the key
+    - លេប ថ្នាំ | take your medicine
+    - សាក ថ្ម | charge your phone
+    - តេ មក ខ្ញុំ | call me
+    - ផ្ញើ រូប មក ខ្ញុំ | send me the photos
+    - ប្រាប់ គាត់ | tell her
+    - ទិញ ទឹកកក | buy ice
+    - ផឹក ទឹក | drink water
+    - ដោះ ស្បែកជើង | take off your shoes
+
+- id: dont-have-to
+  frame: អត់ បាច់ _ ទេ
+  en: You don't have to _
+  like: no-need-pay-back
+  tip: "{អត់ ត្រូវ} doesn't work here: it means \"wrong\". Say {អត់ បាច់}, then what they can skip, then {ទេ}."
+  gloss: {ទេ: (not), ឲ្យ: "for / until it's"}
+  fill:
+    - ចាំ ខ្ញុំ | wait for me
+    - មក យក ខ្ញុំ | come pick me up
+    - ទិញ អី មក | bring anything
+    - ធ្វើ ម្ហូប ឲ្យ ខ្ញុំ | cook for me
+    - លាង ចាន | wash the dishes
+    - ដោះ ស្បែកជើង | take off your shoes
+    - ដាក់ ថង់ | put it in a bag
+    - បង់ លុយ ឥឡូវ | pay now
+    - ញ៉ាំ ឲ្យ អស់ | eat it all
+    - ក្រោក ពី ព្រឹក | get up early
+    - ប្រញាប់ | hurry
+    - អៀន | be shy
+    - សុំ ទោស | say sorry
+    - និយាយ អង់គ្លេស ជាមួយ ខ្ញុំ | speak English with me
+
+- id: ive-never
+  frame: ខ្ញុំ អត់ ដែល _ ទេ
+  en: I've never _
+  like: never-been
+  tip: "{អត់ ដែល} is \"never\", {អត់ ទាន់} is \"not yet\". If you still plan to, say {អត់ ទាន់}."
+  gloss: {ទេ: (not), ស៊ី: eat, ការ: wedding, ហ្នឹង: that}
+  fill:
+    - ទៅ កំពត | been to Kampot
+    - ទៅ ស៊ី ការ ខ្មែរ | been to a Khmer wedding
+    - ជិះ ម៉ូតូ | ridden a moto
+    - ជិះ ទូក | been on a boat
+    - ធ្វើ ម្ហូប ខ្មែរ | cooked Khmer food
+    - ញ៉ាំ ធូរេន | eaten durian
+    - ញ៉ាំ ប្រហុក | eaten prahok
+    - ច្រៀង ខារ៉ាអូខេ | sung karaoke
+    - លេង បៀ | played cards
+    - ជក់ បារី | smoked
+    - ជួប គាត់ | met him
+    - ឮ បទ នេះ | heard this song
+    - ឮ ពាក្យ ហ្នឹង | heard that word
+    - ឃើញ ភ្លៀង ខ្លាំង ចឹង | seen it rain this hard
+
+- id: i-heard
+  frame: ឮ គេ ថា _
+  en: I heard _
+  like: heard-its-delicious
+  tip: "Use {ឮ}, not {ស្តាប់}, which is listening on purpose. {គេ} is just \"people\", so you don't have to say who told you."
+  gloss: {គេ: people, ថា: say, បង: you, ហ្នឹង: that, ដាច់: cut off, ភ្លើង: power, ឡើង: go up, ថ្លៃ: price}
+  fill:
+    - ស្អែក ភ្លៀង | it's going to rain tomorrow
+    - ស្អែក ដាច់ ភ្លើង | the power will be out tomorrow
+    - គាត់ ឈឺ | he's sick
+    - គាត់ រៀបការ ហើយ | she got married
+    - គាត់ ទៅ ភ្នំពេញ ហើយ | he left for Phnom Penh
+    - បង ពូកែ ធ្វើ ម្ហូប | you're a good cook
+    - បង រក ផ្ទះ ជួល | you're looking for a house to rent
+    - បង ចេះ អង់គ្លេស | you speak English
+    - កំពត ស្អាត ណាស់ | Kampot is beautiful
+    - ហាង ហ្នឹង បិទ ហើយ | that shop closed
+    - ផ្លូវ ហ្នឹង ស្ទះ ណាស់ | the traffic is terrible on that road
+    - សាំង ឡើង ថ្លៃ ទៀត ហើយ | gas got more expensive again
+    - ផ្ទះ ហ្នឹង មាន ខ្មោច | that house has a ghost

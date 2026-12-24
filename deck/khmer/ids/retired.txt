@@ -1,0 +1,4 @@
+# Card ids retired on purpose, one per line: <id>  <date>  <reason>.
+# Their review history stays on devices and the server; they just leave the queues.
+what-number-q:say  2026-12-24  A man picks a woman by her number. Taken out.
+just-one-gf-two-too-expensive:say  2026-12-24  A joke at the expense of women. how-many-girlfriends-q already answers "Just one!".

@@ -1,0 +1,1022 @@
+# Phrases people mix up: one small word apart, or the same English for different Khmer.
+# The build keeps members about 10 study days apart (FAMILY_GAP in builder/order.py). Order inside ids means nothing.
+# why: what gets mixed up, for whoever edits these cards.
+
+- ids: [not-asleep-yet-q, asleep-yet, up-yet]
+  why: "Three questions about sleep that end in 'yet': {ដេក នៅ?} (in bed) and {ក្រោក នៅ?} (awake) differ by one word."
+- ids: [why-q, how-come, why-no-pickup, why-broke-up-q]
+  why: "'Why?' and 'How come?' are the same question in English, so either Khmer could answer."
+- ids: [when-go-home-q, want-go-home, ride-going-home, new-year-going-home-q, when-are-we-going-home-q, lets-go-home]
+  why: "English 'home' is two words: {ផ្ទះ} (the house) and {ស្រុក} (home country or province)."
+- ids: [whose-kid-q, who-q, whose-is-this-q, who-is-that-girl]
+  why: "{អ្នក ណា} is 'who', and also the 'whose' in 'Whose kid is this?'."
+- ids: [what-time, what-time-now, what-time-coming, price-per-hour-q]
+  why: "The first two differ only by {ហើយ}."
+- ids: [have-gf, married-yet, have-kids-q, married-family-yet-q, have-a-spouse-yet-q]
+  why: "Five questions with 'yet' at the end; only one word says whether it's a partner, a wedding or kids."
+- ids: [im-off, have-to-go, going-to-bed-now, on-my-way, coming-right-now, take-leave, im-coming-to-you-now]
+  why: "Six 'I'm going' lines all built on {ទៅ … ហើយ}."
+- ids: [where-live, where-are-you, where-are-you-oun, where-are-you-on-the-phone-q, where-staying]
+  why: "{នៅ ណា?} is just 'at where?'."
+- ids: [place-close, not-yet, live-near-q, still-dont-get-it]
+  why: "{នៅ} does three jobs."
+- ids: [place-far, place-far-q, so-delicious, food-is-it-good]
+  why: "{ឆ្ងាយ} (far) and {ឆ្ងាញ់} (tasty) differ only at the end, and the two questions {ឆ្ងាយ ទេ?} and {ឆ្ងាញ់ ទេ?} are nearly the same sound."
+- ids: [no-problem, cant-no-way, no-worries, no-need]
+  why: "'No problem' {អត់ បញ្ហា ទេ} and 'That's not possible' {អត់ បាន ទេ} mean opposite things and sound close at speed."
+- ids: [tired-q, no-nope, exhausted, sold-out]
+  why: "{អត់} (not), {ហត់} (tired) and {អស់} (used up) look almost the same."
+- ids: [dont-know, dont-know-yet, not-sure, no-idea, not-yet-toan, dont-know-rough]
+  why: "'I don't know yet' {អត់ ទាន់ ដឹង ទេ}, 'Not yet' {អត់ ទាន់ ទេ} and 'I don't know' {អត់ ដឹង ទេ} differ by one short word."
+- ids: [dont-understand, cant-catch-it, still-dont-get-it, cant-hear-you, class-cant-keep-up]
+  why: "Four ways of saying 'I didn't get that'."
+- ids: [one-more-time, come-again, how-say-in-khmer, what-did-he-say]
+  why: "'Can you say that again?' and 'What did you say?' do the same job."
+- ids: [one-more, one-more-beer, once-more, another-can-q]
+  why: "English 'one more' and 'once more' look alike, but Khmer counts things with {មួយ} and times with {ម្តង}."
+- ids: [take-one, one-for-you, take-that-one, ill-have-fried-rice]
+  why: "'I'll take one' and 'Sure, order one' use {យក} and {ហៅ}, and nothing tells him which to pick."
+- ids: [whatcha-doing, what-work, what-you-need, whats-that, what-q]
+  why: "{ធ្វើ អី}, {ធ្វើ ការ អី}, {មាន ការ អី}, {អីគេ} and {អីគេ ហ្នឹង} are one small word apart."
+- ids: [what-happened, whats-going-on-q, whats-wrong-q, sick-with-what-q, mad-about-what]
+  why: "Five 'what's wrong' cards."
+- ids: [up-to-you, anything-is-fine, anywhere-fine, whatever-you-want]
+  why: "All mean 'I don't mind'."
+- ids: [oh-really, really, is-that-so, sure-q, is-that-right]
+  why: "'Oh really?', 'Really?!' and 'Oh, is that so?' are the same reaction in English."
+- ids: [seriously-true, just-kidding]
+  why: "Opposites with the same start: {និយាយ មែនទែន} and {និយាយ លេង}."
+- ids: [exactly, thats-why, thats-right, knew-it, thats-true]
+  why: "{ហ្នឹង ហើយ}, {ចឹង ហើយ}, {ត្រូវ ហើយ} and {ដឹង ហើយ} rhyme and arrive alone, with no context."
+- ids: [just-right, thats-enough, enough-to-live, thats-all]
+  why: "{ល្មម} is 'just right' alone and 'that's enough!' with {ហើយ}."
+- ids: [sleep-well, lets-go-to-bed, come-to-bed, go-to-sleep, going-to-bed-now]
+  why: "Five lines built on {ដេក}."
+- ids: [so-comfy, great, so-delicious, so-much-fun, is-it-good]
+  why: "English 'good' splits four ways: {ស្រួល} (body), {ល្អ} (quality), {ឆ្ងាញ់} (taste) and {សប្បាយ} (fun)."
+- ids: [how-are-you, having-fun-q, good-day-q]
+  why: "{សុខសប្បាយ ទេ?} and {សប្បាយ ទេ?} differ by one syllable but ask about health and about fun."
+- ids: [remember-me-q, driver-wait-here, wait-for-me, dont-remember, still-remember-q, wait-for-me-friends]
+  why: "{ចាំ} is both 'wait' and 'remember', so {ចាំ ខ្ញុំ} opens 'Do you remember me?' and 'Wait for me here'."
+- ids: [not-mad-anymore, never-drinking-again, cant-fit-more, hop-on, dont-want-it-anymore, im-fine-now]
+  why: "Two different words share the spelling laeng: {ឡើង} (get on, go up) and {លែង} (not anymore)."
+- ids: [fan-on, drive-slower, flat-tyre, they-broke-up, lets-break-up]
+  why: "baek covers two words: {បើក} (open, turn on, drive) and {បែក} (burst, break up)."
+- ids: [she-mad-at-you, dont-be-mad, want-to-see-your-face, found-it]
+  why: "{ខឹង} (mad) and {ឃើញ} (see) differ mostly in the ending."
+- ids: [time-yesterday, last-night, a-moment-ago, day-before-yesterday]
+  why: "All past times, and three end in {មិញ}."
+- ids: [see-you-tomorrow, see-you-later, see-you-again-q, come-back-tomorrow]
+  why: "English starts with 'See you', but Khmer puts {ស្អែក} first in one and {ជួប គ្នា} first in the others."
+- ids: [just-looking, let-me-see, let-me-try, food-try-it, guess]
+  why: "{មើល} is 'look' alone but 'have a go' after another verb."
+- ids: [kiss-me, kiss-please, kiss-cheek, kiss-lips]
+  why: "'Give me a kiss' and 'Can I have a kiss?' are the same request, so either Khmer fits both prompts."
+- ids: [come-get-me, come-pick-me-up, ill-pick-you-up, ill-come-get-you]
+  why: "Two cards have the identical English 'Please come pick me up', one with {យក} and one with {ទទួល}."
+- ids: [cold-temp, cold-today, aircon-too-cold, cold-hold-me, a-cold]
+  why: "English 'cold' is three words: {ត្រជាក់} (things, air), {រងា} (chilly weather, feeling cold) and {ផ្តាសាយ} (the illness)."
+- ids: [in-trouble-now, time-night-already, time-late-already, money-in, made-it, its-over-ended]
+  why: "Two-beat shouts ending in {ហើយ} where one vowel or consonant decides: yap, yup, yeut, dol, jol."
+- ids: [want-some-q, wanna-go-q, sure-q, not-sure]
+  why: "{អត់} at the end asks a question, at the front it says no."
+- ids: [what-time-open, what-time-close, what-time-does-the-museum-open-q]
+  why: "Only the first word differs: {បើក} (open) or {បិទ} (close)."
+- ids: [can-i-come-with-you-q, come-with-me-q, lets-go-together]
+  why: "Same words; the place of {ខ្ញុំ} decides who is joining whom."
+- ids: [ceremony-at-my-house-tomorrow, ceremony-at-my-house]
+  why: "Same sentence, but with {មក ណា} at the end it's an invitation."
+- ids: [if-anything-happens-tell-me, if-anything-happens-call-me, need-anything-tell-me]
+  why: "'If anything happens, tell me' and '... call me' are one word apart."
+- ids: [ask-me-first-ok, work-next-time-tell-me-first, work-let-me-ask-first]
+  why: "'Ask me first' and 'tell me first'."
+- ids: [not-sure, i-cant-see-clearly]
+  why: "{អត់ ច្បាស់ ទេ} alone is 'I'm not sure'; with {មើល} it's about eyes."
+- ids: [does-it-hurt-a-lot-q, seriously-ill-q]
+  why: "{ឈឺ ខ្លាំង} is about pain, {ឈឺ ធ្ងន់} about how sick someone is."
+- ids: [after-meals, take-it-before-meals]
+  why: "Before and after meals: one word apart, and it matters."
+
+# A couple's line and the one for everybody else: same English, only {បង} / {អូន} or {ខ្ញុំ} tells them apart.
+- ids: [tell-me-when-you-get-there, text-when-there]
+  why: "'Tell me when you get there', to a friend and to a partner."
+- ids: [tell-me-when-you-get-there, she-text-when-there]
+  why: "The same request, from a partner."
+- ids: [coming-again-next-week, ill-come-again-next-week]
+  why: "To a teacher with {ខ្ញុំ}, to a host mother with {ក្មួយ}."
+- ids: [such-a-good-heart, so-kind, so-good-to-me]
+  why: "{ចិត្ត ល្អ} is 'kind'; {ល្អ} alone is 'good to me'."
+- ids: [please-forgive-me, forgive-me]
+  why: "'Please forgive me', to a friend and to a partner."
+- ids: [thanks-for-looking-after-me, thanks-for-caring, thanks-for-looking-after-me-mom]
+  why: "The same thank-you to anyone, from a partner, and to a host mother."
+- ids: [which-province-are-you-from-q, which-province-q, her-province-q]
+  why: "One frame: only 'you' or 'she' changes."
+- ids: [stuck-in-a-meeting, in-a-meeting-now]
+  why: "'I'm in a meeting' has {ជាប់} for a friend and {កំពុង} for a partner."
+- ids: [just-finished-work, just-off-work]
+  why: "'I just finished work', yours and a partner's."
+- ids: [have-to-work-on-sunday, work-on-sunday]
+  why: "'I have to work on Sunday', yours and a partner's."
+- ids: [working-overtime-today, overtime-today]
+  why: "'I'm working overtime today', yours and a partner's."
+- ids: [im-at-work, still-at-work]
+  why: "'I'm at work' and 'I'm still at work' differ by {ទៀត} and a word for the place."
+- ids: [hows-your-mom-now-q, how-is-your-mom]
+  why: "Asking after a friend's mom and a partner's mom, with two different questions."
+- ids: [get-me-one-too, buy-me-one-too]
+  why: "'Please buy me one too', yours and a partner's."
+- ids: [save-me-some-food, save-some-for-me]
+  why: "'Please save some for me', to roommates and to a partner."
+- ids: [im-losing-weight, trying-to-lose-weight]
+  why: "'I'm trying to lose weight', yours and a partner's."
+- ids: [vendor-says-that-to-everyone, say-that-to-every-customer, say-that-to-every-girl]
+  why: "'You say that to every …', to a vendor, a waiter and from a partner."
+- ids: [what-time-van-picking-me-up-q, what-time-picking-me-up]
+  why: "'What time are you picking me up?' has {ទទួល} for the van and {យក} from a partner."
+- ids: [if-hurts-tell-me, if-it-hurts-tell-me-clinic]
+  why: "'If it hurts, tell me', in a massage and at the clinic."
+- ids: [so-beautiful, seller-youre-so-beautiful]
+  why: "'You're so beautiful', to a partner and from a seller."
+- ids: [dont-be-mad, dont-be-mad-at-me]
+  why: "'Don't be mad at me', to a partner and to a friend."
+- ids: [mad-at-me-q, youre-mad-at-me-q]
+  why: "'You're mad at me, aren't you?', to a partner and to a friend."
+- ids: [im-at-home, im-at-home-on-the-phone]
+  why: "'I'm at home', to a partner and to anyone else."
+- ids: [she-is-home, im-at-home-on-the-phone]
+  why: "'I'm at home', from a partner and from anyone else."
+- ids: [coming-right-now, im-coming-to-you-now]
+  why: "'I'm coming right now', to a partner and to a friend."
+- ids: [where-are-you-oun, where-are-you-on-the-phone-q, bro-where-are-you]
+  why: "'Where are you?', to a partner, to a friend, and between buddies."
+- ids: [wait-for-me, she-wait-for-me, wait-for-me-friends]
+  why: "'Wait for me', from a partner and to friends."
+- ids: [this-is-for-you, this-is-for-you-colleague, is-this-for-me-q]
+  why: "'This is for you' has {សម្រាប់} for a partner and {ឲ្យ} for a colleague."
+- ids: [listen-first, listen-to-me-first]
+  why: "'Listen to me first', to a partner and to a friend."
+- ids: [i-promise, i-promise-friend]
+  why: "'I promise', to a partner and to a friend."
+- ids: [didnt-do-anything, i-didnt-do-anything]
+  why: "'I didn't do anything!', to a partner and to anyone."
+- ids: [got-a-present, got-you-a-present]
+  why: "'I have a present for you', to a partner and to a colleague."
+- ids: [dont-yell-at-me, dont-yell-at-me-friend]
+  why: "'Don't yell at me!', from a partner and to a friend."
+- ids: [not-much-money-this-month, short-of-money-this-month]
+  why: "'I don't have much money this month', to a partner and to friends."
+- ids: [trust-me-on-this, trust-me-friend]
+  why: "'Trust me', to a partner and to a friend."
+- ids: [its-ok-im-here, its-ok-im-here-friend]
+  why: "'It's OK, I'm here', to a partner and to a friend."
+- ids: [going-out-with-my-friends, going-out-with-friends]
+  why: "'I'm going out with my friends', from a partner and from you."
+- ids: [wake-me-up-at-six, wake-me-up-at-six-host]
+  why: "'Please wake me up at six', to a partner and to your host."
+- ids: [sorry-i-fell-asleep, sorry-fell-asleep-friend]
+  why: "'Sorry, I fell asleep', to a partner and to a friend."
+- ids: [sorry-was-busy, sorry-busy-a-moment-ago]
+  why: "'Sorry, I was busy', to a partner and to a friend."
+- ids: [was-about-to-call-you, about-to-call-you-friend]
+  why: "'I was just about to call you', to a partner and to a friend."
+- ids: [leave-it-ill-do-it, leave-that-to-me]
+  why: "'Leave it, I'll do it', to a partner and to a colleague."
+- ids: [worried-about-you, im-worried-about-you]
+  why: "'I'm worried about you', to a partner and to a friend."
+- ids: [hes-my-cousin, this-is-my-cousin, fam-cousin]
+  why: "'He's my cousin', from a partner and from anyone."
+- ids: [tell-your-mom-thanks, colleague-tell-your-mom-thanks]
+  why: "'Please tell your mom I said thank you', to a partner and to a colleague."
+- ids: [ill-take-you-to-doctor, let-me-take-you-to-the-doctor, take-me-to-hospital]
+  why: "{ជូន … ទៅ ពេទ្យ}: who takes whom to the doctor."
+- ids: [im-in-a-bad-mood, not-in-a-good-mood-today]
+  why: "The same bad mood, from a partner and from you."
+- ids: [want-to-be-alone-for-now, want-to-be-alone-for-a-bit]
+  why: "'I want to be alone', from a partner and to a friend."
+- ids: [period-cramps, have-period-cramps]
+  why: "'I have period cramps', from a partner and to anyone."
+- ids: [on-my-period, i-have-my-period]
+  why: "'I have my period', from a partner and to anyone."
+- ids: [forgot-my-pill, forgot-to-take-my-medicine]
+  why: "The same Khmer for the pill and for any medicine."
+- ids: [shes-not-ready-yet, im-not-ready-yet, its-not-ready-yet]
+  why: "'Not ready yet' is about you or about a thing; only {ខ្ញុំ} says which."
+- ids: [thats-ok-ill-wait, its-ok-ill-wait-for-you]
+  why: "'That's OK, I'll wait', to a friend and to a partner."
+- ids: [dont-forget-me, host-mom-dont-forget-me, dont-forget-us-ok, dont-forget-friends]
+  why: "{កុំ ភ្លេច} plus who not to forget; alone it's 'Don't forget'."
+- ids: [going-to-work-now-ok, im-going-to-work, going-to-work-q, coming-from-work]
+  why: "{ទៅ ធ្វើ ការ} said, asked and announced, and {មក ពី} for the way back."
+
+# Two situations, nearly the same line.
+- ids: [eaten-yet, have-you-eaten-houp-q, eaten-yet-rough, uncle-eaten-yet, babe-eaten-yet, mom-eaten-son-q]
+  why: "'Have you eaten yet?' with four verbs for 'eat' and with different people."
+- ids: [no-worries, no-worries-min, are-you-ok-fall, are-you-ok-anyone-q, you-ok-q]
+  why: "{អត់ អី ទេ} is 'it's nothing' and, as a question, 'Are you OK?'."
+- ids: [is-that-ok-q, ok-can-do, cant-no-way, here-you-go-ready]
+  why: "{បាន} alone, asked, refused and with {ហើយ} means OK, OK?, impossible and ready."
+- ids: [no-way, it-wasnt-me, its-not-like-that, not-true-teasing]
+  why: "'It's not …' four ways, three of them on {មិន មែន … ទេ}."
+- ids: [offer-let-me-help, meal-let-me-help]
+  why: "'Let me help', to a colleague and to a host mother."
+- ids: [let-me-wash-the-dishes, ill-wash-dishes]
+  why: "'I'll wash the dishes', to a friend and to a host mother."
+- ids: [you-rest-ill-do-it, rest-uncle-ill-do-it]
+  why: "'You rest, I'll do it', to a friend and to an older man."
+- ids: [where-do-i-sleep-on-a-trip-q, where-do-i-sleep, where-do-i-shower-q]
+  why: "'Where do I …?': one verb apart, and with a host mother {ក្មួយ} is 'I'."
+- ids: [off-out-buy-you-anything-q, host-anything-from-the-market-q, going-for-food-buy-you-anything-q, village-market-buy-you-anything-auntie-q]
+  why: "All end in {ផ្ញើ ទិញ អី ទេ?}, 'Do you want me to buy you anything?'."
+- ids: [going-home-already-q, going-home-teacher-q, going-to-bed-now-q]
+  why: "{ទៅ … ហើយ ហ្អេ?} with one word changed: home or bed."
+- ids: [where-going, where-have-you-been-q, where-you-been, off-again-q]
+  why: "{ទៅ ណា} and {មក ពី ណា}: going, been and coming from sound alike at speed."
+- ids: [and-you-bong, and-you-auntie-q, and-you-babe]
+  why: "'And you?' with a different person in the middle."
+- ids: [me-too, youre-the-same-comeback, think-so-too, same-same]
+  why: "{ចឹង ដែរ} and {ដូច គ្នា} both say 'same here'."
+- ids: [think-so-too, dont-think-so]
+  why: "'I think so too' and 'I don't think so' start the same."
+- ids: [whats-that, whats-that-blunt, what-ceremony-q]
+  why: "'What's that?' polite and blunt."
+- ids: [oh-no-dead, oh-no-dead-rough]
+  why: "'Oh no, I'm dead!' with the normal and the rough word."
+- ids: [how-much-each, how-much-each-fast]
+  why: "'How much each?' in full and the way vendors shorten it."
+- ids: [call-teacher-woman, call-teacher-man]
+  why: "Both are 'Teacher'; {អ្នក} for a woman, {លោក} for a man."
+- ids: [same-as-always-please, same-as-always-q, same-for-me, same-as-that, haircut-same-as-last-time]
+  why: "Five kinds of 'the same', all with {ដូច}."
+- ids: [wait-a-sec, just-a-moment-busy, in-a-bit, wait-cooking]
+  why: "{ចាំ បន្តិច}, {ចាំ តិច} and {បន្តិច ទៀត} are all 'in a moment'."
+- ids: [thank-you-come-again, please-come-again-customers, come-visit-again]
+  why: "'Come again' for customers and for guests, all ending in {ទៀត ណា}."
+- ids: [dont-know, i-dont-know-him]
+  why: "English 'know' is {ដឹង} for facts and {ស្គាល់} for people."
+- ids: [tell-me-when-you-get-there, tell-me-when-youre-home, tell-me-when-almost-there, tell-me-when-youre-done]
+  why: "'Tell me when …': only the start changes."
+- ids: [knew-it, i-knew-it-all-along, see-i-told-you]
+  why: "'I already know', 'I knew it!' and 'I told you!' all end in {ហើយ}."
+- ids: [dont-worry, dont-overthink-it, dont-worry-about-other-people]
+  why: "Three ways to say 'don't worry'."
+- ids: [want-to-go-but-no-money, like-to-go-but-i-cant]
+  why: "Both start {ចង់ ទៅ} and turn at {តែ}."
+- ids: [tired-lets-rest, let-me-rest-first, im-going-to-rest-for-a-bit, get-some-rest]
+  why: "Four {សម្រាក} lines: let's, let me, I'm going to, and you should."
+- ids: [so-smart-praise, so-clever]
+  why: "'Smart' is {ឆ្លាត}, 'good at it' is {ពូកែ}."
+- ids: [you-can-do-it, work-can-you-do-it-q]
+  why: "'You can do it!' cheers with {ស៊ូៗ}; 'Can you do it?' really asks."
+- ids: [ill-tell-you-tomorrow, talk-tomorrow]
+  why: "Both open with {ស្អែក ចាំ}."
+- ids: [want-some-q, do-you-want-it-q, shop-dont-want-it]
+  why: "'Do you want …?' is {អត់} between friends and {យក ទេ} in a shop; {អត់ យក ទេ} is the no."
+
+# A question and its opposite, or a yes and a no, one small word apart.
+- ids: [are-you-home-q, im-not-at-home, im-at-home-on-the-phone, home-yet-q]
+  why: "At home, not at home, home yet: {នៅ ផ្ទះ} and {ដល់ ផ្ទះ}."
+- ids: [anyone-home-q, nobody-is-home]
+  why: "One {អត់} turns 'Is anyone home?' into 'Nobody's home'."
+- ids: [anyone-in-there-q, someones-in-here]
+  why: "Only {ទេ} separates the question from the answer."
+- ids: [photos-allowed-here-q, no-photos-in-here]
+  why: "One {អត់} turns 'Can I?' into 'You can't'."
+- ids: [come-in, can-i-come-in-q, pagoda-cant-go-in, pagoda-look-inside-q]
+  why: "{ចូល} as an invitation, a question and a no."
+- ids: [can-you-come-today-q, cant-make-it]
+  why: "One {អត់} turns 'Can you come today?' into 'I can't come today'."
+- ids: [cant-get-up, can-you-get-up-q, cant-walk]
+  why: "{រួច} as a question and as a no."
+- ids: [lights-off, dont-turn-off-light]
+  why: "One {កុំ} turns it around."
+- ids: [gas-turned-off-yet-q, turn-off-the-gas]
+  why: "'Have you turned the gas off?' and 'Turn off the gas!'."
+- ids: [yes-we-have-it, dont-have-it, already-have-one-of-those]
+  why: "{មាន}: we have it, we don't, I already do."
+- ids: [your-turn, its-my-turn-now]
+  why: "Only {បង} or {ខ្ញុំ} says whose turn it is."
+- ids: [off-to-teach, off-to-teach-q]
+  why: "{ហ្អេ} at the end is the only sign of the question."
+- ids: [different-in-my-country, not-in-my-country]
+  why: "'It's not like that' and 'we don't have this' in my country: {ចឹង} or {មាន}."
+- ids: [crash-not-my-fault, its-my-fault]
+  why: "The fault is mine or it isn't: easy to say the wrong one after a crash."
+- ids: [are-you-open-yet-q, not-open-yet-shop, closed-already]
+  why: "Open, not open yet, closed."
+- ids: [new-year-going-home-q, new-year-where-going-q]
+  why: "The same start about New Year; {ស្រុក} or {លេង ណា} decides."
+
+# One frame, one word changed.
+- ids: [who-are-you-with, who-going-with-q, who-did-you-come-with-q, who-chatting-with-q]
+  why: "{ជាមួយ អ្នក ណា?} after four small verbs."
+- ids: [live-alone-q, came-alone-q, here-alone-q, going-where-all-alone-q, why-sitting-alone-q]
+  why: "{ម្នាក់ឯង} questions: living, coming, being, going and sitting alone."
+- ids: [whatcha-doing, what-are-you-eating-q, what-watching-q, what-playing-q, what-are-you-thinking-about]
+  why: "{… អី ហ្នឹង?} with one verb changed."
+- ids: [what-watching-q, stranger-looking-at-what-q, what-are-you-looking-for-q]
+  why: "Watching and looking at are both {មើល}; looking for is {រក}."
+- ids: [what-to-eat, what-to-eat-q, what-are-you-eating-q]
+  why: "{ញ៉ាំ អី}: what would you like, what do you want, what are you eating."
+- ids: [what-did-you-buy-q, what-buying]
+  why: "{ទិញ អី} is about the past with {មក}, about now without it."
+- ids: [call-a-doctor, call-an-ambulance, call-the-police, call-a-fire-truck]
+  why: "{ជួយ ហៅ … ផង!}: one word decides who comes."
+- ids: [dont-touch, dont-touch-me, dont-follow-me]
+  why: "{កុំ ប៉ះ} is about things until {ខ្ញុំ} is added."
+- ids: [dont-hit-each-other, dont-hit-him, dont-hit-other-kids]
+  why: "{កុំ វាយ} plus each other, him, or others."
+- ids: [watch-my-child-for-me, host-watch-my-child-for-a-bit, watch-my-house-for-me, watch-my-things]
+  why: "{ជួយ មើល … ឲ្យ ផង}: a child, a house or your things."
+- ids: [lets-go-together, lets-live-together]
+  why: "{ទៅ} or {នៅ}: go together or live together."
+- ids: [i-have-two-kids, i-have-two-grandkids]
+  why: "{កូន} is a child, {ចៅ} a grandchild."
+- ids: [im-from-america, im-from-england, im-from-australia]
+  why: "One frame, three countries."
+- ids: [any-time-is-fine, anywhere-fine, anything-is-fine, thats-fine-too]
+  why: "{… ក៏ បាន}: any time, anywhere, anything, that too."
+- ids: [when-can-you-come-q, when-coming-again-q]
+  why: "{ពេល ណា មក បាន} and {ពេល ណា មក ទៀត}: when can you, when again."
+- ids: [ok-to-say-that-q, ok-to-dress-like-this-q, is-it-ok-like-this-q, saying-it-right-q]
+  why: "{… ចឹង បាន ទេ?}: is it OK to say, wear or sit like this."
+- ids: [this-is-the-wrong-place, wrong-way-tuk-tuk, wrong-number]
+  why: "{ខុស … ហើយ}: wrong place, wrong way, wrong number."
+- ids: [can-i-have-my-deposit-back-q, refund-my-money-q]
+  why: "Only {កក់} makes the money a deposit."
+- ids: [youre-back, power-back, its-working-again, village-im-back-auntie]
+  why: "{វិញ ហើយ}: back again, for people, the power and machines."
+- ids: [ask-my-spouse-first, let-me-ask-my-family-first, work-let-me-ask-first]
+  why: "'Let me ask … first'."
+- ids: [host-go-take-a-shower, i-already-took-a-shower, showered-yet, shower-first, going-to-shower]
+  why: "Five shower lines around one verb."
+- ids: [greet-grandma-first, say-hello-to-grandma, roots-hello-grandma]
+  why: "Two send someone to greet Grandma, one greets her."
+- ids: [hold-my-hand, hold-my-hand-tight, hand-me-your-hand]
+  why: "Holding hands with a partner, with a child, and helping someone up."
+- ids: [rub-some-on-my-back, scratch-my-back]
+  why: "{… ខ្នង ឲ្យ ផង}: rub or scratch."
+- ids: [need-to-pee, need-to-poop, do-you-need-to-pee-q]
+  why: "{ឈឺ នោម} and {ឈឺ អាចម៍}: not a mix-up you want."
+- ids: [it-hurts-when-i-pee, it-hurts-when-i-walk]
+  why: "{ពេល … វា ឈឺ}: one word tells the doctor what's wrong."
+- ids: [cant-eat-peanuts-allergic, my-child-cant-eat-peanuts]
+  why: "The same sentence; {កូន} at the front makes it about a child."
+- ids: [want-kids-q, do-you-want-another-child-q]
+  why: "Only {ទៀត} makes it 'another'."
+- ids: [what-grade-q, what-grade-teach-q]
+  why: "{រៀន} is study, {បង្រៀន} is teach."
+- ids: [ask-number, whats-your-number-q, can-i-have-your-aba-number-q]
+  why: "Phone number or bank number."
+- ids: [how-much-a-month-q, rent-q, salary-q, how-much-do-you-pay-a-month-q]
+  why: "'How much a month?' about rent and about pay."
+- ids: [whats-the-room-number-q, whats-your-house-number-q]
+  why: "{… លេខ ប៉ុន្មាន?}: room or house."
+- ids: [call-a-tuk-tuk-for-me, call-tuktuk-for-him]
+  why: "{ឲ្យ ខ្ញុំ} or {ឲ្យ គាត់}: for me or for him."
+- ids: [take-our-photo, take-a-picture-of-me, photo-with-you-q, take-your-photo-auntie-q]
+  why: "A photo of us, of me, with you, of you."
+- ids: [do-you-have-birth-control-pills-q, do-you-have-the-morning-after-pill-q]
+  why: "{បន្ទាន់} at the end makes it the morning-after pill."
+- ids: [the-water-is-so-cold, the-water-is-so-weak]
+  why: "{ទឹក … ណាស់}: cold or weak."
+- ids: [everyone-gone-to-hometown, where-did-everyone-go-q]
+  why: "{ស្រុក} or {ណា}: the answer and the question."
+- ids: [so-heavy-to-carry, youre-so-heavy]
+  why: "{ធ្ងន់ ណាស់} about a bag and about a person."
+- ids: [here-take-it, ok-take-it]
+  why: "Both end in {យក ទៅ}: 'here you are' and a vendor giving in."
+- ids: [trying-to-say-what, what-did-he-say, come-again, how-should-i-say-it]
+  why: "{និយាយ ថា ម៉េច} and {និយាយ ម៉េច} with one word around them."
+- ids: [are-you-mocking-me, looking-down-on-me-q]
+  why: "Two touchy questions with the same ending, {ខ្ញុំ មែន?}."
+- ids: [can-i-use-q, it-doesnt-work]
+  why: "{ប្រើ … បាន ទេ}: may I use it, and it can't be used."
+- ids: [forgot-word, dont-remember, cant-think-of-the-word]
+  why: "Forgot, can't remember, can't think of it."
+
+# Close in sound.
+- ids: [addr-oun, called-child-by-elders]
+  why: "{អូន} and {កូន} rhyme: younger one and child."
+- ids: [yes-already, its-swollen]
+  why: "{ហើយ} and {ហើម} differ only at the end."
+- ids: [so-dusty-behind-truck, so-cool]
+  why: "{ហុយ} (dusty) and {ឡូយ} (cool) rhyme."
+- ids: [stop-showing-off, dont-run-from-the-dog]
+  why: "{អួត} (brag) and {រត់} (run) are close after {កុំ}."
+- ids: [jealous, it-got-dirty]
+  why: "{ប្រច័ណ្ឌ} (jealous) and {ប្រឡាក់} (dirty) start the same."
+- ids: [soap, amen-blessing]
+  why: "{សាប៊ូ} is soap, {សាធុ} is amen."
+- ids: [careful-electric-shock, snatch-thieves]
+  why: "{ភ្លើង ឆក់} is a shock, {ចោរ ឆក់} a bag snatcher."
+- ids: [out-of-petrol, gas-ran-out, i-smell-gas]
+  why: "English 'gas' is {សាំង} for the moto and {ហ្គាស} for the stove."
+- ids: [theyre-fighting, they-broke-up, they-made-up]
+  why: "{គេ … គ្នា}: fighting, broken up, made up."
+- ids: [how-much-love-me, what-do-you-love-about-me]
+  why: "{ប៉ុណ្ណា} (how much) and {ត្រង់ ណា} (which part) after the same words."
+- ids: [smell-so-good, cooking-smells-delicious, that-looks-delicious]
+  why: "'Smells good' is {ក្រអូប} for perfume and flowers, {ឈ្ងុយ} for food."
+- ids: [work-you-go-ahead-im-staying-longer, go-ahead-ill-follow]
+  why: "Both send someone on ahead; one stays, one comes after."
+- ids: [work-how-much-is-each-person-putting-in-q, how-much-per-person]
+  why: "How much per person: a gift everybody chips in for, and a price."
+- ids: [work-where-are-we-stopping-to-eat-q, are-we-stopping-to-eat-q]
+  why: "Stopping to eat: where, and whether."
+
+# Two words that sound almost the same.
+- ids: [laughing-at-q, what-meat-is-this-q]
+  why: "{សើច} (laugh) and {សាច់} (meat) differ by one vowel."
+- ids: [so-many-mosquitoes, so-many-people-here, so-many-ants]
+  why: "{មូស} (mosquito) and {មនុស្ស} (people) sound close before {ច្រើន ណាស់}."
+- ids: [where-change-money-q, where-can-i-get-cash-q]
+  why: "{ដូរ លុយ} is changing money, {ដក លុយ} is getting cash out."
+- ids: [where-going, where-are-you-on-the-phone-q]
+  why: "{ទៅ} (go) or {នៅ} (be at): one sound decides."
+- ids: [exhausted, van-no-more-room]
+  why: "{អស់ កម្លាំង} (worn out) and {អស់ កន្លែង} (no room left) sound nearly alike."
+- ids: [how-come, how-did-you-know-q]
+  why: "{ម៉េច ចឹង} and {ម៉េច ដឹង}: 'how come' and 'how did you know'."
+- ids: [its-swollen, wet-already]
+  why: "{ហើម} (swollen) and {សើម} (wet) differ in the first sound."
+- ids: [thats-wrong, youve-gone-past-it]
+  why: "{ខុស} (wrong) and {ហួស} (past it) rhyme."
+- ids: [dont-have-it, dont-dare-to]
+  why: "{មាន} (have) and {ហ៊ាន} (dare) rhyme."
+- ids: [lost-it, its-over-ended]
+  why: "{ឡប់} and {ចប់} rhyme."
+- ids: [feel-good-q, are-you-busy-q]
+  why: "{ស្រួល ទេ?} and {រវល់ ទេ?} sound close at speed."
+- ids: [van-let-me-off-here, press-right-here]
+  why: "{ចុះ} (get off) and {ចុច} (press), both with {ត្រង់ នេះ}."
+- ids: [do-you-have-condoms-q, do-you-have-sanitary-pads-q]
+  why: "Both end in {អនាម័យ}: easy to ask for the wrong one at the pharmacy."
+- ids: [hello-elders, goodbye-elders]
+  why: "{ជម្រាបសួរ} and {ជម្រាបលា}: only the end says hello or goodbye."
+- ids: [play-klah-klok-q, play-dice-q]
+  why: "Two dice games whose names sound alike."
+- ids: [fat-but-handsome, fat-but-pretty]
+  why: "One word apart: handsome or pretty."
+- ids: [handsome-discount, pretty-discount]
+  why: "The same discount for a handsome or a pretty customer."
+
+# One English word, two or three Khmer ones.
+- ids: [careful-youll-fall, come-down-youll-fall]
+  why: "'You'll fall' is {ដួល} on the ground and {ធ្លាក់} from up high."
+- ids: [careful-its-hot, careful-spicy]
+  why: "English 'hot': {ក្តៅ} burns your hand, {ហឹរ} burns your mouth."
+- ids: [dont-know, class-dont-know-how, dont-know-how-to-play]
+  why: "English 'know' is {ដឹង} for facts and {ចេះ} for skills."
+- ids: [dont-know-that-word, i-dont-know-him, dont-know-the-way, class-do-you-know-him-q]
+  why: "{ស្គាល់}: knowing a word, a person or the way."
+- ids: [dont-leave-yet-driver, dont-leave-me]
+  why: "English 'leave' is going away for a driver, and walking out on someone for a partner."
+- ids: [take-me-to-hospital, take-him-to-the-hospital, nearest-hospital]
+  why: "Take me, take him, or just the nearest one."
+
+# Finished, ready, there yet.
+- ids: [done-finished, done-already-q]
+  why: "{ហ្អេ} at the end is the only sign of the question."
+- ids: [its-over-ended, its-almost-over]
+  why: "{ជិត} makes 'over' into 'almost over'."
+- ids: [almost-right, thats-right]
+  why: "{ជិត} makes 'right' into 'almost right'."
+- ids: [work-almost-finished-it, class-im-finished, work-i-havent-finished-it-yet, not-finished-eating-yet, havent-finished-work-yet]
+  why: "Finished, almost finished, not finished yet: a task and a meal with {រួច}, the working day with {ចេញ}."
+- ids: [when-will-it-be-ready-q, is-the-room-ready-yet-q, are-my-clothes-ready-q, ready-yet-q, build-when-will-the-house-be-finished-q]
+  why: "{រួច} asks if a person, a room, the laundry or a house is ready."
+- ids: [made-it, how-far-have-you-gotten-q, are-we-there-yet-q]
+  why: "{ដល់}: I'm there, how far are you, are we there yet."
+- ids: [driver-arrived, work-is-he-here-yet-q, i-just-got-here, just-got-home]
+  why: "{មក ដល់}: who has arrived, and where."
+- ids: [my-package-hasnt-arrived, money-not-in, my-food-not-here-yet]
+  why: "A package, money or food that hasn't come yet."
+- ids: [did-you-get-it-yet-q, got-the-money-q]
+  why: "'Did you get it yet?' about a message and about money."
+- ids: [havent-finished-work-yet, just-finished-work, off-work-yet-q]
+  why: "Finished work: not yet, just now, or have you?"
+- ids: [just-left-the-house, just-finished-work]
+  why: "{ទើបតែ ចេញ ពី}: from the house or from work."
+- ids: [turned-everything-off-yet-q, gas-turned-off-yet-q]
+  why: "Have you turned it off: everything, or the gas."
+- ids: [better-yet-q, work-is-your-child-feeling-better-q]
+  why: "The same question; {កូន} at the front makes it about a child."
+
+# A question and its answer, or a yes and a no, nearly word for word.
+- ids: [can-scan, it-wont-scan]
+  why: "One {អត់} turns 'Can I scan?' into 'It won't scan'."
+- ids: [are-you-bored-q, so-bored]
+  why: "{ទេ} or {ណាស់} decides who is bored."
+- ids: [got-lost, are-you-lost-q]
+  why: "'I got lost' and 'Are you lost?'."
+- ids: [i-am-pregnant, are-you-pregnant-q, how-many-months-pregnant-q]
+  why: "{មាន ផ្ទៃពោះ}: I am, are you, how many months."
+- ids: [are-you-still-single-q, im-single, still-a-bachelor-q, im-still-young]
+  why: "{នៅ} plus single, a bachelor or young."
+- ids: [have-a-spouse-yet-q, already-have-a-spouse]
+  why: "{នៅ} at the end asks, {ខ្ញុំ} at the front answers."
+- ids: [work-im-new-here, work-are-you-new-here-q]
+  why: "'I'm new here' and 'Are you new here?'."
+- ids: [miss-home-q, i-miss-home]
+  why: "'Do you miss home?' and 'I miss home'."
+- ids: [are-you-the-shop-owner-q, im-the-shop-owner]
+  why: "'Are you the owner?' and 'I'm the owner'."
+- ids: [i-teach-english, teach-english-q]
+  why: "{ហ្អេ} at the end is the only sign of the question."
+- ids: [scared-of-ghosts-q, ghosts-are-scared-of-me]
+  why: "The same words the other way around: who is scared of whom."
+- ids: [hes-not-breathing, is-he-still-breathing-q, cant-breathe, if-i-eat-it-i-cant-breathe]
+  why: "Four {ដក ដង្ហើម} lines, and in an emergency the small words matter."
+- ids: [can-he-walk-yet-q, he-can-walk-now, can-he-talk-yet-q, can-he-crawl-yet-q]
+  why: "{ចេះ … នៅ?}: walk, talk or crawl, and the proud answer."
+- ids: [stuck-in-a-meeting, work-hes-in-a-meeting]
+  why: "{ខ្ញុំ} or {គាត់} is in the meeting."
+- ids: [its-my-turn-now, is-it-my-turn-yet-q, your-turn-dishes, whose-turn-is-it-q, class-its-your-turn-now]
+  why: "{វេន}: mine now, mine yet, yours, whose."
+- ids: [does-this-door-lock-q, lock-door-q, lock-door-first, gate-isnt-locked-come-in]
+  why: "{ចាក់ សោ ទ្វារ}: does it, did you, do it first."
+- ids: [do-i-take-my-shoes-off-q, shoes-off, hat-off-first]
+  why: "{ដោះ}: do I have to, take them off, and the hat."
+- ids: [pay-for-the-room-first-q, have-to-pay-first, pay-to-get-in-q]
+  why: "{ត្រូវ បង់ លុយ} asked and told."
+- ids: [no-hot-water, room-has-hot-water-q, how-do-you-turn-on-the-hot-water-q]
+  why: "Hot water: there isn't any, is there any, how do I get it."
+- ids: [try-on, go-ahead-try-it-on, cant-try-it-on]
+  why: "Can I try it, go ahead, you can't."
+- ids: [mom-doesnt-know-about-us, parents-know-about-us-q]
+  why: "Don't know yet, do they know yet."
+- ids: [allergic-to-this-medicine, allergic-to-any-medicine-q]
+  why: "{នេះ} (this) or {អី … ទេ} (any): say the wrong one and the nurse hears a no."
+- ids: [is-the-water-deep-here-q, how-deep-is-the-water-q]
+  why: "Is it deep, and how deep."
+- ids: [put-powder-on-you-q, dont-put-powder-on-me]
+  why: "One asks, the other says don't."
+- ids: [what-day-do-we-get-paid-q, payday-today]
+  why: "{ថ្ងៃ ណា} asks which day, {ថ្ងៃ នេះ} says today."
+- ids: [class-no-class-today, dont-you-have-school-today-q, extra-class-today-q]
+  why: "{ថ្ងៃ នេះ … រៀន}: no class, no school, an extra class."
+- ids: [power-cut, power-will-be-out-tomorrow, when-power-back-q]
+  why: "{ភ្លើង}: out now, out tomorrow, back when."
+
+# One frame, one word changed.
+- ids: [whos-there-q, class-who-knows-q, who-did-this-q, who-won-the-fight, who-says-so]
+  why: "{អ្នក ណា …?} with one word after it."
+- ids: [say-sorry-to-each-other, say-sorry-to-him]
+  why: "{សុំ ទោស គ្នា} or {សុំ ទោស គេ}: to each other or to him."
+- ids: [another-chair-please, another-pillow, another-blanket, another-plate-please]
+  why: "{សុំ … មួយ ទៀត}: the chair and the pillow even sound alike."
+- ids: [school-key-to-room-three, clean-room-three-please]
+  why: "{សុំ សោ} (the key, please) and {សម្អាត} (clean) before the same room number."
+- ids: [whats-your-seat-number-q, whats-your-house-number-q, whats-the-room-number-q]
+  why: "{… លេខ ប៉ុន្មាន?}: seat, house or room."
+- ids: [what-number-do-you-have-q, what-number-are-they-on-q]
+  why: "Your number in line, or the one they're calling."
+- ids: [whats-your-name-bong, whats-his-name-again-q, whats-the-pets-name-q, what-name-comes-up-q, whats-this-song-called-q]
+  why: "{ឈ្មោះ អី}: yours, his, a pet's, a song's, the one on the screen."
+- ids: [where-are-your-kids-q, wheres-your-spouse-q, wheres-your-family-q, lost-child-wheres-your-house-q]
+  why: "{… នៅ ឯណា?} with one word at the front."
+- ids: [my-dad-passed-away, my-spouse-passed-away, grandpa-passed-away]
+  why: "One sad sentence, one word changed."
+- ids: [i-cook-for-myself, i-made-it-myself, do-it-myself, grew-them-myself, learning-by-myself, i-fixed-it-myself]
+  why: "{ខ្លួនឯង}: cooked, made, fixed, grown or learned by myself."
+- ids: [not-scared-coming-alone-q, arent-you-scared-sleeping-alone-q]
+  why: "Aren't you scared: coming alone or sleeping alone."
+- ids: [about-twenty-minutes, about-twenty-hours]
+  why: "{នាទី} or {ម៉ោង}."
+- ids: [about-six-months, renting-at-least-six-months]
+  why: "About six months, at least six months."
+- ids: [how-old, how-old-is-your-child-q, how-old-were-you-then-q]
+  why: "{អាយុ ប៉ុន្មាន}: you now, your child, you back then."
+- ids: [who-looks-after-your-mom-q, nanny-who-looks-after-your-kids-q, who-takes-care-when-old-q]
+  why: "Who looks after your mom, your kids, or you."
+- ids: [how-long-to-get-used-to-it-q, how-long-does-it-take-to-cook-q]
+  why: "{យូរ ប៉ុណ្ណា ទើប …?} with one word at the end."
+- ids: [times-a-week-q, how-many-times-a-day-put-on-q]
+  why: "How many times a week, how many times a day."
+- ids: [rent-how-many-days-q, going-for-how-many-days-q, how-many-days-sick-q, how-many-days-off-do-you-want-q, how-many-days-of-pills-q, how-many-days-in-cambodia-q, roots-how-many-days-this-time-q]
+  why: "{… ប៉ុន្មាន ថ្ងៃ?} about renting, a trip, a stay, being sick, days off and pills."
+- ids: [how-many-hours-q, how-many-hours-there-and-back-q, how-many-hours-did-he-sleep-q, how-many-hours-is-the-bus-ride-q]
+  why: "{ប៉ុន្មាន ម៉ោង?} about a massage, a hike, a nap and a bus ride."
+- ids: [how-much-do-you-need-q, how-many-want, how-many-bags-q, build-how-many-bags-do-we-need-q]
+  why: "{ត្រូវការ ប៉ុន្មាន} (need) and {យក ប៉ុន្មាន} (want)."
+- ids: [gas-pump-how-much-q, top-up-how-much-q]
+  why: "How much gas, how much phone credit."
+- ids: [driver-price-for-a-day-q, moto-rent-per-day-q, build-how-much-per-person-per-day-q, bicycle-rent-per-day-q]
+  why: "The price for a day: a driver, a moto, a bicycle, a worker."
+- ids: [an-hour-of-lessons-q, teaching-price-per-hour-q, price-per-hour-q]
+  why: "The price for an hour: {រៀន} (lessons), {បង្រៀន} (teaching) or a massage."
+- ids: [crash-how-much-to-pay-q, how-much-will-you-pay]
+  why: "How much I pay, how much you pay."
+- ids: [heres-this-months-rent, rent-is-going-up, rent-is-due]
+  why: "Three rent lines around {ថ្លៃ ផ្ទះ}."
+- ids: [drawer-is-twenty-dollars-short, school-salary-is-twenty-short, two-thousand-short]
+  why: "{ខ្វះ}: money that's short in the drawer, in your pay, in your change."
+- ids: [bigger-one, smaller-one, build-longer-one-q, softer-than-this-q]
+  why: "{មាន … ជាង នេះ ទេ?}: bigger, smaller, longer, softer."
+- ids: [bus-leaves-what-time-q, last-bus-leaves-what-time-q, boat-leaves-what-time-q, bus-to-pp-time]
+  why: "{… ម៉ោង ប៉ុន្មាន?}: any bus, the last one, the boat, and the bus to Phnom Penh."
+- ids: [work-for-an-ngo, work-for-a-company, from-an-organization-that-digs-wells]
+  why: "{អង្គការ} is an NGO, {ក្រុមហ៊ុន} a company; {មក ពី} says who sent you."
+- ids: [bus-to-pp-time, train-to-pp-time]
+  why: "The bus or the train to Phnom Penh."
+- ids: [khmer-new-year, chinese-new-year]
+  why: "Only the last word says whose New Year it is."
+- ids: [im-the-youngest-child, im-the-oldest-child]
+  why: "One word: {ពៅ} (youngest) or {ច្បង} (oldest)."
+- ids: [what-animals-you-raise-q, what-do-you-grow-q]
+  why: "Raising animals or growing plants."
+- ids: [dog-is-chasing-me, dog-bit-me]
+  why: "{ដេញ} (chase) or {ខាំ} (bite) between the same words."
+- ids: [teacher-he-hit-me, class-he-cursed-at-me]
+  why: "{វាយ} (hit) or {ជេរ} (cursed at) between the same words."
+- ids: [brought-my-child-for-his-shots, brought-my-dog-for-his-shots]
+  why: "{កូន} or {ឆ្កែ}: whose shots."
+- ids: [almost-out-of-diapers, almost-out-of-ice]
+  why: "{… ជិត អស់ ហើយ}: diapers or ice."
+- ids: [here-to-pick-up-my-child, here-to-pick-up-package, here-to-pick-up-a-food-order]
+  why: "{មក យក}: a child, a package or food."
+- ids: [i-cant-find-my-child, cant-find-the-house]
+  why: "{រក … អត់ ឃើញ}: a child or the house."
+- ids: [seen-my-phone-q, have-you-seen-my-dog-q]
+  why: "{ឃើញ … ខ្ញុំ ទេ?}: a phone or a dog."
+- ids: [lost-my-phone, i-lost-my-key, lost-my-passport, lost-my-bank-card]
+  why: "'I lost my …' four times."
+- ids: [watch-my-moto-for-me, watch-my-things, watch-my-house-for-me, watch-my-child-for-me]
+  why: "{ជួយ មើល … ឲ្យ ផង}: a moto, your things, the house or a child."
+- ids: [bring-the-chairs-inside, build-bring-the-tools-inside]
+  why: "Bring in the chairs, bring in the tools."
+- ids: [work-colleague-getting-married-next-month, moving-out-next-month]
+  why: "{ខែ ក្រោយ ខ្ញុំ …}: getting married or moving out."
+- ids: [one-more-game, one-more-bite, one-more]
+  why: "{មួយ … ទៀត}: a game, a bite, or just one more."
+- ids: [so-good-at-english, khmer-so-good]
+  why: "Good at English, good at Khmer."
+- ids: [how-say-in-khmer, how-say-in-english-q, dont-know-how-to-say-in-khmer, class-not-how-you-say-it-in-khmer]
+  why: "{ខ្មែរ ថា ម៉េច} asked, answered and corrected."
+- ids: [cant-sing, i-cant-dance, cant-speak-english, visit-i-cant-read-or-write]
+  why: "{ខ្ញុំ អត់ ចេះ … ទេ}: sing, dance, English, letters."
+- ids: [can-read-khmer, cant-read-khmer, i-can-speak-but-cant-read, can-read-a-tiny-bit]
+  why: "Four {អាន} lines: can you, I can't, only speak, a tiny bit."
+- ids: [speak-khmer-q, can-your-child-speak-khmer-q, speak-khmer-with-me-q, you-speak-khmer]
+  why: "{និយាយ ខ្មែរ}: can you, can your child, will you with me, oh, you do."
+- ids: [how-many-girlfriends-q, how-many-girlfriends-had-q]
+  why: "{ធ្លាប់} moves it from now to your whole life."
+- ids: [how-is-he-related-q, how-are-you-two-related-q]
+  why: "Related to you, or to each other."
+- ids: [whats-the-money-for-q, visit-what-are-you-writing-it-down-for-q, what-for-q]
+  why: "{… ធ្វើ អី?}: what is it for."
+
+# The same thing in other words, or to someone else.
+- ids: [me-too, thats-happened-to-me-too, i-hope-so-too]
+  why: "{ខ្ញុំ … ចឹង ដែរ} with one word in the middle."
+- ids: [me-neither, i-dont-know-either, not-even-a-little]
+  why: "Three that end in {ដែរ} and say no."
+- ids: [wait-let-me-think, let-me-think, class-let-him-think-first, think-it-over-carefully-first]
+  why: "{គិត សិន}: I'm thinking, let me, let him, think carefully."
+- ids: [let-me-measure-you, build-measure-first-then-cut]
+  why: "{វាស់ សិន}: a tailor and a builder."
+- ids: [back-in-a-little-while, in-a-bit, shop-come-back-later]
+  why: "{បន្តិច ទៀត} and {ចាំ មក វិញ}: soon, back soon, back later."
+- ids: [host-just-a-little-is-fine, just-a-little, just-a-little-rice-please]
+  why: "'Just a little' pushed on you, and asked for."
+- ids: [wont-do-that-again, wont-do-it-again, kid-i-wont-dare-do-it-again, dont-do-it-again]
+  why: "'I won't do it again' three ways, and the scolding before it."
+- ids: [is-there-a-problem-q, no-problem, work-small-problem]
+  why: "{បញ្ហា}: is there one, there's none, a small one."
+- ids: [dont-really-like-it, dont-like-that-behavior, dont-think-so]
+  why: "{ចូលចិត្ត} (like) and {គិត} (think) in the same kind of no."
+- ids: [you-fell-asleep, and-then-fell-asleep, the-baby-is-asleep, is-the-little-one-asleep-yet-q]
+  why: "{ដេក លក់}: you, me, the baby."
+- ids: [someones-sitting-here, is-anyone-sitting-here-q, this-is-my-seat]
+  why: "Taken, is it taken, it's mine."
+- ids: [can-i-sit-here, can-i-sit-up-front-q, i-can-sit-here-thats-fine]
+  why: "{អង្គុយ … បាន}: may I sit here, up front, and 'here is fine'."
+- ids: [come-sit-here, come-sit-here-grandma, come-sit-on-the-mat, neighbor-come-sit-in-the-shade]
+  why: "{មក អង្គុយ}: here, on the mat, in the shade."
+- ids: [friend-order-for-me, order-for-me]
+  why: "'Please order for me', to a friend and to a partner."
+- ids: [she-asks-eaten, have-you-eaten-houp-q, eaten-yet-rough]
+  why: "The same question from a partner, politely, and among buddies."
+- ids: [dont-eat-meat, no-meat-please, i-dont-eat-meat-or-fish, eat-eggs-but-not-meat, why-dont-you-eat-meat-q]
+  why: "Five no-meat lines around {សាច់}."
+- ids: [no-chili, want-chili-in-it-q, do-you-have-any-chili-q]
+  why: "{ម្ទេស}: don't put any in, shall I, do you have any."
+- ids: [can-you-eat-this-q, can-you-eat-this-raw-q, can-kids-eat-this-q, whats-that-can-you-eat-it-q]
+  why: "{ញ៉ាំ បាន ទេ?}: can you, can kids, raw, and what is it anyway."
+- ids: [eat-first-then-go, eat-first-then-drink, heat-it-up-first-then-eat-it]
+  why: "{… សិន ចាំ …}: first one thing, then the other."
+- ids: [how-much-water-for-the-rice-q, how-much-do-i-put-in-q]
+  why: "How much do I put in: water, or anything."
+- ids: [turn-the-heat-down-a-little, turn-it-down, turn-the-radio-down-q]
+  why: "{បន្ថយ}: the fire or the sound."
+- ids: [its-burning, its-burnt, smell-something-burnt]
+  why: "Burning now, burnt already, or only the smell."
+- ids: [your-cooking-is-the-best, your-food-tastiest-auntie, roots-as-good-as-my-moms, tried-making-it-not-as-good-as-yours]
+  why: "Whose cooking is best, as good as, not as good as."
+- ids: [count-it-again, class-try-again, one-more-time]
+  why: "{ម្តង ទៀត}: count, try or say it again."
+- ids: [no-change, no-change-is-candy-ok-q, small-notes-q, break-big-note]
+  why: "Small bills: I have none, do you have any, can you break this one."
+- ids: [what-do-i-do-now-q, office-what-else-do-i-do-now-q, staff-what-else-to-do-q, class-what-do-we-do-q]
+  why: "{ធ្វើ អី}: what now, what else now, what else."
+- ids: [leave-it-here-for-now-q, leave-your-bags-here-for-now, leave-my-things-here-q]
+  why: "{ទុក នៅ នេះ}: may I, you may."
+- ids: [can-you-finish-fixing-it-today-q, work-can-you-finish-today-q]
+  why: "{ជួស} or {ធ្វើ}: fixing it or doing it by today."
+- ids: [didnt-say-anything, i-didnt-do-anything, i-didnt-order-anything, didnt-order-this]
+  why: "'I didn't … anything': say, do or order."
+- ids: [blocked-you, block-that-girl]
+  why: "Blocking you as a joke, blocking her for real."
+- ids: [my-boss-scolded-me, mom-scolded-me]
+  why: "{ថៅកែ} or {ម៉ាក់} did the scolding."
+- ids: [dont-tell-mom-ok, dont-tell-anyone, wont-tell-anyone]
+  why: "Don't tell Mom, don't tell anyone, I won't."
+- ids: [look-here-smile, class-look-here, look-at-that]
+  why: "{មើល មក នេះ} and {មើល ណុះ}: here or there."
+- ids: [ill-tell-you-later, ill-tell-you-tomorrow]
+  why: "Later or tomorrow."
+- ids: [so-hard-to-explain, class-its-so-hard, that-was-really-hard-wasnt-it-q]
+  why: "{ពិបាក ណាស់}: hard to explain, hard to do, hard to go through."
+- ids: [can-i-swim-here-q, can-you-swim-q, actually-cant-swim]
+  why: "{បាន} is being allowed to swim, {ចេះ} is knowing how."
+- ids: [come-play-with-us, come-sit-with-us, play-with-me]
+  why: "{លេង} or {អង្គុយ}, with us or with me."
+- ids: [can-i-run-with-you-q, can-i-come-with-you-q]
+  why: "Run along or come along."
+- ids: [thats-enough-for-today, class-thats-all-for-today, thats-all, thats-all-for-now-phone, vendor-is-that-all-q]
+  why: "{ប៉ុណ្ណឹង} ends a game, a class, an order, a call, and asks if that's all."
+- ids: [who-are-you-talking-about-q, talking-about-q, talking-about-me-q]
+  why: "Talking about whom, about what, about me."
+- ids: [he-talked-too-fast-couldnt-keep-up, class-cant-keep-up, slow-down-cant-keep-up]
+  why: "Too fast to follow by ear, and too fast to run along."
+- ids: [next-time-lets-go-together, maybe-next-time]
+  why: "{លើក ក្រោយ}: a plan, and a kind no."
+- ids: [looks-just-like-dad, roots-look-just-like-your-mom, like-his-dad-or-his-mom-q]
+  why: "{មុខ ដូច}: Dad, Mom, or which one."
+- ids: [open-your-mouth, open-your-mouth-wide]
+  why: "To a child with a spoon, and from the dentist."
+- ids: [staff-can-go-home-now, thank-you-nanny-you-can-go-home, can-we-leave-the-party-yet-q, work-time-to-go-home]
+  why: "Going home: you can, can we, it's time."
+- ids: [nanny-can-i-have-tomorrow-off-q, can-i-have-tomorrow-off-q, day-off-tomorrow]
+  why: "A day off tomorrow: asked twice, and already yours."
+- ids: [nanny-child-sick-cant-come-today, sick-cant-come-to-work, my-child-is-sick-no-school, work-my-child-is-sick]
+  why: "Who is sick, and what they can't come to."
+- ids: [not-angry-tell-me-right-away, if-anything-happens-tell-me]
+  why: "Both end in 'tell me right away'."
+- ids: [kid-let-me-sleep-a-bit-more, let-me-sleep-for-a-bit-first]
+  why: "{បន្តិច ទៀត} (a bit more) or {បន្តិច សិន} (a bit first)."
+- ids: [kid-give-it-back-to-me, give-it-back-to-him]
+  why: "Give it back to me, or to him."
+- ids: [your-child-has-a-fever-come-get-him, school-he-has-a-fever-come-get-him-q]
+  why: "The same call from school, told and asked."
+- ids: [which-one-is-your-child-q, is-this-your-own-child-q, are-they-both-your-kids-q]
+  why: "Which one, your own, both of them."
+- ids: [roots-whose-child-are-you-q, whose-kid-q]
+  why: "{កូន អ្នក ណា}: asked of you, and about a child."
+- ids: [when-coming-again-q, time-when-back]
+  why: "{មក ទៀត} is another visit, {មក វិញ} is coming back home."
+- ids: [when-can-i-go-home-q, when-are-we-going-home-q, when-go-home-q]
+  why: "Going home from the hospital, from a party, or to your country."
+- ids: [roots-im-your-moms-older-sister, roots-moms-older-or-younger-sister-q, roots-moms-side-or-dads-side-q]
+  why: "Older or younger, Mom's side or Dad's."
+- ids: [roots-mom-sent-this-for-you, my-mom-sent-this-for-you-auntie, mom-sent-prahok]
+  why: "Something Mom sent: to your aunt, to a host mother, to all of us."
+- ids: [want-me-to-help-q, want-me-to-help-push-q, class-who-wants-to-help]
+  why: "{ជួយ}: shall I, shall I push, who wants to."
+- ids: [send-it-as-voice, ill-send-it-as-voice, signal-weak-send-voice]
+  why: "Who sends the voice message: you or I."
+- ids: [can-i-photograph-the-monks-q, take-your-photo-auntie-q, can-i-photograph-passport-q]
+  why: "May I take a photo of the monks, of you, of your passport."
+- ids: [i-cant-get-through-to-him, pagoda-cant-go-in, you-cant-get-through, build-truck-cant-get-in]
+  why: "'Can't get in' or 'through': a call, a person, a road, a truck."
+- ids: [where-do-i-put-this-q, where-should-i-put-it-q, where-put-it-q, just-put-it-here]
+  why: "{ដាក់}: where do I, where did you, and just here."
+- ids: [does-it-hurt, does-it-still-hurt-q, does-it-hurt-a-lot-q, hurts-a-little]
+  why: "{ឈឺ}: does it, still, a lot, a little."
+- ids: [how-do-i-take-this-medicine-q, can-i-take-this-medicine-q, what-is-this-medicine-for-q, do-you-have-this-medicine-q]
+  why: "Four questions about {ថ្នាំ នេះ}."
+- ids: [what-did-the-doctor-say-q, what-did-he-say, school-what-did-the-principal-say-q]
+  why: "What did he say: the doctor, anyone, the principal."
+- ids: [i-have-high-blood-pressure, your-blood-pressure-is-a-bit-high, check-your-blood-pressure-first]
+  why: "{លើស ឈាម} is high blood pressure, {ឈាម} alone is blood."
+- ids: [class-dont-laugh-at-him, dont-laugh-ok]
+  why: "Don't laugh, and don't laugh at him."
+- ids: [like-this-q, not-like-that-like-this, work-do-it-like-this]
+  why: "{អញ្ចេះ} (like this) and {ចឹង} (like that)."
+- ids: [how-do-you-write-your-name-q, class-how-do-you-write-it-q, class-write-your-name-here]
+  why: "{សរសេរ}: how, how your name, and write it here."
+- ids: [did-i-say-it-wrong-q, class-scared-of-saying-it-wrong, correct-me-if-wrong]
+  why: "{និយាយ ខុស} three times: did I, I'm scared to, if I do."
+- ids: [why-up-so-late-q, why-so-late-friends, why-home-so-late]
+  why: "{ម៉េច … ម្ល៉េះ}: up late, here late, home late."
+- ids: [host-come-help-me-cook, come-help-us-for-a-second]
+  why: "Both open with {មក ជួយ}."
+- ids: [get-on-ill-take-you, ill-take-you-home]
+  why: "{ជូន ទៅ}: get on, or all the way home."
+- ids: [village-chief-here-q, ngo-are-you-the-village-chief-q]
+  why: "Is the chief here, and are you the chief."
+- ids: [sleeping-at-a-friends-tonight, friends-coming-to-my-house-tonight]
+  why: "Tonight, a friend, a house: who goes to whom."
+- ids: [village-kids-stay-home-with-little-one, school-he-stays-home-with-the-little-one]
+  why: "A child says it, and someone says it about a child."
+- ids: [like-in-this-photo, renting-not-like-the-photo]
+  why: "Like the photo at the barber, not like the photo at the house."
+- ids: [youre-beautiful-too, dark-is-beautiful-too, seller-youre-so-beautiful]
+  why: "{ស្អាត ណាស់} and {ក៏ ស្អាត ដែរ}: so beautiful, beautiful too."
+- ids: [already-booked-a-room, i-already-booked-online, book-a-room, work-have-you-booked-a-room-yet-q]
+  why: "{កក់}: I'd like to, I already did, I did it online, and did you?"
+- ids: [which-way-q, which-way-is-out-q]
+  why: "{ទៅ តាម ណា} and {ចេញ តាម ណា}: which way, and which way out."
+- ids: [if-it-rains-you-cant-get-through, if-rain-not-going, going-even-if-it-rains]
+  why: "{បើ ភ្លៀង}: the road is closed, or I'm staying home."
+- ids: [ask-me-first-ok, work-ask-the-boss-first, neighbor-why-didnt-you-ask-me, go-ask-your-mom]
+  why: "Who has to be asked first: me, the boss, Mom."
+- ids: [if-you-cant-come-tell-me-ahead, work-if-you-cant-finish-in-time-tell-me]
+  why: "If you can't come, if you can't finish: tell me."
+- ids: [registered-your-guests-yet-q, have-you-registered-me-yet-q, register-me-with-immigration]
+  why: "{ចុះ ឈ្មោះ}: your guests, me, and please do it."
+- ids: [so-happy-for-you, happy-today, so-happy-i-could-come]
+  why: "Happy for you, happy today, happy I came."
+- ids: [thanks-for-coming-over, thank-you-all-for-coming]
+  why: "Thanks for coming: to one visitor, and to a whole meeting."
+- ids: [sing-together, class-lets-all-sing]
+  why: "Let's sing together, let's all sing."
+- ids: [class-put-your-shoes-on, class-shoes-on-the-shelf, put-your-shoes-on-were-leaving]
+  why: "{ពាក់} (put on) and {ដាក់} (put down) with the same shoes."
+- ids: [dont-want-it-anymore, dont-use-it-anymore-want-it-q, build-take-it-dont-need-it-anymore]
+  why: "{លែង}: don't want it, use it or need it anymore."
+- ids: [let-me-see-your-ticket, show-me-your-phone-vendor]
+  why: "{សុំ មើល … បន្តិច}: your ticket or your phone."
+- ids: [any-work-for-me-q, im-looking-for-work]
+  why: "Two ways to look for work."
+- ids: [i-rent-a-house-here, renting-looking-for-a-house, renting-house-still-available-q, house-rented-or-bought-q]
+  why: "{ជួល ផ្ទះ}: I rent, I want to, is it free, rented or bought."
+- ids: [ill-open-the-gate-for-you, open-the-gate-please, close-the-gate-cows]
+  why: "{របង}: I'll open it, please open it, please close it."
+- ids: [what-are-you-worried-about-q, im-worried-about-you]
+  why: "{បារម្ភ}: about what, and about you."
+- ids: [i-was-wrong, its-my-fault, work-sorry-my-mistake]
+  why: "Three ways to say it was me."
+- ids: [sign-here, work-you-forgot-to-sign-here, thumbprint-here]
+  why: "Sign, you forgot to sign, a thumbprint."
+- ids: [i-almost-forgot, forgot-word]
+  why: "I forgot, and I almost did."
+- ids: [come-right-now, come-quickly, come-here]
+  why: "{មក}: now, fast, here."
+- ids: [dont-want-kids-yet, i-dont-have-kids, how-come-no-kids-yet-q]
+  why: "{កូន}: don't want, don't have, and why not yet."
+- ids: [hes-not-here-right-now, he-just-went-out]
+  why: "Two answers to a call for someone else."
+- ids: [wait-here-for-a-bit-q, driver-wait-here, wait-for-your-mom-here]
+  why: "{ចាំ … នៅ នេះ}: can I, wait for me, wait for your mom."
+- ids: [theyre-waiting-for-me-at-home, gf-waiting-home]
+  why: "Someone's waiting at home: them or a partner."
+- ids: [tell-me-when-almost-there, tell-me-when-its-almost-gone]
+  why: "{ជិត ដល់} (almost there) or {ជិត អស់} (almost gone)."
+
+# More look-alikes.
+- ids: [i-lost-my-key, left-my-key-in-the-room]
+  why: "{បាត់ សោ} is lost, {ភ្លេច សោ} is left behind."
+- ids: [where-hurts-q, which-side-hurts-q]
+  why: "{ឈឺ ត្រង់ ណា?} asks where, {ឈឺ ខាង ណា?} asks which side."
+- ids: [please-dont-kiss-my-baby, please-dont-pinch-his-cheeks]
+  why: "Both open with {កុំ} and close with {អី ណា}: don't kiss, don't pinch."
+- ids: [work-do-you-have-a-receipt-q, can-i-have-a-receipt, keep-the-receipt-for-me]
+  why: "{បង្កាន់ដៃ}: do you have one, can I have one, keep it for me."
+- ids: [class-no-phones, class-put-your-phone-away]
+  why: "{លេង} (play) or {ទុក} (put away) with the same phone."
+- ids: [class-test-tomorrow, class-is-this-on-the-test-q, class-did-i-pass-q, test-tomorrow-have-to-study-tonight]
+  why: "{ប្រឡង}: there's one tomorrow, is this on it, did I pass."
+- ids: [how-much-to-market, how-much-to-the-airport-q]
+  why: "{ទៅ … ប៉ុន្មាន?}: one place changed."
+- ids: [how-much-is-a-ticket-q, plane-ticket-how-much-q]
+  why: "{សំបុត្រ}: a bus ticket and a plane ticket."
+- ids: [how-many-hours-is-the-bus-ride-q, what-time-get-there-q]
+  why: "{ប៉ុន្មាន ម៉ោង} is how many hours, {ម៉ោង ប៉ុន្មាន} is what time."
+- ids: [i-came-with-my-family, i-came-with-friends, here-with-my-spouse]
+  why: "{ខ្ញុំ មក ជាមួយ}: my family, friends, my husband or wife."
+- ids: [staying-one-more-year, stay-one-more-night, two-more-years-here, im-staying-three-weeks]
+  why: "{ខ្ញុំ នៅ … ទៀត}: one more year, one more night, two more years; without {ទៀត}, the whole stay."
+- ids: [what-did-you-do-over-the-weekend-q, work-go-anywhere-over-the-weekend-q]
+  why: "{សៅរ៍ អាទិត្យ បាន …?}: what did you do, did you go anywhere."
+- ids: [not-too-much-oil, dont-waste-money-babe, dont-drink-too-much]
+  why: "{កុំ … ច្រើន ពេក ណា}: oil, money, beer."
+- ids: [what-are-we-eating-tonight-q, what-cook-tonight-q, work-what-are-we-having-for-lunch-q]
+  why: "What are we eating tonight, cooking tonight, having for lunch."
+- ids: [pharmacy-near-here-q, vet-near-here-q, bank-near-q]
+  why: "{ជិត នេះ មាន … ទេ?}: a pharmacy, a vet or a bank."
+- ids: [i-need-a-rabies-shot, rabies-shot-yet-q]
+  why: "{ចាក់ ថ្នាំ ឆ្កែ ឆ្កួត}: I need one, have you had one yet."
+- ids: [is-he-bleeding-q, bleeding]
+  why: "{ចេញ ឈាម}: told, and asked about someone."
+- ids: [see-you-at-seven-ok, see-you-later, where-shall-we-meet, when-meet-q]
+  why: "{ជួប គ្នា}: at seven, next time, where, when."
+- ids: [same-place-as-last-time-q, same-time-tomorrow]
+  why: "{ដដែល}: the same place or the same time."
+- ids: [tonight-was-so-much-fun, so-much-fun, happy-today]
+  why: "{សប្បាយ} is fun, {សប្បាយ ចិត្ត} is happy."
+- ids: [class-who-isnt-here-today-q, whos-picking-you-up-q]
+  why: "Both open with {ថ្ងៃ នេះ អ្នក ណា}: who isn't here, who's coming to get you."
+- ids: [class-times-up-give-me-your-papers, times-up]
+  why: "{អស់ ម៉ោង ហើយ} ends a test and a massage."
+- ids: [village-can-i-borrow-the-bicycle-q, borrow-your-phone-q, borrow-a-sarong-q]
+  why: "{សុំ ខ្ចី … បាន ទេ?}: a bicycle, a phone, a sarong."
+- ids: [village-sorry-auntie-i-broke-a-plate, sorry-i-broke-it]
+  why: "{ធ្វើ បែក}: I broke it, I broke a plate."
+- ids: [roots-mom-says-hello-to-you, my-mom-says-hello-to-you-auntie, say-hi-to-your-family]
+  why: "{ផ្តាំ សួរ សុខទុក្ខ}: Mom sends her greetings, and you send yours."
+- ids: [roots-my-parents-are-both-doing-well, roots-my-parents-are-khmer]
+  why: "{ប៉ា ម៉ាក់ ខ្ញុំ} opens both."
+- ids: [my-child-swallowed-this, my-child-drank-this]
+  why: "One word apart: {លេប} is swallow, {ផឹក} is drink."
+- ids: [one-beer-please, one-more-beer]
+  why: "{សុំ} in front orders the first one, {ទៀត} at the end orders another."
+- ids: [im-retired, ive-stopped-working]
+  why: "Both work for a retired person, but only {ចូល និវត្តន៍} says retired."
+- ids: [im-driving-cant-drink, came-by-moto-cant-drink]
+  why: "The same excuse, with a car or with a moto."
+- ids: [hes-had-a-fever-since-this-evening, his-temperature-is-thirty-nine, my-child-has-a-high-fever]
+  why: "{កូន … ក្តៅ}: since when, how many degrees, how bad."
+- ids: [work-have-you-told-him-yet-q, ngo-told-the-commune-yet-q, have-i-told-you-this-yet-q]
+  why: "{ប្រាប់ … ហើយ នៅ?}: him, the commune, or you."
+- ids: [work-im-working-from-home-today, working-today]
+  why: "Working today: {នៅ ផ្ទះ} at the end makes it from home."
+- ids: [work-when-is-the-next-meeting-q, work-what-time-is-the-meeting-q]
+  why: "Which day is the next one, and what time is this one."
+- ids: [what-time-will-you-be-home-q, what-time-coming, what-time-picking-me-up]
+  why: "{មក … ម៉ោង ប៉ុន្មាន?}: home, over here, or to get me."
+- ids: [how-was-work-today-q, work-tiring-q, nanny-how-was-he-today-q]
+  why: "{ថ្ងៃ នេះ …}: how was work, was it tiring, how was he."
+- ids: [lets-eat-out-tonight, lets-go-eat-friends]
+  why: "{តោះ … ទៅ ញ៉ាំ បាយ}: out tonight, or right now."
+- ids: [im-saving-up-to-open-a-shop, open-a-shop, lets-save-money]
+  why: "{សន្សំ លុយ} (save money) and {បើក ហាង} (open a shop), alone and together."
+- ids: [i-dont-think-so-listen-to-me-first, dont-think-so, listen-first]
+  why: "'I don't think so' and 'listen to me first', alone and together."
+- ids: [i-dont-sing-well-but-i-like-singing, cant-sing]
+  why: "{ច្រៀង អត់ ពីរោះ} is not singing well, {អត់ ចេះ ច្រៀង} is not knowing how."
+- ids: [youre-so-clever-to-your-child, so-clever, good-at-pool]
+  why: "{ពូកែ} for your child, for a friend, for a good shot."
+- ids: [ill-take-the-brown-one, only-have-it-in-pink, dark-blue-or-light-blue-q, im-wearing-an-orange-shirt, my-moto-is-gray, purple-looks-so-good-on-you]
+  why: "A new color in each, and most are named after a thing: palm, lotus, orange juice, mango."
+- ids: [my-house-is-north-of-the-market, go-a-bit-further-south, go-in-east-come-out-west]
+  why: "{ខាង} and a direction: north, south, then east and west."
+- ids: [rains-every-evening-in-rainy-season, its-the-hot-season-now, angkor-is-better-in-the-cool-season]
+  why: "{រដូវ} and rain, hot or cool: the three seasons."
+- ids: [thats-more-like-it, you-have-to-speak-a-lot-to-learn, class-finish-it-then-you-can-play, just-came-in-this-morning, my-daughter-just-finished-university]
+  why: "{ទើប} is 'only then', {ទើបតែ} is 'just now'."
+- ids: [how-come-you-came-to-live-in-cambodia-q, come-no-matter-what]
+  why: "{ម៉េច ក៏} is 'how come', {ម៉េច ក៏ ដោយ} is 'no matter what'."
+- ids: [both-close-and-cheap, theyre-building-a-house-day-and-night]
+  why: "Two ways to say 'both this and that': {ផង … ផង} and {ទាំង … ទាំង}."
+- ids: [its-all-because-of-you, because-i-like-it-here, because-raining, not-crying-its-the-onions]
+  why: "'Because' is {ព្រោះ} before a reason, {ដោយសារ} for whose doing it is, {មក ពី} for what caused it."
+- ids: [what-should-i-do-q, what-should-i-wear, cleaner-what-first-today-q]
+  why: "'What should I …?' in English: {គួរ} asks for advice, {ត្រូវ} what's required, and the cleaner says neither."
+- ids: [i-shouldnt-have-eaten-that-much, you-should-get-some-rest]
+  why: "{គួរ}: you should, and I shouldn't have."
+- ids: [he-still-hasnt-answered, i-told-him-and-he-still-does-it, still-not-better-at-all]
+  why: "{នៅ តែ}: still not, still doing it."
+- ids: [this-is-real-silk-right-q, is-this-a-true-story-q, is-that-news-true-q]
+  why: "{សុទ្ធ} is real silk or gold, {ពិត} is true about a story or news."
+- ids: [dont-need-it, dont-need-it-yet-thank-you]
+  why: "One {ទាន់} makes it 'not right now'."
+- ids: [already-have-a-partner, already-have-a-spouse, have-khmer-gf]
+  why: "{មាន … ហើយ}: a boyfriend or girlfriend, a husband or wife."
+- ids: [my-wife-is-pregnant, my-girlfriend-is-pregnant, they-say-pregnant]
+  why: "Pregnant is {មាន ផ្ទៃពោះ} to a doctor and {ពពោះ} among friends."
+- ids: [im-hungry-lets-eat, im-not-hungry]
+  why: "{ឃ្លាន ហើយ} and {អត់ ឃ្លាន}: hungry, and not."
+- ids: [roots-miss-you-so-much-grandma, roots-grandma-misses-you-when-visit-q, roots-miss-your-cooking-grandma, roots-love-you-so-much-grandma]
+  why: "{នឹក}: I miss you, she misses me, I miss her cooking. With {ស្រលាញ់} it's love."
+- ids: [roots-love-you-so-much-grandma, roots-love-you-mom]
+  why: "'I love you' to Grandma as {ចៅ}, to Mom as {កូន}."
+- ids: [my-knees-hurt, my-joints-hurt]
+  why: "{ជង្គង់} (knees) and {សន្លាក់} (joints)."
+- ids: [my-chest-hurts, i-get-heartburn-after-i-eat]
+  why: "{ឈឺ ទ្រូង} is a chest that hurts, {ក្រហាយ ទ្រូង} one that burns after a meal. A doctor has to hear which."
+- ids: [wake-up-many-times-at-night, i-get-up-to-pee-many-times-at-night]
+  why: "{យប់ៗ … ច្រើន ដង}: waking up, or getting up to pee."
+- ids: [khmer-hard-q, whats-the-hardest-thing-about-khmer-q]
+  why: "{ពិបាក ទេ} asks if it's hard, {ពិបាក ជាង គេ} what's hardest."
+- ids: [forgot-to-bring-my-toothbrush, out-of-toothpaste]
+  why: "Both end in {ដុស ធ្មេញ}: the brush for it and the paste for it."
+- ids: [wish-you-success, good-luck]
+  why: "Both are 'good luck' in English: {ជោគជ័យ} is success, {សំណាង} is luck."
+- ids: [which-company-do-you-work-for-q, where-work-q]
+  why: "{ធ្វើ ការ …}: for which company, and where."
+- ids: [what-did-you-major-in-q, what-subject-do-you-teach-q]
+  why: "{ជំនាញ} is what someone is trained in, {មុខវិជ្ជា} a subject at school."
+- ids: [which-school-teach-q, what-subject-do-you-teach-q, what-grade-teach-q]
+  why: "{បង្រៀន} and a question: which school, which subject, which grade."
+- ids: [is-this-fish-fresh-q, is-it-fresh]
+  why: "The same question, with the fish and without."
+- ids: [borrow-your-hammer, borrow-your-tire-pump]
+  why: "Only the tool differs."
+- ids: [lets-be-like-brother-and-sister, just-friends, just-a-friend]
+  why: "'Just friends': to someone who hopes for more, and to people who ask."
+- ids: [work-hes-sick-today, work-he-went-to-the-provinces, work-im-working-from-home-today, work-my-child-is-sick]
+  why: "Reasons for an empty desk, with {ថ្ងៃ នេះ} or {ឈឺ}; {កូន} and {គាត់} change who it is."
+- ids: [this-is-my-gf, introduce-my-spouse]
+  why: "{នេះ … ខ្ញុំ}: one word says how serious it is."

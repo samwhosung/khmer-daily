@@ -1,0 +1,597 @@
+# Sets for one occasion, in the order they come up (STYLE.md "Sets"). 5 to 40 phrases; title and blurb in Khmer.
+# First what everybody needs, then one for each topic (in the order of topics.yaml), then sick and emergency.
+# topic: x is the set's topic (topics.yaml). A set without one is for everyone and uses no topic's phrases.
+# hear: the ones the learner says elsewhere but only hears on this occasion. What is only ever heard, or has an
+# answer of the learner's own (reply), plays by itself.
+# say: the ones with an answer that the learner says here ("Are you OK?" after an accident).
+- id: first-chat
+  emoji: 👋
+  title: ជួបជនបរទេសលើកដំបូង
+  blurb: និយាយគ្នាពីរបីនាទីដំបូង កុំឲ្យស្ងាត់
+  find: small talk, introduce yourself, ណែនាំខ្លួន, ស្គាល់គ្នា
+  cover: en-nice-to-meet-you
+  hear: [en-where-from]
+  notes: [en-hello, en-how-are-you, en-whats-your-name, en-my-name-is, en-how-spell-that, en-nice-to-meet-you,
+          en-where-from, en-from-cambodia, en-how-about-you, en-first-time-here, en-how-long-staying,
+          en-like-cambodia, en-what-do-you-do, en-what-are-your-hobbies, en-say-again, en-english-not-good, en-english-good,
+          en-have-facebook, en-nice-talking-to-you, en-have-to-go-now, en-see-you-later, en-dlg-meeting-someone]
+- id: saying-no
+  emoji: 🙅
+  title: ហ៊ានថា «អត់ទេ»
+  blurb: គេបបួល គេសុំលេខ ឬប៉ះខ្លួន៖ ប្រាប់ឲ្យគួរសម តែច្បាស់
+  find: say no, refuse, បដិសេធ, ប្រកែក
+  cover: en-no-thanks
+  notes: [en-no-thanks, en-i-dont-want-to, en-i-said-no, en-please-dont-touch-me, en-please-stop,
+          en-massage-respectful, en-leave-me-alone, en-ill-get-my-manager, en-im-calling-the-police,
+          en-sorry-im-working, en-sorry-cant-do-that, en-let-me-ask-my-boss, en-can-i-get-your-number,
+          en-take-your-picture, en-id-rather-not, en-already-ate, en-i-dont-drink, en-cant-tonight,
+          en-maybe-next-time, en-cant-lend-money, en-are-you-sure, en-have-to-go-now, en-dlg-rather-not-photo]
+- id: phone-call
+  emoji: 📞
+  title: និយាយទូរស័ព្ទជាអង់គ្លេស
+  blurb: គេតេមកនិយាយអង់គ្លេស កុំអាលចុចបិទណា
+  find: phone call, on the phone, ខលទូរស័ព្ទ
+  cover: en-phone-hello
+  notes: [en-phone-hello, en-phone-is-this-sokha, en-phone-whos-calling, en-phone-hear-me, en-phone-cant-hear,
+          en-phone-bad-signal, en-phone-got-cut-off, en-speak-slowly, en-say-again, en-phone-where-are-you,
+          en-phone-on-my-way, en-phone-five-minutes, en-phone-send-location, en-phone-outside,
+          en-phone-busy, en-phone-im-driving, en-phone-call-back, en-shes-not-here, en-phone-telegram,
+          en-phone-wrong-number, en-missed-your-call, en-see-you-later, en-dlg-key-not-working]
+- id: money
+  emoji: 💵
+  title: គិតលុយ អាប់លុយ
+  blurb: ប្រាប់តម្លៃ ឲ្យគេស្កេន រកលុយអាប់ កុំឲ្យច្រឡំ
+  find: paying, payment, បង់លុយ, លុយអាប់
+  cover: en-your-change
+  notes: [en-how-much, en-its-5-dollars, en-make-it-cheaper, en-best-price, en-10-in-total, en-cash-or-qr,
+          en-scan-here, en-payment-didnt-go-through, en-havent-received-it, en-show-me-the-payment,
+          en-it-went-through, en-pay-by-card, en-cash-only, en-have-change, en-smaller-bills, en-no-change,
+          en-fifteen-or-fifty, en-your-change, en-wrong-change, en-keep-the-change, en-you-forgot-your-change,
+          en-dlg-paying-change]
+- id: unhappy-customer
+  emoji: 😠
+  title: ភ្ញៀវខឹង ឬត្អូញត្អែរ
+  blurb: សុំទោស ជួយដោះស្រាយ កុំឲ្យរឿងតូចទៅជាធំ
+  find: complain, complaint, angry guest, angry customer, unhappy guest, ភ្ញៀវខឹង, ភ្ញៀវអត់ពេញចិត្ត, ត្អូញត្អែរ, ភ្ញៀវត្អូញត្អែរ, ភ្ញៀវមួម៉ៅ
+  cover: en-waiting-thirty-minutes
+  hear: [en-not-what-we-agreed-on, en-thats-perfect-thanks]
+  notes: [en-taking-so-long, en-waiting-thirty-minutes, en-sorry-for-the-wait, en-its-not-working,
+          en-can-you-show-me, en-so-sorry-about-that, en-let-me-check, en-wrong-change, en-sorry-my-mistake,
+          en-not-what-we-agreed-on, en-understand-let-me-help, en-can-i-get-a-refund, en-want-my-money-back,
+          en-this-is-ridiculous, en-let-me-ask-my-boss, en-speak-to-the-manager, en-ill-get-my-manager,
+          en-please-dont-yell-at-me, en-ill-take-care-of-it, en-thank-you-for-being-so-patient,
+          en-thats-perfect-thanks, en-dlg-borrow-my-charger]
+- id: airport-run
+  emoji: 🛺
+  title: រត់តុកតុកមួយថ្ងៃ
+  blurb: ប្រាប់តម្លៃ ជូនទៅព្រលានយន្តហោះ ហើយកុំឲ្យភ្ញៀវភ្លេចឥវ៉ាន់
+  find: tuk-tuk driver, អ្នករត់តុកតុក
+  topic: drive
+  cover: en-ride-room-for-bags
+  notes: [en-need-tuktuk, en-ride-where-to, en-ride-sorry-where, en-show-on-map, en-ride-three-dollars, en-how-much-airport,
+          en-ride-room-for-bags, en-airport-what-time-flight, en-get-in, en-how-long-does-it-take,
+          en-traffic-bad, en-car-going-to-make-it, en-drive-slower, en-go-straight, en-turn-left-here,
+          en-ride-where-stop, en-ride-drop-me-off, en-ride-were-here, en-cash-or-qr, en-ride-only-have-twenty,
+          en-ride-dont-forget-phone, en-ride-give-me-five-stars, en-enjoy-trip, en-dlg-airport-fare]
+- id: tomorrow-temples
+  emoji: 🌅
+  title: ស្អែកជូនភ្ញៀវទៅប្រាសាទ
+  blurb: ប្រាប់តម្លៃមួយថ្ងៃ ណាត់ម៉ោងទៅទទួល ហើយប្រាប់កន្លែងចាំ
+  topic: drive
+  cover: en-trip-angkor-wat-tomorrow
+  notes: [en-trip-angkor-wat-tomorrow, en-trip-which-temples, en-trip-how-much-small-tour, en-trip-big-tour-is-twenty,
+          en-day-trip-price, en-trip-tickets-not-included, en-trip-want-to-see-sunrise,
+          en-trip-for-sunrise-four-thirty, en-where-staying, en-trip-what-time-pick-you-up, en-trip-where-pick-you-up,
+          en-trip-pick-you-up-at-five, en-ill-wait-here, en-call-when-ready, en-dlg-temple-day]
+- id: hotel-check-in
+  emoji: 🏨
+  title: វេនដំបូងនៅសណ្ឋាគារ
+  blurb: ពីភ្ញៀវអូសវ៉ាលីចូលមក រហូតដល់បានសោបន្ទប់
+  find: check-in, reception, receptionist, ឆែកអ៊ីន, អ្នកទទួលភ្ញៀវ
+  topic: hotel
+  cover: en-hotel-here-key
+  notes: [en-hotel-welcome, en-hotel-reservation, en-hotel-room-tonight, en-hotel-your-name, en-hotel-nights,
+          en-hotel-one-bed-or-two, en-hotel-fan-or-ac, en-hotel-price-night, en-hotel-pay-at-check-out,
+          en-hotel-breakfast-included,
+          en-hotel-passport, en-hotel-just-make-copy, en-hotel-give-it-right-back, en-hotel-room-not-ready,
+          en-hotel-leave-bags-here, en-hotel-here-key, en-hotel-check-out, en-hotel-help-with-bags,
+          en-hotel-elevator, en-hotel-this-way, en-hotel-wifi-password, en-hotel-need-anything, en-dlg-check-in]
+- id: temple-day
+  emoji: 🛕
+  title: ថ្ងៃដំបូងនាំភ្ញៀវទេសចរ
+  blurb: ដើរមើលប្រាសាទមួយថ្ងៃ ពីព្រឹករហូតដល់ថ្ងៃលិច
+  find: tour guide, មគ្គុទ្ទេសក៍, អ្នកនាំភ្ញៀវ
+  topic: tours
+  cover: en-tour-how-old-temple
+  notes: [en-tour-im-your-guide, en-tour-plan-today, en-tour-everyone-here, en-tour-what-time-leave,
+          en-tour-where-buy-tickets, en-tour-one-hour-here, en-tour-follow-me, en-tour-lost-call-me,
+          en-tour-watch-step, en-tour-how-old-temple, en-tour-why-five-towers, en-tour-anyone-have-a-question, en-tour-cover-shoulders-knees,
+          en-tour-go-inside,
+          en-tour-take-off-shoes, en-tour-dont-touch, en-tour-take-your-picture, en-tour-one-two-three-smile,
+          en-where-restroom,
+          en-tour-take-a-break, en-tour-time-to-go, en-tour-sunset-time, en-tour-great-time,
+          en-tour-thanks-for-coming, en-dlg-back-at-1215]
+- id: busy-dinner
+  emoji: 🍜
+  title: វេនដំបូងនៅហាងបាយ
+  blurb: ភ្ញៀវពេញហាងក៏អត់ភ័យ ដឹងថាត្រូវនិយាយអី
+  find: waiter, waitress, អ្នករត់តុ
+  topic: food
+  cover: en-food-careful-hot
+  notes: [en-food-how-many, en-food-all-tables-taken, en-food-sit-anywhere, en-food-menu,
+          en-food-right-with-you, en-food-what-like, en-food-ill-have, en-food-is-it-spicy,
+          en-food-allergic-peanuts, en-food-ask-kitchen, en-food-drink, en-food-order-right,
+          en-food-out-of-fish, en-food-careful-hot, en-food-still-waiting, en-food-didnt-order, en-food-new-one,
+          en-food-take-your-plate, en-food-bill, en-food-together-separate, en-food-four-fifty, en-dlg-check]
+- id: selling-online
+  emoji: 📦
+  title: ថ្ងៃដំបូងលក់អនឡាញ
+  blurb: ពីភ្ញៀវឆាតសួរ រហូតដល់ឥវ៉ាន់ដល់ដៃគេ
+  find: online shop, លក់អនឡាញ
+  topic: shop
+  cover: en-shop-do-you-deliver
+  hear: [en-shop-show-me-a-picture]
+  notes: [en-shop-still-available, en-shop-message-me-telegram, en-shop-show-me-a-picture, en-shop-in-black,
+          en-shop-sold-out, en-shop-what-size, en-online-size-chart, en-online-your-measurements, en-shop-dont-have-your-size, en-shop-only-one-left, en-how-much, en-make-it-cheaper,
+          en-shop-final-price, en-shop-do-you-deliver, en-online-how-much-is-delivery, en-online-delivery-isnt-included, en-online-how-long-delivery-take,
+          en-online-send-to-siem-reap, en-phone-send-location, en-shop-name-and-number, en-phone-number,
+          en-shop-pay-when-it-arrives, en-online-send-qr, en-havent-received-it, en-online-got-the-payment,
+          en-shop-when-will-i-get-it, en-shop-driver-will-call, en-shop-hasnt-arrived, en-shop-exchange,
+          en-dlg-boat-delivery]
+- id: massage-start-to-end
+  emoji: 💆
+  title: ថ្ងៃដំបូងធ្វើម៉ាស្សា
+  blurb: ចាប់ពីភ្ញៀវចូល ដល់ភ្ញៀវលា ហើយហ៊ានឃាត់បើគេហួសហេតុ
+  find: massage therapist, អ្នកម៉ាស្សា
+  topic: massage
+  cover: en-massage-lie-stomach
+  notes: [en-massage-would-you-like, en-massage-what-kind, en-massage-how-long, en-massage-price, en-massage-shoes,
+          en-massage-wash-your-feet, en-massage-change-clothes, en-massage-keep-underwear-on, en-massage-any-pain,
+          en-massage-neck-shoulders-sore, en-massage-lie-stomach, en-massage-pressure, en-massage-softer,
+          en-massage-that-hurts, en-massage-turn-over, en-massage-only-massage, en-please-dont-touch-me,
+          en-massage-no-kissing, en-massage-your-hour-is-up, en-massage-thirty-more-minutes, en-massage-finished,
+          en-massage-great, en-massage-tip, en-dlg-massage-pressure]
+- id: haircut
+  emoji: 💇
+  title: ថ្ងៃដំបូងនៅហាងកាត់សក់
+  blurb: ភ្ញៀវចង់បានម៉ូតណា កាត់ឲ្យត្រូវចិត្តគេ
+  find: barber, hairdresser, ជាងកាត់សក់
+  topic: beauty
+  cover: en-hair-this-much
+  hear: [en-i-love-it-thank-you]
+  notes: [en-hair-how-much-haircut, en-how-long-is-the-wait, en-fully-booked-today, en-how-about-five-oclock,
+          en-sit-down, en-hair-how-would-you-like-it, en-hair-like-this-photo, en-hair-just-a-trim,
+          en-hair-short-sides-long-top, en-hair-not-too-short, en-hair-this-much, en-hair-hold-still,
+          en-hair-see-the-back, en-hair-is-the-length-ok, en-hair-a-little-shorter, en-massage-water-too-hot,
+          en-i-love-it-thank-you, en-shop-looks-good, en-cash-or-qr, en-massage-come-again,
+          en-dlg-hair-photo]
+- id: first-night-bar
+  emoji: 🍺
+  title: យប់ដំបូងនៅបារ
+  blurb: ហាត់មួយជុំមុនចូលវេន យប់នេះលែងភ័យ
+  find: bartender, អ្នករត់តុនៅបារ
+  topic: bar
+  cover: en-bar-beer
+  notes: [en-good-evening, en-bar-what-get, en-bar-what-beers, en-bar-beer, en-bar-bottle-can-draft,
+          en-bar-glass-ice, en-bar-coming-right-up, en-bar-tab, en-bar-pay-now-later, en-bar-another,
+          en-bar-same-again, en-where-restroom, en-bar-smoke-here, en-bar-buy-drink, en-sorry-im-working,
+          en-please-dont-touch-me, en-how-about-some-water, en-bar-had-enough, en-bar-last-call, en-bar-owe,
+          en-bar-tuk-tuk, en-dlg-bar-pay]
+- id: first-day-nanny
+  emoji: 🧸
+  title: ថ្ងៃដំបូងមើលក្មេង
+  blurb: ដូរខោទឹកនោម ងូតទឹក ហើយប្រាប់ប៉ាម៉ាក់គេពេលល្ងាច
+  find: nanny, babysitter, មើលក្មេង
+  topic: house
+  cover: en-house-hold-my-hand
+  hear: [en-house-call-if-problem]
+  notes: [en-house-call-if-problem, en-house-how-use, en-house-diaper, en-house-give-medicine,
+          en-house-pool-alone, en-house-wash-your-hands, en-be-careful, en-house-hold-my-hand,
+          en-house-need-to-pee, en-nanny-nap-time, en-house-shes-sleeping, en-nanny-wont-stop-crying,
+          en-house-pick-her-up, en-house-time-for-bath, en-house-hit-his-head, en-partner-she-has-fever,
+          en-house-come-home-now, en-house-how-was-he, en-house-she-didnt-eat, en-house-done-for-today,
+          en-see-you-tomorrow, en-dlg-house-pick-up]
+- id: first-week-office
+  emoji: 💼
+  title: សប្តាហ៍ដំបូងនៅការិយាល័យ
+  blurb: អត់ច្បាស់ត្រូវសួរ ធ្វើការឲ្យទាន់ ហើយឈឺត្រូវប្រាប់
+  find: office, coworkers, មិត្តរួមការងារ
+  topic: office
+  say: [en-office-have-a-minute, en-office-who-should-i-ask, en-office-what-time-meeting]
+  cover: en-office-working-on-it
+  notes: [en-office-im-new-here, en-nice-to-meet-you, en-office-have-a-minute, en-house-how-use,
+          en-office-who-should-i-ask, en-office-explain-again, en-office-when-need-it,
+          en-office-finish-by-friday, en-office-working-on-it, en-office-report-ready, en-office-is-this-right,
+          en-office-do-one-again, en-office-just-sent-it, en-office-what-time-meeting, en-sorry-im-late,
+          en-office-any-questions, en-office-good-job, en-im-sick-cant-come-in, en-office-tomorrow-off,
+          en-see-you-tomorrow, en-dlg-office-sick]
+- id: job-interview
+  emoji: 📄
+  title: ថ្ងៃទៅសម្ភាសការងារ
+  blurb: គេសួរអីខ្លះ ឆ្លើយម៉េច ហើយគួរសួរគេវិញពីអី
+  find: job interview, interview, សម្ភាសន៍, សម្ភាស
+  topic: job
+  cover: en-job-here-for-interview
+  notes: [en-job-where-is-the-interview, en-job-here-for-interview, en-nice-to-meet-you, en-job-a-little-nervous,
+          en-job-tell-me-about-yourself, en-job-any-experience, en-job-worked-at-a-cafe, en-job-why-work-here,
+          en-job-hows-your-english, en-job-ask-another-way, en-job-nights-and-weekends, en-job-expected-salary,
+          en-job-any-questions-for-me, en-job-working-hours, en-job-how-many-days-off, en-job-do-i-have-to-pay,
+          en-job-when-can-you-start, en-job-start-immediately, en-job-call-you-by-friday, en-job-thank-you-for-your-time,
+          en-job-you-got-the-job, en-job-read-contract-first, en-dlg-job-interview]
+- id: first-day-class
+  emoji: 🏫
+  title: ថ្ងៃដំបូងក្នុងថ្នាក់
+  blurb: គ្រូនិយាយសុទ្ធតែអង់គ្លេស ក៏អ្នកនៅតែតាមទាន់
+  find: english class, រៀនភាសាអង់គ្លេស
+  topic: school
+  cover: en-study-repeat-after-me
+  hear: [en-study-repeat-after-me, en-study-not-quite-try-again, en-study-due-on-friday, en-study-no-class-tomorrow]
+  say: [en-how-spell-that, en-study-what-time-class-start, en-study-borrow-a-pen]
+  notes: [en-study-what-time-class-start, en-good-morning, en-sorry-im-late, en-how-spell-that,
+          en-study-what-are-you-studying,
+          en-study-what-year-are-you-in, en-study-favorite-subject, en-study-what-page, en-study-borrow-a-pen, en-study-repeat-after-me,
+          en-study-how-do-you-say-this-word, en-study-not-quite-try-again, en-study-dont-be-shy,
+          en-study-dont-know-answer, en-whats-this-in-english, en-basics-do-you-understand,
+          en-office-explain-again, en-basics-let-me-think, en-study-work-with-a-partner,
+          en-study-go-to-the-restroom, en-study-finish-your-homework, en-study-due-on-friday,
+          en-study-no-class-tomorrow, en-see-you-later, en-dlg-school-yes]
+- id: partners-parents
+  emoji: 🏡
+  title: ជួបឪពុកម្តាយសង្សារ
+  blurb: ញ៉ាំបាយជាមួយគ្នាលើកដំបូង ឲ្យពួកគាត់ចូលចិត្តភ្លាម
+  find: meet the parents, ឪពុកម្តាយសង្សារ
+  topic: partner
+  cover: en-partner-help-yourself
+  hear: [en-what-do-you-do, en-hotel-dont-eat, en-tour-safe-trip-home]
+  notes: [en-nice-to-meet-you, en-partner-heard-so-much-about-you, en-partner-what-call-you,
+          en-partner-this-is-from-my-mom, en-english-not-good, en-speak-slowly, en-partner-how-did-you-meet,
+          en-partner-how-long-together, en-what-do-you-do, en-partner-parents-do, en-any-brothers-or-sisters,
+          en-hotel-dont-eat, en-partner-help-yourself, en-really-like-it, en-im-full,
+          en-partner-let-me-do-dishes, en-take-photo, en-partner-thanks-for-having-us, en-partner-say-hi-family,
+          en-tour-safe-trip-home, en-dlg-parents-video-call]
+- id: flight-abroad
+  emoji: ✈️
+  title: ជិះយន្តហោះទៅក្រៅប្រទេស
+  blurb: ចាប់ពីកន្លែងឆែកសំបុត្រ រហូតដល់ចេញពីព្រលាននៅស្រុកគេ
+  find: airport, flight, ឡើងយន្តហោះ
+  topic: travel
+  cover: en-abroad-return-ticket
+  hear: [en-hotel-passport]
+  say: [en-bar-seat-taken]
+  notes: [en-hotel-passport, en-abroad-return-ticket, en-abroad-last-name, en-abroad-where-next,
+          en-air-see-boarding-pass, en-air-what-did-they-say, en-abroad-missed-my-flight, en-bar-seat-taken,
+          en-air-chicken-or-fish, en-have-some-water, en-abroad-line-for-passport-control, en-abroad-purpose-of-visit,
+          en-abroad-how-long-in-country,
+          en-abroad-where-will-you-stay, en-say-again, en-type-it-here, en-abroad-khmer-interpreter,
+          en-abroad-date-of-birth, en-abroad-cant-find-my-bag, en-abroad-bus-downtown, en-think-im-lost,
+          en-abroad-have-a-good-one, en-dlg-passport-control]
+- id: doctor-pharmacy
+  emoji: 🤒
+  title: នាំជនបរទេសទៅពេទ្យ ឬហាងលក់ថ្នាំ
+  blurb: សួរថាឈឺអី បកប្រែឲ្យគេ ហើយប្រាប់របៀបលេបថ្នាំ
+  find: doctor, clinic, ទៅពេទ្យ
+  cover: en-have-a-fever
+  hear: [en-have-a-fever, en-when-will-i-get-the-results, en-feel-much-better]
+  say: [en-when-did-the-pain-start]
+  notes: [en-dont-feel-well, en-my-stomach-hurts, en-have-a-fever, en-where-does-it-hurt,
+          en-when-did-the-pain-start, en-did-he-vomit, en-dont-worry, en-you-should-see-a-doctor, en-take-you-to-hospital,
+          en-they-want-to-see-your-passport, en-you-have-to-pay-first, en-i-can-translate-for-you,
+          en-house-tell-him-khmer, en-you-need-a-blood-test, en-when-will-i-get-the-results,
+          en-he-says-its-not-serious, en-pharmacy-near-here, en-medicine-how-do-i-take-this,
+          en-medicine-twice-a-day, en-get-a-receipt, en-house-call-if-problem, en-feel-much-better,
+          en-dlg-one-to-ten]
+- id: emergency
+  emoji: 🚑
+  title: មានគេត្រូវការជំនួយ
+  blurb: ដួលម៉ូតូ ឈឺ ឬបាត់អីមួយ
+  find: accident, គ្រោះថ្នាក់, បន្ទាន់
+  say: [en-are-you-ok]
+  cover: en-help
+  notes: [en-help, en-are-you-ok, en-need-help, en-i-can-help, en-dont-move-help-coming, en-where-does-it-hurt,
+          en-feel-sick, en-dont-worry, en-sit-down, en-drink-some-water, en-i-cant-breathe, en-he-wont-wake-up,
+          en-call-an-ambulance, en-call-ambulance, en-take-you-to-hospital, en-a-dog-bit-me, en-stole-my-bag,
+          en-call-the-police, en-whats-number-for-police, en-lost-my-phone, en-fire-everyone-out,
+          en-dlg-moto-fall]
+# Three more for everybody, then at least one more for each topic, in the order of topics.yaml.
+- id: dinner-with-friends
+  emoji: 🍽️
+  title: ញ៉ាំបាយផ្ទះមិត្តបរទេស
+  blurb: ត្រូវយកអីទៅ ត្រូវនិយាយអី ហើយឆ្អែតហើយប្រាប់គេម៉េច
+  find: dinner party
+  cover: en-bar-cheers
+  hear: [en-come-in, en-hotel-dont-eat]
+  say: [en-praise-you-have-a-beautiful-home, en-this-is-for-you, en-whats-in-this]
+  notes: [en-invite-come-for-dinner-saturday, en-id-love-to, en-what-should-i-bring, en-can-i-bring-a-friend,
+          en-hotel-dont-eat, en-sorry-im-late, en-come-in, en-thanks-for-inviting-me, en-i-brought-some-snacks, en-this-is-for-you,
+          en-praise-you-have-a-beautiful-home, en-partner-help-yourself, en-whats-in-this, en-food-delicious,
+          en-bar-cheers, en-i-dont-drink,
+          en-really-like-it, en-thats-enough-thanks, en-speak-slowly, en-dont-get-the-joke, en-im-full,
+          en-partner-let-me-do-dishes,
+          en-have-to-go-now, en-partner-thanks-for-having-us, en-that-was-so-much-fun, en-did-you-get-home-ok,
+          en-dlg-maybe-is-no]
+- id: lost-passport
+  emoji: 🛂
+  title: ជនបរទេសបាត់លិខិតឆ្លងដែន
+  blurb: ជួយរកសិន កុំទាន់ភ័យ បើរកអត់ឃើញ ចាំទៅប៉ុស្តិ៍ជាមួយគ្នា
+  find: lost passport, បាត់ប៉ាស្ព័រ, បាត់លិខិតឆ្លងដែន
+  cover: en-i-lost-my-passport
+  hear: [en-what-a-relief, en-thanks-for-your-help]
+  say: [en-whats-wrong, en-where-last-see-it, en-where-were-you-sitting, en-what-does-it-look-like, en-is-this-yours]
+  notes: [en-whats-wrong, en-i-lost-my-passport, en-my-wallet-is-gone, en-dont-worry, en-where-last-see-it,
+          en-i-looked-everywhere,
+          en-where-were-you-sitting, en-what-does-it-look-like, en-i-can-help, en-phone-number, en-ill-let-you-know,
+          en-call-your-bank-right-away, en-i-need-a-police-report, en-i-can-go-with-you, en-i-can-translate-for-you,
+          en-you-need-to-call-your-embassy, en-itll-be-ok, en-is-this-yours, en-what-a-relief,
+          en-thanks-for-your-help, en-dlg-stolen-bag-one-number]
+- id: lost-child
+  emoji: 🧒
+  title: ក្មេងបរទេសវង្វេងឪពុកម្តាយ
+  blurb: សួរឲ្យច្បាស់ ជួយរក ហើយកុំទុកក្មេងចោលម្នាក់ឯង
+  find: lost child, វង្វេងកូន, ក្មេងវង្វេង
+  cover: en-we-found-him
+  hear: [en-what-a-relief, en-thanks-for-your-help]
+  say: [en-whats-wrong, en-whats-your-name, en-how-old]
+  notes: [en-whats-wrong, en-i-cant-find-my-son, en-dont-worry, en-what-does-he-look-like, en-where-last-see-him,
+          en-i-looked-everywhere, en-i-can-help, en-phone-number, en-ill-let-you-know, en-call-the-police,
+          en-are-you-lost, en-youre-safe-now, en-whats-your-name, en-how-old, en-sit-down, en-drink-some-water,
+          en-we-found-him, en-what-a-relief, en-thanks-for-your-help, en-dlg-mom-is-lost]
+- id: rainy-ride
+  emoji: 🌧️
+  title: ដឹកភ្ញៀវថ្ងៃភ្លៀង
+  blurb: ភ្លៀងខ្លាំង ផ្លូវស្ទះ តែភ្ញៀវនៅតែចង់ទៅ
+  find: raining, ដឹកភ្ញៀវ
+  topic: drive
+  cover: en-ride-raining
+  say: [en-youre-soaked]
+  notes: [en-its-pouring, en-ride-free-right-now, en-ride-where-to, en-ride-more-than-yesterday, en-get-in,
+          en-youre-soaked, en-ride-close-rain-cover, en-ride-bag-between-your-feet, en-are-you-cold,
+          en-traffic-bad, en-ride-road-closed, en-ride-why-this-way, en-ride-how-much-longer,
+          en-drive-slower, en-car-not-safe-faster, en-kh-stops-after-an-hour, en-ride-were-here,
+          en-ride-get-out-this-side, en-be-careful, en-cash-or-qr, en-ride-have-everything, en-dlg-why-this-street]
+- id: delivery-door
+  emoji: 🛵
+  title: ដឹកម្ហូប រកផ្ទះអត់ឃើញ
+  blurb: ម្ហូបមកដល់ហើយ នៅតែទ្វារផ្ទះគេទេ ដែលរកអត់ឃើញ
+  find: food delivery, ដឹកម្ហូប
+  topic: drive
+  cover: en-ride-your-food-is-here
+  notes: [en-delivery-food-not-ready, en-phone-on-my-way, en-ride-pin-wrong-place, en-phone-send-location,
+          en-ride-cant-find-you, en-ride-what-near, en-delivery-which-gate, en-delivery-guard-wont-let-me-in,
+          en-ride-your-food-is-here, en-delivery-downstairs, en-ride-can-you-come-down, en-delivery-bring-it-up,
+          en-delivery-what-floor, en-delivery-elevator-card, en-delivery-cant-leave-motorbike,
+          en-delivery-tried-to-call, en-delivery-not-home, en-delivery-leave-with-guard, en-delivery-send-photo,
+          en-delivery-soup-spilled, en-delivery-stay-safe, en-dlg-delivery-dog]
+- id: fast-check-out
+  emoji: 🧳
+  title: ភ្ញៀវប្រញាប់ចេញពីសណ្ឋាគារ
+  blurb: ឡានចាំនៅខាងមុខហើយ គិតលុយឲ្យលឿន កុំឲ្យភ្ញៀវភ្លេចអី
+  find: check-out, ឆែកអៅ
+  topic: hotel
+  cover: en-hotel-tuk-tuk-is-here
+  hear: [en-hurry-up-were-late]
+  notes: [en-hotel-wake-us-up, en-hotel-pack-breakfast, en-hotel-checking-out-204, en-hotel-how-was-your-stay,
+          en-hurry-up-were-late, en-hotel-already-paid-online, en-hotel-minibar, en-hotel-whats-this-charge,
+          en-hotel-take-off-bill, en-10-in-total, en-hotel-another-card, en-get-a-receipt,
+          en-hotel-deposit-back, en-hotel-where-leave-key, en-hotel-check-under-bed, en-hotel-left-something,
+          en-hotel-help-with-bags, en-hotel-which-bags-yours, en-hotel-tuk-tuk-is-here,
+          en-hotel-leave-a-review, en-tour-safe-trip-home, en-dlg-twelve-beers]
+- id: phone-at-work
+  emoji: ☎️
+  title: លើកទូរស័ព្ទនៅកន្លែងធ្វើការ
+  blurb: គេតេមកកក់បន្ទប់ ឬរកថៅកែ កុំភ្លេចកត់ឈ្មោះ និងលេខ
+  find: answer the phone, លើកទូរស័ព្ទ
+  topic: hotel
+  say: [en-have-a-nice-day]
+  cover: en-hotel-front-desk
+  notes: [en-hotel-front-desk, en-hotel-book-room-25th, en-say-again, en-speak-slowly, en-hotel-nights,
+          en-hotel-your-name, en-phone-spell-your-name, en-phone-number, en-hotel-what-time-arrive, en-hotel-two-nights-from-25th,
+          en-hotel-booking-confirmed, en-phone-whos-calling, en-phone-which-company, en-call-can-you-hold,
+          en-shes-not-here, en-phone-when-will-he-be-back, en-office-take-a-message, en-phone-ask-him-to-call-me,
+          en-phone-tell-him-you-called, en-call-anything-else-help, en-have-a-nice-day, en-dlg-booking-by-phone]
+- id: storm-on-the-boat
+  emoji: ⛈️
+  title: ខ្យល់ព្យុះពេលនៅលើទូក
+  blurb: មេឃងងឹតភ្លាមៗ ហៅភ្ញៀវឡើងទូកឲ្យគ្រប់ ហើយនាំគេត្រឡប់មកវិញ
+  find: storm, ខ្យល់ព្យុះ
+  topic: tours
+  cover: en-tour-back-on-boat
+  hear: [en-im-so-scared]
+  notes: [en-tour-life-jacket, en-tour-ok-if-cant-swim, en-tour-tighten-it-for-you, en-tour-stay-close-to-boat,
+          en-going-to-rain, en-tour-out-of-the-water, en-tour-too-far-come-back, en-tour-grab-this, en-tour-give-hand,
+          en-tour-back-on-boat, en-tour-sit-down-hold-on, en-tour-everyone-here, en-tour-head-back-now,
+          en-tour-dont-stand-up-yet,
+          en-im-so-scared, en-dont-worry, en-tour-feel-seasick, en-are-you-cold, en-ride-almost-there,
+          en-youre-safe-now, en-tour-too-windy, en-tour-no-boats-today, en-can-i-get-a-refund, en-dlg-storm-bananas]
+- id: food-allergy
+  emoji: 🥜
+  title: ភ្ញៀវអាឡែស៊ីម្ហូប
+  blurb: អត់ច្បាស់ កុំឆ្លើយថាអត់អីទេ ទៅសួរផ្ទះបាយសិន
+  find: food allergy, allergy, allergic, អាឡែស៊ី
+  topic: food
+  cover: en-food-allergic-peanuts
+  hear: [en-feel-much-better]
+  say: [en-are-you-ok]
+  notes: [en-food-any-allergies, en-food-allergic-peanuts, en-food-tell-the-kitchen, en-food-peanuts, en-im-not-sure,
+          en-food-ask-kitchen,
+          en-food-has-peanuts, en-food-whats-in-amok, en-food-fish-sauce-in-this, en-food-something-else-instead,
+          en-food-recommend, en-food-no-nuts-on-this-one, en-are-you-sure, en-food-dont-eat-that-peanuts,
+          en-food-new-one, en-are-you-ok, en-food-allergic-reaction, en-i-cant-breathe, en-call-an-ambulance,
+          en-theyre-on-their-way, en-i-can-go-with-you, en-feel-much-better, en-dlg-one-peanut]
+- id: wet-phone
+  emoji: 📱
+  title: ទូរស័ព្ទភ្ញៀវធ្លាក់ទឹក
+  blurb: គេយកមកទាំងសើម ចាំមើលសិន ថាជួសជុលបានឬអត់
+  find: phone repair, ជួសជុលទូរស័ព្ទ
+  topic: repair
+  cover: en-shop-can-you-fix-it
+  hear: [en-test-it-first, en-thank-you]
+  say: [en-what-happened, en-may-i-take-a-look]
+  notes: [en-repair-fell-in-water, en-repair-dont-turn-it-on, en-shop-can-you-fix-it, en-what-happened,
+          en-its-not-working, en-may-i-take-a-look,
+          en-dont-worry,
+          en-im-not-sure, en-basics-ill-try, en-repair-new-screen, en-repair-back-up-photos,
+          en-how-long-does-it-take, en-shop-come-back-at-five, en-phone-number, en-ill-let-you-know,
+          en-shop-phone-is-ready, en-test-it-first, en-repair-warranty, en-repair-charger-for-this-phone,
+          en-cash-or-qr, en-repair-cant-fix-it, en-its-free, en-thank-you, en-dlg-phone-smells-good]
+- id: pharmacy-counter
+  emoji: 💊
+  title: មួយថ្ងៃនៅហាងលក់ថ្នាំ
+  blurb: សួរឲ្យច្បាស់សិន ចាំលក់ ហើយប្រាប់របៀបប្រើថ្នាំ
+  find: pharmacist, លក់ថ្នាំ
+  topic: shop
+  cover: en-pharmacy-box-or-strip
+  hear: [en-have-a-fever]
+  say: [en-when-did-the-pain-start, en-feel-better-soon]
+  notes: [en-shop-for-a-headache, en-shop-is-it-for-you, en-have-a-fever, en-when-did-the-pain-start,
+          en-shop-allergic-to-medicine, en-pharmacy-any-other-medicine, en-shop-pregnant-is-this-safe,
+          en-pharmacy-dont-wait-see-a-doctor, en-pharmacy-this-medicine, en-pharmacy-have-a-prescription,
+          en-pharmacy-need-a-prescription, en-pharmacy-box-or-strip, en-pharmacy-how-often, en-shop-one-twice-a-day,
+          en-shop-after-meals, en-shop-make-you-sleepy, en-pharmacy-only-for-skin, en-pharmacy-bandages,
+          en-pharmacy-motion-sickness, en-pharmacy-pads-or-tampons, en-cash-or-qr, en-feel-better-soon,
+          en-dlg-pharmacy-no-singing]
+- id: first-massage-guest
+  emoji: 🛏️
+  title: ភ្ញៀវអត់ដែលធ្វើម៉ាស្សា
+  blurb: គេអៀន គេអត់ដឹងត្រូវធ្វើម៉េច ប្រាប់គេបន្តិចម្តងៗ
+  find: first massage
+  topic: massage
+  cover: en-massage-face-goes-here
+  notes: [en-massage-available-now, en-massage-your-first-massage, en-massage-never-had-before, en-massage-male-or-female,
+          en-massage-best-for-back-pain, en-massage-any-injuries, en-massage-areas-to-avoid,
+          en-massage-which-oil, en-massage-take-off-jewelry, en-massage-take-everything-off,
+          en-massage-step-out-change, en-massage-towel-cover, en-massage-covered-whole-time,
+          en-massage-face-goes-here, en-massage-tell-me, en-massage-that-tickles, en-massage-right-spot,
+          en-massage-pressure-perfect, en-massage-ten-minutes-left, en-massage-sorry-to-wake-you,
+          en-massage-get-up-slowly, en-massage-get-dressed, en-dlg-just-a-little-nap]
+- id: wedding-morning
+  emoji: 👰
+  title: ផាត់មុខកូនក្រមុំ
+  blurb: គេប្រញាប់ផង ភ័យផង តែអ្នកកុំប្រញាប់តាមគេ
+  find: makeup, ផាត់មុខ
+  topic: beauty
+  cover: en-makeup-do-you-do-hair-and-makeup
+  hear: [en-hurry-up-were-late, en-tailor-zipper-is-broken, en-i-love-it-thank-you]
+  notes: [en-makeup-do-you-do-hair-and-makeup, en-congratulations, en-sit-down, en-makeup-sensitive-skin,
+          en-makeup-light-or-heavy, en-hair-like-this-photo, en-hair-hold-still, en-lashes-keep-your-eyes-closed,
+          en-makeup-too-light-for-my-skin, en-makeup-tone-it-down, en-lashes-dont-rub-your-eyes, en-nails-still-wet,
+          en-hurry-up-were-late, en-dont-worry, en-in-ten-minutes, en-rental-help-you-put-it-on,
+          en-tailor-zipper-is-broken, en-let-me-fix-that, en-how-does-it-look, en-makeup-beautiful-bride,
+          en-i-love-it-thank-you,
+          en-dlg-makeup-bride-call]
+- id: closing-time
+  emoji: 🌙
+  title: បារជិតបិទ
+  blurb: គិតលុយ ហៅតុកតុក ហើយជូនភ្ញៀវចុងក្រោយទៅដល់មាត់ទ្វារ
+  find: last call, បិទបារ
+  topic: bar
+  cover: en-bar-last-call
+  notes: [en-bar-last-call, en-bar-two-more, en-bar-close-midnight, en-bar-had-a-lot-tonight, en-bar-had-enough,
+          en-how-about-some-water, en-bar-finish-your-drinks, en-bar-close-my-tab, en-bar-name-on-the-tab,
+          en-bar-only-had-four-beers, en-bar-count-them-together, en-bar-what-time-do-you-finish,
+          en-bar-are-you-driving, en-bar-tuk-tuk, en-bar-tell-the-driver, en-you-forgot-your-bag,
+          en-bar-you-need-to-leave, en-get-home-safe, en-bar-stock-the-fridge, en-bar-how-much-did-we-make,
+          en-bar-any-problems-tonight, en-dlg-wheres-my-phone]
+- id: repair-visit
+  emoji: 🔧
+  title: ជាងទៅជួសជុលផ្ទះគេ
+  blurb: រកកន្លែងខូច ប្រាប់តម្លៃសិន ធ្វើរួចកុំភ្លេចសម្អាត
+  find: repairman, plumber, electrician, ជាងជួសជុល
+  topic: repair
+  cover: en-house-sink-leaking
+  hear: [en-house-sink-leaking, en-house-fix-drain-clogged]
+  say: [en-may-i-take-a-look]
+  notes: [en-house-fix-friend-gave-number, en-house-sink-leaking, en-house-fix-come-today-urgent,
+          en-house-fix-send-photo-first, en-house-fix-come-at-four, en-house-fix-charge-to-look,
+          en-house-fix-drain-clogged, en-house-fix-when-did-it-start, en-may-i-take-a-look, en-house-fix-water-valve,
+          en-house-fix-found-the-problem, en-house-fix-price-first, en-house-fix-include-parts, en-house-fix-go-ahead,
+          en-house-buy-a-part, en-house-fix-about-two-hours, en-house-fix-come-back-tomorrow, en-house-its-fixed,
+          en-house-fix-clean-up-when-done, en-house-fix-guarantee, en-house-fix-broke-again,
+          en-dlg-house-faucet-again]
+- id: meeting-in-english
+  emoji: 👥
+  title: ប្រជុំជាអង់គ្លេស
+  blurb: ស្តាប់ឲ្យទាន់ អត់យល់ត្រូវសួរ ហើយហ៊ាននិយាយម្តងដែរ
+  find: meeting, ប្រជុំ
+  topic: office
+  cover: en-office-on-mute
+  hear: [en-office-on-mute]
+  say: [en-basics-ask-a-question]
+  notes: [en-office-join-online, en-sorry-im-late, en-office-go-around-say-names, en-office-take-notes,
+          en-office-on-mute, en-office-was-on-mute, en-office-share-your-screen, en-office-chart-last-years-results,
+          en-office-go-back-one-slide, en-say-again, en-sorry-to-interrupt, en-basics-ask-a-question,
+          en-office-want-to-add-anything, en-thats-a-good-idea, en-office-dont-think-will-work,
+          en-understand-but-dont-agree, en-let-me-finish, en-office-get-back-to-you, en-office-any-questions,
+          en-office-put-in-an-email, en-office-thats-all-from-me, en-dlg-office-empty-room]
+- id: fixing-a-mistake
+  emoji: ✉️
+  title: ធ្វើខុស ត្រូវកែឲ្យទាន់
+  blurb: អ៊ីមែលផង តេផង សុំទោសម្តងបានហើយ សំខាន់កែឲ្យត្រូវ
+  find: my mistake, ធ្វើខុស
+  topic: office
+  cover: en-job-made-a-mistake
+  notes: [en-office-forgot-attachment, en-office-cant-open-file, en-office-just-sent-it, en-office-latest-version,
+          en-office-few-small-mistakes, en-office-double-check-numbers, en-job-made-a-mistake, en-let-me-fix-that,
+          en-office-tell-me-sooner, en-office-wont-happen-again, en-office-copy-me-on-email, en-call-bill-higher,
+          en-call-called-three-times, en-so-sorry-about-that, en-call-confirm-phone-number, en-call-can-you-hold,
+          en-call-let-me-transfer-you, en-ill-take-care-of-it, en-phone-call-back, en-thank-you-for-being-so-patient,
+          en-call-anything-else-help, en-dlg-office-expensive-lunch]
+- id: trial-shift
+  emoji: 👕
+  title: ថ្ងៃសាកធ្វើការ
+  blurb: អីៗសុទ្ធតែថ្មី អត់ដឹងត្រូវសួរ កុំឈរស្ងៀម
+  find: trial day, សាកធ្វើការ
+  topic: job
+  cover: en-job-now-you-try
+  notes: [en-job-trial-day, en-job-trial-day-paid, en-office-im-new-here, en-job-know-how-to-use, en-job-now-you-try,
+          en-job-not-like-that, en-office-is-this-right, en-job-write-that-down, en-job-not-sure-just-ask,
+          en-job-what-should-i-do-next, en-house-where-put, en-job-where-keep-tape, en-job-give-me-a-hand,
+          en-job-missed-a-spot, en-job-made-a-mistake, en-job-everyone-makes-mistakes, en-job-take-my-break,
+          en-job-doing-great, en-job-what-do-better, en-job-like-it-so-far, en-job-when-hear-from-you,
+          en-dlg-job-remember-mine]
+- id: presentation-day
+  emoji: 🎤
+  title: ឡើងនិយាយមុខថ្នាក់
+  blurb: ភ័យក៏មិនអីដែរ ឲ្យតែដឹងថាត្រូវចាប់ផ្តើមម៉េច និងចប់ម៉េច
+  find: presentation, ធ្វើបទបង្ហាញ
+  topic: school
+  cover: en-study-my-presentation-is-about
+  say: [en-office-any-questions]
+  hear: [en-class-youll-do-great, en-class-a-little-louder, en-class-well-done]
+  notes: [en-study-whos-doing-what, en-study-how-long-should-it-be, en-office-check-my-english,
+          en-nervous-speaking-english, en-class-youll-do-great, en-study-lets-get-started, en-class-who-goes-first,
+          en-study-you-go-first, en-good-morning, en-study-my-presentation-is-about,
+          en-class-a-little-louder, en-job-can-i-start-over, en-learn-forgot-the-word,
+          en-learn-say-it-another-way, en-study-thanks-for-listening, en-office-any-questions, en-basics-ask-a-question,
+          en-say-again,
+          en-basics-let-me-think, en-im-not-sure, en-job-did-i-answer, en-class-well-done,
+          en-dlg-one-more-in-the-group]
+- id: small-argument
+  emoji: 💔
+  title: ឈ្លោះគ្នាបន្តិច ហើយត្រូវគ្នាវិញ
+  blurb: អន់ចិត្តត្រូវប្រាប់គ្នា ហើយខុសត្រូវហ៊ានសុំទោស
+  find: argue, ឈ្លោះជាមួយសង្សារ
+  topic: partner
+  cover: en-partner-hurt-my-feelings
+  notes: [en-are-you-angry, en-partner-need-to-tell-you-something, en-partner-just-listen,
+          en-partner-said-youd-pick-me-up, en-partner-hurt-my-feelings, en-partner-not-listening-to-me,
+          en-partner-not-what-i-meant, en-partner-why-not-tell-me, en-please-dont-yell-at-me,
+          en-partner-lets-not-fight, en-partner-need-time-alone, en-partner-cool-down-first, en-lets-talk,
+          en-partner-i-overreacted, en-partner-shouldnt-have-said-that, en-sorry-was-wrong,
+          en-partner-still-a-little-upset, en-how-can-i-make-it-up-to-you, en-partner-can-i-have-a-hug,
+          en-partner-are-we-ok, en-i-love-you, en-dlg-making-up]
+- id: room-abroad
+  emoji: 🔑
+  title: ជួលបន្ទប់នៅក្រៅប្រទេស
+  blurb: សួរឲ្យអស់សិន ចាំបង់លុយ ហើយពេលអីមួយខូច ដឹងថាត្រូវប្រាប់គេម៉េច
+  find: rent a room, ជួលបន្ទប់
+  topic: travel
+  cover: en-abroad-room-still-available
+  notes: [en-abroad-room-still-available, en-abroad-come-and-see-it, en-how-much-is-the-deposit,
+          en-water-electricity-included,
+          en-any-extra-fees, en-when-move-in, en-start-with-one-month, en-read-it-at-home,
+          en-abroad-get-in-writing, en-one-months-notice, en-where-do-i-sign, en-get-a-receipt,
+          en-abroad-turn-up-heat, en-abroad-heat-not-working, en-abroad-someone-come-fix,
+          en-abroad-mold-on-wall, en-abroad-which-bin, en-abroad-your-turn-bathroom,
+          en-abroad-open-window-cook, en-abroad-keep-it-down, en-not-in-the-contract, en-abroad-moving-out,
+          en-abroad-get-my-deposit-back,
+          en-dlg-travel-landlord-coat]

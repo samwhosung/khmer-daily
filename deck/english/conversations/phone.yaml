@@ -1,0 +1,167 @@
+- id: en-dlg-phone-mango-tree
+  title: រកសេវា
+  title_en: Looking for a signal
+  ctx: 📱 មិត្តតេមកពីភូមិ
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: f
+      en: Hi! Can you hear me?
+      km: សួស្តី! ឮខ្ញុំទេ?
+    - who: អ្នក
+      spk: m
+      en: You're breaking up.
+      km: សំឡេងដាច់ៗ
+    - who: មិត្តបរទេស
+      spk: f
+      en: Wait a second. How about now?
+      km: ចាំមួយភ្លែត ចុះឥឡូវ?
+    - who: អ្នក
+      spk: m
+      en: Much better! Where are you?
+      km: ច្បាស់ជាងមុនច្រើន! ឥឡូវនៅណា?
+      gloss: much better = ច្បាស់ជាងមុនច្រើន
+    - who: មិត្តបរទេស
+      spk: f
+      en: In a mango tree! It's the only place with a signal!
+      km: នៅលើដើមស្វាយ! មានតែនៅលើនេះទេ ទើបមានសេវា!
+      gloss: in = នៅលើ | tree = ដើម | only = មានតែ | place = កន្លែង | with = មាន | signal = សេវា
+  note: "{How about now?} សួរពេលដូរកន្លែង ឬកែអីមួយរួច ចង់ដឹងថាបានឬនៅ"
+  find: bad line, signal, phone call, village, សេវា, សំឡេងដាច់, តេ, ភូមិ
+
+- id: en-dlg-phone-grandma-birthday
+  title: តេមករកអ្នកណា?
+  title_en: Who is she calling?
+  ctx: 📱 លេខបរទេសតេមក
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: យាយម្នាក់
+      spk: f
+      en: Happy birthday, sweetheart! It's Grandma!
+      km: រីករាយថ្ងៃកំណើតចៅសម្លាញ់! យាយហ្នឹងណា!
+      gloss: sweetheart = ចៅសម្លាញ់ | it's = ហ្នឹង
+    - who: អ្នក
+      spk: m
+      en: Sorry, wrong number.
+      km: សុំទោស ខុសលេខហើយ
+    - who: យាយម្នាក់
+      spk: f
+      en: Oh, I'm so sorry! When's your birthday?
+      km: អូ សុំទោសណា! ខួបកំណើតចៅថ្ងៃណាដែរ?
+      gloss: when's = ថ្ងៃណា | your = ចៅ
+    - who: អ្នក
+      spk: m
+      en: It's in May.
+      km: នៅខែឧសភា
+    - who: យាយម្នាក់
+      spk: f
+      en: Then I'll call you again in May!
+      km: អញ្ចឹងដល់ខែឧសភា ចាំយាយតេមកម្តងទៀតណា!
+      gloss: then = អញ្ចឹង | I'll = យាយនឹង | call = តេ | you = ចៅ | in = ដល់
+  note: "{Sweetheart} ចាស់ៗហៅកូនចៅ ហើយគូស្នេហ៍ក៏ហៅគ្នាអញ្ចឹងដែរ"
+  find: wrong number, birthday, grandma, stranger, ខុសលេខ, ខួបកំណើត, យាយ
+
+- id: en-dlg-phone-late-for-dinner
+  title: ល្ងាចនេះទៅ ឬអត់ទៅ?
+  title_en: Dinner or no dinner?
+  ctx: 📱 មានណាត់ញ៉ាំបាយជាមួយមិត្ត
+  heading: តាមទូរស័ព្ទ
+  band: 2
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: Sorry, I'm running late! I haven't even left yet!
+      km: សុំទោស ខ្ញុំទៅយឺតហើយ! អត់ទាន់ចេញពីផ្ទះផង!
+      gloss: haven't = អត់ | even = ផង | left = ចេញពីផ្ទះ | yet = ទាន់
+    - who: អ្នក
+      spk: f
+      en: Can we do it another day?
+      km: ប្តូរទៅថ្ងៃផ្សេងបានទេ?
+    - who: មិត្តបរទេស
+      spk: m
+      en: Oh no! Are you mad at me?
+      km: ស្លាប់ហើយ! ខឹងខ្ញុំមែនទេ?
+      gloss: at = នឹង
+    - who: អ្នក
+      spk: f
+      en: No, I'm already in bed!
+      km: អត់ទេ ខ្ញុំចូលគេងបាត់ហើយ!
+      gloss: already = បាត់ហើយ | in = លើ | bed = គ្រែ
+    - who: មិត្តបរទេស
+      spk: m
+      en: Me too! How about Saturday? Good night!
+      km: ខ្ញុំក៏អញ្ចឹងដែរ! ចុះថ្ងៃសៅរ៍ បានទេ? រាត្រីសួស្តី!
+  note: "{I'm running late} មិនមែនកំពុងរត់ទេ គឺប្រាប់ថានឹងទៅដល់យឺត"
+  find: late, cancel, another day, dinner, plans, យឺត, លើកថ្ងៃ, ណាត់, ប្តូរថ្ងៃ
+
+- id: en-dlg-phone-shes-here
+  title: បីគីឡូអី?
+  title_en: Three kilos of what?
+  ctx: 📱 មិត្តតេពីឆ្ងាយ និយាយលឿនណាស់
+  heading: តាមទូរស័ព្ទ
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: She's here! Three kilos, ten fingers, and she has my nose!
+      km: គេមកដល់ហើយ! បីគីឡូ ម្រាមដៃគ្រប់ដប់ ហើយច្រមុះដូចខ្ញុំ!
+      gloss: she's = គេ | here = មកដល់ហើយ | and = ហើយ | she = គេ
+    - who: អ្នក
+      spk: f
+      en: You're talking so fast! Who's here?
+      km: និយាយលឿនម្ល៉េះ! អ្នកណាមកដល់?
+      gloss: so = ម្ល៉េះ | here = មកដល់
+    - who: មិត្តបរទេស
+      spk: m
+      en: My daughter! I'm a dad!
+      km: កូនស្រីខ្ញុំ! ខ្ញុំក្លាយជាប៉ាគេហើយ!
+      gloss: I'm = ខ្ញុំជា | dad = ប៉ាគេ
+    - who: អ្នក
+      spk: f
+      en: Congratulations! I'm so happy for you!
+      km: អបអរសាទរ! ខ្ញុំសប្បាយចិត្តជំនួសអ្នកណាស់!
+      gloss: for = ជំនួស
+    - who: មិត្តបរទេស
+      spk: m
+      en: Thank you! Oh no, is it three in the morning there?
+      km: អរគុណ! ស្លាប់ហើយ ខាងហ្នឹងម៉ោងបីយប់ហើយហ្អេ?
+      gloss: it = ម៉ោង | in the morning = យប់ | there = ខាងហ្នឹង
+  note: "ម៉ោងបីយប់ អង់គ្លេសថា {three in the morning} ព្រោះក្រោយកណ្តាលអធ្រាត្រ គេរាប់ជាព្រឹក"
+  find: baby, born, new father, congratulations, talk fast, កូន, សម្រាល, អបអរ, និយាយលឿន
+
+- id: en-dlg-phone-cant-wait
+  title: ថ្ងៃសៅរ៍ ឬថ្ងៃសុក្រ?
+  title_en: Saturday or Friday?
+  ctx: 📱 មិត្តផ្ញើសារសំឡេងមក
+  heading: តាមទូរស័ព្ទ
+  band: 3
+  lines:
+    - who: មិត្តបរទេស
+      spk: m
+      en: Dinner at your house on Saturday? I can't wait!
+      km: ថ្ងៃសៅរ៍ ញ៉ាំបាយល្ងាចផ្ទះអ្នកហ្អេ? ចង់ឲ្យឆាប់ដល់ថ្ងៃហ្នឹងណាស់!
+      gloss: at = នៅ | can't wait = ចង់ឲ្យឆាប់ដល់
+    - who: អ្នក
+      spk: f
+      en: You can't wait? OK, come on Friday!
+      km: ចាំអត់បានទេហ្អេ? អូខេ មកថ្ងៃសុក្រទៅ!
+      gloss: can't = អត់បាន | wait = ចាំ | come = មក | on = នៅ
+    - who: មិត្តបរទេស
+      spk: m
+      en: No, no! I mean, I'm so excited!
+      km: អត់ទេៗ! ខ្ញុំចង់ថា ខ្ញុំរំភើបណាស់!
+      gloss: mean = ចង់ថា
+    - who: អ្នក
+      spk: f
+      en: Oh! Then come both days!
+      km: អូ! អញ្ចឹងមកទាំងពីរថ្ងៃទៅ!
+      gloss: then = អញ្ចឹង | come = មក
+    - who: មិត្តបរទេស
+      spk: m
+      en: Both days? Now I really can't wait!
+      km: ទាំងពីរថ្ងៃ? ឥឡូវខ្ញុំរឹតតែចង់ឲ្យឆាប់ដល់ហើយ!
+      gloss: really = រឹតតែ | can't wait = ចង់ឲ្យឆាប់ដល់
+  note: "{I can't wait!} មិនមែនថាចាំអត់បានទេ គឺសប្បាយចិត្ត ចង់ឲ្យឆាប់ដល់"
+  find: voice message, invite, dinner, excited, សារសំឡេង, អញ្ជើញ, ញ៉ាំបាយ, រំភើប

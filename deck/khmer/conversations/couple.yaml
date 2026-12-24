@@ -1,0 +1,176 @@
+# With a Khmer partner, for women and men alike: the parents, dinner, money for the family, the big table, a trip home.
+# The partner is [her|him]; where it fits, the older relative has the voice the learner doesn't have (spk: f|m).
+- id: dlg-couple-parents
+  title: What do I call [her|him]?
+  ctx: 🏠 your first visit to [her|his] parents
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|him]"
+      spk: f|m
+      km: "[ម៉ាក់|ប៉ា], នេះ សង្សារ កូន"
+      en: "[Mom|Dad], this is my [boyfriend|girlfriend]."
+      gloss: {នេះ: this is, សង្សារ: "[boyfriend|girlfriend]", កូន: my (your child's)}
+    - who: you
+      spk: m
+      km: ជម្រាបសួរ [មីង|ពូ]
+      en: Hello, [auntie|uncle].
+      gloss: {ជម្រាបសួរ: hello (respectful)}
+      cue: Palms together. Greet [her mother|his father].
+    - who: "[her mother|his father]"
+      spk: f|m
+      km: ហៅ [ម៉ាក់|ប៉ា] ទៅ, កុំ ហៅ [មីង|ពូ]
+      en: Call me [Mom|Dad], not [auntie|uncle].
+      gloss: {ហៅ: call (me), ទៅ: go on, កុំ: don't}
+    - who: you
+      spk: m
+      km: បាទ [មីង|ពូ]
+      en: Yes, [auntie|uncle].
+      cue: Say yes. You're nervous, and the old word slips out again.
+    - who: "[her mother|his father]"
+      spk: f|m
+      km: "[មីង|ពូ] ទៀត ហើយ! ញ៉ាំ បាយ នៅ កូន?"
+      en: "[Auntie|Uncle] again! Have you eaten yet, dear?"
+      gloss: {ទៀត: again, ហើយ: "(now)", បាយ: "(a meal)", នៅ: "yet?", កូន: dear (child)}
+  note: "Wrong word, but you've passed: {កូន} (child) is what parents call their own."
+  find: "meeting the parents, in-laws, mother-in-law, father-in-law"
+
+- id: dlg-couple-dinner
+  title: Dinner for two
+  ctx: 🍳 [she|he] comes home and finds you at the stove
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|him]"
+      spk: f|m
+      km: "[បង|អូន] ធ្វើ អី ក្នុង ផ្ទះបាយ ហ្នឹង?"
+      en: What are you doing in the kitchen?
+      gloss: {"[បង|អូន]": you, ធ្វើ: do, អី: what, ហ្នឹង: "(right now)"}
+    - who: you
+      spk: m
+      km: "[បង|អូន] ធ្វើ ម្ហូប ឲ្យ [អូន|បង] ញ៉ាំ"
+      en: I'm cooking for you.
+      gloss: {"[បង|អូន]": I, ធ្វើ: make, ម្ហូប: food, ឲ្យ: for, "[អូន|បង]": you, ញ៉ាំ: to eat}
+      cue: "[She|He] can put [her|his] feet up. Tonight it's your job."
+    - who: "[her|him]"
+      spk: f|m
+      km: ធុំ ក្លិន ខ្លោច…
+      en: I smell something burnt…
+    - who: you
+      spk: m
+      km: ឆេះ ហើយ!
+      en: It's burning!
+      gloss: {ឆេះ: burning, ហើយ: "(now)"}
+      cue: You turn around to the pan. Oh no.
+    - who: "[her|him]"
+      spk: f|m
+      km: អត់ អី ទេ, តោះ ទៅ ញ៉ាំ គុយទាវ
+      en: That's OK, let's go have noodle soup.
+      gloss: {អត់: not, អី: anything (wrong), ទេ: "(not)", តោះ: let's}
+  find: "cooking dinner, who cooks tonight, burnt food"
+
+- id: dlg-couple-brother
+  title: A call from [her|his] little brother
+  ctx: 📱 [she|he] hangs up and looks at you
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her|him]"
+      spk: f|m
+      km: ប្អូន ប្រុស [អូន|បង] ចង់ ខ្ចី លុយ
+      en: My little brother wants to borrow money.
+      gloss: {ប្អូន: younger sibling, ប្រុស: male, "[អូន|បង]": my, ខ្ចី: borrow}
+    - who: you
+      spk: m
+      km: យក លុយ ទៅ ធ្វើ អី?
+      en: What's the money for?
+      gloss: {ធ្វើ: do, អី: what}
+    - who: "[her|him]"
+      spk: f|m
+      km: ជួស ម៉ូតូ, បី រយ ដុល្លារ
+      en: To fix his moto. Three hundred dollars.
+      gloss: {ជួស: fix, ម៉ូតូ: moto}
+    - who: you
+      spk: m
+      km: យើង ឲ្យ ច្រើន ចឹង អត់ បាន ទេ
+      en: We can't give that much.
+      gloss: {យើង: we, ឲ្យ: give, ច្រើន: a lot, ចឹង: like that, អត់: not, បាន: can, ទេ: "(not)"}
+    - who: "[her|him]"
+      spk: f|m
+      km: ដឹង ហើយ! [អូន|បង] ប្រាប់ វា ថា បាន តែ មួយ រយ
+      en: I know! I told him he can only have one hundred.
+      gloss: {ដឹង: know, ហើយ: already, "[អូន|បង]": I, វា: him, ថា: that, បាន: can have, តែ: only}
+  note: Whoever earns helps the family, and that's a matter of pride. Many couples agree on an amount before the phone rings.
+  find: "lending money to family, supporting the family, sending money"
+
+- id: dlg-couple-table
+  title: The quiet one
+  ctx: 🍲 dinner with [her|his] whole family
+  band: 3
+  topic: partner
+  lines:
+    - who: "[her aunt|his uncle]"
+      spk: f|m
+      km: ម៉េច អត់ និយាយ អី សោះ?
+      en: Why aren't you saying anything?
+      gloss: {ម៉េច: why, អត់: not, និយាយ: say, អី: anything}
+    - who: you
+      spk: m
+      km: អត់ អី ទេ, គ្រាន់តែ អង្គុយ ស្តាប់ ទេ
+      en: It's fine, I'm just sitting and listening.
+      gloss: {អត់: not, អី: anything (wrong), ទេ: ["(not)", "(only)"], ស្តាប់: listen}
+    - who: "[her aunt|his uncle]"
+      spk: f|m
+      km: ស្តាប់ បាន ទេ?
+      en: Can you understand me?
+      gloss: {ស្តាប់: listen, បាន: can (understand), ទេ: "?"}
+    - who: you
+      spk: m
+      km: បាន ខ្លះ, តែ [មីង|ពូ] និយាយ លឿន ពេក!
+      en: Some of it, but you talk too fast!
+      gloss: {បាន: can, តែ: but, "[មីង|ពូ]": "you ([auntie|uncle])", និយាយ: talk}
+      cue: "Be honest: you get bits of it, but not at this speed."
+    - who: "[her aunt|his uncle]"
+      spk: f|m
+      km: ចឹង យឺតៗ ណា… ញ៉ាំ… ទៀត… ទៅ!
+      en: Then slowly, OK? Eat… some… more!
+      gloss: {ចឹង: then, ណា: "OK?", ទៀត: more, ទៅ: go on}
+  note: You don't have to keep up with ten people talking at once. Sitting there, eating and laughing along counts as joining in.
+  find: "the only foreigner, family dinner, in-laws, left out"
+
+- id: dlg-couple-suitcase
+  title: What's in the bag?
+  ctx: 🧳 the night before your flight home
+  band: 3
+  topic: partner
+  lines:
+    - who: you
+      spk: m
+      km: ម៉េច កាបូប ធ្ងន់ ម្ល៉េះ?
+      en: Why is my bag so heavy?
+      gloss: {ម៉េច: why, កាបូប: bag, ធ្ងន់: heavy, ម្ល៉េះ: so}
+      cue: You packed three shirts, and now you can hardly lift it. Ask.
+    - who: "[her|him]"
+      spk: f|m
+      km: ម៉ាក់ ផ្ញើ ប្រហុក ឲ្យ ម៉ាក់ [បង|អូន]
+      en: Mom sent some prahok for your mom.
+      gloss: {ផ្ញើ: sent, ប្រហុក: prahok (fish paste), ឲ្យ: for, "[បង|អូន]": your}
+    - who: you
+      spk: m
+      km: ប្រហុក? គេ អត់ ឲ្យ យក ឡើង យន្តហោះ ទេ!
+      en: Prahok? They won't let me take it on the plane!
+      gloss: {ប្រហុក: prahok (fish paste), គេ: they, អត់: not, ឲ្យ: let, ឡើង: onto, ទេ: "(not)"}
+      cue: Think of the airport, and of the smell.
+    - who: "[her|him]"
+      spk: f|m
+      km: ចឹង យក ម្រេច ទៅ ជូន គាត់, មក វិញ ឆាប់ៗ ណា
+      en: Then take her some pepper, and come back soon, OK?
+      gloss: {ចឹង: then, ទៅ: "(there)", ជូន: give (to elders), គាត់: her, មក: come, វិញ: back, ឆាប់ៗ: soon, ណា: "OK?"}
+    - who: you
+      spk: m
+      km: នឹក [អូន|បង] ហើយ
+      en: I miss you already.
+      gloss: {"[អូន|បង]": you, ហើយ: already}
+      cue: You haven't even left yet, and it's starting.
+  note: "Family gifts travel both ways: come back with a little something for [her|his] mom."
+  find: "going home for a visit, flying home, packing, suitcase, souvenirs"

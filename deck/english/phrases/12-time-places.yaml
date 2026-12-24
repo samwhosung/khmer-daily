@@ -1,0 +1,1769 @@
+# English for Khmer speakers: time and places.
+# Owns the time, days, now/later, where is…, here/there, near/far, restroom,
+# open/closed. Most essential first.
+
+# --- band 1 ---
+
+- id: en-where-restroom
+  heading: នៅកន្លែងណា
+  en: Where's the restroom?
+  km: បន្ទប់ទឹកនៅណា?
+  gloss: the restroom = បន្ទប់ទឹក
+  ctx: 🚻 ជនបរទេសសួរ
+  cue: 🚻 អ្នកសួរជនបរទេស
+  dir: LS
+  band: 2
+  find: toilet, bathroom, WC, washroom, បង្គន់, បត់ជើងតូច, បត់ជើង
+  spk: m
+  note: ភ្ញៀវខ្លះថា {bathroom} ឬ {toilet} ក៏ដូចគ្នា
+  reply: Over there | នៅខាងនោះ
+  art: where-toilet-q
+
+- id: en-where-toilet
+  heading: នៅកន្លែងណា
+  en: Where's the toilet?
+  km: បង្គន់នៅណា?
+  ctx: 🚻 ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: ជនជាតិអង់គ្លេស និងអូស្ត្រាលី ច្រើនថា {toilet}។ ជនជាតិអាមេរិកថា {restroom} ឬ {bathroom}
+  reply: Over there | នៅខាងនោះ
+  find: bathroom, WC, loo, បន្ទប់ទឹក, បត់ជើងតូច
+  since: 2026-12
+
+- id: en-over-there
+  heading: នៅកន្លែងណា
+  en: Over there
+  km: នៅខាងនោះ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  note: និយាយផង ចង្អុលផង គេងាយយល់
+  scene: ជនបរទេសសួររកទ្វារចេញ។ ទ្វារនៅម្ខាងទៀតនៃបន្ទប់ អ្នកចង្អុលឲ្យគាត់មើល។
+  find: there, that way, that side, ត្រង់នោះ, ខាងហ្នឹង
+  art: over-there
+
+- id: en-today
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Today
+  km: ថ្ងៃនេះ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 1
+  spk: m
+  note: "{today} និយាយខ្លាំងត្រង់ {day} នៅខាងចុង"
+  find: this day, date, ថ្ងៃហ្នឹង
+  art: time-today
+
+- id: en-tomorrow
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Tomorrow
+  km: ថ្ងៃស្អែក
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 1
+  spk: f
+  note: ពេលលាគ្នា គេថា {See you tomorrow}
+  scene: មិត្តបរទេសសួរថាជួបគ្នាពេលណា។ ថ្ងៃនេះអ្នករវល់ដល់យប់ គេងមួយយប់សិន ទើបទំនេរ។
+  find: next day, ស្អែក
+  art: time-tomorrow
+
+- id: en-this-week
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: This week
+  km: អាទិត្យនេះ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: "{week} សំឡេងវែង។ {weak} ដែលមានន័យថា ខ្សោយ ក៏អានដូចគ្នា"
+  find: សប្តាហ៍នេះ, date, ណាត់
+  since: 2026-12
+  art: this-week
+
+- id: en-next-week
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Next week
+  km: អាទិត្យក្រោយ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: ពីរថ្ងៃទៀត ថា {in two days}។ អាទិត្យក្រោយ អត់ដាក់ {in} ទេ
+  scene: មិត្តបរទេសសួរថាជួបគ្នាពេលណា។ អាទិត្យនេះអ្នករវល់រាល់ថ្ងៃ។
+  find: អាទិត្យមុខ, សប្តាហ៍ក្រោយ, date, ណាត់
+  since: 2026-12
+  art: next-week
+
+- id: en-now
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Now
+  km: ឥឡូវនេះ
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 1
+  spk: m
+  note: បើភ្លាមៗហ្នឹងតែម្តង ថា {right now}
+  find: right now, at the moment, ឥឡូវហ្នឹង, ភ្លាម
+  art: time-now
+
+# --- band 2 ---
+
+- id: en-what-time-is-it
+  heading: ម៉ោងប៉ុន្មាន
+  en: What time is it?
+  km: ម៉ោងប៉ុន្មានហើយ?
+  ctx: 🕒 ជនបរទេសសួរ
+  cue: 🕒 អ្នកសួរជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: It's three o'clock | ម៉ោងបីហើយ
+  gloss: is it = ហើយ
+  note: សួរអ្នកអត់ស្គាល់ ត្រូវថា {Excuse me} មុនសិន
+  scene: អ្នកខ្លាចយឺតការងារ តែទូរស័ព្ទអស់ថ្ម។ ជនបរទេសនៅក្បែរពាក់នាឡិកា។
+  find: clock, hour, the time, នាឡិកា, ម៉ោង
+  art: what-time-now
+
+- id: en-three-oclock
+  heading: ម៉ោងប៉ុន្មាន
+  en: It's three o'clock
+  km: ម៉ោងបីហើយ
+  ctx: 🕒 ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ម៉ោងគត់ទើបថា {o'clock}។ បើ 3:15 ថា {three fifteen}
+  scene: គេសួរម៉ោងអ្នក។ អ្នកមើលនាឡិកា ទ្រនិចខ្លីនៅលេខ 3 ទ្រនិចវែងនៅលេខ 12។
+  find: 3 o'clock, three, 3:00, ម៉ោង ៣
+
+- id: en-half-past-two
+  heading: ម៉ោងប៉ុន្មាន
+  en: It's two thirty
+  km: ម៉ោងពីរកន្លះ
+  ctx: 🕒 ប្រាប់ជនបរទេស
+  dir: LS
+  gloss: thirty = សាមសិបនាទី
+  band: 2
+  spk: f
+  note: ខ្លះថា {It's half past two} ក៏ដូចគ្នា
+  scene: គេសួរម៉ោងអ្នក។ ទូរស័ព្ទអ្នកដាក់ 2:30។
+  find: two thirty, 2:30, thirty minutes, ម៉ោង ២ កន្លះ
+
+- id: en-later
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Later
+  km: ពេលក្រោយ
+  ctx: 🕒 គេសួរថាឥឡូវមែនទេ
+  dir: LS
+  band: 2
+  spk: m
+  note: ជនបរទេសថា {Maybe later} ច្រើនមានន័យថាអត់យកទេ តែគេនិយាយឲ្យពីរោះ
+  find: after, another time, not now, ចាំពេលក្រោយ, លើកក្រោយ
+  art: later-another-time
+
+- id: en-soon
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Soon
+  km: បន្តិចទៀត
+  ctx: 🕒 ជាមួយជនបរទេស
+  cue: 🕒 គេសួរថាពេលណា
+  dir: LS
+  band: 2
+  spk: f
+  note: បើគេចង់ដឹងឲ្យច្បាស់ ប្រាប់នាទី ដូចជា {In five minutes}
+  scene: មិត្តបរទេសឃ្លានហើយ សួរថាបានញ៉ាំពេលណា។ នៅសល់តែដាក់ចានទេ។
+  find: in a moment, almost, ឆាប់ៗ, ជិតហើយ
+  art: time-soon
+
+- id: en-in-ten-minutes
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: In ten minutes
+  km: ដប់នាទីទៀត
+  gloss: in = ទៀត
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: "{in} នៅទីនេះគឺ «ទៀត» មិនមែន «ក្នុង» ទេ"
+  scene: ជនបរទេសសួរថាឡានចេញពេលណា។ ឥឡូវម៉ោង 8:20 ឡានចេញម៉ោង 8:30។
+  also: [en-soon]
+  find: 10 minutes, how long, time, ១០ នាទី, ប៉ុន្មាននាទី
+  art: ten-minutes
+
+- id: en-tonight
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Tonight
+  km: យប់នេះ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: យប់មិញ គេថា {last night}
+  scene: ជនបរទេសសួរថារបាំអប្សរាលេងពេលណា។ គេលេងថ្ងៃនេះ ក្រោយបាយល្ងាច។
+  find: this evening, night, ល្ងាចនេះ
+  art: time-tonight
+
+- id: en-yesterday
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Yesterday
+  km: ម្សិលមិញ
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: "{yesterday} តែឯងបាន អត់បាច់ថែមអីពីមុខទេ"
+  find: day before, last, ម្សិល
+  art: time-yesterday
+
+- id: en-right-here
+  heading: នៅកន្លែងណា
+  en: Right here
+  km: នៅត្រង់នេះ
+  ctx: 🛺 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: f
+  note: ចង្អុលផង។ ចង់ឲ្យឈប់ ថា {Stop right here}
+  scene: ជនបរទេសសួរថាត្រូវស៊ីញ៉េកន្លែងណា។ អ្នកដាក់ម្រាមដៃលើក្រដាស។
+  find: here, this place, this spot, ទីនេះ, ត្រង់ហ្នឹង
+  art: right-here
+
+- id: en-is-it-far
+  heading: សួរផ្លូវ
+  en: Is it far from here?
+  km: ពីនេះទៅឆ្ងាយទេ?
+  ctx: 🗺️ ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: m
+  reply: No, it's near here | អត់ទេ នៅជិតនេះ
+  note: គេចង់ដឹងថាដើរបានឬអត់។ ប្រាប់ពេលក៏បាន៖ {Ten minutes by tuk-tuk}
+  find: distance, how far, walk, near, ចម្ងាយ, ជិត, ប៉ុន្មានគីឡូ
+
+- id: en-near-here
+  heading: សួរផ្លូវ
+  en: It's near here
+  km: នៅជិតនេះ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: បើដើរទៅបាន ថែម {You can walk there}
+  scene: ជនបរទេសចង់ហៅតុកតុកទៅហាងកាហ្វេមួយ។ តាមពិត ដើរបីនាទីក៏ដល់។
+  find: close, nearby, walk, ក្បែរ, អត់ឆ្ងាយ
+  art: place-close
+
+- id: en-its-far
+  heading: សួរផ្លូវ
+  en: It's far
+  km: នៅឆ្ងាយ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: បើដើរអត់កើត ថា {It's too far to walk}
+  scene: ជនបរទេសចង់ដើរទៅអង្គរវត្ត។ ពីអូតែលទៅជាងប្រាំពីរគីឡូ ហើយក្តៅទៀត។
+  find: distance, long way, too far, ចម្ងាយ, អត់ជិតទេ
+  art: place-far
+
+- id: en-upstairs
+  heading: នៅកន្លែងណា
+  en: Upstairs
+  km: នៅជាន់លើ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ថា {It's upstairs} គ្រប់ហើយ អត់បាច់ថែម {in} ទេ
+  scene: ជនបរទេសសួររកបន្ទប់ 204។ អ្នកទាំងពីរឈរនៅជាន់ផ្ទាល់ដី អ្នកចង្អុលជណ្តើរ។
+  find: up, second floor, stairs, ជណ្តើរ, ខាងលើ, ឡើងលើ
+  art: upstairs
+
+- id: en-downstairs
+  heading: នៅកន្លែងណា
+  en: Downstairs
+  km: នៅជាន់ក្រោម
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: ចង់ឲ្យគេចុះទៅ ថា {Go downstairs}
+  scene: ជនបរទេសម្នាក់នៅជាន់ទីបីរកកន្លែងញ៉ាំអាហារព្រឹក។ កន្លែងនោះនៅជាន់ផ្ទាល់ដី។
+  find: down, ground floor, stairs, ជណ្តើរ, ខាងក្រោម, ចុះក្រោម
+  art: downstairs
+
+- id: en-are-you-open
+  heading: បើក ឬបិទ
+  en: Are you open?
+  km: បើកទេ?
+  ctx: ☕ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: Yes, come in | បាទ/ចាស អញ្ជើញចូល
+  note: បើជិតបិទ ប្រាប់គេផង៖ {We close in ten minutes}
+  find: open now, still open, business hours, បើកហើយនៅ, ម៉ោងបើក
+
+- id: en-sorry-were-closed
+  heading: បើក ឬបិទ
+  en: Sorry, we're closed
+  km: សុំទោស យើងបិទហើយ
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  note: បន្ទាប់មកប្រាប់ម៉ោងបើក៖ {We open at eight}
+  scene: ភ្ញៀវពីរនាក់ដើរមកចង់ចូលហាង។ អ្នកកំពុងចាក់សោទ្វារ។
+  also: [en-shop-closed-today]
+  find: close, shut, not open, អត់បើកទេ, ហាងបិទ
+
+- id: en-what-time-close
+  heading: បើក ឬបិទ
+  en: What time do you close?
+  km: បិទម៉ោងប៉ុន្មាន?
+  gloss: at = ម៉ោង | p.m. = យប់
+  ctx: ☕ ភ្ញៀវសួរ
+  dir: L
+  band: 2
+  spk: f
+  reply: At ten p.m. | ម៉ោងដប់យប់
+  note: ឆ្លើយខ្លី {At ten} ក៏បាន
+  find: closing time, how late, until when, ម៉ោងបិទ, បើកដល់ម៉ោងប៉ុន្មាន
+
+# --- band 3 ---
+
+- id: en-we-open-at-eight
+  heading: បើក ឬបិទ
+  en: We open at eight
+  km: យើងបើកម៉ោងប្រាំបី
+  ctx: ☕ ប្រាប់ភ្ញៀវ
+  dir: S
+  band: 2
+  spk: m
+  gloss: at = ម៉ោង
+  note: បើបើករាល់ថ្ងៃ ថា {We open at eight every day}
+  scene: ភ្ញៀវសួរថាស្អែកហាងចូលបានពីម៉ោងប៉ុន្មាន។ ផ្លាកដាក់ 8:00 ដល់ 21:00។
+  find: opening time, business hours, 8 a.m., ម៉ោងបើក, ម៉ោង ៨
+
+- id: en-seven-in-the-morning
+  heading: ម៉ោងប៉ុន្មាន
+  en: At seven in the morning
+  km: ម៉ោងប្រាំពីរព្រឹក
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: ឬនិយាយខ្លីៗថា {seven a.m.}
+  gloss: at = ម៉ោង
+  chunks: At seven | in the morning
+  scene: មិត្តបរទេសសួរថាឡានមកយកគាត់ពេលណា។ ក្នុងសំបុត្រដាក់ 07:00។
+  find: 7 a.m., seven, 7:00, ម៉ោង ៧, ព្រឹក
+  art: seven-oclock
+
+- id: en-this-morning
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: This morning
+  km: ព្រឹកនេះ
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: គេអត់ថា «today morning» ទេ ត្រូវថា {this morning}
+  find: today, early, a.m., ព្រឹកមិញ
+  art: this-morning
+
+- id: en-this-afternoon
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: This afternoon
+  km: រសៀលនេះ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: ពីថ្ងៃត្រង់ដល់ប្រហែលម៉ោងប្រាំ។ ល្ងាចជាងនេះ ថា {this evening}
+  find: today, p.m., evening, ល្ងាច, ក្រោយថ្ងៃត្រង់
+  art: this-afternoon
+
+- id: en-every-day
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Every day
+  km: រាល់ថ្ងៃ
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  note: រាល់ព្រឹក ថា {every morning}។ រាល់យប់ ថា {every night}
+  scene: គេសួរថាអ្នកធ្វើការថ្ងៃណាខ្លះ។ ពីច័ន្ទដល់អាទិត្យ អត់ឈប់ទេ។
+  find: daily, always, each day, រៀងរាល់ថ្ងៃ, មួយថ្ងៃៗ
+  art: every-day
+
+- id: en-what-day-today
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: What day is it today?
+  km: ថ្ងៃនេះថ្ងៃអី?
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  reply: It's Monday | ថ្ងៃច័ន្ទ
+  gloss: is it = គឺ
+  chunks: What day is it | today?
+  note: បើសួរថ្ងៃទីប៉ុន្មាន ថា {What's the date today?}
+  scene: អ្នកឈប់សម្រាកយូរ ភ្លេចថាច័ន្ទ ឬអង្គារ។ មិត្តបរទេសនៅក្បែរ។
+  find: date, week, calendar, ថ្ងៃទីប៉ុន្មាន, ប្រតិទិន
+  art: what-day-today
+
+- id: en-monday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Monday
+  km: ថ្ងៃច័ន្ទ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: នៅថ្ងៃច័ន្ទ ថា {on Monday}។ ថ្ងៃផ្សេងក៏ប្រើ {on} ដែរ
+  scene: យប់ថ្ងៃអាទិត្យ គេសួរថាអ្នកចូលធ្វើការវិញថ្ងៃណា។ អ្នកចូលព្រឹកស្អែក។
+  also: [en-tomorrow]
+  find: week, weekday, ច័ន្ទ, ចន្ទ
+  art: monday
+
+- id: en-friday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Friday
+  km: ថ្ងៃសុក្រ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: ថ្ងៃសុក្រអាទិត្យនេះ ថា {this Friday}
+  find: week, weekday, សុក្រ
+  art: friday
+
+- id: en-sunday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Sunday
+  km: ថ្ងៃអាទិត្យ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ខ្មែរថា «អាទិត្យ» ទាំងពីរ តែអង់គ្លេសខុសគ្នា។ ថ្ងៃអាទិត្យ {Sunday} មួយអាទិត្យ {a week}
+  scene: គេសួរថាអ្នកឈប់សម្រាកថ្ងៃណា។ អ្នកធ្វើការពីច័ន្ទដល់សៅរ៍។
+  find: week, weekend, day off, អាទិត្យ
+  art: sunday
+
+- id: en-on-the-weekend
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: On the weekend
+  km: នៅចុងសប្តាហ៍
+  ctx: 🕒 ជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: គឺ {Saturday} និង {Sunday}
+  scene: គេសួរថាអ្នកទៅរៀនពេលណា។ ពីច័ន្ទដល់សុក្រអ្នកធ្វើការ ទំនេរតែពីរថ្ងៃទេ។
+  find: Saturday, Sunday, days off, សៅរ៍អាទិត្យ, ថ្ងៃឈប់
+  art: weekend
+
+- id: en-next-to-the-market
+  heading: នៅកន្លែងណា
+  en: It's next to the market
+  km: នៅជាប់ផ្សារ
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: m
+  chunks: It's | next to | the market
+  note: "{next to} គឺជាប់គ្នា ឯ {near} គ្រាន់តែជិត"
+  scene: ជនបរទេសសួររកធនាគារ។ ធនាគារហ្នឹង និងផ្សារ ប្រើជញ្ជាំងរួមគ្នា។
+  find: beside, near, close to, ក្បែរ, ជិតផ្សារ
+  art: next-to-market
+
+- id: en-across-the-street
+  heading: នៅកន្លែងណា
+  en: It's across the street
+  km: នៅផ្លូវម្ខាងទៀត
+  ctx: 🗺️ ប្រាប់ជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ត្រូវឆ្លងផ្លូវទៅ។ បើទល់មុខផ្សារ ថា {across from the market}
+  scene: ជនបរទេសសួររកម៉ាស៊ីនដកលុយ។ ពីកន្លែងអ្នកឈរ ក៏មើលឃើញដែរ គ្រាន់តែត្រូវឆ្លង។
+  find: opposite, other side, cross, road, ទល់មុខ, ឆ្លងផ្លូវ
+
+- id: en-good-restaurant-near-here
+  heading: ក្នុងក្រុង
+  en: Is there a good restaurant near here?
+  km: ម្តុំនេះមានហាងបាយឆ្ងាញ់ទេ?
+  gloss: is there = មាន | good = ឆ្ងាញ់ | near here = ម្តុំនេះ | by = ក្បែរ
+  ctx: 🍜 គេឃ្លានបាយ
+  dir: LS
+  band: 2
+  spk: m
+  reply: Yes, by the bridge | មាន នៅក្បែរស្ពាន
+  scene: អ្នកឃ្លានណាស់ តែអត់ស្គាល់ក្រុងនេះទេ។ បុគ្គលិកអូតែលនៅមុខអ្នក។
+  find: eat, food, cafe, hungry, ហាងបាយ, ភោជនីយដ្ឋាន, ឃ្លាន, ញ៉ាំ
+  since: 2026-12
+
+- id: en-in-the-city-center
+  heading: ក្នុងក្រុង
+  en: It's in the city center
+  km: នៅកណ្តាលក្រុង
+  gloss: it's in = នៅ
+  ctx: 🗺️ ប្រាប់កន្លែង
+  dir: LS
+  band: 2
+  spk: f
+  note: អ្នកអាមេរិកច្រើននិយាយថា {It's downtown}
+  scene: មិត្តបរទេសសួរថាអ្នកធ្វើការម្តុំណា។ ជុំវិញនោះមានផ្សារធំ ធនាគារ ហាងច្រើន។
+  find: downtown, town, where, ក្រុង, ទីក្រុង, ទីប្រជុំជន
+  since: 2026-12
+
+- id: en-across-the-bridge
+  heading: ក្នុងក្រុង
+  en: It's across the bridge
+  km: ឆ្លងស្ពានទៅ ដល់ហើយ
+  gloss: across = ឆ្លងទៅ
+  ctx: 🗺️ ប្រាប់ផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  scene: ជនបរទេសសួររកវត្តមួយ។ ពីកន្លែងអ្នកឈរ ត្រូវឆ្លងទន្លេសិន ទើបដល់។
+  find: river, cross, other side, ស្ពាន, ឆ្លងទន្លេ, ត្រើយ
+  since: 2026-12
+
+- id: en-which-building-is-it
+  heading: ក្នុងក្រុង
+  en: Which building is it?
+  km: អគារមួយណា?
+  gloss: one = អា
+  ctx: 📱 រកកន្លែងអត់ឃើញ
+  dir: LS
+  band: 2
+  spk: m
+  reply: The tall gray one | អាខ្ពស់ពណ៌ប្រផេះហ្នឹង
+  reply_by: them
+  scene: អ្នកតេទៅមិត្ត។ អ្នកដល់ផ្លូវផ្ទះគេហើយ តែមានអគារខ្ពស់ៗច្រើន។
+  find: address, find, tall, office, អគារ, អាសយដ្ឋាន, រកផ្ទះ
+  since: 2026-12
+
+- id: en-wheres-the-entrance
+  heading: ក្នុងក្រុង
+  en: Where's the entrance?
+  km: ច្រកចូលនៅឯណា?
+  gloss: other = ម្ខាងទៀត | on = នៅ | side = ខាង
+  ctx: 🚪 នៅមុខអគារ
+  dir: LS
+  band: 2
+  spk: f
+  reply: On the other side | នៅម្ខាងទៀត
+  scene: អ្នកដើរជុំវិញផ្សារទំនើបមួយ ឃើញតែជញ្ជាំង និងកញ្ចក់។ អ្នកសួរសន្តិសុខ។
+  find: door, way in, gate, exit, ច្រកចូល, ទ្វារ, ផ្លូវចូល
+  since: 2026-12
+
+- id: en-how-long-does-it-take
+  heading: រង់ចាំ និងមកយឺត
+  en: How long does it take?
+  km: ប្រើពេលប៉ុន្មានដែរ?
+  ctx: 🕒 មុនចាប់ផ្តើម
+  dir: LS
+  band: 2
+  spk: f
+  note: សួរថា {How long will it take?} ក៏បាន។ អក្សរ l ក្នុង {half} គេអត់អានទេ
+  reply: About half an hour | ប្រហែលកន្លះម៉ោង
+  scene: ជាងមើលម៉ូតូអ្នក ហើយថាជួសជុលបាន។ អ្នកមានណាត់នៅរសៀលនេះ។
+  also: [en-when-will-it-be-ready]
+  find: how much time, minutes, hours, រយៈពេល, យូរទេ, ប៉ុន្មានម៉ោង
+  since: 2026-12
+  art: time-how-long
+
+- id: en-how-long-is-the-wait
+  heading: រង់ចាំ និងមកយឺត
+  en: How long is the wait?
+  km: ត្រូវចាំយូរប៉ុណ្ណា?
+  ctx: 🕒 កន្លែងពេញអស់
+  dir: LS
+  band: 3
+  spk: m
+  note: ឆ្លើយជានាទី ល្អជាងថា {Just a moment} ព្រោះភ្ញៀវស្រួលសម្រេចចិត្ត
+  reply: About twenty minutes | ប្រហែលម្ភៃនាទី
+  scene: អ្នកទៅគ្លីនិក ឃើញមនុស្សអង្គុយពេញ។ បុគ្គលិកប្រាប់ឲ្យអ្នកអង្គុយសិន។
+  find: waiting time, busy, queue, line, រង់ចាំ, ជួរ, ប៉ុន្មាននាទី
+  gloss: wait = ពេលចាំ
+  since: 2026-12
+
+- id: en-how-about-five-oclock
+  heading: ណាត់ជួប
+  en: How about five o'clock?
+  km: ចុះម៉ោងប្រាំ បានទេ?
+  ctx: 📱 កំពុងរកម៉ោង
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្តូរម៉ោង ឬថ្ងៃបាន៖ {How about tomorrow?}
+  reply: Five is great | ម៉ោងប្រាំល្អហើយ
+  reply_by: them
+  scene: ភ្ញៀវចង់មកម៉ោងបួន តែម៉ោងហ្នឹងមានគេហើយ។ ម៉ោងបន្ទាប់អ្នកទំនេរ។
+  find: time, appointment, 5 o'clock, ណាត់ម៉ោង, ម៉ោង ៥, ម៉ោងទំនេរ
+  since: 2026-12
+
+- id: en-fully-booked-today
+  heading: ណាត់ជួប
+  en: We're fully booked today
+  km: ថ្ងៃនេះគេកក់ពេញអស់ហើយ
+  ctx: 📱 ភ្ញៀវតេមក
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំទុកឲ្យភ្ញៀវទៅបាត់ សួរបន្ត {Can you come tomorrow?}
+  scene: ភ្ញៀវតេមកចង់ធ្វើសក់ល្ងាចនេះ។ អ្នកមើលសៀវភៅ អត់ឃើញម៉ោងទំនេរសោះ។
+  find: full, no time, busy, appointment, អត់មានម៉ោងទំនេរ, ពេញហើយ, ណាត់ម៉ោង
+  since: 2026-12
+
+- id: en-sorry-im-late
+  heading: រង់ចាំ និងមកយឺត
+  en: Sorry I'm late
+  km: សុំទោស ខ្ញុំមកយឺត
+  ctx: 🕒 ទើបមកដល់
+  dir: LS
+  band: 2
+  spk: m
+  note: "{late} កុំភ្លេចសំឡេង t នៅខាងចុង"
+  find: "delay, not on time, keep you waiting, មកក្រោយម៉ោង, ហួសម៉ោង"
+  scene: អ្នកមកដល់ម៉ោងប្រាំកន្លះ មិត្តបរទេសអង្គុយចាំ។ អ្នកណាត់គេម៉ោងប្រាំ។
+  also: [en-sorry-for-the-wait, en-so-sorry-about-that]
+  since: 2026-12
+  art: sorry-im-late
+
+- id: en-are-you-busy
+  heading: ណាត់ជួប
+  en: Are you busy?
+  km: រវល់ទេ?
+  ctx: 💬 គេដើរមករក
+  dir: LS
+  band: 2
+  spk: f
+  note: គេច្រើនសួរបែបនេះ មុនសុំឲ្យជួយអីមួយ
+  reply: No. How can I help? | អត់ទេ មានអីឲ្យខ្ញុំជួយទេ?
+  find: "free, do you have a minute, ជាប់រវល់, ទំនេរ"
+  cue: 💬 មុនសុំគេជួយ
+  gloss: How can I = មានអីឲ្យខ្ញុំ
+  scene: អ្នកចង់ពឹងមិត្តរួមការងារបរទេសបន្តិច តែគាត់កំពុងវាយកុំព្យូទ័រញាប់ណាស់។
+  also: [en-office-have-a-minute, en-excuse-me]
+  since: 2026-12
+  art: are-you-busy-q
+
+- id: en-how-get-to-market
+  heading: សួរផ្លូវ
+  en: How do I get to the market?
+  km: ទៅផ្សារ ទៅផ្លូវណា?
+  ctx: 🗺️ ជនបរទេសវង្វេងផ្លូវ
+  dir: L
+  band: 3
+  spk: m
+  note: បើនៅខាងស្តាំ ថា {It's on the right}។ បើនៅជាប់អីមួយ ថា {It's next to the bank}
+  reply: Go straight. It's on the left | ទៅត្រង់ នៅខាងឆ្វេងដៃ
+  find: "directions, the way, lost, straight, on the left, on the right, ផ្លូវទៅ, វង្វេង, ឆ្វេង, ស្តាំ"
+  gloss: How = ធ្វើម៉េច
+  since: 2026-12
+
+- id: en-closer-to-city-or-airport
+  heading: ក្នុងក្រុង
+  en: Is it closer to the city or the airport?
+  km: នៅជិតក្រុងជាង ឬជិតព្រលានយន្តហោះជាង?
+  gloss: closer to = នៅជិតជាង | or = ឬ
+  ctx: 🏨 សួរពីកន្លែងស្នាក់នៅ
+  dir: L
+  band: 3
+  spk: f
+  reply: The city. About ten minutes | ជិតក្រុង ប្រហែលដប់នាទី
+  find: near, far, hotel, distance, ជិត, ឆ្ងាយ, ក្រុង, ព្រលានយន្តហោះ
+  since: 2026-12
+
+- id: en-church-near-here
+  heading: ក្នុងក្រុង
+  en: Is there a church near here?
+  km: ម្តុំនេះមានព្រះវិហារគ្រិស្តទេ?
+  gloss: is there = មាន | near here = ម្តុំនេះ | next to = នៅជាប់
+  ctx: 🙏 ព្រឹកថ្ងៃអាទិត្យ
+  dir: L
+  band: 3
+  spk: f
+  note: "{church} សម្រាប់គ្រិស្តសាសនា។ វត្តយើងហៅ {pagoda} ឬ {temple}"
+  reply: Yes, next to the university | មាន នៅជាប់សាកលវិទ្យាល័យ
+  find: Christian, Sunday, pray, religion, ព្រះវិហារ, សាសនា, គ្រិស្ត
+  since: 2026-12
+
+- id: en-theater-on-top-floor
+  heading: ក្នុងក្រុង
+  en: The movie theater is on the top floor
+  km: រោងកុននៅជាន់លើគេ
+  gloss: is on = នៅ | top = លើគេ | floor = ជាន់
+  ctx: 🎬 នៅផ្សារទំនើប
+  dir: LS
+  band: 3
+  spk: m
+  scene: ជនបរទេសម្នាក់ក្នុងជណ្តើរយន្តផ្សារទំនើប កាន់សំបុត្រកុន តែអត់ដឹងចុចលេខណា។
+  find: cinema, film, mall, upstairs, រោងភាពយន្ត, មើលកុន, ផ្សារទំនើប
+  since: 2026-12
+
+- id: en-another-branch
+  heading: ក្នុងក្រុង
+  en: Is there another branch nearby?
+  km: ជិតនេះមានសាខាផ្សេងទៀតទេ?
+  gloss: is there = មាន | near = នៅជិត
+  ctx: 🏦 នៅធនាគារ
+  dir: LS
+  band: 3
+  spk: m
+  reply: Yes, near the airport | មាន នៅជិតព្រលានយន្តហោះ
+  reply_by: them
+  scene: មនុស្សតម្រង់ជួរវែងណាស់ក្នុងធនាគារនេះ។ អ្នកគិតថាទៅកន្លែងផ្សេងរបស់គេលឿនជាង។
+  find: bank, shop, office, location, សាខា, ធនាគារ, ហាង
+  since: 2026-12
+
+- id: en-is-there-a-parking-garage
+  heading: ក្នុងក្រុង
+  en: Is there a parking garage here?
+  km: នៅនេះមានកន្លែងចតឡានទេ?
+  gloss: is there = មាន | parking garage = កន្លែងចតឡាន | level = ជាន់ | down = ចុះក្រោម
+  ctx: 🚗 គេបើកឡានមក
+  dir: L
+  band: 3
+  spk: m
+  note: "{garage} គឺកន្លែងចតឡានក្នុងអគារ ជាន់នីមួយៗគេហៅ {level}៖ {level two}"
+  reply: Yes, one level down | មាន ចុះក្រោមមួយជាន់ទៀត
+  find: car park, car, basement, mall, ចំណតឡាន, ចតឡាន, ក្រោមដី
+  since: 2026-12
+
+- id: en-free-on-saturday
+  heading: ណាត់ជួប
+  en: Are you free on Saturday?
+  km: ថ្ងៃសៅរ៍ទំនេរទេ?
+  ctx: 📅 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: "{free} នៅទីនេះគឺ «ទំនេរ» មិនមែន «អត់គិតលុយ» ទេ"
+  reply: I think so. Why? | ប្រហែលទំនេរ មានការអី?
+  find: "available, busy, meet, appointment, day, រវល់, ណាត់ជួប, ចុងសប្តាហ៍"
+  scene: អ្នកចង់នាំមិត្តបរទេសទៅលេងផ្ទះថ្ងៃសៅរ៍។ មុនបបួល សួរគាត់សិន។
+  since: 2026-12
+
+- id: en-plans-for-weekend
+  heading: ណាត់ជួប
+  en: Any plans for the weekend?
+  km: ចុងសប្តាហ៍នេះមានទៅណាទេ?
+  ctx: 💬 ល្ងាចថ្ងៃសុក្រ
+  dir: L
+  band: 3
+  spk: f
+  gloss: not yet = អត់ទាន់មានទេ
+  note: គេគ្រាន់តែជជែកលេង អត់ទាន់បបួលទៅណាទេ
+  reply: Not yet. How about you? | អត់ទាន់មានទេ ចុះអ្នកវិញ?
+  find: "what are you doing, Saturday, Sunday, គម្រោង, ដើរលេង, ថ្ងៃសៅរ៍, ថ្ងៃអាទិត្យ"
+  since: 2026-12
+
+- id: en-come-with-us
+  heading: ណាត់ជួប
+  en: Do you want to come with us?
+  km: ចង់ទៅជាមួយពួកខ្ញុំទេ?
+  ctx: 👫 មិត្តៗរៀបចេញទៅ
+  dir: L
+  band: 3
+  spk: m
+  gloss: come with = ទៅជាមួយ | us = ពួកខ្ញុំ
+  note: ខ្មែរថា «ទៅជាមួយ» តែអង់គ្លេសថា {come with us}
+  reply: Sure, I'd love to! | ទៅ ខ្ញុំចង់ទៅណាស់!
+  find: "join us, invite, go together, បបួល, ទៅជាមួយគ្នា"
+  since: 2026-12
+
+- id: en-cant-tonight
+  heading: ណាត់ជួប
+  en: Sorry, I can't tonight
+  km: សុំទោស យប់នេះអត់បានទេ
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: កុំថា {Yes} ហើយអត់ទៅ។ ប្រាប់ត្រង់ៗល្អជាង ហើយថែម {Maybe next time}
+  answers: en-come-with-us
+  scene: មិត្តរួមការងារបបួលទៅញ៉ាំបាយល្ងាចនេះ តែអ្នកជាប់រវល់។
+  also: [en-maybe-next-time]
+  find: "cannot, busy, maybe next time, refuse, រវល់, បដិសេធ, លើកក្រោយ"
+  gloss: can't = អត់បានទេ
+  since: 2026-12
+
+- id: en-running-late
+  heading: រង់ចាំ និងមកយឺត
+  en: I'm running a little late
+  km: ខ្ញុំទៅយឺតបន្តិចណា
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់កំពុងរត់ទេ គេគ្រាន់តែប្រាប់ថានឹងយឺតជាងម៉ោងណាត់
+  reply: No problem | អត់បញ្ហាទេ
+  find: "delay, not on time, wait for me, មកយឺត, ចាំបន្តិច, ហួសម៉ោង"
+  since: 2026-12
+
+- id: en-sorry-i-forgot
+  heading: រង់ចាំ និងមកយឺត
+  en: I'm sorry, I forgot
+  km: សុំទោស ខ្ញុំភ្លេច
+  ctx: 💬 គេសួររករឿងមួយ
+  dir: LS
+  band: 2
+  spk: f
+  note: រឿងភ្លេចហើយ ប្រើ {forgot} អត់ប្រើ {forget} ទេ
+  find: "forget, remember, memory, ភ្លេចបាត់, អត់ចាំ"
+  scene: មិត្តបរទេសសួររកសៀវភៅដែលអ្នកខ្ចី។ អ្នកទុកវានៅផ្ទះបាត់។
+  also: [en-so-sorry-about-that]
+  since: 2026-12
+  art: forgot-word
+
+- id: en-tuesday-or-thursday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Is it Tuesday or Thursday?
+  km: ថ្ងៃអង្គារ ឬថ្ងៃព្រហស្បតិ៍?
+  ctx: 📅 ស្តាប់អត់ច្បាស់
+  dir: S
+  band: 3
+  spk: m
+  note: "{Thursday} ដាក់ចុងអណ្តាតនៅចន្លោះធ្មេញ។ {Tuesday} ផ្តើមដោយសំឡេង t ធម្មតា"
+  scene: មិត្តបរទេសតេណាត់ជួប។ អ្នកឮមិនច្បាស់ថាថ្ងៃអង្គារ ឬព្រហស្បតិ៍។
+  also: [en-say-again]
+  find: "which day, day of the week, Wednesday, ថ្ងៃណា, ថ្ងៃពុធ"
+  since: 2026-12
+
+- id: en-straight-then-left
+  heading: សួរផ្លូវ
+  en: Go straight, then turn left
+  km: ទៅត្រង់ ហើយបត់ឆ្វេង
+  ctx: 🗺️ ជនបរទេសសួរផ្លូវ
+  dir: S
+  band: 3
+  spk: f
+  scene: ជនបរទេសម្នាក់រកផ្សារអត់ឃើញ។ ត្រូវដើរទៅមុខសិន រួចចូលផ្លូវខាងឆ្វេង។
+  find: directions, way, lost, ផ្លូវ, ខាងឆ្វេង, វង្វេង
+  note: "{then} គឺ «រួចហើយ»។ ចង្អុលផ្លូវផង គេងាយយល់"
+  since: 2026-12
+
+- id: en-what-time-meet
+  heading: ណាត់ជួប
+  en: What time should we meet?
+  km: ជួបគ្នាម៉ោងប៉ុន្មានដែរ?
+  ctx: 📅 កំពុងណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្លះសួរថា {What time works for you?}
+  reply: How about seven? | ម៉ោងប្រាំពីរ បានទេ?
+  find: appointment, meeting time, when, ណាត់, ពេលណា
+  scene: មិត្តបរទេសព្រមទៅមើលកុនស្អែកជាមួយអ្នក។ តែអត់ទាន់ដឹងម៉ោងទេ។
+  since: 2026-12
+  art: what-time
+
+- id: en-let-me-know
+  heading: ណាត់ជួប
+  en: Let me know
+  km: ចាំប្រាប់ខ្ញុំផង
+  ctx: 📱 កំពុងឆាតណាត់គ្នា
+  dir: L
+  band: 3
+  spk: m
+  note: គេចាំចម្លើយពីអ្នក កុំភ្លេចប្រាប់គេវិញ
+  find: tell me, text me, message me, ឆាតប្រាប់, ផ្ញើសារ
+  since: 2026-12
+
+- id: en-tuesday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Tuesday
+  km: ថ្ងៃអង្គារ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ងាយច្រឡំនឹង {Thursday}។ {Tuesday} ផ្តើមដូច {two}
+  find: week, អាទិត្យ, អង្គារ៍
+  since: 2026-12
+  art: tuesday
+
+- id: en-wednesday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Wednesday
+  km: ថ្ងៃពុធ
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  note: "{Wednesday} អក្សរ d ខាងមុខ គេអត់អានទេ"
+  find: week, អាទិត្យ
+  since: 2026-12
+  art: wednesday
+
+- id: en-thursday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Thursday
+  km: ថ្ងៃព្រហស្បតិ៍
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ផ្តើមដូច {thank you} ដាក់អណ្តាតចន្លោះធ្មេញ
+  find: week, អាទិត្យ, ព្រហស្បត្តិ៍
+  since: 2026-12
+  art: thursday
+
+- id: en-saturday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: Saturday
+  km: ថ្ងៃសៅរ៍
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  spk: f
+  find: week, weekend, ចុងសប្តាហ៍
+  note: "{Saturday} និង {Sunday} ផ្តើមដោយ s ដូចគ្នា ស្តាប់ឲ្យច្បាស់"
+  since: 2026-12
+  art: saturday
+
+- id: en-think-im-lost
+  heading: សួរផ្លូវ
+  en: I think I'm lost
+  km: ខ្ញុំដូចជាវង្វេងផ្លូវហើយ
+  ctx: 🗺️ នៅលើផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{lost} នៅទីនេះគឺវង្វេងផ្លូវ។ {I lost my phone} គឺបាត់ទូរស័ព្ទ"
+  scene: មិត្តបរទេសតេសួរថាអ្នកនៅណា។ អ្នកដើរក្នុងក្រុងថ្មីយូរហើយ មើលទៅណាក៏អត់ស្គាល់។
+  find: directions, map, way, រកផ្លូវអត់ឃើញ, ផែនទី
+  gloss: lost = វង្វេងផ្លូវ
+  since: 2026-12
+  art: got-lost
+
+- id: en-can-you-wait-twenty-minutes
+  heading: រង់ចាំ និងមកយឺត
+  en: Can you wait twenty minutes?
+  km: ចាំម្ភៃនាទីបានទេ?
+  ctx: 🕒 កំពុងរវល់
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរលេខបាន៖ {ten minutes}, {half an hour}។ ប្រាប់លេខច្បាស់ ល្អជាងថា {wait a moment}
+  reply: Sure, I'll wait | បាន ខ្ញុំចាំ
+  reply_by: them
+  scene: មិត្តបរទេសមកទទួលអ្នកទៅញ៉ាំបាយ តែអ្នកអត់ទាន់ងូតទឹក។ ឥឡូវម៉ោង 6 អ្នករួចខ្លួនម៉ោង 6:20។
+  find: a while, busy, not ready, how long, រង់ចាំ, រវល់, 20 នាទី
+  since: 2026-12
+
+- id: en-do-i-need-an-appointment
+  heading: ណាត់ជួប
+  en: Do I need an appointment?
+  km: ត្រូវណាត់ទុកមុនទេ?
+  gloss: an appointment = ណាត់ទុក
+  ctx: 🚪 ឈរនៅមាត់ទ្វារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{appointment} សង្កត់សំឡេងត្រង់ {point}"
+  reply: No, come on in | អត់បាច់ទេ ចូលមក
+  reply_by: them
+  scene: អ្នកចូលគ្លីនិកភ្នែក ចង់ពិនិត្យឥឡូវហ្នឹង។ បុគ្គលិករកឈ្មោះអ្នកក្នុងសៀវភៅអត់ឃើញ។
+  find: book, booking, reservation, walk in, កក់ទុក, ណាត់ជួប, គ្លីនិក
+  since: 2026-12
+
+- id: en-can-we-do-thursday-instead
+  heading: ណាត់ជួប
+  en: Can we do Thursday instead?
+  km: ដូរទៅថ្ងៃព្រហស្បតិ៍វិញបានទេ?
+  gloss: do = ដូរទៅ | instead = វិញ | time = ម៉ោង
+  ctx: 📱 ណាត់គ្នារួចហើយ
+  dir: LS
+  band: 3
+  art: can-we-change-the-day-q
+  spk: f
+  note: ប្តូរថ្ងៃ ឬម៉ោងបាន៖ {Can we do Friday instead?}, {Can we do three instead?}។ {instead} គឺជំនួសវិញ
+  reply: Sure, same time? | បាន ម៉ោងដដែលមែនទេ?
+  scene: អ្នកណាត់ជួបមិត្តបរទេសថ្ងៃពុធ តែថ្ងៃពុធអ្នកស្រាប់តែជាប់រវល់។ ថ្ងៃបន្ទាប់ អ្នកទំនេរ។
+  find: reschedule, change the day, move, postpone, លើកថ្ងៃ, ប្តូរថ្ងៃ, ណាត់ជួប
+  since: 2026-12
+
+- id: en-do-you-have-an-appointment
+  heading: ណាត់ជួប
+  en: Do you have an appointment?
+  km: មានណាត់ទុកមុនទេ?
+  ctx: 📅 នៅតុទទួលភ្ញៀវ
+  dir: LS
+  band: 2
+  spk: f
+  gloss: at = នៅម៉ោង
+  reply: Yes, at three | បាទ/ចាស ម៉ោងបី
+  find: booking, reservation, scheduled, ណាត់ជួប, កក់ទុក, គ្លីនិក
+  since: 2026-12
+
+- id: en-can-i-make-an-appointment
+  heading: ណាត់ជួប
+  en: Can I make an appointment?
+  km: ខ្ញុំសុំណាត់ម៉ោងទុកបានទេ?
+  ctx: 📅 ចង់មកថ្ងៃផ្សេង
+  dir: LS
+  band: 2
+  spk: m
+  note: "{appointment} ប្រើពេលណាត់ជួបពេទ្យ ហាង ឬការិយាល័យ។ ណាត់ដើរលេងជាមួយមិត្ត គេអត់ប្រើពាក្យនេះទេ"
+  reply: Sure. What time? | បាន ម៉ោងប៉ុន្មាន?
+  scene: គ្លីនិកធ្មេញលើកទូរស័ព្ទ សួរថាត្រូវការអី។ អ្នកចង់ទៅថ្ងៃសៅរ៍ តែអត់ចង់អង្គុយចាំយូរ។
+  find: book, schedule, dentist, clinic, ណាត់ជួប, កក់ម៉ោង, ពេទ្យធ្មេញ
+  since: 2026-12
+
+- id: en-fast-like-ten-minutes
+  heading: សួរផ្លូវ
+  en: It's like ten minutes from here
+  km: ពីនេះទៅប្រហែលដប់នាទី
+  gloss: like = ប្រហែល
+  ctx: 🗺️ អ្នកសួរថាឆ្ងាយទេ
+  dir: L
+  band: 3
+  spk: f
+  note: "{like} នៅទីនេះមានន័យថា ប្រហែល មិនមែនចូលចិត្តទេ"
+  find: about, around, how far, near, walk, ប្រហែល, ឆ្ងាយ, ជិត, ប៉ុន្មាននាទី
+  since: 2026-12
+
+- id: en-todays-date
+  heading: ថ្ងៃខែឆ្នាំ
+  en: What's today's date?
+  km: ថ្ងៃនេះថ្ងៃទីប៉ុន្មាន?
+  gloss: what's = អី | date = ថ្ងៃទី
+  ctx: 📅 កំពុងបំពេញក្រដាស
+  dir: LS
+  band: 2
+  art: whats-the-date-q
+  spk: f
+  note: "{What day is it?} គឺសួរថាថ្ងៃច័ន្ទ ឬថ្ងៃអង្គារ។ ចង់ដឹងថ្ងៃទី ត្រូវប្រើពាក្យ {date}"
+  reply: The twentieth | ថ្ងៃទីម្ភៃ
+  scene: អ្នកបំពេញក្រដាសនៅធនាគារ ដល់កន្លែងចុះថ្ងៃខែ អ្នកភ្លេច។ ជនបរទេសម្នាក់ឈរក្បែរ។
+  find: day, calendar, what date is it, ថ្ងៃខែ, ប្រតិទិន, កាលបរិច្ឆេទ
+  since: 2026-12
+
+- id: en-born-in-july
+  heading: ថ្ងៃខែឆ្នាំ
+  en: I was born in July
+  km: ខ្ញុំកើតខែកក្កដា
+  gloss: was born = កើត
+  ctx: 🎂 និយាយពីថ្ងៃកំណើត
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរតាមខែអ្នក៖ {in June}, {in August}, {in September}
+  scene: មិត្តបរទេសសួរថាអ្នកកើតខែណា។ លើអត្តសញ្ញាណប័ណ្ណអ្នក ខែគឺលេខ 07។
+  find: birthday, birth, month, June, កំណើត, ខែ, មិថុនា, កក្កដា
+  since: 2026-12
+
+- id: en-day-after-tomorrow
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: The day after tomorrow
+  km: ខានស្អែក
+  gloss: the day = ថ្ងៃ | after = បន្ទាប់ពី
+  ctx: 🕒 ណាត់គ្នា
+  dir: LS
+  band: 2
+  art: day-after-tomorrow
+  spk: m
+  scene: មិត្តសួរថាអ្នកមកវិញពេលណា។ ថ្ងៃនេះថ្ងៃច័ន្ទ សំបុត្រឡានអ្នកចុះថ្ងៃពុធ។
+  also: [en-wednesday]
+  find: in two days, ខានស្អែក, ពីរថ្ងៃទៀត
+  since: 2026-12
+
+- id: en-from-eight-to-five
+  heading: ម៉ោងប៉ុន្មាន
+  en: From eight to five
+  km: ពីម៉ោងប្រាំបីដល់ម៉ោងប្រាំ
+  gloss: from = ពីម៉ោង | to = ដល់ម៉ោង
+  ctx: 🕒 គេសួរម៉ោងធ្វើការ
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្តូរម៉ោងតាមអ្នក៖ {From seven to four}
+  scene: មិត្តបរទេសសួរម៉ោងធ្វើការរបស់អ្នក។ ព្រឹកអ្នកចូលម៉ោង 8 ល្ងាចចេញម៉ោង 5។
+  find: working hours, office hours, 8 to 5, schedule, ម៉ោងធ្វើការ, ចូលធ្វើការ, ចេញពីធ្វើការ
+  since: 2026-12
+
+- id: en-what-time-works-for-you
+  heading: ណាត់ជួប
+  en: What time works for you?
+  km: ស្រួលម៉ោងប៉ុន្មានដែរ?
+  gloss: works for = ស្រួលសម្រាប់ | after = ក្រោយ | five = ម៉ោងប្រាំ
+  ctx: 📱 កំពុងណាត់គ្នា
+  dir: L
+  band: 2
+  spk: m
+  note: "{works} ត្រង់នេះន័យថាស្រួលពេល មិនមែនសួររឿងធ្វើការទេ"
+  reply: Any time after five | ក្រោយម៉ោងប្រាំ ពេលណាក៏បាន
+  find: appointment, meet, schedule, available, ណាត់គ្នា, ទំនេរ, ម៉ោងណា
+  since: 2026-12
+
+- id: en-how-far-is-it
+  heading: សួរផ្លូវ
+  en: How far is it?
+  km: ឆ្ងាយប៉ុណ្ណាដែរ?
+  ctx: 🗺️ ជនបរទេសសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: ឆ្លើយជាម៉ោងក៏បាន៖ {About ten minutes by tuk-tuk}
+  reply: About two kilometers | ប្រហែលពីរគីឡូ
+  find: distance, kilometer, km, near, ចម្ងាយ, គីឡូ, ជិត
+  since: 2026-12
+
+- id: en-whats-your-address
+  heading: នៅកន្លែងណា
+  en: What's your address?
+  km: អាសយដ្ឋាននៅណាដែរ?
+  gloss: what's = អី | house = ផ្ទះលេខ | street = ផ្លូវលេខ
+  ctx: 🏠 គេចង់មករក
+  dir: L
+  band: 2
+  art: whats-your-house-number-q
+  spk: f
+  note: លេខផ្លូវ 310 អានថា {three ten}។ លេខផ្ទះនិយាយមុន រួចបានលេខផ្លូវ
+  reply: House 24, Street 310 | ផ្ទះលេខ 24 ផ្លូវលេខ 310
+  find: house number, street, home, delivery, លេខផ្ទះ, ផ្លូវលេខ, ទីលំនៅ
+  since: 2026-12
+
+- id: en-on-the-corner
+  heading: នៅកន្លែងណា
+  en: It's on the corner
+  km: នៅត្រង់កែងផ្លូវ
+  ctx: 🗺️ គេរកហាងមួយ
+  dir: LS
+  band: 3
+  spk: m
+  scene: ជនបរទេសរកហាងកាហ្វេមួយ។ ហាងហ្នឹងនៅត្រង់កន្លែងផ្លូវពីរប្រសព្វគ្នា។
+  find: street corner, intersection, crossroads, ជ្រុងផ្លូវ, កាច់ជ្រុង, ផ្លូវប្រសព្វ
+  since: 2026-12
+
+- id: en-behind-the-pagoda
+  heading: នៅកន្លែងណា
+  en: It's behind the pagoda
+  km: នៅខាងក្រោយវត្ត
+  ctx: 🗺️ គេរកផ្ទះអ្នក
+  dir: S
+  band: 3
+  art: behind-pagoda
+  spk: f
+  note: ប្តូរកន្លែងបាន៖ {behind the market}។ វត្ត គេហៅ {pagoda} ឬ {temple} ក៏បាន
+  scene: មិត្តបរទេសមកលេងផ្ទះអ្នក តែរកអត់ឃើញ។ គេឈរនៅមុខវត្ត ផ្ទះអ្នកនៅម្ខាងទៀតនៃវត្តហ្នឹង។
+  find: temple, wat, back of, in back, ក្រោយវត្ត, ប្រាសាទ
+  since: 2026-12
+
+- id: en-hurry-up-were-late
+  heading: រង់ចាំ និងមកយឺត
+  en: Hurry up, we're late!
+  km: លឿនឡើង យឺតហើយ!
+  ctx: 🕒 រៀបចេញទៅ
+  dir: LS
+  band: 3
+  art: time-late-already
+  spk: f
+  note: "{Hurry up} ប្រើតែជាមួយអ្នកជិតស្និទ្ធ។ ជាមួយអ្នកផ្សេង ថា {We should go} គួរសមជាង"
+  find: quick, fast, come on, ប្រញាប់, ឆាប់ឡើង, រហ័ស
+  since: 2026-12
+
+- id: en-wont-take-long
+  heading: រង់ចាំ និងមកយឺត
+  en: It won't take long
+  km: អត់យូរទេ
+  ctx: 🕒 គេមើលនាឡិកា
+  dir: LS
+  band: 2
+  spk: m
+  chunks: false
+  note: "{won't} អូសសំឡេងវែងដូច {don't}។ បើអានខ្លី គេស្តាប់ឮជា {want}"
+  scene: អ្នកសុំឲ្យមិត្តជួយលើកតុមួយ។ គេថារៀបចេញទៅហើយ តែលើកតែមួយភ្លែតទេ។
+  find: quick, moment, wait, soon, បន្តិចទេ, មួយភ្លែត, ចាំ
+  since: 2026-12
+
+- id: en-what-time-should-i-be-there
+  heading: ណាត់ជួប
+  en: What time should I be there?
+  km: ខ្ញុំត្រូវទៅដល់ម៉ោងប៉ុន្មាន?
+  gloss: should I = ខ្ញុំត្រូវ | by = យ៉ាងយូរ | seven = ម៉ោងប្រាំពីរ | thirty = សាមសិបនាទី
+  ctx: 📅 ទៅជួយមិត្តរៀបចំ
+  dir: S
+  band: 3
+  art: what-time-get-there-q
+  spk: f
+  reply: By seven thirty | យ៉ាងយូរម៉ោងប្រាំពីរកន្លះ
+  reply_by: them
+  scene: មិត្តបរទេសសុំឲ្យអ្នកទៅជួយរៀបចំជប់លៀងមុនគេ។ អ្នកអត់ទាន់ដឹងម៉ោងទេ។
+  also: [en-what-time-meet]
+  find: arrive, appointment, come, schedule, មកដល់, ណាត់, ម៉ោងណា
+  since: 2026-12
+
+- id: en-what-time-does-it-open
+  heading: បើក ឬបិទ
+  en: What time does it open?
+  km: បើកម៉ោងប៉ុន្មាន?
+  gloss: at = ម៉ោង
+  ctx: 🏛️ ចង់ទៅកន្លែងមួយ
+  dir: LS
+  band: 2
+  art: what-time-open
+  spk: m
+  note: ចង់សួរម៉ោងបិទ៖ {What time does it close?}
+  reply: At eight | ម៉ោងប្រាំបី
+  scene: អ្នកចង់ទៅសារមន្ទីរព្រឹកស្អែក ខ្លាចទៅដល់មុនម៉ោង។ អ្នកសួរបុគ្គលិកអូតែល។
+  find: opening hours, close, museum, shop, ម៉ោងបើក, ម៉ោងបិទ, ហាង
+  since: 2026-12
+
+- id: en-two-days-ago
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Two days ago
+  km: ពីរថ្ងៃមុន
+  ctx: 🕒 គេសួរថាពីពេលណា
+  dir: LS
+  band: 2
+  art: day-before-yesterday
+  spk: f
+  note: ពាក្យ {ago} នៅខាងចុងជានិច្ច៖ {a week ago}, {three years ago}
+  scene: មិត្តសួរថាអ្នកមកពីខេត្តវិញពីពេលណា។ អ្នកមកដល់ថ្ងៃអង្គារ ថ្ងៃនេះព្រហស្បតិ៍។
+  also: [en-tuesday]
+  find: past, before, last, before yesterday, ម្សិលម្ង៉ៃ, មុននេះ
+  since: 2026-12
+
+- id: en-is-this-the-right-way
+  heading: សួរផ្លូវ
+  en: Is this the right way?
+  km: ទៅផ្លូវនេះត្រូវទេ?
+  gloss: the other way = ម្ខាងវិញ
+  ctx: 🗺️ ក្រែងខុសផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: Is this | the right way?
+  reply: No, it's the other way | អត់ទេ ទៅម្ខាងវិញ
+  reply_by: them
+  scene: អ្នកដើររកចំណតឡានក្រុងនៅប្រទេសគេ យូរហើយអត់ទាន់ដល់។ អ្នកខ្លាចដើរខុស ឈប់សួរគេម្នាក់។
+  also: [en-think-im-lost]
+  find: direction, wrong way, lost, road, វង្វេង, ខុសផ្លូវ, ត្រូវផ្លូវ
+  since: 2026-12
+
+- id: en-what-floor-is-it-on
+  heading: នៅកន្លែងណា
+  en: What floor is it on?
+  km: កន្លែងហ្នឹងនៅជាន់ទីប៉ុន្មាន?
+  gloss: is it = កន្លែងហ្នឹង | on = នៅ
+  ctx: 🏢 ទៅកន្លែងមិនធ្លាប់ទៅ
+  dir: S
+  band: 3
+  spk: m
+  note: ជនជាតិអាមេរិករាប់ជាន់ផ្ទាល់ដីជា {first floor}។ អ្នកមកពីអឺរ៉ុបហៅជាន់ហ្នឹងថា {ground floor}
+  reply: The fourth floor | ជាន់ទីបួន
+  reply_by: them
+  scene: មិត្តបរទេសប្រាប់ពីហាងកាហ្វេមួយក្នុងអគារខ្ពស់។ អ្នកចូលជណ្តើរយន្ត អត់ដឹងចុចលេខអី។
+  find: level, elevator, building, story, ជណ្តើរយន្ត, អគារ, ជាន់លើ
+  since: 2026-12
+
+- id: en-lived-here-since
+  heading: ថ្ងៃខែឆ្នាំ
+  en: I've lived here since 2019
+  km: ខ្ញុំនៅទីនេះតាំងពីឆ្នាំ 2019
+  gloss: lived = នៅ
+  ctx: 💬 ទើបស្គាល់គ្នា
+  dir: LS
+  band: 3
+  spk: f
+  chunks: I've lived here | since 2019
+  note: ក្រោយ {since} ដាក់ពេលចាប់ផ្តើម។ បើប្រាប់ថាយូរប៉ុណ្ណា ប្រើ {for}៖ {for three years}
+  scene: អ្នកជិតខាងថ្មីសួរថា អ្នកមកនៅម្តុំនេះយូរហើយឬនៅ។ អ្នករើមកនៅឆ្នាំ 2019។
+  find: moved here, how long, year, រស់នៅ, យូរហើយ, មកនៅ
+  since: 2026-12
+
+- id: en-on-may-third
+  heading: ថ្ងៃខែឆ្នាំ
+  en: It's on May third
+  km: ថ្ងៃទីបី ខែឧសភា
+  gloss: on = នៅ | third = ថ្ងៃទីបី
+  ctx: 🎂 គេសួរថាពេលណា
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់ថ្ងៃទី គេថា {third} អត់ថា {three} ទេ។ ខែនិយាយមុន ថ្ងៃនិយាយក្រោយ
+  find: date, birthday, May 3, month, ថ្ងៃទី ៣, ខែ ៥, ថ្ងៃកំណើត
+  since: 2026-12
+
+- id: en-what-year-were-you-born
+  heading: ថ្ងៃខែឆ្នាំ
+  en: What year were you born?
+  km: កើតឆ្នាំណា?
+  gloss: what year = ឆ្នាំណា | were you = អ្នក | in = នៅឆ្នាំ
+  ctx: 💬 ជនបរទេសសួរ
+  dir: L
+  band: 3
+  spk: f
+  note: ឆ្នាំ 1995 អានកាត់ជាពីរ៖ {nineteen ninety-five}។ ឆ្នាំ 2003 អានថា {two thousand three}
+  reply: In 1995 | ឆ្នាំ 1995
+  find: birth year, age, how old, birthday, ឆ្នាំកំណើត, អាយុ, កើត
+  since: 2026-12
+
+- id: en-thought-it-was-today
+  heading: ថ្ងៃខែឆ្នាំ
+  en: I thought it was today
+  km: ខ្ញុំស្មានតែថ្ងៃនេះ
+  gloss: it was = គឺ
+  ctx: 📅 មកខុសថ្ងៃ
+  dir: LS
+  band: 3
+  spk: f
+  chunks: I thought | it was today
+  note: "{I thought} ប្រើពេលយើងស្មានខុស។ អ្នកមកខុសថ្ងៃ បន្ថែមពីមុខថា {Sorry} ទៅ ស្តាប់ទៅពីរោះ"
+  scene: អ្នកទៅដល់កន្លែងណាត់ គេបើកសៀវភៅមើល ហើយថាឈ្មោះអ្នកនៅថ្ងៃស្អែកឯណោះ។
+  find: wrong day, mistake, mixed up, appointment, ច្រឡំថ្ងៃ, ខុសថ្ងៃ, ណាត់
+  since: 2026-12
+
+- id: en-rains-a-lot-in-august
+  heading: ថ្ងៃខែឆ្នាំ
+  en: It rains a lot in August
+  km: ខែសីហាភ្លៀងច្រើនណាស់
+  gloss: a lot = ច្រើន
+  ctx: ☔ គេគិតចង់មកលេង
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តនៅក្រៅប្រទេសចង់មកលេងស្រុកខ្មែរខែ 8។ អ្នកចង់ប្រាប់ឲ្យគេយកអាវភ្លៀងមកដែរ។
+  find: rain, rainy season, weather, month, ភ្លៀង, រដូវវស្សា, ខែប្រាំបី
+  since: 2026-12
+
+- id: en-going-home-in-december
+  heading: ថ្ងៃខែឆ្នាំ
+  en: I'm going home in December
+  km: ខែធ្នូ ខ្ញុំទៅស្រុកវិញ
+  gloss: for how long = យូរប៉ុណ្ណា | going home = ទៅស្រុកវិញ
+  ctx: ✈️ នៅឆ្ងាយពីផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  reply: For how long? | ទៅយូរប៉ុណ្ណា?
+  scene: មិត្តសួរថាពេលណាបានជួបគ្រួសារ។ អ្នកធ្វើការនៅក្រៅប្រទេស ទិញសំបុត្រខែ 12 រួចហើយ។
+  find: holiday, Christmas, visit, month, ខែធ្នូ, ទៅផ្ទះ, ចុងឆ្នាំ
+  since: 2026-12
+
+- id: en-see-you-in-two-weeks
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: See you in two weeks
+  km: ពីរអាទិត្យទៀតជួបគ្នាណា
+  gloss: in = ទៀត
+  ctx: 👋 ពេលលាគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{in two weeks} គឺរាប់ពីថ្ងៃនេះទៅមុខ។ ប្តូរបាន៖ {See you in an hour}"
+  scene: មិត្តបរទេសលើកដៃលាអ្នក។ ស្អែកអ្នកទៅស្រុក នៅទីនោះដប់បួនថ្ងៃ។
+  find: bye, goodbye, two weeks, leave, លាសិន, ជួបគ្នា, សប្តាហ៍
+  since: 2026-12
+
+- id: en-not-until-monday
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Not until Monday
+  km: ទាល់តែថ្ងៃច័ន្ទទើបបាន
+  ctx: 🕒 គេសួរថាបានហើយឬនៅ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{not until} គឺមុនហ្នឹងអត់ទាន់បានទេ។ ប្តូរបាន៖ {Not until tomorrow}, {Not until five}"
+  scene: មិត្តសួរថាថ្ងៃនេះទៅយកទូរស័ព្ទពីហាងជួសជុលបានឬនៅ។ ថ្ងៃនេះសុក្រ ហាងបិទសៅរ៍អាទិត្យ។
+  also: [en-monday, en-not-yet, en-next-week]
+  find: ready, wait, when, not yet, ចាំដល់, អត់ទាន់, ថ្ងៃច័ន្ទ
+  since: 2026-12
+
+- id: en-this-friday-or-next-friday
+  heading: ថ្ងៃក្នុងសប្តាហ៍
+  en: This Friday or next Friday?
+  km: សុក្រនេះ ឬសុក្រក្រោយ?
+  gloss: next = ក្រោយ
+  ctx: 📱 កំពុងឆាតណាត់គ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: "{next Friday} មនុស្សម្នាក់ៗយល់អត់ដូចគ្នាទេ។ សួរថ្ងៃទីឲ្យច្បាស់ កុំឲ្យខុសគ្នា"
+  reply: Next Friday, the twentieth | សុក្រក្រោយ ថ្ងៃទីម្ភៃ
+  reply_by: them
+  scene: មិត្តបរទេសផ្ញើសារមកថាជួបគ្នាថ្ងៃសុក្រ។ អ្នកអត់ច្បាស់ថាអាទិត្យណា។
+  find: which Friday, date, plan, weekend, ថ្ងៃសុក្រ, អាទិត្យនេះ, អាទិត្យក្រោយ
+  since: 2026-12
+
+- id: en-quarter-to-five
+  heading: ម៉ោងប៉ុន្មាន
+  en: It's a quarter to five
+  km: ម៉ោងប្រាំខ្វះដប់ប្រាំ
+  gloss: a quarter = ដប់ប្រាំនាទី | to = មុន | five = ម៉ោងប្រាំ
+  ctx: 🕒 គេប្រាប់ម៉ោង
+  dir: L
+  band: 3
+  spk: f
+  note: "{a quarter} គឺដប់ប្រាំនាទី។ ខ្លួនឯងនិយាយថា {four forty-five} ងាយជាង"
+  find: 4:45, fifteen minutes, clock, time, ម៉ោងបួនសែសិបប្រាំ, នាឡិកា
+  since: 2026-12
+
+- id: en-lets-say-half-past-six
+  heading: ណាត់ជួប
+  en: Let's say half past six
+  km: យកម៉ោងប្រាំមួយកន្លះទៅ
+  gloss: let's say = យក | six = ម៉ោងប្រាំមួយ | thirty = សាមសិបនាទី
+  ctx: 📱 កំពុងរកម៉ោង
+  dir: L
+  band: 3
+  spk: m
+  note: ជនជាតិអង់គ្លេសនិយាយខ្លីថា {half six} ក៏ម៉ោង 6:30 ដែរ។ អត់ច្បាស់ សួរថា {Six thirty?}
+  reply: OK, six thirty | អូខេ ម៉ោងប្រាំមួយកន្លះ
+  find: 6:30, six thirty, half six, meet, ម៉ោង ៦ កន្លះ, ណាត់គ្នា
+  since: 2026-12
+
+- id: en-only-have-ten-minutes
+  heading: រង់ចាំ និងមកយឺត
+  en: I only have ten minutes
+  km: ខ្ញុំមានពេលតែដប់នាទីទេ
+  gloss: only have = មានពេលតែ
+  ctx: 🕒 គេចង់និយាយគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  scene: មិត្តរួមការងារចង់និយាយរឿងមួយជាមួយអ្នក។ ឥឡូវម៉ោង 1:50 ហើយម៉ោង 2 អ្នកត្រូវចូលប្រជុំ។
+  find: busy, short of time, meeting, hurry, រវល់, ប្រញាប់, អត់ពេល
+  since: 2026-12
+
+- id: en-closed-for-lunch
+  heading: បើក ឬបិទ
+  en: They're closed for lunch
+  km: គេបិទសម្រាកថ្ងៃត្រង់
+  gloss: they're = គេ | for lunch = សម្រាកថ្ងៃត្រង់
+  ctx: 🚪 ជនបរទេសឈរមុខទ្វារ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់បន្តបានថា {They open again at two}
+  scene: ម៉ោង 12:15 ជនបរទេសម្នាក់ទាញទ្វារការិយាល័យអត់ចេញ។ អ្នកដឹងថាម៉ោង 2 គេចូលធ្វើការវិញ។
+  find: lunch break, noon, office, shut, បិទ, សម្រាក, បាយថ្ងៃត្រង់
+  since: 2026-12
+
+- id: en-it-opened-recently
+  heading: បើក ឬបិទ
+  en: It only opened recently
+  km: ទើបបើកថ្មីៗនេះទេ
+  gloss: only = ទើប
+  ctx: ☕ និយាយពីហាងមួយ
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តបរទេសឃើញហាងកាហ្វេមួយក្បែរផ្ទះអ្នក ហើយឆ្ងល់ថាម៉េចខែមុនអត់មាន។
+  find: new, shop, cafe, just opened, ហាងថ្មី, ទើបបើក, ថ្មីៗ
+  since: 2026-12
+
+- id: en-open-during-new-year
+  heading: បើក ឬបិទ
+  en: Are you open during Khmer New Year?
+  km: ចូលឆ្នាំខ្មែរ បើកទេ?
+  gloss: for = រយៈពេល | are you = អ្នក | open = បើក | during = ពេល | we're = យើង
+  ctx: 🏪 គេសួរពីហាងអ្នក
+  dir: L
+  band: 3
+  spk: f
+  reply: No, we're closed for three days | អត់ទេ យើងបិទបីថ្ងៃ
+  find: holiday, closed, shop, April, ចូលឆ្នាំ, ឈប់សម្រាក, បិទ, បុណ្យ
+  since: 2026-12
+
+- id: en-every-other-day
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: Every other day
+  km: ពីរថ្ងៃម្តង
+  ctx: 💊 គេប្រាប់ថាញឹកប៉ុណ្ណា
+  dir: L
+  band: 3
+  spk: f
+  note: ធ្វើមួយថ្ងៃ ឈប់មួយថ្ងៃ។ កុំច្រឡំនឹង {every day} ដែលថារាល់ថ្ងៃ
+  find: how often, frequency, every two days, រាល់ថ្ងៃ, ញឹកប៉ុណ្ណា, ខានមួយថ្ងៃ
+  since: 2026-12
+
+- id: en-saw-you-the-other-day
+  heading: ថ្ងៃនេះ ម្សិលមិញ ស្អែក
+  en: I saw you at the market the other day
+  km: ថ្ងៃមុនខ្ញុំឃើញអ្នកនៅផ្សារ
+  gloss: at the market = នៅផ្សារ | see = ឃើញ | really = មែនអី | saw = ឃើញ
+  ctx: 💬 ជួបអ្នកស្គាល់គ្នា
+  dir: L
+  band: 3
+  spk: m
+  note: "{the other day} គឺប៉ុន្មានថ្ងៃមុននេះ មិនមែនថ្ងៃផ្សេងទេ"
+  reply: Really? I didn't see you | មែនអី? ខ្ញុំអត់ឃើញផង
+  find: recently, neighbor, a few days ago, ប៉ុន្មានថ្ងៃមុន, ជួប, អ្នកជិតខាង
+  since: 2026-12
+
+- id: en-too-far-to-walk
+  heading: សួរផ្លូវ
+  en: It's too far to walk
+  km: ដើរទៅឆ្ងាយពេក
+  gloss: to walk = ដើរទៅ
+  ctx: 🗺️ គេចង់ដើរទៅ
+  dir: S
+  band: 3
+  spk: f
+  scene: ថ្ងៃក្តៅ ជនបរទេសម្នាក់សួរផ្លូវទៅកន្លែងមួយ ហើយរៀបដើរទៅ។ ពីនេះទៅប្រាំគីឡូឯណោះ។
+  also: [en-its-far]
+  find: distance, on foot, tuk-tuk, ដើរ, ថ្មើរជើង, ឆ្ងាយ
+  since: 2026-12
+
+- id: en-across-from-the-school
+  heading: នៅកន្លែងណា
+  en: It's across from the school
+  km: នៅទល់មុខសាលា
+  ctx: 🗺️ ប្រាប់កន្លែង
+  dir: LS
+  band: 3
+  spk: m
+  chunks: It's across from | the school
+  note: អ្នកខ្លះថា {opposite the school} ន័យដូចគ្នា
+  scene: អ្នកប្រាប់មិត្តពីហាងកាហ្វេថ្មីមួយ។ ពីហាងហ្នឹងមើលទៅ ឃើញខ្លោងទ្វារសាលានៅម្ខាងថ្នល់។
+  find: opposite, facing, in front, ទល់មុខ, ម្ខាងថ្នល់, មុខសាលា
+  since: 2026-12
+
+- id: en-between-bank-and-pharmacy
+  heading: នៅកន្លែងណា
+  en: Between the bank and the pharmacy
+  km: នៅចន្លោះធនាគារ និងហាងលក់ថ្នាំ
+  ctx: 🗺️ គេរកហាងមួយ
+  dir: S
+  band: 3
+  spk: f
+  scene: ជនបរទេសរកហាងកាត់សក់។ ខាងឆ្វេងហាងហ្នឹងមានធនាគារ ខាងស្តាំមានហាងលក់ថ្នាំ។
+  find: middle, next to, drugstore, កណ្តាល, ជាប់, ឱសថស្ថាន
+  since: 2026-12
+
+- id: en-by-the-front-gate
+  heading: នៅកន្លែងណា
+  en: I'm by the front gate
+  km: ខ្ញុំនៅក្បែរខ្លោងទ្វារខាងមុខ
+  gloss: by = នៅក្បែរ | gate = ខ្លោងទ្វារ
+  ctx: 📱 រកគ្នានៅកន្លែងធំ
+  dir: LS
+  band: 3
+  spk: m
+  chunks: I'm by | the front gate
+  note: "{by} ត្រង់នេះគឺនៅក្បែរ។ ប្តូរបាន៖ {by the stairs}, {by the ATM}"
+  find: entrance, near, next to, meet, ច្រកចូល, ជិត, ក្លោងទ្វារ
+  since: 2026-12
+
+- id: en-second-door-on-the-right
+  heading: នៅកន្លែងណា
+  en: Second door on the right
+  km: ទ្វារទីពីរ ខាងស្តាំដៃ
+  gloss: second = ទីពីរ
+  ctx: 🏢 គេរកបន្ទប់មួយ
+  dir: LS
+  band: 3
+  spk: f
+  find: room, hallway, direction, 2nd, បន្ទប់, ខាងស្តាំ, ទ្វារ
+  since: 2026-12
+
+- id: en-take-the-second-right
+  heading: សួរផ្លូវ
+  en: Take the second right
+  km: បត់ស្តាំត្រង់ផ្លូវទីពីរ
+  gloss: take = បត់ | second = ទីពីរ | right = ស្តាំ
+  ctx: 🗺️ ប្រាប់ផ្លូវ
+  dir: LS
+  band: 3
+  spk: m
+  note: ផ្លូវស្តាំទីមួយកុំទាន់បត់ ចាំបត់ផ្លូវបន្ទាប់។ ខាងឆ្វេងថា {the second left}
+  find: turn right, second street, direction, 2nd, បត់ស្តាំ, ផ្លូវទីពីរ
+  since: 2026-12
+
+- id: en-go-past-the-gas-station
+  heading: សួរផ្លូវ
+  en: Go past the gas station
+  km: ជិះឲ្យហួសកន្លែងចាក់សាំង
+  gloss: go = ជិះ
+  ctx: 🗺️ ប្រាប់ផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{past} គឺហួសកន្លែងហ្នឹង កុំទាន់ឈប់។ ជនជាតិអាមេរិកថា {gas} អង់គ្លេសថា {petrol}"
+  find: petrol station, pass, direction, ស្ថានីយប្រេង, ប្រេងសាំង, ហួស
+  since: 2026-12
+
+- id: en-you-went-too-far
+  heading: សួរផ្លូវ
+  en: You went too far
+  km: ជិះហួសហើយ
+  gloss: went = ជិះ | too far = ហួស
+  ctx: 📱 មិត្តរកផ្ទះអត់ឃើញ
+  dir: S
+  band: 3
+  art: youve-gone-past-it
+  spk: f
+  note: បន្តបានថា {Go back a little}
+  reply: OK, I'll turn around | អូខេ ខ្ញុំបកក្រោយវិញ
+  reply_by: them
+  scene: មិត្តបរទេសជិះមករកផ្ទះអ្នក ហើយតេមកថាឃើញស្ពាន។ ស្ពានហ្នឹងនៅឆ្ងាយពីផ្ទះអ្នកទៅខាងមុខទៀត។
+  find: passed, missed the turn, go back, turn around, ត្រឡប់ក្រោយ, បកក្រោយ, ហួស
+  since: 2026-12
+
+- id: en-whens-the-next-bus
+  heading: រង់ចាំ និងមកយឺត
+  en: When's the next bus?
+  km: ឡានក្រុងបន្ទាប់ចេញម៉ោងប៉ុន្មាន?
+  gloss: in = ទៀត
+  ctx: 🚌 នៅចំណតឡានក្រុង
+  dir: LS
+  band: 3
+  spk: m
+  reply: In about twenty minutes | ប្រហែលម្ភៃនាទីទៀត
+  reply_by: them
+  scene: អ្នករត់ទៅដល់ចំណត ឡានទើបតែចេញទៅបាត់។ បុគ្គលិកបរទេសម្នាក់ឈរនៅទីនោះ។
+  find: bus stop, schedule, timetable, station, ម៉ោងឡាន, ចំណតឡាន, រថយន្តក្រុង
+  since: 2026-12
+
+- id: en-where-are-we-on-the-map
+  heading: សួរផ្លូវ
+  en: Where are we on the map?
+  km: ឥឡូវយើងនៅត្រង់ណាលើផែនទី?
+  gloss: where = ត្រង់ណា | are = នៅ | we're = យើងនៅ | right here = ត្រង់នេះ
+  ctx: 🗺️ ជនបរទេសហុចទូរស័ព្ទមក
+  dir: L
+  band: 3
+  spk: f
+  reply: We're right here | យើងនៅត្រង់នេះ
+  find: lost, location, Google Maps, GPS, វង្វេង, ទីតាំង, ផែនទី
+  since: 2026-12
+
+- id: en-not-from-around-here
+  heading: សួរផ្លូវ
+  en: I'm not from around here
+  km: ខ្ញុំមិនមែនអ្នកម្តុំនេះទេ
+  gloss: not = មិនមែន | from = មកពី
+  ctx: 🗺️ គេសួរផ្លូវអ្នក
+  dir: LS
+  band: 3
+  spk: m
+  chunks: I'm not | from around here
+  scene: ជនបរទេសម្នាក់សួរថាផ្សារនៅណា។ អ្នកទើបមកលេងខេត្តនេះលើកដំបូង អត់ដឹងដូចគ្នា។
+  also: [en-dont-know]
+  find: stranger, lost, local, visitor, ម្តុំនេះ, អ្នកមកលេង, អត់ស្គាល់ផ្លូវ
+  since: 2026-12
+
+- id: en-going-that-way-too
+  heading: សួរផ្លូវ
+  en: I'm going that way too
+  km: ខ្ញុំក៏ទៅផ្លូវហ្នឹងដែរ
+  gloss: that way = ផ្លូវហ្នឹង | too = ដែរ
+  ctx: 🗺️ គេសួរផ្លូវអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  scene: ជនបរទេសម្នាក់សួរផ្លូវទៅមាត់ទន្លេ។ ចៃដន្យ អ្នកក៏កំពុងដើរទៅទីនោះល្មម។
+  also: [en-tour-follow-me]
+  find: same way, follow, together, come with me, ទៅជាមួយគ្នា, ផ្លូវតែមួយ, តាមខ្ញុំ
+  since: 2026-12
+
+- id: en-wide-enough-for-a-car
+  heading: សួរផ្លូវ
+  en: Is it wide enough for a car?
+  km: ឡានចូលរួចទេ?
+  gloss: wide enough = ធំល្មម | for = ឲ្យចូល | too = ពេក
+  ctx: 🚗 មុនចូលផ្លូវតូច
+  dir: LS
+  band: 3
+  spk: m
+  reply: No, it's too narrow | អត់រួចទេ តូចពេក
+  scene: ផែនទីឲ្យមិត្តអ្នកបត់ឡានចូលផ្លូវតូចមួយ។ អ្នកអង្គុយក្បែរគាត់ សួរគេម្នាក់នៅមាត់ផ្លូវ។
+  find: narrow, road, street, alley, drive, ចង្អៀត, ផ្លូវតូច, ច្រក
+  since: 2026-12
+
+- id: en-walk-toward-the-river
+  heading: សួរផ្លូវ
+  en: Walk toward the river
+  km: ដើរទៅខាងទន្លេ
+  gloss: toward = ទៅខាង
+  ctx: 🗺️ ប្រាប់ផ្លូវ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{toward} គឺទៅទិសនោះ មិនទាន់ដល់ទេ"
+  scene: ជនបរទេសអត់មានម៉ូតូ សួររកវត្តមួយ។ វត្តនៅតាមផ្លូវ មុនដល់មាត់ទឹក។
+  find: direction, riverside, straight, ទន្លេ, ទិស, ប្រាប់ផ្លូវ
+  since: 2026-12
+
+- id: en-where-can-i-park
+  heading: នៅកន្លែងណា
+  en: Where can I park?
+  km: ចតនៅណាបានដែរ?
+  gloss: where = នៅណា | can I = ខ្ញុំអាច | is fine = ក៏បាន
+  ctx: 🛵 ជនបរទេសជិះមកដល់
+  dir: L
+  band: 3
+  spk: m
+  note: "{park} ត្រង់នេះគឺចតឡាន ចតម៉ូតូ មិនមែនសួនច្បារទេ"
+  reply: Right here is fine | ត្រង់នេះក៏បាន
+  find: parking, car, motorbike, moto, ចំណត, ចតឡាន, ចតម៉ូតូ
+  since: 2026-12
+
+- id: en-north-or-south
+  heading: នៅកន្លែងណា
+  en: Is it in the north or the south?
+  km: នៅខាងជើង ឬខាងត្បូង?
+  gloss: or = ឬ | near = ជិត | coast = មាត់សមុទ្រ
+  ctx: 🗺️ និយាយពីខេត្តមួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: ទិសទាំងបួន៖ {north}, {south}, {east}, {west}
+  reply: In the south, near the coast | ខាងត្បូង ជិតមាត់សមុទ្រ
+  scene: មិត្តបរទេសប្រាប់ឈ្មោះក្រុងកំណើតគេ។ អ្នកអត់ដឹងថានៅខាងលើ ឬខាងក្រោមផែនទី។
+  find: east, west, map, province, ទិស, ខាងកើត, ខាងលិច, ផែនទី
+  since: 2026-12
+
+- id: en-we-live-above-the-shop
+  heading: នៅកន្លែងណា
+  en: We live above the shop
+  km: ពួកខ្ញុំនៅខាងលើហាងហ្នឹង
+  gloss: live = នៅ | above = ខាងលើ
+  ctx: 🏠 គេសួររកផ្ទះអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  scene: មិត្តបរទេសសួរថាផ្ទះអ្នកនៅឯណា។ ជាន់ក្រោមគ្រួសារអ្នកលក់ដូរ ជាន់លើគេងទាំងអស់គ្នា។
+  find: upstairs, house, home, below, ជាន់លើ, ផ្ទះល្វែង, ហាង
+  since: 2026-12
+
+- id: en-is-the-month-first
+  heading: ថ្ងៃខែឆ្នាំ
+  en: Is the month first?
+  km: លេខខាងមុខជាខែមែនទេ?
+  gloss: is the month = តើខែ | first = នៅខាងមុខ
+  ctx: 📄 មើលថ្ងៃខែលើក្រដាស
+  dir: S
+  band: 4
+  spk: m
+  note: ជនជាតិអាមេរិកសរសេរខែមុនថ្ងៃ។ 5/6 របស់គេ គឺថ្ងៃទី 6 ខែ 5
+  reply: No, the day is first | អត់ទេ លេខខាងមុខជាថ្ងៃ
+  reply_by: them
+  scene: បុគ្គលិកឲ្យក្រដាសណាត់ សរសេរថា 5/6។ នៅស្រុកខ្មែរគឺថ្ងៃទី 5 ខែ 6 តែនៅនេះ អ្នកអត់ប្រាកដ។
+  find: date format, day, form, calendar, ថ្ងៃខែ, កាលបរិច្ឆេទ, បំពេញក្រដាស
+  since: 2026-12
+
+- id: en-not-there-anymore
+  heading: នៅកន្លែងណា
+  en: It's not there anymore
+  km: ឥឡូវលែងនៅហ្នឹងហើយ
+  gloss: not = អត់ | there = នៅហ្នឹង | anymore = ទៀតទេ
+  ctx: 🗺️ គេរកហាងចាស់មួយ
+  dir: S
+  band: 4
+  spk: f
+  note: បន្តបានថា {It closed last year}
+  scene: ជនបរទេសបង្ហាញរូបហាងកាហ្វេមួយ សួររកផ្លូវ។ ហាងហ្នឹងបិទពីឆ្នាំមុន គេធ្វើជាធនាគារហើយ។
+  find: closed down, gone, moved, old shop, បិទហើយ, រើចេញ, ហាងចាស់
+  since: 2026-12

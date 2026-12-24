@@ -1,0 +1,1473 @@
+# Phone: calls and messages with foreign customers, guests and friends.
+# Greetings, thanks, sorry and "please say it again" live in 01-basics;
+# numbers in 02-numbers; the time and "where is…" in 12-time-places.
+
+# --- band 1: pickups
+
+- id: en-phone-hello
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Hello?
+  km: អាឡូ
+  gloss: hello = អាឡូ
+  ctx: 📱 ទូរស័ព្ទរោទ៍
+  dir: S
+  band: 1
+  spk: f
+  note: ពេលលើកទូរស័ព្ទ ដាក់សំឡេងឡើងខាងចុង
+  find: pick up, answer the phone, លើកទូរស័ព្ទ, ទទួលទូរស័ព្ទ
+  art: hello-phone
+
+- id: en-phone-where-are-you
+  heading: ដល់ណាហើយ?
+  en: Where are you?
+  km: ឥឡូវនៅណា?
+  gloss: hotel = អូតែល
+  ctx: 📱 តេទៅគេ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើនៅតែរកគេអត់ឃើញ សួរថែមថា {What can you see around you?}
+  reply: I'm in front of the hotel | ខ្ញុំនៅមុខអូតែល
+  scene: អ្នកទៅដល់ហាងកាហ្វេដែលណាត់គ្នា តែរកមិត្តអត់ឃើញសោះ។ អ្នកតេទៅគេ។
+  also: [en-phone-im-here]
+  find: meet, find you, location, នៅឯណា, រកគ្នា
+  art: where-are-you
+
+- id: en-phone-on-my-way
+  heading: ដល់ណាហើយ?
+  en: I'm on my way
+  km: ខ្ញុំកំពុងមក
+  ctx: 📱 គេកំពុងចាំអ្នក
+  dir: LS
+  band: 2
+  spk: m
+  note: ពេលឆាត គេសរសេរខ្លីៗថា {OMW}
+  scene: មិត្តបរទេសតេសួររក។ អ្នកណាត់ញ៉ាំបាយជាមួយគេ ហើយជិះមកពាក់កណ្តាលផ្លូវហើយ។
+  also: [en-phone-five-minutes]
+  find: coming, OMW, almost there, កំពុងទៅ, តាមផ្លូវ
+  art: on-my-way
+
+- id: en-phone-im-here
+  heading: ដល់ណាហើយ?
+  en: I'm here
+  km: ខ្ញុំមកដល់ហើយ
+  gloss: here = នៅទីនេះហើយ
+  ctx: 📱 តេទៅគេ
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំភ្លេចសំឡេង h ខាងដើម {here} កុំឲ្យដូច {ear}
+  scene: អ្នកឈប់ម៉ូតូមុខផ្ទះមិត្ត តែគាត់អត់ទាន់ចេញមកទេ។ អ្នកតេទៅគាត់។
+  also: [en-phone-outside]
+  find: arrived, I have arrived, ដល់ហើយ, មកដល់
+  art: driver-arrived
+
+- id: en-phone-might-be-late
+  heading: ដល់ណាហើយ?
+  en: I might be a few minutes late
+  km: ប្រហែលខ្ញុំទៅដល់យឺតពីរបីនាទី
+  gloss: be = ទៅដល់
+  ctx: 📱 មុនម៉ោងណាត់
+  dir: LS
+  band: 2
+  spk: f
+  note: "{might} គឺប្រហែល អត់ទាន់ច្បាស់។ បើដឹងច្បាស់ហើយ ថា {I'll be a few minutes late}"
+  reply: No problem. Take your time | អត់អីទេ កុំប្រញាប់
+  scene: ម៉ោងប្រាំមួយខ្វះដប់ អ្នកនៅចាំឡានក្រុង។ អ្នកណាត់គេម៉ោងប្រាំមួយ។
+  also: [en-phone-on-my-way]
+  find: maybe, delay, traffic, running late, មកយឺត, ហួសម៉ោង, ប្រហែល
+  since: 2026-12
+
+- id: en-phone-outside
+  heading: ដល់ណាហើយ?
+  en: I'm outside
+  km: ខ្ញុំនៅខាងក្រៅ
+  gloss: outside = នៅខាងក្រៅ
+  ctx: 📱 ទៅទទួលគេ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រាប់កន្លែងថែមក៏បាន៖ {I'm outside the hotel}
+  find: in front, waiting, ខាងមុខ, មុខផ្ទះ
+
+- id: en-phone-send-location
+  heading: ដល់ណាហើយ?
+  en: Please send me your location
+  km: ផ្ញើទីតាំងមកខ្ញុំផង
+  gloss: me = មកខ្ញុំ
+  ctx: 📱 រកកន្លែងអត់ឃើញ
+  dir: LS
+  band: 2
+  note: ខ្លះនិយាយថា {Can you send me a pin?} គឺសុំទីតាំងដូចគ្នា
+  scene: មិត្តបរទេសប្រាប់ផ្លូវទៅផ្ទះគាត់ អ្នកស្តាប់អត់យល់សោះ។ អ្នកចង់មើលក្នុងផែនទី។
+  find: GPS, Google Maps, map, pin, address, ផែនទី, អាសយដ្ឋាន
+  spk: m
+  art: send-location
+
+# --- band 2: calls
+
+- id: en-phone-who-is-this
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Who is this?
+  km: នេះអ្នកណាដែរ?
+  ctx: 📱 អ្នកទើបតេទៅគេ
+  dir: L
+  band: 2
+  spk: f
+  note: "អ្នកវិញ កុំសួរគេខ្លីៗបែបនេះ ស្តាប់ទៅអត់សូវគួរសម។ និយាយថា {May I ask who's calling?}"
+  reply: This is Sokha | ខ្ញុំសុខា
+  find: who are you, who is calling, caller, អ្នកណាតេមក, លេខអត់ស្គាល់
+
+- id: en-phone-five-minutes
+  heading: ដល់ណាហើយ?
+  en: I'll be there in five minutes
+  km: ប្រាំនាទីទៀតខ្ញុំដល់
+  gloss: in = ទៀត
+  ctx: 📱 គេធុញចាំហើយ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើយឺតជាងនេះ ប្រាប់គេម្តងទៀតផង
+  find: five more minutes, arrive, soon, ជិតដល់, ៥នាទី
+
+- id: en-phone-call-back
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I'll call you back
+  km: ចាំខ្ញុំតេទៅវិញ
+  ctx: 📱 កំពុងធ្វើការ
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្រាប់ពេលថែមក៏បាន៖ {I'll call you back in ten minutes}
+  scene: មានគេតេមក ពេលអ្នកកំពុងគិតលុយឲ្យភ្ញៀវ។ អ្នកចង់និយាយជាមួយគេពេលទំនេរ។
+  also: [en-phone-busy]
+  find: call later, return call, ចាំតេទៅ, តេទៅវិញ, ហៅទៅវិញ, ហៅមកវិញ, តេមកវិញ, call me back
+  art: call-you-back
+
+- id: en-phone-hear-me
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Can you hear me?
+  km: ឮខ្ញុំទេ?
+  ctx: 📱 សំឡេងដាច់ៗ
+  dir: LS
+  band: 2
+  spk: m
+  note: ពេលដូរកន្លែងរួច គេសួរម្តងទៀតថា {Can you hear me now?}
+  reply: Yes, I can hear you | ឮហើយ
+  scene: កំពុងនិយាយទូរស័ព្ទ គេស្ងាត់ឈឹង។ អ្នកអត់ដឹងថាសំឡេងអ្នកទៅដល់គេឬអត់។
+  also: [en-phone-hello]
+  find: sound, connection, សំឡេងដាច់, ស្តាប់ឮ
+  art: can-you-hear-q
+
+- id: en-phone-cant-hear
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: I can't hear you
+  km: ស្តាប់អត់ឮទេ
+  gloss: hear = ស្តាប់ឮ
+  ctx: 📱 នៅកន្លែងឡូឡា
+  dir: LS
+  band: 2
+  spk: f
+  note: បើឮដាច់ៗ និយាយថា {You're breaking up}
+  scene: មិត្តតេមក ពេលអ្នកកំពុងញ៉ាំការ ភ្លេងខ្លាំងណាស់។
+  also: [en-phone-call-back, en-say-again]
+  find: noisy, too loud, breaking up, សំឡេងដាច់, ឡូឡា
+  art: cant-hear-you
+
+- id: en-phone-number
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: What's your phone number?
+  km: លេខទូរស័ព្ទប៉ុន្មាន?
+  gloss: what's = អី
+  ctx: 📱 ជាមួយជនបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: អានលេខម្តងមួយខ្ទង់ ហើយលេខ 0 អានថា {zero} ឬ {oh}
+  find: contact, mobile, cell phone, សុំលេខ, លេខតេ
+  art: whats-your-number-q
+
+- id: en-phone-call-me
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Please call me
+  km: តេមកខ្ញុំផង
+  ctx: 📱 ឲ្យលេខគេហើយ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រាប់ពេលថែមក៏បាន៖ {Please call me tomorrow}
+  find: give me a call, phone me, ring me, តេមក, ហៅមកខ្ញុំ, call me back, ហៅមកវិញ, តេមកវិញ
+  art: call-me-te
+
+- id: en-phone-charge
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Can I charge my phone here?
+  km: សាកថ្មទូរស័ព្ទនៅនេះបានទេ?
+  ctx: 📱 គេសួរអ្នក
+  dir: L
+  band: 2
+  spk: f
+  note: ខ្លះសួររកឆ្នាំងសាកថា {Do you have a charger?}
+  reply: Sure, go ahead | បាន អញ្ជើញ
+  find: charger, battery, plug, អស់ថ្ម, ឆ្នាំងសាក
+
+# --- band 3: problems and messages
+
+- id: en-phone-bad-signal
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: The signal is bad
+  km: សេវាខ្សោយណាស់
+  gloss: bad = ខ្សោយ
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើអ៊ីនធឺណិតយឺត និយាយថា {The internet is slow}
+  find: no signal, bad connection, reception, អត់សេវា, អ៊ីនធឺណិត
+  art: no-signal
+
+- id: en-phone-telegram
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Please send it on Telegram
+  km: ផ្ញើតាមតេឡេក្រាមផង
+  gloss: on = តាម
+  ctx: 📱 ពេលគេចង់ផ្ញើរូប
+  dir: LS
+  band: 3
+  spk: f
+  note: ជនបរទេសខ្លះប្រើ {WhatsApp} ច្រើនជាង
+  scene: មិត្តរួមការងារចង់ផ្ញើរូបឲ្យអ្នកតាមអ៊ីមែល តែអ្នកអត់ដែលបើកអ៊ីមែលទេ បើកតែឆាត។
+  also: [en-shop-message-me-telegram]
+  find: WhatsApp, Messenger, chat, message, ឆាត, ផ្ញើសារ
+
+- id: en-phone-busy
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Sorry, I'm busy right now. Can I call you back?
+  km: សុំទោស ឥឡូវខ្ញុំរវល់ ចាំខ្ញុំតេទៅវិញបានទេ?
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើដឹងថាតេទៅវិញម៉ោងប៉ុន្មាន ប្រាប់គេផង៖ {I'll call you at six}
+  chunks: Sorry, | I'm busy right now. | Can I call you back?
+  find: not free, call later, ជាប់រវល់, អត់ទំនេរ
+
+- id: en-phone-wrong-number
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Sorry, wrong number
+  km: សុំទោស ខុសលេខហើយ
+  ctx: 📱 តាមទូរស័ព្ទ
+  dir: LS
+  band: 2
+  spk: f
+  note: អ្នកតេខុស ឬគេតេខុស ក៏និយាយបានដូចគ្នា
+  scene: មានគេតេមកសុំនិយាយជាមួយឈ្មោះ ចន។ អ្នកអត់ស្គាល់ឈ្មោះហ្នឹងទេ។
+  find: wrong person, misdial, ច្រឡំលេខ, តេខុស
+  art: wrong-number
+
+- id: en-missed-your-call
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Sorry, I missed your call
+  km: សុំទោស ខ្ញុំលើកទូរស័ព្ទអត់ទាន់
+  ctx: 📱 តេ ឬឆាតទៅវិញ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់មូលហេតុថែមក៏បាន៖ {I was driving}
+  scene: អ្នកតេទៅមិត្តបរទេសវិញ។ មុននេះគាត់តេមក តែអ្នកកំពុងជិះម៉ូតូ។
+  find: call back, didn't answer, តេទៅវិញ, មិនបានលើក
+  since: 2026-12
+  art: sorry-didnt-hear-my-phone
+
+- id: en-phone-is-this-sokha
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Hi, is this Sokha?
+  km: អាឡូ នេះសុខាមែនទេ?
+  gloss: hi = អាឡូ
+  ctx: 📱 លេខអត់ស្គាល់តេមក
+  dir: L
+  band: 2
+  spk: f
+  note: តាមទូរស័ព្ទ គេប្រាប់ឈ្មោះថា {This is Sokha} អត់សូវនិយាយថា {I am Sokha} ទេ
+  reply: Yes, this is Sokha | បាទ/ចាស ខ្ញុំសុខាហ្នឹង
+  find: calling, caller, speaking, ទូរស័ព្ទ, រកអ្នកណា
+  since: 2026-12
+
+- id: en-phone-get-my-message
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Did you get my message?
+  km: បានទទួលសារខ្ញុំទេ?
+  gloss: was = អម្បាញ់មិញ
+  ctx: 📱 តាមតេឡេក្រាម
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរពីអ៊ីមែលក៏បាន៖ {Did you get my email?}
+  reply: Yes. Sorry, I was busy | បានហើយ សុំទោស អម្បាញ់មិញខ្ញុំរវល់
+  scene: អ្នកឆាតទៅមិត្តរួមការងារតាំងពីព្រឹក តែគេស្ងាត់ឈឹង។
+  find: receive, text, chat, email, reply, Telegram, ឆាត, អ៊ីមែល, តេឡេក្រាម
+  since: 2026-12
+  art: did-you-get-it-yet-q
+
+- id: en-b-or-p
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Is that B or P?
+  km: អក្សរ B ឬអក្សរ P?
+  ctx: ✍️ គេប្រកបឈ្មោះឲ្យអ្នកសរសេរ
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់ឲ្យច្បាស់ ប្រាប់ពាក្យមួយជាមួយអក្សរ ដូចជា {B as in boy}
+  scene: គេប្រកបឈ្មោះតាមទូរស័ព្ទ។ អក្សរមួយអ្នកស្តាប់អត់ច្បាស់ ព្រោះសំឡេងស្រដៀងគ្នា។
+  reply: B, as in boy | អក្សរ B ដូចក្នុងពាក្យ boy
+  reply_by: them
+  find: letter, spell, spelling, ប្រកប, អក្សរ, ឈ្មោះ
+  since: 2026-12
+
+- id: en-phone-was-on-silent
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Sorry, my phone was on silent
+  km: សុំទោស ខ្ញុំបិទសំឡេងទូរស័ព្ទ
+  ctx: 📱 តេទៅគេវិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើបិទសំឡេង តែទុកឲ្យញ័រ គឺ {on vibrate}
+  reply: No problem | អត់អីទេ
+  scene: អ្នកតេទៅមិត្តវិញ។ គេតេមកប្រាំដង ពេលអ្នកនៅវត្ត អ្នកអត់ឮសោះ។
+  also: [en-missed-your-call]
+  chunks: Sorry, | my phone was | on silent
+  find: mute, didn't hear, missed call, vibrate, អត់ឮ, រោទ៍, ញ័រ
+  since: 2026-12
+
+- id: en-phone-my-phone-died
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Sorry, my phone died
+  km: សុំទោស ទូរស័ព្ទខ្ញុំអស់ថ្ម
+  gloss: died = អស់ថ្ម
+  ctx: 📱 តេរកគ្នាអត់ចូល
+  dir: LS
+  band: 2
+  art: phone-died
+  spk: m
+  note: "{died} នៅទីនេះគឺអស់ថ្ម មិនមែនខូចទេ"
+  scene: មិត្តបរទេសសួរថាម៉េចតេប្រាំដងអត់ចូល។ អ្នកទើបដល់ផ្ទះ បានសាកទូរស័ព្ទ។
+  also: [en-so-sorry-about-that]
+  find: battery, dead, charge, no power, ឆ្នាំងសាក, សាកថ្ម, ដាច់ថ្ម, តេអត់ចូល
+  since: 2026-12
+
+- id: en-phone-speak-to-sokha
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Can I speak to Sokha, please?
+  km: សុំនិយាយជាមួយសុខាបន្តិចបានទេ?
+  gloss: can I = សុំ
+  ctx: 📱 លេខអត់ស្គាល់តេមក
+  dir: L
+  band: 2
+  spk: m
+  note: បើគេរកអ្នកផ្សេង ឆ្លើយថា {One moment, please} រួចហុចទូរស័ព្ទឲ្យអ្នកហ្នឹង
+  reply: Yes, this is Sokha | បាទ/ចាស ខ្ញុំសុខាហ្នឹងហើយ
+  find: looking for, is Sokha there, talk to, រកអ្នកណា, សុំជួប
+  since: 2026-12
+
+- id: en-phone-ill-text-you
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: I'll text you
+  km: ចាំខ្ញុំផ្ញើសារទៅ
+  ctx: 👋 មុនបែកគ្នា
+  dir: LS
+  band: 2
+  art: ill-text-you
+  spk: f
+  note: "{text} ប្រើបានទាំងសារធម្មតា ទាំងតេឡេក្រាម ឬ WhatsApp"
+  find: message, SMS, chat, ឆាត, សារ, ទាក់ទង
+  since: 2026-12
+
+- id: en-phone-is-there-wifi
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: Is there Wi-Fi here?
+  km: នៅនេះមានវ៉ាយហ្វាយទេ?
+  ctx: 📱 គេកាន់ទូរស័ព្ទសួរ
+  dir: L
+  band: 2
+  spk: f
+  note: បើអត់មាន ឆ្លើយថា {Sorry, there isn't}
+  reply: Yes, here's the password | មាន នេះលេខសម្ងាត់
+  find: internet, WiFi, connection, អ៊ីនធឺណិត, សេវា, លេខកូដ
+  since: 2026-12
+
+- id: en-phone-can-you-talk
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Can you talk right now?
+  km: ឥឡូវនិយាយទូរស័ព្ទបានទេ?
+  gloss: what's up = មានការអី
+  ctx: 📱 មិត្តសួរក្នុងឆាត
+  dir: L
+  band: 2
+  spk: m
+  note: បើអត់ទំនេរ ឆ្លើយថា {Not right now, sorry}
+  reply: Sure, what's up? | បាន មានការអី?
+  find: free, available, call now, ទំនេរទេ, តេបានទេ
+  since: 2026-12
+
+- id: en-phone-couldnt-hear-phone
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Sorry, I couldn't hear my phone
+  km: សុំទោស មិញហ្នឹងខ្ញុំអត់ឮទូរស័ព្ទរោទ៍សោះ
+  ctx: 📱 ខលខកខានបីដង
+  dir: LS
+  band: 3
+  spk: m
+  scene: អ្នកតេទៅមិត្តបរទេសវិញ គេតេមកបីដងហើយ។ អ្នកនៅញ៉ាំការ ភ្លេងខ្លាំងណាស់។
+  also: [en-missed-your-call, en-phone-was-on-silent]
+  find: missed call, loud, didn't hear, ring, noisy, ខលខកខាន, សំឡេងខ្លាំង, អត់បានលើក
+  since: 2026-12
+
+- id: en-phone-spell-your-name
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Can you spell your name, please?
+  km: ជួយប្រកបឈ្មោះឲ្យបន្តិចបានទេ?
+  gloss: I = អក្សរ I
+  ctx: 📞 ត្រូវកត់ឈ្មោះគេ
+  dir: LS
+  band: 2
+  spk: f
+  note: ឈ្មោះត្រកូល គឺ {last name}៖ {Can you spell your last name, please?}
+  reply: Sure. M, I, L, L, E, R | បាន M, I, L, L, E, R
+  reply_by: them
+  scene: ជនបរទេសម្នាក់ប្រាប់ឈ្មោះតាមទូរស័ព្ទ។ អ្នកកាន់ប៊ិច តែអត់ដឹងប្រើអក្សរអីខ្លះ។
+  also: [en-how-spell-that]
+  chunks: Can you spell | your name, | please?
+  find: letters, alphabet, last name, write, ប្រកបឈ្មោះ, អក្សរ, សរសេរឈ្មោះ, កត់ឈ្មោះ
+  since: 2026-12
+
+- id: en-phone-im-driving
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: I'm driving. I'll call you back
+  km: ខ្ញុំកំពុងបើកឡាន ចាំខ្ញុំតេទៅវិញ
+  gloss: driving = កំពុងបើកបរ
+  ctx: 📱 នៅលើផ្លូវ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើជិះម៉ូតូ ថា {I'm on my moto}
+  scene: មិត្តបរទេសតេមក ពេលអ្នកកាន់ចង្កូតនៅភ្លើងក្រហម។ ភ្លើងជិតខៀវហើយ។
+  also: [en-phone-call-back, en-phone-busy, en-phone-cant-talk-now]
+  chunks: I'm driving. | I'll call you back
+  find: on the road, moto, busy, ជិះម៉ូតូ, តាមផ្លូវ, រវល់
+  since: 2026-12
+
+- id: en-phone-cant-talk-now
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: I can't talk now. Please text me
+  km: ឥឡូវខ្ញុំនិយាយអត់បានទេ ផ្ញើសារមកណា
+  ctx: 📱 លើកទូរស័ព្ទមួយភ្លែត
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {can't} ឲ្យច្បាស់ និងវែងបន្តិច បើខ្លីពេក គេឮជា {can}
+  scene: មិត្តបរទេសតេមក ពេលអ្នកកំពុងប្រជុំ។ អ្នកខ្សឹបប្រាប់គាត់តិចៗ។
+  also: [en-phone-call-back, en-phone-busy]
+  find: busy, meeting, message me, រវល់, ប្រជុំ, ឆាតមក
+  since: 2026-12
+
+- id: en-phone-did-you-call-me
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Did you call me?
+  km: អម្បាញ់មិញតេមកខ្ញុំមែន?
+  gloss: did you = អ្នកបាន
+  ctx: 📱 ឃើញលេខគេក្នុងទូរស័ព្ទ
+  dir: LS
+  band: 2
+  art: did-you-call-me-q
+  spk: f
+  reply: Yes. Are you busy? | បាទ/ចាស រវល់ទេ?
+  scene: អ្នកឃើញលេខមិត្តបរទេសក្នុងទូរស័ព្ទ។ គាត់អត់ទុកសារអីទេ អ្នកឆាតទៅសួរគាត់។
+  find: missed call, call back, ខលមក, តេអត់ទាន់លើក
+  since: 2026-12
+
+- id: en-story-sleeping-when-you-called
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I was sleeping when you called
+  km: ពេលអ្នកតេមក ខ្ញុំកំពុងគេង
+  gloss: I was = ខ្ញុំកំពុង | sleeping = គេង | called = តេមក | Did I = តើខ្ញុំ | wake = ធ្វើឲ្យភ្ញាក់
+  ctx: 📱 អត់បានលើកទូរស័ព្ទ
+  dir: S
+  band: 2
+  spk: m
+  note: "{called} មានសំឡេង d តិចៗខាងចុង។ ប្តូរ {sleeping} បាន ដូចជា {driving} ឬ {working}"
+  reply: Oh, sorry! Did I wake you? | អូ សុំទោស! ខ្ញុំធ្វើឲ្យភ្ញាក់មែនទេ?
+  reply_by: them
+  scene: មិត្តសួរថាម៉េចតេបីដង អ្នកអត់លើក។ ថ្ងៃត្រង់មិញ អ្នកសម្រាកមួយម៉ោង។
+  also: [en-was-already-asleep]
+  find: missed call, asleep, phone, ដេក, តេមក, អត់បានលើក, ខលមិនទទួល
+  since: 2026-12
+
+- id: en-phone-breaking-up
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: You're breaking up
+  km: សំឡេងដាច់ៗ
+  gloss: you're = សំឡេងអ្នក
+  ctx: 📱 កំពុងនិយាយទូរស័ព្ទ
+  dir: LS
+  band: 2
+  art: sound-keeps-cutting-out
+  spk: m
+  note: តាមទូរស័ព្ទ {break up} គឺសំឡេងដាច់ៗ តែរឿងស្នេហា {break up} គឺបែកគ្នា
+  find: bad line, signal, can't hear, cutting out, សេវាខ្សោយ, ស្តាប់អត់ច្បាស់
+  since: 2026-12
+
+- id: en-phone-still-there
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Are you still there?
+  km: អាឡូ នៅស្តាប់ទេ?
+  gloss: there = នៅហ្នឹង | here = នៅហ្នឹង
+  ctx: 📱 គេស្ងាត់ឈឹង
+  dir: LS
+  band: 2
+  spk: f
+  note: "{there} ក្នុងនេះមិនមែនសួរកន្លែងទេ គឺសួរថាគេនៅកាន់ទូរស័ព្ទឬអត់"
+  reply: Yes, I'm still here | បាទ/ចាស នៅស្តាប់
+  find: hello, can you hear me, silent, ស្ងាត់, ឮទេ
+  since: 2026-12
+
+- id: en-phone-about-to-die
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: My phone's about to die
+  km: ទូរស័ព្ទខ្ញុំជិតអស់ថ្មហើយ
+  gloss: die = អស់ថ្ម
+  ctx: 📱 ប្រាប់គេមុនបាត់មាត់
+  dir: LS
+  band: 2
+  art: phone-about-to-die
+  spk: f
+  note: ទូរស័ព្ទ {die} គឺអស់ថ្ម។ បើអស់រលីងហើយ ថា {My phone died}
+  scene: មិត្តកំពុងនិយាយវែងៗតាមទូរស័ព្ទ។ ភ្លើងដាច់ពីព្រឹក ថ្មអ្នកនៅសល់តែ 3%។
+  find: low battery, dead, charge, charger, សាកថ្ម, ថ្មខ្សោយ
+  since: 2026-12
+
+- id: en-phone-just-saw-this
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Sorry, I just saw this
+  km: សុំទោស ខ្ញុំទើបឃើញសារ
+  gloss: just = ទើប | saw = ឃើញ
+  ctx: 💬 ឆាតទៅមិត្តវិញ
+  dir: LS
+  band: 2
+  spk: f
+  chunks: Sorry, | I just saw this
+  scene: ម៉ោងបីហើយ ទើបអ្នកកាន់ទូរស័ព្ទ។ មិត្តឆាតពីព្រឹក បបួលញ៉ាំបាយថ្ងៃត្រង់។
+  also: [en-phone-late-reply]
+  find: late reply, just saw your message, ឆ្លើយយឺត, អត់បានមើល, ឆាត
+  since: 2026-12
+
+- id: en-phone-send-me-the-details
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Can you send me the details?
+  km: ជួយផ្ញើព័ត៌មានលម្អិតមកខ្ញុំបានទេ?
+  gloss: me = មកខ្ញុំ
+  ctx: 📱 និយាយគ្នាពីរឿងថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: "{details} គឺរឿងតូចៗទាំងអស់៖ ថ្ងៃណា ម៉ោងប៉ុន្មាន នៅណា ប៉ុន្មាន"
+  reply: Sure, I'll text you tonight | បាន យប់នេះខ្ញុំផ្ញើសារទៅ
+  scene: មិត្តបរទេសតេប្រាប់ពីការងារមួយល្អណាស់។ អ្នកនៅលើផ្លូវ កត់អត់កើតទេ។
+  find: information, time, place, message, ព័ត៌មាន, លម្អិត, ផ្ញើសារ
+  since: 2026-12
+
+- id: en-phone-send-it-again
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Can you send it again?
+  km: ផ្ញើមកម្តងទៀតបានទេ?
+  ctx: 💬 អត់ឃើញរូបដែលគេផ្ញើ
+  dir: LS
+  band: 2
+  spk: m
+  reply: Sure, here it is | បាន នេះណា
+  find: resend, didn't get it, photo, file, ផ្ញើថ្មី, អត់ទទួលបាន
+  since: 2026-12
+
+- id: en-phone-talk-later-bye
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Talk to you later!
+  km: ចាំនិយាយគ្នាពេលក្រោយណា!
+  ctx: 📱 មុនបិទទូរស័ព្ទ
+  dir: LS
+  band: 2
+  spk: m
+  note: នេះគ្រាន់តែជាពាក្យលា គេប្រហែលអត់តេមកវិញថ្ងៃហ្នឹងទេ។ ក្នុងឆាត គេសរសេរ ttyl
+  find: bye, goodbye, ttyl, hang up, លាហើយ, លាសិន
+  since: 2026-12
+
+- id: en-phone-whos-calling
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Who's calling, please?
+  km: អ្នកណាតេមកដែរ?
+  gloss: calling = តេមក
+  ctx: 📱 សំឡេងអត់ដែលឮ
+  dir: S
+  band: 3
+  spk: f
+  note: តាមទូរស័ព្ទ កុំសួរថា {Who are you?} ព្រោះស្តាប់ទៅគំរោះ
+  reply: This is Mark | ខ្ញុំម៉ាក
+  reply_by: them
+  scene: លេខអត់ស្គាល់តេមក និយាយអង់គ្លេស សុំជួបថៅកែអ្នក។ គាត់អត់ប្រាប់ឈ្មោះគាត់ទេ។
+  find: who is this, caller, unknown number, name, លេខចម្លែក, ឈ្មោះអី
+  since: 2026-12
+
+- id: en-phone-which-company
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Which company are you calling from?
+  km: តេមកពីក្រុមហ៊ុនណាដែរ?
+  gloss: which = ណា | calling = តេមក | not = អត់មែន | for = រឿង | work = ការងារ | his = គាត់
+  ctx: 📞 លើកទូរស័ព្ទកន្លែងធ្វើការ
+  dir: S
+  band: 3
+  spk: f
+  reply: It's not for work. I'm his friend | អត់មែនរឿងការងារទេ ខ្ញុំជាមិត្តគាត់
+  reply_by: them
+  scene: បុរសម្នាក់តេមក ថាឈ្មោះម៉ាក សុំជួបថៅកែអ្នក។ អ្នកអត់ដឹងថាគាត់ធ្វើការនៅណា។
+  chunks: Which company | are you calling from?
+  find: who's calling, business, work, office, ក្រុមហ៊ុនអី, អ្នកណាតេ, កន្លែងធ្វើការ
+  since: 2026-12
+
+- id: en-phone-when-will-he-be-back
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: When will he be back?
+  km: គាត់មកវិញពេលណា?
+  ctx: 📞 គេសួររកថៅកែ
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រាប់មុនថាគាត់អត់នៅ៖ {He's not here right now}
+  reply: Around two, I think | ប្រហែលម៉ោងពីរ
+  find: return, boss, what time, out, ថៅកែ, អត់នៅ, ត្រឡប់មកវិញ, ចេញទៅក្រៅ
+  cue: 📞 អ្នកតេទៅរកគេ
+  since: 2026-12
+
+- id: en-phone-ask-him-to-call-me
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: Can you ask him to call me back?
+  km: ជួយប្រាប់គាត់ឲ្យតេមកខ្ញុំវិញបានទេ?
+  gloss: ask him to = ប្រាប់គាត់ឲ្យ | call me back = តេមកខ្ញុំវិញ | get = សុំ
+  ctx: 📞 ថៅកែអត់នៅ
+  dir: LS
+  band: 3
+  art: please-tell-him-to-call-me-back
+  spk: m
+  reply: Sure. Can I get your number? | បាន សុំលេខទូរស័ព្ទបន្តិច
+  cue: 📞 អ្នកតេទៅរកគេ
+  find: message, boss, return call, ផ្តាំ, ហៅមកវិញ, តេមកវិញ, ថៅកែ
+  since: 2026-12
+
+- id: en-phone-tell-him-you-called
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: I'll tell him you called
+  km: ចាំខ្ញុំប្រាប់គាត់ថាអ្នកតេមក
+  gloss: called = តេមក
+  ctx: 📞 ថៅកែអត់នៅ
+  dir: S
+  band: 3
+  spk: f
+  note: បើថៅកែជាស្រី ថា {I'll tell her you called}
+  scene: ម៉ាកតេមករកថៅកែអ្នក តែថៅកែចេញទៅក្រៅ។ ម៉ាកថាអត់អីទេ អត់មានរឿងប្រញាប់ទេ។
+  find: message, boss, let him know, ផ្តាំ, ថៅកែ, ប្រាប់ឲ្យ, អត់នៅ
+  since: 2026-12
+
+- id: en-phone-got-cut-off
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: We got cut off
+  km: អម្បាញ់មិញទូរស័ព្ទដាច់
+  ctx: 📱 តេទៅវិញភ្លាម
+  dir: LS
+  band: 3
+  spk: m
+  note: "{cut off} គេនិយាយភ្ជាប់គ្នា t នៅចុង {cut} ទៅជាប់នឹង {off}"
+  scene: មិត្តបរទេសសួរថាម៉េចបាត់សំឡេង។ កំពុងនិយាយទូរស័ព្ទស្រួលៗ ស្រាប់តែស្ងាត់ឈឹង អ្នកតេទៅវិញ។
+  also: [en-phone-bad-signal]
+  find: disconnected, dropped call, lost you, បាត់សេវា, បាត់សំឡេង
+  since: 2026-12
+
+- id: en-partner-you-froze
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: You froze for a second
+  km: អម្បាញ់មិញរូបអ្នកគាំងមួយភ្លែត
+  gloss: you = រូបអ្នក | for a second = មួយភ្លែត
+  ctx: 📱 អ៊ីនធឺណិតខ្សោយ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{froze} ត្រង់នេះគឺរូបគាំង មិនមែនរងាទេ។ រួចសុំគេថា {Can you say that again?}"
+  find: video call, bad connection, internet, stuck, lag, គាំង, ដាច់ៗ, អ៊ីនធឺណិត, វីដេអូខល
+  since: 2026-12
+
+- id: en-story-was-about-to-call-you
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I was about to call you!
+  km: ខ្ញុំហៀបនឹងតេទៅហ្នឹង!
+  gloss: call = តេទៅ
+  ctx: 📱 ទើបលើកទូរស័ព្ទ
+  dir: LS
+  band: 3
+  art: about-to-call-you-friend
+  spk: f
+  note: "{I was about to} គឺហៀបនឹងធ្វើ តែអត់ទាន់ធ្វើ។ ប្តូរខាងចុងបាន ដូចជា {I was about to leave}"
+  scene: មិត្តតេមក ចំពេលអ្នកកាន់ទូរស័ព្ទចុចរកលេខគាត់។
+  chunks: I was about to | call you!
+  find: just going to, phone, ទូរស័ព្ទ, ហៅ, រៀបនឹង, បម្រុង
+  since: 2026-12
+
+- id: en-phone-hang-up
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Hang up and I'll call you back
+  km: បិទសិនទៅ ចាំខ្ញុំតេទៅវិញ
+  ctx: 📱 និយាយគ្នាអត់ច្បាស់
+  dir: LS
+  band: 3
+  spk: f
+  note: "{Hang up} គឺបិទទូរស័ព្ទ តែ {Hang on} គឺចាំបន្តិច"
+  gloss: and = ហើយ
+  chunks: Hang up | and I'll call you back
+  find: bad line, end the call, try again, ដាក់ទូរស័ព្ទ, សេវាខ្សោយ
+  since: 2026-12
+
+- id: en-phone-left-at-home
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I left my phone at home
+  km: ខ្ញុំភ្លេចទូរស័ព្ទនៅផ្ទះ
+  ctx: 📱 គេថាតេអត់លើកសោះ
+  dir: LS
+  band: 3
+  spk: f
+  note: ភ្លេចរបស់ចោលនៅកន្លែងណា ប្រើ {left} កុំប្រើ {forgot}
+  scene: មិត្តរួមការងារសួរថាម៉េចតេប្រាំដងអត់លើក។ ទូរស័ព្ទអ្នកនៅលើគ្រែតាំងពីព្រឹក។
+  also: [en-missed-your-call]
+  find: forgot, didn't answer, missed call, អត់យកមក, ចោលនៅផ្ទះ
+  since: 2026-12
+
+- id: en-phone-too-late-to-call
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Is it too late to call?
+  km: តេឥឡូវ យប់ពេកទេ?
+  gloss: too late = យប់ពេក | to call = តេ
+  ctx: 🌙 ផ្ញើសារសួរសិន
+  dir: LS
+  band: 3
+  spk: f
+  reply: No, I'm still up | អត់ទេ ខ្ញុំអត់ទាន់គេងទេ
+  scene: ម៉ោងដប់យប់ អ្នកចង់និយាយជាមួយមិត្តបរទេស។ អ្នកខ្លាចគាត់គេង ក៏ឆាតសួរសិន។
+  chunks: Is it | too late to call?
+  find: night, phone, awake, disturb, យប់ជ្រៅ, រំខាន, ហៅទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-phone-do-video-call
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Can we do a video call?
+  km: វីដេអូខលគ្នាបានទេ?
+  ctx: 💬 មិត្តនៅឆ្ងាយ
+  dir: LS
+  band: 3
+  art: video-call-me
+  spk: f
+  reply: Sure, give me five minutes | បាន ចាំខ្ញុំប្រាំនាទី
+  find: FaceTime, Messenger, camera, តេវីដេអូ, កាមេរ៉ា, ឃើញមុខ
+  since: 2026-12
+
+- id: en-partner-ill-let-you-go
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I'll let you go
+  km: ប៉ុណ្ណឹងសិនចុះ អត់រំខានទៀតទេ
+  gloss: let you go = អត់រំខានអ្នកទៀត
+  ctx: 📱 ជជែកគ្នាយូរហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់បិទតេដោយគួរសម មិនមែនប្រាប់ឲ្យទៅណាទេ
+  reply: OK, talk to you soon! | បាទ/ចាស ថ្ងៃក្រោយជជែកគ្នាទៀតណា!
+  find: goodbye, hang up, end call, bye, បិទទូរស័ព្ទ, លាសិន, ចប់តេ
+  since: 2026-12
+
+- id: en-phone-wrong-password
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: It says wrong password
+  km: វាថាលេខសម្ងាត់ខុស
+  gloss: no = អត់មាន
+  ctx: 📱 ចូលវ៉ាយហ្វាយអត់បាន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{It says} ប្រើពេលប្រាប់គេថា លើអេក្រង់មានសរសេរអី"
+  reply: All lowercase, no spaces | អក្សរតូចទាំងអស់ កុំដកឃ្លា
+  find: Wi-Fi, can't log in, login, incorrect, វ៉ាយហ្វាយ, លេខកូដ, ចូលអត់បាន
+  since: 2026-12
+
+- id: en-phone-have-to-download-app
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: Do I have to download an app?
+  km: ត្រូវដោនឡូតកម្មវិធីអីទេ?
+  ctx: 📲 មុនបង់លុយ ឬចុះឈ្មោះ
+  dir: LS
+  band: 3
+  spk: m
+  reply: No, just scan this | អត់ទេ ស្កេនត្រង់នេះបានហើយ
+  scene: អ្នកចង់ជួលកង់នៅមាត់ទន្លេ។ បុគ្គលិកបរទេសចង្អុលទូរស័ព្ទអ្នក តែទូរស័ព្ទអ្នកជិតពេញហើយ។
+  find: install, application, phone, sign up, ដំឡើង, ទាញយក, អែប
+  since: 2026-12
+
+- id: en-phone-send-photos
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: I'll send you the photos
+  km: ចាំខ្ញុំផ្ញើរូបឲ្យ
+  ctx: 📸 ក្រោយដើរលេងជាមួយគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: មានរូបច្រើន ត្រូវឲ្យឮ s នៅចុង {photos}
+  find: pictures, share, images, រូបថត, ថតរូប
+  since: 2026-12
+
+- id: en-phone-send-me-a-photo
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Can you send me a photo of it?
+  km: ថតរូបផ្ញើមកខ្ញុំមើលបានទេ?
+  gloss: send me = ផ្ញើមកខ្ញុំ | a photo of = រូបថត | one second = បន្តិច
+  ctx: 💬 ឆាតពីរបស់មួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "ច្រើនមុខ ថា {photos of them}។ {picture} ក៏ប្រើបានដូចគ្នា"
+  reply: Sure, one second | បាន ចាំបន្តិច
+  scene: មិត្តបរទេសលក់កង់មួយក្នុងឆាត។ មុននឹងទៅដល់ផ្ទះគេ អ្នកចង់ដឹងថាវានៅស្អាតឬអត់។
+  chunks: Can you send me | a photo of it?
+  find: "picture, image, message, show me, ផ្ញើរូប, រូបភាព, ថតឲ្យមើល"
+  since: 2026-12
+
+- id: en-phone-add-to-group
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Please add me to the group
+  km: អាដខ្ញុំចូលគ្រុបផង
+  gloss: to = ចូល | group = គ្រុប | just = ទើប
+  ctx: 💬 គេដឹងអស់ នៅតែអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  reply: OK, I just added you | អូខេ អាដហើយ
+  reply_by: them
+  scene: អ្នកមកសាលាតែម្នាក់ឯង ព្រោះអត់ឃើញគ្រូប្រាប់ក្នុងតេឡេក្រាមថ្នាក់។ អ្នកឆាតទៅគ្រូ។
+  find: join, invite, group chat, Telegram, ចូលរួម, ដាក់ចូល, តេឡេក្រាម
+  since: 2026-12
+
+- id: en-phone-check-group-chat
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Check the group chat
+  km: មើលក្នុងគ្រុបទៅ
+  gloss: check = មើល
+  ctx: 💬 អ្នកសួររឿងស្អែក
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ប្រាប់ថា ចម្លើយមានក្នុងហ្នឹងស្រាប់ហើយ
+  find: look, messages, Telegram, Messenger, ឆាត, តេឡេក្រាម, សារ
+  since: 2026-12
+
+- id: en-phone-forward-it
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Can you forward it to me?
+  km: ផ្ញើបន្តមកខ្ញុំផងបានទេ?
+  gloss: to = មក | just a second = ចាំបន្តិច
+  ctx: 💬 សារនៅក្នុងទូរស័ព្ទគេ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{forward} គឺយកសារដែលមានស្រាប់ ផ្ញើបន្តឲ្យអ្នកផ្សេង"
+  reply: Sure, just a second | បាន ចាំបន្តិច
+  scene: គ្រូផ្ញើកាលវិភាគថ្មី តែអ្នកអត់បានទទួលទេ។ មិត្តរួមថ្នាក់បើកឲ្យអ្នកមើលក្នុងទូរស័ព្ទគាត់។
+  also: [en-phone-telegram]
+  find: share, pass on, send on, message, បញ្ជូនបន្ត, សារ, ស៊ែរ
+  since: 2026-12
+
+- id: en-phone-voice-message
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: I'll send you a voice message
+  km: ចាំខ្ញុំផ្ញើសារសំឡេងទៅ
+  ctx: 💬 រឿងវែងពេក
+  dir: LS
+  band: 3
+  spk: m
+  note: កុំភ្លេចសំឡេង s នៅចុង {voice}
+  find: audio, record, voice note, ថតសំឡេង, អាត់សំឡេង
+  since: 2026-12
+
+- id: en-phone-cant-listen-now
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: I can't listen right now
+  km: ឥឡូវខ្ញុំអត់ទាន់ស្តាប់បានទេ
+  ctx: 💬 គេផ្ញើសារសំឡេងមក
+  dir: S
+  band: 3
+  spk: f
+  note: អក្សរ t ក្នុង {listen} គេអត់អានទេ
+  scene: មិត្តផ្ញើសារសំឡេងពីរនាទីមក។ ថៅកែអង្គុយក្បែរអ្នក ហើយអ្នកអត់មានកាសទេ។
+  find: voice message, audio, no headphones, សារសំឡេង, កាស
+  since: 2026-12
+
+- id: en-phone-no-rush
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: No rush. Reply when you can
+  km: អត់ប្រញាប់ទេ ចាំទំនេរសឹមឆ្លើយក៏បាន
+  ctx: 💬 អ្នកប្រាប់គេថារវល់
+  dir: L
+  band: 3
+  spk: f
+  note: "{No rush} ប្រើបានគ្រប់រឿង ពេលចង់ឲ្យគេធ្វើតាមសម្រួល"
+  reply: Thanks! I'll reply tonight | អរគុណ! យប់នេះខ្ញុំឆ្លើយ
+  find: no hurry, take your time, answer later, ស្រួលៗ, មិនប្រញាប់
+  since: 2026-12
+
+- id: en-phone-by-the-way
+  heading: ឆាតជាអង់គ្លេស
+  en: By the way, are you free on Friday?
+  km: និយាយអញ្ចឹង ថ្ងៃសុក្រទំនេរទេ?
+  gloss: on = នៅ | I am = ខ្ញុំទំនេរ | what's up = មានការអី
+  ctx: 💬 មិត្តប្តូរទៅរឿងថ្មី
+  dir: L
+  band: 3
+  spk: f
+  note: ក្នុងឆាត គេសរសេរ {by the way} ខ្លីៗថា btw
+  reply: Yes, I am. What's up? | ទំនេរ មានការអី?
+  find: btw, available, busy, ជួបគ្នា, រវល់ទេ
+  since: 2026-12
+
+- id: en-phone-what-asap-means
+  heading: ឆាតជាអង់គ្លេស
+  en: What does "asap" mean?
+  km: "\"asap\" មានន័យថាម៉េច?"
+  gloss: what = ម៉េច
+  ctx: 💬 អក្សរកាត់ក្នុងសារ
+  dir: S
+  band: 3
+  spk: m
+  note: omw គឺ {on my way}, np គឺ {no problem}, idk គឺ {I don't know}, brb គឺ {be right back}
+  reply: As soon as possible | ឲ្យបានលឿនបំផុត
+  reply_by: them
+  scene: ថៅកែបរទេសឆាតមកថា «Call me asap»។ ពាក្យចុងក្រោយ អ្នកអត់ដែលឃើញទេ។
+  also: [en-what-does-that-mean]
+  find: abbreviation, short form, omw, np, idk, brb, អក្សរកាត់, ពាក្យកាត់
+  since: 2026-12
+
+- id: en-phone-reply-asap
+  heading: ឆាតជាអង់គ្លេស
+  en: Please reply as soon as possible
+  km: ជួយឆ្លើយមកវិញឲ្យបានលឿនបំផុត
+  ctx: 💬 គេមានការបន្ទាន់
+  dir: L
+  band: 3
+  spk: m
+  note: ក្នុងឆាត គេសរសេរ pls reply asap។ pls គឺ {please}, thx គឺ {thanks}
+  reply: OK, give me ten minutes | អូខេ ចាំខ្ញុំដប់នាទី
+  find: asap, urgent, quickly, pls, thx, បន្ទាន់, ប្រញាប់, អក្សរកាត់
+  since: 2026-12
+
+- id: en-phone-lol
+  heading: ឆាតជាអង់គ្លេស
+  en: LOL! You're so funny!
+  km: ហាហា កំប្លែងម៉ង!
+  gloss: funny = កំប្លែង
+  ctx: 💬 ឆាតលេងសើចជាមួយមិត្ត
+  dir: L
+  band: 3
+  art: so-funny
+  spk: f
+  note: lol គឺ {laughing out loud} សើចខ្លាំងៗ។ កុំសរសេរ ពេលគេប្រាប់ដំណឹងអាក្រក់
+  find: haha, laughing, joke, សើច, លេងសើច, អក្សរកាត់
+  since: 2026-12
+
+- id: en-phone-type-slowly
+  heading: ឆាតជាអង់គ្លេស
+  en: Sorry, I type slowly in English
+  km: សុំទោស ខ្ញុំវាយអក្សរអង់គ្លេសយឺត
+  gloss: in = ជា
+  ctx: 💬 គេកំពុងចាំអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: "{type} គឺវាយអក្សរក្នុងទូរស័ព្ទ ឬកុំព្យូទ័រ។ សរសេរដោយប៊ិច ថា {write}"
+  scene: មិត្តបរទេសឆាតមកបីបួនសារជាប់គ្នា។ អ្នកទើបសរសេរបានពីរពាក្យ។
+  find: slow, typing, chat, keyboard, ឆ្លើយយឺត, ចុចអក្សរ, ឆាត
+  since: 2026-12
+
+- id: en-phone-typo
+  heading: ឆាតជាអង់គ្លេស
+  en: Sorry, that was a typo
+  km: សុំទោស ខ្ញុំវាយខុសអក្សរ
+  ctx: 💬 គេអានហើយងឿងឆ្ងល់
+  dir: LS
+  band: 3
+  spk: m
+  note: "{typo} គឺចុចច្រឡំមួយអក្សរពីរ មិនមែនអត់ចេះអង់គ្លេសទេ"
+  scene: មិត្តសួរមកវិញថាម៉ោង 1 យប់មែនទេ។ ក្នុងសារសរសេរម៉ោង 1 តែអ្នកចង់ណាត់គាត់ម៉ោង 7។
+  find: mistake, spelling, wrong word, typing mistake, សរសេរខុស, ចុចច្រឡំ
+  since: 2026-12
+
+- id: en-phone-not-for-you
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Sorry, that wasn't for you
+  km: សុំទោស សារហ្នឹងអត់មែនផ្ញើឲ្យអ្នកទេ
+  ctx: 💬 គេឆ្ងល់នឹងសារអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  note: ចង់និយាយខ្លីៗ ថា {Sorry, wrong chat}
+  scene: គ្រូបរទេសសួរថា «ត្រីអី?»។ សារដែលអ្នកផ្តាំប្អូនទិញត្រី បែរជាទៅដល់គ្រូវិញ។
+  find: wrong person, wrong chat, sent by mistake, ខុសមនុស្ស, ច្រឡំឆាត
+  since: 2026-12
+
+- id: en-phone-friend-request
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: I added you on Facebook
+  km: ខ្ញុំអាដហ្វេសប៊ុកអ្នកហើយ
+  ctx: 📱 ទើបស្គាល់គ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: ក្នុងហ្វេសប៊ុក ការសុំអាដគេ ហៅថា {friend request}។ បើគេទទួលអ្នកហើយ ថា {Thanks for adding me}
+  find: friend request, add, accept, សុំធ្វើមិត្ត, ទទួលអាដ, FB
+  since: 2026-12
+
+- id: en-phone-message-me-facebook
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Just message me on Facebook
+  km: ឆាតមកខ្ញុំតាមហ្វេសប៊ុកទៅ
+  gloss: just = គ្រាន់តែ | on = តាម
+  ctx: 📱 គេចង់សួរតាមក្រោយ
+  dir: LS
+  band: 2
+  spk: f
+  note: ក្មេងៗច្រើននិយាយខ្លីថា {DM me}
+  scene: មិត្តបរទេសចង់សួរអ្នកទៀតថ្ងៃក្រោយ តែអត់ដឹងតាមណា។ អ្នកទាំងពីរអាដគ្នាហើយ។
+  also: [en-phone-telegram]
+  find: send me a message, DM, inbox, Messenger, chat, FB, ផ្ញើសារ, អ៊ិនបុក, ឆាត, ទាក់ទង
+  since: 2026-12
+
+- id: en-phone-what-name-search
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: What name should I search for?
+  km: ឲ្យខ្ញុំរកឈ្មោះអី?
+  gloss: should I = ឲ្យខ្ញុំ | for you = ឲ្យអ្នក
+  ctx: 📱 ចង់រកគ្នាក្នុងហ្វេសប៊ុក
+  dir: LS
+  band: 3
+  spk: f
+  reply: Let me type it for you | ចាំខ្ញុំវាយឲ្យ
+  scene: មិត្តថ្មីជាជនបរទេសថា មានផេកលក់រូបគំនូរ។ អ្នកបើកហ្វេសប៊ុក តែអត់ដឹងត្រូវវាយអី។
+  chunks: What name | should I search for?
+  find: look up, page, Facebook, account, ស្វែងរក, ផេក, គណនី
+  since: 2026-12
+
+- id: en-phone-cant-find-you
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: I can't find you on Telegram
+  km: ខ្ញុំរកតេឡេក្រាមអ្នកអត់ឃើញទេ
+  ctx: 📱 ទើបសុំលេខគ្នា
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្រើ {on} មុខឈ្មោះកម្មវិធី ដូចជា {on WhatsApp} ឬ {on Facebook}
+  reply: Let me add you | ចាំខ្ញុំអាដអ្នកវិញ
+  chunks: I can't find you | on Telegram
+  find: username, search, add, contact, ស្វែងរក, ឈ្មោះ, លេខ
+  since: 2026-12
+
+- id: en-phone-talk-to-driver
+  heading: ដល់ណាហើយ?
+  en: Can you talk to my driver?
+  km: ជួយនិយាយជាមួយអ្នកបើកឡានឲ្យខ្ញុំបន្តិចបានទេ?
+  gloss: give = ហុចឲ្យ
+  ctx: 📱 មិត្តបរទេសវង្វេងផ្លូវ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure, give him the phone | បាន ហុចទូរស័ព្ទឲ្យគាត់ទៅ
+  find: taxi, tuk-tuk, directions, lost, តុកតុក, តាក់ស៊ី, ប្រាប់ផ្លូវ
+  since: 2026-12
+
+- id: en-phone-not-loading
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: It's not loading
+  km: វាអត់ចេញសោះ
+  gloss: it's = វា
+  ctx: 📱 ចុចហើយ ចាំយូរហើយ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើវីដេអូមើលអត់កើត ថា {The video won't play} ក៏បាន
+  cue: 📱 ចុចហើយ ចាំយូរហើយ
+  find: slow internet, video, stuck, page, អ៊ីនធឺណិតយឺត, គាំង, វីដេអូ
+  since: 2026-12
+
+- id: en-phone-update-the-app
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: You need to update the app
+  km: ត្រូវអាប់ដេតកម្មវិធីហ្នឹងសិន
+  gloss: update = អាប់ដេត
+  ctx: 📱 កម្មវិធីបើកអត់ចេញ
+  dir: L
+  band: 3
+  spk: m
+  reply: How do I do that? | ធ្វើម៉េចទៅ?
+  find: new version, install, download, ដោនឡូត, ដំឡើង, កំណែថ្មី
+  since: 2026-12
+
+- id: en-phone-have-a-website
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: Do you have a website?
+  km: មានវេបសាយទេ?
+  ctx: 💬 គេចង់ដឹងបន្ថែម
+  dir: LS
+  band: 3
+  spk: f
+  reply: No, but we have a Facebook page | អត់មានទេ តែមានផេកហ្វេសប៊ុក
+  scene: មិត្តបរទេសទើបបើកផ្ទះសំណាក់។ អ្នកចង់មើលរូបបន្ទប់ និងតម្លៃនៅលើអ៊ីនធឺណិត។
+  find: page, online, internet, shop, គេហទំព័រ, ផេក, អនឡាញ
+  since: 2026-12
+
+- id: en-phone-without-video
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: Let's try without video
+  km: តោះ សាកនិយាយអត់បើកកាមេរ៉ាមើល
+  gloss: without = អត់មាន
+  ctx: 📱 រូបគាំងរហូត
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Let's try} ប្រើពេលចង់សាកវិធីផ្សេង ដូចជា {Let's try again}"
+  find: camera off, frozen, bad connection, កាមេរ៉ា, គាំង, សេវាខ្សោយ
+  since: 2026-12
+
+- id: en-phone-no-video
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: No video, I just woke up!
+  km: អត់បើកកាមេរ៉ាទេណា ខ្ញុំទើបភ្ញាក់!
+  gloss: no = អត់បើក | just = ទើប
+  ctx: 📱 មិត្តតេមកពីព្រលឹម
+  dir: S
+  band: 3
+  spk: f
+  scene: ម៉ោងប្រាំមួយព្រឹក មិត្តតេមកចង់ឃើញមុខ។ អ្នកនៅលើគ្រែ សក់ដូចសំបុកសត្វ។
+  find: camera off, morning, not ready, ព្រឹក, សក់រញ៉េរញ៉ៃ, វីដេអូ
+  since: 2026-12
+
+- id: en-phone-take-photo-down
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Can you take that photo down?
+  km: ដករូបហ្នឹងចេញវិញបានទេ?
+  gloss: take = ដក | down = ចេញ
+  ctx: 📸 រូបនៅលើហ្វេសប៊ុកហើយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{take a photo} គឺថតរូប តែ {take it down} គឺលុបអ្វីដែលបង្ហោះហើយ"
+  reply: Sure, sorry! | បាន សុំទោសណា!
+  scene: មិត្តបង្ហោះរូបជប់លៀងរួចហើយ។ ក្នុងហ្នឹងមានអ្នក ហើយអ្នកអត់ចង់ឲ្យថៅកែឃើញទេ។
+  also: [en-please-delete-that-photo]
+  chunks: Can you | take that photo down?
+  find: delete, remove, picture, post, Facebook, លុប, បង្ហោះ
+  since: 2026-12
+
+- id: en-phone-see-my-comment
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Did you see my comment?
+  km: ឃើញខ្ញុំខមមិនអត់?
+  gloss: see = ឃើញ
+  ctx: 📱 ក្រោមរូបក្នុងហ្វេសប៊ុក
+  dir: LS
+  band: 3
+  spk: m
+  note: "{comment} គឺអ្វីដែលគេសរសេរនៅក្រោមរូប ឬវីដេអូ"
+  reply: Yes, it was so funny! | ឃើញហើយ កំប្លែងណាស់!
+  scene: មិត្តបរទេសបង្ហោះរូបឆ្មាគាត់។ អ្នកសរសេរលេងមួយឃ្លានៅខាងក្រោម តែគាត់អត់ឆ្លើយសោះ។
+  find: post, photo, reply, Facebook, មតិ, យោបល់, បង្ហោះ
+  since: 2026-12
+
+- id: en-phone-how-got-my-number
+  heading: ពេលទូរស័ព្ទរោទ៍
+  en: How did you get my number?
+  km: បានលេខខ្ញុំពីណាមក?
+  gloss: get = បាន | to = មក
+  ctx: 📱 គេស្គាល់ឈ្មោះអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  reply: A friend gave it to me | មិត្តម្នាក់ឲ្យមក
+  reply_by: them
+  find: who gave you, stranger, contact, អ្នកណាឲ្យ, លេខទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-phone-do-i-know-you
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Do I know you?
+  km: យើងធ្លាប់ស្គាល់គ្នាទេ?
+  gloss: know = ស្គាល់
+  ctx: 💬 មានគេឆាតមក
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយផ្ទាល់មុខ ស្តាប់ទៅរឹងបន្តិច។ ថែម {Sorry} ខាងមុខ ឲ្យទន់ជាង
+  reply: We met at Anna's party | យើងធ្លាប់ជួបគ្នានៅជប់លៀងអាណា
+  reply_by: them
+  scene: មានគេឆាតមកសួរសុខទុក្ខ ដូចជាស្និទ្ធស្នាលណាស់។ អ្នកមើលឈ្មោះ មើលរូប នៅតែនឹកអត់ឃើញ។
+  find: stranger, who are you, met before, អ្នកណា, មនុស្សចម្លែក
+  since: 2026-12
+
+- id: en-phone-whats-this-link
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: What's this link?
+  km: លីងអីគេហ្នឹង?
+  ctx: 💬 មិត្តផ្ញើមក អត់និយាយអី
+  dir: LS
+  band: 3
+  spk: f
+  reply: Don't open it! I didn't send it | កុំបើក! ខ្ញុំអត់បានផ្ញើទេ
+  reply_by: them
+  scene: មិត្តផ្ញើអក្សរខៀវវែងមួយមក អត់មានពាក្យអីផ្សេងសោះ។ អ្នកអត់ហ៊ានចុចទេ សួរគាត់សិន។
+  find: click, virus, scam, strange message, ចុច, មេរោគ, បោក, អក្សរខៀវ
+  since: 2026-12
+
+- id: en-phone-from-your-bank
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Hi, I'm calling from your bank
+  km: អាឡូ ខ្ញុំតេមកពីខាងធនាគារ
+  gloss: hi = អាឡូ | calling = តេមក | call = តេទៅ
+  ctx: 📱 លេខអត់ស្គាល់តេមក
+  dir: L
+  band: 3
+  spk: m
+  note: បើគេសួរលេខសម្ងាត់ ឬលេខកូដ គឺគេបោកហើយ
+  reply: I'll call the bank myself | ចាំខ្ញុំតេទៅធនាគារខ្លួនឯង
+  find: scam, PIN, code, OTP, fake call, បោកប្រាស់, លេខសម្ងាត់, លេខកូដ
+  since: 2026-12
+
+- id: en-phone-not-interested
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: No, thank you. I'm not interested
+  km: អត់ទេ អរគុណ ខ្ញុំអត់ចាប់អារម្មណ៍ទេ
+  ctx: 📱 គេអួតមុខរបររកលុយ
+  dir: S
+  band: 3
+  spk: f
+  note: ប៉ុណ្ណឹងគ្រប់ហើយ អត់បាច់ប្រាប់មូលហេតុទេ
+  scene: មានគេតេមក អួតថាដាក់លុយតិច បានលុយច្រើន និយាយអត់ឈប់សោះ។ អ្នកចង់បញ្ចប់ដោយគួរសម។
+  chunks: No, thank you. | I'm not interested
+  find: no thanks, sales call, investment, refuse, បដិសេធ, អត់យក, លក់
+  since: 2026-12
+
+- id: en-phone-hello-dear
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Hello dear, can we be friends?
+  km: សួស្តីសម្លាញ់ ធ្វើមិត្តនឹងគ្នាបានទេ?
+  gloss: only = តែ | add = អាដ | people = មនុស្ស | know = ស្គាល់
+  ctx: 💬 គណនីមានរូបតែមួយ
+  dir: L
+  band: 3
+  spk: m
+  note: មនុស្សអត់ស្គាល់ដែលហៅអ្នកថា {dear} ភ្លាម ច្រើនជាអ្នកបោក
+  reply: Sorry, I only add people I know | សុំទោស ខ្ញុំអាដតែមនុស្សដែលខ្ញុំស្គាល់ទេ
+  find: stranger, scam, add friend, romance, មនុស្សអត់ស្គាល់, បោក, សុំអាដ
+  since: 2026-12
+
+- id: en-phone-no-money-to-strangers
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: I don't send money to strangers
+  km: ខ្ញុំអត់ផ្ញើលុយឲ្យមនុស្សអត់ស្គាល់ទេ
+  gloss: to = ឲ្យ
+  ctx: 💬 គេសុំលុយអ្នក
+  dir: S
+  band: 3
+  spk: f
+  note: "{stranger} គឺមនុស្សអត់ស្គាល់។ ឆាតគ្នាយូរ តែអត់ដែលជួប ក៏ {stranger} ដែរ"
+  scene: អ្នកដែលឆាតជាមួយអ្នកពីរអាទិត្យ សុំលុយ 300 ដុល្លារ។ អ្នកអត់ដែលជួបមុខគេទេ។
+  find: scam, borrow, transfer, lend, បោកលុយ, ខ្ចីលុយ, វេរលុយ
+  since: 2026-12
+
+- id: en-phone-not-so-late
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Please don't message me so late
+  km: កុំផ្ញើសារមកយប់ៗពេកណា
+  gloss: so = ពេក | late = យប់
+  ctx: 💬 ទូរស័ព្ទរោទ៍ទៀតហើយ
+  dir: S
+  band: 3
+  spk: f
+  scene: ម៉ោង 11 យប់ អ្នកជិតលក់ហើយ។ មនុស្សម្នាក់ដែលអ្នកស្គាល់តិចតួច ឆាតមកលេងជាលើកទីបីហើយ។
+  also: [en-phone-stop-messaging]
+  find: night, message, bother, texting, រំខាន, ឆាតយប់, គេង
+  since: 2026-12
+
+- id: en-phone-stop-messaging
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Please stop messaging me
+  km: សូមឈប់ផ្ញើសារមកខ្ញុំទៀត
+  gloss: me = មកខ្ញុំ
+  ctx: 💬 គេរំខានអ្នករហូត
+  dir: S
+  band: 3
+  spk: f
+  note: ពាក្យនេះច្បាស់ តែនៅគួរសម។ អត់បាច់ថែម {Sorry} ទេ
+  find: leave me alone, bother, harass, stop texting, រំខាន, ឆាត, ឈប់ឆាត
+  since: 2026-12
+
+- id: en-phone-dont-post-it
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Don't post it! I look terrible
+  km: កុំបង្ហោះណា! ខ្ញុំអាក្រក់មើលណាស់
+  ctx: 📸 មិត្តថតជាប់មុខអ្នក
+  dir: LS
+  band: 4
+  art: dont-post-it
+  spk: f
+  scene: មិត្តថតជាប់អ្នកពេលកំពុងញ៉ាំ មាត់ប៉ោង ភ្នែកបិទមួយ។ គាត់សើច ហើយរៀបនឹងដាក់ក្នុងហ្វេសប៊ុក។
+  find: upload, photo, Facebook, ugly, ផុស, ដាក់ហ្វេសប៊ុក, រូប
+  since: 2026-12
+
+- id: en-phone-write-in-english-too
+  heading: ហ្វេសប៊ុក និងគ្រុបឆាត
+  en: Can you write it in English too?
+  km: សរសេរជាអង់គ្លេសផងបានទេ?
+  gloss: in = ជា | too = ផង
+  ctx: 💬 គ្រុបមានខ្មែរ មានបរទេស
+  dir: L
+  band: 4
+  spk: m
+  reply: Sorry! Here it is in English | សុំទោស! នេះជាអង់គ្លេស
+  find: translate, group chat, Khmer, បកប្រែ, គ្រុប, ភាសាខ្មែរ
+  since: 2026-12
+
+- id: en-phone-see-your-ceiling
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: All I can see is your ceiling
+  km: ខ្ញុំឃើញតែពិដានផ្ទះអ្នក
+  ctx: 📱 ទូរស័ព្ទអ្នកដាក់លើតុ
+  dir: L
+  band: 4
+  spk: f
+  note: គេអាចប្រាប់ថា {Hold the phone a little higher} គឺឲ្យលើកទូរស័ព្ទខ្ពស់បន្តិច
+  reply: Sorry! Is this better? | សុំទោស! ចុះអញ្ចេះ?
+  find: camera, video call, hold it up, can't see you, កាមេរ៉ា, អត់ឃើញមុខ, វីដេអូ
+  since: 2026-12
+
+- id: en-phone-calling-since-morning
+  heading: តេទៅវិញ និងតេវីដេអូ
+  en: I've been calling you since this morning!
+  km: ខ្ញុំតេរកតាំងពីព្រឹកមកហើយ!
+  gloss: been calling = តេរក | this morning = ព្រឹកនេះ | dead = អស់ថ្ម
+  ctx: 📱 ទើបតេចូល
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sorry, my phone was dead | សុំទោស ទូរស័ព្ទខ្ញុំអស់ថ្ម
+  scene: ដល់រសៀល ទើបមិត្តបរទេសលើកទូរស័ព្ទ។ អ្នកតេដប់ដងហើយ អត់មានអ្នកលើកសោះ។
+  chunks: I've been calling you | since this morning!
+  find: many times, answer, all day, no answer, តេច្រើនដង, អត់លើក, ទាំងព្រឹក
+  since: 2026-12
+
+- id: en-phone-package-pay-here
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: Your package is waiting. Please pay here
+  km: ឥវ៉ាន់របស់លោកអ្នកមកដល់ហើយ សូមបង់ប្រាក់នៅទីនេះ
+  ctx: 💬 សារពីលេខអត់ស្គាល់
+  dir: L
+  band: 4
+  spk: m
+  note: បើអ្នកអត់បានកុម្ម៉ង់អី កុំចុច កុំបង់។ សារបែបនេះច្រើនជាសារបោក
+  find: delivery, scam, fake message, link, parcel, បោក, លីង, កុម្ម៉ង់
+  since: 2026-12
+
+- id: en-phone-going-to-block-you
+  heading: មនុស្សចម្លែក និងគេបោក
+  en: I'm going to block you
+  km: ខ្ញុំប្លុកឥឡូវហើយណា!
+  gloss: going to = នឹង
+  ctx: 💬 ប្រាប់ហើយ នៅតែអត់ស្តាប់
+  dir: S
+  band: 4
+  art: blocked-you
+  spk: f
+  chunks: I'm going to | block you
+  note: ចង់ព្រមានគេម្តងសិន ថា {Please stop, or I'll block you}
+  find: unfriend, harass, stop, warn, រំខាន, ឈប់ឆាត, លុបចេញ
+  since: 2026-12
+
+- id: en-phone-late-reply
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Sorry for the late reply
+  km: សុំទោស ខ្ញុំឆ្លើយយឺតបន្តិច
+  ctx: 📱 ទើបឃើញសារ
+  dir: LS
+  band: 3
+  art: sorry-for-the-late-reply
+  spk: m
+  gloss: for = ចំពោះ | reply = ការឆ្លើយ
+  note: '{reply} ត្រូវសង្កត់សំឡេងនៅខាងចុង។ ប្រើបានទាំងក្នុងការងារ ទាំងជាមួយមិត្ត'
+  scene: អ្នកសរសេរសារទៅជនបរទេសម្នាក់វិញព្រឹកនេះ។ គាត់ផ្ញើមកពីម្សិលមិញ តែអ្នករវល់ពេញមួយថ្ងៃ។
+  also: [en-phone-just-saw-this]
+  find: sorry I took so long, slow to answer, message, text, ឆ្លើយសារយឺត, តបសារ
+  since: 2026-12
+
+- id: en-phone-translation-app
+  heading: វ៉ាយហ្វាយ និងកម្មវិធី
+  en: I'm using a translation app
+  km: ខ្ញុំកំពុងប្រើកម្មវិធីបកប្រែ
+  ctx: 📱 ឆាតជាមួយជនបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  gloss: using = កំពុងប្រើ
+  note: ថែមថា {Please write short sentences} គេនឹងសរសេរខ្លីៗ ងាយប្រែជាង
+  find: translator, Google Translate, translate, បកប្រែភាសា, អែប
+  since: 2026-12
+
+- id: en-last-four-digits
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: What are the last four digits?
+  km: លេខបួនខ្ទង់ចុងក្រោយប៉ុន្មាន?
+  gloss: what are = អី
+  ctx: 📱 គេផ្ទៀងលេខទូរស័ព្ទ
+  dir: L
+  band: 3
+  spk: m
+  note: អានម្តងមួយលេខៗ។ តែបើគេសុំលេខកូដដែលផ្ញើចូលទូរស័ព្ទអ្នក កុំប្រាប់ឲ្យសោះ
+  reply: Four, two, seven, nine | បួន ពីរ ប្រាំពីរ ប្រាំបួន
+  find: phone number, code, check, លេខទូរស័ព្ទ, បួនខ្ទង់, ផ្ទៀងផ្ទាត់
+  since: 2026-12
+
+- id: en-leave-out-first-zero
+  heading: លេខទូរស័ព្ទ និងសារ
+  en: Leave out the first zero
+  km: កុំដាក់លេខសូន្យខាងមុខ
+  gloss: first = ខាងមុខ
+  ctx: 📱 គេដាក់ +855 ហើយ
+  dir: S
+  band: 3
+  spk: f
+  note: តេពីប្រទេសក្រៅ ចុច {plus eight five five} សិន រួចលេខអ្នក ដោយអត់មានសូន្យខាងមុខ
+  scene: មិត្តបរទេសដាក់ +855 ហើយវាយលេខអ្នកទាំងអស់ តេអត់ចូល។ អ្នកឃើញថាលេខ 0 នៅជាប់ក្រោយ 855។
+  find: country code, 855, call abroad, phone number, លេខកូដប្រទេស, លេខទូរស័ព្ទ, តេពីក្រៅប្រទេស
+  since: 2026-12
+
+- id: en-ask-use-your-phone
+  heading: សេវាខ្សោយ អស់ថ្ម
+  en: Could I use your phone, please?
+  km: សុំខ្ចីទូរស័ព្ទតេបន្តិចបានទេ?
+  ctx: 📱 ជាមួយអ្នកនៅក្បែរ
+  dir: S
+  band: 3
+  art: borrow-your-phone-q
+  spk: f
+  chunks: Could I use | your phone, please?
+  note: ថា {Can I borrow your phone?} ក៏ត្រូវដែរ។ ថែម {I need to call my daughter} គឺត្រូវតេទៅកូនស្រី គេកាន់តែទុកចិត្ត
+  reply: Sure, here you go | បាន នេះ
+  reply_by: them
+  scene: ទូរស័ព្ទអ្នកធ្លាក់ទឹកខូច ហើយអ្នកត្រូវតេរកមិត្ត។ ជនបរទេសម្នាក់អង្គុយក្បែរ។
+  find: borrow, call, battery, dead, lend, អស់ថ្ម, ខ្ចីតេ, ហៅទូរស័ព្ទ
+  since: 2026-12

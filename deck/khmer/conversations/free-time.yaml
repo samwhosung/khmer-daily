@@ -1,0 +1,242 @@
+# Free time, for everyone: cooking with a friend, a morning run, a wedding table, New Year, a funeral at the neighbor's, a bad line, a game that keeps moving.
+# The other voice is the one the learner doesn't have (spk: f|m); a third person has the other one.
+
+- id: dlg-free-tell-you-when
+  title: Tell me when to stop
+  ctx: 🍳 at a friend's stove, the soup is boiling
+  band: 2
+  lines:
+    - who: friend
+      spk: f|m
+      km: ចាក់ ទឹក ត្រី ទៅ, ចាំ ខ្ញុំ ប្រាប់ ឲ្យ ឈប់
+      en: Pour in the fish sauce. I'll tell you when to stop.
+      gloss: {ចាក់: pour, ទឹក: sauce (liquid), ទៅ: "(go ahead)", ចាំ: wait (till), ខ្ញុំ: I, ឲ្យ: to}
+    - who: you
+      spk: m
+      km: ប៉ុណ្ណឹង បាន ហើយ នៅ?
+      en: Is that enough yet?
+      gloss: {ប៉ុណ្ណឹង: this much, បាន: OK, ហើយ: already, នៅ: "or not yet?"}
+      cue: You're pouring and pouring, and nobody has said a thing. Check.
+    - who: friend
+      spk: f|m
+      km: ចាំ បន្តិច, ម៉ាក់ តេ មក! អាឡូ ម៉ាក់!
+      en: Hang on, my mom's calling! Hi, Mom!
+      gloss: {ចាំ: wait, បន្តិច: a moment, តេ: call, មក: "(to me)", អាឡូ: hello}
+    - who: you
+      spk: m
+      km: អស់ ហើយ!
+      en: It's all gone!
+      gloss: {អស់: all gone, ហើយ: "(now)"}
+      cue: You kept pouring, and now the bottle's empty. Say so.
+    - who: friend
+      spk: f|m
+      km: ម៉ាក់, សម្ល ប្រៃ ពេក, ធ្វើ ម៉េច?
+      en: Mom, the soup's too salty. What do I do?
+      gloss: {សម្ល: soup, ធ្វើ: do, ម៉េច: what (how)}
+  note: "{ប៉ុណ្ណឹង បាន ហើយ នៅ} works for anything somebody is watching you pour, cut or carry."
+  find: "cooking together, fish sauce, too salty, how much"
+
+- id: dlg-free-run-with-you
+  title: Five kilometers before breakfast
+  ctx: "🌅 by the river, half past five, an old [lady|man] in bright sneakers"
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: "[យាយ|តា], ខ្ញុំ រត់ ជាមួយ បាន ទេ?"
+      en: "[Grandma|Grandpa], can I run with you?"
+      gloss: {ខ្ញុំ: I, ជាមួយ: with (you), បាន: can, ទេ: "?"}
+      cue: "[She|He] is stretching, all set for a run. Ask if you can come along."
+    - who: "old [lady|man]"
+      spk: f|m
+      km: បាន, តោះ! ថ្ងៃ នេះ ប្រាំ គីឡូ!
+      en: Sure, let's go! Five kilometers today!
+      gloss: {បាន: OK, គីឡូ: kilometers}
+    - who: you
+      spk: m
+      km: យឺតៗ បន្តិច, ខ្ញុំ តាម អត់ ទាន់!
+      en: Slow down a little, I can't keep up!
+      gloss: {ខ្ញុំ: I, តាម: follow, អត់: not, ទាន់: in time}
+      cue: "Two minutes later [she|he] is far ahead, and you're out of breath."
+    - who: "old [lady|man]"
+      spk: f|m
+      km: អត់ ទាន់ រត់ ផង! [យាយ|តា] គ្រាន់តែ ដើរ ទេ!
+      en: I'm not even running yet! I'm just walking!
+      gloss: {អត់: not, ទាន់: yet, ផង: even, "[យាយ|តា]": "I ([Grandma|Grandpa])", ដើរ: walk, ទេ: "(that's all)"}
+  note: At half past five the riverside belongs to people over sixty. Most of them are faster than they look.
+  find: "running, jogging, morning exercise, walking, out of breath"
+
+- id: dlg-free-wait-for-the-fruit
+  title: When can we leave?
+  ctx: 💒 a wedding party, late, you're yawning
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: ទៅ វិញ បាន ហើយ នៅ?
+      en: Can we go home yet?
+      gloss: {ទៅ: go, វិញ: back, បាន: can, ហើយ: already, នៅ: "or not yet?"}
+      cue: You're tired and full. Quietly ask your friend if it's OK to leave.
+    - who: friend
+      spk: f|m
+      km: ចាំ ផ្លែឈើ សិន! តោះ រាំ មួយ បទ ទៀត!
+      en: Wait for the fruit first! Let's dance to one more song!
+      gloss: {ចាំ: wait for, សិន: first, ទៀត: more}
+    - who: you
+      spk: m
+      km: គេ ទៅ ណា អស់ ហើយ?
+      en: Where did everyone go?
+      gloss: {គេ: they, ទៅ: go, ណា: where, អស់: all, ហើយ: "(now)"}
+      cue: You come back from the dance floor. Your table was full a minute ago, and now every chair is empty.
+    - who: friend
+      spk: f|m
+      km: ផ្លែឈើ មក ហើយ, គេ ទៅ វិញ អស់ ហើយ!
+      en: The fruit came, and they've all gone home!
+      gloss: {មក: came, ហើយ: "(already)", គេ: they, ទៅ: gone, វិញ: back (home), អស់: all}
+    - who: "[waiter|waitress]"
+      spk: m|f
+      km: នៅ សល់ ក្រូច មួយ, យក ទេ បង?
+      en: There's one orange left. Do you want it?
+      gloss: {នៅ: still, សល់: left, យក: take (it), ទេ: "?", បង: you}
+  note: Fruit is the last thing on the table at a wedding. After that everybody goes home, fast.
+  find: "wedding party, going home, leaving early, fruit, dancing"
+
+- id: dlg-free-new-year-car
+  title: Is the car full?
+  ctx: 🎉 the day before Khmer New Year, your neighbor is packing the car
+  band: 2
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: ចូល ឆ្នាំ ទៅ លេង ណា?
+      en: Where are you going for New Year?
+      gloss: {ចូល: enter, ឆ្នាំ: year, លេង: "(for fun)", ណា: where}
+    - who: you
+      spk: m
+      km: អត់ ទៅ ណា ទេ, ខ្ញុំ នៅ ផ្ទះ
+      en: I'm not going anywhere, I'm staying home.
+      gloss: {អត់: not, ណា: anywhere, ទេ: "(not)", ខ្ញុំ: I, នៅ: stay (at), ផ្ទះ: home}
+      cue: You have no plans at all. Just you and your sofa.
+    - who: neighbor
+      spk: f|m
+      km: នៅ ម្នាក់ឯង ហ្អេ? អត់ បាន ទេ! ទៅ ស្រុក ជាមួយ គ្នា!
+      en: All alone? No way! Come to our hometown with us!
+      gloss: {នៅ: stay, ហ្អេ: "?", អត់: not, បាន: OK, ទេ: "(not)", ស្រុក: hometown, ជាមួយ: with, គ្នា: "(us)"}
+    - who: you
+      spk: m
+      km: តែ ឡាន ពេញ ហើយ!
+      en: But the car's full!
+      gloss: {តែ: but, ពេញ: full, ហើយ: "(already)"}
+      cue: You look inside. Grandma, four kids, a fan and a sack of rice.
+    - who: neighbor
+      spk: f|m
+      km: អត់ ទាន់ ពេញ ទេ! យាយ, ខិត ទៅ បន្តិច ណា!
+      en: It's not full yet! Grandma, move over a bit, OK?
+      gloss: {អត់: not, ទាន់: yet, ពេញ: full, ទេ: "(not)", ទៅ: "(that way)", បន្តិច: a bit, ណា: "OK?"}
+  note: At New Year the towns empty out and everybody goes to their {ស្រុក}, the place their family is from. Nobody likes to leave someone behind.
+  find: "khmer new year, hometown, holiday, invited along, full car"
+
+- id: dlg-free-what-she-always-asked
+  title: What she always asked
+  ctx: 🕯️ a tent in front of the neighbor's house, white cloth, chanting
+  band: 4
+  woman: same
+  lines:
+    - who: you
+      spk: m
+      km: សូម ចូលរួមរំលែកទុក្ខ
+      en: I'm sorry for your loss.
+      cue: Your old neighbor has died, and her [daughter|son] comes to meet you. Say what people say at a funeral.
+    - who: "her [daughter|son]"
+      spk: f|m
+      km: អរគុណ ដែល មក, ម៉ាក់ ចូលចិត្ត បង ណាស់
+      en: Thank you for coming. Mom liked you so much.
+      gloss: {ដែល: that, មក: "(you) came", ចូលចិត្ត: liked, បង: you, ណាស់: so much}
+    - who: you
+      spk: m
+      km: គាត់ ជា មនុស្ស ល្អ ណាស់
+      en: She was a very good person.
+      gloss: {គាត់: she, ជា: was, មនុស្ស: person, ណាស់: very}
+      cue: Her photo stands between the candles. Say something kind about her.
+    - who: "her [daughter|son]"
+      spk: f|m
+      km: ឃើញ អ្នក ណា ក៏ គាត់ សួរ ថា, ញ៉ាំ បាយ នៅ?
+      en: "Anyone she saw, she'd ask: have you eaten yet?"
+      gloss: {ឃើញ: see, អ្នក: person, ណា: any, ក៏: "(always)", គាត់: she, ថា: "(that)", បាយ: rice (a meal), នៅ: "yet?"}
+    - who: "an old [uncle|aunt]"
+      spk: m|f
+      km: ក្មួយ, ញ៉ាំ បាយ នៅ? មក ញ៉ាំ បបរ សិន មក
+      en: Have you eaten yet, dear? Come and have some rice porridge first.
+      gloss: {ក្មួយ: dear (niece or nephew), បាយ: rice (a meal), នៅ: "yet?", មក: come, សិន: first}
+  note: Guests at a funeral are given food, often rice porridge. Sitting down and eating with the family is a kindness, and nobody expects many words.
+  find: "funeral, condolences, someone died, neighbor, rice porridge"
+
+- id: dlg-free-bring-what
+  title: Bring what?
+  ctx: 📞 a friend calls from somewhere far out, with one bar of signal
+  band: 3
+  lines:
+    - who: friend
+      spk: f|m
+      km: ថ្ងៃ សៅរ៍ មក ញ៉ាំ បាយ ផ្ទះ ខ្ញុំ ណា! យក អី…
+      en: Come eat at my place on Saturday, OK? … bring anything …
+      gloss: {មក: come, បាយ: "(a meal)", ផ្ទះ: house, ខ្ញុំ: my, ណា: "OK?", យក: bring, អី: anything}
+    - who: you
+      spk: m
+      km: យក អី? ស្តាប់ អត់ ឮ!
+      en: Bring what? I can't hear you!
+      gloss: {យក: bring, អី: what, អត់: not}
+      cue: It crackles, and half the sentence is gone. You only caught something about bringing. Ask.
+    - who: friend
+      spk: f|m
+      km: អម្បាញ់មិញ ដាច់ បាត់! ខ្ញុំ ថា… យក អី…
+      en: We got cut off a moment ago! I said … bring anything …
+      gloss: {ដាច់: cut off, បាត់: "(gone)", ខ្ញុំ: I, ថា: said, យក: bring, អី: anything}
+    - who: you
+      spk: m
+      km: ផ្ញើ ជា សំឡេង មក ផង
+      en: Please send it as a voice message.
+      gloss: {ជា: as, សំឡេង: voice, មក: "(to me)", ផង: please}
+      cue: This call isn't going to work. Ask for a recording instead.
+    - who: friend
+      spk: f|m
+      km: អត់ បាច់ យក អី ទេ! មក តែ ខ្លួន បាន ហើយ!
+      en: You don't have to bring anything! Just bring yourself!
+      gloss: {អត់: not, បាច់: need to, យក: bring, អី: anything, ទេ: "(not)", មក: come, តែ: only, ខ្លួន: yourself, បាន: is enough, ហើយ: "(that's all)"}
+  note: Everybody here sends voice messages, all day long. You can play one as often as you like.
+  find: "bad connection, phone call, voice message, invitation, what to bring"
+
+- id: dlg-free-soccer-at-six
+  title: When's the game?
+  ctx: 📱 voice messages from your soccer team, a gray afternoon
+  band: 3
+  lines:
+    - who: teammate
+      spk: f|m
+      km: លេង បាល់, ដូរ ទៅ ម៉ោង ប្រាំមួយ វិញ បាន ទេ?
+      en: "About soccer: can we change it to six o'clock instead?"
+      gloss: {លេង: play, បាល់: soccer, ដូរ: change, ទៅ: to, ម៉ោង: o'clock, វិញ: instead, បាន: can, ទេ: "?"}
+    - who: you
+      spk: m
+      km: បាន, អត់ អី ទេ
+      en: Sure, that's fine.
+      gloss: {បាន: OK, អត់: not, អី: anything (wrong), ទេ: "(not)"}
+      cue: Six is just as good for you.
+    - who: teammate
+      spk: f|m
+      km: អូយ, ភ្លៀង ហើយ! ចាំ ស្អែក ណា!
+      en: Oh no, it's raining! Let's do it tomorrow, OK?
+      gloss: {អូយ: oh no, ភ្លៀង: raining, ហើយ: "(now)", ចាំ: wait (until), ណា: "OK?"}
+    - who: you
+      spk: m
+      km: ស្អែក ម៉ោង ប៉ុន្មាន?
+      en: What time tomorrow?
+      gloss: {ម៉ោង: o'clock, ប៉ុន្មាន: how many}
+      cue: Fine, another day. But when exactly?
+    - who: teammate
+      spk: f|m
+      km: ភ្លៀង រាំង ហើយ! គេ មក អស់ ហើយ, បង នៅ ណា?
+      en: The rain's stopped! Everyone's here already. Where are you?
+      gloss: {រាំង: stopped, ហើយ: ["(now)", already], គេ: they, មក: "(have) come", អស់: all, បង: you, នៅ: at, ណា: where}
+  note: Plans here follow the sky. Keep your shoes by the door.
+  find: "soccer, football, changing plans, rain, meeting time"

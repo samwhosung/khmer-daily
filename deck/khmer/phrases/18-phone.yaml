@@ -1,0 +1,1641 @@
+# ---- phone, Telegram, Facebook & texting
+
+- id: hello-phone
+  km: អាឡូ
+  en: Hello? (answering the phone)
+  ctx: 📱 someone you call
+  dir: LS
+  band: 2
+
+- id: whats-your-number-q
+  km: លេខ ទូរស័ព្ទ ប៉ុន្មាន?
+  en: What's your phone number?
+  ctx: 🙂 someone new, at a wedding
+  dir: LS
+  band: 2
+  gloss: {ប៉ុន្មាន: what}
+  scene: The wedding guest you've been chatting with all evening gets up to go, and you'd like to stay in touch.
+  also: [add-me-facebook]
+  chunks: "លេខ ទូរស័ព្ទ | ប៉ុន្មាន?"
+
+- id: call-me-te
+  km: តេ មក ណា
+  en: Call me, OK?
+  ctx: 📱 anyone
+  dir: LS
+  band: 2
+  note: "{តេ} comes from 'telephone'. {ខល}, from 'call', means the same."
+  gloss: {មក: (to me), ណា: "ok?"}
+  find: "ring me"
+
+- id: call-you-back
+  km: ចាំ តេ ទៅ វិញ
+  en: I'll call you back
+  ctx: 📱 you, busy
+  dir: LS
+  band: 2
+  gloss: {ចាំ: (later), ទៅ: (to you)}
+  scene: Your phone rings while you're paying at the market with both hands full.
+  find: "cant talk now, let me call you back, call you later"
+
+- id: riding-cant-talk
+  km: កំពុង ជិះ ម៉ូតូ
+  en: I'm riding my moto right now
+  ctx: 📱 a friend, when you call
+  dir: LS
+  band: 3
+  gloss: {កំពុង: (right now)}
+  scene: Your friend calls when you're halfway across town on your bike. You pull over just long enough to pick up.
+  also: [call-you-back]
+  chunks: "កំពុង | ជិះ ម៉ូតូ"
+  find: "im driving, cant talk now"
+
+- id: can-you-hear-q
+  km: ឮ ទេ?
+  en: Can you hear me?
+  ctx: 📱 a friend, on the phone
+  dir: LS
+  band: 2
+  reply: ឮ ហើយ | Yes, I can hear you
+  gloss: {ទេ: "?"}
+  scene: The line keeps crackling, and your friend has gone quiet.
+  also: [cant-hear-you]
+  find: "are you there"
+
+- id: cant-hear-you
+  km: ស្តាប់ អត់ ឮ
+  en: I can't hear you
+  ctx: 📱 a friend, at a wedding
+  dir: LS
+  band: 2
+  note: "{ស្តាប់ អត់ បាន} is 'can't follow you'. This one is 'can't hear'."
+  scene: Your friend calls while you're at a wedding, sitting right next to the speakers.
+  cue: 📱 bad line, loud music
+  find: "bad connection, bad line"
+
+- id: add-me-facebook
+  km: អាដ ហ្វេសប៊ុក ខ្ញុំ ផង
+  en: Please add me on Facebook
+  ctx: 📱 anyone
+  dir: LS
+  band: 3
+  gloss: {ផង: please}
+  chunks: "អាដ ហ្វេសប៊ុក | ខ្ញុំ ផង"
+  find: "fb, instagram, friend request"
+
+- id: send-location
+  km: ផ្ញើ ទីតាំង មក ផង
+  en: Please send me your location
+  ctx: 📱 drivers, friends, delivery
+  dir: LS
+  band: 2
+  gloss: {ផង: please}
+  scene: A delivery driver calls, lost somewhere in your neighborhood.
+  chunks: "ផ្ញើ ទីតាំង | មក ផង"
+  find: "address, pin, google maps, where are you"
+
+- id: ill-text-you
+  km: ចាំ ផ្ញើ សារ ទៅ
+  en: I'll text you
+  ctx: 📱 anyone
+  dir: LS
+  band: 3
+  note: In Latin-letter chats {បង} is often just "b" and {នៅ} is "nv".
+  gloss: {ចាំ: (later), ទៅ: (to you)}
+
+- id: see-my-message-q
+  km: ឃើញ សារ ខ្ញុំ ទេ?
+  en: Did you see my message?
+  ctx: 📱 anyone
+  dir: LS
+  band: 3
+  reply: នៅ ទេ | Not yet
+  gloss: {ទេ: "?"}
+  find: "did you get my text"
+
+- id: no-signal
+  km: នៅ នេះ អត់ មាន សេវា
+  en: There's no signal here
+  ctx: 📱 out in the province
+  dir: LS
+  band: 3
+  gloss: {នៅ: at}
+  scene: Your calls keep dropping out in the village, and you're standing on a chair holding up your phone.
+  chunks: "នៅ នេះ | អត់ មាន សេវា"
+  find: "no internet, reception, no service, no data"
+
+- id: can-i-charge-q
+  km: សាក ថ្ម បាន ទេ?
+  en: Can I charge my phone?
+  ctx: 🙂 a friend, at your place
+  dir: LS
+  band: 3
+  gloss: {សាក: charge, ទេ: "?", បាន: can}
+  scene: Your battery is at two percent, and there's a socket behind the café counter.
+  also: [can-i-use-q]
+
+- id: how-to-use-q
+  km: ប្រើ ម៉េច?
+  en: How do you use it?
+  ctx: 📱 new app, washing machine, ATM
+  dir: LS
+  band: 3
+  find: "how does it work, instructions"
+
+- id: read-no-reply
+  km: មើល ហើយ, ម៉េច អត់ ឆ្លើយ?
+  en: You read it, so why didn't you reply?
+  ctx: 📱 a friend, annoyed
+  dir: L
+  band: 4
+  spk: f
+  note: Telegram shows the two check marks. There's no hiding.
+  reply: សុំ ទោស | Sorry / excuse me
+  gloss: {មើល: read, ម៉េច: how come}
+  find: "ignoring me"
+
+- id: top-up
+  km: បញ្ចូល លុយ ពីរ ដុល្លារ
+  en: A two-dollar top-up
+  ctx: 📱 at any phone shop
+  dir: LS
+  band: 3
+  chunks: "បញ្ចូល លុយ | ពីរ ដុល្លារ"
+  find: "phone credit, sim, data, balance, recharge"
+
+- id: delete-that-photo
+  km: លុប រូប ហ្នឹង ចោល!
+  en: Delete that photo!
+  ctx: 😖 a friend, looking at your phone
+  dir: L
+  band: 4
+  spk: f
+  reply: បាន | OK, sure
+  gloss: {ចោល: (get rid of), ហ្នឹង: that}
+
+- id: wrong-number
+  km: ខុស លេខ ហើយ
+  en: Wrong number
+  ctx: 📱 anyone
+  dir: LS
+  band: 5
+
+- id: blocked-you
+  km: ប្លុក ហើយ!
+  en: Blocked! (joking)
+  ctx: 😏 friends, teasing
+  dir: LS
+  band: 5
+
+- id: sim-card
+  km: ស៊ីមកាត
+  en: SIM card
+  ctx: 📱 phone shop
+  dir: LS
+  band: 2
+  find: "phone card, data plan"
+
+# ---- more
+
+- id: dont-know-this-place-name
+  km: អត់ ដឹង កន្លែង នេះ ឈ្មោះ អី ទេ
+  en: I don't know what this place is called
+  ctx: 📞 to a friend, on the phone
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ដឹង: know, នេះ: this, អី: what, ទេ: (not)}
+  scene: Your friend on the phone asks where you are. You've broken down on a dirt road with no signs.
+  chunks: អត់ ដឹង | កន្លែង នេះ | ឈ្មោះ អី ទេ
+  find: "where am i"
+
+- id: dont-post-it
+  km: កុំ ផុស ណា!
+  en: Don't post it, OK?
+  ctx: 🙈 a friend you just filmed
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ណា: "ok?"}
+  note: "{ផុស} is the English word \"post\", which has settled in nicely."
+  scene: Your friend just filmed you dancing, and her thumb is already on its way to Facebook.
+  find: "dont share it"
+  woman: same
+
+- id: im-not-at-home
+  km: ខ្ញុំ អត់ នៅ ផ្ទះ ទេ
+  en: I'm not at home
+  ctx: 📞 a friend, when you call
+  cue: 📞 to a delivery rider
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {នៅ: at, ទេ: (not)}
+  scene: The delivery rider calls from your gate, but you're having coffee across town.
+  chunks: ខ្ញុំ | អត់ នៅ ផ្ទះ ទេ
+  also: [leave-it-in-front-of-house]
+
+- id: your-package-is-here
+  km: ឥវ៉ាន់ បង មក ដល់ ហើយ
+  en: Your package is here
+  ctx: 📞 a rider, from your gate
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ឥវ៉ាន់: package, បង: your (bong), ហើយ: now}
+  note: "{ឥវ៉ាន់} is stuff of any kind: packages, luggage, shopping."
+  reply: ចាំ បន្តិច ខ្ញុំ ចេញ ទៅ ហើយ | Wait a moment, I'm coming out
+  find: "parcel, delivery"
+
+- id: wait-im-coming-out
+  km: ចាំ បន្តិច ខ្ញុំ ចេញ ទៅ ហើយ
+  en: Wait a moment, I'm coming out
+  ctx: 🏠 anyone, called to the gate
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  after: your-package-is-here
+  gloss: {ចាំ: wait, ចេញ: go out, ទៅ: (to you), ហើយ: now}
+  scene: A rider is honking at your gate, and you're still looking for your flip-flops.
+  also: [wait-a-sec]
+  chunks: ចាំ បន្តិច | ខ្ញុំ ចេញ ទៅ ហើយ
+  find: "be right there"
+
+- id: call-my-phone-to-find-it
+  km: ជួយ តេ ចូល ទូរស័ព្ទ ខ្ញុំ បន្តិច
+  en: Can you call my phone?
+  ctx: 🛋️ a friend, patting his pockets
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ជួយ: (please), ចូល: into, ខ្ញុំ: my}
+  scene: It's somewhere under the cushions, or still in the tuk-tuk. Your friend has his in his hand.
+  chunks: ជួយ តេ ចូល | ទូរស័ព្ទ ខ្ញុំ | បន្តិច
+  find: "where is my phone"
+
+- id: hes-not-here-right-now
+  km: គាត់ អត់ នៅ ទេ
+  en: He's not here
+  ctx: 🏪 shop staff, about the owner
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {គាត់: he, នៅ: be here, ទេ: (not)}
+  note: "{គាត់} is he or she, so check who you're both talking about."
+  scene: Someone comes by looking for your landlord, who left an hour ago.
+  find: "shes not here"
+  woman: same
+
+- id: talk-to-him-for-me
+  km: ជួយ និយាយ ជាមួយ គាត់ ផង
+  en: Can you talk to him for me?
+  ctx: 📞 to a friend beside you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជួយ: help, និយាយ: talk, គាត់: him, ផង: please}
+  scene: The driver on the phone is explaining something much too fast for you. Your friend is sitting next to you.
+  chunks: ជួយ និយាយ | ជាមួយ គាត់ ផង
+
+- id: my-phone-froze
+  km: ទូរស័ព្ទ គាំង ហើយ
+  en: My phone froze
+  ctx: 🛒 a friend, trying to pay
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {គាំង: freeze}
+  scene: The cashier is waiting, and your payment app has shown the same spinning circle for two minutes.
+  chunks: ទូរស័ព្ទ | គាំង ហើយ
+  find: "phone not working, phone crashed"
+
+- id: just-text-me
+  km: ផ្ញើ សារ មក បាន ហើយ
+  en: Just text me
+  ctx: 🤫 a friend, whispering in the library
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ផ្ញើ: send, សារ: a message, មក: (to me), បាន: OK, ហើយ: (that's all)}
+  scene: A friend wants to call you about dinner, but you'll be in class all afternoon with the sound off.
+  chunks: "ផ្ញើ សារ មក | បាន ហើយ"
+  find: "message me, dm, dont call, send a message, sms"
+
+- id: cant-find-the-house
+  km: រក ផ្ទះ អត់ ឃើញ ទេ
+  en: I can't find the house
+  ctx: 📞 delivery rider, circling your block
+  dir: LS
+  band: 2
+  since: 2026-12
+  lv: m
+  gloss: {ផ្ទះ: house, ទេ: (not)}
+  scene: You're on the phone with your friend, riding up and down her street for the third time.
+  chunks: រក ផ្ទះ | អត់ ឃើញ ទេ
+  woman: same
+
+- id: press-right-here
+  km: ចុច ត្រង់ នេះ
+  en: Press here
+  ctx: 📱 phone shop staff, pointing
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {ត្រង់: at, នេះ: here}
+  scene: Your friend is trying to find you on Telegram, and she's stuck on the wrong screen.
+  find: "click here, button"
+  woman: same
+
+- id: phone-wont-charge
+  km: សាក ថ្ម អត់ ចូល
+  en: It won't charge
+  ctx: 📱 a friend, holding his phone
+  cue: 📱 at the phone shop
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  gloss: {សាក: charge, ចូល: go in}
+  note: Literally the charge "doesn't go in".
+  scene: It's been plugged in all night, and the battery still says two percent.
+  find: "not charging"
+
+- id: send-it-as-voice
+  km: ផ្ញើ ជា សំឡេង មក ផង
+  en: Please send it as a voice message
+  ctx: 📱 to a friend, texting
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជា: as, សំឡេង: voice, មក: (to me), ផង: please}
+  scene: Your neighbor texts you a whole paragraph in Khmer script, and you can't read a letter of it.
+  chunks: ផ្ញើ ជា សំឡេង | មក ផង
+  find: "audio, voicemail"
+
+- id: phone-about-to-die
+  km: ទូរស័ព្ទ ជិត អស់ ថ្ម ហើយ
+  en: My phone is about to die
+  ctx: 📞 a friend, giving you directions
+  dir: LS
+  band: 3
+  since: 2026-12
+  lv: m
+  after: phone-died
+  gloss: {ជិត: nearly, អស់: out of, ហើយ: now}
+  scene: You're on a call explaining how to get to your place, and the battery says one percent.
+  chunks: ទូរស័ព្ទ | ជិត អស់ ថ្ម ហើយ
+  find: low battery, phone dying, low power
+
+- id: what-are-you-near-q
+  km: បង នៅ ជិត អី?
+  en: What are you near?
+  ctx: 📞 a driver, looking for you
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {បង: you (bong), នៅ: are, អី: what}
+  note: A street name often isn't enough. Name a market, a pagoda or a gas station.
+  reply: នៅ មុខ ផ្សារ | In front of the market
+
+- id: how-far-have-you-gotten-q
+  km: ដល់ ណា ហើយ?
+  en: How far have you gotten?
+  ctx: 📞 a friend, waiting for you
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ដល់: reach, ណា: where}
+  reply: ជិត ដល់ ហើយ | I'm almost there
+  scene: You're alone at the restaurant with two menus. Your friend left home half an hour ago, so you call her.
+  also: [almost-there-q]
+  find: "eta, where are you now"
+  woman: same
+
+- id: how-much-delivery-q
+  km: ថ្លៃ ដឹក ប៉ុន្មាន?
+  en: How much is delivery?
+  ctx: 📱 to an online shop
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ថ្លៃ: price, ប៉ុន្មាន: how much}
+  scene: You're buying a fan from a shop on Facebook. You agree on the price, but it still has to get to your place.
+  find: "shipping"
+
+- id: wifi-so-slow
+  km: វ៉ាយហ្វាយ យឺត ណាស់
+  en: The wifi is so slow
+  ctx: ☕ a friend, at the café
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {យឺត: slow, ណាស់: so}
+  scene: Your video call is a row of frozen faces, and the landlord asks how you like the room.
+  also: [wifi-not-working]
+  find: "internet"
+
+- id: leave-it-in-front-of-house
+  km: ទុក នៅ មុខ ផ្ទះ បាន ហើយ
+  en: Just leave it in front of the house
+  ctx: 📞 to the delivery rider
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ទុក: leave, នៅ: at, មុខ: front, ផ្ទះ: house, បាន: OK, ហើយ: (that's all)}
+  note: "{បាន ហើយ} at the end means \"that'll do, no need for more\"."
+  scene: The rider calls from your gate with a T-shirt you've already paid for. You're out.
+  chunks: ទុក នៅ | មុខ ផ្ទះ | បាន ហើយ
+  also: [im-not-at-home]
+  find: "leave it at the door, leave it outside, gate"
+
+- id: raining-over-there-q
+  km: ខាង ហ្នឹង ភ្លៀង អត់?
+  en: Is it raining there?
+  ctx: 📞 a friend, across town
+  cue: 📞 on a call, across town
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហ្នឹង: there (your end), អត់: "or not?"}
+  reply: ភ្លៀង ហើយ | It's raining
+  scene: There's a black cloud over the river. You're on the phone with a friend across town, about to ride over.
+
+- id: is-there-an-outlet-q
+  km: មាន ព្រីភ្លើង ទេ?
+  en: Is there an outlet?
+  ctx: ☕ to the café staff
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {មាន: there is, ព្រីភ្លើង: outlet, ទេ: "?"}
+  scene: You sit down in a café with your laptop, and the battery is at five percent.
+  also: [can-i-charge-q]
+  find: "socket, plug"
+
+- id: why-no-pickup
+  topic: everyone
+  km: ម៉េច អត់ លើក ទូរស័ព្ទ?
+  en: Why didn't you pick up?
+  ctx: 😤 a friend, after five missed calls
+  dir: L
+  band: 2
+  spk: f
+  reply: ទូរស័ព្ទ អស់ ថ្ម | My phone died
+  gloss: {ម៉េច: why, លើក: pick up}
+  note: "{លើក} is lift: a glass, a leg or a call. {ម៉េច} in front is 'how come'."
+  find: "didnt answer, not answering, miss calls"
+
+- id: phone-died
+  topic: everyone
+  km: ទូរស័ព្ទ អស់ ថ្ម
+  en: My phone died
+  ctx: 😅 you, the classic excuse
+  dir: LS
+  band: 2
+  after: why-no-pickup
+  gloss: {អស់: out of}
+  chunks: "ទូរស័ព្ទ | អស់ ថ្ម"
+  find: "dead phone, no charge, flat battery"
+
+- id: ask-telegram
+  topic: everyone
+  km: សុំ តេឡេក្រាម បាន ទេ?
+  en: Can I have your Telegram?
+  ctx: 🙂 someone you just met
+  dir: LS
+  band: 2
+  note: Most people here chat on Telegram or Facebook Messenger.
+  gloss: {សុំ: may I have, ទេ: "?", បាន: can}
+  chunks: "សុំ តេឡេក្រាម | បាន ទេ?"
+  find: "contact, chat, whatsapp, messenger"
+
+- id: who-are-you-with
+  topic: everyone
+  km: នៅ ជាមួយ អ្នក ណា?
+  en: Who are you with?
+  ctx: 📞 a friend, or your host mother
+  dir: LS
+  band: 2
+  spk: f
+  reply: នៅ ជាមួយ ពួក ម៉ាក | With my buddies
+  gloss: {នៅ: are, អ្នក: person, ណា: which}
+  chunks: "នៅ ជាមួយ | អ្នក ណា?"
+
+- id: with-my-buddies
+  topic: everyone
+  km: នៅ ជាមួយ ពួក ម៉ាក
+  en: With my buddies
+  ctx: 📱 a friend, out at night
+  dir: LS
+  band: 3
+  after: who-are-you-with
+  note: "{ពួក ម៉ាក} is casual: the friends you hang out with."
+  gloss: {នៅ: "(I'm)"}
+  chunks: "នៅ ជាមួយ | ពួក ម៉ាក"
+  find: "with the guys, with friends, with my mates"
+
+- id: ask-number
+  topic: everyone
+  km: សុំ លេខ បាន ទេ?
+  en: Can I have your number?
+  ctx: 🙂 someone you just met
+  dir: LS
+  band: 2
+  gloss: {សុំ: may I have, ទេ: "?", បាន: can}
+  scene: The tuk-tuk driver was careful, funny and right on time, and you'd like to ride with him every week.
+  also: [ask-telegram]
+  find: "phone number, contact, whatsapp"
+
+- id: made-it
+  topic: everyone
+  km: ដល់ ហើយ
+  en: I've arrived
+  ctx: 📱 a friend, after a ride
+  dir: LS
+  band: 2
+  scene: Your bus just pulled into Phnom Penh, and your host mother made you promise to text.
+  same: [driver-arrived]
+  find: "just got here, i made it"
+  answers: false
+
+- id: send-a-photo
+  km: ផ្ញើ រូប មក មើល
+  en: Send me a photo
+  ctx: 📱 a friend, texting
+  dir: LS
+  band: 3
+  topic: everyone
+  woman: same
+  spk: f
+  gloss: {មក: to me, មើល: to see}
+  scene: A friend texts that there's a snake in her kitchen sink.
+  find: "pic"
+
+- id: photo-together
+  km: តោះ ថត រូប ជាមួយ គ្នា
+  en: Let's take a photo together
+  ctx: 🌅 a friend, on a day out
+  dir: LS
+  band: 4
+  topic: everyone
+  spk: f
+  scene: Your host family is dressed up for New Year, and for once everyone is standing in the same place.
+  chunks: "តោះ ថត រូប | ជាមួយ គ្នា"
+  find: "selfie"
+
+- id: give-me-your-phone
+  km: យក ទូរស័ព្ទ មក មើល
+  en: Give me your phone, let me see
+  ctx: 📶 the SIM shop, fixing your data
+  dir: L
+  band: 4
+  topic: everyone
+  spk: f
+  note: It's quicker than explaining. Just hand it over.
+  gloss: {យក: bring, មក: here}
+
+- id: who-chatting-with-q
+  km: ឆាត ជាមួយ អ្នក ណា?
+  en: Who are you chatting with?
+  ctx: 🤨 a friend, seeing you smile
+  dir: L
+  band: 2
+  since: 2026-12
+  topic: everyone
+  spk: f
+  reply: មិត្ត ធម្មតា ទេ | Just a friend
+  gloss: {អ្នក: person, ណា: which}
+
+- id: home-yet-q
+  km: ដល់ ផ្ទះ នៅ?
+  en: Are you home yet?
+  ctx: 📱 a friend, texting after you leave
+  dir: LS
+  band: 2
+  since: 2026-12
+  topic: everyone
+  reply: ដល់ ហើយ | I've arrived
+  gloss: {ដល់: arrive, នៅ: "yet?"}
+  scene: Your friend still hasn't texted, half an hour after leaving your place on a moto.
+  find: "did you get home ok"
+
+- id: come-right-now
+  km: មក ភ្លាម!
+  en: Come right now!
+  ctx: 📞 a friend, out of breath
+  dir: LS
+  band: 3
+  since: 2026-12
+  topic: everyone
+  note: "It's an order: fine from a close friend or when something's wrong, rude to anyone older."
+  reply: ជិត ដល់ ហើយ | I'm almost there
+  scene: The neighbor who catches snakes picks up the phone. There's one in your kitchen.
+  also: [come-quickly]
+
+- id: does-anyone-have-a-charger-q
+  km: មាន អ្នក ណា មាន ឆ្នាំង សាក ទេ?
+  en: Does anyone have a charger?
+  ctx: 🙋 a friend, to the whole table
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មាន: [is there, has], អ្នក: person, ណា: any, ឆ្នាំង: charger (pot), សាក: charge, ទេ: "?"}
+  note: "{ឆ្នាំង សាក} is literally a \"charging pot\". The cable alone is {ខ្សែ សាក}."
+  scene: You're at a café with a table full of friends. Your phone is at three percent, and your cable is at home.
+  also: [can-i-charge-q]
+  chunks: "មាន អ្នក ណា | មាន ឆ្នាំង សាក ទេ?"
+  find: "usb, cable, plug, battery, power bank"
+
+- id: dont-take-photos
+  km: កុំ ថត រូប!
+  en: Don't take photos!
+  ctx: 🙈 a friend, hiding her face
+  dir: LS
+  band: 2
+  since: 2026-12
+  adult: false
+  note: "Without {រូប} it covers video too: {កុំ ថត}!"
+  scene: A friend is pointing his phone at you. You've just woken up on the night bus with your hair everywhere.
+  find: "dont film me, stop filming, stop recording"
+  woman: same
+  topic: everyone
+
+- id: where-fix-phone-q
+  km: ជួស ទូរស័ព្ទ នៅ ណា?
+  en: Where can I get my phone fixed?
+  ctx: 🙋 you, to anyone
+  dir: LS
+  band: 5
+  gloss: {ណា: where, នៅ: at}
+  chunks: "ជួស ទូរស័ព្ទ | នៅ ណា?"
+  find: "broken phone, cracked screen, broken screen, phone shop"
+
+- id: top-up-how-much-q
+  km: បញ្ចូល ប៉ុន្មាន បង?
+  en: How much do you want to top up?
+  ctx: 🏪 phone shop clerk
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {បញ្ចូល: top up, ប៉ុន្មាន: how much, បង: (to you)}
+  reply: បញ្ចូល លុយ ពីរ ដុល្លារ | A two-dollar top-up
+  find: "phone credit, data, balance, recharge"
+
+- id: look-here-smile
+  km: មើល មក នេះ! ញញឹម!
+  en: Look here! Smile!
+  ctx: 🎉 a guest, phone in the air
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {មក: this way, នេះ: here}
+  scene: You're holding a friend's phone, and the whole family is staring in six different directions.
+  chunks: "មើល មក នេះ! | ញញឹម!"
+  find: "say cheese, group photo, picture"
+
+- id: are-you-busy-q
+  km: រវល់ ទេ?
+  en: Are you busy?
+  ctx: 💬 a friend, texting you
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: Often sent before a call. A call out of nowhere can feel like an emergency.
+  reply: អត់ ទេ | No
+  gloss: {ទេ: "?"}
+  scene: You have a long story for your friend, but it's the middle of the workday, so you text first.
+  find: "got a minute, do you have time, can you talk"
+
+- id: can-i-call-you-q
+  km: ខ្ញុំ តេ ទៅ បាន ទេ?
+  en: Can I call you?
+  ctx: 💬 a friend, tired of typing
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: are-you-busy-q
+  reply: បាន | OK, sure
+  gloss: {ទៅ: (to you), បាន: can, ទេ: "?"}
+  scene: Your friend can't find your house, and you've been typing directions for ten minutes.
+  chunks: "ខ្ញុំ តេ ទៅ | បាន ទេ?"
+  find: "phone you, ring you, give you a call"
+
+- id: sorry-didnt-hear-my-phone
+  km: សុំ ទោស ខ្ញុំ អត់ ឮ ទូរស័ព្ទ ទេ
+  en: Sorry, I didn't hear my phone
+  ctx: 📱 a friend, finally calling back
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ទេ: (not)}
+  scene: You're calling your landlady back after three missed calls. You were in the shower.
+  chunks: "សុំ ទោស | ខ្ញុំ អត់ ឮ | ទូរស័ព្ទ ទេ"
+  find: "missed your call, missed call, on silent"
+
+- id: sorry-for-the-late-reply
+  km: សុំ ទោស ឆ្លើយ យឺត
+  en: Sorry for the late reply
+  ctx: 💬 a friend, texting after two days
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {យឺត: late}
+  scene: You've only just opened a friend's message from Monday, and it's Wednesday.
+  chunks: "សុំ ទោស | ឆ្លើយ យឺត"
+  find: "slow to answer, answering late, text back"
+
+- id: please-send-me-that-video
+  km: ផ្ញើ វីដេអូ ហ្នឹង មក ខ្ញុំ ផង
+  en: Please send me that video
+  ctx: 😂 a friend, over your shoulder
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហ្នឹង: "that", មក: "(to)", ខ្ញុំ: "me", ផង: "please"}
+  scene: "Your friend filmed you dancing last night and can't stop laughing at the phone. You'd like to have it too."
+  also: [send-it-to-me]
+  chunks: "ផ្ញើ វីដេអូ ហ្នឹង | មក ខ្ញុំ ផង"
+  find: "clip, share, movie"
+
+- id: sound-keeps-cutting-out
+  km: ឮ ដាច់ៗ
+  en: The sound keeps cutting out
+  ctx: 📱 a friend, calling from a bus
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  scene: Your friend is calling from a bus in the mountains, and you only get every third word.
+  also: [cant-hear-you]
+  find: "youre breaking up, bad connection, bad line, choppy"
+
+- id: pressed-it-by-mistake
+  km: សុំ ទោស ច្រឡំ ដៃ
+  en: Sorry, I pressed it by mistake
+  ctx: 📱 a friend, after a strange call
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Literally \"the wrong hand\". It covers anything your fingers did without asking you."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ច្រឡំ: by mistake, ដៃ: hand}
+  scene: Your neighbor calls back at eleven at night. Your thumb slipped while you were scrolling through your contacts.
+  also: [mixed-up]
+  chunks: "សុំ ទោស | ច្រឡំ ដៃ"
+  find: "pocket dial, butt dial, accident, accidentally, wrong button, sent by mistake"
+
+- id: come-out-and-get-it
+  km: ចេញ មក យក ផង បង
+  en: Please come out and get it
+  ctx: 📞 delivery rider, at your gate
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ចេញ: go out, មក: (here), យក: get, ផង: please, បង: you (bong)}
+  reply: ចាំ បន្តិច ខ្ញុំ ចេញ ទៅ ហើយ | Wait a moment, I'm coming out
+  find: "package, parcel, delivery, food order"
+
+- id: call-when-you-get-here
+  km: ដល់ ហើយ តេ មក ណា
+  en: Call me when you get here, OK?
+  ctx: 📱 a friend, expecting you
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ហើយ: (once), មក: (to me), ណា: "OK?"}
+  scene: A repairman is on his way, your doorbell doesn't work, and you'll be out back.
+  chunks: "ដល់ ហើយ | តេ មក ណា"
+  find: "arrive, ring me, phone me"
+
+- id: can-i-photograph-passport-q
+  km: សុំ ថត ប៉ាស្ព័រ បាន ទេ បង?
+  en: Can I take a photo of your passport?
+  ctx: 🏪 shop clerk, selling you a SIM
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: f
+  gloss: {សុំ: may I, ថត: take a photo of, បាន: OK, ទេ: "?", បង: you (bong)}
+  reply: បាន | OK, sure
+  find: "id, sim card, picture"
+
+- id: here-to-pick-up-package
+  km: ខ្ញុំ មក យក ឥវ៉ាន់
+  en: I'm here to pick up a package
+  ctx: 📦 to the bus company clerk
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {មក: come, យក: get, ឥវ៉ាន់: package}
+  note: Packages between towns often travel by bus. You get them at the bus company's counter.
+  scene: You got a message from the bus company this morning. The clerk looks up, with shelves of boxes along the wall.
+  find: "parcel, collect, post office, delivery"
+
+- id: where-are-you-on-the-phone-q
+  km: នៅ ណា ហ្នឹង?
+  en: Where are you?
+  ctx: 📞 a friend, calling
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "On the phone it's about right now, and a rough answer is plenty. When you've just met, {នៅ ណា?} asks where you live."
+  reply: ខ្ញុំ នៅ ផ្ទះ | I'm at home
+  reply_by: you
+  gloss: {នៅ: at, ណា: where, ហ្នឹង: (right now)}
+  cue: 📞 to a friend
+  scene: You're at the market gate, as agreed. Your friend calls and says they're at the gate too, but you can't see them.
+  find: "whereabouts, location"
+
+- id: im-at-home-on-the-phone
+  km: ខ្ញុំ នៅ ផ្ទះ
+  en: I'm at home
+  ctx: 📞 a friend, when you call
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: where-are-you-on-the-phone-q
+  gloss: {នៅ: at}
+  cue: 📞 to a friend or a rider
+  scene: A rider calls with your package and asks if you're around to take it. You're on the couch.
+  find: "im home, at my place"
+
+- id: did-you-call-me-q
+  km: អម្បាញ់មិញ តេ មក ខ្ញុំ ហ្អេ?
+  en: Did you call me a moment ago?
+  ctx: 🚿 a friend, after a shower
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "To someone older, put {បង}, {ពូ} or {មីង} before {តេ}."
+  gloss: {តេ: call, មក: to, ខ្ញុំ: me, ហ្អេ: "?"}
+  cue: 📱 to a friend
+  scene: You come out of the shower and see a friend's name on your phone, from two minutes ago.
+  chunks: "អម្បាញ់មិញ | តេ មក ខ្ញុំ ហ្អេ?"
+  find: "missed call, just now, you rang, phoned"
+
+- id: sorry-busy-a-moment-ago
+  km: សុំ ទោស, អម្បាញ់មិញ ខ្ញុំ រវល់
+  en: Sorry, I was busy a moment ago
+  ctx: 📞 a colleague, calling you back
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  after: did-you-call-me-q
+  note: "Without {អម្បាញ់មិញ} it sounds like you're still busy."
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  cue: 📞 calling someone back
+  scene: You're calling your landlady back. When she rang, you had both hands in the dishwater.
+  chunks: "សុំ ទោស, | អម្បាញ់មិញ | ខ្ញុំ រវល់"
+  find: "missed your call, couldnt pick up, couldnt answer, earlier"
+  woman: same
+
+- id: sorry-fell-asleep-friend
+  km: សុំ ទោស, ខ្ញុំ ដេក លក់ បាត់
+  en: Sorry, I fell asleep
+  ctx: 📱 a friend, the next morning
+  dir: LS
+  band: 2
+  since: 2026-12
+  reply: អត់ អី ទេ | That's OK / it's nothing
+  gloss: {ដេក: sleep, លក់: asleep, បាត់: gone}
+  cue: 📱 to a friend, the next morning
+  scene: You wake up at six to three messages from your friend. They're from ten last night, and you never answered.
+  chunks: "សុំ ទោស, | ខ្ញុំ ដេក លក់ បាត់"
+  find: "dozed off, sorry for the late reply, didnt see your message"
+
+- id: about-to-call-you-friend
+  km: ខ្ញុំ រៀប នឹង តេ ទៅ ហ្នឹង
+  en: I was just about to call you
+  ctx: 📞 a friend, picking up
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{តេ ទៅ} is calling out to someone, {តេ មក} is calling in to you. No need to say who."
+  gloss: {រៀប: about to, នឹង: (going to), តេ: call, ទៅ: to (you), ហ្នឹង: (just now)}
+  cue: 📞 to a friend, picking up
+  scene: Your phone is in your hand and your friend's number is on the screen. Then it rings, and it's them.
+  chunks: "ខ្ញុំ រៀប នឹង | តេ ទៅ ហ្នឹង"
+  find: "going to phone you, what a coincidence, beat me to it"
+
+- id: send-it-to-me
+  km: ផ្ញើ មក ខ្ញុំ ផង
+  en: Please send it to me
+  ctx: 📱 a friend, looking at your phone
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {មក: (to), ខ្ញុំ: me, ផង: please}
+  scene: A friend shows you a great photo of the two of you from last weekend. It's only on her phone.
+  also: [send-a-photo]
+  woman: same
+  find: "share the photo, forward, file, picture"
+
+- id: did-you-get-it-yet-q
+  km: ទទួល បាន ហើយ នៅ?
+  en: Did you get it yet?
+  ctx: 📱 a friend, after your phone buzzes
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ទទួល: receive, បាន: got, នៅ: "yet?"}
+  reply: ទទួល បាន ហើយ | I got it
+  scene: Your landlady is scrolling up and down on her phone, frowning. You've just texted her a photo of the leaking pipe.
+  woman: same
+  chunks: "ទទួល បាន | ហើយ នៅ?"
+  find: "receive, did it arrive, file, photo, message"
+
+- id: how-about-now-q
+  km: ចុះ ឥឡូវ?
+  en: How about now?
+  ctx: 📶 a friend on a bad line, walking to the window
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ចុះ: how about, ឥឡូវ: now}
+  scene: You've unplugged the router and plugged it back in. Your roommate is staring at his phone.
+  find: "is it better, does it work, try again, and now"
+
+- id: you-have-to-download-it-first
+  km: ត្រូវ ដោនឡូត សិន បង
+  en: You have to download it first
+  ctx: 📱 shop staff, about an app
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {ត្រូវ: "have to", សិន: "first", បង: "(bong)"}
+  find: "install, app store, bank app"
+
+- id: i-can-speak-but-cant-read
+  km: ខ្ញុំ ចេះ និយាយ តែ អត់ ចេះ អាន ទេ
+  en: I can speak, but I can't read
+  ctx: 📱 to a seller, by voice message
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ចេះ: [can, can], និយាយ: speak, តែ: but, ទេ: (not)}
+  scene: The plumber you chatted with this morning sends you ten lines of Khmer script.
+  also: [cant-read-khmer, send-it-as-voice]
+  chunks: "ខ្ញុំ ចេះ និយាយ | តែ អត់ ចេះ អាន ទេ"
+  find: "cant read khmer script, letters, writing, illiterate"
+  woman: same
+
+- id: ill-send-it-as-voice
+  km: ចាំ ខ្ញុំ ផ្ញើ ជា សំឡេង ទៅ
+  en: I'll send it as a voice message
+  ctx: 📱 a friend, in the middle of chatting
+  dir: LS
+  band: 2
+  since: 2026-12
+  after: send-it-as-voice
+  note: "{ទៅ} because it goes out to them. When you ask for one, it comes in to you: {មក}."
+  gloss: {ចាំ: (let me), ជា: as, សំឡេង: voice, ទៅ: (to you)}
+  scene: Your neighbor wants the whole story of the broken water pipe, and you can't type a word of Khmer.
+  chunks: "ចាំ ខ្ញុំ ផ្ញើ | ជា សំឡេង ទៅ"
+  find: "audio, recording, record, too long to type"
+
+- id: listen-to-this-recording-for-me
+  km: ជួយ ស្តាប់ អា នេះ ឲ្យ ខ្ញុំ ផង
+  en: Please listen to this for me
+  ctx: 📱 to a colleague beside you
+  dir: S
+  band: 2
+  since: 2026-12
+  gloss: {ជួយ: help, អា: (thing), នេះ: this, ឲ្យ: for, ខ្ញុំ: me, ផង: please}
+  scene: You're holding a phone with two minutes of very fast Khmer from your landlady. A colleague is right beside you.
+  chunks: "ជួយ ស្តាប់ អា នេះ | ឲ្យ ខ្ញុំ ផង"
+  find: "voice message, audio, what does she say, translate"
+  woman: same
+
+- id: read-it-out-loud-for-me
+  km: ជួយ អាន ឲ្យ ខ្ញុំ ស្តាប់ ផង
+  en: Please read it out loud for me
+  ctx: 📱 to a neighbor, showing your phone
+  dir: S
+  band: 2
+  since: 2026-12
+  note: "{ស្តាប់} is \"listen\": they read, you listen. Without it they may just read it to themselves and nod."
+  gloss: {ជួយ: help, ឲ្យ: for, ខ្ញុំ: me, ស្តាប់: to listen, ផង: please}
+  scene: A long text in Khmer script comes in from the electric company. Your neighbor's daughter is home from high school.
+  chunks: "ជួយ អាន | ឲ្យ ខ្ញុំ ស្តាប់ ផង"
+  find: "what does it say, translate, khmer script, message, letter"
+  woman: same
+
+- id: which-house-is-it-rider-q
+  km: ផ្ទះ មួយ ណា បង?
+  en: Which house is it?
+  ctx: 🛵 a rider in your street, calling
+  dir: L
+  band: 2
+  since: 2026-12
+  spk: m
+  gloss: {ផ្ទះ: house, មួយ: one, ណា: which, បង: (to you)}
+  reply: ចាំ បន្តិច ខ្ញុំ ចេញ ទៅ ហើយ | Wait a moment, I'm coming out
+  find: "delivery, gate, address, house number"
+
+- id: tell-the-driver-the-way
+  km: ជួយ ប្រាប់ ផ្លូវ គាត់ ផង
+  en: Please tell him the way
+  ctx: 📞 to a neighbor, passing your phone
+  dir: S
+  band: 2
+  since: 2026-12
+  after: talk-to-him-for-me
+  gloss: {ជួយ: help, ផ្លូវ: the way, គាត់: him, ផង: please}
+  scene: The driver on your phone asks about corners you've never heard of. The guard next to you grew up on this street.
+  also: [talk-to-him-for-me]
+  chunks: "ជួយ ប្រាប់ | ផ្លូវ គាត់ ផង"
+  find: "directions, explain where, lost driver"
+  woman: same
+
+- id: where-do-you-want-it-delivered-q
+  km: ឲ្យ ដឹក ទៅ ណា បង?
+  en: Where do you want it delivered?
+  ctx: 🛍️ an online seller, by voice message
+  dir: L
+  band: 2
+  since: 2026-12
+  gloss: {ឲ្យ: have (us), ទៅ: to, ណា: where, បង: (to you)}
+  reply: ចាំ ផ្ញើ ទីតាំង ទៅ | I'll send you my location
+  find: "delivery address, ship, bring it where"
+
+- id: sorry-who-is-this-q
+  km: សុំ ទោស, អ្នក ណា គេ ហ្នឹង?
+  en: Sorry, who is this?
+  ctx: 📞 a stranger you've called
+  dir: LS
+  band: 2
+  since: 2026-12
+  note: "Start with {សុំ ទោស}. Without it, it's what people shout at a knock in the night."
+  gloss: {អ្នក: person, ណា: which, គេ: (they), ហ្នឹង: this}
+  cue: 📞 on the phone
+  scene: An unknown number calls. The woman on the line starts chatting as if you were old friends.
+  chunks: "សុំ ទោស, | អ្នក ណា គេ ហ្នឹង?"
+  find: "whos calling, whos speaking, unknown number, who are you"
+  woman: same
+
+- id: thats-all-for-now-phone
+  km: ប៉ុណ្ណឹង សិន ណា
+  en: That's all for now, OK?
+  ctx: 📞 a friend, after a long chat
+  dir: LS
+  lv: m
+  band: 2
+  since: 2026-12
+  note: This is how a call ends. After it, people often just hang up, no goodbye needed.
+  gloss: {ប៉ុណ្ណឹង: this much, សិន: for now, ណា: "OK?"}
+  cue: 📞 ending a call
+  scene: There's a long silence on the phone. You and your friend have settled everything.
+  find: "goodbye, bye, hang up, end the call, talk later"
+
+- id: saw-it-but-forgot-to-answer
+  km: ខ្ញុំ ឃើញ សារ ហើយ តែ ភ្លេច ឆ្លើយ
+  en: I saw your message, but I forgot to answer
+  ctx: 📱 a friend, the next day
+  dir: LS
+  band: 2
+  since: 2026-12
+  gloss: {ឃើញ: saw, តែ: but, ភ្លេច: forgot, ឆ្លើយ: to answer}
+  scene: Your friend asks if you got yesterday's text. You read it in line at the bank, and then it was your turn.
+  also: [sorry-for-the-late-reply]
+  chunks: "ខ្ញុំ ឃើញ សារ ហើយ | តែ ភ្លេច ឆ្លើយ"
+  find: "forgot to reply, forgot to text back, left on read, seen"
+
+- id: dont-understand-well-on-the-phone
+  km: តាម ទូរស័ព្ទ ខ្ញុំ ស្តាប់ អត់ សូវ បាន ទេ
+  en: I don't understand very well on the phone
+  ctx: 📞 to a repairman, calling you
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {តាម: over (the), ស្តាប់: understand (by ear), សូវ: really, បាន: can, ទេ: (not)}
+  scene: The repairman calls, talking at full speed. Face to face you could follow his hands. Now there's only his voice.
+  also: [speak-slowly, send-it-as-voice]
+  chunks: "តាម ទូរស័ព្ទ | ខ្ញុំ ស្តាប់ | អត់ សូវ បាន ទេ"
+  find: "hard to follow, cant follow, call, listening"
+  woman: same
+
+- id: please-tell-him-to-call-me-back
+  km: ប្រាប់ គាត់ ឲ្យ តេ មក ខ្ញុំ វិញ ផង
+  en: Please tell him to call me back
+  ctx: 📞 a caller, looking for someone else
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: him, ឲ្យ: to, តេ: call, មក: (to), ខ្ញុំ: me, ផង: please}
+  scene: "You need the electrician today. His wife picks up: he's out, and he forgot his phone."
+  chunks: "ប្រាប់ គាត់ | ឲ្យ តេ មក ខ្ញុំ វិញ ផង"
+  find: "leave a message, return my call, tell her"
+  woman: same
+
+- id: home-after-five
+  km: ក្រោយ ម៉ោង ប្រាំ ខ្ញុំ នៅ ផ្ទះ
+  en: I'll be home after five
+  ctx: 📞 to a delivery rider
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {ក្រោយ: after, ម៉ោង: "o'clock", នៅ: at}
+  scene: A rider with your package asks when you'll be there. You work until half past four, and the ride takes half an hour.
+  also: [im-not-at-home]
+  chunks: "ក្រោយ ម៉ោង ប្រាំ | ខ្ញុំ នៅ ផ្ទះ"
+  find: "5 pm, what time are you home, deliver later, evening"
+
+- id: anything-to-tell-him-q
+  km: មាន អី ផ្តាំ គាត់ ទេ?
+  en: Is there anything you want me to tell him?
+  ctx: 📞 someone answering your friend's phone
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "{ផ្តាំ} is leaving word with one person for another."
+  gloss: {មាន: is there, អី: anything, ផ្តាំ: leave word for, គាត់: him, ទេ: "?"}
+  reply: ប្រាប់ គាត់ ឲ្យ តេ មក ខ្ញុំ វិញ ផង | Please tell him to call me back
+  cue: 📞 to a caller
+  scene: Your roommate left his phone on the table. It keeps ringing, so you pick up, but he's out.
+  also: [hes-not-here-right-now]
+  chunks: "មាន អី | ផ្តាំ គាត់ ទេ?"
+  find: "take a message, pass on a message, leave a message"
+  woman: same
+
+- id: he-just-went-out
+  km: គាត់ ទើបតែ ចេញ ទៅ
+  en: He just went out
+  ctx: 📞 a colleague of your friend's
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: hes-not-here-right-now
+  gloss: {គាត់: he, ចេញ: go out, ទៅ: (away)}
+  scene: Somebody calls for your colleague. His chair is still warm, but he's gone.
+  also: [hes-not-here-right-now]
+  chunks: "គាត់ ទើបតែ | ចេញ ទៅ"
+  find: "just left, stepped out, not in the office, she just went out"
+  woman: same
+
+- id: i-cant-get-through-to-him
+  km: តេ គាត់ អត់ ចូល ទេ
+  en: I can't get through to him
+  ctx: 📱 a friend, trying again and again
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: "Literally the call doesn't go in. {ចូល} also does this job for payments that won't arrive."
+  gloss: {តេ: call, គាត់: him, ចូល: go in, ទេ: (not)}
+  scene: Everybody asks where your friend is. You've tried his number four times and only get a recorded voice.
+  chunks: "តេ គាត់ | អត់ ចូល ទេ"
+  find: "phone is off, cant reach, unreachable, not connecting"
+  woman: same
+
+- id: cut-off-a-moment-ago
+  km: អម្បាញ់មិញ ដាច់ បាត់
+  en: We got cut off a moment ago
+  ctx: 📞 a friend, calling again
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {ដាច់: cut off, បាត់: (gone)}
+  scene: The call dropped in the middle of your friend's story. You call back, and she picks up.
+  chunks: "អម្បាញ់មិញ | ដាច់ បាត់"
+  find: "call dropped, disconnected, lost you, bad line"
+  woman: same
+
+- id: he-still-hasnt-answered
+  km: គាត់ នៅ តែ អត់ ឆ្លើយ
+  en: He's still not answering
+  ctx: 📱 a friend, staring at Telegram
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {គាត់: "he", នៅ: "still", តែ: "(even so)", ឆ្លើយ: "answer"}
+  scene: Your roommate asks when the sink will be fixed. You've written to the plumber twice today.
+  also: [i-cant-get-through-to-him]
+  chunks: "គាត់ | នៅ តែ អត់ ឆ្លើយ"
+  find: "reply, no reply, no response, ignoring"
+
+- id: signal-weak-send-voice
+  km: សេវា ខ្សោយ, ផ្ញើ ជា សំឡេង មក ណា
+  en: The signal is weak, send it as a voice message, OK?
+  ctx: 📶 a friend, on a bad line
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: send-it-as-voice
+  gloss: {សេវា: signal, ជា: as, សំឡេង: voice, មក: (to me), ណា: "OK?"}
+  scene: You're on a bus in the hills, and your friend's story reaches you one word at a time.
+  also: [sound-keeps-cutting-out, call-you-back]
+  chunks: "សេវា ខ្សោយ, | ផ្ញើ ជា សំឡេង មក ណា"
+  find: "bad reception, bad connection, no bars, audio"
+
+- id: my-phone-was-on-silent
+  km: អម្បាញ់មិញ ខ្ញុំ បិទ សំឡេង ទូរស័ព្ទ
+  en: My phone was on silent a moment ago
+  ctx: 📞 a friend, calling you back
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  after: why-no-pickup
+  note: "A good answer to {ម៉េច អត់ លើក ទូរស័ព្ទ?}, and sometimes even true."
+  gloss: {បិទ: turn off, សំឡេង: sound}
+  scene: You come out of the movie theater and find four missed calls from your friend. You call back.
+  also: [sorry-didnt-hear-my-phone, sorry-busy-a-moment-ago]
+  chunks: "អម្បាញ់មិញ | ខ្ញុំ បិទ សំឡេង | ទូរស័ព្ទ"
+  find: "muted, mute, sound off, missed calls, ringer"
+
+- id: what-are-you-calling-about-q
+  km: តេ មក មាន ការ អី?
+  en: What are you calling about?
+  ctx: 📞 a friend, picking up
+  dir: LS
+  band: 3
+  since: 2026-12
+  note: Between friends it's a normal, friendly question. To an older person or a customer it sounds curt.
+  gloss: {តេ: call, មក: (to me), ការ: business, អី: what}
+  reply: ខ្ញុំ គ្រាន់តែ តេ មក សួរ សុខទុក្ខ ទេ | I'm just calling to see how you are
+  cue: 📞 to a friend
+  chunks: "តេ មក | មាន ការ អី?"
+  find: "why are you calling, whats up, what is it about"
+
+- id: just-calling-to-see-how-you-are
+  km: ខ្ញុំ គ្រាន់តែ តេ មក សួរ សុខទុក្ខ ទេ
+  en: I'm just calling to see how you are
+  ctx: 📞 an old neighbor, out of the blue
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: what-are-you-calling-about-q
+  note: "{សុខទុក្ខ} is happiness and suffering in one word. You're asking about both."
+  gloss: {តេ: call, មក: (to you), សួរ: ask about, ទេ: (only)}
+  scene: "You call the old neighbor from your last house. She sounds worried: did something happen?"
+  chunks: "ខ្ញុំ គ្រាន់តែ | តេ មក | សួរ សុខទុក្ខ ទេ"
+  find: "checking in, check on you, no reason, say hello"
+  woman: same
+
+- id: i-cant-talk-for-long
+  km: ខ្ញុំ និយាយ យូរ អត់ បាន ទេ
+  en: I can't talk for long
+  ctx: 📞 a friend, whispering
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {និយាយ: talk, យូរ: long, បាន: can, ទេ: (not)}
+  scene: A friend with a lot of news calls while you're at the dentist's, and you're next.
+  also: [call-you-back, im-busy]
+  chunks: "ខ្ញុំ និយាយ យូរ | អត់ បាន ទេ"
+  find: "in a hurry, keep it short, be quick, in a meeting"
+
+- id: give-it-to-me-ill-talk-for-you
+  km: យក មក, ចាំ ខ្ញុំ និយាយ ឲ្យ
+  en: Give it to me, I'll talk for you
+  ctx: 📞 a friend, reaching for your phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {យក: bring, មក: here, ចាំ: (let me), និយាយ: talk, ឲ្យ: for (you)}
+  find: "hand me the phone, help with a call, translate"
+
+- id: is-that-news-true-q
+  km: ព័ត៌មាន ហ្នឹង ពិត ទេ?
+  en: Is that news true?
+  ctx: 📱 a colleague, reading a post
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ហ្នឹង: "that", ទេ: "?"}
+  scene: "A friend reads you a Facebook post: tomorrow all the banks will close."
+  find: "real, fake, rumor, facebook, false"
+
+- id: what-are-they-saying-in-the-group-q
+  km: ក្នុង គ្រុប គេ និយាយ រឿង អី?
+  en: What are they talking about in the group?
+  ctx: 📱 to a friend in the chat
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{គ្រុប} is the English word \"group\", and it means the chat."
+  gloss: {គេ: they, និយាយ: talk about, រឿង: matter, អី: what}
+  scene: You have eighty new messages in Khmer script, with laughing faces everywhere. Your friend is in the same chat.
+  chunks: "ក្នុង គ្រុប | គេ និយាយ រឿង អី?"
+  find: "group chat, telegram, messenger, whats going on, what did i miss"
+
+- id: add-me-to-the-group
+  km: អាដ ខ្ញុំ ចូល គ្រុប ផង
+  en: Please add me to the group
+  ctx: 📱 a colleague, about Telegram
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: what-are-they-saying-in-the-group-q
+  gloss: {ខ្ញុំ: me, ចូល: into, ផង: please}
+  scene: You're the only one who didn't know the trip was moved to Sunday. They'd all talked about it on Telegram.
+  chunks: "អាដ ខ្ញុំ | ចូល គ្រុប ផង"
+  find: "group chat, messenger, invite, join"
+
+- id: photograph-where-its-broken
+  km: បង ថត កន្លែង ខូច ផ្ញើ មក មើល
+  en: Take a photo of where it's broken and send it to me
+  ctx: 🔧 a repairman, on the phone
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {បង: you, ថត: take a photo, ខូច: broken, មក: (to me), មើល: to see}
+  reply: ចាំ ខ្ញុំ ផ្ញើ រូប ឲ្យ មើល | I'll send you a photo
+  find: "picture, leak, damage, plumber, electrician"
+  woman: same
+
+- id: ill-send-you-a-photo-of-it
+  km: ចាំ ខ្ញុំ ផ្ញើ រូប ឲ្យ មើល
+  en: I'll send you a photo
+  ctx: 📞 a seller, about a spare part
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: photograph-where-its-broken
+  gloss: {ចាំ: (let me), ឲ្យ: for (you), មើល: to see}
+  scene: You need a new part for the sink. You're on the phone with the shop, and you have no idea what it's called.
+  chunks: "ចាំ ខ្ញុំ ផ្ញើ រូប | ឲ្យ មើល"
+  find: "picture, pic, show you, image"
+
+- id: the-photo-isnt-clear
+  km: រូប អត់ ច្បាស់ ទេ
+  en: The photo isn't clear
+  ctx: 📱 a seller, in a chat
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ច្បាស់: clear, ទេ: (not)}
+  scene: A seller has sent you a picture of the bag. It could also be a cat.
+  also: [send-a-photo]
+  find: "blurry, too dark, out of focus, picture"
+  woman: same
+
+- id: dont-believe-it-its-fake-news
+  km: កុំ ជឿ អី, ព័ត៌មាន ក្លែងក្លាយ!
+  en: Don't believe it, it's fake news!
+  ctx: 🙄 a colleague, reading your screen
+  dir: LS
+  band: 3
+  since: 2026-12
+  after: is-that-news-true-q
+  gloss: {អី: "(at all)"}
+  scene: "Your neighbor read online that salt water cures everything, and has already bought two kilos of salt."
+  chunks: "កុំ ជឿ អី, | ព័ត៌មាន ក្លែងក្លាយ!"
+  find: "false, not true, lie, rumor, counterfeit"
+
+- id: i-already-sent-you-my-location
+  km: ខ្ញុំ ផ្ញើ ទីតាំង ទៅ ហើយ
+  en: I've already sent you my location
+  ctx: 📞 to a driver
+  dir: S
+  band: 3
+  since: 2026-12
+  after: send-location
+  gloss: {ទៅ: (to you)}
+  scene: The driver calls to ask where you are. The pin on the map has been in his chat for five minutes.
+  chunks: "ខ្ញុំ ផ្ញើ | ទីតាំង ទៅ ហើយ"
+  find: "pin, address, google maps, check the chat"
+  woman: same
+
+- id: have-you-transferred-to-the-shop-q
+  km: វេរ លុយ ឲ្យ ហាង ហើយ នៅ បង?
+  en: Have you transferred the money to the shop yet?
+  ctx: 🛵 a rider, holding your package
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  note: If the answer is no, you pay the rider.
+  gloss: {ឲ្យ: to, ហើយ: already, នៅ: "or not yet?", បង: (to you)}
+  reply: វេរ លុយ ហើយ | I've transferred the money
+  find: "paid, payment, cash on delivery, cod, aba"
+
+- id: transfer-then-send-a-picture
+  km: វេរ ហើយ ផ្ញើ រូប មក ណា បង
+  en: Send me a picture once you've transferred it, OK?
+  ctx: 🛍️ an online seller, before she packs
+  dir: L
+  band: 3
+  since: 2026-12
+  note: She means a screenshot of the payment. No picture, no package.
+  gloss: {ហើយ: (once done), រូប: picture, មក: (to me), ណា: "OK?", បង: (to you)}
+  find: "screenshot, proof of payment, receipt, aba, photo"
+  woman: same
+
+- id: i-didnt-order-anything
+  km: ខ្ញុំ អត់ បាន កុម្ម៉ង់ អី ទេ
+  en: I didn't order anything
+  ctx: 🛵 to a rider with a package
+  dir: S
+  band: 3
+  since: 2026-12
+  gloss: {បាន: (did), កុម្ម៉ង់: order, អី: anything, ទេ: (not)}
+  scene: A rider at your gate has a box with your name on it and wants twelve dollars. You have no idea what it is.
+  chunks: "ខ្ញុំ អត់ បាន | កុម្ម៉ង់ អី ទេ"
+  find: "not mine, wrong package, wrong delivery, cash on delivery scam"
+
+- id: nobody-here-by-that-name
+  km: នៅ នេះ អត់ មាន អ្នក ឈ្មោះ ហ្នឹង ទេ
+  en: There's nobody here by that name
+  ctx: 📞 someone you called by mistake
+  dir: LS
+  lv: m
+  band: 3
+  since: 2026-12
+  gloss: {នៅ: at, នេះ: here, មាន: there is, អ្នក: person, ឈ្មោះ: named, ហ្នឹង: that, ទេ: (not)}
+  scene: A woman calls and asks for Dara. It's the third time this week, and you've never met a Dara.
+  also: [wrong-number]
+  chunks: "នៅ នេះ អត់ មាន | អ្នក ឈ្មោះ ហ្នឹង ទេ"
+  find: "wrong person, wrong number, doesnt live here"
+  woman: same
+
+- id: where-did-you-get-my-number-q
+  km: បាន លេខ ខ្ញុំ ពី ណា?
+  en: Where did you get my number?
+  ctx: 📞 someone you call out of nowhere
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {បាន: get, ខ្ញុំ: my, ណា: where}
+  cue: 📞 to a stranger
+  scene: A man you've never met calls. He knows your name and wants to sell you some land.
+  chunks: "បាន លេខ ខ្ញុំ | ពី ណា?"
+  find: "who gave you my number, how do you have my number, cold call"
+  woman: same
+
+- id: dont-answer-its-a-scam
+  km: កុំ លើក, ប្រយ័ត្ន គេ បោក!
+  en: Don't answer! Watch out, they'll scam you!
+  ctx: 😬 a friend, as your phone rings
+  dir: L
+  band: 3
+  since: 2026-12
+  gloss: {លើក: pick up, ប្រយ័ត្ន: watch out, គេ: they, បោក: cheat (you)}
+  find: "scammer, spam call, fraud, unknown number, dont pick up"
+
+- id: dont-tap-that-link
+  km: កុំ ចុច លីង ហ្នឹង!
+  en: Don't tap that link!
+  ctx: 👀 a friend, reading over your shoulder
+  dir: L
+  band: 3
+  since: 2026-12
+  spk: m
+  gloss: {ចុច: tap, ហ្នឹង: that}
+  find: "click, scam, virus, phishing, url"
+
+- id: im-out-of-data
+  km: អស់ អ៊ីនធឺណិត ហើយ
+  en: I'm out of data
+  ctx: 📱 a friend, out on the street
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {អស់: used up, អ៊ីនធឺណិត: internet}
+  scene: You're halfway to a friend's new house when the map stops loading. You borrow a phone to call her.
+  chunks: "អស់ | អ៊ីនធឺណិត ហើយ"
+  find: "no internet, mobile data, gigabytes, top up"
+  woman: same
+
+- id: all-i-see-is-your-forehead
+  km: ឃើញ តែ ថ្ងាស!
+  en: All I can see is your forehead!
+  ctx: 📹 a friend, on a video call
+  dir: LS
+  band: 4
+  since: 2026-12
+  note: "For friends. With older people, the head isn't something to joke about."
+  gloss: {ឃើញ: see, តែ: only}
+  scene: Video call with a friend. She's holding the phone on her knees, and you're talking to her hairline.
+  find: "camera, hold the phone up, facetime"
+  woman: same
+
+- id: register-the-sim-first
+  km: ត្រូវ ចុះ ឈ្មោះ ស៊ីម សិន បង
+  en: You have to register the SIM first
+  ctx: 🏪 phone seller, before you pay
+  dir: L
+  band: 3
+  spk: m
+  since: 2026-12
+  after: sim-card
+  gloss: {ត្រូវ: have to, ចុះ: put down, សិន: first, បង: you (bong)}
+  note: It goes in your name, with your passport. A SIM nobody registered can stop working.
+  find: "sim card, registration, new number, cellcard, smart, metfone"
+
+- id: phone-screen-is-cracked
+  km: ទូរស័ព្ទ ខ្ញុំ បែក អេក្រង់
+  en: My phone screen is cracked
+  ctx: 🔧 you, at the repair counter
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ខ្ញុំ: my, បែក: broken (cracked)}
+  scene: It fell face down on the tiles. You put it on the repairman's counter.
+  also: [can-you-fix-this, fix-how-much-q]
+  chunks: "ទូរស័ព្ទ ខ្ញុំ | បែក អេក្រង់"
+  find: "broken screen, smashed, glass, display, repair"
+
+- id: battery-runs-out-so-fast
+  km: ថ្ម ឆាប់ អស់ ណាស់
+  en: The battery runs out so fast
+  ctx: 🔌 a friend, looking for an outlet
+  dir: LS
+  band: 3
+  lv: m
+  since: 2026-12
+  gloss: {ឆាប់: quickly, អស់: run out, ណាស់: so}
+  scene: Your phone was full at breakfast. It's noon, and you're looking for an outlet again.
+  also: [phone-about-to-die, is-there-an-outlet-q]
+  find: "bad battery, dies quickly, drains, charge"
+
+- id: send-package-to-siem-reap
+  km: ខ្ញុំ ចង់ ផ្ញើ ឥវ៉ាន់ ទៅ សៀមរាប
+  en: I want to send a package to Siem Reap
+  ctx: 📦 to the bus company clerk
+  dir: S
+  band: 4
+  since: 2026-12
+  gloss: {ឥវ៉ាន់: package (things), ទៅ: to}
+  scene: You walk up to the bus company's counter with a box for a friend who lives near Angkor.
+  chunks: "ខ្ញុំ ចង់ ផ្ញើ ឥវ៉ាន់ | ទៅ សៀមរាប"
+  find: "parcel, post, mail, ship, shipping, box"
+
+- id: recipients-phone-number-please
+  km: សុំ លេខ ទូរស័ព្ទ អ្នក ទទួល
+  en: The recipient's phone number, please
+  ctx: 📦 clerk, writing on your box
+  dir: L
+  band: 4
+  spk: m
+  since: 2026-12
+  gloss: {សុំ: may I have, អ្នក: the person, ទទួល: receiving}
+  note: Packages usually go by phone number, not by street address.
+  find: "receiver, parcel, label, address"
+
+- id: last-three-digits-q
+  km: លេខ ទូរស័ព្ទ បី ខ្ទង់ ចុងក្រោយ ប៉ុន្មាន?
+  en: What are the last three digits of your phone number?
+  ctx: 📦 clerk, in front of the shelves
+  dir: L
+  band: 3
+  spk: f
+  since: 2026-12
+  after: here-to-pick-up-package
+  gloss: {ប៉ុន្មាន: what (how many)}
+  note: That's how they find your package.
+  find: "parcel, pick up, collect, last 3 numbers"
+
+- id: my-package-hasnt-arrived
+  km: ឥវ៉ាន់ ខ្ញុំ អត់ ទាន់ មក ដល់ ទេ
+  en: My package hasn't arrived yet
+  ctx: 📦 you, calling the delivery office
+  dir: LS
+  band: 3
+  since: 2026-12
+  gloss: {ឥវ៉ាន់: package (things), ខ្ញុំ: my, ទាន់: yet, មក: come, ទេ: (not)}
+  scene: The app says "delivered yesterday". There is nothing at your door, and the neighbors haven't seen anything.
+  chunks: "ឥវ៉ាន់ ខ្ញុំ | អត់ ទាន់ មក ដល់ ទេ"
+  find: "parcel, missing, late, lost, delivery"
+
+- id: sender-or-recipient-paying-q
+  km: អ្នក ផ្ញើ ចេញ ឬ អ្នក ទទួល ចេញ?
+  en: Is the sender paying, or the recipient?
+  ctx: 📦 clerk, your box on the counter
+  dir: L
+  band: 4
+  spk: f
+  since: 2026-12
+  after: recipients-phone-number-please
+  gloss: {អ្នក: the person, ផ្ញើ: sending, ចេញ: pays, ទទួល: receiving}
+  reply: អ្នក ផ្ញើ | The sender
+  find: "receiver, cash on delivery, cod, shipping fee, postage"
+
+- id: it-turns-off-by-itself
+  km: វា រលត់ ខ្លួនឯង
+  en: It turns off by itself
+  ctx: 🔧 to the phone repairer
+  dir: S
+  band: 3
+  since: 2026-12
+  note: "{បិទ} is when somebody turns it off, {រលត់} is when it goes dark on its own, like a light."
+  gloss: {រលត់: "shut off", ខ្លួនឯង: "by itself"}
+  scene: "You put your phone on the repair shop's counter, and the screen goes black again while you're both looking at it."
+  find: "shuts down, dies, restarts, broken phone"

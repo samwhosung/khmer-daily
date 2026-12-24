@@ -1,0 +1,272 @@
+# Talk between people who know each other a little: an invitation, last night's noise, good news, bad news from home, a yes too many, advice. For everyone.
+
+- id: dlg-talk-sunday-invitation
+  title: Maybe Sunday
+  ctx: 🙂 end of the workday, you and a colleague
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: ថ្ងៃ អាទិត្យ មក លេង ផ្ទះ ខ្ញុំ ណា!
+      en: Come over to my place on Sunday, OK?
+      gloss: {ថ្ងៃ: day, អាទិត្យ: Sunday, លេង: "(to visit)", ខ្ញុំ: my, ណា: "OK?"}
+      cue: Invite your colleague over for Sunday.
+    - who: colleague
+      spk: f|m
+      km: ចាំ មើល សិន…
+      en: We'll see…
+      gloss: {ចាំ: wait, មើល: see, សិន: first}
+    - who: you
+      spk: m
+      km: អត់ បាន ក៏ មិន អី ដែរ
+      en: It's OK if you can't.
+      gloss: {អត់: "(not)", បាន: can, ក៏: even so, អី: anything, ដែរ: "(also)"}
+      cue: That sounds like a no. Make it easy to say no.
+    - who: colleague
+      spk: f|m
+      km: ចង់ ទៅ ដែរ! តែ ឆ្កែ បង នៅ ផ្ទះ ទេ?
+      en: I do want to come! But will your dog be home?
+      gloss: {ទៅ: "go (come)", ដែរ: "(I do)", តែ: but, បង: your, នៅ: at, ផ្ទះ: home, ទេ: "(yes or no?)"}
+  note: "{ចាំ មើល សិន} is often a polite no. Not this time."
+  find: "invite, invitation, come over, polite no, scared of dogs"
+
+- id: dlg-talk-said-yes-to-uncle
+  title: Tomorrow, then?
+  ctx: 🏘️ the man next door talks and talks, then leaves happy
+  band: 2
+  woman: same
+  lines:
+    - who: friend
+      spk: f|m
+      km: ចឹង ស្អែក បង ទៅ ហ្អេ?
+      en: So you're going tomorrow?
+      gloss: {ចឹង: so, បង: you, ហ្អេ: "right?"}
+    - who: you
+      spk: m
+      km: ទៅ ណា?
+      en: Going where?
+      gloss: {ណា: where}
+    - who: friend
+      spk: f|m
+      km: បង ប្រាប់ ពូ ថា បាន!
+      en: You told uncle yes!
+      gloss: {បង: you, ពូ: "uncle (the neighbor)", ថា: "(that)", បាន: "OK (yes)"}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ធ្វើ ពុត ជា យល់
+      en: I pretended to understand.
+      gloss: {ធ្វើ: do, ជា: "(as if)"}
+      cue: You didn't catch a word he said. Admit what you did.
+    - who: friend
+      spk: f|m
+      km: ស្អែក ម៉ោង បួន ព្រឹក, បង ជូន គាត់ ទៅ ផ្សារ!
+      en: At four tomorrow morning, you're taking him to the market!
+      gloss: {ម៉ោង: o'clock, ព្រឹក: in the morning, បង: you, គាត់: him, ទៅ: to}
+  find: "misunderstanding, didnt understand, said yes by mistake"
+
+- id: dlg-talk-noise-last-night
+  title: What was that last night?
+  ctx: 🏘️ the neighbor stops at your gate, morning
+  band: 3
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: យប់ មិញ ម៉េច ក៏ បង ស្រែក?
+      en: Why did you yell last night?
+      gloss: {យប់: night, មិញ: last, ម៉េច: why, ក៏: "(then)", បង: you, ស្រែក: yell}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ស្មាន តែ ចោរ!
+      en: I thought it was a thief!
+      gloss: {ស្មាន: "thought (wrongly)", តែ: "(only)"}
+      cue: You heard steps in your kitchen. Say what you took it for.
+    - who: neighbor
+      spk: f|m
+      km: អូយ! ចុះ ចាប់ បាន ទេ?
+      en: Oh no! So did you catch him?
+      gloss: {អូយ: oh no, ចុះ: so, បាន: "(managed)", ទេ: "(yes or no?)"}
+    - who: you
+      spk: m
+      km: តាមពិត ឆ្មា សោះ!
+      en: It was actually a cat!
+      gloss: {សោះ: "(of all things)"}
+      cue: You turned the light on, and there it sat, licking its paws.
+    - who: neighbor
+      spk: f|m
+      km: ឆ្មា ធាត់ ហ្អេ? ចឹង ឆ្មា ខ្ញុំ ហើយ!
+      en: The cat was fat, right? Then it's my cat!
+      gloss: {ធាត់: fat, ហ្អេ: "right?", ចឹង: then, ខ្ញុំ: my, ហើយ: "(for sure)"}
+  find: "noise at night, burglar, telling a story"
+
+- id: dlg-talk-big-news
+  title: The big news
+  ctx: 😁 a friend comes running, out of breath
+  band: 3
+  lines:
+    - who: friend
+      spk: m
+      km: ខ្ញុំ មាន ដំណឹង ល្អ!
+      en: I have good news!
+    - who: you
+      spk: m
+      km: ដំណឹង អី?
+      en: What news?
+      gloss: {អី: what}
+    - who: friend
+      spk: m
+      km: ខ្ញុំ ឈប់ ជក់ បារី ហើយ!
+      en: I've quit smoking!
+      gloss: {ឈប់: stop, ហើយ: "(now)"}
+    - who: you
+      spk: m
+      km: តាំងពី ពេល ណា?
+      en: Since when?
+      gloss: {ពេល: time, ណា: which}
+      cue: Good for him! Ask how long ago that was.
+    - who: friend
+      spk: m
+      km: បាន បី ម៉ោង ហើយ!
+      en: It's been three hours!
+      gloss: {បាន: "(it's) been", ម៉ោង: hours, ហើយ: already}
+  find: "stop smoking, cigarettes, congratulations"
+
+- id: dlg-talk-news-from-home
+  title: Too early to call
+  ctx: 🌅 morning, the woman next door sees your face
+  band: 3
+  woman: same
+  lines:
+    - who: neighbor
+      spk: f
+      km: មាន រឿង អី?
+      en: What's the matter?
+      gloss: {មាន: there is, រឿង: matter, អី: what}
+    - who: you
+      spk: m
+      km: ម៉ាក់ ខ្ញុំ ចូល ពេទ្យ នៅ ស្រុក
+      en: My mom is in the hospital back home.
+      gloss: {ខ្ញុំ: my, ចូល: enter, ពេទ្យ: hospital, នៅ: in, ស្រុក: "(my) home country"}
+      cue: Your mom was just taken to the hospital, far away. Tell your neighbor.
+    - who: neighbor
+      spk: f
+      km: តេ ទៅ គាត់ ហើយ នៅ?
+      en: Have you called her yet?
+      gloss: {តេ: call, ទៅ: "(to)", គាត់: her, ហើយ: already, នៅ: "yet?"}
+    - who: you
+      spk: m
+      km: អត់ ទាន់ ទេ, នៅ ស្រុក ខ្ញុំ យប់ ហើយ
+      en: Not yet. It's night in my country now.
+      gloss: {ទេ: "(not)", នៅ: in, ស្រុក: country, ខ្ញុំ: my, យប់: night, ហើយ: "(now)"}
+      cue: No, and there's a reason. What time of day is it over there?
+    - who: neighbor
+      spk: f
+      km: ចឹង មក អង្គុយ ចាំ ជាមួយ ខ្ញុំ មក
+      en: Then come sit and wait with me.
+      gloss: {ចឹង: then, មក: [come, "(come on)"], ចាំ: wait, ខ្ញុំ: me}
+  find: "bad news, sick parent, worried, comfort, kindness, time difference"
+
+- id: dlg-talk-kids-these-days
+  title: Kids these days
+  ctx: 👵 the old neighbor, lying in her hammock
+  band: 3
+  woman: same
+  lines:
+    - who: old neighbor
+      spk: f
+      km: ក្មេង ឥឡូវ លេង តែ ទូរស័ព្ទ!
+      en: Kids these days only play on their phones!
+      gloss: {ក្មេង: kids, ឥឡូវ: now, តែ: only}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ក៏ ចឹង ដែរ យាយ
+      en: Me too, Grandma.
+      gloss: {ក៏: "(also)", ចឹង: like that, ដែរ: too}
+      cue: You're no better yourself. Admit it.
+    - who: old neighbor
+      spk: f
+      km: យាយ អត់ លេង ទេ!
+      en: I don't!
+      gloss: {យាយ: I (grandma), លេង: play, ទេ: "(not)"}
+    - who: you
+      spk: m
+      km: ចុះ ទូរស័ព្ទ ហ្នឹង យាយ?
+      en: Then what about that phone, Grandma?
+      gloss: {ចុះ: what about, ហ្នឹង: that}
+      cue: But she's holding a phone right now. Ask about it.
+    - who: old neighbor
+      spk: f
+      km: ហ្នឹង សម្រាប់ មើល ប្រដាល់ ទេ! មក មើល ជាមួយ គ្នា!
+      en: That's just for watching boxing! Come watch with me!
+      gloss: {ហ្នឹង: that, មើល: watch, ទេ: "(just)", ជាមួយ: with, គ្នា: "(together)"}
+  find: "phone addiction, screen time, opinions, disagree"
+
+- id: dlg-talk-quit-or-stay
+  title: A difficult boss
+  ctx: ☕ a new friend sits down, fed up
+  band: 4
+  woman: same
+  lines:
+    - who: friend
+      spk: f|m
+      km: ថៅកែ ស្តី ឲ្យ ខ្ញុំ រាល់ ថ្ងៃ, ខ្ញុំ ចង់ ឈប់!
+      en: My boss scolds me every day. I want to quit!
+      gloss: {ថៅកែ: boss, ឲ្យ: "(at)", ខ្ញុំ: [me, I], ឈប់: quit}
+    - who: you
+      spk: m
+      km: បើ ខ្ញុំ ជា បង, ខ្ញុំ ទៅ និយាយ ជាមួយ គាត់ សិន
+      en: If I were you, I'd go talk to him first.
+      gloss: {ជា: were, បង: you, និយាយ: talk, គាត់: him (or her), សិន: first}
+      cue: Quitting can wait. Say what you'd do first in your friend's place.
+    - who: friend
+      spk: f|m
+      km: និយាយ ហើយ, ព្រឹក មិញ ពេល ញ៉ាំ បាយ
+      en: I already did, this morning, over breakfast.
+      gloss: {និយាយ: talk, ហើយ: already, ព្រឹក: morning, មិញ: "(this past)", ពេល: when, បាយ: a meal}
+    - who: you
+      spk: m
+      km: ញ៉ាំ បាយ ជាមួយ ថៅកែ ហ្អេ?
+      en: You eat with your boss?
+      gloss: {បាយ: a meal, ថៅកែ: boss, ហ្អេ: "huh?"}
+      cue: At breakfast? Make sure you heard that right.
+    - who: friend
+      spk: f|m
+      km: ថៅកែ ហ្នឹង ម៉ាក់ ខ្ញុំ!
+      en: My boss is my mom!
+      gloss: {ថៅកែ: boss, ហ្នឹង: that, ខ្ញុំ: my}
+  note: "{គាត់} means both he and she, so the advice gave nothing away."
+  find: "advice, quitting a job, family business"
+
+- id: dlg-talk-earthquake-tomorrow
+  title: News from Facebook
+  ctx: "📱 a friend runs in, holding a phone"
+  band: 4
+  lines:
+    - who: friend
+      spk: f|m
+      km: ស្អែក មាន រញ្ជួយដី!
+      en: There's going to be an earthquake tomorrow!
+      gloss: {មាន: there is}
+    - who: you
+      spk: m
+      km: ព័ត៌មាន ហ្នឹង ពិត ទេ?
+      en: Is that news true?
+      gloss: {ហ្នឹង: that, ទេ: "?"}
+      cue: That sounds strange. Ask if you can trust it.
+    - who: friend
+      spk: f|m
+      km: ពិត មែន! គេ ផុស ក្នុង ហ្វេសប៊ុក!
+      en: It's true! Someone posted it on Facebook!
+      gloss: {គេ: someone, ក្នុង: "on (in)"}
+    - who: you
+      spk: m
+      km: កុំ ជឿ អី, ព័ត៌មាន ក្លែងក្លាយ!
+      en: Don't believe it, it's fake news!
+      gloss: {អី: "(at all)"}
+      cue: Facebook said so? Tell your friend what you think of that.
+    - who: friend
+      spk: f|m
+      km: យ៉ាប់ ហើយ! ខ្ញុំ ប្រាប់ ថៅកែ ហើយ, ស្អែក អត់ ទៅ ទេ!
+      en: Uh-oh, this is bad! I already told my boss I'm not going in tomorrow!
+      gloss: {ហើយ: ["(now)", already], ថៅកែ: boss, ទៅ: go (in), ទេ: "(not)"}
+  note: "Nobody can say what day an earthquake will come."
+  find: "fake news, rumor, disaster, day off work"

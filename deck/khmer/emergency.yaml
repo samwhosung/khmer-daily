@@ -1,0 +1,17 @@
+# The Emergency page (Phrases → Emergency): what to say, play or show when it matters, most urgent first.
+# Only what the learner says, and only phrases for everyone (no topic, not adult): the build checks. Keep it
+# short: someone in trouble reads it once. The numbers to call are in app/src/web/lib/emergency.ts.
+- label: Get help
+  notes: [help, call-an-ambulance, nearest-hospital, take-me-to-hospital, call-the-police, please-call-this-number, come-quickly, anyone-speak-english-q]
+- label: Hurt or sick
+  notes: [hes-not-breathing, cant-wake-him-up, is-he-still-breathing-q, she-fainted, cant-breathe, my-chest-hurts, bleeding, snake-bit-me, dog-bit-me, i-need-a-rabies-shot, allergic-to-this-medicine]
+- label: With a child
+  notes: [my-child-is-having-a-seizure, my-child-is-choking, my-child-swallowed-this, my-child-drank-this, my-child-got-burned]
+- label: Crash or accident
+  notes: [theres-been-an-accident, a-car-hit-me, my-friend-is-badly-hurt, take-him-to-the-hospital, fell-off-moto, cant-get-up, dont-lift-him, crash-not-my-fault]
+- label: Somebody won't leave me alone
+  notes: [dont-touch-me, let-go-of-me, dont-follow-me, already-told-you-no, please-go-home-now, that-person-keeps-following-me, i-dont-know-him, wait-here-for-a-bit-q, calling-the-police-now]
+- label: Fire, gas, water, snake
+  notes: [fire-shout, call-a-fire-truck, i-smell-gas, someone-fell-in-the-water, snake-in-the-house]
+- label: Stolen or lost
+  notes: [someone-snatched-my-bag, my-moto-is-gone, wallet-got-stolen, thief-got-into-my-house, lost-my-passport, i-cant-find-my-child, got-lost]

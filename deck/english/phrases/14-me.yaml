@@ -1,0 +1,1250 @@
+- id: en-me-massage-therapist
+  heading: ការងាររបស់ខ្ញុំ
+  topic: massage
+  en: I'm a massage therapist
+  km: ខ្ញុំធ្វើការខាងម៉ាស្សា
+  gloss: I'm = ខ្ញុំជា
+  ctx: 💬 គេសួរពីការងារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរតាមការងារបាន៖ {hairdresser} ជាងធ្វើសក់, {barber} ជាងកាត់សក់បុរស, {tailor} ជាងកាត់ដេរ
+  answers: en-what-do-you-do
+  scene: ជនបរទេសសួរថាអ្នករកស៊ីអី។ រាល់ថ្ងៃ អ្នកធ្វើសរសៃឲ្យភ្ញៀវនៅស្ប៉ា។
+  find: job, work, hairdresser, barber, tailor, ការងារ, មុខរបរ, ជាងកាត់សក់
+  since: 2026-12
+
+- id: en-live-near-market
+  heading: អំពីខ្ញុំ
+  en: I live near the market
+  km: ខ្ញុំរស់នៅជិតផ្សារ
+  gloss: the market = ផ្សារ
+  ctx: 🏠 គេសួរកន្លែងរស់នៅ
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរកន្លែងបាន ដូចជា {I live near the school} ឬ {I live in Takeo}
+  find: "where do you live, address, home, house, រស់នៅ, អាសយដ្ឋាន"
+  answers: en-where-do-you-live
+  scene: គេសួរថាផ្ទះអ្នកនៅណា។ ពីផ្ទះអ្នក ដើរតែពីរនាទីទៅទិញត្រីបន្លែបានហើយ។
+  after: en-where-do-you-live
+  since: 2026-12
+
+- id: en-how-say-your-name
+  heading: ឈ្មោះ និងអាយុ
+  en: How do you say your name?
+  km: ឈ្មោះអ្នកអានថាម៉េច?
+  ctx: 👋 ជាមួយជនបរទេស
+  dir: L
+  band: 3
+  spk: m
+  note: គេចង់ហៅឈ្មោះអ្នកឲ្យត្រូវ។ និយាយឲ្យគេស្តាប់យឺតៗ ពីរដង
+  find: "pronounce, pronunciation, spell, បញ្ចេញសំឡេង, ហៅឈ្មោះ"
+  since: 2026-12
+
+- id: en-this-is-my-friend
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: This is my friend Dara
+  km: នេះមិត្តខ្ញុំ ឈ្មោះដារ៉ា
+  ctx: 👋 ណែនាំឲ្យស្គាល់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរមនុស្សបាន ដូចជា {This is my boss} ឬ {This is my cousin}
+  find: "introduce, boss, cousin, colleague, ណែនាំ, មិត្តភក្តិ, ចៅហ្វាយ, បងប្អូនជីដូនមួយ"
+  since: 2026-12
+  art: this-is-my-friend
+
+- id: en-hes-my-husband
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: He's my husband
+  km: គាត់ជាប្តីខ្ញុំ
+  ctx: 👪 គេសួរថាអ្នកណា
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្មែរហៅ «គាត់» ដូចគ្នា តែអង់គ្លេស ប្រុសថា {he} ស្រីថា {she} ដូចជា {She's my wife}
+  find: "wife, she, spouse, married, ប្រពន្ធ, ស្វាមី, ភរិយា"
+  since: 2026-12
+
+- id: en-usually-finish-at-five
+  heading: ការងាររបស់ខ្ញុំ
+  en: I usually finish work at five
+  km: ធម្មតាខ្ញុំចេញពីធ្វើការម៉ោងប្រាំ
+  gloss: at = ម៉ោង
+  chunks: I usually | finish work | at five
+  ctx: 🕒 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  note: បើម៉ោងធ្វើការអត់ទៀង ឆ្លើយថា {It depends} ក៏បាន
+  scene: មិត្តបរទេសសួរថាអ្នកទំនេរម៉ោងប៉ុន្មាន។ រាល់ថ្ងៃ កន្លែងអ្នកបិទម៉ោង 5។
+  find: "get off work, after work, working hours, schedule, ចេញពីការងារ, ម៉ោងធ្វើការ"
+  since: 2026-12
+  art: just-finished-work
+
+- id: en-not-working-today
+  heading: ការងាររបស់ខ្ញុំ
+  en: You're not working today?
+  km: ថ្ងៃនេះអត់ទៅធ្វើការទេអី?
+  gloss: working = ធ្វើការ
+  ctx: 👋 គេជួបអ្នកនៅផ្សារ
+  dir: L
+  band: 3
+  spk: f
+  note: បើអត់ធ្វើការ ត្រូវឆ្លើយ {No}។ កុំឆ្លើយ {Yes} តាម «បាទ/ចាស» របស់ខ្មែរ ព្រោះគេយល់ថាអ្នកធ្វើការ
+  reply: No, I'm off today | អត់ទេ ថ្ងៃនេះខ្ញុំសម្រាក
+  find: "day off, holiday, off today, ឈប់សម្រាក, ថ្ងៃសម្រាក"
+  since: 2026-12
+
+- id: en-my-number-is
+  heading: អំពីខ្ញុំ
+  en: My number is zero one two…
+  km: លេខខ្ញុំ សូន្យមួយពីរ…
+  ctx: 📱 គេសួរលេខទូរស័ព្ទ
+  dir: S
+  band: 2
+  spk: m
+  note: និយាយម្តងមួយលេខ រួចបន្តលេខរបស់អ្នក។ ជនបរទេសច្រើនហៅលេខសូន្យថា {oh}
+  scene: ជនបរទេសម្នាក់ចង់តេមកអ្នកថ្ងៃក្រោយ។ គេបើកទូរស័ព្ទចាំកត់។
+  find: "phone number, contact, telephone, digits, ទូរស័ព្ទ, លេខទូរស័ព្ទ"
+  since: 2026-12
+
+- id: en-five-of-us
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: There are five of us
+  km: ពួកខ្ញុំមានគ្នាប្រាំនាក់
+  ctx: 👪 និយាយពីគ្រួសារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរចំនួនបាន ដូចជា {There are three of us}។ ពេលចូលហាងបាយជាមួយគ្នា ក៏និយាយបែបនេះដែរ
+  find: "how many people, family, group, members, សមាជិកគ្រួសារ, ប៉ុន្មាននាក់"
+  chunks: There are | five of us
+  since: 2026-12
+
+- id: en-they-dont-speak-english
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: They don't speak English
+  km: ពួកគាត់អត់ចេះអង់គ្លេសទេ
+  gloss: speak = ចេះនិយាយ
+  ctx: 👪 គេនិយាយជាមួយឪពុកម្តាយអ្នក
+  dir: S
+  band: 3
+  spk: m
+  note: បើចង់ជួយបកប្រែ និយាយបន្តថា {I can translate}
+  scene: មិត្តបរទេសមកលេងផ្ទះ។ គេសួរឪពុកម្តាយអ្នក តែពួកគាត់ស្តាប់អត់បាន។
+  find: "translate, my parents, language, បកប្រែ, ឪពុកម្តាយ, ភាសា"
+  since: 2026-12
+
+- id: en-shes-not-here
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: She's not here right now
+  km: ឥឡូវគាត់អត់នៅទេ
+  ctx: 🚪 គេមករកបងស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: បើជាប្រុស ថា {He's not here right now}
+  scene: ជនបរទេសម្នាក់មករកបងស្រីអ្នក តែគាត់ទើបចេញទៅក្រៅ។
+  find: "he, out, not home, away, ចេញទៅក្រៅ, អត់នៅផ្ទះ, he's not here, boss, ថៅកែអត់នៅ"
+  since: 2026-12
+
+- id: en-visited-my-parents
+  heading: មួយថ្ងៃៗ
+  en: I visited my parents
+  km: ខ្ញុំទៅលេងឪពុកម្តាយ
+  ctx: 💬 គេសួរពីចុងសប្តាហ៍មុន
+  dir: LS
+  band: 3
+  spk: f
+  note: រឿងកន្លងទៅហើយ ថា {visited} អានបីព្យាង្គ កុំភ្លេចសំឡេងចុងក្រោយ
+  find: "visit, mom and dad, family, hometown, ស្រុកកំណើត, ម៉ាក់ប៉ា, គ្រួសារ"
+  scene: មិត្តសួរថាអ្នកទៅណាខ្លះពេលឈប់សម្រាក។ អ្នកទៅស្រុក ជួបម៉ាក់ប៉ា។
+  since: 2026-12
+  art: dlg-family-arrive
+
+- id: en-cant-swim
+  heading: អំពីខ្ញុំ
+  en: I can't swim
+  km: ខ្ញុំអត់ចេះហែលទឹកទេ
+  gloss: can't = អត់ចេះ
+  ctx: 🌊 ជិតទឹក
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយ {can't} ឲ្យច្បាស់។ បើអត់ច្បាស់ គេឮថា {I can swim}
+  scene: មិត្តៗបបួលអ្នកលោតចុះទឹកជ្រៅ តែតាំងពីតូចមក អ្នកអត់ដែលរៀនសោះ។
+  find: "swimming, pool, sea, drown, boat, life jacket, អាងហែលទឹក, សមុទ្រ, លង់ទឹក, អាវពោង"
+  since: 2026-12
+  art: actually-cant-swim
+
+- id: en-where-do-you-live
+  heading: អំពីខ្ញុំ
+  en: Where do you live?
+  km: ផ្ទះនៅណាដែរ?
+  gloss: in = នៅ
+  ctx: 💬 ទើបស្គាល់គ្នា
+  dir: L
+  band: 2
+  spk: f
+  note: ប្រាប់តែឈ្មោះក្រុង ឬខេត្តក៏បាន អត់បាច់ប្រាប់អាសយដ្ឋានទេ
+  reply: I live in Phnom Penh | ខ្ញុំនៅភ្នំពេញ
+  find: address, home, house, អាសយដ្ឋាន, រស់នៅណា
+  since: 2026-12
+
+- id: en-hate-mosquitoes
+  heading: អំពីខ្ញុំ
+  en: I hate mosquitoes!
+  km: ខ្ញុំស្អប់មូសណាស់!
+  ctx: 🦟 អង្គុយលេងខាងក្រៅពេលល្ងាច
+  dir: LS
+  band: 2
+  spk: f
+  note: "{hate} ខ្លាំងជាង {I don't like}។ ចំពោះមនុស្ស កុំប្រើងាយៗ"
+  scene: មិត្តបរទេសរអ៊ូថារមាស់ជើងណាស់។ អ្នកក៏អេះជើងរហូត ហើយនៅតែឮវាហើរក្បែរត្រចៀក។
+  find: bugs, insects, bites, don't like, ស្អប់, មូសខាំ, អត់ចូលចិត្ត
+  since: 2026-12
+
+- id: en-im-hungry
+  heading: មួយថ្ងៃៗ
+  en: I'm hungry
+  km: ខ្ញុំឃ្លានបាយ
+  ctx: 🍚 ជាមួយមិត្តភក្តិ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រយ័ត្នច្រឡំនឹង {angry} ដែលមានន័យថា ខឹង
+  find: starving, want to eat, ចង់ញ៉ាំ
+  scene: មិត្តអ្នកសួរថាកើតអី។ តាំងពីព្រឹក អ្នកអត់ទាន់មានអីចូលពោះសោះ។
+  since: 2026-12
+  art: meal-im-hungry
+
+- id: en-already-ate
+  heading: មួយថ្ងៃៗ
+  en: I already ate, thanks
+  km: ខ្ញុំញ៉ាំរួចហើយ អរគុណ
+  ctx: 🍚 គេហៅញ៉ាំបាយ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{ate} អានដូចលេខ {eight}"
+  scene: គេហៅអ្នកញ៉ាំបាយជាមួយ តែអ្នកញ៉ាំពីផ្ទះមក។
+  also: [en-no-thanks]
+  find: i've eaten, not hungry, ញ៉ាំបាយហើយ, អត់ឃ្លាន
+  since: 2026-12
+  art: ate-already
+
+- id: en-im-full
+  heading: មួយថ្ងៃៗ
+  en: I'm full, thanks
+  km: ខ្ញុំឆ្អែតហើយ អរគុណ
+  gloss: full = ឆ្អែត
+  ctx: 🍚 កំពុងញ៉ាំជាមួយគ្នា
+  dir: LS
+  band: 2
+  spk: m
+  scene: ម្ចាស់ផ្ទះចង់ដួសបាយថែមឲ្យអ្នក តែអ្នកញ៉ាំលែងចូលហើយ។
+  also: [en-no-thanks]
+  find: enough, no more, can't eat more, ញ៉ាំលែងចូល, គ្រប់ហើយ
+  note: គេថែមម្ហូបឲ្យ ហើយអ្នកអត់យក និយាយតែប៉ុណ្ណេះក៏គួរសមហើយ
+  since: 2026-12
+  art: meal-im-full
+
+- id: en-im-twenty-five
+  heading: ឈ្មោះ និងអាយុ
+  en: I'm twenty-five
+  km: ខ្ញុំអាយុម្ភៃប្រាំ
+  gloss: I'm = ខ្ញុំអាយុ
+  ctx: 💬 ពេលគេសួរអាយុ
+  dir: S
+  band: 2
+  spk: f
+  note: ដាក់អាយុខ្លួនឯង ដូចជា {I'm thirty}។ ថែម {years old} ខាងចុងក៏បាន អត់ថែមក៏បាន
+  scene: ជនបរទេសម្នាក់សួរអាយុអ្នក។ អ្នកអាយុ 25។
+  find: age, years old, 25, អាយុប៉ុន្មាន, ឆ្នាំ
+  since: 2026-12
+
+- id: en-work-in-factory
+  heading: ការងាររបស់ខ្ញុំ
+  en: I work in a factory
+  km: ខ្ញុំធ្វើការរោងចក្រ
+  ctx: 💬 ពេលគេសួរ
+  dir: S
+  band: 2
+  spk: f
+  note: ប្តូរតាមការងារអ្នក ដូចជា {in an office} ឬ {in a school}
+  answers: en-what-do-you-do
+  find: job, garment, sewing, កម្មករ, ការងារ, កាត់ដេរ
+  chunks: I work | in a factory
+  scene: ជនបរទេសម្នាក់សួរថាអ្នកធ្វើការអី។ រាល់ថ្ងៃ អ្នកដេរខោអាវជាមួយគ្នារាប់រយនាក់។
+  since: 2026-12
+
+- id: en-going-to-the-market
+  heading: មួយថ្ងៃៗ
+  en: I'm going to the market
+  km: ខ្ញុំទៅផ្សារ
+  gloss: to = ទៅឯ
+  ctx: 👋 អ្នកស្គាល់គ្នាសួរថាទៅណា
+  dir: S
+  band: 2
+  spk: m
+  note: ប្តូរកន្លែងបាន ដូចជា {I'm going to work}
+  find: shopping, go to work, ទៅធ្វើការ, ទិញម្ហូប
+  answers: en-where-you-going
+  scene: មិត្តបរទេសជួបអ្នកតាមផ្លូវ សួរថាទៅណា។ អ្នកកាន់កន្ត្រក ចេញទៅទិញត្រីទិញបន្លែ។
+  since: 2026-12
+  art: im-going-to-the-market
+
+- id: en-too-lazy-to-cook
+  heading: មួយថ្ងៃៗ
+  en: I'm too lazy to cook tonight
+  km: យប់នេះខ្ញុំខ្ជិលធ្វើម្ហូបណាស់
+  gloss: too lazy = ខ្ជិលណាស់ | to cook = ធ្វើម្ហូប
+  ctx: 🛋️ ទើបមកពីធ្វើការ
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយលេងពីខ្លួនឯងបាន តែបើថាឲ្យគេ {You're lazy} គេអាចខឹង
+  scene: អ្នករួមផ្ទះសួរថាល្ងាចនេះមានអីញ៉ាំ។ អ្នកហត់ ចង់តែដេកលើសាឡុង។
+  find: tired, order food, eat out, dinner, ខ្ជិល, ហត់, ធ្វើម្ហូប, ចម្អិន
+  since: 2026-12
+
+- id: en-stay-home-with-kids
+  heading: ការងាររបស់ខ្ញុំ
+  en: I stay home with my kids
+  km: ខ្ញុំនៅផ្ទះមើលកូន
+  gloss: stay = នៅ
+  ctx: 💬 ពេលគេសួរ
+  dir: S
+  band: 3
+  spk: f
+  note: បើកូនតែម្នាក់ និយាយថា {with my son} ឬ {with my daughter}
+  answers: en-what-do-you-do
+  find: housewife, stay-at-home mom, children, មេផ្ទះ, ចិញ្ចឹមកូន
+  scene: គេសួរថាអ្នកធ្វើការអី។ អ្នកអត់ទៅធ្វើការទេ រាល់ថ្ងៃរវល់មើលក្មេងតូចៗរបស់អ្នក។
+  since: 2026-12
+
+- id: en-live-with-your-family
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: Do you live with your family?
+  km: រស់នៅជាមួយគ្រួសារទេ?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 2
+  spk: f
+  note: នៅស្រុកគេ ធំឡើងច្រើនតែចេញទៅនៅខ្លួនឯង បានជាគេចូលចិត្តសួរ។ បើនៅម្នាក់ឯង ឆ្លើយថា {No, I live alone}
+  reply: Yes, with my parents | បាទ/ចាស នៅជាមួយឪពុកម្តាយ
+  find: alone, parents, home, រស់នៅម្នាក់ឯង, ឪពុកម្តាយ, នៅផ្ទះ
+  since: 2026-12
+
+- id: en-live-by-myself
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: I live by myself
+  km: ខ្ញុំនៅម្នាក់ឯង
+  ctx: 🏠 ជនបរទេសសួរពីផ្ទះ
+  dir: LS
+  band: 2
+  art: i-live-alone
+  spk: m
+  note: "{by myself} ន័យដូច {alone}"
+  answers: en-live-with-your-family
+  find: alone, on my own, single, room, ម្នាក់ឯង, បន្ទប់ជួល, រស់នៅ
+  since: 2026-12
+
+- id: en-any-brothers-or-sisters
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: Do you have any brothers or sisters?
+  km: មានបងប្អូនទេ?
+  ctx: 💬 ជាមួយមិត្តបរទេស
+  dir: L
+  band: 2
+  spk: m
+  note: ធម្មតាគេអត់ប្រាប់ថាបង ឬប្អូនទេ ថាតែ {brother} ឬ {sister}។ បើគ្មាន និយាយថា {No, just me}
+  reply: Yes, two brothers | បាទ/ចាស មានបងប្អូនប្រុសពីរនាក់
+  find: siblings, family, បងស្រី, ប្អូនស្រី, គ្រួសារ
+  since: 2026-12
+
+- id: en-off-on-wednesday
+  heading: ការងាររបស់ខ្ញុំ
+  en: I'm off on Wednesday
+  km: ថ្ងៃពុធខ្ញុំឈប់សម្រាក
+  ctx: 📅 និយាយពីការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{Wednesday} អានតែពីរព្យាង្គ អត់អានអក្សរ d ទីមួយទេ"
+  find: day off, holiday, not working, ថ្ងៃឈប់, អត់ធ្វើការ
+  since: 2026-12
+
+- id: en-stayed-home
+  heading: មួយថ្ងៃៗ
+  en: I just stayed home
+  km: ខ្ញុំនៅផ្ទះ អត់បានទៅណាទេ
+  ctx: 📅 ក្រោយថ្ងៃឈប់សម្រាក
+  dir: LS
+  band: 3
+  spk: f
+  note: រឿងកន្លងទៅហើយ ត្រូវឮសំឡេង d តិចៗនៅចុង {stayed}
+  scene: ថ្ងៃច័ន្ទ គេសួរថាចុងសប្តាហ៍អ្នកធ្វើអីខ្លះ។ អ្នកសម្រាក អត់ចេញក្រៅទេ។
+  find: weekend, did nothing, relax, ចុងសប្តាហ៍
+  since: 2026-12
+
+- id: en-caught-in-the-rain
+  heading: មួយថ្ងៃៗ
+  en: I got caught in the rain
+  km: ខ្ញុំត្រូវភ្លៀងតាមផ្លូវ
+  ctx: 💬 ទើបមកដល់
+  dir: S
+  band: 3
+  spk: m
+  scene: គេសួរថាកើតអី។ អ្នកជិះម៉ូតូមកដល់កន្លែងធ្វើការ ទទឹកជោកទាំងខ្លួន។
+  also: [en-ride-raining]
+  find: wet, raining, soaked, ទទឹក, ភ្លៀងធ្លាក់
+  chunks: I got caught | in the rain
+  note: ប្រើពេលភ្លៀងធ្លាក់ដាក់ ហើយអត់មានកន្លែងជ្រក។ បើសើមជោក បន្តថា {I'm all wet}
+  since: 2026-12
+  art: suddenly-it-rained
+
+- id: en-me-improve-english
+  heading: អំពីខ្ញុំ
+  en: I want to improve my English
+  km: ខ្ញុំចង់ពូកែភាសាអង់គ្លេសជាងនេះ
+  gloss: improve = ឲ្យពូកែជាងនេះ
+  chunks: I want to | improve my English
+  ctx: 💬 គេសួរពីមូលហេតុ
+  dir: S
+  band: 3
+  spk: f
+  scene: គ្រូបរទេសសួរថា ហេតុអីមករៀនទីនេះ។ អ្នកនិយាយបានខ្លះហើយ តែចង់បានល្អទៀត។
+  find: better English, practice, រៀនអង់គ្លេស, អភិវឌ្ឍ
+  note: បើរៀនដើម្បីការងារ បន្តថា {for my job}
+  since: 2026-12
+
+- id: en-work-for-ngo
+  heading: ការងាររបស់ខ្ញុំ
+  topic: office
+  en: I work for an NGO
+  km: ខ្ញុំធ្វើការនៅអង្គការ
+  gloss: for = ឲ្យ
+  ctx: 💬 គេសួរពីការងារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{NGO} អានម្តងមួយអក្សរ។ ប្តូរបាន ដូចជា {I work for a bank} ធ្វើនៅធនាគារ"
+  answers: en-what-do-you-do
+  scene: ជនបរទេសសួរថាអ្នកធ្វើការអី។ កន្លែងអ្នកជួយក្មេងក្រីក្រឲ្យបានរៀន អត់យកលុយទេ។
+  find: organization, charity, nonprofit, job, bank, school, អង្គការក្រៅរដ្ឋាភិបាល, ធនាគារ, មុខរបរ
+  since: 2026-12
+  art: work-for-an-ngo
+
+- id: en-this-is-my-wife
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: This is my wife
+  km: នេះប្រពន្ធខ្ញុំ
+  ctx: 👋 ណែនាំឲ្យស្គាល់គ្នា
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្តូរបាន៖ {my husband} ប្តីខ្ញុំ {my daughter} កូនស្រីខ្ញុំ {my son} កូនប្រុសខ្ញុំ
+  find: introduce, husband, spouse, married, ភរិយា, ណែនាំ
+  since: 2026-12
+  art: introduce-my-spouse
+
+- id: en-this-is-my-granddaughter
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: This is my granddaughter
+  km: នេះចៅស្រីខ្ញុំ
+  ctx: 👋 ណែនាំឲ្យស្គាល់គ្នា
+  dir: S
+  band: 3
+  spk: f
+  note: ចៅប្រុស ថា {This is my grandson}។ ចៅច្រើននាក់ ថា {These are my grandchildren}
+  scene: ក្មេងស្រីម្នាក់រត់មកឱបអ្នក ពេលមិត្តបរទេសមកលេងផ្ទះ។ ម្តាយវាជាកូនស្រីអ្នក។
+  find: grandson, grandchild, grandchildren, grandkids, introduce, family, ចៅ, ចៅប្រុស, ចៅៗ, ណែនាំ
+  since: 2026-12
+
+- id: en-my-mom-in-hospital
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: My mom is in the hospital
+  km: ម៉ាក់ខ្ញុំដេកពេទ្យ
+  gloss: in = នៅ
+  chunks: My mom is | in the hospital
+  ctx: 👪 ដំណឹងពីផ្ទះ
+  dir: LS
+  band: 3
+  spk: f
+  note: បើត្រូវទៅភ្លាម បន្តថា {I need to go home today}
+  find: sick, mother, family, ម្តាយឈឺ, មន្ទីរពេទ្យ, សុំច្បាប់
+  scene: ថៅកែបរទេសសួរថាម៉េចមុខអត់ស្រស់។ យប់មិញ គេដឹកម៉ាក់អ្នកទៅសង្គ្រោះបន្ទាន់។
+  since: 2026-12
+
+- id: en-my-grandmother-passed-away
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: My grandmother passed away
+  km: យាយខ្ញុំគាត់លាចាកលោកហើយ
+  gloss: passed away = លាចាកលោក
+  ctx: 👪 ដំណឹងពីផ្ទះ
+  dir: S
+  band: 3
+  spk: m
+  note: "{passed away} ទន់ភ្លន់ជាង {died}។ បើសុំច្បាប់ បន្តថា {I need a few days off}"
+  find: die, dead, death, funeral, grandfather, បុណ្យសព, តា, ស្លាប់, ខូច, មរណភាព
+  since: 2026-12
+
+- id: en-shes-due-in-march
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: She's due in March
+  km: ខែមីនា គាត់ដល់ខែសម្រាលហើយ
+  gloss: due = គ្រប់ខែសម្រាល
+  ctx: 💬 និយាយពីបងស្រី
+  dir: LS
+  band: 3
+  spk: f
+  note: "{due} ត្រង់នេះ គឺដល់ពេលសម្រាល។ ប្តូរខែតាមត្រូវ៖ {She's due in June}"
+  find: pregnant, baby, birth, expecting, មានផ្ទៃពោះ, ពោះធំ, កូន, ឆ្លងទន្លេ
+  since: 2026-12
+
+- id: en-everyone-calls-me
+  heading: ឈ្មោះ និងអាយុ
+  en: Everyone calls me Lin
+  km: គ្រប់គ្នាហៅខ្ញុំថា លីន
+  ctx: 👋 ទើបស្គាល់គ្នា
+  dir: S
+  band: 2
+  spk: f
+  note: ដាក់ឈ្មោះហៅក្រៅរបស់អ្នកជំនួស {Lin}។ នៅចុង {calls} កុំភ្លេចសំឡេង s
+  scene: ជនបរទេសហៅឈ្មោះពេញរបស់អ្នកបីដងហើយ នៅតែអត់ត្រូវ។ ធម្មតាគេប្រើតែឈ្មោះខ្លីរបស់អ្នក «Lin»។
+  gloss: Everyone = គ្រប់គ្នា
+  find: nickname, my name is, call me, ឈ្មោះហៅក្រៅ, ឈ្មោះលេង, ហៅខ្ញុំថា
+  since: 2026-12
+
+- id: en-whens-your-birthday
+  heading: ឈ្មោះ និងអាយុ
+  en: When's your birthday?
+  km: ខួបកំណើតថ្ងៃណា?
+  ctx: 🎂 ជាមួយមិត្តភក្តិ
+  dir: LS
+  band: 2
+  art: birthday-month-q
+  spk: m
+  note: "ប្រាប់តែខែ ប្រើ {in}: {It's in May}។ បើប្រាប់ថ្ងៃដែរ ប្រើ {on}: {It's on May third}"
+  reply: It's in May | នៅខែឧសភា
+  gloss: When's = ថ្ងៃណា
+  find: date of birth, born, month, ថ្ងៃកំណើត, កើតថ្ងៃណា, កើតខែណា
+  since: 2026-12
+
+- id: en-oldest-of-five
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: I'm the oldest of five
+  km: ខ្ញុំជាកូនបងគេ ក្នុងបងប្អូនប្រាំនាក់
+  ctx: 👪 និយាយពីបងប្អូន
+  dir: LS
+  band: 2
+  after: en-any-brothers-or-sisters
+  spk: m
+  note: កូនពៅគេថា {the youngest} កូនកណ្តាលគេថា {the middle child}
+  answers: en-any-brothers-or-sisters
+  scene: គេសួរពីបងប្អូន។ អ្នកមានប្អូនបួននាក់ ហើយអត់មានបងទេ។
+  gloss: the oldest = កូនបងគេ | of = ក្នុងចំណោម
+  find: youngest, middle child, siblings, first child, កូនច្បង, កូនពៅ, កូនកណ្តាល
+  since: 2026-12
+
+- id: en-shes-my-cousin
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: She's my cousin, not my sister
+  km: គាត់ជាបងប្អូនជីដូនមួយ មិនមែនបងប្អូនបង្កើតទេ
+  gloss: she's = គាត់ជា | sister = បងប្អូនបង្កើត
+  ctx: 👪 បង្ហាញរូបគ្រួសារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{sister} និង {brother} ប្រើតែជាមួយបងប្អូនបង្កើត។ ជីដូនមួយ ទាំងប្រុសទាំងស្រី ហៅ {cousin}"
+  scene: មិត្តបរទេសមើលរូប ថាប្អូនស្រីអ្នកស្អាតណាស់។ តាមពិត ម៉ាក់គេជាប្អូនរបស់ម៉ាក់អ្នក។
+  find: cousins, relatives, family, brother, ជីដូនមួយ, បងប្អូន, សាច់ញាតិ
+  since: 2026-12
+
+- id: en-two-years-older
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: He's two years older than me
+  km: គាត់បងខ្ញុំពីរឆ្នាំ
+  gloss: older = បង
+  ctx: 👪 និយាយពីបងប្អូន
+  dir: LS
+  band: 2
+  spk: m
+  note: ក្មេងជាង គឺ {younger}៖ {She's three years younger than me}
+  scene: ជនបរទេសសួរថាបងប្រុសអ្នកចាស់ជាងអ្នកប៉ុន្មានឆ្នាំ។ អ្នកអាយុ 20 គាត់អាយុ 22។
+  find: older brother, younger, age, bigger, ចាស់ជាង, ក្មេងជាង, អាយុ, បងប្រុស
+  since: 2026-12
+
+- id: en-how-old-are-your-kids
+  heading: រៀបការ និងកូន
+  en: How old are your kids?
+  km: កូនៗអាយុប៉ុន្មានហើយ?
+  ctx: 👧 ឪពុកម្តាយជួបគ្នា
+  dir: LS
+  band: 2
+  after: en-have-children
+  spk: f
+  note: បើគេមានកូនតែម្នាក់ សួរថា {How old is your son?} ឬ {How old is your daughter?}
+  reply: They're six and nine | ម្នាក់ប្រាំមួយឆ្នាំ ម្នាក់ទៀតប្រាំបួនឆ្នាំ
+  scene: អ្នកជជែកជាមួយម្តាយបរទេសម្នាក់មុខសាលា។ កូនពីរនាក់របស់គាត់មាឌប៉ុនៗកូនអ្នក។
+  find: children, son, daughter, age, អាយុកូន, កូនប្រុស, កូនស្រី
+  since: 2026-12
+
+- id: en-dont-have-kids-yet
+  heading: រៀបការ និងកូន
+  en: We don't have kids yet
+  km: ពួកខ្ញុំអត់ទាន់មានកូនទេ
+  ctx: 👪 គេសួរពីគ្រួសារ
+  dir: LS
+  band: 2
+  after: en-have-children
+  spk: m
+  note: "{yet} នៅខាងចុង ប្រាប់ថាអត់ទាន់។ បើអត់មាន {yet} គេយល់ថាអត់មានតែម្តង"
+  answers: en-have-children
+  scene: អ្នកជិតខាងសួរថាមានកូនប៉ុន្មាននាក់ហើយ។ អ្នករៀបការបានពីរឆ្នាំ នៅផ្ទះមានគ្នាតែពីរនាក់។
+  gloss: yet = នៅឡើយ
+  find: children, no kids, baby, គ្មានកូន, កូនចៅ
+  since: 2026-12
+
+- id: en-i-have-two-kids
+  heading: រៀបការ និងកូន
+  en: I have two kids
+  km: ខ្ញុំមានកូនពីរនាក់
+  gloss: have = មាន
+  ctx: 👪 គេសួរពីគ្រួសារ
+  dir: LS
+  band: 2
+  art: i-have-two-kids
+  spk: f
+  note: "កូនម្នាក់ ថា {I have one child}។ ពីរនាក់ឡើងទៅ ថា {kids} ឬ {children}"
+  answers: en-have-children
+  scene: មិត្តបរទេសសួរពីគ្រួសារ។ អ្នកបង្ហាញរូបឲ្យគេមើល ស្រីម្នាក់ ប្រុសម្នាក់។
+  find: "children, son, daughter, family, មានកូន, កូនប្រុស, កូនស្រី, គ្រួសារ"
+  since: 2026-12
+
+- id: en-im-single
+  heading: រៀបការ និងកូន
+  en: I'm single
+  km: ខ្ញុំនៅលីវ
+  ctx: 💬 គេសួរពីប្តីប្រពន្ធ
+  dir: LS
+  band: 2
+  art: im-single
+  spk: m
+  note: នៅអូតែល {single room} គឺបន្ទប់សម្រាប់ម្នាក់។ និយាយពីមនុស្ស {single} គឺនៅលីវ
+  answers: en-are-you-married
+  scene: មិត្តរួមការងារសួរថាអ្នកមានប្តីប្រពន្ធហើយឬនៅ។ អ្នកសូម្បីតែសង្សារក៏អត់មាន។
+  find: not married, no girlfriend, no boyfriend, អត់ទាន់មានគ្រួសារ, អត់មានសង្សារ
+  since: 2026-12
+
+- id: en-im-married
+  heading: រៀបការ និងកូន
+  en: I'm married
+  km: ខ្ញុំរៀបការហើយ
+  ctx: 💍 គេសួរពីគ្រួសារ
+  dir: LS
+  band: 2
+  art: married-already
+  spk: m
+  note: "ប្រាប់ថាជាមួយអ្នកណា ប្រើ {to}៖ {I'm married to a teacher}"
+  answers: en-are-you-married
+  scene: មិត្តរួមការងារបរទេសសួរថានៅលីវមែនទេ។ អ្នកលើកដៃបង្ហាញចិញ្ចៀន។
+  find: "husband, wife, relationship, single, មានប្តី, មានប្រពន្ធ, មានគ្រួសារ, ការហើយ"
+  since: 2026-12
+
+- id: en-have-my-own-business
+  heading: ការងាររបស់ខ្ញុំ
+  en: I have my own business
+  km: ខ្ញុំរកស៊ីខ្លួនឯង
+  ctx: 💼 គេសួរពីការងារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{business} អានតែពីរព្យាង្គ ប៊ីស-នេស ទោះបីសរសេរវែងក៏ដោយ"
+  answers: en-what-do-you-do
+  scene: គេសួរថាអ្នកធ្វើការឲ្យក្រុមហ៊ុនណា។ អ្នកអត់មានថៅកែ អ្នកបើកតូបលក់ឥវ៉ាន់។
+  find: shop, self-employed, work for myself, boss, owner, លក់ដូរ, ម្ចាស់ហាង, មុខរបរ, អាជីវកម្ម
+  since: 2026-12
+
+- id: en-do-you-like-your-job
+  heading: ការងាររបស់ខ្ញុំ
+  en: Do you like your job?
+  km: ចូលចិត្តការងារហ្នឹងទេ?
+  ctx: 💼 និយាយពីការងារ
+  dir: LS
+  band: 2
+  spk: f
+  reply: It's hard, but I like it | ហត់ដែរ តែខ្ញុំចូលចិត្ត
+  gloss: hard = ហត់
+  find: work, enjoy, ធ្វើការ, មុខរបរ, សប្បាយ
+  since: 2026-12
+
+- id: en-volunteer-at-a-school
+  heading: ការងាររបស់ខ្ញុំ
+  en: I volunteer at a school
+  km: ខ្ញុំធ្វើការស្ម័គ្រចិត្តនៅសាលាមួយ
+  gloss: which = ណា
+  ctx: 💬 ជនបរទេសប្រាប់ពីខ្លួនគាត់
+  dir: L
+  band: 2
+  spk: f
+  note: "{volunteer} គឺធ្វើការជួយគេ ដោយអត់យកប្រាក់ខែ"
+  reply: That's great! Which school? | ល្អណាស់! សាលាណា?
+  find: volunteering, NGO, help, no salary, ស្ម័គ្រចិត្ត, អង្គការ, អត់យកលុយ
+  since: 2026-12
+
+- id: en-dont-look-forty
+  heading: ឈ្មោះ និងអាយុ
+  en: You don't look forty!
+  km: មើលទៅអត់ដល់សែសិបទេ!
+  ctx: 🎂 និយាយពីអាយុ
+  dir: LS
+  band: 3
+  spk: m
+  note: គេសរសើរថាអ្នកមើលទៅក្មេង ឆ្លើយថា {Thank you!} ទៅបានហើយ។ ប្តូរលេខតាមអាយុ
+  scene: មិត្តរួមការងារប្រាប់ថាគាត់គ្រប់សែសិបហើយ។ អ្នកស្មានថាគាត់ទើបតែសាមសិប។
+  gloss: don't = អត់
+  find: young, age, look younger, ក្មេង, អាយុ, សរសើរ
+  since: 2026-12
+
+- id: en-what-does-your-name-mean
+  heading: ឈ្មោះ និងអាយុ
+  en: What does your name mean?
+  km: ឈ្មោះអ្នកមានន័យថាម៉េច?
+  ctx: 👋 ទើបស្គាល់គ្នា
+  dir: L
+  band: 3
+  spk: m
+  note: ប្តូរតាមឈ្មោះអ្នក៖ មាស {gold}, ពេជ្រ {diamond}, បុប្ផា {flower}
+  reply: It means "moon" | មានន័យថា ព្រះចន្ទ
+  gloss: What = ម៉េច
+  find: meaning, gold, diamond, flower, អត្ថន័យ, ន័យឈ្មោះ
+  since: 2026-12
+
+- id: en-last-name-first
+  heading: ឈ្មោះ និងអាយុ
+  en: We put the last name first
+  km: ខ្មែរយើងដាក់នាមត្រកូលមុន
+  ctx: 📋 គេហៅឈ្មោះខុស
+  dir: S
+  band: 3
+  spk: m
+  note: "{last name} គឺនាមត្រកូល ទោះបីខ្មែរយើងសរសេរវានៅខាងមុខក៏ដោយ។ នាមខ្លួនគេថា {first name}"
+  scene: គ្រូបរទេសស្មានថា ដារ៉ា ជាឈ្មោះគ្រួសាររបស់អ្នក។ ឈ្មោះអ្នកគឺ ចាន់ ដារ៉ា។
+  gloss: first = មុន
+  find: family name, surname, first name, form, នាមខ្លួន, ត្រកូល, បំពេញឈ្មោះ
+  since: 2026-12
+
+- id: en-dont-really-celebrate-birthdays
+  heading: ឈ្មោះ និងអាយុ
+  en: We don't really celebrate birthdays
+  km: ពួកខ្ញុំអត់សូវធ្វើខួបកំណើតទេ
+  ctx: 🎂 ជាមួយមិត្តរួមការងារ
+  dir: S
+  band: 3
+  spk: f
+  note: "{not really} ស្តាប់ទៅទន់ជាង {not}៖ អត់សូវ មិនមែនអត់សោះទេ"
+  scene: មិត្តបរទេសឆ្ងល់ថាម៉េចអត់មាននំខេក។ ម្សិលមិញអ្នកគ្រប់ម្ភៃប្រាំឆ្នាំ។
+  chunks: We don't really | celebrate birthdays
+  gloss: we don't really = ពួកខ្ញុំអត់សូវ | celebrate = ធ្វើបុណ្យ
+  find: party, cake, ថ្ងៃកំណើត, នំខេក, ជប់លៀង
+  since: 2026-12
+
+- id: en-pronounce-your-name
+  heading: ឈ្មោះ និងអាយុ
+  en: Did I pronounce your name right?
+  km: ខ្ញុំហៅឈ្មោះអ្នកអញ្ចឹង ត្រូវទេ?
+  gloss: pronounce = ហៅ | right = ត្រូវ | perfect = ច្បាស់ណាស់
+  ctx: 👋 ទើបស្គាល់គ្នា
+  dir: LS
+  band: 3
+  spk: m
+  reply: Yes, that's perfect! | បាទ/ចាស ត្រូវហើយ ច្បាស់ណាស់!
+  scene: ជនបរទេសម្នាក់ឈ្មោះវែង ពិបាកអាន។ អ្នកសាកហៅគាត់លើកដំបូង ហើយអត់ដឹងថាខុសឬអត់។
+  find: say your name, pronunciation, correct, ហៅឈ្មោះ, អានឈ្មោះ, ត្រឹមត្រូវ
+  since: 2026-12
+
+- id: en-brother-works-in-korea
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: My brother works in Korea
+  km: បងប្រុសខ្ញុំធ្វើការនៅកូរ៉េ
+  ctx: 👪 និយាយពីគ្រួសារ
+  dir: S
+  band: 3
+  spk: f
+  note: "{brother} ប្រើបានទាំងបងប្រុស ទាំងប្អូនប្រុស។ ប្តូរប្រទេស៖ {Thailand}, {Japan}"
+  scene: ជនបរទេសប្រាប់ថាមកពីសេអ៊ូល។ បងប្រុសអ្នកទៅរកលុយនៅស្រុកគាត់ពីរឆ្នាំហើយ។
+  chunks: My brother | works in Korea
+  gloss: brother = បងប្រុស | in = នៅ
+  find: abroad, sister, Thailand, Japan, ក្រៅប្រទេស, ប្អូនប្រុស, ពលករ, ថៃ, ជប៉ុន
+  since: 2026-12
+
+- id: en-shes-my-niece
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: She's my niece
+  km: វាជាក្មួយស្រីខ្ញុំ
+  ctx: 👧 មានក្មេងមកជាមួយ
+  dir: LS
+  band: 3
+  art: fam-nephew-niece
+  spk: f
+  note: ក្មួយប្រុសគេថា {nephew} ជីដូនមួយគេថា {cousin}
+  scene: ជនបរទេសស្មានថាក្មេងស្រីក្បែរអ្នកជាកូនអ្នក។ តាមពិតម៉ាក់វាជាបងស្រីអ្នក។
+  find: nephew, cousin, aunt, uncle, ក្មួយប្រុស, ជីដូនមួយ, មីង, ពូ
+  since: 2026-12
+
+- id: en-you-two-look-alike
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: You two look alike!
+  km: ពីរនាក់ហ្នឹងមុខដូចគ្នាណាស់!
+  ctx: 👪 នៅជាមួយបងប្អូន
+  dir: L
+  band: 3
+  spk: f
+  note: ឮ {alike} កុំច្រឡំថា {I like}។ {look alike} គឺមុខស្រដៀងគ្នា
+  reply: Everyone says that! | អ្នកណាក៏ថាអញ្ចឹងដែរ!
+  gloss: Everyone = អ្នកណាក៏ | that = អញ្ចឹង
+  find: same face, similar, twins, sisters, ស្រដៀង, កូនភ្លោះ, បងប្អូន
+  since: 2026-12
+
+- id: en-my-parents-are-strict
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: My parents are strict
+  km: ឪពុកម្តាយខ្ញុំគាត់តឹងរ៉ឹង
+  ctx: 💬 ជាមួយមិត្តភក្តិ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{strict} ចប់ដោយសំឡេង k ហើយ t៖ និយាយឲ្យឮចុងពាក្យបន្តិច"
+  scene: មិត្តឆ្ងល់ថាម៉េចអ្នកអត់ដែលចេញលេងយប់។ ម៉ោងប្រាំបួនត្រូវតែចូលផ្ទះ សុំក៏អត់បាន។
+  find: rules, not allowed, curfew, mom and dad, ឪពុកម្តាយ, ហាម, កាច
+  since: 2026-12
+
+- id: en-how-long-been-married
+  heading: រៀបការ និងកូន
+  en: How long have you been married?
+  km: រៀបការបានប៉ុន្មានឆ្នាំហើយ?
+  ctx: 💑 ជាមួយប្តីប្រពន្ធគេ
+  dir: LS
+  band: 3
+  art: how-many-years-married-q
+  spk: f
+  note: ឆ្លើយខ្លីៗថា {Ten years} ក៏បាន។ ប្តូរលេខតាមអ្នក
+  reply: We've been married ten years | ពួកខ្ញុំរៀបការបានដប់ឆ្នាំហើយ
+  gloss: We've been = ពួកខ្ញុំបាន
+  find: wedding, anniversary, years, husband, wife, ការ, ខួបរៀបការ, ប្តីប្រពន្ធ
+  since: 2026-12
+
+- id: en-want-to-see-a-picture
+  heading: រៀបការ និងកូន
+  en: Want to see a picture?
+  km: ចង់មើលរូបទេ?
+  ctx: 📱 ជាមួយមិត្តភក្តិ
+  dir: LS
+  band: 3
+  art: want-to-see-the-photo-q
+  spk: m
+  note: និយាយឲ្យពេញគឺ {Do you want to see a picture?}។ ជាមួយមិត្តភក្តិ គេកាត់ខ្លីអញ្ចឹងឯង
+  scene: មិត្តសួរថាកូនអ្នកមុខដូចអ្នកណា។ ក្នុងទូរស័ព្ទអ្នកមានវារាប់រយសន្លឹក។
+  find: photo, phone, show, រូបថត, បង្ហាញ, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-do-you-want-more-kids
+  heading: រៀបការ និងកូន
+  en: Do you want more kids?
+  km: ចង់បានកូនទៀតទេ?
+  ctx: 👧 មានកូននៅជាមួយ
+  dir: L
+  band: 3
+  spk: f
+  reply: No, two is enough! | អត់ទេ ពីរនាក់ល្មមហើយ!
+  find: another baby, children, pregnant, ថែមកូន, យកកូនទៀត
+  since: 2026-12
+
+- id: en-are-you-seeing-anyone
+  heading: រៀបការ និងកូន
+  en: Are you seeing anyone?
+  km: មានសង្សារហើយនៅ?
+  ctx: 💬 ជាមួយមិត្តភក្តិ
+  dir: L
+  band: 3
+  spk: m
+  note: "{seeing} នៅទីនេះមិនមែនមើលឃើញទេ គឺមានសង្សារ។ {on my own} គឺម្នាក់ឯង"
+  reply: No, I'm happy on my own | អត់ទេ នៅម្នាក់ឯងសប្បាយហើយ
+  gloss: seeing anyone = មានសង្សារ
+  find: boyfriend, girlfriend, dating, single, គូស្នេហ៍, នៅលីវ, ទាក់ទង
+  since: 2026-12
+
+- id: en-our-parents-introduced-us
+  heading: រៀបការ និងកូន
+  en: Our parents introduced us
+  km: ឪពុកម្តាយទាំងសងខាងណែនាំឲ្យពួកខ្ញុំស្គាល់គ្នា
+  ctx: 💑 គេសួរពីប្តីប្រពន្ធ
+  dir: S
+  band: 3
+  spk: f
+  note: បើមិត្តភក្តិជាអ្នកណែនាំ និយាយថា {A friend introduced us}
+  answers: en-partner-how-did-you-meet
+  scene: មិត្តជនបរទេសសួរថា អ្នកទាំងពីរជួបគ្នាដំបូងម៉េច។ កាលហ្នឹងចាស់ៗជាអ្នករៀបចំឲ្យជួបគ្នា។
+  find: arranged marriage, how we met, a friend introduced us, ផ្សំផ្គុំ, ចាស់ទុំ, ដណ្តឹង
+  since: 2026-12
+
+- id: en-not-ready-to-get-married
+  heading: រៀបការ និងកូន
+  en: I'm not ready to get married
+  km: រឿងរៀបការ ខ្ញុំអត់ទាន់ត្រៀមខ្លួនរួចទេ
+  ctx: 💬 គេសួរពីរៀបការ
+  dir: LS
+  band: 3
+  spk: f
+  note: រៀបការជាមួយគាត់ គេថា {marry him} ឬ {marry her} អត់ថែម {with} ទេ
+  chunks: I'm not ready | to get married
+  gloss: ready to = ត្រៀមខ្លួនរួច
+  find: wedding, marry, too young, not yet, ការ, ប្តី, ប្រពន្ធ, នៅក្មេង
+  since: 2026-12
+
+- id: en-im-divorced
+  heading: រៀបការ និងកូន
+  en: I'm divorced
+  km: ខ្ញុំលែងលះហើយ
+  ctx: 💬 គេសួរពីប្តីប្រពន្ធ
+  dir: LS
+  band: 3
+  art: im-divorced
+  spk: f
+  note: បើគេថា {I'm sorry} គេមិនមែនសុំទោសអ្នកទេ គឺគេសោកស្តាយជំនួស។ បើអ្នកមិនអីទេ ឆ្លើយថា {It's OK}
+  answers: en-are-you-married
+  find: ex-husband, ex-wife, separated, លែងគ្នា, ប្តីចាស់, ប្រពន្ធចាស់, មេម៉ាយ, ពោះម៉ាយ
+  since: 2026-12
+
+- id: en-in-a-relationship
+  heading: រៀបការ និងកូន
+  en: I'm in a relationship
+  km: ខ្ញុំមានសង្សារហើយ
+  gloss: I'm in = ខ្ញុំមាន | relationship = សង្សារ
+  ctx: 💬 មានគេចង់ញ៉ែ
+  dir: LS
+  band: 3
+  art: already-taken-have-owner
+  spk: f
+  note: ប្រើបានទាំងប្រុសទាំងស្រី។ វាគួរសម ហើយគេយល់ភ្លាមថាកុំញ៉ែទៀត
+  scene: មានម្នាក់ចេះតែសុំលេខអ្នក បបួលទៅញ៉ាំបាយពីរនាក់។ បេះដូងអ្នកមានម្ចាស់ហើយ។
+  find: boyfriend, girlfriend, taken, not single, dating, មានសង្សារ, គូស្នេហ៍, ញ៉ែ
+  since: 2026-12
+
+- id: en-he-works-in-construction
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: He works in construction
+  km: គាត់ធ្វើការខាងសំណង់
+  ctx: 💼 គេសួរពីការងារបងប្រុស
+  dir: S
+  band: 3
+  spk: f
+  note: ប្តូរតាមការងារ៖ {He works in a factory}, {He works for a bank}។ កុំភ្លេចសំឡេង s នៅចុង {works}
+  scene: អ្នកជិតខាងសួរថាបងប្រុសអ្នកធ្វើការអី។ គាត់ពាក់មួកសុវត្ថិភាព ហើយសង់អគារខ្ពស់ៗ។
+  gloss: in = ខាង
+  find: builder, worker, building site, husband, brother, factory, bank, កម្មករ, ការដ្ឋាន, សង់ផ្ទះ
+  since: 2026-12
+
+- id: en-daras-cousin-arent-you
+  heading: គ្រួសារ មិត្តភក្តិ
+  en: You're Dara's cousin, aren't you?
+  km: ជាបងប្អូនជីដូនមួយដារ៉ា មែនទេ?
+  gloss: Dara's = ដារ៉ា | aren't you = មែនទេ | I am = ខ្ញុំមែនហើយ | met = ជួបគ្នា | have we = យើងធ្លាប់
+  ctx: 🎉 ឃើញមុខស្គាល់ៗក្នុងពិធី
+  dir: LS
+  band: 3
+  spk: f
+  note: ដឹងស្រាប់ហើយ គ្រាន់តែចង់ឲ្យគេថាត្រូវ ទើបសួរអញ្ចឹង។ បើពិបាកនិយាយ ថា {right?} ក៏បាន
+  reply: Yes, I am. Have we met? | បាទ/ចាស មែនហើយ យើងធ្លាប់ជួបគ្នាពីមុនទេ?
+  find: relative, family, are you, right, ស្គាល់, ជីដូនមួយ, សាច់ញាតិ
+  since: 2026-12
+
+- id: en-moved-here-for-work
+  heading: ការងាររបស់ខ្ញុំ
+  en: I moved here for work
+  km: ខ្ញុំរើមកនៅនេះដោយសារការងារ
+  ctx: 🏠 ជាមួយអ្នកជិតខាងថ្មី
+  dir: LS
+  band: 3
+  spk: m
+  note: ប្តូរបាន៖ {for school} ដើម្បីរៀន, {for my kids} ដើម្បីកូន
+  scene: អ្នកជិតខាងថ្មីសួរថាម៉េចមកនៅឆ្ងាយពីបាត់ដំបង។ ការងារអ្នកនៅភ្នំពេញ។
+  gloss: here = មកនៅនេះ | for = ដោយសារ | work = ការងារ
+  find: move, new in town, job, ផ្លាស់ផ្ទះ, មករកការងារ, ជួលបន្ទប់
+  since: 2026-12
+
+- id: en-not-working-right-now
+  heading: ការងាររបស់ខ្ញុំ
+  en: I'm not working right now
+  km: សព្វថ្ងៃខ្ញុំអត់ធ្វើការទេ
+  ctx: 💼 គេសួរពីការងារ
+  dir: LS
+  band: 3
+  art: ive-stopped-working
+  spk: m
+  note: បើកំពុងរកការងារ ថែមថា {I'm looking for a job}។ ប្រហែលគេស្គាល់កន្លែងណាមួយ
+  answers: en-what-do-you-do
+  scene: អ្នកជិតខាងសួរថារាល់ថ្ងៃទៅធ្វើអីនៅណា។ អ្នកឈប់ពីកន្លែងចាស់ពីរខែហើយ នៅផ្ទះសម្រាកសិន។
+  gloss: working = ធ្វើការ | right now = សព្វថ្ងៃ
+  find: unemployed, no job, looking for a job, អត់ការងារ, រកការងារ, ទំនេរ
+  since: 2026-12
+
+- id: en-how-much-do-you-make
+  heading: ការងាររបស់ខ្ញុំ
+  en: How much do you make?
+  km: មួយខែរកបានប៉ុន្មាន?
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: L
+  band: 3
+  art: salary-q
+  spk: m
+  note: "{make} នៅទីនេះគឺរកលុយបាន។ ជនបរទេសច្រើនអត់សូវសួរគ្នារឿងនេះទេ បើអត់ចង់ប្រាប់លេខ ក៏មិនអីដែរ"
+  reply: Enough to live on | ល្មមចាយ
+  gloss: make = រកបាន | to live on = សម្រាប់ចាយ
+  find: salary, money, earn, income, per month, ប្រាក់ខែ, ចំណូល, រកលុយ
+  since: 2026-12
+
+- id: en-hometown-famous-for
+  heading: អំពីខ្ញុំ
+  en: What's your hometown famous for?
+  km: ស្រុកអ្នកល្បីខាងអី?
+  ctx: 🗺️ ទើបប្រាប់ថាមកពីណា
+  dir: L
+  band: 3
+  spk: f
+  note: ប្តូរតាមស្រុកអ្នក៖ សូត្រ {silk}, ស្វាយ {mangoes}, ប្រាសាទ {temples}
+  reply: It's famous for pepper | ល្បីខាងម្រេច
+  find: province, known for, pepper, silk, mango, ខេត្ត, ស្រុកកំណើត, ពូកែខាង, សូត្រ, ស្វាយ
+  since: 2026-12
+
+- id: en-go-back-often
+  heading: អំពីខ្ញុំ
+  en: Do you go back often?
+  km: ទៅលេងស្រុកញឹកញាប់ទេ?
+  ctx: 🗺️ និយាយពីស្រុកកំណើត
+  dir: L
+  band: 3
+  spk: m
+  note: "{often} អ្នកខ្លះអានឮសំឡេង t អ្នកខ្លះអត់ឮ ត្រូវទាំងពីរ"
+  reply: Only for the holidays | ទៅតែពេលបុណ្យទេ
+  gloss: go back = ទៅលេងវិញ | Only = តែ | for the = ពេល
+  find: visit, home village, hometown, holidays, ស្រុកកំណើត, ទៅស្រុក, ភូមិ
+  since: 2026-12
+
+- id: en-good-at-fixing-things
+  heading: អំពីខ្ញុំ
+  en: I'm good at fixing things
+  km: ខ្ញុំពូកែជួសជុលរបស់របរ
+  ctx: 💬 គេសួរពីជំនាញអ្នក
+  dir: LS
+  band: 3
+  spk: f
+  note: ពូកែខាងអីមួយ គេថា {good at}៖ {I'm good at cooking}, {I'm good at math}
+  scene: មិត្តបរទេសសួរថាអ្នកពូកែអី។ កង្ហារ វិទ្យុ ម៉ូតូខូច អ្នកជិតខាងតែងយកមកឲ្យអ្នក។
+  chunks: I'm good at | fixing things
+  gloss: good at = ពូកែខាង | fixing = ជួសជុល | things = របស់របរ
+  find: repair, cooking, math, skill, ធ្វើម្ហូប, គណិត, ចេះធ្វើ, ខូច
+  since: 2026-12
+
+- id: en-really-into-volleyball
+  heading: អំពីខ្ញុំ
+  en: I'm really into volleyball
+  km: ខ្ញុំចូលចិត្តបាល់ទះខ្លាំងណាស់
+  ctx: 🏐 និយាយពីពេលទំនេរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{into} នៅទីនេះមិនមែនចូលទៅក្នុងទេ។ {I'm really into cooking} គឺគេចូលចិត្តធ្វើម្ហូបខ្លាំង"
+  gloss: really into = ចូលចិត្តខ្លាំង
+  find: hobby, sport, free time, love, cooking, កីឡា, ពេលទំនេរ, វាយបាល់
+  since: 2026-12
+
+- id: en-cant-stand-durian
+  heading: អំពីខ្ញុំ
+  en: I can't stand durian
+  km: ខ្ញុំទ្រាំនឹងធុរេនអត់បានទេ
+  ctx: 🍽️ មិត្តពុះផ្លែឈើ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{can't stand} មិនមែនឈរអត់បានទេ គឺស្អប់ខ្លាំង។ បើគេឲ្យញ៉ាំ និយាយទន់ៗវិញ៖ {I don't really like durian}"
+  scene: មិត្តពុះផ្លែឈើបន្លាមួយក្នុងបន្ទប់។ គេថាឆ្ងាញ់ណាស់ តែអ្នកខ្ទប់ច្រមុះរត់ចេញ។
+  gloss: can't stand = ទ្រាំអត់បាន
+  find: hate, smell, fruit, dislike, ធូរេន, ទុរេន, ក្លិន, អត់ចូលចិត្ត
+  since: 2026-12
+
+- id: en-i-quit-smoking
+  heading: អំពីខ្ញុំ
+  en: I quit smoking
+  km: ខ្ញុំឈប់ជក់បារីហើយ
+  ctx: 🚬 មិត្តហុចបារីឲ្យ
+  dir: LS
+  band: 3
+  spk: m
+  note: គេហុចបារីមក ឆ្លើយថា {No, thanks. I quit smoking}។ {quit} និយាយពីអតីតក៏ {quit} ដដែល
+  scene: មិត្តរួមការងារហុចបារីមួយដើមមក ដូចរាល់ដង។ តែបីអាទិត្យហើយដែលអ្នកអត់ប៉ះវាសោះ។
+  gloss: quit = ឈប់
+  find: cigarette, smoke, I don't smoke, stop, អត់ជក់, ផ្តាច់បារី, ថ្នាំជក់
+  since: 2026-12
+
+- id: en-never-been-on-a-plane
+  heading: អំពីខ្ញុំ
+  en: I've never been on a plane
+  km: ខ្ញុំអត់ធ្លាប់ជិះយន្តហោះទេ
+  ctx: ✈️ និយាយពីដើរលេង
+  dir: S
+  band: 3
+  spk: f
+  note: កន្លែងដែលអត់ធ្លាប់ទៅ ប្រើ {to}៖ {I've never been to Kampot}
+  scene: មិត្តរួមការងារនិយាយពីហោះទៅនេះទៅនោះ ដូចជិះឡានក្រុង។ អ្នកធ្លាប់តែឃើញវាពីលើដី។
+  chunks: I've never been | on a plane
+  gloss: never been on = អត់ធ្លាប់ជិះ
+  find: fly, flight, airplane, first time, កប៉ាល់ហោះ, ហោះ, លើកដំបូង
+  since: 2026-12
+
+- id: en-whats-your-dream
+  heading: អំពីខ្ញុំ
+  en: What's your dream?
+  km: ស្រមៃចង់ធ្វើអីដែរ?
+  ctx: 🌙 និយាយគ្នាលេងពេលយប់
+  dir: L
+  band: 3
+  spk: f
+  note: "{dream} ប្រើបានទាំងយល់សប្តិពេលគេង ទាំងរឿងដែលចង់បានក្នុងជីវិត"
+  reply: I want to have my own shop | ខ្ញុំចង់មានហាងខ្លួនឯង
+  find: goal, future, wish, hope, ក្តីស្រមៃ, គោលដៅ, អនាគត, បំណង
+  since: 2026-12
+
+- id: en-not-used-to-the-heat
+  heading: អំពីខ្ញុំ
+  en: I'm not used to the heat yet
+  km: ខ្ញុំអត់ទាន់ស៊ាំនឹងអាកាសធាតុក្តៅទេ
+  gloss: used to = ស៊ាំនឹង | heat = អាកាសធាតុក្តៅ | yet = ទាន់
+  ctx: 🥵 ជនបរទេសទើបមកដល់ខ្មែរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{I'm used to} គឺស៊ាំហើយ។ {I used to} វិញ គឺពីមុនធ្លាប់"
+  reply: Drink lots of water | ផឹកទឹកឲ្យច្រើនណា
+  find: hot, weather, sweat, get used to, ក្តៅ, ស៊ាំ, អាកាសធាតុ
+  since: 2026-12
+
+- id: en-why-do-you-ask
+  heading: ពេលមិនចង់ឆ្លើយ
+  en: Why do you ask?
+  km: ម៉េចក៏សួរអញ្ចឹង?
+  ctx: 💬 គេសួររឿងផ្ទាល់ខ្លួន
+  dir: LS
+  band: 3
+  art: why-do-you-ask-q
+  spk: f
+  note: និយាយតិចៗ ញញឹមបន្តិច កុំឲ្យស្តាប់ទៅដូចខឹង។ {Oh, why do you ask?} ស្តាប់ទៅទន់ជាង
+  scene: មនុស្សទើបស្គាល់ម្នាក់សួរថាអ្នករកលុយបានប៉ុន្មាន។ មុនឆ្លើយ អ្នកចង់ដឹងថាគាត់យកទៅធ្វើអី។
+  gloss: Why = ម៉េចក៏
+  find: private, nosy, stranger, personal question, ហេតុអីសួរ, ចង់ដឹងធ្វើអី, រឿងផ្ទាល់ខ្លួន
+  since: 2026-12
+
+- id: en-its-a-long-story
+  heading: ពេលមិនចង់ឆ្លើយ
+  en: It's a long story
+  km: រឿងវែងឆ្ងាយណាស់
+  ctx: 💬 គេសួរថាមានរឿងអី
+  dir: LS
+  band: 3
+  spk: m
+  note: គេថាអញ្ចឹង ច្រើនតែមានន័យថា អត់ចង់រៀបរាប់ឥឡូវទេ។ កុំសួរបន្តទៀត
+  scene: មិត្តសួរថាម៉េចអ្នកឈប់ពីកន្លែងចាស់។ រៀបរាប់ដល់ភ្លឺក៏មិនអស់។
+  also: [en-kh-rather-not-talk]
+  find: what happened, complicated, don't want to talk about it, ស្មុគស្មាញ, និយាយអត់អស់, រៀបរាប់
+  since: 2026-12
+
+- id: en-its-a-secret
+  heading: ពេលមិនចង់ឆ្លើយ
+  en: It's a secret!
+  km: រឿងសម្ងាត់!
+  ctx: 🤫 មិត្តសួរលេងៗ
+  dir: LS
+  band: 3
+  art: its-a-secret
+  spk: f
+  note: និយាយទាំងញញឹម គេដឹងថាអ្នកលេងសើច ហើយអត់ប្រាប់ទេ
+  scene: មិត្តសួរលេងៗថា អ្នកលួចស្រឡាញ់អ្នកណា។ អ្នកអៀន អត់ចង់ប្រាប់ទេ តែក៏អត់ខឹងដែរ។
+  find: not telling, won't tell you, private, អាថ៌កំបាំង, អត់ប្រាប់ទេ, លាក់
+  since: 2026-12
+
+- id: en-kh-rather-not-talk
+  heading: ពេលមិនចង់ឆ្លើយ
+  en: I'd rather not talk about it
+  km: ខ្ញុំសុំមិននិយាយពីរឿងហ្នឹងណា
+  gloss: it = រឿងហ្នឹង
+  ctx: 💬 គេសួររឿងឯកជន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I'd rather not} ស្តាប់ទៅគួរសមជាង {I don't want to}។ រួចប្តូររឿង៖ {Let's talk about something else}"
+  scene: គេសួរអ្នកម្តងហើយម្តងទៀតពីរឿងឈឺចាប់ក្នុងគ្រួសារអ្នក។ អ្នកចង់ឲ្យគេឈប់សួរ តែនៅតែគួរសម។
+  chunks: I'd rather not | talk about it
+  find: private, personal, don't want to, អត់ចង់និយាយ, រឿងផ្ទាល់ខ្លួន, ឯកជន
+  since: 2026-12
+
+- id: en-talk-about-something-else
+  heading: ពេលមិនចង់ឆ្លើយ
+  en: Let's talk about something else
+  km: តោះនិយាយរឿងផ្សេងវិញ
+  ctx: 💬 គេសួររឿងផ្ទាល់ខ្លួនច្រើន
+  dir: LS
+  band: 3
+  art: talk-about-something-else
+  spk: f
+  scene: គេសួរអ្នកពីលុយ រួចពីប្តីប្រពន្ធ រួចពីលុយទៀត។ អ្នកចង់ជជែកបន្ត តែអត់ចង់និយាយរឿងហ្នឹង។
+  also: [en-kh-rather-not-talk]
+  chunks: Let's talk about | something else
+  find: change the subject, private, don't want to talk about it, ប្តូររឿង, ឈប់និយាយរឿងហ្នឹង, រឿងផ្ទាល់ខ្លួន
+  since: 2026-12
+
+- id: en-not-my-real-birthday
+  heading: ឈ្មោះ និងអាយុ
+  en: That's not my real birthday
+  km: ហ្នឹងមិនមែនថ្ងៃកំណើតពិតរបស់ខ្ញុំទេ
+  ctx: 📱 គេមើលហ្វេសប៊ុកអ្នក
+  dir: S
+  band: 4
+  spk: m
+  note: ចង់ពន្យល់ថែម និយាយថា {It's only on my ID}៖ មានតែក្នុងអត្តសញ្ញាណប័ណ្ណទេ
+  scene: មិត្តបរទេសយកនំខេកមកជូន ព្រោះឃើញក្នុងហ្វេសប៊ុក។ តាមពិតអ្នកកើតខែផ្សេង។
+  chunks: That's not | my real birthday
+  gloss: not = មិនមែន | birthday = ថ្ងៃកំណើត
+  find: ID card, date of birth, wrong date, អត្តសញ្ញាណប័ណ្ណ, សំបុត្រកំណើត, ខួបកំណើត
+  since: 2026-12
+
+- id: en-had-to-drop-out-of-school
+  heading: ការងាររបស់ខ្ញុំ
+  en: I had to drop out of school
+  km: ខ្ញុំបង្ខំចិត្តឈប់រៀន
+  ctx: 📚 គេសួរពីការរៀន
+  dir: S
+  band: 4
+  spk: f
+  note: "{drop out} គឺឈប់រៀនពាក់កណ្តាលទី។ កុំថា {leave school early}៖ គេអាចយល់ថាចេញពីសាលាមុនម៉ោង"
+  scene: គេសួរថាអ្នករៀនចប់ពីសាលាណា។ កាលហ្នឹងផ្ទះខ្វះលុយ ហើយអ្នកត្រូវទៅរកលុយចិញ្ចឹមប្អូនៗ។
+  chunks: I had to | drop out of school
+  gloss: had to = បង្ខំចិត្ត
+  find: quit school, left school, study, education, បោះបង់ការសិក្សា, រៀនអត់ចប់, សាលា
+  since: 2026-12
+
+- id: en-we-were-poor-but-happy
+  heading: អំពីខ្ញុំ
+  en: We were poor, but happy
+  km: កាលហ្នឹងពួកខ្ញុំក្រ តែសប្បាយ
+  ctx: 🌾 និយាយពីកាលនៅតូច
+  dir: LS
+  band: 4
+  spk: m
+  scene: គេសួរថាកាលនៅតូចជីវិតម៉េចដែរ។ ផ្ទះអ្នកអត់សូវមានលុយ តែល្ងាចឡើងបងប្អូនលេងសើចជាមួយគ្នា។
+  gloss: We were = កាលហ្នឹងយើង
+  find: childhood, village, when I was little, no money, កាលពីក្មេង, ជនបទ, ភូមិ, អត់លុយ
+  since: 2026-12

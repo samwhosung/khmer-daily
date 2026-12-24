@@ -1,0 +1,3133 @@
+- id: en-office-have-a-minute
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Do you have a minute?
+  km: ទំនេរបន្តិចទេ?
+  gloss: what is it = មានការអី
+  ctx: 💼 នៅកន្លែងធ្វើការ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: គេសុំពេលនិយាយបន្តិច មិនមែនតែមួយនាទីគត់ទេ
+  reply: Sure. What is it? | បាន មានការអីដែរ?
+  scene: អ្នកចង់សួរប្រធានរឿងមួយ តែគាត់កំពុងមើលកុំព្យូទ័រ។
+  also: [en-excuse-me, en-basics-ask-a-question]
+  find: free, busy, quick question, moment, រំខាន, សួរបន្តិច, មានការ
+  since: 2026-12
+  art: are-you-busy-q
+
+- id: en-office-explain-again
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Could you explain that again?
+  km: ជួយពន្យល់ម្តងទៀតបានទេ?
+  ctx: 💼 គេប្រាប់របៀបធ្វើ
+  dir: S
+  band: 3
+  topic: everyone
+  spk: m
+  note: ស្តាប់អត់ទាន់ និយាយថា {Could you say that again?}។ ស្តាប់ទាន់ តែអត់យល់ និយាយឃ្លានេះ
+  scene: ប្រធានប្រាប់របៀបធ្វើតារាងថ្មី។ អ្នកឮគ្រប់ពាក្យ តែនៅអត់យល់។
+  also: [en-dont-understand, en-show-me-how]
+  find: repeat, understand, not clear, អត់យល់, ឆ្ងល់, បង្រៀន
+  since: 2026-12
+
+- id: en-office-when-need-it
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: When do you need it?
+  km: ត្រូវការពេលណាដែរ?
+  gloss: by = យ៉ាងយូរ
+  ctx: 💼 ពេលទទួលការងារ
+  dir: LS
+  band: 2
+  spk: f
+  note: សួរថ្ងៃឲ្យច្បាស់ ល្អជាងឆ្លើយតែ {OK}
+  reply: By tomorrow morning | យ៉ាងយូរព្រឹកស្អែក
+  reply_by: them
+  scene: ប្រធានឲ្យឯកសារមួយមកធ្វើ តែអត់ប្រាប់ថ្ងៃកំណត់ទេ។
+  find: deadline, due date, by when, urgent, ថ្ងៃកំណត់, ប្រញាប់
+  since: 2026-12
+  art: work-when-do-you-need-it-q
+
+- id: en-office-report-ready
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Is the report ready?
+  km: របាយការណ៍រួចហើយឬនៅ?
+  gloss: is = តើ
+  ctx: 💼 ប្រធានសួរ
+  dir: L
+  band: 2
+  spk: m
+  note: ឆ្លើយថា {It's done} ឬ {I'm working on it} ក៏ត្រូវ។ ខ្លះសួរខ្លីៗថា {Finished?}
+  reply: Almost. I'll send it this afternoon | ជិតរួចហើយ រសៀលនេះខ្ញុំផ្ញើជូន
+  find: finished, done, document, paper, ឯកសារ, ធ្វើរួច
+  since: 2026-12
+
+- id: en-office-working-on-it
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: I'm working on it
+  km: ខ្ញុំកំពុងធ្វើហើយ
+  ctx: 💼 សួរថារួចឬនៅ
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយបែបនេះ ពេលបានចាប់ផ្តើមធ្វើមែន។ បើអត់ទាន់ធ្វើសោះ និយាយថា {Not yet}
+  answers: en-office-report-ready
+  scene: ប្រធានសួររកបញ្ជីតម្លៃ។ អ្នកធ្វើបានពាក់កណ្តាលហើយ។
+  also: [en-not-yet]
+  find: in progress, almost done, busy with it, កំពុងធ្វើការ, មិនទាន់រួច
+  since: 2026-12
+
+- id: en-office-its-done
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: It's done
+  km: ធ្វើរួចហើយ
+  ctx: 💼 និយាយពីការងារ
+  dir: LS
+  band: 2
+  spk: m
+  note: និយាយថា {It's finished} ក៏បាន។ កុំភ្លេចសំឡេង t ខាងចុង {finished}
+  answers: en-office-report-ready
+  scene: ប្រធានផ្ញើសារមកសួរពីការងារម្សិលមិញ។ អ្នកគ្មានអីត្រូវធ្វើទៀតទេ។
+  also: [en-study-im-finished]
+  same: [en-study-im-finished]
+  find: finished, completed, ready, ចប់ហើយ, ហើយហើយ, សម្រេច
+  since: 2026-12
+  art: done-finished
+
+- id: en-office-is-this-right
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Is this right?
+  km: ធ្វើអញ្ចេះត្រូវទេ?
+  ctx: 💼 បង្ហាញការងារឲ្យគេមើល
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: "{right} ត្រង់នេះមានន័យថា ត្រឹមត្រូវ មិនមែនខាងស្តាំទេ"
+  reply: Yes, that looks good | ត្រូវហើយ ល្អហើយ
+  reply_by: them
+  scene: ប្រធានឲ្យបំពេញតារាងវែងមួយ។ អ្នកធ្វើបានមួយជួរ ហើយយកទៅបង្ហាញគាត់សិន។
+  find: correct, check, like this, mistake, ត្រឹមត្រូវ, ខុស, អញ្ចឹង
+  since: 2026-12
+  art: is-that-right
+
+- id: en-office-send-file
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Can you send me the file?
+  km: ផ្ញើឯកសារឲ្យខ្ញុំបានទេ?
+  gloss: the file = ឯកសារ
+  ctx: 💻 ជាមួយមិត្តរួមការងារ
+  dir: LS
+  band: 2
+  spk: m
+  note: បើផ្ញើហើយ ឆ្លើយថា {I just sent it}។ ប្តូរ {the file} ទៅជា {the photo} ឬ {the link} ក៏បាន
+  reply: Sure, I'll send it now | បាន ខ្ញុំផ្ញើឥឡូវហ្នឹង
+  scene: អ្នកត្រូវការតារាងតម្លៃ តែវានៅក្នុងកុំព្យូទ័រមិត្តរួមការងារ។ ថ្ងៃនេះគេធ្វើការនៅផ្ទះ។
+  also: [en-phone-telegram]
+  find: document, attach, photo, link, invoice, email, ហ្វាល, រូបថត
+  since: 2026-12
+
+- id: en-office-just-sent-it
+  heading: ឯកសារ និងអ៊ីមែល
+  en: I just sent it
+  km: ខ្ញុំទើបផ្ញើទៅហើយ
+  ctx: 📱 គេសួររកឯកសារ
+  dir: LS
+  band: 2
+  spk: f
+  note: បញ្ចេញសំឡេង t ចុងពាក្យ {sent} ឲ្យឮ
+  reply: Got it, thanks | បានហើយ អរគុណ
+  reply_by: them
+  answers: en-office-send-file
+  scene: ប្រធានសួររករូបថត។ មួយនាទីមុន អ្នកដាក់ចូលតេឡេក្រាមឲ្យគាត់រួចហើយ។
+  find: already sent, email, Telegram, ផ្ញើរួច, តេឡេក្រាម
+  since: 2026-12
+
+- id: en-office-what-time-meeting
+  heading: ប្រជុំ
+  en: What time is the meeting?
+  km: ប្រជុំម៉ោងប៉ុន្មាន?
+  gloss: at = ម៉ោង | the meeting = ប្រជុំ
+  ctx: 📅 នៅការិយាល័យ
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រាប់ម៉ោង ដាក់ {at} ពីមុខ ដូចជា {at two} ឬ {at nine thirty}
+  reply: It's at two | ម៉ោងពីរ
+  scene: រសៀលនេះក្រុមអ្នកត្រូវអង្គុយនិយាយការងារជាមួយប្រធាន តែអ្នកភ្លេចម៉ោង។
+  find: when, schedule, start, កិច្ចប្រជុំ, ម៉ោងណា, កាលវិភាគ
+  since: 2026-12
+  art: work-what-time-is-the-meeting-q
+
+- id: en-office-finish-by-friday
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Can you finish it by Friday?
+  km: យ៉ាងយូរថ្ងៃសុក្រ ធ្វើឲ្យរួចបានទេ?
+  ctx: 📅 ប្រធានឲ្យការងារ
+  dir: L
+  band: 2
+  spk: f
+  note: "{by Friday} គឺយឺតបំផុតថ្ងៃសុក្រ។ បើខ្លាចអត់ទាន់ សុំគេជាមុនថា {Can I have one more day?}"
+  reply: Yes, by Friday | បាទ/ចាស យ៉ាងយូរថ្ងៃសុក្រ
+  find: deadline, due, done by, ថ្ងៃកំណត់, ឲ្យទាន់
+  since: 2026-12
+
+- id: en-office-im-new-here
+  heading: ជាមួយមិត្តរួមការងារ
+  en: I'm new here
+  km: ខ្ញុំទើបចូលថ្មីទេ
+  ctx: 👋 នៅកន្លែងធ្វើការ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: បើគេសួរអី អ្នកអត់ទាន់ដឹង ថែមថា {Let me ask someone}
+  scene: ជនបរទេសម្នាក់សួរអ្នករឿងការងារ អ្នកឆ្លើយអត់ទាន់ចេះ។ អ្នកទើបចូលធ្វើសប្តាហ៍នេះ។
+  also: [en-let-me-check, en-im-not-sure, en-dont-know]
+  find: new job, first day, just started, បុគ្គលិកថ្មី, ទើបចូលធ្វើការ
+  since: 2026-12
+  art: work-im-new-here
+
+- id: en-office-shes-in-a-meeting
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: She's in a meeting right now
+  km: ឥឡូវគាត់កំពុងប្រជុំ
+  chunks: She's | in a meeting | right now
+  ctx: 💼 គេសួររកប្រធានស្រី
+  dir: LS
+  band: 2
+  spk: f
+  note: ខ្មែរហៅ គាត់ ទាំងពីរ តែអង់គ្លេស ស្រីប្រើ {she} ប្រុសប្រើ {he}
+  scene: ភ្ញៀវមករកអ្នកគ្រូនាយិកា។ គាត់នៅក្នុងបន្ទប់ជាមួយគ្រូៗទាំងអស់។
+  also: [en-wait-a-moment]
+  find: busy, not available, he, ជាប់ប្រជុំ, រវល់
+  since: 2026-12
+
+- id: en-office-what-did-he-say
+  heading: ជួយបកប្រែ
+  en: What did he say?
+  km: គាត់ថាម៉េច?
+  ctx: 💬 ជនបរទេសស្តាប់ខ្មែរអត់យល់
+  dir: L
+  band: 2
+  topic: everyone
+  spk: m
+  note: ផ្តើមចម្លើយថា {He says} ហើយនិយាយតែរឿងសំខាន់ក៏បាន
+  reply: He says he can come tomorrow | គាត់ថាស្អែកគាត់មកបាន
+  find: translate, interpreter, she said, បកប្រែ, និយាយថាម៉េច
+  since: 2026-12
+
+- id: en-office-fill-out-form
+  heading: ធនាគារ និងបែបបទ
+  en: Please fill out this form
+  km: សូមបំពេញបែបបទនេះ
+  ctx: 📝 នៅបញ្ជរ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{fill out} គឺសរសេរបំពេញ។ ខ្លះនិយាយថា {fill in}"
+  scene: អតិថិជនថ្មីមកដល់បញ្ជរ។ អ្នកហុចក្រដាសមួយសន្លឹកឲ្យគេសរសេរឈ្មោះ និងអាសយដ្ឋាន។
+  find: fill in, application, paperwork, document, ហ្វម, ឯកសារ, សរសេរឈ្មោះ
+  since: 2026-12
+
+- id: en-office-tomorrow-off
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: Can I take tomorrow off?
+  km: ស្អែកខ្ញុំសុំឈប់មួយថ្ងៃបានទេ?
+  gloss: take = សុំ | off = ឈប់
+  ctx: 📅 ជាមួយប្រធាន
+  dir: S
+  band: 3
+  topic: everyone
+  spk: m
+  note: ប្រាប់មូលហេតុខ្លីៗបាន ដូចជា {My son is sick}
+  reply: Sure, no problem | បាន អត់អីទេ
+  reply_by: them
+  scene: អ្នកចូលទៅជួបប្រធាន។ ស្អែកមានបុណ្យនៅស្រុកកំណើត អ្នកចង់ទៅ។
+  find: day off, leave, holiday, permission, សុំច្បាប់, សម្រាក
+  since: 2026-12
+  art: can-i-have-tomorrow-off-q
+
+- id: en-office-sokha-from-bank
+  heading: ធនាគារ និងបែបបទ
+  en: This is Sokha from the bank
+  km: ខ្ញុំសុខា តេមកពីធនាគារ
+  gloss: this is = ខ្ញុំ
+  ctx: 📞 តេទៅអតិថិជន
+  dir: S
+  band: 3
+  spk: m
+  note: តាមទូរស័ព្ទ គេច្រើនប្រើ {This is} ជាង {I'm}។ ពេលអ្នកនិយាយ ដាក់ឈ្មោះ និងកន្លែងធ្វើការរបស់អ្នក
+  scene: អតិថិជនបរទេសទើបលើកទូរស័ព្ទ។ អ្នកឈ្មោះសុខា ធ្វើការនៅធនាគារ។
+  find: call, calling from, introduce, my name is, ទូរស័ព្ទ, ឈ្មោះ
+  since: 2026-12
+
+- id: en-office-good-job
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Good job!
+  km: ធ្វើបានល្អណាស់!
+  ctx: 💼 ប្រធានមើលការងាររួច
+  dir: L
+  band: 2
+  topic: everyone
+  spk: f
+  note: គេសរសើរស្នាដៃអ្នក មិនមែនថាអ្នកមានការងារល្អទេ
+  reply: Thank you! | អរគុណ!
+  find: well done, great work, praise, សរសើរ, ពូកែ
+  since: 2026-12
+
+- id: en-office-how-many-finished
+  heading: រោងចក្រ
+  en: How many are finished?
+  km: បានប៉ុន្មានហើយ?
+  ctx: 🏭 ប្រធានដើរមកមើល
+  dir: L
+  band: 2
+  spk: m
+  note: ខ្លះសួរថា {How many are done?}។ ឆ្លើយតែលេខក៏បាន
+  reply: About two hundred | ប្រហែលពីររយ
+  find: count, pieces, done, factory, ចំនួន, រោងចក្រ, រួចប៉ុន្មាន
+  since: 2026-12
+
+- id: en-office-machine-broken
+  heading: រោងចក្រ
+  en: This machine is broken
+  km: ម៉ាស៊ីននេះខូចហើយ
+  ctx: 🏭 ប្រាប់ប្រធានបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: ប្រាប់ពេលផង ដូចជា {It stopped this morning}
+  scene: ម៉ាស៊ីនដេររបស់អ្នកលែងដើរ។ ប្រធានបរទេសដើរកាត់មុខអ្នក។
+  also: [en-its-not-working]
+  find: not working, repair, mechanic, factory, ជួសជុល, ជាង, រោងចក្រ
+  since: 2026-12
+
+- id: en-office-when-youre-done
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Let me know when you're done
+  km: ធ្វើរួច ប្រាប់ខ្ញុំផងណា
+  gloss: I will = ចាំខ្ញុំប្រាប់
+  ctx: 💼 ប្រធានឲ្យការងារ
+  dir: L
+  band: 2
+  spk: f
+  note: ធ្វើចប់ ផ្ញើសារខ្លីៗថា {It's done} ក៏បានហើយ
+  reply: OK, I will | បាទ/ចាស ចាំខ្ញុំប្រាប់
+  find: tell me, finished, finish, ចប់, ហើយ, ជូនដំណឹង
+  since: 2026-12
+
+- id: en-office-whos-responsible
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Who's responsible for this?
+  km: រឿងនេះអ្នកណាទទួលខុសត្រូវ?
+  gloss: I am = ខ្ញុំ | is = តើ
+  ctx: 📋 គេកាន់ក្រដាសមួយមក
+  dir: L
+  band: 3
+  spk: m
+  note: មិនមែនរកអ្នកខុសរហូតទេ។ ច្រើនតែចង់ដឹងថាអ្នកណាមើលការងារហ្នឹង
+  reply: I am. Is something wrong? | ខ្ញុំហ្នឹងហើយ មានរឿងអីមែន?
+  find: in charge, manager, take care of, អ្នកមើលការ, បន្ទុក, ភារកិច្ច
+  since: 2026-12
+
+- id: en-office-take-a-look
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Can you take a look at this?
+  km: ជួយមើលនេះបន្តិចបានទេ?
+  ctx: 💼 គេបង្ហាញឯកសារ
+  dir: L
+  band: 2
+  spk: m
+  note: គេចង់ឲ្យពិនិត្យ ហើយប្រាប់យោបល់។ បើអ្នកសុំគេវិញ និយាយថា {Could you check this, please?}
+  reply: Sure, let me see | បាន ចាំខ្ញុំមើល
+  find: check, review, feedback, opinion, ពិនិត្យ, យោបល់
+  since: 2026-12
+
+- id: en-office-any-update
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Any update on this?
+  km: រឿងនេះដល់ណាហើយ?
+  gloss: not yet = អត់ទាន់ទេ
+  ctx: 📱 ប្រធានផ្ញើសារមក
+  dir: L
+  band: 3
+  spk: f
+  note: គេកំពុងរង់ចាំដំណឹង។ ទោះអត់ទាន់មានអីថ្មី ក៏គួរឆ្លើយគេដែរ
+  reply: Not yet. I'll call them again | អត់ទាន់ទេ ចាំខ្ញុំតេទៅគេម្តងទៀត
+  find: news, progress, follow up, ដំណឹង, ព័ត៌មានថ្មី
+  since: 2026-12
+
+- id: en-office-no-rush
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: There's no rush
+  km: អត់ប្រញាប់ទេ
+  ctx: 💼 ប្រធានឲ្យការងារ
+  dir: L
+  band: 3
+  spk: m
+  note: នៅតែត្រូវធ្វើ គ្រាន់តែមិនបាច់ធ្វើភ្លាមៗ
+  find: take your time, not urgent, hurry, យឺតៗ, មិនបាច់ប្រញាប់
+  since: 2026-12
+
+- id: en-office-sign-this
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Could you sign this, please?
+  km: ជួយស៊ីញ៉េនេះបន្តិចបានទេ?
+  gloss: where = ត្រង់ណា
+  chunks: Could you | sign this, | please?
+  ctx: 📝 ហុចឯកសារមួយ
+  dir: LS
+  band: 3
+  spk: f
+  note: អក្សរ g ក្នុង {sign} អត់អានទេ
+  reply: Sure. Where do I sign? | បាន ស៊ីញ៉េត្រង់ណា?
+  scene: លិខិតសុំច្បាប់រួចរាល់ហើយ នៅខ្វះតែហត្ថលេខាប្រធាន។
+  find: signature, contract, paper, ហត្ថលេខា, ចុះហត្ថលេខា, កិច្ចសន្យា
+  since: 2026-12
+  art: sign-here
+
+- id: en-office-he-says-not-ready
+  heading: ជួយបកប្រែ
+  en: He says it's not ready yet
+  km: គាត់ថាអត់ទាន់រួចទេ
+  ctx: 💬 បកប្រែឲ្យប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  note: បើស្រី និយាយថា {She says}។ កុំភ្លេចសំឡេង s ចុងពាក្យ {says}
+  answers: en-office-what-did-he-say
+  scene: ប្រធានមកយកតុថ្មី។ ជាងប្រុសម្នាក់ប្រាប់អ្នកជាភាសាខ្មែរថា ត្រូវចាំពីរថ្ងៃទៀត។
+  find: she says, translate, not finished, បកប្រែ, និយាយថា, មិនទាន់
+  since: 2026-12
+
+- id: en-office-translate-this
+  heading: ជួយបកប្រែ
+  en: Can you translate this for me?
+  km: ជួយបកប្រែអានេះឲ្យខ្ញុំបានទេ?
+  gloss: for me = ឲ្យខ្ញុំ | first = សិន
+  ctx: 📄 ជនបរទេសកាន់សំបុត្រខ្មែរ
+  dir: L
+  band: 3
+  topic: everyone
+  spk: m
+  note: ខ្លះសួរថា {What does this say?} ប្រាប់ន័យខ្លីៗក៏បាន ដូចជា {It says we have to pay today}
+  reply: Sure, let me read it first | បាន ចាំខ្ញុំអានសិន
+  find: translation, Khmer, letter, what does this say, ភាសាខ្មែរ, សំបុត្រ, អានឲ្យ
+  since: 2026-12
+
+- id: en-office-call-them-for-me
+  heading: ជួយបកប្រែ
+  en: Can you call them for me?
+  km: តេទៅគេឲ្យខ្ញុំបានទេ?
+  gloss: for me = ជំនួសខ្ញុំ
+  ctx: 📞 ជនបរទេសសុំជួយ
+  dir: L
+  band: 3
+  topic: everyone
+  spk: f
+  note: "{for me} គឺតេជំនួសខ្ញុំ មិនមែនតេមកខ្ញុំទេ"
+  reply: Sure. What should I say? | បាន ឲ្យខ្ញុំនិយាយថាម៉េច?
+  find: phone, ring, landlord, on my behalf, ទូរស័ព្ទ, ជំនួស, ម្ចាស់ផ្ទះ
+  since: 2026-12
+
+- id: en-office-any-questions
+  heading: ប្រជុំ
+  topic: everyone
+  en: Any questions?
+  km: មានអីចង់សួរទេ?
+  ctx: 💼 ពន្យល់ ឬប្រជុំជិតចប់
+  dir: LS
+  band: 2
+  spk: m
+  note: ប្រយ័ត្ន៖ ឆ្លើយ {Yes} គេរង់ចាំស្តាប់សំណួរអ្នក។ បើអត់មានអីសួរ ផ្តើមថា {No}
+  reply: No, it's clear. Thank you | អត់ទេ យល់ហើយ អរគុណ
+  scene: អ្នកបង្ហាញការងារមុខគេចប់ហើយ។ គេអង្គុយស្ងៀម ធ្វើមុខឆ្ងល់ៗ។
+  find: presentation, ask, clear, understand, សំណួរ, ឆ្ងល់
+  since: 2026-12
+
+- id: en-office-thursday-work
+  heading: ប្រជុំ
+  en: Does Thursday work for you?
+  km: ថ្ងៃព្រហស្បតិ៍បានទេ?
+  gloss: work = បាន | fine = បាន
+  ctx: 📅 កំពុងណាត់ប្រជុំ
+  dir: L
+  band: 3
+  spk: f
+  note: "{work} ត្រង់នេះមិនមែនធ្វើការទេ គឺសួរថាអ្នកទំនេរឬអត់។ បើអត់បាន និយាយថា {Sorry, how about Friday?}"
+  reply: Yes, Thursday's fine | បាទ/ចាស ថ្ងៃព្រហស្បតិ៍បាន
+  find: free, available, schedule, appointment, ណាត់, ទំនេរ, ត្រូវពេល
+  since: 2026-12
+
+- id: en-office-take-a-message
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Can I take a message?
+  km: ចង់ផ្តាំអីទេ?
+  ctx: 📞 គេតេមករកប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  note: ឬសួរថា {Would you like to leave a message?} ក៏បាន។ រួចកត់ឈ្មោះ និងលេខទូរស័ព្ទគេទុក
+  reply: Yes, please ask him to call me | បាទ/ចាស ប្រាប់គាត់ឲ្យតេមកខ្ញុំផង
+  reply_by: them
+  scene: គេតេមករកប្រធាន តែគាត់ចេញក្រៅ។ អ្នកចង់ជួយប្រាប់គាត់តាមក្រោយ។
+  find: leave a message, call back, not here, ផ្តាំសារ, ទុកសារ, he's not here, boss, ថៅកែអត់នៅ, ផ្តាំថៅកែ
+  since: 2026-12
+
+- id: en-office-here-to-see
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: I'm here to see Sarah
+  km: ខ្ញុំមកជួបសារ៉ា
+  gloss: have an appointment = បានណាត់
+  ctx: 🏢 ភ្ញៀវចូលការិយាល័យ
+  dir: L
+  band: 3
+  spk: m
+  note: "{see} ត្រង់នេះគឺជួប។ ឆ្លើយថា {One moment, please} ក៏បាន រួចតេប្រាប់គាត់"
+  reply: Do you have an appointment? | បានណាត់គ្នាទេ?
+  find: visitor, appointment, meet, reception, ណាត់ជួប, ភ្ញៀវ
+  since: 2026-12
+
+- id: en-office-email-address
+  heading: ឯកសារ និងអ៊ីមែល
+  en: What's your email address?
+  km: អ៊ីមែលអីដែរ?
+  gloss: write it down = សរសេរ | for you = ឲ្យអ្នក
+  ctx: 📝 កំពុងកត់ព័ត៌មាន
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: សញ្ញា @ អានថា {at} ហើយសញ្ញាចុច អានថា {dot}
+  reply: I'll write it down for you | ចាំខ្ញុំសរសេរឲ្យ
+  scene: អតិថិជនចង់ឲ្យអ្នកផ្ញើតារាងតម្លៃ តែគេអត់ប្រើតេឡេក្រាមទេ។
+  find: contact, at, dot, Gmail, អាសយដ្ឋាន, ទំនាក់ទំនង
+  since: 2026-12
+
+- id: en-office-on-mute
+  heading: ប្រជុំ
+  en: You're on mute
+  km: អ្នកភ្លេចបើកមេក្រូហើយ
+  ctx: 💻 ប្រជុំតាមអនឡាញ
+  dir: LS
+  band: 3
+  spk: m
+  note: បើគេប្រាប់អ្នកវិញ បើកមេក្រូ ហើយនិយាយថា {Sorry! Can you hear me now?}
+  scene: ក្នុងប្រជុំតាមអនឡាញ មាត់គេកម្រើក តែគ្មានអ្នកណាឮគេនិយាយអីទេ។
+  also: [en-phone-cant-hear]
+  find: microphone, unmute, Zoom, online meeting, បិទសំឡេង, អត់ឮ, ហ្ស៊ូម
+  since: 2026-12
+
+- id: en-office-leave-early
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: Can I leave early today?
+  km: ថ្ងៃនេះខ្ញុំសុំចេញមុនម៉ោងបានទេ?
+  gloss: leave = ចេញ | early = មុនម៉ោង
+  chunks: Can I | leave early | today?
+  ctx: 🕒 ជាមួយប្រធាន
+  dir: S
+  band: 3
+  topic: everyone
+  spk: f
+  note: ប្រាប់មូលហេតុបាន ដូចជា {I have to pick up my son}
+  reply: Sure. See you tomorrow | បាន ស្អែកជួបគ្នា
+  reply_by: them
+  scene: អ្នកទៅជួបប្រធាន។ សាលាតេមកថាកូនអ្នកក្តៅខ្លួន ឲ្យទៅយកឥឡូវ។
+  find: go home early, permission, pick up my son, សុំច្បាប់, ទៅផ្ទះមុន
+  since: 2026-12
+  art: can-i-leave-early-today-q
+
+- id: en-office-monday-holiday
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: Is Monday a holiday?
+  km: ថ្ងៃច័ន្ទឈប់សម្រាកមែនទេ?
+  gloss: is = តើ | is = គឺ
+  ctx: 📅 ប្រធានបរទេសសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{holiday} គឺថ្ងៃបុណ្យឈប់សម្រាក។ ថ្ងៃឈប់ផ្ទាល់ខ្លួន គេថា {day off}"
+  reply: Yes, the office is closed | មែនហើយ ការិយាល័យបិទ
+  find: day off, closed, public holiday, ថ្ងៃបុណ្យ, បិទ
+  since: 2026-12
+
+- id: en-office-work-overtime
+  heading: រោងចក្រ
+  en: Can you work overtime tonight?
+  km: យប់នេះថែមម៉ោងបានទេ?
+  ctx: 🕒 ប្រធានសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: ខ្លះហៅខ្លីៗថា {OT}។ បើអត់បាន និយាយថា {Sorry, I can't tonight}
+  reply: Sure. Until what time? | បាន ដល់ម៉ោងប៉ុន្មាន?
+  find: OT, extra hours, stay late, factory, ម៉ោងបន្ថែម, អូធី, រោងចក្រ
+  since: 2026-12
+
+- id: en-office-do-one-again
+  heading: រោងចក្រ
+  en: Please do this one again
+  km: អានេះធ្វើម្តងទៀតណា
+  gloss: what's wrong with = ខុសត្រង់ណា
+  ctx: 🏭 គេពិនិត្យទំនិញ
+  dir: L
+  band: 3
+  spk: f
+  note: គេចង់ឲ្យកែតែមួយនេះ។ បើឮ {all of them} គឺទាំងអស់
+  reply: OK. What's wrong with it? | បាទ/ចាស ខុសត្រង់ណាដែរ?
+  find: redo, fix, mistake, quality, factory, កែ, ខុស, រោងចក្រ
+  since: 2026-12
+
+- id: en-office-five-dollar-fee
+  heading: ធនាគារ និងបែបបទ
+  en: There's a $5 fee
+  km: មានគិតថ្លៃសេវាប្រាំដុល្លារ
+  ctx: 🏦 ប្រាប់អតិថិជន
+  dir: S
+  band: 3
+  spk: m
+  note: អាន {fee} ឲ្យច្បាស់ កុំឲ្យដូច {free} ដែលមានន័យថា អត់គិតលុយ
+  scene: អតិថិជនចង់ផ្ញើលុយទៅក្រៅប្រទេស។ ធនាគារយក $5 អ្នកត្រូវប្រាប់គេមុន។
+  find: charge, cost, bank, transfer, គិតលុយ, សេវាកម្ម, ធនាគារ
+  since: 2026-12
+
+- id: en-office-open-account
+  heading: ធនាគារ និងបែបបទ
+  en: I'd like to open an account
+  km: ខ្ញុំចង់បើកគណនី
+  gloss: an account = គណនី
+  topic: everyone
+  ctx: 🏦 នៅបញ្ជរធនាគារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{account} នៅធនាគារ គឺកុងលុយ។ តាមអនឡាញ គឺគណនីសម្រាប់ចូលប្រើ"
+  reply: Sure. Can I see your ID? | បាន សុំមើលអត្តសញ្ញាណប័ណ្ណបន្តិច
+  reply_by: them
+  scene: អ្នកអង្គុយមុខបុគ្គលិកធនាគារ។ អ្នកត្រូវបើកប្រាក់ខែតាមធនាគារ តែអត់ទាន់មានលេខកុង។
+  chunks: I'd like to | open an account
+  find: bank account, savings, deposit, បើកកុង, កុងលុយ, សន្សំ
+  since: 2026-12
+
+- id: en-office-talk-in-private
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Can we talk in private?
+  km: សុំនិយាយគ្នាតែពីរនាក់បានទេ?
+  ctx: 🚪 មានមនុស្សច្រើននៅជិត
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: "{in private} គឺអត់ឲ្យអ្នកផ្សេងឮ។ បើប្រធាននិយាយបែបនេះ មិនប្រាកដថាមានរឿងអាក្រក់ទេ"
+  reply: Sure, come in | បាន ចូលមក
+  reply_by: them
+  scene: អ្នកមានរឿងចង់ជម្រាបប្រធាន តែអត់ចង់ឲ្យមិត្តរួមការងារឮទេ។
+  also: [en-office-have-a-minute]
+  find: alone, secret, personal, close the door, ផ្ទាល់ខ្លួន, រឿងសម្ងាត់
+  since: 2026-12
+
+- id: en-office-tell-me-sooner
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Next time, please tell me sooner
+  km: លើកក្រោយ ប្រាប់ខ្ញុំឲ្យឆាប់ជាងនេះណា
+  gloss: I will = ចាំខ្ញុំប្រាប់
+  ctx: 💼 ប្រធានទើបដឹងបញ្ហា
+  dir: L
+  band: 3
+  spk: m
+  note: ប្រធានបរទេសច្រើនចង់ដឹងភ្លាម ទោះបញ្ហាតូចក៏ដោយ
+  reply: OK, I will. I'm sorry | បាទ/ចាស លើកក្រោយខ្ញុំប្រាប់មុន សុំទោស
+  find: earlier, problem, late, before, ប្រាប់មុន, យឺត, បញ្ហា
+  since: 2026-12
+
+- id: en-office-come-to-my-wedding
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Please come to my wedding!
+  km: អញ្ជើញមកការខ្ញុំណា!
+  chunks: Please | come to | my wedding!
+  ctx: 💌 ហុចធៀបការ
+  dir: S
+  band: 3
+  topic: everyone
+  spk: f
+  note: គេអាចសួរថា {How much should I give?} ព្រោះអត់ដឹងថាត្រូវចងដៃប៉ុន្មាន
+  reply: Congratulations! I'd love to | អបអរសាទរ! ខ្ញុំចង់ទៅណាស់
+  reply_by: them
+  scene: អ្នកហុចសំបុត្រការឲ្យមិត្តរួមការងារបរទេស។ អ្នកចង់ឲ្យគេមកលេងរោងការខែក្រោយ។
+  find: invite, invitation, marry, party, រៀបការ, មង្គលការ, ធៀប
+  since: 2026-12
+
+- id: en-office-send-by-noon
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: I'll send it by noon
+  km: ចាំខ្ញុំផ្ញើជូនមុនថ្ងៃត្រង់
+  ctx: 💼 គេសួររកឯកសារ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{by noon} គឺយ៉ាងយូរត្រឹមម៉ោង 12។ ដូរបាន៖ {by five}, {by Monday}"
+  answers: en-office-report-ready
+  scene: ម៉ោង 9 ព្រឹក ប្រធានសួររករបាយការណ៍។ អ្នកត្រូវការពេលពីរម៉ោងទៀតទើបរួច។
+  also: [en-office-working-on-it]
+  find: deadline, this morning, before lunch, report, ផ្ញើឲ្យ, ម៉ោងដប់ពីរ, ឯកសារ, សន្យា
+  since: 2026-12
+
+- id: en-office-cant-open-file
+  heading: ឯកសារ និងអ៊ីមែល
+  en: I can't open the file
+  km: ឯកសារនេះ ខ្ញុំបើកអត់បានទេ
+  gloss: the file = ឯកសារ
+  ctx: 💻 គេផ្ញើឯកសារមក
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយ {can't} ឲ្យធ្ងន់ និងច្បាស់ បើខ្សោយ គេស្តាប់ច្រឡំជា {can}
+  reply: OK, I'll send it again | អញ្ចឹងខ្ញុំផ្ញើម្តងទៀត
+  scene: អ្នកចុចតារាងដែលមិត្តរួមការងារផ្ញើមក តែវាលោតថាខូច មើលអីអត់ឃើញ។
+  also: [en-its-not-working, en-office-no-access]
+  find: document, attachment, broken, not opening, ហ្វាល, អត់ចេញ, បើកមើល
+  since: 2026-12
+
+- id: en-office-join-us-for-lunch
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Want to join us for lunch?
+  km: ទៅញ៉ាំបាយថ្ងៃត្រង់ជាមួយពួកយើងទេ?
+  ctx: 🍜 ជិតដល់ម៉ោងសម្រាក
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: ជនបរទេសបបួលបែបនេះ ធម្មតាម្នាក់ៗចេញលុយខ្លួនឯង
+  reply: Thanks, but I brought my lunch today | អរគុណ តែថ្ងៃនេះខ្ញុំយកបាយមក
+  scene: អ្នក និងមិត្តរួមការងាររៀបទៅហាងបាយ។ ជនបរទេសទើបចូលថ្មី អង្គុយម្នាក់ឯងនៅតុ។
+  find: eat, food, noon, come with us, invite, បបួល, ហូបបាយ, អាហារ
+  since: 2026-12
+
+- id: en-office-especially-the-people
+  heading: ជាមួយមិត្តរួមការងារ
+  topic: everyone
+  en: I like my job, especially the people
+  km: ខ្ញុំចូលចិត្តការងារខ្ញុំ ជាពិសេសមិត្តរួមការងារ
+  gloss: people = មិត្តរួមការងារ
+  ctx: 💬 គេសួរពីការងារ
+  dir: LS
+  band: 3
+  spk: f
+  scene: មិត្តបរទេសសួរថាធ្វើការនៅហ្នឹងសប្បាយទេ។ ការងារហត់បន្តិច តែអ្នករួមការងារល្អៗទាំងអស់។
+  chunks: I like my job, | especially the people
+  find: colleagues, coworkers, love my work, most of all, អ្នកធ្វើការជាមួយគ្នា, ក្រុម, សប្បាយ
+  since: 2026-12
+
+- id: en-office-which-one-first
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Which one should I do first?
+  km: ខ្ញុំគួរធ្វើមួយណាមុន?
+  gloss: first = មុន
+  ctx: 💼 ជាមួយប្រធាន
+  dir: S
+  band: 2
+  topic: everyone
+  spk: f
+  note: ពាក្យ {first} មានសំឡេង s និង t នៅខាងចុង និយាយឲ្យឮទាំងពីរ
+  reply: This one. It's for tomorrow | អាមួយនេះ សម្រាប់ថ្ងៃស្អែក
+  reply_by: them
+  scene: ប្រធានឲ្យការងារបន្ទាន់ពីរមកព្រមគ្នា។ អ្នកធ្វើព្រមគ្នាអត់បានទេ។
+  find: urgent, priority, order, two jobs, important, អាទិភាព, ប្រញាប់, ការងារណា
+  since: 2026-12
+
+- id: en-office-urgent-do-first
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: This one's urgent. Can you do it first?
+  km: អានេះប្រញាប់ ជួយធ្វើមុនគេបានទេ?
+  gloss: first = មុនគេ
+  ctx: 💼 ប្រធានដើរមកតុអ្នក
+  dir: L
+  band: 2
+  spk: m
+  reply: OK, I'll start now | បាន ខ្ញុំចាប់ផ្តើមឥឡូវហ្នឹង
+  find: hurry, quick, right now, important, priority, បន្ទាន់, ធ្វើភ្លាម
+  since: 2026-12
+
+- id: en-office-share-your-screen
+  heading: ប្រជុំ
+  en: Can you share your screen?
+  km: ស៊ែរអេក្រង់ឲ្យមើលបានទេ?
+  gloss: share = ស៊ែរ | see = មើលឃើញ
+  ctx: 💻 កំពុងប្រជុំវីដេអូ
+  dir: LS
+  band: 2
+  spk: m
+  reply: Sure. Can you see my screen? | បាន ឃើញអេក្រង់ខ្ញុំទេ?
+  scene: មិត្តរួមការងារពន្យល់តារាងមួយតាមវីដេអូ។ អ្នកឮតែសំឡេង អត់ឃើញតារាងទេ។
+  find: show, Zoom, video call, computer, online meeting, បង្ហាញ, កុំព្យូទ័រ, ហ្ស៊ូម
+  since: 2026-12
+
+- id: en-office-was-on-mute
+  heading: ប្រជុំ
+  en: Sorry, I was on mute
+  km: សុំទោស ខ្ញុំភ្លេចបើកមេក្រូ
+  gloss: was = នៅ
+  chunks: Sorry, | I was on mute
+  ctx: 💻 កំពុងប្រជុំវីដេអូ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{mute} មានសំឡេង t នៅខាងចុង កុំឲ្យបាត់"
+  scene: អ្នកនិយាយមួយនាទីក្នុងប្រជុំវីដេអូ អត់មានអ្នកណាឮ។ អ្នកទើបចុចបើកសំឡេងវិញ។
+  find: microphone, unmute, Zoom, video call, cannot hear, បិទសំឡេង, អត់ឮ, ហ្ស៊ូម
+  since: 2026-12
+
+- id: en-office-after-lunch
+  heading: ជាមួយមិត្តរួមការងារ
+  en: I can do it after lunch
+  km: ញ៉ាំបាយថ្ងៃត្រង់រួច ខ្ញុំអាចធ្វើឲ្យបាន
+  ctx: 💼 គេសុំឲ្យជួយ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: ឆ្លើយបែបនេះល្អជាង {I'm busy} ព្រោះគេដឹងថាអ្នកជួយនៅពេលណា
+  scene: មិត្តរួមការងារសុំឲ្យជួយរៀបតារាងមួយ។ ឥឡូវអ្នករវល់ ម៉ោងមួយទើបទំនេរ។
+  find: later, this afternoon, busy now, favor, រសៀល, ពេលក្រោយ, ជួយ
+  since: 2026-12
+
+- id: en-office-need-me-to-do
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: What do you need me to do?
+  km: ត្រូវការឲ្យខ្ញុំធ្វើអីខ្លះ?
+  chunks: What do you | need me to do?
+  ctx: 💼 ពេលការងារច្រើន
+  dir: S
+  band: 2
+  art: anything-i-can-help-q
+  topic: everyone
+  spk: f
+  note: កុំសួរ {What do you want?} ព្រោះស្តាប់ទៅដូចកំពុងខឹង
+  reply: Can you print the name tags? | ជួយព្រីនស្លាកឈ្មោះបានទេ?
+  reply_by: them
+  scene: គ្រប់គ្នារវល់ណាស់ ព្រោះស្អែកមានកម្មវិធីធំ។ អ្នកទំនេរ ហើយចង់ជួយ។
+  also: [en-need-help, en-i-can-help]
+  find: help, can I help, how can I help, job, task, ជួយអី, ការងារ, មានអីឲ្យជួយ
+  since: 2026-12
+
+- id: en-office-is-dara-in
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Is Dara in today?
+  km: ថ្ងៃនេះដារ៉ាមកធ្វើការទេ?
+  gloss: is = តើ | in = មកធ្វើការ
+  ctx: 💼 គេរកមិត្តរួមការងារអ្នក
+  dir: L
+  band: 2
+  spk: m
+  note: "{in} គឺមកធ្វើការ។ បើគាត់ធ្វើការពីផ្ទះ ឆ្លើយ {He's working from home today}"
+  reply: No, he's on leave until Monday | អត់ទេ គាត់សុំច្បាប់ ថ្ងៃច័ន្ទទើបមកវិញ
+  find: here, at work, absent, off, looking for, រកមនុស្ស, អវត្តមាន, ឈប់
+  since: 2026-12
+
+- id: en-office-print-this
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Can you print this for me?
+  km: ជួយព្រីនអានេះឲ្យខ្ញុំបានទេ?
+  gloss: for me = ឲ្យខ្ញុំ
+  ctx: 💼 មិត្តរួមការងារមករក
+  dir: L
+  band: 2
+  spk: f
+  note: "{copies} នៅទីនេះគឺប៉ុន្មានច្បាប់ មិនមែនថតចម្លងទេ"
+  reply: Sure. How many copies? | បាន ប៉ុន្មានច្បាប់?
+  find: printer, paper, copy, document, បោះពុម្ព, ក្រដាស, ឯកសារ, ម៉ាស៊ីនព្រីន
+  since: 2026-12
+
+- id: en-office-one-more-day
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Can I have one more day?
+  km: ខ្ញុំសុំពេលមួយថ្ងៃទៀតបានទេ?
+  gloss: fine = បាន
+  ctx: 💼 ជិតដល់ថ្ងៃកំណត់
+  dir: S
+  band: 2
+  spk: f
+  note: ត្រូវការលើសពីមួយថ្ងៃ និយាយ {two more days} កុំភ្លេចសំឡេង s
+  reply: OK, tomorrow is fine | បាន ស្អែកក៏បាន
+  reply_by: them
+  scene: ល្ងាចនេះត្រូវប្រគល់របាយការណ៍ តែអ្នកទើបសរសេរបានពាក់កណ្តាល។
+  also: [en-office-a-little-behind]
+  find: deadline, more time, extension, late, tomorrow, ពន្យារពេល, អត់ទាន់រួច, ថ្ងៃកំណត់
+  since: 2026-12
+
+- id: en-office-impossible-today
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: It's impossible to finish all this today
+  km: ការងារទាំងអស់ហ្នឹង ថ្ងៃនេះធ្វើម៉េចក៏អត់ហើយដែរ
+  gloss: to finish = ធ្វើឲ្យហើយ | then = អញ្ចឹង | finish = ធ្វើឲ្យហើយ
+  ctx: ⏰ ការងារនៅច្រើនណាស់
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយជាមួយប្រធាន ថាបែបនេះទន់ជាង៖ {I don't think we can finish today}
+  reply: Then let's finish it tomorrow | អញ្ចឹងចាំស្អែកធ្វើបន្តទៀត
+  reply_by: them
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉ោងប្រាំទៅផ្ទះបានទេ។ នៅសល់ប្រអប់មួយរយត្រូវខ្ចប់។
+  chunks: It's impossible | to finish | all this today
+  find: can't, too much, deadline, no way, អត់ទាន់, អត់អាច, ថ្ងៃកំណត់
+  since: 2026-12
+
+- id: en-office-my-son-is-sick
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: My son is sick today
+  km: ថ្ងៃនេះកូនប្រុសខ្ញុំឈឺ
+  ctx: 📱 ព្រឹកមុនម៉ោងធ្វើការ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: f
+  note: រួចថែម {I need to stay home with him}។ កូនស្រីឈឺ និយាយ {My daughter is sick today}
+  scene: ប្រធានសួរថាម៉េចអ្នកអត់ទាន់មកដល់។ កូនប្រុសអ្នកក្តៅខ្លួន ហើយក្អួតពីរដង។
+  find: child, daughter, fever, stay home, absent, ក្តៅខ្លួន, សុំច្បាប់, កូនស្រី
+  since: 2026-12
+
+- id: en-office-might-work-saturday
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  topic: everyone
+  en: I might have to work on Saturday
+  km: ថ្ងៃសៅរ៍ ប្រហែលខ្ញុំត្រូវធ្វើការ
+  ctx: 📅 គេបបួលដើរលេង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{might} គឺប្រហែល។ បើច្បាស់ហើយ ថា {I have to work on Saturday}"
+  reply: OK, let me know | អូខេ បើដឹងច្បាស់ ប្រាប់ខ្ញុំផងណា
+  reply_by: them
+  scene: មិត្តបរទេសបបួលទៅសមុទ្រថ្ងៃសៅរ៍។ ប្រធានអត់ទាន់ប្រាប់ច្បាស់ថាត្រូវចូលឬអត់។
+  chunks: I might have to | work on Saturday
+  find: maybe, weekend, not sure, plans, ចុងសប្តាហ៍, មិនទាន់ច្បាស់, វេន
+  since: 2026-12
+
+- id: en-office-son-feeling-better
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Is your son feeling better?
+  km: កូនប្រុសធូរហើយឬនៅ?
+  gloss: is = តើ
+  ctx: 💬 ម្សិលមិញអ្នកសុំច្បាប់
+  dir: L
+  band: 3
+  topic: everyone
+  spk: m
+  reply: Much better, thanks for asking | ធូរច្រើនហើយ អរគុណដែលសួរ
+  find: sick, child, daughter, how is he, fever, ជា, ឈឺ, បាត់ឈឺ, កូនស្រី
+  since: 2026-12
+
+- id: en-office-give-an-example
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Can you give me an example?
+  km: ជួយលើកឧទាហរណ៍មួយបានទេ?
+  ctx: 💼 គេកំពុងពន្យល់
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: m
+  scene: គេពន្យល់របៀបសរសេររបាយការណ៍ថ្មី។ អ្នកស្រមៃអត់ឃើញថាត្រូវចេញមកបែបណា។
+  also: [en-office-explain-again]
+  find: explain, show me, understand, like what, គំរូ, ពន្យល់, ដូចជាអី
+  since: 2026-12
+
+- id: en-office-who-should-i-ask
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Who should I ask about this?
+  km: រឿងនេះខ្ញុំគួរសួរអ្នកណា?
+  ctx: 💼 ទើបចូលធ្វើការថ្មី
+  dir: LS
+  band: 2
+  art: work-who-should-i-ask-q
+  topic: everyone
+  spk: f
+  reply: Ask Dara. He knows | សួរដារ៉ាទៅ គាត់ដឹង
+  scene: អ្នកចង់ដឹងពីថ្ងៃឈប់សម្រាក តែអត់ដឹងថាអ្នកណាកាន់ការងារហ្នឹង។ អ្នកទើបចូលធ្វើបីថ្ងៃ។
+  find: who knows, contact, help, in charge, responsible, ទាក់ទង, អ្នកទទួលខុសត្រូវ, អ្នកណាដឹង
+  since: 2026-12
+
+- id: en-office-looks-great
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: This looks great. Thank you!
+  km: អានេះល្អណាស់ អរគុណណា!
+  ctx: 💼 ប្រធានមើលការងារអ្នក
+  dir: L
+  band: 3
+  spk: m
+  note: គេសរសើរ កុំឆ្លើយ {No, no}។ គ្រាន់តែ {Thank you!} ក៏ល្អហើយ
+  reply: Thank you! I'm glad you like it | អរគុណ! ឃើញថាពេញចិត្ត ខ្ញុំសប្បាយចិត្តណាស់
+  find: good job, well done, perfect, praise, like it, សរសើរ, ស្អាត, ធ្វើបានល្អ
+  since: 2026-12
+
+- id: en-office-need-it-today-right
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: So you need it today, right?
+  km: អញ្ចឹងត្រូវការថ្ងៃនេះមែនទេ?
+  gloss: so = អញ្ចឹង | right = មែនទេ | five = ម៉ោងប្រាំ
+  chunks: So | you need it today, | right?
+  ctx: 💼 ពេលទទួលការងារ
+  dir: S
+  band: 2
+  topic: everyone
+  spk: f
+  note: ប្រាប់គេវិញបែបនេះ ដឹងភ្លាមថាអ្នកស្តាប់ត្រូវឬអត់
+  reply: Yes, before five | បាទ/ចាស មុនម៉ោងប្រាំ
+  reply_by: them
+  scene: ប្រធានប្រាប់ការងារលឿនៗ។ អ្នកស្មានថាគាត់ចាំដល់ស្អែកអត់បាន តែចង់ឲ្យច្បាស់។
+  also: [en-office-when-need-it]
+  find: confirm, sure, deadline, by today, correct, បញ្ជាក់, ប្រាកដ, ថ្ងៃកំណត់
+  since: 2026-12
+
+- id: en-office-link-isnt-working
+  heading: ប្រជុំ
+  en: The link isn't working
+  km: លីងនេះចូលអត់បានទេ
+  ctx: 💻 ជិតដល់ម៉ោងប្រជុំ
+  dir: LS
+  band: 2
+  topic: everyone
+  spk: m
+  note: ពាក្យ {link} មានសំឡេង k នៅខាងចុង
+  reply: Sorry, try this one | សុំទោស សាកមួយនេះវិញ
+  scene: អ្នកចុចចូលប្រជុំតាមវីដេអូបីដងហើយ នៅតែចូលអត់បាន។ អ្នកឆាតទៅអ្នកដែលផ្ញើមក។
+  also: [en-its-not-working]
+  find: website, click, Zoom, open, broken, បើកអត់បាន, ចុច, អត់ដើរ, វេបសាយ
+  since: 2026-12
+
+- id: en-office-check-my-english
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Could you check my English?
+  km: ជួយមើលអង់គ្លេសដែលខ្ញុំសរសេរបន្តិចបានទេ?
+  ctx: 📧 មុនផ្ញើអ៊ីមែល
+  dir: S
+  band: 2
+  topic: everyone
+  spk: f
+  reply: Sure, send it to me | បាន ផ្ញើមក
+  reply_by: them
+  scene: អ្នកសរសេរសារវែងមួយទៅម្ចាស់ជំនួយ ខ្លាចខុស។ មិត្តរួមការងារអាមេរិកអង្គុយក្បែរ។
+  also: [en-study-check-this]
+  find: grammar, spelling, correct, mistakes, email, writing, កែ, ពិនិត្យ, អក្ខរាវិរុទ្ធ
+  since: 2026-12
+
+- id: en-office-few-small-mistakes
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: There are a few small mistakes
+  km: មានខុសបន្តិចបន្តួច
+  gloss: change = កែ
+  ctx: 💼 ប្រធានមើលរបាយការណ៍ហើយ
+  dir: L
+  band: 2
+  spk: m
+  reply: OK. What do I need to change? | បាន ត្រូវកែត្រង់ណាខ្លះ?
+  find: wrong, fix, correct, error, change, កែ, កំហុស, អត់ត្រូវ
+  since: 2026-12
+
+- id: en-office-push-meeting-to-three
+  heading: ប្រជុំ
+  en: Can we push the meeting to three?
+  km: លើកម៉ោងប្រជុំទៅម៉ោងបីវិញបានទេ?
+  gloss: push = ពន្យារ | three = ម៉ោងបី
+  ctx: 💼 ប្រធានរវល់ខ្លាំង
+  dir: L
+  band: 3
+  spk: m
+  note: "{push} នៅទីនេះគឺពន្យារពេល មិនមែនរុញទេ។ ពេលអ្នកនិយាយ ប្រើ {move} ក៏បាន"
+  reply: Sorry, I have another meeting at three | សុំទោស ម៉ោងបីខ្ញុំជាប់ប្រជុំមួយទៀត
+  find: move, later, postpone, delay, reschedule, ពន្យារពេល, ប្តូរម៉ោង, លើកពេល
+  since: 2026-12
+
+- id: en-office-present-it-to-team
+  heading: ប្រជុំ
+  en: Can you present it to the team?
+  km: ឡើងធ្វើបទបង្ហាញឲ្យក្រុមមើលបានទេ?
+  gloss: present = ធ្វើបទបង្ហាញ | to = ឲ្យ | to prepare = រៀបចំ
+  ctx: 📊 អ្នកធ្វើការងាររួច
+  dir: L
+  band: 3
+  spk: f
+  note: "{present} ជាកិរិយា សង្កត់ខាងចុង។ {a present} គឺកាដូ សង្កត់ខាងមុខ"
+  reply: Sure, but I need time to prepare | បាន តែខ្ញុំត្រូវការពេលរៀបចំសិន
+  find: presentation, explain, meeting, slides, ពន្យល់, ប្រជុំ, ត្រៀម
+  since: 2026-12
+
+- id: en-office-another-meeting-then
+  heading: ប្រជុំ
+  en: Sorry, I have another meeting then
+  km: សុំទោស ម៉ោងហ្នឹងខ្ញុំជាប់ប្រជុំមួយទៀត
+  gloss: have = ជាប់ | then = ម៉ោងហ្នឹង
+  ctx: 📅 គេសុំណាត់ម៉ោង
+  dir: LS
+  band: 3
+  spk: f
+  note: "{then} នៅទីនេះ គឺម៉ោងហ្នឹង មិនមែនបន្ទាប់មកទេ។ ថែមទៀតក៏បាន៖ {How about four?}"
+  scene: គេសុំជួបអ្នកម៉ោងបី។ ម៉ោងបី អ្នកត្រូវអង្គុយជាមួយប្រធានហើយ។
+  chunks: Sorry, | I have another meeting | then
+  find: busy, schedule, calendar, not free, another time, រវល់, អត់ទំនេរ, ប្តូរម៉ោង
+  since: 2026-12
+
+- id: en-office-in-the-middle-of
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Sorry, I'm in the middle of something
+  km: សុំទោស ខ្ញុំកំពុងជាប់រវល់បន្តិច
+  gloss: in the middle of = កំពុងជាប់រវល់ | something = អី
+  chunks: Sorry, I'm | in the middle of something
+  ctx: 💼 មានគេមករក
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: ថែម {Can I help you later?} ស្តាប់ទៅគួរសមជាង
+  scene: មិត្តរួមការងារមកសុំឲ្យជួយ។ អ្នកកំពុងបូកលេខវែងអន្លាយ ឈប់អត់បាន។
+  also: [en-sorry-im-working]
+  find: busy, later, not now, working, រវល់, អត់ទំនេរ, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-office-get-back-to-you
+  heading: ប្រជុំ
+  en: Let me get back to you
+  km: ចាំខ្ញុំឆ្លើយប្រាប់វិញណា
+  same: [en-ill-let-you-know]
+  ctx: 💼 គេសួរសំណួរពិបាក
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: ប្រាប់ពេលផង គេកាន់តែទុកចិត្ត៖ {Let me get back to you tomorrow}
+  scene: ក្នុងប្រជុំ គេសួរថាចំណាយអស់ប៉ុន្មានហើយ។ អ្នកត្រូវទៅមើលឯកសារសិន ទើបឆ្លើយបាន។
+  also: [en-let-me-check, en-ill-let-you-know, en-im-not-sure]
+  find: answer later, reply, let you know, not sure, check first, ចាំប្រាប់, អត់ទាន់ដឹង, ឆ្លើយតប
+  since: 2026-12
+
+- id: en-office-take-notes
+  heading: ប្រជុំ
+  en: Can you take notes today?
+  km: ថ្ងៃនេះជួយកត់ត្រាប្រជុំបានទេ?
+  gloss: them = វា
+  ctx: 💼 មុនចាប់ផ្តើមប្រជុំ
+  dir: L
+  band: 3
+  spk: f
+  note: "{take notes} គឺសរសេរតែចំណុចសំខាន់ៗ មិនបាច់កត់គ្រប់ពាក្យទេ"
+  reply: Sure. I'll send them this afternoon | បាន រសៀលនេះខ្ញុំផ្ញើជូន
+  find: minutes, write down, meeting, summary, កំណត់ហេតុ, សរសេរ, សង្ខេប
+  since: 2026-12
+
+- id: en-office-printer-is-jammed
+  heading: ឯកសារ និងអ៊ីមែល
+  en: The printer is jammed
+  km: ម៉ាស៊ីនព្រីនជាប់ក្រដាសហើយ
+  ctx: 🖨️ ឈរនៅមុខម៉ាស៊ីន
+  dir: LS
+  band: 3
+  spk: m
+  reply: Let me take a look | ចាំខ្ញុំមើលបន្តិច
+  scene: ម៉ាស៊ីនព្រីនឮសូរក្រឹបៗ សន្លឹកចុងក្រោយចេញមកបានតែពាក់កណ្តាល។
+  also: [en-its-not-working, en-office-machine-broken]
+  find: paper jam, stuck, broken, not working, printer, ខូច, ស្ទះ, អត់ចេញ
+  since: 2026-12
+
+- id: en-office-both-sides
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Print it on both sides, please
+  km: ជួយព្រីនទាំងសងខាងណា
+  ctx: 🖨️ ត្រូវការឯកសារសម្រាប់ប្រជុំ
+  dir: L
+  band: 3
+  spk: m
+  find: double-sided, two sides, paper, front and back, សងខាង, ខាងមុខ, ខាងក្រោយ, ក្រដាស
+  since: 2026-12
+
+- id: en-office-work-from-home
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: Can I work from home tomorrow?
+  km: ស្អែកខ្ញុំសុំធ្វើការនៅផ្ទះបានទេ?
+  chunks: Can I | work from home | tomorrow?
+  gloss: fine = បាន
+  ctx: 💼 ជាមួយប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  reply: Sure, that's fine | បាន អត់អីទេ
+  reply_by: them
+  scene: ស្អែក ជាងមកជួសជុលទុយោផ្ទះអ្នក ត្រូវមានមនុស្សនៅចាំ។ អ្នកសួរប្រធាន។
+  also: [en-office-tomorrow-off]
+  find: remote, not come in, online, stay home, អត់ទៅការិយាល័យ, ពីផ្ទះ, អនឡាញ
+  since: 2026-12
+
+- id: en-office-join-online
+  heading: ប្រជុំ
+  en: Can I join online?
+  km: ខ្ញុំចូលរួមតាមអនឡាញបានទេ?
+  ctx: 📱 មុនម៉ោងប្រជុំ
+  dir: S
+  band: 3
+  spk: f
+  reply: Sure, I'll send you the link | បាន ចាំខ្ញុំផ្ញើលីងឲ្យ
+  reply_by: them
+  scene: កន្លះម៉ោងទៀតប្រជុំ តែផ្លូវលិចទឹក អ្នកទៅការិយាល័យអត់រួច។ អ្នកតេទៅប្រធាន។
+  find: Zoom, video call, meeting, from home, remote, ប្រជុំ, វីដេអូ, ហ្ស៊ូម, ពីផ្ទះ
+  since: 2026-12
+
+- id: en-office-doctors-appointment
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: I have a doctor's appointment tomorrow
+  km: ស្អែកខ្ញុំមានណាត់ជួបពេទ្យ
+  chunks: I have | a doctor's appointment | tomorrow
+  ctx: 💼 ប្រាប់គ្នាទុកមុន
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: បើទៅតែពីរបីម៉ោង ថែម {I'll be back by eleven}
+  scene: អ្នកចង់ឲ្យប្រធានដឹងទុក។ ស្អែកម៉ោងប្រាំបួន អ្នកត្រូវទៅពិនិត្យឈាម។
+  find: hospital, clinic, sick, check-up, leave, មន្ទីរពេទ្យ, គ្លីនិក, សុំច្បាប់, គ្រូពេទ្យ
+  since: 2026-12
+
+- id: en-office-on-leave-next-week
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: I'm on leave next week
+  km: អាទិត្យក្រោយខ្ញុំឈប់សម្រាក
+  gloss: on leave = ឈប់សម្រាក | time off = ពេលឈប់
+  ctx: 💼 ប្រាប់គ្នាទុកមុន
+  dir: LS
+  band: 3
+  spk: f
+  note: "{on leave} ប្រើនៅកន្លែងធ្វើការ។ ជាមួយមិត្តភក្តិ ថា {I'm off next week}"
+  reply: Enjoy your time off! | សម្រាកឲ្យសប្បាយណា!
+  reply_by: them
+  scene: មិត្តរួមការងារចង់ណាត់ប្រជុំថ្ងៃពុធខាងមុខ។ ប្រធានឲ្យអ្នកនៅផ្ទះប្រាំថ្ងៃហ្នឹង។
+  chunks: I'm on leave | next week
+  find: vacation, holiday, day off, away, out of office, វិស្សមកាល, សុំច្បាប់, អត់មកធ្វើការ
+  since: 2026-12
+
+- id: en-office-daughters-school-called
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: My daughter's school just called
+  km: សាលាកូនស្រីខ្ញុំទើបតេមក
+  gloss: just = ទើប | handle = មើលការងារ
+  chunks: My daughter's school | just called
+  ctx: 💼 មានរឿងបន្ទាន់
+  dir: S
+  band: 3
+  topic: everyone
+  spk: f
+  note: រួចថែមភ្លាម {I have to leave now}
+  reply: Go! We'll handle it here | ទៅចុះ! ខាងនេះយើងមើលឲ្យ
+  reply_by: them
+  scene: ប្រធានឃើញអ្នកភ័យ សួរថាអ្នកណាតេមក។ គ្រូឲ្យអ្នកទៅយកកូនស្រីភ្លាម។
+  find: emergency, child, son, teacher, leave now, គ្រូ, កូនប្រុស, ទូរស័ព្ទ, បន្ទាន់
+  since: 2026-12
+
+- id: en-office-a-little-behind
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: I'm a little behind on this
+  km: ការងារនេះ ខ្ញុំយឺតជាងគម្រោងបន្តិច
+  gloss: behind = យឺត | on this = លើការងារនេះ
+  chunks: I'm a little behind | on this
+  ctx: 💼 ជាមួយប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  note: "{behind} នៅទីនេះគឺធ្វើមិនទាន់ពេល មិនមែននៅខាងក្រោយទេ"
+  scene: ថ្ងៃពុធហើយ អ្នកទើបធ្វើបានមួយភាគបួន។ ត្រូវប្រគល់ថ្ងៃសុក្រ អ្នកប្រាប់ប្រធានមុន។
+  find: late, slow, delay, not finished, more time, អត់ទាន់, យឺតយ៉ាវ, មិនទាន់រួច
+  since: 2026-12
+
+- id: en-office-double-check-numbers
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Can you double-check the numbers?
+  km: ជួយឆែកតួលេខម្តងទៀតបានទេ?
+  gloss: numbers = តួលេខ
+  ctx: 💼 មុនផ្ញើតារាងលុយ
+  dir: L
+  band: 3
+  spk: f
+  note: "{double-check} គឺមើលម្តងទៀតឲ្យប្រាកដ មិនមែនថាអ្នកធ្វើខុសទេ"
+  reply: Sure, I'll do it now | បាន ខ្ញុំធ្វើឥឡូវ
+  find: budget, mistake, look again, correct, count, ពិនិត្យ, លេខ, បូកលេខ, ថវិកា
+  since: 2026-12
+
+- id: en-office-forgot-attachment
+  heading: ឯកសារ និងអ៊ីមែល
+  en: You forgot the attachment
+  km: អ្នកភ្លេចភ្ជាប់ឯកសារមកហើយ
+  ctx: 📧 ឆ្លើយអ៊ីមែល
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់ឲ្យស្រាលជាងនេះ ចាប់ផ្តើមថា {I think you forgot}
+  reply: Sorry! Here it is | សុំទោស! នេះណា
+  scene: ក្នុងអ៊ីមែល មិត្តរួមការងារសរសេរថាផ្ញើរបាយការណ៍ជូន តែអ្នករកមើលអត់ឃើញអីសោះ។
+  also: [en-office-send-file]
+  find: email, file, missing, attach, send again, ហ្វាល, អ៊ីមែល, អត់ឃើញ
+  since: 2026-12
+
+- id: en-office-attached-the-file
+  heading: ឯកសារ និងអ៊ីមែល
+  en: I've attached the file
+  km: ខ្ញុំភ្ជាប់ឯកសារមកជាមួយហើយ
+  gloss: attached = ភ្ជាប់មកជាមួយ
+  ctx: 📧 សរសេរអ៊ីមែល
+  dir: LS
+  band: 3
+  spk: f
+  note: ច្រើនសរសេរជាងនិយាយ។ កុំភ្លេចចុចភ្ជាប់ឯកសារ មុនផ្ញើ
+  scene: អ្នកកំពុងសរសេរអ៊ីមែលទៅដៃគូ។ របាយការណ៍ដាក់ចូលរួចហើយ អ្នកចង់ឲ្យគេដឹងថាមាននៅក្នុងហ្នឹង។
+  also: [en-office-just-sent-it]
+  find: email, attachment, send, document, report, អ៊ីមែល, ហ្វាល, ភ្ជាប់ឯកសារ
+  since: 2026-12
+
+- id: en-office-meeting-canceled
+  heading: ប្រជុំ
+  en: The meeting is canceled
+  km: លែងមានប្រជុំហើយ
+  ctx: 💼 មានដំណឹងថ្មី
+  dir: LS
+  band: 3
+  spk: f
+  note: បើគ្រាន់តែប្តូរថ្ងៃ និយាយ {The meeting is on Friday now}
+  scene: មិត្តរួមការងារកំពុងរៀបបន្ទប់ប្រជុំ។ ប្រធានទើបផ្ញើសារថាគាត់ឈឺ មកអត់បាន។
+  find: no meeting, cancelled, called off, postpone, លុបចោល, អត់ប្រជុំ, ផ្អាក
+  since: 2026-12
+
+- id: en-office-remind-me-tomorrow
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Can you remind me tomorrow?
+  km: ស្អែកជួយរំលឹកខ្ញុំផងបានទេ?
+  gloss: message = ផ្ញើសារឲ្យ
+  ctx: 💼 មុនចេញពីធ្វើការ
+  dir: L
+  band: 3
+  topic: everyone
+  spk: m
+  reply: Sure, I'll message you | បាន ចាំខ្ញុំផ្ញើសារទៅ
+  find: forget, remember, message, tell me again, ភ្លេច, ចាំ, ប្រាប់ម្តងទៀត
+  since: 2026-12
+
+- id: en-office-dont-think-will-work
+  heading: ប្រជុំ
+  en: I don't think that will work
+  km: ខ្ញុំគិតថាធ្វើអញ្ចឹងអត់កើតទេ
+  gloss: that = អញ្ចឹង | work = កើត
+  ctx: 💼 គេសុំយោបល់
+  dir: LS
+  band: 3
+  topic: everyone
+  spk: f
+  note: ស្រាលជាង {That won't work}។ រួចប្រាប់មូលហេតុ៖ {There isn't enough time}
+  scene: គេចង់បង្រួមវគ្គបណ្តុះបណ្តាលបីថ្ងៃ មកត្រឹមមួយថ្ងៃ។ អ្នកដឹងថាមិនទាន់ទេ។
+  find: disagree, bad idea, not possible, no, problem, អត់យល់ស្រប, អត់ត្រូវ, មិនបាន
+  since: 2026-12
+
+- id: en-office-want-to-add-anything
+  heading: ប្រជុំ
+  en: Do you want to add anything?
+  km: មានអីចង់និយាយថែមទេ?
+  gloss: that's everything = គ្រប់ហើយ
+  ctx: 💼 ប្រធានងាកមកសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើមានយោបល់ ចាប់ផ្តើមថា {Yes, just one thing}
+  reply: No, I think that's everything | អត់ទេ ខ្ញុំគិតថាគ្រប់ហើយ
+  find: say, idea, opinion, more, anything else, យោបល់, បន្ថែម, គំនិត
+  since: 2026-12
+
+- id: en-office-no-access
+  heading: ឯកសារ និងអ៊ីមែល
+  en: I don't have access
+  km: ខ្ញុំអត់ទាន់មានសិទ្ធិចូលទេ
+  ctx: 💻 បើកលីងដែលគេផ្ញើ
+  dir: LS
+  band: 3
+  spk: f
+  note: រួចសុំគេថា {Can you give me access?}
+  reply: Sorry, try again now | សុំទោស ឥឡូវសាកម្តងទៀតមើល
+  scene: អ្នកចុចចូលថតឯកសាររួម តែវាថាត្រូវសុំការអនុញ្ញាតពីម្ចាស់សិន។ អ្នកប្រាប់មិត្តរួមការងារ។
+  also: [en-office-cant-open-file, en-its-not-working]
+  find: permission, open, locked, shared folder, link, password, អនុញ្ញាត, បើកអត់បាន, ចាក់សោ
+  since: 2026-12
+
+- id: en-office-latest-version
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Is this the latest version?
+  km: អានេះច្បាប់ថ្មីចុងក្រោយគេមែនទេ?
+  gloss: shared folder = ថតឯកសាររួម
+  ctx: 💻 មានឯកសារឈ្មោះស្រដៀងគ្នា
+  dir: L
+  band: 3
+  spk: m
+  note: "{latest} គឺថ្មីចុងក្រោយគេ មិនមែនយឺតដូច {late} ទេ"
+  reply: No, it's in the shared folder | អត់ទេ អាថ្មីនៅក្នុងថតឯកសាររួម
+  find: new, updated, old file, last, final, ថ្មី, ចាស់, ឯកសារ, កែហើយ
+  since: 2026-12
+
+- id: en-office-copy-me-on-email
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Please copy me on the email
+  km: ពេលផ្ញើអ៊ីមែល CC ខ្ញុំផងណា
+  gloss: on = ក្នុង
+  ctx: 📧 មុនផ្ញើអ៊ីមែល
+  dir: L
+  band: 3
+  spk: f
+  note: "{copy me} គឺដាក់ក្នុង CC មិនមែនថតចម្លងទេ។ ខ្លះនិយាយ {Please CC me}"
+  reply: OK, I will | បាន
+  find: CC, include, send, add me, ចម្លង, ភ្ជាប់ឈ្មោះ, អ៊ីម៉ែល
+  since: 2026-12
+
+- id: en-office-put-in-an-email
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Could you put that in an email?
+  km: ជួយសរសេរប្រាប់ខ្ញុំតាមអ៊ីមែលបានទេ?
+  chunks: Could you | put that | in an email?
+  ctx: 💼 គេប្រាប់ការងារច្រើន
+  dir: LS
+  band: 3
+  spk: f
+  note: បើនៅកន្លែងអ្នកប្រើ Telegram និយាយ {in a message} វិញ
+  reply: Sure, I'll send it now | បាន ខ្ញុំផ្ញើឥឡូវ
+  reply_by: them
+  scene: ប្រធានប្រាប់កិច្ចការប្រាំមុខជាប់ៗគ្នាដោយមាត់។ អ្នកខ្លាចភ្លេច ចង់មានអក្សរមើលវិញ។
+  also: [en-write-it-down]
+  find: write, message, Telegram, send, written, ផ្ញើសារ, តេឡេក្រាម, ភ្លេច, ជាអក្សរ
+  since: 2026-12
+
+- id: en-office-moved-the-deadline
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: They moved the deadline to Tuesday
+  km: គេប្តូរថ្ងៃផុតកំណត់ទៅថ្ងៃអង្គារវិញ
+  gloss: moved = ប្តូរ
+  ctx: 💼 មានដំណឹងពីម្ចាស់ជំនួយ
+  dir: L
+  band: 3
+  spk: m
+  note: "{moved} អាចលឿនជាងមុន ឬយឺតជាងមុន ដូច្នេះស្តាប់ឈ្មោះថ្ងៃឲ្យច្បាស់"
+  reply: Tuesday? OK, thanks | ថ្ងៃអង្គារ? បាន អរគុណ
+  find: due date, change, new date, postpone, later, ថ្ងៃកំណត់, ពន្យារពេល, លើកពេល
+  since: 2026-12
+
+- id: en-office-couldnt-finish-yesterday
+  heading: ការងារ និងថ្ងៃកំណត់
+  en: Sorry, I couldn't finish it yesterday
+  km: សុំទោស ម្សិលមិញខ្ញុំធ្វើអត់ហើយទេ
+  gloss: finish = ធ្វើឲ្យហើយ | finish = ធ្វើឲ្យហើយ
+  ctx: 📋 ប្រធានសួររកការងារ
+  dir: LS
+  band: 3
+  spk: m
+  note: បន្តភ្លាមថាពេលណារួច៖ {I'll finish it this morning}
+  reply: That's OK. Can you finish it today? | អត់អីទេ ថ្ងៃនេះធ្វើឲ្យហើយបានទេ?
+  reply_by: them
+  scene: ប្រធានមកសួររករបាយការណ៍។ ម្សិលមិញ អ៊ីនធឺណិតដាច់ អ្នកធ្វើបានតែពាក់កណ្តាល។
+  find: not done, late, report, sorry, អត់ទាន់រួច, យឺត, របាយការណ៍
+  since: 2026-12
+
+- id: en-office-wait-until-monday
+  heading: សុំច្បាប់ និងថ្ងៃឈប់
+  en: Can it wait until Monday?
+  km: រឿងនេះទុកដល់ថ្ងៃច័ន្ទបានទេ?
+  gloss: it = រឿងនេះ | wait = ទុក
+  ctx: 📱 សារថ្ងៃសៅរ៍
+  dir: LS
+  band: 3
+  spk: f
+  note: សួរបែបនេះស្រាលជាងឆ្លើយ {I'm not working today}
+  reply: Of course. Enjoy your weekend | បាន សម្រាកឲ្យសប្បាយណា
+  reply_by: them
+  scene: មិត្តរួមការងារឆាតសុំតារាងមួយល្ងាចថ្ងៃសៅរ៍។ រឿងនោះអត់ប្រញាប់ អ្នកដើរលេងជាមួយកូន។
+  find: weekend, later, not now, not urgent, day off, ចុងសប្តាហ៍, អត់ប្រញាប់, ថ្ងៃសៅរ៍
+  since: 2026-12
+
+- id: en-office-give-you-feedback
+  heading: ប្រជុំ
+  en: Can I give you some feedback?
+  km: ខ្ញុំសុំផ្តល់យោបល់បន្តិចបានទេ?
+  gloss: some = បន្តិច
+  ctx: 💼 ក្រោយធ្វើបទបង្ហាញ
+  dir: L
+  band: 3
+  spk: m
+  note: មិនមែនគេចង់ស្តីឲ្យទេ។ ស្តាប់ចប់ និយាយ {Thanks for the feedback}
+  reply: Sure, go ahead | បាន ថាមកចុះ
+  find: advice, comment, opinion, improve, suggestion, មតិ, ណែនាំ, កែលម្អ
+  since: 2026-12
+
+- id: en-office-wont-happen-again
+  heading: ជាមួយមិត្តរួមការងារ
+  en: It won't happen again
+  km: លើកក្រោយអត់មានអញ្ចឹងទៀតទេ
+  ctx: 💼 ក្រោយសុំទោសប្រធាន
+  dir: S
+  band: 3
+  art: wont-do-it-again
+  topic: everyone
+  spk: f
+  note: និយាយ {I'm sorry} សិន។ {won't} អានវែងដូច {don't} បើខ្លី គេឮជា {want}
+  scene: ប្រធានមើលមុខអ្នក។ អ្នកសុំទោសហើយ ដែលផ្ញើបញ្ជីប្រាក់ខែខុសមនុស្ស ចង់ឲ្យគាត់ទុកចិត្តវិញ។
+  find: promise, sorry, mistake, apologize, careful, សន្យា, សុំទោស, កំហុស, ប្រយ័ត្ន
+  since: 2026-12
+
+- id: en-office-definitely-be-there
+  heading: ជាមួយមិត្តរួមការងារ
+  topic: everyone
+  en: I'll definitely be there
+  km: ខ្ញុំប្រាកដជាទៅមិនខាន!
+  gloss: be there = ទៅ
+  ctx: 🎉 គេអញ្ជើញទៅញ៉ាំការ
+  dir: LS
+  band: 3
+  art: invite-yes-ill-come-dont-worry
+  spk: m
+  note: "{definitely} គឺច្បាស់មួយរយភាគរយ។ បើអត់ទាន់ដឹង កុំប្រើ ថា {I'll try to come} វិញ"
+  reply: Great! See you on Saturday! | ល្អណាស់! ជួបគ្នាថ្ងៃសៅរ៍ណា!
+  reply_by: them
+  scene: មិត្តរួមការងារបរទេសសួរថាអ្នកមកពិធីការគាត់ទេ។ អ្នកទុកថ្ងៃ ហើយទិញអាវថ្មីរួចហើយ។
+  find: sure, yes, promise, invitation, ច្បាស់ជា, សន្យា, ទៅមែន
+  since: 2026-12
+
+- id: en-office-nobody-told-me
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Sorry, nobody told me
+  km: សុំទោស អត់មានអ្នកណាប្រាប់ខ្ញុំទេ
+  ctx: 💼 គេសួរថាម៉េចអត់ដឹង
+  dir: S
+  band: 3
+  topic: everyone
+  spk: f
+  note: និយាយស្រាលៗ បើខ្លាំង ស្តាប់ទៅដូចបន្ទោសគេ។ រួចសួរ {What changed?}
+  scene: គេសួរថាម៉េចមកយឺតម្ល៉េះ។ ប្រជុំប្តូរមកម៉ោងប្រាំបី អ្នកនៅស្មានថាម៉ោងប្រាំបួន។
+  also: [en-sorry-im-late]
+  find: didn't know, no one, message, changed, late, អត់ដឹង, គ្មានអ្នកណា, ដំណឹង
+  since: 2026-12
+
+- id: en-office-still-here-go-home
+  heading: ជាមួយមិត្តរួមការងារ
+  en: You're still here? Go home!
+  km: ម៉េចនៅទីនេះទៀត? ទៅផ្ទះទៅ!
+  gloss: more = ទៀត
+  ctx: 💼 ហួសម៉ោងធ្វើការហើយ
+  dir: L
+  band: 3
+  spk: f
+  note: គេនិយាយលេងព្រោះបារម្ភពីអ្នក មិនមែនដេញទេ
+  reply: OK, just five more minutes | បាន តែប្រាំនាទីទៀតទេ
+  find: late, overtime, working late, finish work, យប់ហើយ, ថែមម៉ោង, ចេញពីធ្វើការ
+  since: 2026-12
+
+- id: en-office-sign-the-card
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Can you sign the card?
+  km: ជួយស៊ីញ៉េលើកាតជូនពរបានទេ?
+  gloss: card = កាតជូនពរ | whose = របស់អ្នកណា | is it = គឺ
+  ctx: 🎂 ខួបកំណើតមិត្តរួមការងារ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{sign} នៅទីនេះមិនមែនតែស៊ីញ៉េទេ។ សរសេរឈ្មោះ និងពាក្យខ្លីមួយ ដូចជា {Happy birthday!}"
+  reply: Sure. Whose birthday is it? | បាន ខួបអ្នកណាដែរ?
+  scene: អ្នកហុចកាតខួបកំណើតមិត្តម្នាក់ឲ្យមិត្តរួមការងារបរទេស។ គ្រប់គ្នាដាក់ឈ្មោះហើយ ខ្វះតែគាត់។
+  also: [en-office-sign-this]
+  find: birthday card, write, name, congratulations, ខួបកំណើត, សរសេរ, ហត្ថលេខា, កាដូ
+  since: 2026-12
+
+- id: en-office-friday-last-day
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Friday is my last day
+  km: ថ្ងៃសុក្រនេះ ខ្ញុំធ្វើការថ្ងៃចុងក្រោយហើយ
+  gloss: oh no = អូយ
+  ctx: 💼 មិត្តរួមការងារមានដំណឹង
+  dir: LS
+  band: 3
+  spk: m
+  reply: Oh no! We'll miss you | អូយ! យើងច្បាស់ជានឹកអ្នកណាស់
+  cue: 👋 អ្នកជាអ្នកចេញ
+  scene: មិត្តរួមការងារសួរថាអ្នកធ្វើការដល់ថ្ងៃណា។ ថ្ងៃនេះថ្ងៃពុធ អ្នកនៅសល់តែពីរថ្ងៃទៀត។
+  find: leaving, quit, resign, new job, goodbye, ឈប់ធ្វើការ, លាឈប់, ការងារថ្មី
+  since: 2026-12
+
+- id: en-office-great-working-with-you
+  heading: ជាមួយមិត្តរួមការងារ
+  en: It was great working with you
+  km: បានធ្វើការជាមួយគ្នា ខ្ញុំសប្បាយចិត្តណាស់
+  gloss: working = ធ្វើការ | a lot = ច្រើន
+  chunks: It was great | working with you
+  ctx: 👋 ថ្ងៃចុងក្រោយនៅកន្លែងធ្វើការ
+  dir: LS
+  band: 3
+  spk: f
+  note: និយាយតែពេលលាគ្នា។ បើនៅធ្វើការជាមួយគ្នា ប្រើ {I like working with you}
+  reply: Thank you! I learned a lot from you | អរគុណ! ខ្ញុំរៀនបានច្រើនពីអ្នក
+  scene: ប្រធានបរទេសរៀបឥវ៉ាន់ ស្អែកទៅប្រទេសវិញ។ គាត់នៅក្រុមជាមួយអ្នកបីឆ្នាំហើយ។
+  also: [en-ill-miss-you, en-good-luck]
+  find: goodbye, leaving, farewell, last day, thank you, លាហើយ, ចេញពីធ្វើការ, ជូនដំណើរ
+  since: 2026-12
+
+- id: en-office-short-presentation
+  heading: ប្រជុំ
+  en: Can you do a short presentation on Thursday?
+  km: ថ្ងៃព្រហស្បតិ៍ ជួយធ្វើបទបង្ហាញខ្លីមួយបានទេ?
+  gloss: on = នៅ
+  ctx: 💼 ប្រធានមករក
+  dir: L
+  band: 4
+  spk: f
+  reply: Sure. How long should it be? | បាន ប៉ុន្មាននាទីដែរ?
+  find: talk, slides, speak, meeting, PowerPoint, ស្លាយ, ឡើងនិយាយ, ប្រជុំ
+  since: 2026-12
+
+- id: en-office-say-a-few-words
+  heading: ជាមួយមិត្តរួមការងារ
+  en: Would you like to say a few words?
+  km: ចង់និយាយពីរបីម៉ាត់ទេ?
+  gloss: would you like to = ចង់ | words = ម៉ាត់
+  ctx: 👋 ញ៉ាំបាយលាមិត្តរួមការងារ
+  dir: L
+  band: 4
+  art: say-a-few-words
+  spk: m
+  note: "{a few words} គឺនិយាយខ្លីៗឲ្យគ្រប់គ្នាស្តាប់ កន្លះនាទីក៏បាន"
+  reply: Yes. I just want to say thank you | បាទ/ចាស ខ្ញុំគ្រាន់តែចង់និយាយអរគុណ
+  find: speech, talk, goodbye, thank, farewell, ឡើងនិយាយ, សុន្ទរកថា, ជូនពរ
+  since: 2026-12
+
+- id: en-office-let-me-ask-them
+  heading: ជួយបកប្រែ
+  en: Let me ask them
+  km: ចាំខ្ញុំសួរពួកគាត់សិន
+  gloss: them = ពួកគាត់
+  ctx: 💬 ជនបរទេសឆ្ងល់រឿងមួយ
+  dir: S
+  band: 2
+  art: let-me-ask-my-family-first
+  spk: m
+  note: សួរស្រីម្នាក់ ថា {Let me ask her}។ សួរប្រុសម្នាក់ ថា {Let me ask him}
+  scene: ជនបរទេសសួរថាគ្រួសារនេះមានកូនរៀនប៉ុន្មាននាក់។ អ្នកអត់ដឹង តែម្ចាស់ផ្ទះអង្គុយនៅមុខអ្នក។
+  find: question, find out, ask her, ask him, translate, សួរឲ្យ, បកប្រែ, មិនដឹង
+  since: 2026-12
+
+- id: en-office-village-chief
+  heading: ចុះភូមិ
+  en: This is the village chief
+  km: គាត់នេះជាមេភូមិ
+  ctx: 🏡 ទើបទៅដល់ភូមិ
+  dir: S
+  band: 3
+  spk: m
+  note: កុំភ្លេចសំឡេង f ខាងចុង {chief}។ ប្រាប់ឈ្មោះបន្ថែមក៏បាន៖ {This is the village chief, Mr. Sok}
+  scene: ជនបរទេសមើលមុខអ្នក ចង់ដឹងថាប្រុសចំណាស់នេះជានរណា។ គាត់មើលខុសត្រូវភូមិនេះ។
+  find: introduce, leader, meet, head of the village, ណែនាំ, មេឃុំ, អាជ្ញាធរ
+  since: 2026-12
+
+- id: en-office-ask-her-water
+  heading: ជួយបកប្រែ
+  en: Can you ask her how she gets water?
+  km: ជួយសួរគាត់ផងបានទេ ថាគាត់យកទឹកពីណាប្រើ?
+  gloss: gets = យក
+  ctx: 🏡 នៅផ្ទះអ្នកភូមិ
+  dir: L
+  band: 3
+  spk: f
+  note: ឮ {Can you ask her} គឺគេឲ្យអ្នកសួរបន្ត។ សំណួរពិតនៅខាងក្រោយ៖ {how she gets water}
+  reply: Sure, let me ask her | បាន ចាំខ្ញុំសួរគាត់
+  find: well, pump, ask him, interview, អណ្តូង, ទឹកស្អាត, សម្ភាស
+  since: 2026-12
+
+- id: en-office-want-me-to-call
+  heading: ជួយបកប្រែ
+  topic: everyone
+  en: Do you want me to call them?
+  km: ចង់ឲ្យខ្ញុំតេទៅគេទេ?
+  ctx: 📞 គេនិយាយខ្មែរអត់បាន
+  dir: LS
+  band: 2
+  spk: f
+  note: និយាយខ្លីៗថា {Want me to call them?} ក៏បាន
+  reply: Yes, please. Thank you! | បាទ/ចាស អរគុណច្រើន!
+  reply_by: them
+  scene: មិត្តបរទេសមានលេខជាងម៉ាស៊ីនត្រជាក់ តែជាងចេះតែខ្មែរ។
+  find: help, phone, translate, offer, ជួយតេ, បកប្រែ, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-office-one-sentence-at-a-time
+  heading: ជួយបកប្រែ
+  en: One sentence at a time, please
+  km: សុំនិយាយម្តងមួយឃ្លាៗណា
+  ctx: 🎤 កំពុងបកប្រែឲ្យគេ
+  dir: S
+  band: 2
+  spk: m
+  note: បើគេភ្លេចទៀត ប្រាប់ថា {Please pause so I can translate}
+  scene: គ្រូបង្ហាត់បរទេសនិយាយបីនាទីហើយ អត់ឈប់។ អ្នកបកប្រែឲ្យគាត់ ចាំអត់អស់ទេ។
+  find: slow down, pause, stop, interpreter, too fast, បកប្រែ, និយាយយឺតៗ, ឈប់សិន
+  since: 2026-12
+
+- id: en-office-people-here-do-for-work
+  heading: ចុះភូមិ
+  en: What do people here do for work?
+  km: អ្នកភូមិនេះរកស៊ីអីដែរ?
+  gloss: what do = អី | people here = អ្នកភូមិនេះ | do for work = រកស៊ី
+  ctx: 🏡 ជនបរទេសសួរពីភូមិ
+  dir: L
+  band: 3
+  spk: m
+  reply: Most of them grow rice | ភាគច្រើនធ្វើស្រែ
+  find: job, farmer, rice, living, income, មុខរបរ, កសិករ, ធ្វើស្រែ
+  since: 2026-12
+
+- id: en-office-keep-the-receipts
+  heading: លុយ និងវិក្កយបត្រ
+  en: Did you keep the receipts?
+  km: បានទុកវិក្កយបត្រទេ?
+  gloss: they're = វា
+  ctx: 🧾 ក្រោយមកពីចុះមូលដ្ឋាន
+  dir: L
+  band: 2
+  spk: f
+  note: អក្សរ p ក្នុង {receipt} អត់អានទេ
+  reply: Yes, they're all here | បាទ/ចាស នៅនេះទាំងអស់
+  find: receipt, bill, invoice, expenses, បង្កាន់ដៃ, ចំណាយ, ទូទាត់
+  since: 2026-12
+
+- id: en-office-question-for-you
+  heading: ជួយបកប្រែ
+  en: They have a question for you
+  km: ពួកគាត់មានសំណួរចង់សួរអ្នក
+  gloss: they = ពួកគាត់
+  ctx: 🙋 ប្រជុំជាមួយអ្នកភូមិ
+  dir: S
+  band: 3
+  spk: m
+  note: បើមានតែម្នាក់ {have} ប្តូរជា {has}៖ {She has a question for you}
+  scene: កំពុងប្រជុំ អ្នកភូមិពីរបីនាក់លើកដៃ ហើយមើលទៅជនបរទេស។ ជនបរទេសអត់ដឹងថាពួកគាត់ចង់បានអី។
+  find: ask, villagers, meeting, hand up, សួរ, លើកដៃ, អ្នកភូមិ
+  since: 2026-12
+
+- id: en-office-ask-before-photos
+  heading: ចុះភូមិ
+  en: Please ask before taking photos
+  km: មុនថតរូបគេ សុំគេសិនណា
+  gloss: ask = សុំ
+  ctx: 📷 ជនបរទេសកាន់កាមេរ៉ា
+  dir: S
+  band: 3
+  spk: f
+  note: បង្រៀនគេមួយឃ្លាទៅ៖ {Can I take your photo?} ហើយអ្នកជួយបកប្រែ
+  scene: ជនបរទេសលើកកាមេរ៉ាធំ តម្រង់ទៅយាយម្នាក់កំពុងបោកខោអាវ។ យាយអៀន ងាកមុខចេញ។
+  find: picture, camera, permission, polite, ថតរូប, កាមេរ៉ា, សុំច្បាប់
+  since: 2026-12
+
+- id: en-office-leaving-at-six-thirty
+  heading: ចុះភូមិ
+  en: We're leaving at 6:30 sharp
+  km: ចំម៉ោងប្រាំមួយកន្លះ យើងចេញដំណើរ
+  gloss: sharp = ចំម៉ោង | leaving = ចេញដំណើរ
+  ctx: 🚙 ល្ងាចមុនចុះមូលដ្ឋាន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{sharp} ធម្មតាប្រែថា មុត។ នៅក្រោយម៉ោង គឺចំម៉ោង កុំយឺត"
+  scene: ជនបរទេសសួរថាស្អែកឡានចេញម៉ោងប៉ុន្មាន។ ចេញម៉ោង 6:30 ព្រឹក អត់ចាំគេទេ។
+  find: time, depart, on time, early, ម៉ោងចេញ, ទាន់ពេល, ព្រលឹម
+  since: 2026-12
+
+- id: en-office-families-in-village
+  heading: ចុះភូមិ
+  en: How many families live in this village?
+  km: ភូមិនេះមានប៉ុន្មានគ្រួសារ?
+  ctx: 🏡 ជនបរទេសសួរពីភូមិ
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរចំនួនគ្រួសារ មិនមែនចំនួនមនុស្សទេ។ ចំនួនមនុស្ស គេសួរថា {How many people}
+  reply: About two hundred | ប្រហែលពីររយ
+  find: households, population, how many people, ប្រជាជន, ខ្នងផ្ទះ, ចំនួន
+  since: 2026-12
+
+- id: en-office-send-the-schedule
+  heading: ចុះភូមិ
+  en: I'll send you the schedule tonight
+  km: យប់នេះខ្ញុំផ្ញើកាលវិភាគឲ្យ
+  chunks: I'll send you | the schedule | tonight
+  ctx: 📱 រៀបចំចុះមូលដ្ឋាន
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនជាតិអាមេរិកអានដើមពាក្យ {schedule} ដូច {school}។ អង់គ្លេសខ្លះអានដើមពាក្យនេះដូច {she}
+  scene: ជនបរទេសសួរថាស្អែកទៅណាខ្លះ ម៉ោងប៉ុន្មាន។ អ្នកកំពុងសរសេរ យប់នេះទើបចប់។
+  find: plan, program, agenda, timetable, កម្មវិធី, គម្រោង, តារាងម៉ោង
+  since: 2026-12
+
+- id: en-office-attendance-sheet
+  heading: ចុះភូមិ
+  en: Please sign the attendance sheet
+  km: ជួយស៊ីញ៉េក្នុងបញ្ជីវត្តមានផង
+  ctx: 📝 នៅមាត់ទ្វារសិក្ខាសាលា
+  dir: S
+  band: 3
+  spk: m
+  note: និយាយខ្លីថា {Please sign in here} ក៏បាន
+  scene: ជនបរទេសពីរនាក់ចូលអង្គុយក្នុងសិក្ខាសាលាហើយ។ តែក្នុងបញ្ជីនៅមាត់ទ្វារ អត់ទាន់មានឈ្មោះគេទេ។
+  also: [en-office-sign-this]
+  find: sign in, list, name, signature, workshop, ហត្ថលេខា, ចុះឈ្មោះ, បញ្ជីឈ្មោះ
+  since: 2026-12
+
+- id: en-office-whats-this-forty-for
+  heading: លុយ និងវិក្កយបត្រ
+  en: What's this $40 for?
+  km: សែសិបដុល្លារនេះ ចាយអីគេ?
+  ctx: 🧾 ប្រធានមើលបញ្ជីចំណាយ
+  dir: L
+  band: 2
+  spk: m
+  note: ច្រើនតែជាសំណួរធម្មតា មិនមែនសង្ស័យអ្នកទេ។ ប្រាប់ថាទិញអី ឬសម្រាប់អី ជាការស្រេច
+  reply: Lunch for the workshop | បាយថ្ងៃត្រង់សម្រាប់សិក្ខាសាលា
+  find: expense, cost, spend, receipt, ចំណាយ, លុយ, វិក្កយបត្រ
+  since: 2026-12
+
+- id: en-office-how-many-of-you-coming
+  heading: ចុះភូមិ
+  en: How many of you are coming?
+  km: មកគ្នាប៉ុន្មាននាក់?
+  gloss: how many of you = ពួកអ្នកប៉ុន្មាននាក់ | are coming = មក
+  ctx: 📞 រៀបចំទទួលក្រុមបរទេស
+  dir: LS
+  band: 2
+  spk: f
+  note: "{How many of you} គឺសួរចំនួនមនុស្សក្នុងក្រុមគេ"
+  reply: Four of us | បួននាក់
+  reply_by: them
+  scene: អង្គការមួយតេមកថាថ្ងៃពុធចង់មកមើលគម្រោង។ អ្នកត្រូវរៀបឡាន និងបាយឲ្យល្មមគ្នា។
+  also: [en-food-how-many, en-hotel-people]
+  find: guests, group, people, visitors, ចំនួនមនុស្ស, ភ្ញៀវ, ក្រុម
+  since: 2026-12
+
+- id: en-office-road-gets-bad
+  heading: ចុះភូមិ
+  en: The road gets bad from here
+  km: ពីត្រង់នេះទៅ ផ្លូវពិបាកហើយ
+  gloss: gets bad = ចាប់ផ្តើមពិបាក | from here = ពីត្រង់នេះទៅ
+  ctx: 🚙 នៅក្នុងឡាន
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់គេឲ្យកាន់ឲ្យជាប់៖ {Hold on, please}
+  scene: អ្នកជិះឡានជាមួយជនបរទេស។ ផ្លូវកៅស៊ូជិតអស់ហើយ ខាងមុខមានតែដីក្រហម និងរណ្តៅធំៗ។
+  find: rough, bumpy, holes, dirt road, ផ្លូវខូច, រណ្តៅ, ផ្លូវដី
+  since: 2026-12
+
+- id: en-office-fifteen-minute-break
+  heading: ចុះភូមិ
+  en: Let's take a 15-minute break
+  km: សម្រាកដប់ប្រាំនាទីសិន
+  gloss: take = ឈប់ | a 15-minute = ដប់ប្រាំនាទី | break = សម្រាក
+  ctx: ☕ ពាក់កណ្តាលសិក្ខាសាលា
+  dir: LS
+  band: 3
+  spk: f
+  note: ស្តាប់ឲ្យច្បាស់៖ {fifteen} ១៥ មិនមែន {fifty} ៥០ ទេ។ បើអត់ច្បាស់ សួរថា {What time should we be back?}
+  scene: អ្នកបង្ហាត់គេពីរម៉ោងហើយ គេខ្លះងងុយ។ ឥឡូវម៉ោង 9:45 ម៉ោង 10 រៀនត។
+  chunks: Let's take | a 15-minute break
+  find: rest, coffee, pause, workshop, ឈប់សម្រាក, កាហ្វេ, ១៥ នាទី
+  since: 2026-12
+
+- id: en-office-shop-no-receipts
+  heading: លុយ និងវិក្កយបត្រ
+  en: The shop doesn't give receipts
+  km: ហាងហ្នឹងអត់ចេញវិក្កយបត្រទេ
+  ctx: 🧾 ទូទាត់លុយចំណាយ
+  dir: LS
+  band: 3
+  spk: m
+  note: គេអាចឆ្លើយថា {I can't pay you back without a receipt} គឺគ្មានវិក្កយបត្រ គេសងលុយអត់បានទេ
+  scene: អ្នកទិញទឹកសុទ្ធពីតូបមួយនៅភូមិ។ ប្រធានបរទេសសុំក្រដាសបញ្ជាក់ តែតូបហ្នឹងមិនដែលមានទេ។
+  find: receipt, invoice, proof, expenses, បង្កាន់ដៃ, ទូទាត់, តូប
+  since: 2026-12
+
+- id: en-office-she-says-well-dry
+  heading: ជួយបកប្រែ
+  en: She says the well is dry
+  km: គាត់ថាអណ្តូងអស់ទឹកហើយ
+  gloss: well = អណ្តូងទឹក | dry = អស់ទឹក
+  ctx: 👩 បកប្រែសម្តីស្រីម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: "ដូរពាក្យខាងក្រោយបាន៖ {She says it's too far}, {She says it's too expensive}"
+  scene: ជនបរទេសសួរយាយម្នាក់រឿងទឹក។ យាយប្រាប់អ្នកជាខ្មែរថា ក្នុងអណ្តូងរកទឹកមួយធុងក៏អត់បាន។
+  find: water, translate, she said, empty, បកប្រែ, ទឹក, រាំង
+  since: 2026-12
+
+- id: en-office-thank-them-for-welcoming
+  heading: ជួយបកប្រែ
+  en: Please thank them for welcoming us
+  km: ជួយប្រាប់ពួកគាត់ផង ថាអរគុណដែលបានទទួលពួកយើង
+  gloss: them = ពួកគាត់
+  ctx: 🏡 ជនបរទេសទៅដល់ភូមិ
+  dir: L
+  band: 3
+  spk: f
+  note: គេមិនមែនអរគុណអ្នកទេ។ គេឲ្យអ្នកប្រាប់អ្នកភូមិជាភាសាខ្មែរ
+  reply: Sure, I'll tell them | បាន ខ្ញុំប្រាប់ពួកគាត់ឲ្យ
+  find: thanks, welcome, tell them, villagers, អរគុណ, បកប្រែ, ស្វាគមន៍
+  since: 2026-12
+
+- id: en-office-walk-from-here
+  heading: ចុះភូមិ
+  en: We have to walk from here
+  km: ពីនេះទៅ ត្រូវដើរហើយ
+  gloss: from here = ពីនេះទៅ
+  ctx: 🚙 ឡានឈប់តាមផ្លូវ
+  dir: S
+  band: 3
+  spk: m
+  note: ប្រាប់ថាយូរប៉ុណ្ណាដែរ៖ {It's about ten minutes}
+  scene: ស្ពានបាក់ ឡានទៅមុខទៀតអត់រួច។ ភូមិនៅសល់តែប្រាំរយម៉ែត្រទៀត តែជនបរទេសនៅអង្គុយក្នុងឡាន។
+  find: on foot, car stops, no road, bridge, ដើរជើង, ឡានទៅអត់រួច, ស្ពាន
+  since: 2026-12
+
+- id: en-office-is-that-all-she-said
+  heading: ជួយបកប្រែ
+  en: Is that all she said?
+  km: គាត់និយាយតែប៉ុណ្ណឹងមែនទេ?
+  gloss: is that all = តែប៉ុណ្ណឹងមែនទេ | said = និយាយ | also = ទៀត | it's = វា
+  ctx: 💬 អ្នកទើបបកប្រែឲ្យគេ
+  dir: L
+  band: 3
+  spk: m
+  note: គេអត់ខឹងទេ។ គេឃើញគាត់និយាយយូរ តែអ្នកប្រាប់ខ្លី គេចង់ដឹងឲ្យអស់
+  reply: No, she also said it's far | អត់ទេ គាត់និយាយទៀតថា វាឆ្ងាយ
+  find: translate, interpreter, what else, he said, បកប្រែ, និយាយអីទៀត, ខ្លី
+  since: 2026-12
+
+- id: en-office-receipt-missing
+  heading: លុយ និងវិក្កយបត្រ
+  en: One receipt is missing
+  km: ខ្វះវិក្កយបត្រមួយសន្លឹក
+  gloss: missing = ខ្វះ
+  ctx: 🧾 រៀបបញ្ជីចំណាយ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{missing} គឺរកអត់ឃើញ ឬខ្វះ។ ប៉ុន្តែ {I miss you} ប្រែថា ខ្ញុំនឹក"
+  scene: ប្រធានបរទេសមើលក្រដាសបញ្ជាក់តម្លៃ។ អ្នកទិញដប់ដង តែមានក្រដាសតែប្រាំបួន។
+  find: lost, receipt, not here, expenses, បាត់, បង្កាន់ដៃ, ចំណាយ
+  since: 2026-12
+
+- id: en-office-tell-village-late
+  heading: ចុះភូមិ
+  en: Please tell the village we'll be late
+  km: ជួយប្រាប់ខាងភូមិផង ថាយើងទៅដល់យឺត
+  gloss: be late = ទៅដល់យឺត | call = តេទៅ | chief = មេភូមិ
+  ctx: 🚙 មានបញ្ហាតាមផ្លូវ
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, I'll call the chief | បាន ខ្ញុំតេទៅមេភូមិ
+  find: delay, not on time, call, chief, មិនទាន់ម៉ោង, តេប្រាប់, មេភូមិ
+  since: 2026-12
+
+- id: en-office-translated-wrong
+  heading: ជួយបកប្រែ
+  en: Sorry, I translated that wrong
+  km: សុំទោស អម្បាញ់មិញខ្ញុំបកប្រែខុស
+  ctx: 💬 កំពុងបកប្រែឲ្យគេ
+  dir: S
+  band: 3
+  spk: f
+  note: បន្ទាប់មក ប្រាប់ឲ្យត្រូវវិញ៖ {She said ten, not two}
+  scene: អ្នកងាកទៅរកជនបរទេសវិញ។ អ្នកប្រាប់គាត់ថាពីរគ្រួសារ តែអ្នកភូមិថាដប់គ្រួសារទេ។
+  chunks: Sorry, | I translated that wrong
+  find: mistake, interpreter, sorry, correct, ច្រឡំ, បកប្រែខុស, កែ
+  since: 2026-12
+
+- id: en-office-paid-with-my-own-money
+  heading: លុយ និងវិក្កយបត្រ
+  en: I paid with my own money
+  km: លុយហ្នឹងខ្ញុំចេញខ្លួនឯង
+  gloss: with = ដោយ
+  ctx: 🧾 ទូទាត់លុយចំណាយ
+  dir: LS
+  band: 3
+  spk: m
+  note: ចង់សួរថាពេលណាបានលុយវិញ និយាយថា {When will I get paid back?}
+  scene: ប្រធានសួរថាបានលុយពីណាចាក់សាំង។ លុយគម្រោងអស់ អ្នកដកពីកាបូបអ្នក។
+  find: pay back, refund, expenses, reimburse, សងលុយ, ទូទាត់, លុយខ្លួនឯង
+  since: 2026-12
+
+- id: en-office-permission-to-go-there
+  heading: ចុះភូមិ
+  en: Do we need permission to go there?
+  km: ទៅកន្លែងហ្នឹង ត្រូវសុំច្បាប់គេទេ?
+  gloss: to go = ទៅ | yes = ត្រូវ
+  ctx: 📅 រៀបចំចុះមូលដ្ឋាន
+  dir: L
+  band: 3
+  spk: f
+  note: "{permission} គឺការអនុញ្ញាត។ សុំច្បាប់ឈប់សម្រាកមួយថ្ងៃ គេនិយាយផ្សេង៖ {Can I take tomorrow off?}"
+  reply: Yes, from the commune | ត្រូវ សុំពីឃុំ
+  find: letter, allowed, authorities, commune, លិខិត, អនុញ្ញាត, ឃុំ
+  since: 2026-12
+
+- id: en-office-made-lunch-for-us
+  heading: ចុះភូមិ
+  en: They made lunch for us
+  km: ពួកគាត់ធ្វើបាយថ្ងៃត្រង់ឲ្យយើង
+  gloss: they = ពួកគាត់
+  ctx: 🍚 នៅផ្ទះអ្នកភូមិ
+  dir: S
+  band: 3
+  spk: f
+  scene: ជនបរទេសហៀបឡើងឡាន។ អ្នកភូមិក្រាលកន្ទេល លើកសម្លនិងត្រីមកឲ្យក្រុមអ្នក។
+  find: food, eat, meal, villagers, ម្ហូប, ញ៉ាំបាយ, ម្ចាស់ផ្ទះ
+  since: 2026-12
+
+- id: en-office-cash-for-the-trip
+  heading: លុយ និងវិក្កយបត្រ
+  en: Can I get cash for the trip?
+  km: ខ្ញុំសុំលុយសុទ្ធ សម្រាប់ចុះមូលដ្ឋានបានទេ?
+  ctx: 💵 និយាយជាមួយប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  note: លើក្រដាសបែបបទ គេសរសេរថា {cash advance} គឺលុយបើកមុន រួចទូទាត់តាមក្រោយ
+  reply: Sure. How much do you need? | បាន ត្រូវការប៉ុន្មាន?
+  reply_by: them
+  scene: ស្អែកអ្នកចុះទៅខេត្តបីថ្ងៃ ត្រូវចាក់សាំង បង់ផ្ទះសំណាក់។ អង្គការអត់ទាន់ឲ្យលុយទេ។
+  also: [en-job-advance]
+  find: advance, បើកលុយមុន, money, travel, expenses, បុរេប្រទាន, លុយធ្វើដំណើរ, ចំណាយ
+  since: 2026-12
+
+- id: en-office-go-around-say-names
+  heading: ចុះភូមិ
+  en: Let's go around and say our names
+  km: យើងប្រាប់ឈ្មោះម្តងម្នាក់ៗណា
+  gloss: go around = វេនគ្នាម្តងម្នាក់ | say = ប្រាប់ | and = ហើយ
+  ctx: 👋 ដើមសិក្ខាសាលា
+  dir: L
+  band: 3
+  spk: f
+  note: "{go around} ត្រង់នេះមិនមែនដើរជុំវិញទេ គឺវេនគ្នានិយាយម្តងម្នាក់"
+  find: introduce, introduction, workshop, start, ណែនាំខ្លួន, ឈ្មោះ, វេនគ្នា
+  since: 2026-12
+
+- id: en-office-stuck-in-the-mud
+  heading: ចុះភូមិ
+  en: We're stuck in the mud
+  km: ឡានយើងផុងភក់ហើយ
+  ctx: 🌧️ ផ្លូវដីពេលភ្លៀង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{stuck} គឺទៅមុខអត់រួច។ ស្ទះឡានក៏ប្រើដែរ៖ {stuck in traffic}។ កុំភ្លេចសំឡេង k ខាងចុង"
+  scene: ប្រធានបរទេសតេមកសួរថាម៉េចមិនទាន់ដល់។ ភ្លៀងខ្លាំង កង់ឡានវិលនៅមួយកន្លែង ទៅមុខអត់រួច។
+  find: car, rain, truck, push, ជាប់ភក់, ភ្លៀង, រុញឡាន
+  since: 2026-12
+
+- id: en-office-not-everyone-can-read
+  heading: ចុះភូមិ
+  en: Not everyone here can read
+  km: នៅនេះ អត់មែនគ្រប់គ្នាចេះអក្សរទេ
+  gloss: not everyone = អត់មែនគ្រប់គ្នា | can = ចេះ
+  ctx: 📄 គ្រូបង្ហាត់ចែកឯកសារ
+  dir: S
+  band: 3
+  spk: f
+  note: ប្រាប់គ្រូតិចៗ រួចសុំថា {Can we read it out loud?}
+  scene: គ្រូបង្ហាត់បរទេសចែកក្រដាសវែងឲ្យអ្នកភូមិមើល។ អ៊ំៗខ្លះមើលបន្តិច រួចមើលមុខគ្នា។
+  chunks: Not everyone here | can read
+  find: write, literacy, letters, paper, អានអត់ចេះ, សរសេរ, អក្សរ
+  since: 2026-12
+
+- id: en-office-have-to-drink-this
+  heading: ចុះភូមិ
+  topic: everyone
+  en: Do I have to drink this?
+  km: ខ្ញុំត្រូវតែផឹកអានេះមែនទេ?
+  gloss: have to = ត្រូវតែ | don't have to = អត់បាច់
+  ctx: 🥃 គេហុចស្រាសឲ្យ
+  dir: L
+  band: 3
+  spk: m
+  note: ចង់ប្រាប់ថាអត់បាច់ឲ្យអស់ទេ និយាយថា {You don't have to finish it}។ {don't have to} គឺអត់បាច់ មិនមែនហាមទេ
+  reply: No, you don't have to | អត់ទេ អត់ផឹកក៏បាន
+  find: rice wine, alcohol, refuse, no thanks, ស្រា, ស្រាស, ប្រកែក
+  since: 2026-12
+
+- id: en-office-left-in-the-budget
+  heading: លុយ និងវិក្កយបត្រ
+  en: How much is left in the budget?
+  km: ថវិកានៅសល់ប៉ុន្មាន?
+  gloss: is left = នៅសល់
+  ctx: 📊 មើលលុយគម្រោងប្រចាំខែ
+  dir: L
+  band: 3
+  spk: f
+  note: បើចាយលើស និយាយថា {We're over budget}
+  reply: About $2,000 | ប្រហែលពីរពាន់ដុល្លារ
+  find: money, remaining, spend, project, លុយនៅសល់, គម្រោង, ចំណាយ
+  since: 2026-12
+
+- id: en-office-rather-not-answer
+  heading: ជួយបកប្រែ
+  en: She'd rather not answer that
+  km: គាត់សុំមិនឆ្លើយរឿងហ្នឹងទេ
+  gloss: answer = ឆ្លើយ | that = រឿងហ្នឹង
+  ctx: 👩 ជនបរទេសសួរស្រីម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: ស្តាប់ទៅទន់ភ្លន់ជាង {She doesn't want to answer}។ បើប្រុស ថា {He'd rather not answer that}
+  scene: ជនបរទេសសួរស្រីម្នាក់ថាជំពាក់លុយគេប៉ុន្មាន។ គាត់ឱនមុខ ហើយប្រាប់អ្នកតិចៗថា កុំសួរអី។
+  chunks: She'd rather not | answer that
+  find: private, refuse, personal, skip, រឿងផ្ទាល់ខ្លួន, មិនឆ្លើយ, អៀន
+  since: 2026-12
+
+- id: en-office-mind-sharing-a-room
+  heading: ចុះភូមិ
+  en: Do you mind sharing a room?
+  km: ស្នាក់បន្ទប់ជាមួយគ្នា អត់អីទេ?
+  gloss: sharing a room = ស្នាក់បន្ទប់ជាមួយគ្នា | that's fine = អត់អីទេ
+  ctx: 🏨 កក់ផ្ទះសំណាក់ឲ្យក្រុម
+  dir: LS
+  band: 3
+  spk: f
+  note: ឆ្លើយ {No} គឺអត់ប្រកាន់ទេ។ សួរមនុស្សពីរនាក់ ថា {Do you two mind sharing a room?} គេអត់ច្រឡំថានៅជាមួយអ្នកទេ
+  reply: No, that's fine | អត់អីទេ បាន
+  scene: ក្រុមអ្នកមានបួននាក់ តែផ្ទះសំណាក់នៅសល់បីបន្ទប់។ អ្នកទៅសួរជនបរទេសពីរនាក់ដែលជាមិត្តគ្នា។
+  find: hotel, guesthouse, together, bed, សណ្ឋាគារ, ផ្ទះសំណាក់, បន្ទប់តែមួយ
+  since: 2026-12
+
+- id: en-office-ok-with-recording
+  heading: ជួយបកប្រែ
+  en: Is she OK with us recording this?
+  km: យើងសុំថតទុក គាត់យល់ព្រមទេ?
+  gloss: is = តើ | OK with = យល់ព្រមឲ្យ | it's fine = បាន
+  ctx: 🎙️ មុនសម្ភាសអ្នកភូមិ
+  dir: L
+  band: 3
+  spk: f
+  note: "{recording} អាចជាថតសំឡេង ឬថតវីដេអូ។ សួរគាត់ផ្ទាល់សិន ចាំឆ្លើយ"
+  reply: Yes, she says it's fine | បាទ/ចាស គាត់ថាបាន
+  find: record, video, voice, interview, permission, ថតសំឡេង, វីដេអូ, សម្ភាស
+  since: 2026-12
+
+- id: en-office-quotes-three-shops
+  heading: លុយ និងវិក្កយបត្រ
+  en: Please get quotes from three shops
+  km: ជួយសុំតម្លៃពីបីហាងមកផង
+  gloss: get = សុំ
+  ctx: 🛒 មុនទិញរបស់ថ្លៃ
+  dir: L
+  band: 3
+  spk: m
+  note: "{quote} គឺក្រដាសតម្លៃដែលហាងសរសេរឲ្យ។ គេឲ្យសុំតម្លៃមកប្រៀបធៀបសិន អត់ទាន់ឲ្យទិញទេ"
+  find: price, compare, quotation, buy, ប្រៀបធៀប, សម្រង់តម្លៃ, ទិញ
+  since: 2026-12
+
+- id: en-office-asking-when-back
+  heading: ជួយបកប្រែ
+  en: They're asking when you'll be back
+  km: ពួកគាត់សួរថា ពេលណាអ្នកមកលេងម្តងទៀត
+  gloss: they're = ពួកគាត់
+  ctx: 👋 លាអ្នកភូមិ
+  dir: S
+  band: 3
+  spk: m
+  note: ក្រោយ {They're asking} និយាយ {when you'll be back} មិនមែន {when will you be back} ទេ
+  reply: Next year, I hope | សង្ឃឹមថាឆ្នាំក្រោយ
+  reply_by: them
+  scene: ជនបរទេសហៀបនឹងឡើងឡាន។ អ្នកភូមិចង់ជួបគេទៀត ហើយសួរអ្នកជាខ្មែរថា ខែណា ឆ្នាំណា។
+  find: return, visit, come back, goodbye, ត្រឡប់មកវិញ, លាគ្នា, បកប្រែ
+  since: 2026-12
+
+- id: en-office-go-back-one-slide
+  heading: ប្រជុំ
+  en: Can you go back one slide?
+  km: ថយទៅស្លាយមុនវិញបានទេ?
+  gloss: go back = ថយក្រោយ
+  ctx: 📊 កំពុងធ្វើបទបង្ហាញ
+  dir: L
+  band: 3
+  spk: f
+  reply: Sure. This one? | បាន មួយនេះមែនទេ?
+  find: presentation, screen, previous, PowerPoint, បទបង្ហាញ, អេក្រង់, ទំព័រមុន
+  since: 2026-12
+
+- id: en-office-chart-last-years-results
+  heading: ប្រជុំ
+  en: This chart shows last year's results
+  km: ក្រាហ្វិកនេះបង្ហាញលទ្ធផលឆ្នាំមុន
+  ctx: 📊 ឡើងធ្វើបទបង្ហាញ
+  dir: LS
+  band: 3
+  spk: f
+  note: ដូរបាន៖ {this month's results} ខែនេះ {this year's results} ឆ្នាំនេះ។ កុំភ្លេចសំឡេង s ខាងចុង {year's}
+  chunks: This chart | shows | last year's results
+  find: graph, presentation, report, numbers, តារាង, បទបង្ហាញ, របាយការណ៍
+  since: 2026-12
+
+- id: en-office-thats-all-from-me
+  heading: ប្រជុំ
+  en: That's all from me
+  km: ខ្ញុំសុំបញ្ចប់ត្រឹមនេះ
+  ctx: 🎤 និយាយនៅមុខគេ
+  dir: LS
+  band: 3
+  spk: m
+  note: ល្អជាងនិយាយថា {Finished}។ បន្ទាប់មកសួរថា {Any questions?}
+  scene: អ្នកនិយាយពីគម្រោងចប់ហើយ តែគេនៅចាំស្តាប់។
+  also: [en-study-thanks-for-listening]
+  find: finish, end, presentation, done, ចប់, បទបង្ហាញ, អរគុណដែលបានស្តាប់
+  since: 2026-12
+
+- id: en-office-thank-you-for-visiting
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Thank you for visiting our project
+  km: អរគុណដែលបានមកមើលគម្រោងយើង
+  gloss: for visiting = ដែលបានមកមើល
+  ctx: 📱 ផ្ញើសារទៅម្ចាស់ជំនួយ
+  dir: S
+  band: 3
+  spk: f
+  note: ក្រោយ {Thank you for} បើជាសកម្មភាព ពាក្យត្រូវមាន {ing} ខាងចុង៖ {visiting}, {coming}, {helping us}
+  scene: អ្នកសរសេរសារទៅម្ចាស់ជំនួយបរទេស។ ម្សិលមិញ គេមកមើលសាលាដែលក្រុមអ្នកធ្វើ។
+  also: [en-thank-you-for-coming]
+  find: thanks, donor, email, message, សារអរគុណ, ម្ចាស់ជំនួយ, មកលេង
+  since: 2026-12
+
+- id: en-office-following-up-email
+  heading: ឯកសារ និងអ៊ីមែល
+  en: Just following up on my email
+  km: ខ្ញុំសុំសួរបន្តិច ពីអ៊ីមែលដែលខ្ញុំបានផ្ញើទៅ
+  gloss: on = ពី
+  ctx: 📱 ផ្ញើសារទៅការិយាល័យផ្សេង
+  dir: LS
+  band: 3
+  spk: m
+  note: គេប្រើឃ្លានេះរំលឹកឲ្យទន់ភ្លន់។ កុំសួរថា {Why didn't you answer?} ស្តាប់ទៅដូចខឹង
+  scene: អ្នកចង់រំលឹកគេ តែអត់ចង់ឲ្យគេអន់ចិត្ត។ អ្នកផ្ញើអ៊ីមែលពីថ្ងៃអង្គារ ដល់សុក្រនៅតែស្ងាត់។
+  chunks: Just following up | on my email
+  find: reminder, no reply, waiting, message, រំលឹក, តាមដាន, មិនទាន់ឆ្លើយ
+  since: 2026-12
+
+- id: en-office-cant-promise-anything
+  heading: ជួយបកប្រែ
+  en: Tell them we can't promise anything
+  km: ប្រាប់ពួកគាត់ផង ថាយើងសន្យាអីអត់បានទេ
+  gloss: them = ពួកគាត់ | anything = អី
+  ctx: 🙋 អ្នកភូមិសុំជំនួយ
+  dir: L
+  band: 3
+  spk: m
+  note: សំឡេង t ខាងចុង {can't} ស្ទើរតែអត់ឮ។ បើអត់ច្បាស់ សួរថា {Can or can't?} មុននឹងបកប្រែ
+  find: promise, help, maybe, not sure, សន្យា, ជំនួយ, មិនប្រាកដ
+  since: 2026-12
+
+- id: en-office-changed-since-last-year
+  heading: ចុះភូមិ
+  en: What's changed since last year?
+  km: ពីឆ្នាំមុនមកដល់ឥឡូវ មានអីផ្លាស់ប្តូរខ្លះ?
+  gloss: more = ច្រើនជាងមុន | kids = ក្មេងៗ | are in school = ចូលរៀន
+  ctx: 🏫 ម្ចាស់ជំនួយមកមើលគម្រោង
+  dir: L
+  band: 4
+  spk: f
+  note: ឆ្លើយមួយចំណុចច្បាស់ៗ ល្អជាងរៀបរាប់វែង។ ដូរតាមគម្រោងអ្នក៖ {More families have clean water now}
+  reply: More kids are in school now | ឥឡូវក្មេងបានចូលរៀនច្រើនជាងមុន
+  find: progress, results, different, better, លទ្ធផល, រីកចម្រើន, ប្រែប្រួល
+  since: 2026-12
+
+- id: en-office-biggest-challenge
+  heading: ប្រជុំ
+  en: What's been the biggest challenge?
+  km: កន្លងមក រឿងអីពិបាកជាងគេ?
+  gloss: what's been = កន្លងមក អីគេ
+  ctx: 🤝 ម្ចាស់ជំនួយសួរពីគម្រោង
+  dir: L
+  band: 4
+  spk: m
+  note: "{challenge} ត្រង់នេះគឺរឿងពិបាក មិនមែនការប្រកួតទេ។ ឆ្លើយត្រង់ៗបាន គេអត់បន្ទោសអ្នកទេ"
+  reply: The roads in the rainy season | ផ្លូវនៅរដូវវស្សា
+  find: problem, difficult, hard, donor, បញ្ហា, លំបាក, ឧបសគ្គ
+  since: 2026-12
+
+- id: en-office-wont-use-her-name
+  heading: ជួយបកប្រែ
+  en: Tell her we won't use her name
+  km: ប្រាប់គាត់ផង ថាយើងអត់បញ្ចេញឈ្មោះគាត់ទេ
+  gloss: her = គាត់ (ស្រី) | won't = នឹងអត់ | her = របស់គាត់
+  ctx: 🎙️ សម្ភាសរឿងផ្ទាល់ខ្លួន
+  dir: L
+  band: 4
+  spk: f
+  note: "{won't} គឺអត់ធ្វើទេ។ បកប្រែប្រាប់គាត់មុនចាប់ផ្តើមសម្ភាស គាត់ហ៊ាននិយាយជាង"
+  find: private, secret, anonymous, interview, សម្ងាត់, លាក់ឈ្មោះ, សម្ភាស
+  since: 2026-12
+
+- id: en-bank-sign-here
+  heading: ធនាគារ និងបែបបទ
+  en: Please sign here
+  km: សូមស៊ីញ៉េត្រង់នេះ
+  gloss: here = ត្រង់នេះ
+  ctx: 📝 នៅបញ្ជរធនាគារ
+  dir: LS
+  band: 2
+  art: sign-here
+  spk: f
+  note: អតិថិជនអាចសួរថា {Where do I sign?} ចង្អុលប្រាប់គេ ហើយនិយាយឃ្លានេះ
+  scene: អតិថិជនបំពេញក្រដាសរួចហើយ តែបន្ទាត់ខាងក្រោមគេនៅទទេ។
+  also: [en-office-sign-this]
+  find: signature, paper, form, document, ហត្ថលេខា, ចុះឈ្មោះ, ឯកសារ
+  since: 2026-12
+
+- id: en-it-internet-down
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: The internet is down
+  km: ដាច់អ៊ីនធឺណិតហើយ
+  gloss: down = ដាច់
+  ctx: 💻 នៅការិយាល័យ
+  dir: LS
+  band: 2
+  art: wifi-not-working
+  spk: m
+  note: "{down} នៅនេះគឺអត់ដើរ។ នៅធនាគារ អាចនិយាយថា {The system is down}"
+  reply: I'm checking it now | ខ្ញុំកំពុងមើល
+  scene: ប្រធានសួរថាមានរឿងអី។ ទាំងការិយាល័យ អ៊ីមែលផ្ញើអត់ចេញ វីដេអូមើលអត់បាន។
+  find: no internet, Wi-Fi, offline, connection, not working, វ៉ាយហ្វាយ, អត់មានអ៊ីនធឺណិត, អ៊ីនធឺណេត
+  since: 2026-12
+
+- id: en-it-forgot-password
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: I forgot my password
+  km: ខ្ញុំភ្លេចលេខសម្ងាត់ហើយ
+  ctx: 💻 និយាយជាមួយផ្នែក IT
+  dir: LS
+  band: 2
+  spk: f
+  note: "{password} សម្រាប់កុំព្យូទ័រ ឬអ៊ីមែល។ លេខសម្ងាត់កាតធនាគារ គេហៅថា {PIN}"
+  reply: No problem. I'll reset it | អត់អីទេ ចាំខ្ញុំដាក់ថ្មីឲ្យ
+  scene: ផ្នែក IT សួរថាម៉េចចូលកុំព្យូទ័រអត់បាន។ អ្នកឈប់សម្រាកពីរអាទិត្យ ឥឡូវអត់នឹកឃើញថាត្រូវវាយអី។
+  find: reset, log in, PIN, code, account, លេខកូដ, ចូលអត់បាន, ប្តូរលេខសម្ងាត់
+  since: 2026-12
+
+- id: en-call-can-you-hold
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Can you hold for a moment?
+  km: ចាំបន្តិចបានទេ កុំទាន់បិទណា
+  gloss: hold = ចាំ | for a moment = បន្តិច
+  ctx: 📞 កំពុងនិយាយទូរស័ព្ទ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{hold} លើទូរស័ព្ទ គឺចាំ កុំទាន់បិទ។ ពេលត្រឡប់មកវិញ និយាយថា {Thanks for holding}"
+  reply: Sure, no problem | បាន អត់អីទេ
+  reply_by: them
+  scene: អតិថិជនតេមកសួរពីវិក្កយបត្រ។ អ្នកត្រូវរកវាក្នុងកុំព្យូទ័រសិន។
+  also: [en-wait-a-moment]
+  find: "wait, one moment, on the phone, call center, រង់ចាំ, តេ, ខលសេនធ័រ, hold on, hold the line, ចាំបន្តិច"
+  since: 2026-12
+
+- id: en-call-speak-to-general-manager
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Could I speak to the general manager?
+  km: សុំនិយាយជាមួយអគ្គនាយកបានទេ?
+  ctx: 📞 គេតេមកក្រុមហ៊ុន
+  dir: L
+  band: 3
+  spk: m
+  note: "{general manager} គឺអ្នកធំមើលការទាំងអស់ គេហៅខ្លីថា {GM}។ {Certainly} គួរសមជាង {Sure}"
+  reply: Certainly. One moment, please | បាទ/ចាស បាន សូមចាំបន្តិច
+  find: director, boss, GM, certainly, នាយក, ប្រធាន, ថៅកែធំ
+  since: 2026-12
+
+- id: en-factory-target-today
+  heading: រោងចក្រ
+  en: What's the target today?
+  km: ថ្ងៃនេះត្រូវធ្វើឲ្យបានប៉ុន្មាន?
+  gloss: pieces = ខោអាវ
+  ctx: 🏭 ចាប់ផ្តើមវេនព្រឹក
+  dir: LS
+  band: 2
+  spk: f
+  reply: Nine hundred pieces | ប្រាំបួនរយ
+  reply_by: them
+  scene: ក្រុមអ្នករៀបចាប់ផ្តើមដេរ តែក្តារសរសេរចំនួននៅទទេ។ អ្នកសួរមេក្រុម។
+  find: how many, quantity, goal, line, garment, ចំនួន, គោលដៅ, កាត់ដេរ
+  since: 2026-12
+
+- id: en-bank-card-not-working
+  heading: ធនាគារ និងបែបបទ
+  en: My card isn't working
+  km: កាតខ្ញុំប្រើអត់បានទេ
+  ctx: 🏦 អតិថិជនមកបញ្ជរ
+  dir: L
+  band: 2
+  spk: m
+  reply: Let me check. Can I see it? | ចាំខ្ញុំមើលឲ្យ សុំកាតបន្តិច
+  find: ATM, credit card, debit card, declined, ធនាគារ, ខូច, ដកលុយអត់បាន
+  since: 2026-12
+
+- id: en-call-what-problem
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: What seems to be the problem?
+  km: មានបញ្ហាអីដែរ?
+  ctx: 📞 គេទើបតេចូល
+  dir: LS
+  band: 2
+  spk: f
+  note: កុំសួរថា {What's your problem?} ព្រោះស្តាប់ទៅដូចរករឿងគេ
+  reply: My internet isn't working | អ៊ីនធឺណិតខ្ញុំអត់ដើរទេ
+  reply_by: them
+  scene: អតិថិជនតេមករអ៊ូថាអ៊ីនធឺណិតប្រើអត់កើត តែអត់ប្រាប់ថាខូចត្រង់ណាទេ។
+  also: [en-what-happened]
+  find: what's wrong, issue, help, support, call center, ខូចអី, ម៉េចដែរ, ខលសេនធ័រ
+  since: 2026-12
+
+- id: en-factory-two-people-out
+  heading: រោងចក្រ
+  en: Two people are out today
+  km: ថ្ងៃនេះអត់មកពីរនាក់
+  gloss: out = អត់មក
+  ctx: 🏭 ពេលព្រឹក ជាមួយប្រធាន
+  dir: LS
+  band: 3
+  spk: f
+  note: "{out today} នៅនេះគឺអត់មកធ្វើការ មិនមែននៅខាងក្រៅទេ"
+  scene: ប្រធានដើរមកដល់ក្រុមអ្នកពេលព្រឹក។ គាត់ចង្អុលកៅអីទំនេរពីរ។
+  find: absent, sick, missing, not here, workers, អវត្តមាន, ឈប់, ខ្វះមនុស្ស, កម្មករ
+  since: 2026-12
+
+- id: en-factory-needle-broke
+  heading: រោងចក្រ
+  en: The needle broke
+  km: ម្ជុលបាក់ហើយ
+  gloss: broke = បាក់
+  ctx: 🧵 ប្រាប់ប្រធានភ្លាម
+  dir: S
+  band: 3
+  spk: f
+  note: បើរកបំណែកអត់គ្រប់ ថែមថា {One piece is missing}
+  scene: អ្នកកំពុងដេរ ស្រាប់តែឮសូរ «ប៉ាក់»។ ចុងដែកតូចមួយបាត់ ប្រហែលនៅក្នុងអាវ។
+  find: broken, sewing machine, snapped, garment, កាត់ដេរ, ម៉ាស៊ីនដេរ, ខូច
+  since: 2026-12
+
+- id: en-factory-find-all-pieces
+  heading: រោងចក្រ
+  en: Did you find all the pieces?
+  km: រកបំណែកឃើញអស់ហើយឬនៅ?
+  gloss: missing = ខ្វះ
+  ctx: 🧵 ម្ជុលទើបបាក់
+  dir: L
+  band: 3
+  spk: m
+  note: "{pieces} នៅនេះគឺបំណែកម្ជុល។ ពេលរាប់ទំនិញ {pieces} គឺចំនួនអាវ ឬខោ"
+  reply: Not yet. One is missing | នៅទេ ខ្វះមួយទៀត
+  after: en-factory-needle-broke
+  find: needle, broken, missing, ម្ជុល, បាក់, បាត់
+  since: 2026-12
+
+- id: en-factory-how-many-workers
+  heading: រោងចក្រ
+  en: How many workers do you have?
+  km: នៅនេះមានកម្មករប៉ុន្មាននាក់?
+  ctx: 🏭 ភ្ញៀវមកមើលរោងចក្រ
+  dir: L
+  band: 3
+  spk: m
+  reply: About three hundred | ប្រហែលបីរយនាក់
+  find: staff, employees, people, line, បុគ្គលិក, ចំនួន, កម្មករ
+  since: 2026-12
+
+- id: en-factory-like-the-sample
+  heading: រោងចក្រ
+  en: Make it just like the sample
+  km: ធ្វើឲ្យដូចគំរូហ្នឹងណា
+  ctx: 👕 គេកាន់អាវពីរ
+  dir: L
+  band: 2
+  spk: f
+  note: អ្នកខ្លះនិយាយខ្លីជាងនេះថា {Follow the sample}
+  reply: OK, I'll show my team | បាទ/ចាស ចាំខ្ញុំបង្ហាញក្រុមខ្ញុំ
+  find: same, copy, follow, quality, pattern, ដូចគ្នា, គុណភាព, កាត់ដេរ
+  since: 2026-12
+
+- id: en-factory-machine-off-first
+  heading: រោងចក្រ
+  en: Turn off the machine first
+  km: បិទម៉ាស៊ីនសិន
+  gloss: first = សិន
+  ctx: ⚠️ នៅជិតម៉ាស៊ីនដេរ
+  dir: LS
+  band: 2
+  spk: m
+  scene: ជាងបរទេសលូកដៃទៅប្តូរម្ជុល តែម៉ាស៊ីននៅបើក។
+  find: switch off, danger, safety, stop, គ្រោះថ្នាក់, សុវត្ថិភាព, ពន្លត់
+  since: 2026-12
+
+- id: en-bank-next-please
+  heading: ធនាគារ និងបែបបទ
+  en: Next, please
+  km: អញ្ជើញអ្នកបន្ទាប់
+  ctx: 🏦 មានមនុស្សអង្គុយចាំ
+  dir: LS
+  band: 2
+  spk: f
+  note: ខាងចុង {next} មានសំឡេង s និង t។ សួរថា {Who's next?} ក៏បាន
+  scene: អ្នកជួយអតិថិជនម្នាក់រួចហើយ។ មានបួននាក់អង្គុយចាំមើលមុខអ្នក។
+  find: who's next, queue, line, customer, តម្រង់ជួរ, វេន, អ្នកក្រោយ
+  since: 2026-12
+
+- id: en-office-system-is-down
+  heading: ធនាគារ និងបែបបទ
+  en: Sorry, the system is down
+  km: សុំទោស ប្រព័ន្ធគាំងហើយ
+  gloss: down = គាំង | take = ចំណាយពេល
+  ctx: 🖥️ ភ្ញៀវចាំមុខតុ
+  dir: LS
+  band: 3
+  spk: f
+  note: "{down} នៅនេះគឺប្រើអត់កើត។ ប្រាប់ហើយ ថែមថា {I'm sorry for the wait}"
+  reply: How long will it take? | ត្រូវចាំយូរទេ?
+  reply_by: them
+  scene: នៅធនាគារ កុំព្យូទ័រគ្រប់គ្រឿងបើកគណនីអត់ចេញសោះ។ ភ្ញៀវសួរថាម៉េចយូរម្ល៉េះ។
+  find: computer, not working, offline, bank, គាំង, កុំព្យូទ័រ, អ៊ីនធឺណិត
+  since: 2026-12
+
+- id: en-bank-take-a-number
+  heading: ធនាគារ និងបែបបទ
+  en: Please take a number
+  km: អញ្ជើញយកលេខសិន
+  ctx: 🏦 អតិថិជនទើបចូលមក
+  dir: S
+  band: 2
+  spk: m
+  note: "{number} នៅនេះគឺក្រដាសលេខរង់ចាំវេន មិនមែនលេខទូរស័ព្ទទេ"
+  scene: ជនបរទេសម្នាក់ដើរត្រង់ទៅបញ្ជរ។ មានប្រាំបីនាក់អង្គុយចាំមុនគាត់។
+  find: queue, ticket, wait, line, វេន, រង់ចាំ, សំបុត្រ, តម្រង់ជួរ
+  since: 2026-12
+
+- id: en-bank-withdraw-500
+  heading: ធនាគារ និងបែបបទ
+  en: I'd like to withdraw $500
+  km: ខ្ញុំចង់ដកលុយប្រាំរយដុល្លារ
+  ctx: 🏦 អតិថិជនមកបញ្ជរ
+  dir: L
+  band: 2
+  spk: m
+  note: អ្នកខ្លះអត់ថា {withdraw} ទេ គេថា {take out $500}។ {ID} របស់ជនបរទេស ច្រើនជាលិខិតឆ្លងដែន
+  reply: Sure. Do you have your ID? | បាន មានអត្តសញ្ញាណប័ណ្ណទេ?
+  find: take out, cash, get money, ATM, account, បើកលុយ, លុយសុទ្ធ, ធនាគារ
+  since: 2026-12
+
+- id: en-bank-enter-your-pin
+  heading: ធនាគារ និងបែបបទ
+  en: Please enter your PIN
+  km: សូមចុចលេខសម្ងាត់
+  gloss: enter = ចុច | pin = លេខសម្ងាត់
+  ctx: 💳 ប្រើកាតនៅបញ្ជរ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{PIN} គឺលេខសម្ងាត់របស់កាត។ អតិថិជនអាចថា {I forgot my PIN}"
+  scene: អតិថិជនដាក់កាតចូលម៉ាស៊ីនតូចរួច ហើយមើលមុខអ្នក។ គាត់អត់ដឹងធ្វើអីទៀត។
+  find: password, code, press, type, card, លេខកូដ, វាយលេខ, កាត
+  since: 2026-12
+
+- id: en-bank-exchange-rate
+  heading: ធនាគារ និងបែបបទ
+  en: What's the exchange rate today?
+  km: ថ្ងៃនេះអត្រាប្តូរលុយប៉ុន្មាន?
+  ctx: 💵 អតិថិជនកាន់លុយដុល្លារ
+  dir: L
+  band: 2
+  spk: m
+  note: គេអាចសួរខ្លីថា {What's the rate?}។ ពេលឆ្លើយ ដាក់លេខថ្ងៃហ្នឹង
+  reply: 4,050 riel to the dollar | មួយដុល្លារ បួនពាន់ហាសិបរៀល
+  find: dollar, riel, change money, currency, ដូរលុយ, លុយរៀល, លុយដុល្លារ
+  since: 2026-12
+
+- id: en-call-anything-else-help
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Anything else I can help with?
+  km: មានអីឲ្យខ្ញុំជួយទៀតទេ?
+  ctx: 📞 ជិតចប់ហើយ
+  dir: LS
+  band: 2
+  spk: f
+  reply: No, that's all. Thank you! | អត់ទេ ប៉ុណ្ណឹងហើយ អរគុណ!
+  reply_by: them
+  scene: អ្នកដោះស្រាយរឿងរបស់អតិថិជនរួចហើយ។ មុនបិទទូរស័ព្ទ អ្នកសួរគាត់មួយម៉ាត់ទៀត។
+  also: [en-food-anything-else]
+  find: something else, more, finish, call center, ជួយអី, ខលសេនធ័រ, មានអីទៀត
+  since: 2026-12
+
+- id: en-it-cant-log-in
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: I can't log in
+  km: ខ្ញុំចូលអត់បានទេ
+  gloss: on = បើក | is = តើ
+  ctx: 💻 នៅមុខកុំព្យូទ័រ
+  dir: LS
+  band: 3
+  spk: m
+  reply: Is Caps Lock on? | បើក Caps Lock ចោលឬអត់?
+  scene: ផ្នែក IT សួរថាមានរឿងអី។ អ្នកវាយលេខសម្ងាត់ត្រូវហើយ តែកុំព្យូទ័រនៅតែថាខុស។
+  find: login, sign in, password, account, ឡុកអ៊ីន, លេខសម្ងាត់, គណនី
+  since: 2026-12
+
+- id: en-it-try-restarting
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: Did you try restarting it?
+  km: សាកបិទ រួចបើកវិញហើយឬនៅ?
+  ctx: 💻 កុំព្យូទ័រមានបញ្ហា
+  dir: LS
+  band: 2
+  spk: m
+  note: អាចឮថា {Turn it off and on again} ដែរ
+  reply: Yes, twice | សាកហើយ ពីរដង
+  reply_by: them
+  scene: មិត្តរួមការងារតេមកថា កុំព្យូទ័រគាំង។ មុនដើរទៅមើល អ្នកសួរវិធីងាយបំផុតសិន។
+  find: reboot, turn off and on, frozen, stuck, computer, គាំង, រីស្តាត, កុំព្យូទ័រ
+  since: 2026-12
+
+- id: en-it-saving-when-power-went-out
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: I was saving it when the power went out
+  km: ខ្ញុំកំពុងសេវឯកសារ ស្រាប់តែដាច់ភ្លើង
+  gloss: was saving = កំពុងសេវ | when = ពេល | went out = ដាច់
+  ctx: 💻 ឯកសារបាត់អស់
+  dir: LS
+  band: 3
+  spk: m
+  reply: Don't worry. It saves automatically | កុំបារម្ភ វាសេវដោយខ្លួនឯង
+  reply_by: them
+  scene: ប្រធានសួររករបាយការណ៍។ អ្នកចុចប៊ូតុងចុងក្រោយ ស្រាប់តែភ្លើងរលត់ អេក្រង់ងងឹតអស់។
+  chunks: I was saving it | when the power went out
+  find: save, lost, blackout, computer, រក្សាទុក, ភ្លើងរលត់, បាត់ឯកសារ
+  since: 2026-12
+
+- id: en-it-try-it-now
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: Try it now
+  km: ឥឡូវសាកមើល
+  gloss: again = វិញ
+  ctx: 💻 កែឲ្យគេរួច
+  dir: LS
+  band: 2
+  spk: m
+  reply: It's working again, thanks! | ដើរវិញហើយ អរគុណ!
+  reply_by: them
+  scene: ម៉ាស៊ីនព្រីនរបស់គេអត់ដើរ។ អ្នកទើបដោតខ្សែឲ្យស្រួលវិញ ហើយគេនៅឈរក្បែរអ្នក។
+  also: [en-house-its-fixed]
+  find: test, fixed, check, working, តេស្ត, ជួសជុល, ដើរហើយ
+  since: 2026-12
+
+- id: en-factory-work-faster
+  heading: រោងចក្រ
+  en: Can they work a little faster?
+  km: ឲ្យគេធ្វើលឿនជាងនេះបន្តិចបានទេ?
+  gloss: try = ព្យាយាម
+  ctx: 🏭 ប្រធានមើលក្តារចំនួន
+  dir: L
+  band: 3
+  spk: m
+  note: បើធ្វើអត់ទាន់ កុំឆ្លើយតែ {Yes}។ ប្រាប់មូលហេតុខ្លីៗ ប្រធានងាយយល់ជាង
+  reply: We'll try, but it's a new style | យើងព្យាយាម តែម៉ូដនេះថ្មី
+  find: speed, hurry, slow, quick, target, ប្រញាប់, ឆាប់, យឺត
+  since: 2026-12
+
+- id: en-factory-why-line-stop
+  heading: រោងចក្រ
+  en: Why did the line stop?
+  km: ម៉េចបានក្រុមនេះឈប់ដេរអញ្ចឹង?
+  gloss: line = ក្រុមដេរ
+  ctx: 🏭 ប្រធានដើរមកលឿនៗ
+  dir: L
+  band: 3
+  spk: m
+  note: "{line} នៅរោងចក្រ គឺក្រុមដេរមួយជួរ។ នៅហាង គឺជួរមនុស្សចាំ"
+  reply: A machine broke down | ម៉ាស៊ីនមួយខូច
+  find: stopped, machine, problem, waiting, ម៉ាស៊ីន, បញ្ហា, កាត់ដេរ
+  since: 2026-12
+
+- id: en-factory-need-more-thread
+  heading: រោងចក្រ
+  en: We need more thread
+  km: ខាងខ្ញុំត្រូវការអំបោះថែមទៀត
+  ctx: 🧵 និយាយជាមួយប្រធាន
+  dir: S
+  band: 3
+  spk: f
+  note: ដូរពាក្យចុងក្រោយបាន៖ {buttons} ឡេវ, {labels} ស្លាក
+  scene: ប្រធានសួរថាខ្វះអីទេ។ អាវខៀវនៅ 200 ទៀតត្រូវដេរ តែខ្សែខៀវក្នុងម៉ាស៊ីន ជិតអស់ហើយ។
+  find: sewing, run out, material, buttons, labels, ឡេវ, ស្លាក, អស់អំបោះ, សម្ភារៈ
+  since: 2026-12
+
+- id: en-bank-block-your-card
+  heading: ធនាគារ និងបែបបទ
+  en: I'll block your card right now
+  km: ខ្ញុំប្លុកកាតឲ្យឥឡូវហ្នឹង
+  ctx: 💳 អតិថិជនភ័យ
+  dir: S
+  band: 3
+  spk: f
+  scene: អតិថិជនបាត់កាបូប ហើយកាតធនាគារនៅក្នុងហ្នឹង។ គាត់ខ្លាចគេយកទៅប្រើ។
+  find: lost, stolen, stop, cancel, lock, បាត់កាត, លួច, បិទកាត, ធនាគារ
+  since: 2026-12
+
+- id: en-bank-card-is-blocked
+  heading: ធនាគារ និងបែបបទ
+  en: Your card is blocked
+  km: កាតនេះជាប់ប្លុកហើយ
+  ctx: 💳 ពិនិត្យកាតឲ្យអតិថិជន
+  dir: S
+  band: 3
+  spk: f
+  note: ខាងចុង {blocked} មានសំឡេង k និង t ខ្លីៗ កុំភ្លេច t
+  reply: Can you unblock it? | ជួយដោះប្លុកឲ្យបានទេ?
+  reply_by: them
+  answers: en-bank-card-not-working
+  scene: អតិថិជនចុចលេខសម្ងាត់ខុសបីដង។ ឥឡូវ ATM អត់ឲ្យលុយគាត់ទេ ហើយគាត់សួរអ្នកថាម៉េច។
+  find: locked, wrong PIN, ATM, unlock, ចាក់សោ, លេខសម្ងាត់ខុស, បិទកាត
+  since: 2026-12
+
+- id: en-bank-atm-ate-my-card
+  heading: ធនាគារ និងបែបបទ
+  en: The ATM ate my card
+  km: ATM លេបកាតខ្ញុំបាត់ហើយ
+  gloss: ate = លេប
+  topic: everyone
+  ctx: 🏧 រត់ចូលធនាគារ
+  dir: LS
+  band: 3
+  spk: m
+  reply: Don't worry. Which machine? | កុំបារម្ភ ម៉ាស៊ីនមួយណា?
+  reply_by: them
+  scene: បុគ្គលិកធនាគារសួរថាមានរឿងអី។ លុយចេញពីម៉ាស៊ីនហើយ តែចាំប៉ុន្មាននាទី កាតអ្នកនៅតែអត់ចេញ។
+  find: stuck, machine, kept, swallowed, ធនាគារ, ជាប់កាត, ម៉ាស៊ីនដកលុយ
+  since: 2026-12
+
+- id: en-bank-send-money-abroad
+  heading: ធនាគារ និងបែបបទ
+  en: I want to send money abroad
+  km: ខ្ញុំចង់ផ្ញើលុយទៅក្រៅប្រទេស
+  gloss: which = ណា
+  topic: everyone
+  ctx: 🏦 នៅបញ្ជរធនាគារ
+  dir: LS
+  band: 3
+  spk: f
+  reply: Sure. Which country? | បាន ទៅប្រទេសណា?
+  reply_by: them
+  scene: អ្នកកាន់លុយសុទ្ធទៅជួបបុគ្គលិកធនាគារ។ កូនរៀននៅជប៉ុន ខែនេះត្រូវបង់ថ្លៃបន្ទប់។
+  chunks: I want to | send money abroad
+  find: transfer, overseas, international, foreign, ផ្ទេរលុយ, បរទេស, វេរលុយ
+  since: 2026-12
+
+- id: en-bank-name-doesnt-match
+  heading: ធនាគារ និងបែបបទ
+  en: The name doesn't match
+  km: ឈ្មោះអត់ត្រូវគ្នាទេ
+  ctx: 🏦 អតិថិជនផ្ទេរលុយ
+  dir: S
+  band: 3
+  spk: f
+  note: លេខខុស ក៏និយាយបែបនេះបាន៖ {The number doesn't match}
+  scene: អតិថិជនសួរថាម៉េចផ្ទេរលុយអត់បាន។ ក្រដាសសរសេរថា សុខ ដារ៉ា តែគណនីហ្នឹងជារបស់ សុខ ដារី។
+  find: wrong name, different, transfer, not the same, ខុសឈ្មោះ, ផ្ទេរលុយ, គណនី
+  since: 2026-12
+
+- id: en-bank-big-or-small-bills
+  heading: ធនាគារ និងបែបបទ
+  en: Big bills or small bills?
+  km: យកក្រដាសធំ ឬក្រដាសតូច?
+  ctx: 💵 មុនរាប់លុយឲ្យគេ
+  dir: S
+  band: 3
+  spk: f
+  note: "{bill} នៅនេះគឺក្រដាសលុយ។ នៅហាងបាយ គឺវិក្កយបត្រ"
+  reply: Small bills, please | សុំក្រដាសតូច
+  reply_by: them
+  scene: អតិថិជនដក 300 ដុល្លារ។ អ្នកមានទាំងសន្លឹកមួយរយ ទាំងសន្លឹកម្ភៃ។
+  find: change, cash, notes, hundreds, twenties, លុយរាយ, លុយសុទ្ធ, សន្លឹក
+  since: 2026-12
+
+- id: en-call-confirm-phone-number
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Can you confirm your phone number?
+  km: ជួយបញ្ជាក់លេខទូរស័ព្ទបន្តិចបានទេ?
+  ctx: 📞 មុនបើកមើលគណនី
+  dir: LS
+  band: 3
+  spk: f
+  note: "{confirm} គឺឲ្យគេប្រាប់ម្តងទៀត ដើម្បីដឹងថាត្រូវ។ ដូរជា {your address} ឬ {your account number} ក៏បាន"
+  scene: អតិថិជនតេសួរពីគណនីគាត់។ មុនប្រាប់ អ្នកត្រូវដឹងច្បាស់ថាលេខក្នុងកុំព្យូទ័រជារបស់គាត់។
+  also: [en-phone-number]
+  find: verify, check, address, account, ផ្ទៀងផ្ទាត់, អាសយដ្ឋាន, គណនី
+  since: 2026-12
+
+- id: en-call-called-three-times
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: I've called three times already
+  km: ខ្ញុំតេមកបីដងហើយណា
+  gloss: fix = ដោះស្រាយ | called = តេ
+  ctx: 📞 អតិថិជនកំពុងខឹង
+  dir: L
+  band: 3
+  spk: m
+  note: គេធុញហើយ។ សុំទោសសិន ចាំពន្យល់តាមក្រោយ
+  reply: I'm so sorry. Let me fix it now | សុំទោសណាស់ ចាំខ្ញុំដោះស្រាយឲ្យឥឡូវ
+  find: angry, again, complain, nobody helps, ខឹង, ត្អូញត្អែរ, ទូរស័ព្ទ
+  since: 2026-12
+
+- id: en-office-employees-only
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  topic: everyone
+  en: Sorry, employees only
+  km: សុំទោស កន្លែងនេះសម្រាប់តែបុគ្គលិកទេ
+  gloss: only = តែ
+  ctx: 🚪 គេចង់ចូលខាងក្រោយ
+  dir: LS
+  band: 3
+  spk: m
+  note: នៅលើទ្វារ គេសរសេរ {Employees only} ឬ {Staff only}
+  scene: ជនបរទេសម្នាក់រកបន្ទប់ទឹក ហើយជិតបើកទ្វារផ្ទះបាយហាងអ្នកទៅហើយ។
+  find: staff, private, no entry, door, អ្នកធ្វើការ, ហាមចូល, ខាងក្រោយ
+  since: 2026-12
+
+- id: en-call-let-me-transfer-you
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Let me transfer you
+  km: ចាំខ្ញុំភ្ជាប់ទៅផ្នែកហ្នឹងឲ្យ
+  gloss: transfer = ភ្ជាប់
+  ctx: 📞 រឿងរបស់ផ្នែកផ្សេង
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រាប់ថាទៅណាក៏បាន៖ {Let me transfer you to my manager}។ {transfer} ក៏ជាផ្ទេរលុយដែរ
+  scene: អតិថិជនតេមកចង់ទិញសេវាថ្មី តែអ្នកជួយបានតែរឿងវិក្កយបត្រ។ អ្នកលក់នៅខ្សែម្ខាងទៀត។
+  find: connect, another department, manager, put through, ផ្ទេរ, ប្រធាន, តភ្ជាប់
+  since: 2026-12
+
+- id: en-call-bill-higher
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Why is my bill higher this month?
+  km: ម៉េចបានខែនេះវិក្កយបត្រខ្ញុំថ្លៃជាងមុន?
+  gloss: bill = វិក្កយបត្រ | higher = ថ្លៃជាង | for you = ឲ្យអ្នក
+  ctx: 📞 អតិថិជនតេមក
+  dir: L
+  band: 3
+  spk: f
+  reply: Let me check that for you | ចាំខ្ញុំមើលឲ្យ
+  find: expensive, invoice, too much, charge, លើសលុយ, គិតលុយ, អ៊ីនធឺណិត
+  since: 2026-12
+
+- id: en-it-computer-slow
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: My computer is really slow
+  km: កុំព្យូទ័រខ្ញុំយឺតណាស់
+  gloss: really = ណាស់
+  ctx: 💻 មិត្តរួមការងារសុំជួយ
+  cue: 💻 និយាយជាមួយផ្នែក IT
+  dir: LS
+  band: 3
+  spk: f
+  reply: OK, let me take a look | ចាំខ្ញុំមើលបន្តិច
+  scene: ផ្នែក IT សួរថាមានរឿងអី។ បើកឯកសារមួយ ចាំប្រាំនាទីទើបចេញ រាល់ព្រឹកអញ្ចឹង។
+  find: laptop, frozen, stuck, old, គាំង, ឡេបថប, ដើរយឺត
+  since: 2026-12
+
+- id: en-it-plugged-in
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: Is it plugged in?
+  km: ដោតភ្លើងហើយឬនៅ?
+  gloss: no = ទេ | it isn't = អត់ទាន់
+  ctx: 🔌 បើកអត់ឆេះ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{plug} គឺឌុយដោត។ បើខ្លាចគេអន់ចិត្ត សួរថា {Can you check the plug?}"
+  reply: Oh! No, it isn't | អូ! អត់ទាន់ទេ
+  reply_by: them
+  scene: មិត្តរួមការងារតេមកថា អេក្រង់ងងឹតឈឹង ចុចអីក៏អត់ភ្លឺ។ ម្សិលមិញគេទើបរើតុគាត់។
+  find: power, cable, socket, electricity, turn on, ខ្សែ, ព្រី, ឌុយ
+  since: 2026-12
+
+- id: en-it-dont-click-link
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: Don't click that link
+  km: កុំចុចលីងហ្នឹង
+  ctx: 📧 អ៊ីមែលចម្លែក
+  dir: LS
+  band: 3
+  spk: m
+  note: បើគេចុចរួចហើយ ប្រាប់ថា {Change your password now}
+  scene: មិត្តរួមការងារបង្ហាញអ៊ីមែលមួយ ថាគាត់ត្រូវរង្វាន់ទូរស័ព្ទថ្មី។ គាត់រៀបនឹងបើកមើលហើយ។
+  find: scam, spam, email, virus, hack, បោកប្រាស់, មេរោគ, អ៊ីមែល
+  since: 2026-12
+
+- id: en-it-still-slow-even-though
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: It's still slow even though I restarted it
+  km: ខ្ញុំបិទបើកម្តងហើយ តែនៅតែយឺតដដែល
+  ctx: 💻 ប្រាប់ផ្នែក IT
+  dir: LS
+  band: 3
+  spk: f
+  reply: OK, I'll come and take a look | អូខេ ចាំខ្ញុំទៅមើលឲ្យ
+  scene: ផ្នែក IT សួរថាឥឡូវស្រួលហើយឬនៅ។ អ្នកបិទបើកកុំព្យូទ័រហើយ តែបើកឯកសារនៅតែចាំប្រាំនាទី។
+  chunks: It's still slow | even though I restarted it
+  find: computer, restart, although, laptop, គាំង, ដើរយឺត, កុំព្យូទ័រ
+  since: 2026-12
+
+- id: en-it-updating-dont-turn-off
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: It's updating. Don't turn it off.
+  km: វាកំពុងអាប់ដេត កុំទាន់បិទណា
+  ctx: 💻 ជិតដល់ម៉ោងចេញ
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តរួមការងាររៀបនឹងចុចប៊ូតុងកុំព្យូទ័រ ព្រោះចង់ទៅផ្ទះ។ អេក្រង់នៅតែសរសេរថា 43%។
+  find: update, computer, switch off, wait, កុំព្យូទ័រ, ចាំ, ដំឡើង
+  since: 2026-12
+
+- id: en-factory-slow-down-check
+  heading: រោងចក្រ
+  en: Slow down and check every piece
+  km: កុំធ្វើលឿនពេក មើលឲ្យច្បាស់មួយៗ
+  gloss: slow down = កុំលឿនពេក | and = ហើយ
+  ctx: 👕 អ្នកពិនិត្យគុណភាពនិយាយ
+  dir: L
+  band: 3
+  spk: f
+  reply: OK, I'll tell them | បាទ/ចាស ចាំខ្ញុំប្រាប់គេ
+  find: quality, mistake, careful, too fast, គុណភាព, ខុស, ប្រយ័ត្ន, ពិនិត្យ
+  since: 2026-12
+
+- id: en-factory-oil-stain
+  heading: រោងចក្រ
+  en: There's an oil stain here
+  km: ត្រង់នេះប្រឡាក់ប្រេង
+  gloss: here = ត្រង់នេះ
+  ctx: 👕 ពិនិត្យអាវដេររួច
+  dir: LS
+  band: 3
+  spk: f
+  note: បើធ្លុះ និយាយថា {There's a hole here}
+  scene: អាវសមួយដេររួចហើយ តែលើដៃវាមានស្នាមខ្មៅពីម៉ាស៊ីនដេរ។ អ្នកពិនិត្យគុណភាពអត់ទាន់ឃើញទេ។
+  find: dirty, spot, mark, hole, wash, ស្នាម, ប្រឡាក់, ធ្លុះ
+  since: 2026-12
+
+- id: en-factory-where-products-made
+  heading: រោងចក្រ
+  en: Where are your products made?
+  km: ផលិតផលហ្នឹងធ្វើនៅណា?
+  gloss: made = ផលិត | they're = វា | made = ធ្វើ
+  ctx: 📦 អ្នកទិញមើលគំរូ
+  dir: L
+  band: 3
+  spk: f
+  note: "{products} គឺទំនិញដែលយើងធ្វើលក់"
+  reply: They're all made here in Cambodia | ធ្វើនៅកម្ពុជានេះទាំងអស់
+  find: product, goods, factory, export, ទំនិញ, ផលិត, គំរូ
+  since: 2026-12
+
+- id: en-factory-sleeve-too-long
+  heading: រោងចក្រ
+  en: This sleeve is too long
+  km: ដៃអាវខាងនេះវែងពេក
+  gloss: fix = កែ
+  ctx: 👕 គេវាស់អាវ
+  dir: L
+  band: 3
+  spk: f
+  note: ពេលវាស់ អាចឮ {too short} ខ្លីពេក ឬ {too tight} តឹងពេកដែរ
+  reply: Sorry, we'll fix it | សុំទោស ចាំយើងកែ
+  find: shirt, size, measure, short, tight, ខ្នាត, ទំហំ, វាស់, អាវ
+  since: 2026-12
+
+- id: en-factory-twenty-short
+  heading: រោងចក្រ
+  en: We're twenty pieces short
+  km: នៅខ្វះម្ភៃទៀត
+  gloss: pieces = ខោអាវ | short = ខ្វះ
+  ctx: 📦 រាប់មុនដាក់ឡាន
+  dir: LS
+  band: 3
+  spk: m
+  note: "{short} នៅនេះគឺខ្វះ មិនមែនខ្លីទេ"
+  scene: ប្រធានសួរថាអាវគ្រប់ 900 ហើយឬនៅ។ អ្នករាប់គ្រប់កេសហើយ ឃើញតែ 880។
+  find: missing, not enough, count, packing, boxes, ខ្វះចំនួន, មិនគ្រប់, វេចខ្ចប់
+  since: 2026-12
+
+- id: en-factory-when-can-you-ship
+  heading: រោងចក្រ
+  en: When can you ship it?
+  km: ពេលណាផ្ញើទំនិញចេញបាន?
+  gloss: it = ទំនិញ | next = ក្រោយ
+  ctx: 📦 អ្នកទិញតេមកសួរ
+  dir: L
+  band: 3
+  spk: m
+  note: "{ship} គឺផ្ញើទំនិញចេញ ទោះតាមឡាន យន្តហោះ ឬកប៉ាល់ក៏ដោយ"
+  reply: Next Friday, the twentieth | សុក្រក្រោយ ថ្ងៃទីម្ភៃ
+  find: shipping, send, delivery, export, buyer, order, នាំចេញ, ដឹកជញ្ជូន, កុងតឺន័រ
+  since: 2026-12
+
+- id: en-factory-she-cant-overtime
+  heading: រោងចក្រ
+  en: She can't work overtime tonight
+  km: យប់នេះគាត់ថែមម៉ោងអត់បានទេ
+  chunks: She can't | work overtime | tonight
+  ctx: 🕒 និយាយជំនួសកម្មការិនីម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  note: បើសំឡេង t ខាងចុងអត់ឮ {can't} ស្តាប់ទៅដូច {can}។ ខ្លាចគេច្រឡំ និយាយ {cannot} ក៏បាន
+  reply: OK, she can go home | អញ្ចឹងឲ្យគាត់ទៅផ្ទះចុះ
+  reply_by: them
+  scene: ប្រធានចង់ឲ្យទាំងក្រុមធ្វើដល់ម៉ោងប្រាំបី។ កម្មការិនីម្នាក់មានកូនឈឺ អត់ហ៊ាននិយាយ។
+  find: extra hours, go home, tired, kids, OT, ម៉ោងបន្ថែម, អូធី, ឈប់
+  since: 2026-12
+
+- id: en-factory-shes-new-learning
+  heading: រោងចក្រ
+  en: She's new. She's still learning.
+  km: គាត់ទើបចូលថ្មីទេ កំពុងរៀនធ្វើ
+  ctx: 💬 ជួយនិយាយឲ្យកម្មការិនីម្នាក់
+  dir: S
+  band: 3
+  spk: f
+  scene: ប្រធានខឹងកម្មការិនីម្នាក់ ព្រោះគាត់ដេរវៀច។ គាត់មកធ្វើការបានតែពីរថ្ងៃ។
+  find: beginner, training, worker, be patient, កម្មករថ្មី, ហាត់, បង្រៀន
+  since: 2026-12
+
+- id: en-factory-hurt-her-finger
+  heading: រោងចក្រ
+  en: She hurt her finger
+  km: គាត់របួសម្រាមដៃ
+  gloss: hurt = របួស | her = របស់គាត់
+  ctx: 🩹 ប្រធានសួរពីកម្មការិនីម្នាក់
+  dir: LS
+  band: 3
+  spk: f
+  note: បើធ្ងន់ ថែមថា {She needs a doctor}
+  scene: ប្រធានរត់មកសួរថាមានរឿងអី។ ម្ជុលមុតម្រាមកម្មការិនីម្នាក់ ឈាមចេញ។
+  find: injured, accident, blood, needle, cut, nurse, ឈាម, មុតដៃ, គ្រោះថ្នាក់
+  since: 2026-12
+
+- id: en-bank-dont-recognize-payment
+  heading: ធនាគារ និងបែបបទ
+  en: I don't recognize this payment
+  km: លុយដែលគេកាត់នេះ ខ្ញុំអត់ដឹងថាជាលុយអីទេ
+  gloss: first = សិន
+  ctx: 📱 អតិថិជនបង្ហាញអេប
+  dir: L
+  band: 3
+  spk: f
+  note: "{recognize} គឺមើលហើយស្គាល់។ ពេលឮបែបនេះ ប្រហែលមានគេលួចប្រើកាតគាត់"
+  reply: I'll block your card first | ចាំខ្ញុំប្លុកកាតឲ្យសិន
+  find: charge, unknown, stolen, fraud, not mine, លួច, បោក, កាត់លុយ
+  since: 2026-12
+
+- id: en-bank-never-ask-pin
+  heading: ធនាគារ និងបែបបទ
+  en: We never ask for your PIN
+  km: ធនាគារយើងអត់ដែលសួរលេខសម្ងាត់ទេ
+  gloss: ask for = សួរ | pin = លេខសម្ងាត់
+  ctx: 🔒 និយាយជាមួយអតិថិជន
+  dir: S
+  band: 3
+  spk: f
+  scene: អតិថិជនសួរថាធនាគារតេសុំលេខសម្ងាត់កាតមែនទេ។ អ្នកធ្វើការនៅធនាគារ ដឹងថាជាជនបោក។
+  find: scam, password, code, fake, safe, បោកប្រាស់, លេខកូដ, ក្លែងក្លាយ
+  since: 2026-12
+
+- id: en-bank-statement
+  heading: ធនាគារ និងបែបបទ
+  en: Can I get a bank statement?
+  km: សុំរបាយការណ៍គណនីបានទេ?
+  ctx: 🏦 អតិថិជនត្រូវការឯកសារ
+  dir: L
+  band: 3
+  spk: m
+  note: "{statement} គឺក្រដាសដែលបង្ហាញលុយចូល លុយចេញ។ គេច្រើនយកទៅសុំវីសា"
+  reply: For how many months? | យកប៉ុន្មានខែ?
+  find: account, visa, document, paper, history, វីសា, ឯកសារ, ក្រដាសធនាគារ
+  since: 2026-12
+
+- id: en-call-cant-share-information
+  heading: ទូរស័ព្ទ និងភ្ញៀវ
+  en: Sorry, I can't share that information
+  km: សុំទោស ព័ត៌មានហ្នឹងខ្ញុំប្រាប់អត់បានទេ
+  gloss: share = ប្រាប់
+  ctx: 🔒 គេសួរពីអ្នកផ្សេង
+  dir: S
+  band: 3
+  spk: f
+  scene: បុរសម្នាក់តេមកធនាគារ សួរថាប្រពន្ធគាត់មានលុយប៉ុន្មានក្នុងគណនី។
+  also: [en-sorry-cant-do-that]
+  find: private, secret, account, tell, សម្ងាត់, ឯកជន, គណនី
+  since: 2026-12
+
+- id: en-it-deleted-a-file
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: I deleted a file by accident
+  km: ខ្ញុំច្រឡំលុបឯកសារមួយបាត់
+  ctx: 💻 មិត្តរួមការងារមុខស្លាំង
+  cue: 💻 និយាយជាមួយផ្នែក IT
+  dir: LS
+  band: 3
+  spk: f
+  note: "{by accident} គឺអត់បានចេតនាទេ។ {accident} មួយមុខ គឺគ្រោះថ្នាក់"
+  reply: Don't worry. Let me look for it | កុំបារម្ភ ចាំខ្ញុំរកឲ្យ
+  scene: ផ្នែក IT សួរថាមានរឿងអី។ អ្នកសម្អាតរូបចាស់ៗ ស្រាប់តែបាត់របាយការណ៍ខែនេះទៅជាមួយ។
+  find: lost, erase, missing, recover, document, លុបបាត់, ហ្វាល, រកវិញ
+  since: 2026-12
+
+- id: en-it-control-your-screen
+  heading: កុំព្យូទ័រ និងអ៊ីនធឺណិត
+  en: Can I take control of your screen?
+  km: ខ្ញុំសុំចុចជំនួសលើអេក្រង់ហ្នឹងបានទេ?
+  ctx: 💻 ជួយគេពីចម្ងាយ
+  dir: S
+  band: 3
+  spk: m
+  note: "{take control} គឺអ្នកចុចជំនួសគេពីចម្ងាយ។ បើគ្រាន់តែចង់មើល និយាយថា {Can you share your screen?}"
+  reply: Sure, go ahead | បាន ធ្វើទៅ
+  reply_by: them
+  scene: មិត្តរួមការងារនៅផ្ទះ អត់ដឹងចុចត្រង់ណា។ អ្នកមើលឃើញអេក្រង់គាត់ តែចុចអត់បាន។
+  find: remote, share screen, help, computer, ពីចម្ងាយ, កុំព្យូទ័រ, បញ្ជា
+  since: 2026-12
+
+- id: en-factory-hit-the-target
+  heading: រោងចក្រ
+  en: We hit the target!
+  km: ធ្វើបានគ្រប់ចំនួនហើយ!
+  gloss: hit = បានដល់
+  ctx: 🎉 ជិតចេញពីធ្វើការ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{hit} នៅនេះគឺបានដល់ មិនមែនវាយទេ"
+  scene: អ្នករាប់អាវម្តងទៀត បាន 905។ ថ្ងៃនេះប្រធានឲ្យធ្វើ 900។
+  find: reach, finish, done, enough, great, គោលដៅ, ជោគជ័យ, រួចហើយ
+  since: 2026-12
+
+- id: en-factory-reduce-the-price
+  heading: រោងចក្រ
+  en: Can you reduce the price if we order more?
+  km: បើយើងកម្មង់ថែម ចុះថ្លៃបានទេ?
+  gloss: order = កម្មង់ | more = ថែម | pieces = ខោអាវ
+  ctx: 📦 អ្នកទិញតថ្លៃ
+  dir: L
+  band: 4
+  spk: m
+  note: "{reduce} គឺបន្ថយ។ គេក៏ថា {lower the price} ដែរ"
+  reply: How many more pieces? | ថែមប៉ុន្មានទៀត?
+  find: discount, cheaper, more, buyer, បញ្ចុះតម្លៃ, បន្ថយ, បន្ថែម
+  since: 2026-12

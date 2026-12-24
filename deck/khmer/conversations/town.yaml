@@ -1,0 +1,222 @@
+- id: dlg-wallet-noodle-shop
+  title: In too much of a hurry
+  ctx: 🍜 you run back into the noodle shop
+  band: 2
+  lines:
+    - who: you
+      spk: m
+      km: ខ្ញុំ បាត់ កាបូប!
+      en: I've lost my wallet!
+      gloss: {ខ្ញុំ: I, បាត់: lost, កាបូប: wallet}
+      cue: You ate here half an hour ago, and now your pocket is empty. Tell the seller what's wrong.
+    - who: seller
+      spk: f|m
+      km: ពណ៌ អី បង?
+      en: What color is it?
+      gloss: {អី: what, បង: "(to you)"}
+    - who: you
+      spk: m
+      km: ពណ៌ ខ្មៅ
+      en: It's black.
+      gloss: {ខ្មៅ: black}
+    - who: seller
+      spk: f|m
+      km: នេះ! តែ បង អត់ ទាន់ គិត លុយ ទេ!
+      en: Here! But you haven't paid yet!
+      gloss: {នេះ: here (it is), តែ: but, បង: you, អត់: "not", ទាន់: yet, គិត: settle, លុយ: the money, ទេ: "(not)"}
+  note: Sellers often keep what people leave behind. It's worth going back to ask.
+  find: "lost wallet, purse, found, left behind, forgot to pay"
+
+- id: dlg-guard-moto-in-the-shade
+  title: The helpful guard
+  ctx: 🛵 noon, back from the market, the parking guard is waving
+  band: 2
+  lines:
+    - who: guard
+      spk: f|m
+      km: ខ្ញុំ យក ម៉ូតូ ដាក់ ក្នុង ម្លប់ ឲ្យ ហើយ!
+      en: I moved your moto into the shade for you!
+      gloss: {ខ្ញុំ: I, យក: took, ម៉ូតូ: the moto, ដាក់: put (it), ក្នុង: in, ឲ្យ: for (you), ហើយ: "(already)"}
+    - who: you
+      spk: m
+      km: ហ្នឹង អត់ មែន ម៉ូតូ ខ្ញុំ ទេ!
+      en: That's not my moto!
+      gloss: {ហ្នឹង: that, អត់: "not", មែន: "(really)", ម៉ូតូ: moto, ខ្ញុំ: my, ទេ: "(not)"}
+      cue: There's a moto under the tree, nice and cool. But you've never seen it before. Say so.
+    - who: guard
+      spk: f|m
+      km: យី! ចឹង ម៉ូតូ បង មួយ ណា?
+      en: Oh! Then which moto is yours?
+      gloss: {ចឹង: then, ម៉ូតូ: moto, បង: your, ណា: which}
+    - who: you
+      spk: m
+      km: មួយ ហ្នឹង! ក្តៅ ណាស់!
+      en: That one! It's so hot!
+      gloss: {ហ្នឹង: that, ក្តៅ: hot}
+      cue: Yours is still out in the sun, and you've just touched the seat. Point at it.
+  note: Guards move motos around all day to make room. If yours is gone, ask before you panic.
+  find: "parking, sun, motorbike, scooter, attendant"
+
+- id: dlg-repair-call-me-first
+  title: One small problem
+  ctx: 🔧 at the counter of a phone repair shop
+  band: 3
+  lines:
+    - who: you
+      spk: m
+      km: ទូរស័ព្ទ ខ្ញុំ បែក អេក្រង់
+      en: My phone screen is cracked.
+      gloss: {ទូរស័ព្ទ: phone, ខ្ញុំ: my, បែក: cracked}
+    - who: repairer
+      spk: f|m
+      km: ទុក នៅ នេះ សិន, ល្ងាច ចាំ មក យក
+      en: Leave it here for now, and come and get it this evening.
+      gloss: {ទុក: leave (it), នៅ: at, នេះ: here, សិន: for now, ល្ងាច: in the evening, ចាំ: "(then)", យក: get (it)}
+    - who: you
+      spk: m
+      km: បើ ថ្លៃ, តេ មក ខ្ញុំ សិន
+      en: If it's expensive, call me first.
+      gloss: {ថ្លៃ: expensive, តេ: call, មក: "(to me)", ខ្ញុំ: me, សិន: first}
+      cue: The phone is old, and you don't want a surprise when you pay. Say when they should check with you first.
+    - who: repairer
+      spk: f|m
+      km: តេ ទៅ ណា? ទូរស័ព្ទ បង នៅ នេះ!
+      en: Call you where? Your phone's right here!
+      gloss: {តេ: call, ទៅ: to, ណា: where, បង: your, នៅ: at, នេះ: here}
+  note: Before you leave your phone anywhere, write down a friend's number for the shop.
+  find: "broken screen, repair, fix, mobile"
+
+- id: dlg-optician-big-letters
+  title: The eye test
+  ctx: 👓 at the optician's, you're holding a card full of letters
+  band: 3
+  lines:
+    - who: optician
+      spk: f|m
+      km: អាន ត្រង់ នេះ បាន ទេ?
+      en: Can you read this part?
+      gloss: {ត្រង់: "(at)", នេះ: here, បាន: can, ទេ: "?"}
+    - who: you
+      spk: m
+      km: អត់ បាន ទេ
+      en: No, I can't.
+      gloss: {អត់: "not", បាន: can, ទេ: "(not)"}
+      cue: You see every curl of every letter, but it's all in Khmer. Just say you can't.
+    - who: optician
+      spk: f|m
+      km: ចុះ ត្រង់ នេះ? អក្សរ ធំ ណាស់!
+      en: What about here? These letters are really big!
+      gloss: {ចុះ: what about, ត្រង់: "(at)", នេះ: here, អក្សរ: letters}
+    - who: you
+      spk: m
+      km: អត់ ចេះ អាន ខ្មែរ ទេ
+      en: I can't read Khmer.
+      gloss: {អត់: "not", ចេះ: know how to, ទេ: "(not)"}
+    - who: optician
+      spk: f|m
+      km: អូ! អត់ មែន មក ពី ភ្នែក ទេ! អាន លេខ វិញ!
+      en: Oh! It's not your eyes! Read the numbers instead!
+      gloss: {អត់: "not", មែន: "(really)", មក: "(coming)", ពី: because of, ភ្នែក: your eyes, ទេ: "(not)", លេខ: the numbers, វិញ: instead}
+  find: "glasses, eye doctor, eye exam, vision, spectacles"
+
+- id: dlg-parcel-pajamas
+  title: Easy to spot
+  ctx: 📦 on the phone with a delivery rider
+  band: 3
+  lines:
+    - who: rider
+      spk: f|m
+      km: រក ផ្ទះ អត់ ឃើញ ទេ! បង ពាក់ អាវ ពណ៌ អី?
+      en: I can't find the house! What color shirt are you wearing?
+      gloss: {រក: look for, ផ្ទះ: the house, អត់: "not", ឃើញ: see, ទេ: "(not)", បង: you, អី: what}
+    - who: you
+      spk: m
+      km: ខ្ញុំ ពាក់ ខោ អាវ គេង យប់
+      en: I'm wearing pajamas.
+      gloss: {ខ្ញុំ: I, ខោ: pants, អាវ: shirt, គេង: sleep, យប់: night}
+      cue: You're out on the street in what you slept in. Tell the rider what to look for.
+    - who: rider
+      spk: f|m
+      km: នៅ នេះ គេ ពាក់ ខោ អាវ គេង យប់ គ្រប់គ្នា!
+      en: Everybody here is wearing pajamas!
+      gloss: {នៅ: at, នេះ: here, គេ: they, ខោ: pants, អាវ: shirt, គេង: sleep, យប់: night}
+    - who: you
+      spk: m
+      km: ឃើញ ខ្ញុំ ទេ?
+      en: Do you see me?
+      gloss: {ឃើញ: see, ខ្ញុំ: me, ទេ: "?"}
+      cue: You wave with both arms. Ask if that helps.
+    - who: rider
+      spk: f|m
+      km: ឃើញ ហើយ! ខោ អាវ មាន រូប ឆ្មា ហ្អេ?
+      en: I see you! The ones with the cats on them, right?
+      gloss: {ឃើញ: see (you), ហើយ: "(now)", ខោ: the pants, អាវ: the shirt, មាន: with, រូប: pictures (of), ឆ្មា: cats, ហ្អេ: "right?"}
+  note: "Pajamas are normal outdoors: people wear them to the market, on the moto and at the coffee cart."
+  find: "package, delivery, cant find the house, pyjamas"
+
+- id: dlg-neighbor-what-guard-said
+  title: What the guard said
+  ctx: 🏘️ coming home, a neighbor calls you over
+  band: 3
+  lines:
+    - who: neighbor
+      spk: f|m
+      km: ព្រឹក មិញ ទៅ ពេទ្យ ហ្អេ? កើត អី?
+      en: Did you go to the doctor this morning? What's wrong?
+      gloss: {មិញ: this (past), ទៅ: went to, ពេទ្យ: the doctor, ហ្អេ: "?", កើត: "(to) have (an illness)", អី: what}
+    - who: you
+      spk: m
+      km: ផ្តាសាយ ធម្មតា ទេ [មីង|ពូ]
+      en: It's just a cold, [auntie|uncle].
+      gloss: {ធម្មតា: ordinary, ទេ: "(just)", "[មីង|ពូ]": "[auntie|uncle]"}
+      cue: Your nose is running, that's all. Say so.
+    - who: neighbor
+      spk: f|m
+      km: ផ្តាសាយ ហ្អេ? អ្នក យាម ថា ក្មួយ ឈឺ ខ្លាំង ណាស់!
+      en: A cold? The guard said you were really sick!
+      gloss: {ហ្អេ: "?", អ្នក: person (who), យាម: guards, ថា: said, ក្មួយ: "you (young one)", ឈឺ: sick, ខ្លាំង: badly, ណាស់: very}
+    - who: you
+      spk: m
+      km: អត់ ទេ! ខ្ញុំ អត់ អី ទេ!
+      en: No! I'm fine!
+      gloss: {អត់: ["no", "not"], ទេ: ["(no)", "(not)"], ខ្ញុំ: I, អី: anything (wrong)}
+    - who: neighbor
+      spk: f|m
+      km: ញ៉ាំ បបរ ទៅ! [មីង|ពូ] ធ្វើ មួយ ឆ្នាំង ធំ ហើយ!
+      en: Have some rice porridge! I've already made a big pot!
+      gloss: {ញ៉ាំ: eat, ទៅ: "(go ahead)", "[មីង|ពូ]": "[I (auntie)|I (uncle)]", ធ្វើ: made, មួយ: a, ឆ្នាំង: pot, ហើយ: already}
+  note: Neighbors who ask about everything also notice when you're sick.
+  find: "gossip, nosy, sick, cold, kindness, clinic"
+
+- id: dlg-rain-borrowed-umbrella
+  title: Whose umbrella is it?
+  ctx: 🌧️ under a stranger's roof, it's getting dark
+  band: 4
+  lines:
+    - who: "[old woman|old man]"
+      spk: f|m
+      km: ភ្លៀង អត់ ទាន់ រាំង ទេ, យក ឆ័ត្រ នេះ ទៅ
+      en: The rain hasn't stopped yet. Take this umbrella.
+      gloss: {ភ្លៀង: the rain, អត់: "not", ទាន់: yet, ទេ: "(not)", យក: take, នេះ: this, ទៅ: "(with you)"}
+    - who: you
+      spk: m
+      km: អរគុណ! ស្អែក ខ្ញុំ យក មក ឲ្យ វិញ
+      en: Thank you! I'll bring it back tomorrow.
+      gloss: {ខ្ញុំ: I, យក: bring (it), មក: here, ឲ្យ: give, វិញ: back}
+      cue: You need it to get home dry. Say thanks, and say when it's coming back.
+    - who: "[old woman|old man]"
+      spk: f|m
+      km: អត់ បាច់ ទេ! គេ ឲ្យ [យាយ|តា] ដែរ
+      en: No need! Somebody gave it to me too.
+      gloss: {អត់: "not", ទេ: "(not)", គេ: somebody, ឲ្យ: gave (it to), "[យាយ|តា]": "[me (grandma)|me (grandpa)]", ដែរ: too}
+    - who: you
+      spk: m
+      km: អ្នក ណា ឲ្យ [យាយ|តា]?
+      en: Who gave it to you?
+      gloss: {អ្នក: person, ណា: which, ឲ្យ: "gave (it to)", "[យាយ|តា]": "[you (grandma)|you (grandpa)]"}
+    - who: "[old woman|old man]"
+      spk: f|m
+      km: អត់ ស្គាល់ ទេ! ឃើញ អ្នក ណា ទទឹក, ឲ្យ គេ ទៅ!
+      en: I don't know them! When you see somebody getting wet, give it to them!
+      gloss: {អត់: "not", ស្គាល់: know (them), ទេ: "(not)", ឃើញ: (when you) see, អ្នក: person, ណា: any, ឲ្យ: give (it to), គេ: them, ទៅ: "(go ahead)"}
+  find: "storm, shelter, downpour, stranger, kindness"

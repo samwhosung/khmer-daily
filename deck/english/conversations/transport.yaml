@@ -1,0 +1,294 @@
+# Dialogues for the driver, hotel and phone scenes (03-transport, 04-hotel,
+# 11-phone). who: អ្នក is the learner.
+
+- id: en-dlg-airport-fare
+  title: ទៅព្រលានយន្តហោះ
+  title_en: Going to the airport
+  ctx: 🛺 ជាមួយភ្ញៀវ
+  heading: ដឹកភ្ញៀវ
+  band: 1
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: How much to the airport?
+      km: ទៅព្រលានយន្តហោះប៉ុន្មាន?
+    - who: អ្នក
+      spk: m
+      en: It's $15.
+      km: ដប់ប្រាំដុល្លារ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Can you do $12?
+      km: ដប់ពីរដុល្លារបានទេ?
+      gloss: do = ឲ្យ
+    - who: អ្នក
+      spk: m
+      en: OK, $12. Hop in!
+      km: បាន ដប់ពីរដុល្លារ អញ្ជើញឡើង!
+  note: "{Can you do $12?} មានន័យថា ភ្ញៀវចង់តថ្លៃ"
+
+- id: en-dlg-directions
+  title: ភ្ញៀវប្រាប់ផ្លូវ
+  title_en: The guest gives directions
+  ctx: 🛺 នៅលើផ្លូវ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Go straight, then turn left at the market.
+      km: ទៅត្រង់ រួចបត់ឆ្វេងនៅផ្សារ
+    - who: អ្នក
+      spk: m
+      en: At the market? OK.
+      km: នៅផ្សារមែនទេ? បាន
+    - who: ភ្ញៀវ
+      spk: f
+      en: Yes. Stop at the café on the right.
+      km: មែនហើយ ឈប់នៅហាងកាហ្វេខាងស្តាំ
+    - who: អ្នក
+      spk: m
+      en: We're here.
+      km: ដល់ហើយ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Great, thank you!
+      km: ល្អណាស់ អរគុណ
+
+- id: en-dlg-pickup-call
+  title: ទៅទទួលភ្ញៀវ
+  title_en: Picking up a guest
+  ctx: 📱 តាមទូរស័ព្ទ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Hello?
+      km: អាឡូ
+      gloss: hello = អាឡូ
+    - who: អ្នក
+      spk: m
+      en: Hi, it's your driver. I'm outside.
+      km: សួស្តី ខ្ញុំអ្នកបើកតុកតុក ខ្ញុំនៅខាងក្រៅ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Where are you? I can't see you.
+      km: នៅណា? ខ្ញុំមើលអត់ឃើញ
+      gloss: see = មើលឃើញ
+    - who: អ្នក
+      spk: m
+      en: In front of the hotel.
+      km: នៅមុខអូតែល
+    - who: ភ្ញៀវ
+      spk: f
+      en: OK, I'll be right there!
+      km: អូខេ ខ្ញុំចេញមកឥឡូវហ្នឹង
+
+- id: en-dlg-check-in
+  title: ចុះឈ្មោះស្នាក់នៅ
+  title_en: Checking in
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  heading: ផ្ទះសំណាក់
+  band: 1
+  topic: hotel
+  lines:
+    - who: អ្នក
+      spk: f
+      en: Welcome! Do you have a reservation?
+      km: សូមស្វាគមន៍! បានកក់បន្ទប់ទុកទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Yes, I booked online.
+      km: កក់ហើយ តាមអនឡាញ
+    - who: អ្នក
+      spk: f
+      en: Can I see your passport, please?
+      km: សុំមើលលិខិតឆ្លងដែនបន្តិច
+    - who: ភ្ញៀវ
+      spk: m
+      en: Sure, here you go.
+      km: បាន នេះណា
+    - who: អ្នក
+      spk: f
+      en: Thank you. Here's your key.
+      km: អរគុណ នេះសោបន្ទប់
+
+- id: en-dlg-room-problem
+  title: បន្ទប់មានបញ្ហា
+  title_en: A problem with the room
+  ctx: 🏨 នៅតុទទួលភ្ញៀវ
+  heading: ផ្ទះសំណាក់
+  band: 2
+  topic: hotel
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Hi, the AC isn't working.
+      km: សួស្តី ម៉ាស៊ីនត្រជាក់អត់ដើរទេ
+    - who: អ្នក
+      spk: m
+      en: I'm so sorry. I'll send someone now.
+      km: សុំទោសណាស់ ខ្ញុំឲ្យគេទៅមើលឥឡូវហ្នឹង
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thanks. Can I get another towel, too?
+      km: អរគុណ សុំកន្សែងមួយទៀតផងបានទេ?
+      gloss: too = ដែរ
+    - who: អ្នក
+      spk: m
+      en: Sure. I'll bring one now.
+      km: បាន ចាំខ្ញុំយកទៅឲ្យឥឡូវ
+
+- id: en-dlg-looking-for-anna
+  title: ភ្ញៀវឈ្មោះអាណា
+  title_en: Looking for Anna
+  ctx: ✈️ កាន់ផ្លាកឈ្មោះ ចាំភ្ញៀវ
+  heading: ដឹកភ្ញៀវ
+  band: 2
+  topic: drive
+  lines:
+    - who: អ្នក
+      spk: m
+      en: Hi, are you Anna?
+      km: សួស្តី ឈ្មោះអាណាមែនទេ?
+    - who: អ្នកដំណើរ
+      spk: f
+      en: Yes, that's me! But my husband's picking me up.
+      km: ចាស ខ្ញុំហ្នឹងហើយ! តែប្តីខ្ញុំមកទទួលតើ
+      gloss: husband's = ប្តី
+    - who: អ្នក
+      spk: m
+      en: Oh, sorry! I'm looking for another Anna.
+      km: អូ សុំទោស! ខ្ញុំរកអាណាម្នាក់ទៀត
+      gloss: another = ម្នាក់ទៀត
+    - who: អ្នកដំណើរ
+      spk: f
+      en: Is that her? She's waving at your sign!
+      km: ម្នាក់នោះមែនទេ? គាត់កំពុងបក់ដៃដាក់ផ្លាករបស់អ្នកហើយ!
+      gloss: is = តើ | that = ម្នាក់នោះ | her = គាត់ | at = ដាក់ | sign = ផ្លាក
+  note: "ឈ្មោះដូចគ្នាមានច្រើន។ សួរថែមថា {Which hotel are you going to?} ទើបច្បាស់"
+
+- id: en-dlg-why-this-street
+  title: ម៉េចក៏បត់ចូលផ្លូវនេះ?
+  title_en: Why this street?
+  ctx: 🛺 បត់ចូលផ្លូវតូច
+  heading: ដឹកភ្ញៀវ
+  band: 3
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Why are you going this way?
+      km: ម៉េចក៏ទៅផ្លូវនេះ?
+    - who: អ្នក
+      spk: f
+      en: This way is faster.
+      km: ទៅផ្លូវនេះលឿនជាង
+    - who: ភ្ញៀវ
+      spk: m
+      en: Something smells really good here!
+      km: ត្រង់នេះធុំអីឈ្ងុយម្ល៉េះ!
+      gloss: smells = ធុំក្លិន | good = ឈ្ងុយ
+    - who: អ្នក
+      spk: f
+      en: That's my mom's noodle shop!
+      km: ហាងគុយទាវម៉ាក់ខ្ញុំហ្នឹងណា!
+    - who: ភ្ញៀវ
+      spk: m
+      en: Then this way is slower! Let's stop and eat!
+      km: អញ្ចឹងផ្លូវនេះយូរជាងហើយ! តោះឈប់ញ៉ាំសិន!
+      gloss: then = អញ្ចឹង | slower = យូរជាង
+
+- id: en-dlg-back-so-soon
+  title: ម៉េចក៏មកវិញលឿនម្ល៉េះ?
+  title_en: Back so soon?
+  ctx: 🛕 ចាំភ្ញៀវនៅមុខប្រាសាទ
+  heading: ដឹកភ្ញៀវ
+  band: 3
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: m
+      en: Too many stairs! My wife's still climbing. Can I wait with you?
+      km: ជណ្តើរច្រើនពេក! ប្រពន្ធខ្ញុំកំពុងឡើង អត់ទាន់ដល់ទេ ខ្ញុំចាំជាមួយអ្នកបានទេ?
+      gloss: wife's = ប្រពន្ធ | still = នៅតែ
+    - who: អ្នក
+      spk: f
+      en: Sure. Want some mango?
+      km: បាន ញ៉ាំស្វាយខ្លះទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: Oh, it's sour! Is this salt and chili?
+      km: អូ ជូរម្ល៉េះ! នេះអំបិលម្ទេសមែនទេ?
+      gloss: is = តើ
+    - who: អ្នក
+      spk: f
+      en: Yes. Is it too spicy?
+      km: បាទ/ចាស ហឹរពេកទេ?
+    - who: ភ្ញៀវ
+      spk: m
+      en: No, I love it! My wife can take her time!
+      km: អត់ទេ ឆ្ងាញ់ណាស់! ប្រពន្ធខ្ញុំអត់បាច់ប្រញាប់ចុះមកទេ!
+      gloss: love = ចូលចិត្តណាស់
+
+- id: en-dlg-under-the-seat
+  title: អ្នកដំណើរម្នាក់អត់ទាន់ចុះ
+  title_en: One passenger is still here
+  ctx: 📱 ភ្ញៀវតេមកវិញ
+  heading: ដឹកភ្ញៀវ
+  band: 3
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: My daughter lost her toy rabbit. Is it in your tuk-tuk?
+      km: កូនស្រីខ្ញុំបាត់តុក្កតាទន្សាយ នៅក្នុងតុកតុកអ្នកមែនទេ?
+    - who: អ្នក
+      spk: m
+      en: Yes, I found it under the seat.
+      km: បាទ/ចាស ខ្ញុំរកឃើញនៅក្រោមកៅអី
+      gloss: found = រកឃើញ | seat = កៅអី
+    - who: ភ្ញៀវ
+      spk: f
+      en: Thank you! She can't sleep without it. How much to our hotel?
+      km: អរគុណ! បើអត់មានវា កូនខ្ញុំគេងអត់លក់ទេ យកមកអូតែលពួកខ្ញុំ គិតប៉ុន្មាន?
+      gloss: she = កូន | without = អត់មាន | to = មក
+    - who: អ្នក
+      spk: m
+      en: It's free. Rabbits don't pay!
+      km: អត់គិតលុយទេ ទន្សាយអត់បាច់បង់លុយណា!
+      gloss: free = អត់គិតលុយ | don't = អត់បាច់
+
+- id: en-dlg-ten-or-twenty
+  title: ដប់នាទី ឬម្ភៃនាទី?
+  title_en: Ten minutes or twenty?
+  ctx: 🚐 ឈប់ក្បែរផ្លូវជាតិ
+  heading: ដឹកភ្ញៀវ
+  band: 3
+  topic: drive
+  lines:
+    - who: ភ្ញៀវ
+      spk: f
+      en: Why are we stopping?
+      km: ម៉េចក៏ឈប់?
+    - who: អ្នក
+      spk: m
+      en: Sorry, we have a flat tire.
+      km: សុំទោស បែកកង់ហើយ
+    - who: ភ្ញៀវ
+      spk: f
+      en: Oh no! How long will it take?
+      km: ស្លាប់ហើយ! ត្រូវចាំយូរប៉ុន្មាន?
+      gloss: take = ត្រូវការពេល
+    - who: អ្នក
+      spk: m
+      en: About twenty minutes.
+      km: ប្រហែលម្ភៃនាទី
+    - who: ភ្ញៀវ
+      spk: f
+      en: Ten, if I help. I fix trucks back home!
+      km: បើខ្ញុំជួយ ដប់នាទីបានហើយ នៅស្រុកខ្ញុំ ខ្ញុំជាជាងជួសជុលឡានធំៗ!

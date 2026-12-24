@@ -1,0 +1,216 @@
+# អ្នកចង់ប្រើអង់គ្លេសធ្វើអី? ("What do you want English for?", decisions/0017, STYLE.md "Topics").
+# The learner picks any of these. The phrases of a picked topic come sooner, the others last; nothing is hidden.
+# A phrase without a topic is for everyone. themes: whole themes that belong to the topic (one phrase can say
+# otherwise with `topic:`). first: the phrases the topic starts with, in order, about 30 for the first four weeks: a
+# line they say themselves on the first day, then what they hear most, as a working day brings it; look-alikes
+# (families.yaml) far apart. It may name phrases for everyone, too.
+# A topic without phrases isn't offered in the app yet.
+- id: drive
+  emoji: 🛺
+  title: រត់តុកតុក និងដឹកភ្ញៀវ
+  blurb: សួរផ្លូវ ប្រាប់តម្លៃ ដឹកម្ហូប និងឥវ៉ាន់
+  themes: [transport]
+  first: [en-need-tuktuk, en-ride-where-to, en-ride-three-dollars, en-no-thanks, en-ill-wait-here,
+          en-ride-take-me-here, en-ride-were-here, en-ride-sorry-where, en-its-5-dollars, en-turn-left-here,
+          en-ride-can-you-do-four, en-phone-where-are-you, en-how-much-airport, en-get-in, en-stop-here,
+          en-its-10-dollars, en-ride-im-your-driver, en-turn-right, en-im-good-no-thanks, en-how-long-does-it-take,
+          en-about-fifteen-min, en-wait-for-me, en-go-straight, en-cash-or-qr, en-show-on-map,
+          en-ride-need-a-ride-tomorrow, en-ride-cant-find-you, en-trip-angkor-wat-tomorrow, en-have-change,
+          en-ride-slow-down, en-ride-dont-forget-phone, en-phone-on-my-way, en-here-is-fine,
+          en-trip-how-much-small-tour, en-trip-what-time-pick-you-up, en-ride-in-front-of-cafe, en-ride-app-says,
+          en-ride-where-stop, en-ride-your-food-is-here, en-delivery-which-gate, en-no-change]
+- id: hotel
+  emoji: 🏨
+  title: សណ្ឋាគារ និងផ្ទះសំណាក់
+  blurb: ទទួលភ្ញៀវ សម្អាតបន្ទប់ បាយព្រឹក ពេលមានអីខូច
+  themes: [hotel]
+  first: [en-hotel-welcome, en-hotel-reservation, en-hotel-wifi-password, en-hotel-check-in-please, en-hotel-nights,
+          en-hotel-password-card, en-hotel-here-key, en-hotel-room-number, en-hotel-how-much-night,
+          en-hotel-price-night, en-hotel-passport, en-hotel-this-way, en-hotel-towel, en-hotel-bring-it-now,
+          en-hotel-housekeeping, en-hotel-what-time-breakfast, en-hotel-your-name, en-hotel-breakfast,
+          en-hotel-ac-broken, en-so-sorry-about-that, en-hotel-come-back-later, en-hotel-send-someone,
+          en-hotel-leave-bag, en-hotel-what-time-check-out, en-hotel-room-not-ready, en-hotel-check-out,
+          en-hotel-enjoy-your-stay, en-hotel-what-room-number, en-cash-or-qr, en-hotel-call-us-a-tuk-tuk,
+          en-hotel-clean-room-now, en-hotel-one-more-night, en-hotel-wifi-not-working, en-hotel-see-room,
+          en-hotel-checking-out-204]
+- id: tours
+  emoji: 🛶
+  title: នាំភ្ញៀវទេសចរ
+  blurb: ប្រាសាទ ទូក ហូមស្តេ ណាត់ម៉ោងជួប
+  themes: [tours]
+  first: [en-tour-im-your-guide, en-tour-follow-me, en-tour-watch-step, en-tour-plan-today,
+          en-tour-one-two-three-smile, en-tour-everyone-here, en-tour-where-buy-tickets, en-tour-one-hour-here,
+          en-tour-how-old-temple, en-tour-watch-your-head, en-tour-time-to-go, en-tour-ok-take-photos,
+          en-tour-who-built, en-tour-take-your-picture, en-tour-long-walk, en-tour-take-off-shoes,
+          en-tour-ticket-included, en-tour-meet-back-here, en-tour-dont-touch, en-tour-lost-call-me,
+          en-tour-anyone-have-a-question, en-tour-take-a-break, en-tour-go-inside, en-tour-anyone-need-bathroom,
+          en-tour-what-carving-show, en-tour-great-time, en-tour-see-your-ticket, en-tour-what-time-leave,
+          en-tour-steps-very-steep, en-tour-cover-shoulders-knees, en-tour-when-stop-for-lunch,
+          en-tour-see-the-sunrise, en-tour-stay-together, en-tour-hindu-or-buddhist, en-tour-are-shorts-ok,
+          en-tour-thanks-for-coming, en-tour-are-you-our-guide]
+- id: food
+  emoji: 🍜
+  title: ហាងបាយ និងហាងកាហ្វេ
+  blurb: ហៅម្ហូប កាហ្វេ អាឡែស៊ី គិតលុយ
+  themes: [food]
+  first: [en-food-how-many, en-food-menu, en-food-what-like, en-food-ill-have, en-food-here-you-are, en-food-drink,
+          en-food-check, en-hotel-wifi-password, en-where-restroom, en-food-is-it-spicy, en-food-ready,
+          en-hotel-password-card, en-food-get-coffee, en-over-there, en-food-sit-anywhere, en-food-allergic-peanuts,
+          en-food-ask-kitchen, en-food-here-or-to-go, en-food-recommend, en-food-dont-have, en-food-right-with-you,
+          en-food-didnt-order, en-food-new-one, en-food-table-for-two, en-food-careful-hot, en-food-four-fifty,
+          en-food-together-separate, en-cash-or-qr, en-your-change, en-food-without-onions, en-food-anything-else,
+          en-food-spicy, en-food-out-of-fish, en-food-take-your-plate, en-food-enjoy, en-sorry-for-the-wait]
+- id: shop
+  emoji: 🛍️
+  title: លក់ដូរ និងផ្សារ
+  blurb: តថ្លៃ លក់អនឡាញ ហាងលក់ថ្នាំ ស៊ីមទូរស័ព្ទ ជួលម៉ូតូ
+  themes: [shop]
+  first: [en-shop-help, en-shop-just-looking, en-how-much, en-its-5-dollars, en-shop-take-a-look, en-no-thanks,
+          en-make-it-cheaper, en-can-you-do-8, en-which-one, en-shop-what-size, en-too-expensive, en-its-10-dollars, en-cash-or-qr,
+          en-shop-how-many, en-shop-how-about-12, en-shop-bigger, en-shop-take-it, en-your-change,
+          en-shop-can-i-try-this-on, en-shop-try-on, en-how-much-are-these, en-it-went-through, en-shop-bag,
+          en-shop-final-price, en-its-1-50, en-shop-in-black, en-shop-still-available, en-online-whats-the-total,
+          en-shop-sold-out, en-whats-your-best-price, en-online-send-it-today, en-shop-do-you-deliver,
+          en-shop-smaller, en-shop-come-back-later, en-pharmacy-how-often, en-online-send-your-address,
+          en-how-much-per-kilo, en-no-change]
+- id: repair
+  emoji: 🔧
+  title: ជាងជួសជុល
+  blurb: ភ្លើង ទឹក ម៉ាស៊ីនត្រជាក់ ទូរស័ព្ទ ម៉ូតូ និងការដ្ឋាន
+  themes: []
+  first: [en-house-here-to-fix-ac, en-shop-can-you-fix-it, en-let-me-check, en-may-i-take-a-look, en-its-not-working,
+          en-house-when-can-you-come, en-house-fix-come-at-four, en-phone-send-location,
+          en-house-fix-found-the-problem, en-house-ac-not-cold, en-house-fix-send-photo-first, en-phone-on-my-way,
+          en-house-fix-price-first, en-house-its-fixed, en-repair-new-screen, en-house-fix-about-two-hours,
+          en-house-fix-ac-dripping, en-house-fix-go-ahead, en-house-buy-a-part, en-house-fix-electrician,
+          en-rental-flat-tire, en-cash-or-qr, en-house-fix-just-needs-cleaning, en-repair-cant-fix-it,
+          en-repair-motorbike-wont-start, en-house-fix-no-power-bedroom, en-house-fix-when-did-it-start,
+          en-repair-check-the-brakes, en-house-fix-include-parts, en-repair-fell-in-water,
+          en-house-fix-needs-refrigerant, en-house-fix-turning-off-power, en-repair-ready-in-an-hour,
+          en-repair-change-the-oil, en-house-fix-come-today-urgent, en-house-fix-come-back-tomorrow,
+          en-house-fix-guarantee]
+- id: massage
+  emoji: 💆
+  title: ម៉ាស្សា និងស្ប៉ា
+  blurb: ខ្លាំង ស្រាល ម៉ោង តម្លៃ
+  themes: [massage]
+  first: [en-massage-would-you-like, en-massage-what-kind, en-massage-pressure, en-massage-foot, en-massage-how-long,
+          en-massage-price, en-massage-only-massage, en-massage-any-pain, en-massage-tell-me, en-please-dont-touch-me,
+          en-massage-shoes, en-massage-softer, en-massage-change-clothes, en-massage-lie-stomach,
+          en-massage-wash-your-feet, en-massage-finished, en-massage-come-again, en-massage-oil,
+          en-massage-that-hurts, en-massage-turn-over, en-massage-harder, en-massage-neck-shoulders-sore,
+          en-cash-or-qr, en-massage-your-hour-is-up, en-massage-available-now, en-massage-full-until-five,
+          en-massage-keep-underwear-on, en-please-stop, en-ill-get-my-manager, en-massage-pregnant, en-massage-lie-on-your-back,
+          en-massage-right-there, en-massage-not-allowed, en-massage-where-focus, en-massage-get-dressed]
+- id: beauty
+  emoji: 💇
+  title: សក់ ក្រចក និងកាត់ដេរ
+  blurb: កាត់សក់ ធ្វើក្រចក កែខោអាវ បោកអ៊ុត
+  themes: [beauty]
+  first: [en-sit-down, en-hair-how-would-you-like-it, en-hair-like-this-photo, en-how-much, en-its-5-dollars,
+          en-nails-what-color, en-hair-this-much, en-hair-how-much-haircut, en-hair-not-too-short,
+          en-nails-gel-or-regular, en-hair-is-the-length-ok, en-nails-relax-your-hand, en-wait-a-moment,
+          en-nails-manicure-or-pedicure, en-hair-a-little-shorter, en-hair-head-down, en-hair-wash-first,
+          en-how-long-does-it-take, en-hair-just-a-trim, en-hair-lean-back, en-nails-still-wet, en-cash-or-qr,
+          en-hair-hold-still, en-hair-one-person-ahead, en-nails-square-or-round, en-hair-how-short,
+          en-i-love-it-thank-you, en-nails-take-off-old-polish, en-hair-short-sides-long-top,
+          en-hair-time-for-a-haircut, en-nails-let-them-dry, en-salon-anything-open-tomorrow,
+          en-hair-same-as-last-time, en-when-will-it-be-ready, en-tailor-let-me-measure, en-laundry-do-you-do,
+          en-tailor-pants-shorter]
+- id: bar
+  emoji: 🍺
+  title: បារ
+  blurb: ហៅភេសជ្ជៈ គិតលុយ ភ្ញៀវស្រវឹង
+  themes: [bar]
+  first: [en-bar-what-get, en-bar-beer, en-bar-another, en-how-much, en-bar-glass-ice, en-its-5-dollars,
+          en-food-here-you-are, en-bar-what-beers, en-bar-owe, en-bar-gin-and-tonic, en-bar-coming-right-up,
+          en-please-dont-touch-me, en-bar-bottle-can-draft, en-bar-same-again, en-bar-pay-now-later,
+          en-bar-buy-drink, en-sorry-im-working, en-cash-or-qr, en-bar-two-more, en-bar-loud-in-here,
+          en-bar-smoke-here, en-bar-last-call, en-bar-tab, en-please-stop, en-ill-get-my-manager, en-bar-had-enough, en-bar-name-on-the-tab,
+          en-how-about-some-water, en-bar-tuk-tuk, en-bar-close-my-tab, en-bar-dont-drink-at-work,
+          en-bar-whats-in-this-one, en-bar-close-midnight, en-massage-respectful]
+- id: house
+  emoji: 🧹
+  title: ធ្វើការក្នុងផ្ទះជនបរទេស
+  blurb: មើលក្មេង បោសសម្អាត ធ្វើម្ហូប យាមផ្ទះ
+  themes: [house]
+  first: [en-house-where-put, en-house-dishes, en-house-how-use, en-house-how-was-he, en-see-you-tomorrow,
+          en-house-trash, en-house-she-didnt-eat, en-house-kitchen-first, en-house-open-gate, en-sorry-im-late,
+          en-house-wash-your-hands, en-house-mop, en-house-broke-a-glass, en-house-shes-sleeping,
+          en-house-done-for-today, en-nanny-she-feels-hot, en-house-call-if-problem, en-im-sick-cant-come-in,
+          en-house-package, en-house-out-of-dish-soap, en-house-need-to-pee, en-house-what-cook-tonight,
+          en-house-hit-his-head, en-house-come-home-now, en-house-what-time-dinner, en-house-diaper,
+          en-house-no-need-tomorrow, en-house-who-visiting, en-house-wait-ill-call-her, en-house-pick-her-up,
+          en-office-tomorrow-off, en-nanny-shoes-on, en-house-stay-late, en-be-careful]
+- id: office
+  emoji: 💼
+  title: ការិយាល័យ និងរោងចក្រ
+  blurb: ប្រជុំ អ៊ីមែល ធនាគារ អង្គការ កុំព្យូទ័រ
+  themes: [office]
+  first: [en-office-im-new-here, en-office-have-a-minute, en-office-report-ready, en-see-you-tomorrow,
+          en-office-its-done, en-office-need-me-to-do, en-office-when-need-it, en-office-is-this-right,
+          en-office-send-file, en-office-explain-again, en-office-what-time-meeting, en-office-good-job,
+          en-office-just-sent-it, en-office-join-us-for-lunch, en-office-working-on-it, en-sorry-im-late,
+          en-office-take-a-look, en-office-shes-in-a-meeting, en-im-sick-cant-come-in, en-bank-sign-here,
+          en-office-finish-by-friday, en-office-what-did-he-say, en-office-email-address, en-call-can-you-hold,
+          en-office-any-questions, en-office-tomorrow-off, en-office-print-this, en-office-cant-open-file,
+          en-office-when-youre-done, en-office-let-me-ask-them, en-office-work-overtime, en-it-try-it-now,
+          en-office-few-small-mistakes, en-office-fill-out-form]
+- id: job
+  emoji: 📄
+  title: រកការងារ
+  blurb: សម្ភាស ថ្ងៃដំបូង ប្រាក់ខែ ថ្ងៃឈប់
+  themes: [jobs]
+  first: [en-job-looking-for-a-job, en-job-are-you-hiring, en-job-tell-me-about-yourself, en-job-just-graduated,
+          en-job-any-experience, en-job-interested-in-this-job, en-job-worked-at-a-cafe,
+          en-job-come-in-for-interview, en-job-working-hours, en-job-when-can-you-start, en-job-leave-my-cv,
+          en-job-hows-your-english, en-job-where-is-the-interview, en-job-here-for-interview, en-job-what-position,
+          en-job-ask-about-salary, en-job-not-much-experience, en-job-do-i-have-to-pay, en-job-not-hiring-now,
+          en-job-why-work-here, en-job-how-many-days-off, en-job-thank-you-for-your-time,
+          en-job-any-questions-for-me, en-job-call-you-by-friday, en-job-you-got-the-job, en-job-read-contract-first,
+          en-job-keep-my-passport, en-job-first-day, en-job-now-you-try, en-job-what-should-i-do-next,
+          en-job-made-a-mistake, en-job-payday]
+- id: school
+  emoji: 🏫
+  title: សាលា និងការសិក្សា
+  blurb: ក្នុងថ្នាក់ កិច្ចការផ្ទះ ប្រឡង បង្រៀនក្មេង
+  themes: [school]
+  first: [en-study-go-to-the-restroom, en-study-how-do-you-say-this-word, en-study-open-your-books,
+          en-study-can-i-come-in, en-study-cant-see-the-board, en-study-repeat-after-me,
+          en-study-what-are-you-studying, en-im-student, en-study-dont-know-answer, en-basics-ask-a-question,
+          en-study-borrow-a-pen, en-study-whats-the-homework, en-how-spell-that, en-study-finish-your-homework,
+          en-study-forgot-my-book, en-sorry-im-late, en-class-quiet-down, en-study-work-with-a-partner,
+          en-study-im-finished, en-what-does-that-mean, en-study-no-class-tomorrow, en-class-well-done,
+          en-study-what-time-class-start, en-class-dont-get-it, en-study-when-is-the-test,
+          en-study-not-quite-try-again, en-study-what-year-are-you-in, en-class-raise-your-hand,
+          en-study-in-eleventh-grade, en-study-hand-in-homework, en-class-line-up, en-study-due-on-friday,
+          en-class-one-at-a-time]
+- id: partner
+  emoji: ❤️
+  title: សង្សារ ឬគ្រួសារជាជនបរទេស
+  blurb: ពាក្យផ្អែម នៅឆ្ងាយពីគ្នា ជួបគ្រួសារ ពេលខឹងគ្នា
+  themes: [partner]
+  first: [en-i-miss-you, en-partner-how-was-your-day, en-partner-dinner-ready, en-i-love-you, en-good-night,
+          en-partner-what-time-home, en-are-you-tired, en-im-home, en-i-love-you-too, en-what-want-eat,
+          en-look-handsome, en-partner-are-you-ready, en-partner-pick-me-up, en-partner-so-sweet-of-you,
+          en-hes-my-husband, en-sleep-well, en-this-is-my-mother, en-partner-not-mad-just-tired,
+          en-good-morning-honey, en-please-eat-more, en-partner-can-you-see-us, en-look-beautiful,
+          en-partner-how-did-you-meet, en-partner-watch-the-kids, en-partner-almost-home, en-partner-what-call-you,
+          en-this-is-my-granddaughter, en-partner-talk-later, en-partner-not-what-i-meant,
+          en-partner-whats-for-dinner, en-text-me-get-there, en-partner-can-i-have-a-hug, en-sorry-was-wrong]
+- id: travel
+  emoji: ✈️
+  title: ធ្វើដំណើរ និងនៅក្រៅប្រទេស
+  blurb: ព្រលានយន្តហោះ ឆែកលិខិតឆ្លងដែន រស់នៅបរទេស
+  themes: [travel]
+  first: [en-abroad-where-next, en-little-english, en-abroad-do-i-order-here, en-air-see-boarding-pass,
+          en-abroad-last-name, en-where-restroom, en-abroad-bus-downtown, en-air-is-this-the-gate,
+          en-abroad-purpose-of-visit, en-air-how-many-bags-checking, en-abroad-tap-your-card,
+          en-abroad-khmer-interpreter, en-abroad-how-long-in-country, en-abroad-just-moved-here,
+          en-abroad-have-a-good-one, en-abroad-date-of-birth, en-have-some-water, en-abroad-return-ticket,
+          en-dont-speak-english, en-think-im-lost, en-air-where-get-my-bag, en-abroad-where-will-you-stay,
+          en-abroad-here-to-work, en-abroad-where-get-a-taxi,
+          en-abroad-where-find-rice, en-abroad-room-still-available, en-air-chicken-or-fish,
+          en-abroad-heat-not-working, en-abroad-what-brings-you-in, en-abroad-two-tickets-please,
+          en-abroad-how-like-it-here, en-air-fill-out-arrival-card, en-abroad-where-get-off,
+          en-air-visiting-my-daughter]

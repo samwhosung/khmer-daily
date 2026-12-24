@@ -1,0 +1,880 @@
+- id: en-thats-great-news
+  heading: ដំណឹងល្អ
+  en: That's great news!
+  km: ដំណឹងល្អមែន!
+  ctx: 🎉 មិត្តប្រាប់រឿងមួយ
+  dir: LS
+  band: 2
+  art: great
+  spk: f
+  note: "{news} អត់ដាក់ {a} ពីមុខទេ។ ចង់ប្រាប់រឿងល្អខ្លួនឯង និយាយថា {I have good news!}"
+  find: good news, wonderful, happy, ដំណឹងល្អ, រឿងល្អ, សប្បាយ
+  since: 2026-12
+
+- id: en-thats-so-exciting
+  heading: ដំណឹងល្អ
+  en: That's so exciting!
+  km: ឮហើយរំភើបជំនួសណាស់!
+  gloss: that's = ឮហើយ | exciting = គួរឲ្យរំភើប
+  ctx: ✈️ មិត្តប្រាប់គម្រោងថ្មី
+  dir: LS
+  band: 2
+  spk: f
+  note: រឿងដែលឮ គឺ {exciting}។ ខ្លួនយើង គឺ {I'm excited}
+  scene: មិត្តបរទេសប្រាប់ថា ខែក្រោយគាត់ទៅបើកហាងកាហ្វេផ្ទាល់ខ្លួន។ គាត់ញញឹមមិនឈប់។
+  also: [en-thats-great-news, en-im-so-happy-for-you]
+  find: excited, great news, wow, រំភើប, ដំណឹងល្អ, ត្រេកអរ
+  since: 2026-12
+
+- id: en-i-miss-my-family
+  heading: អារម្មណ៍
+  en: I miss my family
+  km: ខ្ញុំនឹកគ្រួសារ
+  ctx: 🏙️ ធ្វើការឆ្ងាយពីស្រុក
+  dir: S
+  band: 2
+  spk: f
+  note: ចុង {miss} ត្រូវឲ្យឮ s។ ដូរបាន៖ {I miss my kids}
+  scene: មិត្តបរទេសឃើញអ្នកមើលរូបម៉ាក់ប៉ា សួរថាកើតអី។ អ្នកមកធ្វើការឆ្ងាយបីខែហើយ។
+  find: homesick, home, parents, far away, kids, នឹកផ្ទះ, នឹកស្រុក, នឹកម៉ាក់ប៉ា, នឹកកូន
+  since: 2026-12
+
+- id: en-itll-be-ok
+  heading: លើកទឹកចិត្ត
+  en: It'll be OK
+  km: អត់អីទេ អីៗនឹងល្អវិញ
+  gloss: It'll be = អីៗនឹង | OK = ល្អវិញ
+  ctx: 💬 មានគេកំពុងបារម្ភ
+  dir: LS
+  band: 2
+  spk: m
+  scene: មិត្តបរទេសបារម្ភណាស់ ញ៉ាំបាយអត់ចូល។ គាត់គិតថាសម្ភាសការងារឆ្លើយខុសច្រើន។
+  also: [en-dont-worry, en-you-did-your-best]
+  find: don't worry, everything will be fine, it's all right, comfort, កុំបារម្ភ, លួងចិត្ត, អត់អីទេ
+  since: 2026-12
+
+- id: en-sorry-to-hear-that
+  heading: លើកទឹកចិត្ត
+  en: I'm sorry to hear that
+  km: ឮអញ្ចឹង ខ្ញុំសោកស្តាយណាស់
+  ctx: 😔 ពេលប្រាប់រឿងអត់ល្អ
+  dir: LS
+  band: 2
+  spk: f
+  note: "{sorry} ត្រង់នេះមិនមែនសុំទោសទេ គឺសោកស្តាយជាមួយគេ"
+  scene: មិត្តបរទេសប្រាប់ថាខែក្រោយគាត់អត់មានការងារធ្វើទៀតទេ។ ទឹកមុខគាត់ក្រៀមក្រំ។
+  also: [en-that-must-be-hard]
+  chunks: I'm sorry | to hear that
+  find: bad news, sad, sympathy, too bad, ដំណឹងអាក្រក់, អាណិត, សោកស្តាយ
+  since: 2026-12
+
+- id: en-that-was-really-helpful
+  heading: អរគុណពីចិត្ត
+  en: That was really helpful, thanks
+  km: ជួយខ្ញុំបានច្រើនណាស់ អរគុណ
+  gloss: that was = ហ្នឹង | helpful = ជួយបានច្រើន
+  ctx: 💬 គេទើបពន្យល់ចប់
+  dir: LS
+  band: 2
+  art: work-you-helped-me-so-much
+  spk: m
+  scene: មិត្តបរទេសពន្យល់មួយៗ រហូតអ្នកបំពេញបែបបទជាអង់គ្លេសរួច។
+  also: [en-youve-helped-me-a-lot, en-i-really-appreciate-it]
+  find: thank you, useful, explain, ជួយ, មានប្រយោជន៍, អរគុណ
+  since: 2026-12
+
+- id: en-you-can-do-it
+  heading: លើកទឹកចិត្ត
+  en: You can do it!
+  km: ប្រាកដជាធ្វើបាន ស៊ូៗ!
+  ctx: 💪 មុនឡើងឆាក
+  dir: LS
+  band: 2
+  art: you-can-do-it
+  spk: f
+  note: ជនបរទេសច្រើននិយាយ {You've got this!} ន័យដូចគ្នា
+  find: you've got this, encourage, believe in you, good luck, លើកទឹកចិត្ត, តស៊ូ, ខំឡើង
+  since: 2026-12
+
+- id: en-thanks-for-asking
+  heading: អរគុណពីចិត្ត
+  en: Thanks for asking
+  km: អរគុណដែលសួរសុខទុក្ខ
+  ctx: 💬 និយាយពីម៉ាក់អ្នក
+  dir: LS
+  band: 2
+  spk: m
+  note: ឆ្លើយគេសិន ចាំថែមឃ្លានេះ៖ {She's much better. Thanks for asking}
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉ាក់អ្នកជាហើយឬនៅ។ អ្នកប្រាប់ថាជាហើយ ចង់ថែមមួយម៉ាត់ ព្រោះគេយកចិត្តទុកដាក់។
+  find: thank you, kind, how is your mom, សុខទុក្ខ, សួរសុខទុក្ខ
+  since: 2026-12
+
+- id: en-ill-be-ok
+  heading: អារម្មណ៍
+  en: I'll be OK
+  km: ខ្ញុំអត់អីទេ បន្តិចទៀតបាត់ហើយ
+  ctx: 🤝 មិត្តបារម្ភពីអ្នក
+  dir: S
+  band: 2
+  spk: f
+  scene: មិត្តបរទេសចង់នៅកំដរ ព្រោះអ្នកឈឺក្បាល។ អ្នកលេបថ្នាំហើយ ចង់ឲ្យគាត់ទៅសម្រាក។
+  also: [en-dont-worry]
+  find: I'm fine, don't worry, better soon, កុំបារម្ភ, ឆាប់បាត់, អត់អីទេ
+  since: 2026-12
+
+- id: en-im-so-excited
+  heading: អារម្មណ៍
+  en: I'm so excited!
+  km: ខ្ញុំរំភើបណាស់!
+  ctx: 🧳 មុនថ្ងៃទៅលេង
+  dir: LS
+  band: 2
+  spk: f
+  note: "{excited} សម្រាប់រឿងដែលសប្បាយចាំ។ បើភ័យមុនប្រឡង ប្រើ {nervous} វិញ"
+  scene: ស្អែកអ្នកទៅលេងកោះជាមួយមិត្តៗ។ អ្នករៀបកាបូបរួចតាំងពីព្រលឹម។
+  also: [en-i-cant-wait]
+  find: looking forward, happy, trip, សប្បាយ, អន្ទះសា, ទន្ទឹងចាំ
+  since: 2026-12
+
+- id: en-im-so-happy
+  heading: អារម្មណ៍
+  en: I'm so happy!
+  km: ខ្ញុំសប្បាយចិត្តណាស់!
+  ctx: 🥳 ទើបបានដំណឹងល្អ
+  dir: LS
+  band: 2
+  spk: m
+  note: "{happy} គឺសប្បាយក្នុងចិត្ត។ ដើរលេងសប្បាយ ថា {It was fun!}"
+  scene: មិត្តបរទេសសួរថាម៉េចអ្នកលោតពេញផ្ទះ។ អ្នកបានការងារដែលចង់បានតាំងពីយូរ។
+  also: [en-im-so-excited]
+  find: "glad, joy, good news, excited, ត្រេកអរ, អរណាស់, រីករាយ"
+  since: 2026-12
+
+- id: en-let-me-know-if-you-need-anything
+  heading: លើកទឹកចិត្ត
+  en: Let me know if you need anything
+  km: ត្រូវការអី ប្រាប់ខ្ញុំណា
+  ctx: 🤒 មុនចេញពីផ្ទះអ្នកឈឺ
+  dir: LS
+  band: 2
+  art: need-anything-tell-me
+  spk: f
+  note: គេនិយាយបែបនេះ គេចង់ជួយមែន តែគេចាំឲ្យអ្នកប្រាប់។ ត្រូវការអី កុំខ្លាចសុំ
+  scene: អ្នកយកបបរទៅឲ្យអ្នកជិតខាងបរទេសដែលក្តៅខ្លួន។ គាត់នៅម្នាក់ឯង ហើយអ្នកហៀបនឹងទៅវិញ។
+  also: [en-feel-better-soon]
+  chunks: Let me know | if you | need anything
+  find: help, call me, tell me, ជួយ, ហៅខ្ញុំ, កុំខ្លាចសុំ
+  since: 2026-12
+
+- id: en-this-is-for-you
+  heading: អរគុណពីចិត្ត
+  en: This is for you
+  km: នេះ ខ្ញុំយកមកជូន
+  gloss: this is = នេះ | for you = យកមកជូន | for me = ឲ្យខ្ញុំ | so much = ច្រើនណាស់
+  ctx: 🎁 នៅមាត់ទ្វារ
+  dir: LS
+  band: 2
+  art: this-is-for-you-colleague
+  spk: f
+  note: "មិនបាច់ថាជារបស់តិចតួចទេ និយាយអញ្ចេះ ហើយញញឹម គឺល្មមហើយ"
+  reply: For me? Thank you so much! | ឲ្យខ្ញុំ? អរគុណច្រើនណាស់!
+  scene: មិត្តបរទេសបើកទ្វារទទួលអ្នក។ អ្នកកាន់ផ្លែឈើមួយកញ្ចប់មកជូនគេ។
+  also: [en-i-hope-you-like-it]
+  find: "gift, present, give, bring, កាដូ, អំណោយ, ឲ្យអ្នក, ជូន"
+  since: 2026-12
+
+- id: en-i-hope-you-like-it
+  heading: អរគុណពីចិត្ត
+  en: I hope you like it
+  km: សង្ឃឹមថាចូលចិត្តណា
+  ctx: 🎁 ពេលឲ្យកាដូ
+  dir: LS
+  band: 2
+  spk: f
+  note: ជនបរទេសច្រើនបើកកាដូភ្លាមៗនៅមុខអ្នក។ គេធ្វើអញ្ចឹង ព្រោះចង់ឲ្យអ្នកឃើញគេសប្បាយចិត្ត
+  scene: អ្នកហុចកាដូថ្ងៃកំណើតឲ្យមិត្តបរទេស។ អ្នកអត់ដឹងថាត្រូវចិត្តគាត់ឬអត់ទេ។
+  find: gift, present, for you, កាដូ, អំណោយ, ជូន
+  since: 2026-12
+
+- id: en-i-really-appreciate-it
+  heading: អរគុណពីចិត្ត
+  en: I really appreciate it
+  km: ខ្ញុំពិតជាដឹងគុណណាស់
+  ctx: 🙏 ចំណាយពេលជួយគ្នា
+  dir: LS
+  band: 2
+  art: thanks-a-lot
+  spk: m
+  note: ធ្ងន់ជាង {Thank you}។ ប្រើពេលគេខំជួយអ្នកពិតប្រាកដ
+  find: thank you so much, grateful, thanks a lot, អរគុណច្រើន, ដឹងគុណ, អរគុណណាស់
+  since: 2026-12
+
+- id: en-nervous-speaking-english
+  heading: អារម្មណ៍
+  en: I get nervous speaking English
+  km: និយាយអង់គ្លេសម្តងៗ ខ្ញុំភ័យ
+  gloss: speaking = ពេលនិយាយ | doing great = ធ្វើបានល្អណាស់
+  ctx: 💬 ជាមួយជនបរទេស
+  dir: S
+  band: 2
+  spk: f
+  reply: You're doing great! | និយាយបានល្អហើយ!
+  reply_by: them
+  scene: ជនបរទេសសួរថាអ្នកកើតអី។ កំពុងប្រាប់ផ្លូវគេ អ្នកភ្លេចពាក្យអស់ បែកញើសជោគ។
+  find: shy, scared, afraid, language, អៀន, ខ្លាចនិយាយខុស, ញ័រ, ភាសាអង់គ្លេស
+  since: 2026-12
+
+- id: en-i-was-so-surprised
+  heading: អារម្មណ៍
+  en: I was so surprised!
+  km: ខ្ញុំភ្ញាក់ផ្អើលណាស់!
+  gloss: I was = ខ្ញុំ
+  ctx: 🎂 និយាយពីខួបកំណើតអ្នក
+  dir: LS
+  band: 2
+  spk: f
+  note: រឿងភ្ញាក់ផ្អើល គឺ {surprising}។ ខ្លួនយើងភ្ញាក់ផ្អើល គឺ {surprised}
+  scene: មិត្តសួរថាខួបកំណើតម៉េចដែរ។ អ្នកបើកទ្វារ ស្រាប់តែមិត្តភក្តិពេញផ្ទះ អ្នកអត់ដឹងមុនសោះ។
+  find: shocked, didn't expect, surprise party, ភ្ញាក់ផ្អើល, នឹកស្មានមិនដល់
+  since: 2026-12
+
+- id: en-thank-you-for-coming
+  heading: អរគុណពីចិត្ត
+  en: Thank you for coming
+  km: អរគុណដែលបានមក
+  ctx: 🙏 មាត់រោងការ ឬរោងបុណ្យ
+  dir: LS
+  band: 2
+  art: thanks-for-coming-over
+  spk: f
+  scene: មិត្តបរទេសមកដល់មាត់រោងការប្អូនស្រីអ្នក។ គាត់ជិះឡានប្រាំម៉ោងពីសៀមរាប។
+  find: wedding, funeral, party, guest, visit, មង្គលការ, ការ, បុណ្យ, អញ្ជើញមក
+  since: 2026-12
+
+- id: en-im-so-happy-for-you
+  heading: ដំណឹងល្អ
+  en: I'm so happy for you!
+  km: ខ្ញុំសប្បាយចិត្តជំនួសអ្នកណាស់!
+  gloss: for = ជំនួស
+  ctx: 🎉 ទើបជួបរឿងល្អ
+  dir: LS
+  band: 3
+  art: so-happy-for-you
+  spk: f
+  note: "{for you} គឺសប្បាយជំនួសគេ។ បើខ្លួនឯងមានរឿងល្អ និយាយថា {I'm so happy!}"
+  scene: មិត្តបរទេសបង្ហាញចិញ្ចៀនឲ្យអ្នកមើល។ គាត់រៀបការខែក្រោយ។
+  also: [en-congratulations, en-thats-great-news]
+  chunks: I'm so happy | for you
+  find: congratulations, good news, glad, អបអរសាទរ, ត្រេកអរ, អរជំនួស
+  since: 2026-12
+
+- id: en-congratulations-on-your-new-job
+  heading: ដំណឹងល្អ
+  en: Congratulations on your new job!
+  km: អបអរសាទរដែលបានការងារថ្មី!
+  ctx: 🎉 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: m
+  chunks: Congratulations | on your new job!
+  note: ដូរខាងចុងបាន៖ {Congratulations on your wedding!} {Congratulations on your new baby!}
+  find: promotion, work, hired, wedding, baby, ជូនពរ, ចូលធ្វើការ, ឡើងតំណែង
+  since: 2026-12
+
+- id: en-i-got-promoted
+  heading: ដំណឹងល្អ
+  en: I got promoted!
+  km: ខ្ញុំឡើងតំណែងហើយ!
+  ctx: 🎉 ជាមួយមិត្តបរទេស
+  dir: LS
+  band: 3
+  spk: f
+  note: បើឡើងប្រាក់ខែ ថា {I got a raise!}
+  reply: Congratulations! | អបអរសាទរ!
+  scene: ថៅកែទើបហៅអ្នកចូល ប្រាប់ថាខែក្រោយអ្នកធ្វើជាប្រធានផ្នែក។ មិត្តបរទេសសួរថាម៉េចញញឹមម្ល៉េះ។
+  find: promotion, raise, new position, manager, good news at work, តំឡើងតំណែង, ឡើងឋានៈ, ឡើងប្រាក់ខែ, ប្រធាន
+  since: 2026-12
+
+- id: en-sorry-for-your-loss
+  heading: បុណ្យសព និងការបាត់បង់
+  en: I'm sorry for your loss
+  km: សូមចូលរួមរំលែកទុក្ខ
+  gloss: sorry = សោកស្តាយ | for = ចំពោះ
+  ctx: 🕯️ ជួបគេនៅបុណ្យសព
+  dir: LS
+  band: 3
+  art: sorry-for-your-loss
+  spk: m
+  note: និយាយតែប៉ុណ្ណឹងក៏គ្រប់ហើយ។ បើគេនិយាយមកអ្នក ឆ្លើយថា {Thank you}
+  scene: ឪពុករបស់មិត្តរួមការងារបរទេសទើបលាចាកលោក។ ថ្ងៃនេះគាត់មកធ្វើការវិញ។
+  find: funeral, died, death, passed away, condolences, បុណ្យសព, ស្លាប់, មរណភាព, សោកស្តាយ
+  since: 2026-12
+
+- id: en-having-a-bad-day
+  heading: អារម្មណ៍
+  en: I'm having a bad day
+  km: ថ្ងៃនេះខ្ញុំជួបតែរឿងមិនល្អ
+  gloss: having = ជួប
+  ctx: 😞 គេសួរថាកើតអី
+  answers: en-whats-wrong
+  dir: LS
+  band: 3
+  spk: m
+  scene: មិត្តរួមការងារបរទេសសួរថាម៉េចស្ងាត់ម្ល៉េះ។ ព្រឹកនេះបែកកង់ម៉ូតូ ទទឹកភ្លៀង ហើយថៅកែស្តីឲ្យ។
+  find: sad, unlucky, terrible, stress, ពិបាកចិត្ត, ស៊យ, ស្ត្រេស, អន់ចិត្ត
+  since: 2026-12
+
+- id: en-im-feeling-sad-today
+  heading: អារម្មណ៍
+  en: I'm feeling sad today
+  km: ថ្ងៃនេះខ្ញុំពិបាកចិត្ត
+  gloss: I'm feeling = ខ្ញុំ
+  ctx: 😢 គេឃើញអ្នកអង្គុយស្ងៀម
+  dir: LS
+  band: 3
+  art: feeling-down
+  spk: f
+  note: "{sad} ពិបាកចិត្ត។ {mad} ខឹង។ ស្តាប់ឲ្យច្បាស់ ពាក្យពីរនេះជិតគ្នា"
+  reply: Do you want to talk about it? | ចង់និយាយប្រាប់ខ្ញុំទេ?
+  scene: មិត្តបរទេសសួរថាម៉េចក៏ស្ងាត់ម្ល៉េះ។ ឆ្កែដែលអ្នកចិញ្ចឹមដប់ឆ្នាំ ងាប់យប់មិញ។
+  also: [en-having-a-bad-day]
+  chunks: I'm feeling sad | today
+  find: "unhappy, down, upset, cry, កើតទុក្ខ, សោក, អន់ចិត្ត, យំ"
+  since: 2026-12
+
+- id: en-you-look-worried
+  heading: អារម្មណ៍
+  en: You look worried
+  km: មើលទៅដូចជាបារម្ភរឿងអីហ្នឹង
+  ctx: 📱 អានសាររួច ស្ងាត់មាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: ដូរពាក្យចុងបាន៖ {You look sad} {You look happy today!}
+  find: sad, happy, stressed, face, ទឹកមុខ, ព្រួយ, ពិបាកចិត្ត
+  since: 2026-12
+
+- id: en-whats-on-your-mind
+  heading: អារម្មណ៍
+  en: What's on your mind?
+  km: គិតអីហ្នឹង?
+  ctx: 💭 អ្នកអង្គុយស្ងៀមយូរ
+  dir: L
+  band: 3
+  spk: m
+  note: បើអត់ចង់ប្រាប់ ឆ្លើយថា {Nothing, I'm just tired} ក៏បាន
+  reply: I'm worried about my mom | ខ្ញុំបារម្ភពីម៉ាក់
+  find: thinking, worried, quiet, ព្រួយ, មានរឿងអី, បារម្ភ
+  since: 2026-12
+
+- id: en-that-must-be-hard
+  heading: លើកទឹកចិត្ត
+  en: That must be hard
+  km: ពិបាកមែនហើយ
+  gloss: hard = ពិបាក
+  ctx: 👂 មិត្តភក្តិរៀបរាប់ប្រាប់គ្នា
+  dir: LS
+  band: 3
+  spk: f
+  note: យើងថាអាណិត តែ {I pity you} ស្តាប់ទៅដូចមើលងាយគេ។ និយាយឃ្លានេះវិញ
+  scene: មិត្តបរទេសថាធ្វើការពីរកន្លែង យប់ត្រូវមើលម៉ាក់ឈឺទៀត។ គាត់គេងបានតែបួនម៉ោង។
+  also: [en-sorry-to-hear-that]
+  find: sorry, difficult, I feel for you, pity, tough, អាណិត, លំបាក, យល់ចិត្ត
+  since: 2026-12
+
+- id: en-not-a-big-deal
+  heading: លើកទឹកចិត្ត
+  en: It's not a big deal
+  km: រឿងតូចទេ
+  gloss: it's = វា
+  ctx: 😟 មិត្តបារម្ភខ្លាំង
+  dir: LS
+  band: 3
+  art: no-worries
+  spk: f
+  note: បើអ្នកជាអ្នកធ្វើខុស កុំថាអញ្ចេះ គេអាចខឹង។ ថា {Sorry} វិញ
+  scene: មិត្តរួមការងារធ្វើបែកកែវមួយ ភ័យចង់យំ។ កែវនោះថ្លៃតែ 2,000 រៀល។
+  also: [en-dont-worry, en-no-problem]
+  chunks: It's not | a big deal
+  find: don't worry, no problem, small thing, មិនអីទេ, អត់អីទេ, កុំបារម្ភ
+  since: 2026-12
+
+- id: en-is-there-anything-i-can-do
+  heading: លើកទឹកចិត្ត
+  en: Is there anything I can do?
+  km: មានអីឲ្យខ្ញុំជួយទេ?
+  gloss: do = ជួយ
+  ctx: 😔 គេដឹងថាអ្នកមានរឿង
+  dir: L
+  band: 3
+  spk: m
+  reply: No, but thank you | អត់ទេ តែអរគុណណាស់
+  find: help, need, support, ជួយ, ត្រូវការ
+  since: 2026-12
+
+- id: en-im-so-scared
+  heading: អារម្មណ៍
+  en: I'm so scared
+  km: ខ្ញុំខ្លាចណាស់
+  ctx: ✈️ ជិះយន្តហោះលើកដំបូង
+  dir: LS
+  band: 3
+  art: im-scared
+  spk: f
+  note: ចង់ប្រាប់ថាខ្លាចអី ថែម {of}៖ {I'm scared of dogs}
+  find: afraid, frightened, fear, flying, dog, ភ័យ, ភិតភ័យ, ខ្លាចឆ្កែ
+  since: 2026-12
+
+- id: en-im-so-embarrassed
+  heading: អារម្មណ៍
+  en: I'm so embarrassed
+  km: ខ្ញុំខ្មាសគេណាស់
+  ctx: 🙈 ធ្វើខុសនៅមុខគេ
+  dir: LS
+  band: 3
+  art: so-embarrassing
+  spk: f
+  note: "{shy} គឺមនុស្សអៀន។ បើខ្មាសព្រោះទើបធ្វើខុសអី ប្រើ {embarrassed}"
+  scene: មិត្តបរទេសសើចអ្នកអត់ឈប់។ អ្នកបក់ដៃហៅមិត្ត តែគេងាកមក ជាអ្នកផ្សេង។
+  find: ashamed, shy, awkward, អៀន, អាម៉ាស់, មុខក្រហម
+  since: 2026-12
+
+- id: en-are-you-bored
+  heading: អារម្មណ៍
+  en: Are you bored?
+  km: អផ្សុកមែនទេ?
+  gloss: fine = ធម្មតា
+  ctx: ⌚ ម្នាក់ចេះតែមើលនាឡិកា
+  dir: LS
+  band: 3
+  art: are-you-bored-q
+  spk: m
+  note: "{I'm bored} គឺខ្ញុំអផ្សុក។ កុំថា {I'm boring} ព្រោះប្រែថា ខ្ញុំជាមនុស្សគួរឲ្យធុញ"
+  reply: No, I'm fine | អត់ទេ ខ្ញុំធម្មតា
+  scene: មិត្តបរទេសអង្គុយលេងទូរស័ព្ទ ចេះតែមើលនាឡិកា។ គ្រប់គ្នាជជែកគ្នាជាខ្មែរ។
+  also: [en-are-you-ok]
+  find: boring, nothing to do, ធុញ, ធុញទ្រាន់, អត់មានអីធ្វើ
+  since: 2026-12
+
+- id: en-i-cant-wait
+  heading: អារម្មណ៍
+  en: I can't wait!
+  km: ចង់ឲ្យឆាប់ដល់ថ្ងៃហ្នឹងណាស់!
+  gloss: can't wait = ចង់ឲ្យឆាប់ដល់
+  ctx: 💬 និយាយពីដំណើរកម្សាន្ត
+  dir: LS
+  band: 3
+  spk: m
+  note: មិនមែនថាអត់មានពេលចាំទេ។ គេសប្បាយចិត្ត ចង់ឲ្យថ្ងៃហ្នឹងមកដល់លឿនៗ
+  find: excited, looking forward, soon, trip, រំភើប, អន្ទះសា, ទន្ទឹងចាំ
+  since: 2026-12
+
+- id: en-what-a-relief
+  heading: អារម្មណ៍
+  en: What a relief!
+  km: ធូរទ្រូងហើយ!
+  ctx: 🔑 រកឥវ៉ាន់បាត់ឃើញវិញ
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុង {relief} ជាសំឡេង f៖ យកធ្មេញលើប៉ះបបូរមាត់ក្រោម ហើយផ្លុំខ្យល់
+  scene: អ្នករកលិខិតឆ្លងដែនពេញផ្ទះមួយព្រឹក។ មិត្តបរទេសតេមកថា ឃើញវានៅក្នុងឡានគេ។
+  find: thank goodness, finally, glad, found it, លែងបារម្ភ, ស្រាលចិត្ត, សំណាងហើយ
+  since: 2026-12
+
+- id: en-i-need-a-minute
+  heading: បុណ្យសព និងការបាត់បង់
+  en: I need a minute
+  km: ខ្ញុំត្រូវការពេលបន្តិចសិន
+  ctx: 😢 ទើបឮដំណឹងអាក្រក់
+  dir: LS
+  band: 3
+  spk: f
+  note: មិនមែនមួយនាទីគត់ទេ។ បើគេនិយាយបែបនេះពេលពិបាកចិត្ត ទុកឲ្យគេនៅម្នាក់ឯងសិន
+  scene: ថៅកែបរទេសប្រាប់ដំណឹងអាក្រក់ អ្នកជិតយំទៅហើយ។ អ្នកចង់ចេញទៅក្រៅសិន ចាំចូលមកនិយាយគ្នាវិញ។
+  find: moment, alone, break, wait, upset, សុំពេល, នៅម្នាក់ឯង, ចាំបន្តិច
+  since: 2026-12
+
+- id: en-im-proud-of-you
+  heading: ដំណឹងល្អ
+  en: I'm proud of you
+  km: ខ្ញុំមានមោទនភាពចំពោះអ្នក
+  gloss: proud of = មានមោទនភាពចំពោះ
+  ctx: 👏 ខំយូរ ទើបធ្វើបាន
+  dir: LS
+  band: 3
+  spk: m
+  note: និយាយជាមួយមិត្តជិតស្និទ្ធ ឬកូន។ ជាមួយថៅកែ ឬគ្រូ និយាយថា {Congratulations!} វិញ
+  scene: មិត្តបរទេសប្រាប់ថាគាត់ឈប់បារីបានបីខែគត់។ គាត់ជក់ដប់ឆ្នាំមកហើយ។
+  also: [en-congratulations, en-thats-great-news, en-im-so-happy-for-you]
+  find: well done, good job, congratulations, សរសើរ, ពូកែ, ធ្វើបានល្អ
+  since: 2026-12
+
+- id: en-youve-helped-me-a-lot
+  heading: អរគុណពីចិត្ត
+  en: You've helped me a lot
+  km: អ្នកជួយខ្ញុំច្រើនណាស់
+  gloss: a lot = ច្រើន
+  ctx: 👋 មុនគ្រូទៅស្រុកវិញ
+  dir: LS
+  band: 3
+  art: thanks-for-help
+  spk: m
+  find: thank you, teacher, boss, grateful, អរគុណ, គ្រូ, ដឹងគុណ
+  since: 2026-12
+
+- id: en-thank-you-for-being-so-patient
+  heading: អរគុណពីចិត្ត
+  en: Thank you for being so patient
+  km: អរគុណដែលអត់ធ្មត់ជាមួយខ្ញុំ
+  ctx: 📚 ជាមួយគ្រូបរទេស
+  dir: S
+  band: 3
+  spk: f
+  note: ចុង {patient} មាន t។ អ្នកជំងឺនៅពេទ្យក៏ហៅ {patient} ដែរ តែត្រង់នេះគឺអត់ធ្មត់
+  scene: ទីបំផុតអ្នកយល់។ គ្រូបរទេសពន្យល់រឿងដដែលប្រាំដង នៅតែញញឹម។
+  also: [en-i-really-appreciate-it, en-youve-helped-me-a-lot]
+  chunks: Thank you | for being | so patient
+  find: teacher, boss, kind, explain, គ្រូ, ពន្យល់, ទ្រាំ
+  since: 2026-12
+
+- id: en-dont-give-up
+  heading: លើកទឹកចិត្ត
+  en: Don't give up!
+  km: កុំបោះបង់អី!
+  ctx: 📖 ចង់ឈប់រៀន
+  dir: LS
+  band: 3
+  spk: m
+  note: ចុង {up} បិទបបូរមាត់ឲ្យជិត ដើម្បីឲ្យឮ p
+  scene: មិត្តបរទេសរៀនអានអក្សរខ្មែរបួនខែហើយ នៅតែអានអត់រួច។ គាត់បិទសៀវភៅ ថាឈប់រៀនហើយ។
+  also: [en-you-can-do-it]
+  find: keep going, keep trying, don't quit, តស៊ូ, ខំឡើង, កុំឈប់, លើកទឹកចិត្ត
+  since: 2026-12
+
+- id: en-you-did-your-best
+  heading: លើកទឹកចិត្ត
+  en: You did your best
+  km: អ្នកខំអស់ពីសមត្ថភាពហើយ
+  ctx: ⚽ លេងបាល់ចាញ់
+  dir: LS
+  band: 3
+  spk: f
+  note: ចុង {best} មាន s និង t កុំឲ្យបាត់
+  find: failed, lost, try, tried, comfort, ចាញ់, ធ្លាក់, ប្រឡងធ្លាក់, លួងចិត្ត
+  since: 2026-12
+
+- id: en-still-mad-at-me
+  heading: សុំទោស និងផ្សះផ្សា
+  en: Are you still mad at me?
+  km: នៅខឹងខ្ញុំមែនទេ?
+  gloss: at = នឹង
+  ctx: 🤐 ក្រោយឈ្លោះគ្នា
+  dir: LS
+  band: 3
+  art: still-mad-q
+  spk: m
+  reply: No, I'm not mad anymore | អត់ទេ លែងខឹងហើយ
+  scene: មិត្តនៅតែស្ងាត់ អត់មើលមុខអ្នក។ ព្រឹកមិញអ្នកទាំងពីរឈ្លោះគ្នា។
+  also: [en-are-you-angry]
+  chunks: Are you still | mad at me?
+  find: angry, upset, argue, fight, មួម៉ៅ, អន់ចិត្ត, ងរ
+  since: 2026-12
+
+- id: en-lets-forget-about-it
+  heading: សុំទោស និងផ្សះផ្សា
+  en: Let's forget about it
+  km: យើងបំភ្លេចរឿងហ្នឹងចោលទៅ
+  gloss: it = រឿងហ្នឹង
+  ctx: 🤝 ក្រោយឈ្លោះគ្នា
+  dir: LS
+  band: 3
+  spk: f
+  find: make up, move on, argument, never mind, ផ្សះផ្សា, រឿងចាស់, លើកលែង
+  since: 2026-12
+
+- id: en-come-on-ill-buy-you-coffee
+  heading: លើកទឹកចិត្ត
+  en: Come on, I'll buy you coffee
+  km: តោះ ខ្ញុំប៉ាវកាហ្វេ
+  gloss: Come on = តោះ | buy you = ប៉ាវអ្នក
+  ctx: ☕ ជាមួយមិត្តរួមការងារ
+  dir: S
+  band: 3
+  spk: m
+  note: ដូរ {coffee} បាន៖ {Come on, I'll buy you lunch}
+  scene: មិត្តរួមការងារបរទេសត្រូវថៅកែស្តីឲ្យ មុខក្រៀមក្រំ។ អ្នកចង់នាំគាត់ចេញទៅរកអីផឹក អ្នកចេញលុយ។
+  chunks: Come on, | I'll buy you | coffee
+  find: treat, my treat, invite, lunch, cheer up, បបួល, អញ្ជើញ, លួងចិត្ត
+  since: 2026-12
+
+- id: en-you-scared-me
+  heading: អារម្មណ៍
+  en: You scared me!
+  km: ធ្វើឲ្យភ្ញាក់អស់ហើយ!
+  gloss: scared = ធ្វើឲ្យភ្ញាក់
+  ctx: 👻 គេមកពីក្រោយខ្នង
+  dir: LS
+  band: 3
+  spk: f
+  find: surprise, startled, jump, ភ្ញាក់ផ្អើល, បំភ័យ, តក់ស្លុត
+  since: 2026-12
+
+- id: en-dont-know-what-to-say
+  heading: អរគុណពីចិត្ត
+  en: I don't know what to say
+  km: ខ្ញុំអត់ដឹងនិយាយម៉េចទេ
+  ctx: 🎁 គេធ្វើឲ្យអ្នកភ្ញាក់ផ្អើល
+  dir: LS
+  band: 3
+  art: how-should-i-say-it
+  spk: m
+  chunks: I don't know | what to say
+  find: speechless, surprised, thank you, wow, រកពាក្យអត់ឃើញ, ភ្ញាក់ផ្អើល, ស្រឡាំងកាំង
+  since: 2026-12
+
+- id: en-i-lost-my-job
+  heading: អារម្មណ៍
+  en: I lost my job
+  km: ខ្ញុំបាត់បង់ការងារហើយ
+  gloss: lost = បាត់បង់
+  ctx: 🏠 ថ្ងៃធ្វើការ តែនៅផ្ទះ
+  dir: LS
+  band: 3
+  spk: m
+  note: "{I lost my job} គឺគេឲ្យឈប់ ឬកន្លែងធ្វើការបិទ។ បើអ្នកឈប់ខ្លួនឯង និយាយថា {I quit my job}"
+  reply: I'm sorry to hear that | ឮអញ្ចឹង ខ្ញុំសោកស្តាយណាស់
+  reply_by: them
+  find: fired, laid off, unemployed, quit, closed, គេបញ្ឈប់, ឈប់ពីការងារ, អត់ការងារ, រោងចក្របិទ
+  since: 2026-12
+
+- id: en-im-so-jealous
+  heading: អារម្មណ៍
+  en: I'm so jealous!
+  km: ច្រណែនណាស់!
+  gloss: Come with = ទៅជាមួយ
+  ctx: 🏝️ គេមើលរូបអ្នកទៅលេង
+  dir: L
+  band: 3
+  spk: f
+  note: គេនិយាយលេងទេ មិនមែនស្អប់អ្នកទេ។ គេចង់បានដូចអ្នកដែរ
+  reply: Come with us next time! | លើកក្រោយទៅជាមួយគ្នាទៅ!
+  find: envy, lucky, want, vacation, ឈ្នានីស, ចង់បាន, សំណាងណាស់
+  since: 2026-12
+
+- id: en-you-made-my-day
+  heading: អរគុណពីចិត្ត
+  en: You made my day!
+  km: ថ្ងៃនេះខ្ញុំសប្បាយចិត្តណាស់ ដោយសារអ្នក!
+  gloss: them = វា
+  ctx: 🥭 អ្នកឲ្យស្វាយអ្នកជិតខាង
+  dir: L
+  band: 3
+  spk: m
+  reply: I'm glad you like them! | ឃើញអ្នកចូលចិត្ត ខ្ញុំសប្បាយចិត្តណាស់!
+  find: happy, kind, thank you, gift, អរគុណ, ត្រេកអរ
+  since: 2026-12
+
+- id: en-that-means-a-lot-to-me
+  heading: អរគុណពីចិត្ត
+  en: That means a lot to me
+  km: ឮអញ្ចឹង ខ្ញុំសប្បាយចិត្តណាស់
+  ctx: 💌 អ្នកសរសើរគេពីចិត្ត
+  dir: L
+  band: 3
+  spk: f
+  note: "{means a lot} ត្រង់នេះមិនមែនមានន័យច្រើនទេ។ គេចង់ថា ពាក្យអ្នកសំខាន់ណាស់សម្រាប់គេ"
+  find: thank you, grateful, kind words, important, អរគុណ, សំខាន់, ដឹងគុណ
+  since: 2026-12
+
+- id: en-dont-be-silly
+  heading: អរគុណពីចិត្ត
+  en: Don't be silly!
+  km: អូយ អត់អីទេ អត់បាច់ទេ!
+  gloss: be silly = ធ្វើឡប់ៗ
+  ctx: 😄 អ្នកចង់សងលុយកាហ្វេគេ
+  dir: L
+  band: 3
+  spk: f
+  note: មិនមែនថាអ្នកឡប់ទេ។ គេនិយាយលេងដោយរាក់ទាក់ ថាអត់បាច់អរគុណ អត់បាច់សង
+  find: no need, of course, joking, don't worry, អត់បាច់, រាក់ទាក់, និយាយលេង
+  since: 2026-12
+
+- id: en-can-i-give-you-a-hug
+  heading: លើកទឹកចិត្ត
+  en: Can I give you a hug?
+  km: សុំឱបមួយបានទេ?
+  ctx: 👋 ពេលពិបាកចិត្ត ឬលាគ្នា
+  dir: L
+  band: 3
+  spk: f
+  note: គេសួរសិន ព្រោះគេគោរពអ្នក។ បើអត់ចង់ ប្រាប់ថា {I'd rather not, thanks} គេអត់ខឹងទេ
+  reply: Sure | បាន
+  find: hugs, goodbye, comfort, អោប, ឱបគ្នា, លាគ្នា
+  since: 2026-12
+
+- id: en-ill-pray-for-you
+  heading: លើកទឹកចិត្ត
+  en: I'll pray for you
+  km: ខ្ញុំនឹងបួងសួងឲ្យអ្នក
+  gloss: for you = ឲ្យអ្នក
+  ctx: 🙏 មិត្តហៀបនឹងវះកាត់
+  dir: LS
+  band: 3
+  spk: f
+  note: ប្រើបានគ្រប់សាសនា។ {pray} មានសំឡេង r កុំឲ្យឮដូច {play}
+  scene: មិត្តបរទេសខ្លាច ព្រោះស្អែកត្រូវវះកាត់។ ល្ងាចនេះអ្នកទៅវត្ត អុជធូបនឹកដល់គាត់។
+  find: hope, religion, pagoda, sick, blessing, បួងសួង, បន់ស្រន់, សាសនា, ជូនពរ
+  since: 2026-12
+
+- id: en-can-i-hold-him
+  heading: ដំណឹងល្អ
+  en: Can I hold him?
+  km: សុំបីកូនបន្តិចបានទេ?
+  gloss: hold = បី | Watch = ប្រយ័ត្ន
+  ctx: 👶 គេមកលេងកូនអ្នក
+  dir: L
+  band: 3
+  art: can-i-hold-the-baby-q
+  spk: f
+  note: បើកូនស្រី គេថា {Can I hold her?}។ បើអត់ទាន់ចង់ឲ្យបី ប្រាប់ថា {Maybe later. He's sleepy}
+  reply: Sure. Watch his head | បាន ប្រយ័ត្នក្បាលកូនណា
+  find: baby, son, daughter, carry, hold her, ទារក, ពរកូន, កូនង៉ែត
+  since: 2026-12
+
+- id: en-sorry-i-yelled-at-you
+  heading: សុំទោស និងផ្សះផ្សា
+  en: I'm sorry I yelled at you
+  km: សុំទោសដែលខ្ញុំស្រែកដាក់អ្នក
+  gloss: It's OK = អត់អីទេ
+  ctx: 💬 គេខឹងមុននេះ
+  dir: L
+  band: 3
+  spk: m
+  reply: It's OK. Please don't do it again | អត់អីទេ លើកក្រោយកុំធ្វើអញ្ចឹងទៀតណា
+  find: angry, shout, apologize, boss, ខឹង, ស្តីឲ្យ, សុំអភ័យទោស
+  since: 2026-12
+
+- id: en-that-was-stupid-of-me
+  heading: សុំទោស និងផ្សះផ្សា
+  en: That was stupid of me
+  km: ខ្ញុំធ្វើអញ្ចឹង ល្ងង់មែនទែន
+  chunks: false
+  gloss: that was = ធ្វើអញ្ចឹង | stupid = ល្ងង់ | of me = ខ្ញុំ
+  ctx: 🤦 និយាយពីកំហុសខ្លួនឯង
+  dir: LS
+  band: 3
+  spk: m
+  note: "{stupid} ប្រើតែជាមួយខ្លួនឯង។ ថាឲ្យគេ {You're stupid} គឺជេរគេ"
+  scene: មិត្តសួរថាម៉េចទូរស័ព្ទបែក។ អ្នកទុកវាលើកៅអីម៉ូតូ ហើយជិះចេញ អ្នកគ្រវីក្បាលដាក់ខ្លួនឯង។
+  find: silly, dumb, my fault, mistake, ល្ងង់, កំហុស, ឡប់
+  since: 2026-12
+
+- id: en-take-as-much-time-as-you-need
+  heading: បុណ្យសព និងការបាត់បង់
+  en: Take as much time as you need
+  km: ត្រូវការឈប់ប៉ុន្មានថ្ងៃក៏បាន
+  gloss: on = នៅ
+  ctx: 💼 អ្នកសុំច្បាប់ទៅបុណ្យសព
+  dir: L
+  band: 3
+  spk: f
+  note: គេយល់ចិត្តអ្នក តែប្រាប់ថ្ងៃដែលអ្នកនឹងមកវិញផង គេស្រួលរៀបចំ
+  reply: Thank you. I'll be back on Monday | អរគុណ ថ្ងៃច័ន្ទខ្ញុំមកវិញ
+  find: day off, leave, funeral, take your time, ច្បាប់, សុំច្បាប់, ឈប់សម្រាក
+  since: 2026-12
+
+- id: en-a-little-disappointed
+  heading: អារម្មណ៍
+  en: I'm a little disappointed
+  km: ខ្ញុំខកចិត្តបន្តិច
+  ctx: 💬 អត់ដូចបានសន្យា
+  dir: LS
+  band: 4
+  art: so-disappointed
+  spk: m
+  note: "{a little} ឲ្យស្តាប់ទៅទន់។ តែបើថៅកែនិយាយ ប្រហែលគេខកចិត្តច្រើនជាងបន្តិច"
+  find: sad, let down, upset, promise, អន់ចិត្ត, សោកស្តាយ, អត់ពេញចិត្ត
+  since: 2026-12
+
+- id: en-i-owe-you-an-apology
+  heading: សុំទោស និងផ្សះផ្សា
+  en: I owe you an apology
+  km: ខ្ញុំខុសហើយ ខ្ញុំត្រូវសុំទោសអ្នក
+  gloss: It's OK = អត់អីទេ
+  ctx: 💼 ថៅកែដឹងការពិតហើយ
+  dir: L
+  band: 4
+  spk: m
+  note: "{owe} គឺជំពាក់ តែត្រង់នេះមិនមែនរឿងលុយទេ។ គេដឹងថាគេខុស ហើយចង់សុំទោសអ្នក"
+  reply: It's OK. I understand | អត់អីទេ ខ្ញុំយល់
+  find: sorry, my fault, wrong, សុំអភ័យទោស, កំហុស, ទទួលខុស
+  since: 2026-12
+
+- id: en-how-can-i-make-it-up-to-you
+  heading: សុំទោស និងផ្សះផ្សា
+  en: How can I make it up to you?
+  km: ឲ្យខ្ញុំធ្វើម៉េច ទើបបាត់ខឹង?
+  ctx: 🎂 គេភ្លេចថ្ងៃកំណើតអ្នក
+  dir: L
+  band: 4
+  spk: m
+  note: "{make it up to you} គឺធ្វើអីល្អៗឲ្យអ្នកវិញ ព្រោះគេបានធ្វើខុស"
+  reply: Just buy me a coffee! | ប៉ាវកាហ្វេខ្ញុំមួយកែវបានហើយ!
+  find: sorry, forgive, forgot, angry, លើកលែងទោស, ផ្សះផ្សា, លួង
+  since: 2026-12
+
+- id: en-no-hard-feelings
+  heading: សុំទោស និងផ្សះផ្សា
+  en: No hard feelings?
+  km: អត់ប្រកាន់គ្នាទេណា?
+  gloss: no = អត់មាន
+  ctx: 🤝 ក្រោយឈ្លោះគ្នា
+  dir: L
+  band: 4
+  spk: m
+  note: "{hard feelings} គឺការអន់ចិត្តដែលនៅសល់ក្រោយឈ្លោះគ្នា"
+  reply: No hard feelings | អត់ប្រកាន់ទេ
+  find: still friends, make up, sorry, angry, ខឹង, អន់ចិត្ត, ផ្សះផ្សា
+  since: 2026-12
+
+- id: en-dont-be-so-hard-on-yourself
+  heading: លើកទឹកចិត្ត
+  en: Don't be so hard on yourself
+  km: កុំបន្ទោសខ្លួនឯងពេក
+  gloss: be so hard on = តឹងតែងពេកនឹង | try = ព្យាយាម
+  ctx: 😞 អ្នកនៅស្តាយរឿងម្សិលមិញ
+  dir: L
+  band: 4
+  spk: f
+  note: "{hard} ត្រង់នេះមិនមែនពិបាកទេ គឺតឹងតែង ឬកាចនឹងខ្លួនឯង"
+  reply: Thanks. I'll try | អរគុណ ខ្ញុំនឹងព្យាយាម
+  find: blame, mistake, not your fault, regret, ស្តាយក្រោយ, កំហុស, លួងចិត្ត
+  since: 2026-12
+
+- id: en-how-are-you-holding-up
+  heading: បុណ្យសព និងការបាត់បង់
+  en: How are you holding up?
+  km: ម៉េចហើយ ធូរចិត្តខ្លះហើយនៅ?
+  gloss: How = ម៉េចហើយ | are you = អ្នក | hard = ពិបាក | OK = ទ្រាំបាន
+  ctx: 🕯️ ក្រោយបុណ្យប៉ុន្មានថ្ងៃ
+  dir: L
+  band: 4
+  spk: f
+  note: អត់ដូច {How are you?} រាល់ថ្ងៃទេ។ គេសួរពីចិត្តអ្នក ពេលអ្នកជួបរឿងធ្ងន់
+  reply: It's hard, but I'm OK | ពិបាក តែខ្ញុំទ្រាំបាន
+  find: funeral, sad, grief, died, how are you, បុណ្យសព, កាន់ទុក្ខ, ពិបាកចិត្ត
+  since: 2026-12
+
+- id: en-should-i-wear-black
+  heading: បុណ្យសព និងការបាត់បង់
+  en: Should I wear black?
+  km: ខ្ញុំត្រូវស្លៀកពាក់ខ្មៅទេ?
+  ctx: 🕯️ មុនទៅបុណ្យសព
+  dir: L
+  band: 4
+  spk: m
+  note: នៅស្រុកគេ បុណ្យសពច្រើនស្លៀកពាក់ខ្មៅ ទើបគេសួរអ្នក
+  reply: A white shirt is best | ពាក់អាវសល្អជាងគេ
+  find: funeral, clothes, white, color, dress, ពណ៌ស, សម្លៀកបំពាក់, បុណ្យខ្មោច
+  since: 2026-12
