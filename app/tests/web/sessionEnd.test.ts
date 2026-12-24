@@ -66,8 +66,10 @@ describe('sayToday: "Say this to someone today"', () => {
     const late = notes.slice(5).flatMap((n) => [review(`${n.id}:say`, at(8, 9)), review(`${n.id}:say`, at(9, 10))])
     expect(pick([...all.slice(0, 15), ...late], at(9, 23))).toEqual(morning)
     expect(pick([...all.slice(0, 15), ...late], at(10, 3))).toEqual(morning) // still the same study day
-    const days = [9, 10, 11, 12, 13, 14].map((d) => pick(all, at(d, 12))[0])
-    expect(new Set(days).size).toBeGreaterThan(2)
+    // A month of days: the shuffle starts from the day's first moment, so each time zone has its own, and in a week of
+    // them the same phrase can come first more than once.
+    const days = Array.from({ length: 30 }, (_, i) => pick(all, at(9 + i, 12))[0])
+    expect(new Set(days).size).toBeGreaterThan(4)
   })
 
   it('has more for whoever picked a topic', () => {
