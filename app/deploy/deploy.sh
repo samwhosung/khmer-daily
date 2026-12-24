@@ -65,7 +65,7 @@ if $provision; then
   # The scripts run on the server, so they get what they need to know handed over.
   script=deploy/provision.sh
   ! $staging || script=deploy/provision-staging.sh
-  "${SSH[@]}" "$HOST" "DOMAIN=$DOMAIN ADDRESSES='${ADDRESSES[*]}' KEEP_ACTIVE='$KEEP_ACTIVE' bash -s" <$script
+  "${SSH[@]}" "$HOST" "DOMAIN=$DOMAIN ADDRESSES='${ADDRESSES[*]}' MOVED_FROM='$($staging || echo "$MOVED_FROM")' KEEP_ACTIVE='$KEEP_ACTIVE' bash -s" <$script
   exit
 fi
 

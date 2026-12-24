@@ -271,7 +271,7 @@ describe('deploy.sh', () => {
   it('--provision hands the server its values', () => {
     const run = setup(BOTH)
     const r = run('deploy.sh', ['--provision'])
-    expect(r.asked).toMatch(/DOMAIN=khmer\.example\.com ADDRESSES='khmer\.example\.com en\.khmer\.example\.com' KEEP_ACTIVE='one two@x' bash -s/)
+    expect(r.asked).toMatch(/DOMAIN=khmer\.example\.com ADDRESSES='khmer\.example\.com en\.khmer\.example\.com' MOVED_FROM='' KEEP_ACTIVE='one two@x' bash -s/)
     expect(r.asked).toContain('  gets #!/usr/bin/env bash')
     expect(run('deploy.sh', ['--provision', '--staging']).asked).toContain("DOMAIN=try.example.com ADDRESSES='try.example.com en.try.example.com'")
     for (const script of ['provision.sh', 'provision-staging.sh']) expect(run(script)).toMatchObject({ asked: '', said: expect.stringContaining('use deploy/deploy.sh --provision') })
@@ -369,15 +369,15 @@ describe("provision.sh's addresses for Caddy", () => {
       step() { :; }; dpkg-query() { :; }
       systemctl() { echo "$*" >>${asked}; }
       caddy() { ! grep -q broken ${sites}/*.caddy; }`
-    const run = (DOMAIN: string) => {
+    const run = (DOMAIN: string, MOVED_FROM = '', ADDRESSES = `${DOMAIN} en.${DOMAIN}`) => {
       writeFileSync(asked, '')
       const r = spawnSync('bash', ['-c', `${stubs}\n${step.replaceAll('/etc/caddy/', `${root}/`)}`], {
         encoding: 'utf8',
-        env: { ...process.env, DOMAIN, ADDRESSES: `${DOMAIN} en.${DOMAIN}`, SITES: sites, ROOT: '/opt/khmer-daily', IMPORT_LINE: `import ${sites}/*.caddy` },
+        env: { ...process.env, DOMAIN, ADDRESSES, MOVED_FROM, SITES: sites, ROOT: root, IMPORT_LINE: `import ${sites}/*.caddy` },
       })
       return { code: r.status, said: r.stderr, asked: readFileSync(asked, 'utf8') }
     }
-    return { run, sites, site: path.join(sites, 'khmer-daily.caddy') }
+    return { run, root, sites, site: path.join(sites, 'khmer-daily.caddy') }
   }
 
   it('one it refuses never stays on the disk: the old ones come back, or none if there were none', () => {
@@ -391,6 +391,19 @@ describe("provision.sh's addresses for Caddy", () => {
     expect(readFileSync(site, 'utf8')).toBe(good)
     expect(run('b.example.com').code).toBe(0)
     expect(readFileSync(site, 'utf8')).toContain('b.example.com, en.b.example.com {')
+  })
+
+  it('after a move the old address leads to the same page at the new one, and phones let go of the app they kept', () => {
+    const { run, root, site } = caddyStep()
+    const leads = () => [...readFileSync(site, 'utf8').matchAll(/^(\S+) \{\n\thandle \/sw\.js \{[^}]*\}\n\thandle \{\n\t\tredir (\S+)\n/gm)].map((m) => `${m[1]} > ${m[2]}`)
+    expect(run('new.example.com', 'old.example.com').code).toBe(0)
+    expect(leads()).toEqual(['old.example.com > https://new.example.com{uri}', 'www.old.example.com > https://new.example.com{uri}', 'en.old.example.com > https://en.new.example.com{uri}'])
+    expect(readFileSync(path.join(root, 'moved/sw.js'), 'utf8')).toContain('.unregister()')
+    // One app alone: every old address leads to that one.
+    expect(run('new.example.com', 'old.example.com', 'new.example.com').code).toBe(0)
+    expect(leads()[2]).toBe('en.old.example.com > https://new.example.com{uri}')
+    expect(run('new.example.com').code).toBe(0)
+    expect(leads()).toEqual([])
   })
 })
 

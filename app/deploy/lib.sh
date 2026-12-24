@@ -9,7 +9,7 @@ die() { echo "$(basename "$0" .sh): $*" >&2 && exit 1; }
 
 [ -f "$here/server.env" ] ||
   die "app/deploy/server.env is missing. Copy server.env.example there and fill it in (docs/self-hosting.md)."
-DEPLOY_HOST='' DOMAIN='' COURSES='' STAGING_DOMAIN='' KEEP_ACTIVE='' KHMER_SOUNDS=''
+DEPLOY_HOST='' DOMAIN='' COURSES='' MOVED_FROM='' STAGING_DOMAIN='' KEEP_ACTIVE='' KHMER_SOUNDS=''
 . "$here/server.env"
 [ -n "$DEPLOY_HOST" ] || die "DEPLOY_HOST is empty in app/deploy/server.env"
 [ -n "$DOMAIN" ] || die "DOMAIN is empty in app/deploy/server.env"
@@ -24,6 +24,9 @@ if ${staging:-false}; then
 fi
 [[ $DOMAIN =~ ^[a-z0-9-]+(\.[a-z0-9-]+)+$ && $DOMAIN != en.* && $DOMAIN != www.* ]] ||
   die "'$DOMAIN' in app/deploy/server.env: write only the name, like khmer.example.com (no https://, en. or www.)"
+
+[[ -z $MOVED_FROM || ($MOVED_FROM =~ ^[a-z0-9-]+(\.[a-z0-9-]+)+$ && $MOVED_FROM != "$DOMAIN" && $MOVED_FROM != en.* && $MOVED_FROM != www.*) ]] ||
+  die "MOVED_FROM in app/deploy/server.env is the old address: only the name, and not the same as DOMAIN"
 
 # The addresses: Khmer Daily's, and English Daily's at en. in front (decisions/0007). The first is the main one.
 case " ${COURSES:=khmer english} " in

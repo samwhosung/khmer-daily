@@ -221,11 +221,24 @@ systemctl restart khmer-daily        # after a change in /etc/khmer-daily.env
 6. Twice a year, a newer Node 24: on the server `rm /opt/node`, then from your computer `app/deploy/deploy.sh --provision`,
    then `systemctl restart khmer-daily`.
 
+## A new address
+
+Do it early: what somebody learned without an account stays behind at the old address, and passkeys only work where they
+were made. Whoever has an account signs in at the new address with their backup code, so let them make one first.
+
+1. Point the new domain at the server, like in step 1 above. The old one stays as it is.
+2. In `server.env`: the new address in `DOMAIN`, the old one in `MOVED_FROM`.
+3. On the server, in `/etc/khmer-daily.env`: the new address in `RP_ID`, and in `ORIGIN` with `https://`. Then
+   `systemctl restart khmer-daily`.
+4. At once `app/deploy/deploy.sh --provision`, then `app/deploy/deploy.sh`.
+
+From then on every old link leads to the same page at the new address. A phone that has the app on its Home Screen goes there
+too, and needs the new one added.
+
 ## Passkeys that don't work
 
 - They only work at the address they were made for. `RP_ID` in `/etc/khmer-daily.env` is your domain, and `ORIGIN` the same with
-  `https://` in front. If you change the domain, everyone needs a new passkey, and what somebody learned
-  without an account stays behind at the old address. Backup codes go on working.
+  `https://` in front. After a change ("A new address") everyone needs a new passkey. Backup codes go on working.
 - "This passkey isn't registered here": it was removed on the server, or the database is older than the passkey. Delete it
   from the phone's password manager and sign in with the backup code.
 - "Too many requests": an address may ask 120 times a minute, enter 60 wrong codes in 10 minutes and make 250 accounts an hour.

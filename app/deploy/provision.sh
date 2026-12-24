@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Prepare an Ubuntu or Debian server for the app. Idempotent: safe to re-run. It runs on the server as root;
-# deploy/deploy.sh --provision sends it there with DOMAIN, ADDRESSES and KEEP_ACTIVE from server.env.
+# deploy/deploy.sh --provision sends it there with DOMAIN, ADDRESSES, MOVED_FROM and KEEP_ACTIVE from server.env.
 #
 # Installs: 1 GB swapfile, Node 24 (/opt/node), Caddy (official apt repo; restarts after a crash), sqlite3, rsync,
 # the `khmer` system user, /opt/khmer-daily/{app,content,data}, /etc/khmer-daily.env,
@@ -11,7 +11,7 @@
 # that the services named in KEEP_ACTIVE are still running.
 set -euo pipefail
 
-: "${DOMAIN:?use deploy/deploy.sh --provision}" "${ADDRESSES:?}" "${KEEP_ACTIVE=}"
+: "${DOMAIN:?use deploy/deploy.sh --provision}" "${ADDRESSES:?}" "${MOVED_FROM=}" "${KEEP_ACTIVE=}"
 RP_NAME="Khmer Daily"
 NODE_MAJOR=24
 ROOT=/opt/khmer-daily
@@ -250,10 +250,45 @@ www=
 	redir https://$DOMAIN{uri} permanent
 }
 "
+# The address from before a move: every page leads to the same one at the new address. A phone that has the app on its Home
+# Screen shows it from its own memory and would never ask: this sw.js takes the place of the app's, clears itself away and
+# loads the page anew. What such a phone holds stays there. 302, so that there's a way back.
+moved=
+if [ -n "$MOVED_FROM" ]; then
+  install -d -m 755 "$ROOT/moved"
+  cat >"$ROOT/moved/sw.js" <<'EOJS'
+self.addEventListener('install', () => self.skipWaiting())
+self.addEventListener('activate', (e) =>
+  e.waitUntil(
+    self.registration
+      .unregister()
+      .then(() => self.clients.matchAll({ type: 'window' }))
+      .then((pages) => Promise.all(pages.map((page) => page.navigate(page.url)))),
+  ),
+)
+EOJS
+  for from in "$MOVED_FROM" "www.$MOVED_FROM" "en.$MOVED_FROM"; do
+    to=$DOMAIN
+    [[ $from != en.* ]] || to=en.$DOMAIN
+    [[ " $ADDRESSES " == *" $to "* ]] || to=${ADDRESSES%% *}
+    moved+="$from {
+	handle /sw.js {
+		root * $ROOT/moved
+		header Cache-Control no-cache
+		file_server
+	}
+	handle {
+		redir https://$to{uri}
+	}
+}
+"
+  done
+fi
 site="$SITES/khmer-daily.caddy"
 cat >"$site.tmp" <<EOF
 # Khmer Daily, and English Daily at en. (decisions/0007). Managed by deploy/provision.sh: re-running it overwrites this file.
 $www
+$moved
 ${ADDRESSES// /, } {
 	encode zstd gzip
 
