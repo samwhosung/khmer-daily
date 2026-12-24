@@ -1,5 +1,5 @@
 name: A phrase is wrong or missing
-description: In Khmer Daily or English Daily
+description: In Say Khmer or Say English
 labels: [phrase]
 body:
   - type: markdown
@@ -10,7 +10,7 @@ body:
     attributes:
       label: Which phrase?
       description: Its link from the app, or what it means in English. If it's missing, what you'd like to say or understand.
-      placeholder: https://tabard.gg/phrases/how-much
+      placeholder: https://saykhmer.com/phrases/how-much
     validations:
       required: true
   - type: dropdown

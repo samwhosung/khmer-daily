@@ -36,7 +36,7 @@ const SPELLINGS: Record<string, string> = {
   ចា: 'ចាស', ចា៎: 'ចាស', ញុំ: 'ខ្ញុំ', អីឡូវ: 'ឥឡូវ', ឥលូវ: 'ឥឡូវ', លឺ: 'ឮ', រឺ: 'ឬ', ហ្និង: 'ហ្នឹង', ហ្នុង: 'ហ្នឹង',
 } // prettier-ignore
 
-/** The same for text there's no word list for (English Daily's meanings): spellings people swap freely, wherever they stand. */
+/** The same for text there's no word list for (Say English's meanings): spellings people swap freely, wherever they stand. */
 const SWAPPED: [RegExp, string][] = [
   [/អោយ|ឱ្យ/g, 'ឲ្យ'],
   [/ស្រ[ឡល]ាញ់?/g, 'ស្រលាញ់'],
@@ -140,7 +140,7 @@ export function cutMessage(message: string, lexicon: Words): MessagePart[] {
   )
 }
 
-/** Pairs of neighbouring character groups: compares Khmer texts when there's no word list (English Daily). */
+/** Pairs of neighbouring character groups: compares Khmer texts when there's no word list (Say English). */
 export function khmerPairs(s: string): string[] {
   const groups = oneSpelling(s).match(GROUP) ?? []
   return groups.slice(1).map((g, i) => groups[i] + g)
@@ -150,8 +150,8 @@ export function khmerPairs(s: string): string[] {
 const LONGEST_WORD = 8
 
 /**
- * The words that a list of Khmer terms is made of, for a course without a Khmer word list (English
- * Daily's meanings): every term that can't be put together from shorter ones. Pauses now and then.
+ * The words that a list of Khmer terms is made of, for a course without a Khmer word list (Say
+ * English's meanings): every term that can't be put together from shorter ones. Pauses now and then.
  */
 export function* wordsOf(terms: Iterable<string>): Generator<undefined, Words> {
   const list = new Set<string>()

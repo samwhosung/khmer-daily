@@ -62,7 +62,7 @@ const answers = () => fetch(`http://127.0.0.1:${PORT}/healthz`).then((r) => r.ok
 while (!stopping && !(await answers())) await new Promise((r) => setTimeout(r, 200))
 if (!stopping) {
   start(vite, '--strictPort')
-  console.log(`\n  Khmer Daily     ${site}\n  English Daily   ${site.replace('//', '//en.')}   (not in Safari)\n`)
+  console.log(`\n  Say Khmer     ${site}\n  Say English   ${site.replace('//', '//en.')}   (not in Safari)\n`)
 
   // A phrase or a drawing changed: build, and the page reloads by itself (app/dev/content.ts). Folder by folder: all of
   // deck/ at once would be tens of thousands of sounds to keep an eye on.

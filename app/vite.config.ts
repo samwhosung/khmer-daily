@@ -52,8 +52,8 @@ export default defineConfig({
       includeManifestIcons: false, // no screen shows them; the phone gets its own when he installs the app
       manifest: {
         id: '/',
-        name: 'Khmer Daily',
-        short_name: 'Khmer Daily',
+        name: 'Say Khmer',
+        short_name: 'Say Khmer',
         description: 'Everyday spoken Khmer, a few minutes a day.',
         lang: 'en',
         categories: ['education'],

@@ -33,7 +33,7 @@ describe('typing a backup code', () => {
     ['7123-4567-8901-2345'],
     ['7123 – 4567 – 8901 – 2345 '],
     ['៧១២៣ ៤៥៦៧ ៨៩០១ ២៣៤៥'],
-    ['Khmer Daily backup code: 7123 4567 8901 2345\nKeep it to yourself.\nTo use it: open example.com, tap “Sign in” and paste this.'],
+    ['Say Khmer backup code: 7123 4567 8901 2345\nKeep it to yourself.\nTo use it: open example.com, tap “Sign in” and paste this.'],
   ])('reads %j', (text) => expect(readCode(text)).toBe(code))
 
   it.each([[''], ['7123 4567 8901 234'], ['7123 4567 8901 23456'], ['hello']])('doesn’t read %j', (text) => expect(readCode(text)).toBeNull())
@@ -268,8 +268,8 @@ describe('the passkey dialog', () => {
   it('names the app it was opened from', async () => {
     const { app } = setup()
     const from = async (origin: string) => (await (await new Browser(app).fetch('POST', '/api/auth/register/options', { name: 'Dara' }, { origin })).json()).rp
-    expect(await from(ORIGIN)).toEqual({ name: 'Khmer Daily', id: 'localhost' })
-    expect(await from(ORIGIN.replace('//', '//en.'))).toEqual({ name: 'English Daily', id: 'localhost' })
+    expect(await from(ORIGIN)).toEqual({ name: 'Say Khmer', id: 'localhost' })
+    expect(await from(ORIGIN.replace('//', '//en.'))).toEqual({ name: 'Say English', id: 'localhost' })
   })
 })
 

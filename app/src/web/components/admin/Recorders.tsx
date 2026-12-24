@@ -35,8 +35,8 @@ const errText = (e: unknown) => (e instanceof Error ? e.message : String(e))
 
 /** The message to paste into a chat with the recorder (Khmer first: they're Khmer speakers). */
 export const inviteMessage = (link: string) =>
-  `សួស្តី! នេះជាតំណសម្រាប់ជួយ Khmer Daily៖\n${link}\nបើកក្នុងទូរសព្ទ ដើម្បីពិនិត្យឃ្លាខ្លីៗ ឬថតសំឡេង។ បើថត សូមនៅកន្លែងស្ងាត់។ អ្នកណាក៏អាចឮសំឡេងអ្នកក្នុងកម្មវិធី តែមិនឃើញឈ្មោះអ្នកទេ។ អរគុណច្រើន!\n\n` +
-  `Hi! Here's the link to help Khmer Daily: ${link}\nOpen it on your phone to check short phrases or record your voice. To record, go somewhere quiet. Anyone can hear your voice in the app, but nobody sees your name. Thank you!`
+  `សួស្តី! នេះជាតំណសម្រាប់ជួយកម្មវិធី Say Khmer៖\n${link}\nបើកក្នុងទូរសព្ទ ដើម្បីពិនិត្យឃ្លាខ្លីៗ ឬថតសំឡេង។ បើថត សូមនៅកន្លែងស្ងាត់។ អ្នកណាក៏អាចឮសំឡេងអ្នកក្នុងកម្មវិធី តែមិនឃើញឈ្មោះអ្នកទេ។ អរគុណច្រើន!\n\n` +
+  `Hi! Here's the link to help with our app, Say Khmer: ${link}\nOpen it on your phone to check short phrases or record your voice. To record, go somewhere quiet. Anyone can hear your voice in the app, but nobody sees your name. Thank you!`
 
 /** A skip's reason as the server stores it: "unnatural" or "unnatural: the recorder's note". */
 export function parseSkip(raw: string | null): { reason: string; note: string } {
@@ -109,7 +109,7 @@ function ShareButton({ link, name, size = 'sm' }: { link: string; name: string; 
       icon={<Share2 size={16} />}
       onClick={() => {
         // The message already carries the link: sharing both would paste it twice in most apps.
-        navigator.share({ title: `Help Khmer Daily (${name})`, text: inviteMessage(link) }).catch(() => {})
+        navigator.share({ title: `Help with Say Khmer (${name})`, text: inviteMessage(link) }).catch(() => {})
       }}
     >
       Share
@@ -664,7 +664,7 @@ export function Recordings({ deck }: { deck: Deck | null }) {
     <>
       <Panel title={recorders ? `Recorders (${active.length})` : 'Recorders'}>
         <p className="-mt-0.5 mb-4 text-[14px] text-muted">
-          Khmer speakers check the phrases of both apps, or record Khmer Daily’s, on their phone from a private link. {recorders && `${totals.ok.toLocaleString()} ${totals.ok === 1 ? 'clip' : 'clips'} kept, ${totals.skipped.toLocaleString()} ${totals.skipped === 1 ? 'item' : 'items'} skipped so far.`}
+          Khmer speakers check the phrases of both apps, or record Say Khmer’s, on their phone from a private link. {recorders && `${totals.ok.toLocaleString()} ${totals.ok === 1 ? 'clip' : 'clips'} kept, ${totals.skipped.toLocaleString()} ${totals.skipped === 1 ? 'item' : 'items'} skipped so far.`}
         </p>
         {error && <p className="mb-3 text-[14px] text-again">{error}</p>}
         {created ? (

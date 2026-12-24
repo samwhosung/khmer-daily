@@ -113,7 +113,7 @@ class Checked(unittest.TestCase):
         out = self.save(answer(), thanks=[{"name": "Dara", "n": 40}, {"name": 'Bopha"\n#', "n": 31}])
         self.assertEqual(self.lines(), [["gone", "00000000", "kfff", "2026-12"], ["where-to", "0e41e37a", "gh:some-body kaaa open2", "2026-12"]])
         self.assertTrue(self.ledger.read_text().startswith("# What this is\n"))
-        self.assertEqual(self.readme.read_text(), "a\n<!-- checked -->\n- Khmer Daily: first 2 phrases 1 · all 1 of 2\n<!-- /checked -->\nb\n")
+        self.assertEqual(self.readme.read_text(), "a\n<!-- checked -->\n- Say Khmer: first 2 phrases 1 · all 1 of 2\n<!-- /checked -->\nb\n")
         self.assertIn('"Bopha\\"\\n#"  31 answers', out)
         self.assertNotIn("Dara", out)
         before = self.ledger.read_text()

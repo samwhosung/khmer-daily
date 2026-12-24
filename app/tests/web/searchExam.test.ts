@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it, vi } from 'vitest'
 import type { Deck } from '@shared/content'
 import { resultNotes, search, type SearchResult } from '@web/lib/search'
-import { ENGLISH_DAILY, FIRST_ENGLISH, FIRST_KHMER, KHMER_DAILY } from './searchExam'
+import { SAY_ENGLISH, FIRST_ENGLISH, FIRST_KHMER, SAY_KHMER } from './searchExam'
 
 vi.setConfig({ testTimeout: 400_000 }) // a few seconds; many times that on a busy computer
 
@@ -35,11 +35,11 @@ const isRight = (r: SearchResult, among: number) => {
 }
 
 describe.each([
-  ['Khmer Daily', 'deck.json', KHMER_DAILY, 1, 3],
-  ['Khmer Daily, what has to come first', 'deck.json', FIRST_KHMER, 1, 1],
-  ['Khmer Daily, a woman’s (every third question: it’s nearly the same deck)', 'deck-woman.json', KHMER_DAILY, 3, 3],
-  ['English Daily', 'deck-en.json', ENGLISH_DAILY, 1, 3],
-  ['English Daily, what has to come first', 'deck-en.json', FIRST_ENGLISH, 1, 1],
+  ['Say Khmer', 'deck.json', SAY_KHMER, 1, 3],
+  ['Say Khmer, what has to come first', 'deck.json', FIRST_KHMER, 1, 1],
+  ['Say Khmer, a woman’s (every third question: it’s nearly the same deck)', 'deck-woman.json', SAY_KHMER, 3, 3],
+  ['Say English', 'deck-en.json', SAY_ENGLISH, 1, 3],
+  ['Say English, what has to come first', 'deck-en.json', FIRST_ENGLISH, 1, 1],
 ])('%s', (_, name, exam, every, among) => {
   const file = `content/${name}`
   const deck = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Deck) : null

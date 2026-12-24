@@ -213,7 +213,7 @@ test('on a phone turned sideways all four answers are in sight, in the drill and
     await expect(answers.last()).toBeEnabled()
     await expect(page.getByRole('button', { name: /^Next/ })).toHaveCount(0)
   }
-  // English Daily has prices, times and phone numbers to choose from above the first question.
+  // Say English has prices, times and phone numbers to choose from above the first question.
   await page.goto(`${ORIGIN.replace('//', '//en.')}/drill/prices`)
   const prices = page.getByRole('group', { name: enapp.km.drill.answers }).getByRole('button')
   await expect(prices).toHaveCount(4)

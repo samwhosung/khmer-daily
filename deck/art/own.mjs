@@ -1,5 +1,5 @@
 // node art/own.mjs <file>…: the drawings in files outside cards/ as JSON {id: svg}, checked like the others.
-// build_en.py calls it for English Daily's own drawings, english/art/*.mjs (written like cards/*.mjs, rules in KIT.md).
+// build_en.py calls it for Say English's own drawings, english/art/*.mjs (written like cards/*.mjs, rules in KIT.md).
 import { relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { lint, load } from './load.mjs'

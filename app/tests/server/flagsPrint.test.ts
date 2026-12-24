@@ -70,7 +70,7 @@ describe('the flags list, which an AI assistant may read', () => {
     expect(out).not.toContain('no longer in the deck')
   })
 
-  it('a flag from a woman’s Khmer Daily: her words, and not “changed since”', () => {
+  it('a flag from a woman’s Say Khmer: her words, and not “changed since”', () => {
     const woman = { version: 'w1', notes: [{ id: 'how-much', r: 'tlai bpon-maan jaa', en: 'How much?', km: 'ថ្លៃប៉ុន្មាន' }, { id: 'only-hers', r: 'jaa', en: 'Yes', km: 'ចាស' }] }
     const flag = (note_id: string, deck_version: string) => printFlags([row({ note_id, kind: 'wrong', deck_version })], { ...decks, woman })
     expect(flag('how-much', 'w1')).toContain('tlai bpon-maan jaa  =')

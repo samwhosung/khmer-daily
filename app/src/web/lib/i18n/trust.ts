@@ -31,7 +31,7 @@ const en = {
   slowPage: 'Still loading. Your connection is slow.',
   /** Said once, where a play button would just look dead. */
   noSoundOffline: 'You’re offline, and this sound isn’t saved on your device.',
-  /** After it, where a phrase can be shown instead: on its page, and in a list. (English Daily has no such button: the English is on the screen.) */
+  /** After it, where a phrase can be shown instead: on its page, and in a list. (Say English has no such button: the English is on the screen.) */
   showOnPage: 'Tap “Show someone” and let them read it.',
   showInList: 'Open the phrase and tap “Show someone”.',
   noSound: 'Can’t load the sound right now.',

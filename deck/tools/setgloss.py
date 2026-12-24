@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Set what single words mean in one phrase of Khmer Daily, keeping what it says about its other words.
+"""Set what single words mean in one phrase of Say Khmer, keeping what it says about its other words.
 
     tools/setgloss.py <id> ថ្លៃ=cost ភ្លើង=electricity
     tools/setgloss.py <id> 'ទៅ=go|go on'      (one per occurrence, in order, when a word appears twice)
@@ -26,7 +26,7 @@ def show(v):
 
 def main(cid, pairs):
     if cid.startswith("en-"):
-        sys.exit(f"English Daily writes a phrase's glosses in one line: tools/setfield.py {cid} gloss 'word = ខ្មែរ; two words = ខ្មែរ'")
+        sys.exit(f"Say English writes a phrase's glosses in one line: tools/setfield.py {cid} gloss 'word = ខ្មែរ; two words = ខ្មែរ'")
     for f in sorted((ROOT / "khmer" / "phrases").glob("*.yaml")):
         text = f.read_text()
         m = re.search(rf"^- id: {re.escape(cid)}\n(?:(?!^- id: ).*\n?)*", text, re.M)

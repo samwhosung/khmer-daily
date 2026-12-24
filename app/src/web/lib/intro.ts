@@ -46,7 +46,7 @@ export function closeIntro(): void {
   introStore.set({ step: null })
 }
 
-/** The first run, in its order: what needs no phrases comes first. `yes` is Khmer Daily's only, `topics` needs a deck that has some. */
+/** The first run, in its order: what needs no phrases comes first. `yes` is Say Khmer's only, `topics` needs a deck that has some. */
 export type FirstRunStep = 'yes' | 'level' | 'topics' | 'cards'
 
 /**

@@ -1,8 +1,8 @@
 import type { Topic } from '@shared/content'
 import { cn } from '../../lib/cn'
 
-/** More than these and only their names fit a small phone, without what's in them. Up to twelve (Khmer Daily has 11, English
- *  Daily 15) there is room between the names. */
+/** More than these and only their names fit a small phone, without what's in them. Up to twelve (Say Khmer has 11, Say
+ *  English 15) there is room between the names. */
 const WITH_BLURB = 10
 const ROOMY = 12
 

@@ -1,4 +1,4 @@
-"""Khmer Daily, from the files to the app: the steps in order."""
+"""Say Khmer, from the files to the app: the steps in order."""
 
 import re
 from collections import Counter, defaultdict

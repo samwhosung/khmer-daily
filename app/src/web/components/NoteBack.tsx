@@ -61,7 +61,7 @@ export function NoteBack({
   onShowKhmer?: () => void
   /** The phrase page's him / her switch: under “Show someone”, so that one stays high. */
   voices?: ReactNode
-  /** His own answer can be copied, to send it (English Daily's phrase page). */
+  /** His own answer can be copied, to send it (Say English's phrase page). */
   copyReply?: boolean
   className?: string
 }) {

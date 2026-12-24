@@ -1,4 +1,4 @@
-# Sounds: the pronunciation coach (Khmer Daily only). Spec: STYLE.md "Sounds".
+# Sounds: the pronunciation coach (Say Khmer only). Spec: STYLE.md "Sounds".
 # One guide per hard sound, most important first; "rhythm" is always last and has no pairs.
 # Khmer goes in {braces} (it shows as tappable romanization); English anchor words are plain text.
 # Pair ids are permanent (snd-<guide id>-<n>): never renumber, only add.

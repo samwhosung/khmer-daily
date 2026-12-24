@@ -5,7 +5,7 @@
     python3 build_en.py --no-sound  # the same without making a sound: to look at it, never to ship
     python3 build_en.py --check     # only check: no sounds, no deck
 
-`npm run deck` (scripts/deck.mjs) runs this after Khmer Daily and the drawings: it borrows some of the drawings. The work is
+`npm run deck` (scripts/deck.mjs) runs this after Say Khmer and the drawings: it borrows some of the drawings. The work is
 done in builder/english/: course.py has the steps in order, every other file is one of them.
 
 Sources (see english/STYLE.md):
@@ -13,7 +13,7 @@ Sources (see english/STYLE.md):
     english/conversations/*.yaml  mini-dialogues, one audio clip per line
     english/lexicon.tsv           what each word means
     english/starter.txt, families.yaml, topics.yaml, groups.yaml, packs.yaml, patterns.yaml, sounds.yaml
-    english/art/*.mjs             drawings of its own (most are borrowed from Khmer Daily: art: on a card)
+    english/art/*.mjs             drawings of its own (most are borrowed from Say Khmer: art: on a card)
     builder/english/numbers.py    the listening drill: prices, clock times, phone numbers, from the DRILL_* rules there
 Outputs:
     app/content/deck-en.json, app/content/art-en.json, audio in the shared cache (audio/) hardlinked into

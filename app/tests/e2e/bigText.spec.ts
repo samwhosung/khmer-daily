@@ -9,8 +9,8 @@ import { deck, deckEn, expect, firstCards, firstToSay, ORIGIN, pastTopics, seedA
 // The phone's text at 130 and 150 %: Chrome on Android shows a 360 px wide page as one of 277 or 240 px. Nothing
 // may stick out at the side: the whole page would then slide about, and the tab bar with it.
 const APPS = [
-  { app: 'Khmer Daily', origin: ORIGIN, deck, t: intro.en, play: common.en.playAudio, lang: 'en' },
-  { app: 'English Daily', origin: ORIGIN.replace('//', '//en.'), deck: deckEn, t: intro.km, play: common.km.playAudio, lang: 'km' },
+  { app: 'Say Khmer', origin: ORIGIN, deck, t: intro.en, play: common.en.playAudio, lang: 'en' },
+  { app: 'Say English', origin: ORIGIN.replace('//', '//en.'), deck: deckEn, t: intro.km, play: common.km.playAudio, lang: 'km' },
 ] as const
 for (const { app, origin, deck, t } of APPS)
   test(`big phone text, ${app}: no page is wider than the screen`, async ({ page }) => {
@@ -21,7 +21,7 @@ for (const { app, origin, deck, t } of APPS)
     // 213: 320 px wide at 150 %, the narrowest there is.
     for (const width of [277, 240, 213]) {
       await page.setViewportSize({ width, height: Math.round((width * 640) / 360) })
-      for (const path of ['/', '/phrases', `/phrases?theme=${deck.themes[0].id}`, `/phrases/${deck.notes[0].id}`, `/phrases/${talk.id}`, '/stats', '/settings', `/sounds/${deck.sounds![0].id}`, ...(app === 'Khmer Daily' ? ['/emergency'] : [])]) {
+      for (const path of ['/', '/phrases', `/phrases?theme=${deck.themes[0].id}`, `/phrases/${deck.notes[0].id}`, `/phrases/${talk.id}`, '/stats', '/settings', `/sounds/${deck.sounds![0].id}`, ...(app === 'Say Khmer' ? ['/emergency'] : [])]) {
         await page.goto(origin + path)
         await expect(page.locator('main :is(h1, h2, [data-roman]):visible').first()).toBeVisible()
         const wide = await page.evaluate(() => {
@@ -136,7 +136,7 @@ for (const { app, origin, deck } of APPS)
   test(`big phone text, ${app}: Show someone has the whole phrase on the screen, also the longest`, async ({ page }) => {
     await page.setViewportSize({ width: 240, height: 427 })
     const said = deck.notes.filter((n) => !n.lines && !n.adult)
-    const long = (n: (typeof said)[number]) => (app === 'Khmer Daily' ? n.km.replaceAll(' ', '') : n.r).length
+    const long = (n: (typeof said)[number]) => (app === 'Say Khmer' ? n.km.replaceAll(' ', '') : n.r).length
     const longest = said.sort((a, b) => long(b) - long(a)).slice(0, 10)
     const text = page.getByRole('dialog').locator('p').first()
     const cut = () =>

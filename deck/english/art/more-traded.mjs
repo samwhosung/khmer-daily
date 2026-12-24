@@ -1,4 +1,4 @@
-// More of Khmer Daily's drawings with the places traded (art/trade.mjs), for the phrases of December's second round.
+// More of Say Khmer's drawings with the places traded (art/trade.mjs), for the phrases of December's second round.
 import { trade } from '../../art/trade.mjs'
 export default trade({
   'en-bar-what-time-do-you-finish': ['work-until-when-q', 'waiter'],

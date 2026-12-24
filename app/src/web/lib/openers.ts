@@ -1,5 +1,5 @@
 // The Today greeting: a real opener for this time of day, from phrases he has met. People here
-// rarely say "suo-sdei" to a friend; they ask if you've eaten, or where you're going. English Daily's
+// rarely say "suo-sdei" to a friend; they ask if you've eaten, or where you're going. Say English's
 // (en- ids) are what a guest or a friend would say to him. A deck has only its own.
 import type { Settings } from '@shared/api'
 import { cardId, type CardKind, type Deck, type Note } from '@shared/content'

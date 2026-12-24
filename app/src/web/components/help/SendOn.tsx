@@ -26,11 +26,11 @@ function Send({ v, what, otherwise, tell }: { v: Bi; what: Parameters<typeof sha
 /** Under the thank-you: /help for somebody else, with a line in Khmer. */
 export function SendOn() {
   const url = `${location.origin}/help`
-  return <Send v={H.share} what={{ title: 'Khmer Daily', text: H.invite, url, copy: `${H.invite}\n${url}` }} otherwise={{ km: `${location.host}/help`, en: '' }} />
+  return <Send v={H.share} what={{ title: 'Say Khmer', text: H.invite, url, copy: `${H.invite}\n${url}` }} otherwise={{ km: `${location.host}/help`, en: '' }} />
 }
 
 /** After the phrase a friend asked about: the answer as a message to them (`text`: forFriend), with the link to the phrase. */
 export function TellFriend({ text, noteId }: { text: string; noteId: string }) {
   const url = `${location.origin}/phrases/${noteId}`
-  return <Send tell v={H.tellFriend} what={{ title: 'Khmer Daily', text, url, copy: `${text}\n${url}` }} otherwise={H.notCopied} />
+  return <Send tell v={H.tellFriend} what={{ title: 'Say Khmer', text, url, copy: `${text}\n${url}` }} otherwise={H.notCopied} />
 }

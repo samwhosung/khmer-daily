@@ -84,18 +84,18 @@ const begins = (h: Hay, w: string) => h.includes(needle(w).start)
 
 /** Without its marks: nobody types the "?" of "how much?", and the phrase that is just what he typed comes first. */
 const unmarked = (km: string) => km.replace(/[?!.,។៕៖…«»"()]/g, '')
-/** Khmer as it's compared. Khmer Daily's script is written one way by its lexicon. */
+/** Khmer as it's compared. Say Khmer's script is written one way by its lexicon. */
 const scriptOf = (deck: Deck) => (s: string) => unmarked(courseOf(deck) === 'en' ? oneSpelling(s) : compactKhmer(s))
 
 /** "cows" is about a cow, too ("this" and "news" aren't). */
 const oneOf = (w: string) => (/^(?!news|does|this).{2,}[^su]s$/.test(w) ? [w.slice(0, -1)] : [])
 
-/** English Daily writes a number's figures into its meaning, "ដប់ប្រាំ (15)": then "15" finds "fifteen". */
+/** Say English writes a number's figures into its meaning, "ដប់ប្រាំ (15)": then "15" finds "fifteen". */
 const digits = (km: string): string[] => km.replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) ?? []
 
 interface Entry {
   note: Note
-  /** English Daily's: `r` is English, not Khmer by ear. */
+  /** Say English's: `r` is English, not Khmer by ear. */
   english: boolean
   dialogue: boolean
   /** Its English as written, with short forms written out, and of that the words that tell. */
@@ -146,9 +146,9 @@ interface Index {
   roman: Map<string, number>
   /** How many notes have a Khmer word. */
   khmer: Map<string, number>
-  /** The Khmer words it knows, as the keys: the lexicon's, in English Daily what its meanings and search words are made of. */
+  /** The Khmer words it knows, as the keys: the lexicon's, in Say English what its meanings and search words are made of. */
   khmerWords: Record<string, unknown>
-  /** `terms`: what it means, each meaning by itself (in Khmer for English Daily). */
+  /** `terms`: what it means, each meaning by itself (in Khmer for Say English). */
   lexemes: { word: Lexeme; compact: string; terms: string[]; sounds: Sounds }[]
 }
 
@@ -228,7 +228,7 @@ function* build(deck: Deck): Generator<undefined, Index> {
       en: hay(said),
       roman: hay(roman),
       romanCompact: fold(note.r).replace(/[^\p{L}\p{N}]/gu, ''),
-      // Khmer per line, so a match can't straddle two. English Daily's conversations have a title in Khmer, too.
+      // Khmer per line, so a match can't straddle two. Say English's conversations have a title in Khmer, too.
       kmCompact: lines.length ? [...(inEnglish ? [note.km] : []), ...lines.map((l) => l.km)].map(script).join('\n') : script(note.km),
       kmFind: before ? [...khmerFind, script(before.km)] : khmerFind,
       kmFound: [...khmerFind, ...(before ? [script(before.km)] : [])].join('\n'),
@@ -342,7 +342,7 @@ const FOUND_SENTENCE = 80
 const FOUND_TOO = 5
 /** From here on it's a match, by what it says or by its search words. */
 const STRONG = 40
-/** English Daily: it has the English word for what he typed. */
+/** Say English: it has the English word for what he typed. */
 const MEANT = 50
 /** ...and its Khmer has it, too: for ទឹក "Water, please" comes before "Where's the restroom?" (បន្ទប់ទឹក). */
 const MEANT_TOO = 5
@@ -528,7 +528,7 @@ function stem(w: string, known: Map<string, number>): string {
 
 /**
  * The word of the deck that a typo is one slip of the thumb away from (the most common one), or itself. `bySound`
- * (English Daily): a short one with a letter missing, too, written the way it sounds ("pik up").
+ * (Say English): a short one with a letter missing, too, written the way it sounds ("pik up").
  */
 function respell(w: string, known: Map<string, number>, bySound: boolean): string {
   if (known.has(w) || w.length < (bySound ? 3 : 5) || isNumber(w) || isOrdinary(w)) return w
@@ -593,7 +593,7 @@ const TELLS = 0.03
  * Phrases that have enough of the query's words, rare ones counting most, for when none has them
  * all. For a romanized query, `heard` has its words that are only a guess by ear, and the words of
  * the romanization count too ("tlai na" is close to every tlai). `asTyped` has the trimmed words
- * as he typed them: one phrase may have just that form as a search word. `strict` (English Daily, where
+ * as he typed them: one phrase may have just that form as a search word. `strict` (Say English, where
  * everything typed is English): one word in common out of three, or beside one the deck doesn't have, is
  * chance: "sorry for the late reply" isn't "It's late, go to sleep".
  */
@@ -656,7 +656,7 @@ function findWords(deck: Deck, ix: Index, q: Query, byEar: boolean, absent: bool
   const uses = (l: Lexeme) => notesWithWord(deck, l.km).length
   const tests: ((l: Index['lexemes'][number]) => boolean)[] = [
     (l) => l.compact === w || l.terms.includes(w),
-    // English Daily has entries of several words: "ass" doesn't begin "as soon as".
+    // Say English has entries of several words: "ass" doesn't begin "as soon as".
     (l) => w.length > 2 && ((courseOf(deck) === 'en' ? begins(` ${fold(l.word.r)}`, w) : l.compact.startsWith(w)) || l.terms.some((t) => begins(` ${t}`, w))),
   ]
   // A word that phrases have isn't the start of another, nor is one that the app says it doesn't have.
@@ -703,7 +703,7 @@ function closestKhmer(ix: Index, terms: string[], least: number): Scored[] {
     .sort((a, b) => b.score - a.score || a.note.pos - b.note.pos)
 }
 
-/** English Daily: the English words that mean what he typed, exactly or (from two letters on) as he's typing it; the most used first. */
+/** Say English: the English words that mean what he typed, exactly or (from two letters on) as he's typing it; the most used first. */
 function wordsMeaning(deck: Deck, ix: Index, q: string): Lexeme[] {
   const uses = (l: Lexeme) => notesWithWord(deck, l.km).length
   for (const test of [(t: string) => t === q, (t: string) => khmerPairs(q).length > 0 && t.startsWith(q)]) {
@@ -713,7 +713,7 @@ function wordsMeaning(deck: Deck, ix: Index, q: string): Lexeme[] {
   return []
 }
 
-/** English Daily: the phrases with an English word that means just this: ទំហំ is "size", however "What size?" says it in Khmer. */
+/** Say English: the phrases with an English word that means just this: ទំហំ is "size", however "What size?" says it in Khmer. */
 const inPhrases = (deck: Deck, ix: Index, term: string) => new Set(ix.lexemes.flatMap((l) => (l.terms.includes(term) ? notesWithWord(deck, l.word.km) : [])))
 
 /** What a Khmer sentence can go without: who it's said to at the start, the ទេ or អត់ of a question at the end. */
@@ -727,7 +727,7 @@ const SOME_WORDS = 0.25
 const HIDDEN = 0.85
 
 /**
- * English Daily: phrases by the words of a Khmer sentence, for when no phrase has it as it stands
+ * Say English: phrases by the words of a Khmer sentence, for when no phrase has it as it stands
  * (ភ្ញៀវត្អូញត្អែរ, "a customer complains"): with all of its words, or with most of them; `some` have at
  * least one, and first those that have two in a row.
  */
@@ -770,7 +770,7 @@ function searchKhmer(deck: Deck, ix: Index, raw: string): { scored: Scored[]; cl
   // "You" and "do …?" are said or left out: អ្នកមកពីណា is មកពីណា.
   const short = politeless(q)
   // ម៉ោង៥ is written out in the phrases, ម៉ោងប្រាំ.
-  // (In Khmer Daily a number by itself is an amount.)
+  // (In Say Khmer a number by itself is an amount.)
   const spelled = english || /[\u1780-\u17b3]/.test(raw) ? script(sayFigures(raw)) : q
   const scored = ix.entries.flatMap((e) => {
     const score = Math.max(scoreOf(e, q), short && short !== q ? scoreOf(e, short) - 2 : 0, spelled !== q && !GOES_ON.some((n) => e.kmCompact.includes(spelled + n)) ? scoreOf(e, spelled) : 0)
@@ -817,7 +817,7 @@ export function prepareSearch(deck: Deck) {
 }
 
 /**
- * What some guests ask a masseuse for. English Daily has refusals for it (their `find:`), whatever else is
+ * What some guests ask a masseuse for. Say English has refusals for it (their `find:`), whatever else is
  * typed around it. No guesses here: "I'd love to!" is close to "happy ending", and reads like a yes.
  */
 const RUDE = /\b(?:sex|happy end(?:ing)?|boom boom|(?:blow|hand) ?job)|(?:ផ្លូវ|រួម)ភេទ/i
@@ -831,7 +831,7 @@ function ownAge(raw: string): boolean {
 /** "Hi, how much is this?" isn't about saying hi. Followed by two words at least: "Hello sir" is. */
 const GREETING = /^(?:(?:hi|hello|hey|sis|bro|sir|madam|good (?:morning|afternoon|evening))[\s,.!]+)+(?=\S+\s+\S)/i
 
-/** English Daily: what a customer's message is about, when no phrase has it with its greeting, its town or its figures. */
+/** Say English: what a customer's message is about, when no phrase has it with its greeting, its town or its figures. */
 function asksFor(deck: Deck, raw: string): Note[] {
   // Phones put a zero-width space between Khmer words, also inside a town's name.
   const message = raw.replace(/\u200b/g, '').replace(GREETING, '')

@@ -185,14 +185,14 @@ describe('the real decks', () => {
   }
   const [km, en] = [read('deck.json'), read('deck-en.json')]
 
-  it.runIf(km?.patterns)('Khmer Daily: Comebacks in the first week, everything but Pictures within a month, adult phrases or not', () => {
+  it.runIf(km?.patterns)('Say Khmer: Comebacks in the first week, everything but Pictures within a month, adult phrases or not', () => {
     for (const deck of [km!, withoutAdult(km!)]) {
       expect(ready(deck, 105)).toContain('comebacks')
       expect(ready(deck, 450)).toEqual(['packs', 'mix', 'comebacks', 'part'])
     }
   })
 
-  it.runIf(en)('English Daily: Comebacks, Your part, and what else its deck has content for', () => {
+  it.runIf(en)('Say English: Comebacks, Your part, and what else its deck has content for', () => {
     const has = { packs: !!en!.packs?.length, mix: (en!.patterns?.length ?? 0) >= 3, comebacks: true, part: true }
     expect(ready(en!, en!.notes.length)).toEqual((Object.keys(has) as (keyof typeof has)[]).filter((g) => has[g]))
   })

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Build the Khmer Daily deck.
+"""Build the Say Khmer deck.
 
     python3 build.py             # check, make the missing sounds, write the decks to app/content/
     python3 build.py --no-sound  # the same without making a sound: to look at it, never to ship
     python3 build.py --check     # only check: no sounds, no decks
     python3 build.py --release   # nothing is built: the new cards of all three decks go on the lists of what's live
 
-`npm run deck` (scripts/deck.mjs) runs this together with the drawings and English Daily, in the order they need. The work is done in
+`npm run deck` (scripts/deck.mjs) runs this together with the drawings and Say English, in the order they need. The work is done in
 builder/: khmer.py has the steps in order, every other file is one of them.
 
 Sources:

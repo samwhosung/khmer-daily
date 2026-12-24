@@ -319,7 +319,7 @@ test('the situation in Khmer, who answers what, who says it; and passing the pag
     { key: 'c#1', noteId: 'c', lines: [line('ប៉ុន្មាន?', 'How much?')], ctx: '🛒 you, at the market', ctxKm: 'អ្នកសួរអ្នកលក់', learner: 'woman', heard: true },
   ])
   await p.goto('/help')
-  await p.getByText('What is Khmer Daily?').click()
+  await p.getByText('What is Say Khmer?').click()
   await expect(p.getByText(/It’s free, with nothing to buy/)).toBeVisible()
   await p.getByRole('button', { name: /Start$/ }).click()
   await expect(p.getByRole('heading', { name: /គេឆ្លើយថា៖ លក់ស្រួលណាស់.*Which one do people say/ })).toBeVisible()

@@ -17,7 +17,7 @@ const number = (id: string, kind: DrillPrice['kind'], display: string, r: string
   id, value, kind, display, wrong, km: '', r, spk: 'f', ctx: '💵 តម្លៃ', audio: `${id}.mp3`, audioSlow: `${id}-slow.mp3`,
 }) // prettier-ignore
 
-/** A tiny English Daily deck in the shapes deck/build_en.py writes: English keys, Khmer meanings, times and phone numbers. */
+/** A tiny Say English deck in the shapes deck/build_en.py writes: English keys, Khmer meanings, times and phone numbers. */
 export const deckEn: Deck = {
   version: 'en-test-1',
   generatedAt: '2026-12-01T00:00:00Z',

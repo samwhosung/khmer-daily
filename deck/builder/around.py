@@ -6,7 +6,7 @@ from collections import defaultdict
 from .base import COURSE, DLG_THEME, ROOT, load_source
 from .learner import for_learner, pick, present
 
-# A set's search words, in English Daily also in Khmer.
+# A set's search words, in Say English also in Khmer.
 FIND_TERMS_RE = re.compile(r"^[^,|{}]+(, [^,|{}]+)*$")
 
 

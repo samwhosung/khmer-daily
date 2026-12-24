@@ -92,7 +92,7 @@ export const face = (b) => {
 // bean(b) also takes one object {who, x, y, …}; the poses in poses.mjs use the same object.
 // A woman's drawings (build.mjs, sheet.mjs --woman): her partner is `him` wherever a card says `her`. Where the
 // couple's line changes sides (he says what she'd hear), swap: they trade places, bubbles and arms with them.
-// English Daily's learner is the driver, the waiter, the vendor: traded(card, 'driver') draws a Khmer Daily card with
+// Say English's learner is the driver, the waiter, the vendor: traded(card, 'driver') draws a Say Khmer card with
 // the learner in that place (cap on) and a foreigner, `friend`, where the learner was.
 export const learner = { woman: false, swap: false }
 const mine = (you) => Boolean(you) !== Boolean(learner.swap)

@@ -34,7 +34,7 @@ const en = {
   },
   /** The quiet row under the themes and the sets: those of topics he didn't pick. */
   more: 'More topics',
-  /** The guide's last panel, Khmer Daily only. The words and their English are in components/intro/CallingPanel. */
+  /** The guide's last panel, Say Khmer only. The words and their English are in components/intro/CallingPanel. */
   calling: {
     title: 'What people call each other',
     /** With gray hair he hears himself called so (the note of addr-bong says the same). */

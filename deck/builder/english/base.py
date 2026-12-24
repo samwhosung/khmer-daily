@@ -1,4 +1,4 @@
-"""Where English Daily's files are, its voices and themes, and the checks every text goes through."""
+"""Where Say English's files are, its voices and themes, and the checks every text goes through."""
 
 import re
 

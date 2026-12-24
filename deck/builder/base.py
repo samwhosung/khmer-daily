@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent  # deck/
-COURSE = ROOT / "khmer"  # Khmer Daily's own files; English Daily's are in english/base.py
+COURSE = ROOT / "khmer"  # Say Khmer's own files; Say English's are in english/base.py
 CONTENT = COURSE / "phrases"
 DIALOGUES = COURSE / "conversations"
 LEXICON = COURSE / "lexicon.tsv"

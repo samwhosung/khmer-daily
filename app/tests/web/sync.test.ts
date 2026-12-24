@@ -623,7 +623,7 @@ describe('the adult switch is written down once', () => {
     expect(settingsStore.get().value.adult).toBe(true)
   })
 
-  it('an English Daily answer in the same account doesn’t make someone a Khmer learner', async () => {
+  it('a Say English answer in the same account doesn’t make someone a Khmer learner', async () => {
     markSignedOut()
     await recordEvent({ cardId: 'en-hello:listen', kind: 'review', rating: 3 })
     settleAdult()
@@ -721,7 +721,7 @@ describe('how much a day a new person starts with (decisions/0019)', () => {
   })
 
   it('a new phone on an account from before that nobody ever set: 15 and 5, there and here', async () => {
-    // Nothing stored (English Daily), or only the adult switch the app filled in; and baat or jaa picked before signing in.
+    // Nothing stored (Say English), or only the adult switch the app filled in; and baat or jaa picked before signing in.
     for (const account of [null, { value: { ...DEFAULT_SETTINGS, adult: true }, updatedAt: 0 }])
       for (const pick of [undefined, { learner: 'woman' as const }]) {
         await useServer()

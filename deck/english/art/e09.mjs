@@ -1,4 +1,4 @@
-// English Daily, batch e09: at the restaurant table.
+// Say English, batch e09: at the restaurant table.
 import * as K from '../../art/kit.mjs'
 const { bean, bubble, thing, arm, ask, arrow, path, dot, group, steam, spark, stopHand, priceTag, txt, SIZE, I, Y, P, S } = K
 const oval = (x, y, a, b, f) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"/>`

@@ -81,7 +81,7 @@ const en = {
   },
   page: {
     gone: 'Can’t find this phrase',
-    /** Its page while "Bedroom, nightlife & swearing" is off (never in English Daily). */
+    /** Its page while "Bedroom, nightlife & swearing" is off (never in Say English). */
     switchedOff: 'This phrase is hidden. Turn on Bedroom, nightlife & swearing in Settings to see it.',
     openSettings: 'Open Settings',
     backToPhrases: 'Back to Phrases',
@@ -143,7 +143,7 @@ const en = {
   },
   word: {
     title: 'Word',
-    /** Khmer Daily: another word our spelling writes the same, with its sound beside it. */
+    /** Say Khmer: another word our spelling writes the same, with its sound beside it. */
     alike: (r: string, meaning: string) => `Also written ${r}: “${meaning}”, a different sound`,
     playAlike: (r: string, meaning: string) => `Play ${r}, “${meaning}”`,
     label: (r: string) => `Word: ${r}`,

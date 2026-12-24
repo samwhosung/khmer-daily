@@ -4,14 +4,14 @@ The biggest gap here isn't code. It's people who speak Khmer.
 
 ## Without GitHub
 
-- **You speak Khmer?** Open [tabard.gg/help](https://tabard.gg/help): ten short phrases, "Right" or how you'd say it. One minute, no account, no name.
+- **You speak Khmer?** Open [saykhmer.com/help](https://saykhmer.com/help): ten short phrases, "Right" or how you'd say it. One minute, no account, no name.
 - **You're learning, and a phrase seems wrong?** Tap the flag on it, in the app.
 - **A phrase is missing?** Search for it in the app and tap "I need this phrase".
-- **You'd lend your voice, or help regularly?** In the app: Settings, ["Questions or feedback"](https://tabard.gg/settings#feedback). Say how to reach you (email or Telegram); I'll send you a link of your own. If you change your mind later, I take your voice out of the app again. Recordings never come in through GitHub, because nothing can be taken back from there.
+- **You'd lend your voice, or help regularly?** In the app: Settings, ["Questions or feedback"](https://saykhmer.com/settings#feedback). Say how to reach you (email or Telegram); I'll send you a link of your own. If you change your mind later, I take your voice out of the app again. Recordings never come in through GitHub, because nothing can be taken back from there.
 
 ## Change a phrase
 
-The phrases are text files, one per theme: [Khmer Daily](deck/khmer/phrases/), [English Daily](deck/english/phrases/).
+The phrases are text files, one per theme: [Say Khmer](deck/khmer/phrases/), [Say English](deck/english/phrases/).
 
 **One that exists:** open its file on GitHub, click the pencil, change the line, send it.
 
@@ -19,7 +19,7 @@ The phrases are text files, one per theme: [Khmer Daily](deck/khmer/phrases/), [
 - Up to about 30 phrases of one theme at a time.
 - Never change or reuse an `id`, and never touch the `ids/` folders: people's progress hangs on them.
 
-**A new one** needs up to three files. Use the form ["A phrase is wrong or missing"](https://github.com/samwhosung/khmer-daily/issues/new/choose), or get a copy of the repository and follow [Change a phrase](deck/README.md).
+**A new one** needs up to three files. Use the form ["A phrase is wrong or missing"](https://github.com/samwhosung/say-khmer/issues/new/choose), or get a copy of the repository and follow [Change a phrase](deck/README.md).
 
 ## What gets in
 

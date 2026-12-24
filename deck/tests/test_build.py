@@ -1,4 +1,4 @@
-"""Khmer Daily's build, from the files to the decks: a tiny course in a folder of its own, built with the real commands.
+"""Say Khmer's build, from the files to the decks: a tiny course in a folder of its own, built with the real commands.
 
 `Broken` breaks one rule per phrase, runs `build.py --check` once and looks for each complaint. `Live` builds decks
 that are fine, and shows that a card people already have can't get lost.
@@ -208,7 +208,7 @@ class Live(Course):
             cls.write(f, "")
 
     def setUp(self):
-        """The decks as a full build would leave them: with their sounds, and English Daily's beside them."""
+        """The decks as a full build would leave them: with their sounds, and Say English's beside them."""
         self.fresh()
         for name, deck in {**self.decks, "deck-en.json": {"notes": [{"id": "en-hi", "pos": 1, "dir": "LS", "km": "សួស្តី", "en": "Hi", "r": "Hi"}]}}.items():
             (self.web / name).write_text(json.dumps({k: v for k, v in deck.items() if k != "noSound"}, ensure_ascii=False))
@@ -369,7 +369,7 @@ class Cues(unittest.TestCase):
     def test_what_says_nothing_beside_the_meaning(self):
         self.assertEqual(self.lead("💬 anyone"), {"bare": True})
         self.assertEqual(self.lead("🔢 number"), {"hear": "🔢 number", "bare": True})
-        # English Daily is for talking with foreigners: that alone tells nobody anything, on no side of a card.
+        # Say English is for talking with foreigners: that alone tells nobody anything, on no side of a card.
         own = lambda it: True
         self.assertEqual(self.lead("🗣️ ជាមួយជនបរទេស", own_ctx=own), {"bare": True})
         self.assertEqual(self.lead("🔢 រាប់លេខ", own_ctx=own), {"hear": "🔢 រាប់លេខ", "bare": True})

@@ -248,9 +248,9 @@ test.describe('downloading the sounds', () => {
     expect(await saved(page)).toBe(kept)
   })
 
-  for (const [app, origin] of [['Khmer Daily', ORIGIN], ['English Daily', EN]] as const)
+  for (const [app, origin] of [['Say Khmer', ORIGIN], ['Say English', EN]] as const)
     test(`a full phone, ${app}: it stops, says so, and an answer still fits`, async ({ page }) => {
-      const lang = app === 'Khmer Daily' ? 'en' : 'km'
+      const lang = app === 'Say Khmer' ? 'en' : 'km'
       const s = offline[lang]
       let clips = 0
       await page.route('**/content/audio/*', (r) => (clips++, r.fulfill({ body: Buffer.alloc(15_000), contentType: 'audio/mpeg' })))

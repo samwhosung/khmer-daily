@@ -14,7 +14,7 @@ export function testConfig(overrides: Partial<Config> = {}): Config {
   const origin = overrides.origin ?? ORIGIN
   return {
     rpId: 'localhost',
-    rpName: 'Khmer Daily',
+    rpName: 'Say Khmer',
     origin,
     origins: [origin, originFor('en', origin)],
     maxUsers: 25,

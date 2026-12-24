@@ -456,7 +456,7 @@ test('jaa and the topics come along to the next phone', async ({ page, browser, 
   await phone.context.close()
 })
 
-test('English Daily: no baat or jaa, but what he needs English for, from its own deck', async ({ page }) => {
+test('Say English: no baat or jaa, but what he needs English for, from its own deck', async ({ page }) => {
   test.skip(!deckEn.topics?.length, 'the built deck has no topics yet')
   await page.goto(`${ORIGIN.replace('//', '//en.')}/`)
   const first = page.getByRole('dialog', { name: intro.km.first.label })

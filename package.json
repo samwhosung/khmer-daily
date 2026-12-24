@@ -1,10 +1,10 @@
 {
-  "name": "khmer-daily-repo",
+  "name": "say-khmer-repo",
   "private": true,
   "license": "MIT",
   "type": "module",
-  "homepage": "https://tabard.gg",
-  "repository": "https://github.com/samwhosung/khmer-daily",
+  "homepage": "https://saykhmer.com",
+  "repository": "https://github.com/samwhosung/say-khmer",
   "workspaces": [
     "app"
   ],

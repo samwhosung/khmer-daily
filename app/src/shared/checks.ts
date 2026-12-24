@@ -76,7 +76,7 @@ export interface CheckQuestion {
   id?: string
   km?: string
   en?: string
-  /** For a text of its own: English Daily's. */
+  /** For a text of its own: Say English's. */
   course?: 'en'
 }
 
@@ -84,7 +84,7 @@ export interface CheckQuestion {
 export interface Asked {
   questions: CheckQuestion[]
   ways: Record<string, string[]>
-  /** Khmer Daily's context lines in Khmer, by the English one (deck/situations.tsv). Missing in older files. */
+  /** Say Khmer's context lines in Khmer, by the English one (deck/situations.tsv). Missing in older files. */
   when?: Record<string, string>
 }
 /** The file as it is, or as it was: a plain list of questions. */

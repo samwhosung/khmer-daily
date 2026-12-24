@@ -60,7 +60,7 @@ def text_of(note):
 
 
 def read_decks(web=WEB):
-    """The decks as built, by course: the man's and the woman's for Khmer Daily."""
+    """The decks as built, by course: the man's and the woman's for Say Khmer."""
     return {c: [json.loads((web / f).read_text()) for f in files if (web / f).exists()] for c, files in DECK_FILES.items()}
 
 
@@ -169,7 +169,7 @@ def counts(decks, rows):
 
 
 def in_words(course, c):
-    name = {"km": "Khmer Daily", "en": "English Daily"}[course]
+    name = {"km": "Say Khmer", "en": "Say English"}[course]
     urgent = f"Emergency {c['emergency'][0]} of {c['emergency'][1]} · " if "emergency" in c else ""
     return f"{name}: {urgent}first {c['first'][1]} phrases {c['first'][0]} · all {c['all'][0]:,} of {c['all'][1]:,}"
 

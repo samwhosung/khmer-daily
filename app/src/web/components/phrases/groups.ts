@@ -86,7 +86,7 @@ export function lookAlikes(notes: readonly Note[], meaning: (n: Note) => string,
 export const whoseLine = (n: Note): 'youSay' | 'youHear' | null => (isDialogue(n) ? null : n.dir === 'S' ? 'youSay' : n.dir === 'L' ? 'youHear' : null)
 
 /** The drawing on a theme's tile: one phrase that stands for it. A theme or a drawing that's missing shows the emoji. */
-const KHMER_DAILY_ART: Record<string, string> = {
+const SAY_KHMER_ART: Record<string, string> = {
   basics: 'hello',
   numbers: 'price-1500',
   love: 'miss-you',
@@ -119,8 +119,8 @@ const KHMER_DAILY_ART: Record<string, string> = {
   travel: 'one-ticket-to-siem-reap',
 }
 
-/** English Daily's, picked by eye at the tile's size: each says its theme without words. */
-const ENGLISH_DAILY_ART: Record<string, string> = {
+/** Say English's, picked by eye at the tile's size: each says its theme without words. */
+const SAY_ENGLISH_ART: Record<string, string> = {
   basics: 'en-nice-to-meet-you',
   numbers: 'en-its-5-dollars',
   'time-places': 'en-half-past-two',
@@ -154,4 +154,4 @@ const ENGLISH_DAILY_ART: Record<string, string> = {
   talk: 'en-dlg-bargain',
 }
 
-export const THEME_ART: Record<Course, Record<string, string>> = { km: KHMER_DAILY_ART, en: ENGLISH_DAILY_ART }
+export const THEME_ART: Record<Course, Record<string, string>> = { km: SAY_KHMER_ART, en: SAY_ENGLISH_ART }

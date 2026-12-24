@@ -21,8 +21,8 @@ for (const [name, engine] of ENGINES)
     test.afterEach(() => page.context().browser()!.close())
 
     for (const [app, url, words] of [
-      ['Khmer Daily', ORIGIN, 'Everyday spoken Khmer, a few minutes a day.'],
-      ['English Daily', EN, 'រៀនអង់គ្លេសប្រចាំថ្ងៃ'],
+      ['Say Khmer', ORIGIN, 'Everyday spoken Khmer, a few minutes a day.'],
+      ['Say English', EN, 'រៀនអង់គ្លេសប្រចាំថ្ងៃ'],
     ] as const)
       for (const [late, files] of [
         ['code', '**/assets/*.js'],
@@ -66,7 +66,7 @@ for (const [name, engine] of ENGINES)
       await page.route('**/assets/*.js', () => {})
       await page.goto(ORIGIN, { waitUntil: 'commit' })
       await page.waitForTimeout(1000)
-      await expect(hello(page).getByText('Khmer Daily')).toBeHidden()
+      await expect(hello(page).getByText('Say Khmer')).toBeHidden()
       await expect(hello(page).getByRole('link', { name: 'Try again' })).toBeVisible({ timeout: 15_000 })
     })
   })

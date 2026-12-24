@@ -58,7 +58,7 @@ test('About and Privacy: at the bottom of Settings, and Back returns there', asy
   await expect(sheet).toBeHidden()
 })
 
-test('a shared link to them opens without a first run in the way, in Khmer on English Daily', async ({ page }) => {
+test('a shared link to them opens without a first run in the way, in Khmer on Say English', async ({ page }) => {
   await page.goto(`${EN}/privacy`)
   await expect(heading(page, about.km.privacy.title)).toBeVisible()
   await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -161,7 +161,7 @@ test.describe('a screen that breaks', () => {
     })
 
   for (const [name, engine] of ENGINES)
-    test(`its code never arrives, in ${name}’s engine: after that one reload it says so, in Khmer on English Daily`, async () => {
+    test(`its code never arrives, in ${name}’s engine: after that one reload it says so, in Khmer on Say English`, async () => {
       await inEngine(engine, async (page) => {
         let down = true
         let opened = 0
@@ -309,8 +309,8 @@ test('a setting the full phone can’t keep: says so', async ({ page }) => {
 
 test.describe('when the app doesn’t start', () => {
   for (const [name, at, lang, again] of [
-    ['Khmer Daily', ORIGIN, 'en', common.en.tryAgain],
-    ['English Daily', EN, 'km', common.km.tryAgain],
+    ['Say Khmer', ORIGIN, 'en', common.en.tryAgain],
+    ['Say English', EN, 'km', common.km.tryAgain],
   ] as const)
     test(`${name}: a plain line after 10 seconds, and Try again`, async ({ page }) => {
       let down = true
@@ -414,11 +414,11 @@ test.describe('sounds without a connection', () => {
     await expect(note).toHaveCount(0, { timeout: 2000 }) // by itself it would take nine seconds
   })
 
-  for (const [app, at, lang] of [['Khmer Daily', ORIGIN, 'en'], ['English Daily', EN, 'km']] as const)
+  for (const [app, at, lang] of [['Say Khmer', ORIGIN, 'en'], ['Say English', EN, 'km']] as const)
     test(`the way out where a phrase won’t play, ${app}: show it instead, and nothing lies on it`, async ({ page, context }) => {
       const t = trust[lang]
-      const id = app === 'Khmer Daily' ? 'how-much' : 'en-wait-for-me'
-      const theme = (app === 'Khmer Daily' ? deck : deckEn).notes.find((n) => n.id === id)!.theme
+      const id = app === 'Say Khmer' ? 'how-much' : 'en-wait-for-me'
+      const theme = (app === 'Say Khmer' ? deck : deckEn).notes.find((n) => n.id === id)!.theme
       await page.addInitScript(() => localStorage.setItem('kd-intro-seen', '1'))
       await page.goto(`${at}/phrases/${id}`)
       await page.waitForLoadState('networkidle')
@@ -443,7 +443,7 @@ test.describe('sounds without a connection', () => {
       await expect(line).toBeInViewport({ ratio: 1 })
       await expect(note()).toHaveCount(0)
       await context.setOffline(false)
-      await page.goto(`${at}/packs/${(app === 'Khmer Daily' ? deck : deckEn).packs![0].id}`)
+      await page.goto(`${at}/packs/${(app === 'Say Khmer' ? deck : deckEn).packs![0].id}`)
       await context.setOffline(true)
       await page.locator('main li[data-note-id] button').first().click()
       await expect(note(t.showInList)).toBeInViewport({ ratio: 1 })

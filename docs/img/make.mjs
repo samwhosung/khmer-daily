@@ -101,7 +101,7 @@ async function guess(page) {
   const id = await page.locator('[data-item]').getAttribute('data-item')
   await page.locator(`[data-item] button:has(svg[data-art="${id}"])`).click()
 }
-/** Without the line about a backup, and without Sounds, which Khmer Daily's own site doesn't show yet. */
+/** Without the line about a backup, and without Sounds, which Say Khmer's own site doesn't show yet. */
 async function tidy(page) {
   await page.getByRole('button', { name: /^(Not now|ពេលក្រោយ)$/ }).click()
   if (!page.url().includes('//en.')) await page.locator('li:has(a[href="/sounds"])').evaluateAll((all) => all.forEach((x) => x.remove()))

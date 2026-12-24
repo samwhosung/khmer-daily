@@ -4,7 +4,7 @@
 import { num } from '../num'
 
 const en = {
-  /** Greeting: a plain English hello in both, until Khmer Daily has a real opener he knows (lib/openers.ts). */
+  /** Greeting: a plain English hello in both, until Say Khmer has a real opener he knows (lib/openers.ts). */
   greeting: {
     hello: 'Hello',
     first: 'Welcome! Let’s learn your first phrases.',

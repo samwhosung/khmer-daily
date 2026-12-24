@@ -1,6 +1,6 @@
 # How the app works, and where to change what
 
-One React app and one small server for both courses: Khmer Daily (Khmer for English speakers) and English Daily (English
+One React app and one small server for both courses: Say Khmer (Khmer for English speakers) and Say English (English
 for Khmer speakers). Studying never waits for the network.
 
 ```
@@ -12,7 +12,7 @@ drawings           drawings, sounds   files, keeps  works out what comes next, a
 
 - **The phone:** React and Vite, an installable web app (`src/web`): screens in `routes/`, their parts in `components/`, everything that isn't a screen in `lib/`.
 - **The server:** Hono on Node with its built-in SQLite (`src/server`). What both sides need: `src/shared`.
-- **Two apps by address:** in front of the domain `en.` is English Daily, without it Khmer Daily. Same build, same server; there's no setting for it ([why](../decisions/0007-two-apps-by-address.md)).
+- **Two apps by address:** in front of the domain `en.` is Say English, without it Say Khmer. Same build, same server; there's no setting for it ([why](../decisions/0007-two-apps-by-address.md)).
 
 ## Someone taps "Got it"
 

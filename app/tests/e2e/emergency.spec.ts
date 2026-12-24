@@ -20,7 +20,7 @@ test('the topic with the emergency phrases has the numbers to call on top', asyn
   await expect(page.getByRole('link', { name: 'Police hotline for foreigners: 031 601 2345' })).toHaveAttribute('href', 'tel:+855316012345')
 })
 
-test('the page it had before leads there; in English Daily, home', async ({ page }) => {
+test('the page it had before leads there; in Say English, home', async ({ page }) => {
   await page.goto('/emergency')
   await expect(page).toHaveURL(/\/phrases\?theme=emergency$/)
   await expect(numbers(page)).toBeVisible()

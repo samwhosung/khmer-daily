@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What a man and a woman get from each phrase or conversation of Khmer Daily, side by side.
+"""What a man and a woman get from each phrase or conversation of Say Khmer, side by side.
 
     tools/both.py khmer/phrases/08-love.yaml [start] [count]     # start and count in notes
     tools/both.py khmer/conversations/bar.yaml

@@ -12,7 +12,7 @@ const DAY = 86_400_000
 const ORIGINS = { km: ORIGIN, en: ORIGIN.replace('//', '//en.') }
 
 for (const [course, d] of [['km', deck], ['en', deckEn]] as const)
-  test(`${course === 'km' ? 'Khmer' : 'English'} Daily: every kind of front shows its task, and a screen reader hears it first`, async ({ page }) => {
+  test(`Say ${course === 'km' ? 'Khmer' : 'English'}: every kind of front shows its task, and a screen reader hears it first`, async ({ page }) => {
     test.setTimeout(120_000)
     const t = cards[course === 'km' ? 'en' : 'km']
     const s = study[course === 'km' ? 'en' : 'km']

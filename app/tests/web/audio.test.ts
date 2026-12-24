@@ -354,7 +354,7 @@ describe('clipsIn', () => {
     expect(audio.clipsIn(small)).toHaveLength(2)
   })
 
-  it('counts the playable bits inside notes in either language (English Daily notes play English)', async () => {
+  it('counts the playable bits inside notes in either language (Say English notes play English)', async () => {
     const { deck } = await import('./fixtures/deck')
     const base = { ...deck.notes[0], note: undefined, reply: undefined, words: [] }
     const one = { ...base, id: 'x', audio: 'x.mp3', audioSlow: 'x-slow.mp3', sayAudio: undefined, sayAudioSlow: undefined }

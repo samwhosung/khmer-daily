@@ -7,7 +7,7 @@
 //
 // Phrases that go into the course later can be just as right: add them to the line.
 
-export const KHMER_DAILY = `
+export const SAY_KHMER = `
 # At a counter, in the street: one word
 bathroom | where-toilet-q
 toilet | where-toilet-q
@@ -415,7 +415,7 @@ sign here | sign-here
 back pain | back-hurts
 `
 
-export const ENGLISH_DAILY = `
+export const SAY_ENGLISH = `
 # In Khmer: a word
 ទៅណា | en-ride-where-to en-where-you-going
 ចង់ទៅណា | en-ride-where-to

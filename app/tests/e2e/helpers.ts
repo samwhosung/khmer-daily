@@ -219,7 +219,7 @@ export const firstCards = (n: number, d: Deck = deck): string[] =>
     .slice(0, n)
     .map((x) => `${x.id}:${x.dir.includes('L') ? 'listen' : 'say'}`)
 
-/** One to five, then a thousand: with those words Today offers the number drill in Khmer Daily. */
+/** One to five, then a thousand: with those words Today offers the number drill in Say Khmer. */
 export const firstNumbers = ['n1', 'n2', 'n3', 'n4', 'n5', 'price-1000'].map((id) => `${id}:listen`)
 
 /** Three of four phrases have a drawing that is clear without words, whatever the built content says: Pictures needs ten. Before the page opens. */

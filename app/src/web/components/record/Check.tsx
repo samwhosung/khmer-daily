@@ -416,7 +416,7 @@ function Text({ item, course, player }: { item: CheckItem; course: Course; playe
     setBroken(false)
     void player.play(url).then((ok) => setBroken(!ok))
   }
-  // Khmer Daily's may be only in English: then it comes after what everybody can read.
+  // Say Khmer's may be only in English: then it comes after what everybody can read.
   const first = course === 'en' || !!item.ctxKm
   const [picture] = item.ctx?.match(PICTURE) ?? ['']
   const ctx = item.ctxKm ? (

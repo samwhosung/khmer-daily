@@ -7,7 +7,7 @@ import { isFresh, MIME, parseRange } from './static'
 
 /** The phrases as files for everybody (decisions/0023), as deck/publish/export.py names them. People keep these addresses. */
 export const FILES: ReadonlySet<string> = new Set([
-  ...['khmer-daily', 'english-daily'].flatMap((app) => [`${app}-phrasebook.pdf`, `${app}-phrases.csv`, `${app}-conversations.csv`, `${app}-words.csv`, `${app}.json`]),
+  ...['say-khmer', 'say-english'].flatMap((app) => [`${app}-phrasebook.pdf`, `${app}-phrases.csv`, `${app}-conversations.csv`, `${app}-words.csv`, `${app}.json`]),
   'drawings.zip',
 ])
 
@@ -19,6 +19,9 @@ export function fileRoutes(contentDir: string, origin: string) {
 
   r.get('/:name', async (c, next) => {
     const name = c.req.param('name')
+    // What the files were called until 24 December 2026 (decisions/0025).
+    const now = name.replace(/^(khmer|english)-daily(?=[-.])/, 'say-$1')
+    if (now !== name && FILES.has(now)) return c.redirect(`/files/${now}`, 301)
     const file = FILES.has(name) ? await open(path.join(contentDir, 'files', name)).catch(() => null) : null
     if (!file) return next()
     // Everything about the open file, so an upload in between can't mix two versions.

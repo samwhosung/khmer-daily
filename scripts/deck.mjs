@@ -1,5 +1,5 @@
-// Everything the apps get from deck/, in the order it has to be made: Khmer Daily (a man's and a woman's deck), the
-// drawings, English Daily (it borrows some of them), files to download, a web page for every theme. They land in
+// Everything the apps get from deck/, in the order it has to be made: Say Khmer (a man's and a woman's deck), the
+// drawings, Say English (it borrows some of them), files to download, a web page for every theme. They land in
 // app/content/. Python is set up by itself, in deck/.venv.
 //
 //   npm run deck                 builds what changed, without making sounds (npm start fetches those as you play them)
@@ -68,9 +68,9 @@ export function python({ sounds = false } = {}) {
 // The files to download come from exactly these decks or not at all: a build without sounds doesn't make them (nobody waits
 // two minutes for the books while writing), but takes those of older decks away.
 const STEPS = [
-  { what: 'Khmer Daily', makes: ['deck.json', 'deck-woman.json'], from: (f) => !/^(english|art|publish)\//.test(f), cmd: (sound) => [PY, ['build.py', ...sound]] },
+  { what: 'Say Khmer', makes: ['deck.json', 'deck-woman.json'], from: (f) => !/^(english|art|publish)\//.test(f), cmd: (sound) => [PY, ['build.py', ...sound]] },
   { what: 'the drawings', makes: ['art.json', 'art-woman.json'], from: (f) => f.startsWith('art/'), cmd: () => [process.execPath, ['art/build.mjs', '--partial']] },
-  { what: 'English Daily', makes: ['deck-en.json', 'art-en.json'], from: (f) => !f.startsWith('publish/'), cmd: (sound) => [PY, ['build_en.py', ...sound]] },
+  { what: 'Say English', makes: ['deck-en.json', 'art-en.json'], from: (f) => !f.startsWith('publish/'), cmd: (sound) => [PY, ['build_en.py', ...sound]] },
   { what: 'the files to download', makes: ['files/made.json'], only: 'sounds', from: () => true, cmd: () => [PY, ['publish/export.py']] },
   { what: 'the web pages', makes: ['pages/khmer/index.html', 'pages/english/index.html'], from: () => true, cmd: () => [PY, ['publish/pages.py']] },
 ]

@@ -3,7 +3,7 @@ import { deckFile } from '@shared/content'
 import { ago, duration } from '../ui/format'
 import { bytes, Panel } from './bits'
 
-const DECKS: Record<string, string> = { [deckFile('km')]: 'Khmer Daily', [deckFile('km', 'woman')]: 'Khmer Daily, for a woman', [deckFile('en')]: 'English Daily' }
+const DECKS: Record<string, string> = { [deckFile('km')]: 'Say Khmer', [deckFile('km', 'woman')]: 'Say Khmer, for a woman', [deckFile('en')]: 'Say English' }
 
 /** "1223-2fa365e" → "Dec 23 (2fa365e)". Builds from before the date was in them are the code alone. */
 export function buildLabel(build: string): string {

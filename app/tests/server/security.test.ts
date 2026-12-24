@@ -123,7 +123,7 @@ describe('config', () => {
     const c = loadConfig(base, '/srv')
     expect(c).toMatchObject({
       rpId: 'example.com',
-      rpName: 'Khmer Daily',
+      rpName: 'Say Khmer',
       origin: 'https://example.com',
       maxUsers: 10_000,
       dataDir: '/srv/data',

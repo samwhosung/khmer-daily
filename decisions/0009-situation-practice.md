@@ -21,7 +21,7 @@ After some weeks of daily use the right words still don't come in real situation
 - **Replies** reuse the `reply` field (140 notes). A reply the other person says (he asks "is it spicy?", the vendor answers) is marked `reply_by: them`: it gets the other voice and no reply card. New replies come from Khmer already in the deck (an answer note's exact `km`, linked as `reply.noteId`).
 - **Scenes** (`scene:`, `also:`) are English only, written for the core everyday Say phrases, not all 1,272.
 - **Turns** need nothing new; a line can carry an English `cue` when the line before doesn't prompt it, and a dialogue can opt out with `turn: false` (a punchline he can't predict, a deliberate mistake).
-- English Daily gets reply and turn cards from its own content (learner lines are `who: អ្នក`). It gets no scenes yet: they'd be new Khmer writing.
+- Say English gets reply and turn cards from its own content (learner lines are `who: អ្នក`). It gets no scenes yet: they'd be new Khmer writing.
 
 ## deck.json: only new optional fields
 

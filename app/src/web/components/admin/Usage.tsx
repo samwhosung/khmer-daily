@@ -79,11 +79,11 @@ export function Usage({ data, view }: { data: AdminOverview; view: View }) {
   )
 }
 
-/** `level:<course>:<n>` keys arrive as "en:1"; the older bare "1" was Khmer Daily's. */
+/** `level:<course>:<n>` keys arrive as "en:1"; the older bare "1" was Say Khmer's. */
 function levelLabel(k: string): string {
   const [course, level] = k.includes(':') ? k.split(':') : ['km', k]
   const l = isCourse(course) ? levelOptions(course).find((o) => String(o.level) === level) : undefined
-  // English Daily's titles are in Khmer: the admin page keeps to English.
+  // Say English's titles are in Khmer: the admin page keeps to English.
   return l && course === 'km' ? `${l.emoji} ${l.title}` : level === String(SAY_LEVEL) ? 'Understands, can’t say it' : level === '0' ? 'From the start' : `Level ${level}`
 }
 

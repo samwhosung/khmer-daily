@@ -19,7 +19,7 @@ in Caddy, two firewall rules.
 
 ## Set it up
 
-**1. Point the domain at the server.** Khmer Daily gets the domain itself, English Daily the same with `en.` in
+**1. Point the domain at the server.** Say Khmer gets the domain itself, Say English the same with `en.` in
 front. With the domain `khmer.example.com` and the server `203.0.113.10`:
 
 ```
@@ -65,25 +65,25 @@ It prints a private link. Open it once in a browser, and `/admin` works there fo
 ### Only one of the two apps
 
 Set `COURSES=khmer` or `COURSES=english` in `server.env`, before `--provision` or with another run of it. The other
-address isn't needed then, and the app doesn't link to it. English Daily alone still lives at `en.` in front of your domain.
+address isn't needed then, and the app doesn't link to it. Say English alone still lives at `en.` in front of your domain.
 
 ### Your own name
 
 Please give your copy its own name and icon; the license covers the code, the phrases and the drawings, not those.
-"Based on Khmer Daily" is fine. Do it before `--provision`. Six places, and the last one first: `npm start` also
+"Based on Say Khmer" is fine. Do it before `--provision`. Six places, and the last one first: `npm start` also
 gets its sounds from the site that stands there.
 
 1. **The names.** They're always written the same way, so one command changes them everywhere in the app, its
    tests and the books and web pages. Plain letters and spaces only:
    ```sh
-   git grep -lE 'Khmer Daily|English Daily' -- app deck/art deck/publish | xargs perl -pi -e 's/Khmer Daily/My Khmer/g; s/English Daily/My English/g'
+   git grep -lE 'Say Khmer|Say English' -- app deck/art deck/publish | xargs perl -pi -e 's/Say Khmer/My Khmer/g; s/Say English/My English/g'
    ```
-   Then put us back into the line `CREDIT` in `deck/publish/export.py` ("based on phrases from tabard.gg"): the license asks for
+   Then put us back into the line `CREDIT` in `deck/publish/export.py` ("based on phrases from saykhmer.com"): the license asks for
    it. Write the address and not our name, or the next run of the command changes that too.
    The first pages (`README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `.github/`) are about our site and our repository. If yours
-   is public, write your own: `git grep -nE 'tabard|samwhosung'` shows every address of ours.
+   is public, write your own: `git grep -nE 'saykhmer|samwhosung'` shows every address of ours.
 2. **The icons** in `app/public/`: `favicon.svg`, `pwa-192.png`, `pwa-512.png`, `maskable-512.png` (keep the edges
-   free), `apple-touch-icon.png` (180 x 180), and the same with `-en` for English Daily.
+   free), `apple-touch-icon.png` (180 x 180), and the same with `-en` for Say English.
 3. **The picture under a shared link:** `node deck/art/og.mjs` draws it again with the new name and icon
    (first `npm ci` and `npx playwright install chromium`).
 4. **About and Privacy**, in `app/src/web/lib/i18n/about.ts`, English and Khmer. They say who runs the app, where
@@ -95,7 +95,8 @@ gets its sounds from the site that stands there.
    site; the books and tables print it. `repository`: where your version is, if you share it; the app, the web pages and
    the books link there, and nowhere without that line.
 
-What the server answers to is only in `server.env`.
+What the server answers to is only in `server.env`. On the server everything is called `khmer-daily` (the service, the folders,
+the database): our apps' first name. Nobody sees it, so leave it.
 
 ## Updates, and going back
 
@@ -227,9 +228,10 @@ Do it early: what somebody learned without an account stays behind at the old ad
 were made. Whoever has an account signs in at the new address with their backup code, so let them make one first.
 
 1. Point the new domain at the server, like in step 1 above. The old one stays as it is.
-2. In `server.env`: the new address in `DOMAIN`, the old one in `MOVED_FROM`.
-3. On the server, in `/etc/khmer-daily.env`: the new address in `RP_ID`, and in `ORIGIN` with `https://`. Then
-   `systemctl restart khmer-daily`.
+2. In `server.env`: the new address in `DOMAIN`, the old one in `MOVED_FROM`. In the `package.json` at the top: the new
+   one in `homepage`, with `https://`. Then `npm run deck -- --sounds`: the books, tables and web pages print it.
+3. On the server, in `/etc/khmer-daily.env`: the new address in `RP_ID`, and in `ORIGIN` with `https://`. If the app gets a
+   new name too, also `RP_NAME`, which new passkeys carry. Then `systemctl restart khmer-daily`.
 4. At once `app/deploy/deploy.sh --provision`, then `app/deploy/deploy.sh`.
 
 From then on every old link leads to the same page at the new address. A phone that has the app on its Home Screen goes there

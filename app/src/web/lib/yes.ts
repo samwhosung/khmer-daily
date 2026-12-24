@@ -1,4 +1,4 @@
-// The two words for "yes", baat and jaa: what Khmer Daily asks instead of "are you a man or a
+// The two words for "yes", baat and jaa: what Say Khmer asks instead of "are you a man or a
 // woman?", because it's the reason it needs to know (decisions/0016).
 import type { Deck } from '@shared/content'
 import type { Settings } from '@shared/api'

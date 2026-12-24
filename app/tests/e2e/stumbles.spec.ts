@@ -31,7 +31,7 @@ test('“How to read the spelling” under the first new phrases opens the guide
   await expect(howToRead(page)).toHaveCount(0)
 })
 
-test('English Daily never offers a guide to its spelling', async ({ page }) => {
+test('Say English never offers a guide to its spelling', async ({ page }) => {
   await page.goto(`${EN}/`)
   await page.getByRole('button', { name: 'រំលង' }).click()
   await page.goto(`${EN}/study`)
@@ -151,7 +151,7 @@ test('a theme with many headings: a tap on one goes there, also far down the lis
   expect(row1.y).toBeLessThan(300)
 })
 
-test('English Daily: the answer to send is copied from the phrase page, a line that isn’t his to send isn’t', async ({ page, context }) => {
+test('Say English: the answer to send is copied from the phrase page, a line that isn’t his to send isn’t', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   const his = deckEn.notes.find((n) => n.reply && n.reply.by !== 'them')!
   const theirs = deckEn.notes.find((n) => n.reply?.by === 'them')!

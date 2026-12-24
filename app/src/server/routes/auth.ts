@@ -126,7 +126,7 @@ export function authRoutes({ db, config, webauthn, freeDisk }: AppDeps) {
     }
     const options = await generateRegistrationOptions({
       // The two apps share passkeys (one RP_ID), but each signs its own name under the ones it makes.
-      rpName: c.req.header('origin') === originFor('en', config.origin) ? config.rpName.replace('Khmer Daily', 'English Daily') : config.rpName,
+      rpName: c.req.header('origin') === originFor('en', config.origin) ? config.rpName.replace('Say Khmer', 'Say English') : config.rpName,
       rpID: config.rpId,
       userName,
       userDisplayName: userName,

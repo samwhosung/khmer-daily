@@ -86,7 +86,7 @@ test('say it: chosen in Settings and taken back, the phrase page shows the sides
   await expect(page.getByText(understanding, { exact: true })).toBeVisible()
 })
 
-test('say it: English Daily, for whoever learned it at school and never spoke', async ({ page }) => {
+test('say it: Say English, for whoever learned it at school and never spoke', async ({ page }) => {
   await page.goto(`${ORIGIN.replace('//', '//en.')}/`)
   const run = firstRun(page, intro.km.first.label)
   await run.getByRole('radio', { name: /យល់ច្រើន/ }).tap()

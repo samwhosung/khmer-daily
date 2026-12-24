@@ -9,9 +9,9 @@ it('nothing private or invented on the public pages', () => {
   for (const t of [texts.en, texts.km]) expect(flat(t)).not.toMatch(/@|\d+\.\d+\.\d+\.\d+|Kampot|កំពត/)
 })
 
-it('English Daily has nothing about bedroom talk, which it doesn’t have; who lent their voice reads Khmer, so it’s in both', () => {
+it('Say English has nothing about bedroom talk, which it doesn’t have; who lent their voice reads Khmer, so it’s in both', () => {
   expect(texts.km.privacy.sections).toHaveLength(texts.en.privacy.sections.length)
-  expect(flat(texts.km.privacy)).toContain('ថតសំឡេងឲ្យ Khmer Daily')
+  expect(flat(texts.km.privacy)).toContain('ថតសំឡេងឲ្យ Say Khmer')
   expect(flat(texts.en.privacy)).toContain('Bedroom')
   expect(flat(texts.km)).not.toMatch(/លើគ្រែ/)
 })

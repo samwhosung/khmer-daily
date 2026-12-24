@@ -38,16 +38,16 @@ REPO = PACKAGE.get("repository", "")
 
 LICENSE = "CC BY-SA 4.0"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
-CREDIT = f"Phrases and drawings from Khmer Daily ({SITE.split('//')[1]}), {LICENSE}"
+CREDIT = f"Phrases and drawings from Say Khmer ({SITE.split('//')[1]}), {LICENSE}"
 ABOUT = f"{phrasebook.TEXTS['khmer']['ai']} \"checked\" counts the Khmer speakers who called exactly this text right."
 FORMAT = 1  # goes up when a field is renamed or removed; a new field doesn't change it
 DRAWINGS = "drawings.zip"
 
 # course -> file names, the learner's app, and which built decks it is made of (who each one is for).
 COURSES = {
-    "khmer": {"name": "Khmer Daily", "file": "khmer-daily", "site": SITE,
+    "khmer": {"name": "Say Khmer", "file": "say-khmer", "site": SITE,
               "decks": [("men", "deck.json"), ("women", "deck-woman.json")], "art": [("", "art.json"), ("women/", "art-woman.json")]},
-    "english": {"name": "English Daily", "file": "english-daily", "site": SITE.replace("//", "//en."),
+    "english": {"name": "Say English", "file": "say-english", "site": SITE.replace("//", "//en."),
                 "decks": [("everyone", "deck-en.json")], "art": [("", "art-en.json")]},
 }
 
@@ -55,7 +55,7 @@ COURSES = {
 THEME_ART = ROOT / "app/src/web/components/phrases/groups.ts"
 YOU = {"L": "hear", "S": "say", "LS": "both"}
 
-# The columns, in order. "romanization" and "for" fall away for English Daily, and its English comes first.
+# The columns, in order. "romanization" and "for" fall away for Say English, and its English comes first.
 PHRASE = ["id", "for", "order", "level", "theme", "topic", "heading", "khmer", "romanization", "english", "words", "you",
           "context", "note", "reply_khmer", "reply_romanization", "reply_english", "situation", "checked"]
 TALK = ["id", "for", "line", "level", "title", "heading", "context", "who", "khmer", "romanization", "english", "words", "note", "checked"]
@@ -302,7 +302,7 @@ def picture(art, clear):
 
 def write_drawings(path, art):
     readme = (f"{CREDIT}\n{LICENSE_URL}\n\nOne drawing per phrase, named by the phrase's id in the tables.\n"
-              "khmer-daily/women/ has the ones that are different when the learner is a woman.\n"
+              "say-khmer/women/ has the ones that are different when the learner is a woman.\n"
               f"Not every phrase has a drawing yet. The solid orange bean is always the learner.\n" + (f"{REPO}\n" if REPO else ""))
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         def add(name, body):

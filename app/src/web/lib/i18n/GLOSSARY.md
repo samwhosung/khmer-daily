@@ -1,8 +1,8 @@
 # Interface text: how it works, and the Khmer glossary
 
 The interface speaks the learner's own language:
-- **Khmer Daily** (the Khmer course): the interface is English. This is the `en` object in each area file.
-- **English Daily** (the English course, at `en.` in front of the address): the interface is Khmer. This is the `km` object, typed `typeof en`, so a missing or mismatched string is a type error.
+- **Say Khmer** (the Khmer course): the interface is English. This is the `en` object in each area file.
+- **Say English** (the English course, at `en.` in front of the address): the interface is Khmer. This is the `km` object, typed `typeof en`, so a missing or mismatched string is a type error.
 
 The address decides which (decisions/0007); it never changes while a page is open.
 

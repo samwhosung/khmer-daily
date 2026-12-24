@@ -1,4 +1,4 @@
-"""The drawings: borrowed from Khmer Daily (art: on a phrase) and its own (english/art/)."""
+"""The drawings: borrowed from Say Khmer (art: on a phrase) and its own (english/art/)."""
 
 import hashlib
 import json
@@ -11,7 +11,7 @@ from .base import ART_FILE, ROOT
 
 
 def load_art(E, items, dialogues):
-    """app/content/art-en.json: Khmer Daily's drawing of the same thing (art: <its phrase id>), and the ones in
+    """app/content/art-en.json: Say Khmer's drawing of the same thing (art: <its phrase id>), and the ones in
     english/art/*.mjs. A borrowed one counts as clear without words only where both phrases say the same English."""
     source, deck = WEB / "art.json", WEB / "deck.json"
     wants = {it["id"]: it["art"] for it in items + dialogues if it.get("art")}
@@ -45,7 +45,7 @@ def load_art(E, items, dialogues):
         if not a:
             continue
         if a not in theirs["svg"] or a not in english:
-            E.err(f"{it['file']}:{it['id']}", f"art: Khmer Daily has no drawing for {a!r}")
+            E.err(f"{it['file']}:{it['id']}", f"art: Say Khmer has no drawing for {a!r}")
             continue
         svg[it["id"]] = theirs["svg"][a]
         if a in theirs["clear"] and plain(english[a]) == plain(it.get("en") or it.get("title_en")):

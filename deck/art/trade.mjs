@@ -1,4 +1,4 @@
-// English Daily: Khmer Daily's drawings with the places traded (KIT.md section 10).
+// Say English: Say Khmer's drawings with the places traded (KIT.md section 10).
 // export default trade({ 'en-hot-or-iced': ['hot-or-iced', 'waiter'], … }): the one named is now the learner, the learner a
 // foreigner (`friend`); true instead of a name trades the couple. A third entry: { fit: [scale, dx, dy] } pulls a picture
 // in whose new hair or cap would stick out, { ink: true } blackens what stayed orange in a picture without the learner.

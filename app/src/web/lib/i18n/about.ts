@@ -1,4 +1,4 @@
-// The About and Privacy pages, whole: English for Khmer Daily, Khmer for English Daily. Only those
+// The About and Privacy pages, whole: English for Say Khmer, Khmer for Say English. Only those
 // pages import this (their own chunk). Each app has its own text, not a translation of the other's.
 // The privacy page is a promise: when the app starts or stops keeping something, change it here, in
 // both languages, and the date with it.
@@ -33,9 +33,9 @@ interface AboutTexts {
 
 const en: AboutTexts = {
   about: {
-    title: 'About Khmer Daily',
+    title: 'About Say Khmer',
     intro:
-      'Hi, I’m Sam. I live in Cambodia and I’m learning Khmer too. Khmer Daily teaches everyday spoken Khmer: for the market, for work, for the dinner table. It’s free. No ads, nothing to buy, no account needed.',
+      'Hi, I’m Sam. I live in Cambodia and I’m learning Khmer too. Say Khmer teaches everyday spoken Khmer: for the market, for work, for the dinner table. It’s free. No ads, nothing to buy, no account needed.',
     sections: [
       {
         title: 'Good to know',
@@ -58,13 +58,13 @@ const en: AboutTexts = {
       {
         title: 'The small print',
         parts: [
-          'I do my best, but I can’t promise that everything is right or that the app is always online. Khmer Daily isn’t a newspaper, and it isn’t connected to one, or to any school or company.',
+          'I do my best, but I can’t promise that everything is right or that the app is always online. Say Khmer isn’t connected to any school or company.',
         ],
       },
       {
         title: 'Made by one person',
         parts: ['I’m one person, and I make this with AI. If I ever stop, the phrases on your phone keep working.'],
-        link: { text: 'Print the phrasebook (PDF)', href: '/files/khmer-daily-phrasebook.pdf' },
+        link: { text: 'Print the phrasebook (PDF)', href: '/files/say-khmer-phrasebook.pdf' },
       },
       ...(REPO
         ? [
@@ -79,7 +79,7 @@ const en: AboutTexts = {
   },
   privacy: {
     title: 'Privacy',
-    intro: 'Khmer Daily is free, with no ads and no trackers. I don’t sell your data or give it to advertisers, and you don’t need an account.',
+    intro: 'Say Khmer is free, with no ads and no trackers. I don’t sell your data or give it to advertisers, and you don’t need an account.',
     sections: [
       {
         title: 'On your phone',
@@ -98,7 +98,7 @@ const en: AboutTexts = {
             'your answers: which phrase, Got it or Not yet, when, and how long you took. Also the phrases you saved or hid.',
             'your settings, such as whether you say baat or jaa and what you need Khmer for.',
           ],
-          'An account needs no password, email address or phone number. The same account works in Khmer Daily and English Daily.',
+          'An account needs no password, email address or phone number. The same account works in Say Khmer and Say English.',
         ],
       },
       {
@@ -163,9 +163,9 @@ const en: AboutTexts = {
 
 const km: AboutTexts = {
   about: {
-    title: 'អំពី English Daily',
+    title: 'អំពី Say English',
     intro:
-      'សួស្តី ខ្ញុំឈ្មោះ Sam ជាជនបរទេសរស់នៅកម្ពុជា ហើយខ្ញុំក៏កំពុងរៀនភាសាខ្មែរដែរ។ English Daily ជួយបងប្អូនខ្មែរឲ្យចេះភាសាអង់គ្លេស ដែលត្រូវការពេលធ្វើការ និងក្នុងជីវិតប្រចាំថ្ងៃ។ ប្រើដោយឥតគិតថ្លៃ៖ គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានអ្វីត្រូវទិញ ហើយមិនចាំបាច់មានគណនីទេ។',
+      'សួស្តី ខ្ញុំឈ្មោះ Sam ជាជនបរទេសរស់នៅកម្ពុជា ហើយខ្ញុំក៏កំពុងរៀនភាសាខ្មែរដែរ។ Say English ជួយបងប្អូនខ្មែរឲ្យចេះភាសាអង់គ្លេស ដែលត្រូវការពេលធ្វើការ និងក្នុងជីវិតប្រចាំថ្ងៃ។ ប្រើដោយឥតគិតថ្លៃ៖ គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានអ្វីត្រូវទិញ ហើយមិនចាំបាច់មានគណនីទេ។',
     sections: [
       {
         title: 'គួរដឹង',
@@ -186,12 +186,12 @@ const km: AboutTexts = {
       },
       {
         title: 'រឿងតូចតាចផ្សេងទៀត',
-        parts: ['ខ្ញុំខំធ្វើឲ្យល្អ តែមិនអាចសន្យាថាអ្វីៗត្រូវទាំងអស់ ឬកម្មវិធីប្រើបានគ្រប់ពេលទេ។ ឈ្មោះ English Daily ស្តាប់ទៅដូចឈ្មោះកាសែត តែវាមិនមែនជាកាសែតទេ ហើយក៏មិនមែនរបស់សាលា ឬក្រុមហ៊ុនណាដែរ។'],
+        parts: ['ខ្ញុំខំធ្វើឲ្យល្អ តែមិនអាចសន្យាថាអ្វីៗត្រូវទាំងអស់ ឬកម្មវិធីប្រើបានគ្រប់ពេលទេ។ Say English មិនមែនរបស់សាលា ឬក្រុមហ៊ុនណាទេ។'],
       },
       {
         title: 'ខ្ញុំធ្វើតែម្នាក់ឯង',
         parts: ['ខ្ញុំធ្វើកម្មវិធីនេះតែម្នាក់ឯង ដោយមាន AI ជួយ។ បើថ្ងៃណាមួយខ្ញុំឈប់ធ្វើ ឃ្លាដែលមាននៅក្នុងទូរស័ព្ទរបស់អ្នក នៅតែប្រើបាន។'],
-        link: { text: 'បោះពុម្ពសៀវភៅឃ្លា (PDF)', href: '/files/english-daily-phrasebook.pdf' },
+        link: { text: 'បោះពុម្ពសៀវភៅឃ្លា (PDF)', href: '/files/say-english-phrasebook.pdf' },
       },
       ...(REPO
         ? [
@@ -206,7 +206,7 @@ const km: AboutTexts = {
   },
   privacy: {
     title: 'ឯកជនភាព',
-    intro: 'English Daily ប្រើដោយឥតគិតថ្លៃ គ្មានការផ្សាយពាណិជ្ជកម្ម ហើយមិនតាមដានអ្នកទេ។ ខ្ញុំមិនលក់ព័ត៌មានរបស់អ្នកទេ ហើយក៏មិនឲ្យវាទៅក្រុមហ៊ុនផ្សាយពាណិជ្ជកម្មដែរ។ អ្នកមិនចាំបាច់មានគណនីទេ។',
+    intro: 'Say English ប្រើដោយឥតគិតថ្លៃ គ្មានការផ្សាយពាណិជ្ជកម្ម ហើយមិនតាមដានអ្នកទេ។ ខ្ញុំមិនលក់ព័ត៌មានរបស់អ្នកទេ ហើយក៏មិនឲ្យវាទៅក្រុមហ៊ុនផ្សាយពាណិជ្ជកម្មដែរ។ អ្នកមិនចាំបាច់មានគណនីទេ។',
     sections: [
       {
         title: 'នៅលើទូរស័ព្ទរបស់អ្នក',
@@ -225,7 +225,7 @@ const km: AboutTexts = {
             'ចម្លើយរបស់អ្នក៖ ឃ្លាណា ចាំបាន ឬមិនទាន់ចាំ ពេលណា និងប្រើពេលប៉ុន្មាន។ ហើយនិងឃ្លាដែលអ្នកបានរក្សាទុក ឬលាក់។',
             'ការកំណត់របស់អ្នក ដូចជា អ្នករៀនអង់គ្លេសសម្រាប់ធ្វើអី។',
           ],
-          'បង្កើតគណនីមិនត្រូវការពាក្យសម្ងាត់ អ៊ីមែល ឬលេខទូរស័ព្ទទេ។ គណនីតែមួយប្រើបានទាំង English Daily និង Khmer Daily។',
+          'បង្កើតគណនីមិនត្រូវការពាក្យសម្ងាត់ អ៊ីមែល ឬលេខទូរស័ព្ទទេ។ គណនីតែមួយប្រើបានទាំង Say English និង Say Khmer។',
         ],
       },
       {
@@ -254,8 +254,8 @@ const km: AboutTexts = {
         ],
       },
       {
-        // Recording is for Khmer Daily, but the people who do it read this page.
-        title: 'បើអ្នកបានថតសំឡេងឲ្យ Khmer Daily',
+        // Recording is for Say Khmer, but the people who do it read this page.
+        title: 'បើអ្នកបានថតសំឡេងឲ្យ Say Khmer',
         parts: [
           'អ្នករៀនខ្មែរឮសំឡេងដែលអ្នកថត តែមិនដែលឃើញឈ្មោះអ្នកទេ។ ខ្ញុំរក្សាទុកវានៅលើម៉ាស៊ីនមេ និងក្នុងកុំព្យូទ័ររបស់ខ្ញុំ ជាមួយឈ្មោះនៅលើតំណរបស់អ្នក និងថ្ងៃដែលអ្នកបានយល់ព្រម។ ខ្ញុំមិនឲ្យវាទៅអ្នកផ្សេងទេ ហើយមិនយកវាទៅបង្កើតសំឡេងកុំព្យូទ័រទេ។',
           'ប្តូរចិត្តហើយ? ប្រាប់អ្នកដែលផ្ញើតំណមក ឬសរសេរមកខ្ញុំ។ ខ្ញុំនឹងលុបសំឡេងដែលអ្នកបានថត ហើយដកវាចេញពីកម្មវិធី។ វាបាត់ពីច្បាប់ចម្លងរបស់ម៉ាស៊ីនមេ ក្នុងរយៈពេល 30 ថ្ងៃ។ តែបើមានគេរក្សាទុកក្នុងទូរស័ព្ទរបស់គេហើយ ខ្ញុំយកវាមកវិញមិនបានទេ។',

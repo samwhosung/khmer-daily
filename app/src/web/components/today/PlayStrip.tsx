@@ -11,7 +11,7 @@ import { Art } from '../Art'
 interface Tile {
   key: Exclude<keyof Strings<'play'>['strip'], 'label'>
   to: string
-  /** The phrase whose drawing stands for it, picked to be read at 44 px: Khmer Daily's, then English Daily's. */
+  /** The phrase whose drawing stands for it, picked to be read at 44 px: Say Khmer's, then Say English's. */
   art: [km: string, en: string]
   /** Where that isn't drawn, or not loaded yet. */
   emoji: string
@@ -30,7 +30,7 @@ const MIX: Tile = { key: 'mix', to: '/play/mix', art: ['ill-take-both', 'en-bar-
 
 /**
  * In the order in which they open for a newcomer, so that a new one comes at the end and the others stay where they are
- * (counted in the built decks). In English Daily the numbers are there from the second day on.
+ * (counted in the built decks). In Say English the numbers are there from the second day on.
  */
 const TILES: Record<Course, Tile[]> = { km: [PACKS, ...GAMES, NUMBERS, MIX], en: [PACKS, NUMBERS, ...GAMES, MIX] }
 

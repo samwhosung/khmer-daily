@@ -30,7 +30,7 @@ function sharesOf(deck: Deck, theme: string): ReadonlyMap<string, number> {
   return of.get(theme) ?? new Map()
 }
 
-/** A fifth of a theme is of his topics: it's his (repairs are a fourth of English Daily's "Work in a house"). */
+/** A fifth of a theme is of his topics: it's his (repairs are a fourth of Say English's "Work in a house"). */
 const HIS = 0.2
 /** A third of it is for everyone: it's everyone's, whatever the rest is ("Family" is half "Your Khmer roots"). */
 const EVERYONES = 1 / 3

@@ -5,12 +5,12 @@ import { TO_A_FRIEND } from '../../lib/i18n/help'
 import { Card } from '../ui/Card'
 import { useAsk } from './AskFriend'
 
-/** /help, for this app's phrases: it lives at Khmer Daily's address. */
+/** /help, for this app's phrases: it lives at Say Khmer's address. */
 export const helpUrl = (course: 'km' | 'en') => (course === 'en' ? `${otherAppUrl()}help?app=en` : '/help')
 
 /**
- * In Settings. Khmer Daily's learners can't check Khmer themselves: they send the page to somebody who can.
- * English Daily's speak it, so theirs opens it.
+ * In Settings. Say Khmer's learners can't check Khmer themselves: they send the page to somebody who can.
+ * Say English's speak it, so theirs opens it.
  */
 export function HelpRow() {
   const t = useT('help')

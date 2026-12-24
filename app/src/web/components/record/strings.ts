@@ -1,5 +1,5 @@
 // Record mode's interface text: Khmer first (the recorders are Khmer speakers), English beside
-// it, smaller. Hardcoded here, not in lib/i18n: these screens only exist in Khmer Daily, for
+// it, smaller. Hardcoded here, not in lib/i18n: these screens only exist in Say Khmer, for
 // the people recording it, and always show both languages.
 import type { RecordVoice, SkipReason } from '@shared/api'
 import type { RecordBatch } from '../../lib/recordQueue'

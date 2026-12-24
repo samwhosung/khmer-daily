@@ -7,7 +7,7 @@ export interface Config {
   rpName: string
   /** Exact origin of the web app, e.g. https://khmer.example.com (no trailing slash). */
   origin: string
-  /** Every origin the apps are served from: ORIGIN (Khmer Daily) and its en. twin (English Daily, decisions/0007). */
+  /** Every origin the apps are served from: ORIGIN (Say Khmer) and its en. twin (Say English, decisions/0007). */
   origins: string[]
   /** Sign-ups are open; this caps how many. Only a safety net: free disk is the real limit (disk.ts). */
   maxUsers: number
@@ -81,7 +81,7 @@ export function loadConfig(env: Record<string, string | undefined>, cwd = proces
 
   return {
     rpId: rpId!,
-    rpName: get('RP_NAME') ?? 'Khmer Daily',
+    rpName: get('RP_NAME') ?? 'Say Khmer',
     origin,
     origins: [origin, originFor('en', origin)],
     maxUsers,

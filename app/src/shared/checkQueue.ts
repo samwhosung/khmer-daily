@@ -15,12 +15,12 @@ export interface CheckItem {
   key: string
   noteId: string
   lines: CheckLine[]
-  /** Who says it, where; and in Khmer, where Khmer Daily's English line has that (deck/situations.tsv). */
+  /** Who says it, where; and in Khmer, where Say Khmer's English line has that (deck/situations.tsv). */
   ctx?: string
   ctxKm?: string
   /** A conversation's title. */
   title?: string
-  /** Whose Khmer Daily has it in these words, when a man's and a woman's Khmer differ; `heard`: others say it to them. */
+  /** Whose Say Khmer has it in these words, when a man's and a woman's Khmer differ; `heard`: others say it to them. */
   learner?: 'man' | 'woman'
   heard?: boolean
   /** Death, an accident, illness, theft: /help doesn't ask for many of those in a row. */
@@ -62,7 +62,7 @@ function noteItem(note: CheckNote, learner?: CheckItem['learner'], ways?: string
   return itemOf({ noteId: note.id, lines, ctx: note.ctx, ...(note.ctx && Object.hasOwn(when, note.ctx) && { ctxKm: when[note.ctx] }), ...(talk && { title: note.en }), ...(learner && { learner, ...(note.dir === 'L' && { heard: true }) }), ...(ways?.length && !talk && { ways }) })
 }
 
-/** `decks`: the course's deck; for Khmer Daily the man's, then the woman's. */
+/** `decks`: the course's deck; for Say Khmer the man's, then the woman's. */
 export function buildCheckItems(course: Course, decks: readonly CheckDeck[], questions: readonly CheckQuestion[], adult: boolean, ways: Asked['ways'] = {}, when: Asked['when'] = {}): CheckItem[] {
   const [first, hers] = decks
   const notes = new Map(first.notes.map((n) => [n.id, n]))

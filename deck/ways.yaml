@@ -2,7 +2,7 @@
 # don't have to type. Written by AI, so none of it is better than ours until somebody who speaks Khmer has picked it.
 # One line a phrase, in study order; phrases with a question of their own have theirs in questions.yaml (`or`).
 
-# --- Khmer Daily: the emergency phrases, then the first phrases ---
+# --- Say Khmer: the emergency phrases, then the first phrases ---
 
 help: ["ជួយខ្ញុំផង!"]
 take-me-to-hospital: ["ជួយជូនខ្ញុំទៅពេទ្យផង", "ដឹកខ្ញុំទៅពេទ្យផង"]
@@ -283,7 +283,7 @@ fam-mom: ["ម៉ែ"]
 hurts-a-little: ["ឈឺតិចៗ", "រាងឈឺបន្តិច"]
 dont-know-how-to-say-in-khmer: ["អត់ដឹងនិយាយជាខ្មែរថាម៉េចទេ", "អត់ដឹងខ្មែរគេហៅថាម៉េចទេ"]
 
-# --- Khmer Daily: the next thousand ---
+# --- Say Khmer: the next thousand ---
 
 hello: ["ជម្រាបសួរ", "សួស្តីបង"]
 thanks: ["អរគុណបង", "អរគុណច្រើន"]
@@ -1203,7 +1203,7 @@ chicken-stir-fried-ginger: ["មាន់ឆាខ្ញី", "ឆាខ្ញ�
 please-go-home-now: ["អញ្ជើញទៅផ្ទះវិញទៅ", "សូមអញ្ជើញទៅផ្ទះវិញ"]
 my-child-drank-this: ["កូនខ្ញុំផឹកអាហ្នឹងចូលហើយ!", "កូនខ្ញុំលេបអានេះចូលហើយ!"]
 
-# --- English Daily: other ways to put the Khmer meaning ---
+# --- Say English: other ways to put the Khmer meaning ---
 
 en-hello: ["ជម្រាបសួរ"]
 en-thank-you: ["សូមអរគុណ"]
@@ -1323,7 +1323,7 @@ en-story-and-then-what-happened: ["រួចម៉េចទៀត?", "ក្រ�
 en-hate-mosquitoes: ["ខ្ញុំស្អប់មូសមែនទែន!", "ធុញនឹងមូសណាស់!"]
 en-thats-a-good-idea: ["គំនិតល្អណាស់", "គំនិតល្អតើ"]
 
-# --- English Daily: the next five hundred ---
+# --- Say English: the next five hundred ---
 
 en-its-10-dollars: ["អាហ្នឹងដប់ដុល្លារ", "ថ្លៃដប់ដុល្លារ"]
 en-dont-speak-english: ["សុំទោស ខ្ញុំមិនចេះអង់គ្លេសទេ", "សុំទោស ខ្ញុំនិយាយអង់គ្លេសអត់បានទេ", "សូមទោស ខ្ញុំអត់ចេះភាសាអង់គ្លេសទេ"]

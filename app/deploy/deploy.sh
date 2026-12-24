@@ -14,7 +14,7 @@
 # the server is stopped, about a second (installed apps carry on as if offline). The old one stays as
 # app.prev, so --rollback is instant. Content isn't rolled back: card ids only ever grow
 # (deck/khmer/ids/shipped.txt), so an older app studies a newer deck fine. It may only show the tile of a game it can't
-# open yet (English Daily's app from before Christmas 2026 goes back to Today), until it's reloaded. So phrases for
+# open yet (Say English's app from before Christmas 2026 goes back to Today), until it's reloaded. So phrases for
 # a new game go out together with the app, not with --content-only before it. Production refuses decks without a
 # card that is live now: an old folder can't take away what people are learning.
 set -euo pipefail
@@ -224,7 +224,7 @@ for file in content/deck.json content/deck-woman.json content/deck-en.json conte
   echo "$name is live (ETag $live_etag)"
 done
 # The books and tables (decisions/0023): teachers have these addresses.
-book=files/$([[ $SITE = en.* ]] && echo english || echo khmer)-daily-phrasebook.pdf
+book=files/say-$([[ $SITE = en.* ]] && echo english || echo khmer)-phrasebook.pdf
 if [ ! -f "content/$book" ]; then
   echo "no files to download: this content was built without them"
 elif grep -qi '^content-type: application/pdf' <<<"$(curl -fsSI --max-time 20 "https://$SITE/$book")"; then
@@ -234,11 +234,11 @@ elif $content_only; then
 else
   die "https://$SITE/$book doesn't answer with the book"
 fi
-# English Daily (decisions/0007): the same server at en. in front.
+# Say English (decisions/0007): the same server at en. in front.
 for address in "${ADDRESSES[@]}"; do
   [[ $address = en.* ]] || continue
   en_manifest=$(curl -fsS --max-time 20 "https://$address/manifest.webmanifest") || die "https://$address isn't answering"
-  grep -q '"English Daily"' <<<"$en_manifest" || die "$address answers but isn't English Daily"
-  echo "$address is English Daily"
+  grep -q '"Say English"' <<<"$en_manifest" || die "$address answers but isn't Say English"
+  echo "$address is Say English"
 done
 step "Deployed to https://$SITE"

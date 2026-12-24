@@ -1,4 +1,4 @@
-// Interface text: the numbers to call (Khmer Daily only: whoever uses English Daily can call in Khmer).
+// Interface text: the numbers to call (Say Khmer only: whoever uses Say English can call in Khmer).
 const en = {
   numbers: 'Emergency numbers',
   ambulance: 'Ambulance',

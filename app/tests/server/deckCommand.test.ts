@@ -153,7 +153,7 @@ it('--release takes only decks that a finished build made from what is in deck/ 
   run(['--sounds'])
   both({ code: 0 })
   write('deck/english/phrases/a.yaml', 'and another')
-  write('deck/art/build.mjs', 'process.exit(1)') // Khmer Daily is new, English Daily still the old one
+  write('deck/art/build.mjs', 'process.exit(1)') // Say Khmer is new, Say English still the old one
   expect(run(['--sounds']).code).toBe(1)
   expect(existsSync(file('app/content/deck-en.json'))).toBe(true)
   both(refused)

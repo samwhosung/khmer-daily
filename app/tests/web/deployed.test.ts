@@ -23,11 +23,11 @@ it('what deploy.sh turns off is off; everything is on without it', async () => {
   // Links to the repository: only when the package.json above app/ names one.
   expect((await appAt('https://example.com', {})).REPO).toBe(JSON.parse(readFileSync('../package.json', 'utf8')).repository ?? '')
   expect((await appAt('https://example.com', { VITE_REPO: 'https://git.example.com/me/mine' })).REPO).toBe('https://git.example.com/me/mine')
-  // English Daily's voice is a good model for its sounds.
+  // Say English's voice is a good model for its sounds.
   expect(await appAt('https://en.example.com', off)).toMatchObject({ SOUNDS_ON: true, OTHER_APP_ON: false })
 })
 
-it('Khmer Daily’s privacy page speaks of recording yourself exactly where Sounds, which lets you, is shown', async () => {
+it('Say Khmer’s privacy page speaks of recording yourself exactly where Sounds, which lets you, is shown', async () => {
   const says = (page: PageText) => JSON.stringify(page).includes('If you record yourself')
   expect(says((await appAt('https://example.com', { VITE_SOUNDS: 'on' })).about.en.privacy)).toBe(true)
   expect(says((await appAt('https://example.com', { VITE_SOUNDS: 'off' })).about.en.privacy)).toBe(false)
@@ -48,6 +48,6 @@ it('About links to the repository only where there is one; the rest of the page 
     expect(more.slice(0, -1)).toEqual(less)
     expect(JSON.stringify(closed[lang])).not.toMatch(/github/i)
     // The book to print is the site's own (/files), so it's there either way.
-    expect(less.at(-1)!.link!.href).toMatch(/^\/files\/[a-z]+-daily-phrasebook\.pdf$/)
+    expect(less.at(-1)!.link!.href).toMatch(/^\/files\/say-[a-z]+-phrasebook\.pdf$/)
   }
 })

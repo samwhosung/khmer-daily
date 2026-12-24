@@ -1,4 +1,4 @@
-"""English Daily, from the files to the app: the steps in order."""
+"""Say English, from the files to the app: the steps in order."""
 
 import hashlib
 import json

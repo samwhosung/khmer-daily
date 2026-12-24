@@ -57,8 +57,8 @@ export interface Settings {
    */
   minutesPerDay?: number
   /**
-   * Who speaks: Khmer Daily has a deck for a man and one for a woman (decisions/0016). Missing: he was never
-   * asked (anyone from before the question), and gets the man's as always. Khmer Daily only.
+   * Who speaks: Say Khmer has a deck for a man and one for a woman (decisions/0016). Missing: he was never
+   * asked (anyone from before the question), and gets the man's as always. Say Khmer only.
    */
   learner?: 'man' | 'woman'
   /**
@@ -69,7 +69,7 @@ export interface Settings {
   /**
    * Bedroom talk and strong swearing (Note.adult). Off = those phrases are nowhere in the app
    * (lib/adult.ts). Has no default here: a new person starts with off, someone who already has
-   * answers with on, and the choice is written down the first time it's known. Khmer Daily only.
+   * answers with on, and the choice is written down the first time it's known. Say Khmer only.
    */
   adult?: boolean
 }

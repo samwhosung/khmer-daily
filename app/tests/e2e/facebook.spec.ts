@@ -259,7 +259,7 @@ test('a shared phrase: a stranger reads what this is and can start; Send to a fr
   await page.addInitScript(() => Object.defineProperty(navigator, 'share', { value: undefined }))
   const note = noteByEnglish('How much?')
   await page.goto(`/phrases/${note.id}?fbclid=abc`)
-  const line = page.getByRole('link', { name: /^Khmer Daily: [\d,]+ everyday phrases like this/ })
+  const line = page.getByRole('link', { name: /^Say Khmer: [\d,]+ everyday phrases like this/ })
   await expect(line).toContainText((Math.floor(shownNotes.filter((n) => !isDialogue(n)).length / 100) * 100).toLocaleString('en-US'))
   await expect(page.getByRole('heading', { name: 'Your progress' })).toHaveCount(0) // he has none
 
@@ -312,7 +312,7 @@ test('a shared phrase that isn’t in his deck, or is 18+: a stranger still read
   const read = (file: string) => (JSON.parse(readFileSync(new URL(`../../content/${file}`, import.meta.url), 'utf8')) as Deck).notes
   const his = new Set(read('deck.json').map((n) => n.id))
   const onlyHers = read('deck-woman.json').find((n) => !his.has(n.id) && !n.adult)!
-  const line = page.getByRole('link', { name: /^Khmer Daily: [\d,]+ everyday phrases like this/ })
+  const line = page.getByRole('link', { name: /^Say Khmer: [\d,]+ everyday phrases like this/ })
   await page.goto(`/phrases/${onlyHers.id}`)
   await expect(page.getByText('Can’t find this phrase')).toBeVisible()
   await expect(line).toBeVisible()
@@ -417,5 +417,5 @@ test('someone who has been here before sees no welcome while it loads, but does 
   await expect(hello(page).getByText('Free. No account needed.')).toBeHidden()
   await page.clock.fastForward(10_500)
   await expect(hello(page).getByRole('link', { name: 'Try again' })).toBeVisible()
-  await expect(hello(page).getByText('Khmer Daily')).toBeVisible()
+  await expect(hello(page).getByText('Say Khmer')).toBeVisible()
 })

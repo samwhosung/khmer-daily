@@ -2,7 +2,7 @@
 // Khmer course's interface; km is the English course's (Khmer UI). See GLOSSARY.md.
 const en = {
   title: 'Settings',
-  /** After "Khmer Daily" at the bottom of Settings. */
+  /** After "Say Khmer" at the bottom of Settings. */
   footer: (version: string, phrases: string) => `· version ${version} · ${phrases} phrases`,
   /** A settings row's − and + buttons (StepperRow). */
   stepper: {
@@ -46,7 +46,7 @@ const en = {
     send: 'Send',
     thanks: 'Thanks! Sent.',
   },
-  otherApp: { lead: 'Know someone who speaks Khmer?', name: 'English Daily', what: 'teaches them English' },
+  otherApp: { lead: 'Know someone who speaks Khmer?', name: 'Say English', what: 'teaches them English' },
   offline: {
     downloading: 'Downloading audio',
     saving: (done: string, total: string) => `Saving ${done} of ${total} clips…`,
@@ -86,7 +86,7 @@ const en = {
   /** Sign-in and passkey errors (lib/auth.ts authErrorMessage). */
   auth: {
     unsupported: 'Your fingerprint, face or screen lock doesn’t work in this browser. Use your backup code, or open the app in Chrome or Safari.',
-    alreadyRegistered: 'This device already has a passkey for Khmer Daily. Use “Sign in” instead.',
+    alreadyRegistered: 'This device already has a passkey for Say Khmer. Use “Sign in” instead.',
     badDomain: 'Passkeys don’t work on this address. Open the app from its https:// link.',
     canceled: 'That didn’t go through. Try again whenever you’re ready.',
     offline: 'Can’t connect right now. Check your internet and try again.',
@@ -162,7 +162,7 @@ const km: typeof en = {
     send: 'ផ្ញើ',
     thanks: 'អរគុណ! បានផ្ញើហើយ។',
   },
-  otherApp: { lead: 'ស្គាល់ជនបរទេសដែលចង់រៀនខ្មែរ?', name: 'Khmer Daily', what: 'បង្រៀនគេនិយាយខ្មែរ' },
+  otherApp: { lead: 'ស្គាល់ជនបរទេសដែលចង់រៀនខ្មែរ?', name: 'Say Khmer', what: 'បង្រៀនគេនិយាយខ្មែរ' },
   offline: {
     downloading: 'កំពុងទាញយកសំឡេង',
     saving: (done, total) => `កំពុងរក្សាទុកសំឡេង ${done}/${total}…`,

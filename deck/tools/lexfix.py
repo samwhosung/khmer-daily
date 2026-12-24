@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Change a word in the lexicon. An English word: English Daily's lexicon.
+"""Change a word in the lexicon. An English word: Say English's lexicon.
 
     tools/lexfix.py ខ្លះ roman=klah
     tools/lexfix.py ម្រេច gloss=pepper
     tools/lexfix.py ខ្មាស់ km=ខ្មាស          (rename the key; content files must match)
     tools/lexfix.py ខ្មាស់ delete
-    tools/lexfix.py "take off" gloss=ដោះ      (English Daily: en=, gloss=, delete)
+    tools/lexfix.py "take off" gloss=ដោះ      (Say English: en=, gloss=, delete)
 """
 import sys
 import unicodedata

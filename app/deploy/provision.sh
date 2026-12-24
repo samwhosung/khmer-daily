@@ -12,7 +12,7 @@
 set -euo pipefail
 
 : "${DOMAIN:?use deploy/deploy.sh --provision}" "${ADDRESSES:?}" "${MOVED_FROM=}" "${KEEP_ACTIVE=}"
-RP_NAME="Khmer Daily"
+RP_NAME="Say Khmer"
 NODE_MAJOR=24
 ROOT=/opt/khmer-daily
 ENV_FILE=/etc/khmer-daily.env
@@ -82,7 +82,7 @@ caddy version
 # This is the override from Caddy's documentation (exit code 1 = a broken config: trying again won't help).
 install -d -m 755 /etc/systemd/system/caddy.service.d
 cat >/etc/systemd/system/caddy.service.d/restart.conf <<'EOF'
-# Managed by Khmer Daily's deploy/provision.sh.
+# Managed by Say Khmer's deploy/provision.sh.
 [Service]
 RestartPreventExitStatus=1
 Restart=on-failure
@@ -107,7 +107,7 @@ else
   (
     umask 077
     cat >"$ENV_FILE" <<EOF
-# Khmer Daily server settings, read by khmer-daily.service.
+# Say Khmer server settings, read by khmer-daily.service.
 # Passkeys are bound to RP_ID: it must be the domain users open (no scheme or port).
 RP_ID=$DOMAIN
 ORIGIN=https://$DOMAIN
@@ -130,7 +130,7 @@ fi
 step "systemd unit"
 cat >"$UNIT.tmp" <<EOF
 [Unit]
-Description=Khmer Daily
+Description=Say Khmer
 After=network-online.target
 Wants=network-online.target
 # Skipped (not crash-looping) until the first deploy has uploaded the server.
@@ -209,7 +209,7 @@ EOS
 chmod 755 /usr/local/sbin/khmer-daily-backup
 cat >/etc/systemd/system/khmer-daily-backup.service <<UNITEOF
 [Unit]
-Description=Khmer Daily database backup
+Description=Say Khmer database backup
 ConditionPathExists=$ROOT/data/khmer-daily.sqlite
 
 [Service]
@@ -229,7 +229,7 @@ PrivateTmp=true
 UNITEOF
 cat >/etc/systemd/system/khmer-daily-backup.timer <<UNITEOF
 [Unit]
-Description=Daily Khmer Daily database backup
+Description=Daily Say Khmer database backup
 
 [Timer]
 OnCalendar=daily
@@ -286,7 +286,7 @@ EOJS
 fi
 site="$SITES/khmer-daily.caddy"
 cat >"$site.tmp" <<EOF
-# Khmer Daily, and English Daily at en. (decisions/0007). Managed by deploy/provision.sh: re-running it overwrites this file.
+# Say Khmer, and Say English at en. (decisions/0007). Managed by deploy/provision.sh: re-running it overwrites this file.
 $www
 $moved
 ${ADDRESSES// /, } {

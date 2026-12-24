@@ -6,7 +6,7 @@ import { openerFor, OPENERS } from '@web/lib/openers'
 import { buildQueue, computeStates } from '@web/lib/scheduler'
 import { deck as base } from './fixtures/deck'
 
-// English Daily's openers have en- ids: each deck has its own only.
+// Say English's openers have en- ids: each deck has its own only.
 const withOpeners = (ids: string[]): Deck => ({ ...base, levels: [{ level: 1, pos: 50 }], notes: [...base.notes, ...ids.map((id, i) => ({ ...base.notes[0], id, pos: 20 + i }))] })
 const ids = OPENERS.map(([id]) => id).filter((id) => !id.startsWith('en-'))
 const deck = withOpeners(ids)
@@ -60,7 +60,7 @@ describe('greeting', () => {
     expect(opener([met('eaten-yet', at(5, 9))], now, { newPerDay: 50 })).toBeNull()
   })
 
-  it('English Daily: the greeting of the hour, "How are you?" when he hasn’t met it', () => {
+  it('Say English: the greeting of the hour, "How are you?" when he hasn’t met it', () => {
     const en = OPENERS.map(([id]) => id).filter((id) => id.startsWith('en-'))
     const deck = withOpeners([...en, 'en-how-are-you'])
     const say = (day: number, h: number, known: string[] = en) => opener(known.map((id) => met(id, at(5, 9))), at(day, h), {}, deck)

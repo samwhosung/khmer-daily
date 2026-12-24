@@ -1,7 +1,7 @@
 import * as K from '../../art/kit.mjs'
 import * as Q from '../../art/poses.mjs'
 const { bean, bubble, thing, arm, ask, badge, arrow, dot, group, path, txt, tickDashed, SIZE, I, Y, P, S } = K
-// Monday to Friday, a gap, the weekend (as in Khmer Daily's 03a.mjs); day n is the orange one
+// Monday to Friday, a gap, the weekend (as in Say Khmer's 03a.mjs); day n is the orange one
 const week = (n, y, x0 = 21, q = 12, k = 1) => [0, 1, 2, 3, 4, 5.5, 6.5].map((x, i) => (i === n - 1 ? dot(x0 + x * q, y, 6.5 * k, Y) : dot(x0 + x * q, y, 3.7 * k))).join('')
 const pencil = (x, y, s, rot) => group(x, y, s, rot, path('M-5-16H5V8L0 18L-5 8Z', { f: S, s: P, w: 13 }) + path('M-5-16H5V8L0 18L-5 8Z', { f: S }) + path('M0 17V15', { w: 6 }))
 const WAT = '<g stroke-width="6.5"><path fill="var(--paper)" d="M-28 18V11H-26V4H-24V-3Q-23-8-20-13Q-17-8-16-3V4H-14V11H-12V1H-9.5V-8H-7V-17Q-5-25 0-31Q5-25 7-17V-8H9.5V1H12V11H14V4H16V-3Q17-8 20-13Q23-8 24-3V4H26V11H28V18Z"/></g>'

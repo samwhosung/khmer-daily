@@ -34,7 +34,7 @@ def load_items(E, lex):
             if iid in seen:
                 E.err(where, f"duplicate id (also in {seen[iid]})")
             if str(iid).startswith("en-"):
-                E.err(where, "en- ids belong to the English course (the app counts them as English Daily's)")
+                E.err(where, "en- ids belong to the English course (the app counts them as Say English's)")
             seen[iid] = path.name
             unknown = set(it) - ITEM_KEYS
             it = for_learner(E, where, it, E.who)

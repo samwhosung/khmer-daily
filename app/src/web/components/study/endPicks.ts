@@ -17,7 +17,7 @@ export interface EndPhrase {
   to?: { r: string; audio: string }
 }
 
-/** Two of these are the same when he learns the same from them (not by meaning: in English Daily two can share their Khmer). One answer to two lines is two. */
+/** Two of these are the same when he learns the same from them (not by meaning: in Say English two can share their Khmer). One answer to two lines is two. */
 export const phraseKey = (p: EndPhrase): string => (p.to ? `${p.to.r} ${p.r}` : p.r)
 
 /** What a card asked him for, to hear once more: on a reply card his answer, otherwise the phrase itself. */
@@ -39,7 +39,7 @@ export function missedToday(deck: Deck, states: Map<string, CardState>, settings
     const phrase = note && endPhrase(note, s.card.kind)
     if (!phrase) continue
     const last = misses[misses.length - 1].at
-    // By what he is learning: in English Daily two phrases can share their Khmer meaning.
+    // By what he is learning: in Say English two phrases can share their Khmer meaning.
     const same = byPhrase.get(phrase.r)
     if (same) {
       same.times += misses.length

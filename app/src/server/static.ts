@@ -111,13 +111,13 @@ function inlineScriptHashes(html: string): string[] {
     .map((m) => `sha256-${createHash('sha256').update(m[1]).digest('base64')}`)
 }
 
-/** English Daily's page and manifest, made from Khmer Daily's (decisions/0007: one build, two apps). */
+/** Say English's page and manifest, made from Say Khmer's (decisions/0007: one build, two apps). */
 const EN_APP = {
-  name: 'English Daily',
+  name: 'Say English',
   description: 'រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី។',
-  /** The card under a link, and the words before the app has loaded (index.html has Khmer Daily's). */
+  /** The card under a link, and the words before the app has loaded (index.html has Say Khmer's). */
   card: {
-    title: 'English Daily: រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី',
+    title: 'Say English: រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី',
     description: 'ឃ្លាសម្រាប់និយាយជាមួយភ្ញៀវ នៅកន្លែងធ្វើការ និងក្នុងជីវិតប្រចាំថ្ងៃ។ ស្តាប់ និងនិយាយ។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។',
   },
   /** The first run's own words (i18n/people.ts), so nothing changes on screen when the app is there. */
@@ -132,7 +132,7 @@ export function englishIndex(html: string): string {
     .replace(/<title>[^<]*/, `<title>${EN_APP.card.title}`)
     .replace(/(name="apple-mobile-web-app-title" content=")[^"]*"/, `$1${EN_APP.name}"`)
     .replace(/(href|src)="\/(favicon\.svg|pwa-192\.png|apple-touch-icon\.png)"/g, (_, attr: string, f: string) => `${attr}="/${EN_APP.icons[f]}"`)
-    .replace(/>Khmer Daily<\/p>/, `>${EN_APP.name}</p>`)
+    .replace(/>Say Khmer<\/p>/, `>${EN_APP.name}</p>`)
     .replace(/(data-hello="(line|free)"[^>]*>)[^<]*/g, (_, tag: string, which: 'line' | 'free') => tag + EN_APP.hello[which])
     // Its page is in Khmer, for people who read Khmer: without this Chrome on Android lays "Translate page?" over it.
     .replace('</head>', '  <meta name="google" content="notranslate" />\n  </head>')
@@ -142,9 +142,9 @@ export function englishIndex(html: string): string {
   return html
 }
 
-/** /help is for people who speak Khmer: its card on Facebook and the words before the app has loaded are, too. The rest is Khmer Daily's page. */
+/** /help is for people who speak Khmer: its card on Facebook and the words before the app has loaded are, too. The rest is Say Khmer's page. */
 const HELP = {
-  title: 'អ្នកចេះខ្មែរមែនទេ? ជួយ Khmer Daily មួយនាទី',
+  title: 'អ្នកចេះខ្មែរមែនទេ? ជួយកម្មវិធី Say Khmer មួយនាទី',
   description: 'ជនបរទេសកំពុងរៀននិយាយខ្មែរ។ ជួយមើលឃ្លាខ្លីៗ 10 ថាគេនិយាយបែបនេះមែនឬអត់។ មិនបាច់មានគណនី។ Do you speak Khmer? Check 10 short phrases.',
   hello: { line: 'ជួយមើលឃ្លាខ្លីៗ 10 ថាគេនិយាយបែបនេះមែនឬអត់។', free: 'មួយនាទីប៉ុណ្ណោះ។ មិនបាច់មានគណនីទេ។' },
 }
@@ -190,7 +190,7 @@ const isPrivate = (url: string) => /^\/(record|admin)(\/|$)/.test(url)
 
 /**
  * The built client: hashed /assets/* cached forever, everything else revalidated, SPA fallback.
- * The page and the manifest follow the request's host: en.<domain> gets English Daily's.
+ * The page and the manifest follow the request's host: en.<domain> gets Say English's.
  */
 export function webApp(webDir: string, origin: string) {
   const root = path.resolve(webDir)

@@ -1,5 +1,5 @@
-// Which app this is (decisions/0007): the address decides the course. en.<domain> is English
-// Daily (English for Khmer speakers, Khmer interface); anything else is Khmer Daily.
+// Which app this is (decisions/0007): the address decides the course. en.<domain> is Say
+// English (English for Khmer speakers, Khmer interface); anything else is Say Khmer.
 import { useLayoutEffect } from 'react'
 import { courseOf, face, originFor, type Course, type Deck } from '@shared/content'
 import { APP_COURSE, APP_NAME } from './app'
@@ -15,7 +15,7 @@ export const langOf = (course: Course): Lang => (course === 'en' ? 'km' : 'en')
 /** Hook form, for components that branch on the course. */
 export const useCourse = (): Course => APP_COURSE
 
-/** The other app (Khmer Daily ↔ English Daily): a link on the first screen and at the bottom of Settings. Nobody is sent there by himself (decisions/0007). */
+/** The other app (Say Khmer ↔ Say English): a link on the first screen and at the bottom of Settings. Nobody is sent there by himself (decisions/0007). */
 export const otherAppUrl = (origin = location.origin): string => `${originFor(APP_COURSE === 'en' ? 'km' : 'en', origin)}/`
 
 /**

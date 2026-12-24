@@ -10,7 +10,7 @@ export default {
     'en-dont-speak-english': ['cant-speak-english', 'vendor'],
     'en-repair-motorbike-wont-start': ['moto-wont-start', 'friend', { fit: [0.96, 1, 4] }],
   }),
-  // the octagon with a bar is the brake sign of Khmer Daily's brakes-dont-work
+  // the octagon with a bar is the brake sign of Say Khmer's brakes-dont-work
   'en-repair-check-the-brakes': () => bubble(6, 6, 100, 52, 21, 18, 65) + path('M51 43L60 49', { w: 9 }) + `<circle cx="36" cy="32" r="19" fill="${P}"/>` + path('M31 21H41L47 27V37L41 43H31L25 37V27Z', { f: S }) + path('M31.500 32H40.500', { w: 5 }) + ask(83, 47, 42, I) + bean('friend', 18, 113, { w: 26, h: 35, mouth: 'open' }) + thing('moto', 60, 90, .82) + bean('you', 101, 113, { w: 28, h: 44, dir: -1, eyes: 'wide', lookY: 2, mouth: 'small' }),
   // after ac-gas-ran-out-refill-it, the learner up on the stool, with a plus
   'en-house-fix-needs-refrigerant': () => path('M58 34V48') + rect(7, 7, 106, 27, 8, S) + path('M20 23H100', { w: 4.5 }) + path('M96 14.500H99', { w: 4.5 }) + bean('you', 98, 113, { w: 32, h: 40, dir: -1, mouth: 'open' }) + path('M50 58V48H66V58') + path('M50 56H66Q78 58 78 78T67 113H49Q38 110 38 78T50 56Z', { f: S }) + flake(58, 87) + badge('+', 83, 54, 13) + bean('friend', 19, 113, { w: 27, h: 44, eyes: 'wide', lookY: -2, mouth: 'wave', md: .22 }) + drop(9, 50, 1) + drop(29, 46, 1),

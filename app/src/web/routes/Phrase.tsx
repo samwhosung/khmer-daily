@@ -52,7 +52,7 @@ import { WordSheet } from '../components/word/WordSheet'
  */
 let arrival: { id: string; dir: SwipeDir; pending: boolean } | null = null
 
-/** The themes where a wrong phrase can do harm (`help` is English Daily's emergencies): their pages say who wrote it. */
+/** The themes where a wrong phrase can do harm (`help` is Say English's emergencies): their pages say who wrote it. */
 const MATTERS = ['health', 'emergency', 'help']
 
 /**
@@ -203,7 +203,7 @@ export default function Phrase() {
   }
 
   const side = otherFor === note.id ? 'listen' : phrasebookSide(note)
-  // Khmer Daily: his lines are in the learner's own kind of voice. English Daily: the phrase is in `spk`'s voice, his answers in the other one.
+  // Say Khmer: his lines are in the learner's own kind of voice. Say English: the phrase is in `spk`'s voice, his answers in the other one.
   const sayVoice: Voice = (course === 'en' ? note.spk === 'm' : ownVoice(deck) === 'f') ? 'her' : 'him'
   const other: Voice = sayVoice === 'him' ? 'her' : 'him'
   const bothVoices = !!note.sayAudio && note.sayAudio !== note.audio
@@ -257,7 +257,7 @@ export default function Phrase() {
                 buildStrong={Object.values(status).some((s) => isTricky(s, settings))}
                 onWord={openWord}
                 onShowKhmer={() => openBig('1')}
-                // English Daily has no "Show someone", where Khmer Daily has its Copy: the English goes into a chat from here.
+                // Say English has no "Show someone", where Say Khmer has its Copy: the English goes into a chat from here.
                 others={course === 'en' && <CopyButton text={note.r} size="sm" className={TAP_44} />}
                 copyReply={course === 'en'}
                 voices={

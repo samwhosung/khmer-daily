@@ -1,4 +1,4 @@
-# English Daily's own drawings that say their phrase without any words: a tester who saw only the picture guessed it.
+# Say English's own drawings that say their phrase without any words: a tester who saw only the picture guessed it.
 # Take an id out when you redraw it.
 en-10-in-total
 en-a-thousand

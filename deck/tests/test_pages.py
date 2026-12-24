@@ -166,11 +166,11 @@ class Small(unittest.TestCase):
 
     def test_a_link_to_the_book_only_if_it_is_there(self):
         self.assertNotIn("phrasebook.pdf", "".join(self.khmer.values()))
-        book = self.content / "files" / "khmer-daily-phrasebook.pdf"
+        book = self.content / "files" / "say-khmer-phrasebook.pdf"
         book.parent.mkdir()
         book.write_bytes(b"%PDF")
         self.addCleanup(lambda: (book.unlink(), book.parent.rmdir()))
-        self.assertIn('<a href="/files/khmer-daily-phrasebook.pdf">', pages.Course("khmer", self.content).files()["index.html"])
+        self.assertIn('<a href="/files/say-khmer-phrasebook.pdf">', pages.Course("khmer", self.content).files()["index.html"])
         self.assertNotIn("phrasebook.pdf", pages.Course("english", self.content).files()["index.html"])
 
     def test_at_the_bottom_who_wrote_it_and_how_to_put_it_right(self):
@@ -181,7 +181,7 @@ class Small(unittest.TestCase):
                 self.assertIn('href="/help"', foot)
                 self.assertEqual(wrong in foot, name == "food.html")  # the list has no phrase to tap
 
-    def test_english_daily_is_in_khmer_and_has_no_voice_to_choose(self):
+    def test_say_english_is_in_khmer_and_has_no_voice_to_choose(self):
         food = self.english["food.html"]
         self.assertIn('<html lang="km">', food)
         self.assertIn('<b lang="en" translate="no"><a href="/phrases/en-coffee" rel="nofollow">Any coffee?</a></b><span class="km">មានកាហ្វេទេ?</span>', food)
@@ -232,7 +232,7 @@ class Real(unittest.TestCase):
                     self.assertFalse(ids & (adult - shown))
                     for link in look.links:
                         path = re.sub(r"^\{origin\}", "", link).split("?")[0]
-                        ok = (link.startswith("https://") or path in here or path in public or path in ("/", "/help", "/phrases", f"/files/{key}-daily-phrasebook.pdf", f"/{key}/pages.css", f"/{key}/pages.js")
+                        ok = (link.startswith("https://") or path in here or path in public or path in ("/", "/help", "/phrases", f"/files/say-{key}-phrasebook.pdf", f"/{key}/pages.css", f"/{key}/pages.js")
                               or (path.startswith("/phrases/") and path[9:] in shown) or (path[:1] == "#" and path[1:] in look.ids))
                         self.assertTrue(ok, link)
                     self.assertTrue(all(re.fullmatch(r"[\w-]+\.mp3", s) for s in look.sounds))

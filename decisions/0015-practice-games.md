@@ -12,21 +12,21 @@ A row of tiles on Today, from the second day on:
 - **Comebacks:** he hears a line and has five seconds to answer it.
 - **Pictures:** he hears a line and taps one of four drawings.
 - **Your part:** his role in a conversation.
-- The number drill (prices; in English Daily times and phone numbers too) and Sounds, which existed before, sit in the same row. Since 24 December 2026 it goes both ways: "Hear it" and "Say it". He sees "$15" and says it: what a driver or a seller needs before anything else, and number cards are only for listening.
+- The number drill (prices; in Say English times and phone numbers too) and Sounds, which existed before, sit in the same row. Since 24 December 2026 it goes both ways: "Hear it" and "Say it". He sees "$15" and says it: what a driver or a seller needs before anything else, and number cards are only for listening.
 
 ## The rules
 
 - **Nothing is logged and no review moves.** A game shows phrases out of their turn, often the easy ones, several times in a row. Fed into the schedule, that would push reviews away that he still needs. "Just for fun: your reviews don't change" stands at the end of every round. The one exception he taps himself: "Learn these next".
 - **Only phrases he has answered at least once,** with words he has met, and never hidden ones. A game is offered once it has enough for a full round of ten, so there are no half-empty screens. The row itself waits for the end of the first study day.
 - **His own judgment,** as in study: "Not yet" or "I had it" ("Mine worked" in Comebacks, where any answer that works counts). No points, levels or streaks for games. The streak counts study days.
-- **Tiles stand in the order in which they open,** so a new one comes at the end and none moves: Heading out, Sounds, Pictures, Your part, Comebacks, Prices, Mix it up. In Khmer Daily the prices open with ten amounts he has met the words of (one to five and "a thousand" do; what his starting level skipped counts too), and it asks only those. In English Daily the numbers are there from the second day on, right after Heading out: people there read the figures and know some of the words. The drill stays open to everyone from Numbers & money in the phrasebook, and asks everything where he has met too little.
+- **Tiles stand in the order in which they open,** so a new one comes at the end and none moves: Heading out, Sounds, Pictures, Your part, Comebacks, Prices, Mix it up. In Say Khmer the prices open with ten amounts he has met the words of (one to five and "a thousand" do; what his starting level skipped counts too), and it asks only those. In Say English the numbers are there from the second day on, right after Heading out: people there read the figures and know some of the words. The drill stays open to everyone from Numbers & money in the phrasebook, and asks everything where he has met too little.
 - **Not the same ones again:** each game remembers its last 60 items on the device.
 - **Drawings stay off the question side** (0011). In Pictures they are the answer, and only ones that say their phrase without words take part.
 - **In a set, who says a line decides how it's practised.** A pack's `hear` in `deck/khmer/packs.yaml` names the lines he says elsewhere but is told here ("Take your shoes off first").
 
-## English Daily
+## Say English
 
-A game is there as soon as the deck has what it needs, in either app: no gate asks for the course. At first that was Comebacks and Your part only; since the end of December 2026 English Daily's deck has sets, frames and drawings too.
+A game is there as soon as the deck has what it needs, in either app: no gate asks for the course. At first that was Comebacks and Your part only; since the end of December 2026 Say English's deck has sets, frames and drawings too.
 
 ## Not done
 

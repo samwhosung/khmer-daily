@@ -1,4 +1,4 @@
-// Interface text in the learner's own language: English in Khmer Daily, Khmer in English Daily
+// Interface text in the learner's own language: English in Say Khmer, Khmer in Say English
 // (lib/course.ts langOf). Each area keeps both languages side by side, so a
 // missing or mismatched Khmer string is a type error. See GLOSSARY.md for the Khmer terms.
 import { APP_COURSE } from '../app'
@@ -36,7 +36,7 @@ type Areas = typeof areas
 export type Area = keyof Areas
 export type Strings<A extends Area> = Areas[A]['en']
 
-/** The interface language: this app's learners' own (English Daily speaks Khmer). */
+/** The interface language: this app's learners' own (Say English speaks Khmer). */
 export const currentLang = (): Lang => langOf(APP_COURSE)
 
 /** One area's strings in the interface language (a hook by name, for symmetry; it never changes in a page's life). */

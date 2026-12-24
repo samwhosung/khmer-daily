@@ -183,7 +183,7 @@ function DrillSession({ deck, pool, kind, kinds, onAgain, onDone }: { deck: Deck
           <SideHeading>{numbers.question[kind]}</SideHeading>
           {/* It stays for the whole first question: gone on the tap, the answers would jump from under his finger. */}
           {at === 0 && <NumberSwitches kind={kind} kinds={kinds} className="mb-5 short:mb-3" />}
-          {/* Who's talking. English Daily's only names the drill, which the bar on top does. Turned sideways, the choice above needs its room. */}
+          {/* Who's talking. Say English's only names the drill, which the bar on top does. Turned sideways, the choice above needs its room. */}
           {!round.price.ctx.includes(numbers.short[kind]) && (
             <CueLine className={cn(at === 0 && 'low:landscape:hidden')}>{round.price.ctx}</CueLine>
           )}

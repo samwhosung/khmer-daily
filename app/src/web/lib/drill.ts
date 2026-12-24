@@ -1,4 +1,4 @@
-// The number drill: hear a price (in English Daily also a clock time or a phone number) and pick it
+// The number drill: hear a price (in Say English also a clock time or a phone number) and pick it
 // from four, or see one and say it. Pure functions (no state, no events, no sync); the screens are
 // routes/Drill.tsx and components/play/SayNumbers.tsx. What works out wrong answers here is about money: a time or a phone number brings its own (DrillPrice.wrong).
 import { courseOf, DRILL_RATE, ownVoice, type Deck, type DrillPrice, type DrillKind } from '@shared/content'
@@ -7,7 +7,7 @@ import { freshFirst, shuffle, type Rng } from './play/round'
 
 export const DRILL_ROUNDS = 10
 
-/** What a round is about; /drill/<set>. Khmer Daily's deck has prices only. */
+/** What a round is about; /drill/<set>. Say Khmer's deck has prices only. */
 export const DRILL_SETS = ['prices', 'times', 'phones'] as const
 export type DrillSet = (typeof DRILL_SETS)[number]
 
@@ -30,7 +30,7 @@ function metPrices(deck: Deck, met: ReadonlySet<string>): DrillPrice[] {
   return drillNumbers(deck, 'prices').filter((p) => knows(p.km) && (p.kind !== 'riel' || knows(rielWords(p.value, false).join(''))))
 }
 
-/** Whether Today offers it. In Khmer Daily: once he has met the words of enough amounts. Who learns English reads the figures anyway. */
+/** Whether Today offers it. In Say Khmer: once he has met the words of enough amounts. Who learns English reads the figures anyway. */
 export const readyDrill = (deck: Deck, met: ReadonlySet<string>): boolean => (courseOf(deck) === 'en' ? drillSets(deck).length > 0 : enough(metPrices(deck, met)))
 
 /** What a round is dealt from: the amounts he has met the words of. All of them for whoever came by the link in Numbers & money with too few. */

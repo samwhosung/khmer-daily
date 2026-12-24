@@ -6,7 +6,7 @@ import { prefetch } from '../../lib/audio'
 import { emergencyAudio, FOREIGNERS_LINES, NUMBERS } from '../../lib/emergency'
 import { useT } from '../../lib/i18n'
 
-/** The theme of emergencies in Khmer Daily (English Daily's is `help`: whoever uses that can call in Khmer). */
+/** The theme of emergencies in Say Khmer (Say English's is `help`: whoever uses that can call in Khmer). */
 export const EMERGENCY = 'emergency'
 
 const ICONS = { ambulance: Ambulance, police: ShieldAlert, fire: Flame }

@@ -61,7 +61,7 @@ describe('what is asked, in order', () => {
     expect(items[1].heard).toBeUndefined()
   })
 
-  it('English Daily has one deck, and only its own questions', () => {
+  it('Say English has one deck, and only its own questions', () => {
     const items = buildCheckItems('en', [deck(note('en-a'), note('en-b'))], [{ id: 'en-b', ask: '?' }, { id: 'a', ask: '?' }], false)
     expect(items.map((i) => [i.noteId, i.learner])).toEqual([['en-b', undefined], ['en-a', undefined]])
   })

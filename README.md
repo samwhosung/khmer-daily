@@ -1,15 +1,15 @@
-# Khmer Daily and English Daily
+# Say Khmer and Say English
 
-<p align="center"><a href="https://tabard.gg"><img src="docs/social.png" width="640" alt="Two beans greet each other. The orange one says suo-sdei, the one with the checked scarf says Hello. Khmer Daily and English Daily: everyday phrases, both ways."></a></p>
+<p align="center"><a href="https://saykhmer.com"><img src="docs/social.png" width="640" alt="Two beans greet each other. The orange one says suo-sdei, the one with the checked scarf says Hello. Say Khmer and Say English: everyday phrases, both ways."></a></p>
 
-**Khmer Daily** teaches everyday spoken Khmer. **English Daily** teaches everyday English to Khmer speakers, explained entirely in Khmer. Both are free, work offline and need no account.
+**Say Khmer** teaches everyday spoken Khmer. **Say English** teaches everyday English to Khmer speakers, explained entirely in Khmer. Both are free, work offline and need no account.
 
-**[Open Khmer Daily](https://tabard.gg)** · **[បើក English Daily](https://en.tabard.gg)** · [ពិនិត្យ 10 ឃ្លា](https://en.tabard.gg/help) · [Use the phrases](docs/using-the-phrases.md) · [Help out](CONTRIBUTING.md)
+**[Open Say Khmer](https://saykhmer.com)** · **[បើក Say English](https://en.saykhmer.com)** · [ពិនិត្យ 10 ឃ្លា](https://en.saykhmer.com/help) · [Use the phrases](docs/using-the-phrases.md) · [Help out](CONTRIBUTING.md)
 
 **AI wrote the phrases. No Khmer speaker has read them all yet, so some are wrong or sound odd.**
 
 <p align="center">
-<img src="docs/img/today.png" width="155" alt="Khmer Daily, Today: how many minutes, what is waiting, and a row of games">
+<img src="docs/img/today.png" width="155" alt="Say Khmer, Today: how many minutes, what is waiting, and a row of games">
 <img src="docs/img/answer.png" width="155" alt="An answer: Do you like Cambodia? jol-jet srok khmae te? With a drawing, the sound, every word explained and a reply">
 <img src="docs/img/phrasebook.png" width="155" alt="The phrasebook: a search field, how well you know each phrase, and a tile for every theme">
 <img src="docs/img/game.png" width="155" alt="A game: hear a phrase, tap the drawing that fits">
@@ -30,21 +30,21 @@ All of them: [Khmer](deck/khmer/phrases/) · [English](deck/english/phrases/)
 ## ភាសាខ្មែរ
 
 <p align="center">
-<img src="docs/img/english-today.png" width="155" alt="English Daily៖ មេរៀនថ្ងៃនេះ">
+<img src="docs/img/english-today.png" width="155" alt="Say English៖ មេរៀនថ្ងៃនេះ">
 <img src="docs/img/english-answer.png" width="155" alt="Where do you want to go? ចង់ទៅណា?">
 </p>
 
-**English Daily** រៀននិយាយភាសាអង់គ្លេស សម្រាប់ការងារ និងជីវិតប្រចាំថ្ងៃ។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។ **[បើក English Daily](https://en.tabard.gg)**
+**Say English** រៀននិយាយភាសាអង់គ្លេស សម្រាប់ការងារ និងជីវិតប្រចាំថ្ងៃ។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។ **[បើក Say English](https://en.saykhmer.com)**
 
-**អ្នកចេះខ្មែរមែនទេ? ជួយយើងមួយនាទី។** AI ជាអ្នកសរសេរឃ្លាអង់គ្លេស និងអក្សរខ្មែរនៅទីនេះ។ មិនទាន់មានអ្នកនិយាយខ្មែរណាអានអស់ទេ ដូច្នេះមានកន្លែងខ្លះខុស ឬស្តាប់ទៅចម្លែក។ មានឃ្លាខ្លីៗ 10។ ចុចថា ត្រូវ ឬប្រាប់ថាអ្នកនិយាយយ៉ាងម៉េច។ មិនបាច់មានគណនី ឬប្រាប់ឈ្មោះទេ។ **[ពិនិត្យ 10 ឃ្លា](https://en.tabard.gg/help)**
+**អ្នកចេះខ្មែរមែនទេ? ជួយយើងមួយនាទី។** AI ជាអ្នកសរសេរឃ្លាអង់គ្លេស និងអក្សរខ្មែរនៅទីនេះ។ មិនទាន់មានអ្នកនិយាយខ្មែរណាអានអស់ទេ ដូច្នេះមានកន្លែងខ្លះខុស ឬស្តាប់ទៅចម្លែក។ មានឃ្លាខ្លីៗ 10។ ចុចថា ត្រូវ ឬប្រាប់ថាអ្នកនិយាយយ៉ាងម៉េច។ មិនបាច់មានគណនី ឬប្រាប់ឈ្មោះទេ។ **[ពិនិត្យ 10 ឃ្លា](https://en.saykhmer.com/help)**
 
-**Do you speak Khmer?** [Check ten phrases](https://tabard.gg/help) on your phone: right, or how you'd say it. One minute, no account, no GitHub. Your word beats ours.
+**Do you speak Khmer?** [Check ten phrases](https://saykhmer.com/help) on your phone: right, or how you'd say it. One minute, no account, no GitHub. Your word beats ours.
 
 ## What's inside, and what isn't checked
 
 You hear a phrase, say it yourself, and it comes back when you're about to forget it. You pick what you need it for: a host family, teaching, renting, driving a tuk-tuk, working in a hotel.
 
-| | Khmer Daily | English Daily |
+| | Say Khmer | Say English |
 |---|---|---|
 | Phrases | more than 4,700 | more than 3,700 |
 | Short conversations | more than 180 | more than 180 |
@@ -53,7 +53,7 @@ You hear a phrase, say it yourself, and it comes back when you're about to forge
 
 <p align="center"><img src="docs/img/drawings.png" width="640" alt="Six drawings: a bean in the rain under a banana leaf, buying one coconut, asking a moto driver to go slower, shoes left at the door, wondering what meat this is, smiling at a baby"></p>
 
-Khmer Daily has a man's and a woman's version. About 80 phrases are for adults; they're off until you turn them on ([more](deck/README.md#phrases-for-adults)).
+Say Khmer has a man's and a woman's version. About 80 phrases are for adults; they're off until you turn them on ([more](deck/README.md#phrases-for-adults)).
 
 Confirmed by Khmer speakers so far:
 
@@ -67,29 +67,29 @@ Automatic checks and several AI readers have gone over every phrase. That finds 
 
 Print them for a class, open them in Excel, build something with them:
 
-- **A web page for every theme**, made to print: [Khmer](https://tabard.gg/khmer), [English](https://en.tabard.gg/english)
+- **A web page for every theme**, made to print: [Khmer](https://saykhmer.com/khmer), [English](https://en.saykhmer.com/english)
 - **Two books, and tables** of phrases, conversations and words by theme and level: [how to get them](docs/using-the-phrases.md)
 
 ## Help out
 
 | You … | |
 |---|---|
-| speak Khmer | [Check ten phrases](https://tabard.gg/help) |
-| would lend your voice | [Write to me in the app](https://tabard.gg/settings#feedback) |
+| speak Khmer | [Check ten phrases](https://saykhmer.com/help) |
+| would lend your voice | [Write to me in the app](https://saykhmer.com/settings#feedback) |
 | teach or draw | [Change a phrase or a drawing](deck/README.md) |
-| write code | [Pick an open issue](https://github.com/samwhosung/khmer-daily/issues) |
+| write code | [Pick an open issue](https://github.com/samwhosung/say-khmer/issues) |
 
 ## Run it, and how it's made
 
 You need [Node](https://nodejs.org) 24 or newer and [Python](https://www.python.org/downloads/) 3.10 or newer. On Windows, use WSL: nobody has tried without.
 
 ```sh
-git clone https://github.com/samwhosung/khmer-daily && cd khmer-daily
+git clone https://github.com/samwhosung/say-khmer && cd say-khmer
 npm install
 npm start
 ```
 
-Khmer Daily is then at `http://localhost:5173`, English Daily at `http://en.localhost:5173` (not in Safari). The sounds aren't in here: each one comes from tabard.gg the first time you play it.
+Say Khmer is then at `http://localhost:5173`, Say English at `http://en.localhost:5173` (not in Safari). The sounds aren't in here: each one comes from saykhmer.com the first time you play it.
 
 Text files, a Python build, a React app that keeps everything on the phone, a small server that's only needed for accounts. AI also made the drawings and most of the code; I decide what goes in. What you can check yourself: `npm run check` and the browser tests, `npm run e2e`.
 
@@ -99,7 +99,7 @@ More: [the phrases](deck/README.md) · [the app](app/README.md) · [why it's lik
 
 I'm Sam. I live in Cambodia and I'm learning Khmer too. About the Khmer, a Khmer speaker's word counts more than mine or the AI's. If I ever stop, the course on your phone keeps working, and everything here is free for someone else to carry on.
 
-No ads, no trackers. Anonymous counts are on until you turn them off ([privacy](https://tabard.gg/privacy)).
+No ads, no trackers. Anonymous counts are on until you turn them off ([privacy](https://saykhmer.com/privacy)).
 
 ## License
 
@@ -108,11 +108,11 @@ No ads, no trackers. Anonymous counts are on until you turn them off ([privacy](
 - **Not included:** the sounds, the names and the icons.
   - The computer voices are made with Microsoft's text-to-speech. We can't give you rights to them.
   - Recordings belong to the people who lent us their voice. They are never in this repository.
-  - Please give your own version its own name and icon. "Based on Khmer Daily" is fine.
+  - Please give your own version its own name and icon. "Based on Say Khmer" is fine.
 
 A credit line you can copy:
 
-> Phrases and drawings from Khmer Daily (tabard.gg), CC BY-SA 4.0
+> Phrases and drawings from Say Khmer (saykhmer.com), CC BY-SA 4.0
 
 Where the law gives nobody a copyright in text written by AI, you don't need our permission. We'd still love the credit, and your corrections.
 

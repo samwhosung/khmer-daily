@@ -82,7 +82,7 @@ function metrics(r: DailyReport): [string, number][] {
     ...totals,
     // The same per app ("reviews:en"); an app's devices are `course:<app>`. Older days have only the totals.
     ...totals.map(([metric, value]): [string, number] => [`${metric}:${r.course}`, value]),
-    // Per app: English Daily's levels aren't Khmer Daily's. (Before this, `level:<n>` meant Khmer Daily.)
+    // Per app: Say English's levels aren't Say Khmer's. (Before this, `level:<n>` meant Say Khmer.)
     [`level:${r.course}:${r.level}`, 1],
     [`course:${r.course}`, 1],
     [`app:${r.app}`, 1],

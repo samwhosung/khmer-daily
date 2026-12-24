@@ -170,7 +170,7 @@ describe('planDeck', () => {
     expect(out.slice(4, 10).filter((_, i) => i % 2)).toEqual(['e50', 's9', 's0'])
   })
 
-  it('a deck can keep every phrase of a picked topic at any level (topicPos, English Daily)', () => {
+  it('a deck can keep every phrase of a picked topic at any level (topicPos, Say English)', () => {
     const keeps: Deck = { ...deck, levels: deck.levels!.map((l) => ({ ...l, topicPos: 0 })) }
     const out = planDeck(keeps, ['school'], 2)
     expect(out.notes.filter((n) => n.topic && levelSkips(out, n, 2))).toEqual([])
@@ -222,7 +222,7 @@ describe.runIf(existsSync(file) && readFileSync(file, 'utf8').includes('"topics"
 
 const english = new URL('../../content/deck-en.json', import.meta.url)
 const en = existsSync(english) ? (JSON.parse(readFileSync(english, 'utf8')) as Deck) : null
-describe.runIf(en?.topics?.length)("English Daily's real deck", () => {
+describe.runIf(en?.topics?.length)("Say English's real deck", () => {
   it('a level never leaves out the phrases of a picked job, and they come soon', () => {
     for (const level of [0, 1, 2]) {
       for (const { id, first = [] } of en!.topics!) {

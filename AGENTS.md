@@ -1,6 +1,6 @@
 # For AI tools (and anybody in a hurry)
 
-Khmer Daily teaches everyday spoken Khmer, English Daily teaches English to Khmer speakers. `deck/` holds the phrases as text and a
+Say Khmer teaches everyday spoken Khmer, Say English teaches English to Khmer speakers. `deck/` holds the phrases as text and a
 Python build that turns them into decks; `app/` is a React app that keeps everything on the phone, and a small Hono server. People
 use both every day, many without an account: their progress is only on their phone, and a mistake here can't be repaired there.
 
@@ -26,7 +26,7 @@ npm run e2e -- --project=e2e study.spec.ts         # one file of browser tests (
 ## Before you say it's done
 
 - `npm run check` passes. For anything on a screen, also the browser tests that go near it.
-- You looked at it: narrow phone, dark mode, big text, and in both apps. English Daily's interface is in Khmer.
+- You looked at it: narrow phone, dark mode, big text, and in both apps. Say English's interface is in Khmer.
 - A new rule or a repaired bug has a test that fails without your change.
 - Offline still works, and so does a person without an account and without a single answer.
 - Say plainly what you did not check, and in the pull request which AI tool you are.
@@ -41,7 +41,7 @@ npm run e2e -- --project=e2e study.spec.ts         # one file of browser tests (
 
 ## Phrases
 
-- Read the style guide first: `deck/khmer/STYLE.md` for Khmer Daily, `deck/english/STYLE.md` for English Daily.
+- Read the style guide first: `deck/khmer/STYLE.md` for Say Khmer, `deck/english/STYLE.md` for Say English.
 - Khmer phrases that no Khmer speaker has read are turned down (`CONTRIBUTING.md`). Never pass off Khmer as checked. A Khmer speaker's wording stays as it is, also when a textbook would say it differently.
 - Never copy from other courses, books, apps or decks.
 - Never invent facts about medicine, law, prices or emergency numbers. If you can't check it, leave it out and say so.

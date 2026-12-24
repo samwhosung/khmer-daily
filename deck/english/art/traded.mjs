@@ -1,4 +1,4 @@
-// Khmer Daily's drawings with the places traded: our learner is the driver, the waiter, the vendor (art/trade.mjs).
+// Say Khmer's drawings with the places traded: our learner is the driver, the waiter, the vendor (art/trade.mjs).
 import { trade } from '../../art/trade.mjs'
 export default trade({
   'en-no-problem': ['no-problem', 'driver'],

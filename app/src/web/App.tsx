@@ -44,7 +44,7 @@ const Admin = lazy(() => import('./routes/Admin'))
 const Sounds = lazy(() => import('./routes/Sounds'))
 const SoundGuideRoute = lazy(() => import('./routes/Sounds').then((m) => ({ default: m.SoundGuideRoute })))
 const SoundDrill = lazy(() => import('./routes/SoundDrill'))
-// Record mode: native speakers recording the deck from a private link. Its own chunk; Khmer Daily only.
+// Record mode: native speakers recording the deck from a private link. Its own chunk; Say Khmer only.
 const Record = lazy(() => import('./routes/Record'))
 // Anybody who speaks Khmer checks phrases for a minute. Its own chunk too: strangers land on it from a post.
 const Help = lazy(() => import('./routes/Help'))
@@ -83,9 +83,9 @@ const router = createBrowserRouter(withErrorScreen([
   { path: '/packs/:id', element: <Pack /> },
   { path: '/packs/:id/warm-up', element: <WarmUp /> },
   { path: '/level-check', element: <LevelCheck /> },
-  // Was a page of its own until December 2026: links to it still lead to the numbers. English Daily has no such theme.
+  // Was a page of its own until December 2026: links to it still lead to the numbers. Say English has no such theme.
   { path: '/emergency', element: <Navigate to={APP_COURSE === 'km' ? `/phrases?theme=${EMERGENCY}` : '/'} replace /> },
-  // Outside the shell: no tabs, intro or level picker. On English Daily it sends you home.
+  // Outside the shell: no tabs, intro or level picker. On Say English it sends you home.
   { path: '/record/:token', element: later(<Record />) },
   { path: '/help', element: later(<Help />) },
   {

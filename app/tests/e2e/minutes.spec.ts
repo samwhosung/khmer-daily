@@ -224,7 +224,7 @@ test('a new phone on an account from before that never set anything: 15 and 5, t
   await page.getByRole('button', { name: /^Your backup code/ }).click()
   const digits = page.getByRole('dialog', { name: 'Your backup code' }).getByText(/^\d( \d| {3}\d){15}$/)
   const code = (await digits.textContent())!.replace(/\D/g, '')
-  // English Daily with that account: an answer, and no settings (an old app sent some only once he changed one).
+  // Say English with that account: an answer, and no settings (an old app sent some only once he changed one).
   const events = [{ id: crypto.randomUUID(), cardId: 'en-hello:listen', kind: 'review', rating: 3, at: Date.now() - 5 * 86_400_000, deviceId: 'old' }]
   const sync = (events: object[]) => page.request.post(`${EN}/api/sync`, { data: { since: 0, events }, headers: { Origin: EN } })
   const cookies = (await page.context().cookies(ORIGIN)).map((c) => ({ ...c, domain: 'en.localhost' }))
@@ -250,7 +250,7 @@ test('a new phone on an account from before that never set anything: 15 and 5, t
   await phone.context.close()
 })
 
-test('English Daily at 320 px: nothing is cut off on Today or in Settings', async ({ page }) => {
+test('Say English at 320 px: nothing is cut off on Today or in Settings', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 })
   await page.goto(EN)
   await page.getByRole('dialog', { name: intro.km.first.label }).getByRole('button', { name: intro.km.skip }).click()

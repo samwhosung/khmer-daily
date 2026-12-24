@@ -129,7 +129,7 @@ describe('a round of Pictures', () => {
     // "Not" does change it, and so does which of the two words it is when there's nothing else.
     expect(bothRight(eaten, said('ot nyam bai nov?', 'អត់ ញ៉ាំ បាយ នៅ'))).toBe(false)
     expect(bothRight(said('bong', 'បង'), said('oun', 'អូន'))).toBe(false)
-    // English Daily: the same with a "please".
+    // Say English: the same with a "please".
     expect(bothRight(said('Yes', 'yes'), said('Yes, please', 'yes please'))).toBe(true)
     expect(bothRight(said('Yes', 'yes'), said('No, honey', 'no honey'))).toBe(false)
     // Thanks, too, but not when it's all that's said.

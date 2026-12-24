@@ -103,7 +103,7 @@ test('a phone without passkeys: a name, then the code; the code brings everythin
   await expect(wrong).toHaveCount(0)
   // Pasted with everything around it, in Khmer digits.
   const khmer = code.replace(/\d/g, (d) => String.fromCharCode(0x17e0 + Number(d)))
-  await field.fill(`Khmer Daily backup code: ${khmer.slice(0, 8)}-${khmer.slice(8)}`)
+  await field.fill(`Say Khmer backup code: ${khmer.slice(0, 8)}-${khmer.slice(8)}`)
   await go.click()
   await expect(other.page.getByRole('dialog')).toHaveCount(0) // the first run is over too
   await expect(other.page.getByRole('heading', { level: 1 })).toContainText('Hello, Dara')
@@ -381,7 +381,7 @@ test('delete the account: gone from the server and the phone', async ({ page, co
   await toSettings(page)
   await page.getByRole('button', { name: 'Delete my account and progress' }).click()
   const sheet = page.getByRole('dialog', { name: 'Delete my account and progress' })
-  await expect(sheet).toContainText('for Khmer Daily and English Daily')
+  await expect(sheet).toContainText('for Say Khmer and Say English')
   await sheet.getByRole('button', { name: 'Delete everything' }).click()
   await expect(page.getByRole('dialog', { name: 'Getting started' })).toBeVisible()
   expect(await storedEvents(page)).toHaveLength(0)
@@ -446,7 +446,7 @@ test('the clock jumps back during a card: the answer counts, and the backup goes
 })
 
 // The address en.localhost can't have a passkey for localhost (en.example.com can for example.com): the code steps in by itself.
-test('English Daily says it all in Khmer', async ({ browser, ip }) => {
+test('Say English says it all in Khmer', async ({ browser, ip }) => {
   const other = await newDevice(browser, ip, { baseURL: ORIGIN.replace('//', '//en.') })
   await other.page.goto('/settings')
   await other.page.getByRole('button', { name: 'បម្រុងទុក', exact: true }).click()

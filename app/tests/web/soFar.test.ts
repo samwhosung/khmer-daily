@@ -24,7 +24,7 @@ describe('the topics someone was in before there were any', () => {
     expect(topicsBefore(deck, before, later)).toEqual(['love'])
     expect(topicsBefore(deck, before.slice(0, 12), later)).toBeUndefined()
   })
-  it('English Daily gave everybody a few of every job: more than three keep that mix', () => {
+  it('Say English gave everybody a few of every job: more than three keep that mix', () => {
     const en: Deck = { ...deck, course: 'en' }
     const some = [...LOVE.slice(0, 4), ...NIGHT.slice(0, 3)].map((id, i) => ev(`${id}:listen`, past + i))
     expect(topicsBefore(en, some, later)).toEqual(['love'])

@@ -157,7 +157,7 @@ function LevelStep({ place, onNext }: { place: Place; onNext: () => void }) {
         <LevelPicker intro />
       </div>
       <div className="mt-auto flex flex-col items-center pt-3 short:pt-1 text-[14px] text-muted">
-        {/* First: English Daily's first screen is this one, and only this line is for whoever can't read the rest. */}
+        {/* First: Say English's first screen is this one, and only this line is for whoever can't read the rest. */}
         {place.first && <OtherAppLine />}
         {place.first && IN_APP ? <LeaveLine /> : <SignInLine first={place.first} />}
       </div>

@@ -234,7 +234,7 @@ test('a double tap doesn’t answer for him', async ({ page }) => {
   await expect(done(page)).toHaveAttribute('aria-valuenow', '0')
 })
 
-test('English Daily: a round of Comebacks', async ({ page }) => {
+test('Say English: a round of Comebacks', async ({ page }) => {
   await page.goto(`${ORIGIN.replace('//', '//en.')}/`)
   const sheet = page.getByRole('dialog', { name: intro.km.first.label })
   await sheet.getByRole('button', { name: intro.km.skip }).click()

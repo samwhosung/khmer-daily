@@ -91,7 +91,7 @@ const en = {
     removeAccount: 'Delete my account and progress',
   },
   delete: {
-    account: 'This deletes your account for Khmer Daily and English Daily, and everything in it: your name, answers, settings and the messages you sent us. Your progress on this device goes too. It can’t be undone. Notes you left on single phrases stay, without your name.',
+    account: 'This deletes your account for Say Khmer and Say English, and everything in it: your name, answers, settings and the messages you sent us. Your progress on this device goes too. It can’t be undone. Notes you left on single phrases stay, without your name.',
     others: 'Another device, or the other app if you use both, keeps its own copy until you delete it there. Our own backup copies are gone within 30 days.',
     passkey: 'The passkey itself stays in your device’s password settings. You can remove it there.',
     phone: (n: number) => `Your ${n ? `${num(n)} ${n === 1 ? 'answer' : 'answers'}, ` : ''}saved phrases and settings will be deleted from this device. They can’t be brought back unless they’re backed up in an account.`,
@@ -186,8 +186,8 @@ const km: typeof en = {
     removeAccount: 'លុបគណនី និងអ្វីដែលបានរៀន',
   },
   delete: {
-    account: 'វានឹងលុបគណនីរបស់អ្នក ទាំងក្នុង English Daily និង Khmer Daily៖ ឈ្មោះ ចម្លើយ និងការកំណត់ទាំងអស់ ព្រមទាំងសារដែលអ្នកបានផ្ញើមកយើង។ វាក៏លុបចេញពីទូរស័ព្ទនេះដែរ ហើយយកមកវិញមិនបានទេ។ អ្វីដែលអ្នកបានរាយការណ៍អំពីឃ្លានីមួយៗនៅតែមាន តែគ្មានឈ្មោះអ្នកទេ។',
-    others: 'ទូរស័ព្ទផ្សេង ឬ Khmer Daily (បើអ្នកប្រើដែរ) នៅតែមានអ្វីដែលបានរៀន រហូតដល់អ្នកលុបវានៅទីនោះ។ ទិន្នន័យដែលនៅសល់ខាងយើង នឹងត្រូវលុបអស់ក្នុងរយៈពេល 30 ថ្ងៃ។',
+    account: 'វានឹងលុបគណនីរបស់អ្នក ទាំងក្នុង Say English និង Say Khmer៖ ឈ្មោះ ចម្លើយ និងការកំណត់ទាំងអស់ ព្រមទាំងសារដែលអ្នកបានផ្ញើមកយើង។ វាក៏លុបចេញពីទូរស័ព្ទនេះដែរ ហើយយកមកវិញមិនបានទេ។ អ្វីដែលអ្នកបានរាយការណ៍អំពីឃ្លានីមួយៗនៅតែមាន តែគ្មានឈ្មោះអ្នកទេ។',
+    others: 'ទូរស័ព្ទផ្សេង ឬ Say Khmer (បើអ្នកប្រើដែរ) នៅតែមានអ្វីដែលបានរៀន រហូតដល់អ្នកលុបវានៅទីនោះ។ ទិន្នន័យដែលនៅសល់ខាងយើង នឹងត្រូវលុបអស់ក្នុងរយៈពេល 30 ថ្ងៃ។',
     passkey: 'Passkey នៅតែមានក្នុងការកំណត់ពាក្យសម្ងាត់របស់ទូរស័ព្ទ។ អ្នកអាចលុបវានៅទីនោះ។',
     phone: (n) => `វានឹងលុបឃ្លាដែលបានរក្សាទុក ${n ? `ការកំណត់ និង ${num(n)} ចម្លើយរបស់អ្នក` : 'និងការកំណត់របស់អ្នក'} ចេញពីទូរស័ព្ទនេះ។ បើមិនបានបម្រុងទុកក្នុងគណនីទេ យកមកវិញមិនបានទេ។`,
     yes: 'លុបទាំងអស់',

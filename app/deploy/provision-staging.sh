@@ -42,10 +42,10 @@ else
   (
     umask 077
     cat >"$ENV_FILE" <<EOF
-# Khmer Daily STAGING. Separate users and passkeys from production (RP_ID differs).
+# Say Khmer STAGING. Separate users and passkeys from production (RP_ID differs).
 RP_ID=$DOMAIN
 ORIGIN=https://$DOMAIN
-RP_NAME=Khmer Daily (staging)
+RP_NAME=Say Khmer (staging)
 MAX_USERS=10
 # Staging accounts are separate: make one on ${ADDRESSES%% *}, then put its id here.
 ADMIN_USER_IDS=
@@ -64,7 +64,7 @@ fi
 step "systemd unit"
 cat >"$UNIT.tmp" <<EOF
 [Unit]
-Description=Khmer Daily (staging)
+Description=Say Khmer (staging)
 After=network-online.target
 Wants=network-online.target
 ConditionPathExists=$ROOT/app/server/index.mjs
@@ -106,7 +106,7 @@ systemctl enable --quiet "$SERVICE"
 
 step "Caddy site for $ADDRESSES"
 cat >"$SITE.tmp" <<EOF
-# Khmer Daily STAGING, and English Daily at en. (decisions/0007). Managed by deploy/provision-staging.sh.
+# Say Khmer STAGING, and Say English at en. (decisions/0007). Managed by deploy/provision-staging.sh.
 ${ADDRESSES// /, } {
 	encode zstd gzip
 	header {

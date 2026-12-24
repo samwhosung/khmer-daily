@@ -11,7 +11,7 @@ const FIRST = 4
 /** The guide's panel "Reading the spelling". */
 const SPELLING_PANEL = 2
 
-/** On his first few phrases, where there's a way into the guide. Khmer Daily only. */
+/** On his first few phrases, where there's a way into the guide. Say Khmer only. */
 export function useNewToSpelling(): boolean {
   const { events } = useEventLog()
   return useMemo(() => {

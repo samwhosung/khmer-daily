@@ -4,7 +4,7 @@ labels: [idea]
 body:
   - type: markdown
     attributes:
-      value: "I read all of them. Many stay open without an answer. [What I say no to](https://github.com/samwhosung/khmer-daily/blob/main/CONTRIBUTING.md#what-i-say-no-to) is a short list."
+      value: "I read all of them. Many stay open without an answer. [What I say no to](https://github.com/samwhosung/say-khmer/blob/main/CONTRIBUTING.md#what-i-say-no-to) is a short list."
   - type: textarea
     id: moment
     attributes:

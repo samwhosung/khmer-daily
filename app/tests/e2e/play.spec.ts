@@ -129,7 +129,7 @@ test('a game without enough for a round isn’t offered, and its link goes home'
   await expect(page).toHaveURL(`${ORIGIN}/packs`)
 })
 
-test('English Daily has Comebacks and Your part, once there’s enough (the other games: english-more.spec.ts)', async ({ page }) => {
+test('Say English has Comebacks and Your part, once there’s enough (the other games: english-more.spec.ts)', async ({ page }) => {
   await page.goto(`${EN}/`)
   const sheet = page.getByRole('dialog', { name: intro.km.first.label })
   await sheet.getByRole('button', { name: intro.km.skip }).click()

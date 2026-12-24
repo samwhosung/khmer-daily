@@ -95,7 +95,7 @@ function toEvent(r: EventRow): StudyEvent {
 export function syncRoutes({ db, freeDisk }: AppDeps) {
   const r = new Hono<AppEnv>()
 
-  // Khmer Daily's settings stay in the original table, so a rolled-back server keeps them.
+  // Say Khmer's settings stay in the original table, so a rolled-back server keeps them.
   const readSettings = (userId: string, course: Course) =>
     (course === 'km'
       ? db.prepare('SELECT json, updated_at FROM settings WHERE user_id = ?').get(userId)
@@ -126,8 +126,8 @@ export function syncRoutes({ db, freeDisk }: AppDeps) {
     // Nearly full: nothing new comes in, but everyone can still fetch what's theirs. Phones keep trying.
     if (req.events.length && freeDisk() < MIN_FREE_FOR_ANSWERS) throw new HttpError(507, 'The server is full right now.')
     const now = Date.now()
-    // Each app keeps its own settings: one account's events are shared, but English Daily's
-    // daily limit, theme or level must never replace Khmer Daily's. csrfGuard has vetted the origin.
+    // Each app keeps its own settings: one account's events are shared, but Say English's
+    // daily limit, theme or level must never replace Say Khmer's. csrfGuard has vetted the origin.
     const course = courseForHost(new URL(c.req.header('origin') ?? 'http://localhost').hostname)
 
     const maxSeq = tx(db, () => {

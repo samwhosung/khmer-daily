@@ -50,13 +50,13 @@ const en = {
     syncFirst: 'It starts fresh there. To bring your progress, back it up here first.',
   },
   /** On a phrase page, for someone with no answers. `n`: 2,200. */
-  stranger: { about: (n: string) => `Khmer Daily: ${n} everyday phrases like this. Free, no account.`, start: 'Start' },
+  stranger: { about: (n: string) => `Say Khmer: ${n} everyday phrases like this. Free, no account.`, start: 'Start' },
   share: {
     phrase: 'Send to a friend',
     app: 'Tell a friend',
     appHint: 'Send them a link to the app',
     /** The message that goes along with the link. */
-    appText: 'Khmer Daily: everyday spoken Khmer, a few minutes a day. Free, no account.',
+    appText: 'Say Khmer: everyday spoken Khmer, a few minutes a day. Free, no account.',
     copied: 'Link copied',
     failed: 'Couldn’t copy the link',
   },
@@ -97,12 +97,12 @@ const km: typeof en = {
     accountComes: 'អ្វីដែលអ្នកបានរៀន ទៅជាមួយដែរ។',
     syncFirst: 'នៅទីនោះ អ្នកចាប់ផ្តើមពីដំបូងវិញ។ បើមិនចង់ឲ្យបាត់អ្វីដែលបានរៀន សូមបម្រុងទុកសិន។',
   },
-  stranger: { about: (n) => `English Daily៖ មានឃ្លាបែបនេះ ${n} សម្រាប់ប្រើរាល់ថ្ងៃ។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។`, start: 'ចាប់ផ្តើម' },
+  stranger: { about: (n) => `Say English៖ មានឃ្លាបែបនេះ ${n} សម្រាប់ប្រើរាល់ថ្ងៃ។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។`, start: 'ចាប់ផ្តើម' },
   share: {
     phrase: 'ផ្ញើឲ្យមិត្តភក្តិ',
     app: 'ប្រាប់មិត្តភក្តិ',
     appHint: 'ផ្ញើតំណកម្មវិធីនេះឲ្យគេ',
-    appText: 'English Daily៖ រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។',
+    appText: 'Say English៖ រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី។ ឥតគិតថ្លៃ មិនបាច់មានគណនី។',
     copied: 'បានចម្លងតំណ',
     failed: 'ចម្លងតំណមិនបានទេ',
   },

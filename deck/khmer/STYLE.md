@@ -1,4 +1,4 @@
-# How a phrase in Khmer Daily should be
+# How a phrase in Say Khmer should be
 
 Every phrase follows this. New here? [Change a phrase](../README.md) shows one, field by field.
 Paths in here start in `deck/`. A name alone (`topics.yaml`) is a file beside this one, except `questions.yaml`,
@@ -651,7 +651,7 @@ They read Khmer, maybe slowly, and often no English, and they only tap.
   - **Without `or`,** `ask` is a question that "Right" can answer. Only helpers we know get it.
   - What makes it a new question is `ask`. Better Khmer or other ways ask nobody again.
 - **`ways.yaml`:** other ways for phrases without a question, one line each (`stop-here: [ឈប់ត្រង់នេះ]`). They show up only when
-  somebody says that ours isn't right, so that they can tap theirs instead of typing it. For English Daily they are other ways to
+  somebody says that ours isn't right, so that they can tap theirs instead of typing it. For Say English they are other ways to
   put the Khmer meaning. Not for conversations. A phrase that changes needs its line looked at: a way that has become the phrase
   itself is left out, and the build names it.
 - **`situations.tsv`:** a phrase's `ctx` in everyday Khmer, one row per English line (`🛒 you, at the market`, a tab, the Khmer). It stands
@@ -677,7 +677,7 @@ They read Khmer, maybe slowly, and often no English, and they only tap.
 
 ## Sounds
 
-"Sounds" is the pronunciation coach (English Daily has its own: english/STYLE.md). It
+"Sounds" is the pronunciation coach (Say English has its own: english/STYLE.md). It
 lives in `sounds.yaml` and `build.py` exports it as `sounds` in deck.json:
 one guide per sound English speakers get wrong, most important first, and
 `rhythm` (stress) always last.

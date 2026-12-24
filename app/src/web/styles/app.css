@@ -11,7 +11,7 @@
   }
 }
 
-/* The Khmer interface (English Daily). A phrase's meaning is in his own language there, in finer letters: the text's normal
+/* The Khmer interface (Say English). A phrase's meaning is in his own language there, in finer letters: the text's normal
    color and a size larger than the small gray English under a Khmer phrase. */
 @custom-variant khmer (html[lang="km"] &);
 

@@ -7,7 +7,7 @@ const en = {
 }
 
 const km: typeof en = {
-  // English Daily's: there the Khmer is as much in doubt as the English.
+  // Say English's: there the Khmer is as much in doubt as the English.
   aiWrote: 'AI ជាអ្នកសរសេរឃ្លាអង់គ្លេស និងអក្សរខ្មែរក្នុងកម្មវិធីនេះ។ មិនទាន់មានអ្នកនិយាយខ្មែរណាអានអស់ទេ ដូច្នេះមានកន្លែងខ្លះខុស ឬស្តាប់ទៅចម្លែក។',
   reuse: 'អ្វីដែលអ្នកកែ អាចចូលទៅក្នុងឃ្លាឥតគិតថ្លៃរបស់យើង ដែលអ្នកណាក៏យកទៅប្រើបាន។',
 }

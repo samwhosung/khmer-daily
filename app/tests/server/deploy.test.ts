@@ -24,7 +24,7 @@ case "$name $last" in
   "curl "*/healthz) [ -z "$DOWN" ] || exit 6; [[ " $* " = *" -o "* ]] || printf ok ;;
   "curl "*/content/*) echo "etag: \\"$(shasum -a 1 "content/\${last##*/}" | cut -c1-20)\\"" ;;
   "curl "*/files/*) if [ -n "$NO_BOOK" ]; then echo 'content-type: text/html'; else echo 'Content-Type: application/pdf'; fi ;;
-  "curl "*/manifest.webmanifest) echo '{"name":"English Daily"}' ;;
+  "curl "*/manifest.webmanifest) echo '{"name":"Say English"}' ;;
 esac
 exit 0
 `
@@ -112,7 +112,7 @@ describe('deploy.sh', () => {
     expect(r.said).toContain('Deployed to https://khmer.example.com')
     expect(r.code).toBe(0)
     expect(r.asked).not.toContain('elsewhere')
-    expect(r.asked).toContain('sounds=off other=on') // Khmer Daily's Sounds wait for recordings
+    expect(r.asked).toContain('sounds=off other=on') // Say Khmer's Sounds wait for recordings
     const order = ['https://khmer.example.com/healthz', 'https://en.khmer.example.com/healthz', 'npm ci', 'npm run build', '.backup backups/predeploy-', 'cp -al app app.next', 'content/ root@box:/opt/khmer-daily/content/',
       'root@box:/opt/khmer-daily/app.next/web/', 'root@box:/opt/khmer-daily/app.next/server/', 'systemctl stop khmer-daily; (mv app app.prev && mv app.next app)', 'systemctl start khmer-daily', 'https://khmer.example.com/content/deck.json', 'https://en.khmer.example.com/manifest.webmanifest']
     expect(inOrder(r.asked, order), r.asked).toBe(true)
@@ -145,14 +145,14 @@ describe('deploy.sh', () => {
 
   it('says whether the books can be had; without them in the content it goes on', () => {
     expect(setup(BOTH)('deploy.sh')).toMatchObject({ code: 0, said: expect.stringContaining('no files to download') })
-    const run = setup(BOTH, ['khmer-daily-phrasebook.pdf'])
+    const run = setup(BOTH, ['say-khmer-phrasebook.pdf'])
     const good = run('deploy.sh')
     expect(good.code).toBe(0)
-    expect(good.said).toContain('https://khmer.example.com/files/khmer-daily-phrasebook.pdf is there')
+    expect(good.said).toContain('https://khmer.example.com/files/say-khmer-phrasebook.pdf is there')
     // An app from before there were any answers with its own page.
     expect(run('deploy.sh', [], { NO_BOOK: '1' })).toMatchObject({ code: 1, said: expect.stringContaining("doesn't answer with the book") })
     expect(run('deploy.sh', ['--content-only'], { NO_BOOK: '1' })).toMatchObject({ code: 0, said: expect.stringContaining('deploy the app too') })
-    expect(setup(`${BOTH}COURSES=english\n`, ['english-daily-phrasebook.pdf'])('deploy.sh').said).toContain('https://en.khmer.example.com/files/english-daily-phrasebook.pdf is there')
+    expect(setup(`${BOTH}COURSES=english\n`, ['say-english-phrasebook.pdf'])('deploy.sh').said).toContain('https://en.khmer.example.com/files/say-english-phrasebook.pdf is there')
   })
 
   it('stops before it builds or uploads anything while an address leads nowhere', () => {

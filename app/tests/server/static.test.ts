@@ -86,7 +86,7 @@ describe('/content/deck.json', () => {
     expect((await res.json()).version).toBe('a1')
     expect((await app.request('/content/art.json', { headers: { 'if-none-match': res.headers.get('etag')! } })).status).toBe(304)
 
-    // English Daily's own file.
+    // Say English's own file.
     expect((await app.request('/content/art-en.json')).status).toBe(404)
     writeFileSync(path.join(contentDir, 'art-en.json'), JSON.stringify({ version: 'e1', svg: {}, clear: [] }))
     expect((await (await app.request('/content/art-en.json')).json()).version).toBe('e1')
@@ -201,15 +201,15 @@ describe('two apps from one build (decisions/0007)', () => {
     mkdirSync(path.join(dir, 'assets'))
     writeFileSync(
       path.join(dir, 'index.html'),
-      '<!doctype html><html lang="en"><head><meta name="apple-mobile-web-app-title" content="Khmer Daily" />' +
+      '<!doctype html><html lang="en"><head><meta name="apple-mobile-web-app-title" content="Say Khmer" />' +
         '<link rel="icon" href="/pwa-192.png" type="image/png" sizes="192x192" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />' +
-        `<title>Khmer Daily</title><script>${THEME_SNIPPET}</script></head><body></body></html>`,
+        `<title>Say Khmer</title><script>${THEME_SNIPPET}</script></head><body></body></html>`,
     )
     writeFileSync(
       path.join(dir, 'manifest.webmanifest'),
       JSON.stringify({
-        name: 'Khmer Daily',
-        short_name: 'Khmer Daily',
+        name: 'Say Khmer',
+        short_name: 'Say Khmer',
         description: 'Spoken Khmer',
         lang: 'en',
         icons: [{ src: 'pwa-192.png' }, { src: 'maskable-512.png', purpose: 'maskable' }],
@@ -220,27 +220,27 @@ describe('two apps from one build (decisions/0007)', () => {
   }
   const get = (app: ReturnType<typeof setup>['app'], url: string, host: string) => app.request(url, { headers: { host, accept: 'text/html' } })
 
-  it('en.<domain> gets English Daily: Khmer page language, its own title, icons and manifest', async () => {
+  it('en.<domain> gets Say English: Khmer page language, its own title, icons and manifest', async () => {
     const { app } = setup({ webDir: appsFixture(), contentDir: contentFixture() })
     const km = await (await get(app, '/phrases', 'example.com')).text()
     expect(km).toContain('<html lang="en">')
-    expect(km).toContain('<title>Khmer Daily</title>')
+    expect(km).toContain('<title>Say Khmer</title>')
 
     for (const url of ['/', '/study', '/index.html']) {
       const en = await (await get(app, url, 'en.example.com')).text()
       expect(en).toContain('<html lang="km">')
-      expect(en).toContain('<title>English Daily: ')
-      expect(en).toContain('content="English Daily"')
+      expect(en).toContain('<title>Say English: ')
+      expect(en).toContain('content="Say English"')
       expect(en).toContain('href="/favicon-en.svg"')
       expect(en).toContain('href="/pwa-192-en.png"')
       expect(en).toContain('href="/apple-touch-icon-en.png"')
     }
 
     const manifest = await (await get(app, '/manifest.webmanifest', 'en.example.com:443')).json()
-    expect(manifest).toMatchObject({ name: 'English Daily', short_name: 'English Daily', lang: 'km' })
+    expect(manifest).toMatchObject({ name: 'Say English', short_name: 'Say English', lang: 'km' })
     expect(manifest.icons.map((i: { src: string }) => i.src)).toEqual(['pwa-192-en.png', 'maskable-512-en.png'])
     expect(manifest.shortcuts[0].short_name).not.toBe('Study')
-    expect((await (await get(app, '/manifest.webmanifest', 'example.com')).json()).name).toBe('Khmer Daily')
+    expect((await (await get(app, '/manifest.webmanifest', 'example.com')).json()).name).toBe('Say Khmer')
   })
 
   it('both pages keep the inline script the CSP allows', async () => {
@@ -267,18 +267,18 @@ describe('the card under a link', () => {
 
   it('each app has its own, with the picture’s full address', async () => {
     const km = await page('/?fbclid=1')
-    expect(meta(km, 'og:title')).toMatch(/^Khmer Daily: /)
+    expect(meta(km, 'og:title')).toMatch(/^Say Khmer: /)
     expect(meta(km, 'og:image')).toBe('https://example.com/og.png')
     const en = await page('/', 'en.example.com')
-    expect(meta(en, 'og:title')).toMatch(/^English Daily: [\u1780-\u17ff]/)
+    expect(meta(en, 'og:title')).toMatch(/^Say English: [\u1780-\u17ff]/)
     expect(meta(en, 'og:description')).toMatch(/[\u1780-\u17ff]/)
     expect(meta(en, 'og:image')).toBe('https://en.example.com/og-en.png')
-    expect(meta(en, 'og:site_name')).toBe('English Daily')
+    expect(meta(en, 'og:site_name')).toBe('Say English')
     // Nothing of the other app left in what people see, before the app has loaded either.
-    expect(en.slice(en.indexOf('<body>'))).not.toMatch(/Khmer Daily|Everyday spoken|Free\./)
+    expect(en.slice(en.indexOf('<body>'))).not.toMatch(/Say Khmer|Everyday spoken|Free\./)
     // Those are the first run's own words, in both apps.
     for (const [html, t] of [[km, people.en], [en, people.km]] as const) for (const text of [t.what, t.free]) expect(html).toContain(`>${text}</p>`)
-    // Chrome on Android would lay "Translate page?" over a Khmer page. Khmer Daily may be translated.
+    // Chrome on Android would lay "Translate page?" over a Khmer page. Say Khmer may be translated.
     expect(meta(en, 'google')).toBe('notranslate')
     expect(meta(km, 'google')).toBeUndefined()
   })
@@ -288,7 +288,7 @@ describe('the card under a link', () => {
     for (const host of ['example.com', 'en.example.com']) expect(card(await page('/phrases/how-much', host))).toEqual(card(await page('/', host)))
   })
 
-  it('/help speaks Khmer from the first moment, and lives at Khmer Daily’s address only', async () => {
+  it('/help speaks Khmer from the first moment, and lives at Say Khmer’s address only', async () => {
     const help = await page('/help?p=how-much')
     expect(help).toContain('<html lang="km">')
     for (const name of ['og:title', 'og:description']) expect(meta(help, name)).toMatch(/[\u1780-\u17ff]/)

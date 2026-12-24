@@ -31,7 +31,7 @@ describe('missedToday: "Missed today"', () => {
     expect(missed(events)[0].audio).toBe('so-comfy-m.mp3') // the say card's voice
   })
 
-  it('keeps two phrases apart that share a meaning (English Daily: You’re welcome, No worries)', () => {
+  it('keeps two phrases apart that share a meaning (Say English: You’re welcome, No worries)', () => {
     const deck: Deck = { ...fixture, notes: fixture.notes.map((n): Note => (n.id === 'thanks' || n.id === 'hello' ? { ...n, km: 'អត់អីទេ' } : n)) }
     const events = [review('hello:listen', at(9, 9), 1), review('thanks:listen', at(9, 9, 1), 1)]
     expect(missed(events, at(9, 12), deck).map((p) => p.noteId)).toEqual(['thanks', 'hello'])

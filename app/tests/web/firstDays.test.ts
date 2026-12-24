@@ -49,9 +49,9 @@ const read = (file: string) => {
 
 /** What anybody needs in his first days, whatever he learns it for. Who speaks Khmer isn't asked for a bathroom, he asks. */
 const APPS = [
-  { name: 'Khmer Daily', file: 'deck.json', basics: ['thanks', 'sorry', 'no-thanks', 'how-much', 'where-toilet-q', 'dont-understand'] },
-  { name: 'Khmer Daily, a woman', file: 'deck-woman.json', basics: ['thanks', 'sorry', 'no-thanks', 'how-much', 'where-toilet-q', 'dont-understand'] },
-  { name: 'English Daily', file: 'deck-en.json', basics: ['en-thank-you', 'en-sorry', 'en-dont-understand', 'en-say-again', 'en-no'] },
+  { name: 'Say Khmer', file: 'deck.json', basics: ['thanks', 'sorry', 'no-thanks', 'how-much', 'where-toilet-q', 'dont-understand'] },
+  { name: 'Say Khmer, a woman', file: 'deck-woman.json', basics: ['thanks', 'sorry', 'no-thanks', 'how-much', 'where-toilet-q', 'dont-understand'] },
+  { name: 'Say English', file: 'deck-en.json', basics: ['en-thank-you', 'en-sorry', 'en-dont-understand', 'en-say-again', 'en-no'] },
 ]
 
 for (const { name, file, basics } of APPS) {

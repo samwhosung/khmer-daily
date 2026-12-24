@@ -3,7 +3,7 @@
 date: 2026-12-24
 status: accepted
 
-Until now a handful of people learned with Khmer Daily, and it showed: the first weeks were full of bars, massages and one man's life. Two apps for strangers need another start, and things only strangers need. The limit: nothing that is hard to set up or to look after, such as signing in with Facebook or a paid voice service.
+Until now a handful of people learned with Say Khmer, and it showed: the first weeks were full of bars, massages and one man's life. Two apps for strangers need another start, and things only strangers need. The limit: nothing that is hard to set up or to look after, such as signing in with Facebook or a paid voice service.
 
 **For whom.** The average foreigner in Cambodia (teachers, homestays, NGO and office people, renters, families, travelers, retirees) and Khmer speakers who work or live around foreigners. The app asks which yes is yours (0016), what you need Khmer for (0017) and how much you know. On the first days Today also asks for the minutes a day (0019). Bars, massage and dating are topics among others. Bedroom, nightlife and swearing stay behind the 18+ switch (0013), off for newcomers.
 
@@ -17,7 +17,7 @@ Until now a handful of people learned with Khmer Daily, and it showed: the first
 
 **Honest about itself.** The app says that AI wrote the phrases, that no Khmer speaker has read them all yet, and that the voices are a computer's (0021). Anybody who speaks Khmer can check some of them (0022).
 
-**English Daily to the same standard:** topics, levels, drawings, sets, sentence patterns, a number drill, word meanings in Khmer.
+**Say English to the same standard:** topics, levels, drawings, sets, sentence patterns, a number drill, word meanings in Khmer.
 
 **The source is open** too: the code under the MIT License, phrases and drawings under CC BY-SA 4.0.
 
@@ -26,6 +26,6 @@ Until now a handful of people learned with Khmer Daily, and it showed: the first
 - Sign-in with Facebook, Google or email; an email server; analytics or crash services; push services; app stores. Each is somebody else's rules, a key to renew or a bill.
 - Speech scoring and AI chat: they cost money per person and are wrong too often with learners' voices.
 - Leagues, hearts, ads, a paid version.
-- English spelled in Khmer letters, other accents, grammar lessons (English Daily). Someone with a shift tonight needs lines to say, not rules.
+- English spelled in Khmer letters, other accents, grammar lessons (Say English). Someone with a shift tonight needs lines to say, not rules.
 - A daily reminder. It needs keys, a table and a privacy text, never reaches Facebook's browser, reaches iPhones only from the Home Screen, and somebody has to look after it. Maybe later, if people ask.
-- Sending phones set to Khmer to English Daily by themselves (0007). Each app's first screen links to the other instead.
+- Sending phones set to Khmer to Say English by themselves (0007). Each app's first screen links to the other instead.

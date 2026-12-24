@@ -327,7 +327,7 @@ function audioResponse(c: Context<AppEnv>, store: RecordingStore, row: Recording
 
 /**
  * Whose link this is. The token in the path is the only credential (no account, no cookie); an unknown or
- * revoked token is a plain 404. The links are Khmer Daily's: the en. host 404s. `open`: a link from /help will do.
+ * revoked token is a plain 404. The links are Say Khmer's: the en. host 404s. `open`: a link from /help will do.
  */
 export function recorderOf(db: Db, c: Context<AppEnv>, { open = false } = {}): RecorderRow {
   const token = c.req.param('token') ?? ''

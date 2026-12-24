@@ -398,7 +398,7 @@ describe('summaries', () => {
     expect(stats.streak.current).toBe(1)
   })
 
-  it('count only this deck’s course: English Daily answers in the same account never add to Khmer Daily’s streak', () => {
+  it('count only this deck’s course: Say English answers in the same account never add to Say Khmer’s streak', () => {
     const now = at(5, 12)
     const events = [review('en-hello:listen', at(3, 9)), review('en-hello:listen', at(4, 9)), review('hello:listen', at(5, 9))]
     const log = { events: [...events].sort(compareEvents), unsynced: new Set<string>(), version: 7, loaded: true }

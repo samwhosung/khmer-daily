@@ -1,7 +1,7 @@
 // /help: anybody who speaks Khmer checks phrases for a minute, without an account or a name (decisions/0022).
 // People land here from a post or a friend's message, mostly in Facebook's own browser on a slow phone: so the
 // first screen needs nothing from the server, and the phrases come a few at a time (server/routes/help.ts)
-// instead of whole decks. At Khmer Daily's address only, like the recorders' links.
+// instead of whole decks. At Say Khmer's address only, like the recorders' links.
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import type { HelpPile } from '@shared/checkQueue'
@@ -66,7 +66,7 @@ function HelpScreen() {
   const [info, setInfo] = useState<HelpInfo | null>(null)
 
   useEffect(() => {
-    document.title = 'Khmer Daily'
+    document.title = 'Say Khmer'
     getHelp().then(setInfo, () => {}) // only numbers: without them the page is complete too
   }, [])
 

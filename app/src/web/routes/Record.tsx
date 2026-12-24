@@ -1,6 +1,6 @@
 // A recorder's private link (/record/<token>): native Khmer speakers check the phrases of both apps, or
-// record Khmer Daily's words and phrases, so learners hear real voices instead of the computer one. Full
-// screen, outside the app shell (no intro, no level picker, no tabs); at Khmer Daily's address only. No
+// record Say Khmer's words and phrases, so learners hear real voices instead of the computer one. Full
+// screen, outside the app shell (no intro, no level picker, no tabs); at Say Khmer's address only. No
 // account: the token in the address is the recorder's credential (src/server/routes/record.ts).
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, useParams, useSearchParams } from 'react-router'
@@ -65,7 +65,7 @@ function RecordScreen() {
   useEffect(() => () => player.release(), [player])
 
   useEffect(() => {
-    document.title = 'Khmer Daily'
+    document.title = 'Say Khmer'
     // Keep the private link out of any Referer.
     const meta = document.createElement('meta')
     meta.name = 'referrer'

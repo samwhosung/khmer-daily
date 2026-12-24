@@ -9,7 +9,7 @@ const tagged = (b) => bean(b) + rect(b.x - 12.5, b.y - 21, 25, 16, 3.5, P) + pat
 const page = (x, y) => rect(x - 14, y, 28, 33, 4) + path(`M${x - 6} ${y + 9}H${x + 6}M${x - 6} ${y + 17}H${x + 6}M${x - 6} ${y + 25}H${x + 1}`, { w: 4 })
 // A shop with its price written on the front
 const shop = (x, s) => rect(x - 14, 26, 28, 26, 2, P) + path(`M${x - 11} 14H${x + 11}L${x + 15} 27Q${x + 10} 33 ${x + 5} 27Q${x} 33 ${x - 5} 27Q${x - 10} 33 ${x - 15} 27Z`, { f: S, w: 4.5 }) + txt(s, x, 47, 15.5)
-// The torn-off page for "last year", as in Khmer Daily's last-year
+// The torn-off page for "last year", as in Say Khmer's last-year
 const lastYear = (x, y, k, rot) => group(x, y, k, rot, path('M-47-29L-35-40L-23-30L-11-40L0-30L11-40L23-30L35-40L47-29V29Q47 39 37 39H-37Q-47 39-47 29Z', { f: Y, w: 5 / k }) + txt('−365', 0, 12, 32, P))
 const twin = (x) => path(`M${x - 13} 19V43M${x + 13} 31V43`, { w: 4.5 }) + rect(x - 13, 31, 26, 7, 1) + rect(x - 9, 24, 10, 7, 3, P)
 // A backpack on the back of somebody who stands left of it

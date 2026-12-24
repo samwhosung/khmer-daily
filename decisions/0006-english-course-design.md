@@ -3,7 +3,7 @@
 date: 2026-10-25
 status: superseded by 0007
 
-Decision 0005 settled that Khmer Daily gets an English course for Khmer speakers who work or live around foreigners. This record settles how it's built.
+Decision 0005 settled that Say Khmer gets an English course for Khmer speakers who work or live around foreigners. This record settles how it's built.
 
 **One app, two courses.**
 - `settings.course` is `'km'` (Khmer for English speakers; the default, and what everyone has today) or `'en'`. It syncs like any other setting.

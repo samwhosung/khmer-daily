@@ -260,7 +260,7 @@ test('a voice is taken out: asked once, everything of theirs is gone, and what t
   await phone.close()
 })
 
-test('record mode is Khmer Daily only: English Daily sends /record/… home', async ({ page }) => {
+test('record mode is Say Khmer only: Say English sends /record/… home', async ({ page }) => {
   await page.goto(`${EN}/record/not-a-real-token-not-a-real-token`)
   await expect(page).toHaveURL(`${EN}/`)
 })

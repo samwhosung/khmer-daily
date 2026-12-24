@@ -24,8 +24,8 @@ const both =
   bubble(4, 14, 148, 58, 108, 86, 92, true) + words('suo-sdei!', 78, 51, 25) + bubble(196, 14, 148, 58, 240, 262, 88) + words('Hello!', 270, 51, 27, I)
 
 const PICTURES = {
-  'og.png': { lang: 'en', icon: 'favicon.svg', name: 'Khmer Daily', line: 'Everyday spoken Khmer, a few minutes a day', small: 'Free. No account.', size: 58, scene: market },
-  'og-en.png': { lang: 'km', icon: 'favicon-en.svg', name: 'English Daily', line: 'រៀនអង់គ្លេស<br>ប្រចាំថ្ងៃ', small: 'មួយថ្ងៃតែប៉ុន្មាននាទី។<br>ឥតគិតថ្លៃ មិនបាច់មានគណនី។', size: 68, scene: tuktuk },
+  'og.png': { lang: 'en', icon: 'favicon.svg', name: 'Say Khmer', line: 'Everyday spoken Khmer, a few minutes a day', small: 'Free. No account.', size: 58, scene: market },
+  'og-en.png': { lang: 'km', icon: 'favicon-en.svg', name: 'Say English', line: 'រៀនអង់គ្លេស<br>ប្រចាំថ្ងៃ', small: 'មួយថ្ងៃតែប៉ុន្មាននាទី។<br>ឥតគិតថ្លៃ មិនបាច់មានគណនី។', size: 68, scene: tuktuk },
 }
 const css = `@font-face{font-family:Km;src:url(${data('src/web/assets/NotoSansKhmer.woff2', 'font/woff2')});unicode-range:U+1780-17FF,U+200B-200D}
 *{box-sizing:border-box;margin:0}body{--ink:#1c1a17;--you:#c2410c;--soft:#fde9dc;--paper:#fbf8f3;--tint:#e9e1d5;width:1200px;height:630px;background:var(--paper);color:var(--ink);font-family:Km,system-ui;display:flex;align-items:center;gap:20px;padding:0 44px 0 64px}
@@ -42,7 +42,7 @@ const name = (icon, text) => `<div class="n"><img src="${data('public/' + icon, 
 await page.setViewportSize({ width: 1280, height: 640 })
 await page.setContent(`<!doctype html><html lang="en"><style>${css}
   body{width:1280px;height:640px;display:grid;grid-template:420px 1fr/1fr 1fr;gap:0;padding:26px 90px;justify-items:center}svg{grid-column:1/3;width:870px;height:420px}.n{font-size:52px}.n img{width:88px}p{grid-column:1/3;font-size:34px}</style>
-  <body><svg viewBox="0 0 352 170" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${both}</svg>${name('favicon.svg', 'Khmer Daily')}${name('favicon-en.svg', 'English Daily')}
+  <body><svg viewBox="0 0 352 170" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${both}</svg>${name('favicon.svg', 'Say Khmer')}${name('favicon-en.svg', 'Say English')}
   <p>Everyday phrases, both ways. Free and open.</p></body></html>`)
 await page.screenshot({ path: fileURLToPath(new URL('../../docs/social.png', import.meta.url)) })
 console.log('docs/social.png')

@@ -18,7 +18,7 @@ import { SignInLine } from './SignInLine'
 /** Long enough to hear the word and see which one he took. */
 const HEAR_MS = 900
 
-/** Khmer Daily: baat or jaa? One tap says it, keeps it and goes on; the loudspeaker only says it. His first Khmer word. Without its sound while the phrases are on their way. */
+/** Say Khmer: baat or jaa? One tap says it, keeps it and goes on; the loudspeaker only says it. His first Khmer word. Without its sound while the phrases are on their way. */
 export function YesStep({ deck, place, onNext }: { deck: Deck | undefined; place: Place; onNext: () => void }) {
   const t = useT('people')
   const [settings] = useSettings()

@@ -33,7 +33,8 @@ export function AppShell() {
       <header className="sticky top-0 z-30 hidden border-b border-line bg-bg sm:block">
         <nav className="mx-auto flex h-14 max-w-2xl items-center gap-1 px-4">
           <span lang="en" className="mr-auto text-[17px] font-bold tracking-tight">
-            {APP_NAME.replace(' Daily', '')} <span className="text-accent">Daily</span>
+            {APP_NAME.replace(/\S+$/, '')}
+            <span className="text-accent">{APP_NAME.match(/\S+$/)}</span>
           </span>
           {tabs.map((tab) => (
             <NavLink

@@ -40,7 +40,7 @@ const plain = (en: string) =>
 
 /**
  * Who he's talking to and small words that only color a line: bong, oun, haey, na, nah, m'leh, neung.
- * In English Daily "please" and what you call someone: "Yes, please" fits the drawing of "Yes".
+ * In Say English "please" and what you call someone: "Yes, please" fits the drawing of "Yes".
  * Listed by hand, because other common ones (ot "not", nih "this", te "?") do change what's meant.
  */
 const LIGHT: ReadonlySet<string> = new Set(['បង', 'អូន', 'ហើយ', 'ណា', 'ណាស់', 'ម្ល៉េះ', 'ហ្នឹង', 'please', 'honey', 'sir', "ma'am"])

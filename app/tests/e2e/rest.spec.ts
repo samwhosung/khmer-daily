@@ -19,14 +19,14 @@ const scrolls = (page: Page) =>
 
 test('the first screen has a line to the other app, in that app’s language, without scrolling', async ({ page }) => {
   await start(page, { keepIntro: true })
-  const toEnglish = page.getByRole('dialog').getByRole('link', { name: 'English Daily' })
+  const toEnglish = page.getByRole('dialog').getByRole('link', { name: 'Say English' })
   await expect(toEnglish).toHaveAttribute('href', `${EN}/`)
   await expect(toEnglish).toHaveAttribute('lang', 'km')
   await expect(toEnglish).toBeInViewport({ ratio: 1 })
   expect(await scrolls(page)).toEqual({ down: 0, sideways: 0 })
 
   await page.goto(`${EN}/`)
-  const toKhmer = page.getByRole('dialog').getByRole('link', { name: 'Learning Khmer instead? Khmer Daily' })
+  const toKhmer = page.getByRole('dialog').getByRole('link', { name: 'Learning Khmer instead? Say Khmer' })
   await expect(toKhmer).toHaveAttribute('href', `${ORIGIN}/`)
   await expect(toKhmer).toHaveAttribute('lang', 'en')
   await expect(toKhmer).toBeInViewport({ ratio: 1 })
@@ -37,7 +37,7 @@ test('the first screen has a line to the other app, in that app’s language, wi
   await expect(toKhmer).toHaveCount(0)
 })
 
-test('English Daily’s topics all fit one small screen, with their button', async ({ page }) => {
+test('Say English’s topics all fit one small screen, with their button', async ({ page }) => {
   await page.goto(`${EN}/`)
   const first = page.getByRole('dialog')
   await first.getByRole('button', { name: intro.km.next }).click()
@@ -63,7 +63,7 @@ test('the numbers theme leads to the number drill', async ({ page }) => {
   await expect(page.getByRole('link', { name: rest.km.drill.numbers })).toHaveAttribute('href', '/drill/prices')
 })
 
-test('English Daily: the English of a phrase can be copied into a chat', async ({ page, context }) => {
+test('Say English: the English of a phrase can be copied into a chat', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: EN })
   const note = deckEn.notes.find((n) => !n.lines && n.dir.includes('S'))!
   await page.goto(`${EN}/phrases/${note.id}`)

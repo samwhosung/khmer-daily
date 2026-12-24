@@ -3,7 +3,7 @@ import type { PairWord, SoundGuide, SoundPair } from '../../src/shared/content'
 import play from '../../src/web/lib/i18n/play'
 import { deck, expect, ORIGIN, seedAnswers, start, test } from './helpers'
 
-// Sounds, the pronunciation coach, in Khmer Daily. English Daily's is in english-more.spec.ts.
+// Sounds, the pronunciation coach, in Say Khmer. Say English's is in english-more.spec.ts.
 const sounds: SoundGuide[] = deck.sounds ?? []
 const pairs = new Map(sounds.flatMap((s) => s.pairs.map((p) => [p.id, p] as [string, SoundPair])))
 const answers = (page: Page) => page.getByRole('group', { name: 'Answers' })

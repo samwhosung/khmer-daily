@@ -196,13 +196,13 @@ test('zoomed in with two fingers, a drag moves the view and doesn’t change the
 
 test('the browser’s tab says which screen it is', async ({ page }) => {
   await start(page)
-  await expect(page).toHaveTitle('Khmer Daily')
+  await expect(page).toHaveTitle('Say Khmer')
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
-  await expect(page).toHaveTitle('Phrases · Khmer Daily')
+  await expect(page).toHaveTitle('Phrases · Say Khmer')
   await page.reload()
-  await expect(page).toHaveTitle('Phrases · Khmer Daily')
+  await expect(page).toHaveTitle('Phrases · Say Khmer')
   await page.goto('/study')
-  await expect(page).toHaveTitle('Khmer Daily')
+  await expect(page).toHaveTitle('Say Khmer')
 })
 
 test('the screen stays on while a phrase is shown big, and only then', async ({ page }) => {

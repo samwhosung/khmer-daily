@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A normal web page for every theme: /khmer and /khmer/<theme>, and in English Daily /english and /english/<theme>.
+"""A normal web page for every theme: /khmer and /khmer/<theme>, and in Say English /english and /english/<theme>.
 For whoever comes from a search engine, wants one theme on paper, or gets a link as an answer; the app draws its own lists with
 JavaScript, which is no use for any of that. Same rows as the files and the phrasebook (export.py), so nothing marked adult.
 

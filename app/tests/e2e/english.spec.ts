@@ -9,7 +9,7 @@ import study from '../../src/web/lib/i18n/study'
 import today from '../../src/web/lib/i18n/today'
 import { deckEn, expect, expectHearLine, ORIGIN, start, test, toQuestion } from './helpers'
 
-// English Daily is the same server at en.<host> (decisions/0007). Chromium resolves *.localhost itself.
+// Say English is the same server at en.<host> (decisions/0007). Chromium resolves *.localhost itself.
 const EN = ORIGIN.replace('//', '//en.')
 const km = { cards: cards.km, common: common.km, intro: intro.km, phrases: phrases.km, settings: settings.km, study: study.km, today: today.km }
 
@@ -34,7 +34,7 @@ const firstNote = (d: Deck): Note => {
   return d.notes.find((n) => n.id === c.noteId)!
 }
 
-/** Open English Daily the way a new learner does, and close its first-run intro (in Khmer). */
+/** Open Say English the way a new learner does, and close its first-run intro (in Khmer). */
 async function openEnglish(page: Page) {
   await page.goto(`${EN}/`)
   const sheet = page.getByRole('dialog', { name: km.intro.first.label })
@@ -42,9 +42,9 @@ async function openEnglish(page: Page) {
   await expect(sheet).toBeHidden()
 }
 
-test('english: en.<host> is English Daily, in Khmer from the first paint, with no course switch anywhere', async ({ page, request }) => {
+test('english: en.<host> is Say English, in Khmer from the first paint, with no course switch anywhere', async ({ page, request }) => {
   await page.goto(`${EN}/`)
-  await expect(page).toHaveTitle('English Daily')
+  await expect(page).toHaveTitle('Say English')
   await expect(page.locator('html')).toHaveAttribute('lang', 'km')
   // The first run is the English course's own, and offers nothing else.
   const sheet = page.getByRole('dialog', { name: km.intro.first.label })
@@ -57,8 +57,8 @@ test('english: en.<host> is English Daily, in Khmer from the first paint, with n
 
   // Installs as its own app.
   const manifest = await (await request.get(`${EN}/manifest.webmanifest`)).json()
-  expect(manifest).toMatchObject({ name: 'English Daily', lang: 'km' })
-  expect((await (await request.get(`${ORIGIN}/manifest.webmanifest`)).json()).name).toBe('Khmer Daily')
+  expect(manifest).toMatchObject({ name: 'Say English', lang: 'km' })
+  expect((await (await request.get(`${ORIGIN}/manifest.webmanifest`)).json()).name).toBe('Say Khmer')
 })
 
 test('english: a session runs on English cards, and the answer stays after a reload', async ({ page }) => {
@@ -82,7 +82,7 @@ test('english: a session runs on English cards, and the answer stays after a rel
 
   await page.goto(`${EN}/`)
   await expect(page.getByRole('heading', { name: km.today.start.todaysSession })).toBeVisible()
-  // Khmer Daily is another app: its own, untouched first session.
+  // Say Khmer is another app: its own, untouched first session.
   await start(page)
   await expect(page.getByRole('heading', { name: 'Your first session' })).toBeVisible()
 })
@@ -112,16 +112,16 @@ test('english: the phrasebook lists the English course and finds English and Khm
 test('english: each app links to the other once, at the bottom of Settings', async ({ page }) => {
   await start(page)
   await page.getByRole('link', { name: 'Settings', exact: true }).click()
-  await expect(page.getByRole('link', { name: 'English Daily' })).toHaveAttribute('href', `${EN}/`)
+  await expect(page.getByRole('link', { name: 'Say English' })).toHaveAttribute('href', `${EN}/`)
 
   await openEnglish(page)
   await page.getByRole('link', { name: km.common.nav.settings, exact: true }).click()
-  await expect(page.getByRole('link', { name: 'Khmer Daily' })).toHaveAttribute('href', `${ORIGIN}/`)
-  // No Khmer-script switch in English Daily (there's no Khmer script to show).
+  await expect(page.getByRole('link', { name: 'Say Khmer' })).toHaveAttribute('href', `${ORIGIN}/`)
+  // No Khmer-script switch in Say English (there's no Khmer script to show).
   await expect(page.getByText('Show Khmer script')).toHaveCount(0)
 })
 
-test('english: nobody is sent to the other app: on a phone set to Khmer, Khmer Daily opens too', async ({ page }) => {
+test('english: nobody is sent to the other app: on a phone set to Khmer, Say Khmer opens too', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['km-KH'] }))
   await page.goto(`${ORIGIN}/`)
   await expect(page.getByRole('heading', { name: 'Your first session' })).toBeVisible()

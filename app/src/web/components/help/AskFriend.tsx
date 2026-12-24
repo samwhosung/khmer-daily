@@ -18,7 +18,7 @@ export function useAsk() {
 }
 
 /**
- * "Ask a Khmer friend": /help with this phrase first, for somebody they know. Khmer Daily only (English Daily's
+ * "Ask a Khmer friend": /help with this phrase first, for somebody they know. Say Khmer only (Say English's
  * learners speak Khmer), and not for phrases that /help doesn't show.
  */
 export function AskFriend({ note, className }: { note: Note; className?: string }) {

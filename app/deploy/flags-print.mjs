@@ -33,11 +33,11 @@ const cleanPhone = (phone) => (phone ? phone.replace(/[^\w .,()-]/g, '') : null)
 export const cleanFlags = (flags) =>
   flags.map((f) => ({ ...f, text: clean(f.text), suggestion: isFeedback(f) ? (f.suggestion ? HAS_CONTACT : null) : clean(f.suggestion), shown: clean(f.shown), phone: cleanPhone(f.phone) }))
 
-/** The readable list. `decks`: { km, woman, en }, as built. A flag made in a woman's Khmer Daily is shown in her words. */
+/** The readable list. `decks`: { km, woman, en }, as built. A flag made in a woman's Say Khmer is shown in her words. */
 export function printFlags(rows, decks) {
   if (!rows.length) return 'No flags.'
   const flags = cleanFlags(rows)
-  // English Daily ids start with en- (decisions/0007), so no id means two phrases.
+  // Say English ids start with en- (decisions/0007), so no id means two phrases.
   const all = [decks.km, decks.woman, decks.en].filter(Boolean)
   const notesOf = new Map(all.map((d) => [d.version, new Map(d.notes.map((n) => [n.id, n]))]))
   /** What stands on the screen now for what was flagged (shownText in src/web/lib/flagged.ts), cleaned like the row's own. */
@@ -65,7 +65,7 @@ export function printFlags(rows, decks) {
     const before = f.shown && now && words(f, now) !== f.shown
     const stale = before ? ' [changed since]' : !f.shown && f.deck_version && !notesOf.has(f.deck_version) ? ' [phrase may have changed since]' : ''
     if (isFeedback(f)) {
-      out.push(`${when}  FEEDBACK  ${f.note_id === 'app' ? 'Khmer Daily' : 'English Daily'}  · ${who}  · id ${f.id}`)
+      out.push(`${when}  FEEDBACK  ${f.note_id === 'app' ? 'Say Khmer' : 'Say English'}  · ${who}  · id ${f.id}`)
       if (f.text) theirs('', f.text)
       if (f.suggestion) out.push(`   ${f.suggestion}`)
       out.push('')
@@ -74,7 +74,7 @@ export function printFlags(rows, decks) {
     const card = f.card_kind ? ` on its ${f.card_kind} card` : ''
     // An id nobody checks on the way in (server/routes/flags.ts): one line of it, whatever it holds.
     out.push(`${when}  ${f.kind.toUpperCase()}  ${n || p || m ? f.note_id : JSON.stringify(clean(f.note_id))}${card}${stale}  · ${who}  · id ${f.id}`)
-    const line = n && (n.id.startsWith('en-') ? `   English Daily: ${n.en}  =  ${n.km}` : `   ${n.r}  =  ${n.en}   (${n.km})`)
+    const line = n && (n.id.startsWith('en-') ? `   Say English: ${n.en}  =  ${n.km}` : `   ${n.r}  =  ${n.en}   (${n.km})`)
     out.push(n ? line : p ? `   🔢 number drill: ${p.r}  =  ${p.display}   (${p.km})` : m ? `   🧩 Mix it up, frame ${m.frame}: ${m.r}  =  ${m.id.startsWith('en-') ? m.km : `${m.en}   (${m.km})`}` : '   (no longer in the deck)')
     // A practice card (decisions/0009): what was actually on screen.
     if (n && f.card_kind === 'reply' && n.reply) out.push(`   reply: ${n.reply.r}  =  ${n.reply.en}   (${n.reply.km})`)

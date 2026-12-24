@@ -11,7 +11,7 @@ import { TopicSheet } from '../topics/TopicSheet'
 import { Segmented } from '../ui/Segmented'
 import { Row } from './Group'
 
-/** What the first run asked, to change later: baat or jaa (Khmer Daily), and what he needs it for (a deck with topics). */
+/** What the first run asked, to change later: baat or jaa (Say Khmer), and what he needs it for (a deck with topics). */
 export function AboutYouRows() {
   const { deck } = useDeck()
   const [settings, update] = useSettings()

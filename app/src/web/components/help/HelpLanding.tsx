@@ -12,7 +12,7 @@ export function HelpLanding({ info, asked, busy, problem, onStart }: { info: Hel
   return (
     <main className="mx-auto flex min-h-full w-full max-w-md flex-col px-5 pt-safe pb-8">
       <p className="flex items-center gap-2 pt-4 text-[15px] font-semibold" lang="en">
-        <img src="/favicon.svg" alt="" width={28} height={28} /> Khmer Daily
+        <img src="/favicon.svg" alt="" width={28} height={28} /> Say Khmer
       </p>
       <h1 className="mt-4">
         <BiText v={asked ? H.titleAsked : H.title} className="font-bold" km="text-[26px] leading-snug" en="mt-1 text-[16px] font-semibold text-muted" />
@@ -34,7 +34,7 @@ export function HelpLanding({ info, asked, busy, problem, onStart }: { info: Hel
       </p>
       <div className="mt-3 text-muted">
         <BiText v={H.whoSees} km="text-[13.5px] leading-relaxed" en="text-[12px]" />
-        {/* English Daily's: that one is in Khmer. */}
+        {/* Say English's: that one is in Khmer. */}
         <a href={`${otherAppUrl()}privacy`} className="inline-flex min-h-11 items-center underline underline-offset-4">
           <BiText v={H.privacy} inline className="text-[13.5px]" />
         </a>
@@ -86,7 +86,7 @@ function Numbers({ info: { counts }, helped }: { info: HelpInfo; helped: boolean
             return (
               <div key={c} className="mt-3">
                 <h3 lang="en" className="text-[13px] font-semibold text-muted">
-                  {c === 'km' ? 'Khmer Daily' : 'English Daily'}
+                  {c === 'km' ? 'Say Khmer' : 'Say English'}
                 </h3>
                 <ul className="mt-1 space-y-1.5 tabular-nums">
                   {[emergency && H.emergency(emergency), H.first(first), H.all(all)].map(

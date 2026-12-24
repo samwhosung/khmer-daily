@@ -28,7 +28,7 @@ fi
 [[ -z $MOVED_FROM || ($MOVED_FROM =~ ^[a-z0-9-]+(\.[a-z0-9-]+)+$ && $MOVED_FROM != "$DOMAIN" && $MOVED_FROM != en.* && $MOVED_FROM != www.*) ]] ||
   die "MOVED_FROM in app/deploy/server.env is the old address: only the name, and not the same as DOMAIN"
 
-# The addresses: Khmer Daily's, and English Daily's at en. in front (decisions/0007). The first is the main one.
+# The addresses: Say Khmer's, and Say English's at en. in front (decisions/0007). The first is the main one.
 case " ${COURSES:=khmer english} " in
   " khmer english " | " english khmer ") ADDRESSES=("$DOMAIN" "en.$DOMAIN") ;;
   " khmer ") ADDRESSES=("$DOMAIN") ;;

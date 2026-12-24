@@ -20,7 +20,7 @@ test('service worker: installable, and the app opens and works offline after the
     const href = document.querySelector<HTMLLinkElement>('link[rel="manifest"]')?.href
     return href ? ((await (await fetch(href)).json()) as { name: string; display: string; icons: unknown[] }) : null
   })
-  expect(manifest).toMatchObject({ name: 'Khmer Daily', display: 'standalone' })
+  expect(manifest).toMatchObject({ name: 'Say Khmer', display: 'standalone' })
   expect(manifest!.icons.length).toBeGreaterThanOrEqual(3)
 
   // Offline from here on: a cold reload, then every tab.

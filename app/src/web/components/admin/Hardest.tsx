@@ -42,7 +42,7 @@ export function Hardest({ data, view, decks }: { data: AdminOverview; view: View
       {lists.length > 0 && (
         <Note>
           “Not yet” out of all answers. A card is listed from {data.hardestMin[lists[0].course]} answers
-          {lists.length > 1 && data.hardestMin.km !== data.hardestMin.en && ` (English Daily: ${data.hardestMin.en})`}
+          {lists.length > 1 && data.hardestMin.km !== data.hardestMin.en && ` (Say English: ${data.hardestMin.en})`}
           {lists.some((l) => data.hardestMin[l.course] < 30) && ', few enough that one person’s bad day can put it here'}.
         </Note>
       )}

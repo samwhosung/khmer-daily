@@ -1,8 +1,8 @@
 # Open questions for people who speak Khmer. They come first when somebody checks phrases, on /help or on a link of
 # their own (app/ARCHITECTURE.md "Checking phrases"). The builds write them to app/content/questions.json.
 #
-#   id      the phrase it's about (an en- id for English Daily). It is shown with the question.
-#   km, en  instead of an id: a text that isn't a phrase yet. (And course: en for English Daily.)
+#   id      the phrase it's about (an en- id for Say English). It is shown with the question.
+#   km, en  instead of an id: a text that isn't a phrase yet. (And course: en for Say English.)
 #   ask     the situation or the question, short, in English: for us, and small under the Khmer.
 #   ask_km  the same in everyday Khmer. This is what they read.
 #   or      one to three other ways to say it, whole sentences. Then nobody has to type: they tap the one they'd say, ours
@@ -12,7 +12,7 @@
 # answer a second one is asked too. A question also comes up when somebody has checked the phrase before.
 # app/deploy/checks.sh prints the answers: take those questions out here.
 
-# --- Khmer Daily: safety and everyday phrases first ---
+# --- Say Khmer: safety and everyday phrases first ---
 
 - id: call-an-ambulance
   ask: "You see someone lying on the road, badly hurt."
@@ -511,7 +511,7 @@
   ask_km: "អ្នកមិនដែលបានជួបតារបស់អ្នកទេ។ អ្នកសួរពូអំពីគាត់ នៅគ្នាតែពីរនាក់។"
   or: ["តាខ្ញុំគាត់ខូចដោយសារអី?"]
 
-# --- English Daily: safety first, then the first weeks and work ---
+# --- Say English: safety first, then the first weeks and work ---
 
 - id: en-fire-everyone-out
   ask: "You see smoke in a full restaurant."

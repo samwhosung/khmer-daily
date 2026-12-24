@@ -2,7 +2,7 @@
 
     questions.yaml   what we'd like to know, most important first: a situation and other ways to say it, or a question
     ways.yaml        other ways to say a phrase, for whoever says that ours isn't right: they tap instead of typing
-    situations.tsv   Khmer Daily's context lines (`ctx`) in Khmer: who says a phrase, and where
+    situations.tsv   Say Khmer's context lines (`ctx`) in Khmer: who says a phrase, and where
 
 (app/ARCHITECTURE.md "Checking phrases".) Both builds write the file, once the decks of both courses are there: a
 question may be about either. And with it content/checked.json: what is confirmed already (tools/checked.py).

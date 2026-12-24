@@ -131,7 +131,7 @@ export function FlagSheet({ noteId, cardKind, onClose }: { noteId: string | null
               className={`${field} resize-none`}
             />
           </label>
-          {/* English Daily asks how a Cambodian would put the meaning: a number has none to put. */}
+          {/* Say English asks how a Cambodian would put the meaning: a number has none to put. */}
           {!(drill && targetLang) && (
             <div className="flex flex-col gap-1.5">
               <label className="flex flex-col gap-1.5">

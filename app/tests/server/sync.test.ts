@@ -215,7 +215,7 @@ describe('POST /api/sync', () => {
     expect((await sync(browser, { since: 0, events: [] })).body.settings).toEqual(newer)
   })
 
-  it('keeps each app’s settings apart: English Daily never replaces Khmer Daily’s', async () => {
+  it('keeps each app’s settings apart: Say English never replaces Say Khmer’s', async () => {
     const { app } = setup()
     const { browser } = await signUp(app)
     const enOrigin = originFor('en', ORIGIN)
@@ -230,7 +230,7 @@ describe('POST /api/sync', () => {
     const en = { value: { ...DEFAULT_SETTINGS, theme: 'dark', levels: { en: 1 } }, updatedAt: 9000 }
     expect((await syncEn({ since: 0, events: [], settings: en })).body.settings).toEqual(en)
 
-    // The newer English Daily write left Khmer Daily's settings alone, and vice versa.
+    // The newer Say English write left Say Khmer's settings alone, and vice versa.
     expect((await sync(browser, { since: 0, events: [] })).body.settings).toEqual(km)
     const km2 = { value: { ...km.value, newPerDay: 20 }, updatedAt: 9500 }
     await sync(browser, { since: 0, events: [], settings: km2 })

@@ -6,7 +6,7 @@ import { Card, SectionTitle } from '../ui/Card'
 
 /** Which app the numbers are about. */
 export type View = 'both' | 'km' | 'en'
-export const APP_NAMES: Record<string, string> = { km: 'Khmer Daily', en: 'English Daily' }
+export const APP_NAMES: Record<string, string> = { km: 'Say Khmer', en: 'Say English' }
 
 export function Panel({ title, id, action, children, className }: { title: string; id?: string; action?: ReactNode; children: ReactNode; className?: string }) {
   const own = useId()

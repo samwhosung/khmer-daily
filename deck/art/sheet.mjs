@@ -1,7 +1,7 @@
 // Look at drawings.  node sheet.mjs <out.png> [cards/01.mjs … | id id …] [--dark] [--thumbs] [--blind] [--cols 6] [--px 200]
 // --things things/x.mjs: every object in that file, big and orange, small beside him, and at 44 px
 // --woman: as a woman gets them (cards-woman/, else places traded where the line changes sides, else her partner in place of his)
-// --en: English Daily's own drawings (../english/art/) beside Khmer Daily's
+// --en: Say English's own drawings (../english/art/) beside Say Khmer's
 // --thumbs: 44 px, light and dark, as in the phrase list · --blind: numbers instead of names (key printed as JSON)
 import { existsSync, readFileSync } from 'node:fs'
 import { chromium } from '@playwright/test'

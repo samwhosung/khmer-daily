@@ -113,8 +113,8 @@ const people = {
 }
 
 describe.each([
-  ['Khmer Daily', 'content/deck.json'],
-  ['English Daily', 'content/deck-en.json'],
+  ['Say Khmer', 'content/deck.json'],
+  ['Say English', 'content/deck-en.json'],
 ])('promise and result agree on every day: %s', (_, file) => {
   const deck = sample(file, [])
 

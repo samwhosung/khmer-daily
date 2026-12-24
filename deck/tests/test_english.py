@@ -1,4 +1,4 @@
-"""English Daily: word meanings, pieces, levels, headings, the number drill."""
+"""Say English: word meanings, pieces, levels, headings, the number drill."""
 
 import tempfile
 import unittest

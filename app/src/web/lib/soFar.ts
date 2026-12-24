@@ -7,8 +7,8 @@ import { DAY_MOVE_FROM, dayStart } from './day'
 /** What was answered before the topics came says what he was learning without having been asked. The same moment as in scheduler.ts. */
 export const TOPICS_CAME = DAY_MOVE_FROM
 /**
- * So many of its phrases make a topic his. The version before gave everybody the same ones first. In Khmer Daily 10 of the
- * first 60 were about love: only more than that says something about him. In English Daily they were a few of every job:
+ * So many of its phrases make a topic his. The version before gave everybody the same ones first. In Say Khmer 10 of the
+ * first 60 were about love: only more than that says something about him. In Say English they were a few of every job:
  * whoever has more than three of some keeps that mix, or a driver would hear nothing of his work until he picks.
  */
 const WAS_IN_IT: Record<Course, number> = { km: 11, en: 4 }

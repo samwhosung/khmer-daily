@@ -33,7 +33,7 @@ On a Say card the drawing stands above the English, never instead of it (see Rej
 - `node deck/art/build.mjs` checks every drawing and writes `app/content/art.json`: `{ version, svg: { noteId: markup }, clear: [noteId] }`: 2,309 drawings, 3.9 MB, about 770 KB on the wire. Served like the deck (ETag, revalidated), fetched after it, kept in IndexedDB for offline.
 - Inline SVG with the app's colour tokens, so dark mode works and nothing is a separate request. Only our own checked shapes get in: no ids, links, styles or scripts.
 - A phrase without a drawing simply shows none, and an older server without `art.json` is fine.
-- Khmer Daily only at first, as English Daily's phrases are different. Since the end of December 2026 each app has its own file (`art-en.json`): English Daily borrows the drawing of the phrase that says the same thing and has its own for the rest.
+- Say Khmer only at first, as Say English's phrases are different. Since the end of December 2026 each app has its own file (`art-en.json`): Say English borrows the drawing of the phrase that says the same thing and has its own for the rest.
 
 ## Rejected
 

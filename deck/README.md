@@ -57,7 +57,7 @@ npm run deck -- --check    # says what's missing or wrong
 npm start                  # look at it: http://localhost:5173, search for "carrots"
 ```
 
-English Daily works the same way. Its ids start with `en-`, and the Khmer in it is the meaning. A new phrase has no drawing yet, and that's fine.
+Say English works the same way. Its ids start with `en-`, and the Khmer in it is the meaning. A new phrase has no drawing yet, and that's fine.
 
 ## Leave alone
 

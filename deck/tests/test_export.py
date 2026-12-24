@@ -51,7 +51,7 @@ def english_deck():
 
 
 # People keep these addresses. The same list as in app/tests/server/files.test.ts.
-ELEVEN = sorted(["drawings.zip", *(f"{app}-daily{end}" for app in ("khmer", "english") for end in ("-phrasebook.pdf", "-phrases.csv", "-conversations.csv", "-words.csv", ".json"))])
+ELEVEN = sorted(["drawings.zip", *(f"say-{app}{end}" for app in ("khmer", "english") for end in ("-phrasebook.pdf", "-phrases.csv", "-conversations.csv", "-words.csv", ".json"))])
 
 
 class Small(unittest.TestCase):
@@ -80,7 +80,7 @@ class Small(unittest.TestCase):
         return list(out)
 
     def rows(self, name):
-        head, rows = self.files[f"khmer-daily-{name}.csv"]
+        head, rows = self.files[f"say-khmer-{name}.csv"]
         return [dict(zip(head, r)) for r in rows]
 
     def test_his_and_hers_are_two_rows_and_the_rest_is_for_everyone(self):
@@ -122,9 +122,9 @@ class Small(unittest.TestCase):
         self.assertEqual(export.cell(["Food", "Market"]), "Food · Market")
         self.assertEqual([(r["level"], r["themes"]) for r in self.rows("words")], [("1", "Food")] * 3)
 
-    def test_english_daily_has_no_spelling_and_english_first(self):
+    def test_say_english_has_no_spelling_and_english_first(self):
         data = export.build("english", self.content, {})
-        head, rows = export.tables("english", data)["english-daily-phrases.csv"]
+        head, rows = export.tables("english", data)["say-english-phrases.csv"]
         self.assertEqual(head, ["id", "order", "level", "theme", "topic", "heading", "english", "khmer", "words", "you", "context", "note",
                                 "reply_english", "reply_khmer", "situation", "checked"])
         self.assertEqual(rows[0][6:11], ["Any coffee?", "មានកាហ្វេទេ?", "any = មាន · coffee = កាហ្វេ", "hear", "ភ្ញៀវសួរ"])
@@ -157,8 +157,8 @@ class Small(unittest.TestCase):
         path = self.content / "drawings.zip"
         export.write_drawings(path, {"khmer": art})
         with zipfile.ZipFile(path) as z:
-            self.assertEqual(z.namelist(), ["README.txt", "khmer-daily/coffee.svg", "khmer-daily/yes.svg", "khmer-daily/women/yes.svg"])
-            svg = z.read("khmer-daily/coffee.svg").decode()
+            self.assertEqual(z.namelist(), ["README.txt", "say-khmer/coffee.svg", "say-khmer/yes.svg", "say-khmer/women/yes.svg"])
+            svg = z.read("say-khmer/coffee.svg").decode()
         self.assertIn('xmlns="http://www.w3.org/2000/svg"', svg)
         self.assertNotIn("var(", svg)
 

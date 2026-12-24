@@ -39,11 +39,11 @@ export const H = {
   thanksTo: bi('អរគុណដល់', 'Thank you'),
 
   // The other way round
-  learn: bi('ចង់រៀនអង់គ្លេសទេ? English Daily ឥតគិតថ្លៃ', 'Want to learn English? English Daily is free'),
-  what: bi('Khmer Daily ជាអ្វី?', 'What is Khmer Daily?'),
+  learn: bi('ចង់រៀនអង់គ្លេសទេ? Say English ឥតគិតថ្លៃ', 'Want to learn English? Try our free app, Say English'),
+  what: bi('Say Khmer ជាអ្វី?', 'What is Say Khmer?'),
   whatIs: bi(
-    'Khmer Daily ជួយជនបរទេសរៀននិយាយខ្មែរ ដូចដែលគេនិយាយរាល់ថ្ងៃ។ អ្នកធ្វើវាជាជនបរទេសម្នាក់រស់នៅកម្ពុជា ហើយកំពុងរៀនខ្មែរដែរ។ ប្រើដោយឥតគិតថ្លៃ គ្មានអ្វីលក់ទេ។ AI ជាអ្នកសរសេរឃ្លា ដូច្នេះយើងត្រូវការអ្នកចេះខ្មែរជួយមើល។',
-    'Khmer Daily helps foreigners learn everyday spoken Khmer. The person who makes it is a foreigner who lives in Cambodia and is learning Khmer too. It’s free, with nothing to buy. AI wrote the phrases, so we need people who speak Khmer to look at them.',
+    'Say Khmer ជួយជនបរទេសរៀននិយាយខ្មែរ ដូចដែលគេនិយាយរាល់ថ្ងៃ។ អ្នកធ្វើវាជាជនបរទេសម្នាក់រស់នៅកម្ពុជា ហើយកំពុងរៀនខ្មែរដែរ។ ប្រើដោយឥតគិតថ្លៃ គ្មានអ្វីលក់ទេ។ AI ជាអ្នកសរសេរឃ្លា ដូច្នេះយើងត្រូវការអ្នកចេះខ្មែរជួយមើល។',
+    'Say Khmer helps foreigners learn everyday spoken Khmer. The person who makes it is a foreigner who lives in Cambodia and is learning Khmer too. It’s free, with nothing to buy. AI wrote the phrases, so we need people who speak Khmer to look at them.',
   ),
 
   // After ten

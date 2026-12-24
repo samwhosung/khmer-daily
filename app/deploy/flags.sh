@@ -8,7 +8,7 @@
 #
 # Flags come from anyone using either app (no account needed). A flag raised on a practice card
 # says which (reply, scene, turn) and shows the reply or scene. Fix the phrase in ../deck/
-# (a price drill flag, id pr-…: the DRILL_* rules in ../deck/builder/prices.py; an English Daily flag, id
+# (a price drill flag, id pr-…: the DRILL_* rules in ../deck/builder/prices.py; a Say English flag, id
 # en-…: ../deck/english/, and builder/english/numbers.py for its numbers, id en-pr-…;
 # a sentence of Mix it up, id mx-… or en-mx-…: its frame in patterns.yaml, ../deck/khmer/ or ../deck/english/), rebuild (npm run deck -- --sounds), deploy --content-only, then clear what's
 # handled with --clear <id>…

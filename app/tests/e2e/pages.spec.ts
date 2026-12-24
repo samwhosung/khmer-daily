@@ -17,7 +17,7 @@ test('a theme’s page: the sounds play, in the voice you pick, and it leads int
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
   const files = heard(page)
   await page.goto(`/khmer/market#${phrase.id}`)
-  await expect(page).toHaveTitle('Khmer phrases for the market · Khmer Daily')
+  await expect(page).toHaveTitle('Khmer phrases for the market · Say Khmer')
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', `${ORIGIN}/khmer/market`)
   const row = page.locator(`[id="${phrase.id}"]`)
   await expect(row).toBeInViewport()
@@ -96,7 +96,7 @@ test('one part alone on paper, and one wording of a phrase that has two', async 
   await expect(page.locator('.hers').filter({ visible: true })).toHaveCount(0)
 })
 
-test('English Daily’s are in Khmer; an address without a page shows the list', async ({ page }) => {
+test('Say English’s are in Khmer; an address without a page shows the list', async ({ page }) => {
   await page.goto(`${EN}/english/food`)
   await expect(page.locator('html')).toHaveAttribute('lang', 'km')
   await expect(page.locator('.list b[lang=en]').first()).toBeVisible()

@@ -9,7 +9,7 @@ export type Decks = Partial<Record<string, Deck>>
 
 export const courseOfId = (id: string): Course => (isCourseCard(id, 'en') ? 'en' : 'km')
 
-/** The deck a card belongs to (the woman's Khmer Daily has a few phrases of its own). */
+/** The deck a card belongs to (the woman's Say Khmer has a few phrases of its own). */
 export function deckOf(decks: Decks, noteId: string): Deck | undefined {
   const all = Object.values(decks) as Deck[]
   return all.find((d) => getNote(d, noteId)) ?? all.find((d) => d.drill?.prices.some((p) => p.id === noteId) || findSentence(d, noteId))

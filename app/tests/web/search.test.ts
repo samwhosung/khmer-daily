@@ -476,7 +476,7 @@ describe.skipIf(!existsSync(file))('with the real deck', () => {
     expect(typicalMs(real, ['t', 'how much', 'where is the', 'srolan', 'orkun', 'tlai na', 'knyom srolan own bong', 'i want to go to the airport', 'បងនៅណាហើយ'])).toBeLessThan(40) // about 10 on a quiet computer with 4,500 phrases
   }, 30_000)
 
-  it('leaves the Khmer-only parts out of English Daily', () => {
+  it('leaves the Khmer-only parts out of Say English', () => {
     const en = load('content/deck-en.json')
     expect(ids(find(en, 'how much').sections, 'hits').length).toBeGreaterThan(0)
     expect(ids(find(en, 'អរគុណ').sections, 'hits').length).toBeGreaterThan(0)

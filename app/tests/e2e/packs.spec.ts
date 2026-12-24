@@ -422,7 +422,7 @@ test('a conversation’s page offers his part, met or not; closing returns there
   expect(await storedEvents(page)).toEqual([])
 })
 
-test('English Daily: his part in an English conversation', async ({ page }) => {
+test('Say English: his part in an English conversation', async ({ page }) => {
   await page.goto(`${EN}/`)
   await page.getByRole('dialog', { name: intro.km.first.label }).getByRole('button', { name: intro.km.skip }).click()
   await seedAnswers(page, firstCards(200, deckEn))

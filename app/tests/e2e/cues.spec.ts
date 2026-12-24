@@ -66,7 +66,7 @@ test('Say fronts: an answer shows what was said to him, right above the English;
   await expect(page).toHaveURL(new RegExp(`/phrases/${answer.id}$`))
 })
 
-test('English Daily: every Say note gets its line, unless it says nothing, and answers their question, in Khmer', () => {
+test('Say English: every Say note gets its line, unless it says nothing, and answers their question, in Khmer', () => {
   for (const n of deckEn.notes.filter((n) => n.dir.includes('S'))) {
     expect(n.lead?.say || n.lead?.bare, n.id).toBeTruthy()
     if (n.lead?.answers) expect(face('en', deckEn.notes.find((q) => q.id === n.lead!.answers)!).meaning).toMatch(/[ក-៿]/)

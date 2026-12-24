@@ -7,7 +7,7 @@ from .words import content_words
 from .cards import reply_card
 
 # Card cues (decisions/0010). ctx says who says it to him, where. One that names nobody (only
-# this after its emoji) tells him nothing, so it's shown nowhere. English Daily is for talking with
+# this after its emoji) tells him nothing, so it's shown nowhere. Say English is for talking with
 # foreigners: a line that says only that ("with a foreigner", "tell them", "chatting") names nobody either.
 BLANK_CTX = {"anyone", "you",
              "ជាមួយជនបរទេស", "ជាមួយមិត្តបរទេស", "ប្រាប់ជនបរទេស", "ប្រាប់គេ", "កំពុងជជែកគ្នា"}
@@ -19,7 +19,7 @@ KIND_OF_WORD = {
     "home, markets", "how long", "number", "on the table", "pharmacy", "phone numbers", "phone shop", "places", "prices",
     "prices, kilos, time", "shop", "shopping", "street food", "street snack", "street stall", "telling the time", "time of day",
 }
-KIND_OF_WORD |= {"រាប់លេខ", "ពាក្យក្នុងម៉ឺនុយ"}  # English Daily's own two: counting, a word on the menu
+KIND_OF_WORD |= {"រាប់លេខ", "ពាក្យក្នុងម៉ឺនុយ"}  # Say English's own two: counting, a word on the menu
 # A couple's line that only says who speaks reads like a slip of the pen where the phrase is shown whole.
 ONLY_WHO = {"her", "him"}
 # Written out it's fine for a phrase by itself. Over the phrase that answers it, it would seem to be about that one.
@@ -37,7 +37,7 @@ def ctx_body(ctx):
 
 def cue_problems(cue, english):
     """What's wrong with a cue line (decisions/0010): emoji first, a few words, no arrows; in
-    Khmer Daily plain English (he can't read script), in English Daily Khmer."""
+    Say Khmer plain English (he can't read script), in Say English Khmer."""
     out = []
     if re.match(r"[\w\"'(“]", cue.strip()):
         out.append(f"start with an emoji, like ctx: {cue!r}")
@@ -61,7 +61,7 @@ def beside_the_meaning(ctx):
 
 
 def own_line(it):
-    """A line he says himself: "you, ordering", in English Daily "ប្រាប់ភ្ញៀវ" (tell the customer) or
+    """A line he says himself: "you, ordering", in Say English "ប្រាប់ភ្ញៀវ" (tell the customer) or
     "សួរផ្លូវ" (ask the way; "សួរថា…" is somebody asking him). So nobody else's voice or part. "You and
     her" is anyone's, and a phrase he only ever hears is never his."""
     return "S" in it["dir"] and bool(re.match(r"you\b(?! and\b| or\b)|ប្រាប់|សួរ(?!ថា)", ctx_body(it["ctx"]), re.I))
@@ -107,7 +107,7 @@ def answer_links(items, reply_links, pos):
 
 def say_line(it, answers, by_id, own_ctx):
     """The line on a Say front: an authored cue; else, for an answer, who asked; else the ctx
-    when it is written for him saying it (own_ctx: S-only notes, English Daily). Most Say
+    when it is written for him saying it (own_ctx: S-only notes, Say English). Most Say
     cards have none: their English is the whole question."""
     if "S" not in it["dir"]:
         return None

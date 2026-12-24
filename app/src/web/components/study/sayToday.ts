@@ -2,7 +2,7 @@
  * "Say this to someone today" (the end of a session): phrases that start a chat or give a
  * compliment, and are fine to say to anyone, wherever he lives and whatever he does here.
  * He may see the pick late in the evening, so nothing that only fits the morning. Picked by hand
- * from the deck; endPicks.ts takes one he knows well. English Daily's have en- ids; they fit a
+ * from the deck; endPicks.ts takes one he knows well. Say English's have en- ids; they fit a
  * guest as well as a foreign friend; nothing that would make a woman traveling alone uneasy ("Where are
  * you staying?"). An id that leaves the deck is simply skipped.
  */
@@ -18,7 +18,7 @@ export const SAY_TODAY: readonly string[] = [
   'nice-shirt', 'shop-looks-good-on-you', 'where-bought-q', 'so-clever', 'sing-beautifully', 'lovely-house', 'khmer-people-kind',
   // Small talk about here and today
   'so-hot', 'so-many-mosquitoes', 'happy-today', 'learning-khmer', 'teach-me-khmer',
-  // English Daily: saying hello
+  // Say English: saying hello
   'en-how-are-you', 'en-nice-to-meet-you', 'en-whats-your-name', 'en-nice-see-again', 'en-remember-you',
   // Getting to know someone
   'en-where-from', 'en-first-time-here', 'en-how-long-staying', 'en-live-here', 'en-what-do-you-do', 'en-speak-khmer', 'en-learn-khmer',
@@ -33,7 +33,7 @@ export const SAY_TODAY: readonly string[] = [
 /**
  * More of them for whoever picked the topic (deck/khmer/topics.yaml): right there, and odd or too close for anyone else. Each has a few of
  * the topic's first phrases, for the first week. Many have two or three topics, so nothing that only one kind of person can say ("I'm your
- * guide today": a driver who also shows people around isn't). A topic with the same name in both apps has both's; English Daily's
+ * guide today": a driver who also shows people around isn't). A topic with the same name in both apps has both's; Say English's
  * `travel` has none, since its phrases are for the airport and abroad.
  */
 export const SAY_TODAY_TOPICS: Readonly<Record<string, readonly string[]>> = {
@@ -56,7 +56,7 @@ export const SAY_TODAY_TOPICS: Readonly<Record<string, readonly string[]>> = {
   kids: ['how-old-is-your-child-q', 'what-playing-q', 'what-grade-q', 'so-big-now', 'lets-play', 'want-ice-cream-q'],
   night: ['cheers', 'sing-a-song', 'play-pool-q', 'whos-paying-q', 'just-a-little'],
   massage: ['so-comfy', 'softer', 'just-right', 'en-massage-would-you-like', 'en-massage-how-long', 'en-massage-any-pain', 'en-massage-pressure', 'en-massage-relax', 'en-massage-tell-me', 'en-massage-what-kind'],
-  // English Daily: what a guest, a customer or a colleague likes to hear
+  // Say English: what a guest, a customer or a colleague likes to hear
   drive: ['en-need-tuktuk', 'en-ride-where-to', 'en-get-in', 'en-ride-were-here', 'en-ride-where-stop', 'en-ride-need-a-ride-tomorrow', 'en-ride-dont-forget-phone', 'en-ill-wait-here', 'en-want-a-tour'],
   hotel: ['en-hotel-welcome', 'en-hotel-reservation', 'en-hotel-nights', 'en-hotel-here-key', 'en-hotel-one-bed-or-two', 'en-hotel-this-way', 'en-hotel-help-with-bags', 'en-hotel-how-was-your-stay'],
   tours: ['en-tour-watch-step', 'en-tour-everyone-here', 'en-tour-one-hour-here', 'en-tour-take-your-picture', 'en-tour-boat-ride', 'en-tour-thanks-for-coming'],

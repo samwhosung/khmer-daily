@@ -1,4 +1,4 @@
-# How a phrase in English Daily should be
+# How a phrase in Say English should be
 
 Every phrase follows this. New here? [Change a phrase](../README.md) shows how the files work.
 Paths in here start in `deck/`. A name alone (`topics.yaml`) is a file beside this one.
@@ -59,7 +59,7 @@ Everything else is optional, and most phrases need none of it:
 | `same` | `[en-food-how-many]` | phrases that are an equally right answer to this Khmer |
 | `chunks` | `Nice to \| see you again`, `false` | "Build it up", cut by hand |
 | `find` | `toilet, WC, បង្គន់` | words people search for that the phrase doesn't have |
-| `art` | `chicken` | borrow Khmer Daily's drawing of the same thing |
+| `art` | `chicken` | borrow Say Khmer's drawing of the same thing |
 | `after` | `en-where-from` | never taught before this phrase |
 | `since` | `2027-01` | phrases added later: spreads them through their band instead of all at its end |
 
@@ -274,11 +274,11 @@ voice (`"full f | short m"`). `also` holds the other right ways ("two thirty" be
 
 ## Drawings
 
-- `art: <id>` borrows Khmer Daily's drawing. Look at it first (`node art/sheet.mjs out.png <id>`): the orange bean is the
+- `art: <id>` borrows Say Khmer's drawing. Look at it first (`node art/sheet.mjs out.png <id>`): the orange bean is the
   learner, so in a job scene the roles are often the wrong way round. Words (food, days, numbers, places) nearly always work.
 - Own drawings go in `english/art/<name>.mjs`, written like `art/cards/*.mjs` with the rules of `art/KIT.md`. The ones that
   say their phrase without words go in `english/art/clear.txt`, one id per line (for the Pictures game).
-- The build writes them to `app/content/art-en.json`. It needs Khmer Daily's `art.json` and `deck.json` in `app/content`.
+- The build writes them to `app/content/art-en.json`. It needs Say Khmer's `art.json` and `deck.json` in `app/content`.
 
 ## Checking your work
 

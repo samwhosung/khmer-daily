@@ -15,7 +15,7 @@ const data = (f, type) => `data:${type};base64,${readFileSync(app(f)).toString('
 
 const COURSES = {
   km: {
-    host: BASE, lang: 'en', name: 'Khmer Daily', icon: 'favicon.svg', foot: SHOWN, free: 'Free. No account. No ads.',
+    host: BASE, lang: 'en', name: 'Say Khmer', icon: 'favicon.svg', foot: SHOWN, free: 'Free. No account. No ads.',
     first: async (p) => { await p.getByText('baat', { exact: true }).click(); await p.getByText(/^How much Khmer/).waitFor(); await p.getByRole('button', { name: 'Next', exact: true }).click(); await p.getByText('Teaching').first().waitFor(); for (const t of ['Teaching', 'Host family & village', 'Renting a home']) await p.getByRole('button', { name: new RegExp(t.split(' ')[0]) }).first().click() },
     phrase: '/phrases/too-expensive', talk: ['/phrases/dlg-mango-haggle', 1],
     cards: [['phrase', 'Everyday spoken Khmer, a few minutes a day'], ['topics', 'Tell it what you need Khmer for'], ['talk', 'Short conversations. Tap a line to see every word.']],
@@ -23,7 +23,7 @@ const COURSES = {
     gridTitle: (n) => `${n.toLocaleString('en-US')} phrases, each with its own picture`, caption: (n) => [n.r, n.en], deck: 'deck.json', art: 'art.json',
   },
   en: {
-    host: BASE.replace('://', '://en.'), lang: 'km', name: 'English Daily', icon: 'favicon-en.svg', foot: `en.${SHOWN}`, free: 'ឥតគិតថ្លៃ។ មិនបាច់មានគណនី។',
+    host: BASE.replace('://', '://en.'), lang: 'km', name: 'Say English', icon: 'favicon-en.svg', foot: `en.${SHOWN}`, free: 'ឥតគិតថ្លៃ។ មិនបាច់មានគណនី។',
     first: null,
     phrase: '/phrases/en-nice-to-meet-you', talk: ['/phrases/en-dlg-check-in', 1],
     cards: [['phrase', 'រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី'], ['talk', 'ការសន្ទនាខ្លីៗ ចុចលើប្រយោគ ដើម្បីមើលន័យពាក្យនីមួយៗ']],

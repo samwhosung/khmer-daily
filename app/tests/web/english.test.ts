@@ -1,4 +1,4 @@
-// English Daily's side of what both apps share: words and their keys, the number drill, the search.
+// Say English's side of what both apps share: words and their keys, the number drill, the search.
 import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { artFile, wordKeys, type Deck } from '@shared/content'
@@ -15,7 +15,7 @@ const file = 'content/deck-en.json'
 const built = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as Deck) : null
 
 describe('words', () => {
-  it('a phrase’s words are its chips; in Khmer Daily one word alone is the phrase itself', () => {
+  it('a phrase’s words are its chips; in Say Khmer one word alone is the phrase itself', () => {
     expect(wordKeys(deck.notes[1])).toEqual(['please', 'wait', 'a moment'])
     expect(wordKeys(deck.notes[0])).toEqual(['hello'])
     expect(wordKeys(deckKm.notes.find((n) => n.id === 'thanks')!)).toEqual(['អរគុណ'])

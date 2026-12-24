@@ -1,6 +1,6 @@
 """The phrasebook to print: a course's data (export.py, build()) as one HTML page, and that page as a PDF.
 
-Khmer Daily: two columns, how it sounds first, then the Khmer, then the meaning. English Daily is for Khmer adults and their
+Say Khmer: two columns, how it sounds first, then the Khmer, then the meaning. Say English is for Khmer adults and their
 teachers: English and its meaning side by side, everything else in Khmer. Every theme starts on a page of its own with its
 name on top, so that a teacher can print just one.
 """

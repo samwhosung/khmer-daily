@@ -6,10 +6,10 @@ import type { CheckCounts } from '@shared/checks'
 const n = (x: number) => x.toLocaleString('en-US')
 
 const en = {
-  /** Settings. English Daily's row opens the page; Khmer Daily's sends it to a friend. */
+  /** Settings. Say English's row opens the page; Say Khmer's sends it to a friend. */
   row: 'Ask a Khmer speaker to help',
   rowSub: 'Send a friend 10 phrases to check',
-  /** On a phrase's page and in its flag sheet (Khmer Daily). */
+  /** On a phrase's page and in its flag sheet (Say Khmer). */
   ask: 'Ask a Khmer friend',
   askSub: 'Sends this phrase with a message in Khmer',
   /** Where the phone has no share sheet. */
@@ -34,7 +34,7 @@ const km: typeof en = {
 export const TO_A_FRIEND = {
   /** With the phrase itself, so that they can answer right in the chat; a conversation is too long for that. */
   phrase: (km?: string) => `សួស្តី! ខ្ញុំកំពុងរៀនភាសាខ្មែរ។ ជួយមើលឃ្លានេះឲ្យខ្ញុំបន្តិចបានទេ? ${km ? `«${km}» ` : ''}គេនិយាយបែបនេះមែនទេ?`,
-  help: 'សួស្តី! ខ្ញុំកំពុងរៀនភាសាខ្មែរជាមួយ Khmer Daily។ ជួយពិនិត្យឃ្លាខ្លីៗ 10 បានទេ? មួយនាទីប៉ុណ្ណោះ មិនបាច់មានគណនីទេ។',
+  help: 'សួស្តី! ខ្ញុំកំពុងរៀនភាសាខ្មែរជាមួយ Say Khmer។ ជួយពិនិត្យឃ្លាខ្លីៗ 10 បានទេ? មួយនាទីប៉ុណ្ណោះ មិនបាច់មានគណនីទេ។',
 }
 
 export default { en, km }

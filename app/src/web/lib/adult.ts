@@ -84,7 +84,7 @@ export const hasAnswers = (events: readonly StudyEvent[]): boolean => events.som
  * Write the switch down the first time its value is known, so it never flips by itself later: on
  * for anyone who already has answers (nothing changes for them), off for a new person. Runs at
  * start, once the log is loaded. A signed-in device without answers waits for its next sync (the
- * account may have some). English Daily has no such phrases, so no switch.
+ * account may have some). Say English has no such phrases, so no switch.
  */
 export function settleAdult({ synced = false } = {}): void {
   if (APP_COURSE !== 'km' || settingsStore.get().value.adult !== undefined) return

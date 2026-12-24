@@ -24,5 +24,5 @@ export function shownOf(deck: Deck, id: string, kind?: string | CardKind | null)
   return made && of(made)
 }
 
-/** As a flag carries it: a line each, none twice (English Daily's meaning is the Khmer). */
+/** As a flag carries it: a line each, none twice (Say English's meaning is the Khmer). */
 export const shownText = ({ km, r, en }: Shown): string => [...new Set([km, r, en])].join('\n').slice(0, MAX_SHOWN).trim()

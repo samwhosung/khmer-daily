@@ -19,7 +19,7 @@ import { trouble } from './trouble'
 export const deckStore = createStore<{ deck: Deck | null; error: string | null; slow?: boolean; missed?: boolean }>({ deck: null, error: null })
 
 // One app, one course, one deck (decisions/0007). Each app has its own address, so its own
-// IndexedDB: the offline copy is always 'current'. A woman's Khmer Daily has its own deck file.
+// IndexedDB: the offline copy is always 'current'. A woman's Say Khmer has its own deck file.
 const learner = () => settingsStore.get().value.learner ?? 'man'
 const file = contentFile<Deck>(() => deckFile(APP_COURSE, learner()), 'current')
 

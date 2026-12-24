@@ -75,7 +75,7 @@ async function parse(file: string): Promise<DeckInfo> {
   }
 }
 
-/** The texts of one app's phrases: English Daily's, or Khmer Daily's for a man and for a woman. */
+/** The texts of one app's phrases: Say English's, or Say Khmer's for a man and for a woman. */
 export async function deckTexts(contentDir: string, course: Course): Promise<CheckDeck[]> {
   const files = course === 'en' ? [deckFile('en')] : [deckFile('km'), deckFile('km', 'woman')]
   const decks: CheckDeck[] = []

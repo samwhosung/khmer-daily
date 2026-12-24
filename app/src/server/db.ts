@@ -125,8 +125,8 @@ const MIGRATIONS = [
   -- /admin counts active accounts by when they studied.
   CREATE INDEX events_at ON events(at);
   `,
-  // 4: settings per app. Khmer Daily keeps the settings table (so a rolled-back server still reads it);
-  // the other apps (English Daily) get a row here, chosen by the request's origin (routes/sync.ts).
+  // 4: settings per app. Say Khmer keeps the settings table (so a rolled-back server still reads it);
+  // the other apps (Say English) get a row here, chosen by the request's origin (routes/sync.ts).
   `
   CREATE TABLE course_settings (
     user_id     TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -224,7 +224,7 @@ const MIGRATIONS = [
   CREATE TABLE checks (
     id           INTEGER PRIMARY KEY,
     recorder_id  TEXT NOT NULL REFERENCES recorders(id),
-    note_id      TEXT NOT NULL,            -- en-… is English Daily; q-… a question about a text of its own
+    note_id      TEXT NOT NULL,            -- en-… is Say English; q-… a question about a text of its own
     hash         TEXT NOT NULL,            -- of km, en and ask (textHash in shared/checks.ts)
     km           TEXT NOT NULL,            -- exactly what was on screen
     en           TEXT NOT NULL,

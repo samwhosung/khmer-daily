@@ -12,8 +12,8 @@ describe('sign-ups', () => {
       const res = await app.request('/api/auth/register/options', { method: 'POST', headers, body: JSON.stringify({ name: 'A' }) })
       return (await res.json()).rp.name
     }
-    expect(await nameAt(ORIGIN)).toBe('Khmer Daily')
-    expect(await nameAt(originFor('en', ORIGIN))).toBe('English Daily')
+    expect(await nameAt(ORIGIN)).toBe('Say Khmer')
+    expect(await nameAt(originFor('en', ORIGIN))).toBe('Say English')
   })
 
   it('are open: no invite code, for the first user or the next', async () => {
@@ -52,7 +52,7 @@ describe('WebAuthn options', () => {
   it('registration asks for a discoverable credential', async () => {
     const { app } = setup()
     const { body } = await new Browser(app).json('POST', '/api/auth/register/options', { name: 'Sam' })
-    expect(body.rp).toEqual({ name: 'Khmer Daily', id: 'localhost' })
+    expect(body.rp).toEqual({ name: 'Say Khmer', id: 'localhost' })
     expect(body.user).toMatchObject({ name: 'Sam', displayName: 'Sam' })
     expect(body.user.id).toMatch(/^[\w-]{20,}$/)
     expect(body.challenge).toMatch(/^[\w-]{20,}$/)

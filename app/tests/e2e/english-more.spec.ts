@@ -8,7 +8,7 @@ import play from '../../src/web/lib/i18n/play'
 import study from '../../src/web/lib/i18n/study'
 import { deckEn, expect, firstCards, ORIGIN, seedAnswers, test } from './helpers'
 
-// What English Daily shows as soon as its deck has it: words, the number drill, Sounds and Say it, the sets,
+// What Say English shows as soon as its deck has it: words, the number drill, Sounds and Say it, the sets,
 // Mix it up, Pictures. On the smallest phone, all in Khmer. The deck here is the built one with a little of
 // everything put in, so the tests don't wait for the content.
 const EN = ORIGIN.replace('//', '//en.')
