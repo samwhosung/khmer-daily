@@ -10,7 +10,7 @@ from .cards import card_ids
 from .cues import ADDRESS_WORDS, answer_links, check_cues, lead_of, own_line, talk_line, write_cues
 from .notes import build_up, load_dialogues, load_items
 from .around import check_topic_talks, load_emergency, load_families, load_groups, load_packs, load_topics
-from .order import DLG_STARTER, level_cutoffs, load_starter, order_items, place_dialogues, practice_orders
+from .order import DLG_STARTER, check_after, level_cutoffs, load_starter, order_items, place_dialogues, practice_orders
 from .recordings import REC_HITS, load_recordings, write_recorded
 from .audio import audio_name, line_voice, make_sounds, sync_audio
 from .patterns import load_patterns, pattern_jobs, patterns_export
@@ -20,6 +20,9 @@ from .questions import write_questions
 from .ledger import RETIRED, SHIPPED, read_ids
 from .export import write_web
 from .report import report, report_woman, write_order
+
+# Words his voice has no sound for (two seconds of silence come back), and a spelling that sounds the same.
+SILENT_FOR_HIM = {"ត": "តរ"}
 
 
 def build(args):
@@ -150,6 +153,8 @@ def compose(E, lex):
     why = {"listen": "its dir lost L", "say": "its dir lost S",
            "reply": "its reply was removed, marked reply_by: them, or its dir lost L",
            "scene": "its scene was removed or its dir lost S", "turn": "turn: false, or no line is the learner's any more"}
+    for cid in sorted(cards & retired):
+        E.err(cid, f"is a living card: take it out of {RETIRED[who].name}, or nobody would notice it going missing")
     for cid in sorted(shipped - cards - retired):
         nid, kind = cid.rsplit(":", 1)
         gone = "the note is gone" if nid not in by_id and nid not in {d["id"] for d in dialogues} else why.get(kind, "")
@@ -163,6 +168,7 @@ def compose(E, lex):
     used = Counter(w for it in items + dialogues for w, _ in it["toks"])
     used.update(w for it in items if it.get("reply") for w, _ in reply_parts(it)[0])
     ordered = order_items(items, families, who)
+    check_after(E, ordered)
     starter = load_starter({i["id"]: i for i in items}, who, E)
     n_starter = min(len(starter), DLG_STARTER)
     sequence = place_dialogues(ordered, dialogues, n_starter, lex, E)
@@ -238,9 +244,10 @@ def compose(E, lex):
         report_woman(E, items, dialogues, rows)
 
     word_audio = {w: audio_name(VOICES["f"], w, "+0%") for w in words}
-    word_audio_m = {w: audio_name(VOICES["m"], w, "+0%") for w in words}
+    said_m = lambda w: SILENT_FOR_HIM.get(w, w)  # noqa: E731
+    word_audio_m = {w: audio_name(VOICES["m"], said_m(w), "+0%") for w in words}
     jobs += [(name, VOICES["f"], w, "+0%") for w, name in word_audio.items()]
-    jobs += [(name, VOICES["m"], w, "+0%") for w, name in word_audio_m.items()]
+    jobs += [(name, VOICES["m"], said_m(w), "+0%") for w, name in word_audio_m.items()]
     return {"jobs": jobs, "web": dict(
         rows=rows, lex=lex, used=words, alike=alike, word_audio=word_audio, prices=prices, levels=levels, practice=practice,
         reply_links=reply_links, line_links=line_links, leads=leads, word_audio_m=word_audio_m, packs=packs,

@@ -10,11 +10,12 @@ import importlib.util
 import json
 import re
 import shutil
+import subprocess
 import sys
 
 from .base import AUDIO, BRACE_RE, OUT, VOICES, WEB
 from .words import khmer_of, roman_of, tokenize, tts_text
-from .recordings import REC_FILES, convert_recording, rec_name, recording_for
+from .recordings import FFMPEG, REC_FILES, convert_recording, ffmpeg_ok, rec_name, recording_for
 
 
 def audio_name(voice, text, rate):
@@ -25,6 +26,16 @@ def audio_name(voice, text, rate):
         return rec_name(rec, rate)
     h = hashlib.sha1(f"{voice}|{rate}|{text}".encode()).hexdigest()[:12]
     return f"kd-{h}.mp3"
+
+
+def silent(path):
+    """The voices answer a few single letters with two seconds of silence. Without ffmpeg nobody can tell."""
+    if not ffmpeg_ok():
+        return False
+    out = subprocess.run([FFMPEG, "-hide_banner", "-nostats", "-f", "mp3", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    loudest = re.search(r"max_volume: (-?[\d.]+) dB", out)
+    return bool(loudest) and float(loudest.group(1)) < -45
 
 
 async def synth_all(jobs):
@@ -63,7 +74,9 @@ async def synth_all(jobs):
                 try:
                     tmp = AUDIO / (name + ".part")
                     await asyncio.wait_for(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch or "+0Hz").save(str(tmp)), 15)
-                    if tmp.stat().st_size > 1000:
+                    if await asyncio.to_thread(silent, tmp):
+                        err = "nothing but silence came back"
+                    elif tmp.stat().st_size > 1000:
                         tmp.rename(AUDIO / name)
                         made += 1
                         return
@@ -96,16 +109,32 @@ def make_sounds(jobs, no_sound, course):
         sys.exit(1)
 
 
-KID_RE = re.compile(r"\b(boy|girl|kid|student|little cousin|your (son|daughter))\b(?!')", re.I)
+KID_RE = re.compile(r"\b(boy|girl|kids?|student|little cousin|your (son|daughter))\b(?!')", re.I)
+
+
+ELDER_RE = re.compile(r"\b(grand(ma|pa|mother|father)|mother|father|mom|dad|aunt(ie)?|uncle|old (wo)?man)\b(?!')", re.I)
 
 
 def line_voice(d, ln):
-    """Two voices play everybody. Where the other person has the learner's own voice, its pitch moves, so the ear
-    can tell who is speaking: up for a child, down for anyone else."""
+    """Two voices play everybody. Where several people share one, its pitch moves, so the ear can tell who is
+    speaking: up for a child, down for anyone else, and most for the oldest. The voice as it is belongs to the
+    learner, or without him to the first who has it."""
     voice = VOICES[ln["spk"]]
-    if ln.get("you") or ln["spk"] not in {l["spk"] for l in d["lines"] if l.get("you")}:
+    if ln.get("you"):
         return voice
-    return voice + ("@+45Hz" if KID_RE.search(str(ln["who"])) else "@-25Hz")
+    sharing = [l for l in d["lines"] if l["spk"] == ln["spk"]]
+    others = list(dict.fromkeys(str(l["who"]) for l in sharing if not l.get("you")))
+    kids = [w for w in others if KID_RE.search(w)]
+    taken = any(l.get("you") for l in sharing)
+    if not taken and len(others) == 1:
+        return voice
+    who = str(ln["who"])
+    if who in kids and (taken or len(kids) < len(others) or who != kids[0]):
+        return voice + "@+45Hz"
+    adults = sorted((w for w in others if w not in kids), key=lambda w: bool(ELDER_RE.search(w)))
+    if who in kids or (not taken and who == adults[0]):
+        return voice
+    return voice + ("@-25Hz" if who == adults[0 if taken else 1] else "@-45Hz")
 
 
 def segments_of(text, lex, snips):

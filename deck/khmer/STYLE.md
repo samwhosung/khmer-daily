@@ -287,7 +287,8 @@ the vendor and him, her mom and him, a driver and him. They live in
 - **Who is who by ear**: the other person gets the voice the learner doesn't
   have (`spk: f|m`) wherever the role allows it. Where it has to be the
   learner's own (her brother in his deck), the build makes that voice deeper;
-  a child's (role with boy, girl, kid, student, your son…) gets higher.
+  a child's (role with boy, girl, kid, student, your son…) gets higher. Two
+  others with the same voice are kept apart the same way.
 - `npm run deck -- --check` validates them together with the cards (ids unique
   across both).
 

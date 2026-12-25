@@ -1409,7 +1409,7 @@
   since: 2026-12
   topic: partner
   gloss: {ខ្ញុំ: I, ជា: am, គាត់: "[her|his]"}
-  scene: The nurse stops you at the door of the ward and asks how you're related to the woman in bed four. You wear the same ring.
+  scene: The nurse stops you at the door of the ward and asks how you're related to the [woman|man] in bed four. You wear the same ring.
   find: "spouse, relative, next of kin"
 
 - id: i-have-period-cramps-any-medicine-q

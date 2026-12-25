@@ -10,7 +10,7 @@ from ..audio import make_sounds, sync_audio
 from ..base import Errors, OUT, SAY_DELAY, WEB, stop_on
 from ..cards import card_ids
 from ..ledger import RETIRED, SHIPPED, read_ids
-from ..order import order_items, place_dialogues, practice_orders
+from ..order import check_after, order_items, place_dialogues, practice_orders
 from ..questions import write_questions
 from .base import ART_FILE, BANDS, DECK_FILE, ROOT, THEMES
 from .words import add_words, load_lexicon
@@ -49,6 +49,8 @@ def compose(E):
     prices = number_drill(E)
     art = load_art(E, items, dialogues)
     cards = card_ids(items, dialogues)
+    for cid in sorted(cards & read_ids(RETIRED["en"])):
+        E.err(cid, "is a living card: take it out of english/ids/retired.txt, or nobody would notice it going missing")
     for cid in sorted(read_ids(SHIPPED["en"]) - cards - read_ids(RETIRED["en"])):
         E.err(cid, "card was shipped and is gone: learners' progress is keyed on it. Restore it (a reply card goes with its "
                    "reply, reply_by: them or L; a scene card with scene: or S; a turn card with turn: false), or list it in "
@@ -56,6 +58,7 @@ def compose(E):
     stop_on(E)
 
     ordered = order_items(items, families, starter=starter)
+    check_after(E, ordered)
     sequence = place_dialogues(ordered, dialogues, len(starter), {w: {"roman": w} for it in items + dialogues for w, _ in it["toks"]}, E)
     levels = level_cutoffs(sequence, {i["id"] for i in starter})
     leads = cue_leads(E, items, dialogues, sequence)

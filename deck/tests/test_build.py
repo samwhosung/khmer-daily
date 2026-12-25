@@ -298,6 +298,20 @@ class Live(Course):
         self.says(out, "how-much:say: card was shipped and is gone (its dir lost S)")
         self.says(out, "how-much:reply: card was shipped and is gone (its reply was removed")
 
+    def test_a_living_card_isnt_retired(self):
+        self.write(RETIRED, "how-much:say  2027-01-05  nobody says it\n")
+        self.addCleanup(lambda: self.write(RETIRED, ""))
+        code, out = self.build("--check")
+        self.assertEqual(code, 1)
+        self.says(out, "how-much:say: is a living card")
+
+    def test_an_answer_in_an_earlier_band_than_its_question(self):
+        self.addCleanup(lambda: self.write(PHRASES, FINE))
+        self.write(PHRASES, [{**p, "band": 2} if p["id"] == "how-much" else p for p in FINE])
+        code, out = self.build("--check")
+        self.assertEqual(code, 1)
+        self.says(out, ":one-dollar: comes before how-much")
+
     def test_a_card_can_be_retired_on_purpose(self):
         self.write(SHIPPED, "hello:listen\nold-phrase:say\n")
         self.assertEqual(self.build("--check")[0], 1)
@@ -422,6 +436,36 @@ class Headings(unittest.TestCase):
             E = Errors("woman")
             labels, _ = around.load_groups(E, [head, period], path)
             self.assertEqual((labels, E.errors), ({"health": ["Pain", "Women's health"]}, []))
+
+
+class WhoIsWhoByEar(unittest.TestCase):
+    def pitches(self, *lines):
+        d = {"lines": [{"who": who, "spk": spk, **({"you": True} if who == "you" else {})} for who, spk in lines]}
+        return {ln["who"]: audio.line_voice(d, ln).partition("@")[2] for ln in d["lines"]}
+
+    def test_the_other_voice_stays_as_it_is(self):
+        self.assertEqual(self.pitches(("seller", "f"), ("you", "m")), {"seller": "", "you": ""})
+
+    def test_somebody_with_his_own_voice(self):
+        self.assertEqual(self.pitches(("her brother", "m"), ("you", "m")), {"her brother": "-25Hz", "you": ""})
+        self.assertEqual(self.pitches(("a boy", "m"), ("you", "m")), {"a boy": "+45Hz", "you": ""})
+
+    def test_two_others_with_one_voice(self):
+        self.assertEqual(self.pitches(("noodle seller", "f"), ("you", "m"), ("your daughter", "f")),
+                         {"noodle seller": "", "you": "", "your daughter": "+45Hz"})
+        self.assertEqual(self.pitches(("a cook", "m"), ("a driver", "m")), {"a cook": "", "a driver": "-25Hz"})
+        self.assertEqual(self.pitches(("host mother", "f"), ("her daughter", "f")), {"host mother": "-25Hz", "her daughter": ""})
+        self.assertEqual(self.pitches(("a cook", "m"), ("you", "m"), ("a driver", "m")), {"a cook": "-25Hz", "you": "", "a driver": "-45Hz"})
+
+
+class Silence(unittest.TestCase):
+    @unittest.skipUnless(audio.ffmpeg_ok(), "needs ffmpeg")
+    def test_a_silent_answer_isnt_a_sound(self):
+        with tempfile.TemporaryDirectory() as d:
+            for name, source in (("silence", "anullsrc=r=24000:cl=mono"), ("tone", "sine=f=300:r=24000")):
+                subprocess.run([audio.FFMPEG, "-loglevel", "error", "-f", "lavfi", "-i", source, "-t", "1", f"{d}/{name}.mp3"], check=True)
+            self.assertTrue(audio.silent(Path(d) / "silence.mp3"))
+            self.assertFalse(audio.silent(Path(d) / "tone.mp3"))
 
 
 class NoService(unittest.TestCase):

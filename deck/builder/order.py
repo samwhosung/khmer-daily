@@ -95,6 +95,14 @@ def order_items(items, families=None, who="man", starter=None):
     return ordered
 
 
+def check_after(E, ordered):
+    """An answer (`after:`) whose question sits in a later band would be learned long before it."""
+    at = {it["id"]: p for p, it in enumerate(ordered)}
+    for it in ordered:
+        if at.get(it.get("after"), -1) > at[it["id"]]:
+            E.err(f"{it['file']}:{it['id']}", f"comes before {it['after']}, though it says after: that one. Give them the same band")
+
+
 def place_dialogues(ordered, dlgs, n_starter, lex, E):
     """Slot the dialogues into the phrase order; returns the merged study order.
 
