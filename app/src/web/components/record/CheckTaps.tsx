@@ -114,7 +114,6 @@ export function NotRight({ item, before, heading, step, onAnswer, onWrite, noneO
   return (
     <>
       <div className="mb-3 break-words rounded-xl bg-surface-2 px-3.5 py-2">
-        {noneOfThem && <AskText item={item} km="mb-1 text-[14px] text-muted" />}
         {(noneOfThem ? choices(item).map((w) => w.km) : [km]).map((text) => (
           <p key={text} lang="km" className="line-clamp-4 whitespace-pre-line text-[17px] leading-relaxed">
             {text}

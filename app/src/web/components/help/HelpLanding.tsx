@@ -2,14 +2,14 @@ import { LoaderCircle } from 'lucide-react'
 import type { HelpInfo } from '@shared/checks'
 import { otherAppUrl } from '../../lib/course'
 import { helpedWith } from '../../lib/helper'
-import { C } from '../record/checkStrings'
 import type { Bi } from '../record/strings'
 import { BiButton, BiText } from '../record/ui'
-import { anyChecked, H } from './strings'
+import { checkedSoFar, H } from './strings'
 
-/** What this is and one button, on the first screen of a small phone with big text too; who wrote the phrases and the numbers are below it. */
+/** What this is and one button, on the first screen of a small phone with big text too. Below it, in two short texts: why, and what becomes of the answers. Every line stands here twice, so one more is two more. */
 export function HelpLanding({ info, asked, busy, problem, onStart }: { info: HelpInfo | null; asked: boolean; busy: boolean; problem: Bi | null; onStart: () => void }) {
   const helped = asked ? 0 : helpedWith()
+  const checked = info ? checkedSoFar(info) : 0
   return (
     <main className="mx-auto flex min-h-full w-full max-w-md flex-col px-5 pt-safe pb-8">
       <p className="flex items-center gap-2 pt-4 text-[15px] font-semibold" lang="en">
@@ -28,19 +28,20 @@ export function HelpLanding({ info, asked, busy, problem, onStart }: { info: Hel
         </p>
       )}
       <p className="mt-5">
-        <BiText v={C.thanks} km="text-[16px] leading-relaxed" en="mt-1 text-[13px] text-muted" />
-      </p>
-      <p className="mt-3 text-muted">
-        <BiText v={H.consent} km="text-[13.5px] leading-relaxed" en="text-[12px]" />
+        <BiText v={H.why} km="text-[16px] leading-relaxed" en="mt-1 text-[13px] text-muted" />
       </p>
       <div className="mt-3 text-muted">
-        <BiText v={H.whoSees} km="text-[13.5px] leading-relaxed" en="text-[12px]" />
+        <BiText v={H.consent} km="text-[13.5px] leading-relaxed" en="text-[12px]" />
         {/* Say English's: that one is in Khmer. */}
         <a href={`${otherAppUrl()}privacy`} className="inline-flex min-h-11 items-center underline underline-offset-4">
           <BiText v={H.privacy} inline className="text-[13.5px]" />
         </a>
       </div>
-      {info && <Numbers info={info} helped={helpedWith() > 0} />}
+      {checked > 0 && (
+        <p className="mt-4">
+          <BiText v={H.checked(checked)} className="font-semibold tabular-nums" km="text-[15px]" en="text-[12.5px] font-medium text-muted" />
+        </p>
+      )}
       {!!info?.thanks.length && (
         <section className="mt-6">
           <h2>
@@ -64,46 +65,5 @@ export function HelpLanding({ info, asked, busy, problem, onStart }: { info: Hel
         </details>
       </nav>
     </main>
-  )
-}
-
-/** How much is checked, app by app, in steps that can be reached. Nothing while nobody has counted. */
-function Numbers({ info: { counts }, helped }: { info: HelpInfo; helped: boolean }) {
-  const apps = (['km', 'en'] as const).filter((c) => counts[c])
-  if (!apps.length) return null
-  const started = apps.filter((c) => anyChecked(counts[c]))
-  if (!started.length && helped) return null // they aren't "one of the first" any more
-  return (
-    <section className="mt-6 rounded-[var(--radius-card)] bg-surface p-4">
-      {!started.length ? (
-        <BiText v={H.none} km="text-[15px] leading-relaxed" en="mt-1 text-[12.5px] text-muted" />
-      ) : (
-        <>
-          <h2>
-            <BiText v={H.counts} className="font-semibold" km="text-[15px]" en="text-[12.5px] font-medium text-muted" />
-          </h2>
-          {started.map((c) => {
-            const { emergency, first, all } = counts[c]!
-            return (
-              <div key={c} className="mt-3">
-                <h3 lang="en" className="text-[13px] font-semibold text-muted">
-                  {c === 'km' ? 'Say Khmer' : 'Say English'}
-                </h3>
-                <ul className="mt-1 space-y-1.5 tabular-nums">
-                  {[emergency && H.emergency(emergency), H.first(first), H.all(all)].map(
-                    (v) =>
-                      v && (
-                        <li key={v.en}>
-                          <BiText v={v} km="text-[15px]" en="text-[12px] text-muted" />
-                        </li>
-                      ),
-                  )}
-                </ul>
-              </div>
-            )
-          })}
-        </>
-      )}
-    </section>
   )
 }

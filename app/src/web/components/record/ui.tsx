@@ -191,8 +191,10 @@ export function RecSheet({ open, onClose, title, children, footer }: { open: boo
 }
 
 /** Upload state, top right: all saved / n sending / offline. */
-export function UploadBadge({ queue }: { queue: UploadQueue }) {
+/** `quiet`: only when answers can't be sent, for who came for a minute. */
+export function UploadBadge({ queue, quiet }: { queue: UploadQueue; quiet?: boolean }) {
   const s = useUploads(queue)
+  if (quiet && !s.offline) return <span role="status" aria-live="polite" />
   const [label, icon, tone] =
     s.pending === 0
       ? [S.saved, <Check key="c" size={15} strokeWidth={2.6} />, 'text-good']

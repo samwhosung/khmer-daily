@@ -173,11 +173,11 @@ interface RunProps {
   /** Under that thank-you. */
   restNote?: React.ReactNode
   /** Said in place of the recorder's words, whose link came from somebody they know. */
-  words?: Partial<Pick<typeof C, 'goOn' | 'refused'>>
+  words?: Partial<Pick<typeof C, 'goOn' | 'refused' | 'doneBody'>>
 }
 
 export function Run({ course, list, mine, player, queue, onAnswer, onLeave, top, place, onEnd, restWords, restFirst, restNote, words }: RunProps) {
-  const { goOn, refused } = { ...C, ...words }
+  const { goOn, refused, doneBody } = { ...C, ...words }
   /** On /help, where people come for a minute: nothing beside the question that they'd wonder about. */
   const few = !!place
   // The list stays as it was when the screen opened, so a step back finds the phrase again.
@@ -268,7 +268,7 @@ export function Run({ course, list, mine, player, queue, onAnswer, onLeave, top,
         {/* Above "You can close this page": with big text it would be out of sight below that. */}
         {firstButton && <div className="mt-4">{firstButton}</div>}
         <p className="mt-3">
-          <BiText v={C.doneBody(few ? answered : counts.today)} className="items-center" km="text-[16px] leading-relaxed" en="mt-1 text-[13.5px] text-muted" />
+          <BiText v={doneBody(few ? answered : counts.today)} className="items-center" km="text-[16px] leading-relaxed" en="mt-1 text-[13.5px] text-muted" />
         </p>
         {thanksFor && (
           <p className="mt-3 max-w-full break-words">
@@ -329,7 +329,7 @@ export function Run({ course, list, mine, player, queue, onAnswer, onLeave, top,
               <BiText v={C.counts(counts.today, counts.all)} className="font-semibold tabular-nums" km="text-[14px]" en="text-[12px] font-medium" />
             </div>
           )}
-          <UploadBadge queue={queue} />
+          <UploadBadge queue={queue} quiet={few} />
         </div>
         {step === 'ask' && !few && top}
         {alert}

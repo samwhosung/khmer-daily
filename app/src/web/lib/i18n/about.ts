@@ -123,7 +123,7 @@ const en: AboutTexts = {
         title: 'If you check phrases',
         parts: [
           'You need no name and no account for that. My server keeps your answers and what you wrote, under a random code that your browser remembers, so that it doesn’t ask you the same phrase twice. It has your name only if you type it for the thank-you list, which anyone can see.',
-          'What you suggest may go into our free phrases, which anyone may copy and use. The same AI assistant may help me work through your answers.',
+          'I read your answers, and so do the people who help me. What you suggest may go into our free phrases, which anyone may copy and use. The same AI assistant may help me work through your answers.',
         ],
       },
       {
@@ -250,7 +250,7 @@ const km: AboutTexts = {
         title: 'បើអ្នកជួយពិនិត្យឃ្លា',
         parts: [
           'មិនបាច់មានឈ្មោះ ឬគណនីទេ។ ម៉ាស៊ីនមេរបស់ខ្ញុំរក្សាទុកចម្លើយ និងអ្វីដែលអ្នកសរសេរ ជាមួយលេខកូដចៃដន្យមួយ ដែលទុកក្នុងកម្មវិធីរុករករបស់អ្នក ដើម្បីកុំឲ្យសួរឃ្លាដដែលពីរដង។ វាមានឈ្មោះអ្នក តែពេលអ្នកសរសេរឈ្មោះសម្រាប់បញ្ជីអរគុណ ដែលអ្នកណាក៏អាចឃើញ។',
-          'អ្វីដែលអ្នកកែ អាចចូលទៅក្នុងឃ្លាឥតគិតថ្លៃរបស់យើង ដែលអ្នកណាក៏យកទៅប្រើបាន។ ជំនួយការ AI ខាងលើ ក៏អាចជួយខ្ញុំមើលចម្លើយរបស់អ្នកដែរ។',
+          'ខ្ញុំ និងអ្នកដែលជួយខ្ញុំ ជាអ្នកអានចម្លើយរបស់អ្នក។ អ្វីដែលអ្នកកែ អាចចូលទៅក្នុងឃ្លាឥតគិតថ្លៃរបស់យើង ដែលអ្នកណាក៏យកទៅប្រើបាន។ ជំនួយការ AI ខាងលើ ក៏អាចជួយខ្ញុំមើលចម្លើយរបស់អ្នកដែរ។',
         ],
       },
       {

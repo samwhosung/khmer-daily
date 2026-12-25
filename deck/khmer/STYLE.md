@@ -644,6 +644,8 @@ a link of their own (app/ARCHITECTURE.md "Checking phrases", decisions/0022).
 They read Khmer, maybe slowly, and often no English, and they only tap.
 - **A doubt goes into `questions.yaml`:** the phrase's `id` (or a `km` and `en` that aren't a phrase yet), `ask` in
   English, `ask_km` the same in everyday Khmer, and `or`. Each text at most 120 letters.
+  - **`ask_km` is best one sentence, under 55 letters,** and two short ones at most: they read it on a phone, some slowly, before
+    every question. Who they are, whom they talk to and what they want: what decides the wording stays, the rest goes.
   - **With `or`,** one to three other ways to say it, the page asks "Which one do people say?". `ask` is then only the
     situation ("You're in front of your house."): no question, and no hint which way is ours. Write whole sentences as people
     write them, each one something a person might really choose: an odd one beside ours proves nothing.

@@ -50,14 +50,14 @@ export const C = {
   none: bi('អត់មានមួយណាទេ', 'None of these'),
 
   // "Not quite" and "None of these"
-  how: bi('អ្នកនិយាយយ៉ាងម៉េច? ចុចតែមួយបានហើយ', 'How would you say it? One tap is enough'),
+  how: bi('ចុះអ្នកនិយាយម៉េច?', 'How would you say it?'),
   another: bi('ខ្ញុំនិយាយផ្សេង', 'I’d say it another way'),
   wrong: bi('ឬខុសត្រង់ណា?', 'Or what’s wrong with it?'),
   wrongAll: bi('ឬខុសត្រង់ណា?', 'Or what’s wrong with them?'),
   write: bi('សរសេរខ្លួនឯង (បើចង់)', 'Write it yourself (if you like)'),
-  theirs: bi('អ្នកនិយាយយ៉ាងម៉េច? កែនៅទីនេះ', 'How would you say it? Change it here'),
+  theirs: bi('ចុះអ្នកនិយាយម៉េច? កែនៅទីនេះ', 'How would you say it? Change it here'),
   comment: bi('ចង់ប្រាប់អីទៀតទេ? (មិនចាំបាច់)', 'Anything else? (optional)'),
-  /** Under a correction; /help says it on its first screen too. */
+  /** Under a correction. */
   reuse: bi(open.km.reuse, open.en.reuse),
   send: bi('ផ្ញើ', 'Send'),
   cancel: bi('បោះបង់', 'Cancel'),

@@ -214,7 +214,7 @@ function Checking({ token, queue, first, asked, onLeave, onLost }: { token: stri
           <AskName token={token} answers={answers} />
         </>
       }
-      words={{ goOn: askedFor ? H.moreAfterOne : H.more, refused: H.refused }}
+      words={{ goOn: askedFor ? H.moreAfterOne : H.more, refused: H.refused, doneBody: H.done }}
     />
   )
 }

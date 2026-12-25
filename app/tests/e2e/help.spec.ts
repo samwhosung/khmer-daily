@@ -39,10 +39,12 @@ test('ten phrases, a thank-you, a name if they like, and ten more; no deck is lo
   await p.goto('/help?fbclid=x')
   await expect(p.getByRole('heading', { name: /Do you speak Khmer/ })).toBeVisible()
   await expect(p.getByRole('button', { name: /Start$/ })).toBeInViewport()
+  await expect(p.getByText(/Only someone who speaks Khmer can tell/)).toBeInViewport({ ratio: 1 }) // why, without scrolling
   expect(await token(p)).toBeNull() // looking makes no link
   await p.getByRole('button', { name: /Start$/ }).click()
   for (let i = 0; i < 10; i++) {
     await count(p, i)
+    await expect(p.locator('header').getByRole('status')).toHaveText('') // only when answers can't be sent
     await p.getByRole('button', { name: RIGHT }).click()
   }
   await expect(p.getByText('Thank you so much!')).toBeVisible()
@@ -64,7 +66,6 @@ test('ten phrases, a thank-you, a name if they like, and ten more; no deck is lo
   await expect(p.getByText('You’ve helped with 11 phrases. Thank you!')).toBeVisible()
   const mine = await token(p)
   await p.goto('/help')
-  await expect(p.getByText('You’d be one of the first')).toHaveCount(0)
   await p.getByRole('button', { name: /Go on$/ }).click()
   await count(p, 11)
   expect(await token(p)).toBe(mine)
@@ -79,7 +80,7 @@ test('ten answers with taps alone: which one they’d say, what isn’t right, a
   const p = await openPhone(browser, ip)
   await givePile(p, items)
   await p.goto('/help')
-  await expect(p.getByText(/Just tap: no writing, no account/)).toBeInViewport()
+  await expect(p.getByText(/just tap\. No account/)).toBeInViewport()
   await p.getByRole('button', { name: /Start$/ }).click()
   const tap = async (name: string | RegExp) => {
     await p.getByRole('button', typeof name === 'string' ? { name, exact: true } : { name }).tap()

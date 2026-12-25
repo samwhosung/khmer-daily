@@ -1,5 +1,5 @@
 // The texts of /help: Khmer first, English under it, like the recorders' pages (components/record/strings.ts).
-import type { CheckCounts } from '@shared/checks'
+import type { HelpInfo } from '@shared/checks'
 import type { Course } from '@shared/content'
 import type { CheckItem } from '@shared/checkQueue'
 import type { Given } from '../record/Check'
@@ -13,40 +13,37 @@ export const H = {
   title: bi('អ្នកចេះខ្មែរមែនទេ? ជួយយើងមួយនាទី', 'Do you speak Khmer? Help us for a minute'),
   /** From "Ask a Khmer friend". */
   titleAsked: bi('មិត្តរបស់អ្នកកំពុងរៀនខ្មែរ ហើយសួរអំពីឃ្លាមួយ', 'Your friend is learning Khmer and asks about a phrase'),
-  how: bi('មានឃ្លាខ្លីៗ 10។ ចុចប៉ុណ្ណោះ៖ មិនបាច់សរសេរ មិនបាច់មានគណនីទេ។', '10 short phrases. Just tap: no writing, no account.'),
+  how: bi('ឃ្លាខ្លីៗ 10 គ្រាន់តែចុច។ មិនបាច់មានគណនីទេ។', '10 short phrases, just tap. No account.'),
   /** The same for the one phrase a friend asks about. */
-  howAsked: bi('ចុចប៉ុណ្ណោះ៖ មិនបាច់សរសេរ មិនបាច់មានគណនីទេ។', 'Just tap: no writing, no account.'),
+  howAsked: bi('គ្រាន់តែចុច។ មិនបាច់មានគណនីទេ។', 'Just tap. No account.'),
   start: bi('ចាប់ផ្តើម', 'Start'),
   /** Instead of `how` and `start`, for who has helped on this phone before. */
   helped: (x: number) => bi(`អ្នកជួយបាន ${n(x)} ឃ្លាហើយ អរគុណ!`, x === 1 ? 'You’ve helped with 1 phrase. Thank you!' : `You’ve helped with ${n(x)} phrases. Thank you!`),
   goOn: bi('បន្ត', 'Go on'),
   see: bi('មើលឃ្លានោះ', 'See the phrase'),
-  /** What answering means. */
-  consent: C.reuse,
-  /** Who sees the answers: we, helpers we know (on their own links), and an AI assistant, which the privacy text says. */
-  whoSees: bi('មិនបាច់ប្រាប់ឈ្មោះទេ។ អ្នកធ្វើកម្មវិធីនេះ និងអ្នកដែលជួយ ជាអ្នកអានចម្លើយរបស់អ្នក។', 'No name needed. Your answers are read by the maker of this app and those who help.'),
+  why: bi('AI ជាអ្នកសរសេរឃ្លាទាំងនេះ។ មានតែអ្នកចេះខ្មែរទេ ទើបដឹងថាមួយណាខុស។', 'AI wrote these phrases. Only someone who speaks Khmer can tell which ones are wrong.'),
+  /** What answering means. Who reads the answers stands in the privacy text. */
+  consent: bi('មិនបាច់ប្រាប់ឈ្មោះទេ។ យើងអាចដាក់ចម្លើយអ្នកក្នុងឃ្លា ដែលអ្នកណាក៏យកទៅប្រើបានឥតគិតថ្លៃ។', 'No name needed. We may put your answers into phrases anyone may use for free.'),
   privacy: bi('ឯកជនភាព', 'Privacy (in Khmer)'),
   full: bi('ថ្ងៃនេះមានអ្នកជួយច្រើនណាស់! សូមមកម្តងទៀតថ្ងៃស្អែក។', 'So many people helped today! Please come back tomorrow.'),
   failed: bi('បើកមិនបាន។ ពិនិត្យអ៊ីនធឺណិត រួចសាកម្តងទៀត។', 'Couldn’t load. Check your internet and try again.'),
   refused: bi('ចម្លើយខ្លះរក្សាទុកមិនបានទេ។', 'Some answers couldn’t be saved.'),
 
-  // How much is checked
-  counts: bi('អ្នកចេះខ្មែរបានពិនិត្យហើយ', 'Checked by a Khmer speaker so far'),
-  none: bi('មិនទាន់មានឃ្លាណាពិនិត្យរួចទេ។ អ្នកនឹងក្លាយជាម្នាក់ក្នុងចំណោមអ្នកដំបូង។', 'No phrase is confirmed yet. You’d be one of the first.'),
-  emergency: ([done, all]: [number, number]) => bi(`ពេលមានអាសន្ន៖ ${n(done)} ក្នុង ${n(all)}`, `Emergency: ${n(done)} of ${n(all)}`),
-  first: ([done, all]: [number, number]) => bi(`${n(all)} ឃ្លាដំបូង៖ ${n(done)}`, `The first ${n(all)} phrases: ${n(done)}`),
-  all: ([done, all]: [number, number]) => bi(`ទាំងអស់៖ ${n(done)} ក្នុង ${n(all)}`, `All: ${n(done)} of ${n(all)}`),
+  /** Both apps' together. How many there are in all stands on About: here it would only look like a mountain. */
+  checked: (x: number) => bi(`អ្នកចេះខ្មែរបានពិនិត្យ ${n(x)} ឃ្លាហើយ`, x === 1 ? 'Khmer speakers have checked 1 phrase so far' : `Khmer speakers have checked ${n(x)} phrases so far`),
   thanksTo: bi('អរគុណដល់', 'Thank you'),
 
   // The other way round
   learn: bi('ចង់រៀនអង់គ្លេសទេ? Say English ឥតគិតថ្លៃ', 'Want to learn English? Try our free app, Say English'),
   what: bi('Say Khmer ជាអ្វី?', 'What is Say Khmer?'),
   whatIs: bi(
-    'Say Khmer ជួយជនបរទេសរៀននិយាយខ្មែរ ដូចដែលគេនិយាយរាល់ថ្ងៃ។ អ្នកធ្វើវាជាជនបរទេសម្នាក់រស់នៅកម្ពុជា ហើយកំពុងរៀនខ្មែរដែរ។ ប្រើដោយឥតគិតថ្លៃ គ្មានអ្វីលក់ទេ។ AI ជាអ្នកសរសេរឃ្លា ដូច្នេះយើងត្រូវការអ្នកចេះខ្មែរជួយមើល។',
-    'Say Khmer helps foreigners learn everyday spoken Khmer. The person who makes it is a foreigner who lives in Cambodia and is learning Khmer too. It’s free, with nothing to buy. AI wrote the phrases, so we need people who speak Khmer to look at them.',
+    'Say Khmer ជួយជនបរទេសរៀនភាសាខ្មែរ ដែលគេនិយាយរាល់ថ្ងៃ។ អ្នកបង្កើតជាជនបរទេស រស់នៅកម្ពុជា។ ប្រើឥតគិតថ្លៃ គ្មានលក់អ្វីទេ។',
+    'Say Khmer helps foreigners learn everyday spoken Khmer. It’s made by a foreigner who lives in Cambodia. It’s free, with nothing to buy.',
   ),
 
   // After ten
+  /** Under "Thank you so much!". Nothing about a number for who stopped before the first. */
+  done: (x: number) => bi(`${x ? `ថ្ងៃនេះអ្នកពិនិត្យបាន ${n(x)} ឃ្លា។ ` : ''}បិទទំព័រនេះបានហើយ។`, `${x ? `Phrases you checked today: ${n(x)}. ` : ''}You can close this page.`),
   more: bi('10 ទៀត', 'Ten more'),
   moreAfterOne: bi('ជួយពិនិត្យ 10 ទៀត', 'Check ten more'),
   /** What the answers are good for: one they chose or wrote themselves, or all of them. */
@@ -74,8 +71,8 @@ export const H = {
   named: bi('អរគុណ! ឈ្មោះអ្នកនឹងចេញនៅលើទំព័រនេះ ក្រោយពេលយើងមើលចម្លើយរួច។', 'Thank you! Your name will be on this page once we’ve looked through the answers.'),
 }
 
-/** Whether there's anything to be proud of yet. */
-export const anyChecked = (c: CheckCounts | undefined) => !!c && c.all[0] > 0
+/** How many phrases of both apps somebody has confirmed. */
+export const checkedSoFar = ({ counts }: HelpInfo) => (counts.km?.all[0] ?? 0) + (counts.en?.all[0] ?? 0)
 
 /** Under the thank-you: the last sentence of this round that they chose or wrote, if it fits there. Nothing when they weren't sure of any. */
 export function thanksFor(course: Course, answers: Given[]): Bi | null {
