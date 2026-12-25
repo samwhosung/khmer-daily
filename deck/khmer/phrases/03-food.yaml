@@ -1238,13 +1238,14 @@
   find: "something to cut with, cutlery"
 
 - id: like-to-order
-  km: សុំ ហៅ ម្ហូប
+  km: សុំ កុម្ម៉ង់
   en: I'd like to order, please
   ctx: 🍽️ you, to the waiter
   dir: LS
   band: 2
   since: 2026-12
-  gloss: {សុំ: please, ហៅ: order, ម្ហូប: food}
+  gloss: {សុំ: please, កុម្ម៉ង់: order}
+  note: "{ហៅ ម្ហូប}, 'call food', is another way to say 'order'."
   scene: You've read the menu twice and made up your mind, and the waiter is folding napkins by the wall.
   also: [call-staff]
   find: "ready to order, can i order, can we order, take my order"

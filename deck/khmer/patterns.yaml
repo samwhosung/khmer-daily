@@ -1096,11 +1096,11 @@
     - មនុស្ស ខ្ជិល | a lazy person
 
 - id: whats-called
-  frame: _ នេះ ហៅ ថា អី?
+  frame: _ នេះ គេ ហៅ ថា ម៉េច?
   en: What's this _ called?
   like: whats-this-called
   tip: "Point and ask, it's the cheapest Khmer lesson there is. For the name of a person or a song, it's {ឈ្មោះ អី}."
-  gloss: {ហៅ: call, ថា: (as), អី: what, នេះ: this, ថ្នាំ: medicine}
+  gloss: {គេ: people, ហៅ: call, ថា: (as), អី: what, នេះ: this, ថ្នាំ: medicine}
   fill:
     - ផ្លែឈើ | fruit
     - បន្លែ | vegetable

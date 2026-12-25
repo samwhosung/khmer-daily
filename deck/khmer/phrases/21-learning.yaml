@@ -1103,13 +1103,13 @@
   find: "translate, translation, whats the word for"
 
 - id: whats-this-called
-  km: នេះ ហៅ ថា អី?
+  km: នេះ គេ ហៅ ថា ម៉េច?
   en: What's this called?
   ctx: 🗣️ you, pointing
   dir: LS
   band: 2
-  gloss: {ថា: (as), ហៅ: call}
-  note: "Literally 'this, called what?'. {ហៅ} is the same word you use to call a tuk-tuk or order food."
+  gloss: {គេ: people, ហៅ: call, ថា: (as)}
+  note: "Literally 'this, people call it how?'. {ហៅ} is the same word you use to call a tuk-tuk."
   scene: An auntie hands you a slice of a wonderful fruit. You want to be able to ask for it yourself next time.
   also: [whats-that, what-q]
   find: "name of this, what is this"

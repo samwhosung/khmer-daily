@@ -14,10 +14,6 @@
 
 # --- Say Khmer: safety and everyday phrases first ---
 
-- id: call-an-ambulance
-  ask: "You see someone lying on the road, badly hurt."
-  ask_km: "អ្នកឃើញគេដេកលើថ្នល់ របួសធ្ងន់។"
-  or: ["ជួយហៅឡានសង្គ្រោះផង!"]
 - id: hes-not-breathing
   ask: "You've just helped pull a man out of the water. He isn't moving."
   ask_km: "អ្នកទើបជួយស្រង់ប្រុសម្នាក់ពីទឹក។ គាត់អត់កម្រើកទេ។"
@@ -34,10 +30,6 @@
   ask: "Your child has a high fever. Suddenly his arms and legs are jerking."
   ask_km: "កូនអ្នកក្តៅខ្លួនខ្លាំង ស្រាប់តែញ័រដៃញ័រជើង។"
   or: ["កូនខ្ញុំកើតប្រកាច់!"]
-- id: my-child-swallowed-this
-  ask: "You show a doctor a small battery. Another one like it is missing."
-  ask_km: "អ្នកយកថ្មពិលតូចមួយឲ្យពេទ្យមើល។ មួយទៀតបាត់។"
-  or: ["កូនខ្ញុំលេបអានេះចូលហើយ!"]
 - id: my-child-got-burned
   ask: "Hot soup went down your child's arm. You run into the clinic."
   ask_km: "ស៊ុបក្តៅកំពប់លើដៃកូនអ្នក។ អ្នករត់ទៅពេទ្យ។"
@@ -51,10 +43,6 @@
   ask_km: "អ្នកជិះតុកតុក មកដល់មុខផ្ទះហើយ។"
   or: ["ឈប់ត្រង់នេះ"]
 # The ending ហ្អេ stands in about a hundred phrases. How do people write it?
-- id: oh-really
-  ask: "A friend sends you a surprising message. What do you write back?"
-  ask_km: "មិត្តផ្ញើសារប្រាប់រឿងមួយ អ្នកភ្ញាក់ផ្អើល។ អ្នកសរសេរតបថាម៉េច?"
-  or: ["មែនហ៎?", "មែនអេ៎?"]
 - id: allergic-to-this-medicine
   ask: "A nurse gives you some pills. Last time, they made your face swell up."
   ask_km: "ពេទ្យឲ្យថ្នាំអ្នក។ លើកមុនលេបថ្នាំនេះ ហើមមុខ។"
@@ -63,10 +51,6 @@
   ask: "A noodle seller wants to put peanuts in your bowl, but they make your face swell up."
   ask_km: "អ្នកលក់គុយទាវចង់ដាក់សណ្តែកដី តែបើអ្នកញ៉ាំ មុខអ្នកហើម។"
   or: ["ខ្ញុំញ៉ាំសណ្តែកដីអត់បានទេ ញ៉ាំទៅទាស់", "ខ្ញុំញ៉ាំសណ្តែកដីអត់បានទេ មានប្រតិកម្ម"]
-- id: whats-this-called
-  ask: "You point at a fruit you don't know."
-  ask_km: "អ្នកចង្អុលផ្លែឈើមួយ ដែលអ្នកមិនស្គាល់។"
-  or: ["នេះគេហៅថាម៉េច?", "នេះគេហៅថាអី?"]
 - id: theres-been-an-accident
   ask: "People are hurt on the road. You run into a shop to get help."
   ask_km: "មានគេរបួសលើថ្នល់។ អ្នករត់ចូលហាងមួយ រកគេជួយ។"
@@ -159,10 +143,6 @@
   ask: "You're swimming, and suddenly your calf is hard and hurts so much that you can't move it."
   ask_km: "អ្នកកំពុងហែលទឹក ស្រាប់តែកំភួនជើងឡើងរឹង ឈឺ កម្រើកអត់រួច។"
   or: ["រមួលក្រពើ!"]
-- id: pharmacy
-  ask: "You have a headache and want to buy medicine. The tuk-tuk driver asks where to."
-  ask_km: "អ្នកឈឺក្បាល ចង់ទិញថ្នាំ។ តុកតុកសួរថាទៅណា។"
-  or: ["ឱសថស្ថាន", "កន្លែងលក់ថ្នាំ"]
 - id: please-check-the-gas-isnt-leaking
   ask: "A man has just connected your new gas tank. You want him to make sure it is safe."
   ask_km: "គេទើបដូរធុងហ្គាសថ្មីឲ្យអ្នក។ អ្នកចង់ឲ្យគេមើលឲ្យច្បាស់។"
@@ -171,18 +151,10 @@
   ask: "You fell at the market, and someone is standing next to you."
   ask_km: "អ្នកដួលនៅផ្សារ។ មានគេឈរជិតអ្នក។"
   or: ["ជួយទាញខ្ញុំឡើងផង", "ជួយគ្រាខ្ញុំឡើងផង"]
-- id: like-to-order
-  ask: "You're in a restaurant and know what you want to eat. You call the waiter."
-  ask_km: "អ្នកនៅហាងបាយ ដឹងថាចង់ញ៉ាំអីហើយ។ អ្នកហៅអ្នករត់តុ។"
-  or: ["សុំកុម្ម៉ង់", "សុំកុម្ម៉ង់ម្ហូប"]
 - id: my-friend-is-badly-hurt
   ask: "A car has hit your friend, and people come to help."
   ask_km: "ឡានបុកមិត្តអ្នក។ គេនាំគ្នាមកជួយ។"
   or: ["មិត្តខ្ញុំរបួសធ្ងន់ណាស់", "ពួកម៉ាកខ្ញុំរបួសធ្ងន់"]
-- id: dont-want-any-trouble
-  ask: "A drunk man is angry with you."
-  ask_km: "ប្រុសស្រវឹងម្នាក់ខឹងជាមួយអ្នក។"
-  or: ["ខ្ញុំអត់ចង់រករឿងទេ", "ខ្ញុំអត់ចង់ឈ្លោះជាមួយបងទេ"]
 - id: im-sick
   ask: "Your friends are waiting for you, but today you can't come."
   ask_km: "មិត្តៗចាំអ្នក តែថ្ងៃនេះអ្នកឈឺ ទៅអត់រួច។"
@@ -199,10 +171,6 @@
   ask: "A new doctor asks what illnesses you have. Your blood pressure is often too high."
   ask_km: "គ្រូពេទ្យថ្មីសួរថាអ្នកមានជំងឺអី។ ឈាមអ្នកឧស្សាហ៍ឡើងខ្ពស់។"
   or: ["ខ្ញុំលើសឈាម", "ខ្ញុំមានលើសឈាម"]
-- id: wait-long-q
-  ask: "You drive a tuk-tuk. A passenger goes into a shop and asks you to wait."
-  ask_km: "អ្នកជាអ្នករត់តុកតុក។ ភ្ញៀវចូលហាង ហើយសុំឲ្យអ្នកចាំ។"
-  or: ["ត្រូវចាំយូរទេ?", "យូរទេ?"]
 - id: crash-how-much-to-pay-q
   ask: "You broke the mirror on someone's moto, and he's standing there."
   ask_km: "អ្នកធ្វើបាក់កញ្ចក់ម៉ូតូគេ ហើយម្ចាស់ឈរនៅទីនោះ។"
@@ -216,10 +184,6 @@
   ask: "After a massage, you give the woman a little extra money."
   ask_km: "ម៉ាស្សារួច អ្នកឲ្យលុយបន្ថែមបន្តិចដល់អ្នកម៉ាស្សា។"
   or: ["អរគុណ នេះលុយធីបឲ្យប្អូន", "អរគុណ នេះលុយទឹកតែឲ្យប្អូន"]
-- id: softer
-  ask: "You're getting a massage, and it hurts."
-  ask_km: "គេម៉ាស្សាអ្នក ឈឺណាស់។"
-  or: ["ថ្នមៗបន្តិច", "កុំខ្លាំងពេក"]
 - id: wifi-password-q
   ask: "You're in a café and want to go online."
   ask_km: "អ្នកនៅហាងកាហ្វេ ចង់លេងអ៊ីនធឺណិត។"
@@ -228,10 +192,6 @@
   ask: "You're a nurse and want to check a patient's stomach."
   ask_km: "អ្នកជាពេទ្យ ចង់ពិនិត្យពោះអ្នកជំងឺ។"
   or: ["គេងចុះ", "ទម្រេតខ្លួនចុះ"]
-- id: maybe
-  ask: "A friend asks if you're going on Saturday. You aren't sure."
-  ask_km: "មិត្តសួរថា ថ្ងៃសៅរ៍ទៅទេ។ អ្នកមិនទាន់ច្បាស់។"
-  or: ["ប្រហែលជាទៅ"]
 - id: sorry-im-late
   ask: "Your friends have been waiting for you, and now you're here."
   ask_km: "មិត្តៗចាំអ្នកយូរហើយ ទើបអ្នកមកដល់។"
