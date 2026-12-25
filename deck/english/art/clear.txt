@@ -591,7 +591,6 @@ en-from-kampot
 en-fully-booked-today
 en-get-a-discount
 en-get-away-from-me
-en-get-coffee-sometime
 en-get-home-safe
 en-give-me-a-minute
 en-give-me-some-advice
@@ -716,8 +715,6 @@ en-hotel-dont-drink-tap-water
 en-hotel-dont-flush-paper
 en-hotel-dont-jump
 en-hotel-dont-leave-food-out
-en-hotel-door-wont-lock
-en-hotel-elevator
 en-hotel-enjoy-your-stay
 en-hotel-extra-bed
 en-hotel-find-an-earring
@@ -943,7 +940,6 @@ en-i-hurt-my-knee
 en-i-like-both
 en-i-looked-everywhere
 en-i-lost-my-job
-en-i-love-it-thank-you
 en-i-mean-she-not-he
 en-i-miss-my-family
 en-i-need-a-minute
@@ -1054,7 +1050,6 @@ en-job-have-a-copy
 en-job-here-about-the-job
 en-job-here-for-interview
 en-job-here-since-seven
-en-job-how-did-interview-go
 en-job-how-did-you-hear
 en-job-how-many-days-off
 en-job-how-much-charge
@@ -1138,8 +1133,6 @@ en-kh-how-many-times-angkor
 en-kh-is-that-the-king
 en-kh-its-a-tradition
 en-kh-keeps-the-sun-off
-en-kh-khmer-food-like-thai
-en-kh-khmer-similar-to-thai
 en-kh-light-incense-too
 en-kh-live-on-the-lake
 en-kh-mango-season
@@ -1874,7 +1867,6 @@ en-still-playing-today
 en-stole-my-bag
 en-story-at-first-didnt-like-it
 en-story-did-i-get-that-right
-en-story-dont-tell-anyone
 en-story-first-we-ate-then-we-sang
 en-story-go-on-im-listening
 en-story-got-lost-on-the-way
@@ -1942,7 +1934,6 @@ en-study-what-did-you-put
 en-study-what-time-class-start
 en-study-whats-on-the-test
 en-study-whats-the-homework
-en-study-whats-your-major
 en-study-when-is-the-test
 en-study-whens-the-deadline
 en-study-whos-doing-what
