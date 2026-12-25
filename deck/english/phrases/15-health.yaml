@@ -173,6 +173,7 @@
   ctx: 📦 លើករបស់ធ្ងន់ពេញមួយថ្ងៃ
   dir: LS
   band: 2
+  gloss: and = ហើយ
   art: back-hurts
   spk: m
   note: "{hurts} មានសំឡេង ts នៅចុង។ ប្តូរបាន៖ {My leg hurts}, {My neck hurts}"
@@ -309,6 +310,7 @@
   ctx: 🤒 ជាមួយមនុស្សអត់ស្រួលខ្លួន
   dir: LS
   band: 2
+  gloss: and = ហើយ
   spk: f
   note: "{rest} កុំភ្លេចសំឡេង st ខាងចុង។ ប្រាប់ថៅកែ គួរទន់ជាងនេះ៖ {You should go home and rest}"
   scene: មិត្តរួមការងារបរទេសក្តៅខ្លួន តែនៅអង្គុយធ្វើការទៀត។
@@ -1196,7 +1198,7 @@
   dir: LS
   band: 3
   spk: f
-  gloss: so = ណាស់ | fast = ញាប់
+  gloss: so = ណាស់ | fast = ញាប់ | and = ហើយ
   note: និយាយខ្លីជាងនេះបានថា {My heart is racing}
   reply: Sit down and breathe slowly | អង្គុយសិន ដកដង្ហើមយឺតៗ
   scene: មិត្តបរទេសសួរថាកើតអី។ អ្នកញ៉ាំកាហ្វេខ្មៅបីកែវ ឥឡូវដៃញ័រ ទ្រូងលោតឌុកៗ។

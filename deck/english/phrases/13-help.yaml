@@ -279,6 +279,7 @@
   ctx: 🔎 រកពេញផ្ទះ
   dir: LS
   band: 2
+  gloss: call = តេចូល
   spk: f
   note: "{look for} គឺកំពុងរក។ {find} គឺរកឃើញហើយ"
   reply: I'll call it for you | ចាំខ្ញុំតេចូលឲ្យ
@@ -541,8 +542,8 @@
   art: ride-carefully
   spk: f
   reply: Thanks, I will | បាទ/ចាស អរគុណ
-  scene: មិត្តបរទេសពាក់មួក លើកដៃលាអ្នក។ គាត់ជិះម៉ូតូទៅកំពត មេឃជិតភ្លៀង។
-  also: [en-get-home-safe]
+  scene: មិត្តបរទេសឡើងឡាន លើកដៃលាអ្នក។ គាត់បើកទៅកំពតម្នាក់ឯង មេឃជិតភ្លៀង។
+  also: [en-careful-road, en-be-careful]
   find: careful, road, trip, goodbye, ធ្វើដំណើរ, តាមផ្លូវ, លាគ្នា
   since: 2026-12
 

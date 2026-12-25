@@ -2331,7 +2331,7 @@
   dir: LS
   band: 3
   spk: f
-  note: បញ្ច្រាស់មកវិញ៖ {A little lower} ទាបបន្តិចទៀត
+  note: បញ្ច្រាសមកវិញ៖ {A little lower} ទាបបន្តិចទៀត
   find: up, lower, hang, លើកឡើង, ទាប, ព្យួរ
   since: 2026-12
 
@@ -2493,7 +2493,7 @@
   heading: ឈឺ ឬមានរឿង
   en: He fell and scraped his knee
   km: កូនដួលរលាត់ជង្គង់
-  gloss: he = កូន (ប្រុស) | his = របស់កូន (ប្រុស) | oh no = អូ | is he = តើកូន (ប្រុស) | OK = អត់អីទេ
+  gloss: he = កូន (ប្រុស) | his = របស់កូន (ប្រុស) | oh no = អូ | is he = តើកូន (ប្រុស) | OK = អត់អីទេ | and = ហើយ
   ctx: 🩹 ប្រាប់ម្តាយក្មេងប្រុស
   dir: S
   band: 3
@@ -2847,7 +2847,7 @@
   dir: LS
   band: 3
   spk: f
-  gloss: put = ស្លៀក | on = ទៅ
+  gloss: put = ស្លៀក | on = លើខ្លួន
   scene: ម៉ោងប្រាំបីយប់។ ក្មេងងូតទឹករួច រត់លេងពេញផ្ទះដោយរុំតែកន្សែង។
   find: sleep, bedtime, clothes, get dressed, ខោអាវគេង, ចូលគេង, ស្លៀកពាក់
   since: 2026-12

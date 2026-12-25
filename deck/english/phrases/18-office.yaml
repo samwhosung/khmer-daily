@@ -2876,6 +2876,7 @@
   ctx: 💻 ប្រាប់ផ្នែក IT
   dir: LS
   band: 3
+  gloss: and = ហើយ
   spk: f
   reply: OK, I'll come and take a look | អូខេ ចាំខ្ញុំទៅមើលឲ្យ
   scene: ផ្នែក IT សួរថាឥឡូវស្រួលហើយឬនៅ។ អ្នកបិទបើកកុំព្យូទ័រហើយ តែបើកឯកសារនៅតែចាំប្រាំនាទី។
@@ -3121,8 +3122,8 @@
 - id: en-factory-reduce-the-price
   heading: រោងចក្រ
   en: Can you reduce the price if we order more?
-  km: បើយើងកម្មង់ថែម ចុះថ្លៃបានទេ?
-  gloss: order = កម្មង់ | more = ថែម | pieces = ខោអាវ
+  km: បើយើងកុម្ម៉ង់ថែម ចុះថ្លៃបានទេ?
+  gloss: order = កុម្ម៉ង់ | more = ថែម | pieces = ខោអាវ
   ctx: 📦 អ្នកទិញតថ្លៃ
   dir: L
   band: 4

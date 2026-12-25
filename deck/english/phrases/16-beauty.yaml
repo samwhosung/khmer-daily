@@ -301,7 +301,7 @@
   dir: LS
   band: 3
   spk: m
-  note: ប្តូរបាន៖ {this zipper} ខ្សែរ៉ូត, {this strap} ខ្សែ, {this shoe} ស្បែកជើង
+  note: ប្តូរបាន៖ {this zipper} ខ្សែរូត, {this strap} ខ្សែ, {this shoe} ស្បែកជើង
   reply: It's $2 | ពីរដុល្លារ
   scene: ខ្សែកាបូបអ្នកដាច់។ អ្នកយកទៅបង្ហាញជាង មុននឹងសម្រេចចិត្ត។
   also: [en-how-much]
@@ -606,9 +606,9 @@
   dir: L
   band: 3
   spk: f
-  note: "{an inch} គឺប្រហែល 2 សង់ទីម៉ែតកន្លះ។ បង្ហាញដោយម្រាមដៃឲ្យគេមើលសិន មុនកាត់"
+  note: "{an inch} គឺប្រហែល 2 សង់ទីម៉ែត្រកន្លះ។ បង្ហាញដោយម្រាមដៃឲ្យគេមើលសិន មុនកាត់"
   reply: This much? | ប៉ុណ្ណឹងមែនទេ?
-  find: trim, centimeter, how much to cut, សង់ទីម៉ែត, កាត់ចុងសក់, សក់វែង
+  find: trim, centimeter, how much to cut, សង់ទីម៉ែត្រ, កាត់ចុងសក់, សក់វែង
   since: 2026-12
 
 - id: en-hair-split-ends
@@ -968,7 +968,7 @@
   dir: S
   band: 2
   spk: f
-  gloss: want = ចង់ឲ្យ | them = វា | wash = បោក
+  gloss: want = ចង់ឲ្យ | them = វា | wash = បោក | and = ហើយ
   note: ភ្ញៀវខ្លះសួរមុន៖ {Is ironing included?} គឺ គិតទាំងអ៊ុតហើយឬនៅ?
   reply: No, just wash and fold, please | អត់ទេ បោកហើយបត់បានហើយ
   reply_by: them
