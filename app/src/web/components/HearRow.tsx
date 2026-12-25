@@ -61,7 +61,7 @@ export function OnceMore({ phrases, tight, className }: { phrases: EndPhrase[]; 
       </h2>
       <ul>
         {phrases.map((p, i) => (
-          <li key={phraseKey(p)} className={cn(tight && i > 1 && 'short:hidden')}>
+          <li key={phraseKey(p)} className={cn(tight && i > 1 && '[@media_(max-height:719px)]:hidden')}>
             <HearRow phrase={p} indent={drawings} to={p.to} />
           </li>
         ))}

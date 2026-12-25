@@ -74,7 +74,9 @@ test('signing out keeps progress on the device; signing in again catches the ser
   await page.getByRole('link', { name: 'Settings', exact: true }).click()
   await page.getByRole('button', { name: 'Sign out' }).click()
   await page.getByRole('button', { name: /^Keep my progress/ }).click()
-  await expect(page.getByRole('region', { name: 'Back up your progress' })).toBeVisible()
+  // They are in the account too: nothing about "only on this device".
+  await expect(page.getByRole('region', { name: 'Back up your progress' })).toContainText('You’re signed out')
+  await expect(page.getByRole('region', { name: 'Back up your progress' })).not.toContainText('Only on this device')
 
   // Still all here, just not syncing.
   await page.getByRole('link', { name: 'Today', exact: true }).click()

@@ -18,6 +18,8 @@ export interface Session {
    * signing out here: Today says so, because from then on nothing is backed up.
    */
   ended?: boolean
+  /** He had an account here and signed out of it (or knows that it ended): all but his newer answers are in it. */
+  left?: boolean
 }
 
 export const session = createStore<Session>({ me: null, status: 'local' })
@@ -39,7 +41,7 @@ export function loadSession(): Promise<void> {
     // The app before December 2026 didn't note how a login ended: once, he hears that this phone isn't backed up.
     const ended = signedOut ?? !!userId
     if (me) session.set({ me, status: 'signed-in' })
-    else if (ended) session.set({ me: null, status: 'local', ended })
+    else if (ended || userId) session.set({ me: null, status: 'local', ended, left: !ended })
   })
   return loading
 }
@@ -54,7 +56,7 @@ export async function setMe(me: Me): Promise<void> {
 /** Back to local-only: signed out here, or `ended` by the server. Keeps all progress. */
 export function markSignedOut({ ended = false } = {}): void {
   if (session.get().status === 'local') return
-  session.set({ me: null, status: 'local', ended })
+  session.set({ me: null, status: 'local', ended, left: !ended })
   void Promise.all([setMeta('me', null), setMeta('signedOut', ended)])
     .catch(() => {}) // a full phone: the next start still finds him signed in, asks the server and hears it there
     .then(tellOtherTabs)
@@ -62,6 +64,6 @@ export function markSignedOut({ ended = false } = {}): void {
 
 /** He knows, and leaves it at that: this phone goes on without an account. */
 export function acceptSignedOut(): void {
-  session.set({ me: null, status: 'local' })
+  session.set({ me: null, status: 'local', left: true })
   void setMeta('signedOut', false)
 }

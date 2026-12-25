@@ -12,6 +12,8 @@ const en = {
     safariHint: 'If you don’t open this for a week, Safari may delete what you’ve learned.',
     localHint: 'If you lose this device or clear the browser’s data, your progress is gone. With a backup you can also continue on another phone or tablet.',
     ended: 'You’ve been signed out',
+    /** Signed out by himself. */
+    left: 'You’re signed out',
     endedHint: 'New answers aren’t backed up. Sign in to change that.',
     start: 'Back it up',
     signIn: 'Already have an account? Sign in',
@@ -103,6 +105,7 @@ const en = {
   /** One line on Today (components/today/BackUp). */
   today: {
     ended: 'You’ve been signed out, so new answers aren’t backed up.',
+    left: 'You’re signed out, so new answers aren’t backed up.',
     signIn: 'Sign in',
     noCode: 'If you lose this device, you could lose your account.',
     makeCode: 'Make a backup code',
@@ -116,6 +119,7 @@ const km: typeof en = {
     safariHint: 'ក្នុង Safari អ្វីដែលបានរៀនអាចនឹងបាត់ បើអ្នកមិនបានបើកមួយសប្តាហ៍។',
     localHint: 'បើបាត់ទូរស័ព្ទ ឬលុបទិន្នន័យក្នុង Chrome ឬ Safari អ្វីដែលអ្នកបានរៀននឹងបាត់ដែរ។ បើបម្រុងទុក អ្នកអាចរៀនបន្តនៅលើទូរស័ព្ទផ្សេងបាន។',
     ended: 'សូមចូលគណនីម្តងទៀត',
+    left: 'អ្នកបានចាកចេញពីគណនី',
     endedHint: 'ចម្លើយថ្មីៗមិនទាន់បានបម្រុងទុកទេ។',
     start: 'បម្រុងទុក',
     signIn: 'មានគណនីហើយ? ចូល',
@@ -199,6 +203,7 @@ const km: typeof en = {
   },
   today: {
     ended: 'សូមចូលគណនីម្តងទៀត។ ចម្លើយថ្មីៗមិនទាន់បានបម្រុងទុកទេ។',
+    left: 'អ្នកបានចាកចេញពីគណនី។ ចម្លើយថ្មីៗមិនទាន់បានបម្រុងទុកទេ។',
     signIn: 'ចូល',
     noCode: 'បើបាត់ទូរស័ព្ទនេះ អ្នកអាចបាត់គណនីដែរ។',
     makeCode: 'បង្កើតលេខកូដបម្រុង',

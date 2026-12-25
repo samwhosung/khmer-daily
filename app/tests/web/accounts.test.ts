@@ -227,7 +227,8 @@ describe('signing out', () => {
     await signOut()
     expect(answers()).toHaveLength(1)
     expect(await storedCode()).toBeNull()
-    expect(session.get()).toMatchObject({ status: 'local', me: null, ended: false })
+    // His answers are in the account he left: nothing here says they are only on this phone.
+    expect(session.get()).toMatchObject({ status: 'local', me: null, ended: false, left: true })
   })
 
   it('and remove: nothing about him is left', async () => {
@@ -301,7 +302,10 @@ describe('signing out', () => {
     await deleteMeta('signedOut')
     expect(await start()).toMatchObject({ status: 'local', ended: true })
     await setMeta('signedOut', false)
-    expect((await start()).ended).toBeFalsy()
+    expect(await start()).toMatchObject({ ended: false, left: true })
+    await deleteMeta('userId') // never had one
+    await deleteMeta('signedOut')
+    expect((await start()).left).toBeFalsy()
   })
 
   it('a new code replaces the kept one', async () => {

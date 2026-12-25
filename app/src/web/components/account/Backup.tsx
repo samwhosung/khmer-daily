@@ -40,7 +40,8 @@ function SetUp() {
   const { backup: t, today } = useT('accounts')
   const common = useT('common')
   const { privacy } = useT('trust')
-  const { ended } = useStore(session)
+  const { ended, left } = useStore(session)
+  const out = ended || left
   const [creating, setCreating] = useState(false)
   const [name, setName] = useState('')
   /** After another account it asks whose answers these are (lib/auth.ts askWhose). Before the first, the form says where they go. */
@@ -86,7 +87,7 @@ function SetUp() {
     start()
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only for that one tap
   }, [state])
-  // Signed out by itself, he has an account: that way in comes first, or he'd make a second one.
+  // Signed out, he has an account: that way in comes first, or he'd make a second one.
   const toSignIn = () => accountSheet.set({ show: 'sign-in' })
   const onSubmit = (e: FormEvent) => {
     e.preventDefault()
@@ -95,7 +96,7 @@ function SetUp() {
 
   return (
     <Group title={t.setUpTitle}>
-      <Row label={ended ? t.ended : t.localOnly} hint={ended ? t.endedHint : safariForgets() ? `${t.safariHint} ${t.localHint}` : t.localHint} />
+      <Row label={ended ? t.ended : left ? t.left : t.localOnly} hint={out ? t.endedHint : safariForgets() ? `${t.safariHint} ${t.localHint}` : t.localHint} />
       {creating ? (
         <form ref={form} onSubmit={onSubmit} className="flex scroll-mt-4 flex-col gap-2.5 px-4 py-3 animate-rise">
           <p className="text-[14px] leading-snug text-muted">{t.nameNote}</p>
@@ -140,15 +141,15 @@ function SetUp() {
       ) : (
         <div className="flex flex-col gap-1.5 px-4 py-3">
           {error && <Problem>{error}</Problem>}
-          {ended && (
+          {out && (
             <Button variant="secondary" block icon={<LogIn size={18} />} onClick={toSignIn}>
               {today.signIn}
             </Button>
           )}
-          <Button variant={ended ? 'ghost' : 'secondary'} block loading={busy === 'room'} icon={<CloudUpload size={18} />} onClick={start}>
+          <Button variant={out ? 'ghost' : 'secondary'} block loading={busy === 'room'} icon={<CloudUpload size={18} />} onClick={start}>
             {t.start}
           </Button>
-          {!ended && (
+          {!out && (
             <Button variant="ghost" block onClick={toSignIn}>
               {t.signIn}
             </Button>

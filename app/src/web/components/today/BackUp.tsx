@@ -21,20 +21,23 @@ const WORTH_KEEPING = 50
 
 /** How many answers would be lost with this browser: 0 with an account, or while there are too few to miss. */
 export function useAtStake(): number {
-  const { events } = useEventLog()
-  const { status } = useStore(session)
+  const { events, unsynced } = useEventLog()
+  const { status, left } = useStore(session)
   if (status === 'signed-in') return 0
-  const answers = events.filter((e) => e.kind === 'review' && isCourseCard(e.cardId, APP_COURSE)).length
+  // Signed out, the older ones are still in his account.
+  const answers = events.filter((e) => e.kind === 'review' && isCourseCard(e.cardId, APP_COURSE) && (!left || unsynced.has(e.id))).length
   return answers < WORTH_KEEPING ? 0 : answers
 }
+
+export type Unsafe = 'ended' | 'left' | 'code' | 'answers'
 
 /**
  * What isn't safe, if anything: his login ended by itself (Safari, half a year away, a new code on
  * another phone); his account has no backup code yet, or one this phone doesn't have and no passkey
- * beside it (he may never have written it down); or he has something to lose and no account.
+ * beside it (he may never have written it down); or he has something to lose and no account, or has signed out of it.
  */
-export function useBackUpLine(): 'ended' | 'code' | 'answers' | null {
-  const { me, ended } = useStore(session)
+export function useBackUpLine(): Unsafe | null {
+  const { me, ended, left } = useStore(session)
   const atStake = useAtStake()
   const code = useBackupCode()
   const codeAway = codeLine.useAway()
@@ -42,11 +45,11 @@ export function useBackUpLine(): 'ended' | 'code' | 'answers' | null {
   if (ended) return 'ended'
   // me.code undefined: a server from before the codes. code undefined: not read yet.
   if (me) return !codeAway && (me.code === null || (me.code && !me.passkeys.length && code === null)) ? 'code' : null
-  return atStake && !answersAway ? 'answers' : null
+  return atStake && !answersAway ? (left ? 'left' : 'answers') : null
 }
 
 /** That in one line on Today (OneTip says when), and what to do about it. ✕ hides it for two weeks. */
-export function BackUp({ line }: { line: 'ended' | 'code' | 'answers' }) {
+export function BackUp({ line }: { line: Unsafe }) {
   const progress = useProgress()
   const t = useT('accounts').today
   const { codeElsewhere, codeCheck } = useT('mend')
@@ -63,12 +66,12 @@ export function BackUp({ line }: { line: 'ended' | 'code' | 'answers' }) {
         )}
       </Line>
     )
-  const ended = line === 'ended'
-  const [text, todo] = ended ? [t.ended, t.signIn] : me?.code ? [codeElsewhere, codeCheck] : [t.noCode, t.makeCode]
+  const out = line === 'ended' || line === 'left'
+  const [text, todo] = out ? [line === 'left' ? t.left : t.ended, t.signIn] : me?.code ? [codeElsewhere, codeCheck] : [t.noCode, t.makeCode]
   return (
-    <Line text={text} action={todo} onHide={ended ? acceptSignedOut : codeLine.hide}>
+    <Line text={text} action={todo} onHide={line === 'ended' ? acceptSignedOut : line === 'left' ? answersLine.hide : codeLine.hide}>
       {(inside) => (
-        <button type="button" onClick={() => accountSheet.set({ show: ended ? 'sign-in' : 'code' })} className={look}>
+        <button type="button" onClick={() => accountSheet.set({ show: out ? 'sign-in' : 'code' })} className={look}>
           {inside}
         </button>
       )}

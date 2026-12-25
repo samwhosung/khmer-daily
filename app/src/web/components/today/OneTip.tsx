@@ -5,11 +5,11 @@ import { useStore } from '../../lib/store'
 import { roomAtStart, unsavedAnswers } from '../../lib/trouble'
 import { LeaveCard } from '../leave/LeaveCard'
 import { TopicsTip, useTopicsTip } from '../topics/TopicsTip'
-import { BackUp, useBackUpLine } from './BackUp'
+import { BackUp, useBackUpLine, type Unsafe } from './BackUp'
 import { InstallTip, useInstallCard } from './InstallTip'
 import { SoundsTip, useSoundsTip } from './SoundsTip'
 
-type Tip = 'ended' | 'code' | 'answers' | 'leave' | 'topics' | 'install' | 'sounds'
+type Tip = Unsafe | 'leave' | 'topics' | 'install' | 'sounds'
 
 /** What Today has to say besides the cards, most important first. */
 function useMostImportant(): Tip | null {
