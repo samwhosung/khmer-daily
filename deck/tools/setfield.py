@@ -18,8 +18,9 @@ for f in sorted((ROOT / "english" / "phrases" if cid.startswith("en-") else ROOT
     if not m:
         continue
     block = m.group(0)
-    if re.search(rf"^  {field}: .*$", block, re.M):
-        new = re.sub(rf"^  {field}: .*$", f"  {field}: {value}", block, count=1, flags=re.M)
+    pattern = rf"^  {re.escape(field)}: .*(?:\n+(?=    )    .*)*"
+    if re.search(pattern, block, re.M):
+        new = re.sub(pattern, lambda _: f"  {field}: {value}", block, count=1, flags=re.M)
     else:
         new = block.rstrip("\n") + f"\n  {field}: {value}\n" + ("\n" if block.endswith("\n\n") else "")
     f.write_text(text[:m.start()] + new + text[m.end():])
