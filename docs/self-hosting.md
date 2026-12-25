@@ -198,7 +198,7 @@ What people wrote may be read by you, but don't paste it into a public issue or 
 - `backup`: the newest nightly copy is older than two days. Also until the first night. `systemctl start khmer-daily-backup`
   makes one now. (The staging copy has none and doesn't miss it: `NIGHTLY_BACKUP=off` in its `/etc/khmer-daily-staging.env`.)
 - `disk`: less than 1 GB free. An answer takes about 300 bytes in the database and 100 in every copy, so the smallest
-  server has room for a few million. Before it's full it stops taking new accounts, then new answers, which wait on the
+  server has room for about two million. Before it's full it stops taking new accounts, then new answers, which wait on the
   phones: move to a bigger disk.
 - `database`: it can't be written.
 

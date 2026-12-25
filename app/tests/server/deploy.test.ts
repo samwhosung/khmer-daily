@@ -384,14 +384,14 @@ it('every copy of the database holds on to one moment: answers coming in would m
 
 describe("provision.sh's addresses for Caddy", () => {
   /** Only that step, in a folder of its own, with a Caddy that takes everything but the word "broken". */
-  function caddyStep() {
+  function caddyStep({ stock = false } = {}) {
     const root = mkdtempSync(path.join(tmpdir(), 'kd-caddy-'))
     const [step] = readFileSync(new URL('../../deploy/provision.sh', import.meta.url), 'utf8').match(/^step "Caddy site[\s\S]*?(?=^step "Firewall")/m)!
     const sites = path.join(root, 'sites.d')
     const asked = path.join(root, 'asked')
     writeFileSync(path.join(root, 'Caddyfile'), '# mine\n')
     const stubs = `set -euo pipefail
-      step() { :; }; dpkg-query() { :; }
+      step() { :; }; dpkg-query() { ${stock ? `echo ' ${root}/Caddyfile same'` : ':'}; }; md5sum() { echo 'same -'; }
       systemctl() { echo "$*" >>${asked}; }
       caddy() { ! grep -q broken ${sites}/*.caddy; }`
     const run = (DOMAIN: string, MOVED_FROM = '', ADDRESSES = `${DOMAIN} en.${DOMAIN}`) => {
@@ -400,7 +400,7 @@ describe("provision.sh's addresses for Caddy", () => {
         encoding: 'utf8',
         env: { ...process.env, DOMAIN, ADDRESSES, MOVED_FROM, SITES: sites, ROOT: root, IMPORT_LINE: `import ${sites}/*.caddy` },
       })
-      return { code: r.status, said: r.stderr, asked: readFileSync(asked, 'utf8') }
+      return { code: r.status, said: r.stderr, told: r.stdout, asked: readFileSync(asked, 'utf8') }
     }
     return { run, root, sites, site: path.join(sites, 'khmer-daily.caddy') }
   }
@@ -416,6 +416,18 @@ describe("provision.sh's addresses for Caddy", () => {
     expect(readFileSync(site, 'utf8')).toBe(good)
     expect(run('b.example.com').code).toBe(0)
     expect(readFileSync(site, 'utf8')).toContain('b.example.com, en.b.example.com {')
+  })
+
+  it('a new server never writes down who visited; a file with other sites in it is left alone, and it says what to add', () => {
+    const fresh = caddyStep({ stock: true })
+    const { told } = fresh.run('a.example.com')
+    const file = readFileSync(path.join(fresh.root, 'Caddyfile'), 'utf8')
+    // Caddy takes such a block only before everything else.
+    expect(file.replace(/^#.*\n/gm, '')).toMatch(/^\{\n\tlog \{[\s\S]*request>remote_ip delete[\s\S]*\n\}\n\nimport /)
+    expect(told).not.toContain('begin the file with')
+    const shared = caddyStep()
+    expect(shared.run('a.example.com').told).toMatch(/begin the file with:\n\{\n\tlog/)
+    expect(readFileSync(path.join(shared.root, 'Caddyfile'), 'utf8')).toBe(`# mine\n\nimport ${shared.sites}/*.caddy\n`)
   })
 
   it('after a move the old address leads to the same page at the new one, and phones let go of the app they kept', () => {

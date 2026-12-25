@@ -347,16 +347,34 @@ ${ADDRESSES// /, } {
 }
 EOF
 caddyfile=/etc/caddy/Caddyfile
+# Somebody closes the page in the middle of a download, and Caddy notes it, with their address. The About page says
+# there's no list of visitors, so those parts are left out. It has to be the first thing in the file and counts for every site.
+NO_VISITORS='{
+	log {
+		format filter {
+			request>remote_ip delete
+			request>remote_port delete
+			request>client_ip delete
+			request>uri delete
+			request>headers delete
+		}
+	}
+}'
 stock_md5=$(dpkg-query -W -f='${Conffiles}\n' caddy 2>/dev/null | awk -v f="$caddyfile" '$1 == f { print $2 }')
 if [ -n "$stock_md5" ] && [ "$(md5sum <"$caddyfile" | cut -d' ' -f1)" = "$stock_md5" ]; then
   # Untouched package default (just a :80 welcome page): keep a copy, replace with the import.
   cp "$caddyfile" "$caddyfile.dist"
-  printf '# Sites live in %s/ (see %s.dist for the package default).\n%s\n' "$SITES" "$caddyfile" "$IMPORT_LINE" >"$caddyfile"
+  printf '# Sites live in %s/ (see %s.dist for the package default).\n%s\n\n%s\n' "$SITES" "$caddyfile" "$NO_VISITORS" "$IMPORT_LINE" >"$caddyfile"
   echo "replaced the stock Caddyfile (saved as $caddyfile.dist)"
 elif ! grep -qxF "$IMPORT_LINE" "$caddyfile"; then
   cp -a "$caddyfile" "$caddyfile.bak.$(date +%Y%m%d%H%M%S)"
   printf '\n%s\n' "$IMPORT_LINE" >>"$caddyfile"
   echo "appended the import to your existing Caddyfile (backup saved next to it)"
+fi
+if ! grep -q 'request>remote_ip delete' "$caddyfile"; then
+  echo "Your $caddyfile may be shared with other sites, so this is up to you: when a visitor leaves in the middle of a"
+  echo "download, Caddy writes their internet address into the server's log. To stop that, for all of them, begin the file with:"
+  printf '%s\n' "$NO_VISITORS"
 fi
 # The old addresses stay on disk until the new ones are known to work: with a broken file Caddy wouldn't
 # start again, and every site on this server would be gone with it.
