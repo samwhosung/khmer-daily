@@ -1,6 +1,6 @@
 // node deck/art/post.mjs <address of the running app> [name on the pictures] → docs/post/*.png: pictures for a Facebook post, 1080 x 1350.
 // Real screens of the app on a plain card: post.mjs https://khmer.example.com, or post.mjs http://localhost:8787 khmer.example.com. The
-// drawings and numbers come from app/content. Run it again when the app or the words change, and look at every picture.
+// drawings come from app/content. Run it again when the app or the words change, and look at every picture.
 import { mkdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { chromium } from '@playwright/test'
@@ -15,20 +15,20 @@ const data = (f, type) => `data:${type};base64,${readFileSync(app(f)).toString('
 
 const COURSES = {
   km: {
-    host: BASE, lang: 'en', name: 'Say Khmer', icon: 'favicon.svg', foot: SHOWN, free: 'Free. No account. No ads.',
-    first: async (p) => { await p.getByText('baat', { exact: true }).click(); await p.getByText(/^How much Khmer/).waitFor(); await p.getByRole('button', { name: 'Next', exact: true }).click(); await p.getByText('Teaching').first().waitFor(); for (const t of ['Teaching', 'Host family & village', 'Renting a home']) await p.getByRole('button', { name: new RegExp(t.split(' ')[0]) }).first().click() },
+    host: BASE, lang: 'en', name: 'Say Khmer', icon: 'favicon.svg', foot: SHOWN,
     phrase: '/phrases/too-expensive', talk: ['/phrases/dlg-mango-haggle', 1],
-    cards: [['phrase', 'Everyday spoken Khmer, a few minutes a day'], ['topics', 'Tell it what you need Khmer for'], ['talk', 'Short conversations. Tap a line to see every word.']],
+    cards: [['phrase', 'Everyday spoken Khmer, a few minutes a day'], ['talk', 'Short conversations. Tap a line to see every word.']],
     grid: ['eaten-yet', 'class-hello-teacher', 'landlord', 'come-up-to-the-house', 'one-ticket-to-siem-reap', 'work-great-job', 'too-expensive', 'learning-khmer', 'khmer-new-year', 'try-on', 'call-an-ambulance', 'one-more-beer'],
-    gridTitle: (n) => `More than ${n.toLocaleString('en-US')} phrases, each with its own picture`, caption: (n) => [n.r, n.en], deck: 'deck.json', art: 'art.json',
+    gridTitle: 'For the market, the landlord, the bus and one more beer', caption: (n) => [n.r, n.en], deck: 'deck.json', art: 'art.json',
   },
   en: {
-    host: BASE.replace('://', '://en.'), lang: 'km', name: 'Say English', icon: 'favicon-en.svg', foot: `en.${SHOWN}`, free: 'ឥតគិតថ្លៃ។ មិនបាច់មានគណនី។',
-    first: null,
+    host: BASE.replace('://', '://en.'), lang: 'km', name: 'Say English', icon: 'favicon-en.svg', foot: `en.${SHOWN}`,
     phrase: '/phrases/en-nice-to-meet-you', talk: ['/phrases/en-dlg-check-in', 1],
     cards: [['phrase', 'រៀនអង់គ្លេសប្រចាំថ្ងៃ មួយថ្ងៃតែប៉ុន្មាននាទី'], ['talk', 'ការសន្ទនាខ្លីៗ ចុចលើប្រយោគ ដើម្បីមើលន័យពាក្យនីមួយៗ']],
     grid: ['en-nice-to-meet-you', 'en-ride-keep-going', 'en-hotel-wake-us-up', 'en-office-any-update', 'en-dlg-check-in', 'en-shop-allergic-to-medicine', 'en-basics-ill-try', 'en-from-here', 'en-tour-one-hour-here'],
-    gridTitle: () => 'រូបមួយ សម្រាប់ប្រយោគនីមួយៗ', caption: (n) => [n.en ?? n.r, ''], deck: 'deck-en.json', art: 'art-en.json',
+    gridTitle: 'ប្រយោគដែលប្រើពិតៗ', caption: (n) => [n.en ?? n.r, ''], deck: 'deck-en.json', art: 'art-en.json',
+    // The same screen under an English headline, for the post about Say Khmer.
+    also: ['km-4-english', 'And one for Khmer speakers who want to learn English'],
   },
 }
 const b = await chromium.launch()
@@ -40,7 +40,7 @@ const css = `@font-face{font-family:Km;src:url(${data('src/web/assets/NotoSansKh
 .grid{display:grid;gap:16px 18px;padding:34px 48px 0}.grid div{text-align:center;font-weight:700;font-size:25px;line-height:1.18}.grid svg{width:164px;display:block;margin:0 auto 4px}.grid.three svg{width:214px}.grid span{display:block;color:#6b6459;font-weight:500;font-size:21px;margin-top:2px}`
 const page = await b.newPage({ viewport: { width: 1080, height: 1350 } })
 async function card(file, c, title, inner) {
-  await page.setContent(`<!doctype html><html lang="${c.lang}"><style>${css}</style><body><div class="top"><div class="n"><img src="${data('public/' + c.icon, 'image/svg+xml')}">${c.name}</div><h1>${title}</h1></div>${inner}<div class="foot"><b>${c.foot}</b><span>${c.free}</span></div></body></html>`)
+  await page.setContent(`<!doctype html><html lang="${c.lang}"><style>${css}</style><body><div class="top"><div class="n"><img src="${data('public/' + c.icon, 'image/svg+xml')}">${c.name}</div><h1>${title}</h1></div>${inner}<div class="foot"><b>${c.foot}</b></div></body></html>`)
   await page.evaluate(() => document.fonts.ready)
   // The phone starts right under the headline, however many lines that has.
   await page.evaluate(() => { const p = document.querySelector('.phone'); if (p) p.style.top = document.querySelector('.top').getBoundingClientRect().bottom + 48 + 'px' })
@@ -56,7 +56,6 @@ for (const [key, c] of Object.entries(COURSES)) {
   const p = await ctx.newPage(), shots = {}
   const shot = async (n) => { await p.waitForTimeout(700); shots[n] = 'data:image/png;base64,' + (await p.screenshot()).toString('base64') }
   await p.goto(c.host + '/'); await p.waitForTimeout(1500)
-  if (c.first) { await c.first(p); await shot('topics') }
   const skip = p.getByRole('button', { name: /^(Skip|រំលង)$/ }); if (await skip.count()) await skip.first().click()
   // The word "Ready to work offline" goes away by itself.
   await p.waitForTimeout(6000)
@@ -65,8 +64,9 @@ for (const [key, c] of Object.entries(COURSES)) {
   await p.locator('ol').evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 6)); await shot('talk')
   let i = 0
   for (const [what, title] of c.cards) await card(`${key}-${++i}-${what}`, c, title, `<div class="phone"><img src="${shots[what]}"></div>`)
+  if (c.also) await card(c.also[0], { ...c, lang: 'en' }, c.also[1], `<div class="phone"><img src="${shots.phrase}"></div>`)
   const cols = c.grid.length > 9 ? 4 : 3
-  await card(`${key}-${++i}-pictures`, c, c.gridTitle(Math.floor(deck.notes.filter((n) => !n.lines && !n.adult).length / 100) * 100), `<div class="grid ${cols === 3 ? 'three' : ''}" style="grid-template-columns:repeat(${cols},1fr)">${c.grid.map((id) => { const n = N.get(id); if (!n || !art.svg[id]) throw new Error(`no phrase or drawing: ${id}`); const [r, e] = c.caption(n); return `<div><svg viewBox="0 0 120 120" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${art.svg[id]}</svg>${r}<span>${e}</span></div>` }).join('')}</div>`)
+  await card(`${key}-${++i}-pictures`, c, c.gridTitle, `<div class="grid ${cols === 3 ? 'three' : ''}" style="grid-template-columns:repeat(${cols},1fr)">${c.grid.map((id) => { const n = N.get(id); if (!n || !art.svg[id]) throw new Error(`no phrase or drawing: ${id}`); const [r, e] = c.caption(n); return `<div><svg viewBox="0 0 120 120" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${art.svg[id]}</svg>${r}<span>${e}</span></div>` }).join('')}</div>`)
   await ctx.close()
 }
 await b.close()
