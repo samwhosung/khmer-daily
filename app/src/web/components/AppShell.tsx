@@ -51,7 +51,7 @@ export function AppShell() {
           ))}
         </nav>
       </header>
-      <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-28 pt-safe sm:pb-10">
+      <main className="mx-auto w-full max-w-2xl flex-1 px-4 pb-28 pt-safe max-sm:khmer:pb-32 sm:pb-10">
         <Outlet />
       </main>
       {/* Solid: without the blur, which old phones don't draw, the text under it mixed with the tabs' names. Gone while the phrase book's search is in use: some browsers push it up on top of the keyboard, over the results. */}
