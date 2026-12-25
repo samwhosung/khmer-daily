@@ -1367,7 +1367,6 @@ hot-pot
 hot-tea
 hot-tempered
 hotter-than-yesterday
-hour-and-a-half
 house-rented-or-bought-q
 housewarming
 how-are-you
@@ -1696,8 +1695,6 @@ its-leaking-here
 its-me
 its-my-turn-now
 its-negative-dont-worry
-its-not-like-that
-its-not-ready-yet
 its-nothing-hes-sleepy
 its-nothing-serious
 its-ok-ill-wait-for-you
@@ -1730,7 +1727,6 @@ just-came-to-sing
 just-clean-the-kitchen-today
 just-do-what-i-do
 just-finished-work
-just-friends
 just-got-home
 just-got-up
 just-kidding
@@ -2166,7 +2162,6 @@ no-chili-its-for-a-child
 no-coriander
 no-fat-on-meat
 no-gas-up-ahead
-no-gf-yet
 no-gossip
 no-helmet-fine
 no-hot-water
@@ -2641,7 +2636,6 @@ say-hi-to-your-family
 say-something-khmer
 say-sorry-to-each-other
 say-sorry-to-him
-say-thanks-uncle
 say-that-to-every-customer
 say-that-to-every-girl
 saying-it-right-q
@@ -2789,7 +2783,6 @@ sleepy-q-massage
 slept-well-q
 slow-as-a-turtle
 slow-down-cant-keep-up
-slowly-bed
 small-notes-q
 smaller-one
 smell-it-can-we-still-eat-it-q
@@ -2928,7 +2921,6 @@ stomachache
 stop-a-sec
 stop-here
 stop-it
-stop-it-playful
 stop-pretending
 stop-showing-off
 stop-where
@@ -3053,7 +3045,6 @@ thats-so-strange
 thats-true-too
 thats-wrong
 the-ac-isnt-cold
-the-baby-is-asleep
 the-boss
 the-breaker-tripped-again
 the-cat-is-under-the-bed
@@ -3276,7 +3267,6 @@ waiting-for-friend
 waiting-since-this-morning
 waiting-to-eat
 wake-me-up-at-six-host
-wake-me-when-we-get-there
 walk-every-day-q
 walk-me-to-the-toilet-so-dark
 walking-for-exercise
@@ -3661,7 +3651,6 @@ work-leave-it-and-do-the-rest-tomorrow
 work-let-me-ask-first
 work-lets-stop-and-rest-a-bit
 work-my-child-had-a-fever-all-night
-work-my-child-is-sick
 work-not-gone-home-yet-q
 work-on-sunday
 work-online

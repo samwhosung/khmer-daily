@@ -194,7 +194,6 @@ export default trade({
   'en-hair-a-little-shorter': ['haircut-a-little-shorter', 'any'],
   'en-nails-manicure-or-pedicure': ['hands-or-feet-q', 'sis', { fit: [0.97, 1.1, 0] }],
   'en-laundry-do-you-do': ['wash-my-clothes', 'any'],
-  'en-laundry-not-ready-yet': ['its-not-ready-yet', 'any'],
   'en-tailor-let-me-measure': ['let-me-measure-you', 'mom'],
   'en-tailor-too-tight-here': ['too-tight-here', 'her', { fit: [0.9, 1.3, 12.5] }],
   'en-laundry-shirt-missing': ['one-shirt-missing', 'any'],
