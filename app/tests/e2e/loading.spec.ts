@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { deck, expect, start, test } from './helpers'
+import { deck, expect, phrasesIn, start, test } from './helpers'
 
 // The very first open, when something is in the way: a bad connection, or a phone with no room left.
 test.use({ viewport: { width: 375, height: 667 }, serviceWorkers: 'block' })
@@ -24,7 +24,7 @@ test('the phrases can’t be loaded: every screen says so, and Try again gets th
 })
 
 const few = { ...deck, version: 'e2e-new', notes: deck.notes.slice(0, 500) }
-const title = (page: Page) => page.getByText(new RegExp(`^${few.notes.filter((n) => !n.adult).length} phrases, ready`))
+const title = (page: Page) => page.getByText(new RegExp(`^${phrasesIn(few.notes.filter((n) => !n.adult))} phrases, ready`))
 
 /** The phone is full: storing the deck fails from the next load on, and the server has a new one. */
 async function fullPhone(page: Page) {

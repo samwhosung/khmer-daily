@@ -37,7 +37,7 @@ function Tile({ theme, art, met, total }: { theme: Theme; art: string; met: numb
         <span className="max-w-full flex-1">
           {/* Up to 399 px (iPhones) there is just room for "Conversations". Khmer isn't readable that small, and can wrap. */}
           <span className={cn('block text-balance break-words text-[15px] font-semibold leading-tight max-[399px]:text-[14px] max-[399px]:tracking-tight', course === 'en' ? 'max-[359px]:text-[13px]' : 'max-[359px]:text-[12.5px]')}>{theme.label}</span>
-          <span className="mt-0.5 block text-[13px] leading-tight text-muted">{t.met(met, total)}</span>
+          <span className="mt-0.5 block text-[13px] leading-tight text-muted">{t.met(met, total, theme.id === 'talk')}</span>
         </span>
       </Link>
     </li>

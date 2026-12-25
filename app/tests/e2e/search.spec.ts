@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { deck, deckEn, expect, keepNumber, noteById, ORIGIN, test } from './helpers'
+import { deck, deckEn, expect, keepNumber, noteById, ORIGIN, phrasesIn, test } from './helpers'
 import phrases from '../../src/web/lib/i18n/phrases'
 
 // The search box of the phrase book, the way he uses it: on a phone, in a hurry.
@@ -293,7 +293,7 @@ test('with big phone text all of what he typed fits the box', async ({ page }) =
 test('english: both languages work, without the Khmer-only parts', async ({ page }) => {
   const t = phrases.km
   await page.goto(`${ORIGIN.replace('localhost', 'en.localhost')}/phrases`)
-  await expect(page.getByText(t.list.sub(deckEn.notes.length))).toBeVisible()
+  await expect(page.getByText(t.list.sub(phrasesIn(deckEn.notes)))).toBeVisible()
   const search = page.getByRole('searchbox', { name: t.list.search })
   await search.fill('15000')
   await expect(page.getByText('មួយម៉ឺនប្រាំ')).toHaveCount(0)

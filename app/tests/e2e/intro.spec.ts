@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test'
 import { deckCards } from '../../src/shared/content'
-import { copyPasskeys, deck, expect, newDevice, noteById, pastTopics, seedAnswers, serverSettings, shownNotes, signUp, start, storedEvents, test, toLevel } from './helpers'
+import { copyPasskeys, deck, expect, newDevice, noteById, pastTopics, phrasesIn, seedAnswers, serverSettings, shownNotes, signUp, start, storedEvents, test, toLevel } from './helpers'
 
 // The first minute (components/intro/FirstRun) and the guide. Screenshots at phone size:
 // test-results/intro/{light,dark}-{0-yes,1-level,2-hear,2-answer,3-say,3-answer,today,guide}.png
@@ -260,7 +260,7 @@ test('someone already learning sees none of this after the update: no first run,
   await expect(firstRun(page)).toBeHidden()
   await expect(page.getByText('Starting level:')).toBeHidden()
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
-  await expect(page.getByText(new RegExp(`^${deck.notes.length.toLocaleString('en-US')} phrases, ready`))).toBeVisible()
+  await expect(page.getByText(new RegExp(`^${phrasesIn(deck.notes).toLocaleString('en-US')} phrases, ready`))).toBeVisible()
   await page.getByRole('link', { name: 'Settings', exact: true }).click()
   await expect(page.getByRole('switch', { name: /^Bedroom, nightlife & swearing/ })).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByRole('group', { name: 'New cards a day' }).getByRole('status')).toHaveText('20')
@@ -271,7 +271,7 @@ test('the 18+ switch: off for a new person, everywhere; one switch brings it in'
   const list = (n: number) => page.getByText(new RegExp(`^${n.toLocaleString('en-US')} phrases, ready`))
   await start(page)
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
-  await expect(list(shownNotes.length)).toBeVisible()
+  await expect(list(phrasesIn(shownNotes))).toBeVisible()
   await page.goto(`/phrases/${adult.id}`)
   await expect(page.getByText(adult.r, { exact: true })).toHaveCount(0)
   // Hidden, not gone, and the way to it.
@@ -283,5 +283,5 @@ test('the 18+ switch: off for a new person, everywhere; one switch brings it in'
   await row.click()
   await expect(row).toHaveAttribute('aria-checked', 'true')
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
-  await expect(list(deck.notes.length)).toBeVisible()
+  await expect(list(phrasesIn(deck.notes))).toBeVisible()
 })

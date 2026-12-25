@@ -500,7 +500,7 @@
   km: ធ្លាប់_ពីមុនទេ?
   like: en-tour-done-this-before
   tip: ពាក្យនៅកណ្តាលត្រូវប្តូររូប៖ {go} ទៅជា {been}, {eat} ទៅជា {eaten}, {see} ទៅជា {seen}។ បើធ្លាប់ ឆ្លើយថា {Yes, I have} បើអត់ដែល ឆ្លើយថា {No, never}
-  gloss: have you = អ្នកធ្លាប់ | been to = ទៅ | before = ពីមុន | had = ធ្វើ | kids = ក្មេង | met = ជួប | done = ធ្វើ
+  gloss: have you = អ្នកធ្លាប់ | been to = ទៅ | before = ពីមុន | had = ធ្វើ | kids = ក្មេង | met = ជួប | done = ធ្វើ | worked = ធ្វើការ
   say:
     - Have you been to Cambodia before? | ធ្លាប់មកស្រុកខ្មែរពីមុនទេ?
     - Have you been to a Khmer wedding before? | ធ្លាប់ទៅការខ្មែរពីមុនទេ?
@@ -520,7 +520,7 @@
   km: ធ្លាប់_ទេ?
   like: en-have-you-ever-tried-durian
   tip: "{ever} គឺសួរថា ក្នុងជីវិតធ្លាប់ទេ ទោះតែម្តងក៏បាន។ បើធ្លាប់ ឆ្លើយថា {Yes, once} បើអត់ដែល ឆ្លើយថា {No, never}"
-  gloss: have you = តើអ្នក | ever = ធ្លាប់ | been to = ទៅ | tried = ផឹក | with = នឹង | missed = ទៅអត់ទាន់ | broken = ធ្វើបែក | stayed = ស្នាក់នៅ | had = ចិញ្ចឹម
+  gloss: have you = តើអ្នក | ever = ធ្លាប់ | been to = ទៅ | tried = ផឹក | with = នឹង | missed = ទៅអត់ទាន់ | broken = ធ្វើបែក | stayed = ស្នាក់នៅ | had = ចិញ្ចឹម | worked = ធ្វើការ
   say:
     - Have you ever been to Angkor Wat? | ធ្លាប់ទៅអង្គរវត្តទេ?
     - Have you ever been to Kampot? | ធ្លាប់ទៅកំពតទេ?

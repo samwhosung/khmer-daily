@@ -2,7 +2,7 @@
   title: កាហ្វេមួយ ឬពីរ?
   title_en: One coffee or two?
   ctx: 🏨 ម៉ោងប្រាំមួយព្រឹក នៅតុទទួលភ្ញៀវ
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 2
   topic: hotel
   lines:
@@ -35,7 +35,7 @@
   title: រឿងសម្ងាត់នៅតុទទួលភ្ញៀវ
   title_en: A secret at the front desk
   ctx: 🏨 ភ្ញៀវទើបមកដល់
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 3
   topic: hotel
   lines:
@@ -66,7 +66,7 @@
   title: អ្នកណាមាត់ខ្លាំងម្ល៉េះ?
   title_en: Who's making that noise?
   ctx: 🌙 យប់ជ្រៅ ភ្ញៀវចុះមកតុ
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 3
   topic: hotel
   lines:
@@ -98,7 +98,7 @@
   title: សោបាត់ទៅណា?
   title_en: Where was the key?
   ctx: 🌙 ម៉ោងពីរយប់ នៅតុទទួលភ្ញៀវ
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 2
   topic: hotel
   lines:
@@ -133,7 +133,7 @@
   title: ក្រហម ឬខៀវ?
   title_en: Red or blue?
   ctx: 🔧 ភ្ញៀវហៅអ្នកជួសជុល
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 3
   topic: hotel
   lines:
@@ -164,7 +164,7 @@
   title: ហេតុអីគាត់អត់ទៅផ្ទះវិញ?
   title_en: Why doesn't he go home?
   ctx: 🍳 នៅតុបាយព្រឹក
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 2
   topic: hotel
   lines:
@@ -197,7 +197,7 @@
   title: កក់បន្ទប់តាមទូរស័ព្ទ
   title_en: Booking a room by phone
   ctx: 📞 មានគេតេមកអូតែល
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 2
   topic: hotel
   lines:

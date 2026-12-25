@@ -7,7 +7,7 @@ import phrases from '../../src/web/lib/i18n/phrases'
 import settings from '../../src/web/lib/i18n/settings'
 import study from '../../src/web/lib/i18n/study'
 import today from '../../src/web/lib/i18n/today'
-import { deckEn, expect, expectHearLine, ORIGIN, start, test, toQuestion } from './helpers'
+import { deckEn, expect, expectHearLine, ORIGIN, phrasesIn, start, test, toQuestion } from './helpers'
 
 // Say English is the same server at en.<host> (decisions/0007). Chromium resolves *.localhost itself.
 const EN = ORIGIN.replace('//', '//en.')
@@ -90,7 +90,7 @@ test('english: a session runs on English cards, and the answer stays after a rel
 test('english: the phrasebook lists the English course and finds English and Khmer', async ({ page }) => {
   await openEnglish(page)
   await page.getByRole('link', { name: km.common.nav.phrases, exact: true }).click()
-  await expect(page.getByText(km.phrases.list.sub(deckEn.notes.length))).toBeVisible()
+  await expect(page.getByText(km.phrases.list.sub(phrasesIn(deckEn.notes)))).toBeVisible()
   const search = page.getByRole('searchbox', { name: km.phrases.list.search })
   await search.fill('how much')
   await expect(page.getByRole('link', { name: /How much is it\?/ }).first()).toBeVisible()

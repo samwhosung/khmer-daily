@@ -12,6 +12,8 @@ const builtDeck = JSON.parse(readFileSync(new URL('../../content/deck.json', imp
 export const deck = planDeck(builtDeck, [])
 /** ...and as he sees it: the 18+ phrases start off (lib/adult.ts). */
 export const shownNotes = planDeck(withoutAdult(builtDeck), []).notes
+/** What the phrasebook counts under its title: conversations are no phrases. */
+export const phrasesIn = (notes: Note[]): number => notes.filter((n) => !n.lines).length
 /** ...from a starting level on: with topics, a level also changes the order of what's still to come. */
 export const deckAtLevel = (level: number) => planDeck(withoutAdult(builtDeck), [], level)
 /** The English course (deck/build_en.py), in the same order: that of someone who skipped the first run. */

@@ -92,7 +92,7 @@
   title: ចុះឈ្មោះស្នាក់នៅ
   title_en: Checking in
   ctx: 🏨 នៅតុទទួលភ្ញៀវ
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 1
   topic: hotel
   lines:
@@ -121,7 +121,7 @@
   title: បន្ទប់មានបញ្ហា
   title_en: A problem with the room
   ctx: 🏨 នៅតុទទួលភ្ញៀវ
-  heading: ផ្ទះសំណាក់
+  heading: សណ្ឋាគារ និងផ្ទះសំណាក់
   band: 2
   topic: hotel
   lines:

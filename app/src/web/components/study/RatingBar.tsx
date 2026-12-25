@@ -16,7 +16,7 @@ export function RatingBar({
   onRate,
   action,
   suggest,
-  own = false,
+  own,
   children,
 }: {
   /** Changes with every card shown, the same one again included. */
@@ -32,8 +32,8 @@ export function RatingBar({
   action?: Action | null
   /** The honest answer, marked (and Space's): Not yet after a hint. */
   suggest?: Rating
-  /** He answered in his own words. */
-  own?: boolean
+  /** He answered in his own words: the card's question about them ("Would your answer have worked?"). */
+  own?: string
   /** Floats above the bar (the toast). */
   children?: ReactNode
 }) {
@@ -44,7 +44,7 @@ export function RatingBar({
       step={cardKey}
       big={ready ? (action ?? { label: show, run: onReveal }) : null}
       answers={ready && revealed ? [answer(1, 'again'), answer(3, 'good')] : null}
-      answersLabel={t.bar.didYouGetIt}
+      answersLabel={own ?? t.bar.didYouGetIt}
     >
       {children}
     </ActionBar>

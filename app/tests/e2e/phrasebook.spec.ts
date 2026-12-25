@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import type { Page } from '@playwright/test'
-import { deck, escapeRe, expect, noteByEnglish, noteById, serverEvents, shownNotes, start, test, turnOnSync } from './helpers'
+import { deck, escapeRe, expect, noteByEnglish, noteById, phrasesIn, serverEvents, shownNotes, start, test, turnOnSync } from './helpers'
 
 const rows = (page: Page) => page.getByRole('main').getByRole('listitem')
 const search = (page: Page) => page.getByRole('searchbox', { name: 'Search phrases' })
@@ -37,7 +37,7 @@ async function followLink(page: Page, to: string) {
 test.beforeEach(async ({ page }) => {
   await start(page)
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
-  await expect(page.getByText(`${shownNotes.length.toLocaleString('en-US')} phrases, ready when you need them`)).toBeVisible()
+  await expect(page.getByText(`${phrasesIn(shownNotes).toLocaleString('en-US')} phrases, ready when you need them`)).toBeVisible()
 })
 
 test('search by English, romanization (with or without hyphens) and Khmer; filter by theme', async ({ page }) => {

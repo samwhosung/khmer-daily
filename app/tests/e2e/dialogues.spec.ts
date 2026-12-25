@@ -169,7 +169,7 @@ test('the phrasebook’s Conversations theme lists the dialogues', async ({ page
   await page.getByRole('link', { name: 'Phrases', exact: true }).click()
   await page.getByRole('main').getByRole('link', { name: /Conversations/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Conversations' })).toBeVisible()
-  await expect(page.getByText(`${all.length} phrases`)).toBeVisible()
+  await expect(page.getByText(`${all.length} conversations`)).toBeVisible()
   const rows = page.getByRole('main').getByRole('listitem')
   await expect(rows.first()).toContainText(all[0].en)
   await expect(rows.first()).toContainText(all[0].lines[0].r)

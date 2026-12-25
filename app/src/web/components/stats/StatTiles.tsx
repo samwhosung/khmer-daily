@@ -13,7 +13,7 @@ function Tile({ emoji, value, long, label }: { emoji: string; value: string; lon
         <span aria-hidden className="text-[18px] leading-none">
           {emoji}
         </span>
-        <span className={cn('font-bold tracking-tight whitespace-nowrap', long ? 'text-[19px] leading-[30px]' : 'text-[24px] leading-tight')}>{value}</span>
+        <span className={cn('font-bold tracking-tight whitespace-nowrap', long ? 'text-[19px] leading-[30px] khmer:text-[16px]' : 'text-[24px] leading-tight')}>{value}</span>
       </div>
       <div className="mt-0.5 text-[13px] text-muted">{label}</div>
     </div>
