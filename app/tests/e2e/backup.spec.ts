@@ -71,7 +71,7 @@ test('a phone without passkeys: a name, then the code; the code brings everythin
   // The name form says where what's on this phone goes: it may be somebody else's.
   await page.goto('/settings')
   await setUp(page).getByRole('button', { name: 'Back it up' }).click()
-  await expect(setUp(page)).toContainText('The 20 answers on this device go into this account.')
+  await expect(setUp(page)).toContainText(/The \d+ phrases you’ve started on this device go into this account\./)
   await expect(setUp(page).getByRole('button', { name: 'Save my progress' })).toBeInViewport({ ratio: 1 })
   const code = await accountWithCode(page)
   await expect(account(page)).toContainText('Backed up')

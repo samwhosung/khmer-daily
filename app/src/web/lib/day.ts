@@ -2,6 +2,7 @@
 // a day for catching up. Pure functions over the event log, so every device agrees.
 import type { Settings, StudyEvent } from '@shared/api'
 import { isCourseCard, isPracticeKind, parseCardId, type Course } from '@shared/content'
+import { clockThen, zones, type Stay } from './zones'
 
 /**
  * From this moment on the day of the answers counts from 4 am in Cambodia (scheduler.ts), and what was answered before it
@@ -85,15 +86,18 @@ export type Activity = Map<number, DayActivity>
 const TALK_RE = /^(en-)?dlg-/
 
 /** Per event log (its array is replaced, never changed): every caller shares one pass over it. */
-const cache = new WeakMap<StudyEvent[], { hour: number; course: Course; days: Activity }>()
+const cache = new WeakMap<StudyEvent[], { hour: number; course: Course; stays: readonly Stay[]; days: Activity }>()
 
 /**
  * This course's answers by study day; events must be sorted by time. Only its own count: with
- * one account in both apps, each app's days are its own.
+ * one account in both apps, each app's days are its own. An answer belongs to the day it was for him then, also when he
+ * has flown to another time zone since (zones.ts).
  */
 export function activityOf(events: StudyEvent[], settings: DayHour, course: Course): Activity {
   const hit = cache.get(events)
-  if (hit && hit.hour === settings.dayStartsAtHour && hit.course === course) return hit.days
+  const stays = zones()
+  if (hit && hit.hour === settings.dayStartsAtHour && hit.course === course && hit.stays === stays) return hit.days
+  const local = clockThen(stays)
   const days: Activity = new Map()
   let start = 0
   let end = -Infinity
@@ -105,9 +109,10 @@ export function activityOf(events: StudyEvent[], settings: DayHour, course: Cour
   const everMet = new Set<string>()
   for (const e of events) {
     if (e.kind !== 'review' || !isCourseCard(e.cardId, course)) continue
-    if (e.at >= end || e.at < start) {
-      start = dayStart(e.at, settings)
-      end = nextDayStart(e.at, settings)
+    const at = local(e.at)
+    if (at >= end || at < start) {
+      start = dayStart(at, settings)
+      end = nextDayStart(at, settings)
       cur = days.get(start) ?? { reviews: 0, cards: 0, phrases: 0, fresh: 0, ms: 0, freshMs: 0, met: 0 }
       days.set(start, cur)
       seen = new Set()
@@ -130,7 +135,7 @@ export function activityOf(events: StudyEvent[], settings: DayHour, course: Cour
     cur!.ms += e.durationMs ?? 0
     if (met.has(e.cardId)) cur!.freshMs += e.durationMs ?? 0
   }
-  cache.set(events, { hour: settings.dayStartsAtHour, course, days })
+  cache.set(events, { hour: settings.dayStartsAtHour, course, stays, days })
   return days
 }
 

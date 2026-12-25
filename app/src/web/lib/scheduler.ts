@@ -925,14 +925,15 @@ export function computeStats(deck: Deck, states: Map<string, CardState>, log: Ev
       if (h.rating > 1) passed++
     }
   }
-  let totalMs = 0
-  for (const a of activity.values()) totalMs += a.ms
+  // The days as they stand under it, added up: rounded once more, they'd say something else than Today's week.
+  let totalMinutes = 0
+  for (const a of activity.values()) totalMinutes += minutesOf(a)
   return {
     byDay: lastDays(days, settings, now).map((day) => ({ day, phrases: activity.get(day)?.phrases ?? 0, minutes: minutesOf(activity.get(day)) })),
     daysPracticed: activity.size,
     retention30: graded >= ENOUGH_REVIEWS ? Math.round((100 * passed) / graded) : null,
     streak: streakOf(activity, settings, now),
-    totalMinutes: activity.size ? Math.max(1, Math.round(totalMs / 60_000)) : 0,
+    totalMinutes,
     situations,
   }
 }

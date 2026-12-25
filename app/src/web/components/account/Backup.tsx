@@ -6,6 +6,7 @@ import { accountSheet } from '../../lib/accountSheet'
 import { authErrorMessage, checkRoom, createAccount, useMe } from '../../lib/auth'
 import { getMeta } from '../../lib/db'
 import { useEventLog } from '../../lib/events'
+import { useProgress } from '../../lib/knowledge'
 import { useT } from '../../lib/i18n'
 import { IN_APP } from '../../lib/inApp'
 import { safariForgets } from '../../lib/install'
@@ -44,8 +45,8 @@ function SetUp() {
   const [name, setName] = useState('')
   /** After another account it asks whose answers these are (lib/auth.ts askWhose). Before the first, the form says where they go. */
   const [asks, setAsks] = useState(true)
-  const answers = useEventLog().events.filter((e) => e.kind === 'review').length
-  const goesIn = !asks && answers > 0
+  const started = useProgress()?.started ?? 0
+  const goesIn = !asks && started > 0
   const [busy, setBusy] = useState<'room' | 'create' | 'code' | null>(null)
   const [error, setError] = useState<string | null>(null)
   /** The passkey dialog came up and nothing came of it: he can do without. */
@@ -110,7 +111,16 @@ function SetUp() {
             value={name}
             onChange={(e) => setName(e.target.value)}
           />
-          {goesIn && <p id="goes-in" className="text-[13px] leading-snug text-muted">{t.goesIn(answers)}</p>}
+          {goesIn && (
+            <div className="text-[13px] leading-snug text-muted">
+              <p id="goes-in">{t.goesIn(started)}</p>
+              {/* Hardly ever: a phone somebody lent him. */}
+              <details>
+                <summary className="flex min-h-11 w-fit cursor-pointer items-center font-medium text-accent">{t.notYours}</summary>
+                <p className="pb-1">{t.notYoursHow}</p>
+              </details>
+            </div>
+          )}
           {error && <Problem>{error}</Problem>}
           <Button type="submit" block loading={busy === 'create'} disabled={!name.trim() || !!busy} icon={<CloudUpload size={18} />}>
             {failed ? common.tryAgain : t.save}

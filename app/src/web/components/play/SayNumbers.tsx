@@ -80,6 +80,7 @@ function Amounts({ items, kind, kinds, onAgain }: { items: SayNumber[]; onAgain:
         big={{ label: labels.say, run: show }}
         answers={shown ? twoAnswers : null}
         task="say"
+        words={numbers.sayHead?.[kind]}
         answered={shown}
         covered={flagging}
         // With the answer: before, the sheet would give it away.
@@ -91,7 +92,7 @@ function Amounts({ items, kind, kinds, onAgain }: { items: SayNumber[]; onAgain:
           )
         }
       >
-        {shown ? <Answer item={item} /> : <Front price={item.price} />}
+        {shown ? <Answer item={item} /> : <Front price={item.price} words={numbers.sayHead?.[kind].back} />}
         {/* Under the amount: on a phone turned sideways only one of them is in sight. */}
         {at === 0 && !shown && <NumberSwitches say kind={kind} kinds={kinds} className="mt-10 short:mt-6" />}
       </Round>
@@ -101,12 +102,12 @@ function Amounts({ items, kind, kinds, onAgain }: { items: SayNumber[]; onAgain:
 }
 
 /** The amount as it stands on a tag or a banknote, and nothing else. */
-function Front({ price }: { price: DrillPrice }) {
+function Front({ price, words }: { price: DrillPrice; words?: string }) {
   const { tasks } = useT('cards')
   return (
     <div data-price={price.id} className="text-center">
       <SideHeading>
-        {stop(tasks.say.back)} {price.display}
+        {stop(words ?? tasks.say.back)} {price.display}
       </SideHeading>
       {/* A phone number is long: with big phone text its last digits would be out of sight. */}
       <div className={cn('font-bold leading-tight tracking-tight text-balance tabular-nums', price.kind === 'phone' ? 'text-[34px]' : 'text-[44px]')}>{price.display}</div>

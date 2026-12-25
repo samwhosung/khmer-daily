@@ -505,6 +505,17 @@ describe('leaving and coming back', () => {
     expect(studySession.get()).toMatchObject({ startedAt: Date.now(), steps: [] })
   })
 
+  it('from baat to jaa in the middle: the same card, as a woman says it', () => {
+    const l = learner(phrases(20))
+    l.open()
+    const { shown } = studySession.get()!
+    const states = computeStates(phrases(20), [], settings, Date.now())
+    checkShown(states, shown!.learner)
+    expect(l.shown()).toBe(shown)
+    checkShown(states, 'woman')
+    expect(studySession.get()).toMatchObject({ shown: undefined, pinned: shown!.state.card.id })
+  })
+
   it('a card that changed while the phone was locked: the next one’s time starts when he’s back', () => {
     const l = learner(phrases(20))
     l.open()

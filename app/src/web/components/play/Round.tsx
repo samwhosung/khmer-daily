@@ -30,6 +30,7 @@ export function Round({
   corner,
   task,
   tone,
+  words,
   answered,
   children,
 }: {
@@ -54,6 +55,8 @@ export function Round({
   task?: Task | null
   /** Where the game has a question of its own: whose words count (TaskHead). */
   tone?: Tone
+  /** Over a number, which is no phrase (TaskHead). */
+  words?: { verb: string; back: string }
   answered?: boolean
   children: ReactNode
 }) {
@@ -67,7 +70,7 @@ export function Round({
   const whole = answered || task === 'look'
   return (
     <div className="fixed inset-0 z-40 flex flex-col bg-bg" role="region" aria-label={name}>
-      <TaskHead task={task ?? null} tone={tone} answered={answered}>
+      <TaskHead task={task ?? null} tone={tone} answered={answered} words={words}>
       <header className="shrink-0 pt-safe">
         <div className="h-[3px] bg-surface-2" role="progressbar" aria-label={t.progress} aria-valuemin={0} aria-valuemax={of} aria-valuenow={done}>
           <div className="h-full rounded-r-full bg-accent transition-[width] duration-300 ease-out" style={{ width: `${of ? (100 * done) / of : 0}%` }} />

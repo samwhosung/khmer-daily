@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { Link, useLocation } from 'react-router'
 import { ArrowLeft } from 'lucide-react'
-import type { Deck, Note } from '@shared/content'
+import { isDialogue, type Deck, type Note } from '@shared/content'
 import { getNote, studyOrder } from '../../lib/content'
 import { useCourse } from '../../lib/course'
 import { useT } from '../../lib/i18n'
@@ -52,7 +52,7 @@ export function ListTitle({ deck, view }: { deck: Deck; view: View }) {
           sub={
             (theme || learn) && (
               <span className="flex flex-wrap items-center justify-between gap-x-3 max-[319px]:gap-y-3">
-                {theme && <span>{t.list.met(met, notes.length)}</span>}
+                {theme && <span>{t.list.met(met, notes.length, notes.every(isDialogue))}</span>}
                 {learn && <LearnNext notes={notes} />}
               </span>
             )

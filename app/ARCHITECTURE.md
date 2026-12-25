@@ -385,7 +385,9 @@ interface StudyEvent {           // src/shared/api.ts
   It's pinned to one exact version (`app/package.json`): every schedule is worked out anew from the answers, so another
   version could move everyone's due dates.
 - **Day boundary:** device local time, `settings.dayStartsAtHour` (default 4
-  am). ts-fsrs itself counts days by the UTC date, which changes at 7 am in
+  am). Streaks and Stats count an answer on the day it was for him then: the
+  phone remembers which time zone it was in from when on (`lib/zones.ts`, only
+  on the phone), so a long flight leaves no holes. ts-fsrs itself counts days by the UTC date, which changes at 7 am in
   Cambodia. For answers since 2027-01-02 it gets the time moved by three hours
   (`answered` in scheduler.ts; some days after the release, so that phones that update late are in as well), so its day changes at 4 am there: a fixed move,
   never the phone's time zone, or two phones would replay the same log to

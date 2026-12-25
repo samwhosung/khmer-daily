@@ -292,7 +292,7 @@ export default function Phrase() {
           {!firstRunDue() && (
             <>
               <h2 className="mb-2 mt-8 px-1 text-[15px] font-semibold">{t.yourProgress}</h2>
-              <NoteProgress status={status} onLearnNext={learnNext} onShowAgain={showAgain} />
+              <NoteProgress talk={isDialogue(note)} status={status} onLearnNext={learnNext} onShowAgain={showAgain} />
             </>
           )}
           <div className="mt-5 flex justify-center">

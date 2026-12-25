@@ -27,6 +27,8 @@ const en = {
     pick: 'What to practice',
     /** The two ways to practice them. */
     way: { label: 'How to practice', hear: 'Hear it', say: 'Say it' },
+    /** Over a number: "Say this" says it all in English, in Khmer it says what (a price isn't a phrase). */
+    sayHead: undefined as Record<DrillSet, { verb: string; back: string }> | undefined,
     sayName: { prices: 'Say the price', times: 'Say the time', phones: 'Say the number' } as PerKind,
     /** Under an amount said in full: how else people say it. */
     alsoWorks: (ways: string[]) => `Also works: ${ways.map((w) => `“${w}”`).join(', ')}`,
@@ -135,6 +137,11 @@ const km: typeof en = {
   numbers: {
     pick: 'ចង់ហាត់អី',
     way: { label: 'ចង់ហាត់បែបណា', hear: 'ស្តាប់', say: 'និយាយ' },
+    sayHead: {
+      prices: { verb: 'និយាយតម្លៃនេះ', back: 'និយាយតម្លៃនេះជាភាសាអង់គ្លេស' },
+      times: { verb: 'និយាយម៉ោងនេះ', back: 'និយាយម៉ោងនេះជាភាសាអង់គ្លេស' },
+      phones: { verb: 'និយាយលេខនេះ', back: 'និយាយលេខនេះជាភាសាអង់គ្លេស' },
+    },
     sayName: { prices: 'ហាត់និយាយតម្លៃ', times: 'ហាត់និយាយម៉ោង', phones: 'ហាត់និយាយលេខទូរស័ព្ទ' },
     alsoWorks: (ways) => `និយាយថា ${ways.map((w) => `“${w}”`).join(' ឬ ')} ក៏បាន`,
     short: { prices: 'តម្លៃ', times: 'ម៉ោង', phones: 'លេខទូរស័ព្ទ' },

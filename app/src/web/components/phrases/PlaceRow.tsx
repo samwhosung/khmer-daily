@@ -38,7 +38,7 @@ export function PlaceRow({ deck, place, onList }: { deck: Deck; place: Place; on
         <span className="block text-[16px] font-semibold leading-tight">{label}</span>{' '}
         <span className="mt-0.5 block text-[13px] leading-tight text-muted">
           {group && theme && `${theme.label} · `}
-          {t.size(size)}
+          {t.size(size, theme?.id === 'talk')}
         </span>
       </span>
       <ChevronRight size={20} className="shrink-0 text-muted" aria-hidden />

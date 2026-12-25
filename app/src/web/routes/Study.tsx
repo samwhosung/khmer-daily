@@ -359,6 +359,7 @@ function StudyScreen() {
         onRate={(r) => void s.answer(r)}
         action={revealed ? null : action}
         suggest={suggest}
+        own={!!kind && isPracticeKind(kind)}
       >
         {/* A second card hidden right after the first: the same words, but a message of its own, with its full time. */}
         <StudyToast key={session?.steps.length} text={s.toast} onUndo={undoToast} onDismiss={s.dismissToast} />

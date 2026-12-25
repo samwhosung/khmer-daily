@@ -69,13 +69,13 @@ export function useStudySession(mode: StudyMode, { paused = false } = {}) {
   // Pick the next card once the queue reflects the last answer (before paint: no flash between cards).
   useLayoutEffect(() => {
     if (!session || shown !== undefined || !data || !queue) return
-    showNext(queue.cards, data.log.events, data.states, (id) => getNote(data.deck, id))
+    showNext(queue.cards, data.log.events, data.states, (id) => getNote(data.deck, id), data.deck.learner)
   }, [session, shown, data, queue])
 
   // The card on screen was answered on another device or changed on its phrase page, or he came
   // back on another day: move on. Not under an open sheet, which would then be about another phrase.
   useEffect(() => {
-    if (data && !paused && !busy.current) checkShown(data.states)
+    if (data && !paused && !busy.current) checkShown(data.states, data.deck.learner)
   }, [shown, data, clock, paused])
 
   // Warm the cache for the next few cards' audio.

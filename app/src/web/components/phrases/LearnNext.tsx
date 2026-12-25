@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { ListStart, Play } from 'lucide-react'
-import type { Note } from '@shared/content'
+import { isDialogue, type Note } from '@shared/content'
 import { useT } from '../../lib/i18n'
 import { LEARN_BATCH, leftOutIn, linedUp, lineUp, nextToLearn, undoLineUp, waitingIn } from '../../lib/knowledge'
 import { useStudyData, useToday, type TodaySummary } from '../../lib/scheduler'
@@ -49,6 +49,7 @@ export function LearnNext({ notes }: { notes: Note[] }) {
     return [nextToLearn(notes, states), linedUp(notes, states), waitingIn(notes, states), leftOut, nextToLearn(leftOut, states)]
   }, [notes, states])
   const [busy, setBusy] = useState(false)
+  const talks = notes.length > 0 && notes.every(isDialogue)
   if (!waiting.length && !next.length) return null
   const run = (fn: () => Promise<unknown>) => () => {
     if (busy) return
@@ -73,17 +74,17 @@ export function LearnNext({ notes }: { notes: Note[] }) {
   if (!waiting.length)
     return (
       <>
-        {learn(t.button(next.length))}
+        {learn(t.button(next.length, talks))}
         {leftOut}
       </>
     )
   return (
     <>
       <span className="inline-flex flex-wrap items-center gap-x-4 gap-y-6">
-        <span role="status">{t.linedUp(waiting.length)}</span>
+        <span role="status">{t.linedUp(waiting.length, talks)}</span>
         <StartNow ids={waiting} />
         {waiting.length <= FEW && next.length > 0
-          ? learn(learnMore(next.length))
+          ? learn(learnMore(next.length, talks))
           : tap.length > 0 && (
               <button type="button" className={BUTTON} onClick={run(() => undoLineUp(tap))}>
                 {t.undo}

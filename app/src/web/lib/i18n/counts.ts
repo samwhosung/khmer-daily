@@ -73,7 +73,7 @@ const km: typeof en = {
   moreTomorrow: 'ថ្ងៃស្អែកមានមេរៀនទៀត។',
   restTomorrow: 'ឃ្លានៅសល់ ទុកដល់ថ្ងៃស្អែកក៏បាន។',
   restNow: 'រៀនឃ្លានៅសល់ឥឡូវ',
-  started: (n) => `បានចាប់ផ្តើម ${num(n)} ឃ្លា`,
+  started: (n) => `បានចាប់\u2060ផ្តើម ${num(n)} ឃ្លា`,
   knownWell: (n) => `ចាំច្បាស់ ${num(n)} ឃ្លា`,
   minutes: (n) => `${n} នាទី`,
   thisWeek: 'ក្នុងសប្តាហ៍នេះ',

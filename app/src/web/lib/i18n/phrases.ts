@@ -17,7 +17,7 @@ const en = {
     allThemes: 'All topics',
     themesTitle: 'Topics',
     /** Under a theme: how many of its phrases he has started; before the first, only how many there are. */
-    met: (met: number, total: number) => (met ? `${num(met)} of ${num(total)} started` : `${num(total)} ${total === 1 ? 'phrase' : 'phrases'}`),
+    met: (met: number, total: number, talks?: boolean) => (met ? `${num(met)} of ${num(total)} started` : `${num(total)} ${talks ? 'conversation' : 'phrase'}${total === 1 ? '' : 's'}`),
     saved: 'Saved',
     recent: 'Recent',
     seeAll: 'See all',
@@ -43,8 +43,8 @@ const en = {
   /** Headings inside a long theme, until the deck brings its own groups. */
   groups: { phrases: 'Phrases', questions: 'Questions', words: 'Words', more: 'More' },
   learn: {
-    button: (n: number): string => (n === 1 ? 'Learn this one next' : `Learn ${n} of these next`),
-    linedUp: (n: number): string => `Up next: ${n} ${n === 1 ? 'phrase' : 'phrases'}`,
+    button: (n: number, _talks?: boolean): string => (n === 1 ? 'Learn this one next' : `Learn ${n} of these next`),
+    linedUp: (n: number, talks?: boolean): string => `Up next: ${n} ${talks ? 'conversation' : 'phrase'}${n === 1 ? '' : 's'}`,
     undo: 'Undo',
     /** Under it: phrases of this list that his starting level leaves out, and the button that takes the first of them. */
     leftOut: (n: number): string => `Your level skips ${num(n)} easier ${n === 1 ? 'one' : 'ones'}.`,
@@ -55,7 +55,7 @@ const en = {
     // Short: beside Cancel a small phone has room for about 165 px.
     placeholder: 'English or Khmer',
     /** On the row that opens a theme, a heading or a set called what he typed. */
-    size: (n: number): string => `${num(n)} ${n === 1 ? 'phrase' : 'phrases'}`,
+    size: (n: number, talks?: boolean): string => `${num(n)} ${talks ? 'conversation' : 'phrase'}${n === 1 ? '' : 's'}`,
     /** An everyday word that no phrase has. Under it: "I need this phrase". */
     missing: (word: string) => `“${word}” isn’t in the app yet`,
     /** A Khmer word the deck doesn't have, above the one that's a letter away from it. */
@@ -127,6 +127,7 @@ const en = {
     stillTricky: 'Still tricky',
     nextReview: (when: string) => `Next review: ${when}`,
     learnItNext: 'Learn it next',
+    learnTalkNext: 'Learn it next',
     /** Takes "Don't show this again" back. */
     showAgain: 'Show it again',
   },
@@ -166,7 +167,7 @@ const km: typeof en = {
     all: 'ទាំងអស់',
     allThemes: 'ប្រធានបទទាំងអស់',
     themesTitle: 'ប្រធានបទ',
-    met: (met, total) => (met ? `បានចាប់ផ្តើម ${num(met)}/${num(total)}` : `${num(total)} ឃ្លា`),
+    met: (met, total, talks) => (met ? `បានចាប់ផ្តើម ${num(met)}/${num(total)}` : `${num(total)} ${talks ? 'ការសន្ទនា' : 'ឃ្លា'}`),
     saved: 'បានរក្សាទុក',
     recent: 'ទើបបើកមើល',
     seeAll: 'មើលទាំងអស់',
@@ -188,15 +189,15 @@ const km: typeof en = {
   },
   groups: { phrases: 'ឃ្លា', questions: 'សំណួរ', words: 'ពាក្យ', more: 'ផ្សេងៗ' },
   learn: {
-    button: (n) => `រៀន ${n} ឃ្លាពីទីនេះបន្ទាប់`,
-    linedUp: (n) => `រៀនបន្ទាប់៖ ${n} ឃ្លា`,
+    button: (n, talks) => `រៀន ${n} ${talks ? 'ការសន្ទនា' : 'ឃ្លា'}ពីទីនេះបន្ទាប់`,
+    linedUp: (n, talks) => `រៀនបន្ទាប់៖ ${n} ${talks ? 'ការសន្ទនា' : 'ឃ្លា'}`,
     undo: 'ត្រឡប់វិញ',
     leftOut: (n) => `កម្រិតរបស់អ្នករំលង ${num(n)} ឃ្លាងាយៗ។`,
     leftOutButton: (n) => `រៀន ${n} ឃ្លាងាយៗនោះ`,
   },
   search: {
     placeholder: 'រកជាអង់គ្លេស ឬខ្មែរ',
-    size: (n) => `${num(n)} ឃ្លា`,
+    size: (n, talks) => `${num(n)} ${talks ? 'ការសន្ទនា' : 'ឃ្លា'}`,
     missing: (word) => `មិនទាន់មានពាក្យ “${word}” នៅទីនេះទេ`,
     didYouMean: (typed, word) => `មិនទាន់មានពាក្យ “${typed}” នៅទីនេះទេ។ ចង់រក “${word}” មែនទេ?`,
     noneIn: (theme) => `រកមិនឃើញក្នុង ${theme}`,
@@ -256,6 +257,7 @@ const km: typeof en = {
     stillTricky: 'នៅពិបាកចាំ',
     nextReview: (when) => `រំលឹកបន្ទាប់៖ ${when}`,
     learnItNext: 'រៀនឃ្លានេះបន្ទាប់',
+    learnTalkNext: 'រៀនការសន្ទនានេះបន្ទាប់',
     showAgain: 'បង្ហាញវិញ',
   },
   note: {

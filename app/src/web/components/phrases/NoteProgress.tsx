@@ -41,13 +41,13 @@ function describe(s: CardState, settings: Settings, now: number, t: Strings<'phr
 }
 
 /** How each card of one note is doing (listen, say, practice); `onLearnNext` offers to line it up first, `onShowAgain` to bring back what he hid. */
-export function NoteProgress({ status, onLearnNext, onShowAgain }: { status: Partial<Record<CardKind, CardState>>; onLearnNext?: () => void; onShowAgain?: () => void }) {
+export function NoteProgress({ status, talk, onLearnNext, onShowAgain }: { talk?: boolean; status: Partial<Record<CardKind, CardState>>; onLearnNext?: () => void; onShowAgain?: () => void }) {
   const t = useT('phrases').progress
   const [settings] = useSettings()
   const now = Date.now()
   // One at a time: a phrase brought back before his first answer offers "Learn it next" in the same place, and the
   // second tap of a double tap mustn't press that too.
-  const offer = onShowAgain ? { label: t.showAgain, run: onShowAgain } : onLearnNext && { label: t.learnItNext, run: onLearnNext }
+  const offer = onShowAgain ? { label: t.showAgain, run: onShowAgain } : onLearnNext && { label: talk ? t.learnTalkNext : t.learnItNext, run: onLearnNext }
   const tap = useTapGuard(offer?.label ?? '')
   const { listen, say } = status
   // Hidden before his first answer: the saying side stays away with it (scheduler, waitingForListen).

@@ -53,7 +53,7 @@ export function RowMenu({ note, onClose, onShow }: { note: Note | null; onClose:
         </Item>
         {(start || next) && (
           <Item icon={next ? <Check size={19} /> : <ListStart size={19} />} disabled={next} onClick={start ? () => void cardAction(start, 'prioritize') : undefined}>
-            {next ? t.progress.upNext : t.progress.learnItNext}
+            {next ? t.progress.upNext : isDialogue(note) ? t.progress.learnTalkNext : t.progress.learnItNext}
           </Item>
         )}
       </div>

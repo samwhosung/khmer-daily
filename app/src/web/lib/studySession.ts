@@ -2,7 +2,7 @@
 // and the session itself, kept in memory so that leaving /study and coming back keeps his place.
 // (lib/session.ts is something else: who is signed in.)
 import type { Rating, StudyEvent } from '@shared/api'
-import { cardId, isDialogue, parseCardId, type Note } from '@shared/content'
+import { cardId, isDialogue, parseCardId, type Learner, type Note } from '@shared/content'
 import { releaseHeld } from './events'
 import { metOn, resetMet, setMet } from './firstLooks'
 import { answersLeft } from './pace'
@@ -146,6 +146,8 @@ export interface ShownCard {
   shownAt: number
   /** A first look at a new phrase: the answer side, nothing to rate. */
   look: boolean
+  /** Whose deck it's from: "baat" stands on no woman's card. */
+  learner?: Learner
 }
 
 /** One thing done in this session: Undo takes back the last one. */
@@ -278,7 +280,7 @@ function barAt(s: StudySession, cards: readonly CardState[], m: Moment, finished
 }
 
 /** Put the next card on screen, or end the session. `cards`: today's queue as it is now. */
-export function showNext(cards: readonly CardState[], events: readonly StudyEvent[], states: Moment['states'], getNote: Moment['getNote']): void {
+export function showNext(cards: readonly CardState[], events: readonly StudyEvent[], states: Moment['states'], getNote: Moment['getNote'], learner?: Learner): void {
   const s = studySession.get()
   if (!s) return
   if (isOver(s)) return openSession(s.mode, { fresh: true }) // the new day's queue picks the card
@@ -300,7 +302,7 @@ export function showNext(cards: readonly CardState[], events: readonly StudyEven
   if (!step.card || !note) return update({ ...base, shown: null })
   const { id } = step.card.card
   // Once: after another answer it waits again.
-  update({ ...base, early: new Set([...early].filter((e) => e !== id)), shown: { state: step.card, note, look: step.look, shownAt: now } })
+  update({ ...base, early: new Set([...early].filter((e) => e !== id)), shown: { state: step.card, note, look: step.look, shownAt: now, learner } })
 }
 
 /** Done with the card on screen: pick the next one, or bring back `pinned`. */
@@ -308,13 +310,14 @@ export const advance = (pinned: string | null = null): void => update({ shown: u
 
 /**
  * Whether what's on screen still stands. A new day starts a new session (also after the end
- * screen), and a card that changed under him makes way for the next one.
+ * screen), a card that changed under him makes way for the next one, and one from the other yes's deck for the same one in his.
  */
-export function checkShown(states: Moment['states']): void {
+export function checkShown(states: Moment['states'], learner?: Learner): void {
   const s = studySession.get()
   if (!s) return
   if (isOver(s)) openSession(s.mode, { fresh: true })
   else if (s.shown && changedElsewhere(s.shown.state, states.get(s.shown.state.card.id))) advance()
+  else if (s.shown && s.shown.learner !== learner) advance(s.shown.state.card.id)
 }
 
 export const revealCard = (): void => update({ revealed: true })

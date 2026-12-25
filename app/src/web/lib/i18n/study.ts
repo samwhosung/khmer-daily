@@ -34,6 +34,8 @@ const en = {
   },
   /** Ratings by FSRS value: 1 and 3 are the buttons; Hard and Easy only appear in old history. */
   rating: { 1: 'Not yet', 2: 'Hard', 3: 'Got it', 4: 'Easy' },
+  /** Where the answer was his own: the question is whether it works, not whether he remembered. */
+  ratingOwn: { 1: 'Not yet', 3: 'Got it' },
   bar: { didYouGetIt: 'Did you get it?' },
   /** A phrase he has never seen: its answer side comes first, with nothing to rate. */
   firstLook: { next: 'Next' },
@@ -138,6 +140,7 @@ const km: typeof en = {
     saveSounds: 'ទាញយកសំឡេងទុក សម្រាប់ពេលគ្មានអ៊ីនធឺណិត',
   },
   rating: { 1: 'មិនទាន់ចាំ', 2: 'ពិបាក', 3: 'ចាំបាន', 4: 'ងាយស្រួល' },
+  ratingOwn: { 1: 'មិនទាន់បាន', 3: 'និយាយបាន' },
   bar: { didYouGetIt: 'ចាំបានទេ?' },
   firstLook: { next: 'បន្ទាប់' },
   toast: {
@@ -185,7 +188,7 @@ const km: typeof en = {
     metEvery: 'បានរៀនគ្រប់ឃ្លាហើយ។ ការរំលឹកនឹងជួយកុំឲ្យភ្លេច។',
     comeBack: 'ស្អែកមករៀនទៀតណា កុំឲ្យដាច់។',
     tomorrow: 'ថ្ងៃស្អែក',
-    learnMore: (n) => `រៀន ${n} ទៀត`,
+    learnMore: (n) => `រៀន ${n} ឃ្លាទៀត`,
     practiceMore: (n) => `ហាត់ឆ្លើយ ${n} ស្ថានការណ៍ទៀត`,
   },
   dialogue: {

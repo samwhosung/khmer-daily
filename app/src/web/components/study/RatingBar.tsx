@@ -16,6 +16,7 @@ export function RatingBar({
   onRate,
   action,
   suggest,
+  own = false,
   children,
 }: {
   /** Changes with every card shown, the same one again included. */
@@ -31,11 +32,13 @@ export function RatingBar({
   action?: Action | null
   /** The honest answer, marked (and Space's): Not yet after a hint. */
   suggest?: Rating
+  /** He answered in his own words. */
+  own?: boolean
   /** Floats above the bar (the toast). */
   children?: ReactNode
 }) {
   const t = useT('study')
-  const answer = (rating: Rating, tone: Answer['tone']): Answer => ({ label: t.rating[rating], run: () => onRate(rating), tone, marked: suggest === rating })
+  const answer = (rating: 1 | 3, tone: Answer['tone']): Answer => ({ label: own ? t.ratingOwn[rating] : t.rating[rating], run: () => onRate(rating), tone, marked: suggest === rating })
   return (
     <ActionBar
       step={cardKey}

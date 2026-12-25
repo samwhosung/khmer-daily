@@ -123,9 +123,9 @@ export const HEAD_MIDDLE = 'low:landscape:group-data-one-row/head:opacity-0'
  * head is one quiet row in the same corner: what was asked; on a phone held sideways it's in the middle of the top row, as the
  * answer needs all the height there is. Screen readers get the task from the card's heading
  * (SideHeading), so this is hidden from them. No task, as for a moment between two cards: just the row, in the same place, so
- * that it stays the same row and its progress bar can glide on. `tone`: that row's, in a game with a question of its own.
+ * that it stays the same row and its progress bar can glide on. `words`: in place of the task's own, over something that is no phrase. `tone`: that row's, in a game with a question of its own.
  */
-export function TaskHead({ task, tone: rowTone, answered = false, children }: { task: Task | null; tone?: Tone; answered?: boolean; children: ReactNode }) {
+export function TaskHead({ task, tone: rowTone, answered = false, words, children }: { task: Task | null; tone?: Tone; answered?: boolean; words?: { verb: string; back: string }; children: ReactNode }) {
   const tasks = useT('cards').tasks
   if (!task)
     return (
@@ -133,7 +133,7 @@ export function TaskHead({ task, tone: rowTone, answered = false, children }: { 
         {children}
       </div>
     )
-  const { verb, line, back } = tasks[task]
+  const { verb, line, back } = { ...tasks[task], ...words }
   const tone = answered && TONE[task] === 'own' ? 'given' : TONE[task]
   // A first look shows everything at once: it's the answer side with a front's head, small where there's little room.
   const look = task === 'look' || task === 'lookAgain'
