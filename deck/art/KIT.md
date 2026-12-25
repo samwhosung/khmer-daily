@@ -9,6 +9,7 @@ Code: `kit.mjs` (cast, faces, bubbles, signs), `poses.mjs` (riding, sitting, pho
 - Whatever the learner says, thinks or does is orange too: bubble, arm, arrow, "?". What others say is ink (black).
 - **With a bean in the picture, orange means the learner**, so objects use the pale fill (`S`). **Without beans, the object itself wears the orange** (`Y`) on its main surface.
 - Only these colours exist: `I` ink, `Y` you, `P` paper (background), `S` soft peach, `T` tint (cloth, other people's hands). Ink turns white in dark mode, so never rely on "black" meaning night.
+- **Black things and the dark** (a black shirt, a storm cloud, a cave), only where that is the point, are filled with `BLACK`, the one fixed colour, which stays dark in dark mode; always with an ink outline, and lines on it with `onBlack(path)`. Not for black beside white (two shirts): there ink next to paper shows both in either mode, while next to `BLACK` paper would be dark too.
 
 ## 2. Who is in the picture
 Look at who says it (the listen line) and at `dir` (S or LS = he says it, L = he only hears it).

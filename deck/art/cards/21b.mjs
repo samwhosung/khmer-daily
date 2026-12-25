@@ -24,7 +24,7 @@ export default {
   'colour-red': () => light(0),
   'colour-blue': () => { const w = 'M28 92C17 84 16 68 20 56C9 55 5 46 8 36C17 35 23 39 25 45C27 38 34 33 43 35C43 46 39 53 31 56C33 65 39 66 45 61C53 52 65 47 78 48C99 49 112 66 109 92Z', sea = 'M5 91Q14 81 23 89T41 89T59 89T77 89T95 89T115 89'
     return path(w, { f: P, s: 'none' }) + path('M67 49C74 48 74 48 78 48C99 49 112 66 109 92H62C69 80 59 70 67 49Z', { f: T, s: 'none' }) + path(w) + dot(95, 73, 4.5) + path('M99 54V46M99 46C99 37 92 35 89 40M99 46C99 37 107 35 110 40', { w: 4.5 }) + path(sea + 'V113H5Z', { f: T, s: 'none' }) + path(sea) + path('M19 105q5-5 10 0t10 0M62 107q5-5 10 0t10 0', { w: 4.5 }) + brush(63, 60, 14, T, Y, .84) },
-  'colour-black': () => ring(48, 70, 42, I) + path('M15 62Q18 46 31 38', { s: P, w: 5 }) + dot(46, 74, 21, P) + txt('8', 46, 86, 34) + brush(75, 44, 48, I, Y, .82),
+  'colour-black': () => ring(48, 70, 42, K.BLACK) + K.onBlack('M17 63Q20 49 32 41', 4) + ring(46, 75, 21, P) + txt('8', 46, 87, 34) + brush(75, 44, 48, K.BLACK, Y, .82),
   'colour-white': () => ring(41, 79, 34, P, 6) + ring(40, 30, 24, P, 6) + dot(33, 24, 4) + dot(49, 24, 4) + path('M42 29L74 38L42 42Q36 35 42 29Z', { f: Y }) + dot(40, 72, 4) + dot(40, 88, 4) + brush(66, 80, 90, P, Y, .8),
   'weigh-it': () => bean('vendor', 96, 113, { w: 29, h: 58, dir: -1, gx: 0, mouth: 'smile' }) + thing('durian', 58.5, 93, .7) + bean('you', 22, 113, { w: 36, h: 46, mouth: 'open' }) + arm('M32 101Q41 107 49 99', true) + bubble(6, 6, 66, 49, 27, 24, 63, true) + thing('scale', 39, 30.5, .68),
   'colour-green': () => light(2),

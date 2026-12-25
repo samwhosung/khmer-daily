@@ -146,6 +146,7 @@
   note: ឈឺ ឬគ្រាន់តែអត់ស្រួល ក៏គេថាបែបនេះ។ សួរបន្ត {What's wrong?}
   reply: Do you want to sit down? | ចង់អង្គុយសិនទេ?
   find: sick, ill, unwell, ឈឺ, អត់ស្រួល
+  art: im-sick
 
 - id: en-feel-sick
   heading: ឈឺ ឬត្រូវរបួស
@@ -586,6 +587,7 @@
   spk: m
   reply: I'll call an ambulance | ចាំខ្ញុំហៅឡានពេទ្យ
   find: breathing, asthma, ហឺត, ថប់ដង្ហើម
+  art: cant-breathe
   note: រឿងនេះបន្ទាន់ ហៅឡានពេទ្យ 119 ភ្លាម។ បើគ្មានគេលើក ឬនៅខេត្ត នាំទៅមន្ទីរពេទ្យជិតបំផុតភ្លាម
   since: 2026-12
 

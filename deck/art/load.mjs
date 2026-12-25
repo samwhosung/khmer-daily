@@ -1,6 +1,6 @@
 // Collects every drawing in cards/*.mjs as {id: svg}, and checks them. Used by build.mjs and sheet.mjs.
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
-import { learner, svg } from './kit.mjs'
+import { BLACK, learner, svg } from './kit.mjs'
 const here = new URL('.', import.meta.url)
 // dir: 'cards/' is everybody's (as a man gets them), 'cards-woman/' the ones drawn again for a woman (couples
 // whose line changes sides). woman: true draws the same cards with her partner, `him`, in place of `her`;
@@ -46,7 +46,9 @@ export function lint(id, s, turned = false) {
   if (/NaN|undefined|\bnull\b/.test(s)) out.push('NaN or undefined inside')
   for (const [, t] of s.matchAll(/<([a-zA-Z]+)/g)) if (!OK.has(t)) out.push(`<${t}> is not allowed`)
   if (/\sid=|href|style=|url\(|<!--|\ssw=|FILL|CONTRAST/.test(s)) out.push('ids, links, styles, comments or an unfilled FILL')
-  for (const [, a, v] of s.matchAll(/\b(fill|stroke)="([^"]*)"/g)) if (!VARS.has(v)) out.push(`${a}="${v}"`)
+  for (const [, a, v] of s.matchAll(/\b(fill|stroke)="([^"]*)"/g)) if (!VARS.has(v) && !(a === 'fill' && v === BLACK)) out.push(`${a}="${v}"`)
+  // BLACK stays dark in dark mode, so only an ink outline shows where it ends there.
+  for (const [tag] of s.matchAll(/<[^>]*>/g)) if (tag.includes(`fill="${BLACK}"`) && /stroke="(?!var\(--ink\))/.test(tag)) out.push('BLACK without an ink outline')
   for (const [, t] of s.matchAll(/<text[^>]*>([^<]*)</g)) if (/[A-Za-z\u1780-\u17ff]/.test(t)) out.push(`words in the picture: "${t}"`)
   return out.map((m) => `${id}: ${m}`)
 }

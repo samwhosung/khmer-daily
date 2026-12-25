@@ -12,8 +12,8 @@ const band = (p, w, f) => path(p, { w }) + path(p, { s: f, w: w - 9 })
 const lock = (x, y) => path(`M${x - 5.5} ${y - 7}V${y - 11}a5.500 5.500 0 0 1 11 0V${y - 7}`, { w: 4.5 }) + `<rect x="${x - 10}" y="${y - 7}" width="20" height="15" rx="4" fill="${I}" stroke="none"/>` + dot(x, y + .5, 2.5, P)
 // His open hand, fingers up, middle of the palm at x, y
 const hand = (x, y, k = 1, rot = 0, c = Y) => group(x, y, k, rot, path('M-6-2V7Q0 11 5 7V-2Z', { f: c, s: c, w: 7 }) + path('M-7-4L-9-15M-2-5V-19M3-5L5-18M7-2L12-13M-7 6L-15-1', { s: c, w: 5 }))
-// The sign for blood, as at a clinic
-const blood = (x, y, k) => group(x, y, k, 0, path('M0-20C-6-9-14-2-14 6A14 14 0 0 0 14 6C14-2 6-9 0-20Z', { f: Y, s: 'none' }))
+// The vampire from Say Khmer's "It's bleeding" (cards/z3.mjs) in fewer lines, so nobody has to be drawn bleeding: 50 wide on (0, 0)
+const vampire = (x, y, k) => group(x, y, k, 0, path('M25 0C24-21 22-37 25-57L15-50C9-67-12-67-18-49L-25-55C-22-37-23-21-25 0Z', { f: I }) + path('M19-42C14-51 5-51 0-42C-5-51-14-51-19-42C-16-30-19-26-20-16C-20-6-10 0 0 0S21-7 20-22Z', { f: P }) + dot(-9, -36, 4.5) + dot(7, -36, 4.5) + path('M12-26H-13Q-11-10-.5-10T12-26Z', { f: I, w: 4 }) + path('M9-26H2L5.5-16ZM-3-26H-10L-6.5-16Z', { f: P, s: 'none' }))
 export default {
   'en-i-said-no': () => bean('pal', 25, 113, { w: 38, h: 50, mouth: 'grin', eyes: 'happy' }) + flip(60, thing('mug', 60, 88, .7)) + arm('M34 100Q42 101 46 91') + bean('you', 96, 113, { w: 40, h: 56, dir: -1, lean: 3, brow: 'mad', ey: .7, mouth: 'flat' }) + bubble(6, 5, 108, 41, 92, 93, 53, 1) + cross(22, 32, .42, Y, 5) + cross(49, 29, .78, Y, 7) + cross(88, 25.5, 1.2, Y, 9.5),
   'en-its-a-scam-dont-pay': () => thing('phone', 95, 36, 1.05) + path('M94 22Q84 3 74 8Q68 12 68 24V40Q68 50 60.500 50T53 38L60 42', { w: 5.5 }) + dot(94, 23, 4.5) + bean('friend', 22, 113, { w: 34, h: 42, mouth: 'grin', eyes: 'happy' }) + arm('M32 99Q47 98 43 60') + thing('note', 26, 45, .7, -8) + arm('M88 104Q76 110 68 103', 1) + bean('you', 98, 113, { w: 33, h: 42, dir: -1, eyes: 'wide', mouth: 'yell', md: .25 }) + hand(65, 91, 1.15, -8),
@@ -41,8 +41,9 @@ export default {
   'en-stay-back': () => bean('friend', 18, 113, { w: 27, h: 42, eyes: 'wide', mouth: 'open' }) + path('M112 7Q86 12 95 36Q102 50 98 64', { w: 8 }) + path('M98 64L91 71M98 64L104 71', { w: 4.5 }) + bolt(87, 91, 1) + bolt(107, 91, 1) + bean('you', 56, 113, { w: 41, h: 70, dir: -1, eyes: 'wide', mouth: 'yell', ey: .76 }) + arm('M40 84Q30 82 26 56M71 86Q80 84 82 62', 1),
   'en-i-smell-smoke': () => rect(74, 7, 39, 97, 4) + dot(83, 58, 4) + puffs([[104, 104, 8.5], [92, 101, 11], [77, 99, 12.5], [66, 88, 11], [62, 75, 9], [64, 64, 7], [61, 55, 5.5]]) + path('M75 100Q83 104 85 97M62 87Q68 90 70 84', { w: 4 })
     + bean('you', 28, 113, { w: 46, h: 82, lean: -4, eyes: 'wide', look: 3, mouth: 'small', ey: .74, md: .25 }) + `<ellipse cx="48" cy="55" rx="8" ry="6.500" fill="${Y}" stroke="none"/>`,
-  'en-shes-bleeding-a-lot': () => { const h = { who: 'you', x: 27, y: 113, w: 31, h: 44, eyes: 'wide', look: 2.5, mouth: 'open' }
-    return thing('foot', 63, 96, .6, 84) + bean('mom', 101, 113, { w: 28, h: 42, dir: -1, eyes: 'squeeze', mouth: 'wave', gx: -.09 }) + rect(69, 81, 25, 32, 9, P) + path('M79 82L75.500 112M88.500 82L85 112', { w: 4 }) + bean(h) + Q.call({ ...h, dir: -1 }) + bubble(5, 5, 110, 49, 27, 27, 62, 1) + blood(23, 33, .5) + blood(49, 31, .75) + blood(86, 29.5, 1) + path('M86 28V39M80.5 33.5H91.5', { s: P, w: 5 }) },
+  // nobody is drawn bleeding: the vampire from Say Khmer's "It's bleeding" is delighted
+  'en-shes-bleeding-a-lot': () => { const h = { who: 'you', x: 29, y: 113, w: 44, h: 46, brow: 'sorry', ey: .62, gx: -.04, mouth: 'open' }
+    return vampire(92, 113, .78) + bean(h) + Q.call(h) + bubble(5, 5, 110, 50, 29, 29, 64, 1) + thing('foot', 30, 32, .6, 84) + bean('mom', 70, 49, { w: 31, h: 31, eyes: 'squeeze', dir: -1, mouth: 'wave' }) + rect(35, 25, 23, 24, 7, P) + path('M44 26l-3 22M52 26l-3 22', { w: 4 }) + bang(100, 46, 42) },
   'en-stay-on-the-line': () => { const h = { who: 'you', x: 92, y: 113, w: 40, h: 46, dir: -1, brow: 'sorry', ey: .64, mouth: 'wave' }
     return bean('any', 28, 113, { w: 42, h: 46 }) + thing('headset', 29, 86, .84) + bean(h) + Q.call(h) + drop(112, 64) + bubble(5, 5, 110, 48, 28, 28, 60) + path('M27 47Q27 33 40 33H56Q69 33 69 47Z', { f: S }) + group(48, 21.5, 1.1, -10, path('M-24 5V-1Q-22-9 0-9T24-1V5H11V-1H-11V5Z', { f: P })) + badge('no', 92, 29, 16) },
 }

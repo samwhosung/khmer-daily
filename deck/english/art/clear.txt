@@ -139,7 +139,6 @@ en-bank-exchange-rate
 en-bank-name-doesnt-match
 en-bank-never-ask-pin
 en-bank-next-please
-en-bank-send-money-abroad
 en-bank-statement
 en-bank-take-a-number
 en-bank-withdraw-500
@@ -283,7 +282,6 @@ en-come-with-us
 en-congratulations-on-your-new-job
 en-couple-of-those
 en-dad-has-heart-disease
-en-dark-blue-or-black
 en-day-trip-price
 en-delivery-downstairs
 en-delivery-food-not-ready
@@ -297,7 +295,6 @@ en-did-he-vomit
 en-did-the-medicine-help
 en-did-you-get-the-plate-number
 en-dinner-isnt-ready
-en-dlg-airport-fare
 en-dlg-back-at-1215
 en-dlg-bar-four-or-five
 en-dlg-bar-pay
@@ -618,7 +615,6 @@ en-hair-clippers-or-scissors
 en-hair-could-damage
 en-hair-cover-the-gray
 en-hair-cut-kids-hair
-en-hair-dont-really-like-it
 en-hair-fade
 en-hair-head-down
 en-hair-highlights
@@ -924,7 +920,6 @@ en-how-we-say-hello
 en-i-brought-some-snacks
 en-i-can-go-with-you
 en-i-can-translate-for-you
-en-i-cant-breathe
 en-i-cant-find-my-son
 en-i-cant-lift-anything-heavy
 en-i-cant-wait
@@ -995,15 +990,12 @@ en-is-this-the-right-way
 en-is-this-yours
 en-is-your-mom-out-of-the-hospital
 en-it-cant-log-in
-en-it-computer-slow
 en-it-control-your-screen
-en-it-deleted-a-file
 en-it-doesnt-fit
 en-it-dont-click-link
 en-it-forgot-password
 en-it-opened-recently
 en-it-plugged-in
-en-it-saving-when-power-went-out
 en-it-still-slow-even-though
 en-it-try-it-now
 en-it-try-restarting
@@ -1242,7 +1234,6 @@ en-massage-great
 en-massage-how-long
 en-massage-if-pregnant
 en-massage-keep-towel-on
-en-massage-keep-underwear-on
 en-massage-khmer
 en-massage-little-lower
 en-massage-magic-hands
@@ -1766,7 +1757,6 @@ en-see-you-in-two-weeks
 en-see-you-there
 en-sending-this-to-australia
 en-seventeen
-en-shes-bleeding-a-lot
 en-shes-my-cousin
 en-shop-allergic-to-medicine
 en-shop-better-quality
@@ -1792,7 +1782,6 @@ en-shop-how-do-you-tie-it
 en-shop-how-much-apples
 en-shop-how-much-for-everything
 en-shop-if-it-doesnt-fit
-en-shop-in-black
 en-shop-in-the-next-row
 en-shop-is-it-for-you
 en-shop-is-watermelon-sweet
@@ -1861,7 +1850,6 @@ en-stayed-home
 en-stick-out-your-tongue
 en-still-in-good-condition
 en-still-playing-today
-en-stole-my-bag
 en-story-at-first-didnt-like-it
 en-story-did-i-get-that-right
 en-story-first-we-ate-then-we-sang
@@ -1963,7 +1951,6 @@ en-thanks-for-asking
 en-that-makes-sense
 en-that-man-touched-me
 en-that-sign-says-danger
-en-that-street-isnt-safe
 en-thats-why-im-tired
 en-the-doctor-says-you-should-rest
 en-the-doctor-speaks-english

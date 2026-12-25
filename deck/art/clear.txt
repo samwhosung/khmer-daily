@@ -560,7 +560,6 @@ cold-today
 colleague-tell-your-mom-thanks
 collectors-i-already-gave-yesterday
 color-or-black-and-white-q
-colour-black
 colour-green
 colour-red
 colour-white
@@ -1085,7 +1084,6 @@ from-today-were-brothers
 from-where
 fruit-tree-can-i-pick-one-q
 funeral
-funeral-can-i-wear-a-black-shirt-q
 funeral-just-heard-the-news
 garden-dig-a-hole-here
 garden-how-far-does-this-land-go-q
@@ -1470,7 +1468,6 @@ i-already-have-a-ticket
 i-already-sent-you-my-location
 i-already-took-a-shower
 i-am-pregnant
-i-burned-the-rice
 i-came-with-friends
 i-can-only-eat-rice-porridge
 i-can-only-fry-eggs
@@ -1690,7 +1687,6 @@ its-a-secret
 its-almost-over
 its-broken-again
 its-burning
-its-burnt
 its-leaking-here
 its-me
 its-my-turn-now

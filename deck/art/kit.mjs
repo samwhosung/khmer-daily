@@ -2,12 +2,16 @@
 // Every helper returns an SVG string on a 120 x 120 grid, y grows down. A bean stands ON (x, y).
 import { THINGS } from './things.mjs'
 export const I = 'var(--ink)', Y = 'var(--you)', P = 'var(--paper)', S = 'var(--soft)', T = 'var(--tint)'
+// For what is black or lies in the dark: this one stays dark in dark mode too. Only as a fill, with an ink outline (KIT.md, section 1).
+export const BLACK = '#26221d'
 export const r = (n) => String(Math.round(n * 2) / 2).replace(/^(-?)0\./, '$1.')
 const clamp = (n, a, b) => Math.min(b, Math.max(a, n))
 const rad = (a) => (a * Math.PI) / 180
 
 // ---------------------------------------------------------------- lines and shapes
 export const path = (p, o = {}) => `<path d="${p}"${o.f ? ` fill="${o.f}"` : ''}${o.s ? ` stroke="${o.s}"` : ''}${o.w ? ` stroke-width="${r(o.w)}"` : ''}${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}/>`
+// Lines on something BLACK: paper with an ink edge, so they show in light and dark mode.
+export const onBlack = (p, w = 5) => path(p, { w: w + 5 }) + path(p, { s: P, w })
 export const dot = (x, y, q, f = I) => `<circle cx="${r(x)}" cy="${r(y)}" r="${r(q)}" fill="${f}" stroke="none"/>`
 export const group = (x, y, s, rot, inner) => `<g transform="translate(${r(x)} ${r(y)})${rot ? ` rotate(${rot})` : ''}${s === 1 ? '' : ` scale(${s})`}">${inner}</g>`
 export const txt = (s, x, y, z, c = I) => `<text x="${r(x)}" y="${r(y)}" font-family="ui-rounded, system-ui, sans-serif" font-weight="800" font-size="${z}" text-anchor="middle" fill="${c}" stroke="none">${s}</text>`
