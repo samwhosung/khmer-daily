@@ -1,7 +1,7 @@
 // How much of today is left: the answers still to give, and how long they'll take at his own pace.
 import type { Settings } from '@shared/api'
 import { cardId, isDialogue, isPracticeKind, type CardKind, type Deck } from '@shared/content'
-import { dayStart, daysBefore } from './day'
+import { dayStart, daysBefore, LOOK_SECONDS } from './day'
 import type { CardState } from './scheduler'
 
 /** A conversation to listen to takes far longer than a phrase, so it has its own pace. */
@@ -9,8 +9,6 @@ type Pace = Record<CardKind | 'dialogue', number>
 
 /** Seconds per answer until he has MIN_ANSWERS of a kind to go by. */
 const DEFAULT_SECONDS: Pace = { listen: 12, say: 12, dialogue: 40, reply: 15, scene: 20, turn: 100 }
-/** And per phrase he has never met: the first look isn't an answer, but he listens and says it. */
-const LOOK_SECONDS = 12
 const MIN_ANSWERS = 5
 const PACE_DAYS = 14
 

@@ -26,7 +26,7 @@ import {
 } from '@shared/content'
 import type { Rating, Settings, StudyEvent } from '@shared/api'
 import { useDeck } from './content'
-import { activityOf, catchUpGoal, DAY_MOVE_FROM, dayStart, daysBefore, lastDays, nextDayStart, streakOf, usualDay, type DayActivity, type Streak } from './day'
+import { activityOf, catchUpGoal, DAY_MOVE_FROM, dayStart, daysBefore, lastDays, nextDayStart, practiceMs, streakOf, usualDay, type DayActivity, type Streak } from './day'
 import { compareEvents, useEventLog, type EventLog } from './events'
 import { metOn } from './firstLooks'
 import { liftedDay } from './lift'
@@ -888,7 +888,7 @@ export function todaySummary(deck: Deck, states: Map<string, CardState>, log: Ev
 }
 
 /** A day's practice in whole minutes; a day with an answer has at least one. */
-const minutesOf = (a: DayActivity | undefined): number => (a ? Math.max(1, Math.round(a.ms / 60_000)) : 0)
+const minutesOf = (a: DayActivity | undefined): number => (a ? Math.max(1, Math.round(practiceMs(a) / 60_000)) : 0)
 
 /** What the Stats screen adds to how well he knows his phrases (lib/knowledge.ts, the same as everywhere). */
 export interface Stats {

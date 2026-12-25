@@ -1,6 +1,6 @@
 // @vitest-environment node
 // npm run deck (scripts/deck.mjs): what it builds and when, with a stand-in for Python that only writes down what it's asked.
-import { spawnSync } from 'node:child_process'
+import { spawn, spawnSync } from 'node:child_process'
 import { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, utimesSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -79,6 +79,23 @@ it('a mistake in a phrase is shown and stops it, also the next time', () => {
   const { run, write } = setup()
   write('deck/khmer/phrases/a.yaml', 'wrong')
   for (let i = 0; i < 2; i++) expect(run()).toMatchObject({ code: 1, asked: [KHMER], said: expect.stringContaining('a.yaml: word not in lexicon') })
+})
+
+it('waits for a build that is running, and not for one that was stopped halfway', async () => {
+  const { run, write, file } = setup()
+  write('deck/out/building', '999999999')
+  expect(run()).toMatchObject({ code: 0, asked: [KHMER, 'drawings', ENGLISH, PAGES], said: expect.not.stringContaining('Waiting') })
+  expect(existsSync(file('deck/out/building'))).toBe(false)
+  const other = spawn('sleep', ['30'])
+  write('deck/out/building', String(other.pid))
+  const wait = spawn(process.execPath, [file('scripts/deck.mjs')], { env: { ...process.env, ASKED: file('asked') } })
+  let said = ''
+  wait.stdout.on('data', (d) => (said += d))
+  await vi.waitFor(() => expect(said).toContain('Waiting'), 30_000)
+  rmSync(file('deck/out/building'))
+  other.kill()
+  expect(await new Promise((done) => wait.on('exit', done))).toBe(0)
+  expect(said).toContain('up to date')
 })
 
 it('names what it left out of the questions for Khmer speakers, whichever file that is in', () => {

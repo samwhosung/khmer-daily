@@ -46,14 +46,14 @@ You hear a phrase, say it yourself, and it comes back when you're about to forge
 
 | | Say Khmer | Say English |
 |---|---|---|
-| Phrases | more than 4,700 | more than 3,700 |
+| Phrases | more than 4,600 | more than 3,700 |
 | Short conversations | more than 180 | more than 180 |
-| Themes | 30 | 31 |
-| Drawings | for nearly every phrase | for nearly every phrase |
+| Themes | 29 | 31 |
+| Drawings | one for every phrase | one for every phrase |
 
 <p align="center"><img src="docs/img/drawings.png" width="640" alt="Six drawings: a bean in the rain under a banana leaf, buying one coconut, asking a moto driver to go slower, shoes left at the door, wondering what meat this is, smiling at a baby"></p>
 
-Say Khmer has a man's and a woman's version. About 80 phrases are for adults; they're off until you turn them on ([more](deck/README.md#phrases-for-adults)).
+Say Khmer has a man's and a woman's version. About 80 more phrases are for adults; they're off until you turn them on ([more](deck/README.md#phrases-for-adults)).
 
 Confirmed by Khmer speakers so far:
 

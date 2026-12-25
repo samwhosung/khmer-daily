@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { DEFAULT_SETTINGS, type StudyEvent } from '@shared/api'
-import { checkAdvice, checkSample, firstPhrase, inFirstDays, levelsOf, roughly, skipCount, unknownAmong } from '@web/lib/level'
+import { beginning, checkAdvice, checkSample, firstPhrase, inFirstDays, levelsOf, roughly, skipCount, unknownAmong } from '@web/lib/level'
 import { levelSkips, SAY_LEVEL, type Deck, type Note } from '@shared/content'
 import { computeStates } from '@web/lib/scheduler'
 import { deck, deckWithDialogue, withLevels } from './fixtures/deck'
@@ -133,6 +133,11 @@ describe('firstPhrase', () => {
     expect(first(1, ['job'])).toBe('coffee')
     expect(first(1, ['bars'])).toBe('want-water')
     expect(first(0, ['job'])).toBe('hello')
+  })
+
+  it('hello is where the course begins, at any level, until he has begun it', () => {
+    expect(beginning(leveled, withLevel(2))?.id).toBe('hello')
+    expect(beginning(leveled, withLevel(2, started))).toBeNull()
   })
 
   it('takes one the check just found missing first, and nothing once all is started', () => {

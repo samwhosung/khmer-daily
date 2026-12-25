@@ -420,7 +420,7 @@
 
 - id: something-broken
   emoji: 🔧
-  title: Something is broken
+  title: Calling a repairman
   blurb: It worked yesterday. It always worked yesterday.
   find: repairs, repairman, plumber, electrician
   topic: renting

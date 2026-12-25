@@ -122,6 +122,12 @@ export function inFirstDays(events: readonly StudyEvent[], settings: Pick<Settin
 /** Among this many, a phrase of his topics is the first one for somebody who knows the basics. */
 const FIRST_AMONG = 10
 
+/** Where the course itself begins (hello), whatever his level leaves out and whatever is lined up. Null once he has begun it. */
+export function beginning(deck: Deck, states: Map<string, CardState>): Note | null {
+  const first = deck.notes.reduce((a, b) => (b.pos < a.pos ? b : a))
+  return (['listen', 'say'] as const).some((kind) => states.get(cardId(first.id, kind))?.history.length) ? null : first
+}
+
 /**
  * The phrase a new person starts with (components/intro/FirstRun): the first in his own new cards
  * that he both hears and says (or, if he only wants to say them, that he says). One the quick check just

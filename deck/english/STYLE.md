@@ -305,16 +305,15 @@ right, a `cue:` that tells them apart if not.
 
 ## Bands
 
-1. **First two weeks** (about 125 notes in total). These come first:
+1. **First two weeks** (little more than 100 phrases, so think twice). These come first:
    - greetings, thanks, sorry
    - yes, no, I don't understand, please say it again
    - how much it is, and numbers 1–10, 20, 50, 100
    - the core lines of each job scene: where to?, how many people?, what would
      you like?, one hour?, etc.
-2. **Next month** (about 150 notes): the rest of each scene, small talk,
-   phone, time and places.
-3. **Later** (about 100 notes): richer talk, partner and family, problems and
-   help, polite extras.
+2. **Next months**: what a scene needs most, small talk, phone, time and places.
+3. **Later**, where most phrases are: the rest of each scene, richer talk, partner and family,
+   problems and help, polite extras.
 4. **Much later**: longer and more precise sentences, for those who stay.
 
 Within a band the build interleaves the files proportionally, so order each
@@ -345,8 +344,7 @@ Each common phrase lives in exactly one file:
 | `12-time-places` | the time, days, now/later, where is…, here/there, near/far, restroom, open/closed |
 | `13-help` | problems, sick, lost, police, hospital, pharmacy, safety |
 
-A new file is `NN-<theme>.yaml`; the themes and their Khmer names are in `THEMES` in `builder/english/base.py` (`me`, `friends`, `home`,
-`health`, `errands`, `beauty`, `jobs`, `office`, `school` and `travel` are ready to be filled).
+Every theme has its file, `NN-<theme>.yaml`. A new theme also needs its Khmer name, in `THEMES` in `builder/english/base.py`.
 
 Scene files (03–11) hold only what's specific to their scene and refer to the
 owners above for the rest.

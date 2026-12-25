@@ -5,10 +5,10 @@ import { cardId, courseOf, cueFor, levelSkips, type Course, type Note } from '@s
 import { startArt } from '../lib/art'
 import { playAudio, prefetch, stopAudio } from '../lib/audio'
 import { cn } from '../lib/cn'
-import { cardAction } from '../lib/events'
+import { recordEvent } from '../lib/events'
 import { useFace } from '../lib/course'
 import { useT } from '../lib/i18n'
-import { checkAdvice, checkSample, hasCheck, levelOf, levelOptions, levelsOf, roughly, setLevel, skipCount, unknownAmong } from '../lib/level'
+import { beginning, checkAdvice, checkSample, hasCheck, levelOf, levelOptions, levelsOf, roughly, setLevel, skipCount, unknownAmong } from '../lib/level'
 import { firstRunStore } from '../lib/intro'
 import { useSettings } from '../lib/settings'
 import { useStudyData, type StudyData } from '../lib/scheduler'
@@ -28,7 +28,7 @@ import { useSettled } from '../components/ui/useSettled'
 /**
  * The starting level's quick check: about a dozen phrases from what the level skips. "Didn't
  * know" lines that phrase up first in the new cards at once (a prioritize event), so leaving
- * halfway keeps what was found. Nothing else is recorded.
+ * halfway keeps what was found, the easiest first. Nothing else is recorded.
  */
 export default function LevelCheck() {
   const data = useStudyData()
@@ -97,9 +97,12 @@ function Checks({ data }: { data: StudyData }) {
   }
   const finish = (chosen: number) => {
     keep(chosen)
+    // "Start from hello" is what that level says: what he missed comes in after it.
+    const hello = chosen === 0 && level > 0 ? beginning(data.deck, data.states) : null
+    if (hello) void recordEvent({ cardId: cardId(hello.id, 'listen'), kind: 'prioritize' })
     done()
   }
-  return <Check key={level} notes={check.notes} skips={check.skips} brings={check.brings} brought={check.brought} level={level} course={course} higher={higher?.title} onHigher={checkHigher} onFinish={finish} onLeave={done} />
+  return <Check key={level} notes={check.notes} skips={check.skips} brings={check.brings} brought={check.brought} level={level} askedAt={seed - level * 100} course={course} higher={higher?.title} onHigher={checkHigher} onFinish={finish} onLeave={done} />
 }
 
 function Centered({ children }: { children: ReactNode }) {
@@ -115,6 +118,8 @@ interface CheckProps {
   /** The ones among `notes` that it brings back. */
   brought: Note[]
   level: number
+  /** The last one lined up is the first to come. So each miss is dated a little before the one asked before it, from here. */
+  askedAt: number
   course: Course
   /** The next level's title, if there is one. */
   higher?: string
@@ -125,7 +130,7 @@ interface CheckProps {
   onLeave: () => void
 }
 
-function Check({ notes, onLeave, ...end }: CheckProps) {
+function Check({ notes, askedAt, onLeave, ...end }: CheckProps) {
   const [at, setAt] = useState(0)
   const [shown, setShown] = useState(false)
   const [knew, setKnew] = useState<Note[]>([])
@@ -149,11 +154,11 @@ function Check({ notes, onLeave, ...end }: CheckProps) {
     (known: boolean) => {
       if (!note || !shown) return
       if (known) setKnew((k) => [...k, note])
-      else void cardAction(cardId(note.id, 'listen'), 'prioritize')
+      else void recordEvent({ cardId: cardId(note.id, 'listen'), kind: 'prioritize', at: askedAt - at })
       setShown(false)
       setAt((a) => a + 1)
     },
-    [note, shown],
+    [note, shown, at, askedAt],
   )
 
   useEffect(() => {
@@ -233,7 +238,7 @@ function Check({ notes, onLeave, ...end }: CheckProps) {
   )
 }
 
-function CheckEnd({ knew: known, total, skips, brings, brought, level, course, higher, onHigher, onFinish }: Omit<CheckProps, 'notes' | 'onLeave'> & { knew: Note[]; total: number }) {
+function CheckEnd({ knew: known, total, skips, brings, brought, level, course, higher, onHigher, onFinish }: Omit<CheckProps, 'notes' | 'askedAt' | 'onLeave'> & { knew: Note[]; total: number }) {
   const t = useT('today').check
   const done = useT('common').done
   const title = useFocusFirst()

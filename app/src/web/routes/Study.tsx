@@ -31,7 +31,7 @@ import { dialoguePlaying, playAudio, playDialogue, stopAudio, stopSequence } fro
 import { getNote, useDeck } from '../lib/content'
 import { lookedBefore } from '../lib/firstLooks'
 import { firstRunDue, introStore } from '../lib/intro'
-import { activityOf } from '../lib/day'
+import { activityOf, practiceMs } from '../lib/day'
 import { buildQueue, dayStart, tomorrowsQueue, type StudyMode } from '../lib/scheduler'
 import { useSettings } from '../lib/settings'
 import { useStore } from '../lib/store'
@@ -226,8 +226,7 @@ function StudyScreen() {
     const done = session.steps.some((x) => x.kind === 'review')
     // The whole study day, as Today promised it, also when he closed the app in the middle.
     const day = dayStart(session.startedAt, s.data.settings)
-    const answered = activityOf(s.data.log.events, s.data.settings, courseOf(s.data.deck)).get(day)?.ms ?? 0
-    const looked = session.steps.reduce((sum, x) => sum + (x.kind === 'look' ? x.durationMs : 0), 0)
+    const today = activityOf(s.data.log.events, s.data.settings, courseOf(s.data.deck)).get(day)
     return (
       // The end screen fills what the line about unsaved answers leaves, so that Done stays on the screen.
       <div className="flex min-h-full flex-col [&>:last-child]:min-h-0 [&>:last-child]:flex-1 low:[&>:last-child]:pt-14">
@@ -246,7 +245,7 @@ function StudyScreen() {
         {done ? (
           <SessionSummary
             work={workDone(s.data.states, day)}
-            ms={answered + looked}
+            ms={practiceMs(today)}
             earlier={[...s.data.states.values()].some((x) => x.history.some((h) => h.at >= day && h.at < session.startedAt))}
             waiting={phrasesIn(session.waiting.map(parseCardId))}
             onCheckNow={checkWaiting}

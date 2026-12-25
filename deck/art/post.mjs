@@ -20,7 +20,7 @@ const COURSES = {
     phrase: '/phrases/too-expensive', talk: ['/phrases/dlg-mango-haggle', 1],
     cards: [['phrase', 'Everyday spoken Khmer, a few minutes a day'], ['topics', 'Tell it what you need Khmer for'], ['talk', 'Short conversations. Tap a line to see every word.']],
     grid: ['eaten-yet', 'class-hello-teacher', 'landlord', 'come-up-to-the-house', 'one-ticket-to-siem-reap', 'work-great-job', 'too-expensive', 'learning-khmer', 'khmer-new-year', 'try-on', 'call-an-ambulance', 'one-more-beer'],
-    gridTitle: (n) => `${n.toLocaleString('en-US')} phrases, each with its own picture`, caption: (n) => [n.r, n.en], deck: 'deck.json', art: 'art.json',
+    gridTitle: (n) => `More than ${n.toLocaleString('en-US')} phrases, each with its own picture`, caption: (n) => [n.r, n.en], deck: 'deck.json', art: 'art.json',
   },
   en: {
     host: BASE.replace('://', '://en.'), lang: 'km', name: 'Say English', icon: 'favicon-en.svg', foot: `en.${SHOWN}`, free: 'ឥតគិតថ្លៃ។ មិនបាច់មានគណនី។',
@@ -66,7 +66,7 @@ for (const [key, c] of Object.entries(COURSES)) {
   let i = 0
   for (const [what, title] of c.cards) await card(`${key}-${++i}-${what}`, c, title, `<div class="phone"><img src="${shots[what]}"></div>`)
   const cols = c.grid.length > 9 ? 4 : 3
-  await card(`${key}-${++i}-pictures`, c, c.gridTitle(deck.notes.filter((n) => !n.lines).length), `<div class="grid ${cols === 3 ? 'three' : ''}" style="grid-template-columns:repeat(${cols},1fr)">${c.grid.map((id) => { const n = N.get(id); if (!n || !art.svg[id]) throw new Error(`no phrase or drawing: ${id}`); const [r, e] = c.caption(n); return `<div><svg viewBox="0 0 120 120" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${art.svg[id]}</svg>${r}<span>${e}</span></div>` }).join('')}</div>`)
+  await card(`${key}-${++i}-pictures`, c, c.gridTitle(Math.floor(deck.notes.filter((n) => !n.lines && !n.adult).length / 100) * 100), `<div class="grid ${cols === 3 ? 'three' : ''}" style="grid-template-columns:repeat(${cols},1fr)">${c.grid.map((id) => { const n = N.get(id); if (!n || !art.svg[id]) throw new Error(`no phrase or drawing: ${id}`); const [r, e] = c.caption(n); return `<div><svg viewBox="0 0 120 120" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${art.svg[id]}</svg>${r}<span>${e}</span></div>` }).join('')}</div>`)
   await ctx.close()
 }
 await b.close()

@@ -3,7 +3,7 @@
 date: 2026-12-24
 status: accepted
 
-Until now a handful of people learned with Say Khmer, and it showed: the first weeks were full of bars, massages and one man's life. Two apps for strangers need another start, and things only strangers need. The limit: nothing that is hard to set up or to look after, such as signing in with Facebook or a paid voice service.
+Until now a handful of people learned with Say Khmer, and it showed: the first weeks were made for a few people, with too much nightlife for most. Two apps for strangers need another start, and things only strangers need. The limit: nothing that is hard to set up or to look after, such as signing in with Facebook or a paid voice service.
 
 **For whom.** The average foreigner in Cambodia (teachers, homestays, NGO and office people, renters, families, travelers, retirees) and Khmer speakers who work or live around foreigners. The app asks which yes is yours (0016), what you need Khmer for (0017) and how much you know. On the first days Today also asks for the minutes a day (0019). Bars, massage and dating are topics among others. Bedroom, nightlife and swearing stay behind the 18+ switch (0013), off for newcomers.
 

@@ -100,6 +100,8 @@ export default defineConfig({
   ],
   resolve: { alias: { '@shared': r('./src/shared'), '@web': r('./src/web') } },
   server: {
+    // A build writes all of them anew, and each would be a line in the window of npm start; dev/content.ts reloads the page.
+    watch: { ignored: [r('./content/pages/**'), r('./content/pages.new/**')] },
     port: Number(process.env.WEB_PORT ?? 5173),
     // The host stays the one in the address bar: the web pages go by it, en. or not.
     proxy: Object.fromEntries(

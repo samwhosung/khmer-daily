@@ -18,7 +18,7 @@ describe('how much fits', () => {
   const none: Activity = new Map()
   /** `n` study days up to yesterday, each with `cards` cards (`fresh` of them new) at `seconds` a review. */
   const days = (n: number, cards: number, fresh: number, seconds: number): Activity =>
-    new Map(Array.from({ length: n }, (_, i) => [day(59 - i), { reviews: cards, cards, phrases: cards, fresh, ms: 1000 * seconds * (cards + 2 * fresh), freshMs: 3000 * seconds * fresh }]))
+    new Map(Array.from({ length: n }, (_, i) => [day(59 - i), { reviews: cards, cards, phrases: cards, fresh, ms: 1000 * seconds * (cards + 2 * fresh), freshMs: 3000 * seconds * fresh, met: fresh }]))
 
   it('a number stays a number: the same new cards whatever is due', () => {
     for (const s of [DEFAULT_SETTINGS, { ...DEFAULT_SETTINGS, minutesPerDay: 0 }]) {
@@ -58,7 +58,7 @@ describe('how much fits', () => {
 
   it('a full day goes by the speed of his reviews alone: new cards make them look quicker than they are', () => {
     // 10 seconds for a review, 15 for a new card with its steps (its first look isn't logged).
-    const days = (n: number): Activity => new Map(Array.from({ length: n }, (_, i) => [day(59 - i), { reviews: 25, cards: 20, phrases: 20, fresh: 10, ms: 250_000, freshMs: 150_000 }]))
+    const days = (n: number): Activity => new Map(Array.from({ length: n }, (_, i) => [day(59 - i), { reviews: 25, cards: 20, phrases: 20, fresh: 10, ms: 250_000, freshMs: 150_000, met: 5 }]))
     expect(roomFor(chose(10), days(14), TODAY)).toBe(75)
     expect(roomFor(chose(10), days(14), TODAY, true)).toBe(60)
     // Too few reviews to tell: as on any day.
@@ -68,7 +68,7 @@ describe('how much fits', () => {
 
   it('looks at the last 14 days he studied, never at today', () => {
     const before = days(14, 20, 3, 10)
-    const heavy = { reviews: 900, cards: 900, phrases: 900, fresh: 0, ms: 900 * 30_000, freshMs: 0 }
+    const heavy = { reviews: 900, cards: 900, phrases: 900, fresh: 0, ms: 900 * 30_000, freshMs: 0, met: 0 }
     for (const d of [new Map([[day(10), heavy], ...before]), new Map([...before, [TODAY, heavy]])]) expect(roomFor(chose(10), d, TODAY)).toBe(60)
   })
 

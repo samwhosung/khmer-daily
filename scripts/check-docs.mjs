@@ -1,5 +1,5 @@
 // Do the documents still tell the truth about the tree? Every link and picture leads somewhere, headings included, and
-// every path and npm command that stands in code marks exists. Files get renamed, and nobody clicks through all of this.
+// every path and npm command that stands in code marks exists, and an example from a file is what the file says. Files get renamed, and nobody clicks through all of this.
 // Looks at README.md, AGENTS.md, what GitHub shows (.github/) and every document they lead to.
 //
 //   node scripts/check-docs.mjs
@@ -70,6 +70,13 @@ function brokenPaths(doc, code) {
   })
 }
 
+/** "From [a file](its path):" and a block: its lines, without the remarks, stand in that file just like this. */
+const oldExamples = (doc, text) =>
+  [...text.matchAll(/^From \[[^\]]+\]\(([^)]+)\):\n\n```\w*\n([^]*?)^```/gm)].flatMap(([, file, block]) => {
+    const f = path.posix.join(path.posix.dirname(doc), file)
+    return known.has(f) && !read(f).includes(block.replace(/ +# .*$/gm, '')) ? [file] : []
+  })
+
 const scripts = new Set(['package.json', 'app/package.json'].filter(exists).flatMap((f) => Object.keys(JSON.parse(read(f)).scripts ?? {})))
 const unknownCommands = (code) =>
   [...code.matchAll(/\bnpm (?:run ([\w:-]+)|(start|test)\b)/g)].filter((m) => !scripts.has(m[1] ?? m[2])).map((m) => m[0])
@@ -84,6 +91,7 @@ for (const doc of docs) { // grows on the way
     else for (const f of known.has(file) ? [file] : inFolder(file)) if (f.endsWith('.md') && !docs.includes(f)) docs.push(f)
   }
   if (!doc.endsWith('.md')) continue
+  for (const f of oldExamples(doc, text)) wrong.push(`${doc}: the example isn't what ${f} says today`)
   const code = [...text.matchAll(/^ *```[^]*?^ *```|`[^`\n]+`/gm)].map((m) => m[0].replaceAll('`', ''))
   for (const c of code) {
     for (const p of brokenPaths(doc, c)) wrong.push(`${doc}: there is no ${p}`)

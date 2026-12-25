@@ -520,7 +520,7 @@
   ask_km: "អ្នកជួបក្មេងម្នាក់។ អ្នកចង់ដឹងថាវាជាសិស្សឬអត់ មិនមែនសួរថាឥឡូវវាទៅណាទេ។"
   or: ["បានទៅរៀនទេ?", "រៀននៅសាលាទេ?"]
 - id: gym-how-many-more-sets-q
-  ask: "At the gym, somebody is using the machine and you're next. You want to know how many more sets they have, not how many reps."
+  ask: "At the gym, you're next at the machine. You ask how many more sets they have, not how many reps."
   ask_km: "នៅកន្លែងហាត់ប្រាណ គេកំពុងប្រើម៉ាស៊ីន ហើយអ្នកចាំប្រើបន្ទាប់។"
   or: ["នៅប៉ុន្មានសិតទៀតបង?", "នៅប៉ុន្មានឈុតទៀតបង?"]
 
@@ -972,6 +972,6 @@
   ask_km: "អ្នកយកម៉ូតូទៅឲ្យជាង ព្រោះហ្វ្រាំងអត់សូវស៊ី។"
   or: ["ជួយមើលហ្វ្រាំងឲ្យបន្តិច", "ជួយឆែកហ្វ្រាំងឲ្យខ្ញុំផងបានទេ?"]
 - id: en-hotel-over-easy
-  ask: "You work in a hotel kitchen. A foreign guest wants his egg fried on both sides, with the yolk still soft. You tell the cook in Khmer."
+  ask: "You work in a hotel. A foreign guest wants the egg fried on both sides, with a soft yolk. You tell the cook in Khmer."
   ask_km: "អ្នកធ្វើការនៅអូតែល។ ភ្ញៀវបរទេសចង់បានពងមាន់ចៀនសងខាង តែខាងក្នុងនៅទន់។"
   or: ["សុំពងមាន់ចៀនត្រឡប់សងខាង តែកុំឲ្យលឿងពងមាន់ឆ្អិនពេក", "សុំពងមាន់ចៀនត្រឡប់សងខាង តែលឿងស៊ុតកុំឲ្យឆ្អិនពេក"]

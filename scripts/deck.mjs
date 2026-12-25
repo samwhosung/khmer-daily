@@ -114,11 +114,53 @@ function leftOut(out) {
   }
 }
 
+const LOCK = path.join(DECK, 'out/building') // the number of the program that is building
+const alive = (pid) => {
+  try {
+    return process.kill(pid, 0)
+  } catch (e) {
+    return e.code === 'EPERM'
+  }
+}
+
+/** One build at a time: npm start makes one whenever a file is saved, and two at once take each other's files away. */
+function alone(what) {
+  mkdirSync(path.dirname(LOCK), { recursive: true })
+  for (let waiting = false; ; ) {
+    try {
+      writeFileSync(LOCK, String(process.pid), { flag: 'wx' })
+      break
+    } catch (e) {
+      if (e.code !== 'EEXIST') throw e
+    }
+    let pid
+    try {
+      pid = Number(readFileSync(LOCK, 'utf8'))
+    } catch {
+      continue // it has just finished
+    }
+    // Empty for a moment, while the other one writes its number.
+    if (pid && !alive(pid)) rmSync(LOCK, { force: true }) // it was stopped halfway
+    else {
+      if (!waiting) console.log('Another build is running (npm start makes one when you save). Waiting for it…')
+      waiting = true
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200)
+    }
+  }
+  try {
+    return what()
+  } finally {
+    rmSync(LOCK, { force: true })
+  }
+}
+
 /**
  * Builds what is out of date, or with `sounds` everything. True when all of it is right in the end; a mistake in a
  * phrase is printed, and false.
  */
-export function buildDecks({ sounds = false } = {}) {
+export const buildDecks = ({ sounds = false } = {}) => alone(() => buildAll(sounds))
+
+function buildAll(sounds) {
   const { built, state, old } = builds()
   let stale = sounds, ready = false
   for (const s of STEPS) {

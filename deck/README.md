@@ -18,7 +18,7 @@ From [khmer/phrases/03-food.yaml](khmer/phrases/03-food.yaml):
 - id: so-delicious            # its name forever: never change it, never use it again
   km: ឆ្ងាញ់ ណាស់!              # spaces between the words, none on the card
   en: Delicious!              # plain American English
-  ctx: 🍽️ eating              # who says it, or where; must not give the meaning away
+  ctx: 🍽️ a friend, after one bite  # who says it, or where; must not give the meaning away
   dir: LS                     # L: you'll hear it, S: you'll say it, LS: both
   band: 1                     # 1: the first weeks … 5: later
 ```

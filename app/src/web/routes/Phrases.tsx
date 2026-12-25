@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from 'react'
 import { useLocation, useNavigationType, useSearchParams } from 'react-router'
+import { isDialogue } from '@shared/content'
 import { stopSequence } from '../lib/audio'
 import { useDeck } from '../lib/content'
 import { prepareSearch, resultNotes, search } from '../lib/search'
@@ -104,6 +105,8 @@ export default function Phrases() {
   const themes = useMemo(() => (deck ? Object.values(splitThemes(deck, topics)).flat() : []), [deck, topics])
   const setTheme = (id: string | null) => goTo({ theme: id, show: view.show === 'saved' ? null : view.show })
 
+  const phrases = useMemo(() => deck?.notes.filter((n) => !isDialogue(n)).length ?? 0, [deck])
+
   return (
     // AppShell hides the tab bar while data-searching is there.
     <div data-searching={searching || undefined}>
@@ -112,7 +115,7 @@ export default function Phrases() {
       ) : deck && !home ? (
         <ListTitle deck={deck} view={view} />
       ) : (
-        <ScreenTitle sub={deck ? t.sub(deck.notes.length) : ' '}>{c.nav.phrases}</ScreenTitle>
+        <ScreenTitle sub={deck ? t.sub(phrases) : ' '}>{c.nav.phrases}</ScreenTitle>
       )}
 
       <div className="sticky top-0 z-20 -mx-4 bg-bg/95 px-4 pb-3 pt-2 backdrop-blur sm:top-14">

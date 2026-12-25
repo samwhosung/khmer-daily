@@ -1,7 +1,7 @@
 // The study day: where it starts, what was answered on each one, the streak, and whether today is
 // a day for catching up. Pure functions over the event log, so every device agrees.
 import type { Settings, StudyEvent } from '@shared/api'
-import { isCourseCard, parseCardId, type Course } from '@shared/content'
+import { isCourseCard, isPracticeKind, parseCardId, type Course } from '@shared/content'
 
 /**
  * From this moment on the day of the answers counts from 4 am in Cambodia (scheduler.ts), and what was answered before it
@@ -68,9 +68,21 @@ export interface DayActivity {
   ms: number
   /** Of that, on the fresh ones, their steps included. */
   freshMs: number
+  /** Phrases answered for the first time on either side: each had a first look before that. */
+  met: number
 }
+
+/** The first look at a new phrase isn't an answer, but he listens and says it: about this long, it isn't logged. */
+export const LOOK_SECONDS = 12
+
+/** How long he practiced that day, as every screen says it. */
+export const practiceMs = (a: DayActivity | undefined): number => (a ? a.ms + a.met * LOOK_SECONDS * 1000 : 0)
+
 /** Study days with an answer, by day start. */
 export type Activity = Map<number, DayActivity>
+
+/** Conversations introduce themselves, without a first look. */
+const TALK_RE = /^(en-)?dlg-/
 
 /** Per event log (its array is replaced, never changed): every caller shares one pass over it. */
 const cache = new WeakMap<StudyEvent[], { hour: number; course: Course; days: Activity }>()
@@ -90,12 +102,13 @@ export function activityOf(events: StudyEvent[], settings: DayHour, course: Cour
   let notes = new Set<string>()
   let met = new Set<string>()
   const ever = new Set<string>()
+  const everMet = new Set<string>()
   for (const e of events) {
     if (e.kind !== 'review' || !isCourseCard(e.cardId, course)) continue
     if (e.at >= end || e.at < start) {
       start = dayStart(e.at, settings)
       end = nextDayStart(e.at, settings)
-      cur = days.get(start) ?? { reviews: 0, cards: 0, phrases: 0, fresh: 0, ms: 0, freshMs: 0 }
+      cur = days.get(start) ?? { reviews: 0, cards: 0, phrases: 0, fresh: 0, ms: 0, freshMs: 0, met: 0 }
       days.set(start, cur)
       seen = new Set()
       notes = new Set()
@@ -108,7 +121,10 @@ export function activityOf(events: StudyEvent[], settings: DayHour, course: Cour
       met.add(e.cardId)
     }
     seen.add(e.cardId)
-    notes.add(parseCardId(e.cardId).noteId)
+    const { noteId, kind } = parseCardId(e.cardId)
+    notes.add(noteId)
+    if (!everMet.has(noteId) && !isPracticeKind(kind) && !TALK_RE.test(noteId)) cur!.met++
+    everMet.add(noteId)
     cur!.phrases = notes.size
     ever.add(e.cardId)
     cur!.ms += e.durationMs ?? 0

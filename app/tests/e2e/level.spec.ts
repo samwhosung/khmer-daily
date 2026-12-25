@@ -193,10 +193,13 @@ test('level: at half or below it suggests the level under it', async ({ page }) 
   await start(page)
   await keepNumber(page)
   await changeLevel(page, /I know the basics/)
-  await runCheck(page, (i) => i >= 6)
+  const missed = await runCheck(page, (i) => i >= 6)
   await expect(page.getByText(/^This level skips about \d+ phrases you don’t know yet, so start lower\.$/)).toBeVisible()
   await page.getByRole('button', { name: 'Start at “New to Khmer”' }).click()
   await expect(page.getByText('Starting level: New to Khmer')).toBeVisible()
+  // "Start from hello": that one leads, then what he missed, the easiest first (the latest wish comes first).
+  const wishes = (await storedEvents(page)).filter((e) => e.kind === 'prioritize').sort((a, b) => b.at - a.at).map((e) => e.cardId.split(':')[0])
+  expect(wishes).toEqual([shownNotes[0].id, ...missed.map((n) => n.id).filter((id) => id !== shownNotes[0].id)])
 })
 
 test('level: when the ones he missed are what the level below brings back, it suggests that one', async ({ page }) => {
