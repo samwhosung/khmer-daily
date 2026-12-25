@@ -1,3 +1,22 @@
 # Texts a Khmer speaker has confirmed: they tapped "Right" on exactly these words. No names here.
 # Written by app/deploy/checks.sh --save and tools/checked.py (what the columns mean stands there).
 # id	hash of the exact words	who	month
+call-an-ambulance	5da3a5c6	k45e	2026-12
+call-the-police	ddc8ca6f	k45e	2026-12
+cant-wake-him-up	f5af1970	k45e	2026-12
+dont-want-any-trouble	7f89810e	k45e	2026-12
+eaten-yet	8a927026	k45e	2026-12
+hello	5d90e2c0	k45e	2026-12
+like-to-order	94130205	k45e	2026-12
+my-child-swallowed-this	5977c1c5	k45e	2026-12
+my-name-is	e6b5ed68	k45e	2026-12
+oh-really	9bf64801	k45e	2026-12
+pharmacy	860ed4e1	k45e	2026-12
+she-fainted	db8d8c0f	k45e	2026-12
+snake-bit-me	3e1df66e	k45e	2026-12
+so-delicious	d27fe94b	k45e	2026-12
+softer	cae10ccd	k45e	2026-12
+speak-slowly	a8016c40	k45e	2026-12
+thanks	2b579b24	k45e	2026-12
+wait-long-q	414b5e34	k45e	2026-12
+whats-this-called	168098d9	k45e	2026-12

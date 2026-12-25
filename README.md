@@ -58,7 +58,8 @@ Say Khmer has a man's and a woman's version. About 80 more phrases are for adult
 Confirmed by Khmer speakers so far:
 
 <!-- checked -->
-- none yet
+- Say Khmer: Emergency 6 of 53 · first 300 phrases 11 · all 19 of 4,952
+- Say English: first 300 phrases 0 · all 0 of 3,978
 <!-- /checked -->
 
 Automatic checks and several AI readers have gone over every phrase. That finds a lot. It doesn't replace someone who grew up with the language. At the doctor's, with the police or before you sign something, ask somebody who speaks both languages. The Khmer is spoken, mostly Phnom Penh; the spelling in English letters is our own and leaves differences out.
