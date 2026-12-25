@@ -174,7 +174,7 @@
   dir: S
   band: 2
   also: [goodbye-elders, im-off]
-  note: Sampeah as you say it, oldest first.
+  note: Palms together as you say it, oldest person first.
   gloss: {សុំ: may I, សិន: for now, ហើយ: now}
   scene: It's getting dark, and you stand up after dinner with your colleague's parents.
   find: "bye, goodbye, leaving, im heading off"
@@ -997,6 +997,7 @@
   ctx: 👴 to an old neighbor
   dir: S
   band: 2
+  gloss: {ខ្ញុំ: my}
   since: 2026-12
   topic: roots
   after: roots-whose-child-are-you-q
@@ -1029,7 +1030,7 @@
   since: 2026-12
   topic: roots
   after: roots-khmer-or-foreigner-q
-  gloss: {ជា: be}
+  gloss: {ជា: be, ខ្ញុំ: my}
   scene: The driver keeps looking at you in the mirror. You look local, but you don't sound it.
   chunks: "ប៉ា ម៉ាក់ ខ្ញុំ | ជា ខ្មែរ"
   find: "cambodian, mother and father, heritage"
@@ -1074,7 +1075,7 @@
   topic: roots
   after: roots-which-province-parents-q
   note: Say your own mom's province here.
-  gloss: {អ្នក: someone from}
+  gloss: {អ្នក: someone from, ខ្ញុំ: my}
   chunks: "ម៉ាក់ ខ្ញុំ | អ្នក បាត់ដំបង"
   find: "mother, province, hometown"
 
@@ -1114,7 +1115,7 @@
   topic: roots
   spk: f
   note: "{ក្មួយ} is a niece or a nephew. Smile: she'll tell the whole market."
-  gloss: {បារាំង: France}
+  gloss: {បារាំង: France, ខ្ញុំ: my}
   find: "introduce, nephew, niece"
 
 - id: roots-im-your-moms-older-sister
@@ -1171,7 +1172,7 @@
   note: "Works for a brother, too: the Khmer only says older or younger."
   reply: "ប្អូន ម៉ាក់ | Mom's younger sister"
   reply_by: them
-  gloss: {គាត់: she / he, បង: older sibling, ប្អូន: younger sibling}
+  gloss: {គាត់: she / he, បង: older sibling, ប្អូន: younger sibling, ខ្ញុំ: my}
   scene: Another aunt is walking up to you, and you have to call her the right thing.
   chunks: "គាត់ ជា បង | ឬ ប្អូន ម៉ាក់ ខ្ញុំ?"
   find: "aunt, uncle, brother, mother"
@@ -1314,7 +1315,7 @@
   since: 2026-12
   topic: roots
   note: Your mother's sister may cry a little. Never tell your mother it was better.
-  gloss: {ឆ្ងាញ់: delicious, ដូច: like, ធ្វើ: makes}
+  gloss: {ឆ្ងាញ់: delicious, ដូច: like, ធ្វើ: makes, ខ្ញុំ: my}
   scene: You take one spoonful of your aunt's soup, and suddenly you're back in your childhood kitchen.
   chunks: "ឆ្ងាញ់ ដូច | ម៉ាក់ ខ្ញុំ ធ្វើ"
   find: "mother, cooking, tasty, food"
@@ -1394,7 +1395,7 @@
   since: 2026-12
   topic: roots
   note: People may sum it up as {កូនកាត់}, a mixed child. The word is plain, not an insult.
-  gloss: {បារាំង: French}
+  gloss: {បារាំង: French, ខ្ញុំ: my}
   chunks: "ប៉ា ខ្ញុំ ខ្មែរ, | ម៉ាក់ ខ្ញុំ បារាំង"
   find: "mixed, half, father, mother"
 
@@ -1432,6 +1433,7 @@
   ctx: 🤫 to a cousin
   dir: S
   band: 3
+  gloss: {ខ្ញុំ: my}
   since: 2026-12
   topic: roots
   reply: "ខាង ម៉ាក់ | Mom's side"
@@ -1657,7 +1659,7 @@
   topic: roots
   reply: "រពឹស ណាស់! | So naughty!"
   reply_by: them
-  gloss: {តូច: little, គាត់: she, ម៉េច: how}
+  gloss: {តូច: little, គាត់: she, ម៉េច: how, ខ្ញុំ: my}
   scene: Your aunt grew up in the same bed as your mother. She must know things your mother never told you.
   chunks: "កាល ម៉ាក់ ខ្ញុំ នៅ តូច, | គាត់ ម៉េច ដែរ?"
   find: "mother, childhood, young, child"
@@ -1671,7 +1673,7 @@
   band: 3
   since: 2026-12
   topic: roots
-  gloss: {កើត: be born, មើល: see, ដែល: where}
+  gloss: {កើត: be born, មើល: see, ដែល: where, ខ្ញុំ: [I, my]}
   scene: Your cousin has a car and a free day, and asks where you'd like to go. You're thinking of your father's village.
   chunks: "ខ្ញុំ ចង់ ទៅ មើល | កន្លែង ដែល | ប៉ា ខ្ញុំ កើត"
   find: "father, village, birthplace, hometown"
@@ -1756,7 +1758,7 @@
   since: 2026-12
   topic: roots
   note: Ask it softly, when it's just the two of you. The answer may use {ខូច}, a gentler word for died.
-  gloss: {គាត់: he}
+  gloss: {គាត់: he, ខ្ញុំ: my}
   chunks: "តា ខ្ញុំ គាត់ ស្លាប់ | ដោយសារ អី?"
   find: "grandfather, death, dead, how, cause"
   woman: same

@@ -1666,7 +1666,7 @@
   since: 2026-12
   after: rent-is-due
   gloss: {ថ្លៃ: cost, ផ្ទះ: house, បាន: can, ទេ: "?"}
-  reply: បាន អត់ អី ទេ | Sure, no problem
+  reply: បាន, អត់ អី ទេ | Sure, no problem
   reply_by: them
   scene: The landlady is at your door on the first of the month, and your bank app has been down since this morning.
   chunks: "ស្អែក | បង់ ថ្លៃ ផ្ទះ | បាន ទេ?"

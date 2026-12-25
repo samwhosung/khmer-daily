@@ -452,7 +452,7 @@
   dir: LS
   band: 3
   since: 2026-12
-  gloss: {ផ្ទះ: house, នៅ: is, ខាង: (side), ជើង: north}
+  gloss: {ផ្ទះ: house, នៅ: is, ខាង: (side), ជើង: north, ខ្ញុំ: my}
   note: "{ជើង} is also leg. With {ខាង} and a place, it's north."
   scene: A driver asks where you live. On the map, your place is straight up from the big covered stalls.
   chunks: "ផ្ទះ ខ្ញុំ | នៅ ខាង ជើង ផ្សារ"
@@ -528,7 +528,7 @@
   band: 3
   spk: m
   note: By the end of the month you'll have eleven of these.
-  gloss: {អី: anything, តេ: call, មក: (me)}
+  gloss: {អី: anything, តេ: call, មក: (me), ខ្ញុំ: my}
 
 - id: doctor-hospital
   km: ពេទ្យ
@@ -786,6 +786,7 @@
   ctx: 🏢 a visitor in a tall building
   dir: LS
   band: 3
+  gloss: {នៅ: is at, ណា: where}
   since: 2026-12
   note: "{ជណ្តើរ} is stairs, so this is \"machine stairs\". It's an escalator too."
   scene: Your meeting is on the ninth floor, your bag is heavy, and all you can see is stairs.

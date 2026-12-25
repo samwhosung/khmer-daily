@@ -511,6 +511,19 @@
   ask_km: "អ្នកមិនដែលបានជួបតារបស់អ្នកទេ។ អ្នកសួរពូអំពីគាត់ នៅគ្នាតែពីរនាក់។"
   or: ["តាខ្ញុំគាត់ខូចដោយសារអី?"]
 
+- id: cant-make-it
+  ask: "Friends are waiting for you at a café, but you're busy today."
+  ask_km: "មិត្តភក្តិចាំអ្នកនៅហាងកាហ្វេ តែថ្ងៃនេះអ្នករវល់។"
+  or: ["ថ្ងៃនេះទៅអត់បានទេ"]
+- id: go-to-school-q
+  ask: "You meet a child and want to know whether he goes to school at all, not whether he's on his way there."
+  ask_km: "អ្នកជួបក្មេងម្នាក់។ អ្នកចង់ដឹងថាវាជាសិស្សឬអត់ មិនមែនសួរថាឥឡូវវាទៅណាទេ។"
+  or: ["បានទៅរៀនទេ?", "រៀននៅសាលាទេ?"]
+- id: gym-how-many-more-sets-q
+  ask: "At the gym, somebody is using the machine and you're next. You want to know how many more sets they have, not how many reps."
+  ask_km: "នៅកន្លែងហាត់ប្រាណ គេកំពុងប្រើម៉ាស៊ីន ហើយអ្នកចាំប្រើបន្ទាប់។"
+  or: ["នៅប៉ុន្មានសិតទៀតបង?", "នៅប៉ុន្មានឈុតទៀតបង?"]
+
 # --- Say English: safety first, then the first weeks and work ---
 
 - id: en-fire-everyone-out

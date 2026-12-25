@@ -656,7 +656,7 @@
   dir: LS
   band: 3
   since: 2026-12
-  gloss: {អា: (this) one, នេះ: this, មែន: really, របស់: belongs to, ខ្ញុំ: me, ទេ: (not)}
+  gloss: {អា: (this) one, នេះ: this, មែន: (is), របស់: belongs to, ខ្ញុំ: me, ទេ: (not)}
   note: "{អា នេះ} is fine for a thing. Never point at a person with it."
   scene: You open the bag from the laundry, and on top there's a sparkly party dress you've never seen before.
   chunks: "អា នេះ | មិន មែន | របស់ ខ្ញុំ ទេ"

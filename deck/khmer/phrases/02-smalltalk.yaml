@@ -126,7 +126,7 @@
   dir: L
   band: 2
   spk: f
-  reply: បាន ឆ្ងាញ់ ណាស់ | Yes, it's delicious
+  reply: បាន, ឆ្ងាញ់ ណាស់ | Yes, it's delicious
   gloss: {ទេ: "?", បាន: can}
 
 - id: can-eat-spicy
@@ -1885,7 +1885,7 @@
   band: 2
   since: 2026-12
   note: "{ស្រុក} is your country, your province or your village. Everybody has one."
-  gloss: {នៅ: in, ស្រុក: country, ទេ: (not)}
+  gloss: {នៅ: in, ស្រុក: country, ទេ: (not), ខ្ញុំ: my}
   scene: Your neighbor hands you a spiky fruit you've never seen before and asks if you eat it back home.
   chunks: "នៅ ស្រុក ខ្ញុំ | អត់ មាន ទេ"
   find: "back home, where i come from, never seen this"
@@ -1923,7 +1923,7 @@
   since: 2026-12
   after: not-in-my-country
   note: Say it with a smile. Said flatly, it can sound like you're criticizing.
-  gloss: {នៅ: in, ស្រុក: country, ចឹង: like that, ទេ: (not)}
+  gloss: {នៅ: in, ស្រុក: country, ចឹង: like that, ទេ: (not), ខ្ញុំ: my}
   scene: A colleague asks if weddings where you're from have five hundred guests too. The last one you went to had thirty.
   chunks: "នៅ ស្រុក ខ្ញុំ | អត់ ចឹង ទេ"
   find: "different, custom, culture, back home, where i come from"
@@ -3775,7 +3775,7 @@
   dir: S
   band: 5
   since: 2026-12
-  gloss: {មុខ: "face", ដូច: "like", តែ: "but", មែន: "really", ទេ: "(not)"}
+  gloss: {មុខ: "face", ដូច: "like", តែ: "but", មែន: "(am)", ទេ: "(not)"}
   note: "For anyone people take for Khmer at first sight."
   scene: "People here always take you for a local. A seller talks to you at full speed, and then wonders why you only smile."
   also: [cant-catch-it]

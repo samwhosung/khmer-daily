@@ -110,7 +110,7 @@
   dir: LS
   band: 3
   reply: នៅ ទេ | Not yet
-  gloss: {ទេ: "?"}
+  gloss: {ទេ: "?", ខ្ញុំ: my}
   find: "did you get my text"
 
 - id: no-signal

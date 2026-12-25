@@ -78,6 +78,7 @@
   dir: LS
   band: 2
   scene: Your friend wants to swim across the Mekong at night, in the middle of flood season.
+  note: "Fine between friends. To a stranger or anyone older, it's an insult."
 
 - id: no-money
   km: អត់ មាន លុយ ទេ
@@ -316,7 +317,7 @@
   ctx: 👥 friends
   dir: LS
   band: 3
-  gloss: {លេង: visit}
+  gloss: {លេង: visit, ខ្ញុំ: my}
   find: "my house, stop by, drop by"
 
 - id: whos-going-q
@@ -2644,7 +2645,7 @@
   band: 3
   since: 2026-12
   note: For games, karaoke and lines. With a smile it also stops someone who is cutting in.
-  gloss: {ដល់: "(it's) reached", ហើយ: now}
+  gloss: {ដល់: "(it's) reached", ហើយ: now, ខ្ញុំ: my}
   scene: The chair at the hair salon is free, and someone who just walked in is heading for it. You've been here for an hour.
   find: "im next, my go, cutting in line, queue"
 

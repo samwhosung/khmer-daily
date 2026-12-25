@@ -1244,7 +1244,7 @@
   dir: S
   band: 2
   since: 2026-12
-  gloss: {ប្រាប់: told, ហើយ: already, ថា: "(that)", អត់: "no", ទេ: ""}
+  gloss: {ប្រាប់: told, ហើយ: already, ថា: "(that)", អត់: "no", ទេ: (not)}
   scene: A stranger asks you the same question for the third time. You were polite twice.
   chunks: "ខ្ញុំ ប្រាប់ ហើយ | ថា អត់ ទេ!"
   find: "stop asking, said no, harassment"

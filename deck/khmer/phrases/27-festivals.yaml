@@ -54,7 +54,7 @@
   dir: L
   band: 3
   reply: ច្បាស់ ហើយ! | Of course!
-  gloss: {ការ: wedding, ណា: "OK?"}
+  gloss: {ការ: wedding, ណា: "OK?", ខ្ញុំ: my}
 
 - id: who-getting-married-q
   km: អ្នក ណា រៀបការ?
@@ -1146,7 +1146,7 @@
   since: 2026-12
   note: Showing up for half an hour counts. Not showing up is remembered.
   gloss: {តែ: but, នៅ: stay, បាន: can, ទេ: (not)}
-  scene: Your neighbor invites you to a party on Thursday night. You'd like to show your face, but your bus leaves at five.
+  scene: Your neighbor invites you to a party on Thursday night. You'd like to show your face, but your bus leaves at five the next morning.
   chunks: "ខ្ញុំ ទៅ ដែរ, | តែ នៅ យូរ | អត់ បាន ទេ"
   find: "leave early, just for a bit, short visit, stop by"
 

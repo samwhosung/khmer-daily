@@ -1130,7 +1130,7 @@
   band: 3
   spk: f
   since: 2026-12
-  gloss: {មុន: early (before), ម៉ោង: hour, ណា: "OK?"}
+  gloss: {មុន: early (before), ម៉ោង: hour, ណា: "OK?", បង: you (bong)}
   note: Be there on time, even if the bus leaves late.
   find: "thirty minutes before, be on time, departure"
 
@@ -1142,7 +1142,7 @@
   band: 2
   spk: m
   since: 2026-12
-  gloss: {កៅអី: seat, ប៉ុន្មាន: what (number)}
+  gloss: {កៅអី: seat, ប៉ុន្មាន: what (number), បង: you (bong)}
   reply: លេខ ដប់ពីរ | Number twelve
   find: "which seat, where do i sit"
 
@@ -1192,7 +1192,7 @@
   band: 2
   spk: m
   since: 2026-12
-  gloss: {មាន: there is, ទៀត: more}
+  gloss: {បង: you (bong), មាន: there is, ទៀត: more}
   note: A full van is only an opinion.
   reply: អស់ កន្លែង ហើយ | There's no more room
   find: "scoot over, squeeze in, make room"
@@ -2002,7 +2002,7 @@
   band: 4
   spk: f
   since: 2026-12
-  gloss: {ដែល: ever, បារាំង: foreigner, ទេ: (not)}
+  gloss: {ដែល: ever, បារាំង: foreigner, ទេ: (not), ខ្ញុំ: my}
   note: "{បារាំង} means French, but it covers any Westerner. No harm meant."
   find: "westerner, staring, barang"
   woman: same
@@ -2015,7 +2015,7 @@
   band: 4
   spk: f
   since: 2026-12
-  gloss: {កូន: child, បង: you, តែ: but}
+  gloss: {កូន: child, បង: you, តែ: but, ខ្ញុំ: my}
   reply: កុំ អៀន ណា | Don't be shy
   find: "picture, selfie"
 
@@ -2026,7 +2026,7 @@
   dir: S
   band: 4
   since: 2026-12
-  gloss: {មុខ: face, ប្រឡាក់: dirty with, អី: something, ហ្អេ: "?"}
+  gloss: {មុខ: face, ប្រឡាក់: dirty with, អី: something, ហ្អេ: "?", ខ្ញុំ: my}
   note: Say it with a smile and they'll laugh. With older people, end it with {មែន ទេ} instead.
   scene: The students at the next table have stopped eating to look at you. They seem friendly, so you make a joke of it.
   chunks: "មុខ ខ្ញុំ | ប្រឡាក់ អី ហ្អេ?"

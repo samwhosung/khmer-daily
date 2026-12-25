@@ -1795,7 +1795,7 @@
   band: 3
   since: 2026-12
   reply: "ចុង ឆ្នាំ នេះ | At the end of this year"
-  gloss: {ចប់: "end"}
+  gloss: {ចប់: "end", ពេល: time, ណា: which}
   find: "program, finish, deadline, ngo, funding"
 
 - id: foreigners-have-so-much-money
@@ -1818,7 +1818,7 @@
   band: 3
   since: 2026-12
   after: foreigners-have-so-much-money
-  gloss: {ខ្ញុំ: "I", មែន: "really", អ្នក: "someone", មាន: "who has (money)", ទេ: "(not)"}
+  gloss: {ខ្ញុំ: "I", មែន: "(am)", អ្នក: "someone", មាន: "who has (money)", ទេ: "(not)"}
   note: "A rich person is {អ្នក មាន}, someone who \"has\"."
   scene: "A neighbor is sure that everyone from your country owns three houses."
   chunks: "ខ្ញុំ អត់ មែន | អ្នក មាន ទេ"

@@ -2659,7 +2659,7 @@
   band: 2
   since: 2026-12
   after: finished-eating-q
-  gloss: {ញ៉ាំ: eating, អត់: not, ទាន់: yet, រួច: finished, ទេ: ""}
+  gloss: {ញ៉ាំ: eating, អត់: not, ទាន់: yet, រួច: finished, ទេ: (not)}
   scene: Half your noodles are still in the bowl, and the waiter's hand is on it.
   find: "still eating, don't take it, not done"
 
@@ -2795,7 +2795,7 @@
   band: 3
   spk: f
   since: 2026-12
-  gloss: {អី: (a problem), ទេ: ""}
+  gloss: {អី: (a problem), ទេ: (not)}
   note: Meant kindly. If it's an allergy, stay firm.
   reply: បន្តិច ក៏ អត់ បាន ដែរ | Not even a little
   find: "a little won't hurt, a bit is ok"
@@ -3217,7 +3217,7 @@
   lv: m
   band: 3
   since: 2026-12
-  gloss: {យប់: night, នេះ: this, អាំង: grill, លេង: visit, ណា: "OK?"}
+  gloss: {យប់: night, នេះ: this, អាំង: grill, នៅ: at, លេង: visit, ណា: "OK?"}
   scene: It's Friday afternoon. You've bought two kilos of beef and a bag of charcoal, and your neighbor is standing at the gate.
   also: [come-over]
   chunks: "យប់ នេះ | អាំង សាច់ នៅ ផ្ទះ, | មក លេង ណា!"
@@ -3302,17 +3302,17 @@
   find: "return the bowl, plate, dish, container"
 
 - id: youre-always-bringing-me-food
-  km: មីង ចេះ តែ យក ម្ហូប មក ឲ្យ ខ្ញុំ!
+  km: មីង ចេះតែ យក ម្ហូប មក ឲ្យ ខ្ញុំ!
   en: You're always bringing me food, auntie!
   ctx: 🏠 to an older neighbor
   dir: S
   band: 4
   since: 2026-12
-  gloss: {មីង: you (auntie), ចេះ: (always), តែ: (only), យក: bring, ម្ហូប: food, មក: (here), ឲ្យ: to}
-  note: "{ចេះ តែ} is for something that happens again and again. Say it with a smile, and it's a thank-you."
+  gloss: {មីង: you (auntie), ចេះតែ: always, យក: bring, ម្ហូប: food, មក: (here), ឲ្យ: to}
+  note: "{ចេះតែ} is for something that happens again and again. Say it with a smile, and it's a thank-you."
   scene: It's the third bowl from the same older neighbor this week. That's so kind, and a little embarrassing.
   woman: same
-  chunks: "មីង ចេះ តែ | យក ម្ហូប មក | ឲ្យ ខ្ញុំ!"
+  chunks: "មីង ចេះតែ | យក ម្ហូប មក | ឲ្យ ខ្ញុំ!"
   find: "generous, too kind, sharing food"
 
 - id: open-the-pots-and-look-q

@@ -476,7 +476,7 @@
   dir: LS
   band: 2
   note: To most people you're {ខ្ញុំ}, to [her|his] parents {ក្មួយ}. Only with [her|him] are you [{បង}|{អូន}].
-  gloss: {នេះ: this (is)}
+  gloss: {នេះ: this (is), ខ្ញុំ: my}
   lv: "[m|f]"
   scene: Your landlord smiles at the [woman|man] holding your arm and waits for you to say who [she|he] is.
   find: "[gf|bf], introduce"
@@ -1730,7 +1730,7 @@
   woman: flip
   spk: f
   gloss: {បង: you (bong), អូន: me (oun)}
-  reply: ជឿ បង មក | Believe me
+  reply: ជឿ បង ទៅ | Believe me
 
 - id: build-house-parents
   km: សង់ ផ្ទះ ឲ្យ ប៉ា ម៉ាក់ អូន
@@ -2108,11 +2108,12 @@
 
 - id: anniversary
   km: ខួប ស្គាល់ គ្នា
-  en: Our anniversary
+  en: Our anniversary (of the day we met)
   ctx: ❤️ either of you
   dir: LS
   band: 5
   gloss: {ខួប: anniversary, ស្គាល់: knowing, គ្នា: each other}
+  note: "A wedding anniversary is {ខួប រៀបការ}."
 
 - id: hold-hand-q
   km: កាន់ ដៃ បាន ទេ?

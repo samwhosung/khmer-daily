@@ -256,7 +256,7 @@
   dir: L
   band: 5
   spk: f
-  gloss: {បង: you (bong)}
+  gloss: {បង: you (bong), ខ្ញុំ: my}
 
 - id: lend-me-money-q
   km: ខ្ចី លុយ បន្តិច បាន ទេ?
@@ -279,6 +279,7 @@
   gloss: {ណា: "ok?", ហ្នឹង: that}
   chunks: "ប្រយ័ត្ន | អា ហ្នឹង ណា"
   find: "shady, dodgy, sketchy, dont trust him"
+  note: "{អា ហ្នឹង} about a person is rude. Say it only to a close friend, and never where he can hear it."
 
 # ---- more
 
@@ -719,6 +720,7 @@
   ctx: 🅿️ to the parking guard
   dir: S
   band: 3
+  gloss: {ខ្ញុំ: my}
   since: 2026-12
   scene: A hundred bikes are squeezed together outside the mall. The guard offers to pull yours out and asks what it looks like.
   find: "grey, silver, colour, bike"
