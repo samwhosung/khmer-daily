@@ -60,7 +60,7 @@ export function LearnNext({ notes }: { notes: Note[] }) {
   }
   const learn = (label: string, cards = next) => (
     <button type="button" className={BUTTON} onClick={run(() => lineUp(cards))}>
-      <ListStart size={18} aria-hidden />
+      <ListStart size={18} className="shrink-0" aria-hidden />
       {label}
     </button>
   )

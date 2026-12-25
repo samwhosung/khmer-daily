@@ -138,7 +138,7 @@ export function SessionSummary({
     >
       <EndTitle>{t.complete}</EndTitle>
       {did}
-      <OnceMore phrases={missed} tight={say.length > 0} className="mt-6 short:mt-3" />
+      <OnceMore phrases={missed} tight={say.length > 0 && 'short:hidden'} className="mt-6 short:mt-3" />
       {say.length > 0 && <SayToday picks={say} day={day} />}
     </EndLayout>
   )

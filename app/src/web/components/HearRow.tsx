@@ -48,8 +48,8 @@ export function HearRow({ phrase, big, indent, to }: { phrase: EndPhrase; big?: 
   )
 }
 
-/** Phrases to hear once more, under a small heading: what he missed. `tight`: a short phone has room for two, next to what follows. */
-export function OnceMore({ phrases, tight, className }: { phrases: EndPhrase[]; tight?: boolean; className?: string }) {
+/** Phrases to hear once more, under a small heading: what he missed. `tight`: on which phones there's room for two only, next to what follows. */
+export function OnceMore({ phrases, tight, className }: { phrases: EndPhrase[]; tight?: string | false; className?: string }) {
   const t = useT('study').end
   const svg = useDrawings()
   if (!phrases.length) return null
@@ -61,7 +61,7 @@ export function OnceMore({ phrases, tight, className }: { phrases: EndPhrase[]; 
       </h2>
       <ul>
         {phrases.map((p, i) => (
-          <li key={phraseKey(p)} className={cn(tight && i > 1 && '[@media_(max-height:656px)]:hidden khmer:[@media_(max-height:719px)]:hidden')}>
+          <li key={phraseKey(p)} className={cn(i > 1 && tight)}>
             <HearRow phrase={p} indent={drawings} to={p.to} />
           </li>
         ))}

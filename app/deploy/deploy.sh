@@ -170,6 +170,10 @@ if ! $content_only; then
   "${SSH[@]}" "$HOST" "set -e; cd $ROOT
     if [ -f data/khmer-daily.sqlite ]; then
       install -d -m 700 -o khmer -g khmer backups
+      need=\$((\$(du -cm data/khmer-daily.sqlite* | tail -1 | cut -f1) * 3 / 2 + 200))
+      free=\$(df -Pm backups | awk 'NR == 2 { print \$4 }')
+      if [ \"\$free\" -lt \"\$need\" ]; then echo \"no room for a copy: it takes \$need MB, \$free are free\" >&2; exit 1; fi
+      trap 'rm -f backups/predeploy-$stamp.sqlite backups/predeploy-$stamp.sqlite-*' EXIT # half a copy; the packed one stays
       runuser -u khmer -- sqlite3 data/khmer-daily.sqlite 'BEGIN; SELECT 1 FROM sqlite_master LIMIT 1;' \".backup backups/predeploy-$stamp.sqlite\" >/dev/null
       [ \"\$(sqlite3 backups/predeploy-$stamp.sqlite 'PRAGMA integrity_check')\" = ok ]
       gzip backups/predeploy-$stamp.sqlite

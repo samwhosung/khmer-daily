@@ -53,7 +53,7 @@ export function Heatmap({ days }: { days: Day[] }) {
       </p>
       <div className="flex gap-1.5">
         {/* On a small phone with large text the squares need the room, and the names would touch. */}
-        <div className="grid shrink-0 grid-rows-[20px_repeat(7,1fr)] max-[259px]:hidden gap-[3px] text-[10px] leading-none text-muted" aria-hidden>
+        <div className="grid shrink-0 grid-rows-[20px_repeat(7,1fr)] khmer:grid-rows-[25px_repeat(7,1fr)] max-[259px]:hidden gap-[3px] text-[10px] leading-none text-muted" aria-hidden>
           <span />
           {t.weekdays.map((l, i) => (
             // No height of its own: Khmer letters are taller than a square, and the names slid off their rows.
@@ -66,7 +66,7 @@ export function Heatmap({ days }: { days: Day[] }) {
           {/* minmax: a month's name is wider than a week, and must not push the others along. With very big phone text the last one would reach past the screen, and widen the page. */}
           <div className="grid gap-[3px] text-[10px] leading-none text-muted max-[239px]:overflow-x-clip" style={{ gridTemplateColumns: `repeat(${HEATMAP_WEEKS}, minmax(0, 1fr))` }} aria-hidden>
             {months.map((m, i) => (
-              <span key={i} className="h-[20px] whitespace-nowrap leading-[16px]">
+              <span key={i} className="h-[20px] whitespace-nowrap leading-[16px] khmer:h-[25px]">
                 {m}
               </span>
             ))}

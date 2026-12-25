@@ -145,7 +145,8 @@ beside it, in `data/recordings/` (`app/deploy/recordings.sh` fetches those).
 
 - **On the server:** a checked copy every night and one before every deploy, in `/opt/khmer-daily/backups/`, for 14 days.
   That helps against mistakes, not against losing the server. The nightly job deletes everything older in that
-  folder, whatever it is called, so keep nothing of your own there.
+  folder, whatever it is called, so keep nothing of your own there. When less than about 1 GB is free, it also deletes
+  the oldest nightly copies, down to the newest three.
 - **The whole server:** your host's daily backups. They contain the copies above.
 - **On your computer, whenever you like:** `app/deploy/backup.sh` puts one into `app/backups/`. Copies older than three
   weeks are deleted there whenever you run it or `deploy.sh`. If you do neither for that long, delete them yourself.
@@ -196,7 +197,9 @@ What people wrote may be read by you, but don't paste it into a public issue or 
 
 - `backup`: the newest nightly copy is older than two days. Also until the first night. `systemctl start khmer-daily-backup`
   makes one now. (The staging copy has none and doesn't miss it: `NIGHTLY_BACKUP=off` in its `/etc/khmer-daily-staging.env`.)
-- `disk`: less than 1 GB free.
+- `disk`: less than 1 GB free. An answer takes about 300 bytes in the database and 100 in every copy, so the smallest
+  server has room for a few million. Before it's full it stops taking new accounts, then new answers, which wait on the
+  phones: move to a bigger disk.
 - `database`: it can't be written.
 
 Let any uptime service ask that address every few minutes and mail you. If it can also watch the HTTPS certificate, turn

@@ -181,7 +181,7 @@ cat >/usr/local/sbin/khmer-daily-backup <<'EOS'
 # Nothing older than 14 days stays in the backup folders, whatever it is called, deploy.sh's snapshots and the
 # staging copy's included: the app promises that a deleted account is out of every backup within 30 days
 # (these, plus what the server's host keeps). So keep nothing else in there. Old ones only go after a new
-# one is safe.
+# one is safe, unless the disk is getting full: then the oldest go first, down to three.
 set -eu
 DATA=/opt/khmer-daily/data
 DIR=/opt/khmer-daily/backups
@@ -193,6 +193,19 @@ TMP="$DIR/daily.part"
 clean() { rm -f "$TMP" "$TMP-wal" "$TMP-shm" "$TMP.gz"; }
 trap clean EXIT
 clean
+free_mb() { df -Pm "$DIR" | awk 'NR == 2 { print $4 }'; }
+# Until so many MB are free, the oldest nightly copies go, but never the newest three.
+make_room() {
+  find "$DIR" -maxdepth 1 -type f -name 'khmer-daily-*.sqlite*' | sort -r | tail -n +4 | sort | while read -r old; do
+    [ "$(free_mb)" -lt "$1" ] || break
+    rm -- "$old"
+    echo "deleted $old: the disk is getting full"
+  done
+}
+# The copy, its packed one, and something left for the answers that come in meanwhile.
+need=$(($(du -cm "$DB"* | tail -1 | cut -f1) * 3 / 2 + 200))
+make_room "$need"
+if [ "$(free_mb)" -lt "$need" ]; then echo "no room for a copy: it takes $need MB, $(free_mb) are free" >&2; exit 1; fi
 # The SELECT holds on to this moment: otherwise the copy starts again whenever somebody's answers come in.
 sqlite3 "$DB" 'BEGIN; SELECT 1 FROM sqlite_master LIMIT 1;' ".backup '$TMP'" >/dev/null
 check=$(sqlite3 "$TMP" 'PRAGMA integrity_check;')
@@ -202,6 +215,7 @@ gzip -t "$TMP.gz"
 mv "$TMP.gz" "$OUT"
 find "$DIR" -type f -mtime +13 -delete
 [ ! -d "$STAGING" ] || find "$STAGING" -type f -mtime +13 -delete
+make_room 1100 # below 1024 /api/health complains, below 500 the app takes no new accounts (src/server/disk.ts)
 # What deploy/backup.sh leaves behind when its connection breaks.
 find "$DATA" -maxdepth 1 -type f -name 'backup-*.sqlite*' -mtime +1 -delete
 echo "backed up to $OUT (integrity ok)"
@@ -304,19 +318,31 @@ ${ADDRESSES// /, } {
 	# Big, content-hashed files come straight from disk; Node handles everything else.
 	handle_path /content/audio/* {
 		root * $ROOT/content/audio
-		header Cache-Control "public, max-age=31536000, immutable"
+		# Only for what is there: a phone would remember for a year that it isn't.
+		@there file
+		header @there Cache-Control "public, max-age=31536000, immutable"
 		file_server
 	}
 	handle_path /assets/* {
 		root * $ROOT/app/web/assets
-		header Cache-Control "public, max-age=31536000, immutable"
-		file_server
+		@there file
+		header @there Cache-Control "public, max-age=31536000, immutable"
+		# Packed by the build (packedCode in app/vite.config.ts): packing it for every new phone is too much for a small server.
+		file_server {
+			precompressed br gzip
+		}
 	}
 	handle {
 		# While a deploy restarts Node, requests wait for it: no blank page.
 		reverse_proxy 127.0.0.1:8787 {
 			lb_try_duration 15s
 		}
+	}
+	# The app is down. Without an answer of its own, Caddy writes who asked for what into the server's log.
+	handle_errors 502 503 504 {
+		header Content-Type "text/plain; charset=utf-8"
+		respond "Back in a minute. Please try again.
+សូមសាកម្តងទៀតបន្តិចទៀត។"
 	}
 }
 EOF

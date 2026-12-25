@@ -18,12 +18,12 @@ for (const { app, origin, deck, t } of APPS)
     await page.getByRole('dialog', { name: t.first.label }).getByRole('button', { name: t.skip }).click()
     await seedAnswers(page, firstCards(60, deck), 3)
     const talk = deck.notes.find((n) => n.lines && !n.adult)!
-    // 213: 320 px wide at 150 %, the narrowest there is.
-    for (const width of [277, 240, 213]) {
+    // 213: 320 px wide at 150 %. 180: 360 px at 200 %.
+    for (const width of [277, 240, 213, 180]) {
       await page.setViewportSize({ width, height: Math.round((width * 640) / 360) })
-      for (const path of ['/', '/phrases', `/phrases?theme=${deck.themes[0].id}`, `/phrases/${deck.notes[0].id}`, `/phrases/${talk.id}`, '/stats', '/settings', `/sounds/${deck.sounds![0].id}`, ...(app === 'Say Khmer' ? ['/emergency'] : [])]) {
+      for (const path of ['/', '/phrases', `/phrases?theme=${deck.themes[0].id}`, `/phrases/${deck.notes[0].id}`, `/phrases/${talk.id}`, '/stats', '/settings', `/sounds/${deck.sounds![0].id}`, '/packs', ...(app === 'Say Khmer' ? ['/emergency'] : [])]) {
         await page.goto(origin + path)
-        await expect(page.locator('main :is(h1, h2, [data-roman]):visible').first()).toBeVisible()
+        await expect(page.locator(':is(main, header) :is(h1, h2, [data-roman]):visible').first()).toBeVisible()
         const wide = await page.evaluate(() => {
           const slides = (e: Element | null): boolean => !!e && (/auto|scroll|hidden|clip/.test(getComputedStyle(e).overflowX) || slides(e.parentElement))
           return [...document.querySelectorAll('#root *')]

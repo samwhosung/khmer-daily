@@ -298,8 +298,8 @@ function DrillEnd({ kind, kinds, missed, total, onAgain, onDone }: { kind: Drill
           {/* A phone number has no Khmer of its own: its digits. */}
           <OnceMore
             phrases={missed.slice(0, 4).map((p) => ({ km: p.kind === 'phone' ? p.display : p.km, r: p.r, en: p.display, audio: p.audio }))}
-            // The choice of drills stands above it: a short phone has room for two.
-            tight
+            // The choice of drills stands above it, in Say English two rows of it.
+            tight="[@media_(max-height:656px)]:hidden khmer:[@media_(max-height:719px)]:hidden"
             className="mt-6 short:mt-3"
           />
           <p className="mt-6 text-[13px] text-muted text-balance short:mt-3">{useT('play').round.justForFun}</p>

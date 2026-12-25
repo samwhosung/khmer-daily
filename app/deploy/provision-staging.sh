@@ -118,19 +118,31 @@ ${ADDRESSES// /, } {
 	}
 	handle_path /content/audio/* {
 		root * $ROOT/content/audio
-		header Cache-Control "public, max-age=31536000, immutable"
+		# Only for what is there: a phone would remember for a year that it isn't.
+		@there file
+		header @there Cache-Control "public, max-age=31536000, immutable"
 		file_server
 	}
 	handle_path /assets/* {
 		root * $ROOT/app/web/assets
-		header Cache-Control "public, max-age=31536000, immutable"
-		file_server
+		@there file
+		header @there Cache-Control "public, max-age=31536000, immutable"
+		# Packed by the build (packedCode in app/vite.config.ts): packing it for every new phone is too much for a small server.
+		file_server {
+			precompressed br gzip
+		}
 	}
 	handle {
 		# While a deploy restarts Node, requests wait for it: no blank page.
 		reverse_proxy 127.0.0.1:$PORT {
 			lb_try_duration 15s
 		}
+	}
+	# The app is down. Without an answer of its own, Caddy writes who asked for what into the server's log.
+	handle_errors 502 503 504 {
+		header Content-Type "text/plain; charset=utf-8"
+		respond "Back in a minute. Please try again.
+សូមសាកម្តងទៀតបន្តិចទៀត។"
 	}
 }
 EOF

@@ -18,7 +18,7 @@ export function BackScreen({ title, back, backLabel, children }: { title: ReactN
   return (
     <div className={cn('min-h-dvh bg-bg', !settled && 'pointer-events-none')}>
       <header className="sticky top-0 z-10 border-b border-line bg-bg/95 pt-safe backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-2xl items-center gap-1 px-2">
+        <div className="mx-auto flex min-h-14 max-w-2xl items-center gap-1 px-2">
           <IconButton label={backLabel} onClick={leave}>
             <ArrowLeft size={22} />
           </IconButton>

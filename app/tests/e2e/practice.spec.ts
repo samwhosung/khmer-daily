@@ -156,7 +156,14 @@ test('a your-turn conversation picks up where he left it', async ({ page, contex
   })
   await page.reload()
   await expect.poll(() => todayPractice(page)).toBe(1)
+  // With the phone sideways it begins at the top too: what's going on, and how this works.
+  const upright = page.viewportSize()!
+  await page.setViewportSize({ width: 640, height: 320 })
   await page.getByRole('button', { name: /^(Let’s go|Start)$/ }).click()
+  await expect(page.locator('footer').getByRole('button', { name: 'Start the conversation' })).toBeVisible()
+  await page.waitForTimeout(300)
+  expect(await page.evaluate(() => [scrollY, ...[...document.querySelectorAll('main, main *')].map((e) => e.scrollTop)].filter(Boolean))).toEqual([])
+  await page.setViewportSize(upright)
 
   const mine = turn.lines.find((l) => l.you)!
   const bar = page.locator('footer')

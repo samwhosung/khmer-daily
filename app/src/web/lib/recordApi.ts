@@ -3,6 +3,7 @@
 import type { HelpPile } from '@shared/checkQueue'
 import type { CheckInput, CheckState, HelpInfo } from '@shared/checks'
 import type { Course } from '@shared/content'
+import { timeLimit, TOO_SLOW_MS } from './api'
 import { RECORD_MIMES, type ClipSkip, type ClipUpload, type RecorderState } from '@shared/api'
 
 export type { ClipSkip, ClipUpload, RecorderState }
@@ -18,11 +19,12 @@ export class RecApiError extends Error {
 
 const base = (token: string) => `/api/rec/${encodeURIComponent(token)}`
 
-async function call<T>(path: string, body?: unknown): Promise<T> {
+async function call<T>(path: string, body?: unknown, timeoutMs = TOO_SLOW_MS): Promise<T> {
   const res = await fetch(path, {
     method: body === undefined ? 'GET' : 'POST',
     credentials: 'omit',
     cache: 'no-store',
+    signal: timeLimit(timeoutMs),
     // JSON on every POST (and the browser's Origin) satisfy the server's CSRF guard.
     headers: body === undefined ? { Accept: 'application/json' } : { Accept: 'application/json', 'Content-Type': 'application/json' },
     body: body === undefined ? undefined : JSON.stringify(body),
@@ -37,7 +39,7 @@ async function call<T>(path: string, body?: unknown): Promise<T> {
 /** The recorder's name, voice and what they've done so far. 404: the link is wrong or revoked. */
 export const getRecorder = (token: string) => call<RecorderState>(base(token))
 
-export const uploadClip = (token: string, clip: ClipUpload) => call<{ ok: true; updatedAt: number }>(`${base(token)}/clip`, clip)
+export const uploadClip = (token: string, clip: ClipUpload) => call<{ ok: true; updatedAt: number }>(`${base(token)}/clip`, clip, 120_000)
 
 export const skipClip = (token: string, skip: ClipSkip) => call<{ ok: true }>(`${base(token)}/skip`, skip)
 

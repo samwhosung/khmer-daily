@@ -68,7 +68,7 @@ export function BiButton({
       )}
     >
       {icon}
-      <BiText v={v} className="min-w-0 items-start text-left leading-tight" km="whitespace-nowrap text-[16px]" en="whitespace-nowrap text-[12px] font-medium" />
+      <BiText v={v} className={cn('min-w-0 leading-tight', icon ? 'items-start text-left' : 'items-center text-center')} km="whitespace-nowrap text-[16px]" en="whitespace-nowrap text-[12px] font-medium" />
     </button>
   )
 }

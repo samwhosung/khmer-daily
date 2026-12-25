@@ -194,10 +194,10 @@ export async function checkRoom(): Promise<void> {
   // After another account he may still take its answers off this phone (askWhose), which makes room.
   await needsSpace({ withAnswers: !(await getMeta('userId')) })
   try {
-    await api('/api/auth/open')
+    await api('/api/auth/open', { timeoutMs: 4000 })
   } catch (e) {
     if (e instanceof ApiError && (e.status === 403 || e.status === 429)) throw e
-    // Offline, or an older server: the sign-up itself will tell.
+    // Offline, slow, or an older server: the sign-up itself will tell.
   }
 }
 

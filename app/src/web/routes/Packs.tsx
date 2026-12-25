@@ -47,9 +47,9 @@ function Tile({ pack, met, total }: { pack: Pack; met: number; total: number }) 
     <li>
       <Link
         to={`/packs/${pack.id}`}
-        className="flex h-full flex-col items-center rounded-card border border-line bg-surface px-2 pb-3 pt-2 text-center transition-colors hover:bg-surface-2 active:bg-surface-2"
+        className="flex h-full flex-col items-center rounded-card border border-line bg-surface px-2 max-[219px]:px-0.5 pb-3 pt-2 text-center transition-colors hover:bg-surface-2 active:bg-surface-2"
       >
-        <PackPicture pack={pack} className="size-24" />
+        <PackPicture pack={pack} className="aspect-square w-24 max-w-full" />
         <span className="mt-1 text-[15px] font-semibold leading-tight text-balance">{pack.title}</span>
         <span className="mt-0.5 text-[13px] leading-tight text-muted tabular-nums">{t.met(met, total)}</span>
       </Link>

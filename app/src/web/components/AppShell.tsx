@@ -63,7 +63,7 @@ export function AppShell() {
               to={tab.to}
               end={'end' in tab}
               className={({ isActive }) =>
-                cn('flex h-16 flex-1 flex-col items-center justify-center gap-1 text-[11px] font-medium', isActive ? 'text-accent' : 'text-muted')
+                cn('flex min-h-16 min-w-0 flex-1 flex-col items-center justify-center gap-1 py-1 text-center text-[11px] font-medium', isActive ? 'text-accent' : 'text-muted')
               }
             >
               <tab.icon size={22} strokeWidth={2} />
@@ -81,7 +81,7 @@ export function AppShell() {
 export function ScreenTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
   return (
     <div className="pb-4 pt-6">
-      <h1 className="text-[28px] font-bold tracking-tight">{children}</h1>
+      <h1 className="text-[28px] max-[219px]:text-[22px] font-bold tracking-tight">{children}</h1>
       {sub && <p className="mt-1 text-[15px] text-muted">{sub}</p>}
     </div>
   )

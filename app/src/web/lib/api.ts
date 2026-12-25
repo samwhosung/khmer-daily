@@ -10,8 +10,17 @@ export class ApiError extends Error {
   }
 }
 
-/** True when a request failed because the network is down (fetch rejects with TypeError), or too slow (timeoutMs). */
-export const isNetworkError = (e: unknown) => e instanceof TypeError || (e as Error | null)?.name === 'TimeoutError'
+/** True when a request failed because the network is down (fetch rejects with TypeError), or too slow (timeLimit; old browsers call that an AbortError). */
+export const isNetworkError = (e: unknown) => e instanceof TypeError || /^(Timeout|Abort)Error$/.test((e as Error | null)?.name ?? '')
+
+/** On a weak connection a request can hang for minutes without failing, and whoever tapped sees nothing happen. */
+export const TOO_SLOW_MS = 20_000
+export function timeLimit(ms: number): AbortSignal {
+  if (AbortSignal.timeout) return AbortSignal.timeout(ms)
+  const limit = new AbortController() // Safari before 16
+  setTimeout(() => limit.abort(new DOMException('Too slow', 'TimeoutError')), ms)
+  return limit.signal
+}
 
 /** JSON request to the server; throws ApiError on non-2xx, an isNetworkError when offline. */
 export async function api<T>(
@@ -21,7 +30,7 @@ export async function api<T>(
     body?: unknown
     keepalive?: boolean
     credentials?: RequestCredentials
-    /** Give up after this long: on a weak connection a request can hang for minutes, and hold up what waits for it. */
+    /** Give up after this long, instead of TOO_SLOW_MS. */
     timeoutMs?: number
   },
 ): Promise<T> {
@@ -30,7 +39,7 @@ export async function api<T>(
     method,
     credentials: init?.credentials ?? 'same-origin',
     keepalive: init?.keepalive,
-    signal: init?.timeoutMs ? AbortSignal.timeout?.(init.timeoutMs) : undefined, // not in Safari before 16
+    signal: timeLimit(init?.timeoutMs ?? TOO_SLOW_MS),
     // The server's CSRF check wants JSON on every mutating request, even bodiless ones.
     headers: method === 'GET' ? { Accept: 'application/json' } : { Accept: 'application/json', 'Content-Type': 'application/json' },
     body: init?.body === undefined ? undefined : JSON.stringify(init.body),

@@ -1,3 +1,4 @@
+import { LoaderCircle } from 'lucide-react'
 import type { HelpInfo } from '@shared/checks'
 import { otherAppUrl } from '../../lib/course'
 import { helpedWith } from '../../lib/helper'
@@ -20,7 +21,7 @@ export function HelpLanding({ info, asked, busy, problem, onStart }: { info: Hel
       <p className="mt-3">
         <BiText v={asked ? H.howAsked : helped ? H.helped(helped) : H.how} className="font-semibold" km="text-[16px] leading-relaxed" en="mt-1 text-[13px] font-medium text-muted" />
       </p>
-      <BiButton v={asked ? H.see : helped ? H.goOn : H.start} variant="primary" className="mt-5 w-full" aria-busy={busy} onClick={onStart} />
+      <BiButton v={asked ? H.see : helped ? H.goOn : H.start} variant="primary" icon={busy && <LoaderCircle size={20} className="animate-spin" />} className="mt-5 w-full" aria-busy={busy} onClick={onStart} />
       {problem && (
         <p role="alert" className="mt-3 rounded-xl bg-again-soft px-3.5 py-2.5">
           <BiText v={problem} km="text-[15px]" en="text-[12.5px]" />

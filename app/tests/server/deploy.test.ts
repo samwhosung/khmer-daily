@@ -313,7 +313,14 @@ describe.skipIf(spawnSync('sqlite3', ['--version']).status !== 0)('the nightly b
       writeFileSync(path.join(root, name), 'x')
       utimesSync(path.join(root, name), at, at)
     }
-    return { root, dir, put, run: () => spawnSync('sh', [file], { encoding: 'utf8' }) }
+    /** A disk with so many MB free, and `each` more for every nightly copy that goes. */
+    const disk = (free: number, each: number) => {
+      const df = path.join(root, 'bin/df')
+      mkdirSync(path.dirname(df), { recursive: true })
+      writeFileSync(df, `#!/bin/sh\necho Head\necho "x x x $((${free} - ${each} * $(ls ${dir}/khmer-daily-*.sqlite* | wc -l)))"\n`)
+      chmodSync(df, 0o755)
+    }
+    return { root, dir, put, disk, run: () => spawnSync('sh', [file], { encoding: 'utf8', env: { ...process.env, PATH: `${root}/bin:${process.env.PATH}` } }) }
   }
   const files = (dir: string) => readdirSync(dir, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => f.name).sort()
   const OLD = ['khmer-daily-20261025.sqlite', 'khmer-daily-20261025.sqlite.gz', 'predeploy-20261025-101112.sqlite', 'predeploy-20261127-101112.sqlite.gz',
@@ -337,6 +344,24 @@ describe.skipIf(spawnSync('sqlite3', ['--version']).status !== 0)('the nightly b
     expect(files(path.join(root, 'khmer-daily/data'))).toEqual(['khmer-daily.sqlite', 'taken-out.json'])
     writeFileSync(path.join(root, 'back.sqlite'), gunzipSync(readFileSync(path.join(dir, tonight))))
     expect(execFileSync('sqlite3', [path.join(root, 'back.sqlite'), 'SELECT x FROM t'], { encoding: 'utf8' })).toBe('7\n')
+  })
+
+  it('on a disk that is getting full the oldest go, down to three, and it never fills it up itself', () => {
+    const { root, dir, put, disk, run } = job()
+    execFileSync('sqlite3', [path.join(root, 'khmer-daily/data/khmer-daily.sqlite'), 'CREATE TABLE t (x)'])
+    const nights = [9, 8, 7, 6, 5, 4, 3, 2, 1].map((n) => [`khmer-daily-2026010${10 - n}.sqlite.gz`, n] as const)
+    for (const [name, days] of nights) put(`khmer-daily/backups/${name}`, days)
+    // Ten copies tonight, 1100 MB are free without the oldest four.
+    disk(1700, 100)
+    expect(run().status).toBe(0)
+    expect(files(dir)).toHaveLength(6)
+    expect(files(dir).slice(0, -1)).toEqual(nights.slice(4).map(([name]) => name))
+    // Hardly any room: three stay, and one more would be too much.
+    disk(300, 60)
+    const r = run()
+    expect(r.status).not.toBe(0)
+    expect(r.stderr).toContain('no room for a copy')
+    expect(files(dir)).toHaveLength(3)
   })
 
   it('deletes nothing while there is no new one', () => {

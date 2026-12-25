@@ -82,9 +82,9 @@ export default function Settings() {
       </p>
       {/* The other app, once, quietly: for passing it on (decisions/0007). */}
       {OTHER_APP_ON && (
-        <p className="mt-2 text-center text-[13px] text-muted">
+        <p className="text-center text-[13px] text-muted">
           {t.otherApp.lead}{' '}
-          <a href={otherAppUrl()} className="font-medium text-accent underline-offset-2 hover:underline">
+          <a href={otherAppUrl()} className="inline-block py-3 font-medium text-accent underline-offset-2 hover:underline">
             <span lang="en">{t.otherApp.name}</span>
           </a>{' '}
           {t.otherApp.what}

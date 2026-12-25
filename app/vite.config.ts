@@ -4,8 +4,9 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { execSync } from 'node:child_process'
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
+import { brotliCompressSync, gzipSync } from 'node:zlib'
 import { devContent } from './dev/content.ts'
 
 const r = (p: string) => fileURLToPath(new URL(p, import.meta.url))
@@ -38,12 +39,26 @@ const stylesAfterHello = {
   },
 }
 
+/** The code packed once, and as small as it gets: the server is small, and would pack it again for every new phone (Caddy's `precompressed` in deploy/provision.sh). */
+const packedCode = {
+  name: 'packed-code',
+  apply: 'build' as const,
+  writeBundle({ dir = '' }: { dir?: string }, files: Record<string, unknown>) {
+    for (const file of Object.keys(files).filter((f) => /^assets\/.+\.(js|css)$/.test(f))) {
+      const code = readFileSync(`${dir}/${file}`)
+      writeFileSync(`${dir}/${file}.br`, brotliCompressSync(code))
+      writeFileSync(`${dir}/${file}.gz`, gzipSync(code, { level: 9 }))
+    }
+  },
+}
+
 export default defineConfig({
   define: { __APP_BUILD__: JSON.stringify(buildId()) },
   plugins: [
     react(),
     tailwindcss(),
     stylesAfterHello,
+    packedCode,
     devContent(),
     VitePWA({
       // components/settings/UpdatePrompt.tsx registers the worker and offers the reload.

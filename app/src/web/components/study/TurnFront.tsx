@@ -136,10 +136,10 @@ export function TurnFront({
     endRun(to)
   }, [noSound])
 
-  // Whatever the length of the conversation so far, what he has to do now is on screen.
+  // Whatever the length of the conversation so far, what he has to do now is on screen. Before it begins, that's how it goes, on top.
   const now = useRef<HTMLDivElement>(null)
   useEffect(() => {
-    now.current?.scrollIntoView({ block: 'nearest' }) // no return: newer browsers give a promise back
+    if (touched || step.mode !== 'idle' || step.at > 0) now.current?.scrollIntoView({ block: 'nearest' }) // no return: newer browsers give a promise back
   }, [step, touched])
 
   /** When the step last changed by itself: a tap meant for the button before it does nothing. */

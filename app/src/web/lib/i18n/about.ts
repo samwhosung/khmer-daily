@@ -139,7 +139,7 @@ const en: AboutTexts = {
       },
       {
         title: 'Where it’s kept',
-        parts: ['On a small rented server in Singapore. Like any website, it sees your internet address while it answers you, but it doesn’t write down who visited. Now and then I keep a backup copy on my own computer, for three weeks at most.'],
+        parts: ['On a small rented server in Singapore. Like any website, it sees your internet address while it answers you, but it keeps no list of who visited. Now and then I keep a backup copy on my own computer, for three weeks at most.'],
       },
       {
         title: 'Deleting it',
@@ -267,7 +267,7 @@ const km: AboutTexts = {
       },
       {
         title: 'រក្សាទុកនៅណា',
-        parts: ['នៅលើម៉ាស៊ីនមេតូចមួយដែលជួលនៅសិង្ហបុរី។ ដូចគេហទំព័រទាំងអស់ដែរ វាឃើញអាសយដ្ឋានអ៊ីនធឺណិត (IP) របស់អ្នកពេលឆ្លើយតប តែវាមិនកត់ទុកថាអ្នកណាបានចូលមើលទេ។ ម្តងម្កាល ខ្ញុំក៏ទុកច្បាប់ចម្លងមួយក្នុងកុំព្យូទ័ររបស់ខ្ញុំដែរ យ៉ាងយូរបំផុតបីសប្តាហ៍។'],
+        parts: ['នៅលើម៉ាស៊ីនមេតូចមួយដែលជួលនៅសិង្ហបុរី។ ដូចគេហទំព័រទាំងអស់ដែរ វាឃើញអាសយដ្ឋានអ៊ីនធឺណិត (IP) របស់អ្នកពេលឆ្លើយតប តែវាមិនមានបញ្ជីអ្នកចូលមើលទេ។ ម្តងម្កាល ខ្ញុំក៏ទុកច្បាប់ចម្លងមួយក្នុងកុំព្យូទ័ររបស់ខ្ញុំដែរ យ៉ាងយូរបំផុតបីសប្តាហ៍។'],
       },
       {
         title: 'លុប',
