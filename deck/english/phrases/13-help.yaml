@@ -266,6 +266,7 @@
   ctx: 📱 ប្រាប់គេ
   dir: LS
   band: 3
+  art: lost-my-phone
   spk: f
   gloss: call = តេទៅ
   note: "{I lost} គឺបាត់ខ្លួនឯង។ បើមានគេលួច គេថា {Someone stole my phone}"
@@ -747,6 +748,7 @@
   ctx: 🛂 ប្រាប់គេ
   dir: LS
   band: 3
+  art: lost-my-passport
   spk: f
   note: គេប្រហែលត្រូវការ {a police report} គឺលិខិតពីប៉ូលិស
   reply: Where did you last see it? | ឃើញលើកចុងក្រោយនៅណា?

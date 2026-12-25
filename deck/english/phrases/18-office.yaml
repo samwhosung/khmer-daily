@@ -439,6 +439,7 @@
   ctx: 💼 ពន្យល់ ឬប្រជុំជិតចប់
   dir: LS
   band: 2
+  art: any-questions-q
   spk: m
   note: ប្រយ័ត្ន៖ ឆ្លើយ {Yes} គេរង់ចាំស្តាប់សំណួរអ្នក។ បើអត់មានអីសួរ ផ្តើមថា {No}
   reply: No, it's clear. Thank you | អត់ទេ យល់ហើយ អរគុណ
@@ -601,6 +602,7 @@
   ctx: 🏦 នៅបញ្ជរធនាគារ
   dir: LS
   band: 3
+  art: open-a-bank-account
   spk: f
   note: "{account} នៅធនាគារ គឺកុងលុយ។ តាមអនឡាញ គឺគណនីសម្រាប់ចូលប្រើ"
   reply: Sure. Can I see your ID? | បាន សុំមើលអត្តសញ្ញាណប័ណ្ណបន្តិច
@@ -2703,6 +2705,7 @@
   ctx: 🏧 រត់ចូលធនាគារ
   dir: LS
   band: 3
+  art: atm-swallowed-my-card
   spk: m
   reply: Don't worry. Which machine? | កុំបារម្ភ ម៉ាស៊ីនមួយណា?
   reply_by: them
